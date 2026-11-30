@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E9EDF1">
+<title>Chemsta</title>
+<link rel="stylesheet" href="data/fig.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="lang-en">
+<header class="appbar" id="appbar">
+  <button class="iconbtn back" id="backBtn" type="button" aria-label="Back" hidden></button>
+  <div class="appbar-title" id="barTitle"></div>
+  <div class="appbar-actions" id="barActions"></div>
+  <div class="seg" role="group" aria-label="Language">
+    <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="hi" aria-pressed="false" lang="hi">हि</button>
+  </div>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" id="tabs" aria-label="Main">
+  <a href="#/" data-tab="chart"><span class="ic" data-ic="home"></span><span>Home</span></a>
+  <a href="#/search" data-tab="search"><span class="ic" data-ic="search"></span><span>Search</span></a>
+  <a href="#/saved" data-tab="saved"><span class="ic" data-ic="bookmark"></span><span>Saved</span></a>
+  <a href="#/progress" data-tab="progress"><span class="ic" data-ic="chart"></span><span>Progress</span></a>
+</nav>
+<div class="viewer" id="viewer" hidden>
+  <div class="viewer-bar">
+    <button class="iconbtn" type="button" data-z="-1" aria-label="Zoom out"></button>
+    <span class="viewer-z" id="viewerZ">100%</span>
+    <button class="iconbtn" type="button" data-z="1" aria-label="Zoom in"></button>
+    <button class="iconbtn" type="button" id="viewerClose" aria-label="Close figure"></button>
+  </div>
+  <div class="viewer-body" id="viewerBody"></div>
+</div>
+<div class="snack" id="snack" role="status" aria-live="polite"></div>
+<dialog id="confirm"><p id="confirmText"></p><div class="dlg-actions"><button type="button" value="no" class="btn text">Cancel</button><button type="button" value="yes" class="btn filled danger">Reset</button></div></dialog>
+<script src="boot.js"></script>
+<script src="data/catalog.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+
+// Release signing comes from environment variables (set by the GitHub workflow from repository secrets,
+// or in your own terminal). The keystore file itself is never stored in the repository.
+def ksPath = System.getenv("CHEMSTA_KEYSTORE")
+
+android {
+    namespace "in.chemsta.app"
+    compileSdk 36
+    defaultConfig {
+        applicationId "in.chemsta.app"
+        minSdk 24
+        targetSdk 36
+        // Raise versionCode by 1 for every upload to Google Play; versionName is what users see.
+        versionCode 1
+        versionName "1.0"
+    }
+    signingConfigs {
+        release {
+            if (ksPath) {
+                storeFile file(ksPath)
+                storePassword System.getenv("CHEMSTA_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("CHEMSTA_KEY_ALIAS")
+                keyPassword System.getenv("CHEMSTA_KEY_PASSWORD")
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksPath) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation "androidx.core:core-ktx:1.13.1"
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "androidx.activity:activity-ktx:1.9.2"
+}
