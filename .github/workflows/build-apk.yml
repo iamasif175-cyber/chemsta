@@ -7,7 +7,7 @@ on:
     branches: [ main ]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write   # lets the workflow publish the test APK as a download link (a GitHub release)
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,6 +27,18 @@ jobs:
         with:
           name: chemsta-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      # A fixed download link for installing the test version on a phone:
+      # https://github.com/<owner>/<repo>/releases/latest/download/chemsta-test.apk
+      - name: Publish test APK as a download link
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk chemsta-test.apk
+          gh release delete test-build --yes --cleanup-tag || true
+          gh release create test-build chemsta-test.apk --target "$GITHUB_SHA" --title "Chemsta test version" --latest \
+            --notes "Test version of Chemsta for installing on your own phone. Built from commit $GITHUB_SHA. Uninstall it before installing Chemsta from Google Play."
 
       - name: Check signing secrets
         id: keycheck
