@@ -374,3 +374,11 @@ h1, h2, h3, .brand, .door-t, .hero-n, .cell .sym, .ccell .sym, .bigcell .sym, .s
   text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
 }
 .content [lang="hi"] p, .content [lang="hi"] li, .lang-hi .content p, .lang-hi .content li { hyphens: manual; -webkit-hyphens: manual }
+
+/* Worked examples with numbered steps and molecule pictures (upgrade UP1) */
+.ex .mols { margin: 8px 0 2px }
+.exsteps { margin: 8px 0 6px; padding-left: 0; list-style: none; counter-reset: st }
+.exsteps li { counter-increment: st; position: relative; padding: 6px 0 6px 34px; border-bottom: 1px dashed var(--line) }
+.exsteps li::before { content: counter(st); position: absolute; left: 0; top: 6px; width: 24px; height: 24px; border-radius: 50%;
+  background: #3B3FB0; color: #fff; font-size: .78rem; font-weight: 700; display: flex; align-items: center; justify-content: center }
+.ex .exa { font-weight: 700; background: color-mix(in srgb, #1F8A5B 12%, var(--surface)); border-left: 4px solid #1F8A5B; padding: 8px 10px; border-radius: 8px }
