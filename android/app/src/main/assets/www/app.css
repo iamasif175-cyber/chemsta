@@ -141,7 +141,7 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -.01em; text-wrap: balance }
 .content p { margin: 12px 0 } .content h3 { font-size: 1.12rem; margin: 26px 0 6px }
 .content .eq { font-size: 1.1rem; text-align: center; background: var(--surface2); border-radius: 8px; padding: 12px; margin: 14px 0; overflow-x: auto }
 figure.fig { margin: 20px 0 } .figbox { background: var(--page); border: 1px solid var(--line); border-radius: var(--r); padding: 8px; overflow-x: auto; position: relative; cursor: zoom-in }
-.figbox svg { width: 100%; height: auto; display: block; color: var(--ink); min-width: 560px }
+.figbox svg { width: 100%; height: auto; display: block; color: var(--ink) }
 .figbox::after { content: ""; position: sticky; float: right; right: 0; bottom: 0 }
 .zoomhint { position: absolute; right: 8px; top: 8px; width: 32px; height: 32px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line); display: grid; place-items: center; color: var(--mut); pointer-events: none }
 .figbox .zoomhint svg { width: 18px; height: 18px; min-width: 0 }
@@ -405,3 +405,7 @@ h1, h2, h3, .brand, .door-t, .hero-n, .cell .sym, .ccell .sym, .bigcell .sym, .s
 .verr svg { width: 22px; height: 22px; color: var(--mut) }
 body.lang-en .vl-hi, body.lang-hi .vl-en { display: none }
 .vplay svg path { fill: currentColor }
+
+/* wide figures fit the phone; a label invites a tap for the full-screen, zoomable view */
+.figbox.wide .zoomhint { position: static; margin: 6px 0 0 auto; width: fit-content; height: 26px; padding: 0 10px 0 6px; gap: 4px; display: flex; align-items: center; border-radius: 99px; font-size: .75rem; font-weight: 600; line-height: 1 }
+.figbox.wide .zoomhint svg { width: 15px; height: 15px }

@@ -294,7 +294,7 @@
     document.body.insertAdjacentHTML("beforeend", `<div class="readprog b-${c.b.block}" style="background:var(--c)"></div>`);
     scrollTo(0, 0);
     wireVids(view);
-    view.querySelectorAll(".figbox").forEach(f => { f.insertAdjacentHTML("beforeend", `<span class="zoomhint">${ic("zoom")}</span>`); f.addEventListener("click", () => openViewer(f.querySelector("svg"))); f.setAttribute("role", "button"); f.setAttribute("tabindex", "0"); f.setAttribute("aria-label", "Open figure full screen"); });
+    view.querySelectorAll(".figbox").forEach(f => { const sv = f.querySelector("svg"), vb = sv && sv.viewBox && sv.viewBox.baseVal; const wide = vb && vb.width > 1.6 * f.clientWidth; if (wide) f.classList.add("wide"); f.insertAdjacentHTML("beforeend", `<span class="zoomhint">${ic("zoom")}${wide ? "Tap to enlarge" : ""}</span>`); f.addEventListener("click", () => openViewer(f.querySelector("svg"))); f.setAttribute("role", "button"); f.setAttribute("tabindex", "0"); f.setAttribute("aria-label", "Open figure full screen"); });
     const db = $("#doneBtn");
     if (db) db.addEventListener("click", () => { S.read[tid] = Date.now(); const nx = c.tp[idx + 1]; if (nx) S.last = { cid: c.id, tid: nx.id }; save(); go(nx ? `#/t/${c.id}/${nx.id}` : `#/c/${c.id}`); });
     const bb = $("#bmBtn");
