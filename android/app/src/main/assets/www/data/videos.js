@@ -1,2 +1,2 @@
-/* Lesson videos streamed from GitHub releases. Written by chemapp/video/publish.py. */
-APP.videos={"base":"https://github.com/iamasif175-cyber/chemsta/releases/download","ch":{"ORG-14":{"tag":"v-ORG-14","t":{"ORG-14-01":{"en":260,"hi":324},"ORG-14-02":{"en":140,"hi":172}}}}};
+/* Lesson videos streamed from GitHub releases. Written by video/update_index.py. */
+APP.videos={"base":"https://github.com/iamasif175-cyber/chemsta/releases/download","ch":{"ORG-14":{"tag":"v-ORG-14","t":{"ORG-14-01":{"en":260,"hi":324},"ORG-14-02":{"en":140,"hi":173},"ORG-14-03":{"en":140,"hi":181},"ORG-14-04":{"en":130,"hi":153},"ORG-14-05":{"hi":160,"en":129},"ORG-14-06":{"en":114,"hi":146},"ORG-14-07":{"en":113,"hi":147},"ORG-14-08":{"hi":151,"en":121},"ORG-14-09":{"hi":155,"en":124}}}}};
