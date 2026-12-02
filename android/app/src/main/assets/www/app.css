@@ -368,3 +368,9 @@ h1, h2, h3, .brand, .door-t, .hero-n, .cell .sym, .ccell .sym, .bigcell .sym, .s
 .brand-mark { width: 30px; height: 30px; flex: none; display: block }
 .brand { letter-spacing: -.02em }
 .brand-mark { border-radius: 7px; box-shadow: none }
+
+/* Justified reading text (Asif's house style). Hyphenation keeps the word spacing even on narrow phone screens. */
+.content p, .content li, .content .key, .content .tip, .content .warn, .content .ex, .qcard .stem, .qcard .sol p, .reader .intro {
+  text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
+}
+.content [lang="hi"] p, .content [lang="hi"] li, .lang-hi .content p, .lang-hi .content li { hyphens: manual; -webkit-hyphens: manual }
