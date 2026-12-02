@@ -57,7 +57,8 @@ def mol_svg(smi, box_w=360, box_h=150):
     if m is not None:
         txt = _condensed(m)
         if txt:   # tiny species read best as a condensed formula
-            fs = min(54, box_h * 0.42, box_w / max(4, len(Chem.MolToSmiles(m))) * 1.6)
+            vis = len(re.sub(r"<[^>]+>", "", txt))          # characters actually shown (sub/sup tags removed)
+            fs = min(54, box_h * 0.42, box_w * 0.82 / (0.6 * max(4, vis)))
             return f'<div class="condf" style="font:500 {fs:.0f}px/1.1 var(--font, sans-serif);white-space:nowrap;color:#111">{txt}</div>'
     kw = {}
     if m is not None:

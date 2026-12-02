@@ -125,10 +125,18 @@ def _lesson_scenes(tid, used=()):
             beats.append(("Key point. " + sec["key"]["en"], "Key point। " + sec["key"]["hi"], [("key", sec["key"]["en"], sec["key"]["hi"])]))
         cands = [FIG + cid + "/" + f + ".svg" for f in sec.get("figs", [])]
         cands = [c for c in cands if _os.path.exists(c)]
-        fresh = [c for c in cands if _os.path.basename(c) not in used]     # prefer a figure the video has not shown
-        fig = (fresh or cands or [None])[0]
-        if fig: used = set(used) | {_os.path.basename(fig)}
-        out.append(concept(S(sec["heading"]["en"], sec["heading"]["hi"]), beats, fig=fig, wide=True, fig_beats=(0, None)))
+        fresh = [c for c in cands if _os.path.basename(c) not in used]     # prefer figures the video has not shown
+        order = fresh + [c for c in cands if c not in fresh]
+        parts = [beats[i:i + 4] for i in range(0, len(beats), 4)]          # short parts, so the screen moves on
+        if len(parts) > 1 and len(parts[-1]) == 1: last = parts.pop(); parts[-1] += last
+        group = []
+        for j, pb in enumerate(parts):
+            fig = order[j % len(order)] if order else None
+            if fig: used = set(used) | {_os.path.basename(fig)}
+            h = sec["heading"]
+            head = S(h["en"] + (f" ({j + 1}/{len(parts)})" if len(parts) > 1 else ""), h["hi"] + (f" ({j + 1}/{len(parts)})" if len(parts) > 1 else ""))
+            group.append(concept(head, pb, fig=fig, wide=True, fig_beats=(0, None)))
+        out.append(group)          # one section = a group of scenes, added together
     return out
 
 def build(tid, chapter, topic_label, scenes, fill=True):
@@ -142,7 +150,7 @@ def build(tid, chapter, topic_label, scenes, fill=True):
             scenes.insert(at, extra.pop(0)); at += 1
         lesson = _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in scenes if s.get("fig")})     # still short: read the written lesson, before the extra examples
         while lesson and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
-            scenes.insert(at0, lesson.pop(0)); at0 += 1
+            for sc in lesson.pop(0): scenes.insert(at0, sc); at0 += 1
     return _build(tid, chapter, topic_label, scenes)
 
 def _build(tid, chapter, topic_label, scenes):
@@ -191,14 +199,14 @@ def lengthen(tid, videos):
     at = next((i for i, s in enumerate(en_v["scenes"]) if s["kind"] in ("recap", "end")), len(en_v["scenes"]))
     nex = sum(1 for s in en_v["scenes"] if s["kind"] == "example")
     while (pool or lesson) and estimate(en_v, "en") < MIN_SEC:
-        sc = pool.pop(0) if pool else lesson.pop(0)
-        b = _build(tid, en_v["chapter"], en_v["topic_label"], [sc])
-        for lang, V in (("en", en_v), ("hi", hi_v)):
-            new = b[lang]["scenes"][0]
-            if new["kind"] == "example" and sc.get("tag"): new["label"] = "x · Practice"
-            V["scenes"].insert(at, new)
-        if sc["kind"] == "example": nex += 1
-        at += 1
+        group = [pool.pop(0)] if pool else lesson.pop(0)
+        b = _build(tid, en_v["chapter"], en_v["topic_label"], group)
+        for j, sc in enumerate(group):
+            for lang, V in (("en", en_v), ("hi", hi_v)):
+                new = b[lang]["scenes"][j]
+                if new["kind"] == "example" and sc.get("tag"): new["label"] = "x · Practice"
+                V["scenes"].insert(at, new)
+            at += 1
     for lang, V in (("en", en_v), ("hi", hi_v)):          # renumber "Worked example i of n", keeping any " · tag"
         exs = [s for s in V["scenes"] if s["kind"] == "example"]
         for i, s in enumerate(exs, 1):
