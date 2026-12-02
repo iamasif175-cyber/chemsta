@@ -102,7 +102,7 @@ jobs:
           gh release upload "$TAG" $FILES --clobber
       - name: Add them to the app's video index
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 video/update_index.py ${{ needs.plan.outputs.chapter }} rendered
           git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
           git add android/app/src/main/assets/www/data/videos.js

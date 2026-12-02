@@ -92,7 +92,9 @@ def animate_svg(svg, t0, t_struct, t_arrow):
     svg = re.sub(r'<\?xml[^>]*>', '', svg).strip()
     m = re.match(r'(<svg[^>]*>)(.*)(</svg>)\s*$', svg, re.S)
     head, body, tail = m.groups()
-    els = re.findall(r'<(?:text|line|circle|path|polyline|polygon|rect|ellipse|g)\b[^>]*?(?:/>|>.*?</(?:text|g)>)', body, re.S)
+    body = re.sub(r'<!--.*?-->', '', body, flags=re.S)
+    # An embedded molecule (<svg x= y= viewBox=>...</svg>) is one element: its paths only make sense inside it.
+    els = re.findall(r'<svg\b[^>]*>.*?</svg>|<(?:text|line|circle|path|polyline|polygon|rect|ellipse|g)\b[^>]*?(?:/>|>.*?</(?:text|g)>)', body, re.S)
     out, struct, arrows, heads = [], [], [], []
     for e in els:
         if 'fk-arrow-fill' in e: heads.append(e)
@@ -314,6 +316,7 @@ async def render_scene(pw_page, html_path, dur, out_mp4):
 
 def load(script, lang=None):
     sys.path.insert(0, HERE)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(script)))   # shared per-chapter modules (scripts/_org15_a.py)
     spec = importlib.util.spec_from_file_location("vscript", script)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     if hasattr(m, "VIDEOS"): return m.VIDEOS[lang or "en"]
