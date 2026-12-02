@@ -26,6 +26,10 @@ def _condensed(m):
     from rdkit import Chem
     if m.GetNumHeavyAtoms() > 4 or any(a.GetDegree() > 2 for a in m.GetAtoms()) or m.GetRingInfo().NumRings():
         return None
+    # E/Z or R/S would be lost in a one-line formula: keep the drawing.
+    if any(b.GetStereo() != Chem.BondStereo.STEREONONE for b in m.GetBonds()) or \
+       any(a.GetChiralTag() != Chem.ChiralType.CHI_UNSPECIFIED for a in m.GetAtoms()):
+        return None
     ends = [a for a in m.GetAtoms() if a.GetDegree() <= 1]
     a = sorted(ends, key=lambda x: (x.GetSymbol() != "C", -x.GetTotalNumHs()))[0]
     seen, out, prev = set(), [], None
@@ -289,9 +293,15 @@ def page(body, lang, std=True):
             f'<style>{open(os.path.join(HERE, "fig.css")).read()}</style></head><body class="{"std" if std else ""}">{body}</body></html>')
 
 # ---------------------------------------------------------------- render
+FIT_JS = """document.querySelectorAll('.fig > svg').forEach(s => {
+  try { const b = s.getBBox(); if (!b.width || !b.height) return;
+        const p = Math.max(6, 0.02 * Math.max(b.width, b.height));
+        s.setAttribute('viewBox', [b.x - p, b.y - p, b.width + 2 * p, b.height + 2 * p].join(' ')); } catch (e) {} })"""   # figures fill their box
+
 async def render_scene(pw_page, html_path, dur, out_mp4):
     await pw_page.goto("file://" + html_path)
     await pw_page.evaluate("document.fonts.ready")
+    await pw_page.evaluate(FIT_JS)
     await pw_page.wait_for_timeout(150)
     await pw_page.evaluate("document.getAnimations().forEach(a=>a.pause())")
     # time windows in which something moves
@@ -363,7 +373,7 @@ async def main(script, out_dir, only=None, stills=None, lang=None):
             offset += total
             mp4 = os.path.join(work, f"s{si:02d}.mp4"); scenes_out.append(mp4)
             if stills is not None:
-                await pg.goto("file://" + html_path); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(150)
+                await pg.goto("file://" + html_path); await pg.evaluate("document.fonts.ready"); await pg.evaluate(FIT_JS); await pg.wait_for_timeout(150)
                 await pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={(total-0.3)*1000:.0f}}})")
                 await pg.screenshot(path=os.path.join(stills, f"{V['id']}_s{si:02d}.jpg"), type="jpeg", quality=88)
                 continue

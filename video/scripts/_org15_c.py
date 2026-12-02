@@ -157,7 +157,7 @@ def t12():
        ("Corey Winter turns a one two diol into an alkene through a cyclic thionocarbonate and a phosphite. It is syn and stereospecific: a meso diol gives the Z alkene.",
         "कोरी विंटर एक वन टू डायोल को साइक्लिक थायोनोकार्बोनेट और फ़ॉस्फ़ाइट से एल्कीन में बदलता है। यह सिन और स्टीरियोस्पेसिफ़िक है: मीसो डायोल से ज़ेड एल्कीन।",
         [("key", "Corey–Winter: syn, stereospecific · meso → Z", "Corey–Winter: syn, stereospecific · meso → Z")]),
-      ], fig=F + "k02_shapiro_corey_winter.svg", fig_beats=(0, None)),
+      ]),   # k02 is too dense to read at video size; the examples below show the molecules
      example(S("2-Methylcyclohexanone tosylhydrazone: (a) 2 BuLi, then H₂O; (b) NaOMe, heat. Alkenes?", "2-Methylcyclohexanone tosylhydrazone: (a) 2 BuLi, फिर H₂O; (b) NaOMe, heat। Alkenes?"),
        S("Example one. Same starting material, two outcomes.", "उदाहरण एक। एक ही शुरुआती पदार्थ, दो नतीजे।"),
        [("(a) Shapiro: less hindered α-H removed", "(a) Shapiro: कम hindered α-H हटता है", "Shapiro removes the less hindered alpha hydrogen.", "शापिरो कम हिंडर्ड अल्फ़ा हाइड्रोजन हटाता है।"),
