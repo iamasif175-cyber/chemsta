@@ -1,0 +1,112 @@
+name: Render lesson videos
+# Renders a chapter's topic videos (English + Hindi) from video/scripts/<chapter>-NN.py,
+# attaches them to the release v-<chapter> and adds them to the app's video index.
+# Start it by pushing a branch named render/<chapter> (e.g. render/ORG-15), optionally with
+# video/render-topics.txt listing only some topics, or with "Run workflow" on GitHub.
+on:
+  push:
+    branches: [ "render/**" ]
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: "Chapter id, e.g. ORG-15"
+        required: true
+      topics:
+        description: "Optional: comma-separated topic ids (default: every script of the chapter)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: render-${{ github.ref }}-${{ inputs.chapter }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chapter: ${{ steps.p.outputs.chapter }}
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: p
+        run: |
+          CH="${{ inputs.chapter }}"; [ -z "$CH" ] && CH="${GITHUB_REF_NAME#render/}"
+          TOPICS="${{ inputs.topics }}"
+          [ -z "$TOPICS" ] && [ -f video/render-topics.txt ] && TOPICS=$(grep -v '^#' video/render-topics.txt | tr '\n' ',' )
+          if [ -z "$TOPICS" ]; then
+            TOPICS=$(ls video/scripts/ | grep -E "^${CH}-[0-9]+\.py$" | sed 's/\.py$//' | tr '\n' ',')
+          fi
+          M=$(python3 -c "import json,sys; t=[x.strip() for x in sys.argv[1].split(',') if x.strip()]; print(json.dumps({'topic': t, 'lang': ['en','hi']}))" "$TOPICS")
+          echo "chapter=$CH" >> "$GITHUB_OUTPUT"; echo "matrix=$M" >> "$GITHUB_OUTPUT"; echo "$CH $M"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: video/requirements.txt
+      - name: Voices (Piper ryan + rohan)
+        uses: actions/cache@v4
+        with:
+          path: video/voices
+          key: piper-voices-ryan-high-rohan-medium-v1
+      - name: Download voices if not cached
+        run: |
+          mkdir -p video/voices; cd video/voices
+          HF=https://huggingface.co/rhasspy/piper-voices/resolve/main
+          [ -f en_US-ryan-high.onnx ] || { curl -sSfLO $HF/en/en_US/ryan/high/en_US-ryan-high.onnx; curl -sSfLO $HF/en/en_US/ryan/high/en_US-ryan-high.onnx.json; }
+          [ -f hi_IN-rohan-medium.onnx ] || { curl -sSfLO $HF/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx; curl -sSfLO $HF/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx.json; }
+          ls -la
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q -r video/requirements.txt
+          python -m playwright install --with-deps chromium > /dev/null
+      - name: Render ${{ matrix.topic }} (${{ matrix.lang }})
+        working-directory: video
+        run: python engine.py scripts/${{ matrix.topic }}.py out/${{ matrix.topic }}_${{ matrix.lang }} --lang ${{ matrix.lang }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.topic }}_${{ matrix.lang }}
+          path: video/out/${{ matrix.topic }}_${{ matrix.lang }}/${{ matrix.topic }}_${{ matrix.lang }}.mp4
+          retention-days: 3
+
+  publish:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          path: rendered
+      - name: Attach videos to the chapter release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          CH=${{ needs.plan.outputs.chapter }}; TAG=v-$CH
+          ls -R rendered | head -50
+          FILES=$(find rendered -name "*.mp4")
+          [ -z "$FILES" ] && { echo "nothing rendered"; exit 1; }
+          gh release view "$TAG" > /dev/null 2>&1 || \
+            gh release create "$TAG" --target main --title "Lesson videos: $CH" --latest=false \
+              --notes "Lesson videos streamed by the Chemsta app: one per topic, English (_en) and Hindi (_hi) narration."
+          gh release upload "$TAG" $FILES --clobber
+      - name: Add them to the app's video index
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 video/update_index.py ${{ needs.plan.outputs.chapter }} rendered
+          git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
+          git add android/app/src/main/assets/www/data/videos.js
+          git diff --cached --quiet || { git commit -m "Lesson videos: ${{ needs.plan.outputs.chapter }}"; git pull --rebase -q origin main; git push origin main; }
+      - name: Delete the render branch
+        if: always() && startsWith(github.ref_name, 'render/')
+        run: git push origin --delete "${GITHUB_REF_NAME}" || true

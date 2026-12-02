@@ -1,0 +1,408 @@
+"""Chemsta lesson-video engine.
+
+A video is a list of scenes. Each scene has a layout and a list of beats; a beat is one narrated
+sentence plus what appears on screen while it is spoken. Narration is made with Piper (offline TTS),
+so beat timings come from the real audio lengths. Each scene is an HTML page whose CSS animations are
+seeked frame by frame in headless Chromium, encoded per scene with ffmpeg, then joined and muxed.
+
+Usage:  python3 engine.py <script.py> <out_dir>
+The script module defines VIDEO = {"lang": "en"|"hi", "id":..., "scenes":[...]}.
+"""
+import asyncio, base64, html, json, math, os, re, subprocess, sys, wave, importlib.util, shutil
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # molfig.py lives next to the engine
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FPS = 30
+W, H, DSF = 1280, 720, 1.5            # CSS px; output 1920x1080
+VOICE = {"en": "voices/en_US-ryan-high.onnx", "hi": "voices/hi_IN-rohan-medium.onnx"}
+GAP = 0.45                              # silence between beats (s)
+LEAD, TAIL = 0.35, 0.9                  # silence at scene start / end (s)
+GRAD = "radial-gradient(circle at 12% 100%, #E64980 0%, #9C36B5 30%, #3B3FB0 60%, #1E2C78 82%, #0B1440 100%)"
+
+def esc(s): return html.escape(s, quote=False)
+
+def _condensed(m):
+    """A short unbranched chain written as a condensed formula, e.g. CH2=CH-CH2+ ; None if not suitable."""
+    from rdkit import Chem
+    if m.GetNumHeavyAtoms() > 4 or any(a.GetDegree() > 2 for a in m.GetAtoms()) or m.GetRingInfo().NumRings():
+        return None
+    ends = [a for a in m.GetAtoms() if a.GetDegree() <= 1]
+    a = sorted(ends, key=lambda x: (x.GetSymbol() != "C", -x.GetTotalNumHs()))[0]
+    seen, out, prev = set(), [], None
+    sym = {1.0: "–", 2.0: "=", 3.0: "≡"}
+    while a is not None:
+        seen.add(a.GetIdx())
+        n, q = a.GetTotalNumHs(), a.GetFormalCharge()
+        h = ("H" + (f"<sub>{n}</sub>" if n > 1 else "")) if n else ""
+        lab = a.GetSymbol() + h
+        if q: lab += "<sup>" + ("+" if q > 0 else "−") + "</sup>"
+        out.append(lab)
+        nxt = [b for b in a.GetBonds() if b.GetOtherAtomIdx(a.GetIdx()) not in seen]
+        if nxt:
+            out.append(sym.get(nxt[0].GetBondTypeAsDouble(), "–"))
+            a = nxt[0].GetOtherAtom(a)
+        else:
+            a = None
+    return "".join(out)
+
+
+def mol_svg(smi, box_w=360, box_h=150):
+    from molfig import acs_svg
+    from rdkit import Chem
+    m = Chem.MolFromSmiles(smi)
+    if m is not None:
+        txt = _condensed(m)
+        if txt:   # tiny species read best as a condensed formula
+            fs = min(54, box_h * 0.42, box_w / max(4, len(Chem.MolToSmiles(m))) * 1.6)
+            return f'<div class="condf" style="font:500 {fs:.0f}px/1.1 var(--font, sans-serif);white-space:nowrap;color:#111">{txt}</div>'
+    kw = {}
+    if m is not None:
+        # Charged end carbons (benzyl CH2+) show their hydrogens; RDKit would print a bare C+.
+        rw = Chem.RWMol(m); labels = {}
+        for a in list(rw.GetAtoms()):
+            n, q = a.GetTotalNumHs(), a.GetFormalCharge()
+            if a.GetSymbol() == "C" and n and q and a.GetDegree() == 1:
+                k = len(labels) + 1
+                d = Chem.Atom(0); d.SetAtomMapNum(k); rw.ReplaceAtom(a.GetIdx(), d)
+                labels[k] = "CH" + (f"<sub>{n}</sub>" if n > 1 else "") + ("<sup>+</sup>" if q > 0 else "<sup>−</sup>")
+        if labels:
+            smi = Chem.MolToSmiles(rw); kw["labels"] = labels
+    svg, w, h = acs_svg(smi, **kw)
+    k = min(4.2, box_w / w, box_h / h)
+    return svg.replace("<svg ", f'<svg style="width:{w*k:.0f}px;height:{h*k:.0f}px" ', 1)
+
+# ---------------------------------------------------------------- narration
+def tts(text, lang, path):
+    if os.path.exists(path): return
+    tmp = path + ".tmp.wav"
+    p = subprocess.run([sys.executable, "-m", "piper", "-m", os.path.join(HERE, VOICE[lang]), "-f", tmp,
+                        "--length-scale", "1.06" if lang == "en" else "1.0", "--sentence-silence", "0.25"],
+                       input=text.encode(), capture_output=True)
+    if p.returncode: raise RuntimeError(p.stderr.decode()[-500:])
+    os.replace(tmp, path)
+
+def wav_len(path):
+    with wave.open(path) as w: return w.getnframes() / w.getframerate()
+
+# ---------------------------------------------------------------- figure build animation
+NUM = re.compile(r'(?:x|x1|cx|points|d)="\s*M?\s*([-\d.]+)')
+def animate_svg(svg, t0, t_struct, t_arrow):
+    """Reveal a figkit SVG: structure elements fade in left to right over [t0, t0+t_struct];
+    curly arrows (path.fk-arrow) are drawn along their length starting at t_arrow, heads pop in after."""
+    svg = re.sub(r'<\?xml[^>]*>', '', svg).strip()
+    m = re.match(r'(<svg[^>]*>)(.*)(</svg>)\s*$', svg, re.S)
+    head, body, tail = m.groups()
+    els = re.findall(r'<(?:text|line|circle|path|polyline|polygon|rect|ellipse|g)\b[^>]*?(?:/>|>.*?</(?:text|g)>)', body, re.S)
+    out, struct, arrows, heads = [], [], [], []
+    for e in els:
+        if 'fk-arrow-fill' in e: heads.append(e)
+        elif 'fk-arrow' in e and e.startswith('<path'): arrows.append(e)
+        else: struct.append(e)
+    def xof(e):
+        mm = NUM.search(e); return float(mm.group(1)) if mm else 0.0
+    xs = [xof(e) for e in struct]; lo, hi = (min(xs), max(xs)) if xs else (0, 1)
+    for e, x in zip(struct, xs):
+        d = t0 + (x - lo) / max(1e-6, hi - lo) * t_struct
+        out.append(_add_style(e, f"animation:fin .45s ease-out {d:.3f}s both"))
+    for i, e in enumerate(arrows):
+        d = t_arrow + i * 0.9
+        e = e.replace('<path', '<path pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"', 1)
+        out.append(_add_style(e, f"animation:draw .8s ease-in-out {d:.3f}s both"))
+    for i, e in enumerate(heads):
+        d = t_arrow + min(i, len(arrows) - 1 if arrows else 0) * 0.9 + 0.75
+        out.append(_add_style(e, f"animation:fin .2s ease-out {d:.3f}s both"))
+    return head + "".join(out) + tail
+
+def _add_style(e, st):
+    if ' style="' in e[:e.find('>')]:
+        return re.sub(r' style="', f' style="{st};', e, count=1)
+    return re.sub(r'^<(\w+)', lambda m: f'<{m.group(1)} style="{st}"', e, count=1)
+
+# ---------------------------------------------------------------- page
+CSS = """
+@font-face{font-family:"Anek Latin";src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%}
+@font-face{font-family:"Anek Devanagari";src:url(fonts/anek-devanagari.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+*{box-sizing:border-box;margin:0}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{font-family:"Anek Latin","Anek Devanagari",sans-serif;color:#141820;background:#F6F4EF;font-stretch:96%}
+:root{--ink:#141820;--mut:#5B6270;--arrow:#D6336C;--acc:#3B3FB0;--good:#1F8A5B;--bad:#C2255C;--band:#ECE8F7}
+@keyframes fin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:none}}
+@keyframes hl{to{background:#DFF5EA;border-color:#1F8A5B}}
+@keyframes out{to{opacity:0}}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rv{animation:fin .5s ease-out both}
+body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10),transparent 60%),radial-gradient(700px 420px at -10% -20%,rgba(230,73,128,.08),transparent 60%),#F6F4EF}
+.dip{position:absolute;inset:0;background:#0B1440;z-index:50;animation:out .45s ease-in .05s forwards;pointer-events:none}
+.prog{position:absolute;left:0;right:0;top:64px;height:5px;background:#E9E4F2;z-index:5}
+.prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#E64980,#9C36B5,#3B3FB0);transform-origin:left}
+.molp{position:absolute;left:820px;right:40px;top:300px;display:flex;flex-direction:column;gap:12px}
+.mc{background:#fff;border-radius:16px;padding:10px 12px 6px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);text-align:center}
+.mc .ml{font-size:17px;color:#5B6270;font-weight:600;margin-top:2px}
+.hexes{position:absolute;inset:0;overflow:hidden;opacity:.18}
+.hexes svg{position:absolute}
+@keyframes drift{from{transform:translate(0,0) rotate(0deg)}to{transform:translate(-60px,-40px) rotate(40deg)}}
+.pt b,.st b{color:#3B3FB0}
+.card .num{display:inline-flex;width:44px;height:44px;border-radius:50%;color:#fff;font-weight:800;font-size:22px;align-items:center;justify-content:center;margin-bottom:12px}
+.top{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 40px;background:#fff;border-bottom:1px solid #E3E0EA}
+.top svg{width:34px;height:34px}
+.top .crumb{font-size:17px;color:#5B6270;font-weight:600;letter-spacing:.01em}
+.top .crumb b{color:#141820}
+.stitle{position:absolute;left:40px;right:40px;top:84px;font-size:38px;font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.cap{position:absolute;left:120px;right:120px;bottom:22px;min-height:54px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cap span{position:absolute;background:rgba(14,18,34,.86);color:#fff;font-size:22px;line-height:1.3;padding:8px 16px;border-radius:10px;max-width:1040px}
+.fig{position:absolute;left:40px;top:150px;width:700px;height:440px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:18px}
+.fig svg{width:100%;height:100%}
+.fig.wide{width:1200px;height:345px;padding:10px 24px}
+.side.row .pt,.side.row .eqn{flex:1 1 30%;font-size:22px}
+.side{position:absolute;left:770px;right:40px;top:150px;display:flex;flex-direction:column;gap:14px}
+.pt{background:#fff;border-radius:14px;padding:14px 18px;font-size:23px;line-height:1.3;border-left:6px solid #9C36B5;box-shadow:0 1px 0 #E3E0EA}
+.pt.k{border-left-color:#3B3FB0;background:#EEF0FF;font-weight:700}
+.eqn{font-size:30px;font-weight:700;text-align:center;background:#141820;color:#fff;border-radius:14px;padding:14px 18px;font-variant-numeric:lining-nums}
+.eqbig{position:absolute;left:40px;right:40px;top:190px;text-align:center;font-size:54px;font-weight:800}
+.below{position:absolute;left:40px;right:40px;top:300px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.below .pt{width:960px}
+.q{position:absolute;left:40px;right:40px;top:150px;z-index:2;background:#fff;border-radius:18px;padding:22px 28px;font-size:27px;line-height:1.35;box-shadow:0 1px 0 #E3E0EA;border-top:6px solid #3B3FB0}
+.q .lab{font-size:16px;font-weight:800;letter-spacing:.08em;color:#3B3FB0;text-transform:uppercase;margin-bottom:6px}
+.steps{position:absolute;left:40px;right:40px;display:flex;flex-direction:column;gap:12px}
+.st{display:flex;gap:14px;align-items:flex-start;font-size:25px;line-height:1.3}
+.st .n{flex:none;width:36px;height:36px;border-radius:50%;background:#3B3FB0;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:19px;margin-top:1px}
+.ans{background:#DFF5EA;border:2px solid #1F8A5B;border-radius:14px;padding:14px 18px;font-size:27px;font-weight:800;color:#0F5E3C}
+.cards{position:absolute;left:40px;right:40px;top:160px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:18px;padding:22px;font-size:24px;line-height:1.35;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);border-top:8px solid #9C36B5;min-height:300px}
+.card h3{font-size:30px;margin-bottom:10px}
+.opts{position:absolute;left:40px;right:40px;top:330px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.opt{background:#fff;border:2px solid #E3E0EA;border-radius:14px;padding:16px 20px;font-size:26px}
+.opt b{display:inline-block;width:38px;color:#3B3FB0}
+.timer{position:absolute;right:40px;top:84px;width:220px;height:10px;border-radius:6px;background:#E3E0EA;overflow:hidden}
+.timer i{display:block;height:100%;background:#9C36B5;transform-origin:left}
+.hero{position:absolute;inset:0;background:__GRAD__;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 110px}
+.hero .mark{width:120px;height:120px;margin-bottom:34px}
+.hero .kick{font-size:24px;font-weight:700;opacity:.85;letter-spacing:.04em}
+.hero h1{font-size:64px;line-height:1.05;margin:10px 0 18px;font-weight:800;max-width:1000px}
+.hero p{font-size:28px;opacity:.9;max-width:980px;line-height:1.3}
+""".replace("__GRAD__", GRAD)
+
+def icon_svg():
+    s = open(os.path.join(HERE, "chemsta_icon.svg")).read()
+    return re.sub(r'<svg[^>]*>', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">', s, count=1)
+
+def topbar(V):
+    return f'<div class="top">{icon_svg()}<div class="crumb">chemsta · <b>{esc(V["chapter"])}</b> · {esc(V["topic_label"])}</div></div>'
+
+def an(d, kind="fin .5s ease-out"):
+    return f'style="animation:{kind} {d:.3f}s both"'
+
+HEXES = "".join(
+    f'<svg viewBox="0 0 100 100" style="left:{x}px;top:{y}px;width:{w}px;height:{w}px;animation:drift {d}s linear -{o}s both">'
+    f'<polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="none" stroke="#fff" stroke-width="3"/>'
+    f'<circle cx="50" cy="50" r="22" fill="none" stroke="#fff" stroke-width="3"/></svg>'
+    for x, y, w, d, o in [(980, 60, 210, 40, 3), (1110, 380, 150, 34, 9), (860, 470, 110, 30, 14), (1010, 250, 80, 26, 5), (60, 560, 120, 38, 11)])
+
+def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
+    """Return the body HTML of one scene; starts[i] = start time of beat i (s)."""
+    k = sc["kind"]; b = []
+    lab = V["labels"]
+    b.append('<div class="dip"></div>')
+    if k == "title":
+        b.append(f'<div class="hero"><div class="hexes">{HEXES}</div><div class="mark rv" {an(0.0)}>{icon_svg()}</div>'
+                 f'<div class="kick" {an(0.3)}>{esc(sc["kicker"])}</div><h1 {an(0.5)}>{esc(sc["title"])}</h1>'
+                 f'<p {an(0.9)}>{esc(sc.get("sub",""))}</p></div>')
+    elif k == "end":
+        b.append(f'<div class="hero"><div class="hexes">{HEXES}</div><div class="mark" {an(0.0)}>{icon_svg()}</div><div class="kick" {an(0.3)}>{esc(lab["next"])}</div>'
+                 f'<h1 {an(0.5)}>{esc(sc["title"])}</h1><p {an(0.9)}>{esc(sc.get("sub",""))}</p></div>')
+    else:
+        b.append(topbar(V))
+        b.append('<div class="prog">' + "".join(
+            f'<i style="transform:scaleX({(offset + starts[i]) / vtotal:.4f});animation:fade .4s ease-out {starts[i]:.3f}s both"></i>'
+            for i in range(len(sc["beats"]))) + '</div>')
+        if sc.get("heading"): b.append(f'<div class="stitle" {an(0.05)}>{esc(sc["heading"])}</div>')
+    if k == "concept":
+        if sc.get("fig"):
+            svg = open(sc["fig"]).read()
+            fb = sc.get("fig_beats", (0, 1))           # beat that builds the structure, beat that draws arrows
+            t0 = starts[fb[0]] + 0.1
+            ta = starts[fb[1]] + 0.4 if fb[1] is not None else 1e6
+            span = max(1.2, min(durs[fb[0]] * 0.8, 3.5))
+            wide = " wide" if sc.get("wide") else ""
+            b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
+            side = 'style="left:40px;right:40px;top:512px;flex-direction:row;flex-wrap:wrap"' if sc.get("wide") else ""
+            b.append(f'<div class="side{" row" if sc.get("wide") else ""}" {side}>')
+        else:
+            b.append('<div class="below">')
+        for i, beat in enumerate(sc["beats"]):
+            for item in beat.get("show", []):
+                cls = {"pt": "pt", "key": "pt k", "eq": "eqn"}[item[0]]
+                b.append(f'<div class="{cls}" {an(starts[i] + 0.15)}>{item[1]}</div>')
+        b.append('</div>')
+        if sc.get("big"): b.append(f'<div class="eqbig" {an(starts[0]+0.1)}>{sc["big"]}</div>')
+    elif k == "example":
+        if sc.get("mols"):
+            b.append('<div class="molp" style="top:150px">' + "".join(
+                f'<div class="mc" style="animation:pop .45s ease-out {starts[0] + 0.5 + j * 0.35:.3f}s both">{mol_svg(sm, 380, 112 if len(sc["mols"]) > 2 else 150)}<div class="ml">{esc(lb)}</div></div>'
+                for j, (sm, lb) in enumerate(sc["mols"][:3])) + '</div>')
+        colr = 480 if sc.get("mols") else 40
+        b.append(f'<div style="position:absolute;left:40px;right:{colr}px;top:150px;display:flex;flex-direction:column;gap:20px">')
+        b.append(f'<div class="q" style="position:static" {an(starts[0] + 0.1)}><div class="lab">{esc(sc["label"])}</div>{sc["q"]}</div>')
+        b.append('<div class="steps" style="position:static">')
+        n = 0
+        for i, beat in enumerate(sc["beats"]):
+            for item in beat.get("show", []):
+                if item[0] == "step":
+                    n += 1
+                    b.append(f'<div class="st" {an(starts[i] + 0.15)}><div class="n">{n}</div><div>{item[1]}</div></div>')
+                elif item[0] == "ans":
+                    b.append(f'<div class="ans" {an(starts[i] + 0.15, "pop .45s ease-out")}>{item[1]}</div>')
+        b.append('</div>')
+        b.append('</div>')
+    elif k == "recap":
+        b.append('<div class="cards">')
+        for i, beat in enumerate(sc["beats"]):
+            for item in beat.get("show", []):
+                b.append(f'<div class="card" style="border-top-color:{item[2]};animation:fin .5s ease-out {starts[i]+0.1:.3f}s both">'
+                         f'<div class="num" style="background:{item[2]}">{i+1}</div><h3>{item[0]}</h3>{item[1]}</div>')
+        b.append('</div>')
+    elif k == "quiz":
+        b.append(f'<div class="q" {an(starts[0] + 0.1)}><div class="lab">{esc(lab["quick"])}</div>{sc["q"]}</div>')
+        tw = sc["think_beat"]; t_think = starts[tw]; d_think = durs[tw]
+        b.append(f'<div class="timer" {an(t_think, "fade .3s")}><i style="animation:bar {d_think:.2f}s linear {t_think:.3f}s both"></i></div>')
+        b.append('<div class="opts">')
+        for j, o in enumerate(sc["opts"]):
+            hl = f',hl .5s ease-out {starts[sc["reveal_beat"]] + 0.1:.3f}s forwards' if j == sc["answer"] else ""
+            b.append(f'<div class="opt" style="animation:fin .45s ease-out {starts[0] + 0.6 + j*0.25:.3f}s both{hl}"><b>{"ABCD"[j]}</b>{o}</div>')
+        b.append('</div>')
+    # captions: one per beat, fades out at the next beat
+    b.append('<div class="cap">')
+    for i, beat in enumerate(sc["beats"]):
+        if not beat.get("say"): continue
+        end = starts[i] + durs[i] + GAP * 0.6
+        b.append(f'<span style="opacity:0;animation:fade .25s ease-out {starts[i]:.3f}s forwards,out .2s ease-in {end:.3f}s forwards">{esc(beat.get("cap", beat["say"]))}</span>')
+    b.append('</div>')
+    return "".join(b)
+
+def page(body, lang, std=True):
+    return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><style>{CSS}</style>'
+            f'<style>{open(os.path.join(HERE, "fig.css")).read()}</style></head><body class="{"std" if std else ""}">{body}</body></html>')
+
+# ---------------------------------------------------------------- render
+async def render_scene(pw_page, html_path, dur, out_mp4):
+    await pw_page.goto("file://" + html_path)
+    await pw_page.evaluate("document.fonts.ready")
+    await pw_page.wait_for_timeout(150)
+    await pw_page.evaluate("document.getAnimations().forEach(a=>a.pause())")
+    # time windows in which something moves
+    wins = await pw_page.evaluate("""document.getAnimations().map(a=>{const t=a.effect.getComputedTiming();
+        return [t.delay/1000, (t.delay+t.activeDuration)/1000]})""")
+    def moving(t): return any(a - 1/FPS <= t <= b + 1/FPS for a, b in wins)
+    n = int(math.ceil(dur * FPS))
+    tmp = out_mp4[:-4] + ".part.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg",
+                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                           "-r", str(FPS), tmp], stdin=subprocess.PIPE)
+    last = None
+    for f in range(n):
+        t = f / FPS
+        if last is None or moving(t):
+            await pw_page.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={t*1000:.1f})")
+            last = await pw_page.screenshot(type="jpeg", quality=92)
+        ff.stdin.write(last)
+    ff.stdin.close(); ff.wait()
+    if ff.returncode: raise RuntimeError("ffmpeg failed on " + out_mp4)
+    os.replace(tmp, out_mp4)
+
+def load(script, lang=None):
+    sys.path.insert(0, HERE)
+    spec = importlib.util.spec_from_file_location("vscript", script)
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    if hasattr(m, "VIDEOS"): return m.VIDEOS[lang or "en"]
+    return m.VIDEO
+
+async def main(script, out_dir, only=None, stills=None, lang=None):
+    from playwright.async_api import async_playwright
+    V = load(script, lang); lang = V["lang"]; out_dir = os.path.abspath(out_dir)
+    if stills: stills = os.path.abspath(stills)
+    os.makedirs(out_dir, exist_ok=True)
+    work = os.path.join(out_dir, "work"); os.makedirs(work, exist_ok=True)
+    for f in ("fonts", "fig.css"):
+        dst = os.path.join(work, f)
+        if not os.path.exists(dst):
+            (shutil.copytree if f == "fonts" else shutil.copy)(os.path.join(HERE, f), dst)
+    scenes_out, audio_parts = [], []
+    async with async_playwright() as p:
+        br = await p.chromium.launch()
+        pg = await br.new_page(viewport={"width": W, "height": H}, device_scale_factor=DSF)
+        plan = []
+        for si, sc in enumerate(V["scenes"]):
+            starts, durs, wavs, t = [], [], [], LEAD
+            for bi, beat in enumerate(sc["beats"]):
+                if beat.get("say"):
+                    w = os.path.join(work, f"s{si:02d}b{bi:02d}.wav")
+                    tts(beat["say"], lang, w); d = wav_len(w)
+                else:
+                    w, d = None, beat.get("hold", 3.0)
+                starts.append(t); durs.append(d); wavs.append(w); t += d + GAP
+            plan.append((starts, durs, wavs, t - GAP + TAIL))
+        vtotal = sum(x[3] for x in plan); offset = 0.0
+        for si, sc in enumerate(V["scenes"]):
+            starts, durs, wavs, total = plan[si]
+            # scene audio = lead silence + beats separated by gaps + tail
+            aud = os.path.join(work, f"s{si:02d}.wav")
+            parts = [("sil", LEAD)]
+            for i, w in enumerate(wavs):
+                parts.append(("wav", w) if w else ("sil", durs[i]))
+                parts.append(("sil", GAP if i < len(wavs) - 1 else TAIL))
+            _concat_audio(parts, aud, total)
+            audio_parts.append(aud)
+            html_path = os.path.join(work, f"s{si:02d}.html")
+            open(html_path, "w").write(page(build_scene(V, sc, starts, durs, total, offset, vtotal), lang))
+            offset += total
+            mp4 = os.path.join(work, f"s{si:02d}.mp4"); scenes_out.append(mp4)
+            if stills is not None:
+                await pg.goto("file://" + html_path); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(150)
+                await pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={(total-0.3)*1000:.0f}}})")
+                await pg.screenshot(path=os.path.join(stills, f"{V['id']}_s{si:02d}.jpg"), type="jpeg", quality=88)
+                continue
+            if only is not None and si not in only and os.path.exists(mp4): continue
+            if not os.path.exists(mp4) or (only is not None and si in only):
+                await render_scene(pg, html_path, total, mp4)
+            print(f"scene {si}: {total:.1f}s", flush=True)
+        await br.close()
+    if stills is not None: return
+    lst = os.path.join(work, "scenes.txt")
+    open(lst, "w").write("".join(f"file '{os.path.basename(m)}'\n" for m in scenes_out))
+    alst = os.path.join(work, "audio.txt")
+    open(alst, "w").write("".join(f"file '{os.path.basename(a)}'\n" for a in audio_parts))
+    vid = os.path.join(work, "video.mp4"); aud = os.path.join(work, "audio.m4a")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", alst,
+                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "128k", aud], check=True)
+    final = os.path.join(out_dir, V["id"] + ".mp4"); tmp = final[:-4] + ".part.mp4"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", vid, "-i", aud, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, final)
+    print("done", final)
+
+def _concat_audio(parts, out, total):
+    import numpy as np
+    sr = 22050; chunks = []
+    for kind, v in parts:
+        if kind == "sil": chunks.append(np.zeros(int(v * sr), dtype=np.int16))
+        else:
+            with wave.open(v) as w:
+                assert w.getframerate() == sr, w.getframerate()
+                chunks.append(np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16))
+    a = np.concatenate(chunks)
+    need = int(round(total * sr)); a = a[:need] if len(a) >= need else np.concatenate([a, np.zeros(need - len(a), np.int16)])
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a.tobytes())
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    stills = None; only = None
+    if "--stills" in args: i = args.index("--stills"); stills = args[i + 1]; del args[i:i + 2]; os.makedirs(stills, exist_ok=True)
+    lang = None
+    if "--lang" in args: i = args.index("--lang"); lang = args[i + 1]; del args[i:i + 2]
+    if "--only" in args: i = args.index("--only"); only = {int(x) for x in args[i + 1].split(",")}; del args[i:i + 2]
+    asyncio.run(main(args[0], args[1], only, stills, lang))
