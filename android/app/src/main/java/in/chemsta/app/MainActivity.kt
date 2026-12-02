@@ -3,6 +3,7 @@ package `in`.chemsta.app
 import android.annotation.SuppressLint
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
@@ -11,6 +12,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.webkit.JavascriptInterface
 import android.webkit.RenderProcessGoneDetail
+import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
@@ -20,6 +22,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
 
 private const val HOME_PREFIX = "file:///android_asset/www/"
 private const val LIGHT_GROUND = "#E9EDF1"
@@ -33,6 +36,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var navStrip: View          // fills the area behind the system navigation bar
     private var dark = false
     private var tabs = true
+    private var fullView: View? = null          // a video playing full screen
+    private var fullCallback: WebChromeClient.CustomViewCallback? = null
 
     @Suppress("DEPRECATION")
     @SuppressLint("SetJavaScriptEnabled")
@@ -96,17 +101,46 @@ class MainActivity : AppCompatActivity() {
                 recreate(); return true
             }
         }
+        web.webChromeClient = object : WebChromeClient() {
+            // Full-screen video: show the player over everything, in landscape, with the system bars hidden.
+            override fun onShowCustomView(view: View, callback: CustomViewCallback) {
+                if (fullView != null) { callback.onCustomViewHidden(); return }
+                fullView = view; fullCallback = callback
+                view.setBackgroundColor(Color.BLACK)
+                (window.decorView as ViewGroup).addView(view, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+                requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+                WindowCompat.getInsetsController(window, window.decorView).apply {
+                    hide(WindowInsetsCompat.Type.systemBars())
+                    systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                }
+            }
+            override fun onHideCustomView() { leaveFullScreen() }
+        }
         if (savedInstanceState != null) web.restoreState(savedInstanceState)
         else web.loadUrl(HOME_PREFIX + "index.html")
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
+                if (fullView != null) { leaveFullScreen(); return }
                 web.evaluateJavascript("(window.APP && APP.back) ? APP.back() : false") { r ->
                     if (r != "true") { isEnabled = false; onBackPressedDispatcher.onBackPressed(); isEnabled = true }
                 }
             }
         })
     }
+
+    private fun leaveFullScreen() {
+        val v = fullView ?: return
+        (window.decorView as ViewGroup).removeView(v)
+        fullView = null
+        fullCallback?.onCustomViewHidden(); fullCallback = null
+        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        WindowCompat.getInsetsController(window, window.decorView).show(WindowInsetsCompat.Type.systemBars())
+        paintBars()
+    }
+
+    override fun onPause() { super.onPause(); web.onPause() }       // pauses a playing video
+    override fun onResume() { super.onResume(); web.onResume() }
 
     override fun onDestroy() {
         web.stopLoading()

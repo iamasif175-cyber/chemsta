@@ -211,7 +211,7 @@
     h += `</div><h2 class="sec-h">${T("More in this chapter", "इस chapter में और")}</h2><div class="list">
       <a class="li" href="#/t/${c.id}/summary"><span class="n">${ic("list")}</span><span class="lt">${T("Chapter summary", "Chapter सारांश")}</span><span class="chev">${ic("chev")}</span></a>
       <a class="li" href="#/t/${c.id}/apps"><span class="n">${ic("flask")}</span><span class="lt">${T("Where this chemistry is used", "यह chemistry कहाँ use होती है")}</span><span class="chev">${ic("chev")}</span></a>
-      <a class="li" href="#/t/${c.id}/video"><span class="n">${ic("play")}</span><span class="lt">${T("Video script (EN + HI)", "Video script (EN + HI)")}</span><span class="chev">${ic("chev")}</span></a></div>${pager(c)}</div>`;
+      ${VID.ch[c.id] ? `<a class="li" href="#/t/${c.id}/video"><span class="n">${ic("play")}</span><span class="lt">${T("Lesson videos (EN + हिंदी)", "Lesson videos (EN + हिंदी)")}<small>${((n) => n + (n === 1 ? " video" : " videos"))(Object.keys(VID.ch[c.id].t).length)}</small></span><span class="chev">${ic("chev")}</span></a>` : ""}</div>${pager(c)}</div>`;
     view.innerHTML = h;
     const cr = view.querySelector(".crumb"); if (cr) cr.addEventListener("click", () => { S.branch = cr.dataset.b; save(); });
     loadCh(id).then(d => {
@@ -230,6 +230,38 @@
   }
   function skeleton() { view.innerHTML = '<div class="reader">' + '<div class="skeleton" style="width:60%"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton" style="width:80%"></div>'.repeat(2) + "</div>"; }
 
+  /* ---------- lesson videos (streamed; everything else is offline) ---------- */
+  const VID = APP.videos || { base: "", ch: {} };
+  function vidOf(cid, tid) { const v = VID.ch[cid]; return v && v.t[tid] ? { tag: v.tag, d: v.t[tid] } : null; }
+  function mmss(s) { s = Math.round(s || 0); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+  function vidCard(cid, tid, title) {
+    const v = vidOf(cid, tid); if (!v) return "";
+    const d = l => mmss(v.d[l] || v.d.en);
+    return `<div class="vcard" data-cid="${cid}" data-tid="${tid}"><button class="vstart" type="button" aria-label="Play the lesson video">
+      <span class="vplay">${ic("play")}</span><span class="vtx"><b>${title ? title : T("Watch this topic")}</b>
+      <small><span class="vl-en">Animated lesson · ${d("en")} · English narration</span><span class="vl-hi">Animated lesson · ${d("hi")} · Hindi narration</span></small></span></button>
+      <p class="vnote small muted">Streams over the internet. The EN / हि switch at the top picks the narration.</p></div>`;
+  }
+  function wireVids(root) {
+    root.querySelectorAll(".vcard").forEach(card => {
+      const b = card.querySelector(".vstart");
+      b.addEventListener("click", () => {
+        const v = vidOf(card.dataset.cid, card.dataset.tid); if (!v) return;
+        const lang = v.d[S.lang] ? S.lang : "en";
+        const el = document.createElement("video");
+        el.controls = true; el.playsInline = true; el.preload = "auto";
+        el.setAttribute("controlslist", "nodownload");
+        el.src = `${VID.base}/${v.tag}/${card.dataset.tid}_${lang}.mp4`;
+        el.addEventListener("error", () => {
+          card.innerHTML = `<div class="verr">${ic("play")}<span>${T("The video could not load. Check your internet connection and try again.", "Video load नहीं हुआ। Internet connection देखकर फिर कोशिश करें।")}</span><button class="btn tonal" type="button">${T("Try again", "फिर कोशिश करें")}</button></div>`;
+          card.querySelector("button").addEventListener("click", () => { card.outerHTML = vidCard(card.dataset.cid, card.dataset.tid); wireVids(view); });
+        });
+        card.classList.add("on"); b.replaceWith(el);
+        const pr = el.play(); if (pr && pr.catch) pr.catch(() => {});
+      });
+    });
+  }
+
   async function topic(id, tid) {
     const c = BY[id]; if (!c) return notFound();
     const isT = c.tp.some(t => t.id === tid);
@@ -245,7 +277,7 @@
       const t = d.topics[idx];
       const words = (t.html.replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<span class="hi"[\s\S]*?<\/span>|<p class="hi[\s\S]*?<\/p>/g, "").replace(/<[^>]+>/g, " ").match(/\S+/g) || []).length;
       head = `<div class="reader-h"><span class="mini b-${c.b.block}">${t.n}</span><span class="tn">Topic ${t.n} of ${c.tp.length} · about ${Math.max(2, Math.round(words / 170))} min · ${t.nfig} ${t.nfig === 1 ? "figure" : "figures"}</span></div><h1>${bi(t.t)}</h1>`;
-      body = t.html + (t.rec ? `<section class="recap"><h2>${T("Concepts in this topic", "इस topic के concepts")}</h2>${t.rec}</section>` : "");
+      body = vidCard(c.id, tid) + t.html + (t.rec ? `<section class="recap"><h2>${T("Concepts in this topic", "इस topic के concepts")}</h2>${t.rec}</section>` : "");
       const nx = c.tp[idx + 1];
       tail = `<div class="endbar">${t.nq ? `<a class="btn tonal" href="#/quiz/${c.id}/${tid}">${ic("quiz")}${T(`Practice · ${t.nq}`, `Practice · ${t.nq}`)}</a>` : ""}
         <button class="btn filled" type="button" id="doneBtn">${ic("check")}${nx ? T("Done · next topic", "पूरा · अगला topic") : T("Done · back to chapter", "पूरा · chapter पर लौटें")}</button></div>`;
@@ -253,14 +285,15 @@
     } else {
       const M = { intro: ["Introduction", "परिचय", d.intro], summary: ["Chapter summary", "Chapter सारांश", `<ol class="summ">${d.summ}</ol>`],
         apps: ["Where this chemistry is used", "यह chemistry कहाँ use होती है", `<div class="apps">${d.apps}</div>`],
-        video: ["Video script", "Video script", `<p class="small muted">${T("One set of animated visuals, two narrations.", "एक ही visuals, दो narrations।")}</p>${d.video}`] }[tid];
-      if (!M) return notFound();
+        video: ["Lesson videos", "Lesson videos", `<p class="small muted">${T("One animated video per topic, narrated in English and Hindi.", "हर topic का एक animated video, English और Hindi में।")}</p>${c.tp.map((t, i) => vidCard(c.id, t.id, `${i + 1}. ${bi(t.t)}`)).join("")}`] }[tid];
+      if (!M || (tid === "video" && !VID.ch[c.id])) return notFound();
       head = `<h1>${T(M[0], M[1])}</h1>`; body = M[2];
       if (tid === "intro") tail = `<div class="endbar"><a class="btn filled" href="#/t/${c.id}/${c.tp[0].id}">${T("Start topic 1", "Topic 1 शुरू करें")}</a></div>`;
     }
     view.innerHTML = `<div class="reader b-${c.b.block}">${head}<div class="content">${body}</div>${tail}<p class="small muted">${T("Original explanations, figures and questions. Syllabus mapped from ", "Original explanations, figures और questions. Syllabus स्रोत: ")}${d.src.replace(/<\/?i>/g, "")}.</p></div>`;
     document.body.insertAdjacentHTML("beforeend", `<div class="readprog b-${c.b.block}" style="background:var(--c)"></div>`);
     scrollTo(0, 0);
+    wireVids(view);
     view.querySelectorAll(".figbox").forEach(f => { f.insertAdjacentHTML("beforeend", `<span class="zoomhint">${ic("zoom")}</span>`); f.addEventListener("click", () => openViewer(f.querySelector("svg"))); f.setAttribute("role", "button"); f.setAttribute("tabindex", "0"); f.setAttribute("aria-label", "Open figure full screen"); });
     const db = $("#doneBtn");
     if (db) db.addEventListener("click", () => { S.read[tid] = Date.now(); const nx = c.tp[idx + 1]; if (nx) S.last = { cid: c.id, tid: nx.id }; save(); go(nx ? `#/t/${c.id}/${nx.id}` : `#/c/${c.id}`); });
