@@ -103,10 +103,18 @@ jobs:
       - name: Add them to the app's video index
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          python3 video/update_index.py ${{ needs.plan.outputs.chapter }} rendered
           git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
-          git add android/app/src/main/assets/www/data/videos.js
-          git diff --cached --quiet || { git commit -m "Lesson videos: ${{ needs.plan.outputs.chapter }}"; git pull --rebase -q origin main; git push origin main; }
+          # Several chapters can finish together and videos.js is one line, so never rebase:
+          # start again from the latest main, re-apply this chapter's entries and push; retry if someone pushed first.
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 video/update_index.py ${{ needs.plan.outputs.chapter }} rendered
+            git add android/app/src/main/assets/www/data/videos.js
+            git diff --cached --quiet && break
+            git commit -q -m "Lesson videos: ${{ needs.plan.outputs.chapter }}"
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 20 + 5))
+          done
       - name: Delete the render branch
         if: always() && startsWith(github.ref_name, 'render/')
         run: git push origin --delete "${GITHUB_REF_NAME}" || true
