@@ -1,0 +1,33 @@
+name: Video QA contact sheets
+# Push a branch named qa-req/<chapter> (e.g. qa-req/ORG-14). This job downloads that chapter's
+# released videos, makes one contact sheet (a frame every 15 s) per video, and force-pushes the
+# images to the branch "qa" under qa/<chapter>/, so they can be reviewed without the videos.
+on:
+  push:
+    branches: [ "qa-req/**" ]
+permissions:
+  contents: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Contact sheets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          CH="${GITHUB_REF_NAME#qa-req/}"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p v "qa/$CH"
+          gh release download "v-$CH" -R "$GITHUB_REPOSITORY" -D v -p "*.mp4"
+          for f in v/*.mp4; do
+            n=$(basename "$f" .mp4)
+            ffmpeg -v error -i "$f" -vf "fps=1/15,scale=640:-1,tile=4x5:padding=6:color=white" -frames:v 1 -q:v 4 "qa/$CH/$n.jpg"
+          done
+          ls -la "qa/$CH"
+      - name: Push to the qa branch
+        run: |
+          cd qa/..
+          git init -q -b qa && git add qa
+          git -c user.name="Chemsta bot" -c user.email="bot@chemsta.in" commit -q -m "QA sheets: ${GITHUB_REF_NAME#qa-req/}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" qa
+          git push "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" --delete "${GITHUB_REF_NAME}" || true
