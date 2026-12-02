@@ -1,0 +1,5483 @@
+{
+"chapter": "ORG-16",
+"topics": {
+"ORG-16-01": {
+"examples": [
+{
+"q": {
+"en": "In the reaction of ethene with Br₂, name the HOMO and the LUMO involved, and say which bond breaks.",
+"hi": "Ethene और Br₂ के reaction में कौन सा HOMO और कौन सा LUMO शामिल है, और कौन सा bond टूटता है?"
+},
+"steps": [
+{
+"en": "The nucleophile is the alkene: its highest filled orbital is the C=C π orbital (HOMO).",
+"hi": "Nucleophile alkene है: उसका सबसे ऊँचा भरा orbital C=C π orbital (HOMO) है।"
+},
+{
+"en": "The electrophile is Br₂: its lowest empty orbital is σ*(Br–Br) (LUMO). Filling it breaks the Br–Br bond.",
+"hi": "Electrophile Br₂ है: उसका सबसे नीचा खाली orbital σ*(Br–Br) (LUMO) है। उसे भरने से Br–Br bond टूटता है।"
+}
+],
+"a": {
+"en": "HOMO = π(C=C), LUMO = σ*(Br–Br); the Br–Br bond breaks and Br⁻ leaves.",
+"hi": "HOMO = π(C=C), LUMO = σ*(Br–Br); Br–Br bond टूटता है और Br⁻ निकलता है।"
+},
+"mols": [
+[
+"C=C",
+"ethene"
+],
+[
+"BrBr",
+"bromine"
+]
+]
+},
+{
+"q": {
+"en": "Bromine water is decolourised by cyclohexene but not by cyclohexane. Explain using orbitals.",
+"hi": "Bromine water, cyclohexene से रंगहीन होता है पर cyclohexane से नहीं। Orbitals से समझाइए।"
+},
+"steps": [
+{
+"en": "Cyclohexene has a high-energy, exposed π HOMO that can attack Br₂.",
+"hi": "Cyclohexene में ऊँची energy वाला, खुला π HOMO है जो Br₂ पर attack कर सकता है।"
+},
+{
+"en": "Cyclohexane has only low-energy C–C and C–H σ bonds: no good nucleophilic orbital.",
+"hi": "Cyclohexane में सिर्फ़ कम energy वाले C–C और C–H σ bonds हैं: कोई अच्छा nucleophilic orbital नहीं।"
+}
+],
+"a": {
+"en": "Only the alkene reacts (Br₂ is used up, colour goes); the alkane does not, so the colour stays.",
+"hi": "सिर्फ़ alkene react करता है (Br₂ खर्च होता है, रंग जाता है); alkane नहीं, इसलिए रंग बना रहता है।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"cyclohexene"
+],
+[
+"C1CCCCC1",
+"cyclohexane"
+]
+]
+},
+{
+"q": {
+"en": "Why does cyclohexene react with Br₂ at room temperature while benzene needs FeBr₃?",
+"hi": "Cyclohexene, Br₂ से room temperature पर react करता है, जबकि benzene को FeBr₃ क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "Addition to cyclohexene costs only a π bond.",
+"hi": "Cyclohexene में addition से सिर्फ़ एक π bond जाता है।"
+},
+{
+"en": "Attack on benzene would destroy its aromatic stabilisation, so a much stronger electrophile (Br⁺ from FeBr₃) is needed.",
+"hi": "Benzene पर attack से उसकी aromatic stability टूटती, इसलिए बहुत strong electrophile (FeBr₃ से Br⁺) चाहिए।"
+}
+],
+"a": {
+"en": "The alkene π HOMO is higher and its reaction loses no aromaticity.",
+"hi": "Alkene का π HOMO ऊँचा है और उसके reaction में aromaticity नहीं खोती।"
+},
+"mols": [
+[
+"c1ccccc1",
+"benzene"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexene reacts with Br₂ in CH₂Cl₂. Give the product with its stereochemistry.",
+"hi": "Cyclohexene, CH₂Cl₂ में Br₂ से react करता है। Product stereochemistry के साथ बताइए।"
+},
+"steps": [
+{
+"en": "Br₂ adds to one face to form a bridged bromonium ion.",
+"hi": "Br₂ एक face पर जुड़कर bridged bromonium ion बनाता है।"
+},
+{
+"en": "Br⁻ opens it by SN2 from the opposite face, so the two Br atoms end up anti (trans).",
+"hi": "Br⁻ उलटी face से SN2 द्वारा इसे खोलता है, इसलिए दोनों Br anti (trans) होते हैं।"
+}
+],
+"a": {
+"en": "trans-1,2-Dibromocyclohexane, formed as a racemate.",
+"hi": "trans-1,2-Dibromocyclohexane, racemate के रूप में।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"cyclohexene"
+],
+[
+"Br[C@@H]1CCCC[C@H]1Br",
+"trans-dibromide"
+]
+]
+},
+{
+"q": {
+"en": "Why does ethene with Br₂ form a bridged bromonium ion rather than an open carbocation?",
+"hi": "Ethene और Br₂ से open carbocation की जगह bridged bromonium ion क्यों बनता है?"
+},
+"steps": [
+{
+"en": "An open cation would be primary and very unstable.",
+"hi": "Open cation primary होता और बहुत unstable।"
+},
+{
+"en": "In the bridged ion a Br lone pair bonds to both carbons, so every atom has a full octet.",
+"hi": "Bridged ion में Br का lone pair दोनों carbons से bond बनाता है, इसलिए हर atom का octet पूरा है।"
+}
+],
+"a": {
+"en": "The bromonium ion is lower in energy because no atom is electron-deficient.",
+"hi": "Bromonium ion कम energy का है क्योंकि कोई atom electron-deficient नहीं।"
+},
+"mols": [
+[
+"C1C[Br+]1",
+"bromonium ion"
+]
+]
+},
+{
+"q": {
+"en": "Br₂ is added to cyclopentene in a solution containing NaCl. Two products form. What are they, and what does this show?",
+"hi": "NaCl वाले solution में cyclopentene पर Br₂ डाला जाता है। दो products बनते हैं। कौन से, और इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "The bromonium ion is opened by whichever anion reaches it: Br⁻ or Cl⁻.",
+"hi": "Bromonium ion को जो anion पहले पहुँचे वह खोलता है: Br⁻ या Cl⁻।"
+},
+{
+"en": "Both attack anti, so both products are trans.",
+"hi": "दोनों anti से attack करते हैं, इसलिए दोनों products trans हैं।"
+}
+],
+"a": {
+"en": "trans-1,2-Dibromocyclopentane and trans-1-bromo-2-chlorocyclopentane: the reaction goes through an intermediate that external nucleophiles can trap.",
+"hi": "trans-1,2-Dibromocyclopentane और trans-1-bromo-2-chlorocyclopentane: reaction एक intermediate से होकर जाता है जिसे बाहर के nucleophiles पकड़ सकते हैं।"
+},
+"mols": [
+[
+"Br[C@@H]1CCC[C@H]1Br",
+"dibromide"
+],
+[
+"Br[C@@H]1CCC[C@H]1Cl",
+"bromochloride"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the reaction of ethene with Br₂, the orbital interaction that starts the reaction is:",
+"hi": "Ethene की Br₂ के साथ reaction में reaction शुरू करने वाला orbital interaction है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The alkene is the nucleophile (π HOMO) and Br₂ the electrophile (σ* LUMO of the weak Br–Br bond).",
+"hi": "Alkene, nucleophile (π HOMO) है और Br₂, electrophile (कमज़ोर Br–Br bond का σ* LUMO)।"
+}
+],
+"why_not": {
+"en": "A: σ(C–H) is too low in energy. C and D treat the alkene as the electrophile.",
+"hi": "A: σ(C–H) की energy बहुत कम है। C और D, alkene को electrophile मानते हैं।"
+},
+"options": [
+{
+"en": "σ(C–H) of ethene with σ*(Br–Br)",
+"hi": "σ(C–H) of ethene with σ*(Br–Br)"
+},
+{
+"en": "π(C=C) of ethene with σ*(Br–Br)",
+"hi": "π(C=C) of ethene with σ*(Br–Br)"
+},
+{
+"en": "π*(C=C) of ethene with a Br lone pair",
+"hi": "π*(C=C) of ethene with a Br lone pair"
+},
+{
+"en": "σ(Br–Br) with π*(C=C)",
+"hi": "σ(Br–Br) with π*(C=C)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bromination of cyclohexene gives only trans-1,2-dibromocyclohexane.\nReason (R): Bromide opens the bromonium ion by SN2 attack from the face opposite the bromine.",
+"hi": "Assertion (A): Cyclohexene का bromination सिर्फ trans-1,2-dibromocyclohexane देता है।\nReason (R): Bromide, bromonium ion को bromine के उल्टे face से SN2 attack से खोलता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; backside opening with inversion places the two Br atoms on opposite faces.",
+"hi": "दोनों सही; inversion के साथ पीछे से opening, दोनों Br atoms को उल्टे faces पर रखता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about the bromonium ion is correct?",
+"hi": "Bromonium ion के बारे में कौन-सा statement सही है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Its formation is reversible: Br⁻ attacking Br⁺ regenerates Br₂ and the alkene; attack at carbon gives the product.",
+"hi": "इसका बनना reversible है: Br⁺ पर Br⁻ का attack, Br₂ और alkene को फिर बनाता है; carbon पर attack, product देता है।"
+}
+],
+"why_not": {
+"en": "A: it is a bridged three-membered ring. B: attack at Br only reverses the reaction. C: the bromine is positively charged.",
+"hi": "A: यह bridged three-membered ring है। B: Br पर attack सिर्फ reaction उलटता है। C: bromine positively charged है।"
+},
+"options": [
+{
+"en": "it is a planar, open carbocation",
+"hi": "it is a planar, open carbocation"
+},
+{
+"en": "bromide always attacks it at bromine",
+"hi": "bromide always attacks it at bromine"
+},
+{
+"en": "it contains a neutral bromine atom",
+"hi": "it contains a neutral bromine atom"
+},
+{
+"en": "its formation from the alkene and Br₂ is reversible",
+"hi": "its formation from the alkene and Br₂ is reversible"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain, using orbitals, why Br₂ approaches an alkene end-on at the middle of the π bond, and draw the full mechanism of bromination of cyclopentene with the product stereochemistry.",
+"hi": "Orbitals से समझाइए कि Br₂, alkene के π bond के बीच में end-on क्यों आता है, और product stereochemistry के साथ cyclopentene के bromination का पूरा mechanism बनाइए।"
+},
+"answer": "End-on approach maximizes π/σ* overlap; bromonium ion then anti opening gives (±)-trans-1,2-dibromocyclopentane.",
+"steps": [
+{
+"en": "The π HOMO has its largest coefficient between the carbons; σ*(Br–Br) has a large lobe pointing along the Br–Br axis away from the other Br. Bonding overlap needs that lobe aimed at the π centre: end-on approach.",
+"hi": "π HOMO का सबसे बड़ा coefficient, carbons के बीच है; σ*(Br–Br) का बड़ा lobe, Br–Br axis पर दूसरे Br से दूर point करता है। Bonding overlap के लिए वह lobe, π centre पर निशाना होना चाहिए: end-on approach।"
+},
+{
+"en": "π → Br, Br–Br → Br⁻ gives the bromonium ion on one face; Br⁻ attacks a carbon from the other face (SN2), breaking C–Br⁺. Product: (±)-trans-1,2-dibromocyclopentane.",
+"hi": "π → Br, Br–Br → Br⁻, एक face पर bromonium ion देता है; Br⁻ दूसरे face से एक carbon पर attack करता है (SN2), C–Br⁺ तोड़ते हुए। Product: (±)-trans-1,2-dibromocyclopentane।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Addition of Br₂ to cyclohexene gives:",
+"hi": "Cyclohexene पर Br₂ के addition से बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti opening of the bromonium ion gives the trans dibromide.",
+"hi": "Bromonium ion के anti opening से trans dibromide बनता है।"
+}
+],
+"why_not": {
+"en": "A would need syn addition. B and D are not addition products of Br₂.",
+"hi": "A के लिए syn addition चाहिए। B और D, Br₂ के addition products नहीं।"
+},
+"options": [
+{
+"en": "cis-1,2-dibromocyclohexane only",
+"hi": "cis-1,2-dibromocyclohexane only"
+},
+{
+"en": "1,1-dibromocyclohexane",
+"hi": "1,1-dibromocyclohexane"
+},
+{
+"en": "trans-1,2-dibromocyclohexane",
+"hi": "trans-1,2-dibromocyclohexane"
+},
+{
+"en": "bromocyclohexane",
+"hi": "bromocyclohexane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In bromination of an alkene, the electrophile's orbital that accepts electrons is:",
+"hi": "Alkene के bromination में electrophile का कौन सा orbital electrons लेता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The LUMO of Br₂ is σ*(Br–Br).",
+"hi": "Br₂ का LUMO σ*(Br–Br) है।"
+}
+],
+"why_not": {
+"en": "B is the nucleophile's HOMO. C is filled. D is the alkene's LUMO.",
+"hi": "B nucleophile का HOMO है। C भरा है। D alkene का LUMO है।"
+},
+"options": [
+{
+"en": "σ*(Br–Br)",
+"hi": "σ*(Br–Br)"
+},
+{
+"en": "π(C=C)",
+"hi": "π(C=C)"
+},
+{
+"en": "a Br lone pair",
+"hi": "a Br lone pair"
+},
+{
+"en": "π*(C=C)",
+"hi": "π*(C=C)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bromination of cyclopentene in the presence of Cl⁻ gives some bromochloride.\nReason (R): The reaction goes through a bromonium ion that any nucleophile present can open.",
+"hi": "Assertion (A): Cl⁻ की मौजूदगी में cyclopentene का bromination कुछ bromochloride देता है।\nReason (R): Reaction bromonium ion से होता है जिसे मौजूद कोई भी nucleophile खोल सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mechanism",
+"stem": {
+"en": "Show with curly arrows the addition of Br₂ to ethene.",
+"hi": "Curly arrows से ethene पर Br₂ का addition दिखाइए।"
+},
+"answer": "Bromonium ion, then anti SN2 opening.",
+"steps": [
+{
+"en": "π(C=C) → Br; Br–Br electrons → the far Br (Br⁻); a lone pair on the near Br closes the three-membered ring.",
+"hi": "π(C=C) → Br; Br–Br electrons → दूर वाले Br (Br⁻) पर; पास वाले Br का lone pair three-membered ring बंद करता है।"
+},
+{
+"en": "Br⁻ attacks a ring carbon from the back; C–Br⁺ electrons go to Br → 1,2-dibromoethane.",
+"hi": "Br⁻ पीछे से ring carbon पर attack करता है; C–Br⁺ electrons Br पर → 1,2-dibromoethane।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The classic test for an alkene is that it decolourizes brown bromine water. Neither the alkene nor Br₂ is charged, so we must ask which is the nucleophile and which the electrophile. Br₂ has a very weak Br–Br bond and a low-lying empty σ* orbital: it is the electrophile. The alkene's HOMO, the C=C π orbital, is the nucleophile.",
+"hi": "Alkene का क्लासिक test यह है कि यह भूरे bromine water का रंग उड़ा देता है। न alkene charged है न Br₂, इसलिए हमें पूछना होगा कि nucleophile कौन है और electrophile कौन। Br₂ का Br–Br bond बहुत कमज़ोर है और इसका खाली σ* orbital नीचा है: यह electrophile है। Alkene का HOMO, C=C π orbital, nucleophile है।"
+}
+],
+"fig": "p01_orbitals",
+"key": null,
+"figs": [
+"p01_orbitals"
+]
+},
+{
+"heading": {
+"en": "The bromonium ion",
+"hi": "Bromonium ion"
+},
+"paras": [
+{
+"en": "The π orbital has its greatest density midway between the two carbons, and the only way it can overlap in a bonding fashion with σ*(Br–Br) is for Br₂ to approach end-on, pointing at the middle of the π bond. As the new bond forms, bromide is pushed out, and the product is a symmetrical three-membered ring containing a positively charged bromine: a bromonium ion. It can be thought of as a carbocation stabilized by a lone pair on the neighbouring bromine. Some very hindered bromonium ions are stable enough to be characterized by X-ray crystallography.",
+"hi": "π orbital का सबसे ज़्यादा density दोनों carbons के बीच में है, और σ*(Br–Br) के साथ bonding तरीके से overlap करने का एकमात्र रास्ता यह है कि Br₂ end-on आए, π bond के बीच की ओर point करते हुए। जैसे नया bond बनता है, bromide बाहर धकेला जाता है, और product positively charged bromine वाली एक symmetrical three-membered ring है: bromonium ion। इसे पड़ोसी bromine के lone pair से stabilized एक carbocation माना जा सकता है। कुछ बहुत hindered bromonium ions इतने stable हैं कि उन्हें X-ray crystallography से characterize किया गया है।"
+},
+{
+"en": "The bromonium ion is itself an electrophile. Bromide attacks one of its carbons from the side opposite the C–Br⁺ bond, an ordinary SN2 reaction with inversion, opening the ring to give the 1,2-dibromide. Overall, Br₂ has added across the double bond: an electrophilic addition. Bromide can also attack the bromine atom of the bromonium ion; that simply regenerates Br₂ and the alkene, so the first step is reversible.",
+"hi": "Bromonium ion खुद एक electrophile है। Bromide इसके एक carbon पर C–Br⁺ bond की उल्टी तरफ से attack करता है, inversion के साथ एक साधारण SN2 reaction, ring को खोलकर 1,2-dibromide देते हुए। कुल मिलाकर Br₂, double bond के पार जुड़ गया है: एक electrophilic addition। Bromide, bromonium ion के bromine atom पर भी attack कर सकता है; यह बस Br₂ और alkene को फिर से बनाता है, इसलिए पहला step reversible है।"
+}
+],
+"fig": "p02_bromination",
+"key": {
+"en": "Alkenes (π HOMO) attack electrophiles. Br₂ (σ* LUMO) gives a bridged bromonium ion, which Br⁻ opens by SN2 from the opposite face: overall anti addition of Br₂.",
+"hi": "Alkenes (π HOMO), electrophiles पर attack करते हैं। Br₂ (σ* LUMO) एक bridged bromonium ion देता है, जिसे Br⁻ उल्टे face से SN2 से खोलता है: कुल मिलाकर Br₂ का anti addition।"
+},
+"figs": [
+"p02_bromination"
+]
+}
+]
+},
+"ORG-16-02": {
+"examples": [
+{
+"q": {
+"en": "Cyclohexene is treated with m-CPBA. Give both products.",
+"hi": "Cyclohexene को m-CPBA से treat किया जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "The π HOMO attacks the terminal O of the peracid (into σ*(O–O)).",
+"hi": "π HOMO, peracid के terminal O पर (σ*(O–O) में) attack करता है।"
+},
+{
+"en": "In the same step the O–H proton moves to the C=O oxygen, releasing the acid.",
+"hi": "उसी step में O–H का proton C=O oxygen पर जाता है और acid निकलता है।"
+}
+],
+"a": {
+"en": "Cyclohexene oxide and m-chlorobenzoic acid.",
+"hi": "Cyclohexene oxide और m-chlorobenzoic acid।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"cyclohexene"
+],
+[
+"C1CCC2OC2C1",
+"cyclohexene oxide"
+],
+[
+"OC(=O)c1cccc(Cl)c1",
+"m-ClC₆H₄CO₂H"
+]
+]
+},
+{
+"q": {
+"en": "Which reacts faster with m-CPBA: but-1-ene or 2-methylbut-2-ene?",
+"hi": "m-CPBA से कौन तेज़ react करता है: but-1-ene या 2-methylbut-2-ene?"
+},
+"steps": [
+{
+"en": "The alkene is the nucleophile; alkyl groups raise its HOMO.",
+"hi": "Alkene nucleophile है; alkyl groups उसका HOMO ऊँचा करते हैं।"
+},
+{
+"en": "2-Methylbut-2-ene has three alkyl groups, but-1-ene only one.",
+"hi": "2-Methylbut-2-ene में तीन alkyl groups हैं, but-1-ene में एक।"
+}
+],
+"a": {
+"en": "2-Methylbut-2-ene (more substituted, more electron-rich).",
+"hi": "2-Methylbut-2-ene (ज़्यादा substituted, ज़्यादा electron-rich)।"
+},
+"mols": [
+[
+"C=CCC",
+"but-1-ene"
+],
+[
+"CC=C(C)C",
+"2-methylbut-2-ene"
+]
+]
+},
+{
+"q": {
+"en": "Why is dimethyldioxirane (DMDO) used to make acid-sensitive epoxides?",
+"hi": "Acid-sensitive epoxides बनाने के लिए dimethyldioxirane (DMDO) क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "m-CPBA releases a carboxylic acid, which can open a sensitive epoxide.",
+"hi": "m-CPBA से carboxylic acid निकलता है, जो sensitive epoxide को खोल सकता है।"
+},
+{
+"en": "DMDO transfers O the same way but its by-product is neutral acetone.",
+"hi": "DMDO भी उसी तरह O देता है पर उसका by-product neutral acetone है।"
+}
+],
+"a": {
+"en": "Neutral conditions: the only by-product is acetone.",
+"hi": "Neutral conditions: by-product सिर्फ़ acetone।"
+},
+"mols": [
+[
+"CC1(C)OO1",
+"DMDO"
+],
+[
+"CC(C)=O",
+"acetone"
+]
+]
+},
+{
+"q": {
+"en": "(Z)-But-2-ene is epoxidised with m-CPBA. Is the product chiral?",
+"hi": "(Z)-But-2-ene को m-CPBA से epoxidise किया जाता है। क्या product chiral है?"
+},
+"steps": [
+{
+"en": "Both C–O bonds form on the same face at once, so the two CH₃ groups stay cis.",
+"hi": "दोनों C–O bonds एक साथ एक ही face पर बनते हैं, इसलिए दोनों CH₃ cis रहते हैं।"
+},
+{
+"en": "cis-2,3-Dimethyloxirane has a mirror plane through O.",
+"hi": "cis-2,3-Dimethyloxirane में O से होकर mirror plane है।"
+}
+],
+"a": {
+"en": "cis-2,3-Dimethyloxirane: a meso compound, not chiral.",
+"hi": "cis-2,3-Dimethyloxirane: meso compound, chiral नहीं।"
+},
+"mols": [
+[
+"C/C=C\\C",
+"(Z)-but-2-ene"
+],
+[
+"C[C@H]1O[C@H]1C",
+"cis epoxide (meso)"
+]
+]
+},
+{
+"q": {
+"en": "(E)-But-2-ene is epoxidised. Describe the product.",
+"hi": "(E)-But-2-ene को epoxidise किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Stereospecific: trans alkene → trans epoxide.",
+"hi": "Stereospecific: trans alkene → trans epoxide।"
+},
+{
+"en": "The peracid attacks either face equally, giving both enantiomers.",
+"hi": "Peracid दोनों faces पर बराबर attack करता है, दोनों enantiomers बनते हैं।"
+}
+],
+"a": {
+"en": "Racemic trans-2,3-dimethyloxirane.",
+"hi": "Racemic trans-2,3-dimethyloxirane।"
+},
+"mols": [
+[
+"C/C=C/C",
+"(E)-but-2-ene"
+],
+[
+"C[C@H]1O[C@@H]1C",
+"trans epoxide"
+]
+]
+},
+{
+"q": {
+"en": "Why is peracid epoxidation stereospecific?",
+"hi": "Peracid epoxidation stereospecific क्यों है?"
+},
+"steps": [
+{
+"en": "It is concerted: both new C–O bonds form in one step.",
+"hi": "यह concerted है: दोनों नए C–O bonds एक ही step में बनते हैं।"
+},
+{
+"en": "No intermediate exists in which the C–C bond could rotate.",
+"hi": "कोई intermediate नहीं जिसमें C–C bond घूम सके।"
+}
+],
+"a": {
+"en": "The alkene geometry is copied directly into the epoxide.",
+"hi": "Alkene की geometry सीधे epoxide में आ जाती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Geraniol has two C=C bonds: one allylic to OH. How can only that one be epoxidised?",
+"hi": "Geraniol में दो C=C हैं: एक OH के allylic है। सिर्फ़ उसी को कैसे epoxidise करें?"
+},
+"steps": [
+{
+"en": "VO(acac)₂ binds the OH and t-BuOOH together.",
+"hi": "VO(acac)₂, OH और t-BuOOH को एक साथ बाँधता है।"
+},
+{
+"en": "O is delivered to the nearby (allylic) alkene only.",
+"hi": "O सिर्फ़ पास वाले (allylic) alkene पर पहुँचाया जाता है।"
+}
+],
+"a": {
+"en": "VO(acac)₂ / t-BuOOH: 2,3-epoxygeraniol, the distant alkene untouched.",
+"hi": "VO(acac)₂ / t-BuOOH: 2,3-epoxygeraniol, दूर वाला alkene अछूता।"
+},
+"mols": [
+[
+"CC(C)=CCC/C(C)=C/CO",
+"geraniol"
+]
+]
+},
+{
+"q": {
+"en": "A molecule contains a ketone and an alkene. Why might m-CPBA be a poor choice, and what is an alternative?",
+"hi": "एक molecule में ketone और alkene दोनों हैं। m-CPBA ख़राब विकल्प क्यों हो सकता है, और विकल्प क्या है?"
+},
+"steps": [
+{
+"en": "Peracids also oxidise ketones to esters (Baeyer–Villiger).",
+"hi": "Peracids, ketones को esters में भी oxidise करते हैं (Baeyer–Villiger)।"
+},
+{
+"en": "Payne conditions (H₂O₂, MeCN, mild base) epoxidise the alkene without Baeyer–Villiger.",
+"hi": "Payne conditions (H₂O₂, MeCN, mild base) बिना Baeyer–Villiger के alkene को epoxidise करते हैं।"
+}
+],
+"a": {
+"en": "Use the Payne reagent to avoid the competing Baeyer–Villiger reaction.",
+"hi": "Competing Baeyer–Villiger से बचने के लिए Payne reagent लीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Choose a reagent: (a) simple alkene; (b) allylic alcohol, selectively; (c) alkene giving a very acid-sensitive epoxide.",
+"hi": "Reagent चुनिए: (a) साधारण alkene; (b) allylic alcohol, selectively; (c) alkene जिससे बहुत acid-sensitive epoxide बने।"
+},
+"steps": [
+{
+"en": "(a) m-CPBA is the standard choice.",
+"hi": "(a) m-CPBA सामान्य विकल्प है।"
+},
+{
+"en": "(b) VO(acac)₂/t-BuOOH; (c) DMDO.",
+"hi": "(b) VO(acac)₂/t-BuOOH; (c) DMDO।"
+}
+],
+"a": {
+"en": "(a) m-CPBA, (b) VO(acac)₂/t-BuOOH, (c) DMDO.",
+"hi": "(a) m-CPBA, (b) VO(acac)₂/t-BuOOH, (c) DMDO।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-Pent-2-ene is treated with m-CPBA. The product is:",
+"hi": "(Z)-Pent-2-ene को m-CPBA से treat किया जाता है। Product है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Concerted syn delivery of O keeps the cis relationship: cis-2-ethyl-3-methyloxirane (racemic, since the epoxide is chiral).",
+"hi": "O का concerted syn delivery, cis संबंध बनाए रखता है: cis-2-ethyl-3-methyloxirane (racemic, क्योंकि epoxide chiral है)।"
+}
+],
+"why_not": {
+"en": "A would need a trans-alkene. B would need a stepwise mechanism. D needs water and acid or OsO₄.",
+"hi": "A के लिए trans-alkene चाहिए। B के लिए stepwise mechanism। D के लिए पानी और acid या OsO₄।"
+},
+"options": [
+{
+"en": "trans-2-ethyl-3-methyloxirane",
+"hi": "trans-2-ethyl-3-methyloxirane"
+},
+{
+"en": "a 1:1 mixture of cis and trans epoxides",
+"hi": "a 1:1 mixture of cis and trans epoxides"
+},
+{
+"en": "cis-2-ethyl-3-methyloxirane (racemic)",
+"hi": "cis-2-ethyl-3-methyloxirane (racemic)"
+},
+{
+"en": "pentane-2,3-diol",
+"hi": "pentane-2,3-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The LUMO of a peroxy-acid that is attacked by an alkene is:",
+"hi": "Peroxy-acid का वह LUMO जिस पर alkene attack करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "σ*(O–O): the O–O bond is weak, and attack at the terminal O releases a carboxylate leaving group.",
+"hi": "σ*(O–O): O–O bond कमज़ोर है, और terminal O पर attack, carboxylate leaving group छोड़ता है।"
+}
+],
+"why_not": {
+"en": "A is attacked by other nucleophiles; B would be deprotonation; C is not low enough.",
+"hi": "A पर दूसरे nucleophiles attack करते हैं; B, deprotonation होगा; C पर्याप्त नीचा नहीं।"
+},
+"options": [
+{
+"en": "π*(C=O)",
+"hi": "π*(C=O)"
+},
+{
+"en": "σ*(O–H)",
+"hi": "σ*(O–H)"
+},
+{
+"en": "σ*(C–O)",
+"hi": "σ*(C–O)"
+},
+{
+"en": "σ*(O–O)",
+"hi": "σ*(O–O)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Dimethyldioxirane is used instead of m-CPBA to make very acid-sensitive epoxides.\nReason (R): After transferring oxygen, dimethyldioxirane leaves only acetone, with no acidic by-product.",
+"hi": "Assertion (A): बहुत acid-sensitive epoxides बनाने के लिए m-CPBA की जगह dimethyldioxirane use किया जाता है।\nReason (R): Oxygen देने के बाद dimethyldioxirane सिर्फ acetone छोड़ता है, बिना acidic by-product के।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked: m-CPBA forms m-chlorobenzoic acid, which can open a sensitive epoxide; DMDO forms neutral acetone.",
+"hi": "दोनों सही और जुड़े: m-CPBA, m-chlorobenzoic acid बनाता है, जो sensitive epoxide को खोल सकता है; DMDO, neutral acetone बनाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-But-2-ene and (Z)-but-2-ene are each epoxidized with m-CPBA. Which statement is correct?",
+"hi": "(E)-But-2-ene और (Z)-but-2-ene, हर एक को m-CPBA से epoxidize किया जाता है। कौन-सा statement सही है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Z → cis-2,3-dimethyloxirane (meso, achiral); E → trans-2,3-dimethyloxirane (chiral, racemic).",
+"hi": "Z → cis-2,3-dimethyloxirane (meso, achiral); E → trans-2,3-dimethyloxirane (chiral, racemic)।"
+}
+],
+"why_not": {
+"en": "A, C and D contradict the stereospecificity and symmetry.",
+"hi": "A, C और D, stereospecificity और symmetry के विपरीत हैं।"
+},
+"options": [
+{
+"en": "both give the same epoxide",
+"hi": "both give the same epoxide"
+},
+{
+"en": "the Z isomer gives a meso epoxide; the E isomer gives a racemic chiral epoxide",
+"hi": "the Z isomer gives a meso epoxide; the E isomer gives a racemic chiral epoxide"
+},
+{
+"en": "the E isomer gives a meso epoxide",
+"hi": "the E isomer gives a meso epoxide"
+},
+{
+"en": "both give racemic chiral epoxides",
+"hi": "both give racemic chiral epoxides"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Geraniol (an allylic alcohol with a second, trisubstituted C=C further along the chain) is treated with t-BuOOH and catalytic VO(acac)₂. Which alkene is epoxidized?",
+"hi": "Geraniol (chain में आगे दूसरे trisubstituted C=C वाला allylic alcohol) को t-BuOOH और catalytic VO(acac)₂ से treat किया जाता है। कौन सा alkene epoxidize होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "V binds the OH and the peroxide, delivering O to the allylic C=C (2,3), not the remote 6,7-alkene.",
+"hi": "V, OH और peroxide को बाँधता है, O को allylic C=C (2,3) तक पहुँचाता है, दूर वाले 6,7-alkene तक नहीं।"
+}
+],
+"why_not": {
+"en": "C: that is the mCPBA result (more electron-rich, remote alkene). B, D: not observed.",
+"hi": "C: वह mCPBA का परिणाम है (ज़्यादा electron-rich, दूर वाला alkene)। B, D: नहीं दिखता।"
+},
+"options": [
+{
+"en": "the 2,3-alkene next to the OH",
+"hi": "the 2,3-alkene next to the OH"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "the 6,7-alkene only",
+"hi": "the 6,7-alkene only"
+},
+{
+"en": "neither; the alcohol is oxidized to an aldehyde",
+"hi": "neither; the alcohol is oxidized to an aldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Epoxidation of (Z)-but-2-ene with m-CPBA gives:",
+"hi": "(Z)-But-2-ene का m-CPBA से epoxidation देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Concerted, stereospecific: cis alkene → cis (meso) epoxide.",
+"hi": "Concerted, stereospecific: cis alkene → cis (meso) epoxide।"
+}
+],
+"why_not": {
+"en": "A comes from the E alkene. C would need a stepwise reaction. D needs water and acid.",
+"hi": "A, E alkene से आता है। C के लिए stepwise reaction चाहिए। D के लिए पानी और acid चाहिए।"
+},
+"options": [
+{
+"en": "racemic trans-2,3-dimethyloxirane",
+"hi": "racemic trans-2,3-dimethyloxirane"
+},
+{
+"en": "meso cis-2,3-dimethyloxirane",
+"hi": "meso cis-2,3-dimethyloxirane"
+},
+{
+"en": "a mixture of cis and trans epoxides",
+"hi": "a mixture of cis and trans epoxides"
+},
+{
+"en": "butane-2,3-diol",
+"hi": "butane-2,3-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The best reagent to epoxidise only the allylic C=C of geraniol is:",
+"hi": "Geraniol के सिर्फ़ allylic C=C को epoxidise करने का सबसे अच्छा reagent:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "VO(acac)₂ coordinates the OH and delivers O to the nearby alkene.",
+"hi": "VO(acac)₂, OH से जुड़कर पास के alkene पर O देता है।"
+}
+],
+"why_not": {
+"en": "A attacks the more electron-rich distant alkene too. B cleaves. C makes bromohydrins.",
+"hi": "A दूर वाले ज़्यादा electron-rich alkene पर भी attack करता है। B cleave करता है। C bromohydrin बनाता है।"
+},
+"options": [
+{
+"en": "m-CPBA, excess",
+"hi": "m-CPBA, excess"
+},
+{
+"en": "O₃ then Me₂S",
+"hi": "O₃ then Me₂S"
+},
+{
+"en": "Br₂, H₂O",
+"hi": "Br₂, H₂O"
+},
+{
+"en": "VO(acac)₂, t-BuOOH",
+"hi": "VO(acac)₂, t-BuOOH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): m-CPBA epoxidation releases m-chlorobenzoic acid.\nReason (R): The proton of the peracid's OH moves to its own C=O oxygen as the O–O bond breaks.",
+"hi": "Assertion (A): m-CPBA epoxidation से m-chlorobenzoic acid निकलता है।\nReason (R): O–O bond टूटते समय peracid के OH का proton उसके अपने C=O oxygen पर जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains how the acid is formed.",
+"hi": "दोनों सही; R समझाता है कि acid कैसे बनता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Bromination is an oxidation, and other electrophilic oxidants add an oxygen atom across the C=C bond to give epoxides (oxiranes), the oxygen analogues of bromonium ions. Unlike most bromonium ions, epoxides are neutral and stable enough to isolate. Ethylene oxide itself is made industrially by oxidizing ethene with O₂ over a silver catalyst; in the laboratory the usual reagents are peroxy-carboxylic acids (peracids), RCO₃H.",
+"hi": "Bromination एक oxidation है, और दूसरे electrophilic oxidants, C=C bond के पार एक oxygen atom जोड़कर epoxides (oxiranes) देते हैं, जो bromonium ions के oxygen analogues हैं। ज़्यादातर bromonium ions के विपरीत, epoxides neutral हैं और isolate करने लायक stable हैं। Ethylene oxide खुद industrially ethene को silver catalyst पर O₂ से oxidize करके बनाया जाता है; laboratory में सामान्य reagents, peroxy-carboxylic acids (peracids), RCO₃H, हैं।"
+},
+{
+"en": "A peracid has an extra oxygen between the carbonyl group and the acidic H. Its LUMO is the σ* orbital of the weak O–O bond, and attack at the terminal (OH) oxygen pushes out a carboxylate, a good leaving group. The most common reagent is meta-chloroperoxybenzoic acid, m-CPBA, a reasonably safe crystalline solid. The stronger the parent acid, the more powerful the peracid; peroxytrifluoroacetic acid is one of the strongest.",
+"hi": "Peracid में carbonyl group और acidic H के बीच एक अतिरिक्त oxygen है। इसका LUMO कमज़ोर O–O bond का σ* orbital है, और terminal (OH) oxygen पर attack एक carboxylate, अच्छा leaving group, बाहर धकेलता है। सबसे आम reagent meta-chloroperoxybenzoic acid, m-CPBA, है, एक काफी सुरक्षित crystalline solid। Parent acid जितना strong, peracid उतना powerful; peroxytrifluoroacetic acid सबसे strong में से एक है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "A concerted mechanism",
+"hi": "एक concerted mechanism"
+},
+"paras": [
+{
+"en": "The π bond attacks the electrophilic oxygen and breaks the O–O bond; those electrons form a new C=O in the acid by-product; that carbonyl picks up the O–H proton; and the old O–H electrons form the second C–O bond of the epoxide. Four arrows look complicated, but all the bonds change in a single cyclic transition state with no intermediate.",
+"hi": "π bond, electrophilic oxygen पर attack करता है और O–O bond तोड़ता है; वे electrons, acid by-product में नया C=O बनाते हैं; वह carbonyl, O–H proton उठाता है; और पुराने O–H electrons, epoxide का दूसरा C–O bond बनाते हैं। चार arrows जटिल दिखते हैं, पर सभी bonds बिना intermediate के एक ही cyclic transition state में बदलते हैं।"
+},
+{
+"en": "Because both C–O bonds form at the same time on the same face of the alkene, there is no chance for rotation. The geometry of the alkene is preserved in the epoxide: a cis-alkene gives a cis-epoxide and a trans-alkene a trans-epoxide. Epoxidation is stereospecific.",
+"hi": "क्योंकि दोनों C–O bonds एक ही समय alkene के एक ही face पर बनते हैं, rotation का कोई मौका नहीं। Alkene की geometry, epoxide में बनी रहती है: cis-alkene, cis-epoxide देता है और trans-alkene, trans-epoxide। Epoxidation stereospecific है।"
+},
+{
+"en": "Peracids are not the only epoxidizing agents, and the choice depends on the substrate. Conjugated alkenes react slowly with mCPBA: unsaturated esters need trifluoroperacetic acid, and with enones Baeyer–Villiger oxidation of the ketone competes (ORG-39). Alkaline H₂O₂ with a nitrile (the Payne reagent, a peroxyimidic acid) epoxidizes alkenes in ketones without Baeyer–Villiger reaction. Metal catalysts with t-BuOOH (Mo(CO)₆, VO(acac)₂, Ti(Oi-Pr)₄) or with H₂O₂ (methyltrioxorhenium, under 1 mol%) use cheap oxidants; vanadium is highly selective for allylic alcohols, epoxidizing the alkene next to the OH even when a more electron-rich alkene is present, because the OH and peroxide bind the same metal. Dioxiranes (DMDO from acetone and Oxone, or the more reactive methyl(trifluoromethyl)dioxirane) epoxidize under neutral conditions, ideal for acid-sensitive epoxides and even electron-poor enones, and oxaziridinium salts generated catalytically from iminium ions do the same job.",
+"hi": "Peracids अकेले epoxidizing agents नहीं हैं, और चुनाव substrate पर निर्भर है। Conjugated alkenes, mCPBA से धीरे react करते हैं: unsaturated esters को trifluoroperacetic acid चाहिए, और enones के साथ ketone का Baeyer–Villiger oxidation प्रतिस्पर्धा करता है (ORG-39)। Nitrile के साथ alkaline H₂O₂ (Payne reagent, एक peroxyimidic acid), ketones में alkenes को Baeyer–Villiger reaction के बिना epoxidize करता है। t-BuOOH (Mo(CO)₆, VO(acac)₂, Ti(Oi-Pr)₄) या H₂O₂ (methyltrioxorhenium, 1 mol% से कम) के साथ metal catalysts, सस्ते oxidants use करते हैं; vanadium, allylic alcohols के लिए बहुत selective है, OH के पास वाले alkene को epoxidize करता है जब ज़्यादा electron-rich alkene मौजूद हो तब भी, क्योंकि OH और peroxide एक ही metal से जुड़ते हैं। Dioxiranes (acetone और Oxone से DMDO, या ज़्यादा reactive methyl(trifluoromethyl)dioxirane), neutral परिस्थितियों में epoxidize करते हैं, acid-sensitive epoxides और electron-poor enones के लिए भी आदर्श, और iminium ions से catalytically बने oxaziridinium salts यही काम करते हैं।"
+}
+],
+"fig": "p03_epoxidation",
+"key": {
+"en": "Peracids (m-CPBA) epoxidize alkenes in one concerted, stereospecific step (syn addition of O): geometry of the alkene is kept.",
+"hi": "Peracids (m-CPBA), alkenes को एक concerted, stereospecific step में epoxidize करते हैं (O का syn addition): alkene की geometry बनी रहती है।"
+},
+"figs": [
+"p03_epoxidation",
+"p04_epox_stereo"
+]
+}
+]
+},
+"ORG-16-03": {
+"examples": [
+{
+"q": {
+"en": "Put in order of rate of bromination: ethene, propene, 2-methylpropene, 2,3-dimethylbut-2-ene.",
+"hi": "Bromination की rate के क्रम में लगाइए: ethene, propene, 2-methylpropene, 2,3-dimethylbut-2-ene।"
+},
+"steps": [
+{
+"en": "Count alkyl groups on the C=C: 0, 1, 2 and 4.",
+"hi": "C=C पर alkyl groups गिनिए: 0, 1, 2 और 4।"
+},
+{
+"en": "Each alkyl group raises the π HOMO; relative rates about 1 : 60 : 5×10³ : 2×10⁶.",
+"hi": "हर alkyl group π HOMO ऊँचा करता है; relative rates लगभग 1 : 60 : 5×10³ : 2×10⁶।"
+}
+],
+"a": {
+"en": "2,3-dimethylbut-2-ene > 2-methylpropene > propene > ethene.",
+"hi": "2,3-dimethylbut-2-ene > 2-methylpropene > propene > ethene।"
+},
+"mols": [
+[
+"C=C",
+"ethene"
+],
+[
+"C=C(C)C",
+"2-methylpropene"
+],
+[
+"CC(C)=C(C)C",
+"tetramethylethene"
+]
+]
+},
+{
+"q": {
+"en": "Using the relative rates 1 (ethene) and 2 × 10⁶ (tetramethylethene), how many times faster does tetramethylethene react with Br₂?",
+"hi": "Relative rates 1 (ethene) और 2 × 10⁶ (tetramethylethene) से बताइए tetramethylethene, Br₂ से कितने गुना तेज़ react करता है?"
+},
+"steps": [
+{
+"en": "Ratio = 2 × 10⁶ / 1.",
+"hi": "Ratio = 2 × 10⁶ / 1।"
+}
+],
+"a": {
+"en": "About two million times faster.",
+"hi": "लगभग बीस लाख गुना तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Explain why alkyl groups raise the HOMO of an alkene.",
+"hi": "Alkyl groups alkene का HOMO ऊँचा क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "C–H and C–C σ bonds next to the C=C can overlap with the π orbital.",
+"hi": "C=C के पास के C–H और C–C σ bonds, π orbital से overlap कर सकते हैं।"
+},
+{
+"en": "Mixing a filled σ with the filled π pushes the π combination up in energy.",
+"hi": "भरे σ के भरे π से मिलने पर π combination की energy ऊपर जाती है।"
+}
+],
+"a": {
+"en": "σ–π interaction raises the π HOMO, making the alkene more nucleophilic.",
+"hi": "σ–π interaction π HOMO ऊँचा करता है, alkene ज़्यादा nucleophilic बनता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Limonene is treated with one equivalent of m-CPBA. Which C=C reacts?",
+"hi": "Limonene को एक equivalent m-CPBA से treat किया जाता है। कौन सा C=C react करता है?"
+},
+"steps": [
+{
+"en": "The ring C=C is trisubstituted; the isopropenyl C=C is 1,1-disubstituted.",
+"hi": "Ring का C=C trisubstituted है; isopropenyl C=C 1,1-disubstituted है।"
+},
+{
+"en": "The more substituted alkene has the higher HOMO and reacts first.",
+"hi": "ज़्यादा substituted alkene का HOMO ऊँचा है और पहले react करता है।"
+}
+],
+"a": {
+"en": "The ring (trisubstituted) alkene gives limonene 1,2-oxide.",
+"hi": "Ring (trisubstituted) alkene से limonene 1,2-oxide बनता है।"
+},
+"mols": [
+[
+"CC1=CCC(CC1)C(C)=C",
+"limonene"
+],
+[
+"CC12CCC(CC1O2)C(C)=C",
+"1,2-oxide"
+]
+]
+},
+{
+"q": {
+"en": "Methyl acrylate reacts very slowly with Br₂ compared with propene. Why?",
+"hi": "Methyl acrylate, propene की तुलना में Br₂ से बहुत धीरे react करता है। क्यों?"
+},
+"steps": [
+{
+"en": "The C=C is conjugated with an electron-withdrawing ester.",
+"hi": "C=C एक electron-withdrawing ester से conjugated है।"
+},
+{
+"en": "This lowers the π HOMO, so the alkene is a poorer nucleophile.",
+"hi": "इससे π HOMO नीचे जाता है, alkene ख़राब nucleophile बनता है।"
+}
+],
+"a": {
+"en": "Electron-poor alkenes react poorly with electrophiles.",
+"hi": "Electron-poor alkenes electrophiles से ख़राब react करते हैं।"
+},
+"mols": [
+[
+"C=CC(=O)OC",
+"methyl acrylate"
+],
+[
+"C=CC",
+"propene"
+]
+]
+},
+{
+"q": {
+"en": "A molecule has a conjugated diene and an isolated alkene. Which reacts first with one equivalent of HBr?",
+"hi": "एक molecule में conjugated diene और isolated alkene दोनों हैं। एक equivalent HBr से पहले कौन react करेगा?"
+},
+"steps": [
+{
+"en": "Conjugation raises the HOMO of the diene.",
+"hi": "Conjugation, diene का HOMO ऊँचा करता है।"
+},
+{
+"en": "Protonation of the diene gives a stabilised allylic cation.",
+"hi": "Diene के protonation से stabilised allylic cation बनता है।"
+}
+],
+"a": {
+"en": "The conjugated diene reacts first.",
+"hi": "Conjugated diene पहले react करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which alkene reacts fastest with Br₂?",
+"hi": "कौन-सा alkene, Br₂ के साथ सबसे तेज़ react करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Four alkyl groups give the highest HOMO: 2,3-dimethylbut-2-ene.",
+"hi": "चार alkyl groups सबसे ऊँचा HOMO देते हैं: 2,3-dimethylbut-2-ene।"
+}
+],
+"why_not": {
+"en": "A–C have fewer alkyl substituents.",
+"hi": "A–C में कम alkyl substituents हैं।"
+},
+"options": [
+{
+"en": "ethene",
+"hi": "ethene"
+},
+{
+"en": "propene",
+"hi": "propene"
+},
+{
+"en": "2-methylpropene",
+"hi": "2-methylpropene"
+},
+{
+"en": "2,3-dimethylbut-2-ene",
+"hi": "2,3-dimethylbut-2-ene"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Taking relative bromination rates of propene = 61 and 2-methylpropene = 5400, by what factor (nearest whole number) does the second methyl group increase the rate?",
+"hi": "Propene = 61 और 2-methylpropene = 5400 के relative bromination rates लेकर, दूसरा methyl group rate को कितने गुना (निकटतम पूर्ण संख्या) बढ़ाता है?"
+},
+"answer": "89",
+"steps": [
+{
+"en": "5400/61 = 88.5 ≈ 89.",
+"hi": "5400/61 = 88.5 ≈ 89।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methyl acrylate (CH₂=CHCO₂Me) is epoxidized by m-CPBA much more slowly than hex-1-ene.\nReason (R): Conjugation with the ester lowers the energy of the alkene HOMO.",
+"hi": "Assertion (A): Methyl acrylate (CH₂=CHCO₂Me), m-CPBA से hex-1-ene की तुलना में बहुत धीरे epoxidize होता है।\nReason (R): Ester के साथ conjugation, alkene HOMO की energy घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; an electron-withdrawing group makes the alkene a poorer nucleophile, so electrophilic epoxidation is slow.",
+"hi": "दोनों सही; electron-withdrawing group, alkene को कमज़ोर nucleophile बनाता है, इसलिए electrophilic epoxidation धीमा है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A compound contains a tetrasubstituted and a cis-1,2-disubstituted C=C. With one equivalent of m-CPBA:",
+"hi": "एक compound में tetrasubstituted और cis-1,2-disubstituted C=C है। m-CPBA के एक equivalent के साथ:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The tetrasubstituted alkene has the higher HOMO and is epoxidized selectively.",
+"hi": "Tetrasubstituted alkene का HOMO ऊँचा है और वह चुनकर epoxidize होता है।"
+}
+],
+"why_not": {
+"en": "A puts sterics above electronics; B and D ignore the large rate differences.",
+"hi": "A, sterics को electronics से ऊपर रखता है; B और D, rates के बड़े अंतर को नज़रअंदाज़ करते हैं।"
+},
+"options": [
+{
+"en": "only the disubstituted alkene reacts, being less hindered",
+"hi": "only the disubstituted alkene reacts, being less hindered"
+},
+{
+"en": "both react equally",
+"hi": "both react equally"
+},
+{
+"en": "the tetrasubstituted alkene is epoxidized selectively",
+"hi": "the tetrasubstituted alkene is epoxidized selectively"
+},
+{
+"en": "neither reacts",
+"hi": "neither reacts"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alkene reacts fastest with Br₂?",
+"hi": "कौन सा alkene Br₂ से सबसे तेज़ react करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Most alkyl groups → highest HOMO → fastest.",
+"hi": "सबसे ज़्यादा alkyl groups → सबसे ऊँचा HOMO → सबसे तेज़।"
+}
+],
+"why_not": {
+"en": "A–C have fewer alkyl groups.",
+"hi": "A–C में कम alkyl groups हैं।"
+},
+"options": [
+{
+"en": "CH₂=CH₂",
+"hi": "CH₂=CH₂"
+},
+{
+"en": "CH₃CH=CH₂",
+"hi": "CH₃CH=CH₂"
+},
+{
+"en": "(CH₃)₂C=CH₂",
+"hi": "(CH₃)₂C=CH₂"
+},
+{
+"en": "(CH₃)₂C=C(CH₃)₂",
+"hi": "(CH₃)₂C=C(CH₃)₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Limonene with one equivalent of m-CPBA epoxidises mainly:",
+"hi": "Limonene, एक equivalent m-CPBA से मुख्यतः किसे epoxidise करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The trisubstituted ring alkene is the most nucleophilic.",
+"hi": "Trisubstituted ring alkene सबसे ज़्यादा nucleophilic है।"
+}
+],
+"why_not": {
+"en": "B is less substituted. C ignores the HOMO difference.",
+"hi": "B कम substituted है। C, HOMO के अंतर को नहीं मानता।"
+},
+"options": [
+{
+"en": "the trisubstituted ring alkene",
+"hi": "the trisubstituted ring alkene"
+},
+{
+"en": "the 1,1-disubstituted side-chain alkene",
+"hi": "the 1,1-disubstituted side-chain alkene"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Relative bromination rates: propene 60, 2-methylpropene 5000. How many times faster is 2-methylpropene (nearest whole number)?",
+"hi": "Relative bromination rates: propene 60, 2-methylpropene 5000। 2-Methylpropene कितने गुना तेज़ है (निकटतम पूर्णांक)?"
+},
+"answer": "83",
+"steps": [
+{
+"en": "5000 / 60 = 83.3 ≈ 83.",
+"hi": "5000 / 60 = 83.3 ≈ 83।"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Why does an electron-withdrawing group conjugated with a C=C slow electrophilic addition?",
+"hi": "C=C से conjugated electron-withdrawing group, electrophilic addition को धीमा क्यों करता है?"
+},
+"answer": "Lower HOMO and a less stable cationic intermediate.",
+"steps": [
+{
+"en": "Conjugation with C=O lowers the π HOMO and pulls electron density away.",
+"hi": "C=O से conjugation π HOMO को नीचे करता है और electron density खींच लेता है।"
+},
+{
+"en": "Any cation formed next to the EWG is also destabilised.",
+"hi": "EWG के पास बनने वाला cation भी destabilised होता है।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "More substituted alkenes are not only more stable (ORG-15), they are also more nucleophilic. Each C–H or C–C σ bond that is parallel to the π system can interact with the π orbital and raises the energy of the HOMO a little. A higher HOMO interacts better with the LUMO of an electrophile, so the reaction is faster. This is the same electron-donating effect of alkyl groups that stabilizes carbocations.",
+"hi": "ज़्यादा substituted alkenes सिर्फ ज़्यादा stable नहीं हैं (ORG-15), वे ज़्यादा nucleophilic भी हैं। π system के parallel हर C–H या C–C σ bond, π orbital से interact करके HOMO की energy थोड़ी बढ़ाता है। ऊँचा HOMO, electrophile के LUMO से बेहतर interact करता है, इसलिए reaction तेज़ है। यह alkyl groups का वही electron-donating प्रभाव है जो carbocations को stabilize करता है।"
+},
+{
+"en": "The effect is large. In bromination, each additional alkyl group increases the rate by a factor of roughly a hundred or more, so tetramethylethylene reacts about a million times faster than ethylene. The degree of branching of the substituents (methyl, n-butyl, t-butyl) and the geometry (E or Z, 1,1 or 1,2) have much smaller effects. Peracid epoxidation shows the same trend.",
+"hi": "प्रभाव बड़ा है। Bromination में हर अतिरिक्त alkyl group, rate को लगभग सौ गुना या ज़्यादा बढ़ाता है, इसलिए tetramethylethylene, ethylene से लगभग दस लाख गुना तेज़ react करता है। Substituents की branching (methyl, n-butyl, t-butyl) और geometry (E या Z, 1,1 या 1,2) के प्रभाव बहुत छोटे हैं। Peracid epoxidation भी यही trend दिखाता है।"
+}
+],
+"fig": "p05_rates",
+"key": null,
+"figs": [
+"p05_rates"
+]
+},
+{
+"heading": {
+"en": "Selective reactions of polyenes",
+"hi": "Polyenes की selective reactions"
+},
+"paras": [
+{
+"en": "Differences in nucleophilicity let chemists oxidize one double bond in the presence of another. With one equivalent of m-CPBA, a tetrasubstituted alkene is epoxidized in preference to a cis-disubstituted one in the same molecule. Even two equally substituted alkenes can be distinguished: once one is epoxidized, the new electron-withdrawing oxygen makes the remaining alkene less nucleophilic, so the monoepoxide can be isolated. Dienes are more nucleophilic than isolated alkenes because their HOMO is higher (ORG-03), so cyclopentadiene can be converted cleanly into its monoepoxide.",
+"hi": "Nucleophilicity के अंतर chemists को एक double bond को दूसरे की मौजूदगी में oxidize करने देते हैं। m-CPBA के एक equivalent के साथ, एक ही molecule में tetrasubstituted alkene, cis-disubstituted से पहले epoxidize होता है। बराबर substituted दो alkenes भी अलग किए जा सकते हैं: एक के epoxidize होने के बाद नया electron-withdrawing oxygen, बचे alkene को कम nucleophilic बनाता है, इसलिए monoepoxide isolate किया जा सकता है। Dienes, isolated alkenes से ज़्यादा nucleophilic हैं क्योंकि उनका HOMO ऊँचा है (ORG-03), इसलिए cyclopentadiene को साफ तौर पर उसके monoepoxide में बदला जा सकता है।"
+}
+],
+"fig": null,
+"key": {
+"en": "More alkyl groups → higher HOMO → faster reaction with electrophiles. Use this to react the more substituted (or more electron-rich) alkene selectively.",
+"hi": "ज़्यादा alkyl groups → ऊँचा HOMO → electrophiles के साथ तेज़ reaction। इसका उपयोग ज़्यादा substituted (या ज़्यादा electron-rich) alkene को चुनकर react कराने के लिए कीजिए।"
+}
+}
+]
+},
+"ORG-16-04": {
+"examples": [
+{
+"q": {
+"en": "Propene reacts with HBr (no peroxide). Give the product and explain.",
+"hi": "Propene, HBr (peroxide नहीं) से react करता है। Product बताइए और समझाइए।"
+},
+"steps": [
+{
+"en": "H⁺ adds to the CH₂ end to give the secondary cation, not the primary one.",
+"hi": "H⁺, CH₂ वाले सिरे पर जुड़कर secondary cation देता है, primary नहीं।"
+},
+{
+"en": "Br⁻ traps the secondary cation.",
+"hi": "Br⁻, secondary cation को पकड़ता है।"
+}
+],
+"a": {
+"en": "2-Bromopropane (Markovnikov).",
+"hi": "2-Bromopropane (Markovnikov)।"
+},
+"mols": [
+[
+"C=CC",
+"propene"
+],
+[
+"C[CH+]C",
+"2° cation"
+],
+[
+"CC(C)Br",
+"2-bromopropane"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylpropene reacts with HCl. Give the product.",
+"hi": "2-Methylpropene, HCl से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Protonation at CH₂ gives the tertiary cation.",
+"hi": "CH₂ पर protonation से tertiary cation बनता है।"
+},
+{
+"en": "Cl⁻ adds to the tertiary carbon.",
+"hi": "Cl⁻ tertiary carbon पर जुड़ता है।"
+}
+],
+"a": {
+"en": "2-Chloro-2-methylpropane (tert-butyl chloride).",
+"hi": "2-Chloro-2-methylpropane (tert-butyl chloride)।"
+},
+"mols": [
+[
+"C=C(C)C",
+"2-methylpropene"
+],
+[
+"CC(C)(C)Cl",
+"t-BuCl"
+]
+]
+},
+{
+"q": {
+"en": "Styrene reacts with HBr. Which product forms, and why?",
+"hi": "Styrene, HBr से react करता है। कौन सा product बनता है, और क्यों?"
+},
+"steps": [
+{
+"en": "Protonation at the CH₂ end gives a benzylic cation, stabilised by the ring.",
+"hi": "CH₂ सिरे पर protonation से benzylic cation बनता है, जो ring से stabilised है।"
+},
+{
+"en": "Br⁻ adds at the benzylic carbon.",
+"hi": "Br⁻ benzylic carbon पर जुड़ता है।"
+}
+],
+"a": {
+"en": "1-Bromo-1-phenylethane.",
+"hi": "1-Bromo-1-phenylethane।"
+},
+"mols": [
+[
+"C=Cc1ccccc1",
+"styrene"
+],
+[
+"CC(Br)c1ccccc1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "But-1-ene is warmed with a catalytic amount of H₂SO₄. What happens?",
+"hi": "But-1-ene को catalytic H₂SO₄ के साथ गरम किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Protonation gives the butan-2-yl cation.",
+"hi": "Protonation से butan-2-yl cation बनता है।"
+},
+{
+"en": "It can lose a proton from C3 instead of C1, giving the more stable but-2-ene, mainly E.",
+"hi": "यह C1 की जगह C3 से proton खो सकता है, जिससे ज़्यादा stable but-2-ene, मुख्यतः E, बनता है।"
+}
+],
+"a": {
+"en": "Acid isomerises but-1-ene to (E)-but-2-ene (with some Z).",
+"hi": "Acid, but-1-ene को (E)-but-2-ene (कुछ Z के साथ) में isomerise करता है।"
+},
+"mols": [
+[
+"C=CCC",
+"but-1-ene"
+],
+[
+"C/C=C/C",
+"(E)-but-2-ene"
+]
+]
+},
+{
+"q": {
+"en": "3,3-Dimethylbut-1-ene reacts with HCl. The main product is not 3-chloro-2,2-dimethylbutane. Explain.",
+"hi": "3,3-Dimethylbut-1-ene, HCl से react करता है। Main product 3-chloro-2,2-dimethylbutane नहीं है। समझाइए।"
+},
+"steps": [
+{
+"en": "Protonation gives a secondary cation next to a quaternary carbon.",
+"hi": "Protonation से quaternary carbon के पास secondary cation बनता है।"
+},
+{
+"en": "A methyl group shifts (1,2-shift) to give a more stable tertiary cation, which Cl⁻ traps.",
+"hi": "एक methyl group shift होता है (1,2-shift), ज़्यादा stable tertiary cation बनता है, जिसे Cl⁻ पकड़ता है।"
+}
+],
+"a": {
+"en": "Mainly 2-chloro-2,3-dimethylbutane, the rearranged product.",
+"hi": "मुख्यतः 2-chloro-2,3-dimethylbutane, rearranged product।"
+},
+"mols": [
+[
+"C=CC(C)(C)C",
+"3,3-dimethylbut-1-ene"
+],
+[
+"CC(C)C(C)(C)Cl",
+"rearranged chloride"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylbut-1-ene is stirred with catalytic acid. Which alkene dominates at equilibrium?",
+"hi": "2-Methylbut-1-ene को catalytic acid के साथ हिलाया जाता है। Equilibrium पर कौन सा alkene ज़्यादा होगा?"
+},
+"steps": [
+{
+"en": "Both alkenes give the same tertiary cation on protonation.",
+"hi": "दोनों alkenes protonation पर एक ही tertiary cation देते हैं।"
+},
+{
+"en": "Equilibrium favours the more substituted alkene.",
+"hi": "Equilibrium ज़्यादा substituted alkene के पक्ष में है।"
+}
+],
+"a": {
+"en": "2-Methylbut-2-ene (trisubstituted).",
+"hi": "2-Methylbut-2-ene (trisubstituted)।"
+},
+"mols": [
+[
+"C=C(C)CC",
+"2-methylbut-1-ene"
+],
+[
+"CC=C(C)C",
+"2-methylbut-2-ene"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The major product of styrene with HBr (no peroxides) is:",
+"hi": "HBr (peroxides नहीं) के साथ styrene का major product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Protonation of CH₂ gives the benzylic cation; Br⁻ attacks it: (1-bromoethyl)benzene.",
+"hi": "CH₂ का protonation, benzylic cation देता है; Br⁻ उस पर attack करता है: (1-bromoethyl)benzene।"
+}
+],
+"why_not": {
+"en": "A would come from a primary cation (or a radical pathway). C needs Br₂. D is not an addition product.",
+"hi": "A, primary cation (या radical pathway) से आएगा। C के लिए Br₂ चाहिए। D, addition product नहीं।"
+},
+"options": [
+{
+"en": "(2-bromoethyl)benzene",
+"hi": "(2-bromoethyl)benzene"
+},
+{
+"en": "(1-bromoethyl)benzene",
+"hi": "(1-bromoethyl)benzene"
+},
+{
+"en": "1,2-dibromo-1-phenylethane",
+"hi": "1,2-dibromo-1-phenylethane"
+},
+{
+"en": "bromobenzene",
+"hi": "bromobenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heating but-1-ene with a catalytic amount of H₂SO₄ in an inert solvent gives mainly:",
+"hi": "Inert solvent में catalytic H₂SO₄ के साथ but-1-ene को गर्म करने पर मुख्य रूप से मिलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Reversible protonation to the secondary cation and loss of a different proton isomerize the alkene to the most stable isomer, (E)-but-2-ene.",
+"hi": "Secondary cation तक reversible protonation और अलग proton का निकलना, alkene को सबसे stable isomer, (E)-but-2-ene, में isomerize करते हैं।"
+}
+],
+"why_not": {
+"en": "A needs water and the wrong regiochemistry; C needs skeletal rearrangement; D is a reduction.",
+"hi": "A के लिए पानी और गलत regiochemistry; C के लिए skeletal rearrangement; D, reduction है।"
+},
+"options": [
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "(E)-but-2-ene",
+"hi": "(E)-but-2-ene"
+},
+{
+"en": "2-methylpropene",
+"hi": "2-methylpropene"
+},
+{
+"en": "butane",
+"hi": "butane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HBr adds to 2-methylpropene to give t-butyl bromide.\nReason (R): The proton adds to the carbon that already bears more hydrogens, giving the more stable tertiary carbocation.",
+"hi": "Assertion (A): HBr, 2-methylpropene में जुड़कर t-butyl bromide देता है।\nReason (R): Proton उस carbon पर जुड़ता है जिस पर पहले से ज़्यादा hydrogens हैं, ज़्यादा stable tertiary carbocation देते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked: the regiochemistry is set by forming the tertiary cation.",
+"hi": "दोनों सही और जुड़े: regiochemistry, tertiary cation बनने से तय होती है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Predict and explain the products of (a) 1-methylcyclohexene + HBr and (b) 3,3-dimethylbut-1-ene + HCl (consider rearrangement).",
+"hi": "(a) 1-methylcyclohexene + HBr और (b) 3,3-dimethylbut-1-ene + HCl के products predict कीजिए और समझाइए (rearrangement पर विचार कीजिए)।"
+},
+"answer": "(a) 1-bromo-1-methylcyclohexane. (b) A mixture: rearranged 2-chloro-2,3-dimethylbutane (via a methyl shift) and unrearranged 3-chloro-2,2-dimethylbutane.",
+"steps": [
+{
+"en": "(a) Protonation at C2 gives the tertiary cation at C1: 1-bromo-1-methylcyclohexane.",
+"hi": "(a) C2 पर protonation, C1 पर tertiary cation देता है: 1-bromo-1-methylcyclohexane।"
+},
+{
+"en": "(b) Protonation gives a secondary cation next to a quaternary carbon; a 1,2-methyl shift gives a more stable tertiary cation. The product is a mixture of rearranged 2-chloro-2,3-dimethylbutane and unrearranged 3-chloro-2,2-dimethylbutane, with substantial rearrangement.",
+"hi": "(b) Protonation, quaternary carbon के बगल में secondary cation देता है; 1,2-methyl shift, ज़्यादा stable tertiary cation देता है। Product, rearranged 2-chloro-2,3-dimethylbutane और unrearranged 3-chloro-2,2-dimethylbutane का mixture है, काफी rearrangement के साथ।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HBr adds to 2-methylpropene (no peroxides) to give:",
+"hi": "HBr, 2-methylpropene (बिना peroxide) से देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Via the tertiary cation: Br on the tertiary carbon.",
+"hi": "Tertiary cation से: Br tertiary carbon पर।"
+}
+],
+"why_not": {
+"en": "A is the anti-Markovnikov (radical) product. C needs water. D needs Br₂.",
+"hi": "A anti-Markovnikov (radical) product है। C के लिए पानी चाहिए। D के लिए Br₂।"
+},
+"options": [
+{
+"en": "1-bromo-2-methylpropane",
+"hi": "1-bromo-2-methylpropane"
+},
+{
+"en": "2-bromo-2-methylpropane",
+"hi": "2-bromo-2-methylpropane"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+},
+{
+"en": "1,2-dibromo-2-methylpropane",
+"hi": "1,2-dibromo-2-methylpropane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3,3-Dimethylbut-1-ene + HCl gives mainly:",
+"hi": "3,3-Dimethylbut-1-ene + HCl मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,2-Methyl shift turns the 2° cation into a 3° cation.",
+"hi": "1,2-Methyl shift, 2° cation को 3° cation में बदलता है।"
+}
+],
+"why_not": {
+"en": "A is the unrearranged minor product. B is anti-Markovnikov.",
+"hi": "A, बिना rearrangement वाला minor product है। B anti-Markovnikov है।"
+},
+"options": [
+{
+"en": "3-chloro-2,2-dimethylbutane",
+"hi": "3-chloro-2,2-dimethylbutane"
+},
+{
+"en": "1-chloro-3,3-dimethylbutane",
+"hi": "1-chloro-3,3-dimethylbutane"
+},
+{
+"en": "2-chloro-2,3-dimethylbutane",
+"hi": "2-chloro-2,3-dimethylbutane"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "4.2 g of propene (M = 42 g mol⁻¹) reacts completely with HBr. What mass of 2-bromopropane (M = 123 g mol⁻¹) forms (in g)?",
+"hi": "4.2 g propene (M = 42 g mol⁻¹) HBr से पूरा react करता है। कितने g 2-bromopropane (M = 123 g mol⁻¹) बनेगा?"
+},
+"answer": "12.3",
+"steps": [
+{
+"en": "0.10 mol × 123 g mol⁻¹ = 12.3 g.",
+"hi": "0.10 mol × 123 g mol⁻¹ = 12.3 g।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Catalytic acid converts but-1-ene into but-2-ene.\nReason (R): Protonation is reversible, and the cation can lose a different proton to give the more stable alkene.",
+"hi": "Assertion (A): Catalytic acid, but-1-ene को but-2-ene में बदलता है।\nReason (R): Protonation reversible है, और cation अलग proton खोकर ज़्यादा stable alkene दे सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With H–Br as the electrophile there is a new feature. H has no lone pairs, so it cannot form a bridged ion: protonation of an alkene gives a genuine carbocation, which is then captured by bromide. Cyclohexene and HBr give bromocyclohexane, a useful way of making alkyl bromides. HCl, HI and even H₂S add in the same way.",
+"hi": "H–Br के electrophile होने पर एक नई बात है। H के पास lone pairs नहीं हैं, इसलिए यह bridged ion नहीं बना सकता: alkene का protonation एक असली carbocation देता है, जिसे फिर bromide पकड़ता है। Cyclohexene और HBr, bromocyclohexane देते हैं, alkyl bromides बनाने का एक उपयोगी तरीका। HCl, HI और H₂S भी इसी तरह जुड़ते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Regioselectivity: the more stable cation wins",
+"hi": "Regioselectivity: ज़्यादा stable cation जीतता है"
+},
+"paras": [
+{
+"en": "With an unsymmetrical alkene the proton can add to either carbon. It adds so as to give the more stable carbocation. Styrene is protonated on the CH₂ to give a benzylic cation delocalized into the ring, not a primary cation; 2-methylpropene is protonated to give the tertiary t-butyl cation. Bromide then attacks the cation, so Br ends up on the more substituted carbon. The old summary, Markovnikov's rule ('H goes to the carbon that already had more H'), describes the result; the cation stability explains it, and also predicts cases the rule cannot, such as additions to conjugated or heteroatom-substituted alkenes.",
+"hi": "Unsymmetrical alkene के साथ proton किसी भी carbon पर जुड़ सकता है। यह इस तरह जुड़ता है कि ज़्यादा stable carbocation बने। Styrene, CH₂ पर protonate होकर ring में delocalized benzylic cation देता है, primary cation नहीं; 2-methylpropene, protonate होकर tertiary t-butyl cation देता है। फिर bromide, cation पर attack करता है, इसलिए Br ज़्यादा substituted carbon पर आता है। पुराना सारांश, Markovnikov's rule ('H उस carbon पर जाता है जिस पर पहले से ज़्यादा H थे'), परिणाम बताता है; cation stability इसे समझाती है, और उन cases को भी predict करती है जो rule नहीं कर सकता, जैसे conjugated या heteroatom-substituted alkenes पर additions।"
+}
+],
+"fig": "p06_hbr_regio",
+"key": null,
+"figs": [
+"p06_hbr_regio"
+]
+},
+{
+"heading": {
+"en": "Protonation is reversible: alkene isomerization",
+"hi": "Protonation reversible है: alkene isomerization"
+},
+"paras": [
+{
+"en": "A carbocation formed by protonation need not trap a nucleophile; it can lose a proton again, and not necessarily the same one. Acid therefore isomerizes alkenes towards the most stable isomer: but-1-ene is converted into but-2-ene (mainly E), and Z alkenes into E via the cation. This equilibration is one reason why acid-catalysed E1 eliminations (ORG-15) give mostly the E, more substituted alkene: under the reaction conditions the alkenes equilibrate and the thermodynamic product accumulates.",
+"hi": "Protonation से बना carbocation, nucleophile को पकड़े यह ज़रूरी नहीं; यह फिर से एक proton खो सकता है, और ज़रूरी नहीं वही proton। इसलिए acid, alkenes को सबसे stable isomer की ओर isomerize करता है: but-1-ene, but-2-ene (मुख्य रूप से E) में बदलता है, और Z alkenes, cation से E में। यह equilibration एक कारण है कि acid-catalysed E1 eliminations (ORG-15) ज़्यादातर E, ज़्यादा substituted alkene देते हैं: reaction conditions में alkenes equilibrate होते हैं और thermodynamic product जमा होता है।"
+}
+],
+"fig": "p07_isomerization",
+"key": {
+"en": "H–X adds via a carbocation: H goes to the carbon that gives the more stable cation, X to the more substituted (or conjugated) carbon. Acid also isomerizes alkenes.",
+"hi": "H–X, carbocation से जुड़ता है: H उस carbon पर जाता है जो ज़्यादा stable cation दे, X ज़्यादा substituted (या conjugated) carbon पर। Acid, alkenes को isomerize भी करता है।"
+},
+"figs": [
+"p07_isomerization"
+]
+}
+]
+},
+"ORG-16-05": {
+"examples": [
+{
+"q": {
+"en": "Isoprene (2-methylbuta-1,3-diene) reacts with one equivalent of HBr. Give the main product.",
+"hi": "Isoprene (2-methylbuta-1,3-diene), एक equivalent HBr से react करता है। Main product बताइए।"
+},
+"steps": [
+{
+"en": "Protonate C1 (next to the methyl-bearing carbon): this gives an allylic cation with a tertiary end.",
+"hi": "C1 को protonate कीजिए (methyl वाले carbon के पास): इससे allylic cation बनता है जिसका एक सिरा tertiary है।"
+},
+{
+"en": "Br⁻ adds at the primary end, giving the more substituted (trisubstituted) alkene.",
+"hi": "Br⁻ primary सिरे पर जुड़ता है, जिससे ज़्यादा substituted (trisubstituted) alkene बनता है।"
+}
+],
+"a": {
+"en": "Prenyl bromide, (CH₃)₂C=CHCH₂Br.",
+"hi": "Prenyl bromide, (CH₃)₂C=CHCH₂Br।"
+},
+"mols": [
+[
+"C=CC(C)=C",
+"isoprene"
+],
+[
+"CC(C)=CCBr",
+"prenyl bromide"
+]
+]
+},
+{
+"q": {
+"en": "Why does buta-1,3-diene react faster with HBr than but-1-ene?",
+"hi": "Buta-1,3-diene, but-1-ene से HBr के साथ तेज़ क्यों react करता है?"
+},
+"steps": [
+{
+"en": "Conjugation raises the diene's HOMO.",
+"hi": "Conjugation, diene का HOMO ऊँचा करता है।"
+},
+{
+"en": "Protonation gives an allylic cation, with the charge shared over two carbons.",
+"hi": "Protonation से allylic cation बनता है, charge दो carbons पर बँटा होता है।"
+}
+],
+"a": {
+"en": "Higher HOMO and a more stable (allylic) cation.",
+"hi": "ऊँचा HOMO और ज़्यादा stable (allylic) cation।"
+},
+"mols": [
+[
+"C=CC=C",
+"buta-1,3-diene"
+],
+[
+"C=CC[CH2+]",
+"not formed"
+],
+[
+"C[CH+]C=C",
+"allylic cation"
+]
+]
+},
+{
+"q": {
+"en": "Draw the two resonance forms of the cation formed when buta-1,3-diene is protonated at C1.",
+"hi": "Buta-1,3-diene के C1 पर protonation से बने cation की दोनों resonance forms बनाइए।"
+},
+"steps": [
+{
+"en": "Protonation at C1 puts the positive charge on C2, next to the remaining C=C.",
+"hi": "C1 पर protonation से positive charge C2 पर आता है, बचे C=C के पास।"
+},
+{
+"en": "Moving the π electrons puts the charge on C4.",
+"hi": "π electrons खिसकाने से charge C4 पर जाता है।"
+}
+],
+"a": {
+"en": "CH₃–CH⁺–CH=CH₂ ↔ CH₃–CH=CH–CH₂⁺: positive charge on C2 and C4.",
+"hi": "CH₃–CH⁺–CH=CH₂ ↔ CH₃–CH=CH–CH₂⁺: positive charge C2 और C4 पर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Buta-1,3-diene + HBr at −80 °C gives mainly one product; at 40 °C mainly another. Name both.",
+"hi": "Buta-1,3-diene + HBr, −80 °C पर मुख्यतः एक product देता है; 40 °C पर दूसरा। दोनों बताइए।"
+},
+"steps": [
+{
+"en": "At low temperature, Br⁻ attacks C2, the carbon nearest to where it was formed: fastest, 1,2-addition.",
+"hi": "कम temperature पर Br⁻, C2 पर attack करता है, जो सबसे पास है: सबसे तेज़, 1,2-addition।"
+},
+{
+"en": "On warming, ionisation is reversible and the more stable 1,4-adduct (internal C=C) accumulates.",
+"hi": "गरम करने पर ionisation reversible है और ज़्यादा stable 1,4-adduct (अंदर का C=C) जमा होता है।"
+}
+],
+"a": {
+"en": "−80 °C: 3-bromobut-1-ene (kinetic). 40 °C: 1-bromobut-2-ene (thermodynamic).",
+"hi": "−80 °C: 3-bromobut-1-ene (kinetic)। 40 °C: 1-bromobut-2-ene (thermodynamic)।"
+},
+"mols": [
+[
+"C=CC(C)Br",
+"1,2-adduct"
+],
+[
+"C/C=C/CBr",
+"1,4-adduct"
+]
+]
+},
+{
+"q": {
+"en": "Why is the 1,4-adduct of HBr and butadiene more stable than the 1,2-adduct?",
+"hi": "HBr और butadiene का 1,4-adduct, 1,2-adduct से ज़्यादा stable क्यों है?"
+},
+"steps": [
+{
+"en": "1,4-Adduct: disubstituted internal C=C.",
+"hi": "1,4-Adduct: disubstituted अंदर वाला C=C।"
+},
+{
+"en": "1,2-Adduct: monosubstituted terminal C=C.",
+"hi": "1,2-Adduct: monosubstituted terminal C=C।"
+}
+],
+"a": {
+"en": "The more substituted alkene is more stable.",
+"hi": "ज़्यादा substituted alkene ज़्यादा stable है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The kinetic 1,2-adduct is warmed to 40 °C with a trace of HBr. What happens and why?",
+"hi": "Kinetic 1,2-adduct को थोड़े HBr के साथ 40 °C तक गरम किया जाता है। क्या होता है और क्यों?"
+},
+"steps": [
+{
+"en": "The allylic C–Br bond ionises again to the same allylic cation.",
+"hi": "Allylic C–Br bond फिर ionise होकर वही allylic cation देता है।"
+},
+{
+"en": "Repeated ionisation and recapture drains the mixture into the more stable 1,4-product.",
+"hi": "बार-बार ionisation और recapture से mixture ज़्यादा stable 1,4-product में चला जाता है।"
+}
+],
+"a": {
+"en": "It isomerises to 1-bromobut-2-ene (thermodynamic control).",
+"hi": "यह 1-bromobut-2-ene में isomerise होता है (thermodynamic control)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Isoprene reacts with one equivalent of HBr to give mainly:",
+"hi": "Isoprene, HBr के एक equivalent से react करके मुख्य रूप से देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Protonation at C1 gives the allylic cation with charge on the methyl-bearing C2 and on C4; Br⁻ attacks the less hindered C4: prenyl bromide.",
+"hi": "C1 पर protonation, methyl वाले C2 और C4 पर charge वाला allylic cation देता है; Br⁻, कम hindered C4 पर attack करता है: prenyl bromide।"
+}
+],
+"why_not": {
+"en": "A and B come from less stable cations or attack at the hindered end. C needs two equivalents and is not from one H–Br.",
+"hi": "A और B, कम stable cations या hindered सिरे पर attack से आते हैं। C के लिए दो equivalents चाहिए।"
+},
+"options": [
+{
+"en": "1-bromo-2-methylbut-3-ene",
+"hi": "1-bromo-2-methylbut-3-ene"
+},
+{
+"en": "4-bromo-2-methylbut-1-ene",
+"hi": "4-bromo-2-methylbut-1-ene"
+},
+{
+"en": "1,4-dibromo-2-methylbutane",
+"hi": "1,4-dibromo-2-methylbutane"
+},
+{
+"en": "1-bromo-3-methylbut-2-ene (prenyl bromide)",
+"hi": "1-bromo-3-methylbut-2-ene (prenyl bromide)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When buta-1,3-diene is brominated at low temperature and the product is then heated, the composition changes because:",
+"hi": "जब buta-1,3-diene को कम temperature पर brominate करके product को गर्म किया जाता है, तो composition बदलता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The 1,2-dibromide is allylic and ionizes reversibly on heating; equilibrium favours the more stable 1,4-dibromide.",
+"hi": "1,2-dibromide allylic है और गर्म करने पर reversibly ionize होता है; equilibrium, ज़्यादा stable 1,4-dibromide को favour करता है।"
+}
+],
+"why_not": {
+"en": "A, B and D are not the explanation.",
+"hi": "A, B और D व्याख्या नहीं हैं।"
+},
+"options": [
+{
+"en": "the 1,4-dibromide decomposes",
+"hi": "the 1,4-dibromide decomposes"
+},
+{
+"en": "a radical chain reaction starts",
+"hi": "a radical chain reaction starts"
+},
+{
+"en": "the kinetic 1,2-product equilibrates to the more stable 1,4-product via an allylic cation",
+"hi": "the kinetic 1,2-product equilibrates to the more stable 1,4-product via an allylic cation"
+},
+{
+"en": "Br₂ is lost and re-added to the other double bond",
+"hi": "Br₂ is lost and re-added to the other double bond"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (E)-1,4-Dibromobut-2-ene is more stable than 3,4-dibromobut-1-ene.\nReason (R): It has a monosubstituted double bond.",
+"hi": "Assertion (A): (E)-1,4-Dibromobut-2-ene, 3,4-dibromobut-1-ene से ज़्यादा stable है।\nReason (R): इसमें monosubstituted double bond है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: the 1,4-isomer has a 1,2-disubstituted (E) double bond, while the 1,2-isomer has the monosubstituted one.",
+"hi": "A सही है। R गलत: 1,4-isomer में 1,2-disubstituted (E) double bond है, जबकि 1,2-isomer में monosubstituted।"
+}
+],
+"why_not": {
+"en": "R describes the other isomer.",
+"hi": "R दूसरे isomer का वर्णन करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dienes react faster than isolated alkenes with electrophiles because:",
+"hi": "Dienes, electrophiles के साथ isolated alkenes से तेज़ react करते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Conjugation raises the HOMO (ψ₂ of butadiene is higher than an isolated π), and protonation gives a delocalized allylic cation.",
+"hi": "Conjugation, HOMO बढ़ाता है (butadiene का ψ₂, isolated π से ऊँचा है), और protonation, delocalized allylic cation देता है।"
+}
+],
+"why_not": {
+"en": "A and C are irrelevant or false. D is not the reason for faster reaction.",
+"hi": "A और C अप्रासंगिक या गलत हैं। D, तेज़ reaction का कारण नहीं।"
+},
+"options": [
+{
+"en": "they have more hydrogens",
+"hi": "they have more hydrogens"
+},
+{
+"en": "their HOMO is higher and they form delocalized allylic cations",
+"hi": "their HOMO is higher and they form delocalized allylic cations"
+},
+{
+"en": "their π bonds are weaker σ bonds",
+"hi": "their π bonds are weaker σ bonds"
+},
+{
+"en": "they are less stable thermodynamically than alkenes",
+"hi": "they are less stable thermodynamically than alkenes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At −80 °C, HBr adds to buta-1,3-diene to give mainly:",
+"hi": "−80 °C पर HBr, buta-1,3-diene से मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Low temperature: kinetic 1,2-addition.",
+"hi": "कम temperature: kinetic 1,2-addition।"
+}
+],
+"why_not": {
+"en": "B is the thermodynamic product. C needs Br₂. D needs two HBr additions and does not form.",
+"hi": "B thermodynamic product है। C के लिए Br₂ चाहिए। D नहीं बनता।"
+},
+"options": [
+{
+"en": "2-bromobutane",
+"hi": "2-bromobutane"
+},
+{
+"en": "1-bromobut-2-ene",
+"hi": "1-bromobut-2-ene"
+},
+{
+"en": "1,4-dibromobut-2-ene",
+"hi": "1,4-dibromobut-2-ene"
+},
+{
+"en": "3-bromobut-1-ene",
+"hi": "3-bromobut-1-ene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Isoprene + HBr (1 equiv) gives mainly:",
+"hi": "Isoprene + HBr (1 equiv) मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Best allylic cation (tertiary end), Br at the primary end: prenyl bromide.",
+"hi": "सबसे अच्छा allylic cation (tertiary सिरा), Br primary सिरे पर: prenyl bromide।"
+}
+],
+"why_not": {
+"en": "A is the minor 1,2-adduct. B comes from protonating the wrong end.",
+"hi": "A minor 1,2-adduct है। B ग़लत सिरे के protonation से आता है।"
+},
+"options": [
+{
+"en": "2-bromo-2-methylbut-3-ene only",
+"hi": "2-bromo-2-methylbut-3-ene only"
+},
+{
+"en": "1-bromo-2-methylbut-2-ene",
+"hi": "1-bromo-2-methylbut-2-ene"
+},
+{
+"en": "1-bromo-3-methylbut-2-ene",
+"hi": "1-bromo-3-methylbut-2-ene"
+},
+{
+"en": "2-methylbutane",
+"hi": "2-methylbutane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): At 40 °C, HBr gives mainly 1-bromobut-2-ene from butadiene.\nReason (R): At 40 °C the 1,2-adduct forms faster.",
+"hi": "Assertion (A): 40 °C पर HBr, butadiene से मुख्यतः 1-bromobut-2-ene देता है।\nReason (R): 40 °C पर 1,2-adduct तेज़ी से बनता है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A is true (thermodynamic control). R is true but does not explain A; the 1,4-adduct wins because it is more stable and the reaction is reversible.",
+"hi": "A सही है (thermodynamic control)। R सही है पर A को नहीं समझाता; 1,4-adduct ज़्यादा stable होने और reversibility के कारण जीतता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain kinetic and thermodynamic control using HBr addition to buta-1,3-diene.",
+"hi": "Buta-1,3-diene पर HBr addition से kinetic और thermodynamic control समझाइए।"
+},
+"answer": "Low T: fastest product. High T, reversible: most stable product.",
+"steps": [
+{
+"en": "Kinetic (−80 °C): the 1,2-adduct forms faster (Br⁻ is closest to C2); the reaction is not reversed.",
+"hi": "Kinetic (−80 °C): 1,2-adduct तेज़ बनता है (Br⁻, C2 के सबसे पास है); reaction उलटता नहीं।"
+},
+{
+"en": "Thermodynamic (40 °C): reversible ionisation lets the more stable 1,4-adduct (internal C=C) build up.",
+"hi": "Thermodynamic (40 °C): reversible ionisation से ज़्यादा stable 1,4-adduct (अंदर का C=C) जमा होता है।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Conjugated dienes have higher HOMOs than isolated alkenes and are readily protonated by acid to give allylic cations. Isoprene (2-methylbuta-1,3-diene) is protonated on C1, next to the methyl-bearing carbon, because the resulting allylic cation has its positive charge partly on a tertiary carbon. Protonating the other double bond would give an allylic cation without that extra methyl stabilization.",
+"hi": "Conjugated dienes के HOMOs, isolated alkenes से ऊँचे हैं और acid से आसानी से protonate होकर allylic cations देते हैं। Isoprene (2-methylbuta-1,3-diene), methyl वाले carbon के बगल में C1 पर protonate होता है, क्योंकि बनने वाले allylic cation का positive charge आंशिक रूप से tertiary carbon पर है। दूसरे double bond को protonate करने से उस अतिरिक्त methyl stabilization के बिना allylic cation मिलेगा।"
+},
+{
+"en": "With HBr, bromide attacks the less hindered primary end of the allylic cation, giving prenyl bromide, (CH₃)₂C=CHCH₂Br, an important building block for terpenes. Overall, H and Br have been added to the two ends of the diene: a 1,4-addition. This is the second half of an SN1 reaction on an allylic cation (ORG-14).",
+"hi": "HBr के साथ bromide, allylic cation के कम hindered primary सिरे पर attack करता है, prenyl bromide, (CH₃)₂C=CHCH₂Br, देते हुए, जो terpenes के लिए एक महत्वपूर्ण building block है। कुल मिलाकर H और Br, diene के दोनों सिरों पर जुड़े हैं: एक 1,4-addition। यह allylic cation पर SN1 reaction का दूसरा हिस्सा है (ORG-14)।"
+}
+],
+"fig": "p08_isoprene",
+"key": null,
+"figs": [
+"p08_isoprene"
+]
+},
+{
+"heading": {
+"en": "Kinetic and thermodynamic control",
+"hi": "Kinetic और thermodynamic control"
+},
+"paras": [
+{
+"en": "Bromination of buta-1,3-diene shows that the product can depend on temperature. At low temperature Br₂ simply adds across one double bond via a bromonium ion, and the 1,2-adduct, 3,4-dibromobut-1-ene, is isolated. On heating, the 1,4-adduct, (E)-1,4-dibromobut-2-ene, is formed. The 1,2-dibromide is allylic, so bromide can leave from it by SN1, giving an allylic cation; bromide can return to where it came from or to the far end. At higher temperature all these steps are reversible and the mixture equilibrates to the more stable 1,4-dibromide, which has a more substituted (and E) double bond and the two large bromine atoms further apart. The 1,2-product is the kinetic product (formed fastest); the 1,4-product is the thermodynamic product (most stable), as in ORG-11.",
+"hi": "Buta-1,3-diene का bromination दिखाता है कि product, temperature पर निर्भर कर सकता है। कम temperature पर Br₂ बस bromonium ion से एक double bond के पार जुड़ता है, और 1,2-adduct, 3,4-dibromobut-1-ene, isolate होता है। गर्म करने पर 1,4-adduct, (E)-1,4-dibromobut-2-ene, बनता है। 1,2-dibromide allylic है, इसलिए bromide इससे SN1 से निकल सकता है, allylic cation देते हुए; bromide जहाँ से आया वहाँ या दूर वाले सिरे पर लौट सकता है। ऊँचे temperature पर ये सभी steps reversible हैं और mixture, ज़्यादा stable 1,4-dibromide तक equilibrate होता है, जिसमें ज़्यादा substituted (और E) double bond है और दोनों बड़े bromine atoms दूर हैं। 1,2-product, kinetic product है (सबसे तेज़ बनता है); 1,4-product, thermodynamic product है (सबसे stable), जैसे ORG-11 में।"
+}
+],
+"fig": "p09_butadiene",
+"key": {
+"en": "Dienes are more nucleophilic than alkenes and react via allylic cations or bromonium ions. Low temperature → 1,2-adduct (kinetic); heat → 1,4-adduct (thermodynamic).",
+"hi": "Dienes, alkenes से ज़्यादा nucleophilic हैं और allylic cations या bromonium ions से react करते हैं। कम temperature → 1,2-adduct (kinetic); heat → 1,4-adduct (thermodynamic)।"
+},
+"figs": [
+"p09_butadiene"
+]
+}
+]
+},
+"ORG-16-06": {
+"examples": [
+{
+"q": {
+"en": "2-Methylpropene reacts with Br₂ in water. Where do Br and OH end up?",
+"hi": "2-Methylpropene, पानी में Br₂ से react करता है। Br और OH कहाँ जाते हैं?"
+},
+"steps": [
+{
+"en": "The bromonium ion is unsymmetrical: the C–Br bond to the tertiary carbon is longer and weaker, and that carbon carries more δ+.",
+"hi": "Bromonium ion असममित है: tertiary carbon वाला C–Br bond लंबा और कमज़ोर है, उस carbon पर ज़्यादा δ+ है।"
+},
+{
+"en": "Water (weak nucleophile) attacks the more substituted carbon: a 'loose' SN2.",
+"hi": "पानी (weak nucleophile) ज़्यादा substituted carbon पर attack करता है: 'loose' SN2।"
+}
+],
+"a": {
+"en": "1-Bromo-2-methylpropan-2-ol: OH on the tertiary carbon, Br on CH₂.",
+"hi": "1-Bromo-2-methylpropan-2-ol: OH tertiary carbon पर, Br CH₂ पर।"
+},
+"mols": [
+[
+"C=C(C)C",
+"2-methylpropene"
+],
+[
+"CC(C)(O)CBr",
+"bromohydrin"
+]
+]
+},
+{
+"q": {
+"en": "Styrene + Br₂ in methanol. Predict the main product.",
+"hi": "Styrene + methanol में Br₂। Main product बताइए।"
+},
+"steps": [
+{
+"en": "The benzylic carbon of the bromonium ion carries the most positive charge.",
+"hi": "Bromonium ion के benzylic carbon पर सबसे ज़्यादा positive charge है।"
+},
+{
+"en": "Methanol attacks there; Br stays on CH₂.",
+"hi": "Methanol वहीं attack करता है; Br, CH₂ पर रहता है।"
+}
+],
+"a": {
+"en": "2-Bromo-1-methoxy-1-phenylethane, PhCH(OMe)CH₂Br.",
+"hi": "2-Bromo-1-methoxy-1-phenylethane, PhCH(OMe)CH₂Br।"
+},
+"mols": [
+[
+"C=Cc1ccccc1",
+"styrene"
+],
+[
+"COC(CBr)c1ccccc1",
+"bromo ether"
+]
+]
+},
+{
+"q": {
+"en": "Why does a weak nucleophile attack the more hindered carbon of an unsymmetrical bromonium ion, unlike a normal SN2?",
+"hi": "Unsymmetrical bromonium ion पर weak nucleophile, सामान्य SN2 के उलट, ज़्यादा hindered carbon पर क्यों attack करता है?"
+},
+"steps": [
+{
+"en": "The ion has partial cation character at the more substituted carbon: its C–Br bond is weaker.",
+"hi": "Ion के ज़्यादा substituted carbon पर आंशिक cation character है: उसका C–Br bond कमज़ोर है।"
+},
+{
+"en": "Electronics (positive charge) outweigh the small steric penalty; attack is still from the back, with inversion.",
+"hi": "Electronics (positive charge), छोटी steric हानि से भारी पड़ती है; attack फिर भी पीछे से, inversion के साथ।"
+}
+],
+"a": {
+"en": "Loose SN2: electronic control at the more δ+ carbon, still anti.",
+"hi": "Loose SN2: ज़्यादा δ+ carbon पर electronic control, फिर भी anti।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohexene + Br₂/H₂O. Give the bromohydrin with its stereochemistry.",
+"hi": "1-Methylcyclohexene + Br₂/H₂O। Bromohydrin stereochemistry के साथ बताइए।"
+},
+"steps": [
+{
+"en": "Water attacks the tertiary carbon (C1) of the bromonium ion.",
+"hi": "पानी, bromonium ion के tertiary carbon (C1) पर attack करता है।"
+},
+{
+"en": "Attack is anti to Br, so OH and Br are trans.",
+"hi": "Attack, Br के anti है, इसलिए OH और Br trans हैं।"
+}
+],
+"a": {
+"en": "trans-2-Bromo-1-methylcyclohexan-1-ol (racemic).",
+"hi": "trans-2-Bromo-1-methylcyclohexan-1-ol (racemic)।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"1-methylcyclohexene"
+],
+[
+"CC1(O)CCCCC1Br",
+"bromohydrin"
+]
+]
+},
+{
+"q": {
+"en": "The bromohydrin from cyclohexene is treated with NaOH. What forms, and what geometry is needed?",
+"hi": "Cyclohexene से बने bromohydrin को NaOH से treat किया जाता है। क्या बनता है, और कौन सी geometry चाहिए?"
+},
+"steps": [
+{
+"en": "NaOH makes the alkoxide, which attacks the C–Br carbon intramolecularly (SN2).",
+"hi": "NaOH, alkoxide बनाता है, जो C–Br carbon पर intramolecular SN2 attack करता है।"
+},
+{
+"en": "O⁻ must be anti to Br: the trans-bromohydrin in its diaxial chair.",
+"hi": "O⁻ को Br के anti होना चाहिए: trans-bromohydrin अपनी diaxial chair में।"
+}
+],
+"a": {
+"en": "Cyclohexene oxide: a two-step alternative to peracid epoxidation.",
+"hi": "Cyclohexene oxide: peracid epoxidation का दो-step विकल्प।"
+},
+"mols": [
+[
+"O[C@@H]1CCCC[C@H]1Br",
+"trans-bromohydrin"
+],
+[
+"C1CCC2OC2C1",
+"epoxide"
+]
+]
+},
+{
+"q": {
+"en": "Propene is converted into propylene oxide without a peracid. Suggest the route.",
+"hi": "बिना peracid के propene को propylene oxide में बदलिए। Route बताइए।"
+},
+"steps": [
+{
+"en": "Cl₂ (or Br₂) in water gives the halohydrin, OH on the more substituted carbon.",
+"hi": "पानी में Cl₂ (या Br₂) से halohydrin बनता है, OH ज़्यादा substituted carbon पर।"
+},
+{
+"en": "Base closes the epoxide by intramolecular SN2.",
+"hi": "Base, intramolecular SN2 से epoxide बंद करता है।"
+}
+],
+"a": {
+"en": "Propene → 1-chloropropan-2-ol → (base) propylene oxide (the old industrial chlorohydrin route).",
+"hi": "Propene → 1-chloropropan-2-ol → (base) propylene oxide (पुराना industrial chlorohydrin route)।"
+},
+"mols": [
+[
+"C=CC",
+"propene"
+],
+[
+"CC(O)CCl",
+"chlorohydrin"
+],
+[
+"CC1CO1",
+"propylene oxide"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylpropene with Br₂ in methanol gives mainly:",
+"hi": "Methanol में Br₂ के साथ 2-methylpropene मुख्य रूप से देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Methanol (solvent, large excess) opens the bromonium ion at the tertiary carbon, which carries more δ+.",
+"hi": "Methanol (solvent, बहुत ज़्यादा) bromonium ion को tertiary carbon पर खोलता है, जिस पर ज़्यादा δ+ है।"
+}
+],
+"why_not": {
+"en": "A has the wrong regiochemistry. B ignores the solvent. C has no bromine.",
+"hi": "A की regiochemistry गलत है। B, solvent को नज़रअंदाज़ करता है। C में bromine नहीं।"
+},
+"options": [
+{
+"en": "2-bromo-1-methoxy-2-methylpropane",
+"hi": "2-bromo-1-methoxy-2-methylpropane"
+},
+{
+"en": "1,2-dibromo-2-methylpropane only",
+"hi": "1,2-dibromo-2-methylpropane only"
+},
+{
+"en": "2-methoxy-2-methylpropane",
+"hi": "2-methoxy-2-methylpropane"
+},
+{
+"en": "1-bromo-2-methoxy-2-methylpropane",
+"hi": "1-bromo-2-methoxy-2-methylpropane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Water attacks an unsymmetrical bromonium ion at its more substituted carbon, with inversion of configuration.\nReason (R): The opening is a pure SN1 reaction via a free tertiary carbocation.",
+"hi": "Assertion (A): पानी, unsymmetrical bromonium ion के ज़्यादा substituted carbon पर configuration के inversion के साथ attack करता है।\nReason (R): Opening, free tertiary carbocation से शुद्ध SN1 reaction है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: a free cation would lose stereochemistry; the 'loose SN2' TS has cationic character but still gives inversion.",
+"hi": "A सही है। R गलत: free cation, stereochemistry खो देगा; 'loose SN2' TS में cationic character है पर फिर भी inversion देता है।"
+}
+],
+"why_not": {
+"en": "R is inconsistent with the observed inversion.",
+"hi": "R, देखे गए inversion से मेल नहीं खाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A bromohydrin is converted into an epoxide by:",
+"hi": "Bromohydrin को epoxide में बदला जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Base deprotonates the OH; the alkoxide displaces bromide intramolecularly by SN2.",
+"hi": "Base, OH को deprotonate करता है; alkoxide, intramolecular SN2 से bromide को हटाता है।"
+}
+],
+"why_not": {
+"en": "A would not form the alkoxide. B and D are electrophilic reagents for alkenes.",
+"hi": "A, alkoxide नहीं बनाएगा। B और D, alkenes के लिए electrophilic reagents हैं।"
+},
+"options": [
+{
+"en": "aqueous acid",
+"hi": "aqueous acid"
+},
+{
+"en": "m-CPBA",
+"hi": "m-CPBA"
+},
+{
+"en": "NaOH (base)",
+"hi": "NaOH (base)"
+},
+{
+"en": "NBS",
+"hi": "NBS"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Starting from propene, show how to make 2-methyloxirane (propylene oxide) without using a peroxy-acid. Give the structure of the intermediate and explain its regiochemistry.",
+"hi": "Propene से शुरू करके, peroxy-acid use किए बिना 2-methyloxirane (propylene oxide) कैसे बनाएँ, दिखाइए। Intermediate की structure दीजिए और उसकी regiochemistry समझाइए।"
+},
+"answer": "Propene → (Br₂, H₂O) 1-bromopropan-2-ol → (NaOH) 2-methyloxirane; OH goes to the secondary carbon of the bromonium ion.",
+"steps": [
+{
+"en": "Br₂/H₂O (or NBS/H₂O): water opens the bromonium ion at the secondary carbon (more δ+): 1-bromopropan-2-ol, CH₃CH(OH)CH₂Br.",
+"hi": "Br₂/H₂O (या NBS/H₂O): पानी, bromonium ion को secondary carbon (ज़्यादा δ+) पर खोलता है: 1-bromopropan-2-ol, CH₃CH(OH)CH₂Br।"
+},
+{
+"en": "NaOH deprotonates OH; the alkoxide displaces Br⁻ from the CH₂ (intramolecular SN2) to give 2-methyloxirane.",
+"hi": "NaOH, OH को deprotonate करता है; alkoxide, CH₂ से Br⁻ को हटाता है (intramolecular SN2), 2-methyloxirane देते हुए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Br₂ in water with 2-methylpropene gives:",
+"hi": "पानी में Br₂ और 2-methylpropene से बनता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Water attacks the tertiary carbon of the bromonium ion.",
+"hi": "पानी, bromonium ion के tertiary carbon पर attack करता है।"
+}
+],
+"why_not": {
+"en": "A has the regiochemistry reversed. B ignores the water. C has no Br.",
+"hi": "A में regiochemistry उलटी है। B पानी को नहीं मानता। C में Br नहीं है।"
+},
+"options": [
+{
+"en": "2-bromo-2-methylpropan-1-ol",
+"hi": "2-bromo-2-methylpropan-1-ol"
+},
+{
+"en": "1,2-dibromo-2-methylpropane only",
+"hi": "1,2-dibromo-2-methylpropane only"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+},
+{
+"en": "1-bromo-2-methylpropan-2-ol",
+"hi": "1-bromo-2-methylpropan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A bromohydrin closes to an epoxide with base only if:",
+"hi": "Bromohydrin, base के साथ तभी epoxide बनाता है जब:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Intramolecular SN2 needs O⁻ anti-periplanar to the C–Br bond.",
+"hi": "Intramolecular SN2 के लिए O⁻, C–Br bond से anti-periplanar होना चाहिए।"
+}
+],
+"why_not": {
+"en": "A cannot reach the back. C would not make O⁻. D is irrelevant.",
+"hi": "A पीछे तक नहीं पहुँच सकता। C से O⁻ नहीं बनेगा। D असंबंधित।"
+},
+"options": [
+{
+"en": "OH and Br are cis on a ring",
+"hi": "OH and Br are cis on a ring"
+},
+{
+"en": "O⁻ can reach the back of the C–Br bond (anti)",
+"hi": "O⁻ can reach the back of the C–Br bond (anti)"
+},
+{
+"en": "the solvent is acidic",
+"hi": "the solvent is acidic"
+},
+{
+"en": "Br is on a tertiary carbon",
+"hi": "Br is on a tertiary carbon"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methanol opens the bromonium ion from styrene at the benzylic carbon.\nReason (R): The benzylic carbon carries more positive charge and a weaker C–Br bond.",
+"hi": "Assertion (A): Methanol, styrene के bromonium ion को benzylic carbon पर खोलता है।\nReason (R): Benzylic carbon पर ज़्यादा positive charge और कमज़ोर C–Br bond है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mechanism",
+"stem": {
+"en": "Show with curly arrows how trans-2-bromocyclohexanol forms cyclohexene oxide with NaOH.",
+"hi": "Curly arrows से दिखाइए कि trans-2-bromocyclohexanol, NaOH से cyclohexene oxide कैसे बनाता है।"
+},
+"answer": "Deprotonation, then intramolecular SN2.",
+"steps": [
+{
+"en": "HO⁻ removes the O–H proton → alkoxide.",
+"hi": "HO⁻, O–H proton हटाता है → alkoxide।"
+},
+{
+"en": "O⁻ lone pair attacks the C–Br carbon from the back; C–Br electrons go to Br⁻ (needs the diaxial conformer).",
+"hi": "O⁻ lone pair पीछे से C–Br carbon पर attack करता है; C–Br electrons Br⁻ पर जाते हैं (diaxial conformer चाहिए)।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When bromination is carried out in a nucleophilic solvent such as water or methanol, the solvent competes with bromide to open the bromonium ion. Alcohols and water are much weaker nucleophiles than bromide, but they are present in enormous excess (water is about 55 M in water), so they usually win. Bromine in water gives a bromohydrin (a 1,2-bromoalcohol); in methanol it gives a bromo-ether.",
+"hi": "जब bromination, पानी या methanol जैसे nucleophilic solvent में किया जाता है, तो solvent, bromonium ion खोलने में bromide से मुकाबला करता है। Alcohols और पानी, bromide से बहुत कमज़ोर nucleophiles हैं, पर वे बहुत ज़्यादा मात्रा में हैं (पानी में पानी लगभग 55 M है), इसलिए आमतौर पर वे जीतते हैं। पानी में bromine, bromohydrin (1,2-bromoalcohol) देता है; methanol में bromo-ether।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Which end is attacked?",
+"hi": "किस सिरे पर attack होता है?"
+},
+"paras": [
+{
+"en": "With an unsymmetrical alkene the question of regioselectivity arises. 2-Methylpropene and Br₂ in methanol give only 1-bromo-2-methoxy-2-methylpropane: methanol attacks the more substituted, more hindered end of the bromonium ion. Some effect stronger than steric hindrance must be at work. In the unsymmetrical bromonium ion the two C–Br bonds are not equal: the bond to the tertiary carbon is longer and weaker, and that carbon carries more of the positive charge, because alkyl groups stabilize it. The ion lies between a symmetrical bromonium ion and an open tertiary cation.",
+"hi": "Unsymmetrical alkene के साथ regioselectivity का सवाल उठता है। 2-Methylpropene और methanol में Br₂, सिर्फ 1-bromo-2-methoxy-2-methylpropane देते हैं: methanol, bromonium ion के ज़्यादा substituted, ज़्यादा hindered सिरे पर attack करता है। Steric hindrance से मज़बूत कोई प्रभाव काम कर रहा होगा। Unsymmetrical bromonium ion में दोनों C–Br bonds बराबर नहीं हैं: tertiary carbon वाला bond लंबा और कमज़ोर है, और वह carbon ज़्यादा positive charge रखता है, क्योंकि alkyl groups इसे stabilize करते हैं। Ion, symmetrical bromonium ion और open tertiary cation के बीच में है।"
+},
+{
+"en": "The nucleophile attacks where the C–Br bond is weakest and the positive charge greatest. The reaction still goes with inversion, as in SN2, but its transition state has considerable carbocation character: a 'loose' SN2 transition state, somewhere between SN1 and SN2. Substitution mechanisms are not always one pure extreme.",
+"hi": "Nucleophile वहाँ attack करता है जहाँ C–Br bond सबसे कमज़ोर और positive charge सबसे ज़्यादा है। Reaction अब भी SN2 की तरह inversion के साथ होती है, पर उसके transition state में काफी carbocation character है: एक 'loose' SN2 transition state, SN1 और SN2 के बीच कहीं। Substitution mechanisms हमेशा एक शुद्ध छोर नहीं होते।"
+}
+],
+"fig": "p10_unsym_bromonium",
+"key": null,
+"figs": [
+"p10_unsym_bromonium"
+]
+},
+{
+"heading": {
+"en": "From bromohydrins to epoxides",
+"hi": "Bromohydrins से epoxides"
+},
+"paras": [
+{
+"en": "Treating a bromohydrin with base deprotonates the OH, and the alkoxide displaces the neighbouring bromide in a fast intramolecular SN2 reaction to give an epoxide. Because SN2 needs backside attack, the O⁻ and Br must be anti-periplanar, which they are in an anti-addition product. This two-step sequence (Br₂/H₂O, then NaOH) is an alternative to peracid epoxidation.",
+"hi": "Bromohydrin को base से treat करने पर OH deprotonate होता है, और alkoxide, पड़ोसी bromide को तेज़ intramolecular SN2 reaction में हटाकर epoxide देता है। क्योंकि SN2 को backside attack चाहिए, O⁻ और Br को anti-periplanar होना चाहिए, जो anti-addition product में वे हैं। यह दो-step sequence (Br₂/H₂O, फिर NaOH), peracid epoxidation का एक विकल्प है।"
+}
+],
+"fig": "p11_bromohydrin",
+"key": {
+"en": "In nucleophilic solvents, water or alcohol opens the bromonium ion at the more substituted carbon (more δ+, weaker C–Br), with inversion: a loose SN2. Bromohydrin + base → epoxide.",
+"hi": "Nucleophilic solvents में पानी या alcohol, bromonium ion को ज़्यादा substituted carbon पर (ज़्यादा δ+, कमज़ोर C–Br) inversion के साथ खोलते हैं: एक loose SN2। Bromohydrin + base → epoxide।"
+},
+"figs": [
+"p11_bromohydrin"
+]
+}
+]
+},
+"ORG-16-07": {
+"examples": [
+{
+"q": {
+"en": "2,2-Dimethyloxirane is opened (a) by NaOMe in MeOH and (b) by MeOH with a trace of H₂SO₄. Give both products.",
+"hi": "2,2-Dimethyloxirane को (a) MeOH में NaOMe और (b) थोड़े H₂SO₄ वाले MeOH से खोला जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "(a) Strong nucleophile, no acid: SN2 at the less hindered CH₂.",
+"hi": "(a) Strong nucleophile, acid नहीं: कम hindered CH₂ पर SN2।"
+},
+{
+"en": "(b) Acid protonates O; the C–O bond to the tertiary carbon weakens, so MeOH attacks there.",
+"hi": "(b) Acid, O को protonate करता है; tertiary carbon वाला C–O bond कमज़ोर होता है, इसलिए MeOH वहीं attack करता है।"
+}
+],
+"a": {
+"en": "(a) 1-Methoxy-2-methylpropan-2-ol. (b) 2-Methoxy-2-methylpropan-1-ol.",
+"hi": "(a) 1-Methoxy-2-methylpropan-2-ol। (b) 2-Methoxy-2-methylpropan-1-ol।"
+},
+"mols": [
+[
+"CC1(C)CO1",
+"epoxide"
+],
+[
+"COCC(C)(C)O",
+"(a) base"
+],
+[
+"COC(C)(C)CO",
+"(b) acid"
+]
+]
+},
+{
+"q": {
+"en": "Styrene oxide reacts with H₂O/H⁺. Which C–O bond breaks?",
+"hi": "Styrene oxide, H₂O/H⁺ से react करता है। कौन सा C–O bond टूटता है?"
+},
+"steps": [
+{
+"en": "Protonation makes the benzylic C–O bond very weak (benzylic cation character).",
+"hi": "Protonation से benzylic C–O bond बहुत कमज़ोर होता है (benzylic cation character)।"
+},
+{
+"en": "Water attacks the benzylic carbon with inversion.",
+"hi": "पानी, inversion के साथ benzylic carbon पर attack करता है।"
+}
+],
+"a": {
+"en": "The benzylic C–O bond; product 1-phenylethane-1,2-diol.",
+"hi": "Benzylic C–O bond; product 1-phenylethane-1,2-diol।"
+},
+"mols": [
+[
+"C1OC1c1ccccc1",
+"styrene oxide"
+],
+[
+"OCC(O)c1ccccc1",
+"diol"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexene oxide is opened with NaN₃. Give the stereochemistry of the product.",
+"hi": "Cyclohexene oxide को NaN₃ से खोला जाता है। Product की stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "Azide attacks by SN2 from the face opposite the oxygen.",
+"hi": "Azide, oxygen की उलटी face से SN2 द्वारा attack करता है।"
+},
+{
+"en": "So N₃ and OH end up trans (and diaxial at first).",
+"hi": "इसलिए N₃ और OH trans होते हैं (पहले diaxial)।"
+}
+],
+"a": {
+"en": "trans-2-Azidocyclohexan-1-ol (racemic): epoxide opening is always anti.",
+"hi": "trans-2-Azidocyclohexan-1-ol (racemic): epoxide opening हमेशा anti होता है।"
+},
+"mols": [
+[
+"C1CCC2OC2C1",
+"cyclohexene oxide"
+],
+[
+"O[C@@H]1CCCC[C@H]1N=[N+]=[N-]",
+"trans azido alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Propylene oxide (2-methyloxirane) is reduced with LiAlH₄, then worked up with water. Which alcohol forms?",
+"hi": "Propylene oxide (2-methyloxirane) को LiAlH₄ से reduce करके पानी से workup किया जाता है। कौन सा alcohol बनता है?"
+},
+"steps": [
+{
+"en": "Hydride from LiAlH₄ is a strong nucleophile, so the ring opens by SN2 at the less hindered CH₂.",
+"hi": "LiAlH₄ का hydride strong nucleophile है, इसलिए ring कम hindered CH₂ पर SN2 से खुलती है।"
+},
+{
+"en": "The oxygen stays on the secondary carbon as an alkoxide.",
+"hi": "Oxygen, secondary carbon पर alkoxide बनकर रहता है।"
+},
+{
+"en": "Water protonates the alkoxide.",
+"hi": "पानी alkoxide को protonate करता है।"
+}
+],
+"a": {
+"en": "Propan-2-ol, not propan-1-ol.",
+"hi": "Propan-2-ol, propan-1-ol नहीं।"
+},
+"mols": [
+[
+"CC1CO1",
+"propylene oxide"
+],
+[
+"CC(C)O",
+"propan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "(R)-2-Methyloxirane is opened with sodium thiophenoxide (PhSNa). Give the product and its configuration.",
+"hi": "(R)-2-Methyloxirane को sodium thiophenoxide (PhSNa) से खोला जाता है। Product और उसका configuration बताइए।"
+},
+"steps": [
+{
+"en": "PhS⁻ is a strong, soft nucleophile: SN2 at the CH₂, the less hindered carbon.",
+"hi": "PhS⁻ strong, soft nucleophile है: कम hindered carbon, CH₂ पर SN2।"
+},
+{
+"en": "The bonds to the stereocentre are not broken, so its arrangement in space is unchanged.",
+"hi": "Stereocentre के bonds नहीं टूटते, इसलिए उसकी space में व्यवस्था नहीं बदलती।"
+},
+{
+"en": "Priorities stay in the same order (O > CH₂S > CH₃ > H), so the label stays R.",
+"hi": "Priorities उसी क्रम में रहती हैं (O > CH₂S > CH₃ > H), इसलिए label R ही रहता है।"
+}
+],
+"a": {
+"en": "(R)-1-(Phenylthio)propan-2-ol; no inversion, because the stereocentre is not attacked.",
+"hi": "(R)-1-(Phenylthio)propan-2-ol; inversion नहीं, क्योंकि stereocentre पर attack नहीं होता।"
+},
+"mols": [
+[
+"C[C@@H]1CO1",
+"(R)-epoxide"
+],
+[
+"C[C@@H](O)CSc1ccccc1",
+"(R)-product"
+]
+]
+},
+{
+"q": {
+"en": "1-Methylcyclohexene oxide is opened (a) with NaOMe in MeOH and (b) with MeOH and a trace of H₂SO₄. Give both products.",
+"hi": "1-Methylcyclohexene oxide को (a) MeOH में NaOMe और (b) थोड़े H₂SO₄ वाले MeOH से खोला जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "(a) MeO⁻ attacks the less hindered secondary carbon by SN2.",
+"hi": "(a) MeO⁻, कम hindered secondary carbon पर SN2 से attack करता है।"
+},
+{
+"en": "(b) Acid protonates O; the C–O bond to the tertiary carbon is weaker, so MeOH attacks the tertiary carbon.",
+"hi": "(b) Acid, O को protonate करता है; tertiary carbon वाला C–O bond कमज़ोर है, इसलिए MeOH tertiary carbon पर attack करता है।"
+},
+{
+"en": "Both openings are anti, so OH and OMe end up trans.",
+"hi": "दोनों openings anti हैं, इसलिए OH और OMe trans होते हैं।"
+}
+],
+"a": {
+"en": "(a) trans-2-Methoxy-1-methylcyclohexan-1-ol. (b) trans-2-Methoxy-2-methylcyclohexan-1-ol.",
+"hi": "(a) trans-2-Methoxy-1-methylcyclohexan-1-ol। (b) trans-2-Methoxy-2-methylcyclohexan-1-ol।"
+},
+"mols": [
+[
+"CC12CCCCC1O2",
+"epoxide"
+],
+[
+"COC1CCCCC1(C)O",
+"(a) base, trans"
+],
+[
+"COC1(C)CCCCC1O",
+"(b) acid, trans"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "2,2-Dimethyloxirane reacts with sodium methoxide in methanol to give:",
+"hi": "2,2-Dimethyloxirane, methanol में sodium methoxide से react करके देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Strong nucleophile, no acid: pure SN2 at the less hindered CH₂: 1-methoxy-2-methylpropan-2-ol.",
+"hi": "Strong nucleophile, acid नहीं: कम hindered CH₂ पर शुद्ध SN2: 1-methoxy-2-methylpropan-2-ol।"
+}
+],
+"why_not": {
+"en": "A is the acid-catalysed product. C needs water. D is not formed.",
+"hi": "A, acid-catalysed product है। C के लिए पानी चाहिए। D नहीं बनता।"
+},
+"options": [
+{
+"en": "2-methoxy-2-methylpropan-1-ol",
+"hi": "2-methoxy-2-methylpropan-1-ol"
+},
+{
+"en": "1-methoxy-2-methylpropan-2-ol",
+"hi": "1-methoxy-2-methylpropan-2-ol"
+},
+{
+"en": "2-methylpropane-1,2-diol",
+"hi": "2-methylpropane-1,2-diol"
+},
+{
+"en": "2-methylpropene",
+"hi": "2-methylpropene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Styrene oxide is opened with methanol and catalytic H₂SO₄. The major product is:",
+"hi": "Styrene oxide को methanol और catalytic H₂SO₄ से खोला जाता है। Major product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The protonated epoxide develops positive charge at the benzylic carbon; methanol attacks there: PhCH(OMe)CH₂OH.",
+"hi": "Protonated epoxide, benzylic carbon पर positive charge बनाता है; methanol वहाँ attack करता है: PhCH(OMe)CH₂OH।"
+}
+],
+"why_not": {
+"en": "A is the basic-conditions product. B and C are not ring-opening products.",
+"hi": "A, basic-conditions product है। B और C, ring-opening products नहीं।"
+},
+"options": [
+{
+"en": "PhCH(OH)CH₂OMe",
+"hi": "PhCH(OH)CH₂OMe"
+},
+{
+"en": "PhCH₂CH₂OMe",
+"hi": "PhCH₂CH₂OMe"
+},
+{
+"en": "PhCH=CHOMe",
+"hi": "PhCH=CHOMe"
+},
+{
+"en": "PhCH(OMe)CH₂OH",
+"hi": "PhCH(OMe)CH₂OH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Epoxides need acid catalysis or a strong nucleophile to open, unlike bromonium ions.\nReason (R): Epoxides are neutral, so their oxygen is a poor leaving group unless protonated.",
+"hi": "Assertion (A): Bromonium ions के विपरीत, epoxides को खुलने के लिए acid catalysis या strong nucleophile चाहिए।\nReason (R): Epoxides neutral हैं, इसलिए उनका oxygen, protonate हुए बिना खराब leaving group है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked: an alkoxide is a poor leaving group; protonation ('pull') or a strong nucleophile ('push') is required.",
+"hi": "दोनों सही और जुड़े: alkoxide खराब leaving group है; protonation ('pull') या strong nucleophile ('push') ज़रूरी है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why the regioselectivity of opening 2,2-dimethyloxirane reverses between MeOH/H⁺ and MeO⁻/MeOH, and why for 2-alkyloxiranes (one end CH₂) even acidic nucleophiles such as Br⁻ often still attack the CH₂.",
+"hi": "समझाइए कि 2,2-dimethyloxirane के opening की regioselectivity, MeOH/H⁺ और MeO⁻/MeOH के बीच क्यों उलटती है, और 2-alkyloxiranes (एक सिरा CH₂) के लिए Br⁻ जैसे acidic nucleophiles भी अक्सर CH₂ पर ही attack क्यों करते हैं।"
+},
+"answer": "Acid 'pulls' (charge at the tertiary C → attack there); base requires a strong Nu to 'push' (pure SN2 → less hindered C). With 2-alkyl epoxides the cationic preference is weak, so SN2 at CH₂ often dominates even in acid.",
+"steps": [
+{
+"en": "Acid: protonation makes O a good leaving group; the tertiary C–O lengthens and carries δ+, so weak MeOH attacks there (loose SN2, inversion). Base: no protonation, no charge; a strong nucleophile must push out alkoxide in a pure SN2, where sterics dominate: attack at CH₂. With only a secondary carbon competing against a CH₂, charge stabilization is modest and fast SN2 at the unhindered CH₂ still wins, especially for good nucleophiles like Br⁻.",
+"hi": "Acid: protonation, O को अच्छा leaving group बनाता है; tertiary C–O लंबा होता है और δ+ रखता है, इसलिए कमज़ोर MeOH वहाँ attack करता है (loose SN2, inversion)। Base: protonation नहीं, charge नहीं; strong nucleophile को शुद्ध SN2 में alkoxide को धकेलना होता है, जहाँ sterics हावी हैं: CH₂ पर attack। जब सिर्फ secondary carbon, CH₂ से मुकाबला करता है, charge stabilization मामूली है और unhindered CH₂ पर तेज़ SN2 फिर भी जीतता है, खास तौर पर Br⁻ जैसे अच्छे nucleophiles के लिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,2-Dimethyloxirane + NaOMe/MeOH gives:",
+"hi": "2,2-Dimethyloxirane + NaOMe/MeOH देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Basic SN2 at the less hindered CH₂.",
+"hi": "कम hindered CH₂ पर basic SN2।"
+}
+],
+"why_not": {
+"en": "B is the acid-catalysed product. C needs water. D is a rearrangement.",
+"hi": "B acid-catalysed product है। C के लिए पानी चाहिए। D rearrangement है।"
+},
+"options": [
+{
+"en": "2-methylpropanal",
+"hi": "2-methylpropanal"
+},
+{
+"en": "2-methoxy-2-methylpropan-1-ol",
+"hi": "2-methoxy-2-methylpropan-1-ol"
+},
+{
+"en": "2-methylpropane-1,2-diol",
+"hi": "2-methylpropane-1,2-diol"
+},
+{
+"en": "1-methoxy-2-methylpropan-2-ol",
+"hi": "1-methoxy-2-methylpropan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Under acidic conditions, MeOH opens 2,2-dimethyloxirane at:",
+"hi": "Acidic conditions में MeOH, 2,2-dimethyloxirane को कहाँ खोलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The protonated epoxide breaks the C–O bond to the tertiary carbon.",
+"hi": "Protonated epoxide में tertiary carbon वाला C–O bond टूटता है।"
+}
+],
+"why_not": {
+"en": "A is the basic result. B ignores the electronic bias.",
+"hi": "A, basic परिणाम है। B, electronic झुकाव को नहीं मानता।"
+},
+"options": [
+{
+"en": "the CH₂ carbon",
+"hi": "the CH₂ carbon"
+},
+{
+"en": "both carbons equally",
+"hi": "both carbons equally"
+},
+{
+"en": "the tertiary carbon",
+"hi": "the tertiary carbon"
+},
+{
+"en": "the oxygen",
+"hi": "the oxygen"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Opening of an epoxide by any nucleophile occurs with inversion at the attacked carbon.\nReason (R): The nucleophile always attacks the less substituted carbon.",
+"hi": "Assertion (A): किसी भी nucleophile से epoxide opening में attacked carbon पर inversion होता है।\nReason (R): Nucleophile हमेशा कम substituted carbon पर attack करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (back-side attack). R is false: under acid, attack can be at the more substituted carbon.",
+"hi": "A सही है (back-side attack)। R गलत है: acid में attack ज़्यादा substituted carbon पर हो सकता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why the regiochemistry of epoxide opening changes between basic and acidic conditions.",
+"hi": "समझाइए कि basic और acidic conditions में epoxide opening की regiochemistry क्यों बदलती है।"
+},
+"answer": "Steric control in base, electronic control in acid; inversion either way.",
+"steps": [
+{
+"en": "Base: a strong nucleophile does a clean SN2, so sterics decide: the less hindered carbon.",
+"hi": "Base: strong nucleophile साफ़ SN2 करता है, इसलिए sterics तय करते हैं: कम hindered carbon।"
+},
+{
+"en": "Acid: the protonated epoxide has cation character at the more substituted carbon, so electronics decide.",
+"hi": "Acid: protonated epoxide के ज़्यादा substituted carbon पर cation character है, इसलिए electronics तय करते हैं।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Epoxides are strained three-membered rings like bromonium ions, but they are neutral and much less reactive: they need either acid catalysis or a strong nucleophile. With an unsymmetrical epoxide, the two sets of conditions can give opposite regiochemistry.",
+"hi": "Epoxides, bromonium ions की तरह strained three-membered rings हैं, पर वे neutral और बहुत कम reactive हैं: उन्हें या तो acid catalysis या strong nucleophile चाहिए। Unsymmetrical epoxide के साथ दोनों conditions उल्टी regiochemistry दे सकती हैं।"
+}
+],
+"fig": "p12_epoxide_opening",
+"key": {
+"en": "Basic/strong nucleophile → attack at the less hindered carbon. Acid + weak nucleophile → attack at the carbon best able to carry positive charge. Always inversion.",
+"hi": "Basic/strong nucleophile → कम hindered carbon पर attack। Acid + कमज़ोर nucleophile → उस carbon पर attack जो positive charge सबसे अच्छा रखे। हमेशा inversion।"
+},
+"figs": [
+"p12_epoxide_opening"
+]
+}
+]
+},
+"ORG-16-08": {
+"examples": [
+{
+"q": {
+"en": "(E)-But-2-ene and (Z)-but-2-ene each react with Br₂. Give the stereochemistry of each product.",
+"hi": "(E)-But-2-ene और (Z)-but-2-ene, दोनों Br₂ से react करते हैं। हर product की stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "Bromination is anti addition.",
+"hi": "Bromination anti addition है।"
+},
+{
+"en": "Anti addition to E gives meso-2,3-dibromobutane; to Z gives the (±) pair.",
+"hi": "E पर anti addition से meso-2,3-dibromobutane; Z पर (±) जोड़ी।"
+}
+],
+"a": {
+"en": "(E) → meso; (Z) → racemic (2R,3R)/(2S,3S).",
+"hi": "(E) → meso; (Z) → racemic (2R,3R)/(2S,3S)।"
+},
+"mols": [
+[
+"C/C=C/C",
+"(E)"
+],
+[
+"C[C@@H](Br)[C@H](C)Br",
+"meso"
+],
+[
+"C[C@@H](Br)[C@@H](C)Br",
+"(±) one enantiomer"
+]
+]
+},
+{
+"q": {
+"en": "Why is the stereospecific outcome of alkene bromination evidence for a bridged bromonium ion?",
+"hi": "Alkene bromination का stereospecific परिणाम bridged bromonium ion का सबूत क्यों है?"
+},
+"steps": [
+{
+"en": "An open carbocation could rotate before Br⁻ arrives, giving both syn and anti products.",
+"hi": "Open carbocation, Br⁻ आने से पहले घूम सकता था, जिससे syn और anti दोनों बनते।"
+},
+{
+"en": "Only anti products are seen, so the C–C bond cannot rotate: the bridge holds it.",
+"hi": "सिर्फ़ anti products दिखते हैं, इसलिए C–C bond घूम नहीं सकता: bridge उसे पकड़े रखता है।"
+}
+],
+"a": {
+"en": "Clean anti addition shows a bridged intermediate.",
+"hi": "साफ़ anti addition, bridged intermediate दिखाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexene + Br₂ gives a dibromide. Is it chiral? Is it formed optically active?",
+"hi": "Cyclohexene + Br₂ से dibromide बनता है। क्या वह chiral है? क्या optically active बनता है?"
+},
+"steps": [
+{
+"en": "trans-1,2-Dibromocyclohexane has no mirror plane: it is chiral.",
+"hi": "trans-1,2-Dibromocyclohexane में mirror plane नहीं: वह chiral है।"
+},
+{
+"en": "Br₂ attacks either face equally, so both enantiomers form equally.",
+"hi": "Br₂ दोनों faces पर बराबर attack करता है, इसलिए दोनों enantiomers बराबर बनते हैं।"
+}
+],
+"a": {
+"en": "Chiral, but formed as a racemate (optically inactive).",
+"hi": "Chiral, पर racemate बनता है (optically inactive)।"
+},
+"mols": [
+[
+"Br[C@@H]1CCCC[C@H]1Br",
+"(R,R) enantiomer"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexene reacts with NBS in aqueous DMSO. Give the product.",
+"hi": "Cyclohexene, aqueous DMSO में NBS से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "NBS supplies Br⁺ (a little Br₂) and very little Br⁻.",
+"hi": "NBS, Br⁺ (थोड़ा Br₂) देता है और बहुत कम Br⁻।"
+},
+{
+"en": "Water, present in large excess, opens the bromonium ion anti.",
+"hi": "पानी, जो बहुत ज़्यादा है, bromonium ion को anti खोलता है।"
+}
+],
+"a": {
+"en": "trans-2-Bromocyclohexan-1-ol (racemic), with little dibromide.",
+"hi": "trans-2-Bromocyclohexan-1-ol (racemic), बहुत कम dibromide के साथ।"
+},
+"mols": [
+[
+"O=C1CCC(=O)N1Br",
+"NBS"
+],
+[
+"O[C@@H]1CCCC[C@H]1Br",
+"bromohydrin"
+]
+]
+},
+{
+"q": {
+"en": "Why does NBS give bromohydrins cleanly, while Br₂ in water gives some dibromide?",
+"hi": "NBS साफ़ bromohydrin क्यों देता है, जबकि पानी में Br₂ कुछ dibromide देता है?"
+},
+"steps": [
+{
+"en": "Br₂ releases one Br⁻ for every bromonium ion, which competes with water.",
+"hi": "Br₂ हर bromonium ion पर एक Br⁻ छोड़ता है, जो पानी से compete करता है।"
+},
+{
+"en": "NBS releases succinimide instead, keeping [Br⁻] very low.",
+"hi": "NBS इसकी जगह succinimide छोड़ता है, जिससे [Br⁻] बहुत कम रहता है।"
+}
+],
+"a": {
+"en": "Low [Br⁻]: water wins the competition.",
+"hi": "कम [Br⁻]: पानी competition जीतता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohexene + NBS in methanol. Predict the product.",
+"hi": "1-Methylcyclohexene + methanol में NBS। Product बताइए।"
+},
+"steps": [
+{
+"en": "Methanol attacks the tertiary carbon of the bromonium ion.",
+"hi": "Methanol, bromonium ion के tertiary carbon पर attack करता है।"
+},
+{
+"en": "Attack is anti, so OMe and Br are trans.",
+"hi": "Attack anti है, इसलिए OMe और Br trans हैं।"
+}
+],
+"a": {
+"en": "trans-2-Bromo-1-methoxy-1-methylcyclohexane.",
+"hi": "trans-2-Bromo-1-methoxy-1-methylcyclohexane।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"1-methylcyclohexene"
+],
+[
+"COC1(C)CCCCC1Br",
+"bromo ether"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Bromination of (E)-but-2-ene gives:",
+"hi": "(E)-but-2-ene का bromination देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti addition to the E alkene gives meso-2,3-dibromobutane.",
+"hi": "E alkene में anti addition, meso-2,3-dibromobutane देता है।"
+}
+],
+"why_not": {
+"en": "A is from the Z alkene. B would mean a non-stereospecific (open cation) mechanism. D: no single enantiomer from achiral reagents.",
+"hi": "A, Z alkene से है। B का मतलब non-stereospecific (open cation) mechanism। D: achiral reagents से कोई अकेला enantiomer नहीं।"
+},
+"options": [
+{
+"en": "(±)-2,3-dibromobutane",
+"hi": "(±)-2,3-dibromobutane"
+},
+{
+"en": "a mixture of meso and (±)",
+"hi": "a mixture of meso and (±)"
+},
+{
+"en": "meso-2,3-dibromobutane",
+"hi": "meso-2,3-dibromobutane"
+},
+{
+"en": "(2R,3R)-2,3-dibromobutane only",
+"hi": "(2R,3R)-2,3-dibromobutane only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Methylcyclohexene + NBS in aqueous DMSO gives mainly:",
+"hi": "1-Methylcyclohexene + aqueous DMSO में NBS मुख्य रूप से देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Water opens the bromonium ion at the tertiary carbon, from the face opposite Br: (±)-trans-2-bromo-1-methylcyclohexan-1-ol.",
+"hi": "पानी, bromonium ion को tertiary carbon पर, Br के उल्टे face से खोलता है: (±)-trans-2-bromo-1-methylcyclohexan-1-ol।"
+}
+],
+"why_not": {
+"en": "B is syn. C has the wrong regiochemistry. D is an HBr-type product.",
+"hi": "B, syn है। C की regiochemistry गलत है। D, HBr-type product है।"
+},
+"options": [
+{
+"en": "trans-2-bromo-1-methylcyclohexan-1-ol",
+"hi": "trans-2-bromo-1-methylcyclohexan-1-ol"
+},
+{
+"en": "cis-2-bromo-1-methylcyclohexan-1-ol",
+"hi": "cis-2-bromo-1-methylcyclohexan-1-ol"
+},
+{
+"en": "trans-2-bromo-2-methylcyclohexan-1-ol",
+"hi": "trans-2-bromo-2-methylcyclohexan-1-ol"
+},
+{
+"en": "1-bromo-1-methylcyclohexane",
+"hi": "1-bromo-1-methylcyclohexane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bromination of (Z)- and (E)-but-2-ene gives different diastereoisomers.\nReason (R): The intermediate is a bridged bromonium ion that cannot rotate about the C–C bond before bromide attacks.",
+"hi": "Assertion (A): (Z)- और (E)-but-2-ene का bromination अलग diastereoisomers देता है।\nReason (R): Intermediate एक bridged bromonium ion है जो bromide के attack से पहले C–C bond के चारों ओर घूम नहीं सकता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked; free rotation in an open cation would erase the difference.",
+"hi": "दोनों सही और जुड़े; open cation में free rotation, अंतर मिटा देता।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NBS is preferred to Br₂ for making bromohydrins mainly because:",
+"hi": "Bromohydrins बनाने के लिए Br₂ की जगह NBS मुख्य रूप से इसलिए पसंद किया जाता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "NBS releases Br₂ slowly, so [Br⁻] stays low and water/alcohol, not bromide, opens the bromonium ion; it is also an easily handled solid.",
+"hi": "NBS, Br₂ को धीरे छोड़ता है, इसलिए [Br⁻] कम रहता है और bromide नहीं, पानी/alcohol, bromonium ion खोलता है; यह आसानी से संभाला जाने वाला solid भी है।"
+}
+],
+"why_not": {
+"en": "A: it works through Br₂. B: still anti. C: allylic radical bromination needs different conditions (light/initiator, non-polar solvent).",
+"hi": "A: यह Br₂ से काम करता है। B: फिर भी anti। C: allylic radical bromination के लिए अलग conditions चाहिए (light/initiator, non-polar solvent)।"
+},
+"options": [
+{
+"en": "NBS is a stronger electrophile than Br₂",
+"hi": "NBS is a stronger electrophile than Br₂"
+},
+{
+"en": "NBS adds syn",
+"hi": "NBS adds syn"
+},
+{
+"en": "NBS gives radical addition",
+"hi": "NBS gives radical addition"
+},
+{
+"en": "NBS keeps the concentrations of Br₂ and Br⁻ low",
+"hi": "NBS keeps the concentrations of Br₂ and Br⁻ low"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Br₂ adds to (E)-but-2-ene to give:",
+"hi": "Br₂, (E)-but-2-ene पर जुड़कर देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Anti addition to the E alkene gives the meso dibromide.",
+"hi": "E alkene पर anti addition से meso dibromide बनता है।"
+}
+],
+"why_not": {
+"en": "A comes from the Z alkene. C and D have the wrong connectivity.",
+"hi": "A, Z alkene से आता है। C और D की connectivity ग़लत है।"
+},
+"options": [
+{
+"en": "(±)-2,3-dibromobutane",
+"hi": "(±)-2,3-dibromobutane"
+},
+{
+"en": "meso-2,3-dibromobutane",
+"hi": "meso-2,3-dibromobutane"
+},
+{
+"en": "1,2-dibromobutane",
+"hi": "1,2-dibromobutane"
+},
+{
+"en": "2,2-dibromobutane",
+"hi": "2,2-dibromobutane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NBS in aqueous DMSO converts an alkene mainly into:",
+"hi": "Aqueous DMSO में NBS, alkene को मुख्यतः किसमें बदलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Br⁺ from NBS, water opens the bromonium ion: bromohydrin.",
+"hi": "NBS से Br⁺, पानी bromonium ion खोलता है: bromohydrin।"
+}
+],
+"why_not": {
+"en": "A is NBS with light/radicals in CCl₄. B is Br₂ alone. C needs base afterwards.",
+"hi": "A, CCl₄ में light/radicals के साथ NBS है। B सिर्फ़ Br₂ है। C के लिए बाद में base चाहिए।"
+},
+"options": [
+{
+"en": "an allylic bromide",
+"hi": "an allylic bromide"
+},
+{
+"en": "a 1,2-dibromide",
+"hi": "a 1,2-dibromide"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+},
+{
+"en": "a bromohydrin",
+"hi": "a bromohydrin"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereoisomers of 2,3-dibromobutane exist (count the meso form once)?",
+"hi": "2,3-Dibromobutane के कितने stereoisomers हैं (meso form एक बार गिनें)?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Two stereocentres: (R,R), (S,S) and meso (R,S) = 3.",
+"hi": "दो stereocentres: (R,R), (S,S) और meso (R,S) = 3।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Br₂ adds to (Z)-but-2-ene to give racemic 2,3-dibromobutane.\nReason (R): Bromination is a syn addition.",
+"hi": "Assertion (A): Br₂, (Z)-but-2-ene पर जुड़कर racemic 2,3-dibromobutane देता है।\nReason (R): Bromination एक syn addition है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: it is anti addition.",
+"hi": "A सही है। R गलत है: यह anti addition है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Bromination of cyclohexene in CCl₄ gives exclusively trans-1,2-dibromocyclohexane (as a racemate). This follows directly from the mechanism: Br₂ forms the bromonium ion on one face, and bromide must attack from the opposite face to open it with inversion. The two bromines end up anti.",
+"hi": "CCl₄ में cyclohexene का bromination सिर्फ trans-1,2-dibromocyclohexane (racemate के रूप में) देता है। यह सीधे mechanism से आता है: Br₂ एक face पर bromonium ion बनाता है, और bromide को inversion के साथ खोलने के लिए उल्टे face से attack करना होगा। दोनों bromines anti आते हैं।"
+}
+],
+"fig": "p13_cyclohexene_br2",
+"key": null,
+"figs": [
+"p13_cyclohexene_br2"
+]
+},
+{
+"heading": {
+"en": "Bromination is stereospecific",
+"hi": "Bromination stereospecific है"
+},
+"paras": [
+{
+"en": "With acyclic alkenes the consequence is clearer. (E)-But-2-ene and Br₂ give only meso-2,3-dibromobutane; (Z)-but-2-ene gives only the chiral (2R*,3R*) diastereoisomer, as a racemate. Each alkene geometry gives a different diastereoisomer: the reaction is stereospecific. If an open carbocation were formed, rotation about the C–C bond would scramble the stereochemistry and both alkenes would give mixtures; the clean anti addition is strong evidence for the bridged bromonium ion.",
+"hi": "Acyclic alkenes के साथ परिणाम ज़्यादा साफ है। (E)-But-2-ene और Br₂ सिर्फ meso-2,3-dibromobutane देते हैं; (Z)-but-2-ene सिर्फ chiral (2R*,3R*) diastereoisomer, racemate के रूप में। हर alkene geometry एक अलग diastereoisomer देती है: reaction stereospecific है। अगर open carbocation बनता, तो C–C bond के चारों ओर rotation, stereochemistry को बिगाड़ देता और दोनों alkenes mixtures देते; साफ anti addition, bridged bromonium ion का मज़बूत सबूत है।"
+}
+],
+"fig": "p14_butene_br2",
+"key": null,
+"figs": [
+"p14_butene_br2"
+]
+},
+{
+"heading": {
+"en": "NBS: controlled bromonium ion chemistry",
+"hi": "NBS: नियंत्रित bromonium ion chemistry"
+},
+"paras": [
+{
+"en": "N-Bromosuccinimide (NBS) is a crystalline solid that releases Br₂ slowly: a trace of HBr converts it into Br₂, and every addition regenerates HBr. Because Br₂ and Br⁻ stay at very low concentration, water or an alcohol, even when not the solvent, opens the bromonium ion instead of bromide. 1-Methylcyclohexene with NBS in water gives trans-2-bromo-1-methylcyclohexan-1-ol: water attacks the tertiary carbon (regioselective) from the face opposite bromine (stereospecific, with inversion at a tertiary centre, the loose SN2 again). With propargyl alcohol, cyclohexene and NBS give the trans bromo ether.",
+"hi": "N-Bromosuccinimide (NBS) एक crystalline solid है जो Br₂ को धीरे-धीरे छोड़ता है: HBr की थोड़ी मात्रा इसे Br₂ में बदलती है, और हर addition, HBr को फिर से बनाता है। क्योंकि Br₂ और Br⁻ बहुत कम concentration में रहते हैं, पानी या alcohol, solvent न होने पर भी, bromide की जगह bromonium ion खोलता है। 1-Methylcyclohexene, पानी में NBS के साथ trans-2-bromo-1-methylcyclohexan-1-ol देता है: पानी tertiary carbon पर (regioselective), bromine के उल्टे face से (stereospecific, tertiary centre पर inversion के साथ, फिर से loose SN2) attack करता है। Propargyl alcohol के साथ cyclohexene और NBS, trans bromo ether देते हैं।"
+}
+],
+"fig": "p15_nbs",
+"key": {
+"en": "Br₂ adds anti; the product diastereoisomer depends on alkene geometry (E → meso, Z → ± for but-2-ene). NBS + H₂O/ROH gives anti bromohydrins/ethers, OH(OR) on the more substituted carbon.",
+"hi": "Br₂, anti जुड़ता है; product diastereoisomer, alkene geometry पर निर्भर है (but-2-ene के लिए E → meso, Z → ±)। NBS + H₂O/ROH, anti bromohydrins/ethers देता है, OH(OR) ज़्यादा substituted carbon पर।"
+},
+"figs": [
+"p15_nbs"
+]
+}
+]
+},
+"ORG-16-09": {
+"examples": [
+{
+"q": {
+"en": "Cyclohexene is converted into (a) cis- and (b) trans-cyclohexane-1,2-diol. Give the reagents.",
+"hi": "Cyclohexene को (a) cis- और (b) trans-cyclohexane-1,2-diol में बदलिए। Reagents बताइए।"
+},
+"steps": [
+{
+"en": "(a) OsO₄ (catalytic) with NMO: both O atoms add from one face through a cyclic osmate ester → syn.",
+"hi": "(a) OsO₄ (catalytic) और NMO: cyclic osmate ester से दोनों O एक face से जुड़ते हैं → syn।"
+},
+{
+"en": "(b) m-CPBA to the epoxide, then H₃O⁺: water opens it from the back → anti.",
+"hi": "(b) m-CPBA से epoxide, फिर H₃O⁺: पानी पीछे से खोलता है → anti।"
+}
+],
+"a": {
+"en": "(a) OsO₄/NMO → cis-diol. (b) m-CPBA; H₃O⁺ → trans-diol.",
+"hi": "(a) OsO₄/NMO → cis-diol। (b) m-CPBA; H₃O⁺ → trans-diol।"
+},
+"mols": [
+[
+"O[C@@H]1CCCC[C@@H]1O",
+"cis-diol"
+],
+[
+"O[C@@H]1CCCC[C@H]1O",
+"trans-diol"
+]
+]
+},
+{
+"q": {
+"en": "(Z)-But-2-ene is dihydroxylated with OsO₄/NMO. Is the product chiral?",
+"hi": "(Z)-But-2-ene को OsO₄/NMO से dihydroxylate किया जाता है। क्या product chiral है?"
+},
+"steps": [
+{
+"en": "OsO₄ adds syn.",
+"hi": "OsO₄ syn जुड़ता है।"
+},
+{
+"en": "Syn addition to the Z alkene gives the diol with a mirror plane.",
+"hi": "Z alkene पर syn addition से mirror plane वाला diol बनता है।"
+}
+],
+"a": {
+"en": "meso-Butane-2,3-diol: not chiral.",
+"hi": "meso-Butane-2,3-diol: chiral नहीं।"
+},
+"mols": [
+[
+"C/C=C\\C",
+"(Z)-but-2-ene"
+],
+[
+"C[C@@H](O)[C@H](C)O",
+"meso diol"
+]
+]
+},
+{
+"q": {
+"en": "Why is OsO₄ used only in catalytic amounts with NMO?",
+"hi": "OsO₄ को NMO के साथ सिर्फ़ catalytic मात्रा में क्यों लेते हैं?"
+},
+"steps": [
+{
+"en": "OsO₄ is very toxic and expensive.",
+"hi": "OsO₄ बहुत toxic और महँगा है।"
+},
+{
+"en": "NMO re-oxidises the reduced osmium back to OsO₄ after each cycle.",
+"hi": "हर cycle के बाद NMO, reduced osmium को फिर OsO₄ में oxidise करता है।"
+}
+],
+"a": {
+"en": "NMO is the stoichiometric oxidant; osmium cycles (Upjohn conditions).",
+"hi": "NMO stoichiometric oxidant है; osmium cycle करता है (Upjohn conditions)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexane-1,2-diol is treated with NaIO₄. Give the product.",
+"hi": "Cyclohexane-1,2-diol को NaIO₄ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Periodate forms a cyclic ester with the 1,2-diol.",
+"hi": "Periodate, 1,2-diol के साथ cyclic ester बनाता है।"
+},
+{
+"en": "The C–C bond between the two OH carbons breaks, giving two C=O groups.",
+"hi": "दोनों OH carbons के बीच C–C bond टूटता है और दो C=O बनते हैं।"
+}
+],
+"a": {
+"en": "Hexanedial, OHC(CH₂)₄CHO: the ring is opened.",
+"hi": "Hexanedial, OHC(CH₂)₄CHO: ring खुल जाती है।"
+},
+"mols": [
+[
+"OC1CCCCC1O",
+"diol"
+],
+[
+"O=CCCCCC=O",
+"hexanedial"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylbut-2-ene is ozonised, then treated with Me₂S. Give the products.",
+"hi": "2-Methylbut-2-ene का ozonolysis करके Me₂S से treat किया जाता है। Products बताइए।"
+},
+"steps": [
+{
+"en": "Ozonolysis cuts the C=C and puts a C=O on each carbon.",
+"hi": "Ozonolysis, C=C को काटकर हर carbon पर C=O लगाता है।"
+},
+{
+"en": "(CH₃)₂C= becomes acetone; =CHCH₃ becomes acetaldehyde.",
+"hi": "(CH₃)₂C= से acetone; =CHCH₃ से acetaldehyde।"
+}
+],
+"a": {
+"en": "Acetone and acetaldehyde.",
+"hi": "Acetone और acetaldehyde।"
+},
+"mols": [
+[
+"CC=C(C)C",
+"2-methylbut-2-ene"
+],
+[
+"CC(C)=O",
+"acetone"
+],
+[
+"CC=O",
+"acetaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "An alkene C₆H₁₂ gives only acetone on ozonolysis (Me₂S work-up). Identify it.",
+"hi": "एक alkene C₆H₁₂ ozonolysis (Me₂S work-up) पर सिर्फ़ acetone देता है। उसे पहचानिए।"
+},
+"steps": [
+{
+"en": "Only acetone means both halves are (CH₃)₂C=.",
+"hi": "सिर्फ़ acetone का मतलब है दोनों आधे (CH₃)₂C= हैं।"
+},
+{
+"en": "Joining two (CH₃)₂C units by a double bond gives C₆H₁₂.",
+"hi": "दो (CH₃)₂C units को double bond से जोड़ने पर C₆H₁₂ बनता है।"
+}
+],
+"a": {
+"en": "2,3-Dimethylbut-2-ene, (CH₃)₂C=C(CH₃)₂.",
+"hi": "2,3-Dimethylbut-2-ene, (CH₃)₂C=C(CH₃)₂।"
+},
+"mols": [
+[
+"CC(C)=C(C)C",
+"2,3-dimethylbut-2-ene"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexene is ozonised and then worked up with (a) Me₂S, (b) NaBH₄, (c) H₂O₂. Give each product.",
+"hi": "Cyclohexene का ozonolysis करके (a) Me₂S, (b) NaBH₄, (c) H₂O₂ से work-up किया जाता है। हर product बताइए।"
+},
+"steps": [
+{
+"en": "Me₂S reduces the ozonide only to the carbonyl level: dialdehyde.",
+"hi": "Me₂S, ozonide को सिर्फ़ carbonyl level तक reduce करता है: dialdehyde।"
+},
+{
+"en": "NaBH₄ goes further to alcohols; H₂O₂ oxidises to acids.",
+"hi": "NaBH₄ आगे alcohols तक ले जाता है; H₂O₂ acids तक oxidise करता है।"
+}
+],
+"a": {
+"en": "(a) hexanedial, (b) hexane-1,6-diol, (c) hexanedioic (adipic) acid.",
+"hi": "(a) hexanedial, (b) hexane-1,6-diol, (c) hexanedioic (adipic) acid।"
+},
+"mols": [
+[
+"O=CCCCCC=O",
+"(a)"
+],
+[
+"OCCCCCCO",
+"(b)"
+],
+[
+"OC(=O)CCCCC(O)=O",
+"(c)"
+]
+]
+},
+{
+"q": {
+"en": "How can an alkene be cleaved to carbonyl compounds without ozone?",
+"hi": "Ozone के बिना alkene को carbonyl compounds में कैसे cleave करें?"
+},
+"steps": [
+{
+"en": "Catalytic OsO₄ makes the 1,2-diol in situ.",
+"hi": "Catalytic OsO₄ in situ 1,2-diol बनाता है।"
+},
+{
+"en": "NaIO₄ cleaves the diol and also re-oxidises the osmium (Lemieux–Johnson).",
+"hi": "NaIO₄ diol को cleave करता है और osmium को फिर oxidise भी करता है (Lemieux–Johnson)।"
+}
+],
+"a": {
+"en": "OsO₄ (cat.) + NaIO₄ gives the same aldehydes/ketones as O₃ then Me₂S.",
+"hi": "OsO₄ (cat.) + NaIO₄ वही aldehydes/ketones देता है जो O₃ फिर Me₂S।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohexene is ozonised with an H₂O₂ work-up. Give the product.",
+"hi": "1-Methylcyclohexene का H₂O₂ work-up के साथ ozonolysis। Product बताइए।"
+},
+"steps": [
+{
+"en": "C1 (with CH₃) becomes a ketone; C2 (with H) would be an aldehyde.",
+"hi": "C1 (CH₃ वाला) ketone बनता है; C2 (H वाला) aldehyde बनता।"
+},
+{
+"en": "H₂O₂ oxidises the aldehyde to a carboxylic acid; the ketone stays.",
+"hi": "H₂O₂, aldehyde को carboxylic acid में oxidise करता है; ketone वैसा ही रहता है।"
+}
+],
+"a": {
+"en": "6-Oxoheptanoic acid, CH₃CO(CH₂)₄CO₂H.",
+"hi": "6-Oxoheptanoic acid, CH₃CO(CH₂)₄CO₂H।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"1-methylcyclohexene"
+],
+[
+"CC(=O)CCCCC(O)=O",
+"keto acid"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagents convert cyclohexene into cis-cyclohexane-1,2-diol?",
+"hi": "कौन-से reagents, cyclohexene को cis-cyclohexane-1,2-diol में बदलते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "OsO₄ delivers both O atoms to one face: syn diol (cis in a ring).",
+"hi": "OsO₄, दोनों O atoms एक face पर देता है: syn diol (ring में cis)।"
+}
+],
+"why_not": {
+"en": "A gives the trans (anti) diol. C gives the epoxide/trans products. D cleaves the ring.",
+"hi": "A, trans (anti) diol देता है। C, epoxide/trans products देता है। D, ring को तोड़ता है।"
+},
+"options": [
+{
+"en": "m-CPBA, then H₃O⁺",
+"hi": "m-CPBA, then H₃O⁺"
+},
+{
+"en": "OsO₄ (catalytic), NMO, H₂O",
+"hi": "OsO₄ (catalytic), NMO, H₂O"
+},
+{
+"en": "Br₂, then NaOH",
+"hi": "Br₂, then NaOH"
+},
+{
+"en": "O₃, then NaBH₄",
+"hi": "O₃, then NaBH₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ozonolysis of 1-methylcyclohexene followed by Me₂S gives:",
+"hi": "1-Methylcyclohexene का ozonolysis, फिर Me₂S देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The ring C=C is cut; C1 (with CH₃) becomes a ketone and C2 an aldehyde: 6-oxoheptanal, CH₃CO(CH₂)₄CHO.",
+"hi": "Ring C=C कटता है; C1 (CH₃ के साथ) ketone बनता है और C2 aldehyde: 6-oxoheptanal, CH₃CO(CH₂)₄CHO।"
+}
+],
+"why_not": {
+"en": "A would come from methylenecyclohexane. B needs an oxidative work-up and has the wrong ends. D is not a cleavage product.",
+"hi": "A, methylenecyclohexane से आएगा। B के लिए oxidative work-up चाहिए और उसके सिरे गलत हैं। D, cleavage product नहीं।"
+},
+"options": [
+{
+"en": "cyclohexanone + formaldehyde",
+"hi": "cyclohexanone + formaldehyde"
+},
+{
+"en": "heptanedioic acid",
+"hi": "heptanedioic acid"
+},
+{
+"en": "6-oxoheptanal",
+"hi": "6-oxoheptanal"
+},
+{
+"en": "2-methylcyclohexanone",
+"hi": "2-methylcyclohexanone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (Z)-But-2-ene with OsO₄/NMO gives meso-butane-2,3-diol.\nReason (R): OsO₄ adds the two oxygen atoms to opposite faces of the alkene.",
+"hi": "Assertion (A): OsO₄/NMO के साथ (Z)-but-2-ene, meso-butane-2,3-diol देता है।\nReason (R): OsO₄, दोनों oxygen atoms को alkene के उल्टे faces पर जोड़ता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (syn addition to Z gives meso). R is false: OsO₄ adds both oxygens to the same face.",
+"hi": "A सही है (Z में syn addition, meso देता है)। R गलत: OsO₄, दोनों oxygens एक ही face पर जोड़ता है।"
+}
+],
+"why_not": {
+"en": "R describes anti addition.",
+"hi": "R, anti addition का वर्णन करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many carbonyl-containing molecules are formed per molecule when (E)-oct-4-ene is ozonolysed and worked up with Me₂S?",
+"hi": "जब (E)-oct-4-ene को ozonolyse करके Me₂S से work-up किया जाता है, तो प्रति molecule कितने carbonyl वाले molecules बनते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Cleavage of the symmetrical C=C gives two molecules of butanal.",
+"hi": "Symmetrical C=C टूटकर butanal के दो molecules देता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene is ozonized in CH₂Cl₂/MeOH at −78 °C and the mixture is then treated with NaBH₄. The product is:",
+"hi": "Cyclohexene को −78 °C पर CH₂Cl₂/MeOH में ozonize करके फिर mixture को NaBH₄ से treat किया जाता है। Product है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Cleavage gives a dialdehyde (as peroxide derivatives); NaBH₄ reduces to the diol.",
+"hi": "Cleavage, dialdehyde देता है (peroxide derivatives के रूप में); NaBH₄, diol तक reduce करता है।"
+}
+],
+"why_not": {
+"en": "B: with Me₂S. C: with H₂O₂. D: OsO₄ product, no cleavage.",
+"hi": "B: Me₂S के साथ। C: H₂O₂ के साथ। D: OsO₄ product, cleavage नहीं।"
+},
+"options": [
+{
+"en": "hexane-1,6-diol",
+"hi": "hexane-1,6-diol"
+},
+{
+"en": "hexanedial",
+"hi": "hexanedial"
+},
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+},
+{
+"en": "cyclohexane-1,2-diol",
+"hi": "cyclohexane-1,2-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ozonolysis of 2-methylbut-2-ene (Me₂S work-up) gives:",
+"hi": "2-Methylbut-2-ene का ozonolysis (Me₂S work-up) देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(CH₃)₂C= → acetone; =CHCH₃ → acetaldehyde.",
+"hi": "(CH₃)₂C= → acetone; =CHCH₃ → acetaldehyde।"
+}
+],
+"why_not": {
+"en": "A and B ignore one half. D needs an oxidative work-up.",
+"hi": "A और B एक आधे को छोड़ देते हैं। D के लिए oxidative work-up चाहिए।"
+},
+"options": [
+{
+"en": "acetone only",
+"hi": "acetone only"
+},
+{
+"en": "two molecules of acetaldehyde",
+"hi": "two molecules of acetaldehyde"
+},
+{
+"en": "acetone and acetaldehyde",
+"hi": "acetone and acetaldehyde"
+},
+{
+"en": "acetone and acetic acid",
+"hi": "acetone and acetic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-But-2-ene + OsO₄/NMO gives:",
+"hi": "(E)-But-2-ene + OsO₄/NMO देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Syn addition to the E alkene gives the racemic (R,R)/(S,S) diol.",
+"hi": "E alkene पर syn addition से racemic (R,R)/(S,S) diol बनता है।"
+}
+],
+"why_not": {
+"en": "A comes from the Z alkene. C and D come from rearrangement or cleavage.",
+"hi": "A, Z alkene से आता है। C और D rearrangement या cleavage से।"
+},
+"options": [
+{
+"en": "meso-butane-2,3-diol",
+"hi": "meso-butane-2,3-diol"
+},
+{
+"en": "(±)-butane-2,3-diol",
+"hi": "(±)-butane-2,3-diol"
+},
+{
+"en": "butan-2-one",
+"hi": "butan-2-one"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many moles of carbonyl compounds form when 0.10 mol of 2,3-dimethylbut-2-ene is ozonised completely (Me₂S work-up)?",
+"hi": "0.10 mol 2,3-dimethylbut-2-ene के पूरे ozonolysis (Me₂S work-up) से कितने mol carbonyl compounds बनते हैं?"
+},
+"answer": "0.2",
+"steps": [
+{
+"en": "Each C=C gives two acetone molecules: 0.20 mol.",
+"hi": "हर C=C से दो acetone molecules: 0.20 mol।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "1,2-Diols are common in nature (sugars, for example), and they can be made by adding two OH groups across a C=C bond in two complementary ways. Epoxidation followed by opening with water (acid or base) gives the anti diol, because the SN2 opening goes with inversion: cyclohexene gives trans-cyclohexane-1,2-diol. Osmium tetroxide adds two OH groups in a single step and gives the syn diol: cyclohexene gives cis-cyclohexane-1,2-diol.",
+"hi": "1,2-Diols, nature में आम हैं (जैसे sugars), और इन्हें C=C bond के पार दो OH groups जोड़कर दो पूरक तरीकों से बनाया जा सकता है। Epoxidation के बाद पानी से opening (acid या base), anti diol देता है, क्योंकि SN2 opening, inversion के साथ होती है: cyclohexene, trans-cyclohexane-1,2-diol देता है। Osmium tetroxide एक step में दो OH groups जोड़कर syn diol देता है: cyclohexene, cis-cyclohexane-1,2-diol देता है।"
+}
+],
+"fig": "p16_diols",
+"key": null,
+"figs": [
+"p16_diols"
+]
+},
+{
+"heading": {
+"en": "How OsO₄ works",
+"hi": "OsO₄ कैसे काम करता है"
+},
+"paras": [
+{
+"en": "OsO₄ is tetrahedral osmium(VIII). It reacts with the alkene in a cyclic, concerted process in which two oxygens bond to the two alkene carbons at the same time, from the same face, forming a five-membered osmate ester; osmium is reduced to Os(VI). Water hydrolyses the ester to the syn diol. Because Os(VI) can be reoxidized, only a catalytic amount of the expensive and very toxic OsO₄ is needed, with a stoichiometric oxidant such as N-methylmorpholine N-oxide (NMO). Since both oxygens are delivered together, the reaction is stereospecific: (Z)-but-2-ene gives meso-butane-2,3-diol and (E)-but-2-ene the (±) diol, exactly the reverse of bromination.",
+"hi": "OsO₄, tetrahedral osmium(VIII) है। यह alkene के साथ एक cyclic, concerted process में react करता है जिसमें दो oxygens, एक ही समय, एक ही face से, alkene के दोनों carbons से जुड़ते हैं, five-membered osmate ester बनाते हुए; osmium, Os(VI) तक reduce होता है। पानी, ester को syn diol तक hydrolyse करता है। क्योंकि Os(VI) फिर से oxidize हो सकता है, महंगे और बहुत toxic OsO₄ की सिर्फ catalytic मात्रा चाहिए, N-methylmorpholine N-oxide (NMO) जैसे stoichiometric oxidant के साथ। क्योंकि दोनों oxygens साथ आते हैं, reaction stereospecific है: (Z)-but-2-ene, meso-butane-2,3-diol देता है और (E)-but-2-ene, (±) diol, ठीक bromination का उल्टा।"
+}
+],
+"fig": "p17_oso4",
+"key": null,
+"figs": [
+"p17_oso4"
+]
+},
+{
+"heading": {
+"en": "Cleaving the double bond: periodate and ozone",
+"hi": "Double bond को तोड़ना: periodate और ozone"
+},
+"paras": [
+{
+"en": "Sometimes the whole double bond, σ as well as π, needs to be cut. Sodium periodate, NaIO₄, cleaves 1,2-diols into two carbonyl compounds through a cyclic periodate ester; combined with catalytic OsO₄ (which NaIO₄ also reoxidizes), an alkene is cut into two aldehydes or ketones in one pot. Ozone does the whole job in one reagent. O₃ adds to the alkene in a cyclic step to give a very unstable primary ozonide (a 1,2,3-trioxolane), which breaks a weak O–O bond and the C–C σ bond to give a carbonyl compound and a carbonyl oxide. A mild reducing agent (Me₂S or Ph₃P) then removes the extra oxygen to leave two carbonyl compounds. This is ozonolysis.",
+"hi": "कभी-कभी पूरे double bond, π के साथ σ भी, को काटना होता है। Sodium periodate, NaIO₄, cyclic periodate ester से 1,2-diols को दो carbonyl compounds में तोड़ता है; catalytic OsO₄ के साथ (जिसे NaIO₄ फिर से oxidize भी करता है), एक alkene, एक ही pot में दो aldehydes या ketones में कट जाता है। Ozone पूरा काम एक reagent में करता है। O₃, एक cyclic step में alkene में जुड़कर बहुत unstable primary ozonide (1,2,3-trioxolane) देता है, जो एक कमज़ोर O–O bond और C–C σ bond तोड़कर एक carbonyl compound और एक carbonyl oxide देता है। फिर एक हल्का reducing agent (Me₂S या Ph₃P) अतिरिक्त oxygen हटाकर दो carbonyl compounds छोड़ता है। यह ozonolysis है।"
+},
+{
+"en": "The work-up decides the final oxidation level: Me₂S or Ph₃P gives aldehydes (and ketones), NaBH₄ gives alcohols, and H₂O₂ gives carboxylic acids (ketones are unchanged). Ozonolysis of cyclohexenes is a valuable route to 1,6-dicarbonyl compounds, which are hard to make otherwise: cyclohexene gives hexanedial, hexane-1,6-diol or adipic acid.",
+"hi": "Work-up, अंतिम oxidation level तय करता है: Me₂S या Ph₃P, aldehydes (और ketones) देता है, NaBH₄, alcohols देता है, और H₂O₂, carboxylic acids देता है (ketones नहीं बदलते)। Cyclohexenes का ozonolysis, 1,6-dicarbonyl compounds का एक कीमती रास्ता है, जो दूसरे तरीकों से बनाना कठिन है: cyclohexene, hexanedial, hexane-1,6-diol या adipic acid देता है।"
+},
+{
+"en": "Practical dihydroxylation uses OsO₄ catalytically, because it is expensive and toxic: N-methylmorpholine N-oxide (the Upjohn procedure) or K₃Fe(CN)₆ reoxidizes osmium(VI), and amines or pyridine accelerate the reaction by binding to osmium. The bulky reagent attacks the less hindered face, and allylic alcohols and ethers give mainly the product with the new OH groups anti to the existing oxygen (Kishi's rule). Cheaper alternatives are cold, dilute, alkaline KMnO₄ (good for water-soluble unsaturated acids; maleic acid gives meso-tartaric acid, fumaric acid racemic tartaric acid; in neutral or acidic solution α-hydroxy ketones or cleavage products form) and RuO₄ generated from catalytic RuCl₃ and NaIO₄ in a biphasic system. For anti diols, opening of epoxides is usual; the Prévost reaction (I₂, silver benzoate, dry) gives trans diesters via an iodonium ion and a dioxolanyl cation, while the Woodward modification in wet acetic acid gives the cis monoacetate.",
+"hi": "व्यावहारिक dihydroxylation, OsO₄ को catalytically use करता है, क्योंकि यह महँगा और विषैला है: N-methylmorpholine N-oxide (Upjohn procedure) या K₃Fe(CN)₆, osmium(VI) को फिर oxidize करता है, और amines या pyridine, osmium से जुड़कर reaction तेज़ करते हैं। भारी reagent कम hindered face पर attack करता है, और allylic alcohols और ethers मुख्यतः वह product देते हैं जिसमें नए OH groups, मौजूदा oxygen से anti हों (Kishi's rule)। सस्ते विकल्प हैं ठंडा, dilute, alkaline KMnO₄ (पानी में घुलनशील unsaturated acids के लिए अच्छा; maleic acid, meso-tartaric acid देता है, fumaric acid, racemic tartaric acid; neutral या acidic solution में α-hydroxy ketones या cleavage products बनते हैं) और biphasic system में catalytic RuCl₃ और NaIO₄ से बना RuO₄। Anti diols के लिए epoxides खोलना सामान्य है; Prévost reaction (I₂, silver benzoate, सूखा), iodonium ion और dioxolanyl cation से trans diesters देती है, जबकि wet acetic acid में Woodward modification, cis monoacetate देता है।"
+},
+{
+"en": "Ozonolysis proceeds by a 1,3-dipolar cycloaddition to a primary ozonide, which fragments to a carbonyl compound and a carbonyl oxide (the Criegee intermediate); these recombine to the ozonide in inert solvents, whereas in methanol the carbonyl oxide is trapped as a methoxy hydroperoxide. The work-up decides the product: Me₂S (the reagent of choice), PPh₃ or Zn/AcOH give aldehydes and ketones, NaBH₄ gives alcohols, and H₂O₂ gives carboxylic acids. Enol ethers give esters. The Lemieux–Johnson oxidation (catalytic OsO₄ with NaIO₄ in aqueous dioxane) does the same cleavage without ozone, via the diol, and RuCl₃/NaIO₄ or KMnO₄/NaIO₄ cleave alkenes directly to acids or ketones.",
+"hi": "Ozonolysis, primary ozonide तक 1,3-dipolar cycloaddition से होती है, जो carbonyl compound और carbonyl oxide (Criegee intermediate) में टूटता है; ये निष्क्रिय solvents में फिर ozonide में जुड़ते हैं, जबकि methanol में carbonyl oxide, methoxy hydroperoxide के रूप में trap होता है। Work-up, product तय करता है: Me₂S (पसंदीदा reagent), PPh₃ या Zn/AcOH, aldehydes और ketones देते हैं, NaBH₄, alcohols देता है, और H₂O₂, carboxylic acids देता है। Enol ethers, esters देते हैं। Lemieux–Johnson oxidation (aqueous dioxane में NaIO₄ के साथ catalytic OsO₄), diol के ज़रिए, ozone के बिना यही cleavage करता है, और RuCl₃/NaIO₄ या KMnO₄/NaIO₄, alkenes को सीधे acids या ketones में तोड़ते हैं।"
+}
+],
+"fig": "p18_ozonolysis",
+"key": {
+"en": "Anti diol: epoxidize, then open with water. Syn diol: OsO₄ (cat.)/NMO. Cleave C=C: OsO₄/NaIO₄ or O₃ then Me₂S (aldehydes), NaBH₄ (alcohols) or H₂O₂ (acids).",
+"hi": "Anti diol: epoxidize, फिर पानी से खोलिए। Syn diol: OsO₄ (cat.)/NMO। C=C तोड़ना: OsO₄/NaIO₄ या O₃ फिर Me₂S (aldehydes), NaBH₄ (alcohols) या H₂O₂ (acids)।"
+},
+"figs": [
+"p18_ozonolysis",
+"p19_cleavage"
+]
+}
+]
+},
+"ORG-16-10": {
+"examples": [
+{
+"q": {
+"en": "3,3-Dimethylbut-1-ene is hydrated by oxymercuration–demercuration. Give the product and compare with H₃O⁺.",
+"hi": "3,3-Dimethylbut-1-ene का oxymercuration–demercuration से hydration। Product बताइए और H₃O⁺ से तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "Hg(OAc)₂ forms a bridged mercurinium ion; water opens it at the more substituted carbon, with no free cation.",
+"hi": "Hg(OAc)₂ bridged mercurinium ion बनाता है; पानी उसे ज़्यादा substituted carbon पर खोलता है, कोई free cation नहीं।"
+},
+{
+"en": "NaBH₄ replaces Hg by H. With H₃O⁺ the free cation would rearrange by a methyl shift.",
+"hi": "NaBH₄, Hg को H से बदलता है। H₃O⁺ में free cation methyl shift से rearrange होता।"
+}
+],
+"a": {
+"en": "Oxymercuration: 3,3-dimethylbutan-2-ol (no rearrangement). H₃O⁺: mainly 2,3-dimethylbutan-2-ol.",
+"hi": "Oxymercuration: 3,3-dimethylbutan-2-ol (कोई rearrangement नहीं)। H₃O⁺: मुख्यतः 2,3-dimethylbutan-2-ol।"
+},
+"mols": [
+[
+"C=CC(C)(C)C",
+"alkene"
+],
+[
+"CC(O)C(C)(C)C",
+"oxymercuration"
+],
+[
+"CC(C)C(C)(C)O",
+"acid (rearranged)"
+]
+]
+},
+{
+"q": {
+"en": "Hex-1-yne is hydrated with HgSO₄/H₂SO₄/H₂O. Give the product.",
+"hi": "Hex-1-yne का HgSO₄/H₂SO₄/H₂O से hydration। Product बताइए।"
+},
+"steps": [
+{
+"en": "Markovnikov addition of water gives an enol with OH on C2.",
+"hi": "पानी के Markovnikov addition से C2 पर OH वाला enol बनता है।"
+},
+{
+"en": "The enol tautomerises to the ketone.",
+"hi": "Enol tautomerise होकर ketone बनता है।"
+}
+],
+"a": {
+"en": "Hexan-2-one (a methyl ketone).",
+"hi": "Hexan-2-one (methyl ketone)।"
+},
+"mols": [
+[
+"C#CCCCC",
+"hex-1-yne"
+],
+[
+"C=C(O)CCCC",
+"enol"
+],
+[
+"CC(=O)CCCC",
+"hexan-2-one"
+]
+]
+},
+{
+"q": {
+"en": "Why does oxymercuration not give rearranged products?",
+"hi": "Oxymercuration में rearranged products क्यों नहीं बनते?"
+},
+"steps": [
+{
+"en": "The intermediate is a bridged mercurinium ion, not an open carbocation.",
+"hi": "Intermediate bridged mercurinium ion है, open carbocation नहीं।"
+},
+{
+"en": "Without a free cation there is nothing to drive a hydride or alkyl shift.",
+"hi": "Free cation के बिना hydride या alkyl shift का कारण नहीं।"
+}
+],
+"a": {
+"en": "Bridged intermediate → Markovnikov alcohol without rearrangement.",
+"hi": "Bridged intermediate → बिना rearrangement के Markovnikov alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohexene undergoes hydroboration–oxidation. Give the product with its stereochemistry.",
+"hi": "1-Methylcyclohexene का hydroboration–oxidation। Product stereochemistry के साथ बताइए।"
+},
+"steps": [
+{
+"en": "H–B adds syn; B goes to the less substituted C2, H to C1.",
+"hi": "H–B syn जुड़ता है; B कम substituted C2 पर, H C1 पर।"
+},
+{
+"en": "Oxidation replaces B by OH with retention, so H (at C1) and OH (at C2) are cis; CH₃ and OH are trans.",
+"hi": "Oxidation, B को OH से retention के साथ बदलता है, इसलिए C1 का H और C2 का OH cis हैं; CH₃ और OH trans।"
+}
+],
+"a": {
+"en": "trans-2-Methylcyclohexan-1-ol (racemic): anti-Markovnikov, syn addition of H and OH.",
+"hi": "trans-2-Methylcyclohexan-1-ol (racemic): anti-Markovnikov, H और OH का syn addition।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"1-methylcyclohexene"
+],
+[
+"C[C@@H]1CCCC[C@H]1O",
+"trans-2-methylcyclohexanol"
+]
+]
+},
+{
+"q": {
+"en": "Propene undergoes (a) acid-catalysed hydration and (b) hydroboration–oxidation. Give both alcohols.",
+"hi": "Propene का (a) acid-catalysed hydration और (b) hydroboration–oxidation। दोनों alcohols बताइए।"
+},
+"steps": [
+{
+"en": "(a) Via the secondary cation: OH on C2.",
+"hi": "(a) Secondary cation से: OH C2 पर।"
+},
+{
+"en": "(b) B on the terminal carbon, replaced by OH.",
+"hi": "(b) B terminal carbon पर, जिसे OH बदलता है।"
+}
+],
+"a": {
+"en": "(a) Propan-2-ol. (b) Propan-1-ol.",
+"hi": "(a) Propan-2-ol। (b) Propan-1-ol।"
+},
+"mols": [
+[
+"CC(C)O",
+"(a)"
+],
+[
+"CCCO",
+"(b)"
+]
+]
+},
+{
+"q": {
+"en": "In the oxidation step of hydroboration, what migrates and why is configuration retained?",
+"hi": "Hydroboration के oxidation step में क्या migrate करता है, और configuration क्यों बना रहता है?"
+},
+"steps": [
+{
+"en": "HOO⁻ adds to boron; an alkyl group moves from B to O as HO⁻ leaves.",
+"hi": "HOO⁻, boron पर जुड़ता है; HO⁻ निकलते समय एक alkyl group B से O पर जाता है।"
+},
+{
+"en": "The alkyl moves with its bonding pair, keeping the same face: retention.",
+"hi": "Alkyl अपने bonding pair के साथ उसी face को बनाए रखते हुए जाता है: retention।"
+}
+],
+"a": {
+"en": "1,2-Alkyl shift from B to O with retention; then hydrolysis frees the alcohol.",
+"hi": "B से O पर retention के साथ 1,2-alkyl shift; फिर hydrolysis से alcohol मुक्त।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Choose a method to convert 2-methylpropene into (a) 2-methylpropan-2-ol and (b) 2-methylpropan-1-ol.",
+"hi": "2-Methylpropene को (a) 2-methylpropan-2-ol और (b) 2-methylpropan-1-ol में बदलने का तरीका चुनिए।"
+},
+"steps": [
+{
+"en": "(a) Markovnikov: dilute H₂SO₄ (3° cation, no rearrangement possible) or oxymercuration.",
+"hi": "(a) Markovnikov: dilute H₂SO₄ (3° cation, rearrangement संभव नहीं) या oxymercuration।"
+},
+{
+"en": "(b) Anti-Markovnikov: hydroboration–oxidation.",
+"hi": "(b) Anti-Markovnikov: hydroboration–oxidation।"
+}
+],
+"a": {
+"en": "(a) H₃O⁺ (or Hg(OAc)₂/H₂O; NaBH₄). (b) BH₃·THF; H₂O₂, NaOH.",
+"hi": "(a) H₃O⁺ (या Hg(OAc)₂/H₂O; NaBH₄)। (b) BH₃·THF; H₂O₂, NaOH।"
+},
+"mols": [
+[
+"C=C(C)C",
+"2-methylpropene"
+],
+[
+"CC(C)(C)O",
+"(a)"
+],
+[
+"CC(C)CO",
+"(b)"
+]
+]
+},
+{
+"q": {
+"en": "Which method would you use to make 3,3-dimethylbutan-2-ol from 3,3-dimethylbut-1-ene, and why not H₃O⁺?",
+"hi": "3,3-Dimethylbut-1-ene से 3,3-dimethylbutan-2-ol बनाने के लिए कौन सा तरीका, और H₃O⁺ क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Markovnikov OH is wanted, but the 2° cation would rearrange in acid.",
+"hi": "Markovnikov OH चाहिए, पर acid में 2° cation rearrange होगा।"
+},
+{
+"en": "Oxymercuration gives Markovnikov OH without a free cation.",
+"hi": "Oxymercuration बिना free cation के Markovnikov OH देता है।"
+}
+],
+"a": {
+"en": "Oxymercuration–demercuration.",
+"hi": "Oxymercuration–demercuration।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hex-1-yne: how would you make (a) hexan-2-one and (b) hexanal?",
+"hi": "Hex-1-yne से (a) hexan-2-one और (b) hexanal कैसे बनाएँ?"
+},
+"steps": [
+{
+"en": "(a) HgSO₄/H₂SO₄: Markovnikov enol → methyl ketone.",
+"hi": "(a) HgSO₄/H₂SO₄: Markovnikov enol → methyl ketone।"
+},
+{
+"en": "(b) Hydroboration with a bulky borane (Sia₂BH or 9-BBN), then H₂O₂/NaOH: anti-Markovnikov enol → aldehyde.",
+"hi": "(b) Bulky borane (Sia₂BH या 9-BBN) से hydroboration, फिर H₂O₂/NaOH: anti-Markovnikov enol → aldehyde।"
+}
+],
+"a": {
+"en": "(a) HgSO₄, H₂SO₄, H₂O. (b) Sia₂BH; H₂O₂, NaOH.",
+"hi": "(a) HgSO₄, H₂SO₄, H₂O। (b) Sia₂BH; H₂O₂, NaOH।"
+},
+"mols": [
+[
+"C#CCCCC",
+"hex-1-yne"
+],
+[
+"CC(=O)CCCC",
+"(a)"
+],
+[
+"O=CCCCCC",
+"(b)"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Hydroboration–oxidation of propene (BH₃·THF, then H₂O₂/NaOH) gives:",
+"hi": "Propene का hydroboration–oxidation (BH₃·THF, फिर H₂O₂/NaOH) देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "B adds to the terminal CH₂; oxidation replaces B by OH: propan-1-ol (anti-Markovnikov).",
+"hi": "B, terminal CH₂ पर जुड़ता है; oxidation, B को OH से बदलता है: propan-1-ol (anti-Markovnikov)।"
+}
+],
+"why_not": {
+"en": "B is the Markovnikov product. C and D are not formed.",
+"hi": "B, Markovnikov product है। C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "propan-1-ol",
+"hi": "propan-1-ol"
+},
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "propanal",
+"hi": "propanal"
+},
+{
+"en": "propane-1,2-diol",
+"hi": "propane-1,2-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3,3-Dimethylbut-1-ene is converted, without rearrangement, into 3,3-dimethylbutan-2-ol by:",
+"hi": "3,3-Dimethylbut-1-ene को बिना rearrangement के 3,3-dimethylbutan-2-ol में बदला जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Oxymercuration–demercuration gives Markovnikov hydration via a mercurinium ion, with no free cation to rearrange.",
+"hi": "Oxymercuration–demercuration, mercurinium ion से Markovnikov hydration देता है, rearrange होने के लिए कोई free cation नहीं।"
+}
+],
+"why_not": {
+"en": "A rearranges to 2,3-dimethylbutan-2-ol. C gives the primary alcohol. D gives a diol.",
+"hi": "A, 2,3-dimethylbutan-2-ol में rearrange होता है। C, primary alcohol देता है। D, diol देता है।"
+},
+"options": [
+{
+"en": "dilute H₂SO₄, heat",
+"hi": "dilute H₂SO₄, heat"
+},
+{
+"en": "Hg(OAc)₂, H₂O; then NaBH₄",
+"hi": "Hg(OAc)₂, H₂O; then NaBH₄"
+},
+{
+"en": "BH₃·THF; then H₂O₂, NaOH",
+"hi": "BH₃·THF; then H₂O₂, NaOH"
+},
+{
+"en": "OsO₄, NMO",
+"hi": "OsO₄, NMO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hex-1-yne treated with HgSO₄ in aqueous H₂SO₄ gives:",
+"hi": "Aqueous H₂SO₄ में HgSO₄ के साथ hex-1-yne देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Markovnikov addition of water gives an enol, which tautomerizes to the methyl ketone hexan-2-one.",
+"hi": "पानी का Markovnikov addition, एक enol देता है, जो methyl ketone hexan-2-one में tautomerize होता है।"
+}
+],
+"why_not": {
+"en": "A would need anti-Markovnikov hydration (hydroboration of the alkyne). B is not formed. C tautomerizes.",
+"hi": "A के लिए anti-Markovnikov hydration चाहिए (alkyne का hydroboration)। B नहीं बनता। C, tautomerize होता है।"
+},
+"options": [
+{
+"en": "hexanal",
+"hi": "hexanal"
+},
+{
+"en": "hexan-1-ol",
+"hi": "hexan-1-ol"
+},
+{
+"en": "hex-1-en-2-ol (stable)",
+"hi": "hex-1-en-2-ol (stable)"
+},
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain the regiochemistry and stereochemistry of hydroboration–oxidation of 1-methylcyclohexene, and compare the product with that of oxymercuration–demercuration.",
+"hi": "1-Methylcyclohexene के hydroboration–oxidation की regiochemistry और stereochemistry समझाइए, और product की तुलना oxymercuration–demercuration के product से कीजिए।"
+},
+"answer": "Hydroboration–oxidation: anti-Markovnikov, syn → (±)-trans-2-methylcyclohexan-1-ol. Oxymercuration: Markovnikov → 1-methylcyclohexan-1-ol.",
+"steps": [
+{
+"en": "H–B adds in one step through a four-centre TS: B to the less substituted C2 (sterics, δ+ developing at the tertiary C1), H to C1, on the same face. H₂O₂/NaOH: HOO⁻ adds to B, the alkyl migrates to O with retention, hydrolysis gives OH at C2. H(C1) and OH(C2) cis → CH₃ and OH trans: (±)-trans-2-methylcyclohexan-1-ol.",
+"hi": "H–B एक step में four-centre TS से जुड़ता है: B, कम substituted C2 पर (sterics, tertiary C1 पर बनता δ+), H, C1 पर, एक ही face पर। H₂O₂/NaOH: HOO⁻, B में जुड़ता है, alkyl retention के साथ O पर migrate करता है, hydrolysis, C2 पर OH देता है। H(C1) और OH(C2) cis → CH₃ और OH trans: (±)-trans-2-methylcyclohexan-1-ol।"
+},
+{
+"en": "Oxymercuration–demercuration is Markovnikov: OH on the tertiary C1, giving 1-methylcyclohexan-1-ol (no new stereocentre).",
+"hi": "Oxymercuration–demercuration, Markovnikov है: OH, tertiary C1 पर, 1-methylcyclohexan-1-ol देते हुए (कोई नया stereocentre नहीं)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hydroboration–oxidation of propene gives:",
+"hi": "Propene का hydroboration–oxidation देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "B (then OH) on the less substituted carbon: propan-1-ol.",
+"hi": "B (फिर OH) कम substituted carbon पर: propan-1-ol।"
+}
+],
+"why_not": {
+"en": "B is the Markovnikov product. C and D need other reagents.",
+"hi": "B Markovnikov product है। C और D के लिए दूसरे reagents चाहिए।"
+},
+"options": [
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "propan-1-ol",
+"hi": "propan-1-ol"
+},
+{
+"en": "propanal",
+"hi": "propanal"
+},
+{
+"en": "propane-1,2-diol",
+"hi": "propane-1,2-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hydration of hex-1-yne with HgSO₄/H₂SO₄ gives:",
+"hi": "HgSO₄/H₂SO₄ से hex-1-yne का hydration देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Markovnikov enol tautomerises to the methyl ketone.",
+"hi": "Markovnikov enol tautomerise होकर methyl ketone बनता है।"
+}
+],
+"why_not": {
+"en": "A needs hydroboration. B is not formed. D tautomerises.",
+"hi": "A के लिए hydroboration चाहिए। B नहीं बनता। D tautomerise होता है।"
+},
+"options": [
+{
+"en": "hexanal",
+"hi": "hexanal"
+},
+{
+"en": "hexan-1-ol",
+"hi": "hexan-1-ol"
+},
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+},
+{
+"en": "hex-1-en-2-ol (stable)",
+"hi": "hex-1-en-2-ol (stable)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hydroboration–oxidation of 1-methylcyclohexene gives trans-2-methylcyclohexanol.\nReason (R): H and B add to the same face, and B is replaced by OH with retention.",
+"hi": "Assertion (A): 1-Methylcyclohexene का hydroboration–oxidation trans-2-methylcyclohexanol देता है।\nReason (R): H और B एक ही face पर जुड़ते हैं, और B को OH retention के साथ बदलता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Compare acid-catalysed hydration, oxymercuration and hydroboration–oxidation for converting an alkene into an alcohol.",
+"hi": "Alkene को alcohol में बदलने के लिए acid-catalysed hydration, oxymercuration और hydroboration–oxidation की तुलना कीजिए।"
+},
+"answer": "Choose by the regiochemistry wanted and the risk of rearrangement.",
+"steps": [
+{
+"en": "H₃O⁺: Markovnikov via a free cation, so rearrangements are possible; reversible.",
+"hi": "H₃O⁺: free cation से Markovnikov, इसलिए rearrangement संभव; reversible।"
+},
+{
+"en": "Oxymercuration: Markovnikov, no rearrangement (bridged ion). Hydroboration: anti-Markovnikov, syn, no rearrangement.",
+"hi": "Oxymercuration: Markovnikov, rearrangement नहीं (bridged ion)। Hydroboration: anti-Markovnikov, syn, rearrangement नहीं।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Acid-catalysed dehydration (ORG-15) turns alcohols into alkenes. Running it backwards, hydration, works with aqueous acid only when protonation gives a stable tertiary cation, and even then it is hard to predict whether hydration or dehydration will win. Two more reliable methods put the OH on opposite ends of the alkene.",
+"hi": "Acid-catalysed dehydration (ORG-15), alcohols को alkenes में बदलता है। इसे उल्टा चलाना, hydration, aqueous acid के साथ सिर्फ तब काम करता है जब protonation से stable tertiary cation बने, और तब भी predict करना कठिन है कि hydration जीतेगा या dehydration। दो ज़्यादा भरोसेमंद तरीके OH को alkene के उल्टे सिरों पर रखते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Oxymercuration–demercuration (Markovnikov)",
+"hi": "Oxymercuration–demercuration (Markovnikov)"
+},
+"paras": [
+{
+"en": "Alkenes are soft nucleophiles and bind well to soft metal cations such as Hg²⁺. With mercury(II) acetate the alkene forms a three-membered mercurinium ion, which behaves like a bromonium ion: water (the solvent) opens it at the more substituted carbon, anti to mercury. The C–Hg bond is very weak, and NaBH₄ replaces Hg with H. The overall result is Markovnikov addition of water, but because no free carbocation is formed, there are no rearrangements: 3,3-dimethylbut-1-ene gives 3,3-dimethylbutan-2-ol, not the rearranged tertiary alcohol. In alcohols as solvent the same sequence gives ethers.",
+"hi": "Alkenes, soft nucleophiles हैं और Hg²⁺ जैसे soft metal cations से अच्छी तरह जुड़ते हैं। Mercury(II) acetate के साथ alkene, three-membered mercurinium ion बनाता है, जो bromonium ion की तरह behave करता है: पानी (solvent) इसे ज़्यादा substituted carbon पर, mercury से anti, खोलता है। C–Hg bond बहुत कमज़ोर है, और NaBH₄, Hg को H से बदल देता है। कुल परिणाम पानी का Markovnikov addition है, पर क्योंकि कोई free carbocation नहीं बनता, कोई rearrangements नहीं होते: 3,3-dimethylbut-1-ene, 3,3-dimethylbutan-2-ol देता है, rearranged tertiary alcohol नहीं। Solvent के रूप में alcohols में यही sequence, ethers देता है।"
+},
+{
+"en": "Oxymercuration works especially well with alkynes. The first product is an enol, which tautomerizes (protonation at C, deprotonation at O) to the ketone, because C=O is stronger than C=C; acid then removes the mercury. Terminal alkynes therefore give methyl ketones, a useful sequence after making the alkyne from an acetylide (ORG-08). The anticancer anthracyclinone deoxydaunomycinone has been completed by this Hg²⁺-catalysed hydration in dilute sulfuric acid.",
+"hi": "Oxymercuration, alkynes के साथ खास तौर पर अच्छा काम करता है। पहला product एक enol है, जो ketone में tautomerize होता है (C पर protonation, O पर deprotonation), क्योंकि C=O, C=C से मज़बूत है; फिर acid, mercury को हटाता है। इसलिए terminal alkynes, methyl ketones देते हैं, जो acetylide से alkyne बनाने (ORG-08) के बाद एक उपयोगी sequence है। Anticancer anthracyclinone deoxydaunomycinone को dilute sulfuric acid में इसी Hg²⁺-catalysed hydration से पूरा किया गया है।"
+}
+],
+"fig": "p20_oxymercuration",
+"key": null,
+"figs": [
+"p20_oxymercuration",
+"p21_alkyne_hydration"
+]
+},
+{
+"heading": {
+"en": "Hydroboration–oxidation (anti-Markovnikov, syn)",
+"hi": "Hydroboration–oxidation (anti-Markovnikov, syn)"
+},
+"paras": [
+{
+"en": "To put OH on the less substituted carbon, use boron. Borane (BH₃, used as a complex with THF or Me₂S) or a dialkylborane such as 9-BBN adds H–B across the alkene in one step through a four-centre transition state: the alkene donates into boron's empty p orbital while a hydride moves to carbon. Boron ends up on the less substituted carbon, for steric reasons and because the partial positive charge in the transition state develops on the more substituted carbon. H and B add to the same face (syn). With BH₃ each B–H bond can react, giving a trialkylborane.",
+"hi": "OH को कम substituted carbon पर रखने के लिए boron use कीजिए। Borane (BH₃, THF या Me₂S के complex के रूप में) या 9-BBN जैसा dialkylborane, एक step में four-centre transition state से alkene के पार H–B जोड़ता है: alkene, boron के खाली p orbital में donate करता है जबकि एक hydride, carbon पर जाता है। Boron कम substituted carbon पर आता है, steric कारणों से और क्योंकि transition state में partial positive charge, ज़्यादा substituted carbon पर बनता है। H और B एक ही face पर जुड़ते हैं (syn)। BH₃ के साथ हर B–H bond react कर सकता है, trialkylborane देते हुए।"
+},
+{
+"en": "Alkaline hydrogen peroxide then converts each C–B bond into a C–O bond. The hydroperoxide anion, HOO⁻, adds to the empty p orbital of boron; the weak O–O bond breaks, losing HO⁻, as an alkyl group migrates from boron to oxygen with retention of configuration (a 1,2-shift like that in the Baeyer–Villiger reaction). Hydrolysis releases the alcohol. Overall, H and OH have been added syn, with OH on the less substituted carbon: 1-methylcyclohexene gives trans-2-methylcyclohexan-1-ol (H and OH cis to each other, so CH₃ and OH trans).",
+"hi": "फिर alkaline hydrogen peroxide, हर C–B bond को C–O bond में बदलता है। Hydroperoxide anion, HOO⁻, boron के खाली p orbital में जुड़ता है; कमज़ोर O–O bond टूटता है, HO⁻ खोते हुए, जैसे एक alkyl group, configuration बनाए रखते हुए boron से oxygen पर migrate करता है (Baeyer–Villiger reaction जैसा 1,2-shift)। Hydrolysis, alcohol छोड़ता है। कुल मिलाकर H और OH, syn जुड़े हैं, OH कम substituted carbon पर: 1-methylcyclohexene, trans-2-methylcyclohexan-1-ol देता है (H और OH एक-दूसरे से cis, इसलिए CH₃ और OH trans)।"
+}
+],
+"fig": "p22_hydroboration",
+"key": null,
+"figs": [
+"p22_hydroboration",
+"p23_hydration_compare"
+]
+},
+{
+"heading": {
+"en": "A synopsis",
+"hi": "एक सारांश"
+},
+"paras": [
+{
+"en": "Electrophilic additions give three-membered rings with Br₂ (bromonium ions), Hg²⁺ (mercurinium ions) and peracids (stable epoxides). All three react with nucleophiles to give 1,2-difunctionalized products with control of regiochemistry (the more substituted carbon for weak nucleophiles under cationic conditions) and stereochemistry (anti opening). Protonation gives cations that trap nucleophiles (alkyl halides). Concerted cyclic additions (peracids, OsO₄, O₃, boranes) deliver both new bonds to the same face.",
+"hi": "Electrophilic additions, Br₂ (bromonium ions), Hg²⁺ (mercurinium ions) और peracids (stable epoxides) के साथ three-membered rings देते हैं। तीनों nucleophiles से react करके 1,2-difunctionalized products देते हैं, regiochemistry (cationic conditions में कमज़ोर nucleophiles के लिए ज़्यादा substituted carbon) और stereochemistry (anti opening) के नियंत्रण के साथ। Protonation, cations देता है जो nucleophiles को पकड़ते हैं (alkyl halides)। Concerted cyclic additions (peracids, OsO₄, O₃, boranes), दोनों नए bonds को एक ही face पर देते हैं।"
+}
+],
+"fig": "p24_synopsis",
+"key": {
+"en": "Markovnikov alcohols: H₃O⁺ (3° only) or oxymercuration–demercuration (no rearrangement). Anti-Markovnikov, syn alcohols: hydroboration–oxidation. Alkynes + Hg²⁺/H₃O⁺ → methyl ketones.",
+"hi": "Markovnikov alcohols: H₃O⁺ (सिर्फ 3°) या oxymercuration–demercuration (कोई rearrangement नहीं)। Anti-Markovnikov, syn alcohols: hydroboration–oxidation। Alkynes + Hg²⁺/H₃O⁺ → methyl ketones।"
+},
+"figs": [
+"p24_synopsis"
+]
+}
+]
+},
+"ORG-16-11": {
+"examples": [
+{
+"q": {
+"en": "Why is 9-BBN preferred over BH₃ for hydroborating a terminal alkene when high regioselectivity is needed?",
+"hi": "जब ज़्यादा regioselectivity चाहिए तो terminal alkene के hydroboration के लिए BH₃ की जगह 9-BBN क्यों बेहतर है?"
+},
+"steps": [
+{
+"en": "BH₃ puts B on the terminal carbon about 94% of the time.",
+"hi": "BH₃ लगभग 94% बार B को terminal carbon पर लगाता है।"
+},
+{
+"en": "The bulky bicyclic 9-BBN avoids the internal carbon almost completely (≥ 99%).",
+"hi": "भारी bicyclic 9-BBN अंदर वाले carbon से लगभग पूरी तरह बचता है (≥ 99%)।"
+}
+],
+"a": {
+"en": "Steric bulk raises terminal selectivity to ≥ 99%.",
+"hi": "Steric bulk, terminal selectivity को ≥ 99% तक बढ़ाता है।"
+},
+"mols": [
+[
+"C1CC2CCCC(C1)B2",
+"9-BBN"
+]
+]
+},
+{
+"q": {
+"en": "Why are hindered boranes such as Sia₂BH used to hydroborate terminal alkynes?",
+"hi": "Terminal alkynes के hydroboration के लिए Sia₂BH जैसे hindered boranes क्यों लेते हैं?"
+},
+"steps": [
+{
+"en": "BH₃ can add twice to an alkyne.",
+"hi": "BH₃, alkyne पर दो बार जुड़ सकता है।"
+},
+{
+"en": "A bulky dialkylborane adds once, to the terminal carbon, giving a vinylborane.",
+"hi": "भारी dialkylborane एक बार, terminal carbon पर जुड़कर vinylborane देता है।"
+}
+],
+"a": {
+"en": "One clean addition; oxidation then gives the aldehyde.",
+"hi": "एक साफ़ addition; फिर oxidation से aldehyde।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which reagent gives an enantiomerically enriched alcohol from (Z)-but-2-ene?",
+"hi": "(Z)-But-2-ene से enantiomerically enriched alcohol कौन सा reagent देता है?"
+},
+"steps": [
+{
+"en": "A chiral borane made from α-pinene, (Ipc)₂BH, adds to one face preferentially.",
+"hi": "α-pinene से बना chiral borane, (Ipc)₂BH, एक face पर ज़्यादा जुड़ता है।"
+},
+{
+"en": "Oxidation with retention gives one enantiomer of butan-2-ol in excess.",
+"hi": "Retention के साथ oxidation से butan-2-ol का एक enantiomer ज़्यादा बनता है।"
+}
+],
+"a": {
+"en": "(Ipc)₂BH, then H₂O₂/NaOH: asymmetric hydroboration.",
+"hi": "(Ipc)₂BH, फिर H₂O₂/NaOH: asymmetric hydroboration।"
+},
+"mols": [
+[
+"C/C=C\\C",
+"(Z)-but-2-ene"
+],
+[
+"CC[C@@H](C)O",
+"(R)-butan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "Tributylborane is heated with CO, then oxidised. Give the product.",
+"hi": "Tributylborane को CO के साथ गरम करके oxidise किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "CO binds to boron; all three butyl groups migrate in turn from B to C.",
+"hi": "CO, boron से जुड़ता है; तीनों butyl groups बारी-बारी B से C पर जाते हैं।"
+},
+{
+"en": "Oxidation replaces B by OH.",
+"hi": "Oxidation, B को OH से बदलता है।"
+}
+],
+"a": {
+"en": "Tributylmethanol, Bu₃COH (a tertiary alcohol).",
+"hi": "Tributylmethanol, Bu₃COH (tertiary alcohol)।"
+},
+"mols": [
+[
+"CCCCB(CCCC)CCCC",
+"Bu₃B"
+],
+[
+"CCCCC(O)(CCCC)CCCC",
+"Bu₃COH"
+]
+]
+},
+{
+"q": {
+"en": "How can the CO reaction of R₃B be stopped after (a) two and (b) one migration?",
+"hi": "R₃B के CO reaction को (a) दो और (b) एक migration के बाद कैसे रोकें?"
+},
+"steps": [
+{
+"en": "(a) With water present, two groups migrate: oxidation gives a ketone R₂C=O.",
+"hi": "(a) पानी हो तो दो groups migrate करते हैं: oxidation से ketone R₂C=O।"
+},
+{
+"en": "(b) With LiAlH(OMe)₃, the intermediate is reduced after one migration: aldehyde RCHO.",
+"hi": "(b) LiAlH(OMe)₃ से एक migration के बाद intermediate reduce होता है: aldehyde RCHO।"
+}
+],
+"a": {
+"en": "3 migrations → R₃COH; with H₂O 2 → R₂CO; with LiAlH(OMe)₃ 1 → RCHO.",
+"hi": "3 migrations → R₃COH; H₂O से 2 → R₂CO; LiAlH(OMe)₃ से 1 → RCHO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Starting from ethene, how could BH₃ and CO be used to make pentan-3-one?",
+"hi": "Ethene से BH₃ और CO से pentan-3-one कैसे बनाएँ?"
+},
+"steps": [
+{
+"en": "Three ethene + BH₃ → triethylborane.",
+"hi": "तीन ethene + BH₃ → triethylborane।"
+},
+{
+"en": "CO with water: two ethyl groups migrate; oxidation gives Et₂C=O.",
+"hi": "पानी के साथ CO: दो ethyl groups migrate करते हैं; oxidation से Et₂C=O।"
+}
+],
+"a": {
+"en": "Et₃B, then CO/H₂O, then H₂O₂/NaOH → pentan-3-one.",
+"hi": "Et₃B, फिर CO/H₂O, फिर H₂O₂/NaOH → pentan-3-one।"
+},
+"mols": [
+[
+"CCB(CC)CC",
+"Et₃B"
+],
+[
+"CCC(=O)CC",
+"pentan-3-one"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A trialkylborane R₃B is heated with CO in the presence of water and then oxidized with H₂O₂/NaOH. The product is:",
+"hi": "Trialkylborane R₃B को पानी की उपस्थिति में CO के साथ गर्म करके फिर H₂O₂/NaOH से oxidize किया जाता है। Product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "With water, migration stops after two alkyl groups; oxidation gives the ketone R₂C=O.",
+"hi": "पानी के साथ, दो alkyl groups के बाद migration रुकता है; oxidation, ketone R₂C=O देता है।"
+}
+],
+"why_not": {
+"en": "A: without water. C: needs LiAlH(OMe)₃. D: simple oxidation without CO.",
+"hi": "A: पानी के बिना। C: LiAlH(OMe)₃ चाहिए। D: CO के बिना सरल oxidation।"
+},
+"options": [
+{
+"en": "R₃C–OH",
+"hi": "R₃C–OH"
+},
+{
+"en": "R₂C=O",
+"hi": "R₂C=O"
+},
+{
+"en": "RCHO",
+"hi": "RCHO"
+},
+{
+"en": "ROH only",
+"hi": "ROH only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent gives the highest selectivity for boron at C1 in the hydroboration of hex-1-ene?",
+"hi": "Hex-1-ene के hydroboration में C1 पर boron के लिए कौन सा reagent सबसे ज़्यादा selectivity देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "9-BBN: 99.9% terminal; BH₃ only about 94%.",
+"hi": "9-BBN: 99.9% terminal; BH₃ सिर्फ लगभग 94%।"
+}
+],
+"why_not": {
+"en": "A–C: all generate BH₃, which is less selective.",
+"hi": "A–C: सभी BH₃ बनाते हैं, जो कम selective है।"
+},
+"options": [
+{
+"en": "BH₃·THF",
+"hi": "BH₃·THF"
+},
+{
+"en": "B₂H₆ in diglyme",
+"hi": "B₂H₆ in diglyme"
+},
+{
+"en": "BF₃·OEt₂ + NaBH₄",
+"hi": "BF₃·OEt₂ + NaBH₄"
+},
+{
+"en": "9-BBN",
+"hi": "9-BBN"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The borane giving the highest terminal selectivity with hex-1-ene is:",
+"hi": "Hex-1-ene के साथ सबसे ज़्यादा terminal selectivity कौन सा borane देता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The bulky 9-BBN gives ≥ 99% terminal boron.",
+"hi": "भारी 9-BBN ≥ 99% terminal boron देता है।"
+}
+],
+"why_not": {
+"en": "A is less selective. C and D do not hydroborate.",
+"hi": "A कम selective है। C और D hydroborate नहीं करते।"
+},
+"options": [
+{
+"en": "BH₃·THF",
+"hi": "BH₃·THF"
+},
+{
+"en": "9-BBN",
+"hi": "9-BBN"
+},
+{
+"en": "BCl₃",
+"hi": "BCl₃"
+},
+{
+"en": "B(OMe)₃",
+"hi": "B(OMe)₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "R₃B + CO + H₂O, then H₂O₂/NaOH gives:",
+"hi": "R₃B + CO + H₂O, फिर H₂O₂/NaOH देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Water stops the reaction after two migrations: ketone.",
+"hi": "पानी दो migrations के बाद reaction रोकता है: ketone।"
+}
+],
+"why_not": {
+"en": "A: no water, three migrations. B: LiAlH(OMe)₃. C: no CO.",
+"hi": "A: पानी नहीं, तीन migrations। B: LiAlH(OMe)₃। C: CO नहीं।"
+},
+"options": [
+{
+"en": "R₃COH",
+"hi": "R₃COH"
+},
+{
+"en": "RCHO",
+"hi": "RCHO"
+},
+{
+"en": "ROH only",
+"hi": "ROH only"
+},
+{
+"en": "R₂C=O",
+"hi": "R₂C=O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Asymmetric hydroboration of (Z)-but-2-ene is achieved with:",
+"hi": "(Z)-But-2-ene का asymmetric hydroboration किससे होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(Ipc)₂BH, a chiral borane from α-pinene.",
+"hi": "(Ipc)₂BH, α-pinene से बना chiral borane।"
+}
+],
+"why_not": {
+"en": "A–C are achiral reagents.",
+"hi": "A–C achiral reagents हैं।"
+},
+"options": [
+{
+"en": "9-BBN",
+"hi": "9-BBN"
+},
+{
+"en": "BH₃·SMe₂",
+"hi": "BH₃·SMe₂"
+},
+{
+"en": "catecholborane alone",
+"hi": "catecholborane alone"
+},
+{
+"en": "(Ipc)₂BH",
+"hi": "(Ipc)₂BH"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many alkyl groups migrate from B to C when R₃B reacts with CO without additives, before oxidation?",
+"hi": "बिना additives के R₃B, CO से react करे तो oxidation से पहले कितने alkyl groups B से C पर migrate करते हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "All three: R₃C–B, then R₃COH.",
+"hi": "तीनों: R₃C–B, फिर R₃COH।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Terminal alkynes are hydroborated with Sia₂BH rather than BH₃.\nReason (R): A hindered dialkylborane adds only once and places boron on the terminal carbon.",
+"hi": "Assertion (A): Terminal alkynes का hydroboration BH₃ की जगह Sia₂BH से होता है।\nReason (R): Hindered dialkylborane सिर्फ़ एक बार जुड़ता है और boron को terminal carbon पर लगाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Show how one organoborane can be turned into an alcohol, a ketone or an aldehyde.",
+"hi": "दिखाइए कि एक organoborane को alcohol, ketone या aldehyde में कैसे बदला जा सकता है।"
+},
+"answer": "Control the number of migrations to choose the product.",
+"steps": [
+{
+"en": "H₂O₂/NaOH: ROH. CO alone then oxidation: R₃COH.",
+"hi": "H₂O₂/NaOH: ROH। सिर्फ़ CO फिर oxidation: R₃COH।"
+},
+{
+"en": "CO/H₂O: R₂C=O. CO/LiAlH(OMe)₃: RCHO.",
+"hi": "CO/H₂O: R₂C=O। CO/LiAlH(OMe)₃: RCHO।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Borane is handled as BH₃·THF or BH₃·SMe₂, and hydroboration of most alkenes is fast at room temperature, syn and concerted. Esters survive, but aldehydes, ketones and carboxylic acids are reduced and must be protected. Borane itself is not very selective: hex-1-ene gives 94% of the 1-boryl product and an internal alkene such as (Z)-4-methylpent-2-ene about 57 : 43. Hindered dialkylboranes are far better: disiamylborane (Sia₂BH) gives 99% and 9-BBN 99.9% terminal boron with hex-1-ene, and 9-BBN gives 99.8 : 0.2 with the internal alkene. They also react faster with terminal than internal, and with Z than E, alkenes, so one double bond of a diene can often be hydroborated selectively. Catecholborane needs heating alone but reacts within minutes at room temperature with Wilkinson's catalyst (via oxidative addition of the B–H bond to Rh). Asymmetric hydroboration uses (Ipc)₂BH or IpcBH₂, made from (+)- or (−)-α-pinene, or catecholborane with a Rh/BINAP catalyst.",
+"hi": "Borane को BH₃·THF या BH₃·SMe₂ के रूप में संभाला जाता है, और ज़्यादातर alkenes का hydroboration कमरे के तापमान पर तेज़, syn और concerted है। Esters बचते हैं, पर aldehydes, ketones और carboxylic acids reduce होते हैं और उन्हें protect करना पड़ता है। Borane खुद बहुत selective नहीं है: hex-1-ene, 94% 1-boryl product देता है और (Z)-4-methylpent-2-ene जैसा internal alkene लगभग 57 : 43। Hindered dialkylboranes कहीं बेहतर हैं: hex-1-ene के साथ disiamylborane (Sia₂BH) 99% और 9-BBN 99.9% terminal boron देते हैं, और internal alkene के साथ 9-BBN, 99.8 : 0.2 देता है। ये internal की तुलना में terminal, और E की तुलना में Z alkenes से भी तेज़ react करते हैं, इसलिए diene के एक double bond को अक्सर selectively hydroborate किया जा सकता है। Catecholborane को अकेले गर्म करना पड़ता है पर Wilkinson's catalyst के साथ कमरे के तापमान पर मिनटों में react करता है (Rh पर B–H bond के oxidative addition से)। Asymmetric hydroboration, (+)- या (−)-α-pinene से बने (Ipc)₂BH या IpcBH₂, या Rh/BINAP catalyst के साथ catecholborane use करता है।"
+},
+{
+"en": "Almost every reaction of organoboranes involves a 1,2-shift of an alkyl group from a tetracoordinate borate to an adjacent electron-poor atom, which is why configuration at carbon is retained. With H₂O₂/NaOH the migration is to oxygen (an alcohol, so overall anti-Markovnikov syn hydration: 1-methylcyclohexene gives trans-2-methylcyclohexanol); with hydroxylamine-O-sulfonic acid it is to nitrogen (a primary amine); protonolysis with propanoic acid replaces B by H. Carbon monoxide inserts and alkyl groups migrate to carbon: with no additive all three migrate (a trialkylcarbinol after oxidation, tricyclohexylcarbinol from cyclohexene in 85%); with water present two migrate (ketones, and thexylboranes give unsymmetrical ketones because the thexyl group migrates very poorly); with LiAlH(OMe)₃ only one migrates (aldehydes with one extra carbon, cleanly with 9-BBN derivatives). Dichloromethyllithium adds to boronic esters and one group migrates with loss of chloride, giving α-chloro boronic esters (Matteson homologation), which can be repeated with chiral pinanediol esters to build stereocentres one at a time. Transmetallation (to Zn and then Cu) and Suzuki coupling (OMC-02) make C–C bonds directly, and Et₃B with air is a radical initiator (ORG-34).",
+"hi": "Organoboranes की लगभग हर reaction में tetracoordinate borate से पास के electron-poor atom तक alkyl group का 1,2-shift होता है, इसीलिए carbon पर configuration बनी रहती है। H₂O₂/NaOH के साथ migration, oxygen पर है (alcohol, इसलिए कुल anti-Markovnikov syn hydration: 1-methylcyclohexene, trans-2-methylcyclohexanol देता है); hydroxylamine-O-sulfonic acid के साथ nitrogen पर (primary amine); propanoic acid से protonolysis, B को H से बदलता है। Carbon monoxide insert होता है और alkyl groups, carbon पर migrate होते हैं: बिना additive के तीनों migrate होते हैं (oxidation के बाद trialkylcarbinol, cyclohexene से 85% में tricyclohexylcarbinol); पानी की उपस्थिति में दो migrate होते हैं (ketones, और thexylboranes असममित ketones देते हैं क्योंकि thexyl group बहुत कमज़ोर migrate होता है); LiAlH(OMe)₃ के साथ सिर्फ एक migrate होता है (एक अतिरिक्त carbon वाले aldehydes, 9-BBN derivatives के साथ साफ़)। Dichloromethyllithium, boronic esters पर add होता है और chloride खोते हुए एक group migrate होता है, α-chloro boronic esters देते हुए (Matteson homologation), जिसे chiral pinanediol esters के साथ दोहराकर एक-एक करके stereocentres बनाए जा सकते हैं। Transmetallation (Zn और फिर Cu तक) और Suzuki coupling (OMC-02), सीधे C–C bonds बनाते हैं, और हवा के साथ Et₃B, radical initiator है (ORG-34)।"
+}
+],
+"fig": "k01_organoborane_map",
+"key": null,
+"figs": [
+"k01_organoborane_map"
+]
+}
+]
+}
+}
+}

@@ -79,6 +79,8 @@ def mol_svg(smi, box_w=360, box_h=150):
 def tts(text, lang, path):
     if os.path.exists(path): return
     tmp = path + ".tmp.wav"
+    from speech import prepare
+    text = prepare(text, lang)
     p = subprocess.run([sys.executable, "-m", "piper", "-m", os.path.join(HERE, VOICE[lang]), "-f", tmp,
                         "--length-scale", "1.06" if lang == "en" else "1.0", "--sentence-silence", "0.25"],
                        input=text.encode(), capture_output=True)

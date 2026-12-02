@@ -27,7 +27,125 @@ def end(t, sub, say): return {"kind": "end", "title": t, "sub": sub, "say": say}
 
 COL = ["#3B3FB0", "#9C36B5", "#E64980"]
 
-def build(tid, chapter, topic_label, scenes):
+# ---------------------------------------------------------------- minimum length (Asif: every video at least 5 min)
+MIN_SEC = 318          # estimated English length to reach; Hindi always runs longer
+DATA = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data") + "/"
+# seconds ≈ a·words + b·beats + c·scenes + d + holds, fitted on the 26 published ORG-14..18 videos (±7 s)
+FIT = {"en": (0.2677, 2.004, -1.028, 2.65), "hi": (0.3225, 2.668, -2.359, 7.29)}
+
+def estimate(video, lang):
+    from speech import clean
+    a, b, c, d = FIT[lang]; w = n = h = 0
+    for sc in video["scenes"]:
+        for bt in sc["beats"]:
+            n += 1; h += bt.get("hold", 0)
+            if "say" in bt: w += len(clean(bt["say"]).split())
+    return a * w + b * n + c * len(video["scenes"]) + d + h
+
+def _key(t):
+    import re
+    return set(re.findall(r"[a-z0-9]{3,}", t.lower()))
+
+def _similar(a, b):
+    A, B = _key(a), _key(b)
+    return bool(A and B) and len(A & B) / min(len(A), len(B)) > 0.6
+
+def _extra_scenes(tid, chapter, scenes):
+    """Worked examples and practice questions from the chapter content (video/data/<chapter>.json),
+    skipping any already in the hand-written script. Alternates example, practice, example, ..."""
+    import json
+    p = DATA + tid.rsplit("-", 1)[0] + ".json"
+    if not _os.path.exists(p): return []
+    T = json.load(open(p, encoding="utf-8"))["topics"].get(tid, {})
+    en = lambda x: x["en"] if isinstance(x, dict) else x[0]
+    have = [en(s["q"]) for s in scenes if s["kind"] in ("example", "quiz")]
+    exs, prs = [], []
+    for e in T.get("examples", []):
+        if any(_similar(e["q"]["en"], h) for h in have): continue
+        steps = [(st["en"], st["hi"], st["en"], st["hi"]) for st in e["steps"]]
+        exs.append(example(S(e["q"]["en"], e["q"]["hi"]),
+                           S("Let's work through another example. " + e["q"]["en"], "एक और example हल करते हैं। " + e["q"]["hi"]),
+                           steps, (e["a"]["en"], e["a"]["hi"], "So, the answer: " + e["a"]["en"], "तो answer है: " + e["a"]["hi"]),
+                           mols=[tuple(m) for m in e.get("mols", [])]))
+        have.append(e["q"]["en"])
+    have = [en(s["q"]) for s in scenes if s["kind"] in ("example", "quiz")]     # practice: compare with the script only
+    for q in T.get("questions", []):
+        if any(_similar(q["stem"]["en"], h) for h in have): continue
+        sol_en = " ".join(st["en"] for st in q["steps"]); sol_hi = " ".join(st["hi"] for st in q["steps"])
+        if q.get("why_not"): sol_en += " Why not the others? " + q["why_not"]["en"]; sol_hi += " बाकी options क्यों नहीं? " + q["why_not"]["hi"]
+        if q.get("mistake"): sol_en += " A common mistake: " + q["mistake"]["en"]; sol_hi += " एक common mistake: " + q["mistake"]["hi"]
+        if q.get("options") and isinstance(q["answer"], str) and len(q["options"]) <= 4:
+            keys = "ABCD"; i = keys.index(q["answer"]) if q["answer"] in keys else 0
+            o = q["options"]
+            read_en = " ".join(f"Option {keys[j]}: {x['en']}." for j, x in enumerate(o))
+            read_hi = " ".join(f"Option {keys[j]}: {x['hi']}।" for j, x in enumerate(o))
+            prs.append(quiz({"en": q["stem"]["en"], "hi": q["stem"]["hi"]}, o, i,
+                            {"en": "Practice question. " + q["stem"]["en"] + " " + read_en + " Pause the video and pick your answer.",
+                             "hi": "Practice सवाल। " + q["stem"]["hi"] + " " + read_hi + " वीडियो रोककर अपना answer चुनिए।"},
+                            {"en": f"The answer is {keys[i]}. {o[i]['en']}. {sol_en}",
+                             "hi": f"सही answer है {keys[i]}। {o[i]['hi']}। {sol_hi}"}, hold=6.0))
+        elif q["steps"]:
+            ans = q["answer"] if isinstance(q["answer"], dict) else {"en": str(q["answer"]), "hi": str(q["answer"])}
+            steps = [(st["en"], st["hi"], st["en"], st["hi"]) for st in q["steps"]]
+            prs.append(example(S(q["stem"]["en"], q["stem"]["hi"]),
+                               S("Now a practice problem. " + q["stem"]["en"] + " Try it yourself first.",
+                                "अब एक practice problem। " + q["stem"]["hi"] + " पहले खुद try कीजिए।"),
+                               steps, (ans["en"], ans["hi"], "Answer: " + ans["en"], "Answer: " + ans["hi"]), tag="Practice"))
+        have.append(q["stem"]["en"])
+    out = []
+    while exs or prs:
+        if exs: out.append(exs.pop(0))
+        if prs: out.append(prs.pop(0))
+    return out
+
+def _sentences(text, lang):
+    import re
+    parts = re.split(r"(?<=[.!?।])\s+", text.strip())
+    beats, cur = [], ""
+    for p in parts:                      # two sentences per beat, so the screen changes at a calm pace
+        cur = (cur + " " + p).strip()
+        if cur.count(".") + cur.count("।") + cur.count("?") >= 2: beats.append(cur); cur = ""
+    if cur: beats.append(cur)
+    return beats
+
+def _lesson_scenes(tid, used=()):
+    """The written lesson read aloud, section by section: heading, the lesson figure, the key point on screen."""
+    import json
+    cid = tid.rsplit("-", 1)[0]; p = DATA + cid + ".json"
+    if not _os.path.exists(p): return []
+    out = []
+    for sec in json.load(open(p, encoding="utf-8"))["topics"].get(tid, {}).get("lesson", []):
+        en = [b for para in sec["paras"] for b in _sentences(para["en"], "en")]
+        hi = [b for para in sec["paras"] for b in _sentences(para["hi"], "hi")]
+        n = max(len(en), len(hi))
+        en += [""] * (n - len(en)); hi += [""] * (n - len(hi))
+        # merge into equal beat counts; key point appears on the last beat
+        beats = [(en[i] or ".", hi[i] or "।", []) for i in range(n)]
+        if sec.get("key"):
+            beats.append(("Key point. " + sec["key"]["en"], "Key point। " + sec["key"]["hi"], [("key", sec["key"]["en"], sec["key"]["hi"])]))
+        cands = [FIG + cid + "/" + f + ".svg" for f in sec.get("figs", [])]
+        cands = [c for c in cands if _os.path.exists(c)]
+        fresh = [c for c in cands if _os.path.basename(c) not in used]     # prefer a figure the video has not shown
+        fig = (fresh or cands or [None])[0]
+        if fig: used = set(used) | {_os.path.basename(fig)}
+        out.append(concept(S(sec["heading"]["en"], sec["heading"]["hi"]), beats, fig=fig, wide=True, fig_beats=(0, None)))
+    return out
+
+def build(tid, chapter, topic_label, scenes, fill=True):
+    """fill: add examples and practice questions from the chapter content until the video is at least MIN_SEC long."""
+    if fill:
+        scenes = list(scenes)
+        at = next((i for i, s in enumerate(scenes) if s["kind"] in ("recap", "end")), len(scenes))
+        extra = _extra_scenes(tid, chapter, scenes)
+        at0 = at
+        while extra and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
+            scenes.insert(at, extra.pop(0)); at += 1
+        lesson = _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in scenes if s.get("fig")})     # still short: read the written lesson, before the extra examples
+        while lesson and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
+            scenes.insert(at0, lesson.pop(0)); at0 += 1
+    return _build(tid, chapter, topic_label, scenes)
+
+def _build(tid, chapter, topic_label, scenes):
     out = {}
     nex = sum(1 for s in scenes if s["kind"] == "example")
     for lang in ("en", "hi"):
@@ -61,3 +179,29 @@ def build(tid, chapter, topic_label, scenes):
         out[lang] = {"id": f"{tid}_{lang}", "lang": lang, "chapter": chapter, "topic_label": topic_label,
                      "labels": {"next": L["next"], "quick": L["quick"]}, "scenes": V}
     return out
+
+
+def lengthen(tid, videos):
+    """For older scripts written as two finished VIDEO dicts: add the same extra examples, practice questions and
+    lesson read-through as build(fill=True), before the recap, until the English estimate reaches MIN_SEC."""
+    en_v, hi_v = videos["en"], videos["hi"]
+    fake = [{"kind": "example", "q": {"en": s.get("q", "")}} for s in en_v["scenes"] if s["kind"] in ("example", "quiz")]
+    pool = _extra_scenes(tid, en_v["chapter"], fake)
+    lesson = _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in en_v["scenes"] if s.get("fig")})
+    at = next((i for i, s in enumerate(en_v["scenes"]) if s["kind"] in ("recap", "end")), len(en_v["scenes"]))
+    nex = sum(1 for s in en_v["scenes"] if s["kind"] == "example")
+    while (pool or lesson) and estimate(en_v, "en") < MIN_SEC:
+        sc = pool.pop(0) if pool else lesson.pop(0)
+        b = _build(tid, en_v["chapter"], en_v["topic_label"], [sc])
+        for lang, V in (("en", en_v), ("hi", hi_v)):
+            new = b[lang]["scenes"][0]
+            if new["kind"] == "example" and sc.get("tag"): new["label"] = "x · Practice"
+            V["scenes"].insert(at, new)
+        if sc["kind"] == "example": nex += 1
+        at += 1
+    for lang, V in (("en", en_v), ("hi", hi_v)):          # renumber "Worked example i of n", keeping any " · tag"
+        exs = [s for s in V["scenes"] if s["kind"] == "example"]
+        for i, s in enumerate(exs, 1):
+            tag = s.get("label", "").split(" · ", 1)[1] if " · " in s.get("label", "") else ""
+            s["label"] = LAB[lang]["ex"].format(i=i, n=len(exs)) + (f" · {tag}" if tag else "")
+    return videos
