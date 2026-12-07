@@ -93,6 +93,18 @@ def tts(text, lang, path):
     if p.returncode: raise RuntimeError(p.stderr.decode()[-500:])
     os.replace(tmp, path)
 
+def short_cap(text, limit=30):
+    """Captions stay within two lines: keep whole sentences up to ~30 words, else cut with an ellipsis.
+    The narration itself is unchanged; long spoken parts (e.g. quiz options read aloud) are already on screen."""
+    import re as _re
+    words = text.split()
+    if len(words) <= limit + 4: return text
+    out = ""
+    for sent in _re.split(r"(?<=[.!?।])\s+", text):
+        if len((out + " " + sent).split()) > limit: break
+        out = (out + " " + sent).strip()
+    return out if out else " ".join(words[:limit]) + " …"
+
 def wav_len(path):
     with wave.open(path) as w: return w.getnframes() / w.getframerate()
 
@@ -292,7 +304,7 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
     for i, beat in enumerate(sc["beats"]):
         if not beat.get("say"): continue
         end = starts[i] + durs[i] + GAP * 0.6
-        b.append(f'<span style="opacity:0;animation:fade .25s ease-out {starts[i]:.3f}s forwards,out .2s ease-in {end:.3f}s forwards">{esc(beat.get("cap", beat["say"]))}</span>')
+        b.append(f'<span style="opacity:0;animation:fade .25s ease-out {starts[i]:.3f}s forwards,out .2s ease-in {end:.3f}s forwards">{esc(short_cap(beat.get("cap", beat["say"])))}</span>')
     b.append('</div>')
     return "".join(b)
 

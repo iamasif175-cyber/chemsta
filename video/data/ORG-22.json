@@ -1,0 +1,5487 @@
+{
+"chapter": "ORG-22",
+"topics": {
+"ORG-22-01": {
+"examples": [
+{
+"q": {
+"en": "Cyclohexanone is treated with LDA at −78 °C and then with benzyl bromide. Give the product.",
+"hi": "Cyclohexanone को −78 °C पर LDA और फिर benzyl bromide से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "LDA removes an α-H completely: the lithium enolate.",
+"hi": "LDA, एक α-H को पूरी तरह हटाता है: lithium enolate।"
+},
+{
+"en": "The enolate carbon attacks the benzylic CH₂ by SN2.",
+"hi": "Enolate carbon, SN2 से benzylic CH₂ पर attack करता है।"
+},
+{
+"en": "Br⁻ leaves; a new C–C bond forms at the α-carbon.",
+"hi": "Br⁻ निकलता है; α-carbon पर नया C–C bond बनता है।"
+}
+],
+"a": {
+"en": "2-Benzylcyclohexan-1-one.",
+"hi": "2-Benzylcyclohexan-1-one।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"ketone"
+],
+[
+"O=C1CCCCC1Cc1ccccc1",
+"2-benzyl"
+]
+]
+},
+{
+"q": {
+"en": "A lithium enolate is treated with tert-butyl bromide. Why is no C–C bond formed?",
+"hi": "Lithium enolate को tert-butyl bromide से treat किया जाता है। कोई C–C bond क्यों नहीं बनता?"
+},
+"steps": [
+{
+"en": "SN2 at a tertiary carbon is impossible: the back of the C–Br bond is blocked.",
+"hi": "Tertiary carbon पर SN2 असंभव है: C–Br bond का पिछला हिस्सा blocked है।"
+},
+{
+"en": "The enolate is a strong base, so it removes a β-H instead (E2).",
+"hi": "Enolate एक strong base है, इसलिए यह β-H हटाता है (E2)।"
+},
+{
+"en": "Isobutene and the original ketone are formed.",
+"hi": "Isobutene और मूल ketone बनते हैं।"
+}
+],
+"a": {
+"en": "E2 wins: isobutene + ketone. Enolates need methyl, primary, allyl or benzyl halides.",
+"hi": "E2 जीतता है: isobutene + ketone। Enolates के लिए methyl, primary, allyl या benzyl halides चाहिए।"
+},
+"mols": [
+[
+"CC(C)(C)Br",
+"t-BuBr"
+],
+[
+"C=C(C)C",
+"isobutene"
+]
+]
+},
+{
+"q": {
+"en": "Diethyl malonate is stirred with K₂CO₃ and allyl bromide in acetone. Why is a weak base enough?",
+"hi": "Diethyl malonate को acetone में K₂CO₃ और allyl bromide के साथ हिलाया जाता है। कमज़ोर base क्यों काफ़ी है?"
+},
+"steps": [
+{
+"en": "Malonate (pKa ≈ 13) is acidic enough for K₂CO₃ to deprotonate a little at a time.",
+"hi": "Malonate (pKa ≈ 13) इतना acidic है कि K₂CO₃ इसे थोड़ा-थोड़ा deprotonate कर सके।"
+},
+{
+"en": "Each small amount of anion is alkylated as it forms (in situ).",
+"hi": "हर थोड़ी मात्रा में बना anion, बनते ही alkylate होता है (in situ)।"
+},
+{
+"en": "Allyl bromide is a very reactive SN2 electrophile.",
+"hi": "Allyl bromide बहुत reactive SN2 electrophile है।"
+}
+],
+"a": {
+"en": "Diethyl 2-allylmalonate: weak base works for acidic C–H and reactive halides.",
+"hi": "Diethyl 2-allylmalonate: acidic C–H और reactive halides के लिए कमज़ोर base काम करता है।"
+},
+"mols": [
+[
+"CCOC(=O)CC(=O)OCC",
+"malonate"
+],
+[
+"C=CCC(C(=O)OCC)C(=O)OCC",
+"allylmalonate"
+]
+]
+},
+{
+"q": {
+"en": "Phenylacetonitrile is treated with two equivalents of NaH and two of MeI. What forms?",
+"hi": "Phenylacetonitrile को NaH के दो equivalents और MeI के दो से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The benzylic CH₂ next to CN is acidic; it is methylated once.",
+"hi": "CN के पास वाला benzylic CH₂ acidic है; यह एक बार methylate होता है।"
+},
+{
+"en": "The remaining C–H is still acidic and is methylated again.",
+"hi": "बचा C–H अब भी acidic है और फिर methylate होता है।"
+},
+{
+"en": "CN does not get attacked by the anion, so there is no self-condensation.",
+"hi": "CN पर anion attack नहीं करता, इसलिए self-condensation नहीं होता।"
+}
+],
+"a": {
+"en": "2-Methyl-2-phenylpropanenitrile: a quaternary carbon.",
+"hi": "2-Methyl-2-phenylpropanenitrile: एक quaternary carbon।"
+},
+"mols": [
+[
+"N#CCc1ccccc1",
+"phenylacetonitrile"
+],
+[
+"CC(C)(C#N)c1ccccc1",
+"quaternary"
+]
+]
+},
+{
+"q": {
+"en": "Phenylacetonitrile and 1,2-dibromoethane are stirred with 50% NaOH and a phase-transfer catalyst. What is the product?",
+"hi": "Phenylacetonitrile और 1,2-dibromoethane को 50% NaOH और phase-transfer catalyst के साथ हिलाया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "The anion attacks one CH₂Br: an alkyl bromide is attached.",
+"hi": "Anion, एक CH₂Br पर attack करता है: alkyl bromide जुड़ता है।"
+},
+{
+"en": "Deprotonation again gives an anion two carbons from the remaining C–Br.",
+"hi": "फिर deprotonation से anion, बचे C–Br से दो carbons दूर बनता है।"
+},
+{
+"en": "Intramolecular SN2 closes a three-membered ring.",
+"hi": "Intramolecular SN2 से तीन सदस्यों वाली ring बंद होती है।"
+}
+],
+"a": {
+"en": "1-Phenylcyclopropane-1-carbonitrile.",
+"hi": "1-Phenylcyclopropane-1-carbonitrile।"
+},
+"mols": [
+[
+"N#CC1(c2ccccc2)CC1",
+"cyclopropane"
+]
+]
+},
+{
+"q": {
+"en": "Why can nitrile anions be alkylated cleanly, while aldehyde enolates cannot?",
+"hi": "Nitrile anions साफ़ alkylate क्यों हो सकते हैं, जबकि aldehyde enolates नहीं?"
+},
+"steps": [
+{
+"en": "Both anions are formed next to an electrophilic group.",
+"hi": "दोनों anions, एक electrophilic group के पास बनते हैं।"
+},
+{
+"en": "An aldehyde C=O is very electrophilic: the enolate attacks it (aldol).",
+"hi": "Aldehyde C=O बहुत electrophilic है: enolate उस पर attack करता है (aldol)।"
+},
+{
+"en": "C≡N is a poor electrophile, so the anion reacts with the alkyl halide instead.",
+"hi": "C≡N खराब electrophile है, इसलिए anion इसकी जगह alkyl halide से react करता है।"
+}
+],
+"a": {
+"en": "The nitrile stabilises the anion but resists attack: no self-condensation.",
+"hi": "Nitrile, anion को stable करता है पर attack नहीं होने देता: self-condensation नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which alkyl halide is LEAST suitable for alkylating a lithium enolate?",
+"hi": "Lithium enolate को alkylate करने के लिए कौन-सा alkyl halide सबसे कम उपयुक्त है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tertiary halides undergo E2, not SN2.",
+"hi": "Tertiary halides, SN2 नहीं, E2 करते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, C are excellent SN2 electrophiles.",
+"hi": "A, B, C उत्कृष्ट SN2 electrophiles हैं।"
+},
+"options": [
+{
+"en": "methyl iodide",
+"hi": "methyl iodide"
+},
+{
+"en": "allyl bromide",
+"hi": "allyl bromide"
+},
+{
+"en": "benzyl bromide",
+"hi": "benzyl bromide"
+},
+{
+"en": "tert-butyl bromide",
+"hi": "tert-butyl bromide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Chlorobutanenitrile with NaOH gives mainly:",
+"hi": "NaOH के साथ 4-chlorobutanenitrile मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Intramolecular alkylation of the nitrile anion: cyclopropanecarbonitrile.",
+"hi": "Nitrile anion का intramolecular alkylation: cyclopropanecarbonitrile।"
+}
+],
+"why_not": {
+"en": "B: substitution by HO⁻ is slower than cyclization. A, D are not formed.",
+"hi": "B: HO⁻ से substitution, cyclization से धीमा है। A, D नहीं बनते।"
+},
+"options": [
+{
+"en": "cyclobutanone",
+"hi": "cyclobutanone"
+},
+{
+"en": "4-hydroxybutanenitrile",
+"hi": "4-hydroxybutanenitrile"
+},
+{
+"en": "cyclopropanecarbonitrile",
+"hi": "cyclopropanecarbonitrile"
+},
+{
+"en": "but-3-enenitrile",
+"hi": "but-3-enenitrile"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nitrile anions can be alkylated without self-condensation.\nReason (R): The C≡N group is much less electrophilic than C=O.",
+"hi": "Assertion (A): Nitrile anions बिना self-condensation के alkylate हो सकते हैं।\nReason (R): C≡N group, C=O से कहीं कम electrophilic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Malononitrile can be dialkylated using Et₃N as base because:",
+"hi": "Malononitrile को Et₃N base से dialkylate किया जा सकता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two CN groups make the C–H acidic (pKa ≈ 11).",
+"hi": "दो CN groups, C–H को acidic बनाते हैं (pKa ≈ 11)।"
+}
+],
+"why_not": {
+"en": "A false (pKaH ≈ 10). B, D not the reason.",
+"hi": "A गलत (pKaH ≈ 10)। B, D कारण नहीं।"
+},
+"options": [
+{
+"en": "Et₃N is a very strong base",
+"hi": "Et₃N is a very strong base"
+},
+{
+"en": "the product is a quaternary ammonium salt",
+"hi": "the product is a quaternary ammonium salt"
+},
+{
+"en": "two nitrile groups lower the pKa to about 11",
+"hi": "two nitrile groups lower the pKa to about 11"
+},
+{
+"en": "DMSO deprotonates it",
+"hi": "DMSO deprotonates it"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone with LDA at −78 °C, then benzyl bromide, gives:",
+"hi": "−78 °C पर LDA के साथ cyclohexanone, फिर benzyl bromide, देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Enolate + SN2 at the benzylic carbon.",
+"hi": "Enolate + benzylic carbon पर SN2।"
+}
+],
+"why_not": {
+"en": "B: LDA does not add to C=O. C is O-alkylation (minor). D is the wrong carbon.",
+"hi": "B: LDA, C=O से नहीं जुड़ता। C, O-alkylation है (minor)। D गलत carbon है।"
+},
+"options": [
+{
+"en": "2-benzylcyclohexanone",
+"hi": "2-benzylcyclohexanone"
+},
+{
+"en": "1-benzylcyclohexanol",
+"hi": "1-benzylcyclohexanol"
+},
+{
+"en": "benzyl cyclohexenyl ether",
+"hi": "benzyl cyclohexenyl ether"
+},
+{
+"en": "3-benzylcyclohexanone",
+"hi": "3-benzylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phenylacetonitrile + 1,2-dibromoethane under phase-transfer conditions (50% NaOH) gives:",
+"hi": "Phase-transfer conditions (50% NaOH) में phenylacetonitrile + 1,2-dibromoethane देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Double alkylation closes a cyclopropane.",
+"hi": "दोहरा alkylation, cyclopropane बंद करता है।"
+}
+],
+"why_not": {
+"en": "A has the wrong connectivity. B needs hydrolysis. D is not formed.",
+"hi": "A की connectivity गलत है। B के लिए hydrolysis चाहिए। D नहीं बनता।"
+},
+"options": [
+{
+"en": "4-phenylbutanenitrile",
+"hi": "4-phenylbutanenitrile"
+},
+{
+"en": "phenylacetic acid",
+"hi": "phenylacetic acid"
+},
+{
+"en": "1-phenylcyclopropane-1-carbonitrile",
+"hi": "1-phenylcyclopropane-1-carbonitrile"
+},
+{
+"en": "styrene",
+"hi": "styrene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A lithium enolate is treated with tert-butyl bromide. The main organic product from the halide is:",
+"hi": "Lithium enolate को tert-butyl bromide से treat किया जाता है। Halide से मुख्य organic product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E2: isobutene.",
+"hi": "E2: isobutene।"
+}
+],
+"why_not": {
+"en": "A needs SN2 at a tertiary centre. B and C need O nucleophiles.",
+"hi": "A के लिए tertiary centre पर SN2 चाहिए। B और C के लिए O nucleophiles चाहिए।"
+},
+"options": [
+{
+"en": "the α-tert-butyl ketone",
+"hi": "the α-tert-butyl ketone"
+},
+{
+"en": "tert-butanol",
+"hi": "tert-butanol"
+},
+{
+"en": "di-tert-butyl ether",
+"hi": "di-tert-butyl ether"
+},
+{
+"en": "isobutene",
+"hi": "isobutene"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many equivalents of MeI are needed to convert phenylacetonitrile into 2-methyl-2-phenylpropanenitrile?",
+"hi": "Phenylacetonitrile को 2-methyl-2-phenylpropanenitrile में बदलने के लिए MeI के कितने equivalents चाहिए?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two methyl groups: 2.",
+"hi": "दो methyl groups: 2।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Every alkylation in this chapter has two steps: (1) a base removes an α-proton to give a stabilized anion, usually an enolate; (2) the anion attacks an alkyl halide in an SN2 reaction. All the rules of SN2 (ORG-14) therefore apply to the electrophile. Methyl, allylic and benzylic halides are excellent, primary halides are good, secondary halides react slowly and suffer E2 elimination (enolates are bases), and tertiary halides give only elimination. Iodides and bromides are better than chlorides, and polar aprotic solvents (DMF, DMSO) speed the reaction by leaving the anion unsolvated.",
+"hi": "इस chapter के हर alkylation में दो steps हैं: (1) base एक α-proton हटाकर stabilized anion, आम तौर पर enolate, देता है; (2) anion एक SN2 reaction में alkyl halide पर attack करता है। इसलिए SN2 (ORG-14) के सभी नियम electrophile पर लागू होते हैं। Methyl, allylic और benzylic halides उत्कृष्ट हैं, primary halides अच्छे हैं, secondary halides धीरे react करते हैं और E2 elimination झेलते हैं (enolates bases हैं), और tertiary halides सिर्फ elimination देते हैं। Iodides और bromides, chlorides से बेहतर हैं, और polar aprotic solvents (DMF, DMSO), anion को unsolvated छोड़कर reaction तेज़ करते हैं।"
+},
+{
+"en": "There are two strategies for the base. A strong base, whose conjugate acid has a higher pKa than the C–H, converts all the starting material into its anion first; the electrophile is added afterwards, so base and electrophile never meet. Or a weaker base is mixed with the substrate and the electrophile together: only a little anion is present at any time, but as it reacts more forms. The second method is simpler but works only if the base does not react with the electrophile.",
+"hi": "Base के लिए दो रणनीतियाँ हैं। Strong base, जिसके conjugate acid का pKa, C–H से ज़्यादा है, पहले सारे starting material को anion में बदल देता है; electrophile बाद में डाला जाता है, इसलिए base और electrophile कभी नहीं मिलते। या कमज़ोर base को substrate और electrophile के साथ एक साथ मिलाया जाता है: किसी भी समय थोड़ा ही anion होता है, पर जैसे-जैसे वह react करता है, और बनता है। दूसरा तरीका सरल है पर तभी काम करता है जब base, electrophile से react न करे।"
+}
+],
+"fig": "x01_two_steps",
+"key": null,
+"figs": [
+"x01_two_steps"
+]
+},
+{
+"heading": {
+"en": "Nitriles: anion-stabilizing but not electrophilic",
+"hi": "Nitriles: anion को stabilize करते हैं पर electrophilic नहीं"
+},
+"paras": [
+{
+"en": "The simplest way to avoid self-condensation is to use an anion-stabilizing group that is a poor electrophile. The nitrile group stabilizes an adjacent anion like C=O but is much less easily attacked by nucleophiles (N is less electronegative than O). Nitrile anions are slim, linear and very nucleophilic. Phenylacetonitrile and propyl bromide with NaOH give 2-phenylpentanenitrile; with NaH in DMF, even a quaternary centre can be made (benzyl chloride is reactive enough despite its poorer leaving group). Two equivalents of NaH and excess MeI methylate twice in one pot, and hydrolysis gives a 2-aryl-2-methylpropanoic acid. Malononitrile, with two CN groups (pKa ≈ 11), is deprotonated even by Et₃N in DMSO and is dialkylated quantitatively. If the leaving group is in the same molecule, rings form: 4-chlorobutanenitrile with NaOH gives cyclopropanecarbonitrile, so fast that hydroxide doesn't substitute the chloride first.",
+"hi": "Self-condensation से बचने का सबसे सरल तरीका ऐसा anion-stabilizing group use करना है जो कमज़ोर electrophile हो। Nitrile group, C=O की तरह पास के anion को stabilize करता है पर nucleophiles से कहीं कम आसानी से attack होता है (N, O से कम electronegative है)। Nitrile anions पतले, linear और बहुत nucleophilic हैं। NaOH के साथ phenylacetonitrile और propyl bromide, 2-phenylpentanenitrile देते हैं; DMF में NaH के साथ quaternary centre भी बन सकता है (benzyl chloride अपने कमज़ोर leaving group के बावजूद पर्याप्त reactive है)। NaH के दो equivalents और excess MeI एक ही pot में दो बार methylate करते हैं, और hydrolysis, 2-aryl-2-methylpropanoic acid देता है। Malononitrile, दो CN groups (pKa ≈ 11) के साथ, DMSO में Et₃N से भी deprotonate होता है और quantitatively dialkylate होता है। अगर leaving group उसी molecule में है, तो rings बनती हैं: NaOH के साथ 4-chlorobutanenitrile, cyclopropanecarbonitrile देता है, इतनी तेज़ी से कि hydroxide पहले chloride को substitute नहीं कर पाता।"
+},
+{
+"en": "Which groups activate a neighbouring C–H, and by how much? For a single activating group the approximate order is NO₂ > COR > SO₂R > CO₂R > CN > Ph, and two groups on the same carbon reinforce each other: diethyl malonate (pKa about 13) is some 10¹¹ times more acidic than ethyl acetate (about 24). The electrophile side also has more variety than alkyl halides. Sulfonates (tosylates, mesylates and triflates) are excellent, often easier to obtain pure than the halides, and alcohols themselves can be used under Mitsunobu conditions. Epoxides react at the less substituted carbon. Because the C–C bond forms by SN2, a stereocentre in the electrophile is inverted.",
+"hi": "कौन से groups पड़ोसी C–H को activate करते हैं, और कितना? एक activating group के लिए अनुमानित क्रम NO₂ > COR > SO₂R > CO₂R > CN > Ph है, और एक ही carbon पर दो groups एक-दूसरे को मज़बूत करते हैं: diethyl malonate (pKa लगभग 13), ethyl acetate (लगभग 24) से लगभग 10¹¹ गुना ज़्यादा acidic है। Electrophile की तरफ़ भी alkyl halides से ज़्यादा विविधता है। Sulfonates (tosylates, mesylates और triflates) उत्कृष्ट हैं, अक्सर halides से ज़्यादा आसानी से शुद्ध मिलते हैं, और Mitsunobu परिस्थितियों में alcohols खुद use हो सकते हैं। Epoxides कम substituted carbon पर react करते हैं। क्योंकि C–C bond, SN2 से बनता है, electrophile में stereocentre invert होता है।"
+},
+{
+"en": "Solvent and additives change the rate dramatically. In DMF, DMSO or DME, or with HMPA or a polyamine added, the metal cation is solvated but the enolate is not; the ion pair separates and the 'naked' enolate reacts much faster. Phase-transfer catalysts (tetra-alkylammonium salts) do a similar job when aqueous NaOH is the base, carrying the anion into the organic phase as a loose ion pair.",
+"hi": "Solvent और additives, rate को बहुत बदलते हैं। DMF, DMSO या DME में, या HMPA या polyamine मिलाने पर, metal cation solvate होता है पर enolate नहीं; ion pair अलग होता है और 'naked' enolate बहुत तेज़ react करता है। जब aqueous NaOH base हो, phase-transfer catalysts (tetra-alkylammonium salts) यही काम करते हैं, anion को loose ion pair के रूप में organic phase में ले जाते हुए।"
+}
+],
+"fig": "x02_nitriles",
+"key": {
+"en": "Alkylation = deprotonation + SN2. Good electrophiles: Me, allyl, benzyl, 1° halides; 2° slow; 3° fail (E2). Base: strong (complete, then add RX) or weak (in situ, must not react with RX). Nitrile anions alkylate cleanly (C≡N resists attack), even making quaternary centres and rings.",
+"hi": "Alkylation = deprotonation + SN2। अच्छे electrophiles: Me, allyl, benzyl, 1° halides; 2° धीमे; 3° विफल (E2)। Base: strong (पूरा, फिर RX डालें) या weak (in situ, RX से react न करे)। Nitrile anions साफ़ alkylate होते हैं (C≡N, attack का विरोध करता है), quaternary centres और rings भी बनाते हुए।"
+},
+"figs": [
+"x02_nitriles"
+]
+}
+]
+},
+"ORG-22-02": {
+"examples": [
+{
+"q": {
+"en": "Nitromethane (pKa ≈ 10) can be deprotonated by K₂CO₃, but acetone (pKa ≈ 20) cannot. Explain.",
+"hi": "Nitromethane (pKa ≈ 10) को K₂CO₃ deprotonate कर सकता है, पर acetone (pKa ≈ 20) को नहीं। समझाइए।"
+},
+"steps": [
+{
+"en": "Carbonate's conjugate acid (HCO₃⁻) has pKa ≈ 10.",
+"hi": "Carbonate के conjugate acid (HCO₃⁻) का pKa ≈ 10 है।"
+},
+{
+"en": "A base removes protons from acids with similar or lower pKa.",
+"hi": "Base, समान या कम pKa वाले acids से protons हटाता है।"
+},
+{
+"en": "The nitronate anion is stabilised by the two oxygens of NO₂.",
+"hi": "Nitronate anion, NO₂ के दो oxygens से stable होता है।"
+}
+],
+"a": {
+"en": "Nitroalkanes are ten powers of ten more acidic than ketones: mild bases suffice.",
+"hi": "Nitroalkanes, ketones से दस गुना दस (10¹⁰) ज़्यादा acidic हैं: mild bases काफ़ी हैं।"
+},
+"mols": [
+[
+"C[N+](=O)[O-]",
+"pKa 10"
+],
+[
+"CC(C)=O",
+"pKa 20"
+]
+]
+},
+{
+"q": {
+"en": "1-Bromo-5-nitropentane is stirred with K₂CO₃ in DMF. What forms?",
+"hi": "1-Bromo-5-nitropentane को DMF में K₂CO₃ के साथ हिलाया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "K₂CO₃ deprotonates the CH₂ next to NO₂.",
+"hi": "K₂CO₃, NO₂ के पास वाले CH₂ को deprotonate करता है।"
+},
+{
+"en": "The nitronate carbon attacks the C–Br at the other end of the chain.",
+"hi": "Nitronate carbon, chain के दूसरे सिरे के C–Br पर attack करता है।"
+},
+{
+"en": "A five-membered ring closes.",
+"hi": "पाँच सदस्यों वाली ring बंद होती है।"
+}
+],
+"a": {
+"en": "Nitrocyclopentane.",
+"hi": "Nitrocyclopentane।"
+},
+"mols": [
+[
+"[O-][N+](=O)CCCCCBr",
+"bromo nitro"
+],
+[
+"[O-][N+](=O)C1CCCC1",
+"nitrocyclopentane"
+]
+]
+},
+{
+"q": {
+"en": "The anion of 1-nitropropane (from BuLi) is alkylated with EtI, and the product is reduced with H₂/Ni. Give both products.",
+"hi": "1-Nitropropane का anion (BuLi से) EtI से alkylate होता है, और product को H₂/Ni से reduce किया जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "Alkylation at the carbon bearing NO₂ gives 3-nitropentane.",
+"hi": "NO₂ वाले carbon पर alkylation से 3-nitropentane बनता है।"
+},
+{
+"en": "Hydrogenation reduces NO₂ to NH₂.",
+"hi": "Hydrogenation, NO₂ को NH₂ में reduce करता है।"
+},
+{
+"en": "The carbon skeleton is unchanged.",
+"hi": "Carbon skeleton नहीं बदलता।"
+}
+],
+"a": {
+"en": "3-Nitropentane, then pentan-3-amine.",
+"hi": "3-Nitropentane, फिर pentan-3-amine।"
+},
+"mols": [
+[
+"CCC([N+](=O)[O-])CC",
+"3-nitropentane"
+],
+[
+"CCC(N)CC",
+"pentan-3-amine"
+]
+]
+},
+{
+"q": {
+"en": "Sodium phenoxide is alkylated with benzyl bromide (a) in DMF and (b) in water. How does the site change?",
+"hi": "Sodium phenoxide को benzyl bromide से (a) DMF में और (b) पानी में alkylate किया जाता है। Site कैसे बदलती है?"
+},
+"steps": [
+{
+"en": "Phenoxide is ambident: O and the ortho/para carbons are nucleophilic.",
+"hi": "Phenoxide ambident है: O और ortho/para carbons nucleophilic हैं।"
+},
+{
+"en": "(a) In DMF the oxygen is free and reacts fastest: the ether.",
+"hi": "(a) DMF में oxygen मुक्त है और सबसे तेज़ react करता है: ether।"
+},
+{
+"en": "(b) Water hydrogen-bonds to O, hindering it, so some C-alkylation occurs.",
+"hi": "(b) पानी, O से hydrogen-bond करता है और उसे रोकता है, इसलिए कुछ C-alkylation होता है।"
+}
+],
+"a": {
+"en": "(a) Benzyl phenyl ether (O). (b) Significant ortho-benzylphenol (C).",
+"hi": "(a) Benzyl phenyl ether (O)। (b) काफ़ी ortho-benzylphenol (C)।"
+},
+"mols": [
+[
+"c1ccc(OCc2ccccc2)cc1",
+"O-alkyl"
+],
+[
+"Oc1ccccc1Cc1ccccc1",
+"C-alkyl"
+]
+]
+},
+{
+"q": {
+"en": "A lithium enolate of cyclohexanone is treated with Me₃SiCl. Where does silicon attach, and why?",
+"hi": "Cyclohexanone के lithium enolate को Me₃SiCl से treat किया जाता है। Silicon कहाँ जुड़ता है, और क्यों?"
+},
+"steps": [
+{
+"en": "Silicon is a hard electrophile that forms a very strong bond to oxygen.",
+"hi": "Silicon एक hard electrophile है जो oxygen से बहुत मज़बूत bond बनाता है।"
+},
+{
+"en": "Hard electrophiles react at the oxygen, where the charge is concentrated.",
+"hi": "Hard electrophiles, oxygen पर react करते हैं, जहाँ charge केंद्रित है।"
+},
+{
+"en": "The product is a silyl enol ether.",
+"hi": "Product, silyl enol ether है।"
+}
+],
+"a": {
+"en": "On oxygen: 1-(trimethylsilyloxy)cyclohexene.",
+"hi": "Oxygen पर: 1-(trimethylsilyloxy)cyclohexene।"
+},
+"mols": [
+[
+"C[Si](C)(C)OC1=CCCCC1",
+"silyl enol ether"
+]
+]
+},
+{
+"q": {
+"en": "The potassium enolate of ethyl acetoacetate reacts with methyl tosylate in DMSO. Predict the main product.",
+"hi": "Ethyl acetoacetate का potassium enolate, DMSO में methyl tosylate से react करता है। मुख्य product predict कीजिए।"
+},
+"steps": [
+{
+"en": "K⁺ in DMSO is well solvated, leaving the enolate oxygen exposed.",
+"hi": "DMSO में K⁺ अच्छी तरह solvated है, enolate oxygen खुला रहता है।"
+},
+{
+"en": "Methyl tosylate is a hard electrophile.",
+"hi": "Methyl tosylate एक hard electrophile है।"
+},
+{
+"en": "Hard + free O gives O-methylation.",
+"hi": "Hard + मुक्त O से O-methylation होता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-methoxybut-2-enoate (the O-methyl enol ether).",
+"hi": "Ethyl 3-methoxybut-2-enoate (O-methyl enol ether)।"
+},
+"mols": [
+[
+"CCOC(=O)C=C(C)OC",
+"O-methyl"
+]
+]
+},
+{
+"q": {
+"en": "Why does a lithium counter-ion favour C-alkylation of an enolate?",
+"hi": "Lithium counter-ion, enolate के C-alkylation को क्यों favour करता है?"
+},
+"steps": [
+{
+"en": "Li⁺ is small and binds tightly to the enolate oxygen.",
+"hi": "Li⁺ छोटा है और enolate oxygen से कसकर जुड़ता है।"
+},
+{
+"en": "This covers the oxygen and leaves the carbon end free.",
+"hi": "इससे oxygen ढँक जाता है और carbon सिरा मुक्त रहता है।"
+},
+{
+"en": "Soft alkyl halides then attack through carbon.",
+"hi": "फिर soft alkyl halides, carbon से attack करते हैं।"
+}
+],
+"a": {
+"en": "Tight Li–O association blocks O; carbon reacts.",
+"hi": "कसा हुआ Li–O association, O को रोकता है; carbon react करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Adding 18-crown-6 to a potassium enolate increases O-alkylation. Why?",
+"hi": "Potassium enolate में 18-crown-6 डालने से O-alkylation बढ़ता है। क्यों?"
+},
+"steps": [
+{
+"en": "18-Crown-6 wraps around K⁺.",
+"hi": "18-Crown-6, K⁺ को घेर लेता है।"
+},
+{
+"en": "The enolate becomes a 'naked' anion with its charge mostly on oxygen.",
+"hi": "Enolate एक 'naked' anion बन जाता है, जिसका charge ज़्यादातर oxygen पर है।"
+},
+{
+"en": "An exposed, charged oxygen reacts fast, especially with hard electrophiles.",
+"hi": "खुला, charged oxygen तेज़ी से react करता है, ख़ासकर hard electrophiles से।"
+}
+],
+"a": {
+"en": "Removing the cation from oxygen frees O to react.",
+"hi": "Oxygen से cation हटाने पर O, react करने के लिए मुक्त होता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "You want the O-allyl enol ether of cyclohexanone (for a later Claisen rearrangement). Choose cation, solvent and electrophile.",
+"hi": "आपको cyclohexanone का O-allyl enol ether चाहिए (बाद के Claisen rearrangement के लिए)। Cation, solvent और electrophile चुनिए।"
+},
+"steps": [
+{
+"en": "Use K⁺ (or a crown ether) so O is not bound.",
+"hi": "K⁺ (या crown ether) लीजिए ताकि O बँधा न रहे।"
+},
+{
+"en": "Use a polar aprotic solvent such as DMSO or HMPA.",
+"hi": "DMSO या HMPA जैसा polar aprotic solvent लीजिए।"
+},
+{
+"en": "Use a hard electrophile: allyl tosylate rather than allyl iodide.",
+"hi": "Hard electrophile लीजिए: allyl iodide की जगह allyl tosylate।"
+}
+],
+"a": {
+"en": "K enolate, DMSO, allyl tosylate → 1-(allyloxy)cyclohexene.",
+"hi": "K enolate, DMSO, allyl tosylate → 1-(allyloxy)cyclohexene।"
+},
+"mols": [
+[
+"C=CCOC1=CCCCC1",
+"O-allyl enol ether"
+]
+]
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the approximate pKa of nitromethane (whole number)?",
+"hi": "Nitromethane का लगभग pKa (पूर्ण संख्या) क्या है?"
+},
+"answer": "10",
+"steps": [
+{
+"en": "About 10, similar to phenol.",
+"hi": "लगभग 10, phenol जैसा।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination most favours O-alkylation of an enolate?",
+"hi": "कौन-सा संयोजन enolate के O-alkylation को सबसे ज़्यादा favour करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hard electrophile, polar aprotic solvent, large cation.",
+"hi": "Hard electrophile, polar aprotic solvent, बड़ा cation।"
+}
+],
+"why_not": {
+"en": "A, C, D: soft electrophile, ether solvent, Li⁺ → C.",
+"hi": "A, C, D: soft electrophile, ether solvent, Li⁺ → C।"
+},
+"options": [
+{
+"en": "MeI, THF, Li⁺",
+"hi": "MeI, THF, Li⁺"
+},
+{
+"en": "Me₂SO₄, DMSO, K⁺",
+"hi": "Me₂SO₄, DMSO, K⁺"
+},
+{
+"en": "allyl bromide, THF, Li⁺",
+"hi": "allyl bromide, THF, Li⁺"
+},
+{
+"en": "BnBr, Et₂O, Li⁺",
+"hi": "BnBr, Et₂O, Li⁺"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 1-Nitropropane must be deprotonated with BuLi before BuI is added.\nReason (R): BuLi reacts with alkyl iodides.",
+"hi": "Assertion (A): 1-Nitropropane को BuI डालने से पहले BuLi से deprotonate करना चाहिए।\nReason (R): BuLi, alkyl iodides से react करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Alkyl halides alkylate enolates mainly on carbon.\nReason (R): Oxygen carries most of the negative charge of an enolate.",
+"hi": "Assertion (A): Alkyl halides, enolates को मुख्यतः carbon पर alkylate करते हैं।\nReason (R): Enolate का ज़्यादातर negative charge, oxygen पर है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R explains O-attack by hard electrophiles; C-attack is due to the larger HOMO coefficient on C (soft).",
+"hi": "दोनों सही, पर R, hard electrophiles के O-attack को समझाता है; C-attack, C पर बड़े HOMO coefficient (soft) के कारण है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which conditions most favour O-alkylation of the sodium enolate of ethyl acetoacetate?",
+"hi": "Ethyl acetoacetate के sodium enolate के O-alkylation को कौन सी परिस्थितियाँ सबसे ज़्यादा favour करती हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A free (K⁺/crown) enolate and a hard electrophile react at the more electronegative oxygen.",
+"hi": "Free (K⁺/crown) enolate और hard electrophile, ज़्यादा electronegative oxygen पर react करते हैं।"
+}
+],
+"why_not": {
+"en": "B, A, D: tightly bound cations and soft halides favour C-alkylation.",
+"hi": "B, A, D: कसकर बँधे cations और soft halides, C-alkylation को favour करते हैं।"
+},
+"options": [
+{
+"en": "Na⁺, ethanol, ethyl bromide",
+"hi": "Na⁺, ethanol, ethyl bromide"
+},
+{
+"en": "Li⁺ counter-ion, THF, ethyl iodide",
+"hi": "Li⁺ counter-ion, THF, ethyl iodide"
+},
+{
+"en": "K⁺ counter-ion, 18-crown-6, ethyl tosylate",
+"hi": "K⁺ counter-ion, 18-crown-6, ethyl tosylate"
+},
+{
+"en": "Li⁺, ether, allyl bromide",
+"hi": "Li⁺, ether, allyl bromide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A potassium enolate with allyl tosylate in DMSO gives mainly:",
+"hi": "Potassium enolate, DMSO में allyl tosylate के साथ मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "K⁺, DMSO, hard electrophile: O-alkylation.",
+"hi": "K⁺, DMSO, hard electrophile: O-alkylation।"
+}
+],
+"why_not": {
+"en": "A needs Li⁺ and a soft halide. C and D are not formed.",
+"hi": "A के लिए Li⁺ और soft halide चाहिए। C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "the C-allyl ketone",
+"hi": "the C-allyl ketone"
+},
+{
+"en": "the O-allyl enol ether",
+"hi": "the O-allyl enol ether"
+},
+{
+"en": "allyl alcohol",
+"hi": "allyl alcohol"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Bromo-5-nitropentane with K₂CO₃ in DMF gives:",
+"hi": "1-Bromo-5-nitropentane, DMF में K₂CO₃ के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Intramolecular nitronate alkylation: 5-ring.",
+"hi": "Intramolecular nitronate alkylation: 5-ring।"
+}
+],
+"why_not": {
+"en": "A is elimination. B needs hydroxide substitution. D has one carbon too many in the ring.",
+"hi": "A, elimination है। B के लिए hydroxide substitution चाहिए। D की ring में एक carbon ज़्यादा है।"
+},
+"options": [
+{
+"en": "pent-4-en-1-nitro compound",
+"hi": "pent-4-en-1-nitro compound"
+},
+{
+"en": "5-nitropentan-1-ol",
+"hi": "5-nitropentan-1-ol"
+},
+{
+"en": "nitrocyclopentane",
+"hi": "nitrocyclopentane"
+},
+{
+"en": "nitrocyclohexane",
+"hi": "nitrocyclohexane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Adding 18-crown-6 to a potassium enolate increases O-alkylation.\nReason (R): The crown ether removes K⁺ from the oxygen, leaving a more exposed, charged oxygen.",
+"hi": "Assertion (A): Potassium enolate में 18-crown-6 डालने से O-alkylation बढ़ता है।\nReason (R): Crown ether, K⁺ को oxygen से हटाता है, और ज़्यादा खुला, charged oxygen बचता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The nitro group is so strongly electron-withdrawing that the pKa of nitromethane is 10, about the same as phenol: one NO₂ acidifies an adjacent C–H about as much as two carbonyl groups. Nitronate anions form with weak bases and react with carbon electrophiles at carbon. They are not enolates, but if you replace the N of the nitronate by C you will see the analogy. Few nitroalkanes are commercial, so more complex ones are made by alkylating the anions of nitromethane, nitroethane and 2-nitropropane. 1-Nitropropane with BuLi, then butyl iodide, gives 3-nitroheptane; this must be done in two steps, because BuLi reacts with alkyl halides. Hydroxide can be used in one step under phase-transfer conditions, which keep HO⁻ and the alkyl halide apart: 2-nitropropane and benzyl bromide give a quaternary nitroalkane. For intramolecular reactions, where base and electrophile must coexist, a weak non-nucleophilic base such as K₂CO₃ is used.",
+"hi": "Nitro group इतना strongly electron-withdrawing है कि nitromethane का pKa 10 है, लगभग phenol जितना: एक NO₂, पास के C–H को लगभग दो carbonyl groups जितना acidic बनाता है। Nitronate anions कमज़ोर bases से बनते हैं और carbon electrophiles से carbon पर react करते हैं। ये enolates नहीं हैं, पर nitronate के N को C से बदलें तो समानता दिख जाएगी। बहुत कम nitroalkanes commercial हैं, इसलिए ज़्यादा जटिल वाले nitromethane, nitroethane और 2-nitropropane के anions को alkylate करके बनाए जाते हैं। BuLi, फिर butyl iodide के साथ 1-nitropropane, 3-nitroheptane देता है; यह दो steps में करना पड़ता है, क्योंकि BuLi, alkyl halides से react करता है। Phase-transfer conditions में hydroxide एक step में use हो सकता है, जो HO⁻ और alkyl halide को अलग रखती हैं: 2-nitropropane और benzyl bromide एक quaternary nitroalkane देते हैं। Intramolecular reactions के लिए, जहाँ base और electrophile को साथ रहना पड़ता है, K₂CO₃ जैसा कमज़ोर non-nucleophilic base use होता है।"
+}
+],
+"fig": "x03_nitro",
+"key": null,
+"figs": [
+"x03_nitro"
+]
+},
+{
+"heading": {
+"en": "Carbon or oxygen? Enolates are ambident",
+"hi": "Carbon या oxygen? Enolates ambident हैं"
+},
+"paras": [
+{
+"en": "An enolate has two nucleophilic sites (ORG-17): carbon, with the larger HOMO coefficient (the softer site), and oxygen, which carries more of the charge (the harder site). Alkyl halides are soft electrophiles and react at carbon, which is what we want here. Hard electrophiles such as silyl chlorides, alkyl sulfates and sulfonates (mesylates, tosylates) tend to react at oxygen. Conditions that separate the enolate from its counterion and make the O–metal bond more ionic (polar aprotic solvents such as DMSO or DMF, larger cations Cs⁺ > K⁺ > Na⁺ > Li⁺) also increase O-alkylation; ether solvents (THF, DME) and lithium favour C-alkylation.",
+"hi": "Enolate के दो nucleophilic sites हैं (ORG-17): carbon, बड़े HOMO coefficient के साथ (softer site), और oxygen, जो ज़्यादा charge रखता है (harder site)। Alkyl halides, soft electrophiles हैं और carbon पर react करते हैं, जो यहाँ हमें चाहिए। Silyl chlorides, alkyl sulfates और sulfonates (mesylates, tosylates) जैसे hard electrophiles, oxygen पर react करने की ओर झुकते हैं। वे conditions जो enolate को उसके counterion से अलग करती हैं और O–metal bond को ज़्यादा ionic बनाती हैं (DMSO या DMF जैसे polar aprotic solvents, बड़े cations Cs⁺ > K⁺ > Na⁺ > Li⁺), O-alkylation भी बढ़ाती हैं; ether solvents (THF, DME) और lithium, C-alkylation को favour करते हैं।"
+},
+{
+"en": "Whether a 1,3-dicarbonyl anion reacts at carbon or oxygen depends on the cation and the electrophile. A cation that binds oxygen tightly (Li⁺) and a soft electrophile (an alkyl iodide or bromide) favour C-alkylation; a loosely bound cation (K⁺, or a crown ether) and a hard electrophile (a sulfonate, a sulfate or a chloromethyl ether) favour O-alkylation. Even so, compounds with a lot of enol, such as cyclohexane-1,3-dione, can give mostly the O-alkyl enol ether. Nitroalkanes show the reverse problem: their monoanions often O-alkylate, but their dianions, formed with two equivalents of BuLi, alkylate cleanly on carbon.",
+"hi": "1,3-dicarbonyl anion, carbon पर react करेगा या oxygen पर, यह cation और electrophile पर निर्भर है। Oxygen को कसकर बाँधने वाला cation (Li⁺) और soft electrophile (alkyl iodide या bromide), C-alkylation को favour करते हैं; ढीला बँधा cation (K⁺, या crown ether) और hard electrophile (sulfonate, sulfate या chloromethyl ether), O-alkylation को। फिर भी, cyclohexane-1,3-dione जैसे बहुत enol वाले compounds, ज़्यादातर O-alkyl enol ether दे सकते हैं। Nitroalkanes उल्टी समस्या दिखाते हैं: उनके monoanions अक्सर O-alkylate होते हैं, पर दो equivalents BuLi से बने dianions, साफ़ तौर पर carbon पर alkylate होते हैं।"
+}
+],
+"fig": null,
+"key": {
+"en": "Nitroalkanes: pKa ≈ 10 (one NO₂ ≈ two C=O); nitronates alkylate at C with weak bases (K₂CO₃, phase-transfer NaOH) or after BuLi. Enolates: soft R–X at C (THF, Li); hard electrophiles, DMSO and K⁺/Cs⁺ favour O.",
+"hi": "Nitroalkanes: pKa ≈ 10 (एक NO₂ ≈ दो C=O); nitronates, कमज़ोर bases (K₂CO₃, phase-transfer NaOH) से या BuLi के बाद C पर alkylate होते हैं। Enolates: soft R–X, C पर (THF, Li); hard electrophiles, DMSO और K⁺/Cs⁺, O को favour करते हैं।"
+}
+}
+]
+},
+"ORG-22-03": {
+"examples": [
+{
+"q": {
+"en": "How is LDA made, and why is it a good base but a poor nucleophile?",
+"hi": "LDA कैसे बनता है, और यह अच्छा base पर खराब nucleophile क्यों है?"
+},
+"steps": [
+{
+"en": "BuLi deprotonates diisopropylamine in THF at −78 °C: i-Pr₂NLi + butane.",
+"hi": "BuLi, −78 °C पर THF में diisopropylamine को deprotonate करता है: i-Pr₂NLi + butane।"
+},
+{
+"en": "The N–Li is very basic (pKaH 36).",
+"hi": "N–Li बहुत basic है (pKaH 36)।"
+},
+{
+"en": "The two isopropyl groups block N from attacking carbon atoms such as C=O.",
+"hi": "दो isopropyl groups, N को C=O जैसे carbon atoms पर attack करने से रोकते हैं।"
+}
+],
+"a": {
+"en": "Strong but hindered: it removes protons without adding to carbonyls.",
+"hi": "मज़बूत पर hindered: carbonyls से जुड़े बिना protons हटाता है।"
+},
+"mols": [
+[
+"CC(C)NC(C)C",
+"diisopropylamine"
+]
+]
+},
+{
+"q": {
+"en": "Estimate the equilibrium constant for deprotonating a ketone (pKa 20) with LDA (pKaH 36).",
+"hi": "LDA (pKaH 36) से ketone (pKa 20) के deprotonation का equilibrium constant अनुमानित कीजिए।"
+},
+"steps": [
+{
+"en": "K = 10^(pKa of product acid − pKa of starting acid).",
+"hi": "K = 10^(product acid का pKa − शुरुआती acid का pKa)।"
+},
+{
+"en": "36 − 20 = 16.",
+"hi": "36 − 20 = 16।"
+},
+{
+"en": "K ≈ 10¹⁶: essentially complete.",
+"hi": "K ≈ 10¹⁶: लगभग पूरा।"
+}
+],
+"a": {
+"en": "K ≈ 10¹⁶: the ketone is converted completely into its enolate.",
+"hi": "K ≈ 10¹⁶: ketone पूरी तरह enolate में बदल जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is enolate formation with LDA done at −78 °C and the electrophile added afterwards?",
+"hi": "LDA से enolate बनाना −78 °C पर क्यों होता है और electrophile बाद में क्यों डालते हैं?"
+},
+"steps": [
+{
+"en": "At low temperature, proton exchange between enolate and ketone is slow, so the enolate does not equilibrate.",
+"hi": "कम temperature पर enolate और ketone के बीच proton exchange धीमा है, इसलिए enolate equilibrate नहीं होता।"
+},
+{
+"en": "Complete enolization first means no free ketone is left for aldol reaction.",
+"hi": "पहले पूरा enolization होने से aldol के लिए कोई मुक्त ketone नहीं बचता।"
+},
+{
+"en": "The electrophile then meets only enolate.",
+"hi": "फिर electrophile सिर्फ़ enolate से मिलता है।"
+}
+],
+"a": {
+"en": "Low temperature and full conversion before alkylation prevent aldol and scrambling.",
+"hi": "कम temperature और alkylation से पहले पूरा conversion, aldol और गड़बड़ी को रोकते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "tert-Butyl acetate is treated with LDA, then benzyl bromide. Give the product and say why the t-Bu ester is used.",
+"hi": "tert-Butyl acetate को LDA, फिर benzyl bromide से treat किया जाता है। Product बताइए और t-Bu ester क्यों इस्तेमाल हुआ।"
+},
+"steps": [
+{
+"en": "LDA forms the ester enolate.",
+"hi": "LDA, ester enolate बनाता है।"
+},
+{
+"en": "A small ester would be attacked by its own enolate (Claisen condensation); the bulky t-Bu group prevents this.",
+"hi": "छोटे ester पर उसका अपना enolate attack करता (Claisen condensation); bulky t-Bu group इसे रोकता है।"
+},
+{
+"en": "The enolate is benzylated by SN2.",
+"hi": "Enolate, SN2 से benzylate होता है।"
+}
+],
+"a": {
+"en": "tert-Butyl 3-phenylpropanoate.",
+"hi": "tert-Butyl 3-phenylpropanoate।"
+},
+"mols": [
+[
+"CC(=O)OC(C)(C)C",
+"t-Bu acetate"
+],
+[
+"CC(C)(C)OC(=O)CCc1ccccc1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Propanoic acid is treated with two equivalents of LDA and then MeI. What forms?",
+"hi": "Propanoic acid को LDA के दो equivalents और फिर MeI से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The first LDA removes the O–H proton: a carboxylate.",
+"hi": "पहला LDA, O–H proton हटाता है: carboxylate।"
+},
+{
+"en": "The second removes an α-H: a dianion.",
+"hi": "दूसरा, α-H हटाता है: dianion।"
+},
+{
+"en": "The last-formed (carbon) anion is the more reactive and is methylated.",
+"hi": "आखिर में बना (carbon) anion ज़्यादा reactive है और methylate होता है।"
+}
+],
+"a": {
+"en": "2-Methylpropanoic acid after acidic work-up.",
+"hi": "Acidic work-up के बाद 2-methylpropanoic acid।"
+},
+"mols": [
+[
+"CCC(=O)O",
+"propanoic acid"
+],
+[
+"CC(C)C(=O)O",
+"2-methylpropanoic acid"
+]
+]
+},
+{
+"q": {
+"en": "Why is the ester often added slowly to LDA (inverse addition) rather than LDA to the ester?",
+"hi": "अक्सर ester को धीरे-धीरे LDA में क्यों डालते हैं (inverse addition), LDA को ester में क्यों नहीं?"
+},
+"steps": [
+{
+"en": "If LDA is added to the ester, some ester remains while enolate forms.",
+"hi": "LDA को ester में डालने पर enolate बनते समय कुछ ester बचा रहता है।"
+},
+{
+"en": "The enolate attacks that unreacted ester (Claisen condensation).",
+"hi": "Enolate, उस बचे ester पर attack करता है (Claisen condensation)।"
+},
+{
+"en": "Adding ester to excess LDA converts each drop to enolate at once.",
+"hi": "ज़्यादा LDA में ester डालने से हर बूंद तुरंत enolate बनती है।"
+}
+],
+"a": {
+"en": "Inverse addition keeps ester and enolate apart, preventing self-condensation.",
+"hi": "Inverse addition, ester और enolate को अलग रखता है, self-condensation रोकता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does methylation of a ketone lithium enolate often give some dimethylated product?",
+"hi": "Ketone lithium enolate का methylation अक्सर कुछ dimethylated product क्यों देता है?"
+},
+"steps": [
+{
+"en": "The monomethyl ketone forms while enolate is still present.",
+"hi": "Monomethyl ketone तब बनता है जब enolate अभी मौजूद है।"
+},
+{
+"en": "Enolate removes a proton from the product, giving the product's enolate.",
+"hi": "Enolate, product से proton हटाता है, product का enolate बनता है।"
+},
+{
+"en": "That enolate is methylated again.",
+"hi": "वह enolate फिर methylate होता है।"
+}
+],
+"a": {
+"en": "Proton exchange between enolate and product leads to polyalkylation.",
+"hi": "Enolate और product के बीच proton exchange से polyalkylation होता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Suggest two practical ways to reduce polyalkylation.",
+"hi": "Polyalkylation कम करने के दो व्यावहारिक तरीके बताइए।"
+},
+"steps": [
+{
+"en": "Add a large excess of a reactive electrophile quickly, so the enolate is trapped before proton exchange.",
+"hi": "ज़्यादा reactive electrophile जल्दी और ज़्यादा मात्रा में डालिए, ताकि proton exchange से पहले enolate पकड़ा जाए।"
+},
+{
+"en": "Use a less basic enolate (zinc or manganese) that exchanges protons slowly.",
+"hi": "कम basic enolate (zinc या manganese) लीजिए जो धीरे proton exchange करता है।"
+},
+{
+"en": "Or add a removable activating group (CO₂Et) so only one site is acidic.",
+"hi": "या हटाया जा सकने वाला activating group (CO₂Et) लगाइए ताकि सिर्फ़ एक site acidic हो।"
+}
+],
+"a": {
+"en": "Fast trapping, less basic enolates, or an activating group.",
+"hi": "तेज़ trapping, कम basic enolates, या activating group।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Make pure 2-methylcyclohexanone using ethyl 2-oxocyclohexane-1-carboxylate.",
+"hi": "Ethyl 2-oxocyclohexane-1-carboxylate से शुद्ध 2-methylcyclohexanone बनाइए।"
+},
+"steps": [
+{
+"en": "NaOEt removes the very acidic H between the two C=O groups.",
+"hi": "NaOEt, दो C=O groups के बीच का बहुत acidic H हटाता है।"
+},
+{
+"en": "MeI methylates that carbon once; it now has no acidic H.",
+"hi": "MeI उस carbon को एक बार methylate करता है; अब उस पर कोई acidic H नहीं।"
+},
+{
+"en": "Hydrolysis and decarboxylation (or Krapcho) remove the CO₂Et.",
+"hi": "Hydrolysis और decarboxylation (या Krapcho), CO₂Et हटाते हैं।"
+}
+],
+"a": {
+"en": "2-Methylcyclohexanone, free of dimethylated by-products.",
+"hi": "2-Methylcyclohexanone, dimethylated by-products के बिना।"
+},
+"mols": [
+[
+"CCOC(=O)C1CCCCC1=O",
+"β-keto ester"
+],
+[
+"CCOC(=O)C1(C)CCCCC1=O",
+"methylated"
+],
+[
+"CC1CCCCC1=O",
+"2-methylcyclohexanone"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "LDA is preferred for making ketone enolates because it is:",
+"hi": "Ketone enolates बनाने के लिए LDA पसंद किया जाता है क्योंकि यह है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Strong (pKaH ≈ 36) and too hindered to add to C=O.",
+"hi": "Strong (pKaH ≈ 36) और C=O में जुड़ने के लिए बहुत hindered।"
+}
+],
+"why_not": {
+"en": "A, B are the opposite. D irrelevant.",
+"hi": "A, B उल्टे हैं। D अप्रासंगिक।"
+},
+"options": [
+{
+"en": "a weak, nucleophilic base",
+"hi": "a weak, nucleophilic base"
+},
+{
+"en": "a good nucleophile for C=O",
+"hi": "a good nucleophile for C=O"
+},
+{
+"en": "a strong, hindered, non-nucleophilic base",
+"hi": "a strong, hindered, non-nucleophilic base"
+},
+{
+"en": "soluble in water",
+"hi": "soluble in water"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phenylacetic acid is to be α-methylated via its enolate. How many equivalents of LDA are needed?",
+"hi": "Phenylacetic acid को उसके enolate से α-methylate करना है। LDA के कितने equivalents चाहिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two: one for CO₂H, one for the α-C–H (dianion).",
+"hi": "दो: एक CO₂H के लिए, एक α-C–H के लिए (dianion)।"
+}
+],
+"why_not": {
+"en": "A only makes the carboxylate. C, D wrong.",
+"hi": "A सिर्फ carboxylate बनाता है। C, D गलत।"
+},
+"options": [
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "a catalytic amount",
+"hi": "a catalytic amount"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lithium enolates of aldehydes are rarely used for alkylation.\nReason (R): Aldehydes react with their forming enolates (aldol) faster than LDA can deprotonate them completely.",
+"hi": "Assertion (A): Aldehydes के lithium enolates alkylation के लिए शायद ही use होते हैं।\nReason (R): Aldehydes अपने बनते enolates से (aldol) उससे तेज़ react करते हैं जितनी तेज़ी से LDA उन्हें पूरी तरह deprotonate कर सके।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Boc-glycine with 3 equiv LDA and then benzyl bromide is alkylated at:",
+"hi": "3 equiv LDA और फिर benzyl bromide के साथ Boc-glycine कहाँ alkylate होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The α-carbon: the last-formed, least stabilized anion.",
+"hi": "α-carbon: आखिर में बना, सबसे कम stabilized anion।"
+}
+],
+"why_not": {
+"en": "A, B are more stabilized anions; C has no anion.",
+"hi": "A, B ज़्यादा stabilized anions हैं; C पर कोई anion नहीं।"
+},
+"options": [
+{
+"en": "the carboxylate oxygen",
+"hi": "the carboxylate oxygen"
+},
+{
+"en": "the carbamate nitrogen",
+"hi": "the carbamate nitrogen"
+},
+{
+"en": "the t-butyl group",
+"hi": "the t-butyl group"
+},
+{
+"en": "the α-carbon",
+"hi": "the α-carbon"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Direct methylation of a ketone lithium enolate often gives dimethylated by-products.\nReason (R): The enolate of the monomethylated ketone is less aggregated and more reactive than the original enolate.",
+"hi": "Assertion (A): Ketone lithium enolate का सीधा methylation अक्सर dimethylated by-products देता है।\nReason (R): Monomethylated ketone का enolate, मूल enolate से कम aggregated और ज़्यादा reactive है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Proton exchange forms the product enolate, which competes effectively for MeI.",
+"hi": "Proton exchange, product enolate बनाता है, जो MeI के लिए प्रभावी रूप से प्रतिस्पर्धा करता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Propanoic acid with 2 equiv LDA, then MeI, then H₃O⁺, gives:",
+"hi": "Propanoic acid, 2 equiv LDA, फिर MeI, फिर H₃O⁺ के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Dianion; the carbanion is methylated.",
+"hi": "Dianion; carbanion methylate होता है।"
+}
+],
+"why_not": {
+"en": "A is O-methylation. B adds at C3. C is unrelated.",
+"hi": "A, O-methylation है। B, C3 पर जुड़ता है। C असंबंधित है।"
+},
+"options": [
+{
+"en": "methyl propanoate",
+"hi": "methyl propanoate"
+},
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "propan-2-one",
+"hi": "propan-2-one"
+},
+{
+"en": "2-methylpropanoic acid",
+"hi": "2-methylpropanoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "tert-Butyl esters are often used for ester enolate alkylation because:",
+"hi": "Ester enolate alkylation के लिए अक्सर tert-butyl esters इसलिए इस्तेमाल होते हैं क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Bulk prevents Claisen self-condensation.",
+"hi": "Bulk, Claisen self-condensation रोकता है।"
+}
+],
+"why_not": {
+"en": "B: acidity is similar. C is false. D is what the bulk prevents.",
+"hi": "B: acidity लगभग समान है। C गलत है। D को bulk रोकता है।"
+},
+"options": [
+{
+"en": "the bulky group hinders Claisen self-condensation",
+"hi": "the bulky group hinders Claisen self-condensation"
+},
+{
+"en": "they are more acidic",
+"hi": "they are more acidic"
+},
+{
+"en": "they cannot form enolates",
+"hi": "they cannot form enolates"
+},
+{
+"en": "they react with LDA to give amides",
+"hi": "they react with LDA to give amides"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "LDA (pKaH 36) deprotonates a ketone (pKa 20). What is log₁₀K for this equilibrium?",
+"hi": "LDA (pKaH 36), एक ketone (pKa 20) को deprotonate करता है। इस equilibrium का log₁₀K क्या है?"
+},
+"answer": "16",
+"steps": [
+{
+"en": "36 − 20 = 16.",
+"hi": "36 − 20 = 16।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Self-condensation needs unenolized carbonyl compound. If all of it is converted into the enolate before the electrophile is added, the problem disappears, provided the enolate is stable. Lithium enolates are stable at low temperature, and the best base for making them is LDA (lithium diisopropylamide, from i-Pr₂NH and BuLi; pKaH ≈ 36). LDA is strong enough to deprotonate virtually all ketones and esters (pKa 20–25) rapidly, completely and irreversibly at −78 °C, and too hindered to add to C=O. Deprotonation goes through a six-membered cyclic transition state: lithium coordinates to the carbonyl oxygen while the nitrogen removes the α-proton.",
+"hi": "Self-condensation के लिए unenolized carbonyl compound चाहिए। अगर electrophile डालने से पहले सारा enolate में बदल दिया जाए, तो समस्या गायब हो जाती है, बशर्ते enolate stable हो। Lithium enolates कम temperature पर stable हैं, और उन्हें बनाने का सबसे अच्छा base LDA है (lithium diisopropylamide, i-Pr₂NH और BuLi से; pKaH ≈ 36)। LDA, −78 °C पर लगभग सभी ketones और esters (pKa 20–25) को तेज़ी से, पूरी तरह और irreversibly deprotonate करने लायक strong है, और C=O में जुड़ने के लिए बहुत hindered है। Deprotonation, six-membered cyclic transition state से होता है: lithium, carbonyl oxygen से coordinate करता है जबकि nitrogen, α-proton हटाता है।"
+},
+{
+"en": "The usual procedure: make the enolate with LDA in THF at −78 °C (low temperature slows any self-condensation while the enolate forms), add the alkyl halide still at −78 °C, then let the mixture warm to room temperature for the slower alkylation. Lithium enolates of ketones, esters and lactones all alkylate well. Esters can undergo Claisen self-condensation (ORG-23) during enolate formation; this is suppressed by adding the ester to the LDA (so excess ester is never present) and by using bulky t-butyl esters, which are later removed with mild acid (ORG-20). Carboxylic acids need two equivalents of LDA: the first makes the carboxylate, which is too unreactive to be attacked, and the second makes the enolate (a dianion). Boc-glycine loses three protons with three equivalents of LDA, but is alkylated only at carbon, the site of the last, least stabilized anion.",
+"hi": "सामान्य प्रक्रिया: −78 °C पर THF में LDA से enolate बनाइए (कम temperature, enolate बनने के दौरान किसी भी self-condensation को धीमा करता है), alkyl halide भी −78 °C पर डालिए, फिर धीमे alkylation के लिए mixture को room temperature तक गरम होने दीजिए। Ketones, esters और lactones के lithium enolates सभी अच्छे से alkylate होते हैं। Enolate बनने के दौरान esters, Claisen self-condensation (ORG-23) कर सकते हैं; इसे ester को LDA में डालकर (ताकि excess ester कभी न हो) और भारी t-butyl esters use करके दबाया जाता है, जो बाद में हल्के acid से हटाए जाते हैं (ORG-20)। Carboxylic acids को LDA के दो equivalents चाहिए: पहला carboxylate बनाता है, जो attack होने के लिए बहुत unreactive है, और दूसरा enolate (एक dianion)। Boc-glycine, LDA के तीन equivalents से तीन protons खोता है, पर सिर्फ carbon पर alkylate होता है, आखिरी, सबसे कम stabilized anion की जगह।"
+},
+{
+"en": "Sodium and potassium enolates, made with NaH, KH, NaNH₂ or KHMDS, are more reactive (the larger cation is further from oxygen) but less stable, so they are usually made in the presence of the electrophile. With excess KH and MeI, cyclohexanone is methylated four times to give 2,2,6,6-tetramethylcyclohexanone.",
+"hi": "NaH, KH, NaNH₂ या KHMDS से बने sodium और potassium enolates ज़्यादा reactive हैं (बड़ा cation, oxygen से दूर है) पर कम stable, इसलिए आम तौर पर electrophile की मौजूदगी में बनाए जाते हैं। Excess KH और MeI के साथ cyclohexanone चार बार methylate होकर 2,2,6,6-tetramethylcyclohexanone देता है।"
+},
+{
+"en": "Besides LDA, chemists use LTMP (lithium 2,2,6,6-tetramethylpiperidide, more hindered) and the hexamethyldisilazide bases LiHMDS, NaHMDS and KHMDS (pKaH about 26, weaker but very selective). All are soluble in THF, so the ketone is converted completely into the enolate before the electrophile is added; this is why insoluble NaNH₂ or NaH, which leave ketone and enolate together during the slow deprotonation, often give aldol by-products. A remaining problem is polyalkylation: the enolate of the monoalkylated ketone is less aggregated and therefore more reactive than the starting enolate. Adding the enolate to an excess of electrophile, or using manganese(II) or zinc enolates, gives cleaner monoalkylation.",
+"hi": "LDA के अलावा, chemists, LTMP (lithium 2,2,6,6-tetramethylpiperidide, ज़्यादा hindered) और hexamethyldisilazide bases LiHMDS, NaHMDS और KHMDS (pKaH लगभग 26, कमज़ोर पर बहुत selective) use करते हैं। सभी THF में घुलते हैं, इसलिए electrophile डालने से पहले ketone पूरी तरह enolate में बदल जाता है; इसीलिए अघुलनशील NaNH₂ या NaH, जो धीमे deprotonation के दौरान ketone और enolate को साथ छोड़ते हैं, अक्सर aldol by-products देते हैं। बची समस्या polyalkylation है: monoalkylated ketone का enolate कम aggregated है और इसलिए शुरुआती enolate से ज़्यादा reactive है। Enolate को excess electrophile में डालना, या manganese(II) या zinc enolates use करना, साफ़ monoalkylation देता है।"
+},
+{
+"en": "A nearby donor atom can also choose which proton LDA removes. In a diester where one ester carries an ether chain (for example a MEM ester), lithium chelates to the ether oxygen and the enolate forms next to that ester, so alkylation occurs there even though the two α-positions look similar.",
+"hi": "पास का donor atom भी चुन सकता है कि LDA कौन सा proton हटाए। ऐसे diester में जहाँ एक ester पर ether chain है (जैसे MEM ester), lithium, ether oxygen से chelate करता है और enolate उसी ester के पास बनता है, इसलिए alkylation वहीं होता है भले ही दोनों α-positions एक जैसे दिखें।"
+}
+],
+"fig": "y01_lda_mech",
+"key": {
+"en": "LDA (THF, −78 °C): complete, irreversible enolization via a cyclic TS; then add RX. Esters: add ester to LDA, or use t-Bu esters. Acids: 2 LDA (dianion). Polyanions alkylate at the last-formed anion. K/Na enolates: more reactive, made in situ. Not for aldehydes.",
+"hi": "LDA (THF, −78 °C): cyclic TS से पूरा, irreversible enolization; फिर RX डालें। Esters: ester को LDA में डालें, या t-Bu esters use करें। Acids: 2 LDA (dianion)। Polyanions, आखिर में बने anion पर alkylate होते हैं। K/Na enolates: ज़्यादा reactive, in situ बनते हैं। Aldehydes के लिए नहीं।"
+},
+"figs": [
+"y01_lda_mech",
+"x04_lithium_enolates"
+]
+}
+]
+},
+"ORG-22-04": {
+"examples": [
+{
+"q": {
+"en": "How is the pyrrolidine enamine of cyclopentanone made?",
+"hi": "Cyclopentanone का pyrrolidine enamine कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Pyrrolidine adds to C=O; loss of water gives an iminium ion.",
+"hi": "Pyrrolidine, C=O से जुड़ता है; पानी निकलने से iminium ion बनता है।"
+},
+{
+"en": "Loss of an α-H from the iminium gives the enamine.",
+"hi": "Iminium से α-H निकलने पर enamine बनता है।"
+},
+{
+"en": "Water is removed (Dean–Stark, TsOH catalyst) to drive the equilibrium.",
+"hi": "Equilibrium आगे बढ़ाने के लिए पानी हटाया जाता है (Dean–Stark, TsOH catalyst)।"
+}
+],
+"a": {
+"en": "1-(Cyclopent-1-en-1-yl)pyrrolidine.",
+"hi": "1-(Cyclopent-1-en-1-yl)pyrrolidine।"
+},
+"mols": [
+[
+"O=C1CCCC1",
+"ketone"
+],
+[
+"C1=C(N2CCCC2)CCC1",
+"enamine"
+]
+]
+},
+{
+"q": {
+"en": "The pyrrolidine enamine of cyclopentanone reacts with benzyl bromide, then aqueous acid. What forms?",
+"hi": "Cyclopentanone का pyrrolidine enamine, benzyl bromide और फिर aqueous acid से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The enamine β-carbon attacks BnBr (SN2): an iminium salt.",
+"hi": "Enamine का β-carbon, BnBr पर attack करता है (SN2): iminium salt।"
+},
+{
+"en": "Water adds to the iminium and pyrrolidine leaves.",
+"hi": "Iminium में पानी जुड़ता है और pyrrolidine निकलता है।"
+},
+{
+"en": "The ketone is regenerated with a new α-substituent.",
+"hi": "Ketone, नए α-substituent के साथ फिर बनता है।"
+}
+],
+"a": {
+"en": "2-Benzylcyclopentan-1-one.",
+"hi": "2-Benzylcyclopentan-1-one।"
+},
+"mols": [
+[
+"O=C1CCCC1Cc1ccccc1",
+"2-benzyl"
+]
+]
+},
+{
+"q": {
+"en": "Why can enamines be alkylated without a strong base?",
+"hi": "Enamines बिना strong base के alkylate क्यों हो सकते हैं?"
+},
+"steps": [
+{
+"en": "The N lone pair pushes electron density onto the β-carbon.",
+"hi": "N का lone pair, β-carbon पर electron density धकेलता है।"
+},
+{
+"en": "This makes the neutral enamine nucleophilic, like an enolate.",
+"hi": "इससे neutral enamine, enolate की तरह nucleophilic बन जाता है।"
+},
+{
+"en": "It is formed with only an acid catalyst.",
+"hi": "यह सिर्फ़ acid catalyst से बनता है।"
+}
+],
+"a": {
+"en": "Enamines are neutral enolate equivalents.",
+"hi": "Enamines, neutral enolate equivalents हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The pyrrolidine enamine of cyclohexanone is treated with acetyl chloride, then aqueous acid. Give the product.",
+"hi": "Cyclohexanone के pyrrolidine enamine को acetyl chloride, फिर aqueous acid से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The enamine carbon attacks the reactive acyl chloride.",
+"hi": "Enamine carbon, reactive acyl chloride पर attack करता है।"
+},
+{
+"en": "An acylated iminium salt forms.",
+"hi": "Acylated iminium salt बनता है।"
+},
+{
+"en": "Hydrolysis gives the 1,3-diketone.",
+"hi": "Hydrolysis से 1,3-diketone मिलता है।"
+}
+],
+"a": {
+"en": "2-Acetylcyclohexan-1-one (C-acylation).",
+"hi": "2-Acetylcyclohexan-1-one (C-acylation)।"
+},
+"mols": [
+[
+"CC(=O)C1CCCCC1=O",
+"2-acetylcyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Why does 2-methylcyclohexanone form mainly the less substituted pyrrolidine enamine?",
+"hi": "2-Methylcyclohexanone मुख्यतः कम substituted pyrrolidine enamine क्यों बनाता है?"
+},
+"steps": [
+{
+"en": "The enamine N–C=C unit must be planar for overlap.",
+"hi": "Overlap के लिए enamine की N–C=C unit planar होनी चाहिए।"
+},
+{
+"en": "In the more substituted enamine the CH₃ clashes with the pyrrolidine ring (A¹,³ strain).",
+"hi": "ज़्यादा substituted enamine में CH₃, pyrrolidine ring से टकराता है (A¹,³ strain)।"
+},
+{
+"en": "The less substituted isomer avoids this clash.",
+"hi": "कम substituted isomer इस टकराव से बचता है।"
+}
+],
+"a": {
+"en": "Steric strain makes the less substituted enamine favoured.",
+"hi": "Steric strain, कम substituted enamine को favoured बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The morpholine enamine of 2-methylpropanal is treated with allyl bromide, then aqueous acid. What forms?",
+"hi": "2-Methylpropanal के morpholine enamine को allyl bromide, फिर aqueous acid से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Aldehyde enolates self-condense; the enamine does not.",
+"hi": "Aldehyde enolates, self-condense होते हैं; enamine नहीं।"
+},
+{
+"en": "The enamine carbon (the one bearing two CH₃) attacks allyl bromide.",
+"hi": "Enamine carbon (जिस पर दो CH₃ हैं), allyl bromide पर attack करता है।"
+},
+{
+"en": "Hydrolysis gives the aldehyde with a quaternary α-carbon.",
+"hi": "Hydrolysis से quaternary α-carbon वाला aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "2,2-Dimethylpent-4-enal.",
+"hi": "2,2-Dimethylpent-4-enal।"
+},
+"mols": [
+[
+"CC(C)C=O",
+"aldehyde"
+],
+[
+"C=CCC(C)(C)C=O",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "The cyclohexylimine of cyclohexanone is treated with LDA, then MeI, then aqueous acid. What forms?",
+"hi": "Cyclohexanone के cyclohexylimine को LDA, फिर MeI, फिर aqueous acid से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "LDA removes an α-H, giving a lithiated aza-enolate (metalloenamine).",
+"hi": "LDA, एक α-H हटाता है, lithiated aza-enolate (metalloenamine) बनता है।"
+},
+{
+"en": "The anion is C-alkylated even by MeI.",
+"hi": "Anion, MeI से भी C-alkylate होता है।"
+},
+{
+"en": "Mild acid hydrolyses the imine.",
+"hi": "Mild acid, imine को hydrolyse करता है।"
+}
+],
+"a": {
+"en": "2-Methylcyclohexanone, cleanly monomethylated.",
+"hi": "2-Methylcyclohexanone, साफ़ monomethylated।"
+},
+"mols": [
+[
+"C1CCC(CC1)N=C1CCCCC1",
+"imine"
+],
+[
+"CC1CCCCC1=O",
+"2-methylcyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Why do metalloenamines react with simple alkyl halides, while enamines often do not?",
+"hi": "Metalloenamines, simple alkyl halides से react करते हैं, जबकि enamines अक्सर नहीं, क्यों?"
+},
+"steps": [
+{
+"en": "An enamine is neutral and only moderately nucleophilic.",
+"hi": "Enamine neutral है और केवल मध्यम nucleophilic है।"
+},
+{
+"en": "A metalloenamine carries a negative charge, so it is much more nucleophilic.",
+"hi": "Metalloenamine पर negative charge है, इसलिए यह बहुत ज़्यादा nucleophilic है।"
+},
+{
+"en": "Its N bears a metal, so N-alkylation is less of a problem.",
+"hi": "इसके N पर metal है, इसलिए N-alkylation कम समस्या है।"
+}
+],
+"a": {
+"en": "The anionic aza-enolate is a stronger, C-selective nucleophile.",
+"hi": "Anionic aza-enolate, ज़्यादा strong, C-selective nucleophile है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the imine hydrolysed under mild conditions at the end?",
+"hi": "अंत में imine को mild conditions में क्यों hydrolyse किया जाता है?"
+},
+"steps": [
+{
+"en": "Imines hydrolyse readily in dilute aqueous acid.",
+"hi": "Imines, dilute aqueous acid में आसानी से hydrolyse होते हैं।"
+},
+{
+"en": "Strong acid or base could epimerise or condense the new ketone.",
+"hi": "Strong acid या base, नए ketone को epimerise या condense कर सकता है।"
+},
+{
+"en": "Mild conditions keep the product as formed.",
+"hi": "Mild conditions, product को जैसा बना वैसा रखती हैं।"
+}
+],
+"a": {
+"en": "Dilute acid releases the ketone without side reactions.",
+"hi": "Dilute acid, बिना side reactions के ketone मुक्त करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The pyrrolidine enamine of cyclohexanone + allyl bromide, then H₃O⁺, gives:",
+"hi": "Cyclohexanone का pyrrolidine enamine + allyl bromide, फिर H₃O⁺, देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C-alkylation then hydrolysis: 2-allylcyclohexanone.",
+"hi": "C-alkylation फिर hydrolysis: 2-allylcyclohexanone।"
+}
+],
+"why_not": {
+"en": "B: minor with reactive allyl halides. C, A: wrong site.",
+"hi": "B: reactive allyl halides के साथ गौण। C, A: गलत जगह।"
+},
+"options": [
+{
+"en": "allyl cyclohexyl ether",
+"hi": "allyl cyclohexyl ether"
+},
+{
+"en": "N-allylpyrrolidine + cyclohexanone",
+"hi": "N-allylpyrrolidine + cyclohexanone"
+},
+{
+"en": "3-allylcyclohexanone",
+"hi": "3-allylcyclohexanone"
+},
+{
+"en": "2-allylcyclohexanone",
+"hi": "2-allylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Enamines are particularly useful with α-bromo esters because:",
+"hi": "α-Bromo esters के साथ enamines खास तौर पर उपयोगी हैं क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "They are weak bases, so they do not deprotonate the acidic α-H of the bromoester.",
+"hi": "वे कमज़ोर bases हैं, इसलिए bromoester के acidic α-H को deprotonate नहीं करते।"
+}
+],
+"why_not": {
+"en": "A false. B undesirable. D false.",
+"hi": "A गलत। B अवांछित। D गलत।"
+},
+"options": [
+{
+"en": "they are stronger bases than enolates",
+"hi": "they are stronger bases than enolates"
+},
+{
+"en": "they react at nitrogen",
+"hi": "they react at nitrogen"
+},
+{
+"en": "they are nucleophilic but only weakly basic",
+"hi": "they are nucleophilic but only weakly basic"
+},
+{
+"en": "bromoesters are SN1-reactive",
+"hi": "bromoesters are SN1-reactive"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Enamines give poor yields with methyl iodide.\nReason (R): MeI alkylates the enamine nitrogen significantly, giving a salt that hydrolyses back to the ketone.",
+"hi": "Assertion (A): Enamines, methyl iodide के साथ कम yields देते हैं।\nReason (R): MeI, enamine nitrogen को काफ़ी alkylate करता है, ऐसा salt देते हुए जो वापस ketone में hydrolyse होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 2-Methylcyclohexanone forms mainly the more substituted pyrrolidine enamine.\nReason (R): Enamine formation is reversible.",
+"hi": "Assertion (A): 2-Methylcyclohexanone मुख्यतः ज़्यादा substituted pyrrolidine enamine बनाता है।\nReason (R): Enamine formation reversible है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: the less substituted enamine dominates (steric twisting of the other). R true.",
+"hi": "A गलत: कम substituted enamine हावी है (दूसरे का steric मुड़ना)। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To monomethylate cyclohexanone cleanly with MeI, which sequence is best?",
+"hi": "Cyclohexanone को MeI से साफ़ monomethylate करने के लिए कौन सा क्रम सबसे अच्छा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The metalloenamine C-alkylates and does not equilibrate with the product, so monoalkylation is clean.",
+"hi": "Metalloenamine, C-alkylate होता है और product से equilibrate नहीं होता, इसलिए monoalkylation साफ़ है।"
+}
+],
+"why_not": {
+"en": "A: enamines N-methylate with MeI. B, D: equilibrating conditions give polyalkylation and aldol products.",
+"hi": "A: enamines, MeI से N-methylate होते हैं। B, D: equilibrating परिस्थितियाँ polyalkylation और aldol products देती हैं।"
+},
+"options": [
+{
+"en": "Pyrrolidine enamine, then MeI, then H₃O⁺",
+"hi": "Pyrrolidine enamine, then MeI, then H₃O⁺"
+},
+{
+"en": "NaH in benzene, then MeI",
+"hi": "NaH in benzene, then MeI"
+},
+{
+"en": "Cyclohexylamine imine, LDA, then MeI, then H₃O⁺",
+"hi": "Cyclohexylamine imine, LDA, then MeI, then H₃O⁺"
+},
+{
+"en": "NaOEt in ethanol, then MeI",
+"hi": "NaOEt in ethanol, then MeI"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pyrrolidine enamine of cyclohexanone + acetyl chloride, then H₃O⁺, gives:",
+"hi": "Cyclohexanone का pyrrolidine enamine + acetyl chloride, फिर H₃O⁺, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C-acylation: 1,3-diketone.",
+"hi": "C-acylation: 1,3-diketone।"
+}
+],
+"why_not": {
+"en": "A is O-acylation of an alcohol. C ignores C-acylation. D is not formed.",
+"hi": "A, alcohol का O-acylation है। C, C-acylation को नज़रअंदाज़ करता है। D नहीं बनता।"
+},
+"options": [
+{
+"en": "cyclohexyl acetate",
+"hi": "cyclohexyl acetate"
+},
+{
+"en": "2-acetylcyclohexanone",
+"hi": "2-acetylcyclohexanone"
+},
+{
+"en": "N-acetylpyrrolidine only",
+"hi": "N-acetylpyrrolidine only"
+},
+{
+"en": "1-acetylcyclohexene",
+"hi": "1-acetylcyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The morpholine enamine of 2-methylpropanal + allyl bromide, then H₃O⁺, gives:",
+"hi": "2-Methylpropanal का morpholine enamine + allyl bromide, फिर H₃O⁺, देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C-allylation at the α-carbon: quaternary aldehyde.",
+"hi": "α-carbon पर C-allylation: quaternary aldehyde।"
+}
+],
+"why_not": {
+"en": "A lacks a methyl. B is an ester. D has lost the aldehyde.",
+"hi": "A में एक methyl कम है। B, ester है। D में aldehyde चला गया।"
+},
+"options": [
+{
+"en": "2-methylpentanal",
+"hi": "2-methylpentanal"
+},
+{
+"en": "allyl isobutyrate",
+"hi": "allyl isobutyrate"
+},
+{
+"en": "2,2-dimethylpent-4-enal",
+"hi": "2,2-dimethylpent-4-enal"
+},
+{
+"en": "4-methylpent-1-ene",
+"hi": "4-methylpent-1-ene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Metalloenamines are C-alkylated by simple alkyl halides such as MeI.\nReason (R): They are anionic and therefore more nucleophilic than neutral enamines.",
+"hi": "Assertion (A): Metalloenamines, MeI जैसे simple alkyl halides से C-alkylate होते हैं।\nReason (R): ये anionic हैं और इसलिए neutral enamines से ज़्यादा nucleophilic हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Specific enol equivalents are stable, isolable or easily made derivatives in which the carbonyl group is masked during the alkylation, so it cannot be attacked. The three most important are enamines, aza-enolates and silyl enol ethers, and each suits a different class of electrophile. All work for ketones as well as aldehydes.",
+"hi": "Specific enol equivalents, स्थिर, अलग करने लायक या आसानी से बनने वाले derivatives हैं जिनमें alkylation के दौरान carbonyl group छिपा रहता है, ताकि उस पर attack न हो सके। तीन सबसे महत्वपूर्ण हैं enamines, aza-enolates और silyl enol ethers, और हर एक electrophiles की अलग class के लिए उपयुक्त है। सभी, aldehydes के साथ-साथ ketones के लिए भी काम करते हैं।"
+},
+{
+"en": "Enamines form from aldehydes or ketones and secondary amines with acid catalysis and removal of water (ORG-10). Cyclic amines (pyrrolidine, piperidine, morpholine) are preferred: their 'tied-back' alkyl groups make the amine and the enamine more nucleophilic, and their higher boiling points allow the water to be driven off. The nitrogen lone pair pushes electrons through the C=C, and the β-carbon attacks the alkyl halide to give an iminium ion (or, after loss of a proton, a new enamine). Mild aqueous acid on work-up hydrolyses this back to the carbonyl compound and releases the amine. No strong base and no enolate are ever present, so there is no self-condensation.",
+"hi": "Enamines, aldehydes या ketones और secondary amines से acid catalysis और पानी हटाने के साथ बनते हैं (ORG-10)। Cyclic amines (pyrrolidine, piperidine, morpholine) पसंद किए जाते हैं: उनके 'पीछे बँधे' alkyl groups, amine और enamine को ज़्यादा nucleophilic बनाते हैं, और उनके ऊँचे boiling points पानी को बाहर निकालने देते हैं। Nitrogen lone pair, C=C के ज़रिए electrons धकेलता है, और β-carbon, alkyl halide पर attack करके iminium ion देता है (या, proton खोने के बाद, एक नया enamine)। Work-up पर हल्का aqueous acid इसे वापस carbonyl compound में hydrolyse करता है और amine मुक्त करता है। कभी कोई strong base या enolate मौजूद नहीं होता, इसलिए self-condensation नहीं होता।"
+},
+{
+"en": "Enamines are among the most reactive neutral nucleophiles, but much less reactive than enolates, so they need heating (often for hours) and reactive electrophiles: allylic and benzylic halides and α-halo carbonyl compounds. They are only weakly basic, which makes them ideal for α-bromo esters and ketones, whose acidic C–H would be deprotonated by an enolate. Their main limitation is N-alkylation: with less reactive alkylating agents such as MeI, significant attack occurs at nitrogen, giving a quaternary ammonium salt that hydrolyses back to the starting ketone. For aldehydes, enamines are a good solution, because aldehydes form them easily and the enamine cannot attack another enamine.",
+"hi": "Enamines सबसे reactive neutral nucleophiles में हैं, पर enolates से कहीं कम reactive, इसलिए उन्हें गरम करना (अक्सर घंटों) और reactive electrophiles चाहिए: allylic और benzylic halides और α-halo carbonyl compounds। वे सिर्फ हल्के basic हैं, जो उन्हें α-bromo esters और ketones के लिए आदर्श बनाता है, जिनका acidic C–H, enolate से deprotonate हो जाता। उनकी मुख्य सीमा N-alkylation है: MeI जैसे कम reactive alkylating agents के साथ, nitrogen पर काफ़ी attack होता है, quaternary ammonium salt देते हुए जो वापस starting ketone में hydrolyse होता है। Aldehydes के लिए enamines अच्छा हल हैं, क्योंकि aldehydes इन्हें आसानी से बनाते हैं और enamine दूसरे enamine पर attack नहीं कर सकता।"
+},
+{
+"en": "Enamines react with alkyl halides at nitrogen as well as carbon, and with ordinary alkyl halides N-alkylation usually wins. Good C-alkylation is seen only with reactive allylic, benzylic and α-halocarbonyl electrophiles (where the N-alkyl salt can revert or rearrange to the C-product) and with Michael acceptors, for which N-addition is reversible. For simple alkyl halides the better choice is a metalloenamine: the imine of the ketone (for example with cyclohexylamine or tert-butylamine) is deprotonated with LDA, and the lithium aza-enolate alkylates cleanly on carbon. Hydrolysis then returns the monoalkylated ketone, and dialkylation is rare because proton transfer from the product imine to the metalloenamine is slow.",
+"hi": "Enamines, alkyl halides से carbon के साथ nitrogen पर भी react करते हैं, और सामान्य alkyl halides के साथ आम तौर पर N-alkylation जीतता है। अच्छा C-alkylation सिर्फ reactive allylic, benzylic और α-halocarbonyl electrophiles (जहाँ N-alkyl salt लौट सकता है या C-product में rearrange हो सकता है) और Michael acceptors के साथ दिखता है, जिनके लिए N-addition reversible है। सरल alkyl halides के लिए बेहतर विकल्प metalloenamine है: ketone के imine (जैसे cyclohexylamine या tert-butylamine से) को LDA से deprotonate किया जाता है, और lithium aza-enolate साफ़ तौर पर carbon पर alkylate होता है। फिर hydrolysis, monoalkylated ketone लौटाता है, और dialkylation दुर्लभ है क्योंकि product imine से metalloenamine तक proton transfer धीमा है।"
+}
+],
+"fig": "y02_enamine_mech",
+"key": {
+"en": "Enamines (R₂NH, H⁺, −H₂O): neutral, weakly basic, nucleophilic at Cβ; need reactive electrophiles (allyl, benzyl, α-halo carbonyl); product iminium hydrolysed by H₃O⁺. Problem: N-alkylation with MeI. Good for aldehydes; form on the less substituted side.",
+"hi": "Enamines (R₂NH, H⁺, −H₂O): neutral, हल्के basic, Cβ पर nucleophilic; reactive electrophiles चाहिए (allyl, benzyl, α-halo carbonyl); product iminium, H₃O⁺ से hydrolyse होता है। समस्या: MeI के साथ N-alkylation। Aldehydes के लिए अच्छे; कम substituted तरफ़ बनते हैं।"
+},
+"figs": [
+"y02_enamine_mech",
+"x05_enamines"
+]
+}
+]
+},
+"ORG-22-05": {
+"examples": [
+{
+"q": {
+"en": "Propanal is converted into its N-tert-butyl imine, treated with LDA and EtI, then hydrolysed. What forms?",
+"hi": "Propanal को उसके N-tert-butyl imine में बदलकर LDA और EtI से treat किया जाता है, फिर hydrolyse किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The imine is deprotonated at the α-carbon: an aza-enolate.",
+"hi": "Imine, α-carbon पर deprotonate होता है: aza-enolate।"
+},
+{
+"en": "EtI alkylates that carbon by SN2.",
+"hi": "EtI उस carbon को SN2 से alkylate करता है।"
+},
+{
+"en": "Mild acid hydrolysis releases the aldehyde.",
+"hi": "Mild acid hydrolysis से aldehyde मुक्त होता है।"
+}
+],
+"a": {
+"en": "2-Methylbutanal.",
+"hi": "2-Methylbutanal।"
+},
+"mols": [
+[
+"CCC=O",
+"propanal"
+],
+[
+"CCC(C)C=O",
+"2-methylbutanal"
+]
+]
+},
+{
+"q": {
+"en": "Why is a bulky amine such as tert-butylamine used to make the imine?",
+"hi": "Imine बनाने के लिए tert-butylamine जैसी bulky amine क्यों इस्तेमाल होती है?"
+},
+"steps": [
+{
+"en": "Aldehyde imines from small amines tend to trimerise or condense.",
+"hi": "छोटी amines से बने aldehyde imines, trimerise या condense होते हैं।"
+},
+{
+"en": "The bulky group protects the C=N carbon from attack by the aza-enolate.",
+"hi": "Bulky group, C=N carbon को aza-enolate के attack से बचाता है।"
+},
+{
+"en": "It also discourages N-alkylation.",
+"hi": "यह N-alkylation को भी हतोत्साहित करता है।"
+}
+],
+"a": {
+"en": "Bulk keeps the imine and its anion from reacting with each other.",
+"hi": "Bulk, imine और उसके anion को आपस में react करने से रोकता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can EtMgBr be used instead of LDA to make an aza-enolate from an imine, but not an enolate from a ketone?",
+"hi": "Imine से aza-enolate बनाने के लिए LDA की जगह EtMgBr क्यों इस्तेमाल हो सकता है, पर ketone से enolate बनाने के लिए नहीं?"
+},
+"steps": [
+{
+"en": "With a ketone, a Grignard reagent adds to the C=O.",
+"hi": "Ketone के साथ, Grignard reagent, C=O से जुड़ता है।"
+},
+{
+"en": "An imine C=N is much less electrophilic, so addition is slow.",
+"hi": "Imine C=N बहुत कम electrophilic है, इसलिए addition धीमा है।"
+},
+{
+"en": "The Grignard reagent acts as a base instead, giving the magnesium aza-enolate and ethane.",
+"hi": "Grignard reagent इसकी जगह base का काम करता है, magnesium aza-enolate और ethane बनते हैं।"
+}
+],
+"a": {
+"en": "The weakly electrophilic imine lets RMgX act as a base.",
+"hi": "कमज़ोर electrophilic imine की वजह से RMgX, base का काम करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The trimethylsilyl enol ether of acetophenone is treated with tert-butyl chloride and TiCl₄. Give the product.",
+"hi": "Acetophenone के trimethylsilyl enol ether को tert-butyl chloride और TiCl₄ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "TiCl₄ pulls Cl⁻ from t-BuCl, giving the tert-butyl cation (SN1-type electrophile).",
+"hi": "TiCl₄, t-BuCl से Cl⁻ खींचता है, tert-butyl cation बनता है (SN1-type electrophile)।"
+},
+{
+"en": "The silyl enol ether attacks the cation through carbon.",
+"hi": "Silyl enol ether, carbon से cation पर attack करता है।"
+},
+{
+"en": "Loss of the silyl group gives the ketone.",
+"hi": "Silyl group निकलने पर ketone मिलता है।"
+}
+],
+"a": {
+"en": "3,3-Dimethyl-1-phenylbutan-1-one.",
+"hi": "3,3-Dimethyl-1-phenylbutan-1-one।"
+},
+"mols": [
+[
+"C=C(O[Si](C)(C)C)c1ccccc1",
+"silyl enol ether"
+],
+[
+"CC(C)(C)CC(=O)c1ccccc1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Why does the same reaction fail with a lithium enolate and tert-butyl chloride?",
+"hi": "Lithium enolate और tert-butyl chloride के साथ यही reaction क्यों fail होता है?"
+},
+"steps": [
+{
+"en": "A lithium enolate needs SN2, which is impossible at a tertiary carbon.",
+"hi": "Lithium enolate को SN2 चाहिए, जो tertiary carbon पर असंभव है।"
+},
+{
+"en": "Being strongly basic, it causes E2 instead.",
+"hi": "बहुत basic होने से यह इसकी जगह E2 कराता है।"
+},
+{
+"en": "The silyl enol ether is a weak base and reacts with the cation (SN1-like) instead.",
+"hi": "Silyl enol ether कमज़ोर base है और इसकी जगह cation से react करता है (SN1-like)।"
+}
+],
+"a": {
+"en": "Enolates need SN2 electrophiles; silyl enol ethers use SN1 electrophiles: the two complement each other.",
+"hi": "Enolates को SN2 electrophiles चाहिए; silyl enol ethers, SN1 electrophiles इस्तेमाल करते हैं: दोनों एक-दूसरे के पूरक हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is the silyl enol ether of cyclohexanone made?",
+"hi": "Cyclohexanone का silyl enol ether कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Me₃SiCl and Et₃N in DMF, with heating.",
+"hi": "DMF में Me₃SiCl और Et₃N, गरम करके।"
+},
+{
+"en": "A small amount of enol or enolate is trapped on oxygen by the hard silicon electrophile.",
+"hi": "थोड़ा enol या enolate, hard silicon electrophile से oxygen पर पकड़ा जाता है।"
+},
+{
+"en": "Et₃N mops up the HCl formed.",
+"hi": "Et₃N, बने हुए HCl को सोख लेता है।"
+}
+],
+"a": {
+"en": "1-(Trimethylsilyloxy)cyclohexene.",
+"hi": "1-(Trimethylsilyloxy)cyclohexene।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"ketone"
+],
+[
+"C[Si](C)(C)OC1=CCCCC1",
+"silyl enol ether"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The best general method for α-alkylating an aldehyde with a primary alkyl halide is via its:",
+"hi": "Primary alkyl halide से aldehyde को α-alkylate करने का सबसे अच्छा general तरीका है उसके:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Aza-enolate (imine + LDA).",
+"hi": "Aza-enolate (imine + LDA)।"
+}
+],
+"why_not": {
+"en": "A self-condenses. C needs SN1 electrophiles. D: no.",
+"hi": "A self-condense होता है। C को SN1 electrophiles चाहिए। D: नहीं।"
+},
+"options": [
+{
+"en": "lithium enolate",
+"hi": "lithium enolate"
+},
+{
+"en": "aza-enolate",
+"hi": "aza-enolate"
+},
+{
+"en": "silyl enol ether with TiCl₄",
+"hi": "silyl enol ether with TiCl₄"
+},
+{
+"en": "hydrate",
+"hi": "hydrate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which electrophile is suited to a silyl enol ether with TiCl₄?",
+"hi": "TiCl₄ के साथ silyl enol ether के लिए कौन-सा electrophile उपयुक्त है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A tertiary halide that forms a stable cation.",
+"hi": "Stable cation बनाने वाला tertiary halide।"
+}
+],
+"why_not": {
+"en": "A, B, C don't form stable cations (SN2 electrophiles).",
+"hi": "A, B, C stable cations नहीं बनाते (SN2 electrophiles)।"
+},
+"options": [
+{
+"en": "methyl iodide",
+"hi": "methyl iodide"
+},
+{
+"en": "ethyl bromide",
+"hi": "ethyl bromide"
+},
+{
+"en": "1-chlorobutane",
+"hi": "1-chlorobutane"
+},
+{
+"en": "2-chloro-2-methylbutane",
+"hi": "2-chloro-2-methylbutane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An aza-enolate does not attack its parent imine.\nReason (R): In neutral or basic solution, imines are much less electrophilic than aldehydes.",
+"hi": "Assertion (A): Aza-enolate अपने parent imine पर attack नहीं करता।\nReason (R): Neutral या basic solution में imines, aldehydes से कहीं कम electrophilic हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Grignard reagents can be used to form aza-enolates from imines because they:",
+"hi": "Grignard reagents, imines से aza-enolates बनाने के लिए use हो सकते हैं क्योंकि वे:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Deprotonate imines rather than adding to them.",
+"hi": "Imines में जुड़ने की बजाय उन्हें deprotonate करते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D wrong.",
+"hi": "A, B, D गलत।"
+},
+"options": [
+{
+"en": "reduce the imine",
+"hi": "reduce the imine"
+},
+{
+"en": "add to C=N",
+"hi": "add to C=N"
+},
+{
+"en": "deprotonate the imine α-C–H",
+"hi": "deprotonate the imine α-C–H"
+},
+{
+"en": "do not react",
+"hi": "do not react"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The N-tert-butyl imine of propanal + LDA, then EtI, then H₃O⁺ gives:",
+"hi": "Propanal का N-tert-butyl imine + LDA, फिर EtI, फिर H₃O⁺ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Aza-enolate C-alkylation, then hydrolysis.",
+"hi": "Aza-enolate C-alkylation, फिर hydrolysis।"
+}
+],
+"why_not": {
+"en": "B alkylates the wrong carbon. C is N-alkylation. D has the wrong skeleton.",
+"hi": "B में गलत carbon alkylate हुआ। C, N-alkylation है। D का skeleton गलत है।"
+},
+"options": [
+{
+"en": "3-methylbutanal",
+"hi": "3-methylbutanal"
+},
+{
+"en": "pentanal",
+"hi": "pentanal"
+},
+{
+"en": "N-ethylpropan-1-imine",
+"hi": "N-ethylpropan-1-imine"
+},
+{
+"en": "2-methylbutanal",
+"hi": "2-methylbutanal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The TMS enol ether of acetophenone + t-BuCl + TiCl₄ gives:",
+"hi": "Acetophenone का TMS enol ether + t-BuCl + TiCl₄ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "SN1-type tert-butylation at the α-carbon.",
+"hi": "α-carbon पर SN1-type tert-butylation।"
+}
+],
+"why_not": {
+"en": "A is not formed. B is what an enolate gives. C has the wrong skeleton.",
+"hi": "A नहीं बनता। B, enolate से मिलता है। C का skeleton गलत है।"
+},
+"options": [
+{
+"en": "tert-butyl benzoate",
+"hi": "tert-butyl benzoate"
+},
+{
+"en": "isobutene and acetophenone only",
+"hi": "isobutene and acetophenone only"
+},
+{
+"en": "1-phenyl-2-methylpropan-1-one",
+"hi": "1-phenyl-2-methylpropan-1-one"
+},
+{
+"en": "3,3-dimethyl-1-phenylbutan-1-one",
+"hi": "3,3-dimethyl-1-phenylbutan-1-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Silyl enol ethers of ketones are usually made with:",
+"hi": "Ketones के silyl enol ethers आमतौर पर किससे बनते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Me₃SiCl and Et₃N (or LDA then Me₃SiCl).",
+"hi": "Me₃SiCl और Et₃N (या LDA फिर Me₃SiCl)।"
+}
+],
+"why_not": {
+"en": "A, C and D do not form Si–O–C=C.",
+"hi": "A, C और D, Si–O–C=C नहीं बनाते।"
+},
+"options": [
+{
+"en": "Me₃SiH and H₂SO₄",
+"hi": "Me₃SiH and H₂SO₄"
+},
+{
+"en": "Me₃SiCl and Et₃N",
+"hi": "Me₃SiCl and Et₃N"
+},
+{
+"en": "SiO₂ and heat",
+"hi": "SiO₂ and heat"
+},
+{
+"en": "Me₃SiCl and H₂O",
+"hi": "Me₃SiCl and H₂O"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A lithium enolate cannot be tert-butylated with t-BuCl.\nReason (R): SN2 at a tertiary carbon is impossible, and the basic enolate causes E2 instead.",
+"hi": "Assertion (A): Lithium enolate को t-BuCl से tert-butylate नहीं किया जा सकता।\nReason (R): Tertiary carbon पर SN2 असंभव है, और basic enolate इसकी जगह E2 कराता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Imines are the nitrogen analogues of carbonyl compounds, and their anions, aza-enolates, are the nitrogen analogues of enolates. An aldehyde is condensed with a bulky primary amine (t-butylamine or cyclohexylamine), and the imine, usually not isolated, is deprotonated with LDA or with a Grignard reagent (which deprotonates imines rather than adding to them, giving a magnesium aza-enolate). In basic or neutral solution imines are much less electrophilic than aldehydes, so the aza-enolate cannot attack its parent. Aza-enolates are more nucleophilic than enamines and react with the same range of SN2 electrophiles as lithium enolates (primary halides, benzyl chloride). The alkylated imine is hydrolysed in the mild acidic work-up, so selectively that an acetal elsewhere in the molecule survives. Aza-enolates are the best general solution for alkylating aldehydes, and they are useful for reactive ketones such as cyclohexanone too.",
+"hi": "Imines, carbonyl compounds के nitrogen analogues हैं, और उनके anions, aza-enolates, enolates के nitrogen analogues हैं। Aldehyde को भारी primary amine (t-butylamine या cyclohexylamine) से condense किया जाता है, और imine, आम तौर पर अलग किए बिना, LDA या Grignard reagent से deprotonate किया जाता है (जो imines में जुड़ने की जगह उन्हें deprotonate करता है, magnesium aza-enolate देते हुए)। Basic या neutral solution में imines, aldehydes से कहीं कम electrophilic हैं, इसलिए aza-enolate अपने parent पर attack नहीं कर सकता। Aza-enolates, enamines से ज़्यादा nucleophilic हैं और lithium enolates जितने SN2 electrophiles (primary halides, benzyl chloride) से react करते हैं। Alkylated imine हल्के acidic work-up में hydrolyse होता है, इतनी selectively कि molecule में कहीं और का acetal बचा रहता है। Aza-enolates, aldehydes को alkylate करने का सबसे अच्छा general हल हैं, और cyclohexanone जैसे reactive ketones के लिए भी उपयोगी हैं।"
+}
+],
+"fig": "x06_azaenolates",
+"key": null,
+"figs": [
+"x06_azaenolates",
+"y03_azaenolate_mech"
+]
+},
+{
+"heading": {
+"en": "Silyl enol ethers and SN1 electrophiles",
+"hi": "Silyl enol ethers और SN1 electrophiles"
+},
+"paras": [
+{
+"en": "Lithium enolates, aza-enolates and enamines are all basic enough to cause E2 elimination with tertiary halides. Silyl enol ethers, made from the ketone with Me₃SiCl and Et₃N (ORG-17), are much less nucleophilic and not basic. They need a powerful electrophile: a carbocation generated in situ from a tertiary, allylic or benzylic halide by a Lewis acid such as TiCl₄ or SnCl₄. This is exactly the class of electrophile that fails with enolates, a neat piece of complementary selectivity. Cyclopentanone, via its trimethylsilyl enol ether, TiCl₄ and 2-chloro-2-methylbutane, gives 2-(tert-pentyl)cyclopentanone, with a new quaternary carbon next to the ring.",
+"hi": "Lithium enolates, aza-enolates और enamines सभी, tertiary halides के साथ E2 elimination कराने लायक basic हैं। Me₃SiCl और Et₃N से ketone से बने silyl enol ethers (ORG-17) कहीं कम nucleophilic हैं और basic नहीं। उन्हें शक्तिशाली electrophile चाहिए: TiCl₄ या SnCl₄ जैसे Lewis acid से tertiary, allylic या benzylic halide से in situ बना carbocation। यह ठीक वही electrophiles की class है जो enolates के साथ विफल होती है, complementary selectivity का सुंदर उदाहरण। Trimethylsilyl enol ether, TiCl₄ और 2-chloro-2-methylbutane के ज़रिए cyclopentanone, 2-(tert-pentyl)cyclopentanone देता है, ring के बगल में नए quaternary carbon के साथ।"
+},
+{
+"en": "N,N-Dimethylhydrazones are another useful aza-enolate source. Lithiation with LDA occurs at the less substituted α-carbon, and with cyclohexanone derivatives the electrophile enters axially; the dimethylhydrazone of 2-methylcyclohexanone therefore gives trans-2,6-dimethylcyclohexanone after methylation and oxidative cleavage (NaIO₄ or ozone). Lithiated hydrazones also open epoxides (giving γ-hydroxy ketones) and add to aldehydes in directed aldol reactions.",
+"hi": "N,N-Dimethylhydrazones, aza-enolate का एक और उपयोगी स्रोत हैं। LDA से lithiation कम substituted α-carbon पर होता है, और cyclohexanone derivatives के साथ electrophile, axially आता है; इसलिए 2-methylcyclohexanone का dimethylhydrazone, methylation और oxidative cleavage (NaIO₄ या ozone) के बाद trans-2,6-dimethylcyclohexanone देता है। Lithiated hydrazones, epoxides भी खोलते हैं (γ-hydroxy ketones देते हुए) और directed aldol reactions में aldehydes पर add होते हैं।"
+},
+{
+"en": "Silyl enol ethers serve as storable, regiochemically pure enolates. Methyllithium cleaves the O–Si bond to release the lithium enolate (and inert Me₄Si) without equilibration, and benzyltrimethylammonium fluoride releases a more reactive ammonium enolate. With a Lewis acid (ZnBr₂, TiCl₄) silyl enol ethers react with SN1-type electrophiles; using ClCH₂SPh, then oxidation to the sulfoxide and syn-elimination, introduces the α-methylene unit found in many cytotoxic lactones. Esters give silyl ketene acetals, whose E/Z geometry can be switched by the solvent (LDA in THF favours one isomer, THF–HMPA the other), which matters for the Ireland–Claisen rearrangement (ORG-32).",
+"hi": "Silyl enol ethers, रखे जा सकने वाले, regiochemically शुद्ध enolates का काम करते हैं। Methyllithium, O–Si bond तोड़कर बिना equilibration के lithium enolate (और निष्क्रिय Me₄Si) छोड़ता है, और benzyltrimethylammonium fluoride ज़्यादा reactive ammonium enolate छोड़ता है। Lewis acid (ZnBr₂, TiCl₄) के साथ silyl enol ethers, SN1-प्रकार के electrophiles से react करते हैं; ClCH₂SPh, फिर sulfoxide में oxidation और syn-elimination, कई cytotoxic lactones में मिलने वाली α-methylene unit लाता है। Esters, silyl ketene acetals देते हैं, जिनकी E/Z geometry solvent से बदली जा सकती है (THF में LDA एक isomer को, THF–HMPA दूसरे को favour करता है), जो Ireland–Claisen rearrangement (ORG-32) के लिए मायने रखता है।"
+}
+],
+"fig": "x07_silyl_sn1",
+"key": {
+"en": "Aza-enolates (imine + LDA/RMgX): SN2 electrophiles, the general answer for aldehydes. Silyl enol ethers + TiCl₄: SN1 electrophiles (tertiary halides), which fail with enolates. Match the enol equivalent to the electrophile.",
+"hi": "Aza-enolates (imine + LDA/RMgX): SN2 electrophiles, aldehydes के लिए general जवाब। Silyl enol ethers + TiCl₄: SN1 electrophiles (tertiary halides), जो enolates के साथ विफल होते हैं। Enol equivalent को electrophile से मिलाइए।"
+},
+"figs": [
+"x07_silyl_sn1",
+"y04_silyl_sn1_mech",
+"x08_enol_equivalents"
+]
+}
+]
+},
+"ORG-22-06": {
+"examples": [
+{
+"q": {
+"en": "Diethyl malonate is treated with 2 equivalents of NaOEt and 1,4-dibromobutane. What forms?",
+"hi": "Diethyl malonate को NaOEt के 2 equivalents और 1,4-dibromobutane से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The first alkylation attaches a 4-bromobutyl chain.",
+"hi": "पहला alkylation, 4-bromobutyl chain जोड़ता है।"
+},
+{
+"en": "The second equivalent of base removes the remaining acidic H.",
+"hi": "Base का दूसरा equivalent, बचा acidic H हटाता है।"
+},
+{
+"en": "The anion attacks the CH₂Br at the end of its own chain: a five-membered ring.",
+"hi": "Anion, अपनी chain के सिरे के CH₂Br पर attack करता है: पाँच सदस्यों वाली ring।"
+}
+],
+"a": {
+"en": "Diethyl cyclopentane-1,1-dicarboxylate.",
+"hi": "Diethyl cyclopentane-1,1-dicarboxylate।"
+},
+"mols": [
+[
+"CCOC(=O)CC(=O)OCC",
+"malonate"
+],
+[
+"CCOC(=O)C1(C(=O)OCC)CCCC1",
+"cyclic diester"
+]
+]
+},
+{
+"q": {
+"en": "Make 2-methylbutanoic acid from diethyl malonate.",
+"hi": "Diethyl malonate से 2-methylbutanoic acid बनाइए।"
+},
+"steps": [
+{
+"en": "NaOEt, EtI: one ethyl group.",
+"hi": "NaOEt, EtI: एक ethyl group।"
+},
+{
+"en": "NaOEt, MeI: one methyl group on the same carbon.",
+"hi": "NaOEt, MeI: उसी carbon पर एक methyl group।"
+},
+{
+"en": "Hydrolyse both esters, then heat: one CO₂ is lost.",
+"hi": "दोनों esters को hydrolyse कीजिए, फिर गरम: एक CO₂ निकलता है।"
+}
+],
+"a": {
+"en": "2-Methylbutanoic acid (CH₃CH₂CH(CH₃)CO₂H).",
+"hi": "2-Methylbutanoic acid (CH₃CH₂CH(CH₃)CO₂H)।"
+},
+"mols": [
+[
+"CCC(C)(C(=O)OCC)C(=O)OCC",
+"dialkylated"
+],
+[
+"CCC(C)C(=O)O",
+"2-methylbutanoic acid"
+]
+]
+},
+{
+"q": {
+"en": "Why is sodium ethoxide in ethanol, rather than sodium methoxide, used with diethyl malonate?",
+"hi": "Diethyl malonate के साथ sodium methoxide की जगह ethanol में sodium ethoxide क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "Alkoxides can attack the ester C=O (transesterification).",
+"hi": "Alkoxides, ester C=O पर attack कर सकते हैं (transesterification)।"
+},
+{
+"en": "With EtO⁻, swapping OEt for OEt changes nothing.",
+"hi": "EtO⁻ के साथ, OEt को OEt से बदलने पर कुछ नहीं बदलता।"
+},
+{
+"en": "With MeO⁻, a mixture of methyl and ethyl esters would form.",
+"hi": "MeO⁻ के साथ, methyl और ethyl esters का mixture बनता।"
+}
+],
+"a": {
+"en": "Matching the alkoxide to the ester avoids mixed esters.",
+"hi": "Alkoxide को ester से मिलाने पर mixed esters नहीं बनते।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzylmalonic acid is heated to 150 °C. Show how CO₂ is lost and give the product.",
+"hi": "Benzylmalonic acid को 150 °C तक गरम किया जाता है। दिखाइए कि CO₂ कैसे निकलता है और product बताइए।"
+},
+"steps": [
+{
+"en": "One CO₂H hydrogen-bonds to the other C=O, forming a six-membered ring.",
+"hi": "एक CO₂H, दूसरे C=O से hydrogen-bond करके छह सदस्यों वाली ring बनाता है।"
+},
+{
+"en": "In one concerted step, CO₂ leaves and an enol of the remaining acid forms.",
+"hi": "एक concerted step में CO₂ निकलता है और बचे acid का enol बनता है।"
+},
+{
+"en": "The enol tautomerises.",
+"hi": "Enol, tautomerise होता है।"
+}
+],
+"a": {
+"en": "3-Phenylpropanoic acid + CO₂.",
+"hi": "3-Phenylpropanoic acid + CO₂।"
+},
+"mols": [
+[
+"OC(=O)C(Cc1ccccc1)C(=O)O",
+"benzylmalonic acid"
+],
+[
+"OC(=O)CCc1ccccc1",
+"3-phenylpropanoic acid"
+]
+]
+},
+{
+"q": {
+"en": "Methyl 2-oxocyclopentane-1-carboxylate is heated with LiCl in wet DMSO. What happens?",
+"hi": "Methyl 2-oxocyclopentane-1-carboxylate को गीले DMSO में LiCl के साथ गरम किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Cl⁻ attacks the methyl group of the ester by SN2 (Krapcho reaction).",
+"hi": "Cl⁻, ester के methyl group पर SN2 से attack करता है (Krapcho reaction)।"
+},
+{
+"en": "The carboxylate formed loses CO₂, giving an enolate.",
+"hi": "बना carboxylate, CO₂ खोता है, enolate बनता है।"
+},
+{
+"en": "Water protonates the enolate.",
+"hi": "पानी, enolate को protonate करता है।"
+}
+],
+"a": {
+"en": "Cyclopentanone, without strong acid or base.",
+"hi": "Cyclopentanone, बिना strong acid या base के।"
+},
+"mols": [
+[
+"COC(=O)C1CCCC1=O",
+"β-keto ester"
+],
+[
+"O=C1CCCC1",
+"cyclopentanone"
+]
+]
+},
+{
+"q": {
+"en": "Why does a β-keto acid lose CO₂ on gentle heating, while butanoic acid does not?",
+"hi": "β-Keto acid हल्का गरम करने पर CO₂ क्यों खोता है, जबकि butanoic acid नहीं?"
+},
+"steps": [
+{
+"en": "Decarboxylation leaves a carbanion-like centre.",
+"hi": "Decarboxylation से carbanion जैसा centre बचता है।"
+},
+{
+"en": "In a β-keto acid that charge flows onto the ketone oxygen, giving an enol, through a cyclic TS.",
+"hi": "β-Keto acid में वह charge, cyclic TS के ज़रिए ketone oxygen पर जाता है, enol बनता है।"
+},
+{
+"en": "Butanoic acid has no such acceptor, so the anion would be too unstable.",
+"hi": "Butanoic acid में ऐसा कोई acceptor नहीं, इसलिए anion बहुत unstable होता।"
+}
+],
+"a": {
+"en": "A β-carbonyl group accepts the electrons: easy decarboxylation.",
+"hi": "β-carbonyl group, electrons लेता है: आसान decarboxylation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The best base for alkylating diethyl malonate is:",
+"hi": "Diethyl malonate को alkylate करने का सबसे अच्छा base है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "NaOEt in EtOH (matching alkoxide).",
+"hi": "EtOH में NaOEt (मेल खाता alkoxide)।"
+}
+],
+"why_not": {
+"en": "A hydrolyses, C transesterifies, D makes amides.",
+"hi": "A hydrolyse करता है, C transesterify करता है, D amides बनाता है।"
+},
+"options": [
+{
+"en": "NaOH in water",
+"hi": "NaOH in water"
+},
+{
+"en": "NaOEt in EtOH",
+"hi": "NaOEt in EtOH"
+},
+{
+"en": "NaOMe in MeOH",
+"hi": "NaOMe in MeOH"
+},
+{
+"en": "NaNH₂",
+"hi": "NaNH₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl acetoacetate + NaOEt + BuBr, then NaOH, then H₃O⁺/heat gives:",
+"hi": "Ethyl acetoacetate + NaOEt + BuBr, फिर NaOH, फिर H₃O⁺/heat देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Alkylation then decarboxylation: hexan-2-one.",
+"hi": "Alkylation फिर decarboxylation: hexan-2-one।"
+}
+],
+"why_not": {
+"en": "A from malonate. C wrong count. D decarboxylates on heating.",
+"hi": "A, malonate से। C गलत गिनती। D गरम करने पर decarboxylate होता है।"
+},
+"options": [
+{
+"en": "hexanoic acid",
+"hi": "hexanoic acid"
+},
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+},
+{
+"en": "heptan-2-one",
+"hi": "heptan-2-one"
+},
+{
+"en": "2-butylacetoacetic acid",
+"hi": "2-butylacetoacetic acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): β-Keto acids decarboxylate on gentle heating, but simple carboxylic acids do not.\nReason (R): Decarboxylation needs a six-membered cyclic TS in which the acid H moves to the β-carbonyl oxygen, giving an enol.",
+"hi": "Assertion (A): β-Keto acids हल्के गरम करने पर decarboxylate होते हैं, पर simple carboxylic acids नहीं।\nReason (R): Decarboxylation को six-membered cyclic TS चाहिए जिसमें acid H, β-carbonyl oxygen पर जाता है, enol देते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the Krapcho reaction chloride attacks the ester carbonyl carbon.\nReason (R): Chloride is a stronger nucleophile in DMSO than in water.",
+"hi": "Assertion (A): Krapcho reaction में chloride, ester carbonyl carbon पर attack करता है।\nReason (R): Chloride, पानी की तुलना में DMSO में ज़्यादा मज़बूत nucleophile है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: Cl⁻ attacks the methyl group (SN2, O-alkyl cleavage). R true.",
+"hi": "A गलत: Cl⁻, methyl group पर attack करता है (SN2, O-alkyl cleavage)। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl malonate + 2 NaOEt + 1,4-dibromobutane gives:",
+"hi": "Diethyl malonate + 2 NaOEt + 1,4-dibromobutane देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Alkylate, then close a 5-ring.",
+"hi": "Alkylate, फिर 5-ring बंद।"
+}
+],
+"why_not": {
+"en": "A stops after one step. B and D have the wrong ring size.",
+"hi": "A एक step के बाद रुका। B और D का ring size गलत है।"
+},
+"options": [
+{
+"en": "diethyl 2-(4-bromobutyl)malonate only",
+"hi": "diethyl 2-(4-bromobutyl)malonate only"
+},
+{
+"en": "diethyl cyclobutane-1,1-dicarboxylate",
+"hi": "diethyl cyclobutane-1,1-dicarboxylate"
+},
+{
+"en": "diethyl cyclopentane-1,1-dicarboxylate",
+"hi": "diethyl cyclopentane-1,1-dicarboxylate"
+},
+{
+"en": "diethyl cyclohexane-1,1-dicarboxylate",
+"hi": "diethyl cyclohexane-1,1-dicarboxylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyl 2-oxocyclopentane-1-carboxylate + LiCl in wet DMSO, heat, gives:",
+"hi": "Methyl 2-oxocyclopentane-1-carboxylate + गीले DMSO में LiCl, गरम, देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Krapcho decarboxylation.",
+"hi": "Krapcho decarboxylation।"
+}
+],
+"why_not": {
+"en": "B and C lose the ketone. D is chlorination.",
+"hi": "B और C में ketone चला गया। A, chlorination है।"
+},
+"options": [
+{
+"en": "2-chlorocyclopentanone",
+"hi": "2-chlorocyclopentanone"
+},
+{
+"en": "cyclopentanecarboxylic acid",
+"hi": "cyclopentanecarboxylic acid"
+},
+{
+"en": "methyl cyclopentanecarboxylate",
+"hi": "methyl cyclopentanecarboxylate"
+},
+{
+"en": "cyclopentanone",
+"hi": "cyclopentanone"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Diethyl benzylmalonate is hydrolysed and heated to give 3-phenylpropanoic acid. How many molecules of CO₂ are lost per molecule?",
+"hi": "Diethyl benzylmalonate को hydrolyse करके गरम करने पर 3-phenylpropanoic acid मिलता है। प्रति molecule CO₂ के कितने molecules निकलते हैं?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "One of the two CO₂H groups: 1.",
+"hi": "दो CO₂H groups में से एक: 1।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Sodium ethoxide (not methoxide) is used to alkylate diethyl malonate because:",
+"hi": "Diethyl malonate को alkylate करने के लिए sodium ethoxide (methoxide नहीं) इसलिए इस्तेमाल होता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "No scrambling of ester groups.",
+"hi": "Ester groups में गड़बड़ी नहीं।"
+}
+],
+"why_not": {
+"en": "A: methoxide is strong enough. B: they are similar. C is not the reason.",
+"hi": "A: methoxide पर्याप्त strong है। B: ये लगभग समान हैं। C कारण नहीं है।"
+},
+"options": [
+{
+"en": "methoxide is too weak",
+"hi": "methoxide is too weak"
+},
+{
+"en": "ethoxide is less basic",
+"hi": "ethoxide is less basic"
+},
+{
+"en": "methoxide reacts with the alkyl halide only",
+"hi": "methoxide reacts with the alkyl halide only"
+},
+{
+"en": "transesterification by ethoxide changes nothing",
+"hi": "transesterification by ethoxide changes nothing"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Two electron-withdrawing groups on one carbon make the remaining C–H acidic enough (pKa 10–15) for alkoxide bases (pKa of ROH ≈ 16) to form the enolate completely. These doubly stabilized enolates of 1,3-dicarbonyl (β-dicarbonyl) compounds are alkylated very efficiently; a 1,3-diketone can even be enolized by K₂CO₃ and methylated with MeI in one step. The two key reagents are diethyl (or dimethyl) malonate, CH₂(CO₂Et)₂, and ethyl acetoacetate, CH₃COCH₂CO₂Et. With esters the base must be chosen carefully: hydroxide would hydrolyse, amide ions would make amides, and a different alkoxide would transesterify. The rule is to use the alkoxide that matches the ester (NaOEt for ethyl esters, NaOMe for methyl esters), so that any attack at C=O changes nothing. Sodium ethoxide is conveniently made by dissolving sodium in dry ethanol. An ester and a nitrile together also work, although a nitrile stabilizes less than C=O, so NaH in DMF is used.",
+"hi": "एक carbon पर दो electron-withdrawing groups, बचे C–H को इतना acidic (pKa 10–15) बना देते हैं कि alkoxide bases (ROH का pKa ≈ 16) पूरी तरह enolate बना दें। 1,3-dicarbonyl (β-dicarbonyl) compounds के ये doubly stabilized enolates बहुत अच्छे से alkylate होते हैं; 1,3-diketone, K₂CO₃ से भी enolize होकर एक step में MeI से methylate हो सकता है। दो मुख्य reagents हैं diethyl (या dimethyl) malonate, CH₂(CO₂Et)₂, और ethyl acetoacetate, CH₃COCH₂CO₂Et। Esters के साथ base सावधानी से चुनना होता है: hydroxide, hydrolyse करेगा, amide ions, amides बनाएँगे, और अलग alkoxide, transesterify करेगा। नियम है ester से मेल खाता alkoxide use करना (ethyl esters के लिए NaOEt, methyl esters के लिए NaOMe), ताकि C=O पर कोई भी attack कुछ न बदले। Sodium ethoxide, सूखे ethanol में sodium घोलकर सुविधा से बनता है। Ester और nitrile साथ में भी काम करते हैं, हालाँकि nitrile, C=O से कम stabilize करता है, इसलिए DMF में NaH use होता है।"
+}
+],
+"fig": "x09_malonate",
+"key": null,
+"figs": [
+"x09_malonate"
+]
+},
+{
+"heading": {
+"en": "Removing the extra carbonyl group: decarboxylation",
+"hi": "अतिरिक्त carbonyl group हटाना: decarboxylation"
+},
+"paras": [
+{
+"en": "The second carbonyl group can be removed afterwards. A carboxylic acid with a carbonyl group β to it loses CO₂ on heating through a six-membered cyclic transition state: the acid proton is transferred to the other carbonyl oxygen as the C–C bond breaks, giving CO₂ and an enol, which tautomerizes to the ketone. So alkylated acetoacetates (hydrolysed with NaOH, then acidified and heated) give methyl ketones, and acetoacetate is a synthetic equivalent of the enolate of acetone; alkylated malonates give carboxylic acids (both esters hydrolyse, but only one CO₂ can be lost, because the β-carbonyl requirement is then no longer met). Ethyl acetoacetate, NaOEt and BuBr, then hydrolysis and decarboxylation, gives hexan-2-one. Heating helps because two molecules are formed from one (a favourable ΔS‡).",
+"hi": "दूसरा carbonyl group बाद में हटाया जा सकता है। जिस carboxylic acid के β पर carbonyl group है, वह six-membered cyclic transition state से गरम करने पर CO₂ खोता है: C–C bond टूटते हुए acid proton दूसरे carbonyl oxygen पर जाता है, CO₂ और एक enol देते हुए, जो ketone में tautomerize होता है। इसलिए alkylated acetoacetates (NaOH से hydrolyse, फिर acidify और गरम) methyl ketones देते हैं, और acetoacetate, acetone के enolate का synthetic equivalent है; alkylated malonates, carboxylic acids देते हैं (दोनों esters hydrolyse होते हैं, पर सिर्फ एक CO₂ निकल सकता है, क्योंकि फिर β-carbonyl शर्त पूरी नहीं होती)। Ethyl acetoacetate, NaOEt और BuBr, फिर hydrolysis और decarboxylation, hexan-2-one देते हैं। गरम करना मदद करता है क्योंकि एक से दो molecules बनते हैं (अनुकूल ΔS‡)।"
+},
+{
+"en": "A milder alternative avoids hydrolysis altogether: the Krapcho decarboxylation. A methyl malonate is heated in DMSO with NaCl and a little water. Chloride, a poor nucleophile in water but much better in DMSO (which cannot solvate anions), attacks the methyl group in an SN2 reaction (O-alkyl cleavage, not attack at C=O); the carboxylate then loses CO₂ at the high temperature to give an ester enolate, which is protonated by the water. MeCl and CO₂ escape as gases. Because of the SN2 step, methyl esters work best.",
+"hi": "एक हल्का विकल्प hydrolysis से पूरी तरह बचता है: Krapcho decarboxylation। Methyl malonate को NaCl और थोड़े पानी के साथ DMSO में गरम किया जाता है। Chloride, पानी में कमज़ोर nucleophile पर DMSO में (जो anions को solvate नहीं कर सकता) कहीं बेहतर, SN2 reaction में methyl group पर attack करता है (O-alkyl cleavage, C=O पर attack नहीं); फिर carboxylate ऊँचे temperature पर CO₂ खोकर ester enolate देता है, जो पानी से protonate होता है। MeCl और CO₂ gases के रूप में निकल जाते हैं। SN2 step के कारण methyl esters सबसे अच्छे काम करते हैं।"
+},
+{
+"en": "There are two acidic protons between the carbonyl groups, so a second alkylation is possible: excess base and alkyl halide give the dialkylated product, while one equivalent of each, used twice in turn, introduces two different groups. With a dihalide, the second alkylation is intramolecular and forms a ring. Diethyl malonate, two equivalents of NaOEt and 1,3-dibromopropane give diethyl cyclobutane-1,1-dicarboxylate, a route to cyclobutanecarboxylic acid; even strained four-membered rings form this way.",
+"hi": "Carbonyl groups के बीच दो acidic protons हैं, इसलिए दूसरा alkylation संभव है: excess base और alkyl halide, dialkylated product देते हैं, जबकि हर एक का एक equivalent, बारी-बारी दो बार use करके, दो अलग groups लगाता है। Dihalide के साथ दूसरा alkylation intramolecular होता है और ring बनाता है। Diethyl malonate, NaOEt के दो equivalents और 1,3-dibromopropane, diethyl cyclobutane-1,1-dicarboxylate देते हैं, cyclobutanecarboxylic acid का रास्ता; strained four-membered rings भी इस तरह बनती हैं।"
+},
+{
+"en": "The choice of solvent also controls dialkylation of malonates. In ethanol, the monoalkylated malonate (pKa about 15) is only slightly deprotonated by ethoxide, while unreacted malonate (13) is mostly ionized, so monoalkylation is clean; in an aprotic solvent the product anion builds up and dialkylation becomes a problem, especially with reactive allyl or benzyl halides. Two successive alkylations with different halides give unsymmetrical products, and α,ω-dihalides give three- to seven-membered carbocycles in an intramolecular second step. The same 'activate, alkylate, remove' logic makes simple ketones easy to monoalkylate, as shown in the figure.",
+"hi": "Solvent का चुनाव, malonates के dialkylation को भी नियंत्रित करता है। Ethanol में, monoalkylated malonate (pKa लगभग 15), ethoxide से थोड़ा ही deprotonate होता है, जबकि बचा malonate (13) ज़्यादातर ionized है, इसलिए monoalkylation साफ़ है; aprotic solvent में product anion जमा होता है और dialkylation समस्या बन जाता है, खासकर reactive allyl या benzyl halides के साथ। अलग halides से दो लगातार alkylations, असममित products देते हैं, और α,ω-dihalides, intramolecular दूसरे step में तीन- से सात-सदस्यीय carbocycles देते हैं। यही 'activate, alkylate, हटाओ' तर्क सरल ketones को आसानी से monoalkylate करने देता है, जैसा figure में दिखाया गया है।"
+}
+],
+"fig": "y05_decarbox_mech",
+"key": {
+"en": "1,3-Dicarbonyls (pKa 10–15): enolize fully with matching alkoxide (NaOEt for ethyl esters). Alkylate, then hydrolyse and heat: β-keto acid → CO₂ + enol (6-ring TS) → ketone. Acetoacetate → methyl ketones; malonate → acids; Krapcho (NaCl, DMSO, H₂O, heat) removes CO₂Me directly. Dihalides give rings.",
+"hi": "1,3-Dicarbonyls (pKa 10–15): मेल खाते alkoxide (ethyl esters के लिए NaOEt) से पूरी तरह enolize होते हैं। Alkylate, फिर hydrolyse और गरम: β-keto acid → CO₂ + enol (6-ring TS) → ketone। Acetoacetate → methyl ketones; malonate → acids; Krapcho (NaCl, DMSO, H₂O, heat) सीधे CO₂Me हटाता है। Dihalides, rings देते हैं।"
+},
+"figs": [
+"y05_decarbox_mech",
+"y06_krapcho_mech",
+"x10_rings",
+"k02_activating_group"
+]
+}
+]
+},
+"ORG-22-07": {
+"examples": [
+{
+"q": {
+"en": "How would you make 2,2-dimethylcyclohexanone selectively from 2-methylcyclohexanone?",
+"hi": "2-Methylcyclohexanone से 2,2-dimethylcyclohexanone selectively कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "Make the more substituted silyl enol ether: Me₃SiCl, Et₃N, DMF, heat (equilibrating).",
+"hi": "ज़्यादा substituted silyl enol ether बनाइए: Me₃SiCl, Et₃N, DMF, गरम (equilibrating)।"
+},
+{
+"en": "MeLi cleaves Si–O, giving that one lithium enolate.",
+"hi": "MeLi, Si–O तोड़ता है, वही एक lithium enolate देता है।"
+},
+{
+"en": "MeI methylates the more substituted carbon.",
+"hi": "MeI, ज़्यादा substituted carbon को methylate करता है।"
+}
+],
+"a": {
+"en": "2,2-Dimethylcyclohexanone via the thermodynamic silyl enol ether.",
+"hi": "Thermodynamic silyl enol ether के ज़रिए 2,2-dimethylcyclohexanone।"
+},
+"mols": [
+[
+"CC1CCCCC1=O",
+"start"
+],
+[
+"CC1=C(O[Si](C)(C)C)CCCC1",
+"thermodynamic SEE"
+],
+[
+"CC1(C)CCCCC1=O",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Why is the more substituted enolate the thermodynamic one?",
+"hi": "ज़्यादा substituted enolate, thermodynamic क्यों है?"
+},
+"steps": [
+{
+"en": "An enolate contains a C=C bond.",
+"hi": "Enolate में एक C=C bond होता है।"
+},
+{
+"en": "Like alkenes, more alkyl groups on C=C make it more stable (hyperconjugation).",
+"hi": "Alkenes की तरह, C=C पर ज़्यादा alkyl groups इसे ज़्यादा stable बनाते हैं (hyperconjugation)।"
+},
+{
+"en": "Under equilibrating conditions the more stable enolate accumulates.",
+"hi": "Equilibrating conditions में ज़्यादा stable enolate जमा होता है।"
+}
+],
+"a": {
+"en": "More substituted C=C, more stable enolate.",
+"hi": "ज़्यादा substituted C=C, ज़्यादा stable enolate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Phenylpropan-2-one forms its thermodynamic enolate with NaH and is methylated with MeI. Where does the methyl go?",
+"hi": "1-Phenylpropan-2-one, NaH से thermodynamic enolate बनाकर MeI से methylate होता है। Methyl कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "Deprotonating the benzylic CH₂ gives an enolate conjugated with the ring.",
+"hi": "Benzylic CH₂ के deprotonation से ring के साथ conjugated enolate बनता है।"
+},
+{
+"en": "That conjugated enolate is the more stable one.",
+"hi": "वह conjugated enolate ज़्यादा stable है।"
+},
+{
+"en": "MeI adds to the benzylic carbon.",
+"hi": "MeI, benzylic carbon से जुड़ता है।"
+}
+],
+"a": {
+"en": "3-Phenylbutan-2-one.",
+"hi": "3-Phenylbutan-2-one।"
+},
+"mols": [
+[
+"CC(=O)Cc1ccccc1",
+"phenylacetone"
+],
+[
+"CC(=O)C(C)c1ccccc1",
+"3-phenylbutan-2-one"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylcyclohexanone is treated with LDA at −78 °C, then benzyl bromide. Give the product.",
+"hi": "2-Methylcyclohexanone को −78 °C पर LDA, फिर benzyl bromide से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "LDA removes the more accessible H at C6 fastest.",
+"hi": "LDA, C6 का ज़्यादा accessible H सबसे तेज़ हटाता है।"
+},
+{
+"en": "At −78 °C with excess base, this kinetic enolate does not equilibrate.",
+"hi": "−78 °C पर ज़्यादा base के साथ यह kinetic enolate equilibrate नहीं होता।"
+},
+{
+"en": "Benzylation at C6.",
+"hi": "C6 पर benzylation।"
+}
+],
+"a": {
+"en": "2-Benzyl-6-methylcyclohexan-1-one.",
+"hi": "2-Benzyl-6-methylcyclohexan-1-one।"
+},
+"mols": [
+[
+"CC1CCCCC1=O",
+"start"
+],
+[
+"CC1CCCC(Cc2ccccc2)C1=O",
+"kinetic product"
+]
+]
+},
+{
+"q": {
+"en": "Why does LDA remove the H on the less substituted side faster?",
+"hi": "LDA, कम substituted तरफ़ का H तेज़ क्यों हटाता है?"
+},
+"steps": [
+{
+"en": "The CH₂ side has two hydrogens and less crowding.",
+"hi": "CH₂ तरफ़ दो hydrogens और कम भीड़ है।"
+},
+{
+"en": "The bulky base reaches them more easily.",
+"hi": "Bulky base, उन तक ज़्यादा आसानी से पहुँचता है।"
+},
+{
+"en": "Deprotonation is irreversible at −78 °C, so the faster product is kept.",
+"hi": "−78 °C पर deprotonation irreversible है, इसलिए तेज़ वाला product रहता है।"
+}
+],
+"a": {
+"en": "Kinetic control: the less hindered proton is removed fastest.",
+"hi": "Kinetic control: कम hindered proton सबसे तेज़ हटता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethyl acetoacetate is treated with NaH, then BuLi, then benzyl bromide. Where does the benzyl group go?",
+"hi": "Ethyl acetoacetate को NaH, फिर BuLi, फिर benzyl bromide से treat किया जाता है। Benzyl group कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "NaH removes the H between the two C=O groups.",
+"hi": "NaH, दोनों C=O के बीच का H हटाता है।"
+},
+{
+"en": "BuLi removes an H from the terminal CH₃: a dianion.",
+"hi": "BuLi, terminal CH₃ से H हटाता है: dianion।"
+},
+{
+"en": "The last-formed anion (at CH₂) is more reactive and is benzylated.",
+"hi": "आखिर में बना anion (CH₂ पर) ज़्यादा reactive है और benzylate होता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-oxo-5-phenylpentanoate.",
+"hi": "Ethyl 3-oxo-5-phenylpentanoate।"
+},
+"mols": [
+[
+"CCOC(=O)CC(C)=O",
+"ethyl acetoacetate"
+],
+[
+"CCOC(=O)CC(=O)CCc1ccccc1",
+"γ-benzyl"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylcyclohexanone + LDA (THF, −78 °C) then MeI gives mainly:",
+"hi": "2-Methylcyclohexanone + LDA (THF, −78 °C) फिर MeI मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Kinetic enolate at C6: 2,6-dimethylcyclohexanone.",
+"hi": "C6 पर kinetic enolate: 2,6-dimethylcyclohexanone।"
+}
+],
+"why_not": {
+"en": "A is thermodynamic. B wrong position. D is O-alkylation.",
+"hi": "A thermodynamic है। B गलत position। D, O-alkylation है।"
+},
+"options": [
+{
+"en": "2,2-dimethylcyclohexanone",
+"hi": "2,2-dimethylcyclohexanone"
+},
+{
+"en": "3-methylcyclohexanone",
+"hi": "3-methylcyclohexanone"
+},
+{
+"en": "2,6-dimethylcyclohexanone",
+"hi": "2,6-dimethylcyclohexanone"
+},
+{
+"en": "1-methoxy-2-methylcyclohexene",
+"hi": "1-methoxy-2-methylcyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which sequence gives 2,2-dimethylcyclohexanone from 2-methylcyclohexanone most selectively?",
+"hi": "2-Methylcyclohexanone से 2,2-dimethylcyclohexanone सबसे selectively कौन-सा क्रम देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Thermodynamic silyl enol ether → MeLi → MeI.",
+"hi": "Thermodynamic silyl enol ether → MeLi → MeI।"
+}
+],
+"why_not": {
+"en": "B kinetic. A less substituted enamine (and N-alkylation). D reduces.",
+"hi": "B kinetic। A कम substituted enamine (और N-alkylation)। D reduce करता है।"
+},
+"options": [
+{
+"en": "pyrrolidine, H⁺; then MeI; then H₃O⁺",
+"hi": "pyrrolidine, H⁺; then MeI; then H₃O⁺"
+},
+{
+"en": "LDA, −78 °C; then MeI",
+"hi": "LDA, −78 °C; then MeI"
+},
+{
+"en": "Me₃SiCl, Et₃N, DMF, heat; then MeLi; then MeI",
+"hi": "Me₃SiCl, Et₃N, DMF, heat; then MeLi; then MeI"
+},
+{
+"en": "NaBH₄; then MeI",
+"hi": "NaBH₄; then MeI"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The dianion of methyl acetoacetate is alkylated at the terminal methyl group.\nReason (R): The last-formed, least stabilized anion is the most reactive.",
+"hi": "Assertion (A): Methyl acetoacetate का dianion, terminal methyl group पर alkylate होता है।\nReason (R): आखिर में बना, सबसे कम stabilized anion सबसे reactive है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which condition favours the thermodynamic enolate of an unsymmetrical ketone?",
+"hi": "कौन-सी condition, unsymmetrical ketone के thermodynamic enolate को favour करती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A proton source (excess ketone) allowing equilibration.",
+"hi": "Equilibration की अनुमति देता proton source (excess ketone)।"
+}
+],
+"why_not": {
+"en": "A, C, D are kinetic conditions.",
+"hi": "A, C, D kinetic conditions हैं।"
+},
+"options": [
+{
+"en": "excess LDA at −78 °C",
+"hi": "excess LDA at −78 °C"
+},
+{
+"en": "slight excess of ketone, room temperature, long time",
+"hi": "slight excess of ketone, room temperature, long time"
+},
+{
+"en": "a very short reaction time",
+"hi": "a very short reaction time"
+},
+{
+"en": "a bulky base and low temperature",
+"hi": "a bulky base and low temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylcyclohexanone with LDA at −78 °C, then BnBr, gives mainly:",
+"hi": "−78 °C पर LDA के साथ 2-methylcyclohexanone, फिर BnBr, मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Kinetic enolate at C6.",
+"hi": "C6 पर kinetic enolate।"
+}
+],
+"why_not": {
+"en": "A is the thermodynamic product. C is O-alkylation. D is the wrong carbon.",
+"hi": "A, thermodynamic product है। C, O-alkylation है। D गलत carbon है।"
+},
+"options": [
+{
+"en": "2-benzyl-2-methylcyclohexanone",
+"hi": "2-benzyl-2-methylcyclohexanone"
+},
+{
+"en": "2-benzyl-6-methylcyclohexanone",
+"hi": "2-benzyl-6-methylcyclohexanone"
+},
+{
+"en": "benzyl 2-methylcyclohexenyl ether",
+"hi": "benzyl 2-methylcyclohexenyl ether"
+},
+{
+"en": "3-benzyl-2-methylcyclohexanone",
+"hi": "3-benzyl-2-methylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl acetoacetate + NaH, then BuLi, then BnBr gives:",
+"hi": "Ethyl acetoacetate + NaH, फिर BuLi, फिर BnBr देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Dianion alkylated at the terminal carbon.",
+"hi": "Dianion, terminal carbon पर alkylate।"
+}
+],
+"why_not": {
+"en": "A is the monoanion product. B is transesterification. D needs decarboxylation.",
+"hi": "A, monoanion product है। B, transesterification है। D के लिए decarboxylation चाहिए।"
+},
+"options": [
+{
+"en": "ethyl 2-benzyl-3-oxobutanoate",
+"hi": "ethyl 2-benzyl-3-oxobutanoate"
+},
+{
+"en": "benzyl acetoacetate",
+"hi": "benzyl acetoacetate"
+},
+{
+"en": "ethyl 3-oxo-5-phenylpentanoate",
+"hi": "ethyl 3-oxo-5-phenylpentanoate"
+},
+{
+"en": "1-phenylbutan-2-one",
+"hi": "1-phenylbutan-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Phenylpropan-2-one, via its thermodynamic enolate and MeI, gives:",
+"hi": "1-Phenylpropan-2-one, अपने thermodynamic enolate और MeI से देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Conjugated (benzylic) enolate is methylated.",
+"hi": "Conjugated (benzylic) enolate methylate होता है।"
+}
+],
+"why_not": {
+"en": "B is the kinetic product (CH₃ side). C is O-methylation. D is a different skeleton.",
+"hi": "B, kinetic product है (CH₃ तरफ़)। C, O-methylation है। D अलग skeleton है।"
+},
+"options": [
+{
+"en": "4-phenylbutan-2-one",
+"hi": "4-phenylbutan-2-one"
+},
+{
+"en": "1-phenylbutan-2-one",
+"hi": "1-phenylbutan-2-one"
+},
+{
+"en": "2-methoxy-3-phenylpropene",
+"hi": "2-methoxy-3-phenylpropene"
+},
+{
+"en": "3-phenylbutan-2-one",
+"hi": "3-phenylbutan-2-one"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The thermodynamic enolate of an unsymmetrical ketone is usually the more substituted one.\nReason (R): More substituted C=C bonds are more stable.",
+"hi": "Assertion (A): Unsymmetrical ketone का thermodynamic enolate आमतौर पर ज़्यादा substituted होता है।\nReason (R): ज़्यादा substituted C=C bonds ज़्यादा stable होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An unsymmetrical ketone can form two regioisomeric enolates. Under thermodynamic control, where the enolates can equilibrate by proton transfer (a proton source such as excess ketone, higher temperature, longer times, a weaker or less hindered base), the more stable enolate predominates. Enolates are alkenes, so the more substituted one (or the conjugated one) is more stable: with KH, 2-phenylcyclohexanone gives only the conjugated enolate. The cleanest way to get the more substituted enolate is through its silyl enol ether: Me₃SiCl and Et₃N (often in hot DMF) give mainly the more substituted silyl enol ether, which can be purified and then converted into the lithium enolate with MeLi (attack at silicon, releasing the enolate with its regiochemistry intact). One explanation is that Et₃N is too weak to make the enolate; silylation occurs on oxygen first or through the enol, and the more substituted enol (or cationic transition state) is favoured.",
+"hi": "Unsymmetrical ketone दो regioisomeric enolates बना सकता है। Thermodynamic control में, जहाँ enolates, proton transfer से equilibrate हो सकते हैं (excess ketone जैसा proton source, ऊँचा temperature, ज़्यादा समय, कमज़ोर या कम hindered base), ज़्यादा stable enolate प्रधान होता है। Enolates, alkenes हैं, इसलिए ज़्यादा substituted (या conjugated) वाला ज़्यादा stable है: KH के साथ 2-phenylcyclohexanone सिर्फ conjugated enolate देता है। ज़्यादा substituted enolate पाने का सबसे साफ़ तरीका उसके silyl enol ether से है: Me₃SiCl और Et₃N (अक्सर गरम DMF में) मुख्यतः ज़्यादा substituted silyl enol ether देते हैं, जिसे purify करके MeLi से lithium enolate में बदला जा सकता है (silicon पर attack, regiochemistry अक्षुण्ण रखते हुए enolate छोड़ता है)। एक व्याख्या यह है कि Et₃N, enolate बनाने के लिए बहुत कमज़ोर है; silylation पहले oxygen पर या enol के ज़रिए होता है, और ज़्यादा substituted enol (या cationic transition state) favoured है।"
+},
+{
+"en": "Under kinetic control the enolate that forms faster is obtained and kept: LDA (strong, hindered), −78 °C, short reaction times, an excess of base so no ketone remains as a proton source. LDA attacks the least hindered C–H; the protons on the less substituted carbon are also more acidic and more numerous (statistics). These factors multiply, so methyl ketones are deprotonated at the methyl group and 2-substituted cyclohexanones at C6, even 2-phenylcyclohexanone, which thermodynamically prefers its conjugated enolate. 2-Methylcyclohexanone, LDA and benzyl bromide give 2-benzyl-6-methylcyclohexanone.",
+"hi": "Kinetic control में तेज़ी से बनने वाला enolate मिलता और बना रहता है: LDA (strong, hindered), −78 °C, कम reaction समय, base का excess ताकि proton source के रूप में कोई ketone न बचे। LDA सबसे कम hindered C–H पर attack करता है; कम substituted carbon के protons ज़्यादा acidic और ज़्यादा संख्या में भी हैं (statistics)। ये कारक गुणा होते हैं, इसलिए methyl ketones, methyl group पर और 2-substituted cyclohexanones, C6 पर deprotonate होते हैं, 2-phenylcyclohexanone भी, जो thermodynamically अपना conjugated enolate पसंद करता है। 2-Methylcyclohexanone, LDA और benzyl bromide, 2-benzyl-6-methylcyclohexanone देते हैं।"
+}
+],
+"fig": "x11_kinetic_thermo",
+"key": null,
+"figs": [
+"x11_kinetic_thermo"
+]
+},
+{
+"heading": {
+"en": "Dianions: alkylation at the less acidic site",
+"hi": "Dianions: कम acidic जगह पर alkylation"
+},
+"paras": [
+{
+"en": "Methyl acetoacetate is normally alkylated at the central CH₂, the site of its most stable enolate. Treating the monoanion (from NaH) with BuLi removes a second proton from the terminal methyl group. The dianion reacts first at the less stable, more reactive anion formed last (ORG-20), the terminal carbon; acid work-up then protonates the remaining enolate. BuLi can be used because the anionic enolate is not electrophilic. The product, alkylated at the γ-carbon, can be decarboxylated as before.",
+"hi": "Methyl acetoacetate सामान्यतः केंद्रीय CH₂ पर alkylate होता है, उसके सबसे stable enolate की जगह। Monoanion (NaH से) को BuLi से treat करने पर terminal methyl group से दूसरा proton हटता है। Dianion, पहले कम stable, ज़्यादा reactive, आखिर में बने anion पर react करता है (ORG-20), terminal carbon; फिर acid work-up बचे enolate को protonate करता है। BuLi use हो सकता है क्योंकि anionic enolate electrophilic नहीं है। γ-carbon पर alkylated product, पहले की तरह decarboxylate किया जा सकता है।"
+},
+{
+"en": "A blocking group solves the opposite problem, when the wanted site is the more hindered one. Formylation with ethyl formate puts a CHO group at the less hindered α-carbon; converting it into a base-stable enamine, enol ether or vinyl thioether (with BuSH) blocks that side, so the enolate can form only on the other side, and the blocking group is removed with aqueous base at the end. This is how a decalone is methylated at the ring-fusion carbon rather than at the open CH₂.",
+"hi": "Blocking group, उल्टी समस्या हल करता है, जब चाहिए वाली जगह ज़्यादा hindered हो। Ethyl formate से formylation, कम hindered α-carbon पर CHO group लगाता है; इसे base-stable enamine, enol ether या vinyl thioether (BuSH से) में बदलने से वह तरफ़ blocked होती है, इसलिए enolate सिर्फ दूसरी तरफ़ बन सकता है, और अंत में aqueous base से blocking group हटाया जाता है। इसी तरह decalone को खुले CH₂ के बजाय ring-fusion carbon पर methylate किया जाता है।"
+}
+],
+"fig": "x12_dianion",
+"key": {
+"en": "Unsymmetrical ketones: kinetic enolate (LDA, −78 °C, no proton source) = less substituted; thermodynamic (equilibrating conditions, or Me₃SiCl/Et₃N then MeLi) = more substituted. Acetoacetate dianions alkylate at the terminal CH₃ (last-formed anion).",
+"hi": "Unsymmetrical ketones: kinetic enolate (LDA, −78 °C, कोई proton source नहीं) = कम substituted; thermodynamic (equilibrating conditions, या Me₃SiCl/Et₃N फिर MeLi) = ज़्यादा substituted। Acetoacetate dianions, terminal CH₃ (आखिर में बना anion) पर alkylate होते हैं।"
+},
+"figs": [
+"x12_dianion"
+]
+}
+]
+},
+"ORG-22-08": {
+"examples": [
+{
+"q": {
+"en": "Cyclohex-2-enone is treated with L-Selectride at −78 °C and then with MeI. Give the product.",
+"hi": "Cyclohex-2-enone को −78 °C पर L-Selectride और फिर MeI से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The bulky borohydride delivers H⁻ to the β-carbon (C3).",
+"hi": "Bulky borohydride, β-carbon (C3) पर H⁻ देता है।"
+},
+{
+"en": "This gives the enolate between C1 and C2, exactly where the C=C was.",
+"hi": "इससे enolate, C1 और C2 के बीच बनता है, ठीक वहाँ जहाँ C=C था।"
+},
+{
+"en": "MeI methylates C2.",
+"hi": "MeI, C2 को methylate करता है।"
+}
+],
+"a": {
+"en": "2-Methylcyclohexan-1-one.",
+"hi": "2-Methylcyclohexan-1-one।"
+},
+"mols": [
+[
+"O=C1C=CCCC1",
+"enone"
+],
+[
+"CC1CCCCC1=O",
+"2-methyl"
+]
+]
+},
+{
+"q": {
+"en": "4,4-Dimethylcyclohex-2-enone is reduced with Li in NH₃ (one equivalent of t-BuOH), then allyl bromide is added. What forms?",
+"hi": "4,4-Dimethylcyclohex-2-enone को Li/NH₃ (t-BuOH का एक equivalent) से reduce करके फिर allyl bromide डाला जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Two electrons and one proton reduce the C=C: H goes to C3.",
+"hi": "दो electrons और एक proton, C=C को reduce करते हैं: H, C3 पर जाता है।"
+},
+{
+"en": "The lithium enolate is formed between C1 and C2.",
+"hi": "Lithium enolate, C1 और C2 के बीच बनता है।"
+},
+{
+"en": "Allyl bromide alkylates C2.",
+"hi": "Allyl bromide, C2 को alkylate करता है।"
+}
+],
+"a": {
+"en": "2-Allyl-4,4-dimethylcyclohexan-1-one.",
+"hi": "2-Allyl-4,4-dimethylcyclohexan-1-one।"
+},
+"mols": [
+[
+"CC1(C)C=CC(=O)CC1",
+"enone"
+],
+[
+"C=CCC1CC(C)(C)CCC1=O",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Why is making the enolate from an enone useful compared with deprotonating the saturated ketone?",
+"hi": "Saturated ketone को deprotonate करने की तुलना में enone से enolate बनाना उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "Deprotonating an unsymmetrical ketone can give two enolates.",
+"hi": "Unsymmetrical ketone को deprotonate करने पर दो enolates बन सकते हैं।"
+},
+{
+"en": "From the enone, the enolate forms only where the C=C was.",
+"hi": "Enone से, enolate सिर्फ़ वहीं बनता है जहाँ C=C था।"
+},
+{
+"en": "So the position of the new group is fixed by the starting enone.",
+"hi": "इसलिए नए group की जगह, शुरुआती enone से तय होती है।"
+}
+],
+"a": {
+"en": "A regiospecific enolate, decided by the position of the C=C.",
+"hi": "Regiospecific enolate, C=C की जगह से तय।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclopent-2-enone is treated with vinylmagnesium bromide and CuI, then MeI. Give the product and its stereochemistry.",
+"hi": "Cyclopent-2-enone को vinylmagnesium bromide और CuI, फिर MeI से treat किया जाता है। Product और उसकी stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "The copper reagent adds vinyl to C3 (conjugate addition).",
+"hi": "Copper reagent, C3 पर vinyl जोड़ता है (conjugate addition)।"
+},
+{
+"en": "The enolate at C1=C2 is then methylated at C2.",
+"hi": "फिर C1=C2 पर बना enolate, C2 पर methylate होता है।"
+},
+{
+"en": "MeI approaches the face away from the vinyl group.",
+"hi": "MeI, vinyl group से दूर वाली face से आता है।"
+}
+],
+"a": {
+"en": "trans-2-Methyl-3-vinylcyclopentan-1-one: two C–C bonds in one pot.",
+"hi": "trans-2-Methyl-3-vinylcyclopentan-1-one: एक pot में दो C–C bonds।"
+},
+"mols": [
+[
+"O=C1C=CCC1",
+"enone"
+],
+[
+"C=C[C@@H]1CCC(=O)[C@H]1C",
+"trans product"
+]
+]
+},
+{
+"q": {
+"en": "Why is the trans product formed in tandem conjugate addition–alkylation on a cyclopentenone?",
+"hi": "Cyclopentenone पर tandem conjugate addition–alkylation में trans product क्यों बनता है?"
+},
+"steps": [
+{
+"en": "After the first addition, the new C3 group sits on one face of the ring.",
+"hi": "पहले addition के बाद, नया C3 group ring की एक face पर होता है।"
+},
+{
+"en": "The planar enolate is attacked from the less hindered, opposite face.",
+"hi": "Planar enolate पर कम hindered, उलटी face से attack होता है।"
+},
+{
+"en": "The trans product is also the more stable one.",
+"hi": "Trans product ज़्यादा stable भी है।"
+}
+],
+"a": {
+"en": "Attack anti to the C3 substituent gives trans.",
+"hi": "C3 substituent के anti attack से trans बनता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In tandem reactions the enolate must be trapped quickly. What goes wrong if it equilibrates?",
+"hi": "Tandem reactions में enolate को जल्दी पकड़ना ज़रूरी है। अगर यह equilibrate हो तो क्या गलत होता है?"
+},
+"steps": [
+{
+"en": "Proton transfer can move the enolate to the other side of the ketone.",
+"hi": "Proton transfer, enolate को ketone की दूसरी तरफ़ ले जा सकता है।"
+},
+{
+"en": "Alkylation then occurs at the wrong carbon.",
+"hi": "फिर alkylation गलत carbon पर होता है।"
+},
+{
+"en": "Reactive electrophiles and additives (e.g. HMPA, or a tin enolate) make trapping fast.",
+"hi": "Reactive electrophiles और additives (जैसे HMPA, या tin enolate), trapping को तेज़ बनाते हैं।"
+}
+],
+"a": {
+"en": "Equilibration scrambles the regiochemistry; fast trapping keeps it.",
+"hi": "Equilibration, regiochemistry को बिगाड़ता है; तेज़ trapping इसे बचाती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohex-2-enone is treated with t-BuOK and one equivalent of MeI. Give the main product.",
+"hi": "Cyclohex-2-enone को t-BuOK और MeI के एक equivalent से treat किया जाता है। मुख्य product बताइए।"
+},
+"steps": [
+{
+"en": "t-BuOK removes a γ-H (C4), giving an extended dienolate.",
+"hi": "t-BuOK, γ-H (C4) हटाता है, extended dienolate बनता है।"
+},
+{
+"en": "The dienolate is alkylated at the α-carbon (C2), where its HOMO is largest.",
+"hi": "Dienolate, α-carbon (C2) पर alkylate होता है, जहाँ इसका HOMO सबसे बड़ा है।"
+},
+{
+"en": "The C=C is left between C3 and C4, no longer conjugated.",
+"hi": "C=C, C3 और C4 के बीच बचता है, अब conjugated नहीं।"
+}
+],
+"a": {
+"en": "2-Methylcyclohex-3-en-1-one (a β,γ-unsaturated ketone).",
+"hi": "2-Methylcyclohex-3-en-1-one (एक β,γ-unsaturated ketone)।"
+},
+"mols": [
+[
+"O=C1C=CCCC1",
+"enone"
+],
+[
+"CC1C=CCCC1=O",
+"deconjugated"
+]
+]
+},
+{
+"q": {
+"en": "Why does a dienolate react at the α-carbon rather than the γ-carbon?",
+"hi": "Dienolate, γ-carbon की जगह α-carbon पर क्यों react करता है?"
+},
+"steps": [
+{
+"en": "The negative charge is spread over O, Cα and Cγ.",
+"hi": "Negative charge, O, Cα और Cγ पर फैला है।"
+},
+{
+"en": "The HOMO coefficient is largest at Cα.",
+"hi": "HOMO coefficient, Cα पर सबसे बड़ा है।"
+},
+{
+"en": "Alkylation is fast and irreversible, so the α-product is kept.",
+"hi": "Alkylation तेज़ और irreversible है, इसलिए α-product रहता है।"
+}
+],
+"a": {
+"en": "Kinetic α-attack: the deconjugated product.",
+"hi": "Kinetic α-attack: deconjugated product।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can the β,γ-unsaturated ketone from deconjugative alkylation be converted into the conjugated isomer?",
+"hi": "Deconjugative alkylation से बने β,γ-unsaturated ketone को conjugated isomer में कैसे बदला जा सकता है?"
+},
+"steps": [
+{
+"en": "Treat with catalytic acid or base.",
+"hi": "Catalytic acid या base से treat कीजिए।"
+},
+{
+"en": "Enolisation moves the C=C into conjugation with C=O.",
+"hi": "Enolisation, C=C को C=O के साथ conjugation में ले आता है।"
+},
+{
+"en": "The conjugated enone is more stable.",
+"hi": "Conjugated enone ज़्यादा stable है।"
+}
+],
+"a": {
+"en": "Acid or base isomerises it to the α,β-unsaturated ketone.",
+"hi": "Acid या base, इसे α,β-unsaturated ketone में isomerise करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "3-Methylcyclohex-2-enone + Li/NH₃ (1 equiv t-BuOH), then MeI gives:",
+"hi": "3-Methylcyclohex-2-enone + Li/NH₃ (1 equiv t-BuOH), फिर MeI देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Enolate where the C=C was (C1=C2); methylation at C2: 2,3-dimethylcyclohexanone.",
+"hi": "जहाँ C=C था (C1=C2) वहाँ enolate; C2 पर methylation: 2,3-dimethylcyclohexanone।"
+}
+],
+"why_not": {
+"en": "A: wrong enolate. B: conjugate addition product. C: C=O is not reduced.",
+"hi": "A: गलत enolate। B: conjugate addition product। C: C=O reduce नहीं होता।"
+},
+"options": [
+{
+"en": "3,6-dimethylcyclohexanone",
+"hi": "3,6-dimethylcyclohexanone"
+},
+{
+"en": "3,3-dimethylcyclohexanone",
+"hi": "3,3-dimethylcyclohexanone"
+},
+{
+"en": "1,3-dimethylcyclohexanol",
+"hi": "1,3-dimethylcyclohexanol"
+},
+{
+"en": "2,3-dimethylcyclohexanone",
+"hi": "2,3-dimethylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopent-2-enone + Me₂CuLi, then allyl bromide gives mainly:",
+"hi": "Cyclopent-2-enone + Me₂CuLi, फिर allyl bromide मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tandem addition–alkylation, trans: trans-2-allyl-3-methylcyclopentanone.",
+"hi": "Tandem addition–alkylation, trans: trans-2-allyl-3-methylcyclopentanone।"
+}
+],
+"why_not": {
+"en": "B: wrong face. C: 1,2-addition. A: no.",
+"hi": "B: गलत face। C: 1,2-addition। A: नहीं।"
+},
+"options": [
+{
+"en": "3-allylcyclopentanone",
+"hi": "3-allylcyclopentanone"
+},
+{
+"en": "cis-2-allyl-3-methylcyclopentanone",
+"hi": "cis-2-allyl-3-methylcyclopentanone"
+},
+{
+"en": "1-allyl-1-methylcyclopent-2-ene",
+"hi": "1-allyl-1-methylcyclopent-2-ene"
+},
+{
+"en": "trans-2-allyl-3-methylcyclopentanone",
+"hi": "trans-2-allyl-3-methylcyclopentanone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Silyl enol ethers can be converted into lithium enolates of defined regiochemistry with MeLi.\nReason (R): MeLi attacks silicon, releasing the enolate without proton transfer.",
+"hi": "Assertion (A): Silyl enol ethers को MeLi से निश्चित regiochemistry वाले lithium enolates में बदला जा सकता है।\nReason (R): MeLi, silicon पर attack करता है, बिना proton transfer के enolate छोड़ते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In Noyori's PGE₂ synthesis enolate equilibration had to be avoided.\nReason (R): The regioisomeric enolate would eliminate the β-silyloxy group by E1cB.",
+"hi": "Assertion (A): Noyori के PGE₂ synthesis में enolate equilibration से बचना पड़ा।\nReason (R): Regioisomeric enolate, β-silyloxy group को E1cB से eliminate कर देता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "An α,β-unsaturated ketone is treated with t-BuOK and one equivalent of MeI. Explain why the first product is β,γ-unsaturated and why dialkylation is a problem.",
+"hi": "एक α,β-unsaturated ketone को t-BuOK और एक equivalent MeI से treat किया जाता है। समझाइए कि पहला product β,γ-unsaturated क्यों है और dialkylation समस्या क्यों है।"
+},
+"answer": "Dienolate α-alkylation gives the β,γ-enone; its doubly activated α-H leads to α,α-dialkylation.",
+"steps": [
+{
+"en": "The γ-proton is removed to give a dienolate; kinetic alkylation at α moves the C=C to β,γ.",
+"hi": "γ-proton हटकर dienolate देता है; α पर kinetic alkylation, C=C को β,γ पर ले जाता है।"
+},
+{
+"en": "The new α-H is flanked by C=O and C=C, so it is removed again and a second methylation follows.",
+"hi": "नया α-H, C=O और C=C के बीच है, इसलिए फिर हटता है और दूसरा methylation होता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-enone with L-Selectride, then MeI, gives:",
+"hi": "Cyclohex-2-enone, L-Selectride फिर MeI के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Enolate where the C=C was, then methylation at C2.",
+"hi": "C=C वाली जगह enolate, फिर C2 पर methylation।"
+}
+],
+"why_not": {
+"en": "A needs a cuprate. B is 1,2-addition of MeLi. C is full reduction.",
+"hi": "A के लिए cuprate चाहिए। B, MeLi का 1,2-addition है। C, पूरा reduction है।"
+},
+"options": [
+{
+"en": "3-methylcyclohexanone",
+"hi": "3-methylcyclohexanone"
+},
+{
+"en": "1-methylcyclohex-2-en-1-ol",
+"hi": "1-methylcyclohex-2-en-1-ol"
+},
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "2-methylcyclohexanone",
+"hi": "2-methylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopent-2-enone + vinylMgBr/CuI, then MeI gives mainly:",
+"hi": "Cyclopent-2-enone + vinylMgBr/CuI, फिर MeI मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Tandem 1,4-addition–alkylation, trans.",
+"hi": "Tandem 1,4-addition–alkylation, trans।"
+}
+],
+"why_not": {
+"en": "A is the less favoured diastereomer. C is 1,2-addition. D swaps the groups.",
+"hi": "A, कम favoured diastereomer है। C, 1,2-addition है। D में groups उलटे हैं।"
+},
+"options": [
+{
+"en": "cis-2-methyl-3-vinylcyclopentanone",
+"hi": "cis-2-methyl-3-vinylcyclopentanone"
+},
+{
+"en": "trans-2-methyl-3-vinylcyclopentanone",
+"hi": "trans-2-methyl-3-vinylcyclopentanone"
+},
+{
+"en": "1-vinylcyclopent-2-en-1-ol",
+"hi": "1-vinylcyclopent-2-en-1-ol"
+},
+{
+"en": "3-methyl-2-vinylcyclopentanone",
+"hi": "3-methyl-2-vinylcyclopentanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-enone + t-BuOK + one equivalent of MeI gives mainly:",
+"hi": "Cyclohex-2-enone + t-BuOK + MeI का एक equivalent मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Dienolate α-alkylation: deconjugated ketone.",
+"hi": "Dienolate α-alkylation: deconjugated ketone।"
+}
+],
+"why_not": {
+"en": "A keeps conjugation but needs a different enolate. B is γ-alkylation. D needs a cuprate.",
+"hi": "A में conjugation है पर इसके लिए अलग enolate चाहिए। B, γ-alkylation है। D के लिए cuprate चाहिए।"
+},
+"options": [
+{
+"en": "2-methylcyclohex-2-enone",
+"hi": "2-methylcyclohex-2-enone"
+},
+{
+"en": "4-methylcyclohex-2-enone",
+"hi": "4-methylcyclohex-2-enone"
+},
+{
+"en": "2-methylcyclohex-3-enone",
+"hi": "2-methylcyclohex-3-enone"
+},
+{
+"en": "3-methylcyclohexanone",
+"hi": "3-methylcyclohexanone"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Enolates can be made regiospecifically, with the C=C exactly where we choose, from precursors that already define it. Silyl enol ethers (with MeLi, attack at Si) and enol acetates (with MeLi, attack at C=O) release the enolate with their own regiochemistry, as long as no proton source is present. Enones are especially useful, because the enolate forms where the C=C of the enone was.",
+"hi": "Enolates को regiospecifically बनाया जा सकता है, C=C ठीक वहीं जहाँ हम चुनें, ऐसे precursors से जो उसे पहले से तय करते हैं। Silyl enol ethers (MeLi के साथ, Si पर attack) और enol acetates (MeLi के साथ, C=O पर attack), जब तक कोई proton source न हो, अपनी ही regiochemistry के साथ enolate छोड़ते हैं। Enones खास तौर पर उपयोगी हैं, क्योंकि enolate वहीं बनता है जहाँ enone का C=C था।"
+},
+{
+"en": "Dissolving metal reduction: lithium in liquid ammonia, with one equivalent of an alcohol, reduces the C=C of an enone but not the C=O. As in the Birch reduction (ORG-20), an electron gives a radical anion, which is protonated by the alcohol; a second electron gives an anion, which is the enolate. Without extra proton source the enolate survives and can be alkylated: 3-methylcyclohex-2-enone, Li/NH₃ and then MeI give 2,3-dimethylcyclohexanone, alkylated only at the former enone α-carbon. Electron transfer is not sensitive to steric hindrance, so even crowded alkenes work. Conjugate addition does the same job: L- or K-Selectride (bulky trialkylborohydrides) add hydride 1,4, and cuprates add R 1,4 (ORG-19). Trapping the cuprate-derived enolate with Me₃SiCl gives a silyl enol ether, which MeLi converts back into the lithium enolate for alkylation; this sequence was the key step in a synthesis of the natural product α-chamigrene.",
+"hi": "Dissolving metal reduction: liquid ammonia में lithium, एक equivalent alcohol के साथ, enone का C=C reduce करता है पर C=O नहीं। Birch reduction (ORG-20) की तरह, एक electron, radical anion देता है, जो alcohol से protonate होता है; दूसरा electron, anion देता है, जो enolate है। अतिरिक्त proton source के बिना enolate बचा रहता है और alkylate हो सकता है: 3-methylcyclohex-2-enone, Li/NH₃ और फिर MeI, 2,3-dimethylcyclohexanone देते हैं, सिर्फ पुराने enone α-carbon पर alkylated। Electron transfer, steric hindrance से प्रभावित नहीं, इसलिए भीड़भरे alkenes भी काम करते हैं। Conjugate addition यही काम करता है: L- या K-Selectride (भारी trialkylborohydrides) hydride को 1,4 जोड़ते हैं, और cuprates, R को 1,4 जोड़ते हैं (ORG-19)। Cuprate से बने enolate को Me₃SiCl से पकड़ने पर silyl enol ether मिलता है, जिसे MeLi, alkylation के लिए वापस lithium enolate में बदलता है; यह क्रम natural product α-chamigrene के एक synthesis का मुख्य step था।"
+},
+{
+"en": "Conjugate addition followed by alkylation forms two C–C bonds in one operation (a tandem reaction). With cyclopentenones the electrophile approaches from the face opposite the newly added group, so the two substituents end up trans. The most famous example is Noyori's three-component synthesis of prostaglandin E₂: a vinylcopper reagent (from a vinyl iodide by halogen–metal exchange, with CuI) adds to a protected 4-hydroxycyclopentenone anti to the OSiR₃ group, and the enolate is alkylated with an allylic iodide carrying the ester side chain, trans again (78% for the key step). Enolate equilibration had to be avoided, since the other enolate would eliminate the β-silyloxy group by E1cB.",
+"hi": "Conjugate addition के बाद alkylation, एक operation में दो C–C bonds बनाता है (tandem reaction)। Cyclopentenones के साथ electrophile, नए जुड़े group के उल्टे face से आता है, इसलिए दोनों substituents trans होते हैं। सबसे प्रसिद्ध उदाहरण Noyori का prostaglandin E₂ का three-component synthesis है: vinylcopper reagent (vinyl iodide से halogen–metal exchange द्वारा, CuI के साथ) protected 4-hydroxycyclopentenone में OSiR₃ group के anti जुड़ता है, और enolate को ester side chain वाले allylic iodide से alkylate किया जाता है, फिर trans (मुख्य step के लिए 78%)। Enolate equilibration से बचना ज़रूरी था, क्योंकि दूसरा enolate, β-silyloxy group को E1cB से eliminate कर देता।"
+},
+{
+"en": "Enones can also be deprotonated directly. Under equilibrating conditions the γ-proton is removed to give an extended dienolate, which is alkylated at the α-carbon; the first product is therefore a β,γ-unsaturated ketone (deconjugative alkylation). Because its α-proton is doubly activated, the product easily loses a proton again and a second alkylation follows, so dialkylation is common unless the electrophile is added slowly or is less reactive. Two other ways to obtain a specific enolate from an enone are 1,4-hydrosilylation (R₃SiH with a Rh or Pt catalyst gives one silyl enol ether regiospecifically) and the Li/NH₃ reduction already described, which works only with lithium, because sodium and potassium enolates equilibrate.",
+"hi": "Enones को सीधे भी deprotonate किया जा सकता है। Equilibrating परिस्थितियों में γ-proton हटकर extended dienolate देता है, जो α-carbon पर alkylate होता है; इसलिए पहला product β,γ-unsaturated ketone है (deconjugative alkylation)। क्योंकि इसका α-proton दोहरे रूप से activated है, product आसानी से फिर proton खोता है और दूसरा alkylation होता है, इसलिए dialkylation आम है जब तक electrophile धीरे न डाला जाए या कम reactive न हो। Enone से specific enolate पाने के दो और तरीके हैं 1,4-hydrosilylation (Rh या Pt catalyst के साथ R₃SiH, regiospecifically एक silyl enol ether देता है) और पहले बताया Li/NH₃ reduction, जो सिर्फ lithium के साथ काम करता है, क्योंकि sodium और potassium enolates equilibrate होते हैं।"
+}
+],
+"fig": "x13_enone_enolates",
+"key": {
+"en": "Regiospecific enolates: from silyl enol ethers or enol acetates + MeLi; from enones by Li/NH₃ (1 ROH), Selectride or R₂CuLi; the enolate lies where the enone C=C was. Tandem conjugate addition–alkylation makes two C–C bonds; on cyclopentenones the second group goes trans (PGE₂).",
+"hi": "Regiospecific enolates: silyl enol ethers या enol acetates + MeLi से; enones से Li/NH₃ (1 ROH), Selectride या R₂CuLi द्वारा; enolate वहीं होता है जहाँ enone का C=C था। Tandem conjugate addition–alkylation दो C–C bonds बनाता है; cyclopentenones पर दूसरा group trans जाता है (PGE₂)।"
+},
+"figs": [
+"x13_enone_enolates",
+"y07_tandem_mech",
+"x14_tandem"
+]
+}
+]
+},
+"ORG-22-09": {
+"examples": [
+{
+"q": {
+"en": "Diethyl malonate and cyclohex-2-enone react with a catalytic amount of NaOEt. Give the product.",
+"hi": "Diethyl malonate और cyclohex-2-enone, थोड़े NaOEt के साथ react करते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "NaOEt forms the malonate anion.",
+"hi": "NaOEt, malonate anion बनाता है।"
+},
+{
+"en": "It adds to C3 of the enone (conjugate addition), giving an enolate.",
+"hi": "यह enone के C3 से जुड़ता है (conjugate addition), enolate बनता है।"
+},
+{
+"en": "The enolate takes a proton from malonate, regenerating the anion.",
+"hi": "Enolate, malonate से proton लेता है, anion फिर बनता है।"
+}
+],
+"a": {
+"en": "Diethyl 2-(3-oxocyclohexyl)malonate.",
+"hi": "Diethyl 2-(3-oxocyclohexyl)malonate।"
+},
+"mols": [
+[
+"O=C1C=CCCC1",
+"enone"
+],
+[
+"CCOC(=O)C(C(=O)OCC)C1CCCC(=O)C1",
+"Michael adduct"
+]
+]
+},
+{
+"q": {
+"en": "Why do stabilized donors such as malonate anions give conjugate rather than direct addition?",
+"hi": "Malonate anions जैसे stabilized donors, direct की जगह conjugate addition क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "Their addition to C=O is reversible: the alkoxide can expel the stable anion again.",
+"hi": "C=O पर इनका addition reversible है: alkoxide, stable anion को फिर निकाल सकता है।"
+},
+{
+"en": "Conjugate addition keeps the strong C=O bond and is more stable.",
+"hi": "Conjugate addition, मज़बूत C=O bond बनाए रखता है और ज़्यादा stable है।"
+},
+{
+"en": "Under equilibrium the 1,4-adduct accumulates.",
+"hi": "Equilibrium में 1,4-adduct जमा होता है।"
+}
+],
+"a": {
+"en": "Reversible 1,2, irreversible 1,4: thermodynamic control.",
+"hi": "Reversible 1,2, irreversible 1,4: thermodynamic control।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is only a catalytic amount of base needed for a Michael addition of malonate?",
+"hi": "Malonate के Michael addition के लिए सिर्फ़ catalytic base क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "The product is first formed as an enolate.",
+"hi": "Product पहले enolate के रूप में बनता है।"
+},
+{
+"en": "This enolate is more basic than the malonate anion.",
+"hi": "यह enolate, malonate anion से ज़्यादा basic है।"
+},
+{
+"en": "It deprotonates another malonate, so the base is regenerated.",
+"hi": "यह दूसरे malonate को deprotonate करता है, इसलिए base फिर बनता है।"
+}
+],
+"a": {
+"en": "Proton transfer from donor to product enolate keeps the cycle going.",
+"hi": "Donor से product enolate तक proton transfer, cycle चलाए रखता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The pyrrolidine enamine of cyclohexanone reacts with acrylonitrile, and the product is hydrolysed. What forms?",
+"hi": "Cyclohexanone का pyrrolidine enamine, acrylonitrile से react करता है, और product को hydrolyse किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The enamine β-carbon adds to the CH₂ end of acrylonitrile.",
+"hi": "Enamine का β-carbon, acrylonitrile के CH₂ सिरे से जुड़ता है।"
+},
+{
+"en": "Proton transfer gives a new enamine.",
+"hi": "Proton transfer से नया enamine बनता है।"
+},
+{
+"en": "Aqueous acid hydrolyses it to the ketone.",
+"hi": "Aqueous acid इसे ketone में hydrolyse करता है।"
+}
+],
+"a": {
+"en": "3-(2-Oxocyclohexyl)propanenitrile.",
+"hi": "3-(2-Oxocyclohexyl)propanenitrile।"
+},
+"mols": [
+[
+"N#CCCC1CCCCC1=O",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "1-(Trimethylsilyloxy)cyclohexene and methyl vinyl ketone react with TiCl₄. Give the product.",
+"hi": "1-(Trimethylsilyloxy)cyclohexene और methyl vinyl ketone, TiCl₄ के साथ react करते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "TiCl₄ coordinates to the enone oxygen, activating it.",
+"hi": "TiCl₄, enone oxygen से जुड़कर उसे activate करता है।"
+},
+{
+"en": "The silyl enol ether attacks the β-carbon (Mukaiyama–Michael).",
+"hi": "Silyl enol ether, β-carbon पर attack करता है (Mukaiyama–Michael)।"
+},
+{
+"en": "Work-up gives the 1,5-dicarbonyl compound.",
+"hi": "Work-up से 1,5-dicarbonyl compound मिलता है।"
+}
+],
+"a": {
+"en": "2-(3-Oxobutyl)cyclohexan-1-one.",
+"hi": "2-(3-Oxobutyl)cyclohexan-1-one।"
+},
+"mols": [
+[
+"C[Si](C)(C)OC1=CCCCC1",
+"silyl enol ether"
+],
+[
+"CC(=O)CCC1CCCCC1=O",
+"1,5-diketone"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylcyclohexane-1,3-dione adds to methyl vinyl ketone with a trace of acid or base. What forms, and why is no strong base needed?",
+"hi": "2-Methylcyclohexane-1,3-dione, थोड़े acid या base के साथ methyl vinyl ketone से जुड़ता है। क्या बनता है, और strong base क्यों नहीं चाहिए?"
+},
+"steps": [
+{
+"en": "The 1,3-dione is very acidic and largely enolised.",
+"hi": "1,3-Dione बहुत acidic है और ज़्यादातर enolised है।"
+},
+{
+"en": "Its enol (or enolate) adds to the β-carbon of MVK.",
+"hi": "इसका enol (या enolate), MVK के β-carbon से जुड़ता है।"
+},
+{
+"en": "The new group goes on C2, between the two C=O groups.",
+"hi": "नया group, दोनों C=O के बीच C2 पर जाता है।"
+}
+],
+"a": {
+"en": "2-Methyl-2-(3-oxobutyl)cyclohexane-1,3-dione (a step towards the Wieland–Miescher ketone).",
+"hi": "2-Methyl-2-(3-oxobutyl)cyclohexane-1,3-dione (Wieland–Miescher ketone की ओर एक step)।"
+},
+"mols": [
+[
+"CC1C(=O)CCCC1=O",
+"1,3-dione"
+],
+[
+"CC(=O)CCC1(C)C(=O)CCCC1=O",
+"triketone"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylcyclohexanone reacts with methyl vinyl ketone and NaOMe in methanol. Where does the new chain go?",
+"hi": "2-Methylcyclohexanone, methanol में methyl vinyl ketone और NaOMe से react करता है। नई chain कहाँ जाती है?"
+},
+"steps": [
+{
+"en": "NaOMe in methanol allows the enolates to equilibrate.",
+"hi": "Methanol में NaOMe, enolates को equilibrate होने देता है।"
+},
+{
+"en": "The more substituted (thermodynamic) enolate is favoured.",
+"hi": "ज़्यादा substituted (thermodynamic) enolate favoured है।"
+},
+{
+"en": "It adds to MVK through C2.",
+"hi": "यह C2 के ज़रिए MVK से जुड़ता है।"
+}
+],
+"a": {
+"en": "2-Methyl-2-(3-oxobutyl)cyclohexanone.",
+"hi": "2-Methyl-2-(3-oxobutyl)cyclohexanone।"
+},
+"mols": [
+[
+"CC(=O)CCC1(C)CCCCC1=O",
+"C2 product"
+]
+]
+},
+{
+"q": {
+"en": "The same ketone is converted into its pyrrolidine enamine and treated with MVK, then hydrolysed. Where does the chain go now?",
+"hi": "वही ketone, pyrrolidine enamine बनाकर MVK से treat करके hydrolyse किया जाता है। अब chain कहाँ जाती है?"
+},
+"steps": [
+{
+"en": "The enamine forms on the less substituted side (A¹,³ strain).",
+"hi": "Enamine कम substituted तरफ़ बनता है (A¹,³ strain)।"
+},
+{
+"en": "So it reacts at C6.",
+"hi": "इसलिए यह C6 पर react करता है।"
+},
+{
+"en": "Hydrolysis gives the ketone.",
+"hi": "Hydrolysis से ketone मिलता है।"
+}
+],
+"a": {
+"en": "2-Methyl-6-(3-oxobutyl)cyclohexanone.",
+"hi": "2-Methyl-6-(3-oxobutyl)cyclohexanone।"
+},
+"mols": [
+[
+"CC(=O)CCC1CCCC(C)C1=O",
+"C6 product"
+]
+]
+},
+{
+"q": {
+"en": "Summarise how to choose the side of an unsymmetrical ketone that undergoes Michael addition.",
+"hi": "Unsymmetrical ketone की किस तरफ़ Michael addition हो, यह कैसे चुनें, संक्षेप में बताइए।"
+},
+"steps": [
+{
+"en": "For the more substituted side: equilibrating enolate conditions (NaOMe/MeOH, or a thermodynamic silyl enol ether).",
+"hi": "ज़्यादा substituted तरफ़ के लिए: equilibrating enolate conditions (NaOMe/MeOH, या thermodynamic silyl enol ether)।"
+},
+{
+"en": "For the less substituted side: an enamine (or a kinetic silyl enol ether).",
+"hi": "कम substituted तरफ़ के लिए: enamine (या kinetic silyl enol ether)।"
+},
+{
+"en": "The nucleophile's structure decides the regiochemistry.",
+"hi": "Nucleophile की structure, regiochemistry तय करती है।"
+}
+],
+"a": {
+"en": "Thermodynamic enolate → more substituted; enamine → less substituted.",
+"hi": "Thermodynamic enolate → ज़्यादा substituted; enamine → कम substituted।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Michael addition of an enolate to an enone gives a:",
+"hi": "Enone में enolate का Michael addition देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,5-Dicarbonyl compound.",
+"hi": "1,5-Dicarbonyl compound।"
+}
+],
+"why_not": {
+"en": "A, B wrong spacing. D is the aldol (1,2) product.",
+"hi": "A, B गलत अंतर। D, aldol (1,2) product है।"
+},
+"options": [
+{
+"en": "1,3-dicarbonyl",
+"hi": "1,3-dicarbonyl"
+},
+{
+"en": "1,4-dicarbonyl",
+"hi": "1,4-dicarbonyl"
+},
+{
+"en": "1,5-dicarbonyl",
+"hi": "1,5-dicarbonyl"
+},
+{
+"en": "β-hydroxy ketone",
+"hi": "β-hydroxy ketone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which donor is most likely to give clean conjugate (not 1,2) addition to acrolein?",
+"hi": "Acrolein में साफ़ conjugate (1,2 नहीं) addition देने की सबसे ज़्यादा संभावना किस donor की है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A stabilized 1,3-diketone (its aldol adduct reverts).",
+"hi": "Stabilized 1,3-diketone (इसका aldol adduct लौट जाता है)।"
+}
+],
+"why_not": {
+"en": "A, C, D add 1,2 (irreversibly).",
+"hi": "A, C, D, 1,2 जुड़ते हैं (irreversibly)।"
+},
+"options": [
+{
+"en": "MeLi",
+"hi": "MeLi"
+},
+{
+"en": "2-methylcyclopentane-1,3-dione",
+"hi": "2-methylcyclopentane-1,3-dione"
+},
+{
+"en": "the lithium enolate of acetone at −78 °C",
+"hi": "the lithium enolate of acetone at −78 °C"
+},
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Silyl enol ethers add to enones in the presence of TiCl₄.\nReason (R): TiCl₄ coordinates to the enone oxygen, making it more electrophilic.",
+"hi": "Assertion (A): TiCl₄ की मौजूदगी में silyl enol ethers, enones में जुड़ते हैं।\nReason (R): TiCl₄, enone oxygen से coordinate करके उसे ज़्यादा electrophilic बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An enamine adds to methyl vinyl ketone. To obtain the 1,5-diketone, the final step is:",
+"hi": "एक enamine, methyl vinyl ketone में जुड़ता है। 1,5-diketone पाने के लिए अंतिम step है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Mild aqueous acid hydrolysis.",
+"hi": "हल्का aqueous acid hydrolysis।"
+}
+],
+"why_not": {
+"en": "A reduces. B deprotonates. C does not hydrolyse.",
+"hi": "A reduce करता है। B deprotonate करता है। C hydrolyse नहीं करता।"
+},
+"options": [
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "LDA",
+"hi": "LDA"
+},
+{
+"en": "heating in dry toluene",
+"hi": "heating in dry toluene"
+},
+{
+"en": "aqueous acid",
+"hi": "aqueous acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylcyclohexanone is converted into its pyrrolidine enamine and treated with acrylonitrile, then aqueous acid. The product is:",
+"hi": "2-Methylcyclohexanone को उसके pyrrolidine enamine में बदलकर acrylonitrile से, फिर aqueous acid से treat किया जाता है। Product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The less substituted enamine reacts at C6.",
+"hi": "कम substituted enamine, C6 पर react करता है।"
+}
+],
+"why_not": {
+"en": "A: that is the thermodynamic-enolate product. C: N-addition is reversible. D: attack is at an α-carbon.",
+"hi": "A: वह thermodynamic-enolate product है। C: N-addition reversible है। D: attack α-carbon पर है।"
+},
+"options": [
+{
+"en": "2-(2-cyanoethyl)-2-methylcyclohexanone",
+"hi": "2-(2-cyanoethyl)-2-methylcyclohexanone"
+},
+{
+"en": "2-(2-cyanoethyl)-6-methylcyclohexanone",
+"hi": "2-(2-cyanoethyl)-6-methylcyclohexanone"
+},
+{
+"en": "N-(2-cyanoethyl)pyrrolidine only",
+"hi": "N-(2-cyanoethyl)pyrrolidine only"
+},
+{
+"en": "3-(2-cyanoethyl)-2-methylcyclohexanone",
+"hi": "3-(2-cyanoethyl)-2-methylcyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl malonate + cyclohex-2-enone + catalytic NaOEt gives:",
+"hi": "Diethyl malonate + cyclohex-2-enone + थोड़ा NaOEt देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Michael addition at C3.",
+"hi": "C3 पर Michael addition।"
+}
+],
+"why_not": {
+"en": "B is 1,2-addition (reversible). C is a Knoevenagel product. D loses one ester.",
+"hi": "A, 1,2-addition है (reversible)। C, Knoevenagel product है। D में एक ester चला गया।"
+},
+"options": [
+{
+"en": "diethyl 2-(1-hydroxycyclohex-2-enyl)malonate",
+"hi": "diethyl 2-(1-hydroxycyclohex-2-enyl)malonate"
+},
+{
+"en": "diethyl 2-(3-oxocyclohexyl)malonate",
+"hi": "diethyl 2-(3-oxocyclohexyl)malonate"
+},
+{
+"en": "diethyl cyclohexylidenemalonate",
+"hi": "diethyl cyclohexylidenemalonate"
+},
+{
+"en": "ethyl 3-oxocyclohexanecarboxylate",
+"hi": "ethyl 3-oxocyclohexanecarboxylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pyrrolidine enamine of cyclohexanone + acrylonitrile, then H₃O⁺, gives:",
+"hi": "Cyclohexanone का pyrrolidine enamine + acrylonitrile, फिर H₃O⁺, देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Enamine Michael addition, then hydrolysis.",
+"hi": "Enamine Michael addition, फिर hydrolysis।"
+}
+],
+"why_not": {
+"en": "A is N-alkylation of the free amine. B and D add CN directly.",
+"hi": "A, free amine का N-alkylation है। B और D, CN सीधे जोड़ते हैं।"
+},
+"options": [
+{
+"en": "N-(2-cyanoethyl)pyrrolidine only",
+"hi": "N-(2-cyanoethyl)pyrrolidine only"
+},
+{
+"en": "2-cyanocyclohexanone",
+"hi": "2-cyanocyclohexanone"
+},
+{
+"en": "3-(2-oxocyclohexyl)propanenitrile",
+"hi": "3-(2-oxocyclohexyl)propanenitrile"
+},
+{
+"en": "cyclohexanone cyanohydrin",
+"hi": "cyclohexanone cyanohydrin"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pyrrolidine enamine of 2-methylcyclohexanone + MVK, then H₃O⁺, gives mainly:",
+"hi": "2-Methylcyclohexanone का pyrrolidine enamine + MVK, फिर H₃O⁺, मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The less substituted enamine reacts at C6.",
+"hi": "कम substituted enamine, C6 पर react करता है।"
+}
+],
+"why_not": {
+"en": "A is the thermodynamic-enolate product. C has the wrong pattern. D: enamines do add to MVK.",
+"hi": "A, thermodynamic-enolate product है। C का pattern गलत है। D: enamines, MVK से जुड़ते हैं।"
+},
+"options": [
+{
+"en": "2-methyl-2-(3-oxobutyl)cyclohexanone",
+"hi": "2-methyl-2-(3-oxobutyl)cyclohexanone"
+},
+{
+"en": "2-methyl-6-(3-oxobutyl)cyclohexanone",
+"hi": "2-methyl-6-(3-oxobutyl)cyclohexanone"
+},
+{
+"en": "3-methyl-2-(3-oxobutyl)cyclohexanone",
+"hi": "3-methyl-2-(3-oxobutyl)cyclohexanone"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Enolates also react with α,β-unsaturated carbonyl compounds by conjugate (Michael) addition, giving 1,5-dicarbonyl compounds. The same factors as in ORG-19 decide between direct (aldol-type, 1,2) and conjugate (1,4) addition: direct addition is the kinetic product, conjugate addition the thermodynamic one (it sacrifices the weaker C=C π bond). The trick is to make direct addition reversible. Stabilized enolates help in two ways: their direct adducts revert easily (the stable anion is a good leaving group) and are more hindered. Less electrophilic acceptors (esters, amides, nitriles) also favour 1,4. The reaction is usually catalytic in base: the enolate formed after conjugate addition is protonated by the solvent or by the next molecule of donor.",
+"hi": "Enolates, α,β-unsaturated carbonyl compounds से conjugate (Michael) addition द्वारा भी react करते हैं, 1,5-dicarbonyl compounds देते हुए। ORG-19 जैसे ही कारक direct (aldol-type, 1,2) और conjugate (1,4) addition के बीच फैसला करते हैं: direct addition, kinetic product है, conjugate addition, thermodynamic (यह कमज़ोर C=C π bond छोड़ता है)। तरकीब direct addition को reversible बनाना है। Stabilized enolates दो तरह से मदद करते हैं: उनके direct adducts आसानी से लौटते हैं (stable anion अच्छा leaving group है) और ज़्यादा hindered हैं। कम electrophilic acceptors (esters, amides, nitriles) भी 1,4 को favour करते हैं। Reaction आम तौर पर base में catalytic है: conjugate addition के बाद बना enolate, solvent से या donor के अगले molecule से protonate होता है।"
+},
+{
+"en": "Malonates are ideal donors: they give clean conjugate addition, one ester can later be removed by decarboxylation, and the remaining acid or ester is easily transformed. Diethyl malonate adds to diethyl fumarate (activated by two esters) with NaOEt in ethanol to give a tetraester; addition to ethyl crotonate, hydrolysis, decarboxylation and dehydration with Ac₂O gives a substituted succinic anhydride. 1,3-Diketones are enolized enough to react as enols under acid catalysis: 2-methylcyclohexane-1,3-dione and methyl vinyl ketone with acetic acid give a triketone with a new quaternary centre (the enol attacks the protonated enone). Even acrolein, very electrophilic at C=O, gives a quantitative conjugate adduct with 2-methylcyclopentane-1,3-dione in water, because any aldol adduct reverts. Simple ketones can be used as their Na or K enolates (KOt-Bu), which are more dissociated than lithium enolates (Li binds the aldolate oxygen too strongly), or as enamines, which are soft, neutral and add cleanly to acrylates, MVK and acrylonitrile; the product enamine is hydrolysed on work-up.",
+"hi": "Malonates आदर्श donors हैं: वे साफ़ conjugate addition देते हैं, एक ester बाद में decarboxylation से हटाया जा सकता है, और बचा acid या ester आसानी से बदला जाता है। Ethanol में NaOEt के साथ diethyl malonate, diethyl fumarate (दो esters से activated) में जुड़कर tetraester देता है; ethyl crotonate में addition, hydrolysis, decarboxylation और Ac₂O से dehydration, substituted succinic anhydride देते हैं। 1,3-Diketones इतने enolized हैं कि acid catalysis में enols के रूप में react करें: acetic acid के साथ 2-methylcyclohexane-1,3-dione और methyl vinyl ketone, नए quaternary centre वाला triketone देते हैं (enol, protonated enone पर attack करता है)। Acrolein भी, जो C=O पर बहुत electrophilic है, पानी में 2-methylcyclopentane-1,3-dione के साथ quantitative conjugate adduct देता है, क्योंकि कोई भी aldol adduct लौट जाता है। Simple ketones को उनके Na या K enolates (KOt-Bu) के रूप में use किया जा सकता है, जो lithium enolates से ज़्यादा dissociated हैं (Li, aldolate oxygen को बहुत मज़बूती से बाँधता है), या enamines के रूप में, जो soft, neutral हैं और acrylates, MVK और acrylonitrile में साफ़ जुड़ते हैं; product enamine, work-up पर hydrolyse होता है।"
+},
+{
+"en": "Silyl enol ethers add to enones with a Lewis acid (TiCl₄, low temperature): the Mukaiyama–Michael reaction. The silyl enol ether of acetophenone adds to mesityl oxide to make a new quaternary carbon and, after aqueous work-up, a 1,5-diketone. Silyl ketene acetals (silyl enol ethers of esters) are even more nucleophilic and can join two quaternary centres. TiCl₄ coordinates the enone; the silyl group is probably captured by chloride as Me₃SiCl and returns to the titanium enolate.",
+"hi": "Silyl enol ethers, Lewis acid (TiCl₄, कम temperature) के साथ enones में जुड़ते हैं: Mukaiyama–Michael reaction। Acetophenone का silyl enol ether, mesityl oxide में जुड़कर नया quaternary carbon और, aqueous work-up के बाद, 1,5-diketone बनाता है। Silyl ketene acetals (esters के silyl enol ethers) और भी ज़्यादा nucleophilic हैं और दो quaternary centres जोड़ सकते हैं। TiCl₄, enone से coordinate करता है; silyl group शायद chloride से Me₃SiCl के रूप में पकड़ा जाता है और titanium enolate पर लौटता है।"
+},
+{
+"en": "Several practical features of the Michael reaction follow from its reversibility. Only a catalytic amount of base is needed, because the product enolate deprotonates the next molecule of donor. β,β-Disubstituted acceptors react slowly for steric reasons; high pressure or a second electron-withdrawing group on the acceptor helps. Regiochemistry with unsymmetrical ketones depends on the nucleophile: t-BuOK in t-BuOH equilibrates to the more substituted enolate, while the pyrrolidine enamine, whose C=C points away from the substituent, reacts on the less substituted side (see the figure). Soft silyl and tin enolates, activated by TiCl₄, trityl salts or Bu₄NBr, favour 1,4- over 1,2-addition.",
+"hi": "Michael reaction की कई व्यावहारिक विशेषताएँ उसकी reversibility से निकलती हैं। सिर्फ catalytic मात्रा में base चाहिए, क्योंकि product enolate, donor के अगले molecule को deprotonate करता है। β,β-Disubstituted acceptors, steric कारणों से धीरे react करते हैं; ऊँचा दबाव या acceptor पर दूसरा electron-withdrawing group मदद करता है। असममित ketones के साथ regiochemistry, nucleophile पर निर्भर है: t-BuOH में t-BuOK, ज़्यादा substituted enolate तक equilibrate करता है, जबकि pyrrolidine enamine, जिसका C=C, substituent से दूर है, कम substituted तरफ़ react करता है (figure देखें)। TiCl₄, trityl salts या Bu₄NBr से activated soft silyl और tin enolates, 1,2- के बजाय 1,4-addition को favour करते हैं।"
+},
+{
+"en": "When donor and acceptor are in the same molecule, intramolecular Michael addition builds rings, most easily five- and six-membered rings by exo closure; a β-keto ester with a tethered enone cyclizes with K₂CO₃ in ethanol to a cis-fused bicyclo[3.3.0]octane. A ketone donor can be activated as its enamine using a substoichiometric amount of a secondary amine (pyrrolidine with acetic acid); this is an early example of what is now called organocatalysis, and chiral amines make the reaction asymmetric (ORG-37).",
+"hi": "जब donor और acceptor एक ही molecule में हों, intramolecular Michael addition rings बनाता है, सबसे आसानी से exo closure से पाँच- और छह-सदस्यीय rings; tethered enone वाला β-keto ester, ethanol में K₂CO₃ से cis-fused bicyclo[3.3.0]octane में cyclize होता है। Ketone donor को substoichiometric मात्रा में secondary amine (acetic acid के साथ pyrrolidine) से उसके enamine के रूप में activate किया जा सकता है; यह उसका शुरुआती उदाहरण है जिसे अब organocatalysis कहते हैं, और chiral amines, reaction को asymmetric बनाते हैं (ORG-37)।"
+}
+],
+"fig": "y08_michael_mech",
+"key": {
+"en": "Michael addition of enolates: 1,4 is thermodynamic, so make 1,2 reversible: stabilized donors (malonates, 1,3-diketones), Na/K rather than Li enolates, less electrophilic acceptors. Neutral donors: enols (acid), enamines (heat, then H₃O⁺), silyl enol ethers + TiCl₄. Products: 1,5-dicarbonyls.",
+"hi": "Enolates का Michael addition: 1,4 thermodynamic है, इसलिए 1,2 को reversible बनाइए: stabilized donors (malonates, 1,3-diketones), Li की बजाय Na/K enolates, कम electrophilic acceptors। Neutral donors: enols (acid), enamines (गरम, फिर H₃O⁺), silyl enol ethers + TiCl₄। Products: 1,5-dicarbonyls।"
+},
+"figs": [
+"y08_michael_mech",
+"x15_michael",
+"x16_mukaiyama",
+"k01_michael_regio"
+]
+}
+]
+},
+"ORG-22-10": {
+"examples": [
+{
+"q": {
+"en": "Which acceptor gives the cleanest conjugate addition with a ketone enolate: acrolein, methyl acrylate or acrylonitrile? Why?",
+"hi": "Ketone enolate के साथ सबसे साफ़ conjugate addition कौन सा acceptor देता है: acrolein, methyl acrylate या acrylonitrile? क्यों?"
+},
+"steps": [
+{
+"en": "Acrolein's aldehyde C=O is very electrophilic: 1,2-attack competes.",
+"hi": "Acrolein का aldehyde C=O बहुत electrophilic है: 1,2-attack मुकाबला करता है।"
+},
+{
+"en": "Esters and nitriles are much less electrophilic at the acceptor group.",
+"hi": "Esters और nitriles, acceptor group पर बहुत कम electrophilic हैं।"
+},
+{
+"en": "So methyl acrylate and acrylonitrile give clean 1,4-addition.",
+"hi": "इसलिए methyl acrylate और acrylonitrile, साफ़ 1,4-addition देते हैं।"
+}
+],
+"a": {
+"en": "Methyl acrylate or acrylonitrile; acrolein risks 1,2-addition.",
+"hi": "Methyl acrylate या acrylonitrile; acrolein में 1,2-addition का ख़तरा है।"
+},
+"mols": [
+[
+"C=CC=O",
+"acrolein"
+],
+[
+"C=CC(=O)OC",
+"methyl acrylate"
+],
+[
+"C=CC#N",
+"acrylonitrile"
+]
+]
+},
+{
+"q": {
+"en": "Why is mesityl oxide (4-methylpent-3-en-2-one) a poor Michael acceptor?",
+"hi": "Mesityl oxide (4-methylpent-3-en-2-one) खराब Michael acceptor क्यों है?"
+},
+"steps": [
+{
+"en": "Its β-carbon carries two methyl groups.",
+"hi": "इसके β-carbon पर दो methyl groups हैं।"
+},
+{
+"en": "The nucleophile must attack this crowded carbon.",
+"hi": "Nucleophile को इस भीड़ वाले carbon पर attack करना होता है।"
+},
+{
+"en": "The methyls also donate electrons, making Cβ less δ+.",
+"hi": "Methyls electrons भी देते हैं, जिससे Cβ कम δ+ होता है।"
+}
+],
+"a": {
+"en": "β,β-Disubstituted acceptors react slowly (steric and electronic).",
+"hi": "β,β-Disubstituted acceptors धीरे react करते हैं (steric और electronic)।"
+},
+"mols": [
+[
+"CC(=O)C=C(C)C",
+"mesityl oxide"
+]
+]
+},
+{
+"q": {
+"en": "Why is diethyl methylenemalonate (CH₂=C(CO₂Et)₂) an excellent Michael acceptor?",
+"hi": "Diethyl methylenemalonate (CH₂=C(CO₂Et)₂) एक बहुत अच्छा Michael acceptor क्यों है?"
+},
+"steps": [
+{
+"en": "Two ester groups pull electrons from the same C=C.",
+"hi": "दो ester groups, एक ही C=C से electrons खींचते हैं।"
+},
+{
+"en": "The β-carbon is unhindered CH₂.",
+"hi": "β-carbon, unhindered CH₂ है।"
+},
+{
+"en": "After addition, one ester can be removed by decarboxylation.",
+"hi": "Addition के बाद, एक ester को decarboxylation से हटाया जा सकता है।"
+}
+],
+"a": {
+"en": "A doubly activated, unhindered acceptor with a removable activating group.",
+"hi": "दोगुना activated, unhindered acceptor, हटाए जा सकने वाले activating group के साथ।"
+},
+"mols": [
+[
+"C=C(C(=O)OCC)C(=O)OCC",
+"methylenemalonate"
+]
+]
+},
+{
+"q": {
+"en": "Nitromethane is added to methyl acrylate with a little base, and the product is hydrogenated over Raney Ni. What forms?",
+"hi": "थोड़े base के साथ nitromethane को methyl acrylate में डाला जाता है, और product को Raney Ni पर hydrogenate किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The nitronate adds to the CH₂ end of the acrylate: methyl 4-nitrobutanoate.",
+"hi": "Nitronate, acrylate के CH₂ सिरे से जुड़ता है: methyl 4-nitrobutanoate।"
+},
+{
+"en": "H₂/Ni reduces NO₂ to NH₂.",
+"hi": "H₂/Ni, NO₂ को NH₂ में reduce करता है।"
+},
+{
+"en": "The amine attacks the ester intramolecularly, closing a five-membered lactam.",
+"hi": "Amine, ester पर intramolecularly attack करती है, पाँच सदस्यों वाला lactam बंद होता है।"
+}
+],
+"a": {
+"en": "Pyrrolidin-2-one (γ-butyrolactam).",
+"hi": "Pyrrolidin-2-one (γ-butyrolactam)।"
+},
+"mols": [
+[
+"COC(=O)CCC[N+](=O)[O-]",
+"nitro ester"
+],
+[
+"O=C1CCCN1",
+"pyrrolidin-2-one"
+]
+]
+},
+{
+"q": {
+"en": "Nitroethane is added to methyl acrylate, then the product is treated with NaOMe and O₃ (Nef reaction). What is formed?",
+"hi": "Nitroethane को methyl acrylate में डाला जाता है, फिर product को NaOMe और O₃ से treat किया जाता है (Nef reaction)। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Michael addition gives methyl 4-nitropentanoate.",
+"hi": "Michael addition से methyl 4-nitropentanoate बनता है।"
+},
+{
+"en": "NaOMe forms the nitronate; ozone cleaves C=N, giving C=O.",
+"hi": "NaOMe, nitronate बनाता है; ozone, C=N तोड़कर C=O देता है।"
+},
+{
+"en": "The secondary nitro carbon becomes a ketone.",
+"hi": "Secondary nitro carbon, ketone बन जाता है।"
+}
+],
+"a": {
+"en": "Methyl 4-oxopentanoate (methyl levulinate): a 1,4-dicarbonyl.",
+"hi": "Methyl 4-oxopentanoate (methyl levulinate): एक 1,4-dicarbonyl।"
+},
+"mols": [
+[
+"COC(=O)CCC(C)[N+](=O)[O-]",
+"nitro ester"
+],
+[
+"COC(=O)CCC(C)=O",
+"methyl levulinate"
+]
+]
+},
+{
+"q": {
+"en": "Why are nitroalkanes useful 'acyl anion equivalents' for making 1,4-dicarbonyl compounds?",
+"hi": "1,4-dicarbonyl compounds बनाने के लिए nitroalkanes उपयोगी 'acyl anion equivalents' क्यों हैं?"
+},
+"steps": [
+{
+"en": "A carbonyl carbon is normally an electrophile; it cannot add to an enone itself.",
+"hi": "Carbonyl carbon सामान्यतः electrophile है; यह खुद enone से नहीं जुड़ सकता।"
+},
+{
+"en": "The nitronate carbon is a nucleophile that adds to the enone.",
+"hi": "Nitronate carbon एक nucleophile है जो enone से जुड़ता है।"
+},
+{
+"en": "Afterwards the Nef reaction turns that carbon into C=O.",
+"hi": "बाद में Nef reaction उस carbon को C=O में बदलता है।"
+}
+],
+"a": {
+"en": "The nitro carbon acts as a masked carbonyl nucleophile (umpolung).",
+"hi": "Nitro carbon, छिपे हुए carbonyl nucleophile का काम करता है (umpolung)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the best Michael acceptor for an enolate (least prone to 1,2-attack)?",
+"hi": "Enolate के लिए सबसे अच्छा Michael acceptor (1,2-attack की सबसे कम संभावना) कौन-सा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acrylonitrile: unhindered β-C, C≡N resists attack.",
+"hi": "Acrylonitrile: unhindered β-C, C≡N, attack का विरोध करता है।"
+}
+],
+"why_not": {
+"en": "A, B: very electrophilic C=O (1,2). D: not an acceptor.",
+"hi": "A, B: बहुत electrophilic C=O (1,2)। D: acceptor नहीं।"
+},
+"options": [
+{
+"en": "acrolein",
+"hi": "acrolein"
+},
+{
+"en": "acryloyl chloride",
+"hi": "acryloyl chloride"
+},
+{
+"en": "acrylonitrile",
+"hi": "acrylonitrile"
+},
+{
+"en": "propenal dimethyl acetal",
+"hi": "propenal dimethyl acetal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Nitropropane + methyl vinyl ketone (base cat.), then NaOMe and O₃ gives:",
+"hi": "1-Nitropropane + methyl vinyl ketone (base cat.), फिर NaOMe और O₃ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Michael, then Nef: heptane-3,6-dione (1,4-diketone).",
+"hi": "Michael, फिर Nef: heptane-3,6-dione (1,4-diketone)।"
+}
+],
+"why_not": {
+"en": "A wrong spacing. C would need reduction. D no.",
+"hi": "A गलत अंतर। C के लिए reduction चाहिए। D नहीं।"
+},
+"options": [
+{
+"en": "heptane-2,4-dione",
+"hi": "heptane-2,4-dione"
+},
+{
+"en": "heptane-3,6-dione",
+"hi": "heptane-3,6-dione"
+},
+{
+"en": "5-aminoheptan-2-one",
+"hi": "5-aminoheptan-2-one"
+},
+{
+"en": "hept-3-en-2-one",
+"hi": "hept-3-en-2-one"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nitroalkane Michael additions need only catalytic, mild bases.\nReason (R): The product enolate is more basic than the nitronate and deprotonates the next nitroalkane.",
+"hi": "Assertion (A): Nitroalkane Michael additions को सिर्फ catalytic, हल्के bases चाहिए।\nReason (R): Product enolate, nitronate से ज़्यादा basic है और अगले nitroalkane को deprotonate करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why direct enolate routes to 1,4-dicarbonyl compounds are difficult, and give a nitroalkane-based route to hexane-2,5-dione.",
+"hi": "समझाइए कि 1,4-dicarbonyl compounds के direct enolate रास्ते क्यों कठिन हैं, और hexane-2,5-dione का nitroalkane-आधारित रास्ता दीजिए।"
+},
+"answer": "Nitroethane + MVK → 5-nitrohexan-2-one; Nef (NaOMe, O₃) → hexane-2,5-dione.",
+"steps": [
+{
+"en": "An enolate (nucleophilic α-C) plus an enone (electrophilic β-C) gives 1,5-relationships; a 1,4-relationship would need an electrophilic α-carbon (an α-halo ketone, prone to side reactions) or umpolung. A nitroalkane is a 'masked acyl anion': nitroethane + MVK (mild base) → 5-nitrohexan-2-one; NaOMe, then O₃ at −78 °C (Nef) converts CH–NO₂ into C=O → hexane-2,5-dione.",
+"hi": "Enolate (nucleophilic α-C) और enone (electrophilic β-C), 1,5-संबंध देते हैं; 1,4-संबंध के लिए electrophilic α-carbon (α-halo ketone, side reactions वाला) या umpolung चाहिए। Nitroalkane एक 'masked acyl anion' है: nitroethane + MVK (हल्का base) → 5-nitrohexan-2-one; NaOMe, फिर −78 °C पर O₃ (Nef), CH–NO₂ को C=O में बदलता है → hexane-2,5-dione।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nitromethane + methyl acrylate (cat. base), then H₂/Raney Ni gives:",
+"hi": "Nitromethane + methyl acrylate (थोड़ा base), फिर H₂/Raney Ni देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Michael, reduction, lactamisation.",
+"hi": "Michael, reduction, lactamisation।"
+}
+],
+"why_not": {
+"en": "A cyclises spontaneously. B and C are not formed.",
+"hi": "A अपने आप cyclise होता है। B और C नहीं बनते।"
+},
+"options": [
+{
+"en": "methyl 4-aminobutanoate only",
+"hi": "methyl 4-aminobutanoate only"
+},
+{
+"en": "butane-1,4-diamine",
+"hi": "butane-1,4-diamine"
+},
+{
+"en": "methyl butanoate",
+"hi": "methyl butanoate"
+},
+{
+"en": "pyrrolidin-2-one",
+"hi": "pyrrolidin-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nitroethane + methyl acrylate, then NaOMe/O₃ (Nef), gives:",
+"hi": "Nitroethane + methyl acrylate, फिर NaOMe/O₃ (Nef), देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Michael adduct; nitro → ketone.",
+"hi": "Michael adduct; nitro → ketone।"
+}
+],
+"why_not": {
+"en": "A is reduction. C needs oxidation at a different carbon. D is elimination.",
+"hi": "A, reduction है। C के लिए अलग carbon पर oxidation चाहिए। D, elimination है।"
+},
+"options": [
+{
+"en": "methyl 4-aminopentanoate",
+"hi": "methyl 4-aminopentanoate"
+},
+{
+"en": "methyl 4-oxopentanoate",
+"hi": "methyl 4-oxopentanoate"
+},
+{
+"en": "pentanedioic acid",
+"hi": "pentanedioic acid"
+},
+{
+"en": "methyl pent-3-enoate",
+"hi": "methyl pent-3-enoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the slowest Michael acceptor towards an enolate?",
+"hi": "Enolate के प्रति सबसे धीमा Michael acceptor कौन सा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "β,β-Disubstituted: mesityl oxide.",
+"hi": "β,β-Disubstituted: mesityl oxide।"
+}
+],
+"why_not": {
+"en": "A, B and D have an unhindered CH₂ at the β-position.",
+"hi": "A, B और D में β-position पर unhindered CH₂ है।"
+},
+"options": [
+{
+"en": "methyl vinyl ketone",
+"hi": "methyl vinyl ketone"
+},
+{
+"en": "acrylonitrile",
+"hi": "acrylonitrile"
+},
+{
+"en": "mesityl oxide",
+"hi": "mesityl oxide"
+},
+{
+"en": "diethyl methylenemalonate",
+"hi": "diethyl methylenemalonate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Nef reaction converts a secondary nitroalkane into a ketone.\nReason (R): The nitronate's C=N bond is cleaved (by acid hydrolysis or ozone) to give C=O.",
+"hi": "Assertion (A): Nef reaction, secondary nitroalkane को ketone में बदलता है।\nReason (R): Nitronate का C=N bond (acid hydrolysis या ozone से) टूटकर C=O देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The best Michael acceptors have an exposed, unhindered β-carbon: methyl vinyl ketone, acrylates, acrylonitrile, α-methylene ketones and lactones. Their reactivity makes them prone to polymerize, and ORG-23 shows a way to make them in situ (the Mannich reaction). A stubborn enolate can be persuaded to do conjugate rather than direct addition by putting an extra, removable anion-stabilizing group at the α-position of the acceptor (CO₂Et, SPh, SOPh, SO₂Ph, SiMe₃, Br). Unsaturated esters are good acceptors because they are only weakly electrophilic at C=O; tertiary unsaturated amides are even less electrophilic and accept even lithium enolates 1,4. Nitriles stabilize the adjacent anion as well as carbonyls but resist direct attack, so acrylonitrile is one of the best acceptors of all. With two different groups at the ends of the alkene, attack occurs β to the more electron-withdrawing one; a nitro group, worth two carbonyls, wins clearly.",
+"hi": "सबसे अच्छे Michael acceptors का β-carbon खुला, unhindered होता है: methyl vinyl ketone, acrylates, acrylonitrile, α-methylene ketones और lactones। उनकी reactivity उन्हें polymerize होने वाला बनाती है, और ORG-23 उन्हें in situ बनाने का तरीका दिखाता है (Mannich reaction)। ज़िद्दी enolate को direct की बजाय conjugate addition के लिए मनाया जा सकता है, acceptor की α-position पर अतिरिक्त, हटाने लायक anion-stabilizing group रखकर (CO₂Et, SPh, SOPh, SO₂Ph, SiMe₃, Br)। Unsaturated esters अच्छे acceptors हैं क्योंकि वे C=O पर सिर्फ हल्के electrophilic हैं; tertiary unsaturated amides और भी कम electrophilic हैं और lithium enolates को भी 1,4 स्वीकार करते हैं। Nitriles, पास के anion को carbonyls जितना stabilize करते हैं पर direct attack का विरोध करते हैं, इसलिए acrylonitrile सबसे अच्छे acceptors में है। Alkene के सिरों पर दो अलग groups हों तो attack ज़्यादा electron-withdrawing वाले के β पर होता है; nitro group, दो carbonyls के बराबर, साफ़ जीतता है।"
+},
+{
+"en": "Glycine does not form an enolate easily, but as the methyl ester of its benzaldehyde imine it has two anion-stabilizing groups, and with solid K₂CO₃ it adds to acrylonitrile; hydrolysis then gives a new α-amino acid derivative. Nitroalkanes are superb Michael donors: a single nitro group acidifies like two carbonyls, so very mild bases (amines, R₄N⁺OH⁻, fluoride, even basic alumina) catalyse the addition, selectively removing the proton next to NO₂ and leaving the carbonyl component alone. Quaternary centres form easily. The product enolate is more basic than the nitronate, so it takes a proton from the next nitroalkane and continues the catalytic cycle. Additions can be combined with further steps in one pot; with Cs₂CO₃ a conjugate addition followed by intramolecular alkylation of the new nitronate builds a six-membered ring.",
+"hi": "Glycine आसानी से enolate नहीं बनाता, पर अपने benzaldehyde imine के methyl ester के रूप में उसके दो anion-stabilizing groups हैं, और solid K₂CO₃ के साथ acrylonitrile में जुड़ता है; फिर hydrolysis, नया α-amino acid derivative देता है। Nitroalkanes, बेहतरीन Michael donors हैं: एक nitro group, दो carbonyls जितना acidic बनाता है, इसलिए बहुत हल्के bases (amines, R₄N⁺OH⁻, fluoride, basic alumina भी) addition catalyse करते हैं, NO₂ के बगल वाला proton चुनकर हटाते हुए और carbonyl component को छोड़ते हुए। Quaternary centres आसानी से बनते हैं। Product enolate, nitronate से ज़्यादा basic है, इसलिए वह अगले nitroalkane से proton लेकर catalytic cycle जारी रखता है। Additions को एक pot में आगे के steps से जोड़ा जा सकता है; Cs₂CO₃ के साथ conjugate addition और फिर नए nitronate का intramolecular alkylation, six-membered ring बनाता है।"
+},
+{
+"en": "Afterwards the nitro group can be reduced to an amine or converted into a ketone by the Nef reaction. The classical Nef reaction (nitronate formed with NaOH, then strong H₂SO₄) is harsh; a milder version ozonizes the nitronate at low temperature. 1-Nitropropane adds to methyl vinyl ketone with base catalysis, and NaOMe then O₃ give heptane-3,6-dione, a 1,4-diketone. 1,4-Dicarbonyls are otherwise hard to make (the enolate and acceptor polarities do not match), so this is a valuable general route.",
+"hi": "बाद में nitro group को amine में reduce किया जा सकता है या Nef reaction से ketone में बदला जा सकता है। Classical Nef reaction (NaOH से nitronate, फिर strong H₂SO₄) कठोर है; हल्का संस्करण कम temperature पर nitronate को ozonize करता है। 1-Nitropropane, base catalysis से methyl vinyl ketone में जुड़ता है, और फिर NaOMe और O₃, heptane-3,6-dione, एक 1,4-diketone, देते हैं। 1,4-Dicarbonyls को और तरीकों से बनाना कठिन है (enolate और acceptor की polarities मेल नहीं खातीं), इसलिए यह एक मूल्यवान general रास्ता है।"
+},
+{
+"en": "Unusual acceptors extend the reaction. Phenyl vinyl sulfoxide adds a stabilized anion and the sulfoxide is then removed by heating (syn-elimination, ORG-15), so overall a vinyl group is introduced: the acceptor acts as a vinyl cation equivalent. Acceptors carrying two activating groups on the same carbon, such as alkylidene cyanoacetates, accept even hindered ester enolates and can create adjacent quaternary centres.",
+"hi": "असामान्य acceptors, reaction का विस्तार करते हैं। Phenyl vinyl sulfoxide, stabilized anion add करता है और फिर sulfoxide को गर्म करके हटाया जाता है (syn-elimination, ORG-15), इसलिए कुल मिलाकर vinyl group आता है: acceptor, vinyl cation equivalent का काम करता है। एक ही carbon पर दो activating groups वाले acceptors, जैसे alkylidene cyanoacetates, hindered ester enolates भी स्वीकार करते हैं और पास-पास quaternary centres बना सकते हैं।"
+}
+],
+"fig": "x17_acceptors",
+"key": {
+"en": "Michael acceptors: unhindered β-C (MVK, acrylates, acrylonitrile), extra removable α-activators, esters/amides/nitriles resist 1,2. Nitroalkanes: excellent catalytic donors with mild bases; then NO₂ → NH₂ (reduction) or C=O (Nef, O₃) giving 1,4-diketones.",
+"hi": "Michael acceptors: unhindered β-C (MVK, acrylates, acrylonitrile), अतिरिक्त हटाने लायक α-activators, esters/amides/nitriles 1,2 का विरोध करते हैं। Nitroalkanes: हल्के bases के साथ उत्कृष्ट catalytic donors; फिर NO₂ → NH₂ (reduction) या C=O (Nef, O₃), 1,4-diketones देते हुए।"
+},
+"figs": [
+"x17_acceptors",
+"x18_nitro_michael"
+]
+}
+]
+}
+}
+}
