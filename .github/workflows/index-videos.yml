@@ -1,0 +1,39 @@
+# Re-adds a chapter's already-published videos (release v-<chapter>) to the app's video index.
+# Use it when a render run uploaded the videos but its "publish" step did not finish.
+name: Index released videos
+on:
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: "Chapter id, e.g. ORG-35"
+        required: true
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Tools
+        run: |
+          for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
+      - name: Download the chapter's videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p rendered
+          gh release download "v-${{ inputs.chapter }}" -R "${{ github.repository }}" -p "*.mp4" -D rendered
+          ls rendered | wc -l
+      - name: Add them to the app's video index
+        run: |
+          git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 video/update_index.py ${{ inputs.chapter }} rendered
+            git add android/app/src/main/assets/www/data/videos.js
+            git diff --cached --quiet && break
+            git commit -q -m "Lesson videos: ${{ inputs.chapter }}"
+            git push -q origin HEAD:main && break
+            sleep $((i * 5))
+          done
