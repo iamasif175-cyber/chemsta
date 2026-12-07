@@ -1,0 +1,4804 @@
+{
+"chapter": "ORG-28",
+"topics": {
+"ORG-28-01": {
+"examples": [
+{
+"q": {
+"en": "Quinuclidine reacts with MeI about 50 times faster than triethylamine. Why?",
+"hi": "Quinuclidine, MeI से triethylamine से लगभग 50 गुना तेज़ react करता है। क्यों?"
+},
+"steps": [
+{
+"en": "Both are tertiary amines with three alkyl groups.",
+"hi": "दोनों, तीन alkyl groups वाली tertiary amines हैं।"
+},
+{
+"en": "In Et₃N the ethyl groups rotate and crowd the lone pair.",
+"hi": "Et₃N में ethyl groups घूमकर lone pair के पास भीड़ करते हैं।"
+},
+{
+"en": "In quinuclidine they are tied back in rings, exposing the lone pair.",
+"hi": "Quinuclidine में ये rings में पीछे बंधे हैं, lone pair खुला रहता है।"
+}
+],
+"a": {
+"en": "Tied-back alkyl groups: a less hindered nucleophile.",
+"hi": "पीछे बंधे alkyl groups: कम hindered nucleophile।"
+},
+"mols": [
+[
+"C1CN2CCC1CC2",
+"quinuclidine"
+],
+[
+"CCN(CC)CC",
+"Et₃N"
+]
+]
+},
+{
+"q": {
+"en": "Why is DABCO a good nucleophilic catalyst but only a moderate base?",
+"hi": "DABCO एक अच्छा nucleophilic catalyst पर सिर्फ़ moderate base क्यों है?"
+},
+"steps": [
+{
+"en": "Like quinuclidine, its N lone pairs are unhindered (good nucleophile).",
+"hi": "Quinuclidine की तरह, इसके N lone pairs unhindered हैं (अच्छा nucleophile)।"
+},
+{
+"en": "The second N withdraws electrons through the cage (pKaH 8.8).",
+"hi": "दूसरा N, cage के ज़रिए electrons खींचता है (pKaH 8.8)।"
+},
+{
+"en": "Nucleophilicity depends on sterics; basicity on electron density.",
+"hi": "Nucleophilicity, sterics पर निर्भर है; basicity, electron density पर।"
+}
+],
+"a": {
+"en": "Nucleophilic but not very basic.",
+"hi": "Nucleophilic पर ज़्यादा basic नहीं।"
+},
+"mols": [
+[
+"C1CN2CCN1CC2",
+"DABCO"
+]
+]
+},
+{
+"q": {
+"en": "N-Methylpyrrolidine and triethylamine are both treated with MeI. Which reacts faster?",
+"hi": "N-Methylpyrrolidine और triethylamine, दोनों को MeI से treat किया जाता है। कौन तेज़ react करता है?"
+},
+"steps": [
+{
+"en": "N-Methylpyrrolidine has two of its carbons tied in a ring.",
+"hi": "N-Methylpyrrolidine के दो carbons, ring में बंधे हैं।"
+},
+{
+"en": "Its lone pair is less shielded than in Et₃N.",
+"hi": "इसका lone pair, Et₃N से कम ढका है।"
+},
+{
+"en": "So it is the better nucleophile.",
+"hi": "इसलिए यह बेहतर nucleophile है।"
+}
+],
+"a": {
+"en": "N-Methylpyrrolidine.",
+"hi": "N-Methylpyrrolidine।"
+},
+"mols": [
+[
+"CN1CCCC1",
+"N-methylpyrrolidine"
+]
+]
+},
+{
+"q": {
+"en": "Arrange piperidine, morpholine and piperazine by pKaH.",
+"hi": "Piperidine, morpholine और piperazine को pKaH के क्रम में रखिए।"
+},
+"steps": [
+{
+"en": "Piperidine: no extra heteroatom, pKaH 11.1.",
+"hi": "Piperidine: कोई extra heteroatom नहीं, pKaH 11.1।"
+},
+{
+"en": "Piperazine: the second N withdraws a little, pKaH 9.8.",
+"hi": "Piperazine: दूसरा N थोड़ा खींचता है, pKaH 9.8।"
+},
+{
+"en": "Morpholine: the O withdraws more, pKaH 8.4.",
+"hi": "Morpholine: O ज़्यादा खींचता है, pKaH 8.4।"
+}
+],
+"a": {
+"en": "Piperidine > piperazine > morpholine.",
+"hi": "Piperidine > piperazine > morpholine।"
+},
+"mols": [
+[
+"C1CCNCC1",
+"piperidine"
+],
+[
+"C1CNCCN1",
+"piperazine"
+],
+[
+"C1COCCN1",
+"morpholine"
+]
+]
+},
+{
+"q": {
+"en": "Quinuclidine (pKaH 11.0) and triethylamine (10.7) have similar basicity, though quinuclidine is far more nucleophilic. Why?",
+"hi": "Quinuclidine (pKaH 11.0) और triethylamine (10.7) की basicity समान है, हालाँकि quinuclidine कहीं ज़्यादा nucleophilic है। क्यों?"
+},
+"steps": [
+{
+"en": "A proton is tiny, so steric hindrance barely affects protonation.",
+"hi": "Proton बहुत छोटा है, इसलिए steric hindrance, protonation पर लगभग असर नहीं करता।"
+},
+{
+"en": "Both N atoms have similar electron density.",
+"hi": "दोनों N atoms की electron density समान है।"
+},
+{
+"en": "Attack on carbon (SN2) is much more sensitive to bulk.",
+"hi": "Carbon पर attack (SN2), bulk के प्रति बहुत ज़्यादा संवेदनशील है।"
+}
+],
+"a": {
+"en": "Protons ignore sterics; carbon electrophiles do not.",
+"hi": "Protons, sterics को नज़रअंदाज़ करते हैं; carbon electrophiles नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is morpholine often used instead of piperidine to make enamines with sensitive substrates?",
+"hi": "Sensitive substrates के साथ enamines बनाने के लिए piperidine की जगह अक्सर morpholine क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "Morpholine is less basic (pKaH 8.4).",
+"hi": "Morpholine कम basic है (pKaH 8.4)।"
+},
+{
+"en": "Its enamines are less nucleophilic, more controlled.",
+"hi": "इसके enamines कम nucleophilic, ज़्यादा नियंत्रित हैं।"
+},
+{
+"en": "Lower basicity also means fewer base-promoted side reactions.",
+"hi": "कम basicity मतलब base से होने वाली side reactions भी कम।"
+}
+],
+"a": {
+"en": "Lower basicity, milder enamines.",
+"hi": "कम basicity, mild enamines।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which amine has the highest pKaH?",
+"hi": "किस amine का pKaH सबसे ऊँचा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Piperidine (11.1): no second electronegative atom in the ring.",
+"hi": "Piperidine (11.1): ring में दूसरा electronegative atom नहीं।"
+}
+],
+"why_not": {
+"en": "A 8.4, C 9.8, D 5.2 (sp² N).",
+"hi": "A 8.4, C 9.8, D 5.2 (sp² N)।"
+},
+"options": [
+{
+"en": "morpholine",
+"hi": "morpholine"
+},
+{
+"en": "piperidine",
+"hi": "piperidine"
+},
+{
+"en": "piperazine (first protonation)",
+"hi": "piperazine (first protonation)"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quinuclidine reacts with MeI about 60 times faster than Et₃N because:",
+"hi": "Quinuclidine, MeI से Et₃N से लगभग 60 गुना तेज़ react करता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The bicyclic cage holds the CH₂ groups away from the lone pair, lowering steric hindrance in the SN2 TS.",
+"hi": "Bicyclic cage, CH₂ groups को lone pair से दूर रखता है, SN2 TS में steric hindrance घटाते हुए।"
+}
+],
+"why_not": {
+"en": "B: pKaH values are almost equal; C: N is sp³; A: not the main factor.",
+"hi": "B: pKaH values लगभग बराबर; C: N sp³ है; A: मुख्य factor नहीं।"
+},
+"options": [
+{
+"en": "it is less solvated by MeCN",
+"hi": "it is less solvated by MeCN"
+},
+{
+"en": "it is a much stronger base",
+"hi": "it is a much stronger base"
+},
+{
+"en": "its nitrogen is sp² hybridized",
+"hi": "its nitrogen is sp² hybridized"
+},
+{
+"en": "its alkyl groups are tied back, exposing the lone pair",
+"hi": "its alkyl groups are tied back, exposing the lone pair"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): DABCO is a weaker base than Et₃N but a better nucleophile towards MeI.\nReason (R): The second nitrogen lowers DABCO's pKaH inductively, while its cage structure reduces steric hindrance at each lone pair.",
+"hi": "Assertion (A): DABCO, Et₃N से कमज़ोर base पर MeI के प्रति बेहतर nucleophile है।\nReason (R): दूसरा nitrogen, DABCO का pKaH inductively घटाता है, जबकि इसका cage structure हर lone pair पर steric hindrance घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and R explains both halves of A.",
+"hi": "दोनों सही और R, A के दोनों हिस्से समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Piperidine has pKaH 11.1 and morpholine 8.4. At pH 9.4, what is the ratio [morpholineH⁺]/[morpholine]? (Give a number to one decimal place.)",
+"hi": "Piperidine का pKaH 11.1 और morpholine का 8.4 है। pH 9.4 पर ratio [morpholineH⁺]/[morpholine] क्या है? (एक decimal तक संख्या दीजिए।)"
+},
+"answer": "0.1",
+"steps": [
+{
+"en": "log([BH⁺]/[B]) = pKaH − pH = 8.4 − 9.4 = −1.0, so the ratio is 0.1.",
+"hi": "log([BH⁺]/[B]) = pKaH − pH = 8.4 − 9.4 = −1.0, इसलिए ratio 0.1 है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reacts fastest with MeI?",
+"hi": "MeI से सबसे तेज़ कौन react करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Quinuclidine: tied-back alkyls.",
+"hi": "Quinuclidine: पीछे बंधे alkyls।"
+}
+],
+"why_not": {
+"en": "A: crowded. B: very hindered. D: delocalized and hindered.",
+"hi": "A: भीड़। B: बहुत hindered। D: delocalized और hindered।"
+},
+"options": [
+{
+"en": "triethylamine",
+"hi": "triethylamine"
+},
+{
+"en": "diisopropylethylamine",
+"hi": "diisopropylethylamine"
+},
+{
+"en": "quinuclidine",
+"hi": "quinuclidine"
+},
+{
+"en": "triphenylamine",
+"hi": "triphenylamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The least basic of these is:",
+"hi": "इनमें सबसे कम basic है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Morpholine (O withdraws).",
+"hi": "Morpholine (O खींचता है)।"
+}
+],
+"why_not": {
+"en": "A, B, C are more basic.",
+"hi": "A, B, C ज़्यादा basic हैं।"
+},
+"options": [
+{
+"en": "piperidine",
+"hi": "piperidine"
+},
+{
+"en": "pyrrolidine",
+"hi": "pyrrolidine"
+},
+{
+"en": "piperazine",
+"hi": "piperazine"
+},
+{
+"en": "morpholine",
+"hi": "morpholine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quinuclidine and Et₃N have similar pKaH values because:",
+"hi": "Quinuclidine और Et₃N के pKaH समान हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Protons are too small to feel sterics.",
+"hi": "Protons, sterics महसूस करने के लिए बहुत छोटे हैं।"
+}
+],
+"why_not": {
+"en": "A, C, D are false.",
+"hi": "A, C, D गलत हैं।"
+},
+"options": [
+{
+"en": "both are aromatic",
+"hi": "both are aromatic"
+},
+{
+"en": "protonation is insensitive to steric hindrance",
+"hi": "protonation is insensitive to steric hindrance"
+},
+{
+"en": "both have sp² nitrogen",
+"hi": "both have sp² nitrogen"
+},
+{
+"en": "quinuclidine is not a tertiary amine",
+"hi": "quinuclidine is not a tertiary amine"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): DABCO is a better nucleophile than Et₃N.\nReason (R): DABCO is a stronger base than Et₃N.",
+"hi": "Assertion (A): DABCO, Et₃N से बेहतर nucleophile है।\nReason (R): DABCO, Et₃N से ज़्यादा strong base है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false (pKaH 8.8 vs 10.7).",
+"hi": "A सही; R गलत (pKaH 8.8 बनाम 10.7)।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Simple saturated nitrogen heterocycles (piperidine, pyrrolidine, morpholine, piperazine) mostly behave as ordinary secondary amines that happen to be cyclic. They are acylated by acid chlorides, alkylated by alkyl halides (SN2, or SN1 with stabilized cations such as Ph₂CHCl), and they add to aldehydes and ketones. Pyrrolidine and piperidine are the amines of choice for making enamines (ORG-21), because their enamines form readily and are reactive.",
+"hi": "Simple saturated nitrogen heterocycles (piperidine, pyrrolidine, morpholine, piperazine) ज़्यादातर सामान्य secondary amines की तरह behave करते हैं, बस cyclic हैं। ये acid chlorides से acylate होते हैं, alkyl halides से alkylate होते हैं (SN2, या Ph₂CHCl जैसे stabilized cations के साथ SN1), और aldehydes व ketones से जुड़ते हैं। Enamines (ORG-21) बनाने के लिए pyrrolidine और piperidine सबसे पसंदीदा amines हैं, क्योंकि इनके enamines आसानी से बनते हैं और reactive होते हैं।"
+},
+{
+"en": "There is one important difference from open-chain amines. In a ring, the alkyl groups are tied back, away from the nitrogen lone pair. An open-chain amine such as Et₃N has three ethyl groups that rotate freely and often sit in front of the lone pair. Quinuclidine (a bridged piperidine) and DABCO (1,4-diazabicyclo[2.2.2]octane, a bridged piperazine) have the same number of carbons around nitrogen, but the bridges hold them back. As a result, quinuclidine and DABCO react with MeI about 40 to 60 times faster than Et₃N.",
+"hi": "Open-chain amines से एक ज़रूरी अंतर है। Ring में alkyl groups पीछे बँधे होते हैं, nitrogen lone pair से दूर। Et₃N जैसे open-chain amine में तीन ethyl groups स्वतंत्र रूप से घूमते हैं और अक्सर lone pair के सामने आ जाते हैं। Quinuclidine (bridged piperidine) और DABCO (1,4-diazabicyclo[2.2.2]octane, bridged piperazine) में nitrogen के चारों ओर उतने ही carbons हैं, पर bridges उन्हें पीछे रोके रखते हैं। नतीजा: quinuclidine और DABCO, MeI से Et₃N की तुलना में लगभग 40 से 60 गुना तेज़ react करते हैं।"
+},
+{
+"en": "Basicity does not change in the same way. Et₃N (pKaH 10.7) and quinuclidine (11.0) are almost equally basic, and so are Et₂NH, Bu₂NH and piperidine (all about 11). A proton is tiny: it reaches the lone pair whether or not the alkyl groups are in the way. A carbon electrophile such as MeI is much bigger, and it is slowed by the groups around nitrogen. So the ring changes nucleophilicity (a kinetic property, sensitive to sterics) but not basicity (an equilibrium property with the smallest electrophile).",
+"hi": "Basicity इस तरह नहीं बदलती। Et₃N (pKaH 10.7) और quinuclidine (11.0) लगभग बराबर basic हैं, और Et₂NH, Bu₂NH व piperidine भी (सभी लगभग 11)। Proton बहुत छोटा है: alkyl groups रास्ते में हों या न हों, वह lone pair तक पहुँच जाता है। MeI जैसा carbon electrophile बहुत बड़ा है, और nitrogen के आसपास के groups उसे धीमा करते हैं। इसलिए ring, nucleophilicity (एक kinetic property, sterics के प्रति संवेदनशील) बदलती है, basicity (सबसे छोटे electrophile के साथ equilibrium property) नहीं।"
+},
+{
+"en": "What does control pKaH is how electron-rich the nitrogen is. A second electronegative atom in the ring withdraws electron density inductively. Piperidine has pKaH 11.1, piperazine 9.8 and morpholine 8.4, and DABCO (8.8) is much weaker than quinuclidine (11.0). The second pKaH of piperazine (5.6) and DABCO (3.0) is lower still, because the first NH⁺ strongly withdraws electrons from the other nitrogen. Morpholine is therefore a useful mild base: weaker than Et₃N, stronger than pyridine (5.2).",
+"hi": "pKaH को असल में यह तय करता है कि nitrogen कितना electron-rich है। Ring में दूसरा electronegative atom, inductively electron density खींचता है। Piperidine का pKaH 11.1, piperazine का 9.8 और morpholine का 8.4 है, और DABCO (8.8), quinuclidine (11.0) से बहुत कमज़ोर है। Piperazine (5.6) और DABCO (3.0) का दूसरा pKaH और भी कम है, क्योंकि पहला NH⁺ दूसरे nitrogen से electrons ज़ोर से खींचता है। इसलिए morpholine एक उपयोगी mild base है: Et₃N से कमज़ोर, pyridine (5.2) से मज़बूत।"
+},
+{
+"en": "Rings can also be used the other way, to hide a lone pair. In 2,2,6,6-tetramethylpiperidine (TMP) the nitrogen sits between four methyl groups. Its lithium salt, LiTMP, is a stronger and even more hindered relative of LDA. It removes protons but almost never adds as a nucleophile, even to sensitive carbonyl groups or aromatic rings. The exposed nitrogen of simple rings, on the other hand, is one reason why nitrogen heterocycles appear in so many drugs acting on the central nervous system (cocaine, morphine, nicotine, many tranquillizers).",
+"hi": "Rings का उल्टा इस्तेमाल भी होता है, lone pair को छिपाने के लिए। 2,2,6,6-Tetramethylpiperidine (TMP) में nitrogen चार methyl groups के बीच बैठा है। इसका lithium salt, LiTMP, LDA का और भी मज़बूत और ज़्यादा hindered रिश्तेदार है। यह protons हटाता है पर nucleophile की तरह लगभग कभी नहीं जुड़ता, sensitive carbonyl groups या aromatic rings पर भी नहीं। दूसरी ओर, simple rings का खुला nitrogen एक वजह है कि central nervous system पर काम करने वाली इतनी drugs (cocaine, morphine, nicotine, कई tranquillizers) में nitrogen heterocycles होते हैं।"
+},
+{
+"en": "Because they are such convenient nucleophiles, cyclic amines are standard building blocks in medicinal chemistry. Morpholine is acylated by 3,4,5-trimethoxybenzoyl chloride to give the tranquillizer trimetozine; N-methylpiperazine is alkylated by benzhydryl chloride (SN1, through the stabilized Ph₂CH⁺ cation) to give the antihistamine cyclizine, used against travel sickness. A piperazine or morpholine ring is often added to a drug simply to raise its water solubility: its pKaH lies close to physiological pH, so a useful fraction is protonated in the body.",
+"hi": "क्योंकि ये इतने सुविधाजनक nucleophiles हैं, cyclic amines, medicinal chemistry के standard building blocks हैं। Morpholine, 3,4,5-trimethoxybenzoyl chloride से acylate होकर tranquillizer trimetozine देता है; N-methylpiperazine, benzhydryl chloride से alkylate होकर (SN1, stabilized Ph₂CH⁺ cation के ज़रिए) antihistamine cyclizine देता है, जो travel sickness में use होता है। Drug की पानी में solubility बढ़ाने के लिए अक्सर उसमें piperazine या morpholine ring जोड़ी जाती है: इसका pKaH, physiological pH के पास है, इसलिए शरीर में इसका उपयोगी हिस्सा protonated रहता है।"
+}
+],
+"fig": "v01_family",
+"key": {
+"en": "Tying alkyl groups back into a ring increases nucleophilicity (less steric hindrance at the lone pair) but leaves basicity almost unchanged, because a proton is too small to notice. pKaH follows electron density: an extra N or O in the ring lowers it.",
+"hi": "Alkyl groups को ring में पीछे बाँधने से nucleophilicity बढ़ती है (lone pair पर कम steric hindrance) पर basicity लगभग वैसी ही रहती है, क्योंकि proton इतना छोटा है कि उसे फर्क नहीं पड़ता। pKaH, electron density के साथ चलता है: ring में एक और N या O उसे घटाता है।"
+},
+"figs": [
+"v01_family",
+"v02_nucleophilicity"
+]
+}
+]
+},
+"ORG-28-02": {
+"examples": [
+{
+"q": {
+"en": "Methyl acrylate and benzaldehyde react with catalytic DABCO. Give the product.",
+"hi": "Methyl acrylate और benzaldehyde, catalytic DABCO से react करते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "DABCO adds to the β-carbon of the acrylate, giving an enolate.",
+"hi": "DABCO, acrylate के β-carbon से जुड़कर enolate देता है।"
+},
+{
+"en": "The enolate attacks benzaldehyde (aldol).",
+"hi": "Enolate, benzaldehyde पर attack करता है (aldol)।"
+},
+{
+"en": "Proton transfer, then E1cB loss of DABCO regenerates the C=C.",
+"hi": "Proton transfer, फिर DABCO का E1cB निकलना, C=C फिर बनाता है।"
+}
+],
+"a": {
+"en": "Methyl 2-(hydroxy(phenyl)methyl)acrylate (Baylis–Hillman adduct).",
+"hi": "Methyl 2-(hydroxy(phenyl)methyl)acrylate (Baylis–Hillman adduct)।"
+},
+"mols": [
+[
+"C=CC(=O)OC",
+"methyl acrylate"
+],
+[
+"C=C(C(=O)OC)C(O)c1ccccc1",
+"BH adduct"
+]
+]
+},
+{
+"q": {
+"en": "Acrylonitrile and acetaldehyde react with DABCO. What forms?",
+"hi": "Acrylonitrile और acetaldehyde, DABCO से react करते हैं। क्या बनता है?"
+},
+"steps": [
+{
+"en": "DABCO adds to acrylonitrile (conjugate addition).",
+"hi": "DABCO, acrylonitrile से जुड़ता है (conjugate addition)।"
+},
+{
+"en": "The α-carbanion adds to acetaldehyde.",
+"hi": "α-carbanion, acetaldehyde से जुड़ता है।"
+},
+{
+"en": "Elimination of DABCO restores the alkene.",
+"hi": "DABCO के निकलने से alkene वापस आता है।"
+}
+],
+"a": {
+"en": "3-Hydroxy-2-methylenebutanenitrile.",
+"hi": "3-Hydroxy-2-methylenebutanenitrile।"
+},
+"mols": [
+[
+"C=C(C#N)C(C)O",
+"BH adduct"
+]
+]
+},
+{
+"q": {
+"en": "Which new bond does the Baylis–Hillman reaction make, and at which carbon of the acceptor?",
+"hi": "Baylis–Hillman reaction कौन सा नया bond बनाता है, और acceptor के किस carbon पर?"
+},
+"steps": [
+{
+"en": "A C–C bond is formed between the aldehyde C=O carbon and the α-carbon of the acceptor.",
+"hi": "Aldehyde C=O carbon और acceptor के α-carbon के बीच C–C bond बनता है।"
+},
+{
+"en": "The α-carbon is normally not nucleophilic in an acrylate.",
+"hi": "Acrylate में α-carbon सामान्यतः nucleophilic नहीं होता।"
+},
+{
+"en": "The amine temporarily makes it an enolate carbon.",
+"hi": "Amine, इसे अस्थायी रूप से enolate carbon बनाती है।"
+}
+],
+"a": {
+"en": "α-Carbon C–C bond: a densely functionalized allylic alcohol.",
+"hi": "α-Carbon C–C bond: घने functionalized allylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does triethylamine work poorly as a Baylis–Hillman catalyst?",
+"hi": "Triethylamine, Baylis–Hillman catalyst के रूप में खराब काम क्यों करता है?"
+},
+"steps": [
+{
+"en": "Et₃N is a poor nucleophile (hindered).",
+"hi": "Et₃N, खराब nucleophile है (hindered)।"
+},
+{
+"en": "It adds slowly to the acrylate.",
+"hi": "यह acrylate से धीरे जुड़ता है।"
+},
+{
+"en": "Being more basic, it is also a worse leaving group in the final step.",
+"hi": "ज़्यादा basic होने से यह आखिरी step में खराब leaving group भी है।"
+}
+],
+"a": {
+"en": "Needs a good nucleophile that is also a good leaving group.",
+"hi": "ऐसा अच्छा nucleophile चाहिए जो अच्छा leaving group भी हो।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which other catalysts can do Baylis–Hillman reactions?",
+"hi": "कौन से दूसरे catalysts, Baylis–Hillman reactions कर सकते हैं?"
+},
+"steps": [
+{
+"en": "DMAP and quinuclidine (unhindered amines).",
+"hi": "DMAP और quinuclidine (unhindered amines)।"
+},
+{
+"en": "Phosphines such as PBu₃ (Morita).",
+"hi": "PBu₃ जैसे phosphines (Morita)।"
+},
+{
+"en": "All add reversibly to the acceptor and leave again.",
+"hi": "सभी, acceptor से reversibly जुड़ते हैं और फिर निकलते हैं।"
+}
+],
+"a": {
+"en": "DABCO, DMAP, quinuclidine, R₃P.",
+"hi": "DABCO, DMAP, quinuclidine, R₃P।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the Baylis–Hillman reaction catalytic in DABCO?",
+"hi": "Baylis–Hillman reaction, DABCO में catalytic क्यों है?"
+},
+"steps": [
+{
+"en": "DABCO adds in step 1.",
+"hi": "Step 1 में DABCO जुड़ता है।"
+},
+{
+"en": "It is expelled in the final elimination step.",
+"hi": "आखिरी elimination step में यह बाहर निकलता है।"
+},
+{
+"en": "It is therefore regenerated unchanged.",
+"hi": "इसलिए यह अपरिवर्तित फिर बनता है।"
+}
+],
+"a": {
+"en": "Added and then eliminated: a true catalyst.",
+"hi": "जुड़ता और फिर निकलता है: असली catalyst।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The product of methyl acrylate + benzaldehyde with catalytic DABCO is:",
+"hi": "Catalytic DABCO के साथ methyl acrylate + benzaldehyde का product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Baylis–Hillman: CH₂=C(CO₂Me)CH(OH)Ph.",
+"hi": "Baylis–Hillman: CH₂=C(CO₂Me)CH(OH)Ph।"
+}
+],
+"why_not": {
+"en": "B: no C=C left and wrong carbon; C: a Wittig/Knoevenagel product; A: an amine adduct.",
+"hi": "B: C=C नहीं बचा और गलत carbon; C: Wittig/Knoevenagel product; A: amine adduct।"
+},
+"options": [
+{
+"en": "methyl 3-(dimethylamino)propanoate",
+"hi": "methyl 3-(dimethylamino)propanoate"
+},
+{
+"en": "methyl 4-hydroxy-4-phenylbutanoate",
+"hi": "methyl 4-hydroxy-4-phenylbutanoate"
+},
+{
+"en": "methyl cinnamate",
+"hi": "methyl cinnamate"
+},
+{
+"en": "methyl 2-[hydroxy(phenyl)methyl]acrylate",
+"hi": "methyl 2-[hydroxy(phenyl)methyl]acrylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Baylis–Hillman reaction, the step that regenerates DABCO is:",
+"hi": "Baylis–Hillman reaction में DABCO को वापस बनाने वाला step है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An E1cB elimination from the ester enolate.",
+"hi": "Ester enolate से E1cB elimination।"
+}
+],
+"why_not": {
+"en": "A: no hydroxide attacks; C: water is not lost (OH remains); D: would destroy the product.",
+"hi": "A: कोई hydroxide attack नहीं करता; C: पानी नहीं निकलता (OH बचा रहता है); D: product नष्ट कर देगा।"
+},
+"options": [
+{
+"en": "SN2 displacement by hydroxide",
+"hi": "SN2 displacement by hydroxide"
+},
+{
+"en": "E1cB elimination",
+"hi": "E1cB elimination"
+},
+{
+"en": "an E2 elimination of water",
+"hi": "an E2 elimination of water"
+},
+{
+"en": "a retro-aldol reaction",
+"hi": "a retro-aldol reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the Baylis–Hillman reaction the hydroxyl group survives instead of being eliminated.\nReason (R): The neutral amine is a much better leaving group from the enolate than hydroxide.",
+"hi": "Assertion (A): Baylis–Hillman reaction में hydroxyl group eliminate होने के बजाय बच जाता है।\nReason (R): Enolate से neutral amine, hydroxide से बहुत बेहतर leaving group है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Write the full mechanism of the DABCO-catalysed reaction of acrylonitrile with acetaldehyde and explain why DABCO is a better catalyst than Et₃N.",
+"hi": "Acrylonitrile और acetaldehyde की DABCO-catalysed reaction का पूरा mechanism लिखिए और समझाइए कि DABCO, Et₃N से बेहतर catalyst क्यों है।"
+},
+"answer": "CH₂=C(CN)CH(OH)CH₃ via conjugate addition, aldol, proton transfer, E1cB.",
+"steps": [
+{
+"en": "DABCO adds to CH₂ of acrylonitrile → ammonium α-cyano carbanion; this attacks MeCHO → alkoxide; proton transfer from the α-C–H to O⁻ → new carbanion; E1cB expels DABCO → CH₂=C(CN)CH(OH)CH₃.",
+"hi": "DABCO, acrylonitrile के CH₂ से जुड़ता है → ammonium α-cyano carbanion; यह MeCHO पर attack करता है → alkoxide; α-C–H से O⁻ पर proton transfer → नया carbanion; E1cB, DABCO को निकालता है → CH₂=C(CN)CH(OH)CH₃।"
+},
+{
+"en": "DABCO is unhindered (fast conjugate addition) and has pKaH 8.8 (good leaving group); Et₃N is hindered and more basic (pKaH 10.7).",
+"hi": "DABCO unhindered है (तेज़ conjugate addition) और इसका pKaH 8.8 है (अच्छा leaving group); Et₃N hindered और ज़्यादा basic (pKaH 10.7) है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyl acrylate + PhCHO + DABCO gives:",
+"hi": "Methyl acrylate + PhCHO + DABCO देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Baylis–Hillman adduct.",
+"hi": "Baylis–Hillman adduct।"
+}
+],
+"why_not": {
+"en": "B: Wittig-type. C: aldol at the wrong carbon, no C=C. D: β-attack.",
+"hi": "B: Wittig-type। C: गलत carbon पर aldol, C=C नहीं। D: β-attack।"
+},
+"options": [
+{
+"en": "methyl 2-(hydroxy(phenyl)methyl)acrylate",
+"hi": "methyl 2-(hydroxy(phenyl)methyl)acrylate"
+},
+{
+"en": "methyl cinnamate",
+"hi": "methyl cinnamate"
+},
+{
+"en": "methyl 3-hydroxy-3-phenylpropanoate",
+"hi": "methyl 3-hydroxy-3-phenylpropanoate"
+},
+{
+"en": "methyl 4-hydroxy-4-phenylbut-2-enoate",
+"hi": "methyl 4-hydroxy-4-phenylbut-2-enoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The last step of the Baylis–Hillman mechanism is:",
+"hi": "Baylis–Hillman mechanism का आखिरी step है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E1cB loss of the amine.",
+"hi": "Amine का E1cB निकलना।"
+}
+],
+"why_not": {
+"en": "A, B, C: not involved.",
+"hi": "A, B, C: शामिल नहीं।"
+},
+"options": [
+{
+"en": "SN2 by DABCO",
+"hi": "SN2 by DABCO"
+},
+{
+"en": "a Diels–Alder",
+"hi": "a Diels–Alder"
+},
+{
+"en": "a [3,3] shift",
+"hi": "a [3,3] shift"
+},
+{
+"en": "E1cB elimination of DABCO",
+"hi": "E1cB elimination of DABCO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A good Baylis–Hillman catalyst must be:",
+"hi": "अच्छा Baylis–Hillman catalyst होना चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A good nucleophile and good leaving group.",
+"hi": "अच्छा nucleophile और अच्छा leaving group।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "a strong acid",
+"hi": "a strong acid"
+},
+{
+"en": "an unhindered nucleophile that is also a good leaving group",
+"hi": "an unhindered nucleophile that is also a good leaving group"
+},
+{
+"en": "a strong, hindered base",
+"hi": "a strong, hindered base"
+},
+{
+"en": "an oxidant",
+"hi": "an oxidant"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which can also catalyse the Baylis–Hillman reaction?",
+"hi": "कौन Baylis–Hillman reaction को catalyse भी कर सकता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "PBu₃.",
+"hi": "PBu₃।"
+}
+],
+"why_not": {
+"en": "A, B: strong bases. D: acid.",
+"hi": "A, B: strong bases। D: acid।"
+},
+"options": [
+{
+"en": "LDA",
+"hi": "LDA"
+},
+{
+"en": "NaH",
+"hi": "NaH"
+},
+{
+"en": "PBu₃",
+"hi": "PBu₃"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "DABCO combines two properties that rarely go together. Its exposed lone pair makes it a good nucleophile, and its relatively low pKaH (8.8) makes it a good leaving group once it is attached to carbon as a quaternary ammonium ion. A catalyst that must first add to a substrate and later leave it needs exactly this combination. The best-known example is the Baylis–Hillman (or Morita–Baylis–Hillman) reaction, discovered in 1972.",
+"hi": "DABCO दो ऐसे गुण मिलाता है जो कम ही साथ होते हैं। इसका खुला lone pair इसे अच्छा nucleophile बनाता है, और इसका अपेक्षाकृत कम pKaH (8.8) इसे, carbon से quaternary ammonium ion की तरह जुड़ने के बाद, अच्छा leaving group बनाता है। जो catalyst पहले substrate से जुड़े और बाद में उसे छोड़ दे, उसे ठीक यही combination चाहिए। सबसे प्रसिद्ध उदाहरण Baylis–Hillman (या Morita–Baylis–Hillman) reaction है, जो 1972 में खोजा गया।"
+},
+{
+"en": "The reaction joins the α-carbon of an activated alkene (an acrylate ester, acrylonitrile or a vinyl ketone) to an aldehyde, giving an allylic alcohol that still carries the alkene. For ethyl acrylate and acetaldehyde, simply stirring the two with catalytic DABCO at room temperature gives ethyl 2-(1-hydroxyethyl)acrylate. It is an aldol reaction in which the enolate is made by conjugate addition instead of by deprotonation.",
+"hi": "यह reaction, activated alkene (acrylate ester, acrylonitrile या vinyl ketone) के α-carbon को aldehyde से जोड़ता है, और एक allylic alcohol देता है जिसमें alkene अब भी मौजूद है। Ethyl acrylate और acetaldehyde को catalytic DABCO के साथ room temperature पर बस हिलाने से ethyl 2-(1-hydroxyethyl)acrylate मिलता है। यह एक aldol reaction है जिसमें enolate, deprotonation से नहीं बल्कि conjugate addition से बनता है।"
+},
+{
+"en": "Notice what happens in step 4. After most aldol reactions, E1cB elimination expels hydroxide and gives an enone. Here a much better leaving group is available, the neutral amine, so it leaves instead and the OH survives. A good nucleophile is usually a poor leaving group, because both properties increase with the basicity of the lone pair. DABCO escapes this rule because its nucleophilicity comes from its shape (steric exposure), not from high basicity.",
+"hi": "Step 4 में क्या होता है, ध्यान दीजिए। ज़्यादातर aldol reactions के बाद E1cB elimination, hydroxide को निकालता है और enone देता है। यहाँ इससे बहुत बेहतर leaving group मौजूद है, neutral amine, इसलिए वही निकलता है और OH बचा रहता है। अच्छा nucleophile आम तौर पर खराब leaving group होता है, क्योंकि दोनों गुण lone pair की basicity के साथ बढ़ते हैं। DABCO इस नियम से बच जाता है क्योंकि इसकी nucleophilicity इसकी shape (steric exposure) से आती है, ऊँची basicity से नहीं।"
+},
+{
+"en": "The main drawback is speed: Baylis–Hillman reactions often take days. High pressure helps, because the transition states are more compact than the starting materials. Other nucleophilic catalysts (DMAP, PBu₃, quinuclidine derivatives) have been tried; tertiary phosphines are faster for some substrates, and chiral amines derived from cinchona alkaloids give enantioselective versions. The products are densely functionalized (an alkene, an ester and an alcohol on three adjacent carbons) and are valuable building blocks for further synthesis.",
+"hi": "मुख्य कमी speed है: Baylis–Hillman reactions में अक्सर कई दिन लगते हैं। High pressure मदद करता है, क्योंकि transition states, starting materials से ज़्यादा compact होती हैं। दूसरे nucleophilic catalysts (DMAP, PBu₃, quinuclidine derivatives) भी आज़माए गए हैं; कुछ substrates के लिए tertiary phosphines तेज़ हैं, और cinchona alkaloids से बने chiral amines, enantioselective versions देते हैं। Products बहुत densely functionalized हैं (तीन पड़ोसी carbons पर alkene, ester और alcohol) और आगे के synthesis के लिए क़ीमती building blocks हैं।"
+},
+{
+"en": "Several relatives of the reaction are useful. With an imine (often an N-sulfonyl imine) in place of the aldehyde, the aza-Baylis–Hillman reaction gives allylic amines. If the electrophile is a second activated alkene instead of an aldehyde, the same catalytic cycle joins two Michael acceptors (the Rauhut–Currier reaction). Intramolecular versions, in which the acrylate and the aldehyde are on the same chain, close five- and six-membered rings and are faster than the intermolecular reaction. In every case, the catalyst's job is identical: add to the alkene to make an enolate without a strong base, then leave by E1cB.",
+"hi": "इस reaction के कई रिश्तेदार उपयोगी हैं। Aldehyde की जगह imine (अक्सर N-sulfonyl imine) हो तो aza-Baylis–Hillman reaction, allylic amines देता है। अगर electrophile, aldehyde के बजाय दूसरा activated alkene हो, तो वही catalytic cycle दो Michael acceptors को जोड़ता है (Rauhut–Currier reaction)। Intramolecular versions, जिनमें acrylate और aldehyde एक ही chain पर हैं, पाँच- और छह-membered rings बंद करते हैं और intermolecular reaction से तेज़ हैं। हर case में catalyst का काम एक ही है: strong base के बिना enolate बनाने के लिए alkene से जुड़ना, फिर E1cB से निकल जाना।"
+}
+],
+"fig": "n01_baylis_hillman_mech",
+"key": {
+"en": "Baylis–Hillman: activated alkene + aldehyde, cat. DABCO → α-(hydroxyalkyl) acrylate. Mechanism: conjugate addition of DABCO, aldol, proton transfer, E1cB loss of DABCO. DABCO works because it is a good nucleophile and a good leaving group.",
+"hi": "Baylis–Hillman: activated alkene + aldehyde, cat. DABCO → α-(hydroxyalkyl) acrylate। Mechanism: DABCO का conjugate addition, aldol, proton transfer, DABCO का E1cB से निकलना। DABCO इसलिए काम करता है क्योंकि यह अच्छा nucleophile और अच्छा leaving group दोनों है।"
+},
+"figs": [
+"n01_baylis_hillman_mech"
+]
+}
+]
+},
+"ORG-28-03": {
+"examples": [
+{
+"q": {
+"en": "2-Methylaziridine is treated with HCl. Where does chloride attack?",
+"hi": "2-Methylaziridine को HCl से treat किया जाता है। Chloride कहाँ attack करता है?"
+},
+"steps": [
+{
+"en": "HCl protonates N, giving an aziridinium ion (strained, good leaving group).",
+"hi": "HCl, N को protonate करता है, aziridinium ion बनता है (तनाव वाला, अच्छा leaving group)।"
+},
+{
+"en": "Cl⁻ attacks by SN2.",
+"hi": "Cl⁻, SN2 से attack करता है।"
+},
+{
+"en": "For a simple alkyl aziridinium, attack is mainly at the less hindered CH₂.",
+"hi": "सरल alkyl aziridinium के लिए, attack मुख्यतः कम hindered CH₂ पर होता है।"
+}
+],
+"a": {
+"en": "1-Chloropropan-2-amine (as its salt) mainly.",
+"hi": "मुख्यतः 1-Chloropropan-2-amine (salt के रूप में)।"
+},
+"mols": [
+[
+"CC1CN1",
+"2-methylaziridine"
+],
+[
+"CC(N)CCl",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "N-Tosylaziridine (from cyclohexene) is opened by NaN₃. Give the product stereochemistry.",
+"hi": "N-Tosylaziridine (cyclohexene से), NaN₃ से खोला जाता है। Product की stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "The tosyl group makes N a good leaving group without protonation.",
+"hi": "Tosyl group, बिना protonation के N को अच्छा leaving group बनाता है।"
+},
+{
+"en": "Azide attacks one carbon from the back (SN2).",
+"hi": "Azide, एक carbon पर पीछे से attack करता है (SN2)।"
+},
+{
+"en": "Inversion at that carbon gives the trans product.",
+"hi": "उस carbon पर inversion से trans product मिलता है।"
+}
+],
+"a": {
+"en": "trans-2-Azido-N-tosylcyclohexylamine.",
+"hi": "trans-2-Azido-N-tosylcyclohexylamine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are aziridines reactive only after activation of N, whereas epoxides react with many nucleophiles directly?",
+"hi": "Aziridines, N के activation के बाद ही reactive क्यों हैं, जबकि epoxides कई nucleophiles से सीधे react करते हैं?"
+},
+"steps": [
+{
+"en": "RNH⁻ is a much worse leaving group than RO⁻.",
+"hi": "RNH⁻, RO⁻ से बहुत खराब leaving group है।"
+},
+{
+"en": "Protonating, acylating or alkylating N makes a neutral amine or amide leave instead.",
+"hi": "N को protonate, acylate या alkylate करने से इसकी जगह neutral amine या amide निकलता है।"
+},
+{
+"en": "Then the strain release drives the opening.",
+"hi": "फिर strain release, opening को आगे बढ़ाता है।"
+}
+],
+"a": {
+"en": "N must be activated (aziridinium or N-sulfonyl).",
+"hi": "N को activate करना पड़ता है (aziridinium या N-sulfonyl)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is aziridine (pKaH 8.0) less basic than pyrrolidine (pKaH 11.3)?",
+"hi": "Aziridine (pKaH 8.0), pyrrolidine (pKaH 11.3) से कम basic क्यों है?"
+},
+"steps": [
+{
+"en": "The ring bonds use more p character (60° angles).",
+"hi": "Ring bonds, ज़्यादा p character इस्तेमाल करते हैं (60° कोण)।"
+},
+{
+"en": "So the lone pair has more s character, held closer to N.",
+"hi": "इसलिए lone pair में ज़्यादा s character है, N के ज़्यादा पास।"
+},
+{
+"en": "A more s-like lone pair is less basic.",
+"hi": "ज़्यादा s जैसा lone pair, कम basic है।"
+}
+],
+"a": {
+"en": "s-Rich lone pair → weaker base.",
+"hi": "s-rich lone pair → कमज़ोर base।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does N-acetylaziridine show a C=O stretch near 1706 cm⁻¹, like a ketone, not 1650 like an amide?",
+"hi": "N-acetylaziridine का C=O stretch, amide के 1650 की जगह ketone की तरह लगभग 1706 cm⁻¹ क्यों है?"
+},
+"steps": [
+{
+"en": "The N stays pyramidal; its s-rich lone pair conjugates poorly.",
+"hi": "N, pyramidal रहता है; इसका s-rich lone pair ठीक से conjugate नहीं करता।"
+},
+{
+"en": "Little amide resonance means the C=O keeps more double-bond character.",
+"hi": "कम amide resonance मतलब C=O में ज़्यादा double-bond character।"
+},
+{
+"en": "It also makes N-acylaziridines good acylating agents.",
+"hi": "इससे N-acylaziridines अच्छे acylating agents भी बनते हैं।"
+}
+],
+"a": {
+"en": "Weak amide resonance: ketone-like C=O.",
+"hi": "कमज़ोर amide resonance: ketone जैसा C=O।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is nitrogen inversion slow in aziridines?",
+"hi": "Aziridines में nitrogen inversion धीमा क्यों है?"
+},
+"steps": [
+{
+"en": "Inversion needs a planar sp² N with 120° angles.",
+"hi": "Inversion के लिए 120° कोणों वाला planar sp² N चाहिए।"
+},
+{
+"en": "In a three-membered ring this would add even more strain.",
+"hi": "Three-membered ring में इससे और ज़्यादा तनाव जुड़ता।"
+},
+{
+"en": "So invertomers can sometimes be separated (e.g. N-chloroaziridines).",
+"hi": "इसलिए invertomers कभी-कभी अलग किए जा सकते हैं (जैसे N-chloroaziridines)।"
+}
+],
+"a": {
+"en": "High inversion barrier from ring strain.",
+"hi": "Ring strain से ऊँचा inversion barrier।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexene oxide is opened with NaN₃, then treated with PPh₃. What forms and with what stereochemistry?",
+"hi": "Cyclohexene oxide को NaN₃ से खोलकर, PPh₃ से treat किया जाता है। क्या बनता है और किस stereochemistry के साथ?"
+},
+"steps": [
+{
+"en": "Azide opens the epoxide (inversion): trans azido alcohol.",
+"hi": "Azide, epoxide खोलता है (inversion): trans azido alcohol।"
+},
+{
+"en": "PPh₃ reduces the azide; the N attacks P and O is activated as O–P.",
+"hi": "PPh₃, azide को reduce करता है; N, P पर attack करता है और O, O–P के रूप में activate होता है।"
+},
+{
+"en": "N displaces O–PPh₃ (second inversion), closing the aziridine.",
+"hi": "N, O–PPh₃ को हटाता है (दूसरा inversion), aziridine बंद होता है।"
+}
+],
+"a": {
+"en": "7-Azabicyclo[4.1.0]heptane (cis-fused, as from the epoxide): overall retention.",
+"hi": "7-Azabicyclo[4.1.0]heptane (epoxide की तरह cis-fused): कुल retention।"
+},
+"mols": [
+[
+"C1CCC2OC2C1",
+"cyclohexene oxide"
+],
+[
+"C1CCC2NC2C1",
+"aziridine"
+]
+]
+},
+{
+"q": {
+"en": "Styrene reacts with PhI=NTs and a copper catalyst. What forms?",
+"hi": "Styrene, PhI=NTs और copper catalyst से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Cu and PhI=NTs form a copper nitrene (nitrenoid).",
+"hi": "Cu और PhI=NTs, copper nitrene (nitrenoid) बनाते हैं।"
+},
+{
+"en": "It transfers NTs to the alkene.",
+"hi": "यह NTs को alkene पर देता है।"
+},
+{
+"en": "A three-membered N-tosylaziridine forms.",
+"hi": "Three-membered N-tosylaziridine बनता है।"
+}
+],
+"a": {
+"en": "2-Phenyl-1-tosylaziridine.",
+"hi": "2-Phenyl-1-tosylaziridine।"
+},
+"mols": [
+[
+"Cc1ccc(S(=O)(=O)N2CC2c2ccccc2)cc1",
+"N-Ts aziridine"
+]
+]
+},
+{
+"q": {
+"en": "Why is the epoxide → azide → PPh₃ route stereospecific?",
+"hi": "Epoxide → azide → PPh₃ route, stereospecific क्यों है?"
+},
+"steps": [
+{
+"en": "Each C–X bond-forming step is an SN2 (inversion).",
+"hi": "हर C–X bond बनाने वाला step, SN2 (inversion) है।"
+},
+{
+"en": "Two inversions at the two carbons keep their relative configuration.",
+"hi": "दोनों carbons पर दो inversions, उनका relative configuration बनाए रखते हैं।"
+},
+{
+"en": "So a cis-epoxide gives a cis-aziridine.",
+"hi": "इसलिए cis-epoxide, cis-aziridine देता है।"
+}
+],
+"a": {
+"en": "Double inversion = overall retention.",
+"hi": "दोहरा inversion = कुल retention।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The pKaH of aziridine (8.0) is lower than that of pyrrolidine (11.3) mainly because:",
+"hi": "Aziridine का pKaH (8.0), pyrrolidine (11.3) से कम है, मुख्य रूप से क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The lone pair occupies an orbital with high s character.",
+"hi": "Lone pair, ज़्यादा s character वाले orbital में है।"
+}
+],
+"why_not": {
+"en": "B: not aromatic; C: impossible; A: it is less hindered.",
+"hi": "B: aromatic नहीं; C: असंभव; A: यह कम hindered है।"
+},
+"options": [
+{
+"en": "it is more sterically hindered",
+"hi": "it is more sterically hindered"
+},
+{
+"en": "its ring is aromatic",
+"hi": "its ring is aromatic"
+},
+{
+"en": "its N–H is hydrogen-bonded intramolecularly",
+"hi": "its N–H is hydrogen-bonded intramolecularly"
+},
+{
+"en": "its lone pair has more s character",
+"hi": "its lone pair has more s character"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "N,N-Dimethylaziridinium bromide in solution gives mainly:",
+"hi": "Solution में N,N-dimethylaziridinium bromide मुख्य रूप से देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Br⁻ opens the ring by SN2: BrCH₂CH₂NMe₂.",
+"hi": "Br⁻, SN2 से ring खोलता है: BrCH₂CH₂NMe₂।"
+}
+],
+"why_not": {
+"en": "A: no base for elimination; B: strained cation is reactive; D: demethylation is much slower than ring opening.",
+"hi": "A: elimination के लिए base नहीं; B: strained cation reactive है; D: demethylation, ring opening से बहुत धीमा है।"
+},
+"options": [
+{
+"en": "Me₂NCH=CH₂ + HBr",
+"hi": "Me₂NCH=CH₂ + HBr"
+},
+{
+"en": "a stable salt that does not react",
+"hi": "a stable salt that does not react"
+},
+{
+"en": "2-bromo-N,N-dimethylethylamine",
+"hi": "2-bromo-N,N-dimethylethylamine"
+},
+{
+"en": "N-methylaziridine + MeBr only",
+"hi": "N-methylaziridine + MeBr only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Suitably substituted N-chloroaziridines can be resolved into stable stereoisomers at nitrogen.\nReason (R): Nitrogen inversion in aziridines is fast because the ring is planar.",
+"hi": "Assertion (A): उपयुक्त substituted N-chloroaziridines को nitrogen पर stable stereoisomers में resolve किया जा सकता है।\nReason (R): Aziridines में nitrogen inversion तेज़ है क्योंकि ring planar है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true: inversion is slow (planar N TS is strained). R false.",
+"hi": "A सही: inversion धीमा है (planar N TS strained है)। R गलत।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The C=O stretch of N-acetylaziridine is 1706 cm⁻¹ and that of a typical tertiary amide 1650 cm⁻¹. By how many cm⁻¹ is the aziridine value higher?",
+"hi": "N-acetylaziridine का C=O stretch 1706 cm⁻¹ और सामान्य tertiary amide का 1650 cm⁻¹ है। Aziridine value कितने cm⁻¹ ज़्यादा है?"
+},
+"answer": "56",
+"steps": [
+{
+"en": "1706 − 1650 = 56 cm⁻¹: little amide resonance.",
+"hi": "1706 − 1650 = 56 cm⁻¹: बहुत कम amide resonance।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent combination converts styrene directly into N-tosyl-2-phenylaziridine?",
+"hi": "कौन सा reagent combination, styrene को सीधे N-tosyl-2-phenylaziridine में बदलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PhI=NTs transfers 'NTs' to the alkene under Cu catalysis.",
+"hi": "Cu catalysis में PhI=NTs, alkene को 'NTs' देता है।"
+}
+],
+"why_not": {
+"en": "A, D: do not react with alkenes in this way. C: works from the epoxide and gives N–H aziridines.",
+"hi": "A, D: alkenes से इस तरह react नहीं करते। C: epoxide से काम करता है और N–H aziridines देता है।"
+},
+"options": [
+{
+"en": "TsCl, pyridine",
+"hi": "TsCl, pyridine"
+},
+{
+"en": "PhI=NTs, Cu(OTf)₂",
+"hi": "PhI=NTs, Cu(OTf)₂"
+},
+{
+"en": "NaN₃, then PPh₃",
+"hi": "NaN₃, then PPh₃"
+},
+{
+"en": "TsNH₂, H₂SO₄",
+"hi": "TsNH₂, H₂SO₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aziridines are opened by nucleophiles mainly after:",
+"hi": "Aziridines मुख्यतः किसके बाद nucleophiles से खुलते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Activation of N (H⁺, acyl, alkyl, Ts).",
+"hi": "N का activation (H⁺, acyl, alkyl, Ts)।"
+}
+],
+"why_not": {
+"en": "A, C, D: not the usual route.",
+"hi": "A, C, D: सामान्य रास्ता नहीं।"
+},
+"options": [
+{
+"en": "reduction",
+"hi": "reduction"
+},
+{
+"en": "activation of nitrogen",
+"hi": "activation of nitrogen"
+},
+{
+"en": "oxidation to an N-oxide",
+"hi": "oxidation to an N-oxide"
+},
+{
+"en": "heating alone",
+"hi": "heating alone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aziridine is less basic than pyrrolidine because its lone pair:",
+"hi": "Aziridine, pyrrolidine से कम basic है क्योंकि इसका lone pair:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Has more s character.",
+"hi": "ज़्यादा s character।"
+}
+],
+"why_not": {
+"en": "A, B, C: false for aziridine.",
+"hi": "A, B, C: aziridine के लिए गलत।"
+},
+"options": [
+{
+"en": "is delocalized into a C=C",
+"hi": "is delocalized into a C=C"
+},
+{
+"en": "is in the aromatic sextet",
+"hi": "is in the aromatic sextet"
+},
+{
+"en": "is shielded by bulky groups",
+"hi": "is shielded by bulky groups"
+},
+{
+"en": "has more s character",
+"hi": "has more s character"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene oxide → NaN₃ → PPh₃ gives the aziridine with:",
+"hi": "Cyclohexene oxide → NaN₃ → PPh₃, aziridine देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Overall retention (double inversion).",
+"hi": "कुल retention (दोहरा inversion)।"
+}
+],
+"why_not": {
+"en": "B: impossible for a 3-ring. C, D: no.",
+"hi": "B: 3-ring के लिए असंभव। C, D: नहीं।"
+},
+"options": [
+{
+"en": "overall retention of relative configuration",
+"hi": "overall retention of relative configuration"
+},
+{
+"en": "a trans-fused ring",
+"hi": "a trans-fused ring"
+},
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "loss of the ring",
+"hi": "loss of the ring"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Aziridine (the nitrogen analogue of an epoxide) and azetidine (four-membered) are stable, volatile amines, but aziridine has chemistry of its own. Like pyrrolidine it is acylated by acid chlorides, but the N-acyl aziridine is not stable to the HCl formed: chloride, a rather poor nucleophile, opens the ring to give an N-(2-chloroethyl)amide. The reaction resembles the opening of a protonated epoxide (ORG-15): the positive charge on nitrogen (after protonation) makes it a good leaving group, and opening releases about 110 kJ mol⁻¹ of ring strain.",
+"hi": "Aziridine (epoxide का nitrogen analogue) और azetidine (चार-membered) stable, volatile amines हैं, पर aziridine की अपनी chemistry है। Pyrrolidine की तरह यह acid chlorides से acylate होता है, पर N-acyl aziridine, बनने वाले HCl के सामने stable नहीं है: chloride, जो काफ़ी कमज़ोर nucleophile है, ring खोल देता है और N-(2-chloroethyl)amide देता है। यह reaction, protonated epoxide के खुलने (ORG-15) जैसा है: nitrogen पर positive charge (protonation के बाद) उसे अच्छा leaving group बनाता है, और खुलने से लगभग 110 kJ mol⁻¹ ring strain मुक्त होता है।"
+},
+{
+"en": "If the acylation is run with a base present to remove HCl, the neutral N-acyl aziridine survives. Anything that puts a positive charge on nitrogen encourages opening: protonation, acylation followed by protonation, or alkylation. Alkylating an N-alkyl aziridine gives a quaternary aziridinium salt, which bromide opens at once to a 2-bromoethylamine. This makes aziridines useful two-carbon building blocks: N–CH₂–CH₂–Nu with the nucleophile delivered by SN2 at the less hindered carbon, with inversion.",
+"hi": "अगर acylation को HCl हटाने के लिए base की मौजूदगी में किया जाए, तो neutral N-acyl aziridine बच जाता है। जो भी nitrogen पर positive charge डाले, वह खुलने को बढ़ावा देता है: protonation, acylation के बाद protonation, या alkylation। N-alkyl aziridine को alkylate करने से quaternary aziridinium salt बनता है, जिसे bromide तुरंत 2-bromoethylamine में खोल देता है। इससे aziridines उपयोगी दो-carbon building blocks बनते हैं: N–CH₂–CH₂–Nu, जहाँ nucleophile, कम hindered carbon पर SN2 से, inversion के साथ आता है।"
+},
+{
+"en": "You might expect aziridine, with its ring holding the carbons back, to be at least as basic as pyrrolidine. It is not: its pKaH is only 8.0, close to that of an imine. The reason is hybridization. To make 60° C–N–C angles, the ring bonds use orbitals with extra p character, so the lone pair is left in an orbital with extra s character, held closer to the nucleus and less available. The same effect makes cyclopropane C–H bonds and alkyne C–H bonds relatively acidic (ORG-17).",
+"hi": "आप सोच सकते हैं कि aziridine, जिसकी ring carbons को पीछे रखती है, कम से कम pyrrolidine जितना basic होगा। ऐसा नहीं है: इसका pKaH सिर्फ 8.0 है, imine के क़रीब। वजह hybridization है। 60° के C–N–C angles बनाने के लिए ring bonds अतिरिक्त p character वाले orbitals use करते हैं, इसलिए lone pair अतिरिक्त s character वाले orbital में रह जाता है, nucleus के पास और कम उपलब्ध। यही effect cyclopropane C–H और alkyne C–H bonds को अपेक्षाकृत acidic बनाता है (ORG-17)।"
+},
+{
+"en": "The s-rich lone pair has two further consequences. First, it overlaps poorly with an adjacent C=O π* orbital, so N-acyl aziridines are not like amides: the nitrogen stays pyramidal and the C=O stretch (about 1706 cm⁻¹) is close to that of a ketone, not an amide (about 1650 cm⁻¹). They are also much more reactive towards nucleophiles. Second, nitrogen inversion is slow. Inversion goes through a planar nitrogen with the lone pair in a pure p orbital; for aziridine this transition state is strained and high in energy, so an N-substituted aziridine with a suitable substitution pattern can be separated into stable invertomers, and the nitrogen becomes a genuine stereogenic centre.",
+"hi": "S-rich lone pair के दो और नतीजे हैं। पहला, यह पड़ोसी C=O π* orbital से ठीक से overlap नहीं करता, इसलिए N-acyl aziridines, amides जैसे नहीं हैं: nitrogen pyramidal रहता है और C=O stretch (लगभग 1706 cm⁻¹) ketone के क़रीब है, amide (लगभग 1650 cm⁻¹) के नहीं। ये nucleophiles के प्रति भी बहुत ज़्यादा reactive हैं। दूसरा, nitrogen inversion धीमा है। Inversion एक planar nitrogen से होता है जिसमें lone pair शुद्ध p orbital में होता है; aziridine के लिए यह transition state strained और ऊँची energy वाली है, इसलिए उपयुक्त substitution pattern वाले N-substituted aziridine के stable invertomers अलग किए जा सकते हैं, और nitrogen असली stereogenic centre बन जाता है।"
+},
+{
+"en": "Aziridines are usually made by intramolecular substitution (Topic 09): a 2-amino alcohol is converted into its sulfate or sulfonate ester and treated with base, and the nitrogen displaces the leaving group (3-exo-tet). Alkenes can also be converted directly into N-sulfonyl aziridines by nitrene-transfer reagents, the nitrogen analogue of epoxidation. An electron-withdrawing N-sulfonyl or N-acyl group makes the ring an excellent electrophile even without protonation: amines, thiols, cuprates and azide open such 'activated' aziridines at the less hindered carbon, giving protected 1,2-diamines, amino thioethers and amines with a new C–C bond.",
+"hi": "Aziridines आम तौर पर intramolecular substitution से बनते हैं (Topic 09): 2-amino alcohol को उसके sulfate या sulfonate ester में बदलकर base से treat करते हैं, और nitrogen, leaving group को हटाता है (3-exo-tet)। Alkenes को nitrene-transfer reagents से सीधे N-sulfonyl aziridines में भी बदला जा सकता है, epoxidation का nitrogen analogue। Electron-withdrawing N-sulfonyl या N-acyl group, ring को protonation के बिना भी बढ़िया electrophile बनाता है: amines, thiols, cuprates और azide, ऐसे 'activated' aziridines को कम hindered carbon पर खोलते हैं, protected 1,2-diamines, amino thioethers और नए C–C bond वाले amines देते हुए।"
+},
+{
+"en": "Aziridines are made from alkenes in several ways. The stereospecific two-step route goes through the epoxide: azide opens it with inversion to a trans β-azido alcohol, and PPh₃ then reduces the azide (Staudinger) and the resulting iminophosphorane closes onto the activated oxygen with a second inversion, giving the N–H aziridine with the original alkene stereochemistry restored. Direct nitrene transfer is also possible: [N-(p-toluenesulfonyl)imino]phenyliodinane (PhI=NTs) with a copper(I) or copper(II) catalyst gives N-tosylaziridines, and with a chiral bis(oxazoline) ligand the reaction is enantioselective. Cheaper nitrogen sources are chloramine-T (TsNClNa) or TsNBrNa with a bromine source such as PhNMe₃⁺Br₃⁻, in which an intermediate bromonium ion is opened by the sulfonamide nitrogen before ring closure; styrene gives N-tosyl-2-phenylaziridine in about 70%. Oxidation of N-aminophthalimide with Pb(OAc)₄ is an older method.",
+"hi": "Aziridines, alkenes से कई तरीकों से बनाए जाते हैं। Stereospecific दो-step रास्ता epoxide से होकर जाता है: azide इसे inversion से trans β-azido alcohol में खोलता है, और फिर PPh₃, azide को reduce करता है (Staudinger) और बना iminophosphorane, activated oxygen पर दूसरे inversion से बंद होता है, मूल alkene stereochemistry के साथ N–H aziridine देते हुए। सीधा nitrene transfer भी संभव है: copper(I) या copper(II) catalyst के साथ [N-(p-toluenesulfonyl)imino]phenyliodinane (PhI=NTs), N-tosylaziridines देता है, और chiral bis(oxazoline) ligand के साथ reaction enantioselective है। सस्ते nitrogen स्रोत हैं chloramine-T (TsNClNa) या TsNBrNa, PhNMe₃⁺Br₃⁻ जैसे bromine स्रोत के साथ, जिसमें intermediate bromonium ion को ring closure से पहले sulfonamide nitrogen खोलता है; styrene लगभग 70% में N-tosyl-2-phenylaziridine देता है। Pb(OAc)₄ से N-aminophthalimide का oxidation एक पुराना तरीका है।"
+}
+],
+"fig": "v03_aziridines",
+"key": {
+"en": "Aziridine: pKaH 8.0 (s-rich lone pair); N-acyl aziridines are pyramidal, ketone-like (ν C=O ≈ 1706 cm⁻¹) and reactive; slow N-inversion can make N stereogenic. Positive charge on N (H⁺, acyl, alkyl) triggers SN2 ring opening.",
+"hi": "Aziridine: pKaH 8.0 (s-rich lone pair); N-acyl aziridines pyramidal, ketone जैसे (ν C=O ≈ 1706 cm⁻¹) और reactive हैं; धीमा N-inversion, N को stereogenic बना सकता है। N पर positive charge (H⁺, acyl, alkyl), SN2 ring opening शुरू करता है।"
+},
+"figs": [
+"v03_aziridines",
+"n02_aziridinium_mech"
+]
+}
+]
+},
+"ORG-28-04": {
+"examples": [
+{
+"q": {
+"en": "Oxetane is treated with BuLi and BF₃·OEt₂. Give the product.",
+"hi": "Oxetane को BuLi और BF₃·OEt₂ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "BF₃ coordinates to the ether O, making the ring carbons electrophilic.",
+"hi": "BF₃, ether O से जुड़कर ring carbons को electrophilic बनाता है।"
+},
+{
+"en": "BuLi attacks a CH₂ next to O (SN2), opening the strained ring.",
+"hi": "BuLi, O के बगल वाले CH₂ पर attack करता है (SN2), तनाव वाली ring खोलता है।"
+},
+{
+"en": "Work-up gives the alcohol.",
+"hi": "Work-up से alcohol मिलता है।"
+}
+],
+"a": {
+"en": "Heptan-1-ol.",
+"hi": "Heptan-1-ol।"
+},
+"mols": [
+[
+"C1COC1",
+"oxetane"
+],
+[
+"CCCCCCCO",
+"heptan-1-ol"
+]
+]
+},
+{
+"q": {
+"en": "Why does THF survive as a solvent for BuLi at −78 °C, while oxetane is opened (with BF₃)?",
+"hi": "−78 °C पर BuLi के लिए THF, solvent के रूप में क्यों बचता है, जबकि oxetane (BF₃ के साथ) खुल जाता है?"
+},
+"steps": [
+{
+"en": "Oxetane has about 106 kJ mol⁻¹ of ring strain; THF very little.",
+"hi": "Oxetane में लगभग 106 kJ mol⁻¹ ring strain है; THF में बहुत कम।"
+},
+{
+"en": "Strain release makes oxetane opening favourable.",
+"hi": "Strain release, oxetane opening को favourable बनाता है।"
+},
+{
+"en": "Unstrained THF needs much stronger activation.",
+"hi": "बिना तनाव वाले THF को बहुत ज़्यादा activation चाहिए।"
+}
+],
+"a": {
+"en": "Ring strain decides reactivity.",
+"hi": "Ring strain, reactivity तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Lithio-1,3-dithiane reacts with THF only in the presence of a Lewis acid. What forms?",
+"hi": "2-Lithio-1,3-dithiane, सिर्फ़ Lewis acid की उपस्थिति में THF से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The Lewis acid activates THF's oxygen.",
+"hi": "Lewis acid, THF के oxygen को activate करता है।"
+},
+{
+"en": "The dithiane anion attacks the CH₂ next to O.",
+"hi": "Dithiane anion, O के बगल वाले CH₂ पर attack करता है।"
+},
+{
+"en": "A 4-hydroxybutyl chain is attached.",
+"hi": "4-hydroxybutyl chain जुड़ती है।"
+}
+],
+"a": {
+"en": "4-(1,3-Dithian-2-yl)butan-1-ol.",
+"hi": "4-(1,3-Dithian-2-yl)butan-1-ol।"
+},
+"mols": [
+[
+"OCCCCC1SCCCS1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "A solution of BuLi in THF is left at room temperature. What happens?",
+"hi": "THF में BuLi का solution, room temperature पर छोड़ा जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "BuLi removes an α-H of THF (next to O).",
+"hi": "BuLi, THF का α-H हटाता है (O के बगल में)।"
+},
+{
+"en": "The α-lithio THF fragments by a reverse [3+2] cycloaddition.",
+"hi": "α-lithio THF, reverse [3+2] cycloaddition से टूटता है।"
+},
+{
+"en": "Ethylene and the lithium enolate of acetaldehyde form.",
+"hi": "Ethylene और acetaldehyde का lithium enolate बनते हैं।"
+}
+],
+"a": {
+"en": "THF is destroyed: ethylene + CH₂=CHOLi.",
+"hi": "THF नष्ट होता है: ethylene + CH₂=CHOLi।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are organolithium reactions in THF usually run at −78 °C?",
+"hi": "THF में organolithium reactions आमतौर पर −78 °C पर क्यों चलाई जाती हैं?"
+},
+"steps": [
+{
+"en": "At low temperature α-deprotonation of THF is very slow.",
+"hi": "कम temperature पर THF का α-deprotonation बहुत धीमा है।"
+},
+{
+"en": "The organolithium survives long enough to react with the substrate.",
+"hi": "Organolithium, substrate से react करने तक बचा रहता है।"
+},
+{
+"en": "Above about 0 °C the solvent itself is consumed.",
+"hi": "लगभग 0 °C से ऊपर, solvent खुद खर्च होता है।"
+}
+],
+"a": {
+"en": "To prevent THF decomposition.",
+"hi": "THF के टूटने को रोकने के लिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is diethyl ether more stable to BuLi than THF?",
+"hi": "Diethyl ether, THF से BuLi के प्रति ज़्यादा stable क्यों है?"
+},
+"steps": [
+{
+"en": "Et₂O cannot do a [3+2] fragmentation (it is acyclic).",
+"hi": "Et₂O, [3+2] fragmentation नहीं कर सकता (acyclic है)।"
+},
+{
+"en": "Its α-lithiated species would instead need β-elimination (slower).",
+"hi": "इसके α-lithiated species को इसकी जगह β-elimination चाहिए (धीमा)।"
+},
+{
+"en": "It is also a weaker Lewis base, so it activates RLi less.",
+"hi": "यह कमज़ोर Lewis base भी है, इसलिए RLi को कम activate करता है।"
+}
+],
+"a": {
+"en": "No easy fragmentation pathway; weaker coordination.",
+"hi": "आसान fragmentation रास्ता नहीं; कमज़ोर coordination।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Oxetane + n-BuLi + BF₃·OEt₂, then H₂O, gives:",
+"hi": "Oxetane + n-BuLi + BF₃·OEt₂, फिर H₂O, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "BF₃-activated ring opening: Bu–CH₂CH₂CH₂OH = heptan-1-ol.",
+"hi": "BF₃-activated ring opening: Bu–CH₂CH₂CH₂OH = heptan-1-ol।"
+}
+],
+"why_not": {
+"en": "A: wrong carbon count; C: BuLi does not add twice; D: true only without BF₃.",
+"hi": "A: गलत carbon count; C: BuLi दो बार नहीं जुड़ता; D: सिर्फ BF₃ के बिना सही।"
+},
+"options": [
+{
+"en": "pentan-1-ol",
+"hi": "pentan-1-ol"
+},
+{
+"en": "heptan-1-ol",
+"hi": "heptan-1-ol"
+},
+{
+"en": "heptan-4-ol",
+"hi": "heptan-4-ol"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When n-BuLi decomposes THF above 0 °C, the products are:",
+"hi": "जब n-BuLi, 0 °C से ऊपर THF को decompose करता है, तो products हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α-Deprotonation, then reverse [3+2]: CH₂=CH₂ + CH₂=CHOLi (+ butane).",
+"hi": "α-Deprotonation, फिर reverse [3+2]: CH₂=CH₂ + CH₂=CHOLi (+ butane)।"
+}
+],
+"why_not": {
+"en": "A: substitution is minor; C, D: not formed.",
+"hi": "A: substitution गौण है; C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "octan-1-ol",
+"hi": "octan-1-ol"
+},
+{
+"en": "butane, ethylene and lithium ethenolate",
+"hi": "butane, ethylene and lithium ethenolate"
+},
+{
+"en": "but-3-en-1-ol",
+"hi": "but-3-en-1-ol"
+},
+{
+"en": "dibutyl ether",
+"hi": "dibutyl ether"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): THF solvates Li⁺ better than diethyl ether.\nReason (R): THF is a stronger Brønsted base than Et₂O by several pKa units.",
+"hi": "Assertion (A): THF, Li⁺ को diethyl ether से बेहतर solvate करता है।\nReason (R): THF, Et₂O से कई pKa units ज़्यादा मज़बूत Brønsted base है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true: the ring ties the carbons back, exposing the O lone pairs. R false: the pKaH values are similar.",
+"hi": "A सही: ring, carbons को पीछे बाँधती है, O lone pairs खोलते हुए। R गलत: pKaH values समान हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "2-Methyl-1,3-dithiane is treated with BuLi, then THF/BF₃·OEt₂, then HgCl₂/H₂O. Give the product and explain each step.",
+"hi": "2-Methyl-1,3-dithiane को BuLi, फिर THF/BF₃·OEt₂, फिर HgCl₂/H₂O से treat किया गया। Product दीजिए और हर step समझाइए।"
+},
+"answer": "6-Hydroxyhexan-2-one.",
+"steps": [
+{
+"en": "BuLi removes the C2–H (between the S atoms). BF₃ activates THF; the dithiane anion opens it by SN2 → 2-methyl-2-(4-hydroxybutyl)dithiane. Hg(II) hydrolysis → 6-hydroxyhexan-2-one, CH₃CO(CH₂)₄OH.",
+"hi": "BuLi, C2–H (S atoms के बीच) हटाता है। BF₃, THF को activate करता है; dithiane anion, SN2 से उसे खोलता है → 2-methyl-2-(4-hydroxybutyl)dithiane। Hg(II) hydrolysis → 6-hydroxyhexan-2-one, CH₃CO(CH₂)₄OH।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Oxetane + BuLi/BF₃·OEt₂, then H₃O⁺ gives:",
+"hi": "Oxetane + BuLi/BF₃·OEt₂, फिर H₃O⁺ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Heptan-1-ol.",
+"hi": "Heptan-1-ol।"
+}
+],
+"why_not": {
+"en": "A, B: wrong carbon count. D: wrong position.",
+"hi": "A, B: गलत carbon गिनती। D: गलत position।"
+},
+"options": [
+{
+"en": "hexan-1-ol",
+"hi": "hexan-1-ol"
+},
+{
+"en": "octan-1-ol",
+"hi": "octan-1-ol"
+},
+{
+"en": "heptan-1-ol",
+"hi": "heptan-1-ol"
+},
+{
+"en": "heptan-2-ol",
+"hi": "heptan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "BuLi decomposes THF at room temperature to give:",
+"hi": "BuLi, room temperature पर THF को तोड़कर देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ethylene + acetaldehyde enolate.",
+"hi": "Ethylene + acetaldehyde enolate।"
+}
+],
+"why_not": {
+"en": "A, C, D: not formed.",
+"hi": "A, C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "butane + furan",
+"hi": "butane + furan"
+},
+{
+"en": "ethylene + the lithium enolate of acetaldehyde",
+"hi": "ethylene + the lithium enolate of acetaldehyde"
+},
+{
+"en": "but-1-ene + LiOH",
+"hi": "but-1-ene + LiOH"
+},
+{
+"en": "1-butanol",
+"hi": "1-butanol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "BF₃·OEt₂ helps organolithiums open cyclic ethers by:",
+"hi": "BF₃·OEt₂, organolithiums को cyclic ethers खोलने में कैसे मदद करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Coordinating to O.",
+"hi": "O से जुड़कर।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "coordinating to the ether oxygen",
+"hi": "coordinating to the ether oxygen"
+},
+{
+"en": "deprotonating the ether",
+"hi": "deprotonating the ether"
+},
+{
+"en": "reducing the RLi",
+"hi": "reducing the RLi"
+},
+{
+"en": "forming a carbocation from RLi",
+"hi": "forming a carbocation from RLi"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Oxetanes are opened by organolithiums (with BF₃) much more easily than THF.\nReason (R): Oxetanes are strained four-membered rings.",
+"hi": "Assertion (A): Oxetanes, organolithiums से (BF₃ के साथ) THF से बहुत आसानी से खुलते हैं।\nReason (R): Oxetanes, तनाव वाली four-membered rings हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Ring opening is just as typical of oxygen heterocycles, but outside the strained epoxides, cyclic ethers are unreactive: ethers are the least reactive of the common functional groups. That is one reason THF, 2-MeTHF and 1,4-dioxane are so widely used as solvents. The other reason is that their oxygen lone pairs solvate electron-poor metal cations such as Li⁺ and Mg²⁺. For the same reason that cyclic amines are better nucleophiles than acyclic ones, cyclic ethers are better donors than Et₂O: the carbon chains are held away from the lone pairs.",
+"hi": "Ring opening, oxygen heterocycles में भी उतना ही आम है, पर strained epoxides के अलावा cyclic ethers unreactive हैं: ethers, आम functional groups में सबसे कम reactive हैं। यही एक वजह है कि THF, 2-MeTHF और 1,4-dioxane इतने ज़्यादा solvents के रूप में use होते हैं। दूसरी वजह यह है कि इनके oxygen lone pairs, Li⁺ और Mg²⁺ जैसे electron-poor metal cations को solvate करते हैं। जिस कारण cyclic amines, acyclic से बेहतर nucleophiles हैं, उसी कारण cyclic ethers, Et₂O से बेहतर donors हैं: carbon chains, lone pairs से दूर रखी जाती हैं।"
+},
+{
+"en": "That same donation can be used to activate a cyclic ether. A Lewis acid such as BF₃·OEt₂ binds the oxygen and turns it into a much better leaving group. BuLi does not touch oxetane on its own, but with BF₃ it opens the four-membered ring quantitatively to give, after workup, heptan-1-ol (four carbons from BuLi, three from oxetane). With epoxides, BF₃ raises both rate and yield of organolithium additions. With THF, which has no ring strain to help, the same reaction gives only a low yield.",
+"hi": "यही donation, cyclic ether को activate करने में use किया जा सकता है। BF₃·OEt₂ जैसा Lewis acid, oxygen से जुड़कर उसे बहुत बेहतर leaving group बनाता है। BuLi अकेले oxetane को नहीं छूता, पर BF₃ के साथ चार-membered ring को quantitatively खोलता है और workup के बाद heptan-1-ol देता है (चार carbons BuLi से, तीन oxetane से)। Epoxides के साथ, BF₃, organolithium additions की rate और yield दोनों बढ़ाता है। THF के साथ, जिसमें मदद के लिए ring strain नहीं है, यही reaction कम yield देता है।"
+},
+{
+"en": "A more common reaction between BuLi and THF is deprotonation, not substitution. That is why organolithium reactions in THF are carried out at 0 °C or below, usually at −78 °C. Above 0 °C, BuLi removes a proton from C2 (next to oxygen). The 2-lithio-THF is unstable and fragments by a reverse [3+2] cycloaddition: the C3–C4 and C5–O bonds break together, giving ethylene and the lithium enolate of acetaldehyde. The enolate is far less basic than BuLi, so the base has been destroyed; the enolate tends to polymerize and the ethylene usually escapes, though in slow reactions it can be trapped by the organolithium.",
+"hi": "BuLi और THF के बीच ज़्यादा आम reaction, substitution नहीं बल्कि deprotonation है। इसीलिए THF में organolithium reactions 0 °C या नीचे, आम तौर पर −78 °C पर किए जाते हैं। 0 °C से ऊपर, BuLi, C2 (oxygen के पास) से proton हटाता है। 2-Lithio-THF unstable है और reverse [3+2] cycloaddition से टूटता है: C3–C4 और C5–O bonds एक साथ टूटते हैं, ethylene और acetaldehyde का lithium enolate देते हुए। Enolate, BuLi से बहुत कम basic है, इसलिए base नष्ट हो गया; enolate polymerize होता है और ethylene आम तौर पर निकल जाता है, हालाँकि धीमी reactions में organolithium उसे पकड़ सकता है।"
+},
+{
+"en": "Sulfur heterocycles behave differently because sulfur stabilizes an adjacent carbanion (ORG-24). 1,3-Dithiane is deprotonated by BuLi between the two sulfur atoms, giving a nucleophilic acyl anion equivalent. That anion attacks alkyl halides, epoxides and, in the presence of BF₃, even unstrained cyclic ethers such as THF and tetrahydropyran, in excellent yield. Hydrolysis of the dithiane with Hg(II) then unmasks a ketone carrying a hydroxyalkyl chain: one sequence uses both the ring-opening of an oxygen heterocycle and the anion-stabilizing power of a sulfur heterocycle.",
+"hi": "Sulfur heterocycles अलग behave करते हैं क्योंकि sulfur, पड़ोसी carbanion को stabilize करता है (ORG-24)। 1,3-Dithiane को BuLi, दोनों sulfur atoms के बीच से deprotonate करता है, और nucleophilic acyl anion equivalent देता है। यह anion, alkyl halides, epoxides पर, और BF₃ की मौजूदगी में THF व tetrahydropyran जैसे unstrained cyclic ethers पर भी, बहुत अच्छी yield में attack करता है। फिर Hg(II) से dithiane का hydrolysis, hydroxyalkyl chain वाला ketone प्रकट करता है: एक ही sequence में oxygen heterocycle का ring-opening और sulfur heterocycle की anion-stabilizing शक्ति, दोनों use होते हैं।"
+},
+{
+"en": "Tetrahydropyran itself is best known as part of the THP protecting group for alcohols (ORG-24): dihydropyran adds an alcohol under acid catalysis to give a cyclic acetal that is stable to base and organometallics and removed by aqueous acid. Its formation and cleavage depend on the oxygen lone pair stabilizing an oxocarbenium ion, a theme we return to with the anomeric effect.",
+"hi": "Tetrahydropyran खुद, alcohols के THP protecting group के हिस्से के रूप में सबसे प्रसिद्ध है (ORG-24): dihydropyran, acid catalysis में alcohol जोड़ता है और cyclic acetal देता है जो base और organometallics के प्रति stable है और aqueous acid से हटता है। इसका बनना और टूटना, oxocarbenium ion को stabilize करने वाले oxygen lone pair पर निर्भर है, एक theme जिस पर हम anomeric effect के साथ लौटेंगे।"
+},
+{
+"en": "The donor ability of cyclic ethers reaches its peak in crown ethers. 18-Crown-6 wraps six inward-pointing oxygen lone pairs around K⁺, so that KF, KMnO₄ or KOAc dissolve in benzene or MeCN as 'naked' anions of greatly increased reactivity. The same idea, oxygen lone pairs held in a ring so that they all point at one cation, also explains why 1,2-dimethoxyethane (DME) and THF break up organolithium aggregates and speed up their reactions compared with Et₂O.",
+"hi": "Cyclic ethers की donor ability, crown ethers में चरम पर है। 18-Crown-6, अंदर की ओर इशारा करते छह oxygen lone pairs को K⁺ के चारों ओर लपेटता है, जिससे KF, KMnO₄ या KOAc, benzene या MeCN में बहुत बढ़ी reactivity वाले 'naked' anions की तरह घुल जाते हैं। यही विचार, oxygen lone pairs को ring में ऐसे रखना कि सब एक cation की ओर इशारा करें, यह भी समझाता है कि 1,2-dimethoxyethane (DME) और THF, Et₂O की तुलना में organolithium aggregates को क्यों तोड़ते हैं और उनकी reactions तेज़ करते हैं।"
+}
+],
+"fig": "v04_cyclic_ethers",
+"key": {
+"en": "Cyclic ethers are inert but good Lewis-base donors. BF₃ activates them to organolithium attack (oxetane + BuLi/BF₃ → heptan-1-ol). BuLi deprotonates THF above 0 °C, and 2-lithio-THF fragments (reverse [3+2]) to ethylene + acetaldehyde enolate. Dithiane anions open BF₃-activated ethers.",
+"hi": "Cyclic ethers inert हैं पर अच्छे Lewis-base donors हैं। BF₃ उन्हें organolithium attack के लिए activate करता है (oxetane + BuLi/BF₃ → heptan-1-ol)। BuLi, 0 °C से ऊपर THF को deprotonate करता है, और 2-lithio-THF टूटकर (reverse [3+2]) ethylene + acetaldehyde enolate देता है। Dithiane anions, BF₃-activated ethers खोलते हैं।"
+},
+"figs": [
+"v04_cyclic_ethers",
+"n03_thf_mech"
+]
+}
+]
+},
+"ORG-28-05": {
+"examples": [
+{
+"q": {
+"en": "Two vicinal protons have a dihedral angle of 180°. What ³J do you expect? And at 90°?",
+"hi": "दो vicinal protons का dihedral angle 180° है। कितना ³J अपेक्षित है? और 90° पर?"
+},
+"steps": [
+{
+"en": "Karplus: maximum coupling near 180° (anti-periplanar).",
+"hi": "Karplus: 180° (anti-periplanar) के पास अधिकतम coupling।"
+},
+{
+"en": "Typically 10–12 Hz at 180°.",
+"hi": "180° पर आमतौर पर 10–12 Hz।"
+},
+{
+"en": "At 90° the orbitals are orthogonal: J ≈ 0 Hz.",
+"hi": "90° पर orbitals orthogonal हैं: J ≈ 0 Hz।"
+}
+],
+"a": {
+"en": "≈ 10–12 Hz at 180°; ≈ 0 Hz at 90°.",
+"hi": "180° पर ≈ 10–12 Hz; 90° पर ≈ 0 Hz।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In a cyclohexane chair, estimate J for axial–axial, axial–equatorial and equatorial–equatorial vicinal protons.",
+"hi": "Cyclohexane chair में axial–axial, axial–equatorial और equatorial–equatorial vicinal protons के लिए J का अनुमान लगाइए।"
+},
+"steps": [
+{
+"en": "Axial–axial: dihedral ≈ 180° → 8–13 Hz.",
+"hi": "Axial–axial: dihedral ≈ 180° → 8–13 Hz।"
+},
+{
+"en": "Axial–equatorial: ≈ 60° → 2–5 Hz.",
+"hi": "Axial–equatorial: ≈ 60° → 2–5 Hz।"
+},
+{
+"en": "Equatorial–equatorial: ≈ 60° → 2–5 Hz.",
+"hi": "Equatorial–equatorial: ≈ 60° → 2–5 Hz।"
+}
+],
+"a": {
+"en": "Only ax–ax couplings are large.",
+"hi": "सिर्फ़ ax–ax couplings बड़े हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are cis-alkene couplings (~10 Hz) smaller than trans (~16 Hz)?",
+"hi": "cis-alkene couplings (~10 Hz), trans (~16 Hz) से छोटे क्यों हैं?"
+},
+"steps": [
+{
+"en": "cis H's have a 0° dihedral; trans H's 180°.",
+"hi": "cis H का dihedral 0° है; trans H का 180°।"
+},
+{
+"en": "The Karplus curve is higher at 180° than at 0°.",
+"hi": "Karplus curve, 0° की तुलना में 180° पर ऊँचा है।"
+},
+{
+"en": "So trans > cis.",
+"hi": "इसलिए trans > cis।"
+}
+],
+"a": {
+"en": "Karplus: 180° > 0°.",
+"hi": "Karplus: 180° > 0°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In trans-4-tert-butylcyclohexanol, the CH–OH proton shows two large couplings (~11 Hz). Is it axial or equatorial? What about the OH?",
+"hi": "trans-4-tert-butylcyclohexanol में CH–OH proton, दो बड़े couplings (~11 Hz) दिखाता है। यह axial है या equatorial? OH के बारे में क्या?"
+},
+"steps": [
+{
+"en": "Large couplings (~11 Hz) mean ax–ax relationships.",
+"hi": "बड़े couplings (~11 Hz) मतलब ax–ax संबंध।"
+},
+{
+"en": "So the CH proton is axial.",
+"hi": "इसलिए CH proton, axial है।"
+},
+{
+"en": "Therefore the OH is equatorial.",
+"hi": "इसलिए OH, equatorial है।"
+}
+],
+"a": {
+"en": "H axial, OH equatorial (trans isomer).",
+"hi": "H axial, OH equatorial (trans isomer)।"
+},
+"mols": [
+[
+"CC(C)(C)C1CCC(O)CC1",
+"4-t-butylcyclohexanol"
+]
+]
+},
+{
+"q": {
+"en": "In cis-4-tert-butylcyclohexanol, the CH–OH proton appears as a narrow multiplet (all J ≈ 3 Hz). Explain.",
+"hi": "cis-4-tert-butylcyclohexanol में CH–OH proton, संकीर्ण multiplet (सभी J ≈ 3 Hz) दिखाता है। समझाइए।"
+},
+"steps": [
+{
+"en": "t-Bu locks the ring with t-Bu equatorial.",
+"hi": "t-Bu, ring को t-Bu equatorial के साथ lock करता है।"
+},
+{
+"en": "In the cis isomer the OH is axial, so the CH is equatorial.",
+"hi": "cis isomer में OH axial है, इसलिए CH equatorial है।"
+},
+{
+"en": "An equatorial H has only ≈ 60° dihedrals: small J.",
+"hi": "Equatorial H के सिर्फ़ ≈ 60° dihedrals हैं: छोटा J।"
+}
+],
+"a": {
+"en": "Equatorial CH, axial OH.",
+"hi": "Equatorial CH, axial OH।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can the relative configuration (syn/anti) of an acyclic 1,3-diol be determined by NMR?",
+"hi": "Acyclic 1,3-diol का relative configuration (syn/anti), NMR से कैसे तय किया जा सकता है?"
+},
+"steps": [
+{
+"en": "Convert the diol into a cyclic acetal (e.g. acetonide), locking a six-membered ring.",
+"hi": "Diol को cyclic acetal (जैसे acetonide) में बदलिए, six-membered ring lock होती है।"
+},
+{
+"en": "In the ring, measure the couplings (or acetal ¹³C shifts) of the CH–O protons.",
+"hi": "Ring में, CH–O protons के couplings (या acetal ¹³C shifts) मापिए।"
+},
+{
+"en": "syn gives both substituents equatorial (large ax–ax J); anti gives one axial.",
+"hi": "syn में दोनों substituents equatorial (बड़ा ax–ax J); anti में एक axial।"
+}
+],
+"a": {
+"en": "Lock as a ring, then read J.",
+"hi": "Ring के रूप में lock कीजिए, फिर J पढ़िए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "According to the Karplus relationship, ³J(H–H) is close to zero when the dihedral angle is:",
+"hi": "Karplus relationship के अनुसार, ³J(H–H) लगभग शून्य होता है जब dihedral angle है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "90°: orthogonal orbitals.",
+"hi": "90°: orthogonal orbitals।"
+}
+],
+"why_not": {
+"en": "A, D: large; B: small but not zero.",
+"hi": "A, D: बड़ा; B: छोटा पर शून्य नहीं।"
+},
+"options": [
+{
+"en": "0°",
+"hi": "0°"
+},
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "180°",
+"hi": "180°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In trans-4-t-butylcyclohexanol, the CH–OH proton appears as a tt with J = 11.1 and 4.3 Hz. This proton is:",
+"hi": "trans-4-t-Butylcyclohexanol में CH–OH proton, J = 11.1 और 4.3 Hz वाला tt दिखता है। यह proton है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Axial: two ax–ax (11.1) and two ax–eq (4.3) couplings.",
+"hi": "Axial: दो ax–ax (11.1) और दो ax–eq (4.3) couplings।"
+}
+],
+"why_not": {
+"en": "B: would show only small J; C: t-Bu locks the ring; A: not populated.",
+"hi": "B: सिर्फ छोटे J दिखाता; C: t-Bu, ring को lock करता है; A: populated नहीं।"
+},
+"options": [
+{
+"en": "on a twist-boat",
+"hi": "on a twist-boat"
+},
+{
+"en": "equatorial",
+"hi": "equatorial"
+},
+{
+"en": "rapidly exchanging between axial and equatorial",
+"hi": "rapidly exchanging between axial and equatorial"
+},
+{
+"en": "axial",
+"hi": "axial"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The two CH–O protons of an acyclic 1,3-diol usually show ³J of about 6–7 Hz whether the diol is syn or anti.\nReason (R): Free rotation averages the coupling over many conformations.",
+"hi": "Assertion (A): Acyclic 1,3-diol के दोनों CH–O protons आम तौर पर लगभग 6–7 Hz का ³J दिखाते हैं, diol syn हो या anti।\nReason (R): Free rotation, coupling को कई conformations पर average कर देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A, which is why diols are converted into acetals.",
+"hi": "दोनों सही; R, A को समझाता है, इसीलिए diols को acetals में बदला जाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An axial proton in a chair has two axial neighbours (J = 11 Hz each) and two equatorial neighbours (J = 4 Hz each). What is the total width of its multiplet in Hz (sum of all J values)?",
+"hi": "Chair में एक axial proton के दो axial पड़ोसी (हर एक J = 11 Hz) और दो equatorial पड़ोसी (हर एक J = 4 Hz) हैं। इसके multiplet की कुल चौड़ाई Hz में (सभी J values का योग) क्या है?"
+},
+"answer": "30",
+"steps": [
+{
+"en": "2 × 11 + 2 × 4 = 30 Hz.",
+"hi": "2 × 11 + 2 × 4 = 30 Hz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "³J(H,H) is largest at a dihedral angle of:",
+"hi": "³J(H,H) किस dihedral angle पर सबसे बड़ा है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "180°.",
+"hi": "180°।"
+}
+],
+"why_not": {
+"en": "A: large but smaller. B: small. C: near zero.",
+"hi": "A: बड़ा पर कम। B: छोटा। C: लगभग शून्य।"
+},
+"options": [
+{
+"en": "0°",
+"hi": "0°"
+},
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "180°",
+"hi": "180°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A CH–X proton on a cyclohexane shows two couplings of 11 Hz. The proton is:",
+"hi": "Cyclohexane पर CH–X proton, 11 Hz के दो couplings दिखाता है। Proton है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Axial.",
+"hi": "Axial।"
+}
+],
+"why_not": {
+"en": "B gives small J. C, D: not applicable.",
+"hi": "B, छोटा J देता है। C, D: लागू नहीं।"
+},
+"options": [
+{
+"en": "axial",
+"hi": "axial"
+},
+{
+"en": "equatorial",
+"hi": "equatorial"
+},
+{
+"en": "on a boat",
+"hi": "on a boat"
+},
+{
+"en": "freely rotating",
+"hi": "freely rotating"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At a dihedral angle of 90°, ³J is about:",
+"hi": "90° dihedral angle पर ³J लगभग:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0 Hz.",
+"hi": "0 Hz।"
+}
+],
+"why_not": {
+"en": "A, B, D are too large.",
+"hi": "A, B, D बहुत बड़े हैं।"
+},
+"options": [
+{
+"en": "12 Hz",
+"hi": "12 Hz"
+},
+{
+"en": "8 Hz",
+"hi": "8 Hz"
+},
+{
+"en": "0 Hz",
+"hi": "0 Hz"
+},
+{
+"en": "16 Hz",
+"hi": "16 Hz"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An equatorial ring proton shows only small vicinal couplings.\nReason (R): All its vicinal dihedral angles are near 60°.",
+"hi": "Assertion (A): Equatorial ring proton सिर्फ़ छोटे vicinal couplings दिखाता है।\nReason (R): इसके सभी vicinal dihedral angles लगभग 60° हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Coupling between protons is transmitted through bonds, not through space. That is why trans alkenes couple more strongly than cis alkenes, and why axial–axial coupling in cyclohexanes is larger than axial–equatorial or equatorial–equatorial coupling (ORG-07). The size of a vicinal coupling ³J depends on the dihedral angle φ between the two C–H bonds, and the relationship, worked out by Karplus in the 1960s, lets us use NMR to find the conformation, and often the configuration, of rings.",
+"hi": "Protons के बीच coupling, space से नहीं, bonds से पहुँचती है। इसीलिए trans alkenes, cis alkenes से ज़्यादा couple करते हैं, और cyclohexanes में axial–axial coupling, axial–equatorial या equatorial–equatorial coupling से बड़ी है (ORG-07)। Vicinal coupling ³J का आकार, दोनों C–H bonds के बीच dihedral angle φ पर निर्भर है, और यह संबंध, जो Karplus ने 1960s में निकाला, हमें NMR से rings का conformation, और अक्सर configuration भी, पता करने देता है।"
+},
+{
+"en": "In a chair, neighbouring axial protons are at 180° (large J), and axial–equatorial or equatorial–equatorial pairs are at about 60° (J 2 to 5 Hz). The two alcohols from reduction of 4-t-butylcyclohexanone (ORG-07) show this clearly. The t-butyl group is always equatorial, so the ring is locked. In the trans alcohol, OH is equatorial and the CH–O proton is axial: it appears as a broad triplet of triplets with J = 11.1 Hz (two axial neighbours) and 4.3 Hz (two equatorial neighbours). In the cis alcohol, OH is axial and the CH–O proton equatorial: a narrow multiplet with J = 3.0 and 2.7 Hz only.",
+"hi": "Chair में, पड़ोसी axial protons 180° पर हैं (बड़ा J), और axial–equatorial या equatorial–equatorial जोड़े लगभग 60° पर हैं (J 2 से 5 Hz)। 4-t-Butylcyclohexanone के reduction (ORG-07) से मिलने वाले दो alcohols यह साफ़ दिखाते हैं। t-Butyl group हमेशा equatorial है, इसलिए ring locked है। Trans alcohol में OH equatorial है और CH–O proton axial: यह चौड़ा triplet of triplets दिखता है, J = 11.1 Hz (दो axial पड़ोसी) और 4.3 Hz (दो equatorial पड़ोसी)। Cis alcohol में OH axial है और CH–O proton equatorial: सिर्फ J = 3.0 और 2.7 Hz वाला संकरा multiplet।"
+},
+{
+"en": "The same reasoning works for saturated heterocycles. Consider 2-ethoxy-6-methyltetrahydropyran, a cyclic acetal made by hydrogenating the corresponding dihydropyran. The proton next to the methyl group is a double quartet with J = 9 Hz to its CH₂ neighbour: too large to be anything but axial–axial. The acetal proton (O–CH–O) is a double doublet, J = 9 and 2 Hz: also axial. Both protons are axial, so both substituents are equatorial and, because they are on the same face, cis. On standing in slightly acidic ethanol the compound isomerizes; now the acetal proton is a narrow signal about 5 Hz wide with no large coupling, so it is equatorial and the OEt group has moved axial. (Why an axial OEt can be preferred is the anomeric effect, Topic 07.)",
+"hi": "यही तर्क saturated heterocycles पर भी लागू होता है। 2-Ethoxy-6-methyltetrahydropyran को लीजिए, एक cyclic acetal जो संबंधित dihydropyran को hydrogenate करके बनता है। Methyl group के पास वाला proton, अपने CH₂ पड़ोसी के साथ J = 9 Hz वाला double quartet है: इतना बड़ा कि axial–axial के अलावा कुछ नहीं हो सकता। Acetal proton (O–CH–O) double doublet है, J = 9 और 2 Hz: यह भी axial। दोनों protons axial हैं, इसलिए दोनों substituents equatorial हैं और, एक ही face पर होने से, cis। हल्के acidic ethanol में रखने पर compound isomerize होता है; अब acetal proton लगभग 5 Hz चौड़ा संकरा signal है जिसमें कोई बड़ी coupling नहीं, इसलिए वह equatorial है और OEt group axial चला गया है। (Axial OEt क्यों पसंद हो सकता है, यह anomeric effect है, Topic 07।)"
+},
+{
+"en": "A flexible open chain cannot be analysed this way: free rotation averages ³J to about 6 to 7 Hz whatever the stereochemistry. The trick is to lock the molecule into a ring. A 1,3-diol reacts with benzaldehyde under thermodynamic control to give a 2-phenyl-1,3-dioxane with the phenyl group equatorial. A syn diol puts both R groups equatorial, so both CH–O protons are axial and each shows one large coupling (about 11 Hz) to an axial ring CH₂ proton. An anti diol must put one R group axial; its CH–O proton is then equatorial and shows only small couplings.",
+"hi": "Flexible open chain का इस तरह analysis नहीं हो सकता: free rotation, stereochemistry चाहे जो हो, ³J को लगभग 6 से 7 Hz पर average कर देता है। तरकीब है molecule को ring में lock करना। 1,3-Diol, thermodynamic control में benzaldehyde से react करके 2-phenyl-1,3-dioxane देता है, phenyl group equatorial के साथ। Syn diol दोनों R groups को equatorial रखता है, इसलिए दोनों CH–O protons axial हैं और हर एक, axial ring CH₂ proton से एक बड़ी coupling (लगभग 11 Hz) दिखाता है। Anti diol को एक R group axial रखना ही पड़ता है; तब उसका CH–O proton equatorial होता है और सिर्फ छोटी couplings दिखाता है।"
+},
+{
+"en": "Rings with a double bond are flatter, and their couplings are smaller. In the sulfur-containing indole antibiotic chuangxinmycin, the two ring protons couple with J = 3.5 Hz. A synthetic sample made by cis-selective hydrogenation had J = 4.1 Hz, and the minor trans isomer 6.0 Hz. Neither value resembles a 10 Hz axial–axial coupling, because the flattened ring keeps φ away from 180°. In such rings, compare isomers with each other rather than with chair values.",
+"hi": "Double bond वाली rings ज़्यादा flat होती हैं, और उनकी couplings छोटी होती हैं। Sulfur-containing indole antibiotic chuangxinmycin में दोनों ring protons, J = 3.5 Hz से couple करते हैं। cis-selective hydrogenation से बने synthetic sample का J = 4.1 Hz था, और minor trans isomer का 6.0 Hz। कोई भी value 10 Hz वाली axial–axial coupling जैसी नहीं है, क्योंकि चपटी ring, φ को 180° से दूर रखती है। ऐसी rings में isomers की तुलना chair values से नहीं, एक-दूसरे से कीजिए।"
+}
+],
+"fig": "v05_karplus",
+"key": {
+"en": "Karplus: ³J is largest at φ = 180° (9–13 Hz), nearly as large at 0°, about 0 at 90°, and small (2–5 Hz) at 60°. In chairs, a CH with a large (≈ 10 Hz) coupling is axial; one with only small couplings is equatorial. Lock flexible molecules into rings (acetals) to use this.",
+"hi": "Karplus: ³J, φ = 180° पर सबसे बड़ा (9–13 Hz), 0° पर लगभग उतना ही, 90° पर लगभग 0, और 60° पर छोटा (2–5 Hz) है। Chairs में, बड़ी (≈ 10 Hz) coupling वाला CH axial है; सिर्फ छोटी couplings वाला equatorial। इसे use करने के लिए flexible molecules को rings (acetals) में lock कीजिए।"
+},
+"figs": [
+"v05_karplus",
+"v06_cyclohexanols",
+"v07_diol_acetals"
+]
+}
+]
+},
+"ORG-28-06": {
+"examples": [
+{
+"q": {
+"en": "Irradiating the CH₃ of an alkene CH₃C(CO₂Me)=CHPh enhances the vinyl H signal. What geometry is it?",
+"hi": "Alkene CH₃C(CO₂Me)=CHPh के CH₃ को irradiate करने पर vinyl H signal बढ़ता है। Geometry क्या है?"
+},
+"steps": [
+{
+"en": "NOE is a through-space effect, falling as 1/r⁶.",
+"hi": "NOE, through-space effect है, 1/r⁶ के रूप में घटता है।"
+},
+{
+"en": "An enhancement means CH₃ and vinyl H are close: on the same side.",
+"hi": "Enhancement मतलब CH₃ और vinyl H पास हैं: एक ही तरफ़।"
+},
+{
+"en": "So CO₂Me and Ph are on the same side.",
+"hi": "इसलिए CO₂Me और Ph एक ही तरफ़ हैं।"
+}
+],
+"a": {
+"en": "CH₃ cis to H: the (E)-ester (CO₂Me and Ph cis).",
+"hi": "CH₃, H के cis: (E)-ester (CO₂Me और Ph cis)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does NOE work for groups within about 4–5 Å but not further?",
+"hi": "NOE लगभग 4–5 Å तक के groups के लिए काम करता है पर ज़्यादा दूर नहीं। क्यों?"
+},
+"steps": [
+{
+"en": "It depends on direct dipolar interaction through space.",
+"hi": "यह space के ज़रिए direct dipolar interaction पर निर्भर है।"
+},
+{
+"en": "Its size falls as 1/r⁶.",
+"hi": "इसका आकार 1/r⁶ के रूप में घटता है।"
+},
+{
+"en": "Doubling the distance reduces it 64-fold.",
+"hi": "दूरी दोगुनी करने पर यह 64 गुना घटता है।"
+}
+],
+"a": {
+"en": "1/r⁶ dependence: short range.",
+"hi": "1/r⁶ निर्भरता: कम दूरी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In a ring, irradiating H1 enhances H3 but not H2's neighbour across the ring. How does this assign relative configuration?",
+"hi": "Ring में H1 को irradiate करने से H3 बढ़ता है। यह relative configuration कैसे तय करता है?"
+},
+"steps": [
+{
+"en": "An NOE between H1 and H3 means they are on the same face.",
+"hi": "H1 और H3 के बीच NOE मतलब वे एक ही face पर हैं।"
+},
+{
+"en": "So the substituents at C1 and C3 are also on the same face (cis).",
+"hi": "इसलिए C1 और C3 पर substituents भी एक ही face पर हैं (cis)।"
+},
+{
+"en": "NOE thus distinguishes cis and trans diastereomers.",
+"hi": "इस तरह NOE, cis और trans diastereomers में अंतर करता है।"
+}
+],
+"a": {
+"en": "Same-face NOE → cis relationship.",
+"hi": "Same-face NOE → cis संबंध।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In a cyclopropane, which is larger: J(cis) or J(trans)?",
+"hi": "Cyclopropane में कौन बड़ा है: J(cis) या J(trans)?"
+},
+"steps": [
+{
+"en": "cis H's have a dihedral angle near 0°.",
+"hi": "cis H का dihedral angle लगभग 0° है।"
+},
+{
+"en": "trans H's have about 145°, where the Karplus curve dips for small rings.",
+"hi": "trans H का लगभग 145° है, जहाँ छोटी rings के लिए Karplus curve कम होता है।"
+},
+{
+"en": "So J(cis) ≈ 8–10 Hz > J(trans) ≈ 4–6 Hz.",
+"hi": "इसलिए J(cis) ≈ 8–10 Hz > J(trans) ≈ 4–6 Hz।"
+}
+],
+"a": {
+"en": "J(cis) > J(trans) in three-membered rings.",
+"hi": "Three-membered rings में J(cis) > J(trans)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Are the two CH₂ protons of ethanol homotopic, enantiotopic or diastereotopic?",
+"hi": "Ethanol के दो CH₂ protons homotopic, enantiotopic या diastereotopic हैं?"
+},
+"steps": [
+{
+"en": "Replace each H by G in turn: CH₃CH(G)OH.",
+"hi": "हर H को बारी-बारी से G से बदलिए: CH₃CH(G)OH।"
+},
+{
+"en": "The two products are enantiomers.",
+"hi": "दोनों products, enantiomers हैं।"
+},
+{
+"en": "So the protons are enantiotopic (equivalent in normal NMR).",
+"hi": "इसलिए protons, enantiotopic हैं (सामान्य NMR में समान)।"
+}
+],
+"a": {
+"en": "Enantiotopic.",
+"hi": "Enantiotopic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do the CH₂ protons of 3-methyl-2-butanol-type compounds (a CH₂ next to a stereocentre) appear as two separate signals?",
+"hi": "Stereocentre के बगल वाले CH₂ के protons, दो अलग signals के रूप में क्यों दिखते हैं?"
+},
+"steps": [
+{
+"en": "Replacing each H by G gives two diastereomers (the molecule already has a stereocentre).",
+"hi": "हर H को G से बदलने पर दो diastereomers मिलते हैं (molecule में पहले से stereocentre है)।"
+},
+{
+"en": "Diastereotopic protons are chemically different.",
+"hi": "Diastereotopic protons, chemically अलग हैं।"
+},
+{
+"en": "They have different shifts and couple to each other (geminal J).",
+"hi": "इनके shifts अलग हैं और ये आपस में couple करते हैं (geminal J)।"
+}
+],
+"a": {
+"en": "Diastereotopic: different shifts.",
+"hi": "Diastereotopic: अलग shifts।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "If the distance between two protons is doubled, the NOE between them decreases by a factor of about:",
+"hi": "दो protons के बीच की दूरी दुगुनी हो जाए, तो उनके बीच का NOE लगभग किस factor से घटता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "NOE ∝ 1/r⁶: 2⁶ = 64.",
+"hi": "NOE ∝ 1/r⁶: 2⁶ = 64।"
+}
+],
+"why_not": {
+"en": "A–C use 1/r, 1/r², 1/r³.",
+"hi": "A–C, 1/r, 1/r², 1/r³ use करते हैं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "64",
+"hi": "64"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two NCH₂Ph protons of N-benzyl-(S)-alanine are:",
+"hi": "N-Benzyl-(S)-alanine के दो NCH₂Ph protons हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The molecule is chiral, so every CH₂ is diastereotopic.",
+"hi": "Molecule chiral है, इसलिए हर CH₂ diastereotopic है।"
+}
+],
+"why_not": {
+"en": "A, B: only in achiral molecules (N-benzylglycine is enantiotopic); D: rotation does not average diastereotopic protons.",
+"hi": "A, B: सिर्फ achiral molecules में (N-benzylglycine enantiotopic है); D: rotation, diastereotopic protons को average नहीं करता।"
+},
+"options": [
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+},
+{
+"en": "equivalent by free rotation",
+"hi": "equivalent by free rotation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In cyclopropanes and β-lactams, ³J(cis) is larger than ³J(trans).\nReason (R): In these rings the cis protons have a dihedral angle near 0°, and the trans protons a much larger angle (around 110–140°) where the Karplus curve is lower.",
+"hi": "Assertion (A): Cyclopropanes और β-lactams में ³J(cis), ³J(trans) से बड़ा है।\nReason (R): इन rings में cis protons का dihedral angle 0° के पास है, और trans protons का बहुत बड़ा angle (लगभग 110–140°) जहाँ Karplus curve नीचा है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "A trisubstituted alkene R(H)C=C(CH₃)CH₂OH was made by an elimination. How would you decide whether it is E or Z by NMR?",
+"hi": "Elimination से trisubstituted alkene R(H)C=C(CH₃)CH₂OH बना। NMR से आप कैसे तय करेंगे कि यह E है या Z?"
+},
+"answer": "Use NOE between the vinyl H and the CH₃ or CH₂ group.",
+"steps": [
+{
+"en": "No vicinal H–H coupling across the C=C exists. Irradiate the vinyl H and look for NOE enhancement of the CH₃ or the CH₂OH signal (or irradiate each and look at the vinyl H). The group showing the NOE is cis to the vinyl H.",
+"hi": "C=C के पार कोई vicinal H–H coupling नहीं है। Vinyl H को irradiate कीजिए और CH₃ या CH₂OH signal का NOE enhancement देखिए (या हर एक को irradiate करके vinyl H देखिए)। NOE दिखाने वाला group, vinyl H के cis है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The NOE depends on internuclear distance as:",
+"hi": "NOE, internuclear distance पर किस तरह निर्भर है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1/r⁶.",
+"hi": "1/r⁶।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "1/r",
+"hi": "1/r"
+},
+{
+"en": "1/r⁶",
+"hi": "1/r⁶"
+},
+{
+"en": "r²",
+"hi": "r²"
+},
+{
+"en": "independent of r",
+"hi": "independent of r"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In cyclopropanes:",
+"hi": "Cyclopropanes में:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "J(cis) > J(trans).",
+"hi": "J(cis) > J(trans)।"
+}
+],
+"why_not": {
+"en": "A is true for alkenes, not cyclopropanes. B, D false.",
+"hi": "A, alkenes के लिए सही है, cyclopropanes के लिए नहीं। B, D गलत।"
+},
+"options": [
+{
+"en": "J(trans) > J(cis)",
+"hi": "J(trans) > J(cis)"
+},
+{
+"en": "J(cis) = J(trans)",
+"hi": "J(cis) = J(trans)"
+},
+{
+"en": "J(cis) > J(trans)",
+"hi": "J(cis) > J(trans)"
+},
+{
+"en": "there is no vicinal coupling",
+"hi": "there is no vicinal coupling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two CH₂ protons next to a stereocentre are:",
+"hi": "Stereocentre के बगल वाले दो CH₂ protons हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diastereotopic.",
+"hi": "Diastereotopic।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong here.",
+"hi": "A, B, C: यहाँ गलत।"
+},
+"options": [
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+},
+{
+"en": "always equivalent",
+"hi": "always equivalent"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NOE can distinguish E and Z isomers of a trisubstituted alkene.\nReason (R): Groups on the same side of the C=C are close in space.",
+"hi": "Assertion (A): NOE, trisubstituted alkene के E और Z isomers में अंतर कर सकता है।\nReason (R): C=C की एक ही तरफ़ के groups, space में पास होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Coupling constants cannot always settle a structure. A trisubstituted alkene has only one vinyl proton, so there is no cis or trans H–H coupling to measure. For such problems we use the nuclear Overhauser effect (NOE), which reports which protons are close in space, whatever the bonds between them.",
+"hi": "Coupling constants हमेशा structure तय नहीं कर पाते। Trisubstituted alkene में सिर्फ एक vinyl proton है, इसलिए नापने को cis या trans H–H coupling नहीं है। ऐसी समस्याओं के लिए हम nuclear Overhauser effect (NOE) use करते हैं, जो बताता है कि कौन-से protons space में पास हैं, उनके बीच bonds चाहे जो हों।"
+},
+{
+"en": "After a radio-frequency pulse, excited proton spins must relax back to equilibrium, and they are helped to do so by other magnetic nuclei nearby in space, mostly other protons. If one proton (or a set of equivalent protons) is irradiated selectively and held in its excited state, protons that relied on it for relaxation show a small change in intensity, usually an increase of a few per cent. This is the NOE. It is shown as a difference spectrum (irradiated minus normal), so only the enhanced signals appear. The effect falls off as 1/r⁶: doubling the distance reduces it 64-fold, so in practice it is seen only between protons less than about 3 to 4 Å apart.",
+"hi": "Radio-frequency pulse के बाद, excited proton spins को वापस equilibrium में relax होना पड़ता है, और space में पास के दूसरे magnetic nuclei, ज़्यादातर दूसरे protons, इसमें मदद करते हैं। अगर एक proton (या equivalent protons का set) को selectively irradiate करके excited state में रखा जाए, तो जो protons relaxation के लिए उस पर निर्भर थे, उनकी intensity में छोटा बदलाव दिखता है, आम तौर पर कुछ प्रतिशत की वृद्धि। यही NOE है। इसे difference spectrum (irradiated minus normal) की तरह दिखाते हैं, ताकि सिर्फ enhanced signals दिखें। Effect, 1/r⁶ की तरह घटता है: दूरी दुगुनी करने से यह 64 गुना कम होता है, इसलिए व्यवहार में यह सिर्फ लगभग 3 से 4 Å से कम दूरी वाले protons के बीच दिखता है।"
+},
+{
+"en": "Two typical uses: for a trisubstituted alkene formed by an elimination, irradiating the CH₂ protons next to nitrogen enhanced the vinyl proton, so those groups are cis to each other and the geometry was assigned as E. For a bicyclic alcohol made by bulky-hydride reduction, irradiating the CH–OH proton enhanced a ring proton on the face carrying it, showing that hydride had been delivered from the face opposite the gem-dimethyl cyclopropane. Coupling constants and NOE together are the standard way to assign relative stereochemistry by NMR.",
+"hi": "दो आम उपयोग: elimination से बने trisubstituted alkene में, nitrogen के पास वाले CH₂ protons को irradiate करने से vinyl proton enhance हुआ, इसलिए वे groups एक-दूसरे के cis हैं और geometry E assign हुई। Bulky-hydride reduction से बने bicyclic alcohol में, CH–OH proton को irradiate करने से उसी face वाला ring proton enhance हुआ, जिससे पता चला कि hydride, gem-dimethyl cyclopropane के विपरीत face से आया। Coupling constants और NOE मिलकर, NMR से relative stereochemistry assign करने का standard तरीका हैं।"
+},
+{
+"en": "Vicinal couplings also depend on how widely the C–H bonds are spread in the plane of a ring. For cis protons on a ring double bond (φ fixed at 0°), ³J falls as the ring shrinks: about 10 Hz in cyclohexene, 5 to 7 Hz in cyclopentene, 2.5 to 4 Hz in cyclobutene and under 2 Hz in cyclopropene. This let chemists assign guaiazulene: its 11 Hz pair of protons is on the seven-membered ring and its 4 Hz pair on the five-membered ring. In saturated three- and four-membered rings, cis coupling is larger than trans (cyclopropanes ≈ 8 vs 5 Hz; β-lactams ≈ 5 vs 2.5 Hz; epoxides ≈ 4 vs 2 Hz, lowered further by oxygen). In five-membered rings cis and trans couplings are both about 8 Hz, and a structure of canadensolide based on assuming they differ had to be corrected.",
+"hi": "Vicinal couplings इस पर भी निर्भर हैं कि C–H bonds, ring के plane में कितने फैले हैं। Ring double bond पर cis protons के लिए (φ, 0° पर fixed), ring छोटी होने पर ³J घटता है: cyclohexene में लगभग 10 Hz, cyclopentene में 5 से 7 Hz, cyclobutene में 2.5 से 4 Hz और cyclopropene में 2 Hz से कम। इससे chemists ने guaiazulene assign किया: इसका 11 Hz वाला proton जोड़ा सात-membered ring पर है और 4 Hz वाला पाँच-membered ring पर। Saturated तीन- और चार-membered rings में, cis coupling, trans से बड़ी है (cyclopropanes ≈ 8 बनाम 5 Hz; β-lactams ≈ 5 बनाम 2.5 Hz; epoxides ≈ 4 बनाम 2 Hz, oxygen से और कम)। पाँच-membered rings में cis और trans couplings दोनों लगभग 8 Hz हैं, और canadensolide का एक structure जो यह मानकर बना था कि ये अलग हैं, सुधारना पड़ा।"
+},
+{
+"en": "Two protons on the same carbon couple (²J, geminal coupling) only if they have different chemical shifts. Whether they do depends on symmetry. Replace each H in turn by an imaginary group G and compare the two products. If they are identical, the protons are homotopic (as in CH₂(OMe)₂); if they are enantiomers, the protons are enantiotopic (as in PhCH₂OMe) and still appear identical in NMR, because NMR cannot tell left from right; if they are diastereoisomers, the protons are diastereotopic and can have different shifts. A molecule that becomes chiral when one of two such groups is replaced is called prochiral.",
+"hi": "एक ही carbon पर दो protons तभी couple (²J, geminal coupling) करते हैं जब उनके chemical shifts अलग हों। ऐसा है या नहीं, यह symmetry पर निर्भर है। हर H को बारी-बारी imaginary group G से बदलिए और दोनों products की तुलना कीजिए। अगर वे identical हैं, protons homotopic हैं (जैसे CH₂(OMe)₂ में); अगर enantiomers हैं, protons enantiotopic हैं (जैसे PhCH₂OMe में) और NMR में फिर भी identical दिखते हैं, क्योंकि NMR बाएँ-दाएँ का फर्क नहीं कर सकता; अगर diastereoisomers हैं, protons diastereotopic हैं और उनके shifts अलग हो सकते हैं। जो molecule ऐसे दो groups में से एक बदलने पर chiral हो जाए, उसे prochiral कहते हैं।"
+},
+{
+"en": "In a chiral molecule every CH₂ group is diastereotopic, however flexible the molecule and however far the CH₂ is from the stereocentre. Glycine and N-benzylglycine give singlets for their CH₂ groups; N-benzylalanine gives an AB pair of doublets for NCH₂Ph. An isolated diastereotopic CH₂ gives two doublets leaning towards each other ('roofing') because Δδ is similar to J. Geminal couplings are typically 12 to 14 Hz, larger next to a π system (18 to 20 Hz) and smaller in small rings and next to oxygen (about 5 to 8 Hz; 7 Hz in the bicyclic acetal frontalin).",
+"hi": "Chiral molecule में हर CH₂ group diastereotopic है, molecule कितना भी flexible हो और CH₂ stereocentre से कितना भी दूर हो। Glycine और N-benzylglycine अपने CH₂ groups के लिए singlets देते हैं; N-benzylalanine, NCH₂Ph के लिए doublets का AB pair देता है। अकेला diastereotopic CH₂ दो doublets देता है जो एक-दूसरे की ओर झुके होते हैं ('roofing'), क्योंकि Δδ, J के समान है। Geminal couplings आम तौर पर 12 से 14 Hz हैं, π system के पास बड़ी (18 से 20 Hz) और छोटी rings में व oxygen के पास छोटी (लगभग 5 से 8 Hz; bicyclic acetal frontalin में 7 Hz)।"
+}
+],
+"fig": "v08_noe",
+"key": {
+"en": "NOE: through-space, ∝ 1/r⁶, seen within about 3 Å; solves alkene geometry and relative configuration when J cannot. ³J shrinks in small rings; in 3- and 4-rings cis > trans; in 5-rings cis ≈ trans. Replace-by-G test: identical → homotopic, enantiomers → enantiotopic (same δ), diastereomers → diastereotopic (different δ, AB).",
+"hi": "NOE: through-space, ∝ 1/r⁶, लगभग 3 Å के भीतर दिखता है; जहाँ J नहीं कर पाता, वहाँ alkene geometry और relative configuration हल करता है। छोटी rings में ³J घटता है; 3- और 4-rings में cis > trans; 5-rings में cis ≈ trans। G से बदलने का test: identical → homotopic, enantiomers → enantiotopic (same δ), diastereomers → diastereotopic (अलग δ, AB)।"
+},
+"figs": [
+"v08_noe",
+"v17_small_ring_J",
+"v18_topicity"
+]
+}
+]
+},
+"ORG-28-07": {
+"examples": [
+{
+"q": {
+"en": "In N-methylpiperidine, which N lone pair orientation can help an axial leaving group on the adjacent carbon to leave?",
+"hi": "N-methylpiperidine में, पास के carbon पर axial leaving group को निकलने में कौन सी N lone pair orientation मदद कर सकती है?"
+},
+"steps": [
+{
+"en": "The lone pair must be anti-periplanar to the C–X bond.",
+"hi": "Lone pair, C–X bond के anti-periplanar होना चाहिए।"
+},
+{
+"en": "An axial lone pair is parallel to adjacent axial bonds.",
+"hi": "Axial lone pair, पास के axial bonds के parallel है।"
+},
+{
+"en": "So only an axial lone pair assists an axial leaving group.",
+"hi": "इसलिए सिर्फ़ axial lone pair, axial leaving group की मदद करता है।"
+}
+],
+"a": {
+"en": "Axial lone pair, axial leaving group.",
+"hi": "Axial lone pair, axial leaving group।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a ring O–C–Cl unit with axial Cl ionize much faster than with equatorial Cl?",
+"hi": "Axial Cl वाली ring O–C–Cl unit, equatorial Cl वाली से बहुत तेज़ ionize क्यों होती है?"
+},
+"steps": [
+{
+"en": "An axial O lone pair is anti-periplanar to an axial C–Cl.",
+"hi": "Axial O lone pair, axial C–Cl के anti-periplanar है।"
+},
+{
+"en": "It donates into σ*(C–Cl), pushing Cl⁻ out (oxocarbenium formation).",
+"hi": "यह σ*(C–Cl) में देता है, Cl⁻ को बाहर धकेलता है (oxocarbenium बनना)।"
+},
+{
+"en": "An equatorial C–Cl has no anti-periplanar lone pair.",
+"hi": "Equatorial C–Cl के anti-periplanar कोई lone pair नहीं।"
+}
+],
+"a": {
+"en": "Stereoelectronic assistance by an anti-periplanar lone pair.",
+"hi": "Anti-periplanar lone pair से stereoelectronic सहायता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where are the two lone pairs of the oxygen in tetrahydropyran?",
+"hi": "Tetrahydropyran के oxygen के दो lone pairs कहाँ हैं?"
+},
+"steps": [
+{
+"en": "O has two lone pairs in a chair ring.",
+"hi": "Chair ring में O के दो lone pairs हैं।"
+},
+{
+"en": "One is axial (parallel to ring axial bonds).",
+"hi": "एक axial है (ring के axial bonds के parallel)।"
+},
+{
+"en": "The other is equatorial (pointing outward).",
+"hi": "दूसरा equatorial है (बाहर की ओर)।"
+}
+],
+"a": {
+"en": "One axial, one equatorial lone pair.",
+"hi": "एक axial, एक equatorial lone pair।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Methoxytetrahydropyran prefers the OMe axial. Explain (anomeric effect).",
+"hi": "2-Methoxytetrahydropyran, OMe को axial पसंद करता है। समझाइए (anomeric effect)।"
+},
+"steps": [
+{
+"en": "The ring O has an axial lone pair.",
+"hi": "Ring O का एक axial lone pair है।"
+},
+{
+"en": "With OMe axial, that lone pair is anti-periplanar to σ*(C2–OMe).",
+"hi": "OMe axial होने पर वह lone pair, σ*(C2–OMe) के anti-periplanar है।"
+},
+{
+"en": "n → σ* donation stabilizes the axial conformer more than sterics destabilize it.",
+"hi": "n → σ* donation, axial conformer को sterics की अस्थिरता से ज़्यादा stabilize करता है।"
+}
+],
+"a": {
+"en": "Axial OMe favoured by n(O) → σ*(C–O).",
+"hi": "n(O) → σ*(C–O) से axial OMe favoured।"
+},
+"mols": [
+[
+"COC1CCCCO1",
+"2-methoxy-THP"
+]
+]
+},
+{
+"q": {
+"en": "Why does α-D-glucopyranose have a higher proportion than expected from sterics alone?",
+"hi": "α-D-glucopyranose का अनुपात, सिर्फ़ sterics से अपेक्षित से ज़्यादा क्यों है?"
+},
+"steps": [
+{
+"en": "In the α-anomer the anomeric OH is axial.",
+"hi": "α-anomer में anomeric OH axial है।"
+},
+{
+"en": "Sterics favour equatorial (β), but the anomeric effect favours axial.",
+"hi": "Sterics, equatorial (β) को favour करता है, पर anomeric effect, axial को।"
+},
+{
+"en": "The result in water is ~36:64 α:β, much more α than an ordinary cyclohexanol would allow.",
+"hi": "पानी में परिणाम ~36:64 α:β है, सामान्य cyclohexanol से कहीं ज़्यादा α।"
+}
+],
+"a": {
+"en": "Anomeric effect raises the axial anomer population.",
+"hi": "Anomeric effect, axial anomer की आबादी बढ़ाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the anomeric effect larger for 2-chloro-THP than 2-methoxy-THP?",
+"hi": "Anomeric effect, 2-methoxy-THP से 2-chloro-THP के लिए बड़ा क्यों है?"
+},
+"steps": [
+{
+"en": "The effect depends on how low σ*(C–X) is.",
+"hi": "Effect, इस पर निर्भर है कि σ*(C–X) कितना नीचा है।"
+},
+{
+"en": "σ*(C–Cl) is lower in energy than σ*(C–O).",
+"hi": "σ*(C–Cl), σ*(C–O) से कम energy वाला है।"
+},
+{
+"en": "So n → σ* donation is stronger for Cl.",
+"hi": "इसलिए Cl के लिए n → σ* donation ज़्यादा मज़बूत है।"
+}
+],
+"a": {
+"en": "Better acceptor, bigger anomeric effect.",
+"hi": "बेहतर acceptor, बड़ा anomeric effect।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "2-Chlorotetrahydropyran exists mainly in the conformation with Cl:",
+"hi": "2-Chlorotetrahydropyran मुख्य रूप से उस conformation में है जिसमें Cl:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Axial: anomeric effect.",
+"hi": "Axial: anomeric effect।"
+}
+],
+"why_not": {
+"en": "A: sterics lose here; C: dipoles actually favour axial too; D: chair is preferred.",
+"hi": "A: यहाँ sterics हारते हैं; C: dipoles भी असल में axial को पसंद करते हैं; D: chair पसंद है।"
+},
+"options": [
+{
+"en": "equatorial, for steric reasons",
+"hi": "equatorial, for steric reasons"
+},
+{
+"en": "axial, because of n(O) → σ*(C–Cl) overlap",
+"hi": "axial, because of n(O) → σ*(C–Cl) overlap"
+},
+{
+"en": "equatorial, because of dipole alignment",
+"hi": "equatorial, because of dipole alignment"
+},
+{
+"en": "in a boat",
+"hi": "in a boat"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a tetrahydropyran chair, the axial lone pair on the ring oxygen is anti-periplanar to:",
+"hi": "Tetrahydropyran chair में, ring oxygen का axial lone pair किसके anti-periplanar है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Axial bonds on the adjacent ring carbons (C2 and C6).",
+"hi": "पड़ोसी ring carbons (C2 और C6) पर axial bonds।"
+}
+],
+"why_not": {
+"en": "A: that is the equatorial lone pair; B: parallel to nothing; C: too far.",
+"hi": "A: वह equatorial lone pair है; B: किसी के parallel नहीं; C: बहुत दूर।"
+},
+"options": [
+{
+"en": "the ring C2–C3 bond",
+"hi": "the ring C2–C3 bond"
+},
+{
+"en": "the equatorial C2–H bond",
+"hi": "the equatorial C2–H bond"
+},
+{
+"en": "the C4 axial bond",
+"hi": "the C4 axial bond"
+},
+{
+"en": "an axial bond at C2",
+"hi": "an axial bond at C2"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In water, D-glucose exists mainly as the β-anomer (equatorial OH).\nReason (R): The anomeric effect does not exist in sugars.",
+"hi": "Assertion (A): पानी में D-glucose मुख्य रूप से β-anomer (equatorial OH) के रूप में है।\nReason (R): Sugars में anomeric effect मौजूद नहीं है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (about 64:36). R false: the effect operates but is weakened by aqueous solvation and outweighed for OH; it makes the equatorial preference small.",
+"hi": "A सही (लगभग 64:36)। R गलत: effect काम करता है पर aqueous solvation से कमज़ोर होता है और OH के लिए हार जाता है; यह equatorial पसंद को छोटा बनाता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain, with an orbital picture, why crystal structures of 2-alkoxytetrahydropyrans with an axial OR show a long exocyclic C–O bond and a short ring C–O bond.",
+"hi": "Orbital picture से समझाइए कि axial OR वाले 2-alkoxytetrahydropyrans की crystal structures में exocyclic C–O bond लंबा और ring C–O bond छोटा क्यों होता है।"
+},
+"answer": "n(O) → σ*(C–OR) donation lengthens the exocyclic bond and shortens the ring bond.",
+"steps": [
+{
+"en": "With OR axial, the ring-oxygen axial lone pair is anti-periplanar to σ*(C2–OR).",
+"hi": "OR axial होने पर, ring-oxygen का axial lone pair, σ*(C2–OR) के anti-periplanar है।"
+},
+{
+"en": "Donation n(O) → σ* populates the antibonding orbital (exocyclic bond longer and weaker) and gives partial double-bond character to the ring O–C2 bond (shorter): resonance form O⁺=C2 ⁻OR.",
+"hi": "n(O) → σ* donation, antibonding orbital भरता है (exocyclic bond लंबा और कमज़ोर) और ring O–C2 bond को आंशिक double-bond character देता है (छोटा): resonance form O⁺=C2 ⁻OR।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methoxytetrahydropyran prefers OMe axial because of:",
+"hi": "2-Methoxytetrahydropyran, OMe को axial क्यों पसंद करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The anomeric effect.",
+"hi": "Anomeric effect।"
+}
+],
+"why_not": {
+"en": "B favours equatorial. C, D are not the main reason.",
+"hi": "B, equatorial को favour करता है। C, D मुख्य कारण नहीं।"
+},
+"options": [
+{
+"en": "the anomeric effect",
+"hi": "the anomeric effect"
+},
+{
+"en": "1,3-diaxial repulsion",
+"hi": "1,3-diaxial repulsion"
+},
+{
+"en": "hydrogen bonding to the ring O",
+"hi": "hydrogen bonding to the ring O"
+},
+{
+"en": "the gauche effect of the ring",
+"hi": "the gauche effect of the ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The anomeric effect is an interaction between:",
+"hi": "Anomeric effect, किसके बीच का interaction है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "n(O) and σ*(C–X).",
+"hi": "n(O) और σ*(C–X)।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "σ(C–H) and π*",
+"hi": "σ(C–H) and π*"
+},
+{
+"en": "two lone pairs",
+"hi": "two lone pairs"
+},
+{
+"en": "a ring O lone pair and σ*(C–X)",
+"hi": "a ring O lone pair and σ*(C–X)"
+},
+{
+"en": "π and π*",
+"hi": "π and π*"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A lone pair can best assist loss of an axial leaving group on the adjacent carbon when it is:",
+"hi": "Lone pair, पास के carbon पर axial leaving group के निकलने में सबसे अच्छी मदद तब करता है जब यह:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Axial (anti-periplanar).",
+"hi": "Axial (anti-periplanar)।"
+}
+],
+"why_not": {
+"en": "A: not aligned. C, D: wrong.",
+"hi": "A: aligned नहीं। C, D: गलत।"
+},
+"options": [
+{
+"en": "equatorial",
+"hi": "equatorial"
+},
+{
+"en": "axial",
+"hi": "axial"
+},
+{
+"en": "in a p orbital perpendicular to C–X",
+"hi": "in a p orbital perpendicular to C–X"
+},
+{
+"en": "on a different ring",
+"hi": "on a different ring"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The anomeric effect is stronger for a C–Cl than for a C–OMe substituent.\nReason (R): σ*(C–Cl) is lower in energy than σ*(C–O).",
+"hi": "Assertion (A): Anomeric effect, C–OMe की तुलना में C–Cl substituent के लिए ज़्यादा मज़बूत है।\nReason (R): σ*(C–Cl), σ*(C–O) से कम energy वाला है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "To a first approximation, saturated heterocycles adopt the same chair conformations as cyclohexanes (ORG-07). A ring oxygen, nitrogen or sulfur has lone pairs, and these too are axial or equatorial. The axial lone pair is parallel to the axial bonds on the neighbouring carbons (and to bonds to axial substituents there). The equatorial lone pair is parallel to ring C–C (or C–heteroatom) bonds. Equatorial substituents on the neighbouring carbon are parallel to neither.",
+"hi": "पहले अनुमान में, saturated heterocycles वही chair conformations अपनाते हैं जो cyclohexanes (ORG-07)। Ring oxygen, nitrogen या sulfur के lone pairs हैं, और ये भी axial या equatorial होते हैं। Axial lone pair, पड़ोसी carbons के axial bonds (और वहाँ के axial substituents के bonds) के parallel है। Equatorial lone pair, ring C–C (या C–heteroatom) bonds के parallel है। पड़ोसी carbon के equatorial substituents, किसी के भी parallel नहीं हैं।"
+},
+{
+"en": "This matters whenever a lone pair takes part in a reaction. In acetal hydrolysis (ORG-11) the leaving group departs with help from an adjacent oxygen lone pair, which donates into the C–O σ* orbital and becomes the C=O⁺ π bond of the oxocarbenium ion. For that, the lone pair must be anti-periplanar to the breaking bond. In a tetrahydropyranyl acetal with an axial aryloxy group, the ring oxygen's axial lone pair is perfectly placed and hydrolysis is fast. With an equatorial aryloxy group neither lone pair is anti-periplanar; the oxocarbenium ion that would form would also be badly twisted, and hydrolysis is very slow unless the molecule first changes conformation. In rigid polycyclic acetals where that change is impossible, the difference can be enormous.",
+"hi": "यह तब ज़रूरी है जब lone pair किसी reaction में भाग लेता है। Acetal hydrolysis (ORG-11) में leaving group, पड़ोसी oxygen lone pair की मदद से निकलता है, जो C–O σ* orbital में donate करता है और oxocarbenium ion का C=O⁺ π bond बन जाता है। इसके लिए lone pair का टूटने वाले bond के anti-periplanar होना ज़रूरी है। Axial aryloxy group वाले tetrahydropyranyl acetal में, ring oxygen का axial lone pair बिल्कुल सही जगह है और hydrolysis तेज़ है। Equatorial aryloxy group के साथ कोई lone pair anti-periplanar नहीं है; जो oxocarbenium ion बनता वह भी बुरी तरह मुड़ा होता, और hydrolysis बहुत धीमा है जब तक molecule पहले conformation न बदले। Rigid polycyclic acetals में जहाँ यह बदलाव असंभव है, अंतर बहुत बड़ा हो सकता है।"
+},
+{
+"en": "Stereoelectronic effects of this kind control many reactions you have met or will meet: SN2 (backside attack on σ*), E2 (anti-periplanar H and leaving group), Bürgi–Dunitz attack on C=O, Felkin–Anh selectivity, fragmentations and rearrangements, and NMR couplings. They also control structure. Glucose is a cyclic hemiacetal, a pentasubstituted tetrahydropyran. Four of its substituents are equatorial in the chair shown, and the fifth, the anomeric OH at C1, can be axial (α) or equatorial (β) because the hemiacetal opens and closes rapidly. In water the ratio is about 36 (α, axial) to 64 (β, equatorial): far less equatorial preference than steric arguments predict. In many glucose derivatives (glycosides, glycosyl halides, acetates) the axial anomer is actually preferred.",
+"hi": "इस तरह के stereoelectronic effects कई reactions को control करते हैं जो आप देख चुके हैं या देखेंगे: SN2 (σ* पर पीछे से attack), E2 (anti-periplanar H और leaving group), C=O पर Bürgi–Dunitz attack, Felkin–Anh selectivity, fragmentations और rearrangements, और NMR couplings। ये structure भी control करते हैं। Glucose एक cyclic hemiacetal है, एक pentasubstituted tetrahydropyran। दिखाए chair में इसके चार substituents equatorial हैं, और पाँचवाँ, C1 पर anomeric OH, axial (α) या equatorial (β) हो सकता है क्योंकि hemiacetal तेज़ी से खुलता-बंद होता है। पानी में ratio लगभग 36 (α, axial) से 64 (β, equatorial) है: steric तर्क से अनुमानित से बहुत कम equatorial पसंद। कई glucose derivatives (glycosides, glycosyl halides, acetates) में असल में axial anomer पसंद है।"
+},
+{
+"en": "The same preference appears in simple 2-substituted tetrahydropyrans. A 2-chloro- or 2-alkoxytetrahydropyran prefers the substituent axial, and NMR proves it: in a 2,3-dichlorotetrahydropyran, H2 couples to H3 with only 2 Hz, so neither can be axial, and the compound sits in the conformation with both chlorines axial. The general statement is: a tetrahydropyran with an electronegative substituent at C2 (next to the ring oxygen) prefers that substituent axial. This is the anomeric effect.",
+"hi": "यही पसंद simple 2-substituted tetrahydropyrans में भी दिखती है। 2-Chloro- या 2-alkoxytetrahydropyran, substituent को axial पसंद करता है, और NMR इसे साबित करता है: 2,3-dichlorotetrahydropyran में H2, H3 से सिर्फ 2 Hz से couple करता है, इसलिए दोनों में से कोई axial नहीं हो सकता, और compound उस conformation में बैठता है जिसमें दोनों chlorines axial हैं। सामान्य कथन: C2 पर (ring oxygen के पास) electronegative substituent वाला tetrahydropyran उस substituent को axial पसंद करता है। यही anomeric effect है।"
+},
+{
+"en": "The explanation parallels amide resonance. An amide is stabilized because the nitrogen lone pair lies parallel to the C=O π* and donates into it. A C–Cl or C–O bond also has a low-lying antibonding orbital, σ*. If an adjacent lone pair can donate into σ*(C–X), the molecule is stabilized. In the tetrahydropyran only the ring oxygen's axial lone pair is parallel to an exocyclic bond at C2, and only when that bond is axial. So the axial conformer gains n → σ* stabilization (several kJ mol⁻¹) that outweighs its steric penalty. Crystal structures confirm it: the exocyclic C–X bond is longer and the ring C–O bond shorter than normal. Taken to completion, the same electron movement would expel X⁻, which is exactly what happens in acetal hydrolysis.",
+"hi": "व्याख्या, amide resonance जैसी है। Amide इसलिए stable है क्योंकि nitrogen lone pair, C=O π* के parallel है और उसमें donate करता है। C–Cl या C–O bond का भी नीचा antibonding orbital, σ*, है। अगर पड़ोसी lone pair, σ*(C–X) में donate कर सके, तो molecule stable होता है। Tetrahydropyran में सिर्फ ring oxygen का axial lone pair, C2 पर exocyclic bond के parallel है, और सिर्फ तब जब वह bond axial हो। इसलिए axial conformer को n → σ* stabilization (कुछ kJ mol⁻¹) मिलता है जो उसकी steric penalty से ज़्यादा है। Crystal structures इसकी पुष्टि करते हैं: exocyclic C–X bond सामान्य से लंबा और ring C–O bond छोटा है। पूरा होने पर, यही electron movement X⁻ को बाहर निकाल देता, जो acetal hydrolysis में ठीक यही होता है।"
+}
+],
+"fig": "v09_lone_pairs",
+"key": {
+"en": "Anomeric effect: an electronegative group (OR, Cl, F) on C2 of a tetrahydropyran (or any X–C–Y unit with a lone-pair donor Y) prefers to be axial, because only then is the axial ring-oxygen lone pair anti-periplanar to σ*(C–X). Evidence: long C–X, short ring C–O, small J values.",
+"hi": "Anomeric effect: tetrahydropyran के C2 पर (या lone-pair donor Y वाली किसी भी X–C–Y unit में) electronegative group (OR, Cl, F), axial रहना पसंद करता है, क्योंकि सिर्फ तभी axial ring-oxygen lone pair, σ*(C–X) के anti-periplanar है। सबूत: लंबा C–X, छोटा ring C–O, छोटे J values।"
+},
+"figs": [
+"v09_lone_pairs",
+"v10_anomeric"
+]
+}
+]
+},
+"ORG-28-08": {
+"examples": [
+{
+"q": {
+"en": "A [6,6]-spiroketal can adopt several conformations. Which is preferred and why?",
+"hi": "[6,6]-spiroketal कई conformations ले सकता है। कौन सा preferred है और क्यों?"
+},
+"steps": [
+{
+"en": "Each ring O is a substituent on the anomeric carbon of the other ring.",
+"hi": "हर ring O, दूसरी ring के anomeric carbon पर substituent है।"
+},
+{
+"en": "The best conformer puts each C–O axial with respect to the other ring.",
+"hi": "सबसे अच्छा conformer, हर C–O को दूसरी ring के सापेक्ष axial रखता है।"
+},
+{
+"en": "This gives two anomeric stabilizations (double anomeric effect).",
+"hi": "इससे दो anomeric stabilizations मिलते हैं (double anomeric effect)।"
+}
+],
+"a": {
+"en": "Doubly anomeric spiroketal.",
+"hi": "Doubly anomeric spiroketal।"
+},
+"mols": [
+[
+"C1CCC2(CCCCO2)OC1",
+"1,7-dioxaspiro[5.5]undecane"
+]
+]
+},
+{
+"q": {
+"en": "In hexahydropyrimidines with N–H groups, why can N-substituents prefer axial positions?",
+"hi": "N–H groups वाले hexahydropyrimidines में, N-substituents axial positions क्यों पसंद कर सकते हैं?"
+},
+"steps": [
+{
+"en": "An N–R axial puts the N lone pair equatorial; an N–R equatorial puts it axial.",
+"hi": "N–R axial होने पर N lone pair equatorial होता है; N–R equatorial होने पर axial।"
+},
+{
+"en": "Axial lone pairs can donate into adjacent axial σ* (C–N) bonds.",
+"hi": "Axial lone pairs, पास के axial σ* (C–N) bonds में दे सकते हैं।"
+},
+{
+"en": "The best overlap pattern can outweigh steric preferences.",
+"hi": "सबसे अच्छा overlap pattern, steric preferences पर भारी पड़ सकता है।"
+}
+],
+"a": {
+"en": "Lone-pair alignment controls N-substituent orientation.",
+"hi": "Lone-pair alignment, N-substituent orientation तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do spiroketal natural products usually have one particular configuration at the spiro centre?",
+"hi": "Spiroketal natural products का spiro centre पर आमतौर पर एक ख़ास configuration क्यों होता है?"
+},
+"steps": [
+{
+"en": "Spiroketals form under acid (equilibrating) conditions.",
+"hi": "Spiroketals, acid (equilibrating) conditions में बनते हैं।"
+},
+{
+"en": "The doubly anomeric, all-equatorial-carbon isomer is the most stable.",
+"hi": "Doubly anomeric, सभी carbons equatorial वाला isomer सबसे stable है।"
+},
+{
+"en": "Thermodynamic control selects it.",
+"hi": "Thermodynamic control इसे चुनता है।"
+}
+],
+"a": {
+"en": "Thermodynamic, doubly anomeric configuration.",
+"hi": "Thermodynamic, doubly anomeric configuration।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is dimethoxymethane (MeOCH₂OMe) gauche–gauche rather than anti–anti?",
+"hi": "Dimethoxymethane (MeOCH₂OMe), anti–anti की जगह gauche–gauche क्यों है?"
+},
+"steps": [
+{
+"en": "In the gauche conformation each O lone pair is anti-periplanar to the other C–O bond.",
+"hi": "Gauche conformation में हर O lone pair, दूसरे C–O bond के anti-periplanar है।"
+},
+{
+"en": "n(O) → σ*(C–O) donation stabilizes it (anomeric effect, acyclic).",
+"hi": "n(O) → σ*(C–O) donation इसे stabilize करता है (anomeric effect, acyclic)।"
+},
+{
+"en": "This outweighs the small steric cost.",
+"hi": "यह छोटी steric कीमत पर भारी पड़ता है।"
+}
+],
+"a": {
+"en": "Acyclic anomeric effect: gauche acetals.",
+"hi": "Acyclic anomeric effect: gauche acetals।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is CH₂Cl₂ very unreactive in SN2 reactions compared with CH₃Cl?",
+"hi": "CH₂Cl₂, CH₃Cl की तुलना में SN2 reactions में बहुत unreactive क्यों है?"
+},
+"steps": [
+{
+"en": "Each Cl lone pair donates into the σ*(C–Cl) of the other.",
+"hi": "हर Cl lone pair, दूसरे के σ*(C–Cl) में देता है।"
+},
+{
+"en": "This raises the σ* acceptor orbital that a nucleophile must attack.",
+"hi": "इससे वह σ* acceptor orbital ऊपर जाता है जिस पर nucleophile को attack करना है।"
+},
+{
+"en": "Ground-state stabilization also strengthens the C–Cl bonds.",
+"hi": "Ground-state stabilization, C–Cl bonds को भी मज़बूत करता है।"
+}
+],
+"a": {
+"en": "n → σ* stabilization makes CH₂Cl₂ a good, inert solvent.",
+"hi": "n → σ* stabilization, CH₂Cl₂ को अच्छा, inert solvent बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do simple esters prefer the Z (s-cis) conformation, and why are lactones more reactive than open-chain esters?",
+"hi": "सरल esters, Z (s-cis) conformation क्यों पसंद करते हैं, और lactones, open-chain esters से ज़्यादा reactive क्यों हैं?"
+},
+"steps": [
+{
+"en": "In the Z ester an alkoxy O lone pair is aligned with σ*(C–O), and the C=O and C–O dipoles oppose each other.",
+"hi": "Z ester में alkoxy O lone pair, σ*(C–O) के साथ aligned है और dipoles विपरीत हैं।"
+},
+{
+"en": "Small-ring lactones are forced into the E conformation.",
+"hi": "छोटी ring वाले lactones, E conformation में मजबूर हैं।"
+},
+{
+"en": "They lose this stabilization, so they are more reactive (and have larger dipoles).",
+"hi": "वे यह stabilization खो देते हैं, इसलिए ज़्यादा reactive हैं (और बड़े dipoles)।"
+}
+],
+"a": {
+"en": "Z esters stabilized; E-locked lactones more reactive.",
+"hi": "Z esters stabilized; E-locked lactones ज़्यादा reactive।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Esters prefer the Z conformation (alkyl cis to C=O) because:",
+"hi": "Esters, Z conformation (alkyl, C=O के cis) पसंद करते हैं क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "In Z, one O lone pair → π*(C=O) and the other → σ*(C=O).",
+"hi": "Z में, एक O lone pair → π*(C=O) और दूसरा → σ*(C=O)।"
+}
+],
+"why_not": {
+"en": "B: Z is often more hindered; C: no H-bond donor; D: dipoles oppose in Z, which also helps, but is not the stereoelectronic reason asked for.",
+"hi": "B: Z अक्सर ज़्यादा hindered है; C: कोई H-bond donor नहीं; D: Z में dipoles विपरीत हैं, जो भी मदद करता है, पर पूछा गया stereoelectronic कारण नहीं।"
+},
+"options": [
+{
+"en": "a second O lone pair can donate into σ*(C=O)",
+"hi": "a second O lone pair can donate into σ*(C=O)"
+},
+{
+"en": "the alkyl group is less hindered there",
+"hi": "the alkyl group is less hindered there"
+},
+{
+"en": "hydrogen bonding with the C=O",
+"hi": "hydrogen bonding with the C=O"
+},
+{
+"en": "the dipoles add up",
+"hi": "the dipoles add up"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1,7-Dioxaspiro[5.5]undecane adopts the conformation in which:",
+"hi": "1,7-Dioxaspiro[5.5]undecane वह conformation अपनाता है जिसमें:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Each ring O is axial with respect to the other ring: double anomeric effect.",
+"hi": "हर ring O, दूसरी ring के सापेक्ष axial है: double anomeric effect।"
+}
+],
+"why_not": {
+"en": "A, C: lose one or both anomeric interactions; D: chairs are preferred.",
+"hi": "A, C: एक या दोनों anomeric interactions खो देते हैं; D: chairs पसंद हैं।"
+},
+"options": [
+{
+"en": "both C–O bonds are equatorial on the other ring",
+"hi": "both C–O bonds are equatorial on the other ring"
+},
+{
+"en": "each C–O bond is axial on the other ring",
+"hi": "each C–O bond is axial on the other ring"
+},
+{
+"en": "one C–O is axial and one equatorial",
+"hi": "one C–O is axial and one equatorial"
+},
+{
+"en": "both rings are boats",
+"hi": "both rings are boats"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): CH₂Cl₂ undergoes SN2 reactions much more slowly than CH₃CH₂Cl.\nReason (R): CH₂Cl₂ is a gas at room temperature.",
+"hi": "Assertion (A): CH₂Cl₂, CH₃CH₂Cl से बहुत धीमी SN2 reactions करता है।\nReason (R): CH₂Cl₂, room temperature पर gas है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (permanent n(Cl) → σ*(C–Cl) stabilization). R false: CH₂Cl₂ boils at 40 °C.",
+"hi": "A सही (स्थायी n(Cl) → σ*(C–Cl) stabilization)। R गलत: CH₂Cl₂, 40 °C पर उबलता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many anomeric (n(O) → σ*(C–O)) interactions are present in the preferred conformation of 1,7-dioxaspiro[5.5]undecane?",
+"hi": "1,7-Dioxaspiro[5.5]undecane के पसंदीदा conformation में कितने anomeric (n(O) → σ*(C–O)) interactions हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two: each ring oxygen donates into the σ* of the other C–O bond.",
+"hi": "दो: हर ring oxygen, दूसरे C–O bond के σ* में donate करता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CH₂Cl₂ is a poor SN2 substrate mainly because of:",
+"hi": "CH₂Cl₂ मुख्यतः किस कारण खराब SN2 substrate है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "n(Cl) → σ*(C–Cl) interactions.",
+"hi": "n(Cl) → σ*(C–Cl) interactions।"
+}
+],
+"why_not": {
+"en": "A, C: irrelevant. B: Cl⁻ is a fair leaving group.",
+"hi": "A, C: असंबंधित। B: Cl⁻ ठीक-ठाक leaving group है।"
+},
+"options": [
+{
+"en": "its high boiling point",
+"hi": "its high boiling point"
+},
+{
+"en": "Cl being a poor leaving group",
+"hi": "Cl being a poor leaving group"
+},
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "n(Cl) → σ*(C–Cl) stabilization",
+"hi": "n(Cl) → σ*(C–Cl) stabilization"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The preferred conformation of a [6,6]-spiroketal is stabilized by:",
+"hi": "[6,6]-spiroketal का preferred conformation किससे stabilized है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Double anomeric effect.",
+"hi": "Double anomeric effect।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "ring strain",
+"hi": "ring strain"
+},
+{
+"en": "a double anomeric effect",
+"hi": "a double anomeric effect"
+},
+{
+"en": "aromaticity",
+"hi": "aromaticity"
+},
+{
+"en": "π stacking",
+"hi": "π stacking"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Small-ring lactones are more reactive than open-chain esters because they:",
+"hi": "छोटी ring वाले lactones, open-chain esters से ज़्यादा reactive हैं क्योंकि वे:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Are locked in the E conformation.",
+"hi": "E conformation में locked हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "are locked in the less stable E conformation",
+"hi": "are locked in the less stable E conformation"
+},
+{
+"en": "are aromatic",
+"hi": "are aromatic"
+},
+{
+"en": "have no lone pairs on O",
+"hi": "have no lone pairs on O"
+},
+{
+"en": "contain a C=C",
+"hi": "contain a C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "MeOCH₂OMe adopts mainly the:",
+"hi": "MeOCH₂OMe मुख्यतः कौन सा conformation लेता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Gauche–gauche conformation.",
+"hi": "Gauche–gauche conformation।"
+}
+],
+"why_not": {
+"en": "A, B, D: less stable.",
+"hi": "A, B, D: कम stable।"
+},
+"options": [
+{
+"en": "anti–anti conformation",
+"hi": "anti–anti conformation"
+},
+{
+"en": "eclipsed conformation",
+"hi": "eclipsed conformation"
+},
+{
+"en": "gauche–gauche conformation",
+"hi": "gauche–gauche conformation"
+},
+{
+"en": "planar conformation",
+"hi": "planar conformation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The anomeric effect is one case of a general rule: any conformation in which a lone pair (or a filled bonding orbital) is anti-periplanar to a low-lying antibonding orbital is stabilized. The σ* need not be inside a ring, and the donor need not be oxygen. Once you look for this interaction, many 'unexpected' observations become predictable.",
+"hi": "Anomeric effect, एक सामान्य नियम का एक उदाहरण है: कोई भी conformation जिसमें lone pair (या भरा bonding orbital), नीचे antibonding orbital के anti-periplanar है, stable होता है। σ* का ring के अंदर होना ज़रूरी नहीं, और donor का oxygen होना ज़रूरी नहीं। एक बार आप यह interaction ढूँढने लगें, कई 'अप्रत्याशित' observations predictable हो जाते हैं।"
+},
+{
+"en": "Spiroketals are common insect pheromones; 1,7-dioxaspiro[5.5]undecane is a pheromone of the olive fly. With one chair drawn, the second ring can be attached in three ways, with each C–O bond axial or equatorial with respect to the other ring. NMR shows that only one conformation is present: the one in which each oxygen is axial on the other ring. Only there do both C–O bonds benefit from an anomeric interaction (the double anomeric effect). Many synthetic spiroketal natural products are made under acid (thermodynamic) control precisely so that this stereochemistry sets itself.",
+"hi": "Spiroketals, आम insect pheromones हैं; 1,7-dioxaspiro[5.5]undecane, olive fly का pheromone है। एक chair बनाने के बाद, दूसरी ring तीन तरह से जोड़ी जा सकती है, हर C–O bond दूसरी ring के सापेक्ष axial या equatorial। NMR दिखाता है कि सिर्फ एक conformation मौजूद है: जिसमें हर oxygen दूसरी ring पर axial है। सिर्फ वहीं दोनों C–O bonds को anomeric interaction का फ़ायदा मिलता है (double anomeric effect)। कई synthetic spiroketal natural products, acid (thermodynamic) control में बनाए जाते हैं ठीक इसलिए कि यह stereochemistry अपने आप set हो।"
+},
+{
+"en": "The effect does not need an oxygen. In a piperidine-type ring containing N–C–O, the N-substituent prefers to be axial so that the nitrogen lone pair becomes equatorial, parallel to an in-ring C–O bond, and can donate into its σ*. A 1,3,5-tri-t-butylhexahydro-1,3,5-triazine places one t-butyl axial (despite the strain): the resulting equatorial lone pair overlaps with two ring C–N σ* orbitals.",
+"hi": "Effect को oxygen की ज़रूरत नहीं। N–C–O वाली piperidine-type ring में, N-substituent axial रहना पसंद करता है ताकि nitrogen lone pair equatorial हो, ring के अंदर वाले C–O bond के parallel, और उसके σ* में donate कर सके। 1,3,5-Tri-t-butylhexahydro-1,3,5-triazine एक t-butyl को axial रखता है (strain के बावजूद): नतीजे में मिला equatorial lone pair, दो ring C–N σ* orbitals से overlap करता है।"
+},
+{
+"en": "Three acyclic examples. (1) Dichloromethane is a poor electrophile, much worse than ethyl or propyl chloride, so it can be used as a solvent for SN2 reactions. In CH₂Cl₂ one lone pair on each chlorine is always anti-periplanar to the other C–Cl bond, a permanent anomeric interaction that strengthens the C–Cl bonds and raises σ*. (2) Dimethoxymethane, MeOCH₂OMe, does not adopt the all-anti zigzag of pentane. Each O–C bond turns gauche so that an oxygen lone pair lies anti-periplanar to the other C–O bond (often called the gauche effect). (3) Esters prefer the Z conformation, with the alkyl group cis to C=O, even in formates where this looks more hindered. In the Z ester one oxygen lone pair (p-type) donates into π*(C=O), and the other (sp-type) is anti-periplanar to σ*(C=O). In the E conformation only the first interaction is possible.",
+"hi": "तीन acyclic उदाहरण। (1) Dichloromethane कमज़ोर electrophile है, ethyl या propyl chloride से बहुत खराब, इसलिए इसे SN2 reactions के लिए solvent की तरह use कर सकते हैं। CH₂Cl₂ में हर chlorine का एक lone pair हमेशा दूसरे C–Cl bond के anti-periplanar है, एक स्थायी anomeric interaction जो C–Cl bonds को मज़बूत और σ* को ऊँचा करता है। (2) Dimethoxymethane, MeOCH₂OMe, pentane जैसा all-anti zigzag नहीं अपनाता। हर O–C bond gauche मुड़ता है ताकि oxygen lone pair, दूसरे C–O bond के anti-periplanar हो (अक्सर gauche effect कहलाता है)। (3) Esters, Z conformation पसंद करते हैं, alkyl group C=O के cis, formates में भी जहाँ यह ज़्यादा hindered दिखता है। Z ester में एक oxygen lone pair (p-type), π*(C=O) में donate करता है, और दूसरा (sp-type), σ*(C=O) के anti-periplanar है। E conformation में सिर्फ पहला interaction संभव है।"
+},
+{
+"en": "Lactones cannot adopt the Z arrangement: the ring forces the alkyl group trans to C=O. They lose the second stabilizing interaction and also have a large dipole, so lactones are noticeably more reactive than open-chain esters, and in many reactions behave more like ketones. Small lactones (β- and γ-) are reduced by NaBH₄ and hydrolysed much faster than acyclic esters; macrolactones, large enough to adopt Z geometry, behave like ordinary esters.",
+"hi": "Lactones, Z arrangement नहीं अपना सकते: ring, alkyl group को C=O के trans रखती है। ये दूसरा stabilizing interaction खो देते हैं और इनका dipole भी बड़ा है, इसलिए lactones, open-chain esters से साफ़ तौर पर ज़्यादा reactive हैं, और कई reactions में ketones जैसे behave करते हैं। छोटे lactones (β- और γ-), NaBH₄ से reduce होते हैं और acyclic esters से बहुत तेज़ hydrolyse होते हैं; macrolactones, जो Z geometry अपनाने लायक बड़े हैं, सामान्य esters जैसे behave करते हैं।"
+},
+{
+"en": "Donors other than lone pairs work too. 1,2-Difluoroethane prefers the gauche conformation, although the two C–F dipoles would be better apart in the anti form. In the gauche rotamer each C–F bond is anti-periplanar to a C–H bond, and the good donor σ(C–H) overlaps with the excellent acceptor σ*(C–F); in the anti rotamer the C–F bonds face each other and only poor σ(C–F) → σ*(C–F) overlap is available. This σ → σ* hyperconjugation is the same kind of interaction that stabilizes carbocations and alkyl radicals (ORG-17) and the staggered conformation of ethane.",
+"hi": "Lone pairs के अलावा दूसरे donors भी काम करते हैं। 1,2-Difluoroethane, gauche conformation पसंद करता है, हालाँकि दोनों C–F dipoles, anti form में ज़्यादा अलग होते। Gauche rotamer में हर C–F bond, एक C–H bond के anti-periplanar है, और अच्छा donor σ(C–H), बढ़िया acceptor σ*(C–F) से overlap करता है; anti rotamer में C–F bonds आमने-सामने हैं और सिर्फ कमज़ोर σ(C–F) → σ*(C–F) overlap मिलता है। यह σ → σ* hyperconjugation उसी तरह का interaction है जो carbocations और alkyl radicals (ORG-17) और ethane के staggered conformation को stable करता है।"
+}
+],
+"fig": "v11_stereoelectronic",
+"key": {
+"en": "Any lone pair anti-periplanar to a low-lying σ* (C–O, C–Cl, C–N) or π* stabilizes that conformation. Results: double anomeric effect in spiroketals; gauche C–O bonds in acetals; unreactive CH₂Cl₂; Z-esters; more reactive lactones.",
+"hi": "कोई भी lone pair जो नीचे σ* (C–O, C–Cl, C–N) या π* के anti-periplanar है, उस conformation को stable करता है। नतीजे: spiroketals में double anomeric effect; acetals में gauche C–O bonds; unreactive CH₂Cl₂; Z-esters; ज़्यादा reactive lactones।"
+},
+"figs": [
+"v11_stereoelectronic"
+]
+}
+]
+},
+"ORG-28-09": {
+"examples": [
+{
+"q": {
+"en": "ω-Bromoalkylamines Br(CH₂)ₙNH₂ cyclize. Put n = 2, 3, 4, 5 in order of rate.",
+"hi": "ω-Bromoalkylamines Br(CH₂)ₙNH₂, cyclize होते हैं। n = 2, 3, 4, 5 को rate के क्रम में रखिए।"
+},
+"steps": [
+{
+"en": "n = 4 gives a five-membered ring (pyrrolidine): fastest.",
+"hi": "n = 4, five-membered ring (pyrrolidine) देता है: सबसे तेज़।"
+},
+{
+"en": "n = 5 gives a six-membered ring; n = 2 a three-membered ring (strained but close).",
+"hi": "n = 5, six-membered ring देता है; n = 2, three-membered ring (तनाव पर पास)।"
+},
+{
+"en": "n = 3 (four-membered ring) is slowest: strain without the proximity bonus.",
+"hi": "n = 3 (four-membered ring) सबसे धीमा: proximity bonus के बिना तनाव।"
+}
+],
+"a": {
+"en": "5 > 6 > 3 > 4 (rings formed).",
+"hi": "5 > 6 > 3 > 4 (बनी rings)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do three-membered rings form faster than four-membered rings, though they are more strained?",
+"hi": "Three-membered rings, four-membered rings से तेज़ क्यों बनती हैं, हालाँकि उनमें ज़्यादा तनाव है?"
+},
+"steps": [
+{
+"en": "Rate depends on ΔG‡ = ΔH‡ − TΔS‡.",
+"hi": "Rate, ΔG‡ = ΔH‡ − TΔS‡ पर निर्भर है।"
+},
+{
+"en": "For 3-rings, the reacting ends are always close: very favourable ΔS‡.",
+"hi": "3-rings के लिए, reacting ends हमेशा पास हैं: बहुत favourable ΔS‡।"
+},
+{
+"en": "For 4-rings, both strain and an entropy cost hurt.",
+"hi": "4-rings के लिए, तनाव और entropy की कीमत, दोनों नुकसान करते हैं।"
+}
+],
+"a": {
+"en": "Entropy favours 3-rings; 4-rings suffer both.",
+"hi": "Entropy, 3-rings को favour करती है; 4-rings दोनों से प्रभावित।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do medium rings (8–11) form slowly?",
+"hi": "Medium rings (8–11) धीरे क्यों बनती हैं?"
+},
+"steps": [
+{
+"en": "The chain must lose much conformational freedom (unfavourable ΔS‡).",
+"hi": "Chain को बहुत conformational freedom खोनी पड़ती है (unfavourable ΔS‡)।"
+},
+{
+"en": "The ring also has transannular strain (H atoms clash across the ring).",
+"hi": "Ring में transannular strain भी है (H atoms, ring के पार टकराते हैं)।"
+},
+{
+"en": "Both effects slow ring closure.",
+"hi": "दोनों effects, ring closure को धीमा करते हैं।"
+}
+],
+"a": {
+"en": "Entropy + transannular strain.",
+"hi": "Entropy + transannular strain।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Glycerol reacts with acetone (acid). Which acetal forms: the 1,2-(dioxolane) or 1,3-(dioxane)?",
+"hi": "Glycerol, acetone (acid) से react करता है। कौन सा acetal बनता है: 1,2-(dioxolane) या 1,3-(dioxane)?"
+},
+"steps": [
+{
+"en": "In a dioxane from a ketone, one methyl must be axial (1,3-diaxial clash with ring H's).",
+"hi": "Ketone से बने dioxane में, एक methyl axial होना चाहिए (ring H के साथ 1,3-diaxial टकराव)।"
+},
+{
+"en": "The five-membered dioxolane avoids this.",
+"hi": "Five-membered dioxolane इससे बचता है।"
+},
+{
+"en": "So with acetone the 1,2-acetal (solketal) dominates.",
+"hi": "इसलिए acetone के साथ 1,2-acetal (solketal) हावी है।"
+}
+],
+"a": {
+"en": "Solketal (2,2-dimethyl-1,3-dioxolane-4-methanol).",
+"hi": "Solketal (2,2-dimethyl-1,3-dioxolane-4-methanol)।"
+},
+"mols": [
+[
+"CC1(C)OCC(CO)O1",
+"solketal"
+]
+]
+},
+{
+"q": {
+"en": "Why does a chain with a gem-dimethyl group (e.g. 4-bromo-2,2-dimethylbutan-1-olate) cyclize faster than the unsubstituted chain?",
+"hi": "Gem-dimethyl वाली chain, बिना substituent वाली chain से तेज़ cyclize क्यों होती है?"
+},
+"steps": [
+{
+"en": "Two methyls on one carbon compress the internal C–C–C angle.",
+"hi": "एक carbon पर दो methyls, अंदर के C–C–C angle को दबाते हैं।"
+},
+{
+"en": "This brings the chain ends closer.",
+"hi": "इससे chain के सिरे पास आते हैं।"
+},
+{
+"en": "It also reduces the entropy lost on cyclization (Thorpe–Ingold effect).",
+"hi": "यह cyclization पर खोई entropy भी घटाता है (Thorpe–Ingold effect)।"
+}
+],
+"a": {
+"en": "Thorpe–Ingold (gem-dialkyl) effect.",
+"hi": "Thorpe–Ingold (gem-dialkyl) effect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzaldehyde and glycerol (acid) give mainly the 1,3-dioxane. Why the difference from acetone?",
+"hi": "Benzaldehyde और glycerol (acid), मुख्यतः 1,3-dioxane देते हैं। Acetone से अंतर क्यों?"
+},
+"steps": [
+{
+"en": "An aldehyde acetal has H and Ph on the acetal carbon.",
+"hi": "Aldehyde acetal के acetal carbon पर H और Ph हैं।"
+},
+{
+"en": "Ph can sit equatorial in the dioxane; H takes the axial position.",
+"hi": "Dioxane में Ph equatorial रह सकता है; H axial position लेता है।"
+},
+{
+"en": "So the six-membered ring (usually more stable) wins.",
+"hi": "इसलिए six-membered ring (आमतौर पर ज़्यादा stable) जीतती है।"
+}
+],
+"a": {
+"en": "Aldehydes favour dioxanes; ketones dioxolanes.",
+"hi": "Aldehydes, dioxanes; ketones, dioxolanes को favour करते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which ring size usually forms most slowly by intramolecular SN2 among 3-, 4-, 5- and 6-membered rings?",
+"hi": "3-, 4-, 5- और 6-membered rings में intramolecular SN2 से आम तौर पर कौन-सी ring सबसे धीमी बनती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Four: strained, and the ends are not adjacent.",
+"hi": "चार: strained, और सिरे पड़ोसी नहीं।"
+}
+],
+"why_not": {
+"en": "A: fast (small ΔS‡); C: fastest; D: fast.",
+"hi": "A: तेज़ (छोटा ΔS‡); C: सबसे तेज़; D: तेज़।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "D-Mannitol with acetone/H⁺ gives mainly:",
+"hi": "D-Mannitol, acetone/H⁺ के साथ मुख्य रूप से देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Three five-membered acetonides (1,3-dioxolanes) on 1,2-diol units.",
+"hi": "1,2-diol units पर तीन पाँच-membered acetonides (1,3-dioxolanes)।"
+}
+],
+"why_not": {
+"en": "B: what benzaldehyde gives; a ketone dioxane must have an axial Me; A, C: no.",
+"hi": "B: यह benzaldehyde देता है; ketone dioxane में axial Me होना पड़ता है; A, C: नहीं।"
+},
+"options": [
+{
+"en": "no acetal",
+"hi": "no acetal"
+},
+{
+"en": "a bis-1,3-dioxane",
+"hi": "a bis-1,3-dioxane"
+},
+{
+"en": "a single seven-membered acetal",
+"hi": "a single seven-membered acetal"
+},
+{
+"en": "a tris-1,3-dioxolane",
+"hi": "a tris-1,3-dioxolane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 3-Chloro-2,2-dimethylpropan-1-ol forms its oxetane faster than 3-chloropropan-1-ol.\nReason (R): Gem-dimethyl substitution reduces the C–C–C angle and the number of unproductive conformations of the chain.",
+"hi": "Assertion (A): 3-Chloro-2,2-dimethylpropan-1-ol, 3-chloropropan-1-ol से तेज़ अपना oxetane बनाता है।\nReason (R): Gem-dimethyl substitution, C–C–C angle और chain के unproductive conformations की संख्या घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R is the Thorpe–Ingold explanation.",
+"hi": "दोनों सही; R, Thorpe–Ingold व्याख्या है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Crystal structures show a C–C–C angle of about 110° in a malonic-type chain and about 106° with gem-dimethyl. How many degrees less distortion is needed to reach a 60° three-membered ring angle from the dimethyl compound?",
+"hi": "Crystal structures, malonic-type chain में लगभग 110° और gem-dimethyl के साथ लगभग 106° का C–C–C angle दिखाते हैं। Dimethyl compound से 60° के three-membered ring angle तक पहुँचने में कितने degree कम distortion चाहिए?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "(110 − 60) − (106 − 60) = 50 − 46 = 4°.",
+"hi": "(110 − 60) − (106 − 60) = 50 − 46 = 4°।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The fastest ring closure (SN2) usually forms a ring of size:",
+"hi": "सबसे तेज़ ring closure (SN2) आमतौर पर किस आकार की ring बनाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Five.",
+"hi": "पाँच।"
+}
+],
+"why_not": {
+"en": "A: fast but slower than 5. B: slow. D: very slow.",
+"hi": "A: तेज़ पर 5 से धीमा। B: धीमा। D: बहुत धीमा।"
+},
+"options": [
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "four",
+"hi": "four"
+},
+{
+"en": "five",
+"hi": "five"
+},
+{
+"en": "eight",
+"hi": "eight"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Glycerol + acetone (H⁺) gives mainly:",
+"hi": "Glycerol + acetone (H⁺) मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The 1,3-dioxolane (solketal).",
+"hi": "1,3-dioxolane (solketal)।"
+}
+],
+"why_not": {
+"en": "B has an axial methyl. C, A: no.",
+"hi": "B में axial methyl है। C, A: नहीं।"
+},
+"options": [
+{
+"en": "no acetal",
+"hi": "no acetal"
+},
+{
+"en": "the six-membered dioxane",
+"hi": "the six-membered dioxane"
+},
+{
+"en": "a seven-membered acetal",
+"hi": "a seven-membered acetal"
+},
+{
+"en": "the five-membered dioxolane",
+"hi": "the five-membered dioxolane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Thorpe–Ingold effect describes:",
+"hi": "Thorpe–Ingold effect वर्णन करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "gem-Dialkyl groups speed up ring closure.",
+"hi": "gem-Dialkyl groups, ring closure को तेज़ करते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, C are other effects.",
+"hi": "A, B, C दूसरे effects हैं।"
+},
+"options": [
+{
+"en": "aromatic stabilization",
+"hi": "aromatic stabilization"
+},
+{
+"en": "slow medium-ring formation",
+"hi": "slow medium-ring formation"
+},
+{
+"en": "anomeric stabilization",
+"hi": "anomeric stabilization"
+},
+{
+"en": "faster cyclization caused by gem-dialkyl substitution",
+"hi": "faster cyclization caused by gem-dialkyl substitution"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Three-membered rings form faster than four-membered rings.\nReason (R): Three-membered rings are less strained.",
+"hi": "Assertion (A): Three-membered rings, four-membered rings से तेज़ बनती हैं।\nReason (R): Three-membered rings में कम तनाव है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false (entropy, not strain, is the reason).",
+"hi": "A सही; R गलत (कारण entropy है, तनाव नहीं)।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "By far the most important way to make a saturated heterocycle is to close a ring with the heteroatom as an internal nucleophile. Halohydrins give epoxides in base; 3-chloropropyl acetate and hot KOH give oxetane (ester hydrolysis, then intramolecular SN2 by the alkoxide); 2-chloroethylamine gives aziridine; and analogous ω-haloamines give pyrrolidines and piperidines. These are exo-tet ring closures: the nucleophile attacks a tetrahedral carbon, and the leaving group ends up outside the new ring.",
+"hi": "Saturated heterocycle बनाने का सबसे ज़रूरी तरीका है heteroatom को internal nucleophile की तरह use करके ring बंद करना। Halohydrins, base में epoxides देते हैं; 3-chloropropyl acetate और गरम KOH, oxetane देते हैं (ester hydrolysis, फिर alkoxide का intramolecular SN2); 2-chloroethylamine, aziridine देता है; और इसी तरह ω-haloamines, pyrrolidines और piperidines देते हैं। ये exo-tet ring closures हैं: nucleophile, tetrahedral carbon पर attack करता है, और leaving group नई ring के बाहर रहता है।"
+},
+{
+"en": "The rates of such closures vary with ring size in an odd-looking way. For ω-bromoamines and for intramolecular alkylations of malonates, the rough order is 5 > 6 > 3 > 7 > 4 > 8–10. Two opposing factors explain it. The first is enthalpy (ΔH‡): small rings are strained, and the strain is partly present already in the transition state. The second is entropy (ΔS‡): to react, the two ends of a chain must meet, and a long flexible chain must give up much freedom to do so.",
+"hi": "ऐसे closures की rates, ring size के साथ अजीब-से ढंग से बदलती हैं। ω-Bromoamines और malonates के intramolecular alkylations के लिए मोटा क्रम है 5 > 6 > 3 > 7 > 4 > 8–10। दो विरोधी factors इसे समझाते हैं। पहला enthalpy (ΔH‡) है: छोटी rings strained हैं, और strain आंशिक रूप से transition state में पहले से मौजूद है। दूसरा entropy (ΔS‡) है: react करने के लिए chain के दोनों सिरों को मिलना पड़ता है, और लंबी flexible chain को इसके लिए बहुत आज़ादी छोड़नी पड़ती है।"
+},
+{
+"en": "Many ring closures are reversible, and then the most stable product forms, not the fastest. Glucose cyclizes to a six-membered hemiacetal (a pyranose), not a five-membered furanose, although five-membered rings form faster. Acetal formation shows the same thermodynamic control. D-Mannitol with acetone gives three five-membered 1,3-dioxolanes, but with benzaldehyde it gives two six-membered 1,3-dioxanes. A ketone acetal on a six-membered ring must put one methyl axial, which is unfavourable; an aldehyde acetal puts its single substituent (Ph) equatorial with all ring substituents equatorial. So ketones prefer 1,2-diols (five-membered acetals) and aldehydes prefer 1,3-diols (six-membered), which is used to protect sugar hydroxyl groups selectively.",
+"hi": "कई ring closures reversible हैं, और तब सबसे stable product बनता है, सबसे तेज़ नहीं। Glucose, पाँच-membered furanose नहीं बल्कि छह-membered hemiacetal (pyranose) में cyclize होता है, जबकि पाँच-membered rings तेज़ बनती हैं। Acetal बनना भी यही thermodynamic control दिखाता है। D-Mannitol, acetone के साथ तीन पाँच-membered 1,3-dioxolanes देता है, पर benzaldehyde के साथ दो छह-membered 1,3-dioxanes। छह-membered ring पर ketone acetal को एक methyl axial रखना पड़ता है, जो प्रतिकूल है; aldehyde acetal अपना अकेला substituent (Ph) equatorial रखता है और सभी ring substituents equatorial। इसलिए ketones, 1,2-diols (पाँच-membered acetals) और aldehydes, 1,3-diols (छह-membered) पसंद करते हैं, जिसका use sugar hydroxyl groups को selectively protect करने में होता है।"
+},
+{
+"en": "Substituents on the chain speed up ring closure and increase the amount of ring at equilibrium. This is the Thorpe–Ingold (gem-dialkyl) effect. A tetramethyl chlorohydrin closes to its epoxide tens of thousands of times faster than 2-chloroethanol, despite looking more hindered; gem-dimethyl groups also accelerate oxetane and pyrrolidine formation; and methylated succinic acids form anhydrides with larger equilibrium constants. Two explanations combine. For small rings, extra substituents compress the C–C–C angle (crystal structures show a drop from about 110° to about 106° with gem-dimethyl), so less distortion is needed to reach the small ring angle. For larger rings, substituents remove many conformations from the starting chain, so less entropy is lost on reaching the cyclic transition state (and the cyclic product).",
+"hi": "Chain पर substituents, ring closure को तेज़ करते हैं और equilibrium पर ring की मात्रा बढ़ाते हैं। यह Thorpe–Ingold (gem-dialkyl) effect है। Tetramethyl chlorohydrin, 2-chloroethanol से हज़ारों गुना तेज़ epoxide में बंद होता है, ज़्यादा hindered दिखने के बावजूद; gem-dimethyl groups, oxetane और pyrrolidine बनना भी तेज़ करते हैं; और methylated succinic acids बड़े equilibrium constants के साथ anhydrides बनाते हैं। दो व्याख्याएँ मिलती हैं। छोटी rings के लिए, extra substituents, C–C–C angle को दबाते हैं (crystal structures, gem-dimethyl के साथ लगभग 110° से लगभग 106° की गिरावट दिखाते हैं), इसलिए छोटे ring angle तक पहुँचने में कम distortion चाहिए। बड़ी rings के लिए, substituents, starting chain के कई conformations हटा देते हैं, इसलिए cyclic transition state (और cyclic product) तक पहुँचने में कम entropy खोती है।"
+},
+{
+"en": "A useful way to compare intramolecular and intermolecular reactions is the effective molarity: the concentration of an external reagent that would be needed to make the intermolecular version as fast as the intramolecular one. For five- and six-membered ring closures it can be very large (often well above 1 M, sometimes far higher), which is why ring closure usually beats competing reaction with solvent or a second molecule. For medium and large rings it falls below typical reaction concentrations, so oligomers form unless the reaction is run at high dilution.",
+"hi": "Intramolecular और intermolecular reactions की तुलना का उपयोगी तरीका effective molarity है: external reagent की वह concentration जिससे intermolecular version, intramolecular जितना तेज़ हो जाए। पाँच- और छह-membered ring closures के लिए यह बहुत बड़ी हो सकती है (अक्सर 1 M से काफ़ी ऊपर, कभी-कभी बहुत ज़्यादा), इसीलिए ring closure आम तौर पर solvent या दूसरे molecule से प्रतिस्पर्धी reaction को हरा देता है। Medium और large rings के लिए यह सामान्य reaction concentrations से नीचे गिर जाती है, इसलिए high dilution पर reaction न चलाया जाए तो oligomers बनते हैं।"
+}
+],
+"fig": "n04_3exotet_mech",
+"key": {
+"en": "Rate of ring closure (exo-tet): roughly 5 > 6 > 3 > 7 > 4 > 8–10, the result of strain (ΔH‡) against lost freedom (ΔS‡). Under thermodynamic control six-membered rings usually win (pyranoses; aldehyde 1,3-dioxanes), but ketones prefer 1,3-dioxolanes. Gem-dialkyl groups favour cyclization kinetically and thermodynamically.",
+"hi": "Ring closure की rate (exo-tet): लगभग 5 > 6 > 3 > 7 > 4 > 8–10, strain (ΔH‡) बनाम खोई आज़ादी (ΔS‡) का नतीजा। Thermodynamic control में आम तौर पर छह-membered rings जीतती हैं (pyranoses; aldehyde 1,3-dioxanes), पर ketones, 1,3-dioxolanes पसंद करते हैं। Gem-dialkyl groups, cyclization को kinetically और thermodynamically बढ़ावा देते हैं।"
+},
+"figs": [
+"n04_3exotet_mech",
+"v12_ring_rates",
+"v13_ring_closure",
+"v14_thorpe_ingold"
+]
+}
+]
+},
+"ORG-28-10": {
+"examples": [
+{
+"q": {
+"en": "Classify the cyclization of 5-hydroxypentanal to a cyclic hemiacetal (O attacks C=O).",
+"hi": "5-Hydroxypentanal के cyclic hemiacetal में cyclization को classify कीजिए (O, C=O पर attack करता है)।"
+},
+"steps": [
+{
+"en": "The ring formed has 6 atoms.",
+"hi": "बनी ring में 6 atoms हैं।"
+},
+{
+"en": "The C=O bond broken is outside the new ring: exo.",
+"hi": "टूटने वाला C=O bond, नई ring के बाहर है: exo।"
+},
+{
+"en": "The attacked carbon is trigonal (sp²): trig.",
+"hi": "जिस carbon पर attack हुआ वह trigonal (sp²) है: trig।"
+}
+],
+"a": {
+"en": "6-exo-trig: favoured.",
+"hi": "6-exo-trig: favoured।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify the formation of an epoxide from a 2-halo alkoxide.",
+"hi": "2-halo alkoxide से epoxide बनने को classify कीजिए।"
+},
+"steps": [
+{
+"en": "The ring formed has 3 atoms.",
+"hi": "बनी ring में 3 atoms हैं।"
+},
+{
+"en": "The C–X bond broken is outside the ring: exo.",
+"hi": "टूटने वाला C–X bond, ring के बाहर है: exo।"
+},
+{
+"en": "The attacked carbon is tetrahedral: tet.",
+"hi": "जिस carbon पर attack हुआ वह tetrahedral है: tet।"
+}
+],
+"a": {
+"en": "3-exo-tet: favoured.",
+"hi": "3-exo-tet: favoured।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are endo-tet ring closures (small rings) disfavoured?",
+"hi": "Endo-tet ring closures (छोटी rings) disfavoured क्यों हैं?"
+},
+"steps": [
+{
+"en": "SN2 needs attack at 180° to the leaving group.",
+"hi": "SN2 को leaving group के 180° पर attack चाहिए।"
+},
+{
+"en": "In an endo closure the leaving group is inside the ring being formed.",
+"hi": "Endo closure में leaving group, बनती ring के अंदर है।"
+},
+{
+"en": "A short chain cannot reach round to the back of the C–X bond.",
+"hi": "छोटी chain, C–X bond के पीछे तक नहीं पहुँच सकती।"
+}
+],
+"a": {
+"en": "Geometry: back-side attack impossible.",
+"hi": "Geometry: पीछे से attack असंभव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a 5-endo-trig ring closure disfavoured?",
+"hi": "5-endo-trig disfavoured क्यों है?"
+},
+"steps": [
+{
+"en": "Attack on a C=C must come at about 107° (Bürgi–Dunitz) to the π bond, from above the plane.",
+"hi": "C=C पर attack, π bond के लगभग 107° (Bürgi–Dunitz) पर, plane के ऊपर से होना चाहिए।"
+},
+{
+"en": "In a 5-endo closure the chain is in the plane of the π system.",
+"hi": "5-endo closure में chain, π system के plane में है।"
+},
+{
+"en": "It cannot reach the π orbital at the right angle.",
+"hi": "यह सही कोण पर π orbital तक नहीं पहुँच सकती।"
+}
+],
+"a": {
+"en": "Poor orbital overlap: 5-endo-trig disfavoured.",
+"hi": "खराब orbital overlap: 5-endo-trig disfavoured।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a 5-endo-dig closure of a hydroxy alkyne allowed when 5-endo-trig is not?",
+"hi": "Hydroxy alkyne के लिए 5-endo-dig closure की अनुमति क्यों है?"
+},
+"steps": [
+{
+"en": "An alkyne has two π bonds at right angles.",
+"hi": "Alkyne में दो π bonds, समकोण पर हैं।"
+},
+{
+"en": "One of them lies out of the plane and can be reached by an endo nucleophile.",
+"hi": "उनमें से एक plane के बाहर है और endo nucleophile उस तक पहुँच सकता है।"
+},
+{
+"en": "So 5-endo-dig (and 3- to 7-endo-dig) closures are favoured.",
+"hi": "इसलिए 5-endo-dig (और 3- से 7-endo-dig) closures favoured हैं।"
+}
+],
+"a": {
+"en": "Endo-dig is fine; endo-trig (5) is not.",
+"hi": "Endo-dig ठीक है; endo-trig (5) नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give two kinds of reaction that are exceptions to Baldwin's rules.",
+"hi": "Baldwin's rules के दो तरह के अपवाद बताइए।"
+},
+"steps": [
+{
+"en": "Cationic cyclizations (e.g. onto carbocations), which are less geometrically demanding.",
+"hi": "Cationic cyclizations (जैसे carbocations पर), जिनकी geometric माँग कम है।"
+},
+{
+"en": "Reactions of second-row atoms such as S, with longer bonds.",
+"hi": "S जैसे second-row atoms की reactions, लंबे bonds के साथ।"
+},
+{
+"en": "Pericyclic reactions, which follow orbital symmetry rules instead.",
+"hi": "Pericyclic reactions, जो इसकी जगह orbital symmetry rules का पालन करती हैं।"
+}
+],
+"a": {
+"en": "Cations, second-row atoms, pericyclic reactions.",
+"hi": "Cations, second-row atoms, pericyclic reactions।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which ring closure is disfavoured by Baldwin's rules?",
+"hi": "Baldwin's rules से कौन-सा ring closure disfavoured है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5-endo-trig.",
+"hi": "5-endo-trig।"
+}
+],
+"why_not": {
+"en": "A, B, D are favoured.",
+"hi": "A, B, D favoured हैं।"
+},
+"options": [
+{
+"en": "5-exo-trig",
+"hi": "5-exo-trig"
+},
+{
+"en": "6-endo-trig",
+"hi": "6-endo-trig"
+},
+{
+"en": "5-endo-trig",
+"hi": "5-endo-trig"
+},
+{
+"en": "5-endo-dig",
+"hi": "5-endo-dig"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Base-induced cyclization of 4-pentyn-1-ol to 2-methylenetetrahydrofuran is classified as:",
+"hi": "4-Pentyn-1-ol का base से 2-methylenetetrahydrofuran में cyclization classify होता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Five-membered ring; O attacks the internal sp carbon; the π bond that breaks ends up exocyclic: 5-exo-dig.",
+"hi": "पाँच-membered ring; O, internal sp carbon पर attack करता है; टूटने वाला π bond exocyclic रहता है: 5-exo-dig।"
+}
+],
+"why_not": {
+"en": "B, C: attack at the terminal carbon gives a six-membered ring (6-endo-dig); D: alkyne carbon is digonal.",
+"hi": "B, C: terminal carbon पर attack से छह-membered ring मिलती है (6-endo-dig); D: alkyne carbon digonal है।"
+},
+"options": [
+{
+"en": "5-exo-dig",
+"hi": "5-exo-dig"
+},
+{
+"en": "5-endo-dig",
+"hi": "5-endo-dig"
+},
+{
+"en": "6-endo-dig",
+"hi": "6-endo-dig"
+},
+{
+"en": "5-exo-trig",
+"hi": "5-exo-trig"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A 3-(alkoxycarbonyl)tetrahydrofuran exchanges its α-H for D in MeO⁻/MeOD but does not undergo E1cB ring opening.\nReason (R): The ring-opening elimination would be a reverse 5-endo-trig process, which is disfavoured by microscopic reversibility.",
+"hi": "Assertion (A): 3-(Alkoxycarbonyl)tetrahydrofuran, MeO⁻/MeOD में अपना α-H, D से बदलता है पर E1cB ring opening नहीं करता।\nReason (R): Ring-opening elimination, reverse 5-endo-trig process होता, जो microscopic reversibility से disfavoured है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Methyl 2-methylene-4-aminobutanoate gives an α-methylene-γ-lactam, not a pyrrolidine. Classify both possible ring closures and explain the outcome with orbitals.",
+"hi": "Methyl 2-methylene-4-aminobutanoate, pyrrolidine नहीं, α-methylene-γ-lactam देता है। दोनों संभावित ring closures classify कीजिए और orbitals से नतीजा समझाइए।"
+},
+"answer": "5-exo-trig lactamization (favoured) beats 5-endo-trig conjugate addition (disfavoured).",
+"steps": [
+{
+"en": "N → ester C=O: five-membered ring, C=O π bond outside the ring: 5-exo-trig (favoured). N → alkene CH₂ (conjugate addition): five-membered ring with both alkene carbons in it: 5-endo-trig (disfavoured).",
+"hi": "N → ester C=O: पाँच-membered ring, C=O π bond ring के बाहर: 5-exo-trig (favoured)। N → alkene CH₂ (conjugate addition): दोनों alkene carbons वाली पाँच-membered ring: 5-endo-trig (disfavoured)।"
+},
+{
+"en": "To overlap with π*(C=C) the N must approach perpendicular to the alkene plane; the three-atom tether cannot reach that position, whereas the Bürgi–Dunitz approach to C=O is easy.",
+"hi": "π*(C=C) से overlap के लिए N को alkene plane के लंबवत आना पड़ता है; तीन-atom tether उस position तक नहीं पहुँच सकता, जबकि C=O तक Bürgi–Dunitz approach आसान है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Epoxide formation from a halohydrin anion is classified as:",
+"hi": "Halohydrin anion से epoxide बनना classify होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3-exo-tet.",
+"hi": "3-exo-tet।"
+}
+],
+"why_not": {
+"en": "A: wrong position of the leaving group. C: sp³ carbon. D: wrong size.",
+"hi": "A: leaving group की गलत position। C: sp³ carbon। D: गलत आकार।"
+},
+"options": [
+{
+"en": "3-endo-tet",
+"hi": "3-endo-tet"
+},
+{
+"en": "3-exo-tet",
+"hi": "3-exo-tet"
+},
+{
+"en": "3-exo-trig",
+"hi": "3-exo-trig"
+},
+{
+"en": "5-exo-tet",
+"hi": "5-exo-tet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ring closure is disfavoured by Baldwin's rules?",
+"hi": "Baldwin's rules के अनुसार कौन सा ring closure disfavoured है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "5-endo-trig.",
+"hi": "5-endo-trig।"
+}
+],
+"why_not": {
+"en": "A, B, C are favoured.",
+"hi": "A, B, C favoured हैं।"
+},
+"options": [
+{
+"en": "5-exo-trig",
+"hi": "5-exo-trig"
+},
+{
+"en": "6-exo-trig",
+"hi": "6-exo-trig"
+},
+{
+"en": "5-endo-dig",
+"hi": "5-endo-dig"
+},
+{
+"en": "5-endo-trig",
+"hi": "5-endo-trig"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "5-Endo-dig closures are favoured because:",
+"hi": "5-Endo-dig closures favoured हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An out-of-plane π bond is accessible.",
+"hi": "Plane के बाहर का π bond पहुँच में है।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "alkynes are more stable",
+"hi": "alkynes are more stable"
+},
+{
+"en": "an alkyne has a π bond out of the plane of the chain",
+"hi": "an alkyne has a π bond out of the plane of the chain"
+},
+{
+"en": "no bond is broken",
+"hi": "no bond is broken"
+},
+{
+"en": "they are pericyclic",
+"hi": "they are pericyclic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclization of 5-hydroxypentanal to a hemiacetal is:",
+"hi": "5-Hydroxypentanal का hemiacetal में cyclization है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "6-exo-trig.",
+"hi": "6-exo-trig।"
+}
+],
+"why_not": {
+"en": "A: wrong size. B: C=O is outside the ring. C: sp² carbon.",
+"hi": "A: गलत आकार। B: C=O, ring के बाहर है। C: sp² carbon।"
+},
+"options": [
+{
+"en": "5-exo-trig",
+"hi": "5-exo-trig"
+},
+{
+"en": "6-endo-trig",
+"hi": "6-endo-trig"
+},
+{
+"en": "6-exo-tet",
+"hi": "6-exo-tet"
+},
+{
+"en": "6-exo-trig",
+"hi": "6-exo-trig"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Ring closures are classified by three features. (1) The size of the ring being formed. (2) Whether the bond that breaks is outside the new ring (exo) or inside it (endo). (3) The hybridization of the atom attacked: tetrahedral (tet), trigonal (trig) or digonal (dig). Epoxide formation from a chlorohydrin is 3-exo-tet; lactonization of a hydroxy ester is 5-exo-trig; an alkoxide attacking the far end of an alkyne to give a six-membered ring is 6-endo-dig. Baldwin's rules (1976) state which classes are favoured and which disfavoured. They are empirical, but rest on stereoelectronics: can the nucleophile reach the orbital it must attack (σ*, π*) along the required trajectory?",
+"hi": "Ring closures को तीन बातों से classify करते हैं। (1) बनने वाली ring का size। (2) टूटने वाला bond नई ring के बाहर (exo) है या अंदर (endo)। (3) Attack किए गए atom का hybridization: tetrahedral (tet), trigonal (trig) या digonal (dig)। Chlorohydrin से epoxide बनना 3-exo-tet है; hydroxy ester का lactonization 5-exo-trig है; alkoxide का alkyne के दूर वाले सिरे पर attack करके छह-membered ring देना 6-endo-dig है। Baldwin's rules (1976) बताते हैं कि कौन-से classes favoured और कौन-से disfavoured हैं। ये empirical हैं, पर stereoelectronics पर आधारित हैं: क्या nucleophile, ज़रूरी trajectory से उस orbital (σ*, π*) तक पहुँच सकता है जिस पर उसे attack करना है?"
+},
+{
+"en": "Endo-tet reactions do not actually make rings, but they show the rule clearly. A reaction that looked like an intramolecular 6-endo-tet methyl transfer (a sulfonyl carbanion removing a methyl group from its own methyl sulfonate) was tested by Eschenmoser with a crossover experiment: a 1:1 mixture of the normal and the hexadeuterated starting materials gave products with 0, 3 and 6 deuteriums in a ratio of about 1:2:1. An intramolecular reaction would have given only d₀ and d₆, so the methyl transfer must be intermolecular. The nucleophile simply cannot reach the back of the C–O bond from inside the ring.",
+"hi": "Endo-tet reactions असल में rings नहीं बनाते, पर नियम साफ़ दिखाते हैं। एक reaction जो intramolecular 6-endo-tet methyl transfer जैसा दिखता था (sulfonyl carbanion का अपने ही methyl sulfonate से methyl group हटाना), Eschenmoser ने crossover experiment से जाँचा: normal और hexadeuterated starting materials के 1:1 mixture ने 0, 3 और 6 deuteriums वाले products लगभग 1:2:1 ratio में दिए। Intramolecular reaction सिर्फ d₀ और d₆ देता, इसलिए methyl transfer, intermolecular होना चाहिए। Nucleophile, ring के अंदर से C–O bond के पीछे पहुँच ही नहीं सकता।"
+},
+{
+"en": "The single most important rule is that 5-endo-trig is disfavoured, because such reactions look perfectly reasonable on paper. Methyl 2-methylene-4-aminobutanoate might be expected to cyclize by intramolecular conjugate addition of the amine to the alkene CH₂, giving a pyrrolidine. It does not. The nitrogen can reach the alkene carbon within the plane of the alkene, but to overlap with π* it must approach from above the plane, and from there the short chain will not let it reach. Instead the amine attacks the ester carbonyl (5-exo-trig, favoured) to give an α-methylene lactam. With one more CH₂ in the chain the dog reaches its bone: 6-endo-trig conjugate addition is favoured.",
+"hi": "सबसे ज़रूरी एक नियम है कि 5-endo-trig disfavoured है, क्योंकि ऐसे reactions कागज़ पर बिल्कुल ठीक दिखते हैं। Methyl 2-methylene-4-aminobutanoate से उम्मीद हो सकती है कि amine के alkene CH₂ पर intramolecular conjugate addition से यह cyclize होकर pyrrolidine देगा। ऐसा नहीं होता। Nitrogen, alkene के plane में alkene carbon तक पहुँच सकता है, पर π* से overlap के लिए उसे plane के ऊपर से आना पड़ता है, और वहाँ से छोटी chain उसे पहुँचने नहीं देती। इसके बजाय amine, ester carbonyl पर attack करता है (5-exo-trig, favoured) और α-methylene lactam देता है। Chain में एक और CH₂ हो तो कुत्ता अपनी हड्डी तक पहुँच जाता है: 6-endo-trig conjugate addition favoured है।"
+},
+{
+"en": "Baldwin's rules are guidelines about kinetics. When a reaction is strongly favourable thermodynamically and there is no alternative, a disfavoured closure can still occur. The formation of a 1,3-dioxolane from a ketone and ethylene glycol includes a 5-endo-trig step (the hydroxyl attacks the oxocarbenium ion) and works well: cations often disobey the rules. Reactions involving second-row atoms such as sulfur (longer C–S bonds) and pericyclic reactions are other common exceptions; the sulfur analogue of the failed amine cyclization works.",
+"hi": "Baldwin's rules, kinetics के बारे में guidelines हैं। जब reaction thermodynamically बहुत अनुकूल हो और कोई विकल्प न हो, तो disfavoured closure भी हो सकता है। Ketone और ethylene glycol से 1,3-dioxolane बनने में एक 5-endo-trig step है (hydroxyl, oxocarbenium ion पर attack करता है) और यह अच्छी तरह होता है: cations अक्सर नियम नहीं मानते। Sulfur जैसे second-row atoms (लंबे C–S bonds) वाले reactions और pericyclic reactions, दूसरे आम अपवाद हैं; असफल amine cyclization का sulfur analogue काम करता है।"
+},
+{
+"en": "Because a reaction and its reverse pass through the same transition state (microscopic reversibility), Baldwin's rules apply to ring openings too. A tetrahydrofuran bearing an ester group β to the ring oxygen looks set up for E1cB ring opening in base. Treated with MeO⁻ in MeOD, it exchanges the α proton for deuterium, proving the enolate forms, but it does not open. The elimination would be a reverse 5-endo-trig process, and it is disfavoured just as the forward closure is.",
+"hi": "क्योंकि reaction और उसका reverse एक ही transition state से गुज़रते हैं (microscopic reversibility), Baldwin's rules, ring openings पर भी लागू होते हैं। Ring oxygen के β पर ester group वाला tetrahydrofuran, base में E1cB ring opening के लिए तैयार दिखता है। MeOD में MeO⁻ से treat करने पर, यह α proton को deuterium से बदल लेता है, जिससे साबित होता है कि enolate बनता है, पर यह खुलता नहीं। Elimination, reverse 5-endo-trig process होता, और यह उतना ही disfavoured है जितना forward closure।"
+}
+],
+"fig": "v15_baldwin_table",
+"key": {
+"en": "Baldwin: classify by ring size, exo/endo, tet/trig/dig. Favoured: 3–7-exo-tet, 3–7-exo-trig, 6–7-endo-trig, 5–7-exo-dig, 3–7-endo-dig. Disfavoured: 5–6-endo-tet, 3–5-endo-trig, 3–4-exo-dig. Above all, 5-endo-trig is disfavoured (forwards and backwards). Cations, S and pericyclic reactions are common exceptions.",
+"hi": "Baldwin: ring size, exo/endo, tet/trig/dig से classify कीजिए। Favoured: 3–7-exo-tet, 3–7-exo-trig, 6–7-endo-trig, 5–7-exo-dig, 3–7-endo-dig। Disfavoured: 5–6-endo-tet, 3–5-endo-trig, 3–4-exo-dig। सबसे ऊपर, 5-endo-trig disfavoured है (आगे और पीछे दोनों)। Cations, S और pericyclic reactions आम अपवाद हैं।"
+},
+"figs": [
+"v15_baldwin_table",
+"n05_5exo_trig_mech",
+"v16_baldwin_examples"
+]
+}
+]
+}
+}
+}
