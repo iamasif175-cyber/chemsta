@@ -1,0 +1,4682 @@
+{
+"chapter": "ORG-29",
+"topics": {
+"ORG-29-01": {
+"examples": [
+{
+"q": {
+"en": "Hydride reduction of 4-tert-butylcyclohexanone gives mostly one diastereomer, but reduction of an open-chain ketone with a stereocentre several bonds away gives about 1:1. Why?",
+"hi": "4-tert-butylcyclohexanone का hydride reduction, ज़्यादातर एक diastereomer देता है, पर दूर stereocentre वाले open-chain ketones का reduction ~1:1 देता है। क्यों?"
+},
+"steps": [
+{
+"en": "The t-Bu group locks the ring in one chair.",
+"hi": "t-Bu group, ring को एक chair में lock करता है।"
+},
+{
+"en": "The two faces of the C=O (axial and equatorial) are then genuinely different.",
+"hi": "तब C=O की दोनों faces (axial और equatorial) सचमुच अलग हैं।"
+},
+{
+"en": "In an open chain, free rotation averages the faces; a distant stereocentre has little influence.",
+"hi": "Open chain में, मुक्त rotation faces को औसत करता है; दूर का stereocentre बहुत कम असर करता है।"
+}
+],
+"a": {
+"en": "Rings fix conformation, so faces differ; chains do not.",
+"hi": "Rings, conformation तय करती हैं, इसलिए faces अलग होती हैं; chains नहीं।"
+},
+"mols": [
+[
+"CC(C)(C)C1CCC(=O)CC1",
+"4-t-butylcyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Why is a tert-butyl group called a 'conformational lock'?",
+"hi": "tert-butyl group को 'conformational lock' क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "Its A-value is very large (about 21 kJ mol⁻¹).",
+"hi": "इसका A-value बहुत बड़ा है (लगभग 21 kJ mol⁻¹)।"
+},
+{
+"en": "An axial t-Bu has severe 1,3-diaxial interactions.",
+"hi": "Axial t-Bu में गंभीर 1,3-diaxial interactions हैं।"
+},
+{
+"en": "So > 99.9% of molecules have t-Bu equatorial: the ring cannot flip.",
+"hi": "इसलिए > 99.9% molecules में t-Bu equatorial है: ring flip नहीं हो सकती।"
+}
+],
+"a": {
+"en": "Huge A-value: always equatorial.",
+"hi": "बहुत बड़ा A-value: हमेशा equatorial।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Methylation of the lithium enolate of 4-tert-butylcyclohexanone gives mainly one diastereomer. What principle is at work?",
+"hi": "4-tert-butylcyclohexanone के lithium enolate का methylation, मुख्यतः एक diastereomer देता है। कौन सा सिद्धांत काम कर रहा है?"
+},
+"steps": [
+{
+"en": "The locked ring presents two different faces of the planar enolate.",
+"hi": "Locked ring, planar enolate की दो अलग faces दिखाती है।"
+},
+{
+"en": "Attack occurs from the face that leads directly to a chair (axial attack).",
+"hi": "Attack उस face से होता है जो सीधे chair तक ले जाता है (axial attack)।"
+},
+{
+"en": "Ring conformation controls stereochemistry.",
+"hi": "Ring conformation, stereochemistry तय करता है।"
+}
+],
+"a": {
+"en": "Conformational control by the ring.",
+"hi": "Ring द्वारा conformational control।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis-2-Methyl-4-tert-butylcyclohexanone (Me axial) is treated with base. What happens?",
+"hi": "cis-2-Methyl-4-tert-butylcyclohexanone (Me axial) को base से treat किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "The α-H next to C=O is removed reversibly (enolate).",
+"hi": "C=O के बगल का α-H, reversibly हटता है (enolate)।"
+},
+{
+"en": "Reprotonation can occur from either face.",
+"hi": "Reprotonation, किसी भी face से हो सकता है।"
+},
+{
+"en": "At equilibrium the isomer with Me equatorial dominates.",
+"hi": "Equilibrium पर Me equatorial वाला isomer हावी है।"
+}
+],
+"a": {
+"en": "Epimerization to the more stable all-equatorial isomer.",
+"hi": "ज़्यादा stable all-equatorial isomer तक epimerization।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can a stereocentre α to a ketone be corrected, but not one at C4 of the ring?",
+"hi": "Ketone के α पर stereocentre को सुधारा जा सकता है, पर ring के C4 वाले को नहीं। क्यों?"
+},
+"steps": [
+{
+"en": "Only the α-carbon can be deprotonated (via the enolate).",
+"hi": "सिर्फ़ α-carbon deprotonate हो सकता है (enolate से)।"
+},
+{
+"en": "C4 has no acidic hydrogen.",
+"hi": "C4 पर कोई acidic hydrogen नहीं है।"
+},
+{
+"en": "So only the α-centre can equilibrate.",
+"hi": "इसलिए सिर्फ़ α-centre equilibrate हो सकता है।"
+}
+],
+"a": {
+"en": "Equilibration needs an enolizable (or ionizable) centre.",
+"hi": "Equilibration के लिए enolizable (या ionizable) centre चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A cyclohexyl tosylate with an axial OTs undergoes SN1 solvolysis in methanol. Which ether stereochemistry predominates?",
+"hi": "Axial OTs वाला cyclohexyl tosylate, methanol में SN1 solvolysis करता है। कौन सी ether stereochemistry हावी है?"
+},
+"steps": [
+{
+"en": "The cation is planar; MeOH can attack either face.",
+"hi": "Cation planar है; MeOH किसी भी face पर attack कर सकता है।"
+},
+{
+"en": "If conditions allow equilibration, the more stable product dominates.",
+"hi": "अगर conditions, equilibration होने दें, तो ज़्यादा stable product हावी होता है।"
+},
+{
+"en": "That is the equatorial ether.",
+"hi": "वह equatorial ether है।"
+}
+],
+"a": {
+"en": "Mainly the equatorial product (thermodynamic).",
+"hi": "मुख्यतः equatorial product (thermodynamic)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why is reduction of 4-t-butylcyclohexanone highly diastereoselective while reduction of a flexible acyclic ketone with a remote stereocentre is not?",
+"hi": "4-t-Butylcyclohexanone का reduction बहुत diastereoselective क्यों है, जबकि दूर stereocentre वाले flexible acyclic ketone का नहीं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The t-Bu group locks one chair, so the two faces of C=O stay different.",
+"hi": "t-Bu group एक chair lock करता है, इसलिए C=O के दोनों faces अलग रहते हैं।"
+}
+],
+"why_not": {
+"en": "B, D: false; C: reactivity is not the point.",
+"hi": "B, D: गलत; C: reactivity मुद्दा नहीं।"
+},
+"options": [
+{
+"en": "the ring has one fixed conformation, so the faces stay different",
+"hi": "the ring has one fixed conformation, so the faces stay different"
+},
+{
+"en": "t-Bu reacts with the hydride",
+"hi": "t-Bu reacts with the hydride"
+},
+{
+"en": "rings are more reactive than chains",
+"hi": "rings are more reactive than chains"
+},
+{
+"en": "the acyclic ketone cannot be reduced",
+"hi": "the acyclic ketone cannot be reduced"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Isomenthone in base slowly gives mainly menthone because:",
+"hi": "Base में isomenthone धीरे-धीरे मुख्य रूप से menthone देता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Epimerization via the enolate gives the isomer with both groups equatorial.",
+"hi": "Enolate से epimerization, दोनों groups equatorial वाला isomer देता है।"
+}
+],
+"why_not": {
+"en": "B: it is an equilibrium; C: no reduction; A: both are chiral.",
+"hi": "B: यह equilibrium है; C: कोई reduction नहीं; A: दोनों chiral हैं।"
+},
+"options": [
+{
+"en": "isomenthone is chiral and menthone is not",
+"hi": "isomenthone is chiral and menthone is not"
+},
+{
+"en": "menthone is formed faster by kinetic protonation",
+"hi": "menthone is formed faster by kinetic protonation"
+},
+{
+"en": "base reduces the ketone",
+"hi": "base reduces the ketone"
+},
+{
+"en": "epimerization through the enolate favours the diequatorial isomer",
+"hi": "epimerization through the enolate favours the diequatorial isomer"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A diastereomeric mixture of tertiary alcohols in a six-membered ring can be enriched in one isomer by stirring with dilute acid.\nReason (R): Acid causes repeated SN1 ionization and recapture by water, allowing the system to reach the thermodynamically preferred (equatorial-rich) isomer.",
+"hi": "Assertion (A): Six-membered ring में tertiary alcohols के diastereomeric mixture को dilute acid के साथ हिलाकर एक isomer में enrich किया जा सकता है।\nReason (R): Acid बार-बार SN1 ionization और पानी से recapture कराता है, जिससे system thermodynamically पसंदीदा (ज़्यादा equatorial) isomer तक पहुँचता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (the AstraZeneca thiophene case, 92:8).",
+"hi": "दोनों सही; R, A को समझाता है (AstraZeneca thiophene case, 92:8)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An equilibrium mixture contains 92% trans and 8% cis isomer at 298 K. Calculate ΔG° (cis → trans) in kJ mol⁻¹ (R = 8.314 J K⁻¹ mol⁻¹), to one decimal place, as a positive number for the energy difference.",
+"hi": "298 K पर equilibrium mixture में 92% trans और 8% cis isomer है। ΔG° (cis → trans) kJ mol⁻¹ में, एक decimal तक, energy difference के लिए positive संख्या के रूप में निकालिए (R = 8.314 J K⁻¹ mol⁻¹)।"
+},
+"answer": "6.1",
+"steps": [
+{
+"en": "K = 92/8 = 11.5; |ΔG°| = RT ln K = 8.314 × 298 × 2.442 = 6.05 kJ mol⁻¹ ≈ 6.1.",
+"hi": "K = 92/8 = 11.5; |ΔG°| = RT ln K = 8.314 × 298 × 2.442 = 6.05 kJ mol⁻¹ ≈ 6.1।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A tert-butyl group on cyclohexane is a 'conformational lock' because:",
+"hi": "Cyclohexane पर tert-butyl group, 'conformational lock' इसलिए है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It is always equatorial.",
+"hi": "यह हमेशा equatorial है।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "it is always axial",
+"hi": "it is always axial"
+},
+{
+"en": "its huge A-value keeps it equatorial",
+"hi": "its huge A-value keeps it equatorial"
+},
+{
+"en": "it makes the ring planar",
+"hi": "it makes the ring planar"
+},
+{
+"en": "it forms a boat",
+"hi": "it forms a boat"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An α-substituent on a cyclohexanone equilibrates in base to:",
+"hi": "Cyclohexanone पर α-substituent, base में किसमें equilibrate होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Equatorial.",
+"hi": "Equatorial।"
+}
+],
+"why_not": {
+"en": "A: less stable. B, C: no.",
+"hi": "A: कम stable। B, C: नहीं।"
+},
+"options": [
+{
+"en": "axial",
+"hi": "axial"
+},
+{
+"en": "a boat conformer",
+"hi": "a boat conformer"
+},
+{
+"en": "a 1:1 mixture always",
+"hi": "a 1:1 mixture always"
+},
+{
+"en": "the equatorial position",
+"hi": "the equatorial position"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "High diastereoselectivity is easier to achieve in rings than chains because:",
+"hi": "Chains की तुलना में rings में ज़्यादा diastereoselectivity पाना आसान है क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Rings fix conformation.",
+"hi": "Rings, conformation तय करती हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "rings have fixed conformations and distinct faces",
+"hi": "rings have fixed conformations and distinct faces"
+},
+{
+"en": "rings have no stereocentres",
+"hi": "rings have no stereocentres"
+},
+{
+"en": "chains are more reactive",
+"hi": "chains are more reactive"
+},
+{
+"en": "rings are always planar",
+"hi": "rings are always planar"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A stereocentre at C4 of a cyclohexanone cannot be epimerized with base.\nReason (R): Only positions α to the C=O can be deprotonated.",
+"hi": "Assertion (A): Cyclohexanone के C4 पर stereocentre को base से epimerize नहीं किया जा सकता।\nReason (R): सिर्फ़ C=O के α positions deprotonate हो सकते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A reaction is diastereoselective when it forms one diastereoisomer in preference to another. For that to happen, the existing stereochemistry must make the two faces of the reacting group different, and the difference must persist long enough to matter. In an open chain, the molecule samples many conformations; any one may favour attack on one face, but averaged over all of them the selectivity is usually poor. In a ring, the conformations are few and well defined, so the environments of the two faces are fixed.",
+"hi": "Reaction तब diastereoselective है जब वह एक diastereoisomer को दूसरे से ज़्यादा बनाती है। इसके लिए मौजूदा stereochemistry को reacting group के दोनों faces को अलग बनाना पड़ता है, और यह अंतर इतनी देर तक रहना चाहिए कि असर पड़े। Open chain में molecule कई conformations से गुज़रता है; कोई एक conformation किसी face पर attack को पसंद कर सकता है, पर सब पर average करने से selectivity आम तौर पर कमज़ोर होती है। Ring में conformations कम और साफ़ तय होते हैं, इसलिए दोनों faces का माहौल fixed रहता है।"
+},
+{
+"en": "4-t-Butylcyclohexanone is the standard test molecule. The t-butyl group is so large (A-value about 20 kJ mol⁻¹) that it is always equatorial, so the ring cannot flip. Reduction with LiAlH₄ gives about 90% of the trans alcohol (OH equatorial); reduction with the very bulky L-Selectride, LiBH(s-Bu)₃, gives about 96% of the cis alcohol (OH axial). Both reactions are kinetically controlled: the ratio reflects the relative energies of the two transition states, not of the products.",
+"hi": "4-t-Butylcyclohexanone standard test molecule है। t-Butyl group इतना बड़ा है (A-value लगभग 20 kJ mol⁻¹) कि हमेशा equatorial रहता है, इसलिए ring flip नहीं कर सकती। LiAlH₄ से reduction लगभग 90% trans alcohol (OH equatorial) देता है; बहुत bulky L-Selectride, LiBH(s-Bu)₃, से reduction लगभग 96% cis alcohol (OH axial) देता है। दोनों reactions kinetically controlled हैं: ratio, products की नहीं बल्कि दोनों transition states की relative energies दिखाता है।"
+},
+{
+"en": "Rings also allow thermodynamic control. Whenever a stereocentre can be inverted reversibly, for example a CH next to a ketone through the planar enol or enolate, the mixture drifts towards the more stable diastereoisomer, which in a cyclohexane is usually the one with the most (and largest) substituents equatorial. Menthone and isomenthone interconvert this way, and menthone (both groups equatorial) predominates. A fragrance chemical whose odour depends on its cis isomer is ruined by the same process: enolization converts it into an equilibrium mixture containing about 92% of the odourless trans isomer.",
+"hi": "Rings, thermodynamic control भी संभव बनाती हैं। जब भी कोई stereocentre reversibly उलट सकता है, जैसे ketone के पास वाला CH, planar enol या enolate के ज़रिए, तो mixture ज़्यादा stable diastereoisomer की ओर खिसकता है, जो cyclohexane में आम तौर पर वह है जिसमें सबसे ज़्यादा (और सबसे बड़े) substituents equatorial हों। Menthone और isomenthone इसी तरह आपस में बदलते हैं, और menthone (दोनों groups equatorial) प्रमुख है। जिस fragrance chemical की खुशबू उसके cis isomer पर निर्भर है, वह इसी process से बर्बाद हो जाता है: enolization उसे लगभग 92% बिना-खुशबू वाले trans isomer वाले equilibrium mixture में बदल देता है।"
+},
+{
+"en": "Thermodynamic equilibration can also rescue a poorly selective reaction. AstraZeneca added a lithiated thiophene to a substituted heterocyclic ketone and obtained a mixture of diastereoisomeric tertiary alcohols. In dilute acid the tertiary alcohol ionizes repeatedly to a tertiary cation that is recaptured by water; the isomer with both the methyl group and the thiophene equatorial accumulates (92:8) and is crystallized out. In a similar way, the drug alphaprodine is formed selectively because a methyl group next to the C=O prefers to be equatorial and the new aryl group is introduced equatorially.",
+"hi": "Thermodynamic equilibration, कम selective reaction को बचा भी सकता है। AstraZeneca ने substituted heterocyclic ketone में lithiated thiophene जोड़ा और diastereoisomeric tertiary alcohols का mixture पाया। Dilute acid में tertiary alcohol बार-बार tertiary cation में ionize होता है जिसे पानी फिर पकड़ता है; वह isomer जिसमें methyl group और thiophene दोनों equatorial हैं, जमा होता है (92:8) और crystallize कर लिया जाता है। इसी तरह, drug alphaprodine selectively बनता है क्योंकि C=O के पास का methyl group equatorial रहना पसंद करता है और नया aryl group equatorially आता है।"
+},
+{
+"en": "It helps to name the two kinds of selectivity precisely. A stereoselective reaction forms one stereoisomer in preference to others; when the possible products are diastereoisomers it is diastereoselective. A stereospecific reaction is one in which the stereochemistry of the starting material determines that of the product by the mechanism (E2, SN2, epoxidation of cis- versus trans-alkenes). Many reactions in this chapter are both: epoxide opening is stereospecific (anti), and on a locked ring it is also regioselective and diastereoselective. Keeping the terms apart makes it easier to decide which factor controls a given outcome.",
+"hi": "दोनों तरह की selectivity को ठीक नाम देना मददगार है। Stereoselective reaction, दूसरों की तुलना में एक stereoisomer ज़्यादा बनाती है; जब संभावित products diastereoisomers हों तो वह diastereoselective है। Stereospecific reaction वह है जिसमें starting material की stereochemistry, mechanism के ज़रिए product की stereochemistry तय करती है (E2, SN2, cis- बनाम trans-alkenes का epoxidation)। इस chapter की कई reactions दोनों हैं: epoxide opening stereospecific (anti) है, और locked ring पर वह regioselective और diastereoselective भी है। Terms को अलग रखने से यह तय करना आसान होता है कि कोई नतीजा किस factor से controlled है।"
+}
+],
+"fig": "w01_ring_vs_chain",
+"key": {
+"en": "Rings fix conformations, so the two faces of a reacting group stay different: good diastereoselectivity. Kinetic control: the reagent chooses (LiAlH₄ ≈ 90% trans, L-Selectride ≈ 96% cis from 4-t-butylcyclohexanone). Thermodynamic control: reversible epimerization gives the most-equatorial isomer.",
+"hi": "Rings, conformations fix करती हैं, इसलिए reacting group के दोनों faces अलग रहते हैं: अच्छी diastereoselectivity। Kinetic control: reagent चुनता है (4-t-butylcyclohexanone से LiAlH₄ ≈ 90% trans, L-Selectride ≈ 96% cis)। Thermodynamic control: reversible epimerization सबसे ज़्यादा equatorial वाला isomer देता है।"
+},
+"figs": [
+"w01_ring_vs_chain",
+"w02_equilibration"
+]
+}
+]
+},
+"ORG-29-02": {
+"examples": [
+{
+"q": {
+"en": "4-tert-Butylcyclohexanone is reduced with LiAlH₄. Give the major product.",
+"hi": "4-tert-Butylcyclohexanone को LiAlH₄ से reduce किया जाता है। मुख्य product बताइए।"
+},
+"steps": [
+{
+"en": "AlH₄⁻ is small: it attacks axially.",
+"hi": "AlH₄⁻ छोटा है: यह axially attack करता है।"
+},
+{
+"en": "Axial H delivery puts the OH equatorial.",
+"hi": "Axial H देने से OH equatorial होता है।"
+},
+{
+"en": "Equatorial OH with equatorial t-Bu: trans isomer.",
+"hi": "Equatorial t-Bu के साथ equatorial OH: trans isomer।"
+}
+],
+"a": {
+"en": "trans-4-tert-Butylcyclohexanol (~90%).",
+"hi": "trans-4-tert-Butylcyclohexanol (~90%)।"
+},
+"mols": [
+[
+"CC(C)(C)[C@H]1CC[C@H](O)CC1",
+"trans alcohol"
+]
+]
+},
+{
+"q": {
+"en": "The same ketone is reduced with L-Selectride (LiBH(s-Bu)₃). Give the major product.",
+"hi": "उसी ketone को L-Selectride (LiBH(s-Bu)₃) से reduce किया जाता है। मुख्य product बताइए।"
+},
+"steps": [
+{
+"en": "L-Selectride is very bulky.",
+"hi": "L-Selectride बहुत bulky है।"
+},
+{
+"en": "It attacks equatorially, avoiding the axial 3,5-hydrogens.",
+"hi": "यह equatorially attack करता है, axial 3,5-hydrogens से बचते हुए।"
+},
+{
+"en": "Equatorial H delivery puts the OH axial: cis isomer.",
+"hi": "Equatorial H देने से OH axial होता है: cis isomer।"
+}
+],
+"a": {
+"en": "cis-4-tert-Butylcyclohexanol (> 90%).",
+"hi": "cis-4-tert-Butylcyclohexanol (> 90%)।"
+},
+"mols": [
+[
+"CC(C)(C)[C@H]1CC[C@@H](O)CC1",
+"cis alcohol"
+]
+]
+},
+{
+"q": {
+"en": "4-tert-Butylcyclohexanone reacts with MeMgBr and with t-BuLi. Predict the OH orientation in each.",
+"hi": "4-tert-Butylcyclohexanone, MeMgBr और t-BuLi से react करता है। हर एक में OH orientation बताइए।"
+},
+"steps": [
+{
+"en": "Larger nucleophiles prefer equatorial attack.",
+"hi": "बड़े nucleophiles, equatorial attack पसंद करते हैं।"
+},
+{
+"en": "MeMgBr: mixed, but mostly equatorial attack (OH axial).",
+"hi": "MeMgBr: mixed, पर ज़्यादातर equatorial attack (OH axial)।"
+},
+{
+"en": "t-BuLi: almost entirely equatorial attack (OH axial).",
+"hi": "t-BuLi: लगभग पूरी तरह equatorial attack (OH axial)।"
+}
+],
+"a": {
+"en": "Bigger nucleophile → more equatorial attack → axial OH.",
+"hi": "बड़ा nucleophile → ज़्यादा equatorial attack → axial OH।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do small nucleophiles prefer axial attack on cyclohexanones?",
+"hi": "छोटे nucleophiles, cyclohexanones पर axial attack क्यों पसंद करते हैं?"
+},
+"steps": [
+{
+"en": "Equatorial attack eclipses the forming bond with the adjacent axial C–H bonds (torsional strain).",
+"hi": "Equatorial attack, बनते bond को पास के axial C–H bonds से eclipse करता है (torsional strain)।"
+},
+{
+"en": "Axial attack avoids this torsional strain.",
+"hi": "Axial attack, इस torsional strain से बचता है।"
+},
+{
+"en": "For small nucleophiles, the 3,5-axial H's are not a serious obstacle.",
+"hi": "छोटे nucleophiles के लिए, 3,5-axial H बड़ी बाधा नहीं हैं।"
+}
+],
+"a": {
+"en": "Torsional strain penalizes equatorial attack.",
+"hi": "Torsional strain, equatorial attack को दंडित करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do bulky nucleophiles switch to equatorial attack?",
+"hi": "Bulky nucleophiles, equatorial attack पर क्यों बदलते हैं?"
+},
+"steps": [
+{
+"en": "The axial approach passes close to the axial H's at C3 and C5.",
+"hi": "Axial approach, C3 और C5 के axial H के पास से गुज़रता है।"
+},
+{
+"en": "For a bulky nucleophile this steric clash outweighs the torsional strain.",
+"hi": "Bulky nucleophile के लिए यह steric टकराव, torsional strain पर भारी पड़ता है।"
+},
+{
+"en": "Equatorial attack is then less hindered.",
+"hi": "तब equatorial attack कम hindered है।"
+}
+],
+"a": {
+"en": "1,3-diaxial-type hindrance blocks axial attack by large reagents.",
+"hi": "1,3-diaxial-type hindrance, बड़े reagents के axial attack को रोकता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How would you make the cis and trans isomers of 4-tert-butylcyclohexanol selectively?",
+"hi": "4-tert-butylcyclohexanol के cis और trans isomers selectively कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "trans (OH equatorial): small hydride, LiAlH₄ or NaBH₄ (axial attack).",
+"hi": "trans (OH equatorial): छोटा hydride, LiAlH₄ या NaBH₄ (axial attack)।"
+},
+{
+"en": "cis (OH axial): bulky hydride, L-Selectride (equatorial attack).",
+"hi": "cis (OH axial): bulky hydride, L-Selectride (equatorial attack)।"
+},
+{
+"en": "The reagent's size chooses the face.",
+"hi": "Reagent का आकार, face चुनता है।"
+}
+],
+"a": {
+"en": "LiAlH₄ → trans; L-Selectride → cis.",
+"hi": "LiAlH₄ → trans; L-Selectride → cis।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "4-t-Butylcyclohexanone + L-Selectride gives mainly:",
+"hi": "4-t-Butylcyclohexanone + L-Selectride मुख्य रूप से देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Bulky hydride attacks equatorially: cis alcohol, OH axial (≈ 96%).",
+"hi": "Bulky hydride equatorially attack करता है: cis alcohol, OH axial (≈ 96%)।"
+}
+],
+"why_not": {
+"en": "B: from LiAlH₄; C: not with a locked ring; D: no elimination.",
+"hi": "B: LiAlH₄ से; C: locked ring के साथ नहीं; D: कोई elimination नहीं।"
+},
+"options": [
+{
+"en": "cis-4-t-butylcyclohexanol (OH axial)",
+"hi": "cis-4-t-butylcyclohexanol (OH axial)"
+},
+{
+"en": "trans-4-t-butylcyclohexanol (OH equatorial)",
+"hi": "trans-4-t-butylcyclohexanol (OH equatorial)"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "4-t-butylcyclohexene",
+"hi": "4-t-butylcyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Small nucleophiles prefer axial attack on cyclohexanones mainly because equatorial attack:",
+"hi": "छोटे nucleophiles, cyclohexanones पर axial attack मुख्य रूप से इसलिए पसंद करते हैं क्योंकि equatorial attack:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Eclipses the C2/C6 axial C–H bonds (torsional strain) and moves O⁻ towards axial.",
+"hi": "C2/C6 axial C–H bonds से eclipse करता है (torsional strain) और O⁻ को axial की ओर ले जाता है।"
+}
+],
+"why_not": {
+"en": "A: that hinders axial attack; B, D: no.",
+"hi": "A: वह axial attack को रोकता है; B, D: नहीं।"
+},
+"options": [
+{
+"en": "is blocked by the axial H's on C3 and C5",
+"hi": "is blocked by the axial H's on C3 and C5"
+},
+{
+"en": "needs a boat conformation",
+"hi": "needs a boat conformation"
+},
+{
+"en": "suffers torsional strain with the adjacent C–H bonds",
+"hi": "suffers torsional strain with the adjacent C–H bonds"
+},
+{
+"en": "is forbidden by orbital symmetry",
+"hi": "is forbidden by orbital symmetry"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): LiAlH₄ reduction of 4-t-butylcyclohexanone gives mainly the trans alcohol.\nReason (R): The trans alcohol is the more stable isomer, and the reduction is reversible.",
+"hi": "Assertion (A): 4-t-Butylcyclohexanone का LiAlH₄ reduction मुख्य रूप से trans alcohol देता है।\nReason (R): trans alcohol ज़्यादा stable isomer है, और reduction reversible है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (axial attack, kinetic). R false: LiAlH₄ reduction is not reversible.",
+"hi": "A सही (axial attack, kinetic)। R गलत: LiAlH₄ reduction reversible नहीं है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain, with chair drawings, why LiAlH₄ and L-Selectride give opposite diastereoisomers from 4-t-butylcyclohexanone.",
+"hi": "Chair drawings के साथ समझाइए कि LiAlH₄ और L-Selectride, 4-t-butylcyclohexanone से उल्टे diastereoisomers क्यों देते हैं।"
+},
+"answer": "LiAlH₄: axial attack, trans (≈ 90%); L-Selectride: equatorial attack, cis (≈ 96%).",
+"steps": [
+{
+"en": "t-Bu equatorial locks the chair. Axial delivery of H (parallel to axial C–H) gives H axial, OH equatorial (trans); equatorial delivery gives OH axial (cis).",
+"hi": "t-Bu equatorial, chair को lock करता है। H का axial delivery (axial C–H के parallel) H axial, OH equatorial (trans) देता है; equatorial delivery, OH axial (cis) देता है।"
+},
+{
+"en": "Small AlH₄⁻ avoids the torsional strain of the equatorial path and tolerates the 3,5-diaxial H's; bulky LiBH(s-Bu)₃ cannot pass the 3,5-diaxial H's and goes equatorial.",
+"hi": "छोटा AlH₄⁻, equatorial रास्ते के torsional strain से बचता है और 3,5-diaxial H's सह लेता है; bulky LiBH(s-Bu)₃, 3,5-diaxial H's के पास से नहीं गुज़र सकता और equatorial जाता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-tert-Butylcyclohexanone + LiAlH₄ gives mainly:",
+"hi": "4-tert-Butylcyclohexanone + LiAlH₄ मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Axial attack: equatorial OH (trans).",
+"hi": "Axial attack: equatorial OH (trans)।"
+}
+],
+"why_not": {
+"en": "A: bulky hydrides. B: no. D: not a reduction product.",
+"hi": "A: bulky hydrides। B: नहीं। D: reduction product नहीं।"
+},
+"options": [
+{
+"en": "cis alcohol (axial OH)",
+"hi": "cis alcohol (axial OH)"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "trans alcohol (equatorial OH)",
+"hi": "trans alcohol (equatorial OH)"
+},
+{
+"en": "the alkene",
+"hi": "the alkene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-tert-Butylcyclohexanone + L-Selectride gives mainly:",
+"hi": "4-tert-Butylcyclohexanone + L-Selectride मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Equatorial attack: axial OH (cis).",
+"hi": "Equatorial attack: axial OH (cis)।"
+}
+],
+"why_not": {
+"en": "B: small hydrides. C, A: no.",
+"hi": "B: छोटे hydrides। C, A: नहीं।"
+},
+"options": [
+{
+"en": "no reaction",
+"hi": "no reaction"
+},
+{
+"en": "the trans alcohol",
+"hi": "the trans alcohol"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "the cis alcohol (axial OH)",
+"hi": "the cis alcohol (axial OH)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Equatorial attack on a cyclohexanone is disfavoured for small nucleophiles mainly by:",
+"hi": "छोटे nucleophiles के लिए cyclohexanone पर equatorial attack मुख्यतः किससे disfavoured है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Torsional strain.",
+"hi": "Torsional strain।"
+}
+],
+"why_not": {
+"en": "A affects axial attack. C, D: irrelevant.",
+"hi": "A, axial attack को प्रभावित करता है। C, D: असंबंधित।"
+},
+"options": [
+{
+"en": "1,3-diaxial hindrance",
+"hi": "1,3-diaxial hindrance"
+},
+{
+"en": "torsional strain with adjacent axial C–H bonds",
+"hi": "torsional strain with adjacent axial C–H bonds"
+},
+{
+"en": "the anomeric effect",
+"hi": "the anomeric effect"
+},
+{
+"en": "ring strain",
+"hi": "ring strain"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bulky hydrides give axial alcohols from 4-tert-butylcyclohexanone.\nReason (R): Bulky hydrides attack equatorially to avoid the axial 3,5-hydrogens.",
+"hi": "Assertion (A): Bulky hydrides, 4-tert-butylcyclohexanone से axial alcohols देते हैं।\nReason (R): Bulky hydrides, axial 3,5-hydrogens से बचने के लिए equatorially attack करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A cyclohexanone has only one sp² carbon, and its ring is still a chair. A nucleophile can approach the carbonyl carbon along two paths. Axial attack comes in parallel to the axial C–H bonds, from the face that ends with the nucleophile axial and the new OH equatorial. Equatorial attack comes in roughly in the plane of the ring and leaves the nucleophile equatorial and the OH axial. With an unlocked ring we cannot tell the two apart, because the product simply flips, but with 4-t-butylcyclohexanone the result records which face was attacked.",
+"hi": "Cyclohexanone में सिर्फ एक sp² carbon है, और इसकी ring अब भी chair है। Nucleophile, carbonyl carbon तक दो रास्तों से आ सकता है। Axial attack, axial C–H bonds के parallel आता है, उस face से जिससे nucleophile axial और नया OH equatorial रहता है। Equatorial attack, लगभग ring के plane में आता है और nucleophile को equatorial व OH को axial छोड़ता है। Unlocked ring में हम दोनों को अलग नहीं बता सकते, क्योंकि product बस flip कर जाता है, पर 4-t-butylcyclohexanone के साथ नतीजा बताता है कि कौन-सा face attack हुआ।"
+},
+{
+"en": "The observation is simple to state: small nucleophiles attack axially and large nucleophiles attack equatorially. LiAlH₄ and NaBH₄ give about 90% axial attack (trans alcohol); L-Selectride gives about 96% equatorial attack (cis alcohol). Carbon nucleophiles follow the same trend: the slender ethynyl anion attacks largely axially, and the axial share falls through MeMgI, EtMgBr and i-PrMgBr to almost nothing for t-BuMgBr. PhLi, flat and thin edge-on, behaves like a small nucleophile.",
+"hi": "Observation कहना आसान है: छोटे nucleophiles axially attack करते हैं और बड़े nucleophiles equatorially। LiAlH₄ और NaBH₄ लगभग 90% axial attack देते हैं (trans alcohol); L-Selectride लगभग 96% equatorial attack देता है (cis alcohol)। Carbon nucleophiles भी यही trend दिखाते हैं: पतला ethynyl anion ज़्यादातर axially attack करता है, और axial हिस्सा MeMgI, EtMgBr और i-PrMgBr से होते हुए t-BuMgBr के लिए लगभग शून्य हो जाता है। PhLi, flat और किनारे से पतला, छोटे nucleophile जैसा behave करता है।"
+},
+{
+"en": "Why? The answer is not settled, but two factors are agreed. Axial attack is sterically hindered: the incoming reagent passes close to the axial hydrogens on C3 and C5, and a large reagent cannot tolerate this. Equatorial attack, though open, forces the forming bond to eclipse the adjacent axial C–H bonds on C2 and C6 (torsional strain), and the forming O⁻ moves towards an axial position, which is itself less favourable. For a small reagent the torsional and product-like factors win and it attacks axially; for a large one steric hindrance dominates and it attacks equatorially.",
+"hi": "क्यों? उत्तर तय नहीं है, पर दो factors पर सहमति है। Axial attack sterically hindered है: आने वाला reagent C3 और C5 के axial hydrogens के पास से गुज़रता है, और बड़ा reagent इसे सहन नहीं कर सकता। Equatorial attack, खुला होते हुए भी, बनते bond को C2 और C6 के पड़ोसी axial C–H bonds के साथ eclipse करने को मजबूर करता है (torsional strain), और बनता O⁻ axial position की ओर जाता है, जो खुद कम अनुकूल है। छोटे reagent के लिए torsional और product-जैसे factors जीतते हैं और वह axially attack करता है; बड़े के लिए steric hindrance हावी होता है और वह equatorially attack करता है।"
+},
+{
+"en": "These rules let chemists choose the alcohol they need. Dissolving-metal reductions (Na in an alcohol) are reversible enough to give the more stable equatorial alcohol. L-Selectride and K-Selectride deliver the less stable axial alcohol. For tertiary alcohols, the size of the organometallic decides: MeLi gives mainly equatorial OH (axial Me) only if it is small enough; t-BuLi gives the t-butyl group equatorial.",
+"hi": "ये नियम chemists को ज़रूरी alcohol चुनने देते हैं। Dissolving-metal reductions (alcohol में Na) इतने reversible हैं कि ज़्यादा stable equatorial alcohol देते हैं। L-Selectride और K-Selectride, कम stable axial alcohol देते हैं। Tertiary alcohols के लिए organometallic का size तय करता है: MeLi तभी मुख्य रूप से equatorial OH (axial Me) देता है जब वह काफ़ी छोटा हो; t-BuLi, t-butyl group को equatorial रखता है।"
+},
+{
+"en": "The same reasoning applies to other additions to cyclohexanones. Hydride reductions of 2-substituted ketones (2-methylcyclohexanone) give mainly the trans alcohol with small reagents, because the 2-substituent sits equatorial and does not block the axial path; bulky trialkylborohydrides again give the cis alcohol. Wittig reagents, enolates in aldol reactions and cyanide show similar trends, though the selectivity depends on how early (reactant-like) the transition state is. A useful rule of thumb is that the more reactive and smaller the nucleophile, the more axial attack you will see.",
+"hi": "यही तर्क cyclohexanones पर दूसरे additions पर भी लागू है। 2-Substituted ketones (2-methylcyclohexanone) के hydride reductions, छोटे reagents से मुख्य रूप से trans alcohol देते हैं, क्योंकि 2-substituent equatorial रहता है और axial रास्ता नहीं रोकता; bulky trialkylborohydrides फिर cis alcohol देते हैं। Wittig reagents, aldol reactions में enolates और cyanide भी ऐसे ही trends दिखाते हैं, हालाँकि selectivity इस पर निर्भर है कि transition state कितनी जल्दी (reactant-जैसी) है। एक उपयोगी नियम: nucleophile जितना reactive और छोटा, उतना ज़्यादा axial attack दिखेगा।"
+}
+],
+"fig": "n01_hydride_chair_mech",
+"key": {
+"en": "Cyclohexanones stay chairs. Small nucleophiles (H⁻ from LiAlH₄/NaBH₄, HC≡C⁻) attack axially → equatorial OH; large ones (L-Selectride, t-BuMgBr) attack equatorially → axial OH. Axial attack is hindered by 3,5-axial H's; equatorial attack suffers torsional strain.",
+"hi": "Cyclohexanones, chairs बने रहते हैं। छोटे nucleophiles (LiAlH₄/NaBH₄ से H⁻, HC≡C⁻) axially attack करते हैं → equatorial OH; बड़े (L-Selectride, t-BuMgBr) equatorially attack करते हैं → axial OH। Axial attack को 3,5-axial H's रोकते हैं; equatorial attack, torsional strain झेलता है।"
+},
+"figs": [
+"n01_hydride_chair_mech",
+"w03_attack_trend"
+]
+}
+]
+},
+"ORG-29-03": {
+"examples": [
+{
+"q": {
+"en": "What shape does cyclohexene adopt, and why not a chair?",
+"hi": "Cyclohexene कौन सा आकार लेता है, और chair क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Two adjacent sp² carbons and their neighbours must lie in one plane.",
+"hi": "दो पास-पास sp² carbons और उनके पड़ोसी एक plane में होने चाहिए।"
+},
+{
+"en": "Only the two remaining carbons can pucker, one above and one below.",
+"hi": "सिर्फ़ बचे दो carbons pucker कर सकते हैं, एक ऊपर और एक नीचे।"
+},
+{
+"en": "This is a half-chair.",
+"hi": "यह half-chair है।"
+}
+],
+"a": {
+"en": "A half-chair (ring flip barrier ≈ 22 kJ mol⁻¹).",
+"hi": "Half-chair (ring flip barrier ≈ 22 kJ mol⁻¹)।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"cyclohexene"
+]
+]
+},
+{
+"q": {
+"en": "Why does the half-chair of cyclohexene flip more easily than a cyclohexane chair (≈ 43 kJ mol⁻¹)?",
+"hi": "Cyclohexene का half-chair, cyclohexane chair (≈ 43 kJ mol⁻¹) से आसानी से flip क्यों होता है?"
+},
+"steps": [
+{
+"en": "Fewer atoms need to move through an eclipsed position.",
+"hi": "कम atoms को eclipsed position से गुज़रना पड़ता है।"
+},
+{
+"en": "The sp² carbons are already flat.",
+"hi": "sp² carbons पहले से flat हैं।"
+},
+{
+"en": "So the barrier is about half.",
+"hi": "इसलिए barrier लगभग आधा है।"
+}
+],
+"a": {
+"en": "Lower barrier for half-chairs.",
+"hi": "Half-chairs के लिए कम barrier।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which other six-membered rings adopt half-chairs?",
+"hi": "कौन सी दूसरी six-membered rings, half-chairs लेती हैं?"
+},
+"steps": [
+{
+"en": "Any ring with two adjacent sp² atoms.",
+"hi": "दो पास-पास sp² atoms वाली कोई भी ring।"
+},
+{
+"en": "Examples: cyclohexenones (C=C), enolates and enamines of cyclohexanone, epoxides of cyclohexene.",
+"hi": "उदाहरण: cyclohexenones (C=C), cyclohexanone के enolates और enamines, cyclohexene के epoxides।"
+},
+{
+"en": "Their reactions are analysed with the half-chair model.",
+"hi": "इनकी reactions, half-chair model से समझी जाती हैं।"
+}
+],
+"a": {
+"en": "Cyclohexenes, enones, enolates, epoxides.",
+"hi": "Cyclohexenes, enones, enolates, epoxides।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The lithium enolate of 4-tert-butylcyclohexanone is methylated. Which face is attacked and why?",
+"hi": "4-tert-butylcyclohexanone का lithium enolate methylate होता है। किस face पर attack होता है और क्यों?"
+},
+"steps": [
+{
+"en": "The enolate is a half-chair.",
+"hi": "Enolate, half-chair है।"
+},
+{
+"en": "Attack from one face leads directly to a chair (axial attack).",
+"hi": "एक face से attack, सीधे chair तक ले जाता है (axial attack)।"
+},
+{
+"en": "Attack from the other face would first give a twist-boat (higher energy).",
+"hi": "दूसरी face से attack पहले twist-boat देता (ज़्यादा energy)।"
+}
+],
+"a": {
+"en": "Axial attack: the new methyl is axial (trans to the t-Bu, initially).",
+"hi": "Axial attack: नया methyl axial है (शुरू में t-Bu के trans)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A cuprate adds to 5-substituted cyclohex-2-enone. Which face of the enone is attacked?",
+"hi": "Cuprate, 5-substituted cyclohex-2-enone से जुड़ता है। Enone की कौन सी face पर attack होता है?"
+},
+"steps": [
+{
+"en": "The enone is a half-chair with the 5-substituent pseudo-equatorial.",
+"hi": "Enone, half-chair है जिसमें 5-substituent pseudo-equatorial है।"
+},
+{
+"en": "Attack at C3 axially leads directly to a chair enolate.",
+"hi": "C3 पर axial attack, सीधे chair enolate तक ले जाता है।"
+},
+{
+"en": "This puts the new group trans to the 5-substituent.",
+"hi": "इससे नया group, 5-substituent के trans होता है।"
+}
+],
+"a": {
+"en": "Axial conjugate addition: trans-3,5-disubstituted cyclohexanone.",
+"hi": "Axial conjugate addition: trans-3,5-disubstituted cyclohexanone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 'axial attack to form a chair' a general rule for half-chair systems?",
+"hi": "'Chair बनाने के लिए axial attack', half-chair systems के लिए सामान्य नियम क्यों है?"
+},
+"steps": [
+{
+"en": "The product ring must become a chair or a twist-boat.",
+"hi": "Product ring को chair या twist-boat बनना पड़ता है।"
+},
+{
+"en": "Axial attack reaches the chair without passing through a twist-boat.",
+"hi": "Axial attack, twist-boat से गुज़रे बिना chair तक पहुँचता है।"
+},
+{
+"en": "The lower-energy TS is chair-like.",
+"hi": "कम energy वाला TS, chair जैसा है।"
+}
+],
+"a": {
+"en": "Reaction goes via the chair-like transition state.",
+"hi": "Reaction, chair जैसे transition state से होता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The preferred conformation of cyclohexene is:",
+"hi": "Cyclohexene का पसंदीदा conformation है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A half-chair: four carbons coplanar, one above, one below.",
+"hi": "Half-chair: चार carbons एक plane में, एक ऊपर, एक नीचे।"
+}
+],
+"why_not": {
+"en": "A: impossible with a C=C; B: strained; D: less stable.",
+"hi": "A: C=C के साथ असंभव; B: strained; D: कम stable।"
+},
+"options": [
+{
+"en": "chair",
+"hi": "chair"
+},
+{
+"en": "planar",
+"hi": "planar"
+},
+{
+"en": "half-chair",
+"hi": "half-chair"
+},
+{
+"en": "boat",
+"hi": "boat"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The enamine of 4-t-butylcyclohexanone is alkylated mainly (90%) to give the new group axial because:",
+"hi": "4-t-Butylcyclohexanone का enamine मुख्य रूप से (90%) alkylate होकर नया group axial देता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Axial attack from the chair-forming face avoids a twist-boat TS.",
+"hi": "Chair बनाने वाले face से axial attack, twist-boat TS से बचता है।"
+}
+],
+"why_not": {
+"en": "B: it is less stable; C: no coordination; A: not the reason.",
+"hi": "B: यह कम stable है; C: कोई coordination नहीं; A: कारण नहीं।"
+},
+"options": [
+{
+"en": "the equatorial face is blocked by the nitrogen",
+"hi": "the equatorial face is blocked by the nitrogen"
+},
+{
+"en": "the axial product is more stable",
+"hi": "the axial product is more stable"
+},
+{
+"en": "the t-Bu group directs the electrophile by coordination",
+"hi": "the t-Bu group directs the electrophile by coordination"
+},
+{
+"en": "attack on that face turns the ring directly into a chair rather than a twist boat",
+"hi": "attack on that face turns the ring directly into a chair rather than a twist boat"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Conjugate addition of Me₂CuLi to 5-isopropylcyclohex-2-enone gives mainly trans-3-methyl-5-isopropylcyclohexanone.\nReason (R): Cuprates always add to the face syn to the larger substituent.",
+"hi": "Assertion (A): 5-Isopropylcyclohex-2-enone पर Me₂CuLi का conjugate addition मुख्य रूप से trans-3-methyl-5-isopropylcyclohexanone देता है।\nReason (R): Cuprates हमेशा बड़े substituent के syn face पर जुड़ते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (axial addition forming a chair). R false: there is no such rule.",
+"hi": "A सही (chair बनाने वाला axial addition)। R गलत: ऐसा कोई नियम नहीं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The ring-flip barrier of cyclohexene is about 22 kJ mol⁻¹ and that of cyclohexane about 43 kJ mol⁻¹. What is the ratio (cyclohexane/cyclohexene), to one decimal place?",
+"hi": "Cyclohexene का ring-flip barrier लगभग 22 kJ mol⁻¹ और cyclohexane का लगभग 43 kJ mol⁻¹ है। Ratio (cyclohexane/cyclohexene) एक decimal तक क्या है?"
+},
+"answer": "2.0",
+"steps": [
+{
+"en": "43/22 = 1.95 ≈ 2.0: cyclohexene's barrier is about half.",
+"hi": "43/22 = 1.95 ≈ 2.0: cyclohexene का barrier लगभग आधा है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene adopts a:",
+"hi": "Cyclohexene लेता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Half-chair.",
+"hi": "Half-chair।"
+}
+],
+"why_not": {
+"en": "A, B, C: not for two sp² carbons.",
+"hi": "A, B, C: दो sp² carbons के लिए नहीं।"
+},
+"options": [
+{
+"en": "chair",
+"hi": "chair"
+},
+{
+"en": "boat",
+"hi": "boat"
+},
+{
+"en": "planar ring",
+"hi": "planar ring"
+},
+{
+"en": "half-chair",
+"hi": "half-chair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Enolates of cyclohexanones are alkylated preferentially:",
+"hi": "Cyclohexanones के enolates, preferentially alkylate होते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Axially, to form a chair.",
+"hi": "Axially, chair बनाने के लिए।"
+}
+],
+"why_not": {
+"en": "B: higher energy. C, A: no.",
+"hi": "B: ज़्यादा energy। C, A: नहीं।"
+},
+"options": [
+{
+"en": "at random",
+"hi": "at random"
+},
+{
+"en": "equatorially, giving a boat",
+"hi": "equatorially, giving a boat"
+},
+{
+"en": "on oxygen",
+"hi": "on oxygen"
+},
+{
+"en": "axially, giving a chair directly",
+"hi": "axially, giving a chair directly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ring-flip barrier of cyclohexene is about:",
+"hi": "Cyclohexene का ring-flip barrier लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "22 kJ mol⁻¹.",
+"hi": "22 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A is cyclohexane. B, D: wrong.",
+"hi": "A, cyclohexane है। B, D: गलत।"
+},
+"options": [
+{
+"en": "43 kJ mol⁻¹",
+"hi": "43 kJ mol⁻¹"
+},
+{
+"en": "100 kJ mol⁻¹",
+"hi": "100 kJ mol⁻¹"
+},
+{
+"en": "22 kJ mol⁻¹",
+"hi": "22 kJ mol⁻¹"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cuprates add axially to cyclohexenones.\nReason (R): Axial attack leads directly to a chair rather than a twist-boat.",
+"hi": "Assertion (A): Cuprates, cyclohexenones से axially जुड़ते हैं।\nReason (R): Axial attack, twist-boat की जगह सीधे chair तक ले जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With two sp² carbons in the ring (a cyclohexene, an enol or enolate, an enamine) the chair is impossible: four atoms must lie in a plane. The ring adopts a half-chair, with the two remaining carbons one above and one below that plane. Cyclohexene flips between two half-chairs with a barrier of only about 22 kJ mol⁻¹, half that of cyclohexane. Hydrogens on the sp³ carbons next to the alkene are called pseudoaxial and pseudoequatorial.",
+"hi": "Ring में दो sp² carbons (cyclohexene, enol या enolate, enamine) हों तो chair असंभव है: चार atoms एक plane में होने चाहिए। Ring, half-chair अपनाती है, जिसमें बाकी दो carbons उस plane के एक ऊपर और एक नीचे होते हैं। Cyclohexene दो half-chairs के बीच सिर्फ लगभग 22 kJ mol⁻¹ के barrier से flip करता है, cyclohexane का आधा। Alkene के पास वाले sp³ carbons के hydrogens को pseudoaxial और pseudoequatorial कहते हैं।"
+},
+{
+"en": "Half-chairs are less stable than chairs, and anything that lets the ring become a chair is strongly favoured. This is the key to their stereochemistry. An electrophile attacking an enol, enolate or enamine must overlap with the p orbital at the α-carbon, so it approaches from above or below the ring: an axial direction. Attack from one face turns the half-chair directly into a chair with the new group axial. Attack from the other face gives the new group axial on a twist-boat, which is much higher in energy. The transition state leading to the chair wins, even though the product then has an axial substituent.",
+"hi": "Half-chairs, chairs से कम stable हैं, और जो भी ring को chair बनने दे, उसे बहुत पसंद किया जाता है। यही इनकी stereochemistry की कुंजी है। Enol, enolate या enamine पर attack करने वाले electrophile को α-carbon के p orbital से overlap करना पड़ता है, इसलिए वह ring के ऊपर या नीचे से आता है: एक axial दिशा। एक face से attack, half-chair को सीधे chair में बदलता है जिसमें नया group axial है। दूसरे face से attack, नए group को twist-boat पर axial देता है, जो बहुत ऊँची energy का है। Chair की ओर ले जाने वाली transition state जीतती है, भले ही product में axial substituent हो।"
+},
+{
+"en": "The enamine of 4-t-butylcyclohexanone illustrates this: alkylation gives 90% of the axial product and only 10% equatorial. The molecule does not 'know' that the twist-boat product could later flip to put the group equatorial; only the transition-state energies matter. A Michael addition with 3-t-butylcyclohexanone, in which the reacting carbon becomes quaternary, is even more striking: the large electrophile ends up on the same side as the t-butyl group, which no simple 'less hindered face' argument would predict.",
+"hi": "4-t-Butylcyclohexanone का enamine यह दिखाता है: alkylation 90% axial product और सिर्फ 10% equatorial देता है। Molecule को 'पता' नहीं कि twist-boat product बाद में flip होकर group को equatorial रख सकता था; सिर्फ transition-state energies मायने रखती हैं। 3-t-Butylcyclohexanone के साथ एक Michael addition, जिसमें reacting carbon quaternary बनता है, और भी चौंकाने वाला है: बड़ा electrophile, t-butyl group की ही तरफ़ पहुँचता है, जिसका अनुमान कोई साधारण 'कम hindered face' तर्क नहीं लगाता।"
+},
+{
+"en": "Conjugate additions to cyclohexenones follow the same rule. A cuprate adds to the β-carbon of a 5-substituted cyclohexenone axially, on the face that turns the ring directly into a chair; the product is the trans-3,5-disubstituted cyclohexanone. If the intermediate enolate is trapped by an alkyl halide instead of a proton, that second electrophile also enters axially.",
+"hi": "Cyclohexenones पर conjugate additions भी यही नियम मानते हैं। Cuprate, 5-substituted cyclohexenone के β-carbon पर axially, उस face पर जुड़ता है जो ring को सीधे chair में बदलता है; product, trans-3,5-disubstituted cyclohexanone है। अगर intermediate enolate को proton के बजाय alkyl halide से पकड़ा जाए, तो वह दूसरा electrophile भी axially आता है।"
+},
+{
+"en": "The synthesis of 8-phenylmenthol, a useful chiral auxiliary, from (R)-pulegone combines all three types of control. Copper-catalysed addition of PhMgBr to the exocyclic enone creates a new stereocentre by protonation of the enolate, with almost no selectivity (55:45). Equilibration with KOH then moves the α-centre to its more stable configuration, with both substituents equatorial (87:13). Finally, reduction with Na in i-PrOH puts the OH equatorial. The major all-equatorial alcohol is separated from the minor diastereoisomer. All the control originates from the single methyl-bearing stereocentre of pulegone.",
+"hi": "Useful chiral auxiliary 8-phenylmenthol का (R)-pulegone से synthesis, तीनों तरह के control को मिलाता है। Exocyclic enone पर PhMgBr का copper-catalysed addition, enolate के protonation से नया stereocentre बनाता है, लगभग बिना selectivity के (55:45)। फिर KOH से equilibration, α-centre को उसके ज़्यादा stable configuration में ले जाता है, दोनों substituents equatorial (87:13)। आखिर में i-PrOH में Na से reduction, OH को equatorial रखता है। मुख्य all-equatorial alcohol को minor diastereoisomer से अलग किया जाता है। सारा control, pulegone के अकेले methyl वाले stereocentre से आता है।"
+},
+{
+"en": "Protonation obeys the same rule. When the enolate formed by conjugate addition is quenched, the proton also arrives axially; if the α-carbon then becomes a stereocentre, the kinetic product has the new H axial (the substituent equatorial) only if that is also the chair-forming face. Because α-stereocentres of ketones are easily epimerized afterwards, chemists often accept whatever ratio forms and then equilibrate deliberately, as in the 8-phenylmenthol route.",
+"hi": "Protonation भी यही नियम मानता है। जब conjugate addition से बना enolate quench होता है, proton भी axially आता है; अगर तब α-carbon stereocentre बनता है, तो kinetic product में नया H axial (substituent equatorial) तभी होता है जब वह chair बनाने वाला face भी हो। क्योंकि ketones के α-stereocentres बाद में आसानी से epimerize होते हैं, chemists अक्सर जो ratio बने उसे स्वीकार करके जानबूझकर equilibrate करते हैं, जैसे 8-phenylmenthol route में।"
+}
+],
+"fig": "w04_half_chair",
+"key": {
+"en": "Six-membered rings with two or more sp² atoms (cyclohexenes, enolates, enamines, enones, epoxides) are not chairs. They react from an axial direction on the face that gives a chair directly, even though the new group ends up axial.",
+"hi": "दो या ज़्यादा sp² atoms वाली six-membered rings (cyclohexenes, enolates, enamines, enones, epoxides) chairs नहीं हैं। ये उस face पर axial दिशा से react करती हैं जो सीधे chair देता है, भले ही नया group axial रहे।"
+},
+"figs": [
+"w04_half_chair",
+"n02_enolate_axial_mech",
+"w05_axial_conjugate"
+]
+}
+]
+},
+"ORG-29-04": {
+"examples": [
+{
+"q": {
+"en": "The enolate of a 4-substituted butenolide (γ-substituted) is alkylated. Which face is attacked?",
+"hi": "4-substituted butenolide (γ-substituted) का enolate alkylate होता है। किस face पर attack होता है?"
+},
+"steps": [
+{
+"en": "Five-membered rings are nearly flat.",
+"hi": "Five-membered rings लगभग flat हैं।"
+},
+{
+"en": "The existing substituent sits on one face.",
+"hi": "मौजूदा substituent एक face पर है।"
+},
+{
+"en": "The electrophile approaches the opposite, less hindered face.",
+"hi": "Electrophile उलटी, कम hindered face से आता है।"
+}
+],
+"a": {
+"en": "Attack anti to the existing substituent: trans product.",
+"hi": "मौजूदा substituent के anti attack: trans product।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A 4-substituted cyclopentenone undergoes cuprate conjugate addition. Predict the stereochemistry.",
+"hi": "4-substituted cyclopentenone, cuprate conjugate addition करता है। Stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "The flat ring offers two faces.",
+"hi": "Flat ring दो faces देती है।"
+},
+{
+"en": "The 4-substituent blocks one face.",
+"hi": "4-substituent एक face को रोकता है।"
+},
+{
+"en": "The cuprate adds at C3 from the other face.",
+"hi": "Cuprate, C3 पर दूसरी face से जुड़ता है।"
+}
+],
+"a": {
+"en": "trans-3,4-Disubstituted cyclopentanone.",
+"hi": "trans-3,4-Disubstituted cyclopentanone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do four- and five-membered rings give stereocontrol by simple face-blocking, without the axial/equatorial subtleties of six-membered rings?",
+"hi": "Four- और five-membered rings, six-membered rings की axial/equatorial बारीकियों के बिना, सरल face-blocking से stereocontrol क्यों देती हैं?"
+},
+"steps": [
+{
+"en": "Small rings are nearly planar (or only slightly puckered).",
+"hi": "छोटी rings लगभग planar हैं (या थोड़ी puckered)।"
+},
+{
+"en": "There are no well-defined axial and equatorial positions.",
+"hi": "कोई स्पष्ट axial और equatorial positions नहीं हैं।"
+},
+{
+"en": "Selectivity is just steric: attack anti to the nearest substituent.",
+"hi": "Selectivity सिर्फ़ steric है: सबसे पास के substituent के anti attack।"
+}
+],
+"a": {
+"en": "Flat rings: attack the less hindered face.",
+"hi": "Flat rings: कम hindered face पर attack।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In Seebach's 'self-regeneration of stereocentres', lactic acid is condensed with pivalaldehyde. Why?",
+"hi": "Seebach के 'self-regeneration of stereocentres' में lactic acid को pivalaldehyde से condense किया जाता है। क्यों?"
+},
+"steps": [
+{
+"en": "This makes a dioxolanone with a new stereocentre (the t-Bu acetal carbon), formed cis to the methyl.",
+"hi": "इससे नए stereocentre (t-Bu acetal carbon) वाला dioxolanone बनता है, methyl के cis।"
+},
+{
+"en": "The enolate then loses the original stereocentre, but the t-Bu centre remains.",
+"hi": "फिर enolate, मूल stereocentre खोता है, पर t-Bu centre बचता है।"
+},
+{
+"en": "Alkylation occurs anti to t-Bu; hydrolysis removes the auxiliary centre.",
+"hi": "Alkylation, t-Bu के anti होता है; hydrolysis, auxiliary centre हटाता है।"
+}
+],
+"a": {
+"en": "The temporary t-Bu centre relays the stereochemistry: α-alkylated lactic acid, single enantiomer.",
+"hi": "अस्थायी t-Bu centre, stereochemistry आगे बढ़ाता है: α-alkylated lactic acid, एक enantiomer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclopentene with an allylic substituent is epoxidized with mCPBA. Which epoxide forms?",
+"hi": "Allylic substituent वाले cyclopentene को mCPBA से epoxidize किया जाता है। कौन सा epoxide बनता है?"
+},
+"steps": [
+{
+"en": "The flat ring has two faces.",
+"hi": "Flat ring की दो faces हैं।"
+},
+{
+"en": "A non-directing substituent blocks its own face.",
+"hi": "Non-directing substituent अपनी face को रोकता है।"
+},
+{
+"en": "mCPBA attacks the other face: trans epoxide.",
+"hi": "mCPBA दूसरी face पर attack करता है: trans epoxide।"
+}
+],
+"a": {
+"en": "Epoxide trans to the substituent.",
+"hi": "Substituent के trans epoxide।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can the opposite (cis) epoxide of that cyclopentene be made?",
+"hi": "उस cyclopentene का उलटा (cis) epoxide कैसे बनाया जा सकता है?"
+},
+"steps": [
+{
+"en": "Form a bromohydrin: Br⁺ adds from the less hindered face (trans to substituent), water opens it anti.",
+"hi": "Bromohydrin बनाइए: Br⁺, कम hindered face से जुड़ता है (substituent के trans), पानी उसे anti खोलता है।"
+},
+{
+"en": "So OH ends up on the face of the substituent (cis to it).",
+"hi": "इसलिए OH, substituent वाली face पर होता है (उसके cis)।"
+},
+{
+"en": "Base closes the epoxide with O on that face.",
+"hi": "Base, उस face पर O के साथ epoxide बंद करता है।"
+}
+],
+"a": {
+"en": "Bromohydrin route gives the cis epoxide.",
+"hi": "Bromohydrin route, cis epoxide देता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Tandem addition of Bu₂CuLi then allyl bromide to cyclopent-2-enone gives the two new substituents:",
+"hi": "Cyclopent-2-enone पर Bu₂CuLi फिर allyl bromide का tandem addition, दोनों नए substituents देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "trans: the flat enolate is alkylated anti to the butyl group.",
+"hi": "trans: flat enolate, butyl group के anti alkylate होता है।"
+}
+],
+"why_not": {
+"en": "A: the hindered face; C: selectivity is high; D: regiochemistry wrong.",
+"hi": "A: hindered face; C: selectivity ऊँची है; D: गलत regiochemistry।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "1:1 cis/trans",
+"hi": "1:1 cis/trans"
+},
+{
+"en": "on the same carbon",
+"hi": "on the same carbon"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Seebach's alkylation of the dioxolanone from (S)-mandelic acid and pivaldehyde, the stereochemical information is carried through the enolate by:",
+"hi": "(S)-mandelic acid और pivaldehyde से बने dioxolanone के Seebach alkylation में, stereochemical जानकारी enolate से होकर किसके द्वारा पहुँचती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The acetal (C2) stereocentre bearing t-Bu.",
+"hi": "t-Bu वाला acetal (C2) stereocentre।"
+}
+],
+"why_not": {
+"en": "A: destroyed on enolization; B, C: not stereogenic.",
+"hi": "A: enolization में नष्ट; B, C: stereogenic नहीं।"
+},
+"options": [
+{
+"en": "the original C–H stereocentre",
+"hi": "the original C–H stereocentre"
+},
+{
+"en": "the lithium counter-ion",
+"hi": "the lithium counter-ion"
+},
+{
+"en": "the phenyl ring",
+"hi": "the phenyl ring"
+},
+{
+"en": "the new acetal stereocentre carrying t-Bu",
+"hi": "the new acetal stereocentre carrying t-Bu"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The lithium enolate of a β-lactone does not eliminate to open the ring, although open-chain enolates with a β-oxygen do.\nReason (R): In the four-membered ring the enolate p orbital is orthogonal to the ring C–O σ*, so ring opening would be a disfavoured 4-endo-trig process.",
+"hi": "Assertion (A): β-Lactone का lithium enolate, ring खोलने के लिए eliminate नहीं करता, जबकि β-oxygen वाले open-chain enolates करते हैं।\nReason (R): चार-membered ring में enolate p orbital, ring C–O σ* के orthogonal है, इसलिए ring opening disfavoured 4-endo-trig process होता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Starting from 4-methylcyclopentene, outline routes to each diastereoisomer of 4-methyl-6-oxabicyclo[3.1.0]hexane.",
+"hi": "4-Methylcyclopentene से शुरू करके 4-methyl-6-oxabicyclo[3.1.0]hexane के हर diastereoisomer तक routes बताइए।"
+},
+"answer": "m-CPBA → trans; Br₂/H₂O then NaOH → cis.",
+"steps": [
+{
+"en": "trans (O anti to Me): m-CPBA, which approaches the face away from Me (76:24).",
+"hi": "trans (O, Me के anti): m-CPBA, जो Me से दूर वाले face से आता है (76:24)।"
+},
+{
+"en": "cis (O syn to Me): Br₂/H₂O (bromonium anti to Me, water syn by SN2), then NaOH (alkoxide displaces Br on the Me face).",
+"hi": "cis (O, Me के syn): Br₂/H₂O (bromonium, Me के anti, पानी SN2 से syn), फिर NaOH (alkoxide, Me वाले face पर Br को हटाता है)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Alkylation of the enolate of a 4-substituted butenolide occurs:",
+"hi": "4-substituted butenolide के enolate का alkylation होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Anti to the substituent.",
+"hi": "Substituent के anti।"
+}
+],
+"why_not": {
+"en": "A: hindered. C, D: no.",
+"hi": "A: hindered। C, D: नहीं।"
+},
+"options": [
+{
+"en": "syn to the substituent",
+"hi": "syn to the substituent"
+},
+{
+"en": "anti to the substituent",
+"hi": "anti to the substituent"
+},
+{
+"en": "on oxygen",
+"hi": "on oxygen"
+},
+{
+"en": "with no selectivity",
+"hi": "with no selectivity"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "mCPBA epoxidation of a cyclopentene with an allylic alkyl group gives mainly:",
+"hi": "Allylic alkyl group वाले cyclopentene का mCPBA epoxidation मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The trans epoxide.",
+"hi": "trans epoxide।"
+}
+],
+"why_not": {
+"en": "A: via bromohydrin. B, D: no.",
+"hi": "A: bromohydrin से। B, D: नहीं।"
+},
+"options": [
+{
+"en": "the cis epoxide",
+"hi": "the cis epoxide"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "the trans epoxide",
+"hi": "the trans epoxide"
+},
+{
+"en": "a diol",
+"hi": "a diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 'self-regeneration of stereocentres' uses:",
+"hi": "'Self-regeneration of stereocentres' इस्तेमाल करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A temporary acetal stereocentre.",
+"hi": "अस्थायी acetal stereocentre।"
+}
+],
+"why_not": {
+"en": "A, B, C: not this method.",
+"hi": "A, B, C: यह तरीका नहीं।"
+},
+"options": [
+{
+"en": "a chiral catalyst",
+"hi": "a chiral catalyst"
+},
+{
+"en": "an enzyme",
+"hi": "an enzyme"
+},
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "a temporary acetal stereocentre that relays configuration",
+"hi": "a temporary acetal stereocentre that relays configuration"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Small rings give stereoselectivity by simple face-blocking.\nReason (R): Small rings are nearly planar, with no true axial/equatorial positions.",
+"hi": "Assertion (A): छोटी rings, सरल face-blocking से stereoselectivity देती हैं।\nReason (R): छोटी rings लगभग planar हैं, असली axial/equatorial positions नहीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Rings other than six-membered do not have well-defined chairs, but simple guidelines still work. The smaller and flatter the ring, the more reliably reagents attack from the less hindered face. Four-membered lactones (β-lactones) are flat. Their lithium enolates, made with LDA at −78 °C, react with alkyl halides on the face opposite to any substituent that sticks out of the plane. With a 4-isopropyl-3-phenyl β-lactone, alkylation gives essentially one diastereoisomer, with the new group trans to the isopropyl group; it does not matter which isomer of the starting lactone is used, because the enolate carbon is planar.",
+"hi": "Six-membered के अलावा rings में साफ़ chairs नहीं होते, पर simple guidelines फिर भी काम करती हैं। Ring जितनी छोटी और flat, reagents उतने भरोसे से कम hindered face से attack करते हैं। चार-membered lactones (β-lactones) flat हैं। LDA से −78 °C पर बने इनके lithium enolates, alkyl halides से उस face पर react करते हैं जो plane से बाहर निकले substituent के विपरीत है। 4-Isopropyl-3-phenyl β-lactone के साथ alkylation लगभग एक ही diastereoisomer देता है, नया group isopropyl group के trans; starting lactone का कौन-सा isomer use हुआ, फर्क नहीं पड़ता, क्योंकि enolate carbon planar है।"
+},
+{
+"en": "You might expect a lithium enolate with an oxygen leaving group on the β-carbon to undergo E1cB elimination at once, and open-chain ones do. In the β-lactone, however, the enolate p orbital and the ring C–O σ* are orthogonal, so they cannot interact; in Baldwin's terms the ring opening would be a disfavoured 4-endo-trig process (ORG-28).",
+"hi": "आप उम्मीद कर सकते हैं कि β-carbon पर oxygen leaving group वाला lithium enolate तुरंत E1cB elimination करेगा, और open-chain वाले करते भी हैं। पर β-lactone में enolate p orbital और ring C–O σ* orthogonal हैं, इसलिए interact नहीं कर सकते; Baldwin की भाषा में ring opening, disfavoured 4-endo-trig process होता (ORG-28)।"
+},
+{
+"en": "3-Substituted cyclobutanones are reduced by small reagents such as NaBH₄ mainly to the cis alcohol, the hydride coming from the face away from the substituent. Cyclopentanes are flexible envelopes, so 2-methylcyclopentanone gives only about 3:1 selectivity with LiAlH₄ (pseudoaxial attack, trans alcohol); the very bulky L-Selectride, however, gives essentially only the cis alcohol. When a five-membered ring contains two or three sp² carbons it is nearly flat, and selectivity becomes excellent: cuprates add to butenolides anti to the substituent at C4, and a tandem cuprate addition and enolate alkylation of cyclopentenone puts the two new groups trans.",
+"hi": "3-Substituted cyclobutanones, NaBH₄ जैसे छोटे reagents से मुख्य रूप से cis alcohol में reduce होते हैं, hydride substituent से दूर वाले face से आता है। Cyclopentanes flexible envelopes हैं, इसलिए 2-methylcyclopentanone, LiAlH₄ से सिर्फ लगभग 3:1 selectivity देता है (pseudoaxial attack, trans alcohol); पर बहुत bulky L-Selectride लगभग सिर्फ cis alcohol देता है। जब पाँच-membered ring में दो या तीन sp² carbons हों, वह लगभग flat होती है, और selectivity बढ़िया हो जाती है: cuprates, butenolides में C4 वाले substituent के anti जुड़ते हैं, और cyclopentenone का tandem cuprate addition व enolate alkylation, दोनों नए groups को trans रखता है।"
+},
+{
+"en": "A beautiful use of flat five-membered rings is Seebach's 'self-regeneration of stereocentres'. (S)-Mandelic acid condenses with pivaldehyde to a 1,3-dioxolan-4-one, almost entirely the cis isomer, with Ph and t-Bu both pseudoequatorial. LDA then makes the enolate, destroying the original stereocentre; the only stereocentre left is the new acetal carbon. The flat enolate is alkylated on the face opposite the t-butyl group, and hydrolysis of the acetal reveals (S)-atrolactic acid: the methyl group has taken the place of the original H with net retention. The temporary acetal stereocentre relayed the information.",
+"hi": "Flat पाँच-membered rings का सुंदर उपयोग Seebach की 'self-regeneration of stereocentres' है। (S)-Mandelic acid, pivaldehyde से condense होकर 1,3-dioxolan-4-one देता है, लगभग पूरा cis isomer, Ph और t-Bu दोनों pseudoequatorial। फिर LDA enolate बनाता है, मूल stereocentre नष्ट करते हुए; बचा अकेला stereocentre नया acetal carbon है। Flat enolate, t-butyl group के विपरीत face पर alkylate होता है, और acetal का hydrolysis (S)-atrolactic acid प्रकट करता है: methyl group ने मूल H की जगह net retention के साथ ली है। Temporary acetal stereocentre ने जानकारी आगे पहुँचाई।"
+},
+{
+"en": "Alkenes in five-membered rings show the same face selectivity. Peroxy-acid epoxidation of a 4-substituted cyclopentene occurs mainly anti to the substituent (76:24 even for methyl). The other epoxide is made by a two-step route: bromine in water forms the bromonium ion on the less hindered face, water is then forced to attack from the hindered face (anti, SN2), and base closes the epoxide by SN2 displacement of bromide, putting the oxygen on the hindered face.",
+"hi": "पाँच-membered rings में alkenes भी यही face selectivity दिखाते हैं। 4-Substituted cyclopentene का peroxy-acid epoxidation मुख्य रूप से substituent के anti होता है (methyl के लिए भी 76:24)। दूसरा epoxide दो-step route से बनता है: पानी में bromine, कम hindered face पर bromonium ion बनाता है, फिर पानी को hindered face से attack करना पड़ता है (anti, SN2), और base, bromide के SN2 displacement से epoxide बंद करता है, oxygen को hindered face पर रखते हुए।"
+},
+{
+"en": "Cyclopropanes are the flattest rings of all, and reactions next to them are highly face-selective. Epoxidation or hydroboration of an alkene in a bicyclic system containing a cyclopropane occurs on the face away from the cyclopropane substituents, and a bulky hydride reduces a ketone in such a ring from the face opposite the gem-dimethyl cyclopropane (the example used to illustrate NOE in ORG-28).",
+"hi": "Cyclopropanes सबसे flat rings हैं, और उनके पास की reactions बहुत face-selective होती हैं। Cyclopropane वाले bicyclic system में alkene का epoxidation या hydroboration, cyclopropane substituents से दूर वाले face पर होता है, और bulky hydride ऐसी ring में ketone को gem-dimethyl cyclopropane के विपरीत face से reduce करता है (ORG-28 में NOE समझाने वाला उदाहरण)।"
+}
+],
+"fig": "w06_small_rings",
+"key": {
+"en": "Three-, four- and five-membered rings, especially with two or more sp² atoms, are nearly flat: reagents attack the less hindered face. Use a temporary stereocentre (Seebach's dioxolanone) or a two-step anti addition (bromohydrin → epoxide) to reach the other face.",
+"hi": "तीन-, चार- और पाँच-membered rings, ख़ासकर दो या ज़्यादा sp² atoms वाली, लगभग flat हैं: reagents कम hindered face से attack करते हैं। दूसरे face तक पहुँचने के लिए temporary stereocentre (Seebach का dioxolanone) या दो-step anti addition (bromohydrin → epoxide) use कीजिए।"
+},
+"figs": [
+"w06_small_rings",
+"w07_self_regeneration",
+"w08_cyclopentene_epox"
+]
+}
+]
+},
+"ORG-29-05": {
+"examples": [
+{
+"q": {
+"en": "trans-2-Bromocyclohexanol is treated with NaOH. What forms, and why does the cis isomer fail?",
+"hi": "trans-2-Bromocyclohexanol को NaOH से treat किया जाता है। क्या बनता है, और cis isomer क्यों fail होता है?"
+},
+"steps": [
+{
+"en": "The alkoxide must attack the C–Br from the back (SN2).",
+"hi": "Alkoxide को C–Br पर पीछे से attack करना होता है (SN2)।"
+},
+{
+"en": "In the trans isomer, the diaxial conformer puts O⁻ and Br anti-periplanar.",
+"hi": "trans isomer में, diaxial conformer, O⁻ और Br को anti-periplanar रखता है।"
+},
+{
+"en": "In the cis isomer O and Br can never be anti, so no epoxide forms.",
+"hi": "cis isomer में O और Br कभी anti नहीं हो सकते, इसलिए epoxide नहीं बनता।"
+}
+],
+"a": {
+"en": "Cyclohexene oxide from trans; cis gives a ketone or other products.",
+"hi": "trans से cyclohexene oxide; cis, ketone या दूसरे products देता है।"
+},
+"mols": [
+[
+"O[C@@H]1CCCC[C@H]1Br",
+"trans-bromohydrin"
+],
+[
+"C1CCC2OC2C1",
+"cyclohexene oxide"
+]
+]
+},
+{
+"q": {
+"en": "In a locked ring, a trans halohydrin has both groups equatorial. Can it form an epoxide?",
+"hi": "Locked ring में, trans halohydrin के दोनों groups equatorial हैं। क्या यह epoxide बना सकता है?"
+},
+"steps": [
+{
+"en": "Diequatorial groups are gauche, not anti.",
+"hi": "Diequatorial groups, gauche हैं, anti नहीं।"
+},
+{
+"en": "A locked ring cannot flip to the diaxial form.",
+"hi": "Locked ring, diaxial रूप में flip नहीं कर सकती।"
+},
+{
+"en": "So epoxide closure is very slow or impossible.",
+"hi": "इसलिए epoxide closure बहुत धीमा या असंभव है।"
+}
+],
+"a": {
+"en": "No: closure needs trans-diaxial O⁻ and X.",
+"hi": "नहीं: closure के लिए trans-diaxial O⁻ और X चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is a halohydrin with the correct trans-diaxial geometry made from a cyclohexene?",
+"hi": "Cyclohexene से सही trans-diaxial geometry वाला halohydrin कैसे बनाया जाता है?"
+},
+"steps": [
+{
+"en": "Br₂/H₂O (or NBS/H₂O) forms a bromonium ion.",
+"hi": "Br₂/H₂O (या NBS/H₂O), bromonium ion बनाता है।"
+},
+{
+"en": "Water opens it anti (Fürst–Plattner: trans-diaxial).",
+"hi": "पानी उसे anti खोलता है (Fürst–Plattner: trans-diaxial)।"
+},
+{
+"en": "The product is set up for epoxide closure with base.",
+"hi": "Product, base के साथ epoxide closure के लिए तैयार है।"
+}
+],
+"a": {
+"en": "Halohydrin formation gives trans-diaxial products directly.",
+"hi": "Halohydrin बनना, सीधे trans-diaxial products देता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the Fürst–Plattner rule?",
+"hi": "Fürst–Plattner rule क्या है?"
+},
+"steps": [
+{
+"en": "Nucleophiles open cyclohexene epoxides (and bromonium ions) in a way that gives a diaxial product first.",
+"hi": "Nucleophiles, cyclohexene epoxides (और bromonium ions) को ऐसे खोलते हैं कि पहले diaxial product बने।"
+},
+{
+"en": "This path goes directly to a chair, not a twist-boat.",
+"hi": "यह रास्ता सीधे chair तक जाता है, twist-boat तक नहीं।"
+},
+{
+"en": "In locked rings it decides which carbon is attacked.",
+"hi": "Locked rings में यह तय करता है कि किस carbon पर attack हो।"
+}
+],
+"a": {
+"en": "Trans-diaxial opening.",
+"hi": "Trans-diaxial opening।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A conformationally locked cyclohexene oxide is opened by azide. How is the site of attack chosen?",
+"hi": "Conformationally locked cyclohexene oxide को azide से खोला जाता है। Attack की जगह कैसे चुनी जाती है?"
+},
+"steps": [
+{
+"en": "Two carbons could be attacked.",
+"hi": "दो carbons पर attack हो सकता है।"
+},
+{
+"en": "Only attack at one gives the diaxial chair product directly.",
+"hi": "सिर्फ़ एक पर attack, सीधे diaxial chair product देता है।"
+},
+{
+"en": "The other would pass through a twist-boat, so it is much slower.",
+"hi": "दूसरा twist-boat से गुज़रता, इसलिए बहुत धीमा है।"
+}
+],
+"a": {
+"en": "The carbon whose attack gives the diaxial product.",
+"hi": "वह carbon जिस पर attack, diaxial product देता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The diaxial product of epoxide opening can later flip. When?",
+"hi": "Epoxide opening का diaxial product बाद में flip कर सकता है। कब?"
+},
+"steps": [
+{
+"en": "If the ring is not locked, it can flip to the diequatorial conformer.",
+"hi": "अगर ring locked नहीं है, तो यह diequatorial conformer में flip कर सकता है।"
+},
+{
+"en": "The initial product is still formed diaxial (kinetic).",
+"hi": "शुरुआती product फिर भी diaxial बनता है (kinetic)।"
+},
+{
+"en": "Relative configuration (trans) is unchanged by flipping.",
+"hi": "Flip करने से relative configuration (trans) नहीं बदलता।"
+}
+],
+"a": {
+"en": "Trans product formed diaxial; may relax to diequatorial.",
+"hi": "trans product diaxial बनता है; diequatorial में relax हो सकता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A 2-bromocyclohexanol forms an epoxide with NaOH only if OH and Br are:",
+"hi": "2-Bromocyclohexanol, NaOH से तभी epoxide बनाता है जब OH और Br हों:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "trans and able to be diaxial (anti-periplanar).",
+"hi": "trans और diaxial हो सकने वाले (anti-periplanar)।"
+}
+],
+"why_not": {
+"en": "A, C: cis cannot be anti-periplanar; D: locked diequatorial cannot react.",
+"hi": "A, C: cis, anti-periplanar नहीं हो सकते; D: locked diequatorial react नहीं कर सकता।"
+},
+"options": [
+{
+"en": "cis and diequatorial",
+"hi": "cis and diequatorial"
+},
+{
+"en": "trans and diaxial",
+"hi": "trans and diaxial"
+},
+{
+"en": "cis, one axial and one equatorial",
+"hi": "cis, one axial and one equatorial"
+},
+{
+"en": "trans and locked diequatorial",
+"hi": "trans and locked diequatorial"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nucleophilic opening of a conformationally locked cyclohexene oxide occurs at the carbon that:",
+"hi": "Conformationally locked cyclohexene oxide का nucleophilic opening उस carbon पर होता है जो:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Gives the trans-diaxial product directly in a chair (Fürst–Plattner).",
+"hi": "सीधे chair में trans-diaxial product देता है (Fürst–Plattner)।"
+}
+],
+"why_not": {
+"en": "A: sterics are secondary here; C: diequatorial would need a twist-boat path; D: irrelevant.",
+"hi": "A: यहाँ sterics गौण हैं; C: diequatorial के लिए twist-boat रास्ता चाहिए; D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "is less substituted, always",
+"hi": "is less substituted, always"
+},
+{
+"en": "gives the diaxial product in a chair conformation",
+"hi": "gives the diaxial product in a chair conformation"
+},
+{
+"en": "gives the diequatorial product directly",
+"hi": "gives the diequatorial product directly"
+},
+{
+"en": "is further from the locking group",
+"hi": "is further from the locking group"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Opening of cyclohexene oxide by HBr gives trans-2-bromocyclohexanol.\nReason (R): The nucleophile attacks anti to the C–O bond and the product is formed with both groups axial.",
+"hi": "Assertion (A): HBr से cyclohexene oxide का opening, trans-2-bromocyclohexanol देता है।\nReason (R): Nucleophile, C–O bond के anti attack करता है और product दोनों groups axial के साथ बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many atoms are in the ring formed when the alkoxide of a 2-bromocyclohexanol displaces bromide?",
+"hi": "जब 2-bromocyclohexanol का alkoxide, bromide को हटाता है, तो बनने वाली ring में कितने atoms हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Three (an epoxide: O and two C): 3-exo-tet.",
+"hi": "तीन (epoxide: O और दो C): 3-exo-tet।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which 2-bromocyclohexanol forms an epoxide with NaOH?",
+"hi": "कौन सा 2-bromocyclohexanol, NaOH के साथ epoxide बनाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "trans (can be diaxial).",
+"hi": "trans (diaxial हो सकता है)।"
+}
+],
+"why_not": {
+"en": "B: never anti. C, A: false.",
+"hi": "B: कभी anti नहीं। C, A: गलत।"
+},
+"options": [
+{
+"en": "neither",
+"hi": "neither"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "trans",
+"hi": "trans"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Fürst–Plattner rule states that epoxide opening in cyclohexanes gives:",
+"hi": "Fürst–Plattner rule कहता है कि cyclohexanes में epoxide opening देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Trans-diaxial product.",
+"hi": "Trans-diaxial product।"
+}
+],
+"why_not": {
+"en": "A, B: cis impossible by anti opening. D: no.",
+"hi": "A, B: anti opening से cis असंभव। D: नहीं।"
+},
+"options": [
+{
+"en": "cis-diequatorial product",
+"hi": "cis-diequatorial product"
+},
+{
+"en": "cis-diaxial product",
+"hi": "cis-diaxial product"
+},
+{
+"en": "trans-diaxial product initially",
+"hi": "trans-diaxial product initially"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A locked trans-diequatorial bromohydrin forms an epoxide:",
+"hi": "Locked trans-diequatorial bromohydrin, epoxide बनाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Only slowly (not anti).",
+"hi": "सिर्फ़ धीरे (anti नहीं)।"
+}
+],
+"why_not": {
+"en": "A: needs diaxial. C, D: no.",
+"hi": "A: diaxial चाहिए। C, D: नहीं।"
+},
+"options": [
+{
+"en": "very fast",
+"hi": "very fast"
+},
+{
+"en": "only slowly or not at all",
+"hi": "only slowly or not at all"
+},
+{
+"en": "with retention",
+"hi": "with retention"
+},
+{
+"en": "via a carbocation",
+"hi": "via a carbocation"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereoisomers (cis/trans, ignoring enantiomers) of 2-bromocyclohexanol exist?",
+"hi": "2-bromocyclohexanol के कितने stereoisomers (cis/trans, enantiomers छोड़कर) हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two: cis and trans.",
+"hi": "दो: cis और trans।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Epoxides fused to six-membered rings are made and opened with very strict stereochemical rules. Base turns a trans-2-halocyclohexanol into an epoxide by intramolecular SN2: the alkoxide must attack the back of the C–X bond, into its σ* orbital. On a cyclohexane, the alkoxide and the leaving group can be anti-periplanar only if they are trans and both axial. A trans-halohydrin with both groups equatorial must ring-flip to the diaxial conformation before it can react; a cis-halohydrin can never react this way.",
+"hi": "Six-membered rings से fused epoxides बहुत सख़्त stereochemical नियमों से बनते और खुलते हैं। Base, trans-2-halocyclohexanol को intramolecular SN2 से epoxide में बदलता है: alkoxide को C–X bond के पीछे, उसके σ* orbital में, attack करना पड़ता है। Cyclohexane पर alkoxide और leaving group तभी anti-periplanar हो सकते हैं जब वे trans और दोनों axial हों। दोनों groups equatorial वाले trans-halohydrin को react करने से पहले diaxial conformation में ring-flip करना पड़ता है; cis-halohydrin इस तरह कभी react नहीं कर सकता।"
+},
+{
+"en": "Cyclohexene oxide itself is not a chair: like cyclohexene it is a half-chair, with four carbons roughly in a plane. Hydrogens next to the epoxide are pseudoaxial and pseudoequatorial; the far side of the ring is chair-like. Because a ring opening and the reverse ring closure pass through the same transition state (microscopic reversibility), opening must also give a trans-diaxial product directly. The nucleophile attacks from the face opposite the epoxide oxygen, and the C–O bond that breaks becomes an axial C–OH bond. The product may later ring-flip to the diequatorial conformer, but it is formed diaxial.",
+"hi": "Cyclohexene oxide खुद chair नहीं है: cyclohexene की तरह यह half-chair है, लगभग एक plane में चार carbons के साथ। Epoxide के पास वाले hydrogens pseudoaxial और pseudoequatorial हैं; ring का दूर वाला हिस्सा chair जैसा है। क्योंकि ring opening और उल्टा ring closure एक ही transition state से गुज़रते हैं (microscopic reversibility), opening को भी सीधे trans-diaxial product देना होता है। Nucleophile, epoxide oxygen के विपरीत face से attack करता है, और टूटने वाला C–O bond, axial C–OH bond बन जाता है। Product बाद में diequatorial conformer में ring-flip कर सकता है, पर बनता diaxial है।"
+},
+{
+"en": "With an unlocked ring, attack at either epoxide carbon can lead to a diaxial chair, so regiochemistry is decided by other factors. With a locked ring (an equatorial t-butyl or phenyl group) the two ends are different: attack at one carbon gives the diaxial product directly in a chair, while attack at the other gives a diaxial product on a twist-boat. Only the first happens. This is the Fürst–Plattner rule (trans-diaxial opening), and it lets the relative configuration of the epoxide decide which carbon the nucleophile attacks, as in azide openings of locked piperidine epoxides with an equatorial phenyl group.",
+"hi": "Unlocked ring में किसी भी epoxide carbon पर attack diaxial chair तक ले जा सकता है, इसलिए regiochemistry दूसरे factors से तय होती है। Locked ring (equatorial t-butyl या phenyl group) में दोनों सिरे अलग हैं: एक carbon पर attack सीधे chair में diaxial product देता है, जबकि दूसरे पर attack twist-boat पर diaxial product देता है। सिर्फ पहला होता है। यह Fürst–Plattner rule (trans-diaxial opening) है, और यह epoxide के relative configuration को तय करने देता है कि nucleophile किस carbon पर attack करे, जैसे equatorial phenyl group वाले locked piperidine epoxides की azide openings में।"
+},
+{
+"en": "Trans-diaxial opening is used widely in synthesis. Steroid epoxides open with HBr, HF or azide to give single regio- and stereoisomers, which made the manufacture of 9α-fluorocorticosteroids possible. Aminocyclitol antibiotics and the antiviral oseltamivir are made through epoxide or aziridine openings on six-membered rings whose regiochemistry is set by the same rule. When the ring is not locked, the two half-chair conformers of the epoxide interconvert and each can open diaxially at a different carbon, so mixtures may result; adding a locking group, or choosing a conformationally biased substrate, restores selectivity.",
+"hi": "Trans-diaxial opening, synthesis में बहुत use होता है। Steroid epoxides, HBr, HF या azide से खुलकर एक ही regio- और stereoisomer देते हैं, जिसने 9α-fluorocorticosteroids का manufacture संभव बनाया। Aminocyclitol antibiotics और antiviral oseltamivir, six-membered rings पर epoxide या aziridine openings से बनते हैं जिनकी regiochemistry यही नियम तय करता है। जब ring locked न हो, epoxide के दोनों half-chair conformers आपस में बदलते हैं और हर एक अलग carbon पर diaxially खुल सकता है, इसलिए mixtures बन सकते हैं; locking group जोड़ना, या conformationally biased substrate चुनना, selectivity वापस लाता है।"
+}
+],
+"fig": "n03_epoxide_diaxial_mech",
+"key": {
+"en": "Epoxide formation from a halohydrin needs trans-diaxial O⁻ and X. Epoxide opening on a cyclohexane gives the trans-diaxial product directly (Fürst–Plattner); in a locked ring this decides the regiochemistry.",
+"hi": "Halohydrin से epoxide बनने के लिए trans-diaxial O⁻ और X चाहिए। Cyclohexane पर epoxide opening सीधे trans-diaxial product देता है (Fürst–Plattner); locked ring में यही regiochemistry तय करता है।"
+},
+"figs": [
+"n03_epoxide_diaxial_mech"
+]
+}
+]
+},
+"ORG-29-06": {
+"examples": [
+{
+"q": {
+"en": "Norbornan-2-one is reduced with NaBH₄. Which alcohol forms?",
+"hi": "Norbornan-2-one को NaBH₄ से reduce किया जाता है। कौन सा alcohol बनता है?"
+},
+"steps": [
+{
+"en": "The exo face (same side as the one-carbon bridge) is less hindered.",
+"hi": "Exo face (एक-carbon bridge की तरफ़) कम hindered है।"
+},
+{
+"en": "Hydride attacks from the exo face.",
+"hi": "Hydride, exo face से attack करता है।"
+},
+{
+"en": "The OH is pushed to the endo face.",
+"hi": "OH, endo face पर धकेला जाता है।"
+}
+],
+"a": {
+"en": "endo-Norborneol (mainly).",
+"hi": "endo-Norborneol (मुख्यतः)।"
+},
+"mols": [
+[
+"O=C1CC2CCC1C2",
+"norbornanone"
+],
+[
+"OC1CC2CCC1C2",
+"norborneol"
+]
+]
+},
+{
+"q": {
+"en": "Norbornene is epoxidized with mCPBA. Which epoxide forms?",
+"hi": "Norbornene को mCPBA से epoxidize किया जाता है। कौन सा epoxide बनता है?"
+},
+"steps": [
+{
+"en": "The endo face is shielded by the two-carbon bridge's H atoms.",
+"hi": "Endo face, two-carbon bridge के H atoms से ढकी है।"
+},
+{
+"en": "The peracid approaches from the exo face.",
+"hi": "Peracid, exo face से आता है।"
+},
+{
+"en": "The O is delivered exo.",
+"hi": "O, exo दिया जाता है।"
+}
+],
+"a": {
+"en": "exo-Norbornene oxide.",
+"hi": "exo-Norbornene oxide।"
+},
+"mols": [
+[
+"C1=CC2CCC1C2",
+"norbornene"
+]
+]
+},
+{
+"q": {
+"en": "Define exo and endo in a norbornane.",
+"hi": "Norbornane में exo और endo परिभाषित कीजिए।"
+},
+"steps": [
+{
+"en": "Norbornane has a one-carbon bridge (C7) and two two-carbon bridges.",
+"hi": "Norbornane में one-carbon bridge (C7) और दो two-carbon bridges हैं।"
+},
+{
+"en": "Exo: a substituent on the same side as the shortest bridge (C7).",
+"hi": "Exo: सबसे छोटे bridge (C7) की तरफ़ substituent।"
+},
+{
+"en": "Endo: on the side of the longer (two-carbon) bridge, tucked under the ring.",
+"hi": "Endo: लंबे (two-carbon) bridge की तरफ़, ring के नीचे दबा हुआ।"
+}
+],
+"a": {
+"en": "Exo = towards the one-carbon bridge; endo = away from it.",
+"hi": "Exo = one-carbon bridge की ओर; endo = उससे दूर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Camphor is reduced with NaBH₄. Which alcohol forms, and why is this the opposite of norbornanone?",
+"hi": "Camphor को NaBH₄ से reduce किया जाता है। कौन सा alcohol बनता है, और यह norbornanone का उलटा क्यों है?"
+},
+"steps": [
+{
+"en": "Camphor has two methyl groups on the one-carbon bridge (C7).",
+"hi": "Camphor के one-carbon bridge (C7) पर दो methyl groups हैं।"
+},
+{
+"en": "One methyl blocks the exo face.",
+"hi": "एक methyl, exo face को रोकता है।"
+},
+{
+"en": "So hydride attacks endo, putting the OH exo.",
+"hi": "इसलिए hydride endo attack करता है, OH exo होता है।"
+}
+],
+"a": {
+"en": "Isoborneol (exo-OH), mainly.",
+"hi": "Isoborneol (exo-OH), मुख्यतः।"
+},
+"mols": [
+[
+"CC1(C)C2CCC1(C)C(=O)C2",
+"camphor"
+],
+[
+"CC1(C)C2CCC1(C)C(O)C2",
+"isoborneol"
+]
+]
+},
+{
+"q": {
+"en": "Camphor is oxidized with nitric acid to camphoric acid. Why are the two CO₂H groups cis?",
+"hi": "Camphor को nitric acid से camphoric acid में oxidise किया जाता है। दोनों CO₂H groups cis क्यों हैं?"
+},
+"steps": [
+{
+"en": "The C2–C3 bond of the bicycle is cleaved.",
+"hi": "Bicycle का C2–C3 bond टूटता है।"
+},
+{
+"en": "Both new CO₂H groups were on the same face of the five-membered ring that remains.",
+"hi": "दोनों नए CO₂H groups, बचे five-membered ring की एक ही face पर थे।"
+},
+{
+"en": "Ring cleavage keeps that relationship: cis-dicarboxylic acid.",
+"hi": "Ring cleavage, वह संबंध बनाए रखता है: cis-dicarboxylic acid।"
+}
+],
+"a": {
+"en": "Bridged geometry is transferred to a cis-1,3-diacid.",
+"hi": "Bridged geometry, cis-1,3-diacid में स्थानांतरित होती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do bicyclic compounds often give very high stereoselectivity?",
+"hi": "Bicyclic compounds अक्सर बहुत ज़्यादा stereoselectivity क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "Their shape is rigid: no ring flips.",
+"hi": "इनका आकार कठोर है: कोई ring flip नहीं।"
+},
+{
+"en": "The two faces are very different (convex/concave).",
+"hi": "दोनों faces बहुत अलग हैं (convex/concave)।"
+},
+{
+"en": "Reagents attack the more open face almost exclusively.",
+"hi": "Reagents, लगभग सिर्फ़ ज़्यादा खुली face पर attack करते हैं।"
+}
+],
+"a": {
+"en": "Rigidity + very different faces.",
+"hi": "Rigidity + बहुत अलग faces।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Reduction of norbornan-2-one with LiAlH₄ gives mainly:",
+"hi": "LiAlH₄ से norbornan-2-one का reduction मुख्य रूप से देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Exo attack of hydride gives endo-norborneol.",
+"hi": "Hydride का exo attack, endo-norborneol देता है।"
+}
+],
+"why_not": {
+"en": "A: would need endo attack; C: no deoxygenation; D: selectivity is high.",
+"hi": "A: endo attack चाहिए होता; C: कोई deoxygenation नहीं; D: selectivity ऊँची है।"
+},
+"options": [
+{
+"en": "exo-norborneol",
+"hi": "exo-norborneol"
+},
+{
+"en": "endo-norborneol",
+"hi": "endo-norborneol"
+},
+{
+"en": "norbornane",
+"hi": "norbornane"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Camphor is reduced by LiAlH₄ mainly to isoborneol because:",
+"hi": "Camphor, LiAlH₄ से मुख्य रूप से isoborneol में reduce होता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A C7 methyl shields the exo face; hydride comes endo, giving exo-OH.",
+"hi": "C7 का एक methyl, exo face को ढकता है; hydride endo आता है, exo-OH देते हुए।"
+}
+],
+"why_not": {
+"en": "A: kinetic control, and isoborneol is not the more stable; B: no; C: no chelation.",
+"hi": "A: kinetic control, और isoborneol ज़्यादा stable नहीं; B: नहीं; C: कोई chelation नहीं।"
+},
+"options": [
+{
+"en": "isoborneol is more stable than borneol",
+"hi": "isoborneol is more stable than borneol"
+},
+{
+"en": "the reaction is reversible",
+"hi": "the reaction is reversible"
+},
+{
+"en": "the C1 methyl directs hydride by chelation",
+"hi": "the C1 methyl directs hydride by chelation"
+},
+{
+"en": "a bridge methyl blocks the exo face, so hydride adds endo",
+"hi": "a bridge methyl blocks the exo face, so hydride adds endo"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Camphoric acid, from HNO₃ oxidation of camphor, readily forms a cyclic anhydride.\nReason (R): The oxidative cleavage does not affect the bridgehead stereocentres, so the two CO₂H groups are cis.",
+"hi": "Assertion (A): Camphor के HNO₃ oxidation से बना camphoric acid आसानी से cyclic anhydride बनाता है।\nReason (R): Oxidative cleavage, bridgehead stereocentres को प्रभावित नहीं करता, इसलिए दोनों CO₂H groups cis हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain the terms exo and endo for norbornene and predict the face of epoxidation of norbornene and of 7,7-dimethylnorbornene.",
+"hi": "Norbornene के लिए exo और endo समझाइए और norbornene व 7,7-dimethylnorbornene के epoxidation का face predict कीजिए।"
+},
+"answer": "Norbornene → exo epoxide; 7,7-dimethylnorbornene → endo epoxide.",
+"steps": [
+{
+"en": "Exo: outside the boat-shaped cyclohexane, towards the one-carbon bridge; endo: inside, under the two-carbon bridge. Norbornene: exo epoxide (endo face shielded by the endo H's).",
+"hi": "Exo: boat-shaped cyclohexane के बाहर, एक-carbon bridge की ओर; endo: अंदर, दो-carbon bridge के नीचे। Norbornene: exo epoxide (endo face, endo H's से ढका)।"
+},
+{
+"en": "7,7-Dimethylnorbornene: one methyl sits over the exo face, so epoxidation occurs endo.",
+"hi": "7,7-Dimethylnorbornene: एक methyl, exo face के ऊपर है, इसलिए epoxidation endo होता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Norbornanone + NaBH₄ gives mainly:",
+"hi": "Norbornanone + NaBH₄ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "endo-Norborneol (exo attack).",
+"hi": "endo-Norborneol (exo attack)।"
+}
+],
+"why_not": {
+"en": "A: from camphor-type blocking. B, C: no.",
+"hi": "A: camphor-type blocking से। B, C: नहीं।"
+},
+"options": [
+{
+"en": "exo-norborneol",
+"hi": "exo-norborneol"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "norbornene",
+"hi": "norbornene"
+},
+{
+"en": "endo-norborneol",
+"hi": "endo-norborneol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Camphor + NaBH₄ gives mainly:",
+"hi": "Camphor + NaBH₄ मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Isoborneol (endo attack).",
+"hi": "Isoborneol (endo attack)।"
+}
+],
+"why_not": {
+"en": "A: minor. C, D: different compounds.",
+"hi": "A: गौण। C, D: अलग compounds।"
+},
+"options": [
+{
+"en": "borneol",
+"hi": "borneol"
+},
+{
+"en": "isoborneol",
+"hi": "isoborneol"
+},
+{
+"en": "camphene",
+"hi": "camphene"
+},
+{
+"en": "fenchol",
+"hi": "fenchol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Norbornene is epoxidized mainly from the:",
+"hi": "Norbornene मुख्यतः किस face से epoxidize होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Exo face.",
+"hi": "Exo face।"
+}
+],
+"why_not": {
+"en": "B: hindered. A, D: no.",
+"hi": "B: hindered। A, D: नहीं।"
+},
+"options": [
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "endo face",
+"hi": "endo face"
+},
+{
+"en": "exo face",
+"hi": "exo face"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Camphor is reduced from the endo face.\nReason (R): A C7 methyl group blocks the exo face.",
+"hi": "Assertion (A): Camphor, endo face से reduce होता है।\nReason (R): C7 methyl group, exo face को रोकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Bicyclic compounds come in three kinds. In bridged compounds the two rings share two non-adjacent atoms (the bridgeheads) and more than one bond; in fused compounds they share one bond (two adjacent atoms); in spiro compounds they share a single atom. Starting from a five-membered ring, a bridged compound adds two atoms, a fused compound three and a spiro compound four.",
+"hi": "Bicyclic compounds तीन तरह के होते हैं। Bridged compounds में दोनों rings, दो गैर-पड़ोसी atoms (bridgeheads) और एक से ज़्यादा bond साझा करती हैं; fused compounds में एक bond (दो पड़ोसी atoms); spiro compounds में एक ही atom। पाँच-membered ring से शुरू करें तो bridged compound दो atoms जोड़ता है, fused तीन और spiro चार।"
+},
+{
+"en": "Norbornane (bicyclo[2.2.1]heptane) is the classic bridged skeleton: a cyclohexane held in a boat by a one-carbon bridge, which must be axial at both bridgeheads. Bridged (cage) molecules are rigid and spend nearly all their time in one conformation, so their reactions are highly stereoselective. The two faces of a norbornane double bond or ketone are called exo (the outside of the boat, on the side of the one-carbon bridge) and endo (the inside of the boat, under the two-carbon bridge).",
+"hi": "Norbornane (bicyclo[2.2.1]heptane) classic bridged skeleton है: एक-carbon bridge से boat में रोका गया cyclohexane, जिसमें bridge दोनों bridgeheads पर axial होना ज़रूरी है। Bridged (cage) molecules rigid होते हैं और लगभग हमेशा एक ही conformation में रहते हैं, इसलिए इनकी reactions बहुत stereoselective होती हैं। Norbornane double bond या ketone के दोनों faces को exo (boat का बाहरी हिस्सा, एक-carbon bridge की तरफ़) और endo (boat का भीतरी हिस्सा, दो-carbon bridge के नीचे) कहते हैं।"
+},
+{
+"en": "Reagents normally attack norbornane derivatives from the exo face, which is less hindered: the one-carbon bridge carries only two hydrogens, while the endo face is shielded by the two endo hydrogens of the ethano bridge. LiAlH₄ reduces norbornan-2-one mainly to endo-norborneol (exo attack puts OH endo), and peroxy-acids epoxidize norbornene exclusively exo. In camphor, the one-carbon bridge carries two methyl groups, and one of them sits right over the exo face. Hydride is now delivered from the endo face, giving mainly isoborneol, the alcohol with exo OH (about 90%). The same reversal is seen in epoxidation of the corresponding alkenes.",
+"hi": "Reagents आम तौर पर norbornane derivatives पर exo face से attack करते हैं, जो कम hindered है: एक-carbon bridge पर सिर्फ दो hydrogens हैं, जबकि endo face को ethano bridge के दो endo hydrogens ढकते हैं। LiAlH₄, norbornan-2-one को मुख्य रूप से endo-norborneol में reduce करता है (exo attack, OH को endo रखता है), और peroxy-acids, norbornene को पूरी तरह exo epoxidize करते हैं। Camphor में एक-carbon bridge पर दो methyl groups हैं, और उनमें से एक ठीक exo face के ऊपर बैठा है। अब hydride endo face से आता है, मुख्य रूप से isoborneol देते हुए, exo OH वाला alcohol (लगभग 90%)। संबंधित alkenes के epoxidation में भी यही उलटाव दिखता है।"
+},
+{
+"en": "Breaking open a rigid bridged molecule transfers its fixed stereochemistry to the product. Concentrated nitric acid cleaves camphor next to the carbonyl group (via the α-diketone camphorquinone) to give camphoric acid, a cyclopentane-1,3-dicarboxylic acid. No bond to either remaining stereocentre is broken, so their configurations are retained, and the two CO₂H groups must be cis. The proof: camphoric acid readily forms a cyclic anhydride, which only the cis diacid can do.",
+"hi": "Rigid bridged molecule को तोड़ने से उसकी fixed stereochemistry, product में चली जाती है। Concentrated nitric acid, camphor को carbonyl group के पास से तोड़ता है (α-diketone camphorquinone के ज़रिए) और camphoric acid देता है, एक cyclopentane-1,3-dicarboxylic acid। बचे किसी भी stereocentre का कोई bond नहीं टूटता, इसलिए उनके configurations retain होते हैं, और दोनों CO₂H groups cis होने चाहिए। सबूत: camphoric acid आसानी से cyclic anhydride बनाता है, जो सिर्फ cis diacid कर सकता है।"
+},
+{
+"en": "Bridged systems are also used to test mechanistic ideas because their rigidity removes conformational ambiguity. Norbornyl derivatives were central to the debate on non-classical carbocations (ORG-33): exo-2-norbornyl sulfonates ionize hundreds of times faster than the endo isomers, because the C1–C6 bond is anti-periplanar to the exo leaving group and can participate. Camphor and related terpenes are cheap, enantiopure starting materials, so their predictable face selectivity is also exploited to make chiral auxiliaries such as camphorsultam.",
+"hi": "Bridged systems, mechanistic ideas test करने में भी use होते हैं क्योंकि उनकी rigidity conformational अस्पष्टता हटा देती है। Non-classical carbocations (ORG-33) की बहस में norbornyl derivatives केंद्र में थे: exo-2-norbornyl sulfonates, endo isomers से सैकड़ों गुना तेज़ ionize होते हैं, क्योंकि C1–C6 bond, exo leaving group के anti-periplanar है और भाग ले सकता है। Camphor और संबंधित terpenes सस्ते, enantiopure starting materials हैं, इसलिए उनकी predictable face selectivity का उपयोग camphorsultam जैसे chiral auxiliaries बनाने में भी होता है।"
+}
+],
+"fig": "w09_bicyclic_types",
+"key": {
+"en": "Bridged bicyclics are rigid. Norbornanes react on the exo face (one-carbon-bridge side): norbornanone → endo-norborneol; norbornene → exo-epoxide. A 7,7-dimethyl bridge (camphor) blocks the exo face, so attack becomes endo (camphor → isoborneol).",
+"hi": "Bridged bicyclics rigid हैं। Norbornanes, exo face (एक-carbon-bridge वाली तरफ़) पर react करते हैं: norbornanone → endo-norborneol; norbornene → exo-epoxide। 7,7-Dimethyl bridge (camphor), exo face को block करता है, इसलिए attack endo हो जाता है (camphor → isoborneol)।"
+},
+"figs": [
+"w09_bicyclic_types",
+"w10_bridged"
+]
+}
+]
+},
+"ORG-29-07": {
+"examples": [
+{
+"q": {
+"en": "Δ¹⁽⁹⁾-Octal-2-one is reduced with Li in liquid NH₃. What ring fusion forms?",
+"hi": "Δ¹⁽⁹⁾-Octal-2-one को liquid NH₃ में Li से reduce किया जाता है। कौन सा ring fusion बनता है?"
+},
+"steps": [
+{
+"en": "Two electrons give a dianion; the β-carbon (C9, ring junction) is protonated.",
+"hi": "दो electrons, dianion देते हैं; β-carbon (C9, ring junction) protonate होता है।"
+},
+{
+"en": "Protonation occurs axially at the junction, giving the more stable arrangement.",
+"hi": "Junction पर protonation axially होता है, ज़्यादा stable arrangement देता है।"
+},
+{
+"en": "This gives a trans-fused decalone.",
+"hi": "इससे trans-fused decalone मिलता है।"
+}
+],
+"a": {
+"en": "trans-2-Decalone.",
+"hi": "trans-2-Decalone।"
+},
+"mols": [
+[
+"O=C1CCC2CCCCC2=C1",
+"octalone"
+],
+[
+"O=C1CCC2CCCCC2C1",
+"2-decalone"
+]
+]
+},
+{
+"q": {
+"en": "Why is trans-decalin conformationally locked, while cis-decalin can flip?",
+"hi": "trans-decalin, conformationally locked क्यों है, जबकि cis-decalin flip कर सकता है?"
+},
+"steps": [
+{
+"en": "In trans-decalin each ring is joined by two equatorial bonds.",
+"hi": "trans-decalin में हर ring, दो equatorial bonds से जुड़ी है।"
+},
+{
+"en": "A flip would make both junction bonds axial, which a six-membered ring cannot span.",
+"hi": "Flip से दोनों junction bonds axial हो जाते, जिन्हें six-membered ring नहीं फैला सकती।"
+},
+{
+"en": "cis-Decalin has one axial, one equatorial junction bond, which interchange on flipping.",
+"hi": "cis-Decalin में एक axial, एक equatorial junction bond है, जो flip पर बदलते हैं।"
+}
+],
+"a": {
+"en": "trans locked; cis flexible.",
+"hi": "trans locked; cis flexible।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are trans-decalins useful in synthesis?",
+"hi": "trans-decalins, synthesis में उपयोगी क्यों हैं?"
+},
+"steps": [
+{
+"en": "Being locked, they behave like a t-Bu-locked cyclohexane.",
+"hi": "Locked होने से, ये t-Bu-locked cyclohexane जैसा व्यवहार करते हैं।"
+},
+{
+"en": "Axial and equatorial faces are fixed, so reactions are predictable.",
+"hi": "Axial और equatorial faces तय हैं, इसलिए reactions predictable हैं।"
+},
+{
+"en": "They are the core of steroids.",
+"hi": "ये steroids का core हैं।"
+}
+],
+"a": {
+"en": "Rigid frameworks for predictable stereocontrol.",
+"hi": "Predictable stereocontrol के लिए कठोर frameworks।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A steroid with an angular methyl at C10 (β face) is reduced at C3 ketone with LiAlH₄. Which face is attacked?",
+"hi": "C10 (β face) पर angular methyl वाले steroid के C3 ketone को LiAlH₄ से reduce किया जाता है। किस face पर attack होता है?"
+},
+"steps": [
+{
+"en": "Ring A is a locked chair (trans-fused).",
+"hi": "Ring A, locked chair है (trans-fused)।"
+},
+{
+"en": "Small hydride attacks axially — here from the α face (the angular methyl is far enough not to block C3).",
+"hi": "छोटा hydride axially attack करता है — यहाँ α face से।"
+},
+{
+"en": "The OH ends up equatorial (3β-OH).",
+"hi": "OH, equatorial होता है (3β-OH)।"
+}
+],
+"a": {
+"en": "3β-Alcohol (equatorial OH), as in cholesterol.",
+"hi": "3β-Alcohol (equatorial OH), cholesterol की तरह।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do reagents usually attack steroids from the α face?",
+"hi": "Reagents आमतौर पर steroids पर α face से attack क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "Angular methyl groups (C18, C19) project from the β face.",
+"hi": "Angular methyl groups (C18, C19), β face से निकलते हैं।"
+},
+{
+"en": "They block axial β approach near the ring junctions.",
+"hi": "ये ring junctions के पास axial β approach को रोकते हैं।"
+},
+{
+"en": "So the α (lower) face is more open.",
+"hi": "इसलिए α (निचली) face ज़्यादा खुली है।"
+}
+],
+"a": {
+"en": "Angular methyls shield the β face.",
+"hi": "Angular methyls, β face को ढकते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A Δ⁵-steroid (C5=C6) is epoxidized with mCPBA. Which epoxide forms?",
+"hi": "Δ⁵-steroid (C5=C6) को mCPBA से epoxidize किया जाता है। कौन सा epoxide बनता है?"
+},
+"steps": [
+{
+"en": "The C19 angular methyl is on the β face, next to C5.",
+"hi": "C19 angular methyl, β face पर, C5 के बगल में है।"
+},
+{
+"en": "The peracid approaches from the less hindered α face.",
+"hi": "Peracid, कम hindered α face से आता है।"
+},
+{
+"en": "The 5α,6α-epoxide forms mainly.",
+"hi": "मुख्यतः 5α,6α-epoxide बनता है।"
+}
+],
+"a": {
+"en": "5α,6α-Epoxide.",
+"hi": "5α,6α-Epoxide।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Li/NH₃ reduction of Δ¹⁽⁹⁾-octal-2-one, then protonation, gives mainly:",
+"hi": "Δ¹⁽⁹⁾-Octal-2-one का Li/NH₃ reduction, फिर protonation, मुख्य रूप से देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans-2-Decalone (more stable, all-chair).",
+"hi": "trans-2-Decalone (ज़्यादा stable, all-chair)।"
+}
+],
+"why_not": {
+"en": "A: less stable junction; B: C=O survives; D: no aromatization.",
+"hi": "A: कम stable junction; B: C=O बचा रहता है; D: कोई aromatization नहीं।"
+},
+"options": [
+{
+"en": "cis-2-decalone",
+"hi": "cis-2-decalone"
+},
+{
+"en": "2-decalol",
+"hi": "2-decalol"
+},
+{
+"en": "trans-2-decalone",
+"hi": "trans-2-decalone"
+},
+{
+"en": "naphthalene",
+"hi": "naphthalene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In steroids, most reagents attack the rings from the α face because:",
+"hi": "Steroids में ज़्यादातर reagents rings पर α face से attack करते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The angular methyl groups (C18, C19) are axial on the β face.",
+"hi": "Angular methyl groups (C18, C19), β face पर axial हैं।"
+}
+],
+"why_not": {
+"en": "A: wrong face; C: mostly trans-fused; D: not general.",
+"hi": "A: गलत face; C: ज़्यादातर trans-fused; D: सामान्य नहीं।"
+},
+"options": [
+{
+"en": "the α face carries the angular methyl groups",
+"hi": "the α face carries the angular methyl groups"
+},
+{
+"en": "the angular methyl groups shield the β face",
+"hi": "the angular methyl groups shield the β face"
+},
+{
+"en": "the steroid rings are cis-fused",
+"hi": "the steroid rings are cis-fused"
+},
+{
+"en": "the 3-OH directs all reagents",
+"hi": "the 3-OH directs all reagents"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Enolates of trans-decalones with an angular methyl group at the adjacent ring junction are alkylated on the face opposite to that predicted by the 'axial attack' rule.\nReason (R): Trans-decalins are flexible and ring-flip rapidly.",
+"hi": "Assertion (A): पास के ring junction पर angular methyl group वाले trans-decalones के enolates, 'axial attack' नियम के विपरीत face पर alkylate होते हैं।\nReason (R): Trans-decalins flexible हैं और तेज़ी से ring-flip करते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (1,3-diaxial clash with the angular Me in the TS). R false: trans-decalins cannot flip.",
+"hi": "A सही (TS में angular Me से 1,3-diaxial टकराव)। R गलत: trans-decalins flip नहीं कर सकते।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereogenic centres are present in trans-2-decalone?",
+"hi": "trans-2-Decalone में कितने stereogenic centres हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two: the ring-junction carbons C4a and C8a.",
+"hi": "दो: ring-junction carbons C4a और C8a।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Li/NH₃ reduction of an octalone gives mainly:",
+"hi": "Octalone का Li/NH₃ reduction मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans-Decalone.",
+"hi": "trans-Decalone।"
+}
+],
+"why_not": {
+"en": "A: minor. B: 1,2-reduction (different reagents). D: no.",
+"hi": "A: गौण। B: 1,2-reduction (अलग reagents)। D: नहीं।"
+},
+"options": [
+{
+"en": "cis-decalone",
+"hi": "cis-decalone"
+},
+{
+"en": "the allylic alcohol",
+"hi": "the allylic alcohol"
+},
+{
+"en": "trans-decalone",
+"hi": "trans-decalone"
+},
+{
+"en": "naphthalene",
+"hi": "naphthalene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-Decalin cannot ring-flip because:",
+"hi": "trans-Decalin, ring-flip क्यों नहीं कर सकता:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Junction bonds would both have to be axial.",
+"hi": "Junction bonds, दोनों axial होने पड़ते।"
+}
+],
+"why_not": {
+"en": "B, A, D: false.",
+"hi": "B, A, D: गलत।"
+},
+"options": [
+{
+"en": "it has no H atoms",
+"hi": "it has no H atoms"
+},
+{
+"en": "it is planar",
+"hi": "it is planar"
+},
+{
+"en": "both junction bonds would have to become axial",
+"hi": "both junction bonds would have to become axial"
+},
+{
+"en": "it is aromatic",
+"hi": "it is aromatic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Steroids are usually attacked from the:",
+"hi": "Steroids पर आमतौर पर किस face से attack होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "α face.",
+"hi": "α face।"
+}
+],
+"why_not": {
+"en": "A: blocked by angular methyls. B, C: no.",
+"hi": "A: angular methyls से blocked। B, C: नहीं।"
+},
+"options": [
+{
+"en": "β face",
+"hi": "β face"
+},
+{
+"en": "edge",
+"hi": "edge"
+},
+{
+"en": "both faces equally",
+"hi": "both faces equally"
+},
+{
+"en": "α face",
+"hi": "α face"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Δ⁵-Steroids give mainly 5α,6α-epoxides with mCPBA.\nReason (R): The C19 angular methyl shields the β face.",
+"hi": "Assertion (A): Δ⁵-Steroids, mCPBA के साथ मुख्यतः 5α,6α-epoxides देते हैं।\nReason (R): C19 angular methyl, β face को ढकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Fused bicyclic rings can have a cis or a trans ring junction. For two six-membered rings both are easy; trans-5,5 and trans-6,4 junctions can be made only with difficulty, and smaller trans junctions are effectively impossible. trans-Decalins, the core of steroids, are rigid all-chair structures in which every bond is staggered: they cannot ring-flip. cis-Decalins can flip between two all-chair conformations (ORG-13).",
+"hi": "Fused bicyclic rings का ring junction cis या trans हो सकता है। दो six-membered rings के लिए दोनों आसान हैं; trans-5,5 और trans-6,4 junctions सिर्फ कठिनाई से बनते हैं, और छोटे trans junctions व्यवहार में असंभव हैं। trans-Decalins, steroids का core, rigid all-chair structures हैं जिनमें हर bond staggered है: ये ring-flip नहीं कर सकते। cis-Decalins, दो all-chair conformations के बीच flip कर सकते हैं (ORG-13)।"
+},
+{
+"en": "Because the trans-decalin is more stable, reactions that can choose under thermodynamic control give it. Dissolving-metal reduction (Li in liquid NH₃) of an octalone (a bicyclic enone) gives a lithium enolate; protonation at the ring-junction carbon occurs to give the trans ring junction. The enolate can instead be trapped by an alkyl halide. When the ring-junction atoms carry only hydrogens, alkylation is axial, just as for a simple cyclohexanone enolate (Topic 03), and a ketone with three defined stereocentres forms.",
+"hi": "क्योंकि trans-decalin ज़्यादा stable है, जो reactions thermodynamic control में चुन सकती हैं, वे इसे देती हैं। Octalone (bicyclic enone) का dissolving-metal reduction (liquid NH₃ में Li) lithium enolate देता है; ring-junction carbon पर protonation, trans ring junction देता है। Enolate को इसके बजाय alkyl halide से पकड़ा जा सकता है। जब ring-junction atoms पर सिर्फ hydrogens हों, alkylation axial होता है, simple cyclohexanone enolate की तरह (Topic 03), और तीन defined stereocentres वाला ketone बनता है।"
+},
+{
+"en": "If there is anything other than hydrogen at the ring junction, even a single methyl group as in most steroids, axial approach of the electrophile would create a 1,3-diaxial interaction with that angular group in the transition state. The usual axial preference is then overridden and alkylation occurs on the other face. Steroid chemists exploit both outcomes. The angular methyl groups of steroids (C18 and C19) are the main reason why reagents attack steroid rings from the α face (the face opposite the methyls) in so many reactions.",
+"hi": "अगर ring junction पर hydrogen के अलावा कुछ भी हो, ज़्यादातर steroids की तरह सिर्फ एक methyl group भी, तो electrophile का axial approach, transition state में उस angular group के साथ 1,3-diaxial interaction बनाता। तब सामान्य axial पसंद हार जाती है और alkylation दूसरे face पर होता है। Steroid chemists दोनों नतीजों का उपयोग करते हैं। Steroids के angular methyl groups (C18 और C19) मुख्य कारण हैं कि इतनी reactions में reagents, steroid rings पर α face (methyls के विपरीत face) से attack करते हैं।"
+},
+{
+"en": "Rigid trans-fused systems also let chemists use axial/equatorial rules with confidence. In a steroid, the 3-keto group is reduced by NaBH₄ to the equatorial 3β-alcohol and by L-Selectride to the axial 3α-alcohol, exactly like 4-t-butylcyclohexanone; and Δ⁴-3-ketones are reduced by Li/NH₃ to the trans-fused (5α) series.",
+"hi": "Rigid trans-fused systems, chemists को axial/equatorial नियमों को भरोसे से लगाने देते हैं। Steroid में 3-keto group, NaBH₄ से equatorial 3β-alcohol में और L-Selectride से axial 3α-alcohol में reduce होता है, बिल्कुल 4-t-butylcyclohexanone की तरह; और Δ⁴-3-ketones, Li/NH₃ से trans-fused (5α) series में reduce होते हैं।"
+},
+{
+"en": "Elimination and substitution in trans-decalins and steroids also follow the axial rules of ORG-13 and ORG-15 strictly, because the rings cannot flip. An equatorial leaving group cannot undergo E2 at all unless a neighbouring axial hydrogen is anti-periplanar to it, and axial alcohols are oxidized by Cr(VI) faster than equatorial ones (relief of 1,3-diaxial strain in the rate-determining step). Such rate differences were once used to assign the configuration of steroid alcohols before NMR was routine.",
+"hi": "trans-Decalins और steroids में elimination और substitution भी ORG-13 और ORG-15 के axial नियमों को सख़्ती से मानते हैं, क्योंकि rings flip नहीं कर सकतीं। Equatorial leaving group, E2 बिल्कुल नहीं कर सकता जब तक पड़ोसी axial hydrogen उसके anti-periplanar न हो, और axial alcohols, Cr(VI) से equatorial वालों से तेज़ oxidize होते हैं (rate-determining step में 1,3-diaxial strain से राहत)। NMR के आम होने से पहले, ऐसे rate अंतर steroid alcohols का configuration assign करने में use होते थे।"
+}
+],
+"fig": "w11_trans_decalin",
+"key": {
+"en": "trans-Decalins are rigid, all-chair and thermodynamically preferred (Li/NH₃ reduction of octalones). Their enolates alkylate axially when the ring junction carries H, but switch faces when an angular methyl would create a 1,3-diaxial clash in the TS.",
+"hi": "trans-Decalins rigid, all-chair और thermodynamically पसंदीदा हैं (octalones का Li/NH₃ reduction)। Ring junction पर H हो तो इनके enolates axially alkylate होते हैं, पर जब angular methyl, TS में 1,3-diaxial टकराव बनाता है तो face बदल जाता है।"
+},
+"figs": [
+"w11_trans_decalin"
+]
+}
+]
+},
+"ORG-29-08": {
+"examples": [
+{
+"q": {
+"en": "A cis-fused bicyclo[3.3.0]octanone is reduced with NaBH₄. Which face is attacked?",
+"hi": "cis-fused bicyclo[3.3.0]octanone को NaBH₄ से reduce किया जाता है। किस face पर attack होता है?"
+},
+"steps": [
+{
+"en": "cis-Fused rings are folded like an open book.",
+"hi": "cis-fused rings, खुली किताब की तरह मुड़ी हैं।"
+},
+{
+"en": "The outside (convex) face is open; the inside (concave) face is shielded.",
+"hi": "बाहरी (convex) face खुली है; अंदरूनी (concave) face ढकी है।"
+},
+{
+"en": "Hydride attacks from outside, so the OH points inside.",
+"hi": "Hydride बाहर से attack करता है, इसलिए OH अंदर की ओर है।"
+}
+],
+"a": {
+"en": "endo (inside) alcohol from convex-face attack.",
+"hi": "Convex-face attack से endo (inside) alcohol।"
+},
+"mols": [
+[
+"O=C1CCC2CCCC12",
+"bicyclo[3.3.0]octan-2-one"
+]
+]
+},
+{
+"q": {
+"en": "Two alkyl groups are to be added to the α-carbon of a cis-fused bicyclic ketone, one after the other. How does the order decide the stereochemistry?",
+"hi": "cis-fused bicyclic ketone के α-carbon पर दो alkyl groups, एक के बाद एक जोड़ने हैं। क्रम, stereochemistry कैसे तय करता है?"
+},
+"steps": [
+{
+"en": "Each alkylation occurs from the convex face.",
+"hi": "हर alkylation, convex face से होता है।"
+},
+{
+"en": "The second group added therefore ends up on the outside face.",
+"hi": "इसलिए दूसरा जोड़ा गया group, बाहरी face पर होता है।"
+},
+{
+"en": "So the group added first ends up inside (endo); swap the order to swap them.",
+"hi": "इसलिए पहले जोड़ा group अंदर (endo) होता है; क्रम बदलकर उन्हें बदलिए।"
+}
+],
+"a": {
+"en": "Last group in goes on the convex face.",
+"hi": "आखिरी जोड़ा group, convex face पर जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A cis-fused bicyclic alkene adds Br₂ (anti). Where do the two Br atoms end up?",
+"hi": "cis-fused bicyclic alkene में Br₂ (anti) जुड़ता है। दोनों Br atoms कहाँ होते हैं?"
+},
+"steps": [
+{
+"en": "Br⁺ adds first from the convex (outside) face.",
+"hi": "Br⁺ पहले convex (बाहरी) face से जुड़ता है।"
+},
+{
+"en": "Br⁻ opens the bromonium ion from the opposite face: the inside.",
+"hi": "Br⁻, bromonium ion को उलटी face से खोलता है: अंदर।"
+},
+{
+"en": "So one Br is outside, the nucleophile's Br is inside.",
+"hi": "इसलिए एक Br बाहर है, nucleophile वाला Br अंदर।"
+}
+],
+"a": {
+"en": "In trans additions the nucleophile ends up inside.",
+"hi": "trans additions में nucleophile अंदर होता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is spiro[4.4]nonane-1,6-dione chiral even though it has no carbon with four different groups in the usual sense?",
+"hi": "Spiro[4.4]nonane-1,6-dione, chiral क्यों है, जबकि सामान्य अर्थ में चार अलग groups वाला carbon नहीं है?"
+},
+"steps": [
+{
+"en": "The two rings share one carbon and lie in perpendicular planes.",
+"hi": "दोनों rings एक carbon साझा करती हैं और लंबवत planes में हैं।"
+},
+{
+"en": "Each ring has a C=O next to the spiro carbon, so the molecule has no mirror plane.",
+"hi": "हर ring में spiro carbon के बगल में C=O है, इसलिए molecule में mirror plane नहीं है।"
+},
+{
+"en": "It exists as two enantiomers.",
+"hi": "यह दो enantiomers के रूप में है।"
+}
+],
+"a": {
+"en": "Spiro compounds can be chiral (the spiro carbon is a stereocentre).",
+"hi": "Spiro compounds chiral हो सकते हैं (spiro carbon, stereocentre है)।"
+},
+"mols": [
+[
+"O=C1CCCC12CCCC2=O",
+"spiro dione"
+]
+]
+},
+{
+"q": {
+"en": "What is the Wieland–Miescher ketone and why is it useful?",
+"hi": "Wieland–Miescher ketone क्या है और यह उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "A bicyclic enedione with an angular methyl, made by Robinson annulation of 2-methylcyclohexane-1,3-dione and MVK.",
+"hi": "Angular methyl वाला bicyclic enedione, 2-methylcyclohexane-1,3-dione और MVK के Robinson annulation से बना।"
+},
+{
+"en": "Proline catalysis gives it as one enantiomer.",
+"hi": "Proline catalysis इसे एक enantiomer के रूप में देता है।"
+},
+{
+"en": "It is a building block for steroids and terpenes.",
+"hi": "यह steroids और terpenes का building block है।"
+}
+],
+"a": {
+"en": "A chiral fused-ring building block.",
+"hi": "Chiral fused-ring building block।"
+},
+"mols": [
+[
+"CC12CCC(=O)C=C1CCCC2=O",
+"Wieland–Miescher ketone"
+]
+]
+},
+{
+"q": {
+"en": "How do the two rings of a spiro compound differ from those of a fused bicycle?",
+"hi": "Spiro compound की दो rings, fused bicycle की rings से कैसे अलग हैं?"
+},
+"steps": [
+{
+"en": "Spiro: rings share one atom.",
+"hi": "Spiro: rings एक atom साझा करती हैं।"
+},
+{
+"en": "Fused: rings share a bond (two atoms).",
+"hi": "Fused: rings एक bond (दो atoms) साझा करती हैं।"
+},
+{
+"en": "Spiro rings are roughly perpendicular; each face of one ring is shielded by an edge of the other.",
+"hi": "Spiro rings लगभग लंबवत हैं; एक ring की हर face, दूसरी के किनारे से ढकी है।"
+}
+],
+"a": {
+"en": "One shared atom; orthogonal rings.",
+"hi": "एक साझा atom; orthogonal rings।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Reagents usually attack cis-fused bicyclo[3.3.0]octane derivatives from:",
+"hi": "Reagents आम तौर पर cis-fused bicyclo[3.3.0]octane derivatives पर attack करते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The convex (outside) face, the side of the ring-junction H's.",
+"hi": "Convex (बाहरी) face से, ring-junction H's वाली तरफ़।"
+}
+],
+"why_not": {
+"en": "A, C: the same, hindered face; B: selectivity is high.",
+"hi": "A, C: वही hindered face; B: selectivity ऊँची है।"
+},
+"options": [
+{
+"en": "the concave (inside) face",
+"hi": "the concave (inside) face"
+},
+{
+"en": "either face equally",
+"hi": "either face equally"
+},
+{
+"en": "the face opposite the ring-junction hydrogens",
+"hi": "the face opposite the ring-junction hydrogens"
+},
+{
+"en": "the convex (outside) face",
+"hi": "the convex (outside) face"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A cis-fused bicyclic alkene reacts with Br₂ in water. The OH group of the bromohydrin ends up:",
+"hi": "cis-fused bicyclic alkene, पानी में Br₂ से react करता है। Bromohydrin का OH group पहुँचता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Bromonium forms outside, so water attacks from the inside: OH inside.",
+"hi": "Bromonium बाहर बनता है, इसलिए पानी अंदर से attack करता है: OH अंदर।"
+}
+],
+"why_not": {
+"en": "A, D: addition is anti; C: water cannot attack from the bromonium face.",
+"hi": "A, D: addition anti है; C: पानी bromonium वाले face से attack नहीं कर सकता।"
+},
+"options": [
+{
+"en": "outside, cis to Br",
+"hi": "outside, cis to Br"
+},
+{
+"en": "inside, trans to Br",
+"hi": "inside, trans to Br"
+},
+{
+"en": "outside, trans to Br",
+"hi": "outside, trans to Br"
+},
+{
+"en": "inside, cis to Br",
+"hi": "inside, cis to Br"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Spiro[4.4]nonane-1,6-dione is chiral.\nReason (R): Its two rings are orthogonal, and the molecule has no mirror plane or centre of symmetry.",
+"hi": "Assertion (A): Spiro[4.4]nonane-1,6-dione chiral है।\nReason (R): इसकी दोनों rings orthogonal हैं, और molecule में कोई mirror plane या centre of symmetry नहीं है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (allene-like C₂ symmetry).",
+"hi": "दोनों सही; R, A को समझाता है (allene जैसी C₂ symmetry)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "A cis-fused bicyclic diester has one ester on the convex face and one on the concave face. Which is hydrolysed faster by NaOH, and why?",
+"hi": "cis-fused bicyclic diester में एक ester convex face पर और एक concave face पर है। NaOH से कौन तेज़ hydrolyse होता है, और क्यों?"
+},
+"answer": "The convex (outside) ester.",
+"steps": [
+{
+"en": "The outside (convex) ester. In the rate-determining step hydroxide adds to C=O, making a larger tetrahedral intermediate; this is easy outside but hindered inside the folded 'book'.",
+"hi": "बाहरी (convex) ester। Rate-determining step में hydroxide, C=O पर जुड़ता है, बड़ा tetrahedral intermediate बनाते हुए; यह बाहर आसान है पर मुड़ी 'किताब' के अंदर hindered।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Reagents attack cis-fused bicyclic compounds mainly from the:",
+"hi": "Reagents, cis-fused bicyclic compounds पर मुख्यतः किस face से attack करते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Convex (outside) face.",
+"hi": "Convex (बाहरी) face।"
+}
+],
+"why_not": {
+"en": "A: shielded. C, D: no.",
+"hi": "A: ढकी है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "concave (inside) face",
+"hi": "concave (inside) face"
+},
+{
+"en": "convex (outside) face",
+"hi": "convex (outside) face"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "the ring junction",
+"hi": "the ring junction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In sequential α,α-dialkylation of a cis-fused bicyclic ketone, the group added second ends up:",
+"hi": "cis-fused bicyclic ketone के sequential α,α-dialkylation में, दूसरा जोड़ा group होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "On the convex face.",
+"hi": "Convex face पर।"
+}
+],
+"why_not": {
+"en": "A: that is the first group. C, D: no.",
+"hi": "A: वह पहला group है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "on the concave face",
+"hi": "on the concave face"
+},
+{
+"en": "on the convex (outside) face",
+"hi": "on the convex (outside) face"
+},
+{
+"en": "axial in a chair",
+"hi": "axial in a chair"
+},
+{
+"en": "it does not matter",
+"hi": "it does not matter"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Spiro compounds have rings that share:",
+"hi": "Spiro compounds की rings साझा करती हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One atom.",
+"hi": "एक atom।"
+}
+],
+"why_not": {
+"en": "A: fused. B: bridged. D: no.",
+"hi": "A: fused। B: bridged। D: नहीं।"
+},
+"options": [
+{
+"en": "a bond",
+"hi": "a bond"
+},
+{
+"en": "three atoms",
+"hi": "three atoms"
+},
+{
+"en": "one atom",
+"hi": "one atom"
+},
+{
+"en": "nothing",
+"hi": "nothing"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hydride reduction of a cis-fused bicyclic ketone gives the inside (endo) alcohol.\nReason (R): Hydride attacks from the convex face.",
+"hi": "Assertion (A): cis-fused bicyclic ketone का hydride reduction, inside (endo) alcohol देता है।\nReason (R): Hydride, convex face से attack करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "cis-Fused rings are folded like a half-open book (or a butterfly). Almost any cis junction can be made, from bicyclo[1.1.0]butane upwards; cis-fused 4,5, 4,6 and 5,5 systems are common and much more stable than their trans isomers, so any method that makes them automatically gives cis. Catalytic hydrogenation of a bicyclic alkene adds both hydrogens cis (stereospecific) and also cis to the existing ring-junction hydrogen, because the alkene binds to the catalyst through its less hindered face.",
+"hi": "cis-Fused rings, आधी खुली किताब (या तितली) की तरह मुड़ी होती हैं। लगभग कोई भी cis junction बन सकता है, bicyclo[1.1.0]butane से ऊपर; cis-fused 4,5, 4,6 और 5,5 systems आम हैं और अपने trans isomers से बहुत ज़्यादा stable हैं, इसलिए इन्हें बनाने वाली हर method अपने आप cis देती है। Bicyclic alkene का catalytic hydrogenation दोनों hydrogens cis जोड़ता है (stereospecific) और मौजूदा ring-junction hydrogen के भी cis, क्योंकि alkene अपने कम hindered face से catalyst पर जुड़ता है।"
+},
+{
+"en": "The key to their stereoselectivity is simple: everything happens on the outside (convex, exo) face, the cover of the book. Nucleophiles add to ring carbonyl groups from the outside; enolates react with alkyl halides, aldehydes and acylating agents on the outside; alkenes are hydrogenated, hydroborated and epoxidized on the outside. The outside face is the same side as the ring-junction substituents, because the rings fold away from them.",
+"hi": "इनकी stereoselectivity की कुंजी सरल है: सब कुछ बाहरी (convex, exo) face पर, किताब के cover पर, होता है। Nucleophiles, ring carbonyl groups पर बाहर से जुड़ते हैं; enolates, alkyl halides, aldehydes और acylating agents से बाहर react करते हैं; alkenes बाहर से hydrogenate, hydroborate और epoxidize होते हैं। बाहरी face, ring-junction substituents वाली तरफ़ ही है, क्योंकि rings उनसे दूर मुड़ती हैं।"
+},
+{
+"en": "Several consequences look surprising at first. Reduction of a ketone from the outside pushes the new OH into the inside position. For trans additions to an alkene in a cis-fused system, the electrophile (Br⁺, a bromonium ion) adds outside, so the nucleophile (water) is forced to attack from the inside; in one 5,4-fused enone this also controlled regioselectivity, and the folded shape later allowed an enolate to close a third ring by attacking the C–Br bond from the back. Of two similar esters on a cis-fused skeleton, only the outside one is hydrolysed, because the rate-determining attack of hydroxide increases the size of the group. And if a lactone enolate is alkylated twice, the first group added ends up inside, pushed there when the second group comes in from the outside: reverse the order to reverse the positions.",
+"hi": "कई नतीजे पहली बार में चौंकाते हैं। बाहर से ketone का reduction, नए OH को अंदर की position में धकेलता है। cis-fused system में alkene पर trans additions के लिए, electrophile (Br⁺, bromonium ion) बाहर जुड़ता है, इसलिए nucleophile (पानी) को अंदर से attack करना पड़ता है; एक 5,4-fused enone में इसी ने regioselectivity भी control की, और मुड़ी shape ने बाद में enolate को C–Br bond पर पीछे से attack करके तीसरी ring बंद करने दी। cis-fused skeleton पर दो समान esters में से सिर्फ बाहरी वाला hydrolyse होता है, क्योंकि hydroxide का rate-determining attack, group का size बढ़ाता है। और अगर lactone enolate को दो बार alkylate करें, तो पहले जोड़ा group अंदर पहुँचता है, दूसरे group के बाहर से आने पर वहाँ धकेला जाता है: positions उलटनी हों तो क्रम उलट दीजिए।"
+},
+{
+"en": "Biotin shows how to put a group on the inside on purpose. Direct alkylation of the anion next to sulfur in its cis-fused thiolane would place the side chain outside (wrong). Instead, the sulfide was oxidized from the outside to the sulfoxide (8:1 exo:endo); alkylation of the sulfoxide-stabilized anion then occurs trans to the sulfoxide oxygen, which forces the chain into the required inside (endo) position.",
+"hi": "Biotin दिखाता है कि जानबूझकर group को अंदर कैसे रखें। इसके cis-fused thiolane में sulfur के पास वाले anion का सीधा alkylation, side chain को बाहर (गलत) रखता। इसके बजाय, sulfide को बाहर से sulfoxide में oxidize किया गया (8:1 exo:endo); फिर sulfoxide-stabilized anion का alkylation, sulfoxide oxygen के trans होता है, जो chain को ज़रूरी अंदर (endo) position में मजबूर करता है।"
+},
+{
+"en": "The Wieland–Miescher ketone, made by Robinson annulation (ORG-23), is a standard starting material for steroids and terpenes. Its saturated ketone can be protected or reduced selectively. Catalytic hydrogenation of the enone then gives a cis-decalin, because the slightly folded enone binds to the catalyst through the face nearer the angular methyl. Further reactions (Grignard addition and E1, epoxidation) take place on the outside of the cis-decalin, and intramolecular enolate alkylations can close rings across the fold, giving cage structures in which no other stereoisomer is geometrically possible.",
+"hi": "Robinson annulation (ORG-23) से बना Wieland–Miescher ketone, steroids और terpenes का standard starting material है। इसका saturated ketone selectively protect या reduce किया जा सकता है। फिर enone का catalytic hydrogenation cis-decalin देता है, क्योंकि थोड़ा मुड़ा enone, angular methyl के पास वाले face से catalyst पर जुड़ता है। आगे की reactions (Grignard addition और E1, epoxidation) cis-decalin के बाहर होती हैं, और intramolecular enolate alkylations, fold के पार rings बंद कर सकते हैं, ऐसे cage structures देते हुए जिनमें कोई दूसरा stereoisomer ज्यामितीय रूप से संभव नहीं।"
+},
+{
+"en": "Spiro compounds join two rings at a single atom, and the rings are orthogonal. Even symmetrical-looking ones, such as spiro[4.4]nonane-1,6-dione, are chiral, with symmetry like that of an allene. They are made, for example, by acid-catalysed cyclization of a keto acid through the more substituted enol (polyphosphoric acid). Passing stereochemical information from one ring to the other is harder because of the orthogonality, yet LiAlH₄ reduces the spiro diketone to a single diastereoisomer of the diol, which can be resolved and converted into a chiral spiro diene.",
+"hi": "Spiro compounds, दो rings को एक atom पर जोड़ते हैं, और rings orthogonal होती हैं। Symmetrical दिखने वाले भी, जैसे spiro[4.4]nonane-1,6-dione, chiral हैं, allene जैसी symmetry के साथ। ये बनते हैं, उदाहरण के लिए, keto acid के ज़्यादा substituted enol के ज़रिए acid-catalysed cyclization से (polyphosphoric acid)। Orthogonality के कारण एक ring से दूसरी तक stereochemical जानकारी पहुँचाना कठिन है, फिर भी LiAlH₄, spiro diketone को diol के एक ही diastereoisomer में reduce करता है, जिसे resolve करके chiral spiro diene में बदला जा सकता है।"
+}
+],
+"fig": "w12_cis_fused",
+"key": {
+"en": "cis-Fused rings are folded: reagents attack the outside (convex) face, on the same side as the ring-junction H's. Consequences: outside reduction gives inside OH; trans additions put the nucleophile inside; the first of two alkyl groups ends up inside. Spiro rings are orthogonal and often chiral.",
+"hi": "cis-Fused rings मुड़ी होती हैं: reagents बाहरी (convex) face पर attack करते हैं, ring-junction H's वाली तरफ़। नतीजे: बाहरी reduction से अंदर OH; trans additions, nucleophile को अंदर रखते हैं; दो alkyl groups में पहला अंदर पहुँचता है। Spiro rings orthogonal और अक्सर chiral होती हैं।"
+},
+"figs": [
+"w12_cis_fused",
+"w13_wieland_miescher",
+"w14_spiro"
+]
+}
+]
+},
+"ORG-29-09": {
+"examples": [
+{
+"q": {
+"en": "Cyclohex-3-ene-1-carboxylic acid is treated with I₂, KI and NaHCO₃. Give the product.",
+"hi": "Cyclohex-3-ene-1-carboxylic acid को I₂, KI और NaHCO₃ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "I₂ forms an iodonium ion on the alkene.",
+"hi": "I₂, alkene पर iodonium ion बनाता है।"
+},
+{
+"en": "The carboxylate (tethered) attacks from the opposite face: anti addition.",
+"hi": "Carboxylate (जुड़ा हुआ), उलटी face से attack करता है: anti addition।"
+},
+{
+"en": "A bridged bicyclic iodolactone forms; I is trans to the lactone O.",
+"hi": "Bridged bicyclic iodolactone बनता है; I, lactone O के trans है।"
+}
+],
+"a": {
+"en": "4-Iodo-6-oxabicyclo[3.2.1]octan-7-one.",
+"hi": "4-Iodo-6-oxabicyclo[3.2.1]octan-7-one।"
+},
+"mols": [
+[
+"OC(=O)C1CC=CCC1",
+"acid"
+],
+[
+"O=C1OC2CC1CCC2I",
+"iodolactone"
+]
+]
+},
+{
+"q": {
+"en": "Why does iodolactonization place the lactone bridge cis to the original CO₂H position?",
+"hi": "Iodolactonization, lactone bridge को मूल CO₂H position के cis क्यों रखता है?"
+},
+"steps": [
+{
+"en": "The carboxylate is tethered to the ring.",
+"hi": "Carboxylate, ring से जुड़ा है।"
+},
+{
+"en": "It can only reach the alkene face on its own side.",
+"hi": "यह सिर्फ़ अपनी तरफ़ की alkene face तक पहुँच सकता है।"
+},
+{
+"en": "So the new C–O bond forms on that face, and I⁺ must have added from the other face.",
+"hi": "इसलिए नया C–O bond उसी face पर बनता है, और I⁺ दूसरी face से जुड़ा होगा।"
+}
+],
+"a": {
+"en": "Tether decides the face of C–O bond formation.",
+"hi": "Tether, C–O bond बनने की face तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is NaHCO₃ used in iodolactonization?",
+"hi": "Iodolactonization में NaHCO₃ क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "It converts the acid into the more nucleophilic carboxylate.",
+"hi": "यह acid को ज़्यादा nucleophilic carboxylate में बदलता है।"
+},
+{
+"en": "It neutralizes the HI formed.",
+"hi": "यह बने HI को neutralize करता है।"
+},
+{
+"en": "Mild base avoids hydrolysis of the lactone.",
+"hi": "Mild base, lactone के hydrolysis से बचाता है।"
+}
+],
+"a": {
+"en": "Carboxylate nucleophile, mild conditions.",
+"hi": "Carboxylate nucleophile, mild conditions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "After iodolactonization, the iodolactone is treated with Zn in AcOH. What happens?",
+"hi": "Iodolactonization के बाद, iodolactone को AcOH में Zn से treat किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Zn inserts into the C–I bond.",
+"hi": "Zn, C–I bond में घुसता है।"
+},
+{
+"en": "The organozinc eliminates the β-carboxylate (reductive elimination of the lactone O).",
+"hi": "Organozinc, β-carboxylate को eliminate करता है (lactone O का reductive elimination)।"
+},
+{
+"en": "The alkene and acid are restored.",
+"hi": "Alkene और acid वापस आते हैं।"
+}
+],
+"a": {
+"en": "The original unsaturated acid is regenerated: the lactone was a temporary ring.",
+"hi": "मूल unsaturated acid फिर बनता है: lactone एक अस्थायी ring था।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a temporary lactone ring help control a reaction elsewhere on the ring?",
+"hi": "अस्थायी lactone ring, ring पर कहीं और reaction को नियंत्रित करने में कैसे मदद कर सकती है?"
+},
+"steps": [
+{
+"en": "The bicyclic lactone locks the ring conformation.",
+"hi": "Bicyclic lactone, ring conformation को lock करता है।"
+},
+{
+"en": "It also blocks one face of the ring.",
+"hi": "यह ring की एक face को भी रोकता है।"
+},
+{
+"en": "A reagent then reacts from the open face; the lactone is later removed.",
+"hi": "फिर reagent खुली face से react करता है; बाद में lactone हटाया जाता है।"
+}
+],
+"a": {
+"en": "Lock, block, react, unlock.",
+"hi": "Lock, block, react, unlock।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is iodolactonization called a 'stereospecific anti addition'?",
+"hi": "Iodolactonization को 'stereospecific anti addition' क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "I and O add to the two alkene carbons.",
+"hi": "I और O, दोनों alkene carbons पर जुड़ते हैं।"
+},
+{
+"en": "They add from opposite faces (via the iodonium ion).",
+"hi": "ये उलटी faces से जुड़ते हैं (iodonium ion से)।"
+},
+{
+"en": "The relative configuration of I and O is always trans.",
+"hi": "I और O का relative configuration हमेशा trans है।"
+}
+],
+"a": {
+"en": "Anti addition through an iodonium ion.",
+"hi": "Iodonium ion से anti addition।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In iodolactonization, the iodine and the lactone oxygen on the former alkene carbons are:",
+"hi": "Iodolactonization में, पुराने alkene carbons पर iodine और lactone oxygen हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans: the carboxylate opens the iodonium ion by SN2 (anti).",
+"hi": "trans: carboxylate, iodonium ion को SN2 (anti) से खोलता है।"
+}
+],
+"why_not": {
+"en": "A: would need syn addition; B: regiochemistry wrong; D: the anti addition is stereospecific.",
+"hi": "A: syn addition चाहिए होता; B: गलत regiochemistry; D: anti addition stereospecific है।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "on the same carbon",
+"hi": "on the same carbon"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "either, depending on the solvent",
+"hi": "either, depending on the solvent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the lactone-tethered steroid-fragment synthesis, the lactone is finally cleaved by:",
+"hi": "Lactone-tethered steroid-fragment synthesis में, lactone आखिर में किससे काटा जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Zinc: reductive removal of the carboxylate α to the ketone.",
+"hi": "Zinc: ketone के α पर carboxylate का reductive removal।"
+}
+],
+"why_not": {
+"en": "A: would reduce the ketone too; C, D: oxidants.",
+"hi": "A: ketone को भी reduce करता; C, D: oxidants।"
+},
+"options": [
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+},
+{
+"en": "zinc metal",
+"hi": "zinc metal"
+},
+{
+"en": "ozone",
+"hi": "ozone"
+},
+{
+"en": "m-CPBA",
+"hi": "m-CPBA"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Iodolactonization of cyclohex-3-enecarboxylic acid gives a lactone bridged cis across the six-membered ring.\nReason (R): The tethered carboxylate can reach only the face of the alkene on its own side of the ring.",
+"hi": "Assertion (A): Cyclohex-3-enecarboxylic acid का iodolactonization, six-membered ring के पार cis bridged lactone देता है।\nReason (R): Tethered carboxylate, ring की अपनी तरफ़ वाले alkene face तक ही पहुँच सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the size of the lactone ring formed by iodolactonization of cyclohex-3-ene-1-carboxylic acid (carboxylate O attacking C3)?",
+"hi": "Cyclohex-3-ene-1-carboxylic acid के iodolactonization (carboxylate O, C3 पर attack) से बनी lactone ring का size क्या है?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "Ring: C(=O), O, C3, C2, C1 = 5 (a γ-lactone).",
+"hi": "Ring: C(=O), O, C3, C2, C1 = 5 (γ-lactone)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In iodolactonization, I and the lactone O are:",
+"hi": "Iodolactonization में, I और lactone O होते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Trans.",
+"hi": "Trans।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "on the same carbon",
+"hi": "on the same carbon"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "random",
+"hi": "random"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An iodolactone + Zn/AcOH gives:",
+"hi": "Iodolactone + Zn/AcOH देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Back to the unsaturated acid.",
+"hi": "वापस unsaturated acid।"
+}
+],
+"why_not": {
+"en": "A, C, D: not formed.",
+"hi": "A, C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "a diol",
+"hi": "a diol"
+},
+{
+"en": "the unsaturated carboxylic acid",
+"hi": "the unsaturated carboxylic acid"
+},
+{
+"en": "a saturated lactone",
+"hi": "a saturated lactone"
+},
+{
+"en": "an alkyl iodide",
+"hi": "an alkyl iodide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NaHCO₃ in iodolactonization:",
+"hi": "Iodolactonization में NaHCO₃:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Forms the carboxylate.",
+"hi": "Carboxylate बनाता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong roles.",
+"hi": "A, B, C: गलत भूमिकाएँ।"
+},
+"options": [
+{
+"en": "oxidizes I⁻",
+"hi": "oxidizes I⁻"
+},
+{
+"en": "reduces I₂",
+"hi": "reduces I₂"
+},
+{
+"en": "acts as the electrophile",
+"hi": "acts as the electrophile"
+},
+{
+"en": "deprotonates the acid to the carboxylate",
+"hi": "deprotonates the acid to the carboxylate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Iodolactonization of cyclohex-3-enecarboxylic acid gives a single diastereomer.\nReason (R): The tethered carboxylate can attack only from its own face, anti to iodine.",
+"hi": "Assertion (A): Cyclohex-3-enecarboxylic acid का iodolactonization, एक ही diastereomer देता है।\nReason (R): जुड़ा carboxylate, सिर्फ़ अपनी face से, iodine के anti, attack कर सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Rings control stereochemistry so well that it is often worth making one temporarily, even when the target does not contain it. The simplest idea is the tethered nucleophile: if the nucleophile is joined to the group it attacks by a short chain, it can reach only one face. Like the donkey that starved between two heaps of hay because it could not choose, a free reagent may react unselectively; a tethered one has no choice.",
+"hi": "Rings, stereochemistry को इतनी अच्छी तरह control करती हैं कि अक्सर temporary ring बनाना फायदेमंद है, भले target में वह न हो। सबसे सरल विचार tethered nucleophile है: अगर nucleophile, जिस group पर attack करता है, उससे छोटी chain से जुड़ा है, तो वह सिर्फ एक face तक पहुँच सकता है। उस गधे की तरह जो चुन न पाने के कारण घास के दो ढेरों के बीच भूखा मर गया, free reagent unselectively react कर सकता है; tethered वाले के पास कोई विकल्प नहीं है।"
+},
+{
+"en": "Iodolactonization (ORG-21) is the standard example. An unsaturated carboxylic acid with I₂ and NaHCO₃ forms an iodonium ion that the carboxylate opens intramolecularly by SN2 with inversion, so iodine and oxygen end up trans; an E-alkene gives one diastereoisomer of the lactone, stereospecifically. With a ring, a new constraint appears. Cyclohex-3-enecarboxylic acid can be attacked only on the face of the alkene that the CO₂H group can reach, so the lactone bridge must be cis across the six-membered ring. Iodonium formation is reversible, and only the iodonium ion trans to the CO₂H group can cyclize.",
+"hi": "Iodolactonization (ORG-21) standard उदाहरण है। I₂ और NaHCO₃ के साथ unsaturated carboxylic acid, iodonium ion बनाता है जिसे carboxylate intramolecularly SN2 से inversion के साथ खोलता है, इसलिए iodine और oxygen trans रहते हैं; E-alkene, lactone का एक diastereoisomer देता है, stereospecifically। Ring के साथ नई शर्त आती है। Cyclohex-3-enecarboxylic acid पर alkene के सिर्फ उस face पर attack हो सकता है जहाँ CO₂H group पहुँच सके, इसलिए lactone bridge, six-membered ring के पार cis होना चाहिए। Iodonium बनना reversible है, और सिर्फ CO₂H group के trans वाला iodonium ion cyclize कर सकता है।"
+},
+{
+"en": "The resulting bicyclic lactone is a superb temporary tether. It locks the cyclohexane in one chair (forcing the iodide axial) and blocks one face. A classic synthesis of a trans-fused 6,5 diketone with a quaternary ring-junction carbon, a common steroid fragment, uses it to push functional groups round the ring. E2 elimination of HI must use the only anti-periplanar axial hydrogen; epoxidation occurs on the face away from the bridge; HBr opens the epoxide trans-diaxially, forcing bromide onto the top face; a second elimination and MnO₂ oxidation give an enone; a copper-catalysed Grignard adds axially from the unblocked face to create the quaternary centre; zinc then removes the lactone (the carboxylate α to the ketone is a leaving group). Ozonolysis and a Claisen–Dieckmann ring closure complete the five-membered ring, and the trans junction, fixed long before, simply emerges.",
+"hi": "बनने वाला bicyclic lactone बढ़िया temporary tether है। यह cyclohexane को एक chair में lock करता है (iodide को axial मजबूर करते हुए) और एक face को block करता है। Quaternary ring-junction carbon वाले trans-fused 6,5 diketone, एक आम steroid fragment, का classic synthesis इसका उपयोग functional groups को ring के चारों ओर धकेलने में करता है। HI के E2 elimination को अकेला anti-periplanar axial hydrogen use करना पड़ता है; epoxidation, bridge से दूर वाले face पर होता है; HBr, epoxide को trans-diaxially खोलता है, bromide को ऊपरी face पर मजबूर करते हुए; दूसरा elimination और MnO₂ oxidation enone देते हैं; copper-catalysed Grignard, बिना block वाले face से axially जुड़कर quaternary centre बनाता है; फिर zinc, lactone हटाता है (ketone के α पर carboxylate, leaving group है)। Ozonolysis और Claisen–Dieckmann ring closure, पाँच-membered ring पूरी करते हैं, और बहुत पहले fix हुआ trans junction बस प्रकट हो जाता है।"
+},
+{
+"en": "Other tethers follow the same logic. Halocyclization of unsaturated alcohols gives tetrahydrofurans (haloetherification); unsaturated amides and carbamates give lactams and oxazolidinones; and an allylic alcohol can be joined temporarily to a reagent through a silicon atom so that an intramolecular reaction delivers a group to one face before the Si–O bond is cut. In every case, the short tether limits the reacting partner to one side of the molecule, and the ring formed temporarily records the relative stereochemistry.",
+"hi": "दूसरे tethers भी यही तर्क मानते हैं। Unsaturated alcohols का halocyclization, tetrahydrofurans देता है (haloetherification); unsaturated amides और carbamates, lactams और oxazolidinones देते हैं; और allylic alcohol को silicon atom के ज़रिए reagent से अस्थायी रूप से जोड़ा जा सकता है ताकि intramolecular reaction, Si–O bond काटने से पहले, group को एक face पर पहुँचाए। हर case में छोटा tether, reacting partner को molecule की एक तरफ़ तक सीमित करता है, और अस्थायी रूप से बनी ring, relative stereochemistry को दर्ज करती है।"
+}
+],
+"fig": "n04_iodolactone_mech",
+"key": {
+"en": "Tethering a nucleophile to the substrate restricts it to one face. Iodolactonization of cyclic unsaturated acids gives lactones bridged cis across the ring, with I trans to O. The lactone then locks the conformation and blocks a face for several further stereocontrolled steps before being removed.",
+"hi": "Nucleophile को substrate से बाँधना उसे एक face तक सीमित करता है। Cyclic unsaturated acids का iodolactonization, ring के पार cis bridged lactones देता है, I, O के trans। फिर lactone conformation को lock करता है और हटाए जाने से पहले कई और stereocontrolled steps के लिए एक face को block करता है।"
+},
+"figs": [
+"n04_iodolactone_mech",
+"w15_tether_route"
+]
+}
+]
+},
+"ORG-29-10": {
+"examples": [
+{
+"q": {
+"en": "Cyclohex-2-en-1-ol is epoxidized with mCPBA. Which epoxide forms?",
+"hi": "Cyclohex-2-en-1-ol को mCPBA से epoxidize किया जाता है। कौन सा epoxide बनता है?"
+},
+"steps": [
+{
+"en": "The OH hydrogen-bonds to the peracid.",
+"hi": "OH, peracid से hydrogen-bond करता है।"
+},
+{
+"en": "This delivers the O to the same face as the OH.",
+"hi": "इससे O, OH वाली face पर दिया जाता है।"
+},
+{
+"en": "The syn (cis) epoxy alcohol forms (~10:1 or better).",
+"hi": "syn (cis) epoxy alcohol बनता है (~10:1 या बेहतर)।"
+}
+],
+"a": {
+"en": "cis-2,3-Epoxycyclohexan-1-ol.",
+"hi": "cis-2,3-Epoxycyclohexan-1-ol।"
+},
+"mols": [
+[
+"OC1C=CCCC1",
+"cyclohexenol"
+],
+[
+"OC1CCCC2OC12",
+"epoxy alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Why does trifluoroperacetic acid give even higher syn selectivity than mCPBA with allylic alcohols?",
+"hi": "Allylic alcohols के साथ trifluoroperacetic acid, mCPBA से भी ज़्यादा syn selectivity क्यों देता है?"
+},
+"steps": [
+{
+"en": "CF₃CO₃H is a stronger hydrogen-bond acceptor/donor partner (more acidic O–H).",
+"hi": "CF₃CO₃H ज़्यादा मज़बूत hydrogen-bond partner है (ज़्यादा acidic O–H)।"
+},
+{
+"en": "The H-bond to the substrate OH is stronger.",
+"hi": "Substrate OH से H-bond ज़्यादा मज़बूत है।"
+},
+{
+"en": "Delivery is more completely syn (~50:1).",
+"hi": "Delivery, ज़्यादा पूरी तरह syn है (~50:1)।"
+}
+],
+"a": {
+"en": "Stronger H-bonding, higher syn selectivity.",
+"hi": "ज़्यादा मज़बूत H-bonding, ज़्यादा syn selectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The TBS ether of cyclohex-2-en-1-ol is epoxidized with mCPBA. What changes?",
+"hi": "Cyclohex-2-en-1-ol के TBS ether को mCPBA से epoxidize किया जाता है। क्या बदलता है?"
+},
+"steps": [
+{
+"en": "No O–H is available for H-bonding.",
+"hi": "H-bonding के लिए O–H उपलब्ध नहीं।"
+},
+{
+"en": "The bulky OTBS group blocks its own face.",
+"hi": "Bulky OTBS group, अपनी face को रोकता है।"
+},
+{
+"en": "The epoxide now forms mainly anti (trans).",
+"hi": "अब epoxide मुख्यतः anti (trans) बनता है।"
+}
+],
+"a": {
+"en": "Anti epoxide (~83:17): direction reversed.",
+"hi": "Anti epoxide (~83:17): दिशा उलटी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohex-2-en-1-ol is epoxidized with VO(acac)₂ and t-BuOOH. Give the stereochemistry.",
+"hi": "Cyclohex-2-en-1-ol को VO(acac)₂ और t-BuOOH से epoxidize किया जाता है। Stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "The alcohol binds vanadium as an alkoxide.",
+"hi": "Alcohol, vanadium से alkoxide के रूप में जुड़ता है।"
+},
+{
+"en": "t-BuOO also binds V; O is transferred to the alkene within the complex.",
+"hi": "t-BuOO भी V से जुड़ता है; complex के अंदर O, alkene पर जाता है।"
+},
+{
+"en": "Delivery is syn to the OH.",
+"hi": "Delivery, OH के syn है।"
+}
+],
+"a": {
+"en": "syn-Epoxy alcohol (high selectivity).",
+"hi": "syn-Epoxy alcohol (ज़्यादा selectivity)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Geraniol (two C=C) is treated with VO(acac)₂/t-BuOOH. Which alkene is epoxidized?",
+"hi": "Geraniol (दो C=C) को VO(acac)₂/t-BuOOH से treat किया जाता है। कौन सा alkene epoxidize होता है?"
+},
+"steps": [
+{
+"en": "The vanadium is bound to the OH.",
+"hi": "Vanadium, OH से जुड़ा है।"
+},
+{
+"en": "Only the allylic C2=C3 alkene is within reach.",
+"hi": "सिर्फ़ allylic C2=C3 alkene पहुँच में है।"
+},
+{
+"en": "The more electron-rich remote C6=C7 alkene is left untouched.",
+"hi": "ज़्यादा electron-rich, दूर का C6=C7 alkene अछूता रहता है।"
+}
+],
+"a": {
+"en": "2,3-Epoxygeraniol (chemoselective).",
+"hi": "2,3-Epoxygeraniol (chemoselective)।"
+},
+"mols": [
+[
+"CC(C)=CCC/C(C)=C/CO",
+"geraniol"
+],
+[
+"CC(C)=CCCC1(C)OC1CO",
+"2,3-epoxygeraniol"
+]
+]
+},
+{
+"q": {
+"en": "Compare mCPBA and VO(acac)₂/t-BuOOH for epoxidizing geraniol.",
+"hi": "Geraniol के epoxidation के लिए mCPBA और VO(acac)₂/t-BuOOH की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "mCPBA reacts fastest with the most electron-rich alkene (C6=C7, trisubstituted, remote).",
+"hi": "mCPBA, सबसे electron-rich alkene (C6=C7, trisubstituted, दूर) से सबसे तेज़ react करता है।"
+},
+{
+"en": "VO(acac)₂ is directed by the OH to the allylic alkene (C2=C3).",
+"hi": "VO(acac)₂, OH से allylic alkene (C2=C3) की ओर निर्देशित है।"
+},
+{
+"en": "They give different regioisomers.",
+"hi": "ये अलग regioisomers देते हैं।"
+}
+],
+"a": {
+"en": "mCPBA → 6,7-epoxide; V → 2,3-epoxide.",
+"hi": "mCPBA → 6,7-epoxide; V → 2,3-epoxide।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "m-CPBA epoxidizes cyclohex-2-en-1-ol mainly:",
+"hi": "m-CPBA, cyclohex-2-en-1-ol को मुख्य रूप से epoxidize करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "syn to OH (24:1) through a hydrogen-bonded TS.",
+"hi": "OH के syn (24:1), hydrogen-bonded TS से।"
+}
+],
+"why_not": {
+"en": "B: what a protected OH does; C: selectivity 24:1; A: no reaction at O.",
+"hi": "B: protected OH यह करता है; C: selectivity 24:1; A: O पर कोई reaction नहीं।"
+},
+"options": [
+{
+"en": "at the OH oxygen",
+"hi": "at the OH oxygen"
+},
+{
+"en": "anti to the OH group",
+"hi": "anti to the OH group"
+},
+{
+"en": "with no selectivity",
+"hi": "with no selectivity"
+},
+{
+"en": "syn to the OH group",
+"hi": "syn to the OH group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which conditions give the syn epoxide from cyclopent-3-en-1-ol, where the OH is too far for efficient H-bond direction?",
+"hi": "कौन-सी conditions cyclopent-3-en-1-ol से syn epoxide देती हैं, जहाँ OH, प्रभावी H-bond direction के लिए बहुत दूर है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "VO(acac)₂/t-BuOOH: V binds OH and peroxide and delivers O.",
+"hi": "VO(acac)₂/t-BuOOH: V, OH और peroxide को बाँधता है और O पहुँचाता है।"
+}
+],
+"why_not": {
+"en": "A: gives anti (83:17); B: not directed by OH; C: for enones.",
+"hi": "A: anti देता है (83:17); B: OH से directed नहीं; C: enones के लिए।"
+},
+"options": [
+{
+"en": "TBSCl then m-CPBA",
+"hi": "TBSCl then m-CPBA"
+},
+{
+"en": "Br₂/H₂O then NaOH",
+"hi": "Br₂/H₂O then NaOH"
+},
+{
+"en": "H₂O₂/NaOH",
+"hi": "H₂O₂/NaOH"
+},
+{
+"en": "VO(acac)₂, t-BuOOH",
+"hi": "VO(acac)₂, t-BuOOH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Allylic alcohols are epoxidized by peroxy-acids faster than simple alkenes.\nReason (R): The OH group is strongly electron-donating to the C=C π bond.",
+"hi": "Assertion (A): Allylic alcohols, peroxy-acids से simple alkenes से तेज़ epoxidize होते हैं।\nReason (R): OH group, C=C π bond को strongly electron-donate करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (H-bonded TS). R false: an allylic OH is inductively withdrawing, not donating.",
+"hi": "A सही (H-bonded TS)। R गलत: allylic OH inductively withdrawing है, donating नहीं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Compare the epoxidation of cyclohex-2-en-1-ol, its acetate and its TBS ether with m-CPBA, and explain.",
+"hi": "m-CPBA से cyclohex-2-en-1-ol, उसके acetate और उसके TBS ether के epoxidation की तुलना करके समझाइए।"
+},
+"answer": "OH: syn (directed); OAc, OTBS: anti (blocked).",
+"steps": [
+{
+"en": "Free OH: H-bond from O–H to the peroxy-acid delivers O syn (24:1), and the reaction is faster.",
+"hi": "Free OH: O–H से peroxy-acid तक H-bond, O को syn पहुँचाता है (24:1), और reaction तेज़ है।"
+},
+{
+"en": "Acetate and TBS ether: no O–H donor; they act as blocking groups and epoxidation occurs mainly anti.",
+"hi": "Acetate और TBS ether: कोई O–H donor नहीं; ये blocking groups की तरह काम करते हैं और epoxidation मुख्य रूप से anti होता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-enol + mCPBA gives mainly:",
+"hi": "Cyclohex-2-enol + mCPBA मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "syn (cis) epoxide.",
+"hi": "syn (cis) epoxide।"
+}
+],
+"why_not": {
+"en": "A: with OTBS. C, D: other reactions.",
+"hi": "A: OTBS के साथ। C, D: दूसरी reactions।"
+},
+"options": [
+{
+"en": "the anti epoxide",
+"hi": "the anti epoxide"
+},
+{
+"en": "the syn epoxide",
+"hi": "the syn epoxide"
+},
+{
+"en": "cyclohexenone",
+"hi": "cyclohexenone"
+},
+{
+"en": "a diol",
+"hi": "a diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Geraniol + VO(acac)₂/t-BuOOH epoxidizes:",
+"hi": "Geraniol + VO(acac)₂/t-BuOOH किसे epoxidize करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The allylic C2=C3 alkene.",
+"hi": "Allylic C2=C3 alkene।"
+}
+],
+"why_not": {
+"en": "A: with mCPBA. C, D: no.",
+"hi": "A: mCPBA के साथ। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the remote C6=C7 alkene",
+"hi": "the remote C6=C7 alkene"
+},
+{
+"en": "the allylic C2=C3 alkene",
+"hi": "the allylic C2=C3 alkene"
+},
+{
+"en": "both alkenes",
+"hi": "both alkenes"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Protecting an allylic OH as a TBS ether before mCPBA epoxidation:",
+"hi": "mCPBA epoxidation से पहले allylic OH को TBS ether के रूप में protect करना:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Switches selectivity to anti.",
+"hi": "Selectivity को anti में बदलता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "increases syn selectivity",
+"hi": "increases syn selectivity"
+},
+{
+"en": "stops the reaction",
+"hi": "stops the reaction"
+},
+{
+"en": "switches the selectivity to anti",
+"hi": "switches the selectivity to anti"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): VO(acac)₂/t-BuOOH epoxidizes allylic alcohols syn to the OH.\nReason (R): The alcohol and peroxide are both bound to vanadium during O transfer.",
+"hi": "Assertion (A): VO(acac)₂/t-BuOOH, allylic alcohols को OH के syn epoxidize करता है।\nReason (R): O transfer के दौरान alcohol और peroxide, दोनों vanadium से जुड़े होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A ring need not survive as an intermediate to control stereochemistry: a cyclic transition state can be enough, and it can reverse the normal selectivity. Peroxy-acid epoxidation of a cyclohexene carrying a blocking group, such as an allylic acetate or a silyl ether, occurs anti to that group. But a free allylic hydroxyl group does the opposite. Cyclohex-2-en-1-ol is epoxidized by m-CPBA syn to the OH (24:1), and by CF₃CO₃H with even higher selectivity (50:1).",
+"hi": "Stereochemistry control करने के लिए ring का intermediate के रूप में बचे रहना ज़रूरी नहीं: cyclic transition state काफ़ी हो सकती है, और यह सामान्य selectivity को उलट सकती है। Allylic acetate या silyl ether जैसे blocking group वाले cyclohexene का peroxy-acid epoxidation, उस group के anti होता है। पर free allylic hydroxyl group उल्टा करता है। Cyclohex-2-en-1-ol, m-CPBA से OH के syn (24:1), और CF₃CO₃H से और भी ज़्यादा selectivity (50:1) से epoxidize होता है।"
+},
+{
+"en": "The reason is a hydrogen bond from the alcohol O–H to an oxygen of the peroxy-acid in the transition state. It holds the reagent on the OH face, so the syn transition state is lower in energy even if that face is more crowded. The same hydrogen bond makes allylic alcohols react faster than simple alkenes, despite the electron-withdrawing OH group.",
+"hi": "कारण, transition state में alcohol O–H से peroxy-acid के एक oxygen तक hydrogen bond है। यह reagent को OH face पर पकड़े रखता है, इसलिए syn transition state की energy कम है, भले वह face ज़्यादा भीड़ वाला हो। यही hydrogen bond, electron-withdrawing OH group के बावजूद, allylic alcohols को simple alkenes से तेज़ react कराता है।"
+},
+{
+"en": "When the OH is further from the alkene, a metal tether works better. Cyclopent-3-en-1-ol, with the OH two carbons away, can be converted into either epoxide. Protecting it as a bulky TBS ether turns it into a blocking group, and m-CPBA then gives the anti epoxide (83:17, reasonable for such a distant group). Leaving it free and using VO(acac)₂ with t-BuOOH gives the syn epoxide: the vanadium binds both the alcohol and the peroxide and delivers the oxygen atom to the face carrying the OH. The Sharpless asymmetric epoxidation of allylic alcohols (Ti(Oi-Pr)₄, tartrate, t-BuOOH) uses the same principle and adds enantioselectivity (ORG-37).",
+"hi": "जब OH, alkene से दूर हो, metal tether बेहतर काम करता है। Cyclopent-3-en-1-ol, जिसमें OH दो carbons दूर है, किसी भी epoxide में बदला जा सकता है। इसे bulky TBS ether के रूप में protect करने से यह blocking group बन जाता है, और m-CPBA तब anti epoxide देता है (83:17, इतने दूर के group के लिए ठीक)। इसे free छोड़कर t-BuOOH के साथ VO(acac)₂ use करने से syn epoxide मिलता है: vanadium, alcohol और peroxide दोनों को बाँधता है और oxygen atom को OH वाले face पर पहुँचाता है। Allylic alcohols का Sharpless asymmetric epoxidation (Ti(Oi-Pr)₄, tartrate, t-BuOOH) यही सिद्धांत use करता है और enantioselectivity जोड़ता है (ORG-37)।"
+},
+{
+"en": "Hydroxyl direction is general. Simmons–Smith cyclopropanation (Zn–CH₂I) of allylic alcohols also occurs syn to the OH, through coordination of zinc; homogeneous hydrogenation with cationic Rh or Ir catalysts is directed by OH or amide groups. In each case a temporary ring containing the metal or the hydrogen bond fixes the geometry of the transition state. Cyclic transition states are the key to selectivity in acyclic systems too, the subject of the next chapter.",
+"hi": "Hydroxyl direction सामान्य है। Allylic alcohols का Simmons–Smith cyclopropanation (Zn–CH₂I) भी, zinc के coordination से, OH के syn होता है; cationic Rh या Ir catalysts से homogeneous hydrogenation, OH या amide groups से directed होता है। हर case में metal या hydrogen bond वाली temporary ring, transition state की geometry fix करती है। Cyclic transition states, acyclic systems में भी selectivity की कुंजी हैं, जो अगले chapter का विषय है।"
+},
+{
+"en": "Directed reactions also work in open chains, where conformational control is weaker. Here the allylic strain between substituents on the alkene and on the carbinol carbon (A¹,³-strain) fixes the preferred conformation of the allylic alcohol, and the directing OH then selects one face. Combining a conformational preference with a cyclic transition state is the central idea of acyclic stereocontrol, developed in the next chapter.",
+"hi": "Directed reactions, open chains में भी काम करती हैं, जहाँ conformational control कमज़ोर है। यहाँ alkene और carbinol carbon के substituents के बीच allylic strain (A¹,³-strain), allylic alcohol का पसंदीदा conformation fix करता है, और फिर directing OH एक face चुनता है। Conformational पसंद को cyclic transition state के साथ जोड़ना, acyclic stereocontrol का केंद्रीय विचार है, जो अगले chapter में आगे बढ़ता है।"
+}
+],
+"fig": "n05_directed_epox_mech",
+"key": {
+"en": "Cyclic transition states (tethered reagents) can deliver a reagent to the more hindered face: an allylic OH directs peroxy-acid epoxidation syn by hydrogen bonding (cyclohexenol 24:1; CF₃CO₃H 50:1); VO(acac)₂/t-BuOOH directs via a metal–alkoxide. A silyl-protected OH blocks instead (anti, 83:17).",
+"hi": "Cyclic transition states (tethered reagents) reagent को ज़्यादा hindered face पर पहुँचा सकती हैं: allylic OH, hydrogen bonding से peroxy-acid epoxidation को syn direct करता है (cyclohexenol 24:1; CF₃CO₃H 50:1); VO(acac)₂/t-BuOOH, metal–alkoxide से direct करता है। Silyl-protected OH इसके बजाय block करता है (anti, 83:17)।"
+},
+"figs": [
+"n05_directed_epox_mech",
+"w16_directed_epox",
+"w17_summary"
+]
+}
+]
+}
+}
+}
