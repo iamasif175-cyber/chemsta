@@ -82,6 +82,11 @@ def tts(text, lang, path):
     tmp = path + ".tmp.wav"
     from speech import prepare
     text = prepare(text, lang)
+    import re as _re
+    if not _re.search(r"\w", text.replace("[[", "").replace("]]", "")):   # nothing to say: write 0.6 s of silence
+        with wave.open(tmp, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050); w.writeframes(b"\0\0" * 13230)
+        os.replace(tmp, path); return
     p = subprocess.run([sys.executable, "-m", "piper", "-m", os.path.join(HERE, VOICE[lang]), "-f", tmp,
                         "--length-scale", "1.06" if lang == "en" else "1.0", "--sentence-silence", "0.25"],
                        input=text.encode(), capture_output=True)
