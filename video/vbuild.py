@@ -60,8 +60,18 @@ def _extra_scenes(tid, chapter, scenes):
     en = lambda x: x["en"] if isinstance(x, dict) else x[0]
     have = [en(s["q"]) for s in scenes if s["kind"] in ("example", "quiz")]
     exs, prs = [], []
+    def _canon(smi):
+        try:
+            from rdkit import Chem
+            m = Chem.MolFromSmiles(smi); return Chem.MolToSmiles(m) if m else smi
+        except Exception: return smi
+    shown = {_canon(m[0]) for s in scenes if s["kind"] == "example" for m in (s.get("mols") or [])[-1:]}
+    shown_ans = [s["ans"][0] for s in scenes if s["kind"] == "example" and s.get("ans")]
     for e in T.get("examples", []):
         if any(_similar(e["q"]["en"], h) for h in have): continue
+        last = (e.get("mols") or [])[-1:]
+        if last and _canon(last[0][0]) in shown: continue                 # same product as a scripted example
+        if any(_similar(e["a"]["en"], a) for a in shown_ans): continue
         steps = [(st["en"], st["hi"], st["en"], st["hi"]) for st in e["steps"]]
         exs.append(example(S(e["q"]["en"], e["q"]["hi"]),
                            S("Let's work through another example. " + e["q"]["en"], "एक और example हल करते हैं। " + e["q"]["hi"]),
