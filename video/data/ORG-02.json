@@ -1,0 +1,3439 @@
+{
+"chapter": "ORG-02",
+"topics": {
+"ORG-02-01": {
+"examples": [
+{
+"q": {
+"en": "How many nodes do a 2s and a 2p orbital have, and of what kind?",
+"hi": "2s और 2p orbital में कितने nodes होते हैं, और किस तरह के?"
+},
+"steps": [
+{
+"en": "Total nodes = n − 1 = 1 for both.",
+"hi": "कुल nodes = n − 1 = दोनों के लिए 1।"
+},
+{
+"en": "2s: one spherical (radial) node.",
+"hi": "2s: एक गोलाकार (radial) node।"
+},
+{
+"en": "2p: one planar (angular) node through the nucleus.",
+"hi": "2p: nucleus से गुज़रता एक समतल (angular) node।"
+}
+],
+"a": {
+"en": "2s: 1 radial; 2p: 1 nodal plane.",
+"hi": "2s: 1 radial; 2p: 1 nodal plane।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many radial and angular nodes does a 3d orbital have?",
+"hi": "3d orbital में कितने radial और angular nodes हैं?"
+},
+"steps": [
+{
+"en": "Total nodes = n − 1 = 2.",
+"hi": "कुल nodes = n − 1 = 2।"
+},
+{
+"en": "Angular nodes = l = 2 for d.",
+"hi": "Angular nodes = l = d के लिए 2।"
+},
+{
+"en": "Radial nodes = n − l − 1 = 0.",
+"hi": "Radial nodes = n − l − 1 = 0।"
+}
+],
+"a": {
+"en": "2 angular, 0 radial.",
+"hi": "2 angular, 0 radial।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do the two lobes of a p orbital have different phases, and why does it matter?",
+"hi": "p orbital की दो lobes के phases अलग क्यों हैं, और इसका महत्व क्या है?"
+},
+"steps": [
+{
+"en": "The wavefunction changes sign as it passes through the nodal plane.",
+"hi": "Nodal plane से गुज़रते समय wavefunction का sign बदलता है।"
+},
+{
+"en": "The sign is the phase, often shown by shading.",
+"hi": "Sign ही phase है, अक्सर shading से दिखाया जाता है।"
+},
+{
+"en": "Overlap of same-phase lobes is bonding; opposite phases is antibonding.",
+"hi": "समान-phase lobes का overlap bonding है; उलटे phases का antibonding।"
+}
+],
+"a": {
+"en": "Phase decides bonding vs antibonding overlap.",
+"hi": "Phase, bonding बनाम antibonding overlap तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Write the ground-state configuration of carbon and count its unpaired electrons.",
+"hi": "Carbon का ground-state configuration लिखिए और उसके unpaired electrons गिनिए।"
+},
+"steps": [
+{
+"en": "Six electrons fill 1s, then 2s, then 2p (Aufbau).",
+"hi": "छह electrons, 1s, फिर 2s, फिर 2p भरते हैं (Aufbau)।"
+},
+{
+"en": "1s² 2s² 2p².",
+"hi": "1s² 2s² 2p²।"
+},
+{
+"en": "Hund's rule: the two 2p electrons go into different p orbitals with parallel spins.",
+"hi": "Hund का नियम: दो 2p electrons, parallel spins के साथ अलग p orbitals में जाते हैं।"
+}
+],
+"a": {
+"en": "1s² 2s² 2p²; two unpaired.",
+"hi": "1s² 2s² 2p²; दो unpaired।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many unpaired electrons does a nitrogen atom have?",
+"hi": "Nitrogen atom में कितने unpaired electrons हैं?"
+},
+"steps": [
+{
+"en": "N: 1s² 2s² 2p³.",
+"hi": "N: 1s² 2s² 2p³।"
+},
+{
+"en": "Three p orbitals of equal energy.",
+"hi": "बराबर energy के तीन p orbitals।"
+},
+{
+"en": "Hund: one electron in each, spins parallel.",
+"hi": "Hund: हर एक में एक electron, spins parallel।"
+}
+],
+"a": {
+"en": "Three unpaired.",
+"hi": "तीन unpaired।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can a single orbital hold at most two electrons?",
+"hi": "एक orbital में अधिकतम दो electrons ही क्यों हो सकते हैं?"
+},
+"steps": [
+{
+"en": "Pauli principle: no two electrons can have the same four quantum numbers.",
+"hi": "Pauli principle: किन्हीं दो electrons के चारों quantum numbers एक जैसे नहीं हो सकते।"
+},
+{
+"en": "In one orbital, n, l and m are fixed.",
+"hi": "एक orbital में n, l और m तय हैं।"
+},
+{
+"en": "Only the spin can differ: +½ and −½.",
+"hi": "सिर्फ़ spin अलग हो सकता है: +½ और −½।"
+}
+],
+"a": {
+"en": "Two electrons, opposite spins.",
+"hi": "दो electrons, उलटे spins।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many nodes does a 2p orbital have, and of what type?",
+"hi": "2p orbital में कितने nodes हैं, और किस type के?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "All n = 2 orbitals have one node. In 2s it is spherical; in each 2p it is a plane through the nucleus, separating the two lobes of opposite phase.",
+"hi": "सभी n = 2 orbitals में एक node होता है। 2s में यह spherical है; हर 2p में nucleus से गुज़रता plane है, जो उल्टे phase वाले दोनों lobes को अलग करता है।"
+}
+],
+"why_not": {
+"en": "A describes 1s. B describes 2s. C would be a higher-energy orbital (3d has two nodal planes).",
+"hi": "A, 1s को describe करता है। B, 2s को। C ज़्यादा energy वाला orbital होगा (3d में दो nodal planes होते हैं)।"
+},
+"options": [
+{
+"en": "none",
+"hi": "none"
+},
+{
+"en": "one spherical node",
+"hi": "one spherical node"
+},
+{
+"en": "two planar nodes",
+"hi": "two planar nodes"
+},
+{
+"en": "one planar node through the nucleus",
+"hi": "one planar node through the nucleus"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many unpaired electrons does a ground-state nitrogen atom have?",
+"hi": "Ground-state nitrogen atom में कितने unpaired electrons हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "N has 7 electrons: 1s² 2s² 2p³.",
+"hi": "N में 7 electrons: 1s² 2s² 2p³।"
+},
+{
+"en": "Hund's rule puts one electron in each of the three degenerate 2p orbitals, with parallel spins: 3 unpaired.",
+"hi": "Hund's rule तीनों degenerate 2p orbitals में एक-एक electron रखता है, parallel spins के साथ: 3 unpaired।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many nodes does a 2p orbital have?",
+"hi": "2p orbital में कितने nodes हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "n − 1 = 1: one planar node through the nucleus.",
+"hi": "n − 1 = 1: nucleus से गुज़रता एक planar node।"
+}
+],
+"why_not": {
+"en": "A: 1s; C: 3p or 3s; D: too many.",
+"hi": "A: 1s; C: 3p या 3s; D: बहुत ज़्यादा।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hund's rule states that:",
+"hi": "Hund's rule कहता है कि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Degenerate orbitals are singly occupied with parallel spins before pairing.",
+"hi": "Pairing से पहले degenerate orbitals, parallel spins के साथ एकल भरे जाते हैं।"
+}
+],
+"why_not": {
+"en": "B: Pauli; C: aufbau; D: false (opposite spins).",
+"hi": "B: Pauli; C: aufbau; D: गलत (विपरीत spins)।"
+},
+"options": [
+{
+"en": "electrons occupy degenerate orbitals singly with parallel spins before pairing",
+"hi": "electrons occupy degenerate orbitals singly with parallel spins before pairing"
+},
+{
+"en": "an orbital holds at most two electrons",
+"hi": "an orbital holds at most two electrons"
+},
+{
+"en": "orbitals fill from lowest energy upwards",
+"hi": "orbitals fill from lowest energy upwards"
+},
+{
+"en": "electrons in the same orbital have parallel spins",
+"hi": "electrons in the same orbital have parallel spins"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The number of unpaired electrons in a ground-state oxygen atom is:",
+"hi": "Ground-state oxygen atom में unpaired electrons की संख्या है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2p⁴: one pair, two single.",
+"hi": "2p⁴: एक जोड़ा, दो अकेले।"
+}
+],
+"why_not": {
+"en": "C: ignores pairing in the fourth electron.",
+"hi": "C: चौथे electron का जोड़ा बनना भूलता है।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The number of angular nodes in a 3p orbital is:",
+"hi": "3p orbital में angular nodes की संख्या है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "l = 1.",
+"hi": "l = 1।"
+}
+],
+"why_not": {
+"en": "C: total nodes. A: s orbital.",
+"hi": "C: कुल nodes। A: s orbital।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hund's rule states that degenerate orbitals are filled:",
+"hi": "Hund का नियम कहता है कि degenerate orbitals भरे जाते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Singly first, spins parallel.",
+"hi": "पहले अकेले, spins parallel।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "in pairs first",
+"hi": "in pairs first"
+},
+{
+"en": "from highest energy",
+"hi": "from highest energy"
+},
+{
+"en": "singly with parallel spins before pairing",
+"hi": "singly with parallel spins before pairing"
+},
+{
+"en": "randomly",
+"hi": "randomly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Overlap of two p-orbital lobes of opposite phase gives:",
+"hi": "उलटे phase की दो p-orbital lobes का overlap देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Antibonding interaction.",
+"hi": "Antibonding interaction।"
+}
+],
+"why_not": {
+"en": "A: same phase. C: overlap does occur.",
+"hi": "A: समान phase। C: overlap होता है।"
+},
+"options": [
+{
+"en": "a bonding MO",
+"hi": "a bonding MO"
+},
+{
+"en": "a lone pair",
+"hi": "a lone pair"
+},
+{
+"en": "no interaction",
+"hi": "no interaction"
+},
+{
+"en": "an antibonding interaction",
+"hi": "an antibonding interaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When sodium vapour is excited it glows orange, at about 589 nm, and only at specific wavelengths. Atoms absorb and emit light only at certain energies because their electrons can only have certain energies. They are quantised. Each allowed state is an atomic orbital: a region where an electron of that energy is likely to be found.",
+"hi": "Sodium vapour को excite करने पर वह लगभग 589 nm पर नारंगी चमकता है, और सिर्फ ख़ास wavelengths पर। Atoms सिर्फ कुछ energies पर light absorb और emit करते हैं क्योंकि उनके electrons की energies भी सिर्फ कुछ ख़ास हो सकती हैं। वे quantised हैं। हर allowed state एक atomic orbital है: वह region जहाँ उस energy का electron मिलने की संभावना है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Shapes, nodes and phases",
+"hi": "Shapes, nodes और phases"
+},
+"paras": [
+{
+"en": "An electron behaves like a standing wave. Like the vibrations of a guitar string, higher-energy waves have more nodes: places where the electron is never found. The 1s orbital has no node. The 2s orbital has one spherical node. The three 2p orbitals each have one planar node through the nucleus, and they point along the x, y and z axes. The two lobes of a p orbital are of opposite phase, like the up and down parts of a wave. Phase will matter as soon as orbitals combine.",
+"hi": "Electron एक standing wave की तरह behave करता है। Guitar string के vibrations की तरह, ज़्यादा energy वाली waves में ज़्यादा nodes होते हैं: वे जगहें जहाँ electron कभी नहीं मिलता। 1s orbital में कोई node नहीं। 2s orbital में एक spherical node। तीनों 2p orbitals में nucleus से गुज़रता एक planar node होता है, और वे x, y और z axes पर point करते हैं। p orbital के दोनों lobes का phase उल्टा होता है, जैसे wave के ऊपर और नीचे वाले हिस्से। Orbitals के जुड़ते ही phase मायने रखने लगता है।"
+}
+],
+"fig": "o01_atomic_orbitals",
+"key": null,
+"figs": [
+"o01_atomic_orbitals"
+]
+},
+{
+"heading": {
+"en": "Filling the orbitals",
+"hi": "Orbitals को भरना"
+},
+"paras": [
+{
+"en": "Each orbital is described by quantum numbers. The principal quantum number n sets the shell and most of the energy (n = 1, 2, 3...). Within a shell, s orbitals (one per shell) are spherical, p orbitals (three per shell from n = 2) are dumbbell shaped along x, y and z, and d orbitals (five per shell from n = 3) have more complex shapes. The number of nodes increases with energy: a 2s orbital has one spherical node, a 2p orbital one planar node through the nucleus. The two lobes of a p orbital have opposite phase (shown in different colours), which matters when orbitals overlap: same-phase overlap is bonding, opposite-phase overlap antibonding.",
+"hi": "हर orbital को quantum numbers से बताया जाता है। Principal quantum number n, shell और ज़्यादातर energy तय करता है (n = 1, 2, 3...)। एक shell के अंदर, s orbitals (प्रति shell एक) गोलाकार हैं, p orbitals (n = 2 से प्रति shell तीन) x, y और z के साथ dumbbell आकार के हैं, और d orbitals (n = 3 से प्रति shell पाँच) के आकार ज़्यादा जटिल हैं। Energy के साथ nodes की संख्या बढ़ती है: 2s orbital में एक गोलाकार node, 2p orbital में nucleus से गुज़रता एक planar node। p orbital के दो lobes की phase विपरीत है (अलग रंगों में दिखाई), जो orbitals के overlap में मायने रखता है: same-phase overlap, bonding है, opposite-phase overlap, antibonding।"
+},
+{
+"en": "Three rules fill the orbitals: the aufbau principle (fill from the lowest energy upwards), the Pauli principle (at most two electrons per orbital, with opposite spins) and Hund's rule (in degenerate orbitals, put electrons in separate orbitals with parallel spins before pairing). Carbon, 1s² 2s² 2p², therefore has two unpaired p electrons; nitrogen three; oxygen two plus one lone pair in 2p. The electrons in the outer shell, the valence electrons, are the ones used in bonding: four for carbon, five for nitrogen, six for oxygen and seven for the halogens.",
+"hi": "तीन नियम orbitals भरते हैं: aufbau principle (सबसे कम energy से ऊपर की ओर भरिए), Pauli principle (प्रति orbital ज़्यादा से ज़्यादा दो electrons, विपरीत spins के साथ) और Hund's rule (degenerate orbitals में, pairing से पहले parallel spins के साथ अलग orbitals में electrons रखिए)। इसलिए carbon, 1s² 2s² 2p², में दो unpaired p electrons हैं; nitrogen में तीन; oxygen में दो और 2p में एक lone pair। बाहरी shell के electrons, valence electrons, bonding में use होते हैं: carbon के लिए चार, nitrogen के लिए पाँच, oxygen के लिए छह और halogens के लिए सात।"
+},
+{
+"en": "Orbital energies explain several trends that recur throughout organic chemistry. Across the second row, from carbon to fluorine, the 2s and 2p orbitals fall steadily in energy because the nuclear charge rises while the electrons stay in the same shell. This is why electronegativity increases C < N < O < F, why a lone pair on oxygen is held more tightly (and is less basic) than one on nitrogen, and why C–F bonds are strongly polarized. Down a group the valence orbitals become larger and more diffuse, so overlap with the small 2p orbitals of carbon is poorer: C–I bonds are long and weak, and sulfur and phosphorus form π bonds to carbon much less readily than oxygen and nitrogen do.",
+"hi": "Orbital energies कई trends समझाती हैं जो organic chemistry में बार-बार आते हैं। दूसरी row में carbon से fluorine तक, 2s और 2p orbitals की energy लगातार गिरती है क्योंकि nuclear charge बढ़ता है जबकि electrons उसी shell में रहते हैं। इसीलिए electronegativity C < N < O < F बढ़ती है, oxygen पर lone pair, nitrogen वाले से ज़्यादा कसकर बँधा है (और कम basic है), और C–F bonds बहुत polarized हैं। Group में नीचे जाने पर valence orbitals बड़े और फैले होते हैं, इसलिए carbon के छोटे 2p orbitals से overlap कमज़ोर होता है: C–I bonds लंबे और कमज़ोर हैं, और sulfur और phosphorus, oxygen और nitrogen की तुलना में carbon से π bonds बहुत कम आसानी से बनाते हैं।"
+}
+],
+"fig": "o02_filling",
+"key": null,
+"figs": [
+"o02_filling"
+]
+}
+]
+},
+"ORG-02-02": {
+"examples": [
+{
+"q": {
+"en": "Build the MO diagram for H₂ from two 1s orbitals.",
+"hi": "दो 1s orbitals से H₂ का MO diagram बनाइए।"
+},
+"steps": [
+{
+"en": "In-phase combination gives a lower-energy σ bonding MO.",
+"hi": "In-phase combination, कम energy का σ bonding MO देता है।"
+},
+{
+"en": "Out-of-phase combination gives a higher σ* antibonding MO.",
+"hi": "Out-of-phase combination, ऊँचा σ* antibonding MO देता है।"
+},
+{
+"en": "Two electrons fill σ.",
+"hi": "दो electrons, σ भरते हैं।"
+}
+],
+"a": {
+"en": "σ² : one bond.",
+"hi": "σ² : एक bond।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does He₂ not exist?",
+"hi": "He₂ क्यों मौजूद नहीं है?"
+},
+"steps": [
+{
+"en": "Four electrons: two fill σ, two fill σ*.",
+"hi": "चार electrons: दो σ भरते हैं, दो σ* भरते हैं।"
+},
+{
+"en": "The antibonding MO is raised more than the bonding MO is lowered.",
+"hi": "Antibonding MO, bonding MO के नीचे जाने से ज़्यादा ऊपर जाता है।"
+},
+{
+"en": "So there is a net repulsion; bond order 0.",
+"hi": "इसलिए कुल प्रतिकर्षण है; bond order 0।"
+}
+],
+"a": {
+"en": "Bond order 0: no molecule.",
+"hi": "Bond order 0: molecule नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is an antibonding orbital destabilized more than the bonding orbital is stabilized?",
+"hi": "Antibonding orbital, bonding orbital के स्थिर होने से ज़्यादा अस्थिर क्यों होता है?"
+},
+"steps": [
+{
+"en": "Nuclear repulsion and electron repulsion are included in the MO energies.",
+"hi": "Nuclear repulsion और electron repulsion, MO energies में शामिल हैं।"
+},
+{
+"en": "This pushes both MOs up a little.",
+"hi": "यह दोनों MOs को थोड़ा ऊपर धकेलता है।"
+},
+{
+"en": "Hence σ* lies further above the atomic level than σ lies below it.",
+"hi": "इसलिए σ*, atomic level से ऊपर ज़्यादा दूर है जितना σ नीचे है।"
+}
+],
+"a": {
+"en": "Antibonding effect outweighs bonding.",
+"hi": "Antibonding प्रभाव, bonding से ज़्यादा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the bond order of H₂⁺? Is it stable?",
+"hi": "H₂⁺ का bond order क्या है? क्या यह स्थिर है?"
+},
+"steps": [
+{
+"en": "Bond order = (bonding e − antibonding e)/2.",
+"hi": "Bond order = (bonding e − antibonding e)/2।"
+},
+{
+"en": "One electron in σ: (1 − 0)/2 = ½.",
+"hi": "σ में एक electron: (1 − 0)/2 = ½।"
+},
+{
+"en": "A positive bond order: it exists (in the gas phase).",
+"hi": "Positive bond order: यह मौजूद है (gas phase में)।"
+}
+],
+"a": {
+"en": "Bond order ½.",
+"hi": "Bond order ½।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the bond order of He₂⁺?",
+"hi": "He₂⁺ का bond order क्या है?"
+},
+"steps": [
+{
+"en": "Three electrons: σ² σ*¹.",
+"hi": "तीन electrons: σ² σ*¹।"
+},
+{
+"en": "(2 − 1)/2 = ½.",
+"hi": "(2 − 1)/2 = ½।"
+},
+{
+"en": "It is a weakly bound ion.",
+"hi": "यह कमज़ोर बँधा ion है।"
+}
+],
+"a": {
+"en": "Bond order ½.",
+"hi": "Bond order ½।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare the bond orders of O₂, O₂⁻ and O₂²⁻.",
+"hi": "O₂, O₂⁻ और O₂²⁻ के bond orders की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "O₂ has bond order 2 with two electrons in π*.",
+"hi": "O₂ का bond order 2 है, π* में दो electrons के साथ।"
+},
+{
+"en": "Each added electron goes into π*, lowering the bond order by ½.",
+"hi": "हर जुड़ा electron, π* में जाता है, bond order को ½ घटाते हुए।"
+},
+{
+"en": "O₂⁻ 1.5; O₂²⁻ 1.",
+"hi": "O₂⁻ 1.5; O₂²⁻ 1।"
+}
+],
+"a": {
+"en": "2, 1.5, 1: bonds get longer and weaker.",
+"hi": "2, 1.5, 1: bonds लंबे और कमज़ोर होते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Identify the HOMO and LUMO of H₂.",
+"hi": "H₂ का HOMO और LUMO पहचानिए।"
+},
+"steps": [
+{
+"en": "Two electrons occupy σ.",
+"hi": "दो electrons, σ में हैं।"
+},
+{
+"en": "HOMO = σ (highest filled).",
+"hi": "HOMO = σ (सबसे ऊँचा भरा)।"
+},
+{
+"en": "LUMO = σ* (lowest empty).",
+"hi": "LUMO = σ* (सबसे नीचा खाली)।"
+}
+],
+"a": {
+"en": "HOMO σ, LUMO σ*.",
+"hi": "HOMO σ, LUMO σ*।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NH₃ reacts with BH₃. Which orbitals interact?",
+"hi": "NH₃, BH₃ से react करता है। कौन से orbitals interact करते हैं?"
+},
+"steps": [
+{
+"en": "NH₃'s HOMO is its nitrogen lone pair.",
+"hi": "NH₃ का HOMO, उसका nitrogen lone pair है।"
+},
+{
+"en": "BH₃'s LUMO is the empty p orbital on boron.",
+"hi": "BH₃ का LUMO, boron पर खाली p orbital है।"
+},
+{
+"en": "Electrons flow from HOMO to LUMO, forming a new N–B bond.",
+"hi": "Electrons, HOMO से LUMO की ओर बहते हैं, नया N–B bond बनाते हुए।"
+}
+],
+"a": {
+"en": "Nucleophile HOMO → electrophile LUMO.",
+"hi": "Nucleophile HOMO → electrophile LUMO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does putting electrons into a σ* orbital break a bond?",
+"hi": "σ* orbital में electrons डालने से bond क्यों टूटता है?"
+},
+"steps": [
+{
+"en": "σ* is antibonding between the two atoms.",
+"hi": "σ*, दोनों atoms के बीच antibonding है।"
+},
+{
+"en": "Filling it cancels the bonding from σ.",
+"hi": "इसे भरना, σ का bonding रद्द करता है।"
+},
+{
+"en": "In an SN2 reaction, the nucleophile's electrons enter the C–X σ*, so the C–X bond breaks.",
+"hi": "SN2 reaction में, nucleophile के electrons, C–X σ* में जाते हैं, इसलिए C–X bond टूटता है।"
+}
+],
+"a": {
+"en": "Filling σ* lowers bond order.",
+"hi": "σ* भरना, bond order घटाता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about an antibonding molecular orbital is correct?",
+"hi": "Antibonding molecular orbital के बारे में कौन सा statement सही है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Out-of-phase combination cancels the wave between the atoms, creating a node there and raising the energy above both AOs.",
+"hi": "Out-of-phase combination atoms के बीच wave को cancel करता है, वहाँ node बनाता है और energy को दोनों AOs से ऊपर ले जाता है।"
+}
+],
+"why_not": {
+"en": "B and C describe the bonding MO. D: antibonding MOs are often empty (as in H₂).",
+"hi": "B और C, bonding MO को describe करते हैं। D: antibonding MOs अक्सर खाली होते हैं (जैसे H₂ में)।"
+},
+"options": [
+{
+"en": "It has a node between the nuclei and is higher in energy than the atomic orbitals",
+"hi": "It has a node between the nuclei and is higher in energy than the atomic orbitals"
+},
+{
+"en": "It concentrates electron density between the nuclei",
+"hi": "It concentrates electron density between the nuclei"
+},
+{
+"en": "It is formed by in-phase overlap",
+"hi": "It is formed by in-phase overlap"
+},
+{
+"en": "It always contains two electrons",
+"hi": "It always contains two electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which species has a bond order of ½?",
+"hi": "किस species का bond order ½ है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "He₂⁺ has 3 electrons: 2 in σ, 1 in σ*. Bond order = (2 − 1)/2 = ½.",
+"hi": "He₂⁺ में 3 electrons: 2 σ में, 1 σ* में। Bond order = (2 − 1)/2 = ½।"
+}
+],
+"why_not": {
+"en": "A: (2 − 0)/2 = 1. B: (2 − 2)/2 = 0. D: 4 electrons, (2 − 2)/2 = 0.",
+"hi": "A: (2 − 0)/2 = 1। B: (2 − 2)/2 = 0। D: 4 electrons, (2 − 2)/2 = 0।"
+},
+"options": [
+{
+"en": "H₂",
+"hi": "H₂"
+},
+{
+"en": "He₂",
+"hi": "He₂"
+},
+{
+"en": "He₂⁺",
+"hi": "He₂⁺"
+},
+{
+"en": "H₂²⁻",
+"hi": "H₂²⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A new bond forms most readily between:",
+"hi": "नया bond सबसे आसानी से किसके बीच बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A filled HOMO of one species and an empty LUMO of the other, close in energy.",
+"hi": "एक species का भरा HOMO और दूसरी का खाली LUMO, energy में पास।"
+}
+],
+"why_not": {
+"en": "A: net repulsion; B: no electrons; D: weak interaction.",
+"hi": "A: कुल repulsion; B: कोई electrons नहीं; D: कमज़ोर interaction।"
+},
+"options": [
+{
+"en": "two filled orbitals",
+"hi": "two filled orbitals"
+},
+{
+"en": "two empty orbitals",
+"hi": "two empty orbitals"
+},
+{
+"en": "a filled orbital and an empty orbital of similar energy",
+"hi": "a filled orbital and an empty orbital of similar energy"
+},
+{
+"en": "two orbitals of very different energy",
+"hi": "two orbitals of very different energy"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the bond order of He₂⁺?",
+"hi": "He₂⁺ का bond order क्या है?"
+},
+"answer": "0.5",
+"steps": [
+{
+"en": "σ² σ*¹: (2 − 1)/2 = 0.5.",
+"hi": "σ² σ*¹: (2 − 1)/2 = 0.5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The bond order of He₂⁺ is:",
+"hi": "He₂⁺ का bond order है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(2 − 1)/2.",
+"hi": "(2 − 1)/2।"
+}
+],
+"why_not": {
+"en": "A: He₂. B: H₂.",
+"hi": "A: He₂। B: H₂।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "1.5",
+"hi": "1.5"
+},
+{
+"en": "0.5",
+"hi": "0.5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the reaction of NH₃ with BH₃, the LUMO involved is:",
+"hi": "NH₃ और BH₃ की reaction में शामिल LUMO है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The empty p orbital on B.",
+"hi": "B पर खाली p orbital।"
+}
+],
+"why_not": {
+"en": "B: the HOMO. C, D: not involved.",
+"hi": "B: HOMO। C, D: शामिल नहीं।"
+},
+"options": [
+{
+"en": "the empty p orbital on boron",
+"hi": "the empty p orbital on boron"
+},
+{
+"en": "the N lone pair",
+"hi": "the N lone pair"
+},
+{
+"en": "an N–H σ*",
+"hi": "an N–H σ*"
+},
+{
+"en": "a B–H σ",
+"hi": "a B–H σ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The bond order of O₂²⁻ (peroxide) is:",
+"hi": "O₂²⁻ (peroxide) का bond order है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "O₂ 2 → O₂²⁻ 1.",
+"hi": "O₂ 2 → O₂²⁻ 1।"
+}
+],
+"why_not": {
+"en": "A: O₂. C: superoxide.",
+"hi": "A: O₂। C: superoxide।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "1.5",
+"hi": "1.5"
+},
+{
+"en": "2.5",
+"hi": "2.5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "He₂ is not stable because:",
+"hi": "He₂ स्थिर नहीं है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "σ²σ*²: bond order 0.",
+"hi": "σ²σ*²: bond order 0।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "He has no electrons",
+"hi": "He has no electrons"
+},
+{
+"en": "He is too large",
+"hi": "He is too large"
+},
+{
+"en": "the 1s orbitals cannot overlap",
+"hi": "the 1s orbitals cannot overlap"
+},
+{
+"en": "both bonding and antibonding MOs are full",
+"hi": "both bonding and antibonding MOs are full"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When two atoms approach, their atomic orbitals (AOs) overlap and combine into molecular orbitals (MOs) that spread over both nuclei. This is the linear combination of atomic orbitals (LCAO) idea. Two AOs always give two MOs.",
+"hi": "जब दो atoms पास आते हैं, तो उनके atomic orbitals (AOs) overlap होकर molecular orbitals (MOs) में मिल जाते हैं जो दोनों nuclei पर फैले होते हैं। यह linear combination of atomic orbitals (LCAO) idea है। दो AOs हमेशा दो MOs देते हैं।"
+},
+{
+"en": "For H₂ the bond order is (2 − 0)/2 = 1: a single bond (74 pm, 436 kJ mol⁻¹). For He₂ it is (2 − 2)/2 = 0, so no stable molecule forms, which is why helium is monatomic. The antibonding orbital is actually raised a little more than the bonding one is lowered. So filling both is slightly unfavourable overall.",
+"hi": "H₂ का bond order (2 − 0)/2 = 1 है: single bond (74 pm, 436 kJ mol⁻¹)। He₂ के लिए (2 − 2)/2 = 0, इसलिए कोई stable molecule नहीं बनता, इसीलिए helium monatomic है। Antibonding orbital असल में थोड़ा ज़्यादा ऊपर जाता है, जितना bonding वाला नीचे आता है। इसलिए दोनों भरना कुल मिलाकर थोड़ा unfavourable है।"
+},
+{
+"en": "A molecular orbital diagram shows the atomic orbitals of the separate atoms on the left and right and the molecular orbitals in the middle, with dashed lines showing which AOs contribute. Two rules always hold: the number of MOs equals the number of AOs combined, and the antibonding orbital is raised by slightly more than the bonding orbital is lowered. That second rule is why filling both bonding and antibonding orbitals (as in He₂) gives a net repulsion rather than no effect, and why molecules with two filled orbitals pointing at each other repel.",
+"hi": "Molecular orbital diagram, बाएँ और दाएँ अलग atoms के atomic orbitals और बीच में molecular orbitals दिखाता है, dashed lines से दिखाते हुए कि कौन से AOs योगदान देते हैं। दो नियम हमेशा लागू होते हैं: MOs की संख्या, जोड़े गए AOs की संख्या के बराबर है, और antibonding orbital, bonding orbital के नीचे जाने से थोड़ा ज़्यादा ऊपर उठता है। यही दूसरा नियम बताता है कि bonding और antibonding दोनों orbitals भरने (He₂ की तरह) से कोई प्रभाव न होने के बजाय कुल repulsion क्यों होता है, और एक-दूसरे की ओर इशारा करने वाले दो भरे orbitals वाले molecules क्यों repel करते हैं।"
+},
+{
+"en": "Orbital interactions are strongest when the orbitals are close in energy and overlap well. This principle reappears throughout the course: a new bond forms when a filled orbital of one molecule (its HOMO, highest occupied molecular orbital) overlaps with an empty orbital of another (its LUMO, lowest unoccupied molecular orbital), as described in ORG-04. Two filled orbitals interacting give no net bonding, and two empty orbitals give nothing at all, because there are no electrons to stabilize.",
+"hi": "Orbital interactions तब सबसे मज़बूत होती हैं जब orbitals, energy में पास हों और अच्छी तरह overlap करें। यह सिद्धांत पूरे course में फिर आता है: नया bond तब बनता है जब एक molecule का भरा orbital (उसका HOMO, highest occupied molecular orbital), दूसरे के खाली orbital (उसका LUMO, lowest unoccupied molecular orbital) से overlap करता है, जैसा ORG-04 में बताया गया है। दो भरे orbitals की interaction से कुल bonding नहीं होती, और दो खाली orbitals से कुछ भी नहीं, क्योंकि stabilize करने के लिए electrons नहीं हैं।"
+},
+{
+"en": "Molecular orbital theory also explains magnetism and colour. Molecules with all electrons paired are diamagnetic and weakly repelled by a magnet; those with unpaired electrons, such as O₂ and NO, are paramagnetic and attracted. The energy gap between the HOMO and LUMO decides which light a molecule absorbs: large gaps (alkanes) absorb only far-UV light, while the small gaps in long conjugated systems (ORG-03) fall in the visible region and make compounds coloured.",
+"hi": "Molecular orbital theory, magnetism और रंग भी समझाती है। सभी electrons paired वाले molecules, diamagnetic हैं और magnet से कमज़ोर रूप से दूर धकेले जाते हैं; O₂ और NO जैसे unpaired electrons वाले, paramagnetic हैं और आकर्षित होते हैं। HOMO और LUMO के बीच का energy gap तय करता है कि molecule कौन सा प्रकाश absorb करता है: बड़े gaps (alkanes) सिर्फ far-UV प्रकाश absorb करते हैं, जबकि लंबे conjugated systems (ORG-03) के छोटे gaps, visible क्षेत्र में पड़ते हैं और compounds को रंगीन बनाते हैं।"
+},
+{
+"en": "The simple two-orbital picture also explains why some molecules do not exist. Two helium atoms would place four electrons in the H₂-type diagram: two in σ and two in σ*. Because the antibonding orbital is raised slightly more than the bonding orbital is lowered, the net effect is repulsive and He₂ has a bond order of zero. Removing one electron gives He₂⁺ (bond order ½), which is detected in discharge tubes. The same reasoning tells us that putting electrons into an antibonding orbital always weakens a bond: this is exactly what happens when a nucleophile adds to π* of a carbonyl group or to σ* of a C–Br bond (ORG-04), and it is why those bonds break.",
+"hi": "सरल दो-orbital चित्र यह भी समझाता है कि कुछ molecules क्यों नहीं होते। दो helium atoms, H₂-जैसे diagram में चार electrons रखेंगे: दो σ में और दो σ* में। क्योंकि antibonding orbital जितना ऊपर उठता है वह bonding orbital के नीचे जाने से थोड़ा ज़्यादा है, कुल प्रभाव repulsive है और He₂ का bond order शून्य है। एक electron हटाने से He₂⁺ (bond order ½) मिलता है, जो discharge tubes में पाया जाता है। यही तर्क बताता है कि antibonding orbital में electrons डालना हमेशा bond कमज़ोर करता है: ठीक यही होता है जब nucleophile, carbonyl group के π* या C–Br bond के σ* में add होता है (ORG-04), और इसीलिए वे bonds टूटते हैं।"
+}
+],
+"fig": "o03_h2_he2",
+"key": {
+"en": "Electrons in bonding MOs hold atoms together; electrons in antibonding MOs push them apart. Only filled orbitals contribute to the energy, so empty antibonding orbitals cost nothing. They become important later as the LUMOs that nucleophiles attack.",
+"hi": "Bonding MOs के electrons atoms को जोड़ते हैं; antibonding MOs के electrons उन्हें अलग धकेलते हैं। सिर्फ भरे orbitals energy में योगदान देते हैं, इसलिए खाली antibonding orbitals की कोई कीमत नहीं। बाद में ये LUMOs बनकर अहम होते हैं, जिन पर nucleophiles attack करते हैं।"
+},
+"figs": [
+"o03_h2_he2"
+]
+}
+]
+},
+"ORG-02-03": {
+"examples": [
+{
+"q": {
+"en": "Describe the C=C bond of ethene in terms of σ and π bonds.",
+"hi": "Ethene के C=C bond को σ और π bonds के रूप में बताइए।"
+},
+"steps": [
+{
+"en": "Head-on overlap of sp² orbitals gives one σ bond.",
+"hi": "sp² orbitals का सीधा overlap, एक σ bond देता है।"
+},
+{
+"en": "Sideways overlap of the two unhybridized p orbitals gives one π bond.",
+"hi": "दो unhybridized p orbitals का बगल से overlap, एक π bond देता है।"
+},
+{
+"en": "The π bond lies above and below the molecular plane.",
+"hi": "π bond, molecular plane के ऊपर और नीचे है।"
+}
+],
+"a": {
+"en": "One σ + one π.",
+"hi": "एक σ + एक π।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many σ and π bonds are in ethyne, HC≡CH?",
+"hi": "Ethyne, HC≡CH, में कितने σ और π bonds हैं?"
+},
+"steps": [
+{
+"en": "Two C–H σ bonds and one C–C σ bond.",
+"hi": "दो C–H σ bonds और एक C–C σ bond।"
+},
+{
+"en": "Two perpendicular π bonds between the carbons.",
+"hi": "Carbons के बीच दो लंबवत π bonds।"
+},
+{
+"en": "Total: 3 σ, 2 π.",
+"hi": "कुल: 3 σ, 2 π।"
+}
+],
+"a": {
+"en": "3 σ, 2 π.",
+"hi": "3 σ, 2 π।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a π bond weaker than a σ bond between the same atoms?",
+"hi": "समान atoms के बीच π bond, σ bond से कमज़ोर क्यों है?"
+},
+"steps": [
+{
+"en": "σ overlap is head-on, along the bond axis.",
+"hi": "σ overlap, bond axis पर सीधा है।"
+},
+{
+"en": "π overlap is sideways and smaller.",
+"hi": "π overlap, बगल से और छोटा है।"
+},
+{
+"en": "Less overlap means less stabilization, so π electrons are higher in energy and react first.",
+"hi": "कम overlap मतलब कम स्थिरता, इसलिए π electrons ऊँची energy में हैं और पहले react करते हैं।"
+}
+],
+"a": {
+"en": "Smaller overlap; π is more reactive.",
+"hi": "छोटा overlap; π ज़्यादा reactive।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Use the MO diagram to find the bond order of N₂.",
+"hi": "MO diagram से N₂ का bond order निकालिए।"
+},
+"steps": [
+{
+"en": "Ten valence electrons fill σ2s, σ*2s, π2p (×2), σ2p.",
+"hi": "दस valence electrons, σ2s, σ*2s, π2p (×2), σ2p भरते हैं।"
+},
+{
+"en": "Bonding 8, antibonding 2.",
+"hi": "Bonding 8, antibonding 2।"
+},
+{
+"en": "(8 − 2)/2 = 3.",
+"hi": "(8 − 2)/2 = 3।"
+}
+],
+"a": {
+"en": "Bond order 3; all electrons paired.",
+"hi": "Bond order 3; सभी electrons जोड़े में।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is O₂ paramagnetic?",
+"hi": "O₂ paramagnetic क्यों है?"
+},
+"steps": [
+{
+"en": "O₂ has 12 valence electrons.",
+"hi": "O₂ में 12 valence electrons हैं।"
+},
+{
+"en": "The last two go into the two degenerate π* orbitals.",
+"hi": "आखिरी दो, दो degenerate π* orbitals में जाते हैं।"
+},
+{
+"en": "Hund's rule: one in each, spins parallel: two unpaired electrons.",
+"hi": "Hund का नियम: हर एक में एक, spins parallel: दो unpaired electrons।"
+}
+],
+"a": {
+"en": "Two unpaired π* electrons.",
+"hi": "दो unpaired π* electrons।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is N₂ so unreactive?",
+"hi": "N₂ इतना unreactive क्यों है?"
+},
+"steps": [
+{
+"en": "Its triple bond (bond order 3) is very strong.",
+"hi": "इसका triple bond (bond order 3) बहुत मज़बूत है।"
+},
+{
+"en": "Its HOMO is low and its LUMO (π*) high: a large gap.",
+"hi": "इसका HOMO नीचा और LUMO (π*) ऊँचा है: बड़ा gap।"
+},
+{
+"en": "So it is a poor nucleophile and a poor electrophile.",
+"hi": "इसलिए यह कमज़ोर nucleophile और कमज़ोर electrophile है।"
+}
+],
+"a": {
+"en": "Strong bond, large HOMO–LUMO gap.",
+"hi": "मज़बूत bond, बड़ा HOMO–LUMO gap।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Liquid oxygen is attracted into a magnetic field but liquid nitrogen is not. The best explanation is:",
+"hi": "Liquid oxygen magnetic field में खिंचती है पर liquid nitrogen नहीं। सबसे अच्छा explanation है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "In O₂ the last two electrons enter the degenerate π* pair, one in each with parallel spins (Hund's rule).",
+"hi": "O₂ में आख़िरी दो electrons degenerate π* pair में जाते हैं, एक-एक, parallel spins के साथ (Hund's rule)।"
+},
+{
+"en": "Unpaired electrons make a substance paramagnetic. N₂ has all electrons paired, so it is diamagnetic.",
+"hi": "Unpaired electrons, substance को paramagnetic बनाते हैं। N₂ में सब electrons paired हैं, इसलिए वह diamagnetic है।"
+}
+],
+"why_not": {
+"en": "A: O₂ has bond order 2; N₂ is the triple bond. C: electronegativity does not cause magnetism. D: both molecules have lone pairs in the Lewis picture.",
+"hi": "A: O₂ का bond order 2 है; triple bond N₂ में है। C: electronegativity से magnetism नहीं होता। D: Lewis picture में दोनों molecules में lone pairs हैं।"
+},
+"options": [
+{
+"en": "O₂ has a triple bond",
+"hi": "O₂ has a triple bond"
+},
+{
+"en": "O₂ has two unpaired electrons in degenerate π* orbitals",
+"hi": "O₂ has two unpaired electrons in degenerate π* orbitals"
+},
+{
+"en": "O₂ is more electronegative than N₂",
+"hi": "O₂ is more electronegative than N₂"
+},
+{
+"en": "O₂ has lone pairs and N₂ does not",
+"hi": "O₂ has lone pairs and N₂ does not"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the bond order of the superoxide ion, O₂⁻?",
+"hi": "Superoxide ion, O₂⁻ का bond order क्या है?"
+},
+"answer": "1.5",
+"steps": [
+{
+"en": "O₂ has 8 bonding and 4 antibonding valence electrons (bond order 2). The extra electron in O₂⁻ goes into π*.",
+"hi": "O₂ में 8 bonding और 4 antibonding valence electrons हैं (bond order 2)। O₂⁻ का extra electron, π* में जाता है।"
+},
+{
+"en": "Bond order = (8 − 5)/2 = 1.5.",
+"hi": "Bond order = (8 − 5)/2 = 1.5।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A C=C double bond is less than twice as strong as a C–C single bond.\nReason (R): The π bond is formed by side-on overlap of p orbitals, which is less effective than the end-on overlap of a σ bond.",
+"hi": "Assertion (A): C=C double bond, C–C single bond से दोगुना मज़बूत नहीं होता।\nReason (R): π bond, p orbitals के side-on overlap से बनता है, जो σ bond के end-on overlap से कम असरदार है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C=C ≈ 610 kJ mol⁻¹, less than 2 × 350. The π part (≈ 260) is weaker than the σ part because side-on overlap is poorer. R is the cause of A.",
+"hi": "C=C ≈ 610 kJ mol⁻¹, जो 2 × 350 से कम है। π हिस्सा (≈ 260), σ हिस्से से कमज़ोर है क्योंकि side-on overlap कम है। R ही A का कारण है।"
+}
+],
+"why_not": {
+"en": "B: R is the actual reason. C and D: both statements are true.",
+"hi": "B: R ही असली कारण है। C और D: दोनों statements सही हैं।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many σ and π bonds are there in propenenitrile, CH2=CH–C≡N?",
+"hi": "Propenenitrile, CH2=CH–C≡N में कितने σ और π bonds हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Every bond between two atoms contains exactly one σ. Count connections: 3 C–H, C=C, C–C, C≡N = 6 σ.",
+"hi": "दो atoms के बीच हर bond में ठीक एक σ होता है। Connections गिनिए: 3 C–H, C=C, C–C, C≡N = 6 σ।"
+},
+{
+"en": "Extra bonds are π: one in C=C and two in C≡N = 3 π.",
+"hi": "Extra bonds π हैं: C=C में एक और C≡N में दो = 3 π।"
+}
+],
+"why_not": {
+"en": "A misses one C–H. B misses one π of the triple bond. D double-counts a σ.",
+"hi": "A एक C–H छोड़ देता है। B, triple bond का एक π छोड़ देता है। D एक σ को दो बार गिनता है।"
+},
+"options": [
+{
+"en": "5 σ, 3 π",
+"hi": "5 σ, 3 π"
+},
+{
+"en": "6 σ, 2 π",
+"hi": "6 σ, 2 π"
+},
+{
+"en": "6 σ, 3 π",
+"hi": "6 σ, 3 π"
+},
+{
+"en": "7 σ, 3 π",
+"hi": "7 σ, 3 π"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A carbon–carbon triple bond consists of:",
+"hi": "Carbon–carbon triple bond किससे बना है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One σ (end-on) and two π bonds at right angles.",
+"hi": "एक σ (end-on) और समकोण पर दो π bonds।"
+}
+],
+"why_not": {
+"en": "A, B, C: only one σ bond is possible between two atoms.",
+"hi": "A, B, C: दो atoms के बीच सिर्फ एक σ bond संभव है।"
+},
+"options": [
+{
+"en": "three σ bonds",
+"hi": "three σ bonds"
+},
+{
+"en": "two σ and one π bond",
+"hi": "two σ and one π bond"
+},
+{
+"en": "three π bonds",
+"hi": "three π bonds"
+},
+{
+"en": "one σ and two π bonds",
+"hi": "one σ and two π bonds"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The C=C bond energy is less than twice the C–C bond energy.\nReason (R): Sideways π overlap is less effective than end-on σ overlap.",
+"hi": "Assertion (A): C=C bond energy, C–C bond energy के दोगुने से कम है।\nReason (R): बगल से π overlap, end-on σ overlap से कम प्रभावी है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which species has the shortest bond?",
+"hi": "किस species का bond सबसे छोटा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Bond orders: O₂⁺ 2.5, O₂ 2, O₂⁻ 1.5, O₂²⁻ 1; highest order, shortest bond.",
+"hi": "Bond orders: O₂⁺ 2.5, O₂ 2, O₂⁻ 1.5, O₂²⁻ 1; सबसे ऊँचा order, सबसे छोटा bond।"
+}
+],
+"why_not": {
+"en": "B, C, D: lower bond orders.",
+"hi": "B, C, D: कम bond orders।"
+},
+"options": [
+{
+"en": "O₂⁺",
+"hi": "O₂⁺"
+},
+{
+"en": "O₂",
+"hi": "O₂"
+},
+{
+"en": "O₂⁻",
+"hi": "O₂⁻"
+},
+{
+"en": "O₂²⁻",
+"hi": "O₂²⁻"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the bond order of N₂?",
+"hi": "N₂ का bond order क्या है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "8 bonding − 2 antibonding valence electrons: (8 − 2)/2 = 3.",
+"hi": "8 bonding − 2 antibonding valence electrons: (8 − 2)/2 = 3।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "How p orbitals overlap depends on their orientation. Pointing along the bond axis, they overlap end-on, giving a σ bond like the one from two s orbitals. Lying parallel to each other, perpendicular to the axis, they overlap side-on, giving a π bond.",
+"hi": "p orbitals कैसे overlap करते हैं, यह उनकी दिशा पर निर्भर है। Bond axis की ओर point करते हुए वे end-on overlap करते हैं, जिससे दो s orbitals जैसा σ bond बनता है। एक-दूसरे के parallel, axis के perpendicular होने पर वे side-on overlap करते हैं, जिससे π bond बनता है।"
+}
+],
+"fig": "o04_sigma_pi",
+"key": null,
+"figs": [
+"o04_sigma_pi"
+]
+},
+{
+"heading": {
+"en": "N₂ and O₂: what MO theory predicts",
+"hi": "N₂ और O₂: MO theory क्या predict करती है"
+},
+"paras": [
+{
+"en": "Combining all the n = 2 orbitals of two atoms gives eight MOs: σ2s, σ*2s, σ2p, σ*2p, and two degenerate pairs, π2p and π*2p. In N₂ the 10 valence electrons fill everything up to σ2p. That gives 8 bonding and 2 antibonding valence electrons, plus the 1s electrons, which cancel. Bond order = 3: the N≡N triple bond, very strong (945 kJ mol⁻¹), which is why N₂ is so unreactive.",
+"hi": "दो atoms के सभी n = 2 orbitals को मिलाने से आठ MOs बनते हैं: σ2s, σ*2s, σ2p, σ*2p, और दो degenerate pairs, π2p और π*2p। N₂ में 10 valence electrons σ2p तक सब भर देते हैं। इससे 8 bonding और 2 antibonding valence electrons मिलते हैं, साथ में 1s electrons, जो cancel हो जाते हैं। Bond order = 3: N≡N triple bond, बहुत strong (945 kJ mol⁻¹), इसीलिए N₂ इतना unreactive है।"
+},
+{
+"en": "O₂ has two more electrons, and they must go into the π* pair. Hund's rule puts one in each, with parallel spins. The bond order drops to (8 − 4)/2 = 2, a double bond. The two unpaired electrons make O₂ a diradical that is paramagnetic: liquid oxygen hangs between the poles of a magnet. A simple Lewis structure O=O cannot explain this, but the MO picture predicts it.",
+"hi": "O₂ में दो electrons ज़्यादा हैं, और उन्हें π* pair में जाना होगा। Hund's rule हर एक में एक रखता है, parallel spins के साथ। Bond order घटकर (8 − 4)/2 = 2 हो जाता है, double bond। दो unpaired electrons, O₂ को paramagnetic diradical बनाते हैं: liquid oxygen magnet के poles के बीच लटक जाती है। Simple Lewis structure O=O इसे explain नहीं कर सकता, पर MO picture इसे predict करती है।"
+},
+{
+"en": "Real bonds follow these MO ideas. A carbon–carbon single bond is a σ bond; a double bond is one σ and one π bond; a triple bond one σ and two π bonds at right angles. Each extra bond shortens the link (154, 134 and 120 pm) and strengthens it, but a π bond is weaker than a σ bond because sideways overlap is less efficient: C=C (about 614 kJ mol⁻¹) is less than twice C–C (348 kJ mol⁻¹). This weakness is why alkenes and alkynes react by breaking their π bonds while the σ framework stays intact.",
+"hi": "वास्तविक bonds इन MO विचारों का पालन करते हैं। Carbon–carbon single bond एक σ bond है; double bond एक σ और एक π bond; triple bond एक σ और समकोण पर दो π bonds। हर अतिरिक्त bond, जुड़ाव को छोटा (154, 134 और 120 pm) और मज़बूत करता है, पर π bond, σ bond से कमज़ोर है क्योंकि बगल से overlap कम कुशल है: C=C (लगभग 614 kJ mol⁻¹), C–C (348 kJ mol⁻¹) के दोगुने से कम है। यही कमज़ोरी बताती है कि alkenes और alkynes अपने π bonds तोड़कर react क्यों करते हैं जबकि σ framework अछूता रहता है।"
+},
+{
+"en": "For the second-row diatomics the order of σ2p and π2p levels changes between N₂ and O₂. In B₂, C₂ and N₂, mixing of 2s and 2p pushes σ2p above π2p; in O₂ and F₂ the larger s–p gap removes this effect, and σ2p lies below π2p. The bond orders are unaffected (N₂ 3, O₂ 2, F₂ 1), but the ordering explains why B₂ is paramagnetic and why the photoelectron spectra of N₂ and O₂ differ. For organic chemistry the key lesson is that the π and π* orbitals of a double bond are the frontier orbitals: they are highest in energy among filled orbitals and lowest among empty ones.",
+"hi": "Second-row diatomics के लिए σ2p और π2p levels का क्रम N₂ और O₂ के बीच बदलता है। B₂, C₂ और N₂ में, 2s और 2p का mixing, σ2p को π2p के ऊपर धकेलता है; O₂ और F₂ में बड़ा s–p gap यह प्रभाव हटा देता है, और σ2p, π2p के नीचे रहता है। Bond orders प्रभावित नहीं होते (N₂ 3, O₂ 2, F₂ 1), पर यह क्रम समझाता है कि B₂ paramagnetic क्यों है और N₂ व O₂ के photoelectron spectra अलग क्यों हैं। Organic chemistry के लिए मुख्य सीख यह है कि double bond के π और π* orbitals, frontier orbitals हैं: भरे orbitals में सबसे ऊँची energy वाले और खाली में सबसे नीची।"
+},
+{
+"en": "The difference between σ and π overlap has practical consequences. A σ bond is cylindrically symmetrical about the bond axis, so the two ends can rotate without breaking it; a π bond has a nodal plane containing the axis and is destroyed by a 90° twist, which is why alkenes have fixed E and Z geometry (ORG-02-07). Sideways overlap is less effective than head-on overlap, so a C=C π bond (about 270 kJ mol⁻¹) is weaker than the C–C σ bond (about 350 kJ mol⁻¹) beneath it, and its electrons are higher in energy. The π electrons are therefore the HOMO of an alkene and the part that reacts with electrophiles (ORG-19), while the σ framework is left untouched.",
+"hi": "σ और π overlap का अंतर व्यावहारिक परिणाम देता है। σ bond, bond axis के चारों ओर cylindrically symmetrical है, इसलिए दोनों सिरे बिना तोड़े घूम सकते हैं; π bond में axis वाला nodal plane है और 90° मोड़ से नष्ट हो जाता है, इसीलिए alkenes की E और Z geometry तय रहती है (ORG-02-07)। बगल से overlap, सीधे overlap से कम प्रभावी है, इसलिए C=C π bond (लगभग 270 kJ mol⁻¹) नीचे के C–C σ bond (लगभग 350 kJ mol⁻¹) से कमज़ोर है, और इसके electrons की energy ज़्यादा है। इसलिए π electrons, alkene का HOMO हैं और वह हिस्सा जो electrophiles से react करता है (ORG-19), जबकि σ framework अछूता रहता है।"
+}
+],
+"fig": "o05_n2_o2",
+"key": null,
+"figs": [
+"o05_n2_o2",
+"y02_cc_bonds"
+]
+}
+]
+},
+"ORG-02-04": {
+"examples": [
+{
+"q": {
+"en": "Show the polarization of the C–O bond in methanol.",
+"hi": "Methanol में C–O bond का polarization दिखाइए।"
+},
+"steps": [
+{
+"en": "Oxygen (3.4) is more electronegative than carbon (2.6).",
+"hi": "Oxygen (3.4), carbon (2.6) से ज़्यादा electronegative है।"
+},
+{
+"en": "Electrons are pulled towards O.",
+"hi": "Electrons, O की ओर खिंचते हैं।"
+},
+{
+"en": "Cδ+–Oδ−.",
+"hi": "Cδ+–Oδ−।"
+}
+],
+"a": {
+"en": "Carbon δ+, oxygen δ−.",
+"hi": "Carbon δ+, oxygen δ−।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which way is the C–Li bond in methyllithium polarized?",
+"hi": "Methyllithium में C–Li bond किस ओर polarize है?"
+},
+"steps": [
+{
+"en": "Lithium (1.0) is much less electronegative than carbon (2.6).",
+"hi": "Lithium (1.0), carbon (2.6) से बहुत कम electronegative है।"
+},
+{
+"en": "Electrons are pulled towards carbon.",
+"hi": "Electrons, carbon की ओर खिंचते हैं।"
+},
+{
+"en": "Cδ−–Liδ+: carbon is electron-rich.",
+"hi": "Cδ−–Liδ+: carbon, electron-rich है।"
+}
+],
+"a": {
+"en": "Carbon δ−.",
+"hi": "Carbon δ−।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rank C–H, C–Cl and C–F by polarity.",
+"hi": "C–H, C–Cl और C–F को polarity के क्रम में रखिए।"
+},
+"steps": [
+{
+"en": "Electronegativity: H 2.2, C 2.6, Cl 3.2, F 4.0.",
+"hi": "Electronegativity: H 2.2, C 2.6, Cl 3.2, F 4.0।"
+},
+{
+"en": "Differences: C–H 0.4, C–Cl 0.6, C–F 1.4.",
+"hi": "अंतर: C–H 0.4, C–Cl 0.6, C–F 1.4।"
+},
+{
+"en": "The larger the difference, the more polar.",
+"hi": "अंतर जितना बड़ा, उतना ज़्यादा polar।"
+}
+],
+"a": {
+"en": "C–H < C–Cl < C–F.",
+"hi": "C–H < C–Cl < C–F।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do nucleophiles attack the carbon of a C=O group?",
+"hi": "Nucleophiles, C=O group के carbon पर attack क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "The C=O is polarized: carbon δ+.",
+"hi": "C=O polarized है: carbon δ+।"
+},
+{
+"en": "The π* LUMO has its larger coefficient on carbon.",
+"hi": "π* LUMO का बड़ा coefficient, carbon पर है।"
+},
+{
+"en": "Both charge and orbital factors point to carbon.",
+"hi": "Charge और orbital दोनों कारण carbon की ओर इशारा करते हैं।"
+}
+],
+"a": {
+"en": "Carbon is the electrophilic site.",
+"hi": "Carbon, electrophilic site है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CH₃Cl and CH₃Li both contain a methyl group. How does their reactivity differ?",
+"hi": "CH₃Cl और CH₃Li दोनों में methyl group है। उनकी reactivity कैसे अलग है?"
+},
+"steps": [
+{
+"en": "In CH₃Cl, carbon is δ+: an electrophile attacked by nucleophiles.",
+"hi": "CH₃Cl में carbon δ+ है: nucleophiles से attack होने वाला electrophile।"
+},
+{
+"en": "In CH₃Li, carbon is δ−: a nucleophile and strong base.",
+"hi": "CH₃Li में carbon δ− है: nucleophile और strong base।"
+},
+{
+"en": "Changing the attached atom reverses the polarity of carbon.",
+"hi": "जुड़े atom को बदलने से carbon की polarity उलट जाती है।"
+}
+],
+"a": {
+"en": "Electrophilic vs nucleophilic methyl.",
+"hi": "Electrophilic बनाम nucleophilic methyl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In an SN2 reaction of CH₃Br, why does the nucleophile attack from the back?",
+"hi": "CH₃Br की SN2 reaction में nucleophile पीछे से attack क्यों करता है?"
+},
+"steps": [
+{
+"en": "The empty orbital accepting electrons is the C–Br σ*.",
+"hi": "Electrons लेने वाला खाली orbital, C–Br σ* है।"
+},
+{
+"en": "σ* has its large lobe on carbon, pointing away from Br.",
+"hi": "σ* की बड़ी lobe, carbon पर है, Br से दूर की ओर।"
+},
+{
+"en": "Back-side attack overlaps with this lobe and breaks the C–Br bond.",
+"hi": "पीछे से attack, इस lobe से overlap करके C–Br bond तोड़ता है।"
+}
+],
+"a": {
+"en": "Attack into the C–Br σ*.",
+"hi": "C–Br σ* में attack।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the C=O π bond of methanal, where is the larger coefficient of (i) the filled π orbital and (ii) the empty π* orbital?",
+"hi": "Methanal के C=O π bond में (i) भरे π orbital और (ii) खाली π* orbital का बड़ा coefficient कहाँ है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Oxygen's p orbital is lower in energy, so the bonding π MO resembles it: the filled π is mostly on O.",
+"hi": "Oxygen का p orbital कम energy पर है, इसलिए bonding π MO उसके जैसा है: भरा π ज़्यादातर O पर है।"
+},
+{
+"en": "The antibonding π* resembles the higher (carbon) orbital: biggest lobe on C. This is where nucleophiles attack.",
+"hi": "Antibonding π*, ऊपर वाले (carbon) orbital जैसा है: सबसे बड़ा lobe C पर। यहीं nucleophiles attack करते हैं।"
+}
+],
+"why_not": {
+"en": "A reverses both. B and C put both on the same atom, which cannot happen for a bonding/antibonding pair formed from two different atoms.",
+"hi": "A दोनों को उल्टा करता है। B और C दोनों को same atom पर रखते हैं, जो दो अलग atoms से बने bonding/antibonding pair के लिए संभव नहीं।"
+},
+"options": [
+{
+"en": "(i) C, (ii) O",
+"hi": "(i) C, (ii) O"
+},
+{
+"en": "(i) C, (ii) C",
+"hi": "(i) C, (ii) C"
+},
+{
+"en": "(i) O, (ii) O",
+"hi": "(i) O, (ii) O"
+},
+{
+"en": "(i) O, (ii) C",
+"hi": "(i) O, (ii) C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which bond is the most polar?",
+"hi": "कौन सा bond सबसे ज़्यादा polar है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Polarity grows with the electronegativity difference: C–F 1.43, C–N 0.49, C–H 0.35, C–C 0.",
+"hi": "Polarity, electronegativity difference के साथ बढ़ती है: C–F 1.43, C–N 0.49, C–H 0.35, C–C 0।"
+}
+],
+"why_not": {
+"en": "A, C and D have smaller differences in electronegativity.",
+"hi": "A, C और D में electronegativity का अंतर कम है।"
+},
+"options": [
+{
+"en": "C–H",
+"hi": "C–H"
+},
+{
+"en": "C–F",
+"hi": "C–F"
+},
+{
+"en": "C–N",
+"hi": "C–N"
+},
+{
+"en": "C–C",
+"hi": "C–C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In chloromethane, a nucleophile attacks carbon rather than chlorine because:",
+"hi": "Chloromethane में nucleophile, chlorine के बजाय carbon पर क्यों attack करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The empty σ*(C–Cl) orbital has its larger lobe on carbon.",
+"hi": "खाली σ*(C–Cl) orbital का बड़ा lobe, carbon पर है।"
+}
+],
+"why_not": {
+"en": "A: false; B: Cl has three lone pairs; D: it is polar.",
+"hi": "A: गलत; B: Cl के तीन lone pairs हैं; D: यह polar है।"
+},
+"options": [
+{
+"en": "carbon is more electronegative",
+"hi": "carbon is more electronegative"
+},
+{
+"en": "chlorine has no lone pairs",
+"hi": "chlorine has no lone pairs"
+},
+{
+"en": "the empty σ* orbital is largest on carbon",
+"hi": "the empty σ* orbital is largest on carbon"
+},
+{
+"en": "the C–Cl bond is non-polar",
+"hi": "the C–Cl bond is non-polar"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In CH₃–MgBr the carbon atom is:",
+"hi": "CH₃–MgBr में carbon atom है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Mg (1.3) is less electronegative than C (2.5): C is δ−.",
+"hi": "Mg (1.3), C (2.5) से कम electronegative: C, δ− है।"
+}
+],
+"why_not": {
+"en": "A: wrong polarity; C, D: wrong.",
+"hi": "A: गलत polarity; C, D: गलत।"
+},
+"options": [
+{
+"en": "δ+, an electrophile",
+"hi": "δ+, an electrophile"
+},
+{
+"en": "δ−, a nucleophile",
+"hi": "δ−, a nucleophile"
+},
+{
+"en": "neutral and unreactive",
+"hi": "neutral and unreactive"
+},
+{
+"en": "a carbocation",
+"hi": "a carbocation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nucleophiles attack the carbon of a C=O group.\nReason (R): The filled π orbital of C=O is concentrated on carbon.",
+"hi": "Assertion (A): Nucleophiles, C=O group के carbon पर attack करते हैं।\nReason (R): C=O का भरा π orbital, carbon पर केंद्रित है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the filled π is concentrated on O; the empty π* is larger on C.",
+"hi": "A सही; R गलत: भरा π, O पर केंद्रित है; खाली π*, C पर बड़ा है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In methyllithium the carbon is:",
+"hi": "Methyllithium में carbon है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "δ−, since Li is electropositive.",
+"hi": "δ−, क्योंकि Li electropositive है।"
+}
+],
+"why_not": {
+"en": "A: CH₃Cl.",
+"hi": "A: CH₃Cl।"
+},
+"options": [
+{
+"en": "δ+",
+"hi": "δ+"
+},
+{
+"en": "neutral",
+"hi": "neutral"
+},
+{
+"en": "δ−",
+"hi": "δ−"
+},
+{
+"en": "a cation",
+"hi": "a cation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nucleophiles attack the carbonyl carbon because:",
+"hi": "Nucleophiles, carbonyl carbon पर attack करते हैं क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "δ+ and largest π* coefficient.",
+"hi": "δ+ और सबसे बड़ा π* coefficient।"
+}
+],
+"why_not": {
+"en": "B: oxygen has lone pairs. C: sp². D: δ−.",
+"hi": "B: lone pairs oxygen पर। C: sp²। D: δ−।"
+},
+"options": [
+{
+"en": "it is δ+ and carries the larger π* coefficient",
+"hi": "it is δ+ and carries the larger π* coefficient"
+},
+{
+"en": "it carries lone pairs",
+"hi": "it carries lone pairs"
+},
+{
+"en": "it is sp³",
+"hi": "it is sp³"
+},
+{
+"en": "oxygen is δ+",
+"hi": "oxygen is δ+"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The most polar bond is:",
+"hi": "सबसे polar bond है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Largest EN difference: C–F.",
+"hi": "सबसे बड़ा EN अंतर: C–F।"
+}
+],
+"why_not": {
+"en": "A, C, D: smaller differences.",
+"hi": "A, C, D: छोटे अंतर।"
+},
+"options": [
+{
+"en": "C–H",
+"hi": "C–H"
+},
+{
+"en": "C–F",
+"hi": "C–F"
+},
+{
+"en": "C–Cl",
+"hi": "C–Cl"
+},
+{
+"en": "C–C",
+"hi": "C–C"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Moving across a row of the periodic table, nuclear charge rises and the atomic orbitals drop in energy. The atom holds its electrons more tightly: it is more electronegative. Pauling values: C 2.55, N 3.04, O 3.44, F 3.98.",
+"hi": "Periodic table की row में आगे जाने पर nuclear charge बढ़ता है और atomic orbitals की energy घटती है। Atom अपने electrons को ज़्यादा कसकर पकड़ता है: वह ज़्यादा electronegative है। Pauling values: C 2.55, N 3.04, O 3.44, F 3.98।"
+},
+{
+"en": "When two orbitals of different energy combine, the bonding MO resembles the lower (more electronegative) atom's orbital and the antibonding MO resembles the higher one. In a C–O bond the bonding electrons spend more time near oxygen, so carbon is δ+ and oxygen δ−. The empty σ* or π* orbital, where a nucleophile would attack, has its biggest lobe on carbon. This is why nucleophiles attack the carbon of C=O, and not the oxygen.",
+"hi": "जब अलग energy के दो orbitals मिलते हैं, तो bonding MO नीचे वाले (ज़्यादा electronegative) atom के orbital जैसा होता है और antibonding MO ऊपर वाले जैसा। C–O bond में bonding electrons oxygen के पास ज़्यादा समय बिताते हैं, इसलिए carbon δ+ और oxygen δ− है। खाली σ* या π* orbital, जहाँ nucleophile attack करेगा, उसका सबसे बड़ा lobe carbon पर है। इसीलिए nucleophiles, C=O के carbon पर attack करते हैं, oxygen पर नहीं।"
+},
+{
+"en": "If the difference is very large, the orbitals barely interact. In sodium chloride, the Na 3s orbital lies far above the Cl 3p. The electron simply moves to chlorine, giving Na⁺ and Cl⁻ held together by electrostatic attraction: an ionic bond. Covalent and ionic bonding are two ends of one continuous scale.",
+"hi": "अगर अंतर बहुत बड़ा हो, तो orbitals लगभग interact नहीं करते। Sodium chloride में Na 3s orbital, Cl 3p से बहुत ऊपर है। Electron सीधे chlorine पर चला जाता है, जिससे Na⁺ और Cl⁻ बनते हैं जो electrostatic attraction से जुड़े रहते हैं: ionic bond। Covalent और ionic bonding एक ही लगातार scale के दो छोर हैं।"
+},
+{
+"en": "The shape of the orbitals in a polar bond explains reactivity. In the C–O σ bond the filled bonding orbital is concentrated near oxygen, so electrons are drawn towards O and carbon carries a partial positive charge (δ+). The empty antibonding orbital σ* has its larger lobe on carbon. A nucleophile, which brings a pair of electrons, therefore attacks carbon, where the empty orbital is largest; electrophiles attack the lone pairs on oxygen. The same reasoning applies to C–Cl, C–Br and C=O bonds and is the basis of almost every polar reaction mechanism.",
+"hi": "Polar bond में orbitals का आकार, reactivity समझाता है। C–O σ bond में भरा bonding orbital, oxygen के पास केंद्रित है, इसलिए electrons, O की ओर खिंचते हैं और carbon पर आंशिक positive charge (δ+) होता है। खाली antibonding orbital σ* का बड़ा lobe, carbon पर है। इसलिए electrons की जोड़ी लाने वाला nucleophile, carbon पर attack करता है, जहाँ खाली orbital सबसे बड़ा है; electrophiles, oxygen के lone pairs पर attack करते हैं। यही तर्क C–Cl, C–Br और C=O bonds पर लागू होता है और लगभग हर polar reaction mechanism का आधार है।"
+},
+{
+"en": "Electronegativity (Pauling scale) summarizes these trends: F 4.0, O 3.4, N 3.0, Cl 3.2, Br 3.0, C 2.5, H 2.2, Li 1.0, Mg 1.3. Differences below about 0.5 give essentially non-polar covalent bonds (C–H), 0.5–2 give polar covalent bonds (C–O, C–N, C–Cl, C–Li), and larger differences give ionic bonding (Na⁺Cl⁻). Bonds from carbon to metals are polarized the other way, making carbon δ−: this is why organolithium and Grignard reagents are carbon nucleophiles (ORG-08).",
+"hi": "Electronegativity (Pauling scale) इन रुझानों का सार है: F 4.0, O 3.4, N 3.0, Cl 3.2, Br 3.0, C 2.5, H 2.2, Li 1.0, Mg 1.3। लगभग 0.5 से कम अंतर, मूल रूप से non-polar covalent bonds देता है (C–H), 0.5–2, polar covalent bonds (C–O, C–N, C–Cl, C–Li), और बड़े अंतर, ionic bonding (Na⁺Cl⁻)। Carbon से metals तक के bonds उलटी तरफ़ polarized हैं, carbon को δ− बनाते हुए: इसीलिए organolithium और Grignard reagents, carbon nucleophiles हैं (ORG-08)।"
+},
+{
+"en": "Unequal mixing also determines where an orbital is concentrated, and this controls reactivity. In a polar bond A–B where B is more electronegative, the bonding orbital is larger on B (the electrons spend more time there), but the antibonding orbital is larger on A. A nucleophile attacking σ*(C–Cl) or π*(C=O) therefore attacks carbon, not chlorine or oxygen, because that is where the empty orbital has its largest coefficient. The same principle explains why the HOMO of the cyanide ion is larger on carbon than on nitrogen, so cyanide usually bonds through carbon. Coefficients, not just charges, decide where new bonds form.",
+"hi": "असमान mixing यह भी तय करता है कि orbital कहाँ केंद्रित है, और यह reactivity नियंत्रित करता है। Polar bond A–B में जहाँ B ज़्यादा electronegative है, bonding orbital B पर बड़ा है (electrons वहाँ ज़्यादा समय बिताते हैं), पर antibonding orbital A पर बड़ा है। इसलिए σ*(C–Cl) या π*(C=O) पर attack करने वाला nucleophile carbon पर attack करता है, chlorine या oxygen पर नहीं, क्योंकि खाली orbital का सबसे बड़ा coefficient वहीं है। यही सिद्धांत समझाता है कि cyanide ion का HOMO, nitrogen से ज़्यादा carbon पर बड़ा है, इसलिए cyanide आम तौर पर carbon से bond बनाता है। नए bonds कहाँ बनेंगे, यह सिर्फ charges नहीं, coefficients भी तय करते हैं।"
+}
+],
+"fig": "o06_polar_ionic",
+"key": null,
+"figs": [
+"o06_polar_ionic",
+"y01_co_mo"
+]
+}
+]
+},
+"ORG-02-05": {
+"examples": [
+{
+"q": {
+"en": "What are the hybridization and bond angles in methane?",
+"hi": "Methane में hybridization और bond angles क्या हैं?"
+},
+"steps": [
+{
+"en": "Carbon forms four equivalent σ bonds.",
+"hi": "Carbon चार समान σ bonds बनाता है।"
+},
+{
+"en": "One s + three p → four sp³ hybrids.",
+"hi": "एक s + तीन p → चार sp³ hybrids।"
+},
+{
+"en": "They point to the corners of a tetrahedron: 109.5°.",
+"hi": "वे tetrahedron के कोनों की ओर हैं: 109.5°।"
+}
+],
+"a": {
+"en": "sp³, 109.5°.",
+"hi": "sp³, 109.5°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are the hybridization and geometry of the carbons in ethene?",
+"hi": "Ethene के carbons का hybridization और geometry क्या है?"
+},
+"steps": [
+{
+"en": "Each carbon makes three σ bonds.",
+"hi": "हर carbon तीन σ bonds बनाता है।"
+},
+{
+"en": "One s + two p → three sp² hybrids at 120°; one p left for the π bond.",
+"hi": "एक s + दो p → 120° पर तीन sp² hybrids; π bond के लिए एक p बचता है।"
+},
+{
+"en": "All six atoms lie in one plane.",
+"hi": "सभी छह atoms एक तल में हैं।"
+}
+],
+"a": {
+"en": "sp², trigonal planar, 120°.",
+"hi": "sp², trigonal planar, 120°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the hybridization of the carbon in CO₂?",
+"hi": "CO₂ में carbon का hybridization क्या है?"
+},
+"steps": [
+{
+"en": "Carbon makes two σ bonds (to each O).",
+"hi": "Carbon दो σ bonds बनाता है (हर O से)।"
+},
+{
+"en": "One s + one p → two sp hybrids at 180°.",
+"hi": "एक s + एक p → 180° पर दो sp hybrids।"
+},
+{
+"en": "Two remaining p orbitals form two π bonds, one to each O.",
+"hi": "बचे दो p orbitals, दो π bonds बनाते हैं, हर O से एक।"
+}
+],
+"a": {
+"en": "sp, linear.",
+"hi": "sp, linear।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give a quick rule for hybridization and apply it to the N of ammonia.",
+"hi": "Hybridization के लिए एक तेज़ नियम बताइए और ammonia के N पर लगाइए।"
+},
+"steps": [
+{
+"en": "Count σ bonds + lone pairs on the atom.",
+"hi": "Atom पर σ bonds + lone pairs गिनिए।"
+},
+{
+"en": "4 → sp³; 3 → sp²; 2 → sp.",
+"hi": "4 → sp³; 3 → sp²; 2 → sp।"
+},
+{
+"en": "NH₃: 3 σ bonds + 1 lone pair = 4.",
+"hi": "NH₃: 3 σ bonds + 1 lone pair = 4।"
+}
+],
+"a": {
+"en": "Ammonia N: sp³ (pyramidal).",
+"hi": "Ammonia N: sp³ (pyramidal)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign the hybridization of each heavy atom in acetonitrile, CH₃C≡N.",
+"hi": "Acetonitrile, CH₃C≡N, के हर भारी atom का hybridization बताइए।"
+},
+"steps": [
+{
+"en": "CH₃ carbon: four σ bonds → sp³.",
+"hi": "CH₃ carbon: चार σ bonds → sp³।"
+},
+{
+"en": "Nitrile carbon: two σ bonds → sp.",
+"hi": "Nitrile carbon: दो σ bonds → sp।"
+},
+{
+"en": "Nitrogen: one σ bond + one lone pair → sp.",
+"hi": "Nitrogen: एक σ bond + एक lone pair → sp।"
+}
+],
+"a": {
+"en": "sp³, sp, sp.",
+"hi": "sp³, sp, sp।"
+},
+"mols": [
+[
+"CC#N",
+"acetonitrile"
+]
+]
+},
+{
+"q": {
+"en": "What is the hybridization of each carbon in allene, CH₂=C=CH₂?",
+"hi": "Allene, CH₂=C=CH₂, के हर carbon का hybridization क्या है?"
+},
+"steps": [
+{
+"en": "Terminal carbons: three σ bonds → sp².",
+"hi": "सिरे के carbons: तीन σ bonds → sp²।"
+},
+{
+"en": "Central carbon: two σ bonds → sp.",
+"hi": "बीच का carbon: दो σ bonds → sp।"
+},
+{
+"en": "Its two π bonds are perpendicular, so the CH₂ planes are twisted by 90°.",
+"hi": "इसके दो π bonds लंबवत हैं, इसलिए CH₂ planes 90° घूमे हैं।"
+}
+],
+"a": {
+"en": "sp², sp, sp².",
+"hi": "sp², sp, sp²।"
+},
+"mols": [
+[
+"C=C=C",
+"allene"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "What is the hybridization of the central carbon of allene, H2C=C=CH2?",
+"hi": "Allene, H2C=C=CH2 के central carbon का hybridization क्या है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The central carbon is attached to two atoms and makes two π bonds (one to each neighbour). Two attached atoms → sp, linear (C=C=C 180°).",
+"hi": "Central carbon दो atoms से जुड़ा है और दो π bonds बनाता है (हर पड़ोसी से एक)। दो जुड़े atoms → sp, linear (C=C=C 180°)।"
+}
+],
+"why_not": {
+"en": "A would need four attached atoms and no π bonds. B applies to the two terminal CH2 carbons. D is not used for carbon.",
+"hi": "A के लिए चार जुड़े atoms और कोई π bond नहीं चाहिए। B दोनों terminal CH2 carbons पर लागू होता है। D carbon के लिए use नहीं होता।"
+},
+"options": [
+{
+"en": "sp³",
+"hi": "sp³"
+},
+{
+"en": "sp²",
+"hi": "sp²"
+},
+{
+"en": "sp",
+"hi": "sp"
+},
+{
+"en": "sp³d",
+"hi": "sp³d"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange the C–H bonds in order of increasing length: ethane, ethene, ethyne.",
+"hi": "C–H bonds को बढ़ती length के क्रम में लगाइए: ethane, ethene, ethyne।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "More s character in the carbon hybrid holds the bonding electrons closer to the nucleus: sp (50%) < sp² (33%) < sp³ (25%) in bond length.",
+"hi": "Carbon hybrid में ज़्यादा s character, bonding electrons को nucleus के करीब रखता है: bond length में sp (50%) < sp² (33%) < sp³ (25%)।"
+},
+{
+"en": "C–H lengths: about 106 pm (ethyne) < 108 pm (ethene) < 109 pm (ethane).",
+"hi": "C–H lengths: लगभग 106 pm (ethyne) < 108 pm (ethene) < 109 pm (ethane)।"
+}
+],
+"why_not": {
+"en": "B is the reverse. C has no basis. D ignores the effect of hybridization.",
+"hi": "B उल्टा है। C का कोई आधार नहीं। D, hybridization के असर को ignore करता है।"
+},
+"options": [
+{
+"en": "ethyne < ethene < ethane",
+"hi": "ethyne < ethene < ethane"
+},
+{
+"en": "ethane < ethene < ethyne",
+"hi": "ethane < ethene < ethyne"
+},
+{
+"en": "ethene < ethane < ethyne",
+"hi": "ethene < ethane < ethyne"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many sp²-hybridized carbon atoms are there in hex-1-en-4-yne, CH2=CH–CH2–C≡C–CH3?",
+"hi": "Hex-1-en-4-yne, CH2=CH–CH2–C≡C–CH3 में कितने sp²-hybridized carbon atoms हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "C1 and C2 (the C=C) each have three attached atoms: sp². C4 and C5 (the C≡C) are sp. C3 and C6 are sp³. So there are 2 sp² carbons.",
+"hi": "C1 और C2 (C=C) पर तीन-तीन जुड़े atoms: sp²। C4 और C5 (C≡C) sp हैं। C3 और C6 sp³ हैं। इसलिए 2 sp² carbons।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest carbon acid?",
+"hi": "सबसे strong carbon acid कौन सा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Removing H⁺ leaves the lone pair in the carbon hybrid orbital. An sp orbital (50% s) holds electrons closest to the nucleus, so that carbanion is the most stable.",
+"hi": "H⁺ हटाने पर lone pair carbon hybrid orbital में रहता है। sp orbital (50% s) electrons को nucleus के सबसे करीब रखता है, इसलिए वह carbanion सबसे stable है।"
+},
+{
+"en": "pKa values: ethyne ≈ 25, ethene ≈ 44, ethane ≈ 50.",
+"hi": "pKa values: ethyne ≈ 25, ethene ≈ 44, ethane ≈ 50।"
+}
+],
+"why_not": {
+"en": "A and B have less s character in the C–H bond, so their conjugate bases are less stable.",
+"hi": "A और B के C–H bond में s character कम है, इसलिए उनके conjugate bases कम stable हैं।"
+},
+"options": [
+{
+"en": "ethane",
+"hi": "ethane"
+},
+{
+"en": "ethene",
+"hi": "ethene"
+},
+{
+"en": "ethyne",
+"hi": "ethyne"
+},
+{
+"en": "all have the same pKa",
+"hi": "all have the same pKa"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The most acidic C–H bond is found in:",
+"hi": "सबसे acidic C–H bond किसमें है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "sp C–H (50% s) in ethyne.",
+"hi": "Ethyne में sp C–H (50% s)।"
+}
+],
+"why_not": {
+"en": "A, C: sp³; B: sp².",
+"hi": "A, C: sp³; B: sp²।"
+},
+"options": [
+{
+"en": "ethane",
+"hi": "ethane"
+},
+{
+"en": "ethene",
+"hi": "ethene"
+},
+{
+"en": "methane",
+"hi": "methane"
+},
+{
+"en": "ethyne",
+"hi": "ethyne"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many sp-hybridized carbon atoms are present in CH₂=C=CH–C≡CH?",
+"hi": "CH₂=C=CH–C≡CH में कितने sp-hybridized carbon atoms हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Central allene C (1) + two alkyne C (2) = 3.",
+"hi": "बीच का allene C (1) + दो alkyne C (2) = 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In allene, H₂C=C=CH₂, the two CH₂ planes are:",
+"hi": "Allene, H₂C=C=CH₂, में दो CH₂ planes हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The two π bonds of the sp carbon are perpendicular, so the CH₂ groups are too.",
+"hi": "sp carbon के दो π bonds लंबवत हैं, इसलिए CH₂ groups भी।"
+}
+],
+"why_not": {
+"en": "B: would need parallel π bonds; C, D: not possible.",
+"hi": "B: parallel π bonds चाहिए होते; C, D: संभव नहीं।"
+},
+"options": [
+{
+"en": "perpendicular",
+"hi": "perpendicular"
+},
+{
+"en": "coplanar",
+"hi": "coplanar"
+},
+{
+"en": "at 120°",
+"hi": "at 120°"
+},
+{
+"en": "at 60°",
+"hi": "at 60°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The central carbon of allene is:",
+"hi": "Allene का बीच का carbon है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two σ bonds: sp.",
+"hi": "दो σ bonds: sp।"
+}
+],
+"why_not": {
+"en": "B: the terminal carbons.",
+"hi": "B: सिरे के carbons।"
+},
+"options": [
+{
+"en": "sp³",
+"hi": "sp³"
+},
+{
+"en": "sp²",
+"hi": "sp²"
+},
+{
+"en": "dsp²",
+"hi": "dsp²"
+},
+{
+"en": "sp",
+"hi": "sp"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Carbon's ground state has two unpaired electrons (2s² 2p²), which seems to suggest two bonds at 90°. Yet methane has four identical C–H bonds at 109.5°. To describe this simply, we mix (hybridize) the atomic orbitals of carbon before bonding. The result is a set of new orbitals that point in the directions the bonds actually take.",
+"hi": "Carbon के ground state में दो unpaired electrons हैं (2s² 2p²), जिससे लगता है कि 90° पर दो bonds बनेंगे। फिर भी methane में 109.5° पर चार एक जैसे C–H bonds हैं। इसे आसानी से समझाने के लिए हम bonding से पहले carbon के atomic orbitals को मिलाते (hybridize करते) हैं। नतीजा नए orbitals का एक set है जो उन दिशाओं में point करते हैं जहाँ bonds असल में बनते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "sp³: four bonds, tetrahedral",
+"hi": "sp³: चार bonds, tetrahedral"
+},
+"paras": [
+{
+"en": "Each sp³ orbital is ¼ s and ¾ p. It has one large lobe that overlaps strongly with a hydrogen 1s orbital or another carbon's hybrid, giving a σ bond. In methane, four C–H σ bonds sit at 109.5°. In ethane each carbon is sp³, and the C–C bond (154 pm) is an sp³–sp³ σ bond.",
+"hi": "हर sp³ orbital ¼ s और ¾ p है। इसका एक बड़ा lobe hydrogen 1s orbital या दूसरे carbon के hybrid से मज़बूती से overlap करके σ bond बनाता है। Methane में चार C–H σ bonds 109.5° पर हैं। Ethane में हर carbon sp³ है, और C–C bond (154 pm) एक sp³–sp³ σ bond है।"
+}
+],
+"fig": "o07_sp3",
+"key": null,
+"figs": [
+"o07_sp3"
+]
+},
+{
+"heading": {
+"en": "sp²: three bonds in a plane, plus one p",
+"hi": "sp²: एक plane में तीन bonds, साथ में एक p"
+},
+"paras": [
+{
+"en": "Mixing 2s with two 2p orbitals gives three sp² hybrids (⅓ s, ⅔ p) in a plane at 120°. The third p orbital is left unchanged, perpendicular to the plane. In ethene, the sp² orbitals make the C–H and C–C σ bonds, and the two p orbitals overlap side-on to make the π bond. The double bond is therefore one σ plus one π. It is shorter (134 pm) and stronger (about 610 kJ mol⁻¹) than a single bond, but less than twice as strong, because π overlap is weaker.",
+"hi": "2s को दो 2p orbitals के साथ मिलाने से तीन sp² hybrids (⅓ s, ⅔ p) बनते हैं, एक plane में 120° पर। तीसरा p orbital वैसा ही रहता है, plane के perpendicular। Ethene में sp² orbitals, C–H और C–C σ bonds बनाते हैं, और दोनों p orbitals side-on overlap करके π bond बनाते हैं। इसलिए double bond = एक σ + एक π। यह single bond से छोटा (134 pm) और मज़बूत (लगभग 610 kJ mol⁻¹) है, पर दोगुना मज़बूत नहीं, क्योंकि π overlap कमज़ोर है।"
+}
+],
+"fig": "o08_ethene_pi",
+"key": null,
+"figs": [
+"o08_ethene_pi"
+]
+},
+{
+"heading": {
+"en": "sp: two bonds in a line, plus two p",
+"hi": "sp: एक line में दो bonds, साथ में दो p"
+},
+"paras": [
+{
+"en": "Mixing 2s with one 2p gives two sp hybrids (½ s, ½ p) pointing in opposite directions, at 180°. Two p orbitals remain, at right angles to each other and to the axis. In ethyne each carbon forms two σ bonds (to H and to C) and two π bonds. The C≡C triple bond is short (120 pm) and strong (about 835 kJ mol⁻¹).",
+"hi": "2s को एक 2p के साथ मिलाने से दो sp hybrids (½ s, ½ p) बनते हैं, जो उल्टी दिशाओं में, 180° पर point करते हैं। दो p orbitals बचते हैं, एक-दूसरे से और axis से right angles पर। Ethyne में हर carbon दो σ bonds (H और C से) और दो π bonds बनाता है। C≡C triple bond छोटा (120 pm) और मज़बूत (लगभग 835 kJ mol⁻¹) है।"
+},
+{
+"en": "s orbitals are lower in energy and closer to the nucleus than p orbitals. So the more s character a hybrid has, the shorter and stronger its bonds and the more tightly it holds electrons. An sp carbon is effectively more electronegative than an sp³ carbon. This is why ethyne (pKa ≈ 25) is far more acidic than ethane (pKa ≈ 50), as you will see in ORG-05.",
+"hi": "s orbitals, p orbitals से कम energy पर और nucleus के ज़्यादा करीब होते हैं। इसलिए hybrid में जितना ज़्यादा s character, उसके bonds उतने छोटे और मज़बूत, और वह electrons को उतना कसकर पकड़ता है। sp carbon असल में sp³ carbon से ज़्यादा electronegative है। इसीलिए ethyne (pKa ≈ 25), ethane (pKa ≈ 50) से कहीं ज़्यादा acidic है, जैसा ORG-05 में दिखेगा।"
+}
+],
+"fig": "o09_ethyne",
+"key": null,
+"figs": [
+"o09_ethyne"
+]
+},
+{
+"heading": {
+"en": "Assigning hybridization in any molecule",
+"hi": "किसी भी molecule में hybridization assign करना"
+},
+"paras": [
+{
+"en": "Some molecules test the rules. In allene, H₂C=C=CH₂, the central carbon is sp and forms two π bonds at right angles, so the two CH₂ groups lie in perpendicular planes; suitably substituted allenes are chiral even without a stereocentre (ORG-12). Carbon dioxide and ketenes contain the same sp cumulated arrangement. Cyclopropane cannot accommodate 109.5° angles, so its C–C bonds are bent outwards ('banana bonds'), weaker and more reactive than normal σ bonds.",
+"hi": "कुछ molecules नियमों की परीक्षा लेते हैं। Allene, H₂C=C=CH₂, में बीच का carbon sp है और समकोण पर दो π bonds बनाता है, इसलिए दो CH₂ groups लंबवत planes में रहते हैं; उचित substituted allenes, stereocentre के बिना भी chiral हैं (ORG-12)। Carbon dioxide और ketenes में वही sp cumulated व्यवस्था है। Cyclopropane, 109.5° कोण नहीं समा सकता, इसलिए इसके C–C bonds बाहर की ओर मुड़े हैं ('banana bonds'), साधारण σ bonds से कमज़ोर और ज़्यादा reactive।"
+},
+{
+"en": "Hybridization also changes bond lengths and acidity in a predictable way. More s character holds electrons closer to the nucleus, so C–H bonds shorten from sp³ (109 pm) to sp² (108 pm) to sp (106 pm), and a carbanion lone pair in an sp orbital is more stable than one in sp³. This is why ethyne (pKa about 25) is far more acidic than ethene (about 44) and ethane (about 50), and why terminal alkynes can be deprotonated by NaNH₂ (ORG-05). Hybridization is a model, not an observable, but it organizes these trends with very little effort.",
+"hi": "Hybridization, bond lengths और acidity को भी अनुमानित तरीके से बदलता है। ज़्यादा s character, electrons को nucleus के पास रखता है, इसलिए C–H bonds, sp³ (109 pm) से sp² (108 pm) से sp (106 pm) तक छोटे होते हैं, और sp orbital में carbanion lone pair, sp³ वाले से ज़्यादा stable है। इसीलिए ethyne (pKa लगभग 25), ethene (लगभग 44) और ethane (लगभग 50) से कहीं ज़्यादा acidic है, और terminal alkynes को NaNH₂ से deprotonate किया जा सकता है (ORG-05)। Hybridization एक model है, observable नहीं, पर यह इन trends को बहुत कम मेहनत से व्यवस्थित करता है।"
+}
+],
+"fig": "y03_shapes",
+"key": {
+"en": "Count the atoms attached to the carbon. Four → sp³ (tetrahedral). Three → sp² (trigonal, one π bond). Two → sp (linear, two π bonds). Equivalently: no π bond → sp³, one → sp², two → sp.",
+"hi": "Carbon से जुड़े atoms गिनिए। चार → sp³ (tetrahedral)। तीन → sp² (trigonal, एक π bond)। दो → sp (linear, दो π bonds)। इसी तरह: कोई π bond नहीं → sp³, एक → sp², दो → sp।"
+},
+"figs": [
+"y03_shapes",
+"o10_hybridization_plate"
+]
+}
+]
+},
+"ORG-02-06": {
+"examples": [
+{
+"q": {
+"en": "Why is water bent rather than linear?",
+"hi": "पानी linear की जगह मुड़ा हुआ क्यों है?"
+},
+"steps": [
+{
+"en": "Oxygen has two σ bonds and two lone pairs: four electron pairs.",
+"hi": "Oxygen पर दो σ bonds और दो lone pairs हैं: चार electron जोड़े।"
+},
+{
+"en": "They point roughly tetrahedrally (approximately sp³).",
+"hi": "वे लगभग tetrahedral दिशा में हैं (लगभग sp³)।"
+},
+{
+"en": "Lone pairs repel more, closing the H–O–H angle to 104.5°.",
+"hi": "Lone pairs ज़्यादा प्रतिकर्षण करते हैं, H–O–H कोण को 104.5° तक घटाते हुए।"
+}
+],
+"a": {
+"en": "Bent, 104.5°.",
+"hi": "मुड़ा, 104.5°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the shape and orbitals of the methyl cation, CH₃⁺.",
+"hi": "Methyl cation, CH₃⁺, का आकार और orbitals बताइए।"
+},
+"steps": [
+{
+"en": "Three σ bonds, no lone pair: sp².",
+"hi": "तीन σ bonds, कोई lone pair नहीं: sp²।"
+},
+{
+"en": "Trigonal planar, 120°.",
+"hi": "Trigonal planar, 120°।"
+},
+{
+"en": "An empty p orbital lies perpendicular to the plane: the LUMO.",
+"hi": "एक खाली p orbital, तल के लंबवत है: LUMO।"
+}
+],
+"a": {
+"en": "Planar, empty p orbital.",
+"hi": "Planar, खाली p orbital।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the shape of the methyl anion, CH₃⁻.",
+"hi": "Methyl anion, CH₃⁻, का आकार बताइए।"
+},
+"steps": [
+{
+"en": "Three σ bonds + one lone pair = four pairs.",
+"hi": "तीन σ bonds + एक lone pair = चार जोड़े।"
+},
+{
+"en": "Approximately sp³: the lone pair sits in a hybrid orbital.",
+"hi": "लगभग sp³: lone pair, एक hybrid orbital में है।"
+},
+{
+"en": "Pyramidal, like ammonia (isoelectronic).",
+"hi": "Pyramidal, ammonia जैसा (isoelectronic)।"
+}
+],
+"a": {
+"en": "Pyramidal; lone pair = HOMO.",
+"hi": "Pyramidal; lone pair = HOMO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the bonding in the C=O group of formaldehyde.",
+"hi": "Formaldehyde के C=O group की bonding बताइए।"
+},
+"steps": [
+{
+"en": "Carbon is sp², forming σ bonds to two H and to O.",
+"hi": "Carbon sp² है, दो H और O से σ bonds बनाते हुए।"
+},
+{
+"en": "A π bond forms from C and O p orbitals; it is polarized towards O.",
+"hi": "C और O के p orbitals से π bond बनता है; यह O की ओर polarized है।"
+},
+{
+"en": "Oxygen also carries two lone pairs.",
+"hi": "Oxygen पर दो lone pairs भी हैं।"
+}
+],
+"a": {
+"en": "σ + polarized π; O lone pairs.",
+"hi": "σ + polarized π; O lone pairs।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which orbitals make a carbonyl group a nucleophile and an electrophile?",
+"hi": "कौन से orbitals, carbonyl group को nucleophile और electrophile बनाते हैं?"
+},
+"steps": [
+{
+"en": "HOMO: the oxygen lone pairs, which bind protons and Lewis acids.",
+"hi": "HOMO: oxygen lone pairs, जो protons और Lewis acids को बाँधते हैं।"
+},
+{
+"en": "LUMO: the π* orbital, largest on carbon.",
+"hi": "LUMO: π* orbital, carbon पर सबसे बड़ा।"
+},
+{
+"en": "So O is the basic site and C the electrophilic site.",
+"hi": "इसलिए O, basic site और C, electrophilic site है।"
+}
+],
+"a": {
+"en": "O: Lewis base; C: electrophile.",
+"hi": "O: Lewis base; C: electrophile।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a Lewis acid on oxygen make a carbonyl more electrophilic?",
+"hi": "Oxygen पर Lewis acid, carbonyl को ज़्यादा electrophilic क्यों बनाता है?"
+},
+"steps": [
+{
+"en": "The Lewis acid binds an oxygen lone pair.",
+"hi": "Lewis acid, oxygen के lone pair से जुड़ता है।"
+},
+{
+"en": "Oxygen pulls more electron density from carbon.",
+"hi": "Oxygen, carbon से ज़्यादा electron density खींचता है।"
+},
+{
+"en": "The π* LUMO is lowered: nucleophiles attack faster.",
+"hi": "π* LUMO नीचे आता है: nucleophiles तेज़ attack करते हैं।"
+}
+],
+"a": {
+"en": "Lower LUMO, faster attack.",
+"hi": "नीचा LUMO, तेज़ attack।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The methyl cation, CH₃⁺, is best described as:",
+"hi": "Methyl cation, CH₃⁺ को सबसे अच्छे से कैसे describe करेंगे?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three bonds and no lone pair: three things to arrange, so sp², planar, 120°.",
+"hi": "तीन bonds और कोई lone pair नहीं: तीन चीज़ें arrange करनी हैं, इसलिए sp², planar, 120°।"
+},
+{
+"en": "Keeping the empty orbital as a pure p (highest energy) keeps the filled orbitals as low as possible.",
+"hi": "खाली orbital को pure p (सबसे ऊँची energy) रखने से भरे orbitals जितने हो सके उतने नीचे रहते हैं।"
+}
+],
+"why_not": {
+"en": "A wastes s character on an empty orbital. C has the wrong number of groups. D: CH₃⁺ has only six valence electrons, so there is no lone pair (that would be CH₃⁻).",
+"hi": "A, खाली orbital पर s character बर्बाद करता है। C में groups की संख्या गलत है। D: CH₃⁺ में सिर्फ छह valence electrons हैं, इसलिए कोई lone pair नहीं (वह CH₃⁻ होगा)।"
+},
+"options": [
+{
+"en": "sp³, pyramidal, empty sp³ orbital",
+"hi": "sp³, pyramidal, empty sp³ orbital"
+},
+{
+"en": "sp², planar, empty p orbital",
+"hi": "sp², planar, empty p orbital"
+},
+{
+"en": "sp, linear",
+"hi": "sp, linear"
+},
+{
+"en": "sp², planar, with a lone pair in p",
+"hi": "sp², planar, with a lone pair in p"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is the H–O–H angle in water (104.5°) smaller than the H–C–H angle in methane (109.5°)?",
+"hi": "Water में H–O–H angle (104.5°), methane के H–C–H angle (109.5°) से छोटा क्यों है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Oxygen has two bonds and two lone pairs, so it is roughly sp³. Lone pairs are held by one nucleus only and spread out more, squeezing the bonds together.",
+"hi": "Oxygen पर दो bonds और दो lone pairs हैं, इसलिए लगभग sp³। Lone pairs सिर्फ एक nucleus से बंधे होते हैं और ज़्यादा फैलते हैं, जिससे bonds पास आ जाते हैं।"
+}
+],
+"why_not": {
+"en": "A would give 120°. B: bond length does not set the angle (and O–H is actually shorter). C is an intermolecular effect; the angle is measured in the gas phase too.",
+"hi": "A से 120° मिलता। B: bond length angle तय नहीं करती (और O–H असल में छोटा है)। C एक intermolecular effect है; angle gas phase में भी मापा जाता है।"
+},
+"options": [
+{
+"en": "Oxygen is sp² hybridized",
+"hi": "Oxygen is sp² hybridized"
+},
+{
+"en": "O–H bonds are longer than C–H bonds",
+"hi": "O–H bonds are longer than C–H bonds"
+},
+{
+"en": "Hydrogen bonding between water molecules",
+"hi": "Hydrogen bonding between water molecules"
+},
+{
+"en": "The two lone pairs repel the bonding pairs more than bonding pairs repel each other",
+"hi": "The two lone pairs repel the bonding pairs more than bonding pairs repel each other"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In propanone, (CH3)2C=O, the hybridizations of the carbonyl carbon and the carbonyl oxygen are:",
+"hi": "Propanone, (CH3)2C=O में carbonyl carbon और carbonyl oxygen के hybridizations हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Carbon: three attached atoms (two C, one O) and one π bond: sp².",
+"hi": "Carbon: तीन जुड़े atoms (दो C, एक O) और एक π bond: sp²।"
+},
+{
+"en": "Oxygen: one attached atom, two lone pairs, one π bond: three σ-type 'things', so sp². The lone pairs lie in the molecular plane.",
+"hi": "Oxygen: एक जुड़ा atom, दो lone pairs, एक π bond: तीन σ-type 'चीज़ें', इसलिए sp²। Lone pairs molecular plane में हैं।"
+}
+],
+"why_not": {
+"en": "B treats O as having four groups, but one of its p orbitals is used for the π bond. C and D give carbon the wrong count.",
+"hi": "B, O को चार groups वाला मानता है, पर उसका एक p orbital π bond के लिए use होता है। C और D, carbon की गिनती गलत करते हैं।"
+},
+"options": [
+{
+"en": "sp² and sp²",
+"hi": "sp² and sp²"
+},
+{
+"en": "sp² and sp³",
+"hi": "sp² and sp³"
+},
+{
+"en": "sp³ and sp²",
+"hi": "sp³ and sp²"
+},
+{
+"en": "sp and sp²",
+"hi": "sp and sp²"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "BH₃ and NH₃ both have three hydrogens on the central atom, yet BH₃ is planar and NH₃ is pyramidal. Explain using hybridization.",
+"hi": "BH₃ और NH₃ दोनों के central atom पर तीन hydrogens हैं, फिर भी BH₃ planar है और NH₃ pyramidal। Hybridization से समझाइए।"
+},
+"answer": "BH₃: 6 valence electrons, three bonds and an empty orbital, sp², empty p, planar 120°. NH₃: 8 electrons, three bonds plus a lone pair, ≈ sp³, pyramidal 107°.",
+"steps": [
+{
+"en": "Boron has three valence electrons, so BH₃ has only three electron pairs (all bonding). Three groups give sp², planar. The fourth orbital is an empty p, kept as high in energy as possible.",
+"hi": "Boron के तीन valence electrons हैं, इसलिए BH₃ में सिर्फ तीन electron pairs हैं (सब bonding)। तीन groups से sp², planar। चौथा orbital खाली p है, जितनी हो सके उतनी ऊँची energy पर रखा गया।"
+},
+{
+"en": "Nitrogen brings five electrons: three bonds plus one lone pair = four groups. The lone pair prefers an orbital with s character, so N is ≈ sp³, and the molecule is pyramidal.",
+"hi": "Nitrogen पाँच electrons लाता है: तीन bonds और एक lone pair = चार groups। Lone pair, s character वाला orbital पसंद करता है, इसलिए N ≈ sp³ है, और molecule pyramidal है।"
+},
+{
+"en": "Lone pair–bond repulsion closes the angle from 109.5° to 107°.",
+"hi": "Lone pair–bond repulsion angle को 109.5° से घटाकर 107° कर देता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The hybridization and shape of a simple carbocation such as (CH₃)₃C⁺ are:",
+"hi": "(CH₃)₃C⁺ जैसे साधारण carbocation का hybridization और आकार है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three groups, no lone pair: sp², planar, empty p orbital.",
+"hi": "तीन groups, कोई lone pair नहीं: sp², planar, खाली p orbital।"
+}
+],
+"why_not": {
+"en": "A, D: carbanion-like; C: two groups only.",
+"hi": "A, D: carbanion-जैसा; C: सिर्फ दो groups।"
+},
+"options": [
+{
+"en": "sp³, pyramidal",
+"hi": "sp³, pyramidal"
+},
+{
+"en": "sp², planar",
+"hi": "sp², planar"
+},
+{
+"en": "sp, linear",
+"hi": "sp, linear"
+},
+{
+"en": "sp³, tetrahedral",
+"hi": "sp³, tetrahedral"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange in order of increasing basicity of the nitrogen lone pair: CH₃C≡N, pyridine, piperidine.",
+"hi": "Nitrogen lone pair की बढ़ती basicity के क्रम में रखिए: CH₃C≡N, pyridine, piperidine।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "sp (nitrile) < sp² (pyridine) < sp³ (piperidine): less s character, more basic.",
+"hi": "sp (nitrile) < sp² (pyridine) < sp³ (piperidine): कम s character, ज़्यादा basic।"
+}
+],
+"why_not": {
+"en": "A: reversed; C, D: wrong positions.",
+"hi": "A: उलटा; C, D: गलत स्थितियाँ।"
+},
+"options": [
+{
+"en": "piperidine < pyridine < CH₃CN",
+"hi": "piperidine < pyridine < CH₃CN"
+},
+{
+"en": "CH₃CN < pyridine < piperidine",
+"hi": "CH₃CN < pyridine < piperidine"
+},
+{
+"en": "pyridine < CH₃CN < piperidine",
+"hi": "pyridine < CH₃CN < piperidine"
+},
+{
+"en": "CH₃CN < piperidine < pyridine",
+"hi": "CH₃CN < piperidine < pyridine"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lone pairs are on the oxygen atom of acetone?",
+"hi": "Acetone के oxygen atom पर कितने lone pairs हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "O: six valence electrons, two used in C=O: two lone pairs.",
+"hi": "O: छह valence electrons, दो C=O में: दो lone pairs।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The methyl cation CH₃⁺ is:",
+"hi": "Methyl cation CH₃⁺ है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "sp², planar, empty p.",
+"hi": "sp², planar, खाली p।"
+}
+],
+"why_not": {
+"en": "A: CH₃⁻. B, D: wrong.",
+"hi": "A: CH₃⁻। B, D: गलत।"
+},
+"options": [
+{
+"en": "pyramidal sp³",
+"hi": "pyramidal sp³"
+},
+{
+"en": "linear sp",
+"hi": "linear sp"
+},
+{
+"en": "trigonal planar with an empty p orbital",
+"hi": "trigonal planar with an empty p orbital"
+},
+{
+"en": "tetrahedral",
+"hi": "tetrahedral"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The same ideas apply to atoms with lone pairs or with empty orbitals. The rule is to count lone pairs together with attached atoms when deciding the hybridization of N and O.",
+"hi": "यही ideas उन atoms पर भी लागू होते हैं जिनके पास lone pairs या खाली orbitals हैं। Rule यह है कि N और O का hybridization तय करते समय जुड़े atoms के साथ lone pairs भी गिनिए।"
+},
+{
+"en": "Why are the angles smaller than 109.5°? Lone pairs are held only by one nucleus and spread out more, so they repel the bonding pairs more strongly than bonds repel each other. In orbital language, the lone-pair orbitals take a bit more s character, leaving bonding orbitals with more p character and angles nearer 90°. Experiment: CH₄ 109.5° > NH₃ 107° > H₂O 104.5°.",
+"hi": "Angles 109.5° से छोटे क्यों हैं? Lone pairs सिर्फ एक nucleus से बंधे होते हैं और ज़्यादा फैलते हैं, इसलिए वे bonding pairs को उससे ज़्यादा repel करते हैं जितना bonds एक-दूसरे को करते हैं। Orbital भाषा में, lone-pair orbitals थोड़ा ज़्यादा s character लेते हैं, जिससे bonding orbitals में ज़्यादा p character बचता है और angles 90° के करीब होते हैं। Experiment: CH₄ 109.5° > NH₃ 107° > H₂O 104.5°।"
+}
+],
+"fig": "o11_lone_pairs",
+"key": null,
+"figs": [
+"o11_lone_pairs"
+]
+},
+{
+"heading": {
+"en": "The carbonyl group, C=O",
+"hi": "Carbonyl group, C=O"
+},
+"paras": [
+{
+"en": "In methanal (formaldehyde) the carbon has three attached atoms and one π bond, so it is sp². Oxygen has one attached atom and two lone pairs, three 'things', so it is also sp². A σ bond (sp²–sp²) and a π bond (p–p) join them, and the two oxygen lone pairs sit in sp² orbitals in the molecular plane. Because oxygen is more electronegative, both bonds are polarised towards it. The empty π* orbital has its larger lobe on carbon. This makes the carbonyl carbon the target for nucleophiles (ORG-07).",
+"hi": "Methanal (formaldehyde) में carbon पर तीन जुड़े atoms और एक π bond हैं, इसलिए sp²। Oxygen पर एक जुड़ा atom और दो lone pairs, यानी तीन 'चीज़ें', इसलिए वह भी sp²। एक σ bond (sp²–sp²) और एक π bond (p–p) उन्हें जोड़ते हैं, और oxygen के दो lone pairs molecular plane में sp² orbitals में रहते हैं। Oxygen ज़्यादा electronegative है, इसलिए दोनों bonds उसकी ओर polarised हैं। खाली π* orbital का बड़ा lobe carbon पर है। इससे carbonyl carbon nucleophiles का target बनता है (ORG-07)।"
+},
+{
+"en": "Lone pairs also have hybridization. In water and ammonia the lone pairs occupy roughly sp³ orbitals, but in a carbonyl oxygen they are sp² and p (one in the plane, one perpendicular), and in a nitrile nitrogen the lone pair is in an sp orbital pointing away along the axis. More s character holds a lone pair closer to the nucleus and makes it less basic: a nitrile nitrogen (sp) is a very weak base, pyridine (sp²) a moderate base, and an amine (sp³) the strongest of the three. Hybridization is therefore a quick guide to basicity and nucleophilicity (ORG-05).",
+"hi": "Lone pairs का भी hybridization होता है। पानी और ammonia में lone pairs, मोटे तौर पर sp³ orbitals में हैं, पर carbonyl oxygen में ये sp² और p हैं (एक plane में, एक लंबवत), और nitrile nitrogen में lone pair, axis के साथ दूर इशारा करते sp orbital में है। ज़्यादा s character, lone pair को nucleus के पास रखता है और उसे कम basic बनाता है: nitrile nitrogen (sp) बहुत कमज़ोर base है, pyridine (sp²) मध्यम base, और amine (sp³) तीनों में सबसे मज़बूत। इसलिए hybridization, basicity और nucleophilicity का त्वरित मार्गदर्शक है (ORG-05)।"
+},
+{
+"en": "Carbocations, carbanions and radicals follow the same rules. A carbocation, R₃C⁺, has three groups and an empty orbital: it is sp² and planar, with the vacant p orbital perpendicular to the plane. A simple carbanion, R₃C⁻, has three groups and a lone pair and is roughly sp³ and pyramidal, like ammonia. A carbon radical, R₃C•, is intermediate and nearly planar. These shapes explain the stereochemistry of reactions that pass through such intermediates, such as racemization in SN1 reactions (ORG-14).",
+"hi": "Carbocations, carbanions और radicals भी इन्हीं नियमों का पालन करते हैं। Carbocation, R₃C⁺, में तीन groups और एक खाली orbital है: यह sp² और planar है, खाली p orbital, plane के लंबवत। साधारण carbanion, R₃C⁻, में तीन groups और एक lone pair है और मोटे तौर पर sp³ और pyramidal है, ammonia जैसा। Carbon radical, R₃C•, बीच का है और लगभग planar। ये आकार उन reactions की stereochemistry समझाते हैं जो ऐसे intermediates से गुज़रती हैं, जैसे SN1 reactions में racemization (ORG-14)।"
+},
+{
+"en": "The hybridization of a heteroatom is decided by what its lone pairs do. In an amine such as trimethylamine, nitrogen is sp³ and pyramidal, with the lone pair in an sp³ orbital that is available for bonding to acids. In an amide, by contrast, the nitrogen lone pair is delocalized into the C=O π* orbital (ORG-03), so the nitrogen becomes planar, approximately sp², with the lone pair in a p orbital. This one difference explains why amides are about 10¹⁰ times less basic than amines, why the C–N bond in an amide is partly double and does not rotate freely, and why peptide chains are flat at every amide link.",
+"hi": "Heteroatom का hybridization इससे तय होता है कि उसके lone pairs क्या करते हैं। Trimethylamine जैसे amine में nitrogen, sp³ और pyramidal है, lone pair sp³ orbital में है जो acids से bonding के लिए उपलब्ध है। इसके विपरीत amide में, nitrogen lone pair, C=O π* orbital में delocalize होता है (ORG-03), इसलिए nitrogen planar, लगभग sp², हो जाता है, lone pair p orbital में। यह एक अंतर समझाता है कि amides, amines से लगभग 10¹⁰ गुना कम basic क्यों हैं, amide में C–N bond आंशिक double क्यों है और स्वतंत्र रूप से नहीं घूमता, और peptide chains हर amide link पर सपाट क्यों हैं।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"ORG-02-07": {
+"examples": [
+{
+"q": {
+"en": "Why can the two CH₃ groups of ethane rotate freely?",
+"hi": "Ethane के दो CH₃ groups स्वतंत्र रूप से क्यों घूम सकते हैं?"
+},
+"steps": [
+{
+"en": "The C–C σ bond is cylindrically symmetric about the axis.",
+"hi": "C–C σ bond, axis के चारों ओर बेलनाकार रूप से symmetric है।"
+},
+{
+"en": "Rotation does not reduce the overlap.",
+"hi": "Rotation से overlap कम नहीं होता।"
+},
+{
+"en": "Only a small torsional barrier (~12 kJ mol⁻¹) remains.",
+"hi": "सिर्फ़ छोटा torsional barrier (~12 kJ mol⁻¹) रहता है।"
+}
+],
+"a": {
+"en": "σ bonds allow free rotation.",
+"hi": "σ bonds, मुक्त rotation देते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do cis- and trans-but-2-ene not interconvert at room temperature?",
+"hi": "cis- और trans-but-2-ene कमरे के तापमान पर आपस में क्यों नहीं बदलते?"
+},
+"steps": [
+{
+"en": "Rotating about C=C would twist the p orbitals apart.",
+"hi": "C=C पर घूमने से p orbitals अलग मुड़ जाते।"
+},
+{
+"en": "At 90° the π bond is completely broken.",
+"hi": "90° पर π bond पूरी तरह टूट जाता है।"
+},
+{
+"en": "That costs about 260 kJ mol⁻¹: far too much at room temperature.",
+"hi": "इसकी कीमत लगभग 260 kJ mol⁻¹ है: कमरे के तापमान पर बहुत ज़्यादा।"
+}
+],
+"a": {
+"en": "The π bond locks the geometry.",
+"hi": "π bond, geometry को बाँधता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which of but-1-ene, but-2-ene and 2-methylbut-2-ene show cis/trans isomerism?",
+"hi": "But-1-ene, but-2-ene और 2-methylbut-2-ene में से कौन cis/trans isomerism दिखाते हैं?"
+},
+"steps": [
+{
+"en": "Each alkene carbon must carry two different groups.",
+"hi": "हर alkene carbon पर दो अलग groups होने चाहिए।"
+},
+{
+"en": "But-1-ene: CH₂= end has two H, so no. 2-Methylbut-2-ene: one carbon has two CH₃, so no.",
+"hi": "But-1-ene: CH₂= सिरे पर दो H, इसलिए नहीं। 2-Methylbut-2-ene: एक carbon पर दो CH₃, इसलिए नहीं।"
+},
+{
+"en": "But-2-ene: each carbon has H and CH₃: yes.",
+"hi": "But-2-ene: हर carbon पर H और CH₃: हाँ।"
+}
+],
+"a": {
+"en": "Only but-2-ene.",
+"hi": "सिर्फ़ but-2-ene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does DMF show two separate N–CH₃ signals in its ¹H NMR spectrum?",
+"hi": "DMF के ¹H NMR spectrum में दो अलग N–CH₃ signals क्यों दिखते हैं?"
+},
+"steps": [
+{
+"en": "The N lone pair is delocalized into the C=O.",
+"hi": "N lone pair, C=O में delocalized है।"
+},
+{
+"en": "The C–N bond gains partial double-bond character; rotation is slow at room temperature.",
+"hi": "C–N bond में आंशिक double-bond character आता है; कमरे के तापमान पर rotation धीमा है।"
+},
+{
+"en": "One CH₃ is cis to O, the other trans: they are different.",
+"hi": "एक CH₃, O के cis है, दूसरा trans: वे अलग हैं।"
+}
+],
+"a": {
+"en": "Restricted amide rotation.",
+"hi": "Amide rotation सीमित।"
+},
+"mols": [
+[
+"CN(C)C=O",
+"DMF"
+]
+]
+},
+{
+"q": {
+"en": "How does light cause a cis/trans change in vision?",
+"hi": "Vision में light, cis/trans बदलाव कैसे करती है?"
+},
+"steps": [
+{
+"en": "11-cis-Retinal is bound in the protein rhodopsin.",
+"hi": "11-cis-Retinal, protein rhodopsin में बँधा है।"
+},
+{
+"en": "Absorbing a photon promotes an electron from π to π*, weakening the C=C.",
+"hi": "Photon सोखने से एक electron, π से π* में जाता है, C=C को कमज़ोर करते हुए।"
+},
+{
+"en": "Rotation gives all-trans-retinal, triggering a nerve signal.",
+"hi": "Rotation से all-trans-retinal बनता है, nerve signal शुरू करते हुए।"
+}
+],
+"a": {
+"en": "π→π* excitation allows rotation.",
+"hi": "π→π* excitation, rotation संभव करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can 2,2'-disubstituted biphenyls exist as separable enantiomers?",
+"hi": "2,2'-disubstituted biphenyls, अलग किए जा सकने वाले enantiomers के रूप में क्यों हो सकते हैं?"
+},
+"steps": [
+{
+"en": "Rotation about the aryl–aryl σ bond is usually fast.",
+"hi": "Aryl–aryl σ bond पर rotation आमतौर पर तेज़ है।"
+},
+{
+"en": "Large ortho groups clash when the rings become coplanar.",
+"hi": "Rings के समतल होने पर बड़े ortho groups टकराते हैं।"
+},
+{
+"en": "If the barrier is high enough, the twisted forms do not interconvert: atropisomers.",
+"hi": "अगर barrier काफ़ी ऊँचा है, तो मुड़े रूप आपस में नहीं बदलते: atropisomers।"
+}
+],
+"a": {
+"en": "Steric hindrance restricts σ-bond rotation.",
+"hi": "Steric hindrance, σ-bond rotation को सीमित करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound can exist as cis and trans isomers?",
+"hi": "कौन सा compound cis और trans isomers के रूप में exist कर सकता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Cis/trans isomers need a C=C (no rotation) with two different groups on each end.",
+"hi": "Cis/trans isomers के लिए C=C (rotation नहीं) चाहिए, जिसके हर end पर दो अलग groups हों।"
+},
+{
+"en": "In pent-2-ene, one end has H and CH3, the other H and C2H5: two isomers.",
+"hi": "Pent-2-ene में एक end पर H और CH3, दूसरे पर H और C2H5: दो isomers।"
+}
+],
+"why_not": {
+"en": "A and B each have a CH2= end with two identical H atoms. D has no double bond; it rotates freely.",
+"hi": "A और B दोनों में CH2= end है, जिस पर दो same H atoms हैं। D में double bond नहीं; यह आराम से घूमता है।"
+},
+"options": [
+{
+"en": "propene, CH3CH=CH2",
+"hi": "propene, CH3CH=CH2"
+},
+{
+"en": "2-methylpropene, (CH3)2C=CH2",
+"hi": "2-methylpropene, (CH3)2C=CH2"
+},
+{
+"en": "pent-2-ene, CH3CH=CHCH2CH3",
+"hi": "pent-2-ene, CH3CH=CHCH2CH3"
+},
+{
+"en": "butane",
+"hi": "butane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Maleic acid forms a cyclic anhydride on heating, but fumaric acid does not. This shows that:",
+"hi": "Maleic acid गर्म करने पर cyclic anhydride बनाता है, पर fumaric acid नहीं। इससे पता चलता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ring closure needs the two acid groups close together. In maleic (cis, Z) acid they are on the same side; in fumaric (trans, E) acid they are on opposite sides, and the π bond stops rotation from bringing them together.",
+"hi": "Ring बंद होने के लिए दोनों acid groups पास होने चाहिए। Maleic (cis, Z) acid में वे एक ही तरफ़ हैं; fumaric (trans, E) acid में उल्टी तरफ़, और π bond, rotation से उन्हें पास आने नहीं देता।"
+}
+],
+"why_not": {
+"en": "A: both are butenedioic acids with two CO2H groups. C: both have one C=C. D: the C=C does not rotate at all.",
+"hi": "A: दोनों butenedioic acids हैं, दो CO2H groups के साथ। C: दोनों में एक C=C है। D: C=C बिल्कुल नहीं घूमता।"
+},
+"options": [
+{
+"en": "fumaric acid has no carboxylic acid groups",
+"hi": "fumaric acid has no carboxylic acid groups"
+},
+{
+"en": "in maleic acid both CO2H groups are on the same side of a non-rotating C=C",
+"hi": "in maleic acid both CO2H groups are on the same side of a non-rotating C=C"
+},
+{
+"en": "maleic acid has a triple bond",
+"hi": "maleic acid has a triple bond"
+},
+{
+"en": "fumaric acid rotates too fast to react",
+"hi": "fumaric acid rotates too fast to react"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rotation barrier about the C=C bond of ethene is closest to:",
+"hi": "Ethene के C=C bond के चारों ओर rotation barrier सबसे करीब किसके है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Breaking the π bond: about 265 kJ mol⁻¹.",
+"hi": "π bond तोड़ना: लगभग 265 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: ethane; C: amide C–N; B: not a typical value.",
+"hi": "A: ethane; C: amide C–N; B: typical value नहीं।"
+},
+"options": [
+{
+"en": "12 kJ mol⁻¹",
+"hi": "12 kJ mol⁻¹"
+},
+{
+"en": "40 kJ mol⁻¹",
+"hi": "40 kJ mol⁻¹"
+},
+{
+"en": "80 kJ mol⁻¹",
+"hi": "80 kJ mol⁻¹"
+},
+{
+"en": "265 kJ mol⁻¹",
+"hi": "265 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Amide C–N bonds rotate freely at room temperature.\nReason (R): The amide C–N bond has partial double-bond character.",
+"hi": "Assertion (A): Amide C–N bonds, room temperature पर स्वतंत्र रूप से घूमते हैं।\nReason (R): Amide C–N bond में आंशिक double-bond character है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "R true; it makes rotation slow (~80 kJ mol⁻¹), so A is false.",
+"hi": "R सही; यह rotation धीमा बनाता है (~80 kJ mol⁻¹), इसलिए A गलत।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain, in orbital terms, how light converts 11-cis-retinal into all-trans-retinal.",
+"hi": "Orbital के शब्दों में समझाइए कि प्रकाश, 11-cis-retinal को all-trans-retinal में कैसे बदलता है।"
+},
+"answer": "π→π* excitation removes the barrier to rotation.",
+"steps": [
+{
+"en": "A photon promotes an electron from π to π*, cancelling the π bond order.",
+"hi": "Photon, एक electron को π से π* में चढ़ाता है, π bond order को रद्द करते हुए।"
+},
+{
+"en": "With effectively a single bond, rotation occurs; relaxation to the ground state traps the more stable trans geometry.",
+"hi": "प्रभावी रूप से single bond होने पर rotation होता है; ground state में लौटना, ज़्यादा stable trans geometry को फँसा लेता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alkene shows cis/trans isomerism?",
+"hi": "कौन सा alkene, cis/trans isomerism दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two different groups on each carbon.",
+"hi": "हर carbon पर दो अलग groups।"
+}
+],
+"why_not": {
+"en": "B, C, D: one carbon has two identical groups.",
+"hi": "B, C, D: एक carbon पर दो एक जैसे groups।"
+},
+"options": [
+{
+"en": "pent-2-ene",
+"hi": "pent-2-ene"
+},
+{
+"en": "propene",
+"hi": "propene"
+},
+{
+"en": "2-methylpropene",
+"hi": "2-methylpropene"
+},
+{
+"en": "ethene",
+"hi": "ethene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DMF shows two N-methyl signals in its ¹H NMR because:",
+"hi": "DMF अपने ¹H NMR में दो N-methyl signals दिखाता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Slow rotation about the C–N amide bond.",
+"hi": "C–N amide bond पर धीमा rotation।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "the methyls are diastereotopic by chirality",
+"hi": "the methyls are diastereotopic by chirality"
+},
+{
+"en": "rotation about the C–N bond is slow",
+"hi": "rotation about the C–N bond is slow"
+},
+{
+"en": "N is sp³",
+"hi": "N is sp³"
+},
+{
+"en": "one methyl is deuterated",
+"hi": "one methyl is deuterated"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The barrier to rotation about a C=C bond is roughly:",
+"hi": "C=C bond पर rotation का barrier लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The π bond energy, ~260 kJ mol⁻¹.",
+"hi": "π bond energy, ~260 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "B: ethane. D: amides roughly.",
+"hi": "B: ethane। D: लगभग amides।"
+},
+"options": [
+{
+"en": "3 kJ mol⁻¹",
+"hi": "3 kJ mol⁻¹"
+},
+{
+"en": "12 kJ mol⁻¹",
+"hi": "12 kJ mol⁻¹"
+},
+{
+"en": "260 kJ mol⁻¹",
+"hi": "260 kJ mol⁻¹"
+},
+{
+"en": "60 kJ mol⁻¹",
+"hi": "60 kJ mol⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A σ bond is cylindrically symmetrical, so turning one end relative to the other does not change the overlap. The two ends of ethane spin freely, millions of times a second at room temperature. A π bond is different: overlap exists only while the two p orbitals are parallel.",
+"hi": "σ bond cylindrically symmetrical है, इसलिए एक end को दूसरे के relative घुमाने से overlap नहीं बदलता। Ethane के दोनों ends room temperature पर एक second में लाखों बार आराम से घूमते हैं। π bond अलग है: overlap सिर्फ तब तक है जब तक दोनों p orbitals parallel हैं।"
+},
+{
+"en": "Twisting a C=C bond through 90° would cost the whole π bond energy, about 260 kJ mol⁻¹, far more than thermal energy at room temperature. So double bonds do not rotate, and the groups at each end are locked in place. This makes cis (Z) and trans (E) isomers separate compounds with different properties. They interconvert only if the π bond is broken, for example by light or a catalyst.",
+"hi": "C=C bond को 90° मोड़ने की कीमत पूरी π bond energy होगी, लगभग 260 kJ mol⁻¹, जो room temperature की thermal energy से कहीं ज़्यादा है। इसलिए double bonds घूमते नहीं, और हर end के groups अपनी जगह fix रहते हैं। इससे cis (Z) और trans (E) isomers अलग-अलग properties वाले अलग compounds बनते हैं। वे तभी एक-दूसरे में बदलते हैं जब π bond टूटे, जैसे light या catalyst से।"
+},
+{
+"en": "This was an early puzzle in chemistry. Maleic and fumaric acids have the same formula and functional groups, yet one melts at 135 °C and the other at about 287 °C. On heating, only maleic acid loses water to form a cyclic anhydride, because only there are the two CO2H groups on the same side. In 1874 van 't Hoff explained it: rotation about the double bond is restricted.",
+"hi": "यह chemistry की एक पुरानी पहेली थी। Maleic और fumaric acids का formula और functional groups same हैं, फिर भी एक 135 °C पर और दूसरा लगभग 287 °C पर पिघलता है। गर्म करने पर सिर्फ maleic acid पानी खोकर cyclic anhydride बनाता है, क्योंकि सिर्फ उसी में दोनों CO2H groups एक ही तरफ़ हैं। 1874 में van 't Hoff ने इसे समझाया: double bond के चारों ओर rotation restricted है।"
+},
+{
+"en": "Rotation about a single bond is not completely free: ethane has a small barrier of about 12 kJ mol⁻¹ between staggered and eclipsed arrangements, overcome millions of times per second at room temperature. A double bond has a barrier more than twenty times larger, because the π overlap is lost at 90°. Cis and trans isomers of alkenes therefore do not interconvert under normal conditions, but they can be interconverted by light (which promotes an electron into π*), by heat at high temperature, or by catalysts (acid, iodine, radicals) that temporarily remove the π bond.",
+"hi": "Single bond के चारों ओर rotation पूरी तरह स्वतंत्र नहीं है: ethane में staggered और eclipsed व्यवस्थाओं के बीच लगभग 12 kJ mol⁻¹ का छोटा barrier है, जो room temperature पर प्रति second लाखों बार पार होता है। Double bond का barrier बीस गुना से ज़्यादा बड़ा है, क्योंकि 90° पर π overlap खो जाता है। इसलिए alkenes के cis और trans isomers, सामान्य परिस्थितियों में आपस में नहीं बदलते, पर इन्हें प्रकाश (जो एक electron को π* में चढ़ाता है), ऊँचे temperature पर गर्मी, या catalysts (acid, iodine, radicals) से बदला जा सकता है जो अस्थायी रूप से π bond हटाते हैं।"
+},
+{
+"en": "The same principle explains vision. In the eye, the pigment rhodopsin contains 11-cis-retinal bound to a protein. Absorption of a photon promotes an electron from π to π*, the double bond becomes effectively single for an instant, and it rotates to the more stable all-trans form. This change of shape triggers the nerve signal. Partial double-bond character also restricts rotation in amides (about 80 kJ mol⁻¹), which keeps peptide bonds planar and gives proteins their defined shapes.",
+"hi": "यही सिद्धांत दृष्टि समझाता है। आँख में, pigment rhodopsin में protein से बंधा 11-cis-retinal है। Photon का absorption, एक electron को π से π* में चढ़ाता है, double bond एक क्षण के लिए प्रभावी रूप से single बन जाता है, और यह ज़्यादा stable all-trans रूप में घूम जाता है। आकार का यह बदलाव, nerve signal शुरू करता है। आंशिक double-bond character, amides में भी rotation सीमित करता है (लगभग 80 kJ mol⁻¹), जो peptide bonds को planar रखता है और proteins को उनके निश्चित आकार देता है।"
+},
+{
+"en": "Rotation barriers are measured and used routinely. Rotation about a C–C single bond in ethane costs only about 12 kJ mol⁻¹ and occurs about 10¹¹ times per second at room temperature, so conformations interconvert far too fast to separate. Rotation about an amide C–N bond costs about 80 kJ mol⁻¹: it is slow enough that the two N-methyl groups of N,N-dimethylformamide give separate signals in the ¹H NMR spectrum at room temperature, and they merge only on heating. A full C=C double bond needs about 270 kJ mol⁻¹, which is supplied only by light or by high temperatures, so E and Z alkenes are separate, stable compounds.",
+"hi": "Rotation barriers नियमित रूप से मापे और उपयोग किए जाते हैं। Ethane में C–C single bond के चारों ओर rotation सिर्फ लगभग 12 kJ mol⁻¹ लेता है और कमरे के तापमान पर लगभग 10¹¹ बार प्रति सेकंड होता है, इसलिए conformations अलग करने के लिए बहुत तेज़ी से बदलती हैं। Amide C–N bond के चारों ओर rotation लगभग 80 kJ mol⁻¹ लेता है: यह इतना धीमा है कि N,N-dimethylformamide के दो N-methyl groups कमरे के तापमान पर ¹H NMR spectrum में अलग signals देते हैं, और सिर्फ गर्म करने पर मिलते हैं। पूरे C=C double bond को लगभग 270 kJ mol⁻¹ चाहिए, जो सिर्फ प्रकाश या ऊँचे तापमान से मिलता है, इसलिए E और Z alkenes अलग, stable compounds हैं।"
+}
+],
+"fig": "o12_rotation",
+"key": {
+"en": "Single bonds rotate; double bonds do not. This one fact underlies conformations (ORG-13), E/Z isomers (ORG-12) and the flat shape of conjugated and aromatic systems (ORG-03).",
+"hi": "Single bonds घूमते हैं; double bonds नहीं। यही एक fact conformations (ORG-13), E/Z isomers (ORG-12) और conjugated व aromatic systems के flat shape (ORG-03) का आधार है।"
+},
+"figs": [
+"o12_rotation",
+"o13_cis_trans",
+"y04_rotation_barriers"
+]
+}
+]
+}
+}
+}
