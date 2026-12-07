@@ -1,0 +1,5286 @@
+{
+"chapter": "ORG-21",
+"topics": {
+"ORG-21-01": {
+"examples": [
+{
+"q": {
+"en": "2-Methyloxirane is opened (a) with NaOMe in MeOH and (b) with MeOH and a trace of H₂SO₄. Give both products.",
+"hi": "2-Methyloxirane को (a) MeOH में NaOMe और (b) थोड़े H₂SO₄ वाले MeOH से खोला जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "(a) MeO⁻ attacks by SN2 at the less hindered CH₂.",
+"hi": "(a) MeO⁻, SN2 से कम hindered CH₂ पर attack करता है।"
+},
+{
+"en": "(b) Acid protonates O; the C–O bond to the more substituted carbon is weaker and more cation-like, so MeOH attacks there.",
+"hi": "(b) Acid, O को protonate करता है; ज़्यादा substituted carbon वाला C–O bond कमज़ोर और cation जैसा है, इसलिए MeOH वहीं attack करता है।"
+},
+{
+"en": "The same molecule, two different regiochemistries.",
+"hi": "एक ही molecule, दो अलग regiochemistries।"
+}
+],
+"a": {
+"en": "(a) 1-Methoxypropan-2-ol. (b) 2-Methoxypropan-1-ol.",
+"hi": "(a) 1-Methoxypropan-2-ol। (b) 2-Methoxypropan-1-ol।"
+},
+"mols": [
+[
+"CC1CO1",
+"epoxide"
+],
+[
+"COCC(C)O",
+"(a) base"
+],
+[
+"COC(C)CO",
+"(b) acid"
+]
+]
+},
+{
+"q": {
+"en": "Why does HBr add to propene to give 2-bromopropane and not 1-bromopropane?",
+"hi": "HBr, propene से जुड़कर 2-bromopropane क्यों देता है, 1-bromopropane क्यों नहीं?"
+},
+"steps": [
+{
+"en": "H⁺ adds first to one end of the C=C, giving a carbocation.",
+"hi": "H⁺ पहले C=C के एक सिरे से जुड़ता है, carbocation बनता है।"
+},
+{
+"en": "Adding H⁺ to CH₂ gives a secondary cation, more stable than the primary one.",
+"hi": "CH₂ पर H⁺ जुड़ने से secondary cation बनता है, जो primary से ज़्यादा stable है।"
+},
+{
+"en": "Br⁻ then adds to the cationic carbon.",
+"hi": "फिर Br⁻, cationic carbon से जुड़ता है।"
+}
+],
+"a": {
+"en": "2-Bromopropane, through the more stable secondary cation (Markovnikov).",
+"hi": "2-Bromopropane, ज़्यादा stable secondary cation से होकर (Markovnikov)।"
+},
+"mols": [
+[
+"C=CC",
+"propene"
+],
+[
+"CC(C)Br",
+"2-bromopropane"
+]
+]
+},
+{
+"q": {
+"en": "Predict the product of 2-methylbut-2-ene with HCl.",
+"hi": "2-Methylbut-2-ene की HCl के साथ product predict कीजिए।"
+},
+"steps": [
+{
+"en": "Protonation at C3 gives a tertiary cation at C2; protonation at C2 gives a secondary one at C3.",
+"hi": "C3 पर protonation से C2 पर tertiary cation; C2 पर protonation से C3 पर secondary cation।"
+},
+{
+"en": "The tertiary cation forms faster.",
+"hi": "Tertiary cation तेज़ी से बनता है।"
+},
+{
+"en": "Cl⁻ adds to C2.",
+"hi": "Cl⁻, C2 से जुड़ता है।"
+}
+],
+"a": {
+"en": "2-Chloro-2-methylbutane.",
+"hi": "2-Chloro-2-methylbutane।"
+},
+"mols": [
+[
+"CC=C(C)C",
+"alkene"
+],
+[
+"CCC(C)(C)Cl",
+"tertiary chloride"
+]
+]
+},
+{
+"q": {
+"en": "Benzoic acid is nitrated with HNO₃/H₂SO₄. What is the main product, and why is the reaction clean?",
+"hi": "Benzoic acid को HNO₃/H₂SO₄ से nitrate किया जाता है। मुख्य product क्या है, और reaction साफ़ क्यों है?"
+},
+"steps": [
+{
+"en": "CO₂H is an electron-withdrawing (acceptor) group.",
+"hi": "CO₂H एक electron-withdrawing (acceptor) group है।"
+},
+{
+"en": "Attack ortho or para puts + next to the C=O carbon: very bad. Meta attack avoids this.",
+"hi": "Ortho या para attack से + C=O carbon के पास आता है: बहुत खराब। Meta attack इससे बचता है।"
+},
+{
+"en": "So one isomer dominates.",
+"hi": "इसलिए एक ही isomer प्रमुख है।"
+}
+],
+"a": {
+"en": "3-Nitrobenzoic acid: acceptors give clean meta products.",
+"hi": "3-Nitrobenzoic acid: acceptors साफ़ meta products देते हैं।"
+},
+"mols": [
+[
+"O=C(O)c1ccccc1",
+"benzoic acid"
+],
+[
+"O=C(O)c1cccc([N+](=O)[O-])c1",
+"3-nitro"
+]
+]
+},
+{
+"q": {
+"en": "Why is nitration of toluene a poor way to make pure 4-nitrotoluene?",
+"hi": "Toluene का nitration, शुद्ध 4-nitrotoluene बनाने का खराब तरीका क्यों है?"
+},
+"steps": [
+{
+"en": "CH₃ is a donor: it activates both ortho positions and the para position.",
+"hi": "CH₃ एक donor है: यह दोनों ortho positions और para position को activate करता है।"
+},
+{
+"en": "There are two ortho positions and only one para, so ortho is formed in large amount.",
+"hi": "दो ortho positions हैं और सिर्फ़ एक para, इसलिए ortho बड़ी मात्रा में बनता है।"
+},
+{
+"en": "A typical mixture is about 58% ortho, 4% meta and 38% para, which must be separated.",
+"hi": "Typical mixture लगभग 58% ortho, 4% meta और 38% para है, जिसे अलग करना पड़ता है।"
+}
+],
+"a": {
+"en": "Donors give o/p mixtures; separation (or a blocking strategy) is needed.",
+"hi": "Donors, o/p mixtures देते हैं; separation (या blocking strategy) चाहिए।"
+},
+"mols": [
+[
+"Cc1ccccc1",
+"toluene"
+],
+[
+"Cc1ccc([N+](=O)[O-])cc1",
+"para"
+],
+[
+"Cc1ccccc1[N+](=O)[O-]",
+"ortho"
+]
+]
+},
+{
+"q": {
+"en": "4-Methylanisole is brominated with Br₂. Where does bromine go?",
+"hi": "4-Methylanisole को Br₂ से brominate किया जाता है। Bromine कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "Both OMe and CH₃ are o/p directors, but OMe is much the stronger donor.",
+"hi": "OMe और CH₃ दोनों o/p directors हैं, पर OMe बहुत ज़्यादा strong donor है।"
+},
+{
+"en": "The para position of OMe is blocked by CH₃.",
+"hi": "OMe की para position, CH₃ से blocked है।"
+},
+{
+"en": "So Br goes ortho to OMe.",
+"hi": "इसलिए Br, OMe के ortho पर जाता है।"
+}
+],
+"a": {
+"en": "2-Bromo-4-methylanisole (2-bromo-1-methoxy-4-methylbenzene).",
+"hi": "2-Bromo-4-methylanisole (2-bromo-1-methoxy-4-methylbenzene)।"
+},
+"mols": [
+[
+"COc1ccc(C)cc1",
+"4-methylanisole"
+],
+[
+"COc1ccc(C)cc1Br",
+"product"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Bromination of acetanilide with Br₂ in acetic acid gives mainly:",
+"hi": "Acetic acid में Br₂ से acetanilide का bromination मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NHAc is moderately activating and bulky: one Br, para.",
+"hi": "NHAc मध्यम activating और भारी है: एक Br, para।"
+}
+],
+"why_not": {
+"en": "A is aniline's behaviour. B is meta. D: ortho is hindered.",
+"hi": "A, aniline का व्यवहार है। B meta है। D: ortho hindered है।"
+},
+"options": [
+{
+"en": "2,4,6-tribromoacetanilide",
+"hi": "2,4,6-tribromoacetanilide"
+},
+{
+"en": "3-bromoacetanilide",
+"hi": "3-bromoacetanilide"
+},
+{
+"en": "4-bromoacetanilide",
+"hi": "4-bromoacetanilide"
+},
+{
+"en": "2-bromoacetanilide only",
+"hi": "2-bromoacetanilide only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is a regioselectivity (not chemoselectivity) question?",
+"hi": "कौन-सा regioselectivity (chemoselectivity नहीं) का सवाल है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Which end of the alkene gets Br: one group, two sites.",
+"hi": "Alkene के किस सिरे को Br मिलता है: एक group, दो जगहें।"
+}
+],
+"why_not": {
+"en": "A, C, D choose between different groups (chemoselectivity).",
+"hi": "A, C, D अलग groups के बीच चुनते हैं (chemoselectivity)।"
+},
+"options": [
+{
+"en": "whether NaBH₄ reduces a ketone or an ester",
+"hi": "whether NaBH₄ reduces a ketone or an ester"
+},
+{
+"en": "which carbon of propene gets the Br in HBr addition",
+"hi": "which carbon of propene gets the Br in HBr addition"
+},
+{
+"en": "whether an amine or an alcohol is acylated",
+"hi": "whether an amine or an alcohol is acylated"
+},
+{
+"en": "whether LiAlH₄ reduces an amide",
+"hi": "whether LiAlH₄ reduces an amide"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Epoxides are opened by MeO⁻ at the less substituted carbon but by MeOH/H⁺ at the more substituted carbon.\nReason (R): The acid-catalysed opening has a loose transition state with positive charge on the more substituted carbon.",
+"hi": "Assertion (A): Epoxides, MeO⁻ से कम substituted carbon पर पर MeOH/H⁺ से ज़्यादा substituted carbon पर खुलते हैं।\nReason (R): Acid-catalysed opening का transition state loose है जिसमें ज़्यादा substituted carbon पर positive charge है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Nitration of PhCF₃ gives 96% meta product. What percentage (approximately, as a whole number) is ortho + para combined?",
+"hi": "PhCF₃ का nitration 96% meta product देता है। ortho + para मिलाकर लगभग कितना प्रतिशत (पूर्ण संख्या) है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "100 − 96 = 4.",
+"hi": "100 − 96 = 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methyloxirane with NaOMe in MeOH gives:",
+"hi": "2-Methyloxirane, MeOH में NaOMe के साथ देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "SN2 at the less hindered CH₂.",
+"hi": "कम hindered CH₂ पर SN2।"
+}
+],
+"why_not": {
+"en": "B is the acid-catalysed product. C needs water. D has the wrong skeleton.",
+"hi": "B, acid-catalysed product है। C के लिए पानी चाहिए। D का skeleton गलत है।"
+},
+"options": [
+{
+"en": "1-methoxypropan-2-ol",
+"hi": "1-methoxypropan-2-ol"
+},
+{
+"en": "2-methoxypropan-1-ol",
+"hi": "2-methoxypropan-1-ol"
+},
+{
+"en": "propane-1,2-diol",
+"hi": "propane-1,2-diol"
+},
+{
+"en": "2-methoxypropan-2-ol",
+"hi": "2-methoxypropan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylbut-2-ene with HCl gives mainly:",
+"hi": "2-Methylbut-2-ene, HCl के साथ मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Via the tertiary cation.",
+"hi": "Tertiary cation से होकर।"
+}
+],
+"why_not": {
+"en": "A comes from the secondary cation. B and D are primary chlorides.",
+"hi": "A, secondary cation से आता है। B और D, primary chlorides हैं।"
+},
+"options": [
+{
+"en": "2-chloro-3-methylbutane",
+"hi": "2-chloro-3-methylbutane"
+},
+{
+"en": "1-chloro-3-methylbutane",
+"hi": "1-chloro-3-methylbutane"
+},
+{
+"en": "2-chloro-2-methylbutane",
+"hi": "2-chloro-2-methylbutane"
+},
+{
+"en": "1-chloro-2-methylbutane",
+"hi": "1-chloro-2-methylbutane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Methylanisole is brominated. The main product has Br:",
+"hi": "4-Methylanisole को brominate किया जाता है। मुख्य product में Br है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ortho to the stronger donor, OMe.",
+"hi": "ज़्यादा strong donor, OMe, के ortho पर।"
+}
+],
+"why_not": {
+"en": "A follows the weaker director. C needs radical conditions. D is not SEAr.",
+"hi": "A, कमज़ोर director के पीछे है। C के लिए radical conditions चाहिए। D, SEAr नहीं है।"
+},
+"options": [
+{
+"en": "ortho to CH₃",
+"hi": "ortho to CH₃"
+},
+{
+"en": "ortho to OMe",
+"hi": "ortho to OMe"
+},
+{
+"en": "on the CH₃ group",
+"hi": "on the CH₃ group"
+},
+{
+"en": "replacing OMe",
+"hi": "replacing OMe"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nitration of benzoic acid gives mainly the meta isomer.\nReason (R): Attack ortho or para would place positive charge next to the electron-withdrawing carbonyl carbon.",
+"hi": "Assertion (A): Benzoic acid का nitration मुख्यतः meta isomer देता है।\nReason (R): Ortho या para attack से positive charge, electron-withdrawing carbonyl carbon के पास आता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An unsymmetrical alkene adds HBr so that the H goes to the carbon that gives the more stable cation, and Br then adds to that cation: hex-1-ene gives 2-bromohexane, not 1-bromohexane. An epoxide opened under basic conditions is attacked by the nucleophile at the less hindered carbon (SN2), but under acidic conditions at the more substituted carbon, which carries more positive charge in the loose transition state. These are regioselective reactions: one functional group, two possible sites, one preferred.",
+"hi": "Unsymmetrical alkene, HBr को इस तरह जोड़ता है कि H उस carbon पर जाए जिससे ज़्यादा stable cation बने, और फिर Br उस cation से जुड़ता है: hex-1-ene, 2-bromohexane देता है, 1-bromohexane नहीं। Basic conditions में खोला गया epoxide, कम hindered carbon पर nucleophile का attack झेलता है (SN2), पर acidic conditions में ज़्यादा substituted carbon पर, जो loose transition state में ज़्यादा positive charge रखता है। ये regioselective reactions हैं: एक functional group, दो संभावित जगहें, एक पसंदीदा।"
+}
+],
+"fig": "u01_regio_intro",
+"key": null,
+"figs": [
+"u01_regio_intro"
+]
+},
+{
+"heading": {
+"en": "Electrophilic aromatic substitution revisited",
+"hi": "Electrophilic aromatic substitution फिर से"
+},
+"paras": [
+{
+"en": "The choice between ortho, meta and para substitution (ORG-18) is the most familiar regioselectivity problem. Electron-withdrawing groups such as CF₃, NO₂ and C=O deactivate the ring and direct meta. The reaction is slower than with benzene, but it usually gives the meta product almost alone: nitration of trifluoromethylbenzene gives 96% of the meta isomer. Electron-donating groups activate and direct ortho and para, and the problem is the opposite one: reactions are fast and give mixtures, and a strongly activated ring may be substituted several times. Aniline and bromine water give 2,4,6-tribromoaniline at once.",
+"hi": "Ortho, meta और para substitution के बीच चुनाव (ORG-18) सबसे परिचित regioselectivity समस्या है। CF₃, NO₂ और C=O जैसे electron-withdrawing groups, ring को deactivate करते हैं और meta direct करते हैं। Reaction benzene से धीमी है, पर आम तौर पर लगभग अकेले meta product देती है: trifluoromethylbenzene का nitration, 96% meta isomer देता है। Electron-donating groups, activate करते हैं और ortho और para direct करते हैं, और समस्या उल्टी है: reactions तेज़ हैं और mixtures देती हैं, और बहुत activated ring कई बार substitute हो सकती है। Aniline और bromine water तुरंत 2,4,6-tribromoaniline देते हैं।"
+},
+{
+"en": "Control in favour of a single para product comes from reducing the donor's power and increasing its size. Acetanilide (the amide of aniline) is much less activating, because the nitrogen lone pair is shared with the C=O, and the bulky NHAc group hinders its ortho positions: bromine in acetic acid gives 4-bromoacetanilide in 84% yield, and hydrolysis of the amide then releases 4-bromoaniline. If the para position is already occupied, the electrophile goes ortho: 4-methylacetanilide is brominated next to the NHAc group, because NHAc is the stronger director. Blocking groups take this one step further: a group that occupies a position temporarily and is then removed. Sulfonic acid groups do this job (ORG-21-03).",
+"hi": "एक ही para product के पक्ष में नियंत्रण, donor की ताकत घटाने और उसका आकार बढ़ाने से आता है। Acetanilide (aniline का amide) कहीं कम activating है, क्योंकि nitrogen lone pair, C=O के साथ बँटा है, और भारी NHAc group अपनी ortho positions को hinder करता है: acetic acid में bromine, 84% yield में 4-bromoacetanilide देता है, और फिर amide का hydrolysis, 4-bromoaniline छोड़ता है। अगर para position पहले से भरी है, तो electrophile ortho जाता है: 4-methylacetanilide, NHAc group के बगल में brominate होता है, क्योंकि NHAc ज़्यादा मज़बूत director है। Blocking groups इसे एक कदम आगे ले जाते हैं: ऐसा group जो एक position को अस्थायी रूप से घेरता है और फिर हटा दिया जाता है। Sulfonic acid groups यह काम करते हैं (ORG-21-03)।"
+}
+],
+"fig": "u02_sear_control",
+"key": {
+"en": "Regioselectivity: one group (or conjugated system), two or more sites. In SEAr: acceptors give meta cleanly; strong donors give o/p mixtures and polysubstitution, tamed by acylation (less activating, bulkier → para); a blocked para position forces ortho.",
+"hi": "Regioselectivity: एक group (या conjugated system), दो या ज़्यादा जगहें। SEAr में: acceptors साफ़ meta देते हैं; strong donors, o/p mixtures और polysubstitution देते हैं, जिन्हें acylation से काबू किया जाता है (कम activating, भारी → para); blocked para position, ortho पर मजबूर करती है।"
+},
+"figs": [
+"u02_sear_control"
+]
+}
+]
+},
+"ORG-21-02": {
+"examples": [
+{
+"q": {
+"en": "N,N-Diethylbenzamide is treated with s-BuLi/TMEDA at −78 °C, then MeI. Give the product.",
+"hi": "N,N-Diethylbenzamide को −78 °C पर s-BuLi/TMEDA और फिर MeI से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The amide oxygen binds Li, holding the base next to the ortho C–H.",
+"hi": "Amide oxygen, Li से जुड़कर base को ortho C–H के पास रखता है।"
+},
+{
+"en": "The ortho proton is removed: an aryllithium.",
+"hi": "Ortho proton हटता है: aryllithium।"
+},
+{
+"en": "MeI alkylates that carbon.",
+"hi": "MeI उस carbon को alkylate करता है।"
+}
+],
+"a": {
+"en": "N,N-Diethyl-2-methylbenzamide.",
+"hi": "N,N-Diethyl-2-methylbenzamide।"
+},
+"mols": [
+[
+"CCN(CC)C(=O)c1ccccc1",
+"amide"
+],
+[
+"CCN(CC)C(=O)c1ccccc1C",
+"ortho-methyl"
+]
+]
+},
+{
+"q": {
+"en": "Why does ortholithiation occur next to the directing group rather than meta or para?",
+"hi": "Ortholithiation, directing group के पास क्यों होता है, meta या para पर क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Organolithiums exist as clusters that coordinate to lone pairs.",
+"hi": "Organolithiums, clusters के रूप में होते हैं जो lone pairs से जुड़ते हैं।"
+},
+{
+"en": "Coordination to O or N of the director brings the butyl group close to the ortho H only.",
+"hi": "Director के O या N से coordination, butyl group को सिर्फ़ ortho H के पास लाता है।"
+},
+{
+"en": "The director's electron withdrawal also makes the ortho H more acidic.",
+"hi": "Director का electron withdrawal भी ortho H को ज़्यादा acidic बनाता है।"
+}
+],
+"a": {
+"en": "Coordination plus inductive acidification: proximity decides the site.",
+"hi": "Coordination और inductive acidification: पास होना जगह तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Lithioanisole (from anisole and BuLi) is treated with DMF and then aqueous acid. What forms?",
+"hi": "2-Lithioanisole (anisole और BuLi से) को DMF और फिर aqueous acid से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "ArLi adds to the C=O of DMF (Me₂N–CHO).",
+"hi": "ArLi, DMF (Me₂N–CHO) के C=O से जुड़ता है।"
+},
+{
+"en": "The tetrahedral intermediate is stable until work-up.",
+"hi": "Tetrahedral intermediate, work-up तक stable है।"
+},
+{
+"en": "Acid releases Me₂NH and the aldehyde.",
+"hi": "Acid से Me₂NH और aldehyde मुक्त होते हैं।"
+}
+],
+"a": {
+"en": "2-Methoxybenzaldehyde.",
+"hi": "2-Methoxybenzaldehyde।"
+},
+"mols": [
+[
+"COc1ccccc1",
+"anisole"
+],
+[
+"COc1ccccc1C=O",
+"2-methoxybenzaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "Fluorobenzene is treated with s-BuLi at −78 °C and then with CO₂. Give the product after acidification.",
+"hi": "Fluorobenzene को −78 °C पर s-BuLi और फिर CO₂ से treat किया जाता है। Acidify करने के बाद product बताइए।"
+},
+"steps": [
+{
+"en": "F is a weak lithium binder but a strong inductive acceptor.",
+"hi": "F, lithium से कमज़ोर जुड़ता है पर strong inductive acceptor है।"
+},
+{
+"en": "The ortho H is acidified and removed at low temperature (warming would give benzyne).",
+"hi": "Ortho H acidic होकर कम temperature पर हटता है (गरम करने पर benzyne बनता)।"
+},
+{
+"en": "ArLi + CO₂ gives the carboxylate.",
+"hi": "ArLi + CO₂ से carboxylate बनता है।"
+}
+],
+"a": {
+"en": "2-Fluorobenzoic acid.",
+"hi": "2-Fluorobenzoic acid।"
+},
+"mols": [
+[
+"Fc1ccccc1",
+"fluorobenzene"
+],
+[
+"O=C(O)c1ccccc1F",
+"2-fluorobenzoic acid"
+]
+]
+},
+{
+"q": {
+"en": "N-Phenylpivalamide (PhNHCOt-Bu) needs two equivalents of BuLi for ortholithiation. Why? Give the product with MeI.",
+"hi": "N-Phenylpivalamide (PhNHCOt-Bu) के ortholithiation के लिए BuLi के दो equivalents क्यों चाहिए? MeI के साथ product बताइए।"
+},
+"steps": [
+{
+"en": "The first BuLi removes the acidic N–H, giving N–Li.",
+"hi": "पहला BuLi, acidic N–H हटाता है, N–Li बनता है।"
+},
+{
+"en": "The second removes the ortho C–H, directed by the amide O.",
+"hi": "दूसरा, amide O से directed होकर ortho C–H हटाता है।"
+},
+{
+"en": "MeI alkylates the more reactive C–Li; work-up re-protonates N.",
+"hi": "MeI, ज़्यादा reactive C–Li को alkylate करता है; work-up से N फिर protonate होता है।"
+}
+],
+"a": {
+"en": "N-(2-Methylphenyl)pivalamide.",
+"hi": "N-(2-Methylphenyl)pivalamide।"
+},
+"mols": [
+[
+"CC(C)(C)C(=O)Nc1ccccc1",
+"pivalanilide"
+],
+[
+"Cc1ccccc1NC(=O)C(C)(C)C",
+"ortho-methyl"
+]
+]
+},
+{
+"q": {
+"en": "N,N-Dimethylbenzylamine is treated with BuLi and then Me₃SiCl. Where does the silyl group go?",
+"hi": "N,N-Dimethylbenzylamine को BuLi और फिर Me₃SiCl से treat किया जाता है। Silyl group कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "The NMe₂ nitrogen coordinates Li.",
+"hi": "NMe₂ का nitrogen, Li से जुड़ता है।"
+},
+{
+"en": "Through a five-membered chelate, BuLi removes the ortho ring H.",
+"hi": "पाँच सदस्यों वाले chelate के ज़रिए BuLi, ring का ortho H हटाता है।"
+},
+{
+"en": "Me₃SiCl traps the aryllithium.",
+"hi": "Me₃SiCl, aryllithium को पकड़ता है।"
+}
+],
+"a": {
+"en": "Ortho to the CH₂NMe₂ group.",
+"hi": "CH₂NMe₂ group के ortho पर।"
+},
+"mols": [
+[
+"CN(C)Cc1ccccc1",
+"benzylamine"
+],
+[
+"CN(C)Cc1ccccc1[Si](C)(C)C",
+"ortho-silyl"
+]
+]
+},
+{
+"q": {
+"en": "4-Methoxy-N,N-diethylbenzamide is treated with s-BuLi/TMEDA, then MeI. Which ortho position reacts?",
+"hi": "4-Methoxy-N,N-diethylbenzamide को s-BuLi/TMEDA, फिर MeI से treat किया जाता है। कौन सी ortho position react करती है?"
+},
+"steps": [
+{
+"en": "The two directors are para to each other: each has its own ortho positions.",
+"hi": "दोनों directors एक-दूसरे के para हैं: हर एक की अपनी ortho positions हैं।"
+},
+{
+"en": "The tertiary amide is the stronger director (CONR₂ > OMe).",
+"hi": "Tertiary amide, ज़्यादा strong director है (CONR₂ > OMe)।"
+},
+{
+"en": "So lithiation is ortho to the amide.",
+"hi": "इसलिए lithiation, amide के ortho पर होता है।"
+}
+],
+"a": {
+"en": "N,N-Diethyl-4-methoxy-2-methylbenzamide.",
+"hi": "N,N-Diethyl-4-methoxy-2-methylbenzamide।"
+},
+"mols": [
+[
+"CCN(CC)C(=O)c1ccc(OC)cc1",
+"start"
+],
+[
+"CCN(CC)C(=O)c1ccc(OC)cc1C",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "1,3-Dimethoxybenzene is treated with BuLi and then CO₂. What is the product?",
+"hi": "1,3-Dimethoxybenzene को BuLi और फिर CO₂ से treat किया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "C2 lies between the two OMe groups.",
+"hi": "C2, दोनों OMe groups के बीच है।"
+},
+{
+"en": "Both directors cooperate: their inductive effects add, and both can bind Li.",
+"hi": "दोनों directors सहयोग करते हैं: उनके inductive effects जुड़ते हैं, और दोनों Li से जुड़ सकते हैं।"
+},
+{
+"en": "C2 is lithiated and then carboxylated.",
+"hi": "C2, lithiate होकर carboxylate होता है।"
+}
+],
+"a": {
+"en": "2,6-Dimethoxybenzoic acid.",
+"hi": "2,6-Dimethoxybenzoic acid।"
+},
+"mols": [
+[
+"COc1cccc(OC)c1",
+"1,3-dimethoxybenzene"
+],
+[
+"COc1cccc(OC)c1C(=O)O",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "4-Bromoanisole is treated with BuLi at −78 °C, then DMF. What happens?",
+"hi": "4-Bromoanisole को −78 °C पर BuLi, फिर DMF से treat किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Br–Li exchange is much faster than ortho deprotonation.",
+"hi": "Br–Li exchange, ortho deprotonation से बहुत तेज़ है।"
+},
+{
+"en": "So Li replaces Br at C4, giving 4-methoxyphenyllithium and BuBr.",
+"hi": "इसलिए Li, C4 पर Br की जगह लेता है, 4-methoxyphenyllithium और BuBr बनते हैं।"
+},
+{
+"en": "DMF gives the aldehyde at C4.",
+"hi": "DMF से C4 पर aldehyde बनता है।"
+}
+],
+"a": {
+"en": "4-Methoxybenzaldehyde (anisaldehyde): halogen–metal exchange, not ortholithiation.",
+"hi": "4-Methoxybenzaldehyde (anisaldehyde): halogen–metal exchange, ortholithiation नहीं।"
+},
+"mols": [
+[
+"COc1ccc(Br)cc1",
+"4-bromoanisole"
+],
+[
+"COc1ccc(C=O)cc1",
+"anisaldehyde"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Anisole + BuLi, then CO₂, then H₃O⁺ gives:",
+"hi": "Anisole + BuLi, फिर CO₂, फिर H₃O⁺ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ortholithiation, then carboxylation: 2-methoxybenzoic acid.",
+"hi": "Ortholithiation, फिर carboxylation: 2-methoxybenzoic acid।"
+}
+],
+"why_not": {
+"en": "A is the electrophilic (para) pattern. C, D are not formed.",
+"hi": "A, electrophilic (para) pattern है। C, D नहीं बनते।"
+},
+"options": [
+{
+"en": "4-methoxybenzoic acid",
+"hi": "4-methoxybenzoic acid"
+},
+{
+"en": "2-methoxybenzoic acid",
+"hi": "2-methoxybenzoic acid"
+},
+{
+"en": "3-methoxybenzoic acid",
+"hi": "3-methoxybenzoic acid"
+},
+{
+"en": "phenoxyacetic acid",
+"hi": "phenoxyacetic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ortho selectivity of ortholithiation of anisole is due mainly to:",
+"hi": "Anisole के ortholithiation की ortho selectivity मुख्यतः किस कारण है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "O coordinates Li and delivers the base to the adjacent H.",
+"hi": "O, Li से coordinate करता है और base को पास के H तक पहुँचाता है।"
+}
+],
+"why_not": {
+"en": "A: para is less hindered. B: that explains electrophilic attack. C is false.",
+"hi": "A: para कम hindered है। B: वह electrophilic attack समझाता है। C गलत है।"
+},
+"options": [
+{
+"en": "steric hindrance at para",
+"hi": "steric hindrance at para"
+},
+{
+"en": "resonance donation of OMe to ortho",
+"hi": "resonance donation of OMe to ortho"
+},
+{
+"en": "the higher acidity of the para H",
+"hi": "the higher acidity of the para H"
+},
+{
+"en": "coordination of the OMe oxygen to lithium",
+"hi": "coordination of the OMe oxygen to lithium"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): N,N-Diethylbenzamide is lithiated ortho to the amide by s-BuLi.\nReason (R): The amide oxygen coordinates lithium and the C=O withdraws electrons, stabilizing the ortho carbanion.",
+"hi": "Assertion (A): N,N-Diethylbenzamide, s-BuLi से amide के ortho पर lithiate होता है।\nReason (R): Amide oxygen, lithium से coordinate करता है और C=O electrons खींचता है, ortho carbanion को stabilize करते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked: a classic strong director.",
+"hi": "दोनों सही और जुड़े: एक classic मज़बूत director।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is NOT a useful ortholithiation directing group?",
+"hi": "कौन-सा उपयोगी ortholithiation directing group नहीं है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An alkyl group has no lone pair to coordinate Li.",
+"hi": "Alkyl group के पास Li से coordinate करने के लिए lone pair नहीं है।"
+}
+],
+"why_not": {
+"en": "A, B, D all have O or N lone pairs.",
+"hi": "A, B, D सभी में O या N lone pairs हैं।"
+},
+"options": [
+{
+"en": "CONEt₂",
+"hi": "CONEt₂"
+},
+{
+"en": "OMe",
+"hi": "OMe"
+},
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "CH₂NMe₂",
+"hi": "CH₂NMe₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "O-Phenyl N,N-diethylcarbamate is treated with s-BuLi/TMEDA at −78 °C and then warmed to room temperature without an electrophile. The product after work-up is:",
+"hi": "O-Phenyl N,N-diethylcarbamate को −78 °C पर s-BuLi/TMEDA से treat करके बिना electrophile कमरे के तापमान तक गर्म किया जाता है। Work-up के बाद product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ortho-Lithiation, then the aryllithium attacks the carbamate C=O (anionic Fries), transferring CONEt₂ to carbon.",
+"hi": "ortho-Lithiation, फिर aryllithium, carbamate C=O पर attack करता है (anionic Fries), CONEt₂ को carbon पर स्थानांतरित करते हुए।"
+}
+],
+"why_not": {
+"en": "A: no cleavage. C: migration is to the ortho carbon. D: s-BuLi does not alkylate the ring.",
+"hi": "A: कोई cleavage नहीं। C: migration, ortho carbon पर है। D: s-BuLi, ring को alkylate नहीं करता।"
+},
+"options": [
+{
+"en": "phenol",
+"hi": "phenol"
+},
+{
+"en": "2-hydroxy-N,N-diethylbenzamide",
+"hi": "2-hydroxy-N,N-diethylbenzamide"
+},
+{
+"en": "4-hydroxy-N,N-diethylbenzamide",
+"hi": "4-hydroxy-N,N-diethylbenzamide"
+},
+{
+"en": "2-sec-butylphenyl carbamate",
+"hi": "2-sec-butylphenyl carbamate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1,3-Dimethoxybenzene with BuLi, then CO₂ and H₃O⁺, gives:",
+"hi": "1,3-Dimethoxybenzene, BuLi फिर CO₂ और H₃O⁺ के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Lithiation between the two OMe groups.",
+"hi": "दोनों OMe groups के बीच lithiation।"
+}
+],
+"why_not": {
+"en": "A and B use positions not between the directors. C loses a methoxy group.",
+"hi": "A और B, directors के बीच की position नहीं लेते। C में एक methoxy group चला गया।"
+},
+"options": [
+{
+"en": "2,4-dimethoxybenzoic acid",
+"hi": "2,4-dimethoxybenzoic acid"
+},
+{
+"en": "3,5-dimethoxybenzoic acid",
+"hi": "3,5-dimethoxybenzoic acid"
+},
+{
+"en": "3-methoxybenzoic acid",
+"hi": "3-methoxybenzoic acid"
+},
+{
+"en": "2,6-dimethoxybenzoic acid",
+"hi": "2,6-dimethoxybenzoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Bromoanisole with BuLi at −78 °C gives mainly:",
+"hi": "−78 °C पर 4-bromoanisole, BuLi के साथ मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Br–Li exchange is fastest.",
+"hi": "Br–Li exchange सबसे तेज़ है।"
+}
+],
+"why_not": {
+"en": "A: deprotonation is slower than exchange. B needs warming with an ortho leaving group. D is coupling.",
+"hi": "A: deprotonation, exchange से धीमा है। B के लिए ortho leaving group के साथ गरम करना चाहिए। D, coupling है।"
+},
+"options": [
+{
+"en": "2-lithio-4-bromoanisole",
+"hi": "2-lithio-4-bromoanisole"
+},
+{
+"en": "benzyne",
+"hi": "benzyne"
+},
+{
+"en": "4-methoxyphenyllithium",
+"hi": "4-methoxyphenyllithium"
+},
+{
+"en": "4-butylanisole",
+"hi": "4-butylanisole"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many equivalents of BuLi are needed to ortholithiate N-phenylpivalamide (PhNHCOt-Bu)?",
+"hi": "N-Phenylpivalamide (PhNHCOt-Bu) को ortholithiate करने के लिए BuLi के कितने equivalents चाहिए?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "One for N–H, one for the ortho C–H: 2.",
+"hi": "एक N–H के लिए, एक ortho C–H के लिए: 2।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Butyllithium is basic enough to remove a proton from an sp² carbon of a benzene ring (pKa about 43), because sp² C–H bonds are more acidic than sp³ C–H bonds (though far less acidic than alkyne C–H). With anisole the deprotonation happens only at the position ortho to OMe, the most hindered site on the ring. The reason is coordination: the oxygen lone pair binds the Lewis-acidic lithium (as ether solvents do in Grignard and organolithium reagents), holding the butyl group next to the ortho proton. The reaction is called ortholithiation, or directed ortho metallation.",
+"hi": "Butyllithium, benzene ring के sp² carbon से proton हटाने लायक basic है (pKa लगभग 43), क्योंकि sp² C–H bonds, sp³ C–H bonds से ज़्यादा acidic हैं (हालाँकि alkyne C–H से कहीं कम)। Anisole के साथ deprotonation सिर्फ OMe के ortho position पर होता है, जो ring की सबसे hindered जगह है। कारण coordination है: oxygen lone pair, Lewis-acidic lithium को बाँधता है (जैसे ether solvents, Grignard और organolithium reagents में करते हैं), butyl group को ortho proton के पास पकड़कर रखते हुए। इस reaction को ortholithiation, या directed ortho metallation, कहते हैं।"
+},
+{
+"en": "The aryllithium is a powerful nucleophile and reacts with electrophiles in the usual ways (ORG-08): CO₂ gives the acid, aldehydes give alcohols, alkyl halides give alkylbenzenes. The product carries two groups ortho to one another, a pattern that is often hard to get by electrophilic substitution, which tends to give para products. A tertiary amine also directs: N,N-dimethylbenzylamine is lithiated ortho to the CH₂NMe₂ group, and the aryllithium adds to benzaldehyde to give the alcohol in 73% yield.",
+"hi": "Aryllithium एक शक्तिशाली nucleophile है और electrophiles से सामान्य तरीकों से react करता है (ORG-08): CO₂ से acid, aldehydes से alcohols, alkyl halides से alkylbenzenes। Product में दो groups एक-दूसरे के ortho होते हैं, एक pattern जो electrophilic substitution से अक्सर कठिन है, क्योंकि वह para products की ओर झुकता है। Tertiary amine भी direct करता है: N,N-dimethylbenzylamine, CH₂NMe₂ group के ortho पर lithiate होता है, और aryllithium, benzaldehyde में जुड़कर 73% yield में alcohol देता है।"
+},
+{
+"en": "Ortholithiation does not need a halogen in the starting material, unlike halogen–metal exchange or the formation of Grignard reagents from aryl halides. But it is less general: the ring must carry a suitable directing group. The best directors combine two features: a lone pair to coordinate lithium (O or N) and electron withdrawal to stabilize the developing negative charge at the ortho carbon. Tertiary amides (CONEt₂), carbamates (OCONEt₂), OMe, CH₂NMe₂, pivalamides (NHCOt-Bu), sulfonamides and even fluorine all work. In demanding cases sec-BuLi or t-BuLi, which are more basic than n-BuLi, are used. The first synthesis of the antitumour antibiotic fredericamycin (1988) began with three successive lithiations, each guided by nearby oxygen atoms.",
+"hi": "Ortholithiation के लिए starting material में halogen ज़रूरी नहीं, halogen–metal exchange या aryl halides से Grignard reagents बनाने के विपरीत। पर यह कम general है: ring पर उपयुक्त directing group होना चाहिए। सबसे अच्छे directors दो गुण मिलाते हैं: lithium से coordinate करने के लिए lone pair (O या N) और ortho carbon पर बनते negative charge को stabilize करने के लिए electron withdrawal। Tertiary amides (CONEt₂), carbamates (OCONEt₂), OMe, CH₂NMe₂, pivalamides (NHCOt-Bu), sulfonamides और fluorine तक काम करते हैं। कठिन मामलों में sec-BuLi या t-BuLi use होते हैं, जो n-BuLi से ज़्यादा basic हैं। Antitumour antibiotic fredericamycin का पहला synthesis (1988) तीन लगातार lithiations से शुरू हुआ, हर एक पास के oxygen atoms से निर्देशित।"
+},
+{
+"en": "Directing groups differ in strength. A useful approximate order is SO₂NR₂ ≈ OCONR₂ > CONR₂ (and CONHR, after N-deprotonation) > OCH₂OMe (OMOM) > OMe > NHCO₂R, and the base is usually n- or s-BuLi in THF or Et₂O with TMEDA. Two directing groups placed 1,3 to each other cooperate and lithiate the carbon between them, which is a convenient route to 1,2,3-trisubstituted benzenes that are hard to make by electrophilic substitution; an NH group in the director simply consumes one extra equivalent of base. If the ring carries Br or I, halogen–lithium exchange is faster than deprotonation, so the two methods are complementary.",
+"hi": "Directing groups की ताकत अलग होती है। एक उपयोगी अनुमानित क्रम SO₂NR₂ ≈ OCONR₂ > CONR₂ (और N-deprotonation के बाद CONHR) > OCH₂OMe (OMOM) > OMe > NHCO₂R है, और base आम तौर पर TMEDA के साथ THF या Et₂O में n- या s-BuLi होता है। एक-दूसरे से 1,3 पर रखे दो directing groups सहयोग करते हैं और उनके बीच के carbon को lithiate करते हैं, जो electrophilic substitution से कठिन 1,2,3-trisubstituted benzenes का सुविधाजनक रास्ता है; director में NH group बस base का एक अतिरिक्त equivalent लेता है। अगर ring पर Br या I है, तो halogen–lithium exchange, deprotonation से तेज़ है, इसलिए दोनों तरीके एक-दूसरे के पूरक हैं।"
+},
+{
+"en": "Aryllithiums react well with carbonyl electrophiles, CO₂, DMF (giving aldehydes) and iodine, but poorly with alkyl halides other than MeI. Two tricks get round this. An ortho-methyl group, itself introduced by lithiation and MeI, can be deprotonated by LDA at the benzylic position; with a tertiary benzamide, the benzyl anion adds to aldehydes and the product lactonizes to a 3-aryl-3,4-dihydroisocoumarin. And an O-aryl carbamate that is lithiated and then allowed to warm without an electrophile undergoes the anionic ortho-Fries rearrangement: the aryllithium attacks the carbamate carbonyl, giving a 2-hydroxybenzamide.",
+"hi": "Aryllithiums, carbonyl electrophiles, CO₂, DMF (aldehydes देते हुए) और iodine से अच्छी तरह react करते हैं, पर MeI के अलावा alkyl halides से कमज़ोर। दो तरकीबें इससे बचाती हैं। Ortho-methyl group, जो खुद lithiation और MeI से लाया जाता है, LDA से benzylic position पर deprotonate हो सकता है; tertiary benzamide के साथ, benzyl anion, aldehydes पर add होता है और product lactonize होकर 3-aryl-3,4-dihydroisocoumarin बनाता है। और O-aryl carbamate जिसे lithiate करके बिना electrophile गर्म होने दिया जाए, anionic ortho-Fries rearrangement करता है: aryllithium, carbamate carbonyl पर attack करता है, 2-hydroxybenzamide देते हुए।"
+}
+],
+"fig": "v01_ortholith_mech",
+"key": {
+"en": "Ortholithiation: BuLi (or s-/t-BuLi) removes the aryl H ortho to a Lewis-basic director (OMe, CONR₂, OCONR₂, CH₂NMe₂, NHCOR, SO₂NR₂, F). Coordination to Li places the base; then ArLi + E⁺ gives 1,2-disubstituted rings.",
+"hi": "Ortholithiation: BuLi (या s-/t-BuLi), Lewis-basic director (OMe, CONR₂, OCONR₂, CH₂NMe₂, NHCOR, SO₂NR₂, F) के ortho वाला aryl H हटाता है। Li से coordination, base को सही जगह रखता है; फिर ArLi + E⁺, 1,2-disubstituted rings देता है।"
+},
+"figs": [
+"v01_ortholith_mech",
+"u03_ortholithiation"
+]
+}
+]
+},
+"ORG-21-03": {
+"examples": [
+{
+"q": {
+"en": "Benzenesulfonic acid is heated with dilute sulfuric acid while steam is passed through. What happens?",
+"hi": "Benzenesulfonic acid को dilute sulfuric acid के साथ गरम करते हुए steam गुज़ारी जाती है। क्या होता है?"
+},
+"steps": [
+{
+"en": "H⁺ adds to the ring carbon carrying SO₃H (ipso protonation).",
+"hi": "H⁺, SO₃H वाले ring carbon से जुड़ता है (ipso protonation)।"
+},
+{
+"en": "The cation loses SO₃, which is taken up by water to give H₂SO₄.",
+"hi": "Cation, SO₃ खोता है, जिसे पानी लेकर H₂SO₄ बनाता है।"
+},
+{
+"en": "Benzene distils out with the steam, pulling the equilibrium over.",
+"hi": "Benzene, steam के साथ distil होकर बाहर जाता है, जिससे equilibrium आगे बढ़ता है।"
+}
+],
+"a": {
+"en": "Benzene: sulfonation is reversed (desulfonation).",
+"hi": "Benzene: sulfonation उलट जाता है (desulfonation)।"
+},
+"mols": [
+[
+"O=S(=O)(O)c1ccccc1",
+"sulfonic acid"
+],
+[
+"c1ccccc1",
+"benzene"
+]
+]
+},
+{
+"q": {
+"en": "Sulfonation uses concentrated or fuming H₂SO₄, but desulfonation uses hot dilute acid. Explain with Le Chatelier's principle.",
+"hi": "Sulfonation में concentrated या fuming H₂SO₄ लगता है, पर desulfonation में गरम dilute acid। Le Chatelier के सिद्धांत से समझाइए।"
+},
+"steps": [
+{
+"en": "ArH + H₂SO₄ ⇌ ArSO₃H + H₂O.",
+"hi": "ArH + H₂SO₄ ⇌ ArSO₃H + H₂O।"
+},
+{
+"en": "Little water (or extra SO₃) pushes the equilibrium to the right.",
+"hi": "कम पानी (या ज़्यादा SO₃), equilibrium को दाईं ओर धकेलता है।"
+},
+{
+"en": "Lots of water and removing ArH push it to the left.",
+"hi": "ज़्यादा पानी और ArH को हटाना, इसे बाईं ओर धकेलता है।"
+}
+],
+"a": {
+"en": "Water content decides the direction; high temperature also favours loss of SO₃.",
+"hi": "पानी की मात्रा दिशा तय करती है; ज़्यादा temperature भी SO₃ निकलने को favour करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Toluene-4-sulfonic acid is heated with dilute acid and steam. What distils out?",
+"hi": "Toluene-4-sulfonic acid को dilute acid और steam के साथ गरम किया जाता है। क्या distil होकर निकलता है?"
+},
+"steps": [
+{
+"en": "Ipso protonation at C4.",
+"hi": "C4 पर ipso protonation।"
+},
+{
+"en": "Loss of SO₃.",
+"hi": "SO₃ का निकलना।"
+},
+{
+"en": "Toluene is volatile in steam.",
+"hi": "Toluene, steam में volatile है।"
+}
+],
+"a": {
+"en": "Toluene.",
+"hi": "Toluene।"
+},
+"mols": [
+[
+"Cc1ccc(S(=O)(=O)O)cc1",
+"TsOH"
+],
+[
+"Cc1ccccc1",
+"toluene"
+]
+]
+},
+{
+"q": {
+"en": "Plan a synthesis of 2-chlorotoluene from toluene that avoids the para isomer.",
+"hi": "Toluene से 2-chlorotoluene बनाने की योजना बनाइए जो para isomer से बचे।"
+},
+"steps": [
+{
+"en": "Sulfonate toluene: the bulky SO₃H goes mainly para.",
+"hi": "Toluene को sulfonate कीजिए: bulky SO₃H मुख्यतः para पर जाता है।"
+},
+{
+"en": "Chlorinate (Cl₂, FeCl₃): CH₃ directs ortho, SO₃H directs meta to itself, both to the same carbon.",
+"hi": "Chlorinate कीजिए (Cl₂, FeCl₃): CH₃, ortho को direct करता है, SO₃H अपने meta को, दोनों एक ही carbon पर।"
+},
+{
+"en": "Remove SO₃H with hot dilute acid and steam.",
+"hi": "गरम dilute acid और steam से SO₃H हटाइए।"
+}
+],
+"a": {
+"en": "Sulfonate (para), chlorinate (ortho to CH₃), desulfonate: 2-chlorotoluene.",
+"hi": "Sulfonate (para), chlorinate (CH₃ के ortho), desulfonate: 2-chlorotoluene।"
+},
+"mols": [
+[
+"Cc1ccc(S(=O)(=O)O)cc1",
+"blocked"
+],
+[
+"Cc1ccc(S(=O)(=O)O)cc1Cl",
+"chlorinated"
+],
+[
+"Cc1ccccc1Cl",
+"2-chlorotoluene"
+]
+]
+},
+{
+"q": {
+"en": "Why is SO₃H a useful blocking group but NO₂ is not?",
+"hi": "SO₃H उपयोगी blocking group क्यों है पर NO₂ नहीं?"
+},
+"steps": [
+{
+"en": "A blocking group must be put on, survive the next step, and then come off cleanly.",
+"hi": "Blocking group लगना चाहिए, अगला step सहना चाहिए, और फिर साफ़ हटना चाहिए।"
+},
+{
+"en": "Sulfonation is reversible: SO₃H leaves with hot dilute acid.",
+"hi": "Sulfonation reversible है: SO₃H, गरम dilute acid से निकल जाता है।"
+},
+{
+"en": "Nitration is not reversible: NO₂ cannot simply be taken off the ring.",
+"hi": "Nitration reversible नहीं है: NO₂ को ring से सीधे नहीं हटाया जा सकता।"
+}
+],
+"a": {
+"en": "Only reversible substitutions make good blocking groups.",
+"hi": "सिर्फ़ reversible substitutions अच्छे blocking groups बनाते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A tert-butyl group can also act as a removable blocking group. How is it put on and taken off?",
+"hi": "Tert-butyl group भी हटाया जा सकने वाला blocking group बन सकता है। यह कैसे लगाया और हटाया जाता है?"
+},
+"steps": [
+{
+"en": "Friedel–Crafts alkylation with t-BuCl/AlCl₃ puts it para (it is bulky).",
+"hi": "t-BuCl/AlCl₃ से Friedel–Crafts alkylation इसे para पर लगाता है (यह bulky है)।"
+},
+{
+"en": "Friedel–Crafts alkylation is reversible because t-Bu⁺ is a stable cation.",
+"hi": "Friedel–Crafts alkylation reversible है क्योंकि t-Bu⁺ एक stable cation है।"
+},
+{
+"en": "Heating with AlCl₃ in benzene (or toluene) transfers t-Bu to the solvent.",
+"hi": "Benzene (या toluene) में AlCl₃ के साथ गरम करने पर t-Bu, solvent पर चला जाता है।"
+}
+],
+"a": {
+"en": "On: t-BuCl, AlCl₃. Off: AlCl₃ with excess benzene (trans-alkylation).",
+"hi": "लगाना: t-BuCl, AlCl₃। हटाना: ज़्यादा benzene के साथ AlCl₃ (trans-alkylation)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which electrophilic aromatic substitution is readily reversible?",
+"hi": "कौन-सा electrophilic aromatic substitution आसानी से reversible है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Sulfonation (loss of SO₃ in hot dilute acid).",
+"hi": "Sulfonation (गरम dilute acid में SO₃ का निकलना)।"
+}
+],
+"why_not": {
+"en": "A, C, D are effectively irreversible.",
+"hi": "A, C, D व्यावहारिक रूप से irreversible हैं।"
+},
+"options": [
+{
+"en": "nitration",
+"hi": "nitration"
+},
+{
+"en": "sulfonation",
+"hi": "sulfonation"
+},
+{
+"en": "bromination",
+"hi": "bromination"
+},
+{
+"en": "Friedel–Crafts acylation",
+"hi": "Friedel–Crafts acylation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heating aniline with H₂SO₄ at 180–190 °C gives mainly:",
+"hi": "180–190 °C पर H₂SO₄ के साथ aniline गरम करने पर मुख्यतः मिलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reversible: the most stable para isomer, sulfanilic acid, accumulates.",
+"hi": "Reversible: सबसे stable para isomer, sulfanilic acid, जमा होता है।"
+}
+],
+"why_not": {
+"en": "A: meta reverts at this temperature. B: hindered. C: not formed.",
+"hi": "A: इस temperature पर meta लौट जाता है। B: hindered। C: नहीं बनता।"
+},
+"options": [
+{
+"en": "metanilic acid (meta)",
+"hi": "metanilic acid (meta)"
+},
+{
+"en": "orthanilic acid (ortho)",
+"hi": "orthanilic acid (ortho)"
+},
+{
+"en": "aniline-2,4-disulfonic acid",
+"hi": "aniline-2,4-disulfonic acid"
+},
+{
+"en": "sulfanilic acid (para)",
+"hi": "sulfanilic acid (para)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Desulfonation is favoured at high temperature.\nReason (R): A gaseous molecule (SO₃) is released, so ΔS is positive and −TΔS dominates at high T.",
+"hi": "Assertion (A): Desulfonation, ऊँचे temperature पर favoured है।\nReason (R): एक gaseous molecule (SO₃) निकलता है, इसलिए ΔS positive है और ऊँचे T पर −TΔS हावी है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline a synthesis of 2-bromophenol from phenol, explaining the role of each step.",
+"hi": "Phenol से 2-bromophenol के synthesis की रूपरेखा दीजिए, हर step की भूमिका समझाते हुए।"
+},
+"answer": "Sulfonate (block para and one ortho) → brominate → desulfonate.",
+"steps": [
+{
+"en": "(1) conc. H₂SO₄, 100 °C: SO₃H para, then ortho (the ring is deactivated, so it stops at two). (2) NaOH (sulfonates deactivate less), Br₂: Br enters the remaining position ortho to OH. (3) dilute acid/steam at 200 °C: both SO₃H groups are removed by ipso protonation and loss of SO₃; 2-bromophenol distils out.",
+"hi": "(1) conc. H₂SO₄, 100 °C: SO₃H पहले para, फिर ortho (ring deactivated है, इसलिए दो पर रुकता है)। (2) NaOH (sulfonates कम deactivate करते हैं), Br₂: Br, OH के ortho वाली बची position में जाता है। (3) 200 °C पर dilute acid/steam: ipso protonation और SO₃ के निकलने से दोनों SO₃H groups हटते हैं; 2-bromophenol distil हो जाता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzenesulfonic acid heated with dilute H₂SO₄ and steam gives:",
+"hi": "Benzenesulfonic acid, dilute H₂SO₄ और steam के साथ गरम करने पर देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Desulfonation.",
+"hi": "Desulfonation।"
+}
+],
+"why_not": {
+"en": "B needs NaOH fusion. C and D need concentrated conditions.",
+"hi": "B के लिए NaOH fusion चाहिए। C और D के लिए concentrated conditions चाहिए।"
+},
+"options": [
+{
+"en": "benzene",
+"hi": "benzene"
+},
+{
+"en": "phenol",
+"hi": "phenol"
+},
+{
+"en": "diphenyl sulfone",
+"hi": "diphenyl sulfone"
+},
+{
+"en": "benzene-1,3-disulfonic acid",
+"hi": "benzene-1,3-disulfonic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which group is most useful as a removable blocking group in aromatic substitution?",
+"hi": "Aromatic substitution में हटाया जा सकने वाला blocking group सबसे उपयोगी कौन है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SO₃H: sulfonation is reversible.",
+"hi": "SO₃H: sulfonation reversible है।"
+}
+],
+"why_not": {
+"en": "A, C and D cannot be removed by reversing their substitution.",
+"hi": "A, C और D को उनके substitution को उलटकर नहीं हटाया जा सकता।"
+},
+"options": [
+{
+"en": "NO₂",
+"hi": "NO₂"
+},
+{
+"en": "SO₃H",
+"hi": "SO₃H"
+},
+{
+"en": "Cl",
+"hi": "Cl"
+},
+{
+"en": "COCH₃",
+"hi": "COCH₃"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline a synthesis of 2-chlorotoluene from toluene that avoids the para isomer, and give the role of each step.",
+"hi": "Toluene से 2-chlorotoluene बनाने का तरीका बताइए जो para isomer से बचे, और हर step की भूमिका बताइए।"
+},
+"answer": "Sulfonate, chlorinate, desulfonate.",
+"steps": [
+{
+"en": "H₂SO₄: SO₃H blocks the para position.",
+"hi": "H₂SO₄: SO₃H, para position को block करता है।"
+},
+{
+"en": "Cl₂/FeCl₃: Cl goes ortho to CH₃ (also meta to SO₃H).",
+"hi": "Cl₂/FeCl₃: Cl, CH₃ के ortho पर (SO₃H के meta पर भी) जाता है।"
+},
+{
+"en": "Hot dilute H₂SO₄/steam removes SO₃H.",
+"hi": "गरम dilute H₂SO₄/steam, SO₃H हटाता है।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A tert-butyl group can be used as a removable blocking group on a benzene ring.\nReason (R): Friedel–Crafts alkylation with a tertiary cation is reversible.",
+"hi": "Assertion (A): Benzene ring पर tert-butyl group को हटाया जा सकने वाला blocking group बनाया जा सकता है।\nReason (R): Tertiary cation के साथ Friedel–Crafts alkylation reversible है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sulfonation differs from the other electrophilic substitutions in one important way: it is reversible. Heating an arenesulfonic acid in dilute aqueous acid regenerates the arene and SO₃. The mechanism is sulfonation run backwards: a proton attacks the ring at the carbon carrying the SO₃H group (ipso attack), and the Wheland intermediate loses SO₃ instead of H⁺. Loss of a small gaseous molecule is favoured by entropy at high temperature (ORG-11), and removing a volatile product drives the equilibrium further.",
+"hi": "Sulfonation, दूसरे electrophilic substitutions से एक ज़रूरी तरीके से अलग है: यह reversible है। Dilute aqueous acid में arenesulfonic acid गरम करने पर arene और SO₃ वापस बनते हैं। Mechanism, उल्टी चलाई गई sulfonation है: proton, SO₃H group वाले carbon पर ring पर attack करता है (ipso attack), और Wheland intermediate, H⁺ की जगह SO₃ खोता है। छोटे gaseous molecule का निकलना, ऊँचे temperature पर entropy से favoured है (ORG-11), और volatile product को हटाना equilibrium को और आगे बढ़ाता है।"
+},
+{
+"en": "This makes SO₃H a removable blocking group. Direct bromination of phenol gives mainly 4-bromophenol at low temperature, and 2,4,6-tribromophenol with more bromine. To make 2-bromophenol instead, phenol is first sulfonated twice with concentrated H₂SO₄ at 100 °C: the first SO₃H goes para to OH, and because it deactivates the ring, the second goes ortho to OH (meta to the first SO₃H) and a third is hard to introduce. The disulfonic acid is neutralized with NaOH (sulfonate anions deactivate less than SO₃H), and bromine then enters the one vacant position ortho to OH. Finally heating with aqueous acid at 200 °C removes both SO₃H groups, and the volatile 2-bromophenol is distilled out as it forms.",
+"hi": "इससे SO₃H, हटाने लायक blocking group बनता है। Phenol का सीधा bromination, कम temperature पर मुख्यतः 4-bromophenol देता है, और ज़्यादा bromine से 2,4,6-tribromophenol। इसकी जगह 2-bromophenol बनाने के लिए, phenol को पहले 100 °C पर concentrated H₂SO₄ से दो बार sulfonate किया जाता है: पहला SO₃H, OH के para जाता है, और चूँकि यह ring को deactivate करता है, दूसरा OH के ortho (पहले SO₃H के meta) जाता है और तीसरा लगाना कठिन है। Disulfonic acid को NaOH से neutralize किया जाता है (sulfonate anions, SO₃H से कम deactivate करते हैं), और फिर bromine, OH के ortho वाली एकमात्र खाली position में जाता है। अंत में 200 °C पर aqueous acid के साथ गरम करने से दोनों SO₃H groups हटते हैं, और volatile 2-bromophenol बनते ही distil कर लिया जाता है।"
+},
+{
+"en": "Reversibility also explains a surprising result with aniline. In concentrated sulfuric acid aniline is almost completely protonated, and the anilinium ion (NH₃⁺) ought to direct meta. Yet heating aniline with H₂SO₄ at 180–190 °C gives the para-sulfonic acid, sulfanilic acid, in 50–60% yield. At this temperature any meta product loses SO₃ again, while the para isomer accumulates because it is the most stable product: it is less hindered and stabilized by delocalization (it exists as a zwitterion, H₃N⁺–C₆H₄–SO₃⁻). The amides of sulfanilic acid, the sulfonamides such as sulfanilamide and sulfapyridine, were the first synthetic antibacterial drugs (sulfa drugs). The same reversibility explains why sulfonation of toluene gives more para product with H₂SO₄ than with chlorosulfonic acid.",
+"hi": "Reversibility, aniline के साथ एक चौंकाने वाले परिणाम को भी समझाती है। Concentrated sulfuric acid में aniline लगभग पूरी तरह protonate होता है, और anilinium ion (NH₃⁺) को meta direct करना चाहिए। फिर भी 180–190 °C पर H₂SO₄ के साथ aniline गरम करने पर para-sulfonic acid, sulfanilic acid, 50–60% yield में मिलता है। इस temperature पर कोई भी meta product फिर SO₃ खो देता है, जबकि para isomer जमा होता है क्योंकि वह सबसे stable product है: कम hindered और delocalization से stabilized (यह zwitterion, H₃N⁺–C₆H₄–SO₃⁻, के रूप में रहता है)। Sulfanilic acid के amides, sulfanilamide और sulfapyridine जैसे sulfonamides, पहली synthetic antibacterial drugs (sulfa drugs) थे। यही reversibility समझाती है कि toluene का sulfonation, chlorosulfonic acid की तुलना में H₂SO₄ से ज़्यादा para product क्यों देता है।"
+}
+],
+"fig": "v02_desulfonation_mech",
+"key": {
+"en": "Sulfonation is reversible (hot dilute acid removes SO₃H by ipso protonation, driven by loss of SO₃). Use SO₃H to block positions, then remove it; under reversible conditions the most stable isomer accumulates (sulfanilic acid from aniline, para).",
+"hi": "Sulfonation reversible है (गरम dilute acid, ipso protonation से SO₃H हटाता है, SO₃ के निकलने से प्रेरित)। Positions block करने के लिए SO₃H use कीजिए, फिर हटाइए; reversible conditions में सबसे stable isomer जमा होता है (aniline से sulfanilic acid, para)।"
+},
+"figs": [
+"v02_desulfonation_mech",
+"u04_sulfonation_block"
+]
+}
+]
+},
+"ORG-21-04": {
+"examples": [
+{
+"q": {
+"en": "Naphthalene is brominated. Count the resonance forms of the cation that keep one benzene ring intact for attack at C1 and at C2.",
+"hi": "Naphthalene को brominate किया जाता है। C1 और C2 पर attack के लिए cation के उन resonance forms को गिनिए जिनमें एक benzene ring पूरी बची रहे।"
+},
+"steps": [
+{
+"en": "C1 attack: the + can sit at C2 and C4 with the other ring untouched: two forms.",
+"hi": "C1 attack: + C2 और C4 पर हो सकता है, दूसरी ring अछूती: दो forms।"
+},
+{
+"en": "C2 attack: only one form (+ at C1) keeps the other ring intact.",
+"hi": "C2 attack: सिर्फ़ एक form (+ C1 पर) दूसरी ring को अछूता रखता है।"
+},
+{
+"en": "More such forms means a more stable cation and faster attack.",
+"hi": "ऐसे ज़्यादा forms, यानी ज़्यादा stable cation और तेज़ attack।"
+}
+],
+"a": {
+"en": "Two (α) versus one (β): 1-bromonaphthalene forms.",
+"hi": "दो (α) बनाम एक (β): 1-bromonaphthalene बनता है।"
+},
+"mols": [
+[
+"c1ccc2ccccc2c1",
+"naphthalene"
+],
+[
+"Brc1cccc2ccccc12",
+"1-bromo"
+]
+]
+},
+{
+"q": {
+"en": "Friedel–Crafts acetylation of naphthalene gives mainly the 1-isomer in CS₂ but mainly the 2-isomer in nitrobenzene. Suggest why.",
+"hi": "Naphthalene का Friedel–Crafts acetylation, CS₂ में मुख्यतः 1-isomer पर nitrobenzene में मुख्यतः 2-isomer देता है। कारण बताइए।"
+},
+"steps": [
+{
+"en": "Electronically C1 is preferred.",
+"hi": "Electronically C1 पसंद है।"
+},
+{
+"en": "In nitrobenzene the acylating agent is a bulky complex with the solvent.",
+"hi": "Nitrobenzene में acylating agent, solvent के साथ एक bulky complex है।"
+},
+{
+"en": "A bulky electrophile avoids C1, which is crowded by the peri H at C8.",
+"hi": "Bulky electrophile, C1 से बचता है, जो C8 के peri H से भरा है।"
+}
+],
+"a": {
+"en": "Small electrophile: C1. Bulky electrophile: C2 (steric peri clash).",
+"hi": "छोटा electrophile: C1। Bulky electrophile: C2 (steric peri टकराव)।"
+},
+"mols": [
+[
+"CC(=O)c1cccc2ccccc12",
+"1-acetyl (CS₂)"
+],
+[
+"CC(=O)c1ccc2ccccc2c1",
+"2-acetyl (PhNO₂)"
+]
+]
+},
+{
+"q": {
+"en": "2-Methoxynaphthalene is brominated. Where does Br go?",
+"hi": "2-Methoxynaphthalene को brominate किया जाता है। Br कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "OMe activates its ortho positions, C1 and C3.",
+"hi": "OMe, अपनी ortho positions, C1 और C3, को activate करता है।"
+},
+{
+"en": "C1 is also an α position, so it is doubly favoured.",
+"hi": "C1 एक α position भी है, इसलिए दोहरा favoured है।"
+},
+{
+"en": "Bromine goes to C1.",
+"hi": "Bromine, C1 पर जाता है।"
+}
+],
+"a": {
+"en": "1-Bromo-2-methoxynaphthalene.",
+"hi": "1-Bromo-2-methoxynaphthalene।"
+},
+"mols": [
+[
+"COc1ccc2ccccc2c1",
+"2-methoxynaphthalene"
+],
+[
+"COc1ccc2ccccc2c1Br",
+"1-bromo product"
+]
+]
+},
+{
+"q": {
+"en": "Sketch why the 1-sulfonic acid forms faster but the 2-sulfonic acid is the more stable product.",
+"hi": "बताइए कि 1-sulfonic acid तेज़ी से क्यों बनता है पर 2-sulfonic acid ज़्यादा stable product क्यों है।"
+},
+"steps": [
+{
+"en": "The TS for C1 attack is lower (better cation): kinetic product.",
+"hi": "C1 attack का TS नीचा है (बेहतर cation): kinetic product।"
+},
+{
+"en": "In the 1-isomer the bulky SO₃H clashes with the peri H at C8; the 2-isomer has no such clash.",
+"hi": "1-isomer में bulky SO₃H, C8 के peri H से टकराता है; 2-isomer में ऐसा टकराव नहीं।"
+},
+{
+"en": "Because sulfonation is reversible, heating lets the mixture reach the more stable 2-isomer.",
+"hi": "Sulfonation reversible है, इसलिए गरम करने पर mixture ज़्यादा stable 2-isomer तक पहुँचता है।"
+}
+],
+"a": {
+"en": "1-isomer: lower barrier. 2-isomer: lower energy product.",
+"hi": "1-isomer: नीचा barrier। 2-isomer: कम energy वाला product।"
+},
+"mols": [
+[
+"O=S(=O)(O)c1cccc2ccccc12",
+"kinetic"
+],
+[
+"O=S(=O)(O)c1ccc2ccccc2c1",
+"thermodynamic"
+]
+]
+},
+{
+"q": {
+"en": "Which hydrogen is the peri hydrogen in naphthalene-1-sulfonic acid, and how far is it from the SO₃H group?",
+"hi": "Naphthalene-1-sulfonic acid में peri hydrogen कौन सा है, और वह SO₃H group से कितनी दूर है?"
+},
+"steps": [
+{
+"en": "Number the ring: C1 carries SO₃H; C8 is on the other ring, across the ring fusion.",
+"hi": "Ring को number कीजिए: C1 पर SO₃H है; C8 दूसरी ring पर, ring fusion के पार है।"
+},
+{
+"en": "H8 points into the same region of space as the C1 substituent.",
+"hi": "H8, C1 substituent वाली ही जगह की ओर इशारा करता है।"
+},
+{
+"en": "They are much closer than ortho neighbours on one ring, so a large group at C1 is strained.",
+"hi": "वे एक ring के ortho पड़ोसियों से बहुत पास हैं, इसलिए C1 पर बड़ा group strained होता है।"
+}
+],
+"a": {
+"en": "H8; the 1,8 (peri) interaction destabilises bulky 1-substituents.",
+"hi": "H8; 1,8 (peri) interaction, bulky 1-substituents को destabilise करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is 2-naphthol made industrially from naphthalene?",
+"hi": "Naphthalene से 2-naphthol औद्योगिक रूप से कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Sulfonate at about 160 °C: the thermodynamic 2-sulfonic acid.",
+"hi": "लगभग 160 °C पर sulfonate कीजिए: thermodynamic 2-sulfonic acid।"
+},
+{
+"en": "Fuse the sodium sulfonate with NaOH at high temperature: OH replaces SO₃⁻.",
+"hi": "Sodium sulfonate को ज़्यादा temperature पर NaOH के साथ fuse कीजिए: OH, SO₃⁻ की जगह लेता है।"
+},
+{
+"en": "Acidify to release the naphthol.",
+"hi": "Naphthol मुक्त करने के लिए acidify कीजिए।"
+}
+],
+"a": {
+"en": "H₂SO₄ at 160 °C, then NaOH fusion, then H⁺: 2-naphthol.",
+"hi": "160 °C पर H₂SO₄, फिर NaOH fusion, फिर H⁺: 2-naphthol।"
+},
+"mols": [
+[
+"O=S(=O)(O)c1ccc2ccccc2c1",
+"2-sulfonic acid"
+],
+[
+"Oc1ccc2ccccc2c1",
+"2-naphthol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Bromination of naphthalene gives mainly:",
+"hi": "Naphthalene का bromination मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α attack: 1-bromonaphthalene.",
+"hi": "α attack: 1-bromonaphthalene।"
+}
+],
+"why_not": {
+"en": "A: β is slower. C: not the main product. D: naphthalene reacts without a Lewis acid.",
+"hi": "A: β धीमा है। C: मुख्य product नहीं। D: naphthalene बिना Lewis acid react करता है।"
+},
+"options": [
+{
+"en": "2-bromonaphthalene",
+"hi": "2-bromonaphthalene"
+},
+{
+"en": "1-bromonaphthalene",
+"hi": "1-bromonaphthalene"
+},
+{
+"en": "1,4-dibromonaphthalene only",
+"hi": "1,4-dibromonaphthalene only"
+},
+{
+"en": "no reaction without FeBr₃",
+"hi": "no reaction without FeBr₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Sulfonation of naphthalene at 160 °C gives the 2-sulfonic acid because:",
+"hi": "160 °C पर naphthalene का sulfonation 2-sulfonic acid देता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reversible: the less hindered β isomer is more stable.",
+"hi": "Reversible: कम hindered β isomer ज़्यादा stable है।"
+}
+],
+"why_not": {
+"en": "B: α is always faster. C: irrelevant. A: it is the β cation that is cross-conjugated.",
+"hi": "B: α हमेशा तेज़ है। C: अप्रासंगिक। A: β cation cross-conjugated है।"
+},
+"options": [
+{
+"en": "the α cation is cross-conjugated",
+"hi": "the α cation is cross-conjugated"
+},
+{
+"en": "β attack is faster at high temperature",
+"hi": "β attack is faster at high temperature"
+},
+{
+"en": "SO₃ is a meta director",
+"hi": "SO₃ is a meta director"
+},
+{
+"en": "the reaction is reversible and the β isomer is more stable",
+"hi": "the reaction is reversible and the β isomer is more stable"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Electrophiles attack naphthalene at C1.\nReason (R): The cation from C1 attack can be drawn in two forms that each keep an intact benzene ring.",
+"hi": "Assertion (A): Electrophiles, naphthalene पर C1 पर attack करते हैं।\nReason (R): C1 attack के cation को दो forms में बनाया जा सकता है जिनमें हर एक पूरी benzene ring रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Naphthalene-1-sulfonic acid is less stable than the 2-isomer.\nReason (R): Nitration of naphthalene gives 2-nitronaphthalene.",
+"hi": "Assertion (A): Naphthalene-1-sulfonic acid, 2-isomer से कम stable है।\nReason (R): Naphthalene का nitration, 2-nitronaphthalene देता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (peri clash with H8). R false: nitration gives 1-nitronaphthalene.",
+"hi": "A सही (H8 से peri टकराव)। R गलत: nitration, 1-nitronaphthalene देता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Friedel–Crafts acetylation of naphthalene in nitrobenzene gives mainly:",
+"hi": "Nitrobenzene में naphthalene का Friedel–Crafts acetylation मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Bulky solvent complex avoids the peri-crowded C1.",
+"hi": "Bulky solvent complex, peri से भरे C1 से बचता है।"
+}
+],
+"why_not": {
+"en": "A is formed in CS₂. B: acylation deactivates. D: the reaction does occur.",
+"hi": "A, CS₂ में बनता है। B: acylation deactivate करता है। D: reaction होता है।"
+},
+"options": [
+{
+"en": "1-acetylnaphthalene",
+"hi": "1-acetylnaphthalene"
+},
+{
+"en": "1,4-diacetylnaphthalene",
+"hi": "1,4-diacetylnaphthalene"
+},
+{
+"en": "2-acetylnaphthalene",
+"hi": "2-acetylnaphthalene"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methoxynaphthalene is brominated mainly at:",
+"hi": "2-Methoxynaphthalene मुख्यतः कहाँ brominate होता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C1: ortho to OMe and an α position.",
+"hi": "C1: OMe के ortho और α position।"
+}
+],
+"why_not": {
+"en": "B is ortho to OMe but β. C and D are in the other ring.",
+"hi": "B, OMe के ortho पर है पर β। C और D दूसरी ring में हैं।"
+},
+"options": [
+{
+"en": "C1",
+"hi": "C1"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "C6",
+"hi": "C6"
+},
+{
+"en": "C8",
+"hi": "C8"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For electrophilic attack at C1 of naphthalene, how many resonance forms of the cation keep the other benzene ring fully intact?",
+"hi": "Naphthalene के C1 पर electrophilic attack के लिए cation के कितने resonance forms दूसरी benzene ring को पूरा बचाकर रखते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "+ at C2 and at C4: 2.",
+"hi": "+ C2 और C4 पर: 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Naphthol is made industrially by:",
+"hi": "2-Naphthol औद्योगिक रूप से बनता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "160 °C sulfonation, then NaOH fusion.",
+"hi": "160 °C sulfonation, फिर NaOH fusion।"
+}
+],
+"why_not": {
+"en": "A gives an amine at C1. B gives the 1-isomer. C gives 1-naphthol.",
+"hi": "A, C1 पर amine देता है। B, 1-isomer देता है। C, 1-naphthol देता है।"
+},
+"options": [
+{
+"en": "nitration of naphthalene, then reduction",
+"hi": "nitration of naphthalene, then reduction"
+},
+{
+"en": "bromination at 25 °C, then hydrolysis",
+"hi": "bromination at 25 °C, then hydrolysis"
+},
+{
+"en": "sulfonation at 10 °C, then NaOH fusion",
+"hi": "sulfonation at 10 °C, then NaOH fusion"
+},
+{
+"en": "sulfonation at 160 °C, then NaOH fusion",
+"hi": "sulfonation at 160 °C, then NaOH fusion"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Naphthalene, the 10π-electron aromatic hydrocarbon of ORG-03, has eight substitutable carbons of just two types: α (C1, C4, C5, C8, next to the ring junction) and β (C2, C3, C6, C7). It is more nucleophilic than benzene, because its extended conjugation raises the HOMO, so it is brominated even without a Lewis acid. Electrophiles normally attack the α position. The HOMO has its largest coefficient there, and the cationic intermediate is more stable.",
+"hi": "Naphthalene, ORG-03 का 10π-electron aromatic hydrocarbon, में आठ substitute होने लायक carbons हैं, सिर्फ दो प्रकार के: α (C1, C4, C5, C8, ring junction के बगल में) और β (C2, C3, C6, C7)। यह benzene से ज़्यादा nucleophilic है, क्योंकि इसका विस्तृत conjugation, HOMO को ऊपर उठाता है, इसलिए बिना Lewis acid के भी brominate होता है। Electrophiles सामान्यतः α position पर attack करते हैं। HOMO का सबसे बड़ा coefficient वहीं है, और cationic intermediate ज़्यादा stable है।"
+},
+{
+"en": "Look at the cations. Attack at C1 gives a cation that can be drawn with the positive charge at C2 or at C4 while the other ring remains a complete benzene ring in both structures: a long, linear delocalization drawn with one train of arrows. Attack at C2 gives a cation in which only one structure keeps the benzene ring intact, with the charge at C1; every other structure must sacrifice the second ring's aromaticity. This cross-conjugated cation is less stable, so β attack is slower.",
+"hi": "Cations को देखिए। C1 पर attack ऐसा cation देता है जिसे positive charge C2 या C4 पर रखकर बनाया जा सकता है जबकि दोनों structures में दूसरी ring पूरी benzene ring रहती है: एक लंबा, linear delocalization जिसे arrows की एक कतार से बनाया जाता है। C2 पर attack ऐसा cation देता है जिसमें सिर्फ एक structure, charge को C1 पर रखते हुए, benzene ring को पूरा रखता है; बाकी हर structure को दूसरी ring की aromaticity कुर्बान करनी पड़ती है। यह cross-conjugated cation कम stable है, इसलिए β attack धीमा है।"
+},
+{
+"en": "When the substitution is irreversible, the α product is formed. Sulfonation is reversible, and here temperature decides. At 10 °C (kinetic control) naphthalene gives naphthalene-1-sulfonic acid. At 160 °C (thermodynamic control) the α product loses SO₃ again and the β isomer, which forms more slowly but is more stable, accumulates: eventually all the product ends up as naphthalene-2-sulfonic acid. The α isomer is destabilized by steric clash between the large SO₃H group and the hydrogen at C8 on the other ring (a peri interaction).",
+"hi": "जब substitution irreversible है, तो α product बनता है। Sulfonation reversible है, और यहाँ temperature फैसला करता है। 10 °C पर (kinetic control) naphthalene, naphthalene-1-sulfonic acid देता है। 160 °C पर (thermodynamic control) α product फिर SO₃ खोता है और β isomer, जो धीरे बनता है पर ज़्यादा stable है, जमा होता है: अंत में सारा product, naphthalene-2-sulfonic acid बन जाता है। α isomer, बड़े SO₃H group और दूसरी ring पर C8 के hydrogen के बीच steric टकराव (peri interaction) से destabilized है।"
+}
+],
+"fig": "v03_naphthalene_mech",
+"key": {
+"en": "Naphthalene: electrophiles attack α (C1) because the cation keeps a full benzene ring in two resonance forms (β: only one). Irreversible → α; reversible sulfonation: 10 °C α (kinetic), 160 °C β (thermodynamic, no peri clash).",
+"hi": "Naphthalene: electrophiles, α (C1) पर attack करते हैं क्योंकि cation, दो resonance forms में पूरी benzene ring रखता है (β: सिर्फ एक)। Irreversible → α; reversible sulfonation: 10 °C α (kinetic), 160 °C β (thermodynamic, कोई peri टकराव नहीं)।"
+},
+"figs": [
+"v03_naphthalene_mech",
+"u05_naphthalene"
+]
+}
+]
+},
+"ORG-21-05": {
+"examples": [
+{
+"q": {
+"en": "How would you make (a) 1-bromo-4-nitrobenzene and (b) 1-bromo-3-nitrobenzene from benzene?",
+"hi": "Benzene से (a) 1-bromo-4-nitrobenzene और (b) 1-bromo-3-nitrobenzene कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "(a) Brominate first: Br is an o/p director, so nitration then gives para (separate from ortho).",
+"hi": "(a) पहले brominate कीजिए: Br, o/p director है, इसलिए nitration से para मिलता है (ortho से अलग कीजिए)।"
+},
+{
+"en": "(b) Nitrate first: NO₂ is a meta director, so bromination then gives meta.",
+"hi": "(b) पहले nitrate कीजिए: NO₂, meta director है, इसलिए bromination से meta मिलता है।"
+},
+{
+"en": "The order of the two steps decides the pattern.",
+"hi": "दोनों steps का क्रम, pattern तय करता है।"
+}
+],
+"a": {
+"en": "(a) Br₂/FeBr₃, then HNO₃/H₂SO₄. (b) HNO₃/H₂SO₄, then Br₂/FeBr₃.",
+"hi": "(a) Br₂/FeBr₃, फिर HNO₃/H₂SO₄। (b) HNO₃/H₂SO₄, फिर Br₂/FeBr₃।"
+},
+"mols": [
+[
+"O=[N+]([O-])c1ccc(Br)cc1",
+"(a) para"
+],
+[
+"O=[N+]([O-])c1cccc(Br)c1",
+"(b) meta"
+]
+]
+},
+{
+"q": {
+"en": "Make 3-bromoaniline from benzene.",
+"hi": "Benzene से 3-bromoaniline बनाइए।"
+},
+"steps": [
+{
+"en": "Nitrate benzene: nitrobenzene.",
+"hi": "Benzene को nitrate कीजिए: nitrobenzene।"
+},
+{
+"en": "Brominate: NO₂ directs meta, giving 1-bromo-3-nitrobenzene.",
+"hi": "Brominate कीजिए: NO₂, meta direct करता है, 1-bromo-3-nitrobenzene मिलता है।"
+},
+{
+"en": "Reduce NO₂ to NH₂ (Sn/HCl or H₂/Pd with care for C–Br).",
+"hi": "NO₂ को NH₂ में reduce कीजिए (Sn/HCl, या C–Br का ध्यान रखते हुए H₂/Pd)।"
+}
+],
+"a": {
+"en": "Nitrate, brominate, reduce: the NO₂ is a meta director that becomes NH₂ at the end.",
+"hi": "Nitrate, brominate, reduce: NO₂ एक meta director है जो अंत में NH₂ बनता है।"
+},
+"mols": [
+[
+"Nc1cccc(Br)c1",
+"3-bromoaniline"
+]
+]
+},
+{
+"q": {
+"en": "Make 4-iodotoluene from toluene.",
+"hi": "Toluene से 4-iodotoluene बनाइए।"
+},
+"steps": [
+{
+"en": "Nitrate toluene and separate 4-nitrotoluene from the ortho isomer.",
+"hi": "Toluene को nitrate करके 4-nitrotoluene को ortho isomer से अलग कीजिए।"
+},
+{
+"en": "Reduce to 4-methylaniline (p-toluidine).",
+"hi": "4-Methylaniline (p-toluidine) तक reduce कीजिए।"
+},
+{
+"en": "Diazotize (NaNO₂/HCl, 0 °C) and add KI: N₂ is replaced by I.",
+"hi": "Diazotize कीजिए (NaNO₂/HCl, 0 °C) और KI डालिए: N₂ की जगह I आता है।"
+}
+],
+"a": {
+"en": "HNO₃/H₂SO₄; reduce; NaNO₂/HCl; KI: 4-iodotoluene.",
+"hi": "HNO₃/H₂SO₄; reduce; NaNO₂/HCl; KI: 4-iodotoluene।"
+},
+"mols": [
+[
+"Cc1ccc(N)cc1",
+"p-toluidine"
+],
+[
+"Cc1ccc(I)cc1",
+"4-iodotoluene"
+]
+]
+},
+{
+"q": {
+"en": "Make 4-methoxyaniline from 4-chloronitrobenzene.",
+"hi": "4-Chloronitrobenzene से 4-methoxyaniline बनाइए।"
+},
+"steps": [
+{
+"en": "The NO₂ para to Cl activates SNAr: NaOMe replaces Cl.",
+"hi": "Cl के para वाला NO₂, SNAr को activate करता है: NaOMe, Cl की जगह लेता है।"
+},
+{
+"en": "This gives 4-nitroanisole.",
+"hi": "इससे 4-nitroanisole बनता है।"
+},
+{
+"en": "Reduce NO₂ to NH₂ (H₂/Pd or Fe/HCl).",
+"hi": "NO₂ को NH₂ में reduce कीजिए (H₂/Pd या Fe/HCl)।"
+}
+],
+"a": {
+"en": "NaOMe (SNAr), then reduction: the NO₂ first activates, then becomes the NH₂.",
+"hi": "NaOMe (SNAr), फिर reduction: NO₂ पहले activate करता है, फिर NH₂ बनता है।"
+},
+"mols": [
+[
+"O=[N+]([O-])c1ccc(Cl)cc1",
+"start"
+],
+[
+"COc1ccc([N+](=O)[O-])cc1",
+"4-nitroanisole"
+],
+[
+"COc1ccc(N)cc1",
+"4-methoxyaniline"
+]
+]
+},
+{
+"q": {
+"en": "Why can't 3-nitroanisole be made from 1-chloro-3-nitrobenzene by SNAr with NaOMe? Suggest another route.",
+"hi": "3-Nitroanisole को 1-chloro-3-nitrobenzene से NaOMe के साथ SNAr द्वारा क्यों नहीं बनाया जा सकता? दूसरा route बताइए।"
+},
+"steps": [
+{
+"en": "In the SNAr intermediate the negative charge sits ortho and para to the attacked carbon.",
+"hi": "SNAr intermediate में negative charge, attacked carbon के ortho और para पर होता है।"
+},
+{
+"en": "A meta NO₂ cannot take that charge, so there is no activation.",
+"hi": "Meta NO₂ उस charge को नहीं ले सकता, इसलिए activation नहीं होता।"
+},
+{
+"en": "Instead, methylate 3-nitrophenol (MeI, K₂CO₃).",
+"hi": "इसके बजाय 3-nitrophenol को methylate कीजिए (MeI, K₂CO₃)।"
+}
+],
+"a": {
+"en": "Meta NO₂ does not activate SNAr; use O-methylation of 3-nitrophenol.",
+"hi": "Meta NO₂, SNAr को activate नहीं करता; 3-nitrophenol का O-methylation कीजिए।"
+},
+"mols": [
+[
+"Oc1cccc([N+](=O)[O-])c1",
+"3-nitrophenol"
+],
+[
+"COc1cccc([N+](=O)[O-])c1",
+"3-nitroanisole"
+]
+]
+},
+{
+"q": {
+"en": "4-Chlorotoluene is heated with NaNH₂ in liquid NH₃. Why is this a poor route to 4-methylaniline?",
+"hi": "4-Chlorotoluene को liquid NH₃ में NaNH₂ के साथ गरम किया जाता है। यह 4-methylaniline का खराब route क्यों है?"
+},
+"steps": [
+{
+"en": "With no activating group, the reaction goes through benzyne.",
+"hi": "कोई activating group नहीं, इसलिए reaction benzyne से होकर जाता है।"
+},
+{
+"en": "The benzyne has its triple bond between C3 and C4 (4-methylbenzyne).",
+"hi": "Benzyne का triple bond, C3 और C4 के बीच है (4-methylbenzyne)।"
+},
+{
+"en": "NH₂⁻ adds to either end almost equally, as CH₃ hardly biases it.",
+"hi": "NH₂⁻ लगभग बराबर दोनों सिरों पर जुड़ता है, क्योंकि CH₃ मुश्किल से फ़र्क डालता है।"
+}
+],
+"a": {
+"en": "A mixture of 3- and 4-methylaniline: benzyne routes need a strong directing substituent.",
+"hi": "3- और 4-methylaniline का mixture: benzyne routes के लिए strong directing substituent चाहिए।"
+},
+"mols": [
+[
+"Cc1ccc(Cl)cc1",
+"4-chlorotoluene"
+],
+[
+"Cc1ccc(N)cc1",
+"para"
+],
+[
+"Cc1cccc(N)c1",
+"meta"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The best way to make 1-bromo-3-nitrobenzene is:",
+"hi": "1-Bromo-3-nitrobenzene बनाने का सबसे अच्छा तरीका है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Brominate nitrobenzene (NO₂ directs meta).",
+"hi": "Nitrobenzene को brominate कीजिए (NO₂, meta direct करता है)।"
+}
+],
+"why_not": {
+"en": "A gives o/p. B gives polybromination. D: no activation.",
+"hi": "A, o/p देता है। B, polybromination देता है। D: कोई activation नहीं।"
+},
+"options": [
+{
+"en": "nitrate bromobenzene",
+"hi": "nitrate bromobenzene"
+},
+{
+"en": "brominate aniline, then oxidize",
+"hi": "brominate aniline, then oxidize"
+},
+{
+"en": "brominate nitrobenzene with Br₂/Fe",
+"hi": "brominate nitrobenzene with Br₂/Fe"
+},
+{
+"en": "SNAr on 1,3-dibromobenzene",
+"hi": "SNAr on 1,3-dibromobenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which fluoronitrobenzene does NOT undergo SNAr with methoxide?",
+"hi": "कौन-सा fluoronitrobenzene, methoxide से SNAr नहीं करता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Meta: NO₂ cannot accept the negative charge.",
+"hi": "Meta: NO₂, negative charge स्वीकार नहीं कर सकता।"
+}
+],
+"why_not": {
+"en": "A, C react (o/p). D is false.",
+"hi": "A, C react करते हैं (o/p)। D गलत है।"
+},
+"options": [
+{
+"en": "2-fluoronitrobenzene",
+"hi": "2-fluoronitrobenzene"
+},
+{
+"en": "3-fluoronitrobenzene",
+"hi": "3-fluoronitrobenzene"
+},
+{
+"en": "4-fluoronitrobenzene",
+"hi": "4-fluoronitrobenzene"
+},
+{
+"en": "all react equally",
+"hi": "all react equally"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Reducing a nitro group to NH₂ changes a meta director into an ortho/para director.\nReason (R): NH₂ donates its lone pair into the ring, while NO₂ withdraws electrons.",
+"hi": "Assertion (A): Nitro group को NH₂ में reduce करना meta director को ortho/para director में बदलता है।\nReason (R): NH₂ अपना lone pair ring में देता है, जबकि NO₂ electrons खींचता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Chloroanisole with NaNH₂ in liquid NH₃ gives mainly:",
+"hi": "Liquid NH₃ में NaNH₂ के साथ 2-chloroanisole मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Benzyne; NH₂⁻ adds to put the anion next to OMe: 3-methoxyaniline.",
+"hi": "Benzyne; NH₂⁻ इस तरह जुड़ता है कि anion, OMe के बगल में आए: 3-methoxyaniline।"
+}
+],
+"why_not": {
+"en": "A: wrong end of the benzyne. B: not from this benzyne. C: no.",
+"hi": "A: benzyne का गलत सिरा। B: इस benzyne से नहीं। C: नहीं।"
+},
+"options": [
+{
+"en": "2-methoxyaniline",
+"hi": "2-methoxyaniline"
+},
+{
+"en": "4-methoxyaniline",
+"hi": "4-methoxyaniline"
+},
+{
+"en": "2-chlorophenol",
+"hi": "2-chlorophenol"
+},
+{
+"en": "3-methoxyaniline",
+"hi": "3-methoxyaniline"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The best sequence from benzene to 3-bromoaniline is:",
+"hi": "Benzene से 3-bromoaniline का सबसे अच्छा क्रम है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nitrate (meta director), brominate, reduce.",
+"hi": "Nitrate (meta director), brominate, reduce।"
+}
+],
+"why_not": {
+"en": "A gives o/p bromo-nitro. C: NH₂ gives o/p tribromination. D is not a real step.",
+"hi": "A, o/p bromo-nitro देता है। C: NH₂ से o/p tribromination होता है। D, असली step नहीं।"
+},
+"options": [
+{
+"en": "brominate, nitrate, reduce",
+"hi": "brominate, nitrate, reduce"
+},
+{
+"en": "nitrate, brominate, reduce",
+"hi": "nitrate, brominate, reduce"
+},
+{
+"en": "nitrate, reduce, brominate",
+"hi": "nitrate, reduce, brominate"
+},
+{
+"en": "brominate, aminate",
+"hi": "brominate, aminate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Methoxyaniline is best made from 4-chloronitrobenzene by:",
+"hi": "4-Methoxyaniline, 4-chloronitrobenzene से सबसे अच्छा बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "SNAr with NaOMe, then reduce NO₂.",
+"hi": "NaOMe से SNAr, फिर NO₂ reduce करें।"
+}
+],
+"why_not": {
+"en": "A removes the activating group before SNAr. B goes via benzyne. D: MeOH is too weak a nucleophile.",
+"hi": "A, SNAr से पहले activating group हटा देता है। B, benzyne से होकर जाता है। D: MeOH बहुत कमज़ोर nucleophile है।"
+},
+"options": [
+{
+"en": "reduction, then NaOMe",
+"hi": "reduction, then NaOMe"
+},
+{
+"en": "NaNH₂, then MeOH",
+"hi": "NaNH₂, then MeOH"
+},
+{
+"en": "NaOMe, then reduction",
+"hi": "NaOMe, then reduction"
+},
+{
+"en": "MeOH/H⁺, then reduction",
+"hi": "MeOH/H⁺, then reduction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Iodotoluene is best made from 4-methylaniline by:",
+"hi": "4-Methylaniline से 4-iodotoluene सबसे अच्छा बनता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diazotize, then KI.",
+"hi": "Diazotize, फिर KI।"
+}
+],
+"why_not": {
+"en": "B iodinates the ring and keeps NH₂. C and D do not replace NH₂.",
+"hi": "B, ring को iodinate करता है और NH₂ रहता है। C और A, NH₂ को नहीं बदलते।"
+},
+"options": [
+{
+"en": "NaI in acetone",
+"hi": "NaI in acetone"
+},
+{
+"en": "I₂ alone",
+"hi": "I₂ alone"
+},
+{
+"en": "HI, heat",
+"hi": "HI, heat"
+},
+{
+"en": "NaNO₂/HCl at 0 °C, then KI",
+"hi": "NaNO₂/HCl at 0 °C, then KI"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 1-Chloro-3-nitrobenzene does not react with NaOMe under mild SNAr conditions.\nReason (R): A meta nitro group cannot accept the negative charge of the addition intermediate.",
+"hi": "Assertion (A): 1-Chloro-3-nitrobenzene, mild SNAr conditions में NaOMe से react नहीं करता।\nReason (R): Meta nitro group, addition intermediate का negative charge नहीं ले सकता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Often the best control of aromatic regiochemistry is simply the order of steps. The three bromonitrobenzenes show this. Br is an ortho/para director and NO₂ a meta director. Nitration of bromobenzene gives the ortho and para isomers (typically 37% ortho, 62% para, 1% meta); both are industrial products, separated after nitration. The selectivity is poor because bromine is small and only weakly electronegative, and there are two ortho positions. Bromination of nitrobenzene, despite its deactivated ring, works well (Br₂ and iron powder at 135–145 °C) and gives the meta isomer alone in 74% yield.",
+"hi": "Aromatic regiochemistry का सबसे अच्छा नियंत्रण अक्सर बस steps का क्रम है। तीनों bromonitrobenzenes यह दिखाते हैं। Br, ortho/para director है और NO₂, meta director। Bromobenzene का nitration, ortho और para isomers देता है (आम तौर पर 37% ortho, 62% para, 1% meta); दोनों industrial products हैं, nitration के बाद अलग किए जाते हैं। Selectivity कमज़ोर है क्योंकि bromine छोटा और सिर्फ हल्का electronegative है, और दो ortho positions हैं। Nitrobenzene का bromination, उसकी deactivated ring के बावजूद, अच्छा चलता है (135–145 °C पर Br₂ और iron powder) और 74% yield में अकेले meta isomer देता है।"
+},
+{
+"en": "What if both groups are ortho/para directors but the target needs them meta, as in 3-bromoaniline? The trick is to carry the nitrogen as a nitro group (a meta director) and reduce it (Sn/HCl or H₂/Pd) only after the bromine is in place. And because an amino group can be replaced through its diazonium salt (ORG-19), a nitro group becomes a handle for almost any substituent: 3-bromoaniline, diazotized with NaNO₂/HCl at 0 °C and treated with KI or CuI, gives 1-bromo-3-iodobenzene, a hard compound to make any other way.",
+"hi": "अगर दोनों groups ortho/para directors हैं पर target में उन्हें meta चाहिए, जैसे 3-bromoaniline में? तरकीब यह है कि nitrogen को nitro group (meta director) के रूप में ले चलें और bromine लगने के बाद ही उसे reduce करें (Sn/HCl या H₂/Pd)। और चूँकि amino group को उसके diazonium salt से बदला जा सकता है (ORG-19), nitro group लगभग किसी भी substituent का handle बन जाता है: 0 °C पर NaNO₂/HCl से diazotize किया और KI या CuI से treat किया 3-bromoaniline, 1-bromo-3-iodobenzene देता है, जो किसी और तरीके से बनाना कठिन compound है।"
+}
+],
+"fig": "u06_route",
+"key": null,
+"figs": [
+"u06_route"
+]
+},
+{
+"heading": {
+"en": "Adding nucleophilic substitution to the toolbox",
+"hi": "Toolbox में nucleophilic substitution जोड़ना"
+},
+"paras": [
+{
+"en": "Nucleophilic aromatic substitution (ORG-19) has its own regioselectivity. In the addition–elimination (SNAr) mechanism the nitro group must accept the negative charge of the intermediate, which it can only do from the ortho or para position. Of the three fluoronitrobenzenes, only the ortho and para isomers react. Combining the two kinds of substitution gives precise control. Nitration of 1,2-dichlorobenzene puts NO₂ para to one chlorine, away from the crowded positions next to the two chlorines (adjacent substituents buttress each other, and three adjacent groups are hard to install). Methoxide then displaces only the chlorine para to the nitro group, and reduction gives 3-chloro-4-methoxyaniline.",
+"hi": "Nucleophilic aromatic substitution (ORG-19) की अपनी regioselectivity है। Addition–elimination (SNAr) mechanism में nitro group को intermediate का negative charge स्वीकार करना होता है, जो वह सिर्फ ortho या para position से कर सकता है। तीन fluoronitrobenzenes में से सिर्फ ortho और para isomers react करते हैं। दोनों प्रकार के substitution को मिलाने से सटीक नियंत्रण मिलता है। 1,2-dichlorobenzene का nitration, NO₂ को एक chlorine के para लगाता है, दो chlorines के बगल वाली भीड़भरी positions से दूर (पास-पास के substituents एक-दूसरे को धकेलते हैं, और तीन पास-पास के groups लगाना कठिन है)। फिर methoxide, सिर्फ nitro group के para वाला chlorine हटाता है, और reduction, 3-chloro-4-methoxyaniline देता है।"
+},
+{
+"en": "The benzyne mechanism has a different regioselectivity again. 2-Chloroanisole with NaNH₂ in liquid ammonia gives 3-methoxyaniline: the benzyne is attacked by NH₂⁻ at the carbon that places the developing anion next to the electron-withdrawing OMe (ortho to it). Once NH₂ is fixed meta to OMe, diazotization and copper(I) cyanide replace it by CN, giving 3-methoxybenzonitrile.",
+"hi": "Benzyne mechanism की फिर एक अलग regioselectivity है। Liquid ammonia में NaNH₂ के साथ 2-chloroanisole, 3-methoxyaniline देता है: NH₂⁻, benzyne पर उस carbon पर attack करता है जिससे बनता anion, electron-withdrawing OMe के बगल में (उसके ortho) आए। OMe के meta पर NH₂ तय हो जाने के बाद, diazotization और copper(I) cyanide उसे CN से बदलते हैं, 3-methoxybenzonitrile देते हुए।"
+}
+],
+"fig": "u07_snar_route",
+"key": {
+"en": "Route design: nitrate PhBr for o/p, brominate PhNO₂ for m; NO₂ (meta director) → NH₂ (o/p director) → N₂⁺ → I, CN, OH, H, F...; SNAr needs NO₂ o/p to the leaving group; benzyne from 2-haloanisoles gives meta products.",
+"hi": "Route design: o/p के लिए PhBr का nitration, m के लिए PhNO₂ का bromination; NO₂ (meta director) → NH₂ (o/p director) → N₂⁺ → I, CN, OH, H, F...; SNAr के लिए leaving group के o/p पर NO₂ चाहिए; 2-haloanisoles से benzyne, meta products देता है।"
+},
+"figs": [
+"u07_snar_route"
+]
+}
+]
+},
+"ORG-21-06": {
+"examples": [
+{
+"q": {
+"en": "4-Phenylbutanoic acid is heated with polyphosphoric acid. What forms, and why only at the ortho position?",
+"hi": "4-Phenylbutanoic acid को polyphosphoric acid के साथ गरम किया जाता है। क्या बनता है, और सिर्फ़ ortho पर ही क्यों?"
+},
+"steps": [
+{
+"en": "The acid is activated to an acylium ion at the end of the chain.",
+"hi": "Acid, chain के सिरे पर acylium ion में activate होता है।"
+},
+{
+"en": "The chain can only reach the ring carbon next to where it is attached.",
+"hi": "Chain सिर्फ़ उस ring carbon तक पहुँच सकती है जो उसके जुड़ने की जगह के पास है।"
+},
+{
+"en": "Ortho attack closes a six-membered ring.",
+"hi": "Ortho attack से छह सदस्यों वाली ring बंद होती है।"
+}
+],
+"a": {
+"en": "α-Tetralone (3,4-dihydronaphthalen-1(2H)-one).",
+"hi": "α-Tetralone (3,4-dihydronaphthalen-1(2H)-one)।"
+},
+"mols": [
+[
+"O=C(O)CCCc1ccccc1",
+"acid"
+],
+[
+"O=C1CCCc2ccccc21",
+"α-tetralone"
+]
+]
+},
+{
+"q": {
+"en": "3-Phenylpropanoic acid is cyclised with polyphosphoric acid. Give the product.",
+"hi": "3-Phenylpropanoic acid को polyphosphoric acid से cyclise किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Two CH₂ groups separate the ring from the C=O.",
+"hi": "दो CH₂ groups, ring को C=O से अलग करते हैं।"
+},
+{
+"en": "Ortho attack makes a five-membered ring.",
+"hi": "Ortho attack से पाँच सदस्यों वाली ring बनती है।"
+},
+{
+"en": "The product is a fused cyclopentanone.",
+"hi": "Product, एक fused cyclopentanone है।"
+}
+],
+"a": {
+"en": "Indan-1-one.",
+"hi": "Indan-1-one।"
+},
+"mols": [
+[
+"O=C(O)CCc1ccccc1",
+"acid"
+],
+[
+"O=C1CCc2ccccc21",
+"indan-1-one"
+]
+]
+},
+{
+"q": {
+"en": "5-Phenylpentanoic acid cyclises more slowly than 4-phenylbutanoic acid. Why?",
+"hi": "5-Phenylpentanoic acid, 4-phenylbutanoic acid से धीरे cyclise होता है। क्यों?"
+},
+"steps": [
+{
+"en": "It would form a seven-membered ring.",
+"hi": "यह सात सदस्यों वाली ring बनाएगा।"
+},
+{
+"en": "A longer chain has more conformations, and fewer of them bring the ends together (entropy).",
+"hi": "लंबी chain के ज़्यादा conformations हैं, और उनमें से कम ही सिरों को पास लाते हैं (entropy)।"
+},
+{
+"en": "Five- and six-membered rings form fastest.",
+"hi": "पाँच और छह सदस्यों वाली rings सबसे तेज़ बनती हैं।"
+}
+],
+"a": {
+"en": "Seven-ring closure is entropically harder; 5- and 6-rings are favoured.",
+"hi": "सात सदस्यों वाली ring बनना entropy के कारण कठिन है; 5- और 6-rings favoured हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(E)-Hex-4-enoic acid is treated with I₂ and NaHCO₃. Give the product.",
+"hi": "(E)-Hex-4-enoic acid को I₂ और NaHCO₃ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "NaHCO₃ forms the carboxylate; I₂ forms an iodonium ion on the C=C.",
+"hi": "NaHCO₃, carboxylate बनाता है; I₂, C=C पर iodonium ion बनाता है।"
+},
+{
+"en": "The carboxylate O attacks C4 (anti), closing a five-membered lactone.",
+"hi": "Carboxylate O, C4 पर attack करता है (anti), पाँच सदस्यों वाला lactone बंद होता है।"
+},
+{
+"en": "I ends up on C5, outside the ring.",
+"hi": "I, ring के बाहर C5 पर पहुँचता है।"
+}
+],
+"a": {
+"en": "5-(1-Iodoethyl)dihydrofuran-2(3H)-one (a γ-lactone).",
+"hi": "5-(1-Iodoethyl)dihydrofuran-2(3H)-one (एक γ-lactone)।"
+},
+"mols": [
+[
+"C/C=C/CCC(=O)O",
+"acid"
+],
+[
+"CC(I)C1CCC(=O)O1",
+"iodolactone"
+]
+]
+},
+{
+"q": {
+"en": "Why does halolactonisation of an alkenoic acid usually give a five-membered rather than a six-membered lactone when both are possible?",
+"hi": "जब दोनों संभव हों, तो alkenoic acid का halolactonisation आमतौर पर छह की जगह पाँच सदस्यों वाला lactone क्यों देता है?"
+},
+"steps": [
+{
+"en": "The carboxylate can attack either carbon of the halonium ion.",
+"hi": "Carboxylate, halonium ion के किसी भी carbon पर attack कर सकता है।"
+},
+{
+"en": "Closing the five-membered ring is faster (kinetic control).",
+"hi": "पाँच सदस्यों वाली ring बंद करना तेज़ है (kinetic control)।"
+},
+{
+"en": "Under the mild conditions the first-formed lactone is kept.",
+"hi": "Mild conditions में पहले बना lactone ही रहता है।"
+}
+],
+"a": {
+"en": "5-Ring closure is faster: γ-lactones dominate.",
+"hi": "5-ring closure तेज़ है: γ-lactones प्रमुख हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An iodolactone is treated with K₂CO₃ in methanol. What forms, and why is this useful?",
+"hi": "एक iodolactone को methanol में K₂CO₃ से treat किया जाता है। क्या बनता है, और यह उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "Methoxide opens the lactone, giving a methyl ester and an alkoxide.",
+"hi": "Methoxide, lactone खोलता है, methyl ester और alkoxide बनते हैं।"
+},
+{
+"en": "The alkoxide displaces the neighbouring iodide by intramolecular SN2.",
+"hi": "Alkoxide, पास वाले iodide को intramolecular SN2 से हटाता है।"
+},
+{
+"en": "An epoxide forms with defined stereochemistry.",
+"hi": "Defined stereochemistry के साथ epoxide बनता है।"
+}
+],
+"a": {
+"en": "An epoxy ester: the lactone was a temporary tether.",
+"hi": "Epoxy ester: lactone एक अस्थायी tether था।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Pent-4-enoic acid with I₂ and NaHCO₃ gives:",
+"hi": "I₂ और NaHCO₃ के साथ pent-4-enoic acid देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Iodolactonization: 5-(iodomethyl)dihydrofuran-2-one.",
+"hi": "Iodolactonization: 5-(iodomethyl)dihydrofuran-2-one।"
+}
+],
+"why_not": {
+"en": "B: carboxylate captures the iodonium ion. C: 4-ring disfavoured. A: no.",
+"hi": "B: carboxylate, iodonium ion पकड़ता है। C: 4-ring disfavoured। A: नहीं।"
+},
+"options": [
+{
+"en": "pent-4-ynoic acid",
+"hi": "pent-4-ynoic acid"
+},
+{
+"en": "4,5-diiodopentanoic acid",
+"hi": "4,5-diiodopentanoic acid"
+},
+{
+"en": "a β-lactone",
+"hi": "a β-lactone"
+},
+{
+"en": "a γ-lactone with a CH₂I group",
+"hi": "a γ-lactone with a CH₂I group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the synthesis of α-tetralone, the final ring closure goes ortho because:",
+"hi": "α-tetralone के synthesis में अंतिम ring closure ortho जाता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The tethered acid can only reach the ortho carbon.",
+"hi": "बँधा हुआ acid सिर्फ ortho carbon तक पहुँच सकता है।"
+}
+],
+"why_not": {
+"en": "A false. C, D not the reason.",
+"hi": "A गलत। C, D कारण नहीं।"
+},
+"options": [
+{
+"en": "the alkyl group is a meta director",
+"hi": "the alkyl group is a meta director"
+},
+{
+"en": "the chain cannot reach the para position",
+"hi": "the chain cannot reach the para position"
+},
+{
+"en": "PPA directs ortho",
+"hi": "PPA directs ortho"
+},
+{
+"en": "the para position is deactivated",
+"hi": "the para position is deactivated"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NaHCO₃ is used in iodolactonization.\nReason (R): It is basic enough to deprotonate a carboxylic acid but not to cause side reactions with I₂ or the product.",
+"hi": "Assertion (A): Iodolactonization में NaHCO₃ use होता है।\nReason (R): यह carboxylic acid को deprotonate करने लायक basic है पर I₂ या product के साथ side reactions कराने लायक नहीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In iodolactonization of (cyclohex-1-enyl)acetic acid the carboxylate attacks the tertiary carbon of the iodonium ion.\nReason (R): Halonium ions are usually opened at the more substituted carbon.",
+"hi": "Assertion (A): (Cyclohex-1-enyl)acetic acid के iodolactonization में carboxylate, iodonium ion के tertiary carbon पर attack करता है।\nReason (R): Halonium ions आम तौर पर ज़्यादा substituted carbon पर खुलते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: attack at the tertiary C would make a 4-ring, so the secondary C is attacked. R is true as a general rule.",
+"hi": "A गलत: tertiary C पर attack से 4-ring बनती, इसलिए secondary C पर attack होता है। R सामान्य नियम के रूप में सही है।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3-Phenylpropanoic acid with polyphosphoric acid gives:",
+"hi": "3-Phenylpropanoic acid, polyphosphoric acid के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Intramolecular acylation ortho: a 5-ring ketone.",
+"hi": "Ortho पर intramolecular acylation: 5-ring ketone।"
+}
+],
+"why_not": {
+"en": "A needs one more CH₂. C is elimination. D adds a carbon.",
+"hi": "A के लिए एक CH₂ और चाहिए। C, elimination है। D में एक carbon जुड़ा है।"
+},
+"options": [
+{
+"en": "α-tetralone",
+"hi": "α-tetralone"
+},
+{
+"en": "indan-1-one",
+"hi": "indan-1-one"
+},
+{
+"en": "cinnamic acid",
+"hi": "cinnamic acid"
+},
+{
+"en": "4-phenylbutan-2-one",
+"hi": "4-phenylbutan-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-Hex-4-enoic acid with I₂/NaHCO₃ gives:",
+"hi": "(E)-Hex-4-enoic acid, I₂/NaHCO₃ के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5-exo iodolactonisation.",
+"hi": "5-exo iodolactonisation।"
+}
+],
+"why_not": {
+"en": "A is the 6-ring, slower to form. B is simple addition (no carboxylate). D is unrelated.",
+"hi": "A, 6-ring है, धीरे बनता है। B, सीधा addition है (carboxylate नहीं)। D असंबंधित है।"
+},
+"options": [
+{
+"en": "a six-membered iodolactone with I in the ring",
+"hi": "a six-membered iodolactone with I in the ring"
+},
+{
+"en": "4,5-diiodohexanoic acid",
+"hi": "4,5-diiodohexanoic acid"
+},
+{
+"en": "a γ-lactone carrying a CH(I)CH₃ group",
+"hi": "a γ-lactone carrying a CH(I)CH₃ group"
+},
+{
+"en": "hex-4-ynoic acid",
+"hi": "hex-4-ynoic acid"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Iodolactonisation of pent-4-enoic acid gives a lactone. How many atoms are in its ring?",
+"hi": "Pent-4-enoic acid का iodolactonisation एक lactone देता है। उसकी ring में कितने atoms हैं?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "O, C1, C2, C3, C4: 5.",
+"hi": "O, C1, C2, C3, C4: 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An iodolactone with K₂CO₃ in methanol gives:",
+"hi": "एक iodolactone, methanol में K₂CO₃ के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Methanolysis, then alkoxide displaces I⁻: epoxy ester.",
+"hi": "Methanolysis, फिर alkoxide, I⁻ को हटाता है: epoxy ester।"
+}
+],
+"why_not": {
+"en": "A needs reductive removal of I and O. B needs more I₂. C needs a hydride.",
+"hi": "A के लिए I और O का reductive हटना चाहिए। B के लिए और I₂ चाहिए। C के लिए hydride चाहिए।"
+},
+"options": [
+{
+"en": "the starting alkenoic acid",
+"hi": "the starting alkenoic acid"
+},
+{
+"en": "a diiodide",
+"hi": "a diiodide"
+},
+{
+"en": "a lactol",
+"hi": "a lactol"
+},
+{
+"en": "an epoxy methyl ester",
+"hi": "an epoxy methyl ester"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A cunning way to get an unusual regiochemistry is to make the reaction intramolecular: the reagent can then reach only certain positions. α-Tetralone needs a chain ortho to the ring, which is easy if the last bond is made by an intramolecular Friedel–Crafts acylation. Benzene is acylated by succinic anhydride and AlCl₃ (where the first acylation happens doesn't matter, and it stops after one because the ketone deactivates the ring and the released acid is a poor electrophile). Clemmensen reduction (Zn/Hg, HCl; ORG-20) turns the ketone into CH₂, and polyphosphoric acid closes the six-membered ring. The alkyl chain directs ortho/para, but the acid end of the chain simply cannot reach the para position. Intramolecular acylations are fast enough not to need AlCl₃.",
+"hi": "असामान्य regiochemistry पाने का एक चतुर तरीका reaction को intramolecular बनाना है: तब reagent सिर्फ कुछ positions तक पहुँच सकता है। α-Tetralone को ring के ortho पर chain चाहिए, जो आसान है अगर आखिरी bond, intramolecular Friedel–Crafts acylation से बने। Benzene को succinic anhydride और AlCl₃ से acylate किया जाता है (पहला acylation कहाँ होता है इससे फ़र्क नहीं पड़ता, और यह एक के बाद रुकता है क्योंकि ketone ring को deactivate करता है और निकला acid कमज़ोर electrophile है)। Clemmensen reduction (Zn/Hg, HCl; ORG-20) ketone को CH₂ बनाता है, और polyphosphoric acid six-membered ring बंद करता है। Alkyl chain, ortho/para direct करती है, पर chain का acid सिरा para position तक पहुँच ही नहीं सकता। Intramolecular acylations इतने तेज़ हैं कि उन्हें AlCl₃ नहीं चाहिए।"
+}
+],
+"fig": "u08_tetralone",
+"key": null,
+"figs": [
+"u08_tetralone"
+]
+},
+{
+"heading": {
+"en": "Halolactonization: a removable tether",
+"hi": "Halolactonization: हटाने लायक tether"
+},
+"paras": [
+{
+"en": "A more subtle approach uses a tether: something that holds the two reactants together and is cleaved afterwards. In halolactonization a halogen adds to an alkene to give a halonium ion, which is captured by a carboxylate anion in the same molecule. NaHCO₃ is used because it is just basic enough to deprotonate the acid. The carboxylate attacks the end of the halonium ion that allows a five-membered ring (a γ-lactone) to form, normally the more substituted end, which carries more positive charge (ORG-16). Iodine is the most versatile halogen, so the reaction is usually called iodolactonization: pent-4-enoic acid gives 5-(iodomethyl)dihydrofuran-2-one. The relative stereochemistry is controlled too, because the halonium ion is opened with inversion (anti addition).",
+"hi": "ज़्यादा सूक्ष्म तरीका tether use करता है: कुछ ऐसा जो दोनों reactants को साथ पकड़े और बाद में काट दिया जाए। Halolactonization में halogen, alkene में जुड़कर halonium ion देता है, जिसे उसी molecule का carboxylate anion पकड़ता है। NaHCO₃ इसलिए use होता है क्योंकि यह acid को deprotonate करने लायक ही basic है। Carboxylate, halonium ion के उस सिरे पर attack करता है जिससे five-membered ring (γ-lactone) बन सके, आम तौर पर ज़्यादा substituted सिरा, जो ज़्यादा positive charge रखता है (ORG-16)। Iodine सबसे बहुमुखी halogen है, इसलिए reaction को आम तौर पर iodolactonization कहते हैं: pent-4-enoic acid, 5-(iodomethyl)dihydrofuran-2-one देता है। Relative stereochemistry भी नियंत्रित होती है, क्योंकि halonium ion inversion (anti addition) से खुलता है।"
+},
+{
+"en": "The tether is the C–O bond of the lactone, and it can be cut. Sodium methoxide attacks the lactone C=O, releasing an alkoxide that displaces iodide intramolecularly to give an epoxide; a second methoxide then opens the epoxide at its less hindered end (an anionic SN2 reaction, ORG-16). When the ring geometry is different, the carboxylate may attack the other end of the iodonium ion. For (cyclohex-1-enyl)acetic acid, attack at the tertiary carbon would make a strained four-membered ring, so the carboxylate attacks the secondary carbon instead and a five-membered lactone forms with iodine on the tertiary carbon, β to the C=O. That arrangement eliminates easily (topic 7).",
+"hi": "Tether, lactone का C–O bond है, और इसे काटा जा सकता है। Sodium methoxide, lactone C=O पर attack करता है, एक alkoxide छोड़ते हुए जो intramolecularly iodide हटाकर epoxide देता है; फिर दूसरा methoxide epoxide को उसके कम hindered सिरे पर खोलता है (एक anionic SN2 reaction, ORG-16)। जब ring geometry अलग हो, तो carboxylate, iodonium ion के दूसरे सिरे पर attack कर सकता है। (Cyclohex-1-enyl)acetic acid के लिए, tertiary carbon पर attack, strained four-membered ring बनाएगा, इसलिए carboxylate इसकी जगह secondary carbon पर attack करता है और iodine को tertiary carbon पर, C=O के β पर, रखते हुए five-membered lactone बनता है। यह व्यवस्था आसानी से eliminate होती है (topic 7)।"
+}
+],
+"fig": "v04_iodolactone_mech",
+"key": {
+"en": "Intramolecular reactions fix regiochemistry by reach: intramolecular Friedel–Crafts gives ortho (tetralone). Halolactonization: X₂/NaHCO₃; carboxylate opens the halonium ion to give the 5-ring lactone (anti, usually at the more substituted C unless that gives a 4-ring); the lactone C–O 'tether' can be cleaved later.",
+"hi": "Intramolecular reactions, पहुँच से regiochemistry तय करती हैं: intramolecular Friedel–Crafts, ortho देता है (tetralone)। Halolactonization: X₂/NaHCO₃; carboxylate, halonium ion खोलकर 5-ring lactone देता है (anti, आम तौर पर ज़्यादा substituted C पर जब तक उससे 4-ring न बने); lactone का C–O 'tether' बाद में काटा जा सकता है।"
+},
+"figs": [
+"v04_iodolactone_mech",
+"u09_halolactone"
+]
+}
+]
+},
+"ORG-21-07": {
+"examples": [
+{
+"q": {
+"en": "3-Hydroxybutanal is warmed with a little acid or base. Which alkene forms?",
+"hi": "3-Hydroxybutanal को थोड़े acid या base के साथ गरम किया जाता है। कौन सा alkene बनता है?"
+},
+"steps": [
+{
+"en": "The H on C2 is acidic (α to C=O), so it is removed first (E1cB in base).",
+"hi": "C2 का H acidic है (C=O के α), इसलिए पहले वही हटता है (base में E1cB)।"
+},
+{
+"en": "The enolate expels OH⁻ from C3.",
+"hi": "Enolate, C3 से OH⁻ निकालता है।"
+},
+{
+"en": "Only the C2=C3 alkene, conjugated with C=O, can form this way.",
+"hi": "इस तरह सिर्फ़ C2=C3 alkene बन सकता है, जो C=O से conjugated है।"
+}
+],
+"a": {
+"en": "(E)-But-2-enal (crotonaldehyde).",
+"hi": "(E)-But-2-enal (crotonaldehyde)।"
+},
+"mols": [
+[
+"CC(O)CC=O",
+"aldol"
+],
+[
+"C/C=C/C=O",
+"crotonaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "trans-2-Methylcyclohexyl tosylate is heated with NaOEt. Which alkene forms, and why not 1-methylcyclohexene?",
+"hi": "trans-2-Methylcyclohexyl tosylate को NaOEt के साथ गरम किया जाता है। कौन सा alkene बनता है, और 1-methylcyclohexene क्यों नहीं?"
+},
+"steps": [
+{
+"en": "E2 needs the OTs and the H to be anti-periplanar: both axial.",
+"hi": "E2 के लिए OTs और H, anti-periplanar होने चाहिए: दोनों axial।"
+},
+{
+"en": "With OTs axial, the trans methyl is also axial, so the C2 hydrogen is equatorial and cannot leave.",
+"hi": "OTs axial हो तो trans methyl भी axial है, इसलिए C2 का hydrogen equatorial है और नहीं निकल सकता।"
+},
+{
+"en": "Only the axial H on C6 is anti-periplanar.",
+"hi": "सिर्फ़ C6 का axial H, anti-periplanar है।"
+}
+],
+"a": {
+"en": "3-Methylcyclohexene, the less substituted alkene, by stereoelectronic control.",
+"hi": "3-Methylcyclohexene, कम substituted alkene, stereoelectronic control से।"
+},
+"mols": [
+[
+"C[C@@H]1CCCC[C@H]1OS(=O)(=O)c1ccc(C)cc1",
+"trans tosylate"
+],
+[
+"CC1C=CCCC1",
+"3-methylcyclohexene"
+]
+]
+},
+{
+"q": {
+"en": "A β-iodo-γ-lactone is treated with DBU. Which H is removed?",
+"hi": "एक β-iodo-γ-lactone को DBU से treat किया जाता है। कौन सा H हटता है?"
+},
+"steps": [
+{
+"en": "The H α to the lactone C=O is acidic.",
+"hi": "Lactone C=O के α वाला H acidic है।"
+},
+{
+"en": "Removing it and losing I⁻ from the β-carbon gives a C=C conjugated with C=O.",
+"hi": "इसे हटाकर और β-carbon से I⁻ निकलने पर C=O से conjugated C=C बनता है।"
+},
+{
+"en": "This gives an α,β-unsaturated lactone (butenolide).",
+"hi": "इससे α,β-unsaturated lactone (butenolide) बनता है।"
+}
+],
+"a": {
+"en": "Loss of the acidic α-H: the conjugated unsaturated lactone.",
+"hi": "Acidic α-H का निकलना: conjugated unsaturated lactone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which is more stable as the methyl ester: methyl 3-methylbut-3-enoate or methyl 3-methylbut-2-enoate?",
+"hi": "Methyl ester के रूप में कौन ज़्यादा stable है: methyl 3-methylbut-3-enoate या methyl 3-methylbut-2-enoate?"
+},
+"steps": [
+{
+"en": "In the 2-enoate the C=C is conjugated with the ester C=O.",
+"hi": "2-enoate में C=C, ester C=O से conjugated है।"
+},
+{
+"en": "It is also the more substituted (trisubstituted) alkene.",
+"hi": "यह ज़्यादा substituted (trisubstituted) alkene भी है।"
+},
+{
+"en": "Base equilibrates the two through the dienolate.",
+"hi": "Base, dienolate के ज़रिए दोनों को equilibrate करता है।"
+}
+],
+"a": {
+"en": "Methyl 3-methylbut-2-enoate (conjugated and more substituted).",
+"hi": "Methyl 3-methylbut-2-enoate (conjugated और ज़्यादा substituted)।"
+},
+"mols": [
+[
+"C=C(C)CC(=O)OC",
+"3-enoate"
+],
+[
+"CC(C)=CC(=O)OC",
+"2-enoate"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexylideneacetic acid is kept in aqueous base as its carboxylate. Where does the C=C prefer to be?",
+"hi": "Cyclohexylideneacetic acid को aqueous base में carboxylate के रूप में रखा जाता है। C=C कहाँ रहना पसंद करता है?"
+},
+"steps": [
+{
+"en": "A carboxylate (CO₂⁻) conjugates only weakly with a C=C.",
+"hi": "Carboxylate (CO₂⁻), C=C के साथ बहुत कम conjugate होता है।"
+},
+{
+"en": "So the alkene's own stability matters more: endocyclic and trisubstituted.",
+"hi": "इसलिए alkene की अपनी stability ज़्यादा मायने रखती है: endocyclic और trisubstituted।"
+},
+{
+"en": "The C=C moves into the ring.",
+"hi": "C=C, ring के अंदर चला जाता है।"
+}
+],
+"a": {
+"en": "Cyclohex-1-en-1-ylacetate: the C=C is in the ring (the ester would keep it exocyclic and conjugated).",
+"hi": "Cyclohex-1-en-1-ylacetate: C=C, ring में है (ester होता तो exocyclic और conjugated रहता)।"
+},
+"mols": [
+[
+"OC(=O)C=C1CCCCC1",
+"exocyclic"
+],
+[
+"OC(=O)CC1=CCCCC1",
+"endocyclic"
+]
+]
+},
+{
+"q": {
+"en": "Methyl but-3-enoate is treated with a catalytic amount of NaOMe. What does it become?",
+"hi": "Methyl but-3-enoate को थोड़े NaOMe से treat किया जाता है। यह क्या बन जाता है?"
+},
+"steps": [
+{
+"en": "Base removes the acidic H at C2, giving a dienolate.",
+"hi": "Base, C2 का acidic H हटाता है, dienolate बनता है।"
+},
+{
+"en": "Reprotonation at C4 puts the C=C between C2 and C3.",
+"hi": "C4 पर फिर protonation से C=C, C2 और C3 के बीच आता है।"
+},
+{
+"en": "The conjugated E isomer is the most stable.",
+"hi": "Conjugated E isomer सबसे stable है।"
+}
+],
+"a": {
+"en": "Methyl (E)-but-2-enoate (methyl crotonate).",
+"hi": "Methyl (E)-but-2-enoate (methyl crotonate)।"
+},
+"mols": [
+[
+"C=CCC(=O)OC",
+"but-3-enoate"
+],
+[
+"C/C=C/C(=O)OC",
+"crotonate"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A β-iodo lactone eliminates HI with pyridine. The mechanism is best described as:",
+"hi": "एक β-iodo lactone, pyridine के साथ HI eliminate करता है। Mechanism का सबसे अच्छा वर्णन है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The acidic α-H is removed first: E1cB.",
+"hi": "पहले acidic α-H हटता है: E1cB।"
+}
+],
+"why_not": {
+"en": "A: no stable cation. B: the cis H can't do E2 and ring CH₂ are not acidic. D: substitution is not observed.",
+"hi": "A: कोई stable cation नहीं। B: cis H, E2 नहीं कर सकता और ring CH₂ acidic नहीं हैं। D: substitution नहीं देखा जाता।"
+},
+"options": [
+{
+"en": "E1",
+"hi": "E1"
+},
+{
+"en": "E2 with a ring hydrogen",
+"hi": "E2 with a ring hydrogen"
+},
+{
+"en": "E1cB via the enolate",
+"hi": "E1cB via the enolate"
+},
+{
+"en": "SN2 by pyridine",
+"hi": "SN2 by pyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl cyclohexylideneacetate is hydrolysed with NaOH and acidified to pH 3. The product is:",
+"hi": "Ethyl cyclohexylideneacetate को NaOH से hydrolyse करके pH 3 तक acidify किया जाता है। Product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The alkene moves into the ring in the carboxylate: (cyclohex-1-enyl)acetic acid.",
+"hi": "Carboxylate में alkene ring के अंदर जाता है: (cyclohex-1-enyl)acetic acid।"
+}
+],
+"why_not": {
+"en": "A: not the major form. B: no reduction. C: no cleavage.",
+"hi": "A: मुख्य रूप नहीं। B: कोई reduction नहीं। C: कोई cleavage नहीं।"
+},
+"options": [
+{
+"en": "cyclohexylideneacetic acid",
+"hi": "cyclohexylideneacetic acid"
+},
+{
+"en": "cyclohexylacetic acid",
+"hi": "cyclohexylacetic acid"
+},
+{
+"en": "cyclohexanone + acetic acid",
+"hi": "cyclohexanone + acetic acid"
+},
+{
+"en": "(cyclohex-1-enyl)acetic acid",
+"hi": "(cyclohex-1-enyl)acetic acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In carboxylate anions the C=C prefers to be inside a six-membered ring rather than conjugated with the carbonyl group.\nReason (R): A carboxylate is a weak π acceptor because its negative charge is delocalized over two oxygens.",
+"hi": "Assertion (A): Carboxylate anions में C=C, carbonyl group के साथ conjugated रहने की बजाय six-membered ring के अंदर रहना पसंद करता है।\nReason (R): Carboxylate कमज़ोर π acceptor है क्योंकि उसका negative charge दो oxygens पर बँटा है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an E2 elimination, the hydrogen removed must be:",
+"hi": "E2 elimination में हटाया गया hydrogen होना चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Anti-periplanar to the leaving group.",
+"hi": "Leaving group के anti-periplanar।"
+}
+],
+"why_not": {
+"en": "A is rare. C gives carbenes. D describes E1cB.",
+"hi": "A दुर्लभ है। C, carbenes देता है। D, E1cB का वर्णन है।"
+},
+"options": [
+{
+"en": "syn-periplanar to the leaving group",
+"hi": "syn-periplanar to the leaving group"
+},
+{
+"en": "anti-periplanar to the leaving group",
+"hi": "anti-periplanar to the leaving group"
+},
+{
+"en": "on the same carbon as the leaving group",
+"hi": "on the same carbon as the leaving group"
+},
+{
+"en": "the most acidic H in the molecule",
+"hi": "the most acidic H in the molecule"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-2-Methylcyclohexyl tosylate with NaOEt (E2) gives mainly:",
+"hi": "trans-2-Methylcyclohexyl tosylate, NaOEt (E2) के साथ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only the C6 axial H is anti-periplanar: 3-methylcyclohexene.",
+"hi": "सिर्फ़ C6 का axial H anti-periplanar है: 3-methylcyclohexene।"
+}
+],
+"why_not": {
+"en": "B needs the C2 H, which cannot be anti-periplanar. C and D are not formed.",
+"hi": "B के लिए C2 का H चाहिए, जो anti-periplanar नहीं हो सकता। C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "4-methylcyclohexene",
+"hi": "4-methylcyclohexene"
+},
+{
+"en": "1-methylcyclohexene",
+"hi": "1-methylcyclohexene"
+},
+{
+"en": "methylenecyclohexane",
+"hi": "methylenecyclohexane"
+},
+{
+"en": "3-methylcyclohexene",
+"hi": "3-methylcyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3-Hydroxybutanal dehydrates on warming to give:",
+"hi": "3-Hydroxybutanal गरम करने पर dehydrate होकर देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Loss of the acidic α-H: conjugated enal.",
+"hi": "Acidic α-H का निकलना: conjugated enal।"
+}
+],
+"why_not": {
+"en": "A is not conjugated. B is reduction. D is a rearrangement.",
+"hi": "A, conjugated नहीं है। B, reduction है। D, rearrangement है।"
+},
+"options": [
+{
+"en": "but-3-enal",
+"hi": "but-3-enal"
+},
+{
+"en": "butanal",
+"hi": "butanal"
+},
+{
+"en": "(E)-but-2-enal",
+"hi": "(E)-but-2-enal"
+},
+{
+"en": "but-3-en-2-ol",
+"hi": "but-3-en-2-ol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methyl 3-methylbut-3-enoate isomerises to methyl 3-methylbut-2-enoate with a trace of NaOMe.\nReason (R): The C=C is then conjugated with the ester carbonyl and more substituted.",
+"hi": "Assertion (A): थोड़े NaOMe के साथ methyl 3-methylbut-3-enoate, methyl 3-methylbut-2-enoate में isomerise होता है।\nReason (R): तब C=C, ester carbonyl से conjugated और ज़्यादा substituted होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyl but-3-enoate with catalytic NaOMe gives:",
+"hi": "Methyl but-3-enoate, थोड़े NaOMe के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Isomerisation to the conjugated E ester.",
+"hi": "Conjugated E ester में isomerisation।"
+}
+],
+"why_not": {
+"en": "A is reduction. C is conjugate addition (slower than isomerisation with a catalytic base). D needs hydrolysis.",
+"hi": "A, reduction है। C, conjugate addition है (catalytic base के साथ isomerisation से धीमा)। D के लिए hydrolysis चाहिए।"
+},
+"options": [
+{
+"en": "methyl butanoate",
+"hi": "methyl butanoate"
+},
+{
+"en": "methyl (E)-but-2-enoate",
+"hi": "methyl (E)-but-2-enoate"
+},
+{
+"en": "methyl 3-methoxybutanoate",
+"hi": "methyl 3-methoxybutanoate"
+},
+{
+"en": "but-3-enoic acid",
+"hi": "but-3-enoic acid"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Elimination reactions (ORG-15) raise their own regioselectivity question: which hydrogen goes, and therefore where does the alkene end up? In the bicyclic iodolactone from topic 6 the carbon bearing iodine has three kinds of neighbouring hydrogens. A hydrogen on the ring carbon cis to the iodine cannot be lost by E2, which needs an anti-periplanar arrangement. The other ring CH₂ hydrogens are not acidic. The hydrogens on the CH₂ next to the lactone C=O are acidic (α to a carbonyl group), and they are the ones lost. With a weak base such as pyridine this is not really an E2 reaction but an E1cB elimination (ORG-15): the base removes the α-H to form an enolate, which expels iodide. The product is the conjugated unsaturated lactone, and the stereochemistry set in the iodolactonization disappears.",
+"hi": "Elimination reactions (ORG-15) अपना regioselectivity सवाल उठाती हैं: कौन-सा hydrogen जाएगा, और इसलिए alkene कहाँ बनेगा? Topic 6 के bicyclic iodolactone में iodine वाले carbon के तीन प्रकार के पड़ोसी hydrogens हैं। Iodine के cis वाला ring carbon का hydrogen E2 से नहीं निकल सकता, जिसे anti-periplanar व्यवस्था चाहिए। बाकी ring CH₂ hydrogens acidic नहीं हैं। Lactone C=O के बगल वाले CH₂ के hydrogens acidic हैं (carbonyl group के α), और वही निकलते हैं। Pyridine जैसे कमज़ोर base के साथ यह असल में E2 नहीं बल्कि E1cB elimination है (ORG-15): base, α-H हटाकर enolate बनाता है, जो iodide निकालता है। Product, conjugated unsaturated lactone है, और iodolactonization में तय हुई stereochemistry गायब हो जाती है।"
+},
+{
+"en": "This raises a second question: if alkenes prefer conjugation with a carbonyl group, how is the starting acid, (cyclohex-1-enyl)acetic acid, made with its alkene inside the ring and not conjugated with the acid? The answer is to make the ester with the 'wrong' regiochemistry first and let the alkene move. A Horner–Wadsworth–Emmons reaction (a Wittig-type reaction of a phosphonate anion, ORG-24) between cyclohexanone and triethyl phosphonoacetate gives the exocyclic, conjugated ester (67–77%). The ester is hydrolysed by aqueous NaOH, and when the solution is acidified to pH 3 the free acid is obtained with the double bond moved into the ring (87%).",
+"hi": "इससे दूसरा सवाल उठता है: अगर alkenes, carbonyl group के साथ conjugation पसंद करते हैं, तो starting acid, (cyclohex-1-enyl)acetic acid, ring के अंदर alkene के साथ और acid के साथ conjugated हुए बिना कैसे बनाया जाता है? जवाब है पहले 'गलत' regiochemistry वाला ester बनाना और alkene को खिसकने देना। Cyclohexanone और triethyl phosphonoacetate के बीच Horner–Wadsworth–Emmons reaction (phosphonate anion की Wittig-type reaction, ORG-24) exocyclic, conjugated ester देती है (67–77%)। Ester को aqueous NaOH से hydrolyse किया जाता है, और जब solution को pH 3 तक acidify किया जाता है तो double bond ring के अंदर खिसककर मुक्त acid मिलता है (87%)।"
+},
+{
+"en": "Why does the alkene move? Two preferences compete. Alkenes like to be conjugated with carbonyl groups, but they also prefer to be inside six-membered rings rather than exocyclic to them: an endocyclic trisubstituted alkene is more substituted, and in the exocyclic isomer the substituent on the alkene eclipses a ring carbon. With an ester, conjugation wins. In the carboxylate anion, formed by NaOH, the carbonyl group is a much weaker acceptor (its charge is delocalized over two oxygens), so conjugation is worth little and the alkene isomerizes into the ring under the basic conditions through the dienolate. The regioselectivity of a reaction can therefore depend on which form of the functional group is present.",
+"hi": "Alkene क्यों खिसकता है? दो पसंदें मुकाबला करती हैं। Alkenes, carbonyl groups के साथ conjugated रहना पसंद करते हैं, पर वे six-membered rings के बाहर (exocyclic) की बजाय अंदर रहना भी पसंद करते हैं: endocyclic trisubstituted alkene ज़्यादा substituted है, और exocyclic isomer में alkene का substituent, ring carbon को eclipse करता है। Ester के साथ conjugation जीतता है। NaOH से बने carboxylate anion में carbonyl group कहीं कमज़ोर acceptor है (उसका charge दो oxygens पर बँटा है), इसलिए conjugation का मूल्य कम है और basic conditions में dienolate के ज़रिए alkene ring के अंदर isomerize हो जाता है। इसलिए reaction की regioselectivity इस पर निर्भर कर सकती है कि functional group का कौन-सा रूप मौजूद है।"
+}
+],
+"fig": "v05_e1cb_mech",
+"key": {
+"en": "Regioselective elimination: only acidic α-H (E1cB) or anti-periplanar H (E2) can go. Alkene position: conjugation with C=O (esters, lactones) versus substitution/ring preference; carboxylates conjugate weakly, so the alkene moves into the ring.",
+"hi": "Regioselective elimination: सिर्फ acidic α-H (E1cB) या anti-periplanar H (E2) जा सकता है। Alkene position: C=O (esters, lactones) के साथ conjugation बनाम substitution/ring पसंद; carboxylates कमज़ोर conjugate करते हैं, इसलिए alkene ring के अंदर जाता है।"
+},
+"figs": [
+"v05_e1cb_mech",
+"u10_alkene_position"
+]
+}
+]
+},
+"ORG-21-08": {
+"examples": [
+{
+"q": {
+"en": "1-Methylcyclohexene is treated with BH₃·THF and then H₂O₂/NaOH. Give the product with its stereochemistry.",
+"hi": "1-Methylcyclohexene को BH₃·THF और फिर H₂O₂/NaOH से treat किया जाता है। Product उसकी stereochemistry के साथ बताइए।"
+},
+"steps": [
+{
+"en": "B adds to the less substituted carbon (C2), H to C1, in one concerted step: syn addition.",
+"hi": "B, कम substituted carbon (C2) से, H, C1 से, एक concerted step में जुड़ते हैं: syn addition।"
+},
+{
+"en": "Oxidation replaces C–B by C–O with retention.",
+"hi": "Oxidation, C–B को retention के साथ C–O से बदलता है।"
+},
+{
+"en": "So OH and the new H are cis; OH and CH₃ end up trans.",
+"hi": "इसलिए OH और नया H, cis हैं; OH और CH₃ trans हो जाते हैं।"
+}
+],
+"a": {
+"en": "trans-2-Methylcyclohexan-1-ol (racemic): anti-Markovnikov, syn addition.",
+"hi": "trans-2-Methylcyclohexan-1-ol (racemic): anti-Markovnikov, syn addition।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"alkene"
+],
+[
+"C[C@@H]1CCCC[C@H]1O",
+"trans alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Styrene is hydroborated with 9-BBN and then oxidised. What forms, and why use 9-BBN instead of BH₃?",
+"hi": "Styrene को 9-BBN से hydroborate करके फिर oxidise किया जाता है। क्या बनता है, और BH₃ की जगह 9-BBN क्यों?"
+},
+"steps": [
+{
+"en": "With BH₃, some boron adds to the benzylic carbon (the phenyl stabilises δ+ there).",
+"hi": "BH₃ के साथ कुछ boron, benzylic carbon से जुड़ता है (phenyl वहाँ δ+ को stable करता है)।"
+},
+{
+"en": "Bulky 9-BBN goes almost entirely to the terminal CH₂.",
+"hi": "Bulky 9-BBN लगभग पूरी तरह terminal CH₂ पर जाता है।"
+},
+{
+"en": "Oxidation gives the primary alcohol.",
+"hi": "Oxidation से primary alcohol मिलता है।"
+}
+],
+"a": {
+"en": "2-Phenylethanol, with higher regioselectivity using 9-BBN.",
+"hi": "2-Phenylethanol, 9-BBN से ज़्यादा regioselectivity के साथ।"
+},
+"mols": [
+[
+"C=Cc1ccccc1",
+"styrene"
+],
+[
+"OCCc1ccccc1",
+"2-phenylethanol"
+]
+]
+},
+{
+"q": {
+"en": "In the oxidation step of hydroboration, why is the configuration of the carbon kept?",
+"hi": "Hydroboration के oxidation step में carbon का configuration क्यों बना रहता है?"
+},
+"steps": [
+{
+"en": "HOO⁻ adds to boron, giving a borate.",
+"hi": "HOO⁻, boron से जुड़ता है, borate बनता है।"
+},
+{
+"en": "The alkyl group migrates from B to the adjacent O as HO⁻ leaves; it moves with its bonding electrons on the same face.",
+"hi": "HO⁻ निकलते समय alkyl group, B से पास वाले O पर जाता है; यह अपने bonding electrons के साथ उसी face पर खिसकता है।"
+},
+{
+"en": "The C–O bond forms where the C–B bond was: retention.",
+"hi": "C–O bond वहीं बनता है जहाँ C–B bond था: retention।"
+}
+],
+"a": {
+"en": "A 1,2-shift from B to O occurs with retention of configuration.",
+"hi": "B से O तक 1,2-shift, configuration के retention के साथ होता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohexene is treated with HBr and a peroxide. Where does Br go?",
+"hi": "1-Methylcyclohexene को HBr और peroxide से treat किया जाता है। Br कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "Br• adds first, to the carbon that gives the more stable radical.",
+"hi": "Br• पहले उस carbon से जुड़ता है जिससे ज़्यादा stable radical बने।"
+},
+{
+"en": "Adding to C2 leaves a tertiary radical at C1.",
+"hi": "C2 से जुड़ने पर C1 पर tertiary radical बचता है।"
+},
+{
+"en": "The radical takes H from HBr, regenerating Br•.",
+"hi": "Radical, HBr से H लेता है, Br• फिर बनता है।"
+}
+],
+"a": {
+"en": "1-Bromo-2-methylcyclohexane (anti-Markovnikov), mainly trans.",
+"hi": "1-Bromo-2-methylcyclohexane (anti-Markovnikov), मुख्यतः trans।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"alkene"
+],
+[
+"CC1CCCCC1Br",
+"anti-Markovnikov"
+]
+]
+},
+{
+"q": {
+"en": "Why does the peroxide effect work with HBr but not with HCl or HI?",
+"hi": "Peroxide effect, HBr के साथ काम करता है पर HCl या HI के साथ क्यों नहीं?"
+},
+"steps": [
+{
+"en": "A chain needs both propagation steps to be fast (not strongly endothermic).",
+"hi": "Chain के लिए दोनों propagation steps तेज़ होने चाहिए (ज़्यादा endothermic नहीं)।"
+},
+{
+"en": "With HCl, the strong H–Cl bond makes H-abstraction by the carbon radical endothermic.",
+"hi": "HCl के साथ, मज़बूत H–Cl bond, carbon radical द्वारा H-abstraction को endothermic बनाता है।"
+},
+{
+"en": "With HI, I• adding to the alkene is endothermic (weak C–I bond).",
+"hi": "HI के साथ, I• का alkene से जुड़ना endothermic है (कमज़ोर C–I bond)।"
+}
+],
+"a": {
+"en": "Only for HBr are both chain steps favourable.",
+"hi": "सिर्फ़ HBr के लिए दोनों chain steps अनुकूल हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexene is heated with NBS and a radical initiator in CCl₄. What forms?",
+"hi": "Cyclohexene को CCl₄ में NBS और radical initiator के साथ गरम किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "NBS keeps the Br₂ concentration very low, so addition to C=C is slow.",
+"hi": "NBS, Br₂ की concentration बहुत कम रखता है, इसलिए C=C पर addition धीमा है।"
+},
+{
+"en": "Br• removes an allylic H (weak C–H, gives a resonance-stabilised allyl radical).",
+"hi": "Br•, allylic H हटाता है (कमज़ोर C–H, resonance-stabilised allyl radical देता है)।"
+},
+{
+"en": "The allyl radical takes Br from Br₂.",
+"hi": "Allyl radical, Br₂ से Br लेता है।"
+}
+],
+"a": {
+"en": "3-Bromocyclohexene (allylic bromination).",
+"hi": "3-Bromocyclohexene (allylic bromination)।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"cyclohexene"
+],
+[
+"BrC1C=CCCC1",
+"3-bromocyclohexene"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Hex-1-ene with BH₃·THF, then H₂O₂/NaOH, gives:",
+"hi": "BH₃·THF, फिर H₂O₂/NaOH के साथ hex-1-ene देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti-Markovnikov: hexan-1-ol.",
+"hi": "Anti-Markovnikov: hexan-1-ol।"
+}
+],
+"why_not": {
+"en": "A: acid hydration. B: OsO₄. D: no oxidation of C–O to C=O.",
+"hi": "A: acid hydration। B: OsO₄। D: C–O का C=O तक oxidation नहीं।"
+},
+"options": [
+{
+"en": "hexan-2-ol",
+"hi": "hexan-2-ol"
+},
+{
+"en": "hexane-1,2-diol",
+"hi": "hexane-1,2-diol"
+},
+{
+"en": "hexan-1-ol",
+"hi": "hexan-1-ol"
+},
+{
+"en": "hexanal",
+"hi": "hexanal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylpropene with HBr and a peroxide gives mainly:",
+"hi": "HBr और peroxide के साथ 2-methylpropene मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Br• adds to CH₂ (tertiary radical): 1-bromo-2-methylpropane.",
+"hi": "Br•, CH₂ पर जुड़ता है (tertiary radical): 1-bromo-2-methylpropane।"
+}
+],
+"why_not": {
+"en": "B: ionic. C: Br₂ addition. A: NBS.",
+"hi": "B: ionic। C: Br₂ addition। A: NBS।"
+},
+"options": [
+{
+"en": "3-bromo-2-methylpropene",
+"hi": "3-bromo-2-methylpropene"
+},
+{
+"en": "2-bromo-2-methylpropane",
+"hi": "2-bromo-2-methylpropane"
+},
+{
+"en": "1,2-dibromo-2-methylpropane",
+"hi": "1,2-dibromo-2-methylpropane"
+},
+{
+"en": "1-bromo-2-methylpropane",
+"hi": "1-bromo-2-methylpropane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NBS is used for allylic bromination instead of Br₂.\nReason (R): NBS keeps the concentration of Br₂ very low, so radical substitution outcompetes ionic addition to C=C.",
+"hi": "Assertion (A): Allylic bromination के लिए Br₂ की जगह NBS use होता है।\nReason (R): NBS, Br₂ की concentration बहुत कम रखता है, इसलिए radical substitution, C=C पर ionic addition से आगे निकलता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bromine atoms abstract allylic hydrogens of cyclohexene rather than alkenyl hydrogens.\nReason (R): The C–H bonds of alkenes are weaker than allylic C–H bonds.",
+"hi": "Assertion (A): Bromine atoms, cyclohexene के alkenyl hydrogens की बजाय allylic hydrogens खींचते हैं।\nReason (R): Alkenes के C–H bonds, allylic C–H bonds से कमज़ोर हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (delocalized allylic radical). R false: alkenyl C–H bonds are stronger.",
+"hi": "A सही (delocalized allylic radical)। R गलत: alkenyl C–H bonds ज़्यादा मज़बूत हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Methylcyclohexene with BH₃·THF, then H₂O₂/NaOH, gives:",
+"hi": "1-Methylcyclohexene, BH₃·THF फिर H₂O₂/NaOH के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Anti-Markovnikov, syn: OH trans to CH₃.",
+"hi": "Anti-Markovnikov, syn: OH, CH₃ के trans।"
+}
+],
+"why_not": {
+"en": "A is the Markovnikov product. B has the wrong relative stereochemistry. C is oxidation of the alcohol.",
+"hi": "A, Markovnikov product है। B की relative stereochemistry गलत है। C, alcohol का oxidation है।"
+},
+"options": [
+{
+"en": "1-methylcyclohexan-1-ol",
+"hi": "1-methylcyclohexan-1-ol"
+},
+{
+"en": "cis-2-methylcyclohexan-1-ol",
+"hi": "cis-2-methylcyclohexan-1-ol"
+},
+{
+"en": "2-methylcyclohexanone",
+"hi": "2-methylcyclohexanone"
+},
+{
+"en": "trans-2-methylcyclohexan-1-ol",
+"hi": "trans-2-methylcyclohexan-1-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Styrene with 9-BBN, then H₂O₂/NaOH, gives:",
+"hi": "Styrene, 9-BBN फिर H₂O₂/NaOH के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "B to the terminal CH₂: primary alcohol.",
+"hi": "B, terminal CH₂ पर: primary alcohol।"
+}
+],
+"why_not": {
+"en": "B is Markovnikov. C and D are oxidation products.",
+"hi": "B, Markovnikov है। C और D, oxidation products हैं।"
+},
+"options": [
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "1-phenylethanol",
+"hi": "1-phenylethanol"
+},
+{
+"en": "2-phenylethanol",
+"hi": "2-phenylethanol"
+},
+{
+"en": "phenylacetaldehyde",
+"hi": "phenylacetaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene with NBS and light in CCl₄ gives:",
+"hi": "Cyclohexene, CCl₄ में NBS और light के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Allylic bromination.",
+"hi": "Allylic bromination।"
+}
+],
+"why_not": {
+"en": "A needs high [Br₂]. B needs HBr. D would need vinylic H abstraction (strong C–H).",
+"hi": "A के लिए ज़्यादा [Br₂] चाहिए। B के लिए HBr चाहिए। D के लिए vinylic H abstraction चाहिए (मज़बूत C–H)।"
+},
+"options": [
+{
+"en": "trans-1,2-dibromocyclohexane",
+"hi": "trans-1,2-dibromocyclohexane"
+},
+{
+"en": "bromocyclohexane",
+"hi": "bromocyclohexane"
+},
+{
+"en": "3-bromocyclohexene",
+"hi": "3-bromocyclohexene"
+},
+{
+"en": "1-bromocyclohexene",
+"hi": "1-bromocyclohexene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HCl does not add anti-Markovnikov to alkenes in the presence of peroxides.\nReason (R): One propagation step of the radical chain is too endothermic with HCl.",
+"hi": "Assertion (A): Peroxides की मौजूदगी में HCl, alkenes से anti-Markovnikov नहीं जुड़ता।\nReason (R): HCl के साथ radical chain का एक propagation step बहुत endothermic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Unsymmetrical alkenes add HBr through the more stable cation, so the Br ends up on the more substituted carbon (ORG-16). To put a heteroatom on the less substituted end there are two main methods: hydroboration and radical reactions. In hydroboration, borane (conveniently made from NaBH₄ and BF₃·OEt₂) adds to the alkene in one step through a four-centre transition state: boron's empty p orbital bonds to the more nucleophilic terminal carbon while a hydride moves to the other carbon. Each B–H bond adds in turn to give a trialkylborane. Alkaline H₂O₂ then adds HOO⁻ to boron, and an alkyl group migrates from boron to oxygen with loss of hydroxide; hydrolysis gives the alcohol. Hex-1-ene gives hexan-1-ol (81%): water has been added with the opposite regioselectivity to acid-catalysed hydration.",
+"hi": "Unsymmetrical alkenes, ज़्यादा stable cation के ज़रिए HBr जोड़ते हैं, इसलिए Br ज़्यादा substituted carbon पर पहुँचता है (ORG-16)। Heteroatom को कम substituted सिरे पर लगाने के दो मुख्य तरीके हैं: hydroboration और radical reactions। Hydroboration में borane (NaBH₄ और BF₃·OEt₂ से सुविधा से बना) four-centre transition state से एक step में alkene में जुड़ता है: boron का खाली p orbital, ज़्यादा nucleophilic terminal carbon से bond बनाता है जबकि hydride दूसरे carbon पर जाता है। हर B–H bond बारी-बारी जुड़कर trialkylborane देता है। फिर alkaline H₂O₂, boron पर HOO⁻ जोड़ता है, और hydroxide के निकलने के साथ alkyl group, boron से oxygen पर migrate करता है; hydrolysis, alcohol देता है। Hex-1-ene, hexan-1-ol (81%) देता है: पानी, acid-catalysed hydration की उल्टी regioselectivity से जुड़ा है।"
+}
+],
+"fig": "v06_hydroboration_mech",
+"key": null,
+"figs": [
+"v06_hydroboration_mech"
+]
+},
+{
+"heading": {
+"en": "Radical addition of HBr",
+"hi": "HBr का radical addition"
+},
+"paras": [
+{
+"en": "With a small amount of dibenzoyl peroxide, HBr adds the other way round: 2-methylpropene gives 1-bromo-2-methylpropane, and undec-10-enoic acid gives 11-bromoundecanoic acid (70%). The mechanism involves radicals, species with an unpaired electron, formed by homolysis of weak symmetrical bonds such as O–O or Br–Br. One-electron movements are shown by fish-hook arrows. The weak O–O bond of the peroxide breaks on warming (60–80 °C), and the PhCO₂• radical abstracts a hydrogen atom from H–Br, forming a strong O–H bond and a bromine atom. Br• adds to the alkene at the CH₂ end, because radicals, like cations, are more stable the more substituted they are: the tertiary radical forms, not the primary. The tertiary radical then abstracts H from another HBr, giving the product and a new Br•. This is a radical chain reaction: each propagation cycle regenerates the chain carrier, so only a trace of initiator (potentially explosive) is needed.",
+"hi": "थोड़े से dibenzoyl peroxide के साथ HBr उल्टी तरफ़ जुड़ता है: 2-methylpropene, 1-bromo-2-methylpropane देता है, और undec-10-enoic acid, 11-bromoundecanoic acid (70%) देता है। Mechanism में radicals हैं, unpaired electron वाली species, जो O–O या Br–Br जैसे कमज़ोर symmetrical bonds के homolysis से बनती हैं। One-electron movements, fish-hook arrows से दिखाए जाते हैं। Peroxide का कमज़ोर O–O bond गरम करने पर (60–80 °C) टूटता है, और PhCO₂• radical, H–Br से hydrogen atom खींचता है, मज़बूत O–H bond और bromine atom बनाते हुए। Br•, alkene के CH₂ सिरे पर जुड़ता है, क्योंकि radicals, cations की तरह, जितने ज़्यादा substituted उतने stable: tertiary radical बनता है, primary नहीं। फिर tertiary radical दूसरे HBr से H खींचता है, product और नया Br• देते हुए। यह radical chain reaction है: हर propagation cycle, chain carrier फिर बनाता है, इसलिए initiator (संभावित explosive) की बस झलक चाहिए।"
+}
+],
+"fig": "v07_radical_hbr_mech",
+"key": null,
+"figs": [
+"v07_radical_hbr_mech"
+]
+},
+{
+"heading": {
+"en": "Radical substitution: allylic bromination",
+"hi": "Radical substitution: allylic bromination"
+},
+"paras": [
+{
+"en": "Bromine atoms do a second radical reaction: abstraction of a hydrogen atom. They take an allylic hydrogen (on a carbon next to the C=C), never an alkenyl one, because removal of an allylic H gives a delocalized allylic radical whereas removal of an alkenyl H gives a localized σ radical on sp² carbon. The allylic radical then takes a bromine atom from Br₂, giving the allylic bromide and a new Br•. Radical reactions are dominated by bond strengths: the H–Br bond formed (366 kJ mol⁻¹) is much stronger than Br–Br. The catch is that Br₂ also adds to alkenes by the ionic mechanism, so its concentration must be kept very low. NBS (N-bromosuccinimide) does this: it reacts with the HBr formed in each cycle to release exactly one molecule of Br₂, like a turnstile. Cyclohexene with NBS and a peroxide gives 3-bromocyclohexene.",
+"hi": "Bromine atoms दूसरी radical reaction भी करते हैं: hydrogen atom का abstraction। वे allylic hydrogen (C=C के बगल वाले carbon पर) लेते हैं, कभी alkenyl नहीं, क्योंकि allylic H हटाने से delocalized allylic radical बनता है जबकि alkenyl H हटाने से sp² carbon पर localized σ radical। फिर allylic radical, Br₂ से bromine atom लेता है, allylic bromide और नया Br• देते हुए। Radical reactions पर bond strengths हावी हैं: बना H–Br bond (366 kJ mol⁻¹), Br–Br से कहीं मज़बूत है। पेच यह है कि Br₂, ionic mechanism से alkenes में भी जुड़ता है, इसलिए उसकी concentration बहुत कम रखनी होती है। NBS (N-bromosuccinimide) यह करता है: यह हर cycle में बने HBr से react करके ठीक एक molecule Br₂ छोड़ता है, turnstile की तरह। NBS और peroxide के साथ cyclohexene, 3-bromocyclohexene देता है।"
+}
+],
+"fig": "v08_nbs_mech",
+"key": {
+"en": "Anti-Markovnikov products: hydroboration–oxidation (B to the terminal C; R migrates B → O) or HBr + peroxide (Br• adds to give the more substituted radical; chain). NBS keeps [Br₂] low so Br• abstracts the allylic H (delocalized radical) instead of Br₂ adding.",
+"hi": "Anti-Markovnikov products: hydroboration–oxidation (terminal C पर B; R, B → O migrate करता है) या HBr + peroxide (Br•, ज़्यादा substituted radical देने के लिए जुड़ता है; chain)। NBS, [Br₂] कम रखता है ताकि Br₂ के जुड़ने की जगह Br•, allylic H खींचे (delocalized radical)।"
+},
+"figs": [
+"v08_nbs_mech",
+"u11_ionic_radical",
+"u12_anti_markovnikov"
+]
+}
+]
+},
+"ORG-21-09": {
+"examples": [
+{
+"q": {
+"en": "1-Chlorobut-2-ene is treated with NaCN in DMSO. Give the SN2 and SN2′ products and say which is usually major.",
+"hi": "1-Chlorobut-2-ene को DMSO में NaCN से treat किया जाता है। SN2 और SN2′ products बताइए और बताइए कि आमतौर पर कौन major है।"
+},
+"steps": [
+{
+"en": "SN2: attack at C1 (the CH₂Cl carbon) gives pent-3-enenitrile.",
+"hi": "SN2: C1 (CH₂Cl carbon) पर attack से pent-3-enenitrile बनता है।"
+},
+{
+"en": "SN2′: attack at C3 shifts the C=C and expels Cl⁻, giving 2-methylbut-3-enenitrile.",
+"hi": "SN2′: C3 पर attack से C=C खिसकता है और Cl⁻ निकलता है, 2-methylbut-3-enenitrile बनता है।"
+},
+{
+"en": "C1 is the less hindered end, so SN2 is usually major here.",
+"hi": "C1 कम hindered सिरा है, इसलिए यहाँ आमतौर पर SN2 major है।"
+}
+],
+"a": {
+"en": "Mainly pent-3-enenitrile (SN2) with some 2-methylbut-3-enenitrile (SN2′).",
+"hi": "मुख्यतः pent-3-enenitrile (SN2), कुछ 2-methylbut-3-enenitrile (SN2′) के साथ।"
+},
+"mols": [
+[
+"C/C=C/CCl",
+"crotyl chloride"
+],
+[
+"C/C=C/CC#N",
+"SN2"
+],
+[
+"C=CC(C)C#N",
+"SN2′"
+]
+]
+},
+{
+"q": {
+"en": "3-Chloro-3-methylbut-1-ene reacts with sodium acetate. Which product forms, and why?",
+"hi": "3-Chloro-3-methylbut-1-ene, sodium acetate से react करता है। कौन सा product बनता है, और क्यों?"
+},
+"steps": [
+{
+"en": "Direct SN2 at the tertiary carbon is blocked.",
+"hi": "Tertiary carbon पर सीधा SN2 blocked है।"
+},
+{
+"en": "Attack at the terminal CH₂ (SN2′) is easy, and the C=C moves into the chain.",
+"hi": "Terminal CH₂ पर attack (SN2′) आसान है, और C=C chain के अंदर खिसकता है।"
+},
+{
+"en": "The new alkene is trisubstituted, more stable.",
+"hi": "नया alkene trisubstituted है, ज़्यादा stable।"
+}
+],
+"a": {
+"en": "Prenyl acetate (3-methylbut-2-enyl acetate).",
+"hi": "Prenyl acetate (3-methylbut-2-enyl acetate)।"
+},
+"mols": [
+[
+"C=CC(C)(C)Cl",
+"tertiary allylic chloride"
+],
+[
+"CC(C)=CCOC(C)=O",
+"prenyl acetate"
+]
+]
+},
+{
+"q": {
+"en": "Why can an allylic halide be attacked at C3 as well as C1?",
+"hi": "Allylic halide पर C1 के साथ C3 पर भी attack क्यों हो सकता है?"
+},
+"steps": [
+{
+"en": "The C–X σ* orbital lies parallel to the C=C π* orbital.",
+"hi": "C–X σ* orbital, C=C π* orbital के समानांतर है।"
+},
+{
+"en": "They combine into one LUMO with large coefficients at C1 and C3.",
+"hi": "ये मिलकर एक LUMO बनाते हैं जिसके बड़े coefficients C1 और C3 पर हैं।"
+},
+{
+"en": "A nucleophile can use either end; attack at C3 breaks C–X as the π bond moves.",
+"hi": "Nucleophile किसी भी सिरे का इस्तेमाल कर सकता है; C3 पर attack से π bond खिसकते हुए C–X टूटता है।"
+}
+],
+"a": {
+"en": "The combined π*/σ* LUMO has two electrophilic ends.",
+"hi": "मिला हुआ π*/σ* LUMO, दो electrophilic सिरे रखता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do allylic bromides scramble their double-bond position on standing, while allylic chlorides usually do not?",
+"hi": "Allylic bromides रखे रहने पर अपने double-bond की जगह क्यों बदल लेते हैं, जबकि allylic chlorides आमतौर पर नहीं?"
+},
+"steps": [
+{
+"en": "Br⁻ is a good nucleophile and a good leaving group.",
+"hi": "Br⁻ अच्छा nucleophile और अच्छा leaving group है।"
+},
+{
+"en": "Bromide released can re-attack (SN2′) or the C–Br bond can ionise to an allyl cation.",
+"hi": "निकला bromide फिर attack (SN2′) कर सकता है, या C–Br bond ionise होकर allyl cation बना सकता है।"
+},
+{
+"en": "Chloride is less nucleophilic and C–Cl ionises less easily, so the chlorides stay as made.",
+"hi": "Chloride कम nucleophilic है और C–Cl कम आसानी से ionise होता है, इसलिए chlorides जैसे बने वैसे ही रहते हैं।"
+}
+],
+"a": {
+"en": "Allylic bromides equilibrate to the more stable isomer; chlorides keep their structure.",
+"hi": "Allylic bromides, ज़्यादा stable isomer तक equilibrate होते हैं; chlorides अपनी structure रखते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Geraniol is converted into geranyl chloride with MsCl, LiCl and a base. Why are these conditions chosen?",
+"hi": "Geraniol को MsCl, LiCl और base से geranyl chloride में बदला जाता है। ये conditions क्यों चुनी जाती हैं?"
+},
+"steps": [
+{
+"en": "MsCl turns OH into a mesylate without forming a cation.",
+"hi": "MsCl, बिना cation बनाए OH को mesylate में बदलता है।"
+},
+{
+"en": "Cl⁻ displaces the mesylate by SN2 at the primary carbon.",
+"hi": "Cl⁻, primary carbon पर SN2 से mesylate को हटाता है।"
+},
+{
+"en": "No allyl cation means no rearrangement, and the E geometry is kept.",
+"hi": "कोई allyl cation नहीं, तो कोई rearrangement नहीं, और E geometry बनी रहती है।"
+}
+],
+"a": {
+"en": "Clean SN2 at C1: (E)-geranyl chloride, without the tertiary (linalyl) isomer.",
+"hi": "C1 पर साफ़ SN2: (E)-geranyl chloride, tertiary (linalyl) isomer के बिना।"
+},
+"mols": [
+[
+"CC(C)=CCC/C(C)=C/CO",
+"geraniol"
+],
+[
+"CC(C)=CCC/C(C)=C/CCl",
+"geranyl chloride"
+]
+]
+},
+{
+"q": {
+"en": "Cinnamyl chloride (PhCH=CHCH₂Cl) is treated with MeCu·BF₃. Give the product.",
+"hi": "Cinnamyl chloride (PhCH=CHCH₂Cl) को MeCu·BF₃ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Organocopper reagents with BF₃ prefer SN2′ attack.",
+"hi": "BF₃ के साथ organocopper reagents, SN2′ attack पसंद करते हैं।"
+},
+{
+"en": "Me is delivered to C3 (the carbon bearing Ph).",
+"hi": "Me, C3 (Ph वाले carbon) पर पहुँचता है।"
+},
+{
+"en": "The C=C moves to the terminal position as Cl⁻ leaves.",
+"hi": "Cl⁻ निकलते समय C=C, terminal position पर चला जाता है।"
+}
+],
+"a": {
+"en": "3-Phenylbut-1-ene.",
+"hi": "3-Phenylbut-1-ene।"
+},
+"mols": [
+[
+"ClC/C=C/c1ccccc1",
+"cinnamyl chloride"
+],
+[
+"C=CC(C)c1ccccc1",
+"SN2′ product"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "An SN2′ reaction of an allylic chloride involves nucleophilic attack at:",
+"hi": "Allylic chloride की SN2′ reaction में nucleophilic attack होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The far end of the alkene (C3), with allylic shift.",
+"hi": "Alkene का दूर का सिरा (C3), allylic shift के साथ।"
+}
+],
+"why_not": {
+"en": "A is SN2. B, C are not attacked.",
+"hi": "A, SN2 है। B, C पर attack नहीं होता।"
+},
+"options": [
+{
+"en": "the carbon bearing Cl",
+"hi": "the carbon bearing Cl"
+},
+{
+"en": "the chlorine atom",
+"hi": "the chlorine atom"
+},
+{
+"en": "the central alkene carbon",
+"hi": "the central alkene carbon"
+},
+{
+"en": "the alkene carbon remote from the C–Cl",
+"hi": "the alkene carbon remote from the C–Cl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Prenyl bromide + PhO⁻ (K₂CO₃, acetone) gives mainly:",
+"hi": "Prenyl bromide + PhO⁻ (K₂CO₃, acetone) मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SN2 at the primary carbon; trisubstituted alkene kept.",
+"hi": "Primary carbon पर SN2; trisubstituted alkene बचा रहता है।"
+}
+],
+"why_not": {
+"en": "A: hindered attack at a tertiary C, less stable alkene. C, D minor or not formed.",
+"hi": "A: tertiary C पर hindered attack, कम stable alkene। C, D गौण या नहीं बनते।"
+},
+"options": [
+{
+"en": "PhOC(CH₃)₂CH=CH₂ (SN2′)",
+"hi": "PhOC(CH₃)₂CH=CH₂ (SN2′)"
+},
+{
+"en": "PhOCH₂CH=C(CH₃)₂ (SN2)",
+"hi": "PhOCH₂CH=C(CH₃)₂ (SN2)"
+},
+{
+"en": "a C-alkylated phenol only",
+"hi": "a C-alkylated phenol only"
+},
+{
+"en": "isoprene",
+"hi": "isoprene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A Z-allylic alcohol gives the Z-allylic chloride with MsCl/LiCl.\nReason (R): The reaction goes through an allylic cation.",
+"hi": "Assertion (A): MsCl/LiCl के साथ Z-allylic alcohol, Z-allylic chloride देता है।\nReason (R): Reaction, allylic cation के ज़रिए होती है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true. R false: a cation would scramble Z to E; the reaction is SN2.",
+"hi": "A सही। R गलत: cation, Z को E में गड़बड़ा देता; reaction SN2 है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent favours SN2′ attack of an alkyl group on an allylic chloride?",
+"hi": "Allylic chloride पर alkyl group के SN2′ attack को कौन-सा reagent favour करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "RCu·BF₃ (copper coordinates the alkene).",
+"hi": "RCu·BF₃ (copper, alkene से coordinate करता है)।"
+}
+],
+"why_not": {
+"en": "B: usually more stable product by either path. C: not selective. D: makes chlorides by SN2.",
+"hi": "B: आम तौर पर किसी भी रास्ते से ज़्यादा stable product। C: selective नहीं। D: SN2 से chlorides बनाता है।"
+},
+"options": [
+{
+"en": "RCu·BF₃",
+"hi": "RCu·BF₃"
+},
+{
+"en": "RLi",
+"hi": "RLi"
+},
+{
+"en": "NaCN in DMSO",
+"hi": "NaCN in DMSO"
+},
+{
+"en": "Ph₃P/Cl₃CCOCCl₃",
+"hi": "Ph₃P/Cl₃CCOCCl₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Chlorobut-2-ene with NaCN in DMSO gives mainly:",
+"hi": "1-Chlorobut-2-ene, DMSO में NaCN के साथ मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SN2 at the less hindered CH₂.",
+"hi": "कम hindered CH₂ पर SN2।"
+}
+],
+"why_not": {
+"en": "A is the minor SN2′ product. C needs reduction. D needs hydroxide.",
+"hi": "A, minor SN2′ product है। C के लिए reduction चाहिए। D के लिए hydroxide चाहिए।"
+},
+"options": [
+{
+"en": "2-methylbut-3-enenitrile",
+"hi": "2-methylbut-3-enenitrile"
+},
+{
+"en": "pent-3-enenitrile",
+"hi": "pent-3-enenitrile"
+},
+{
+"en": "pentanenitrile",
+"hi": "pentanenitrile"
+},
+{
+"en": "but-2-en-1-ol",
+"hi": "but-2-en-1-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cinnamyl chloride with MeCu·BF₃ gives mainly:",
+"hi": "Cinnamyl chloride, MeCu·BF₃ के साथ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "SN2′: Me to C3.",
+"hi": "SN2′: Me, C3 पर।"
+}
+],
+"why_not": {
+"en": "A is the SN2 product. B needs reduction. C loses the methyl.",
+"hi": "A, SN2 product है। B के लिए reduction चाहिए। C में methyl नहीं जुड़ा।"
+},
+"options": [
+{
+"en": "(E)-1-phenylbut-2-ene",
+"hi": "(E)-1-phenylbut-2-ene"
+},
+{
+"en": "1-phenylbutane",
+"hi": "1-phenylbutane"
+},
+{
+"en": "(E)-1-phenylprop-1-ene",
+"hi": "(E)-1-phenylprop-1-ene"
+},
+{
+"en": "3-phenylbut-1-ene",
+"hi": "3-phenylbut-1-ene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent converts geraniol into geranyl chloride without allylic rearrangement?",
+"hi": "कौन सा reagent geraniol को बिना allylic rearrangement के geranyl chloride में बदलता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "MsCl/LiCl: clean SN2, no cation.",
+"hi": "MsCl/LiCl: साफ़ SN2, कोई cation नहीं।"
+}
+],
+"why_not": {
+"en": "B and C go through cations and rearrange. D chlorinates the alkene.",
+"hi": "B और A, cations से होकर rearrange होते हैं। D, alkene को chlorinate करता है।"
+},
+"options": [
+{
+"en": "PCl₅",
+"hi": "PCl₅"
+},
+{
+"en": "conc. HCl",
+"hi": "conc. HCl"
+},
+{
+"en": "MsCl, LiCl, base",
+"hi": "MsCl, LiCl, base"
+},
+{
+"en": "Cl₂, light",
+"hi": "Cl₂, light"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Allylic bromides equilibrate between isomers on standing, but allylic chlorides generally do not.\nReason (R): Bromide is a better nucleophile and leaving group than chloride.",
+"hi": "Assertion (A): Allylic bromides रखे रहने पर isomers के बीच equilibrate होते हैं, पर allylic chlorides आमतौर पर नहीं।\nReason (R): Bromide, chloride से बेहतर nucleophile और leaving group है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Allylic halides are about 100 times more reactive than propyl bromide in SN2 reactions. The C=C conjugates with the p orbital at the carbon under attack in the transition state, lowering its energy. In orbital terms, the π*(C=C) and the adjacent σ*(C–X) mix to give a new, lower LUMO (π* + σ*), which has large coefficients at both C1 (the carbon bearing X) and C3 (the far end of the alkene). A nucleophile can therefore attack at C1 (SN2) or at C3, with the π electrons moving across and X leaving from C1. This second mechanism is the SN2′ reaction. With allyl bromide itself both give the same product; with substituted allylic systems they give different regioisomers.",
+"hi": "Allylic halides, SN2 reactions में propyl bromide से लगभग 100 गुना ज़्यादा reactive हैं। Transition state में C=C, attack झेल रहे carbon के p orbital के साथ conjugate होता है, उसकी energy घटाते हुए। Orbital भाषा में, π*(C=C) और पास का σ*(C–X) मिलकर एक नया, नीचा LUMO (π* + σ*) देते हैं, जिसके बड़े coefficients, C1 (X वाला carbon) और C3 (alkene का दूर का सिरा) दोनों पर हैं। इसलिए nucleophile, C1 (SN2) पर या C3 पर attack कर सकता है, π electrons के पार खिसकने और X के C1 से निकलने के साथ। यह दूसरा mechanism SN2′ reaction है। Allyl bromide के साथ दोनों एक ही product देते हैं; substituted allylic systems के साथ वे अलग regioisomers देते हैं।"
+},
+{
+"en": "The usual result is attack at the less hindered end, whether that means SN2 or SN2′, and formation of the more substituted (more stable) alkene. Prenyl bromide reacts by SN2 at its primary carbon (SN2′ would require attack at a tertiary carbon and give a monosubstituted alkene): phenols with K₂CO₃ in acetone give prenyl aryl ethers, used later in Claisen rearrangements (ORG-32). 3-Chlorobut-1-ene, on the other hand, reacts with diethylamine entirely by SN2′, attack at the unhindered CH₂= terminus giving the more substituted internal alkene. There is no general preference for SN2 or SN2′ as such: sterics and product stability decide.",
+"hi": "सामान्य परिणाम कम hindered सिरे पर attack है, चाहे इसका मतलब SN2 हो या SN2′, और ज़्यादा substituted (ज़्यादा stable) alkene का बनना। Prenyl bromide अपने primary carbon पर SN2 से react करता है (SN2′ के लिए tertiary carbon पर attack चाहिए होता और monosubstituted alkene मिलता): acetone में K₂CO₃ के साथ phenols, prenyl aryl ethers देते हैं, जो बाद में Claisen rearrangements में use होते हैं (ORG-32)। दूसरी ओर 3-chlorobut-1-ene, diethylamine से पूरी तरह SN2′ से react करता है, unhindered CH₂= सिरे पर attack से ज़्यादा substituted internal alkene देते हुए। SN2 या SN2′ के लिए अपने आप में कोई general पसंद नहीं है: sterics और product stability फैसला करते हैं।"
+}
+],
+"fig": "u13_allyl_lumo",
+"key": null,
+"figs": [
+"u13_allyl_lumo",
+"v09_sn2prime_mech"
+]
+},
+{
+"heading": {
+"en": "Allylic bromides equilibrate; allylic chlorides do not",
+"hi": "Allylic bromides equilibrate होते हैं; allylic chlorides नहीं"
+},
+"paras": [
+{
+"en": "How do we know these reactions really are SN2 or SN2′ and not SN1 through the allylic cation? For allylic bromides we often don't. Prenyl bromide and its tertiary isomer interconvert rapidly at room temperature (>99 : <1, the more substituted alkene winning), presumably through the cation or an ion pair. Both butenols (but-2-en-1-ol and but-3-en-2-ol) give the same 80–87 : 13–20 mixture of crotyl bromide (E:Z ≈ 4:1) and 3-bromobut-1-ene with HBr, so there is a common cationic intermediate. CuCN converts this mixture into nitriles (92 : 8, primary major); conc. HCl then hydrolyses only the unhindered primary nitrile, and the acid is separated by extraction into base. Allylic chlorides, by contrast, do not equilibrate, so they are the compounds to use when a single, well-defined regioisomer is needed.",
+"hi": "हम कैसे जानें कि ये reactions सच में SN2 या SN2′ हैं न कि allylic cation के ज़रिए SN1? Allylic bromides के लिए अक्सर नहीं जानते। Prenyl bromide और उसका tertiary isomer, room temperature पर तेज़ी से आपस में बदलते हैं (>99 : <1, ज़्यादा substituted alkene जीतता है), शायद cation या ion pair के ज़रिए। दोनों butenols (but-2-en-1-ol और but-3-en-2-ol) HBr से crotyl bromide (E:Z ≈ 4:1) और 3-bromobut-1-ene का एक ही 80–87 : 13–20 mixture देते हैं, इसलिए एक साझा cationic intermediate है। CuCN इस mixture को nitriles (92 : 8, primary मुख्य) में बदलता है; फिर conc. HCl सिर्फ unhindered primary nitrile को hydrolyse करता है, और acid को base में extraction से अलग किया जाता है। इसके विपरीत allylic chlorides equilibrate नहीं होते, इसलिए एक ही, सुपरिभाषित regioisomer चाहिए तो इन्हें use करना चाहिए।"
+},
+{
+"en": "Allylic alcohols are good starting materials: they are easily made from enals or enones (organometallic addition or NaBH₄ reduction) and they do not equilibrate except in strong acid. Primary allylic alcohols are converted into chlorides by methanesulfonyl chloride and LiCl in DMF with a base: the mesylate is displaced by Cl⁻ in a clean SN2 reaction, and a Z-alcohol gives the Z-chloride (any cation would scramble E and Z). Secondary allylic alcohols give a 3 : 1 mixture this way. The reliable reagent is Ph₃P with hexachloroacetone, a Mitsunobu-type reaction. Phosphorus attacks a chlorine atom of the ketone (soft nucleophile, C–Cl σ*), releasing an enolate that deprotonates the alcohol; the alkoxide attacks Ph₃P⁺Cl to give an alkoxyphosphonium ion; and chloride displaces Ph₃P=O in a very 'tight' SN2 reaction, driven by formation of the strong P=O bond. A Z-primary alcohol gives 99.5 : 0.5 Z-chloride : rearranged chloride, and even a secondary alcohol gives 94 : 6 in favour of direct SN2.",
+"hi": "Allylic alcohols, अच्छे starting materials हैं: enals या enones से आसानी से बनते हैं (organometallic addition या NaBH₄ reduction) और strong acid के अलावा equilibrate नहीं होते। Primary allylic alcohols को base के साथ DMF में methanesulfonyl chloride और LiCl से chlorides में बदला जाता है: mesylate को Cl⁻ एक साफ़ SN2 reaction में हटाता है, और Z-alcohol, Z-chloride देता है (कोई भी cation E और Z को गड़बड़ा देता)। Secondary allylic alcohols इस तरह 3 : 1 mixture देते हैं। भरोसेमंद reagent, hexachloroacetone के साथ Ph₃P है, एक Mitsunobu-type reaction। Phosphorus, ketone के एक chlorine atom पर attack करता है (soft nucleophile, C–Cl σ*), एक enolate छोड़ते हुए जो alcohol को deprotonate करता है; alkoxide, Ph₃P⁺Cl पर attack करके alkoxyphosphonium ion देता है; और chloride, मज़बूत P=O bond बनने से प्रेरित एक बहुत 'tight' SN2 reaction में Ph₃P=O को हटाता है। Z-primary alcohol, 99.5 : 0.5 Z-chloride : rearranged chloride देता है, और secondary alcohol भी direct SN2 के पक्ष में 94 : 6 देता है।"
+},
+{
+"en": "Finally, carbon nucleophiles. Cyanide, Grignard reagents and organolithiums follow the patterns above, usually giving the more stable product. Organocopper compounds favour SN2′, and RCu complexed with BF₃ is excellent: the copper coordinates to the alkene and delivers R to the far end as chloride leaves, just as copper promotes conjugate addition to enones (ORG-19). Crotyl chloride gives >98 : 2 SN2′ product, 3-chlorobut-1-ene gives >96 : 4 SN2′ product (the more stable internal alkene), and even prenyl chloride is attacked at its tertiary end (about 95 : 5). The reaction is regiospecific: the regiochemistry of the product is determined by that of the starting material, so either isomer can be made by choosing the 'wrong' allylic chloride.",
+"hi": "अंत में, carbon nucleophiles। Cyanide, Grignard reagents और organolithiums ऊपर के patterns मानते हैं, आम तौर पर ज़्यादा stable product देते हुए। Organocopper compounds, SN2′ को favour करते हैं, और BF₃ से complexed RCu उत्कृष्ट है: copper, alkene से coordinate करता है और chloride के निकलते हुए R को दूर के सिरे पर पहुँचाता है, ठीक जैसे copper, enones में conjugate addition को बढ़ावा देता है (ORG-19)। Crotyl chloride >98 : 2 SN2′ product देता है, 3-chlorobut-1-ene >96 : 4 SN2′ product (ज़्यादा stable internal alkene), और prenyl chloride पर भी उसके tertiary सिरे पर attack होता है (लगभग 95 : 5)। Reaction regiospecific है: product की regiochemistry, starting material की regiochemistry से तय होती है, इसलिए 'गलत' allylic chloride चुनकर कोई भी isomer बनाया जा सकता है।"
+}
+],
+"fig": "u14_allyl_equil",
+"key": {
+"en": "Allylic X: LUMO π* + σ* → SN2 (C1) or SN2′ (C3); usually attack at the less hindered end giving the more substituted alkene. Allylic bromides equilibrate (cation); chlorides don't. Make chlorides regiospecifically: MsCl/LiCl (1° alcohols) or Ph₃P/Cl₃CCOCCl₃ (tight SN2). RCu·BF₃ → SN2′.",
+"hi": "Allylic X: LUMO π* + σ* → SN2 (C1) या SN2′ (C3); आम तौर पर कम hindered सिरे पर attack, ज़्यादा substituted alkene देते हुए। Allylic bromides equilibrate होते हैं (cation); chlorides नहीं। Chlorides को regiospecifically बनाइए: MsCl/LiCl (1° alcohols) या Ph₃P/Cl₃CCOCCl₃ (tight SN2)। RCu·BF₃ → SN2′।"
+},
+"figs": [
+"u14_allyl_equil",
+"u15_allyl_chlorides",
+"v10_ph3p_mech",
+"u16_cuprate_sn2p"
+]
+}
+]
+},
+"ORG-21-10": {
+"examples": [
+{
+"q": {
+"en": "Buta-1,3-diene reacts with one equivalent of Br₂ at −15 °C and at 60 °C. Give the main product at each temperature.",
+"hi": "Buta-1,3-diene, Br₂ के एक equivalent से −15 °C और 60 °C पर react करता है। हर temperature पर मुख्य product बताइए।"
+},
+"steps": [
+{
+"en": "Br⁺ adds to C1, giving an allylic cation shared between C2 and C4.",
+"hi": "Br⁺, C1 से जुड़ता है, allylic cation बनता है जो C2 और C4 के बीच बँटा है।"
+},
+{
+"en": "Cold: Br⁻ adds at C2, closest to the first Br (1,2, kinetic).",
+"hi": "ठंड में: Br⁻, पहले Br के सबसे पास C2 पर जुड़ता है (1,2, kinetic)।"
+},
+{
+"en": "Warm: the products equilibrate to the 1,4-product with the more substituted internal C=C.",
+"hi": "गरम पर: products, ज़्यादा substituted internal C=C वाले 1,4-product तक equilibrate होते हैं।"
+}
+],
+"a": {
+"en": "−15 °C: 3,4-dibromobut-1-ene. 60 °C: (E)-1,4-dibromobut-2-ene.",
+"hi": "−15 °C: 3,4-dibromobut-1-ene। 60 °C: (E)-1,4-dibromobut-2-ene।"
+},
+"mols": [
+[
+"C=CC=C",
+"butadiene"
+],
+[
+"C=CC(Br)CBr",
+"1,2 (kinetic)"
+],
+[
+"BrC/C=C/CBr",
+"1,4 (thermodynamic)"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexa-1,3-diene is treated with HBr. Why do 1,2- and 1,4-addition give the same product?",
+"hi": "Cyclohexa-1,3-diene को HBr से treat किया जाता है। 1,2- और 1,4-addition एक ही product क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "H⁺ adds to C1, giving an allylic cation shared between C2 and C4.",
+"hi": "H⁺, C1 से जुड़ता है, allylic cation बनता है जो C2 और C4 के बीच बँटा है।"
+},
+{
+"en": "Br⁻ at C2 or at C4 gives the same molecule because of the ring's symmetry.",
+"hi": "Ring की symmetry के कारण C2 या C4 पर Br⁻, एक ही molecule देता है।"
+},
+{
+"en": "In both, Br sits next to the remaining C=C.",
+"hi": "दोनों में Br, बचे हुए C=C के पास है।"
+}
+],
+"a": {
+"en": "3-Bromocyclohexene, either way.",
+"hi": "3-Bromocyclohexene, दोनों तरह से।"
+},
+"mols": [
+[
+"C1=CC=CCC1",
+"diene"
+],
+[
+"BrC1C=CCCC1",
+"3-bromocyclohexene"
+]
+]
+},
+{
+"q": {
+"en": "Isoprene (2-methylbuta-1,3-diene) reacts with HCl. Which end is protonated, and what is the thermodynamic product?",
+"hi": "Isoprene (2-methylbuta-1,3-diene), HCl से react करता है। कौन सा सिरा protonate होता है, और thermodynamic product क्या है?"
+},
+"steps": [
+{
+"en": "Protonating C1 gives an allylic cation that is tertiary at C2.",
+"hi": "C1 के protonation से allylic cation बनता है जो C2 पर tertiary है।"
+},
+{
+"en": "This is the most stable cation available.",
+"hi": "यह सबसे stable उपलब्ध cation है।"
+},
+{
+"en": "At equilibrium Cl ends up on C4, giving the trisubstituted alkene.",
+"hi": "Equilibrium पर Cl, C4 पर पहुँचता है, trisubstituted alkene बनता है।"
+}
+],
+"a": {
+"en": "1-Chloro-3-methylbut-2-ene (prenyl chloride).",
+"hi": "1-Chloro-3-methylbut-2-ene (prenyl chloride)।"
+},
+"mols": [
+[
+"C=CC(C)=C",
+"isoprene"
+],
+[
+"CC(C)=CCCl",
+"prenyl chloride"
+]
+]
+},
+{
+"q": {
+"en": "Cinnamoyl chloride (PhCH=CHCOCl) is treated with Me₂CuLi at −78 °C. Does the cuprate add 1,4 or attack the acyl chloride?",
+"hi": "Cinnamoyl chloride (PhCH=CHCOCl) को −78 °C पर Me₂CuLi से treat किया जाता है। Cuprate 1,4 जुड़ता है या acyl chloride पर attack करता है?"
+},
+"steps": [
+{
+"en": "Acyl chlorides are the most reactive carbonyl electrophiles.",
+"hi": "Acyl chlorides सबसे reactive carbonyl electrophiles हैं।"
+},
+{
+"en": "The cuprate substitutes Cl at the C=O carbon (direct reaction), faster than conjugate addition.",
+"hi": "Cuprate, C=O carbon पर Cl को substitute करता है (direct reaction), conjugate addition से तेज़।"
+},
+{
+"en": "The ketone formed survives at low temperature.",
+"hi": "बना ketone, कम temperature पर बचा रहता है।"
+}
+],
+"a": {
+"en": "(E)-4-Phenylbut-3-en-2-one: direct reaction at the acyl chloride.",
+"hi": "(E)-4-Phenylbut-3-en-2-one: acyl chloride पर direct reaction।"
+},
+"mols": [
+[
+"O=C(Cl)/C=C/c1ccccc1",
+"cinnamoyl chloride"
+],
+[
+"CC(=O)/C=C/c1ccccc1",
+"enone"
+]
+]
+},
+{
+"q": {
+"en": "Thiophenol is added to methyl vinyl ketone with a trace of Et₃N. What forms?",
+"hi": "थोड़े Et₃N के साथ methyl vinyl ketone में thiophenol डाला जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "PhS⁻ is soft, and its addition to C=O would be reversible.",
+"hi": "PhS⁻ soft है, और C=O पर इसका addition reversible होता।"
+},
+{
+"en": "It adds to the β-carbon, giving an enolate.",
+"hi": "यह β-carbon से जुड़ता है, enolate बनता है।"
+},
+{
+"en": "Protonation gives the stable conjugate adduct.",
+"hi": "Protonation से stable conjugate adduct मिलता है।"
+}
+],
+"a": {
+"en": "4-(Phenylthio)butan-2-one.",
+"hi": "4-(Phenylthio)butan-2-one।"
+},
+"mols": [
+[
+"C=CC(C)=O",
+"MVK"
+],
+[
+"CC(=O)CCSc1ccccc1",
+"adduct"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohex-2-enone is reduced with LiAlH₄ at low temperature. What is the main product?",
+"hi": "Cyclohex-2-enone को कम temperature पर LiAlH₄ से reduce किया जाता है। मुख्य product क्या है?"
+},
+"steps": [
+{
+"en": "Hydride from LiAlH₄ is hard and adds irreversibly.",
+"hi": "LiAlH₄ का hydride hard है और irreversibly जुड़ता है।"
+},
+{
+"en": "It attacks the carbonyl carbon, which carries the most positive charge.",
+"hi": "यह carbonyl carbon पर attack करता है, जिस पर सबसे ज़्यादा positive charge है।"
+},
+{
+"en": "Work-up gives the allylic alcohol.",
+"hi": "Work-up से allylic alcohol मिलता है।"
+}
+],
+"a": {
+"en": "Cyclohex-2-en-1-ol (1,2-reduction, kinetic).",
+"hi": "Cyclohex-2-en-1-ol (1,2-reduction, kinetic)।"
+},
+"mols": [
+[
+"O=C1C=CCCC1",
+"enone"
+],
+[
+"OC1C=CCCC1",
+"allylic alcohol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopentadiene + HCl gives:",
+"hi": "Cyclopentadiene + HCl देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Symmetrical allylic cation: 3-chlorocyclopentene.",
+"hi": "Symmetrical allylic cation: 3-chlorocyclopentene।"
+}
+],
+"why_not": {
+"en": "A: non-allylic. C, D: not formed.",
+"hi": "A: non-allylic। C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "4-chlorocyclopentene",
+"hi": "4-chlorocyclopentene"
+},
+{
+"en": "3-chlorocyclopentene",
+"hi": "3-chlorocyclopentene"
+},
+{
+"en": "chlorocyclopentane",
+"hi": "chlorocyclopentane"
+},
+{
+"en": "1-chlorocyclopentene",
+"hi": "1-chlorocyclopentene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleophile adds 1,2 (directly) to but-3-en-2-one?",
+"hi": "But-3-en-2-one में कौन-सा nucleophile 1,2 (सीधे) जुड़ता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "MeLi: hard, irreversible.",
+"hi": "MeLi: hard, irreversible।"
+}
+],
+"why_not": {
+"en": "A, B, D add 1,4.",
+"hi": "A, B, D, 1,4 जुड़ते हैं।"
+},
+"options": [
+{
+"en": "Me₂CuLi",
+"hi": "Me₂CuLi"
+},
+{
+"en": "PhSH/Et₃N",
+"hi": "PhSH/Et₃N"
+},
+{
+"en": "MeLi",
+"hi": "MeLi"
+},
+{
+"en": "Et₂NH",
+"hi": "Et₂NH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Conjugate addition gives the thermodynamic product.\nReason (R): It keeps the stronger C=O π bond and sacrifices the weaker C=C π bond.",
+"hi": "Assertion (A): Conjugate addition, thermodynamic product देता है।\nReason (R): यह मज़बूत C=O π bond रखता है और कमज़ोर C=C π bond छोड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Br₂ in methanol with butadiene gives mainly the 1,4-methoxy bromide.\nReason (R): Methanol is used in large excess.",
+"hi": "Assertion (A): Methanol में butadiene के साथ Br₂ मुख्यतः 1,4-methoxy bromide देता है।\nReason (R): Methanol बड़े excess में use होता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: the 1,2-adduct (MeO at C2) dominates 15 : 1. R true.",
+"hi": "A गलत: 1,2-adduct (C2 पर MeO), 15 : 1 से हावी है। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Buta-1,3-diene with one equivalent of Br₂ at −15 °C gives mainly:",
+"hi": "−15 °C पर Br₂ के एक equivalent के साथ buta-1,3-diene मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,2-addition (kinetic).",
+"hi": "1,2-addition (kinetic)।"
+}
+],
+"why_not": {
+"en": "A forms on warming. B needs two equivalents. D is substitution.",
+"hi": "A, गरम करने पर बनता है। B के लिए दो equivalents चाहिए। D, substitution है।"
+},
+"options": [
+{
+"en": "(E)-1,4-dibromobut-2-ene",
+"hi": "(E)-1,4-dibromobut-2-ene"
+},
+{
+"en": "1,2,3,4-tetrabromobutane",
+"hi": "1,2,3,4-tetrabromobutane"
+},
+{
+"en": "3,4-dibromobut-1-ene",
+"hi": "3,4-dibromobut-1-ene"
+},
+{
+"en": "1-bromobuta-1,3-diene",
+"hi": "1-bromobuta-1,3-diene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Thiophenol and methyl vinyl ketone with a trace of Et₃N give:",
+"hi": "Thiophenol और methyl vinyl ketone, थोड़े Et₃N के साथ देते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Soft nucleophile: conjugate addition.",
+"hi": "Soft nucleophile: conjugate addition।"
+}
+],
+"why_not": {
+"en": "A is the 1,2-adduct (reversible, not isolated). C and D are not addition products.",
+"hi": "A, 1,2-adduct है (reversible, isolate नहीं होता)। C और D, addition products नहीं हैं।"
+},
+"options": [
+{
+"en": "2-(phenylthio)but-3-en-2-ol",
+"hi": "2-(phenylthio)but-3-en-2-ol"
+},
+{
+"en": "4-(phenylthio)butan-2-one",
+"hi": "4-(phenylthio)butan-2-one"
+},
+{
+"en": "phenyl vinyl sulfide",
+"hi": "phenyl vinyl sulfide"
+},
+{
+"en": "diphenyl disulfide",
+"hi": "diphenyl disulfide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexa-1,3-diene with HBr gives:",
+"hi": "Cyclohexa-1,3-diene, HBr के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1,2 and 1,4 give the same compound.",
+"hi": "1,2 और 1,4 एक ही compound देते हैं।"
+}
+],
+"why_not": {
+"en": "B is not formed from the allylic cation. C needs two HBr. D is a vinyl bromide.",
+"hi": "A, allylic cation से नहीं बनता। C के लिए दो HBr चाहिए। D, vinyl bromide है।"
+},
+"options": [
+{
+"en": "4-bromocyclohexene",
+"hi": "4-bromocyclohexene"
+},
+{
+"en": "3-bromocyclohexene",
+"hi": "3-bromocyclohexene"
+},
+{
+"en": "bromocyclohexane",
+"hi": "bromocyclohexane"
+},
+{
+"en": "1-bromocyclohexene",
+"hi": "1-bromocyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-enone with LiAlH₄ at low temperature gives mainly:",
+"hi": "कम temperature पर cyclohex-2-enone, LiAlH₄ के साथ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Hard hydride: 1,2-reduction.",
+"hi": "Hard hydride: 1,2-reduction।"
+}
+],
+"why_not": {
+"en": "A is 1,4-reduction. B is full reduction. C loses O.",
+"hi": "A, 1,4-reduction है। B, पूरा reduction है। C में O चला गया।"
+},
+"options": [
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "cyclohex-2-en-1-ol",
+"hi": "cyclohex-2-en-1-ol"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Electrophiles attack conjugated dienes more readily than isolated alkenes, and at a terminal carbon, because that gives an allylic cation (ORG-16). HCl and cyclopentadiene give 3-chlorocyclopentene (70–90%); the allylic cation is symmetrical, so chloride attack at either end gives the same product. With Br₂ the intermediate is not symmetrical, and cyclopentadiene gives the 1,4-adduct, 3,5-dibromocyclopentene (64%). The 1,2-adduct may form first but can rearrange by reversible loss of bromide (allylic bromides equilibrate, topic 9). The 1,4-product is formed as the cis isomer in chloroform at −20 °C (kinetic, liquid) and slowly turns into the crystalline trans isomer (thermodynamic) on standing.",
+"hi": "Electrophiles, conjugated dienes पर isolated alkenes से ज़्यादा आसानी से, और terminal carbon पर, attack करते हैं, क्योंकि इससे allylic cation बनता है (ORG-16)। HCl और cyclopentadiene, 3-chlorocyclopentene (70–90%) देते हैं; allylic cation symmetrical है, इसलिए किसी भी सिरे पर chloride attack एक ही product देता है। Br₂ के साथ intermediate symmetrical नहीं है, और cyclopentadiene 1,4-adduct, 3,5-dibromocyclopentene (64%) देता है। 1,2-adduct पहले बन सकता है पर bromide के reversible निकलने से rearrange हो सकता है (allylic bromides equilibrate होते हैं, topic 9)। 1,4-product, −20 °C पर chloroform में cis isomer के रूप में बनता है (kinetic, liquid) और रखने पर धीरे-धीरे crystalline trans isomer (thermodynamic) में बदल जाता है।"
+},
+{
+"en": "A different nucleophile reveals more. Butadiene with bromine in methanol gives two methyl ethers in a 15 : 1 ratio, along with some dibromide. Methanol, a weak nucleophile present in large excess, attacks mainly at C2, the carbon next to the CH₂Br group (the allylic position of a bromonium ion, which carries most positive charge); only a little attack occurs at the far end, C4. No attack occurs at the primary end of the bromonium ion.",
+"hi": "दूसरा nucleophile और बताता है। Methanol में bromine के साथ butadiene, कुछ dibromide के साथ, 15 : 1 अनुपात में दो methyl ethers देता है। Methanol, बड़े excess में मौजूद कमज़ोर nucleophile, मुख्यतः C2 पर attack करता है, CH₂Br group के बगल वाला carbon (bromonium ion की allylic position, जो सबसे ज़्यादा positive charge रखती है); दूर के सिरे, C4, पर बस थोड़ा attack होता है। Bromonium ion के primary सिरे पर कोई attack नहीं होता।"
+}
+],
+"fig": "v11_diene_mech",
+"key": null,
+"figs": [
+"v11_diene_mech",
+"u17_dienes"
+]
+},
+{
+"heading": {
+"en": "Conjugate addition revisited",
+"hi": "Conjugate addition फिर से"
+},
+"paras": [
+{
+"en": "An α,β-unsaturated carbonyl compound can be attacked at the carbonyl carbon (direct or 1,2-addition, keeping the C=C) or at the β-carbon (conjugate or 1,4-addition, through an enolate, keeping the C=O). Because a C=O π bond is stronger than a C=C π bond, conjugate addition gives the thermodynamic product; because the carbonyl carbon is more electrophilic, especially towards hard, charged nucleophiles, direct addition is the kinetic product. Direct addition is therefore favoured by low temperature, short times, reactive carbonyl groups (aldehydes, acyl chlorides) and strong irreversible nucleophiles (MeLi, Grignards). Conjugate addition is favoured by higher temperature, less electrophilic carbonyl groups (ketones, esters) and weaker nucleophiles (amines, thiols) that add reversibly to C=O, so any 1,2-adduct can revert and eventually react 1,4 (ORG-19).",
+"hi": "α,β-Unsaturated carbonyl compound पर carbonyl carbon पर (direct या 1,2-addition, C=C रखते हुए) या β-carbon पर (conjugate या 1,4-addition, enolate के ज़रिए, C=O रखते हुए) attack हो सकता है। चूँकि C=O π bond, C=C π bond से मज़बूत है, conjugate addition, thermodynamic product देता है; चूँकि carbonyl carbon ज़्यादा electrophilic है, खासकर hard, charged nucleophiles के प्रति, direct addition kinetic product है। इसलिए direct addition को कम temperature, कम समय, reactive carbonyl groups (aldehydes, acyl chlorides) और मज़बूत irreversible nucleophiles (MeLi, Grignards) favour करते हैं। Conjugate addition को ऊँचा temperature, कम electrophilic carbonyl groups (ketones, esters) और कमज़ोर nucleophiles (amines, thiols) favour करते हैं जो C=O में reversibly जुड़ते हैं, इसलिए कोई भी 1,2-adduct लौट सकता है और अंततः 1,4 react कर सकता है (ORG-19)।"
+}
+],
+"fig": "u18_conjugate",
+"key": null,
+"figs": [
+"u18_conjugate"
+]
+},
+{
+"heading": {
+"en": "Regioselectivity in action: thiophenesaccharin",
+"hi": "व्यवहार में regioselectivity: thiophenesaccharin"
+},
+"paras": [
+{
+"en": "A synthesis of the sweetener thiophenesaccharin (a thiophene analogue of saccharin, used as its sodium salt) shows several of these choices in one sequence. Methyl thioglycolate adds to methyl acrylate by conjugate addition (85%): the thiol is the nucleophile and chooses the β-carbon of the unsaturated ester rather than either ester carbonyl, and it does not attack its own ester either. The diester is then cyclized with sodium methoxide in a Claisen-type condensation (ORG-23). Here is a real regioselectivity problem: an enolate can form next to either ester and attack the other. There is little to choose between the two, and careful optimization gave the wanted isomer in only about 50% yield. That was acceptable on a large scale because the product could be separated by crystallization.",
+"hi": "Sweetener thiophenesaccharin (saccharin का thiophene analogue, उसके sodium salt के रूप में use होता है) का एक synthesis, एक ही क्रम में इनमें से कई चुनाव दिखाता है। Methyl thioglycolate, conjugate addition से methyl acrylate में जुड़ता है (85%): thiol nucleophile है और किसी भी ester carbonyl की जगह unsaturated ester का β-carbon चुनता है, और अपने ही ester पर भी attack नहीं करता। फिर diester को sodium methoxide से Claisen-type condensation (ORG-23) में cyclize किया जाता है। यहाँ एक असली regioselectivity समस्या है: किसी भी ester के बगल में enolate बन सकता है और दूसरे पर attack कर सकता है। दोनों में चुनने लायक बहुत कम है, और सावधान optimization से वांछित isomer सिर्फ लगभग 50% yield में मिला। बड़े पैमाने पर यह स्वीकार्य था क्योंकि product को crystallization से अलग किया जा सकता था।"
+}
+],
+"fig": "u19_thiophenesaccharin",
+"key": {
+"en": "Dienes + E⁺: allylic cation; 1,2 (kinetic) or 1,4 (thermodynamic); with Br₂/MeOH, MeOH attacks next to CH₂Br (15 : 1). Enones: 1,2 is kinetic (hard, irreversible Nu; reactive C=O); 1,4 is thermodynamic (soft or reversible Nu; ketones, esters).",
+"hi": "Dienes + E⁺: allylic cation; 1,2 (kinetic) या 1,4 (thermodynamic); Br₂/MeOH के साथ MeOH, CH₂Br के बगल में attack करता है (15 : 1)। Enones: 1,2 kinetic है (hard, irreversible Nu; reactive C=O); 1,4 thermodynamic है (soft या reversible Nu; ketones, esters)।"
+},
+"figs": [
+"u19_thiophenesaccharin"
+]
+}
+]
+}
+}
+}
