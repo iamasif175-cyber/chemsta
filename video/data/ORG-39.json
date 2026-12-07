@@ -1,0 +1,4624 @@
+{
+"chapter": "ORG-39",
+"topics": {
+"ORG-39-01": {
+"examples": [
+{
+"q": {
+"en": "Arrange CH₄, CH₃OH, CH₂O, HCO₂H and CO₂ in order of oxidation level.",
+"hi": "CH₄, CH₃OH, CH₂O, HCO₂H और CO₂ को oxidation level के क्रम में रखिए।"
+},
+"steps": [
+{
+"en": "Count the bonds from carbon to heteroatoms (O, N, halogen).",
+"hi": "Carbon से heteroatoms (O, N, halogen) तक के bonds गिनिए।"
+},
+{
+"en": "CH₄ 0, CH₃OH 1, CH₂O 2, HCO₂H 3, CO₂ 4.",
+"hi": "CH₄ 0, CH₃OH 1, CH₂O 2, HCO₂H 3, CO₂ 4।"
+},
+{
+"en": "Each step up is a two-electron oxidation.",
+"hi": "हर कदम ऊपर, दो-electron oxidation है।"
+}
+],
+"a": {
+"en": "CH₄ < CH₃OH < CH₂O < HCO₂H < CO₂.",
+"hi": "CH₄ < CH₃OH < CH₂O < HCO₂H < CO₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is the dihydroxylation of an alkene to a 1,2-diol an oxidation?",
+"hi": "क्या alkene का 1,2-diol में dihydroxylation, oxidation है?"
+},
+"steps": [
+{
+"en": "Each alkene carbon starts with no bonds to oxygen.",
+"hi": "हर alkene carbon पर शुरू में oxygen से कोई bond नहीं।"
+},
+{
+"en": "In the diol each carbon has one C–O bond.",
+"hi": "Diol में हर carbon पर एक C–O bond है।"
+},
+{
+"en": "Two C–O bonds are gained and no C–H bonds are formed.",
+"hi": "दो C–O bonds मिलते हैं और कोई C–H bond नहीं बनता।"
+}
+],
+"a": {
+"en": "Yes: an oxidation (OsO₄ is reduced).",
+"hi": "हाँ: oxidation (OsO₄ reduce होता है)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is the acid-catalysed hydration of an alkene an oxidation?",
+"hi": "क्या alkene का acid-catalysed hydration, oxidation है?"
+},
+"steps": [
+{
+"en": "One carbon gains a C–O bond.",
+"hi": "एक carbon को C–O bond मिलता है।"
+},
+{
+"en": "The other carbon gains a C–H bond.",
+"hi": "दूसरे carbon को C–H bond मिलता है।"
+},
+{
+"en": "The changes cancel: the overall oxidation level is unchanged.",
+"hi": "बदलाव कट जाते हैं: कुल oxidation level नहीं बदलता।"
+}
+],
+"a": {
+"en": "No: hydration is neither oxidation nor reduction.",
+"hi": "नहीं: hydration न oxidation है न reduction।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the common mechanism by which most reagents oxidize an alcohol.",
+"hi": "ज़्यादातर reagents, alcohol को किस साझा mechanism से oxidize करते हैं, बताइए।"
+},
+"steps": [
+{
+"en": "The alcohol oxygen bonds to the oxidant: an ester-like O–X species forms (X = Cr, S⁺, I, Ru…).",
+"hi": "Alcohol का oxygen, oxidant से जुड़ता है: ester जैसी O–X species बनती है (X = Cr, S⁺, I, Ru…)।"
+},
+{
+"en": "A base removes the H on the carbinol carbon.",
+"hi": "Base, carbinol carbon का H हटाता है।"
+},
+{
+"en": "The C=O forms as X leaves in a reduced state (an elimination).",
+"hi": "C=O बनता है और X, reduced अवस्था में निकलता है (एक elimination)।"
+}
+],
+"a": {
+"en": "Attach to O, then eliminate the α-H.",
+"hi": "O से जुड़िए, फिर α-H का elimination।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 2-methylpropan-2-ol not oxidized by Jones reagent?",
+"hi": "2-Methylpropan-2-ol, Jones reagent से oxidize क्यों नहीं होता?"
+},
+"steps": [
+{
+"en": "It is a tertiary alcohol.",
+"hi": "यह tertiary alcohol है।"
+},
+{
+"en": "Its carbinol carbon has no hydrogen.",
+"hi": "इसके carbinol carbon पर कोई hydrogen नहीं।"
+},
+{
+"en": "The elimination step needs that α-H.",
+"hi": "Elimination step को वह α-H चाहिए।"
+}
+],
+"a": {
+"en": "No α-H, no oxidation.",
+"hi": "α-H नहीं, oxidation नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do primary alcohols go on to carboxylic acids in water but stop at aldehydes in dry CH₂Cl₂?",
+"hi": "Primary alcohols, पानी में carboxylic acids तक क्यों जाते हैं पर सूखे CH₂Cl₂ में aldehydes पर रुक जाते हैं?"
+},
+"steps": [
+{
+"en": "In water the aldehyde forms a hydrate, RCH(OH)₂.",
+"hi": "पानी में aldehyde, hydrate RCH(OH)₂ बनाता है।"
+},
+{
+"en": "The hydrate is an alcohol with an α-H, so it is oxidized again to the acid.",
+"hi": "Hydrate एक alcohol है जिसमें α-H है, इसलिए यह फिर acid में oxidize होता है।"
+},
+{
+"en": "Without water no hydrate forms, so the aldehyde survives.",
+"hi": "पानी के बिना hydrate नहीं बनता, इसलिए aldehyde बचता है।"
+}
+],
+"a": {
+"en": "Over-oxidation goes through the hydrate.",
+"hi": "Over-oxidation, hydrate के रास्ते होता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound is at the same oxidation level as a carboxylic acid?",
+"hi": "कौन-सा compound, carboxylic acid के समान oxidation level पर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A nitrile carbon has three bonds to N: level 3.",
+"hi": "Nitrile carbon के N से तीन bonds: level 3।"
+}
+],
+"why_not": {
+"en": "A, B: level 2; D: level 1.",
+"hi": "A, B: level 2; D: level 1।"
+},
+"options": [
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "an acetal",
+"hi": "an acetal"
+},
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+},
+{
+"en": "a primary alcohol",
+"hi": "a primary alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alcohol is NOT oxidized by Jones reagent at 0 °C?",
+"hi": "0 °C पर Jones reagent से कौन-सा alcohol oxidize नहीं होता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tertiary alcohols lack a carbinol C–H.",
+"hi": "Tertiary alcohols में carbinol C–H नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, C all have a carbinol C–H.",
+"hi": "A, B, C सभी में carbinol C–H है।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "benzyl alcohol",
+"hi": "benzyl alcohol"
+},
+{
+"en": "1-methylcyclohexan-1-ol",
+"hi": "1-methylcyclohexan-1-ol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Converting propan-1-ol into 1-bromopropane is not a redox reaction.\nReason (R): Both carbons bearing the heteroatom are at oxidation level 1.",
+"hi": "Assertion (A): Propan-1-ol को 1-bromopropane में बदलना redox reaction नहीं है।\nReason (R): Heteroatom वाले दोनों carbons, oxidation level 1 पर हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the oxidation level (number of bonds to heteroatoms) of the carbon in CO₂?",
+"hi": "CO₂ में carbon का oxidation level (heteroatoms से bonds की संख्या) क्या है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Two C=O: 4 bonds.",
+"hi": "दो C=O: 4 bonds।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbon is at the same oxidation level as a carboxylic acid?",
+"hi": "कौन सा carbon, carboxylic acid के समान oxidation level पर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nitrile: three bonds to N.",
+"hi": "Nitrile: N से तीन bonds।"
+}
+],
+"why_not": {
+"en": "A: one level lower. C: two lower. D: lowest.",
+"hi": "A: एक level नीचे। C: दो नीचे। D: सबसे नीचे।"
+},
+"options": [
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+},
+{
+"en": "an alcohol",
+"hi": "an alcohol"
+},
+{
+"en": "an alkene",
+"hi": "an alkene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alcohol cannot be oxidized by Cr(VI) without breaking a C–C bond?",
+"hi": "कौन सा alcohol, C–C bond तोड़े बिना Cr(VI) से oxidize नहीं हो सकता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tertiary: no α-H.",
+"hi": "Tertiary: α-H नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, C: have an α-H.",
+"hi": "A, B, C: α-H है।"
+},
+"options": [
+{
+"en": "ethanol",
+"hi": "ethanol"
+},
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "2-methylbutan-2-ol",
+"hi": "2-methylbutan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Over-oxidation of an aldehyde to an acid by aqueous Cr(VI) proceeds through:",
+"hi": "Aqueous Cr(VI) से aldehyde का acid में over-oxidation होता है, किसके रास्ते:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The aldehyde hydrate.",
+"hi": "Aldehyde hydrate।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the pathway.",
+"hi": "B, C, D: यह रास्ता नहीं।"
+},
+"options": [
+{
+"en": "the aldehyde hydrate",
+"hi": "the aldehyde hydrate"
+},
+{
+"en": "an enol",
+"hi": "an enol"
+},
+{
+"en": "a radical",
+"hi": "a radical"
+},
+{
+"en": "a ketene",
+"hi": "a ketene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Converting an alkene into an alcohol by hydration is:",
+"hi": "Hydration से alkene को alcohol में बदलना है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One C–O and one C–H: no change.",
+"hi": "एक C–O और एक C–H: बदलाव नहीं।"
+}
+],
+"why_not": {
+"en": "A, D: diol formation would be. B: hydrogenation would be.",
+"hi": "A, D: diol बनना होता। B: hydrogenation होता।"
+},
+"options": [
+{
+"en": "an oxidation",
+"hi": "an oxidation"
+},
+{
+"en": "a reduction",
+"hi": "a reduction"
+},
+{
+"en": "neither oxidation nor reduction",
+"hi": "neither oxidation nor reduction"
+},
+{
+"en": "a two-level oxidation",
+"hi": "a two-level oxidation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A carbon atom's oxidation level is measured by counting its bonds to heteroatoms (O, N, halogen): alkanes are at level 0, alcohols, ethers, amines and alkyl halides at level 1, aldehydes, ketones, acetals and imines at level 2, carboxylic acids and their derivatives at level 3, and CO₂ at level 4. Oxidation moves a carbon up this ladder; reduction moves it down. Within a level, interconversions (alcohol to bromide, ketone to acetal) are not redox reactions at all. Thinking in levels immediately shows what is needed: converting a primary alcohol into an ester is a two-level oxidation, whereas converting it into an ether is not an oxidation.",
+"hi": "किसी carbon atom का oxidation level, heteroatoms (O, N, halogen) से उसके bonds गिनकर मापा जाता है: alkanes, level 0 पर; alcohols, ethers, amines और alkyl halides, level 1 पर; aldehydes, ketones, acetals और imines, level 2 पर; carboxylic acids और उनके derivatives, level 3 पर; और CO₂, level 4 पर। Oxidation, carbon को इस सीढ़ी पर ऊपर ले जाता है; reduction नीचे। एक level के अंदर interconversions (alcohol से bromide, ketone से acetal), redox reactions हैं ही नहीं। Levels में सोचना तुरंत दिखाता है कि क्या चाहिए: primary alcohol को ester में बदलना दो-level oxidation है, जबकि ether में बदलना oxidation नहीं है।"
+},
+{
+"en": "Most alcohol oxidations share one mechanistic idea. The oxygen of the alcohol first bonds to the oxidant (giving a chromate ester, an alkoxysulfonium ion, an alkoxyperiodinane, an oxoammonium adduct or a ruthenate ester), and then the C–H bond on the carbinol carbon breaks as the electrons flow towards the oxidant's reduced form. This explains several general features: tertiary alcohols, which have no carbinol C–H, are not oxidized; the C–H cleavage often shows a primary kinetic isotope effect; and hindered alcohols react slowly if formation of the intermediate is difficult but quickly if relief of strain speeds its breakdown.",
+"hi": "ज़्यादातर alcohol oxidations में एक mechanistic विचार साझा है। Alcohol का oxygen पहले oxidant से जुड़ता है (chromate ester, alkoxysulfonium ion, alkoxyperiodinane, oxoammonium adduct या ruthenate ester देते हुए), और फिर carbinol carbon पर C–H bond टूटता है जब electrons, oxidant के reduced रूप की ओर बहते हैं। यह कई सामान्य विशेषताएँ समझाता है: tertiary alcohols, जिनमें carbinol C–H नहीं है, oxidize नहीं होते; C–H cleavage अक्सर primary kinetic isotope effect दिखाता है; और hindered alcohols धीरे react करते हैं अगर intermediate बनना कठिन हो, पर तेज़ अगर strain से राहत उसके टूटने को तेज़ करे।"
+},
+{
+"en": "Choosing an oxidant is a matter of four questions. What oxidation level is wanted (aldehyde or acid from a primary alcohol)? Which other groups must survive (alkenes, sulfides, amines, acid-labile acetals and silyl ethers, epimerizable stereocentres)? What scale and cost are acceptable (toxic chromium and selenium, expensive DMP and TPAP, malodorous Me₂S)? And is selectivity between similar groups needed (a primary over a secondary alcohol, an allylic over a saturated one)? The rest of this chapter answers these questions reagent by reagent.",
+"hi": "Oxidant चुनना चार प्रश्नों का मामला है। कौन-सा oxidation level चाहिए (primary alcohol से aldehyde या acid)? कौन-से दूसरे groups बचने चाहिए (alkenes, sulfides, amines, acid-labile acetals और silyl ethers, epimerize होने वाले stereocentres)? कितना scale और खर्च स्वीकार्य है (विषैले chromium और selenium, महँगे DMP और TPAP, बदबूदार Me₂S)? और क्या समान groups के बीच selectivity चाहिए (secondary पर primary alcohol, saturated पर allylic)? इस chapter का बाकी हिस्सा reagent दर reagent इन प्रश्नों का उत्तर देता है।"
+}
+],
+"fig": "f01_oxidation_ladder",
+"key": {
+"en": "Oxidation level = number of bonds to heteroatoms (0–4). Most alcohol oxidations: O binds the oxidant, then the carbinol C–H breaks; 3° alcohols resist.",
+"hi": "Oxidation level = heteroatoms से bonds की संख्या (0–4)। ज़्यादातर alcohol oxidations: O, oxidant से जुड़ता है, फिर carbinol C–H टूटता है; 3° alcohols प्रतिरोध करते हैं।"
+},
+"figs": [
+"f01_oxidation_ladder"
+]
+}
+]
+},
+"ORG-39-02": {
+"examples": [
+{
+"q": {
+"en": "Toluene is heated with KMnO₄. What forms?",
+"hi": "Toluene को KMnO₄ के साथ गर्म किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Benzylic C–H bonds are weakened by the ring.",
+"hi": "Ring के कारण benzylic C–H bonds कमज़ोर हैं।"
+},
+{
+"en": "The CH₃ is oxidized all the way to CO₂H.",
+"hi": "CH₃, पूरी तरह CO₂H तक oxidize होता है।"
+},
+{
+"en": "The aromatic ring is not attacked.",
+"hi": "Aromatic ring पर attack नहीं होता।"
+}
+],
+"a": {
+"en": "Benzoic acid.",
+"hi": "Benzoic acid।"
+},
+"mols": [
+[
+"OC(=O)c1ccccc1",
+"benzoic acid"
+]
+]
+},
+{
+"q": {
+"en": "Why is tert-butylbenzene not oxidized by hot KMnO₄, although ethylbenzene is?",
+"hi": "Ethylbenzene तो oxidize होता है, पर tert-butylbenzene, गर्म KMnO₄ से क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Oxidation begins at a benzylic C–H.",
+"hi": "Oxidation, benzylic C–H से शुरू होता है।"
+},
+{
+"en": "Ethylbenzene has two benzylic H; tert-butylbenzene has none.",
+"hi": "Ethylbenzene में दो benzylic H हैं; tert-butylbenzene में कोई नहीं।"
+},
+{
+"en": "Without a benzylic H the side chain is not attacked.",
+"hi": "Benzylic H के बिना side chain पर attack नहीं होता।"
+}
+],
+"a": {
+"en": "A benzylic H is needed.",
+"hi": "Benzylic H चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "4-Methylanisole is treated with ceric ammonium nitrate (CAN). What forms, and why does it stop?",
+"hi": "4-Methylanisole को ceric ammonium nitrate (CAN) से treat किया जाता है। क्या बनता है, और यह क्यों रुकता है?"
+},
+"steps": [
+{
+"en": "Ce(IV) removes an electron from the electron-rich ring: a radical cation forms.",
+"hi": "Ce(IV), electron-rich ring से एक electron हटाता है: radical cation बनता है।"
+},
+{
+"en": "Loss of a benzylic proton and a second oxidation give a benzylic cation, trapped by water.",
+"hi": "Benzylic proton के निकलने और दूसरे oxidation से benzylic cation बनता है, जिसे पानी फँसाता है।"
+},
+{
+"en": "The aldehyde formed is electron-poor and resists further oxidation.",
+"hi": "बना aldehyde, electron-poor है और आगे oxidation का विरोध करता है।"
+}
+],
+"a": {
+"en": "4-Methoxybenzaldehyde.",
+"hi": "4-Methoxybenzaldehyde।"
+},
+"mols": [
+[
+"COc1ccc(C=O)cc1",
+"4-methoxybenzaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "How does DDQ convert 1,2-dihydronaphthalene into naphthalene?",
+"hi": "DDQ, 1,2-dihydronaphthalene को naphthalene में कैसे बदलता है?"
+},
+"steps": [
+{
+"en": "DDQ is a very electron-poor quinone and a strong hydride acceptor.",
+"hi": "DDQ, बहुत electron-poor quinone और ताकतवर hydride acceptor है।"
+},
+{
+"en": "It removes a hydride from the benzylic/allylic CH₂, giving a stabilized cation.",
+"hi": "यह benzylic/allylic CH₂ से hydride हटाता है, stabilized cation देते हुए।"
+},
+{
+"en": "Loss of a proton gives the aromatic ring; DDQ becomes its hydroquinone.",
+"hi": "Proton के निकलने से aromatic ring मिलती है; DDQ अपना hydroquinone बनता है।"
+}
+],
+"a": {
+"en": "Dehydrogenation to an aromatic.",
+"hi": "Aromatic में dehydrogenation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does DDQ remove a p-methoxybenzyl (PMB) ether but leave a plain benzyl ether?",
+"hi": "DDQ, p-methoxybenzyl (PMB) ether को हटाता है पर सादे benzyl ether को क्यों छोड़ देता है?"
+},
+"steps": [
+{
+"en": "The p-OMe group stabilizes the benzylic cation formed by hydride/electron loss.",
+"hi": "p-OMe group, hydride/electron के निकलने से बने benzylic cation को स्थिर करता है।"
+},
+{
+"en": "Water traps the oxocarbenium ion; the hemiacetal falls apart.",
+"hi": "पानी, oxocarbenium ion को फँसाता है; hemiacetal टूट जाता है।"
+},
+{
+"en": "The alcohol and 4-methoxybenzaldehyde are released; a plain benzyl group reacts too slowly.",
+"hi": "Alcohol और 4-methoxybenzaldehyde छूटते हैं; सादा benzyl group बहुत धीरे react करता है।"
+}
+],
+"a": {
+"en": "Selective PMB deprotection.",
+"hi": "चुनिंदा PMB deprotection।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is hydroquinone oxidized to p-benzoquinone?",
+"hi": "Hydroquinone को p-benzoquinone में कैसे oxidize करते हैं?"
+},
+"steps": [
+{
+"en": "Hydroquinone loses two electrons and two protons.",
+"hi": "Hydroquinone, दो electrons और दो protons खोता है।"
+},
+{
+"en": "Mild oxidants suffice: FeCl₃, Ag₂O or air with a catalyst.",
+"hi": "हल्के oxidants काफ़ी हैं: FeCl₃, Ag₂O या catalyst के साथ हवा।"
+},
+{
+"en": "The reaction is reversible: quinone/hydroquinone is a redox couple.",
+"hi": "Reaction reversible है: quinone/hydroquinone, एक redox जोड़ा है।"
+}
+],
+"a": {
+"en": "p-Benzoquinone.",
+"hi": "p-Benzoquinone।"
+},
+"mols": [
+[
+"O=C1C=CC(=O)C=C1",
+"p-benzoquinone"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Hot KMnO₄ followed by acid converts 1-ethyl-4-isopropylbenzene into:",
+"hi": "गर्म KMnO₄ फिर acid, 1-ethyl-4-isopropylbenzene को किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both side chains have benzylic H: both become CO₂H.",
+"hi": "दोनों side chains में benzylic H: दोनों CO₂H बनती हैं।"
+}
+],
+"why_not": {
+"en": "A, C: both chains are oxidized; D: oxidation continues to the acid.",
+"hi": "A, C: दोनों chains oxidize होती हैं; D: oxidation, acid तक जाता है।"
+},
+"options": [
+{
+"en": "4-isopropylbenzoic acid",
+"hi": "4-isopropylbenzoic acid"
+},
+{
+"en": "terephthalic acid",
+"hi": "terephthalic acid"
+},
+{
+"en": "4-ethylbenzoic acid",
+"hi": "4-ethylbenzoic acid"
+},
+{
+"en": "4-acetylbenzoic acid",
+"hi": "4-acetylbenzoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DDQ removes a PMB ether but not a benzyl ether because:",
+"hi": "DDQ, PMB ether हटाता है पर benzyl ether नहीं, क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The p-OMe group stabilizes the benzylic cation formed by hydride abstraction.",
+"hi": "p-OMe group, hydride abstraction से बने benzylic cation को stabilize करता है।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the reason.",
+"hi": "B, C, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "the methoxy group stabilizes the benzylic cation formed by hydride loss",
+"hi": "the methoxy group stabilizes the benzylic cation formed by hydride loss"
+},
+{
+"en": "PMB ethers are more acidic",
+"hi": "PMB ethers are more acidic"
+},
+{
+"en": "benzyl ethers coordinate DDQ",
+"hi": "benzyl ethers coordinate DDQ"
+},
+{
+"en": "PMB ethers are hydrolysed by water alone",
+"hi": "PMB ethers are hydrolysed by water alone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): t-Butylbenzene is not oxidized by hot KMnO₄.\nReason (R): The rate-determining step is cleavage of a benzylic C–H bond.",
+"hi": "Assertion (A): t-Butylbenzene, गर्म KMnO₄ से oxidize नहीं होता।\nReason (R): Rate-determining step, benzylic C–H bond का टूटना है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; no benzylic H, so R explains A.",
+"hi": "दोनों सही; benzylic H नहीं, इसलिए R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "How can toluene be converted into benzaldehyde without over-oxidation to benzoic acid?",
+"hi": "Toluene को benzoic acid तक over-oxidation के बिना benzaldehyde में कैसे बदला जा सकता है?"
+},
+"answer": "Trap the aldehyde as its gem-diacetate (CrO₃/Ac₂O), then hydrolyse; or use CAN.",
+"steps": [
+{
+"en": "CrO₃ in Ac₂O/H₂SO₄ gives PhCH(OAc)₂, which cannot be oxidized further; acid hydrolysis gives PhCHO.",
+"hi": "Ac₂O/H₂SO₄ में CrO₃, PhCH(OAc)₂ देता है, जो आगे oxidize नहीं हो सकता; acid hydrolysis, PhCHO देता है।"
+},
+{
+"en": "Alternatively, CAN in aqueous acid stops at the aldehyde.",
+"hi": "विकल्प: aqueous acid में CAN, aldehyde पर रुकता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound is NOT oxidized to benzoic acid by hot KMnO₄?",
+"hi": "कौन सा compound, गर्म KMnO₄ से benzoic acid में oxidize नहीं होता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "No benzylic H in tert-butylbenzene.",
+"hi": "tert-Butylbenzene में benzylic H नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, C: have benzylic H.",
+"hi": "A, B, C: benzylic H है।"
+},
+"options": [
+{
+"en": "toluene",
+"hi": "toluene"
+},
+{
+"en": "ethylbenzene",
+"hi": "ethylbenzene"
+},
+{
+"en": "isopropylbenzene",
+"hi": "isopropylbenzene"
+},
+{
+"en": "tert-butylbenzene",
+"hi": "tert-butylbenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DDQ selectively cleaves which protecting group?",
+"hi": "DDQ, कौन सा protecting group चुनकर हटाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PMB ether.",
+"hi": "PMB ether।"
+}
+],
+"why_not": {
+"en": "A: too slow. C, D: not oxidizable.",
+"hi": "A: बहुत धीमा। C, D: oxidize नहीं होते।"
+},
+"options": [
+{
+"en": "benzyl ether",
+"hi": "benzyl ether"
+},
+{
+"en": "p-methoxybenzyl ether",
+"hi": "p-methoxybenzyl ether"
+},
+{
+"en": "TBS ether",
+"hi": "TBS ether"
+},
+{
+"en": "acetate",
+"hi": "acetate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CAN oxidizes 4-methylanisole to 4-methoxybenzaldehyde. The first step is:",
+"hi": "CAN, 4-methylanisole को 4-methoxybenzaldehyde में oxidize करता है। पहला step है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Single-electron transfer to Ce(IV).",
+"hi": "Ce(IV) को single-electron transfer।"
+}
+],
+"why_not": {
+"en": "B: not with CAN here. D: too weak a base.",
+"hi": "B: यहाँ CAN से नहीं। D: बहुत कमज़ोर base।"
+},
+"options": [
+{
+"en": "hydride transfer to Ce",
+"hi": "hydride transfer to Ce"
+},
+{
+"en": "electrophilic nitration",
+"hi": "electrophilic nitration"
+},
+{
+"en": "electron transfer giving a radical cation",
+"hi": "electron transfer giving a radical cation"
+},
+{
+"en": "deprotonation by nitrate",
+"hi": "deprotonation by nitrate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DDQ aromatizes dihydroarenes by:",
+"hi": "DDQ, dihydroarenes को aromatize करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Hydride abstraction then proton loss.",
+"hi": "Hydride हटाना फिर proton निकलना।"
+}
+],
+"why_not": {
+"en": "B, C, D: other reactions.",
+"hi": "B, C, D: दूसरी reactions।"
+},
+"options": [
+{
+"en": "hydride abstraction followed by proton loss",
+"hi": "hydride abstraction followed by proton loss"
+},
+{
+"en": "radical chain bromination",
+"hi": "radical chain bromination"
+},
+{
+"en": "electrophilic addition",
+"hi": "electrophilic addition"
+},
+{
+"en": "Diels–Alder reaction",
+"hi": "Diels–Alder reaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Saturated C–H bonds are hard to oxidize selectively. Strong oxidants such as chromic acid or permanganate attack tertiary C–H bonds fastest (relative rates for primary : secondary : tertiary about 1 : 110 : 7000), and methyl groups are hardly touched, which was once the basis of the Kuhn–Roth estimation of C-methyl groups. Useful laboratory reactions are limited to special substrates, such as adamantane hydroxylated at a bridgehead by RuCl₃/peracetic acid, and to intramolecular methods that use a nearby functional group (ORG-34). Nature does much better: cytochrome P450 enzymes and microbial oxidations hydroxylate steroids and other molecules at specific, unactivated positions, sometimes enantioselectively.",
+"hi": "Saturated C–H bonds को selectively oxidize करना कठिन है। Chromic acid या permanganate जैसे strong oxidants, tertiary C–H bonds पर सबसे तेज़ attack करते हैं (primary : secondary : tertiary के relative rates लगभग 1 : 110 : 7000), और methyl groups मुश्किल से छुए जाते हैं, जो कभी C-methyl groups के Kuhn–Roth आकलन का आधार था। उपयोगी laboratory reactions, विशेष substrates तक सीमित हैं, जैसे RuCl₃/peracetic acid से bridgehead पर hydroxylated adamantane, और पास के functional group का उपयोग करने वाले intramolecular तरीकों तक (ORG-34)। प्रकृति कहीं बेहतर करती है: cytochrome P450 enzymes और microbial oxidations, steroids और दूसरे molecules को विशिष्ट, बिना activated positions पर hydroxylate करते हैं, कभी-कभी enantioselectively।"
+},
+{
+"en": "Benzylic C–H bonds are much easier to oxidize because the radical or cation formed is stabilized by the ring. Hot KMnO₄ or chromic acid converts any alkyl side chain with a benzylic hydrogen into a carboxylic acid group, whatever its length; the rate-determining step is benzylic C–H cleavage, so t-butylbenzene, which has no benzylic hydrogen, is inert. Stopping at the aldehyde needs a trick: with CrO₃ in acetic anhydride the aldehyde is trapped as its gem-diacetate (ArCH(OAc)₂) and protected from further oxidation, and cerium(IV) ammonium nitrate (CAN) in aqueous acid oxidizes one methyl group of a polymethylbenzene to the aldehyde without touching the others: mesitylene gives 3,5-dimethylbenzaldehyde almost quantitatively.",
+"hi": "Benzylic C–H bonds को oxidize करना बहुत आसान है क्योंकि बना radical या cation, ring से stabilized होता है। गर्म KMnO₄ या chromic acid, benzylic hydrogen वाली किसी भी alkyl side chain को, लंबाई चाहे जो हो, carboxylic acid group में बदलता है; rate-determining step, benzylic C–H cleavage है, इसलिए t-butylbenzene, जिसमें benzylic hydrogen नहीं है, निष्क्रिय है। Aldehyde पर रुकने के लिए एक तरकीब चाहिए: acetic anhydride में CrO₃ के साथ aldehyde, उसके gem-diacetate (ArCH(OAc)₂) के रूप में trap होकर आगे oxidation से बचता है, और aqueous acid में cerium(IV) ammonium nitrate (CAN), polymethylbenzene के एक methyl group को दूसरों को छुए बिना aldehyde तक oxidize करता है: mesitylene लगभग पूरी तरह 3,5-dimethylbenzaldehyde देता है।"
+},
+{
+"en": "Electron-rich arenes are themselves oxidized. Phenols, hydroquinones and their methyl ethers give quinones with CAN, Fremy's salt (for phenols), Ag₂O or Jones reagent; this is a common step in syntheses of naphthoquinone natural products such as juglone. DDQ (2,3-dichloro-5,6-dicyano-1,4-benzoquinone) is a powerful hydride abstractor: it dehydrogenates hydroaromatic compounds to arenes, converts some ketones into enones via their enols, and removes p-methoxybenzyl (PMB) ethers by oxidizing the electron-rich benzylic position, leaving ordinary benzyl ethers untouched (ORG-20).",
+"hi": "Electron-rich arenes खुद oxidize होते हैं। Phenols, hydroquinones और उनके methyl ethers, CAN, Fremy's salt (phenols के लिए), Ag₂O या Jones reagent से quinones देते हैं; यह juglone जैसे naphthoquinone natural products के syntheses का आम step है। DDQ (2,3-dichloro-5,6-dicyano-1,4-benzoquinone), शक्तिशाली hydride abstractor है: यह hydroaromatic compounds को arenes में dehydrogenate करता है, कुछ ketones को उनके enols से enones में बदलता है, और electron-rich benzylic position को oxidize करके p-methoxybenzyl (PMB) ethers हटाता है, सामान्य benzyl ethers को अछूता छोड़ते हुए (ORG-20)।"
+}
+],
+"fig": "f02_benzylic",
+"key": {
+"en": "Unactivated C–H: 3° > 2° ≫ 1°, rarely selective. Benzylic C–H: KMnO₄/H₂CrO₄ → ArCO₂H (needs a benzylic H); CAN or CrO₃/Ac₂O → ArCHO; CAN/DDQ oxidize electron-rich arenes and PMB ethers.",
+"hi": "बिना activated C–H: 3° > 2° ≫ 1°, शायद ही selective। Benzylic C–H: KMnO₄/H₂CrO₄ → ArCO₂H (benzylic H चाहिए); CAN या CrO₃/Ac₂O → ArCHO; CAN/DDQ, electron-rich arenes और PMB ethers को oxidize करते हैं।"
+},
+"figs": [
+"f02_benzylic"
+]
+}
+]
+},
+"ORG-39-03": {
+"examples": [
+{
+"q": {
+"en": "Outline the mechanism of SeO₂ allylic oxidation.",
+"hi": "SeO₂ allylic oxidation का mechanism बताइए।"
+},
+"steps": [
+{
+"en": "SeO₂ reacts with the alkene in an ene reaction, giving an allylic seleninic acid (C=C moves).",
+"hi": "SeO₂, alkene से ene reaction करता है, allylic seleninic acid देते हुए (C=C खिसकता है)।"
+},
+{
+"en": "A [2,3]-sigmatropic rearrangement moves the C=C back and puts O on carbon.",
+"hi": "[2,3]-sigmatropic rearrangement, C=C को वापस लाता है और O को carbon पर रखता है।"
+},
+{
+"en": "Hydrolysis of the Se(II) ester gives the allylic alcohol.",
+"hi": "Se(II) ester के hydrolysis से allylic alcohol मिलता है।"
+}
+],
+"a": {
+"en": "Ene, then [2,3], then hydrolysis.",
+"hi": "Ene, फिर [2,3], फिर hydrolysis।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Methylbut-2-ene is oxidized with SeO₂. Which allylic alcohol forms?",
+"hi": "2-Methylbut-2-ene को SeO₂ से oxidize किया जाता है। कौन सा allylic alcohol बनता है?"
+},
+"steps": [
+{
+"en": "Oxidation occurs at the more substituted end of the alkene.",
+"hi": "Oxidation, alkene के ज़्यादा substituted सिरे पर होता है।"
+},
+{
+"en": "Of the two methyls there, the one trans to the chain is oxidized.",
+"hi": "वहाँ के दो methyls में से chain के trans वाला oxidize होता है।"
+},
+{
+"en": "The (E)-allylic alcohol results.",
+"hi": "(E)-allylic alcohol बनता है।"
+}
+],
+"a": {
+"en": "(E)-2-Methylbut-2-en-1-ol.",
+"hi": "(E)-2-Methylbut-2-en-1-ol।"
+},
+"mols": [
+[
+"C/C=C(\\C)CO",
+"(E)-2-methylbut-2-en-1-ol"
+]
+]
+},
+{
+"q": {
+"en": "Why is SeO₂ usually used catalytically with t-BuOOH?",
+"hi": "SeO₂ को आमतौर पर t-BuOOH के साथ catalytically क्यों इस्तेमाल करते हैं?"
+},
+"steps": [
+{
+"en": "Selenium compounds are toxic and smelly.",
+"hi": "Selenium compounds ज़हरीले और बदबूदार हैं।"
+},
+{
+"en": "t-BuOOH re-oxidizes the reduced selenium back to SeO₂.",
+"hi": "t-BuOOH, reduced selenium को वापस SeO₂ में oxidize करता है।"
+},
+{
+"en": "Less selenium is used and over-oxidation to enones is reduced.",
+"hi": "कम selenium लगता है और enones तक over-oxidation कम होता है।"
+}
+],
+"a": {
+"en": "Catalytic Se, stoichiometric t-BuOOH.",
+"hi": "Catalytic Se, stoichiometric t-BuOOH।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Singlet oxygen reacts with an alkene bearing allylic H. What forms?",
+"hi": "Singlet oxygen, allylic H वाले alkene से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "¹O₂ undergoes an ene reaction: O adds to one alkene carbon, the allylic H is transferred.",
+"hi": "¹O₂, ene reaction करता है: O, एक alkene carbon पर जुड़ता है, allylic H transfer होता है।"
+},
+{
+"en": "The double bond shifts into the allylic position.",
+"hi": "Double bond, allylic स्थान पर खिसकता है।"
+},
+{
+"en": "An allylic hydroperoxide forms; PPh₃ or Na₂SO₃ reduces it to the allylic alcohol.",
+"hi": "Allylic hydroperoxide बनता है; PPh₃ या Na₂SO₃ इसे allylic alcohol में reduce करता है।"
+}
+],
+"a": {
+"en": "Allylic alcohol with a shifted C=C.",
+"hi": "खिसके C=C वाला allylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the Kharasch–Sosnovsky reaction do?",
+"hi": "Kharasch–Sosnovsky reaction क्या करती है?"
+},
+"steps": [
+{
+"en": "Cyclohexene is treated with t-BuOOC(O)Ph and a Cu(I) catalyst.",
+"hi": "Cyclohexene को t-BuOOC(O)Ph और Cu(I) catalyst से treat किया जाता है।"
+},
+{
+"en": "t-BuO• abstracts an allylic H; the allyl radical is captured by Cu(II) benzoate.",
+"hi": "t-BuO•, allylic H हटाता है; allyl radical को Cu(II) benzoate पकड़ता है।"
+},
+{
+"en": "An allylic benzoate forms.",
+"hi": "Allylic benzoate बनता है।"
+}
+],
+"a": {
+"en": "Cyclohex-2-enyl benzoate.",
+"hi": "Cyclohex-2-enyl benzoate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give a two-step alternative for converting cyclohexene into cyclohex-2-enol.",
+"hi": "Cyclohexene को cyclohex-2-enol में बदलने के लिए दो-step विकल्प दीजिए।"
+},
+"steps": [
+{
+"en": "NBS with light or AIBN gives 3-bromocyclohexene (radical allylic bromination).",
+"hi": "Light या AIBN के साथ NBS, 3-bromocyclohexene देता है (radical allylic bromination)।"
+},
+{
+"en": "Substitution of the allylic bromide with acetate or hydroxide gives the allylic ester or alcohol.",
+"hi": "Allylic bromide का acetate या hydroxide से substitution, allylic ester या alcohol देता है।"
+},
+{
+"en": "Hydrolysis of the acetate if needed.",
+"hi": "ज़रूरत हो तो acetate का hydrolysis।"
+}
+],
+"a": {
+"en": "NBS, then substitution.",
+"hi": "NBS, फिर substitution।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The two steps of the SeO₂ allylic oxidation are:",
+"hi": "SeO₂ allylic oxidation के दो steps हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ene reaction, then [2,3]-sigmatropic shift.",
+"hi": "Ene reaction, फिर [2,3]-sigmatropic shift।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the accepted mechanism.",
+"hi": "A, B, D: स्वीकृत mechanism नहीं।"
+},
+"options": [
+{
+"en": "[2+2] cycloaddition then retro-[2+2]",
+"hi": "[2+2] cycloaddition then retro-[2+2]"
+},
+{
+"en": "radical abstraction then recombination",
+"hi": "radical abstraction then recombination"
+},
+{
+"en": "ene reaction then [2,3]-sigmatropic shift",
+"hi": "ene reaction then [2,3]-sigmatropic shift"
+},
+{
+"en": "epoxidation then ring opening",
+"hi": "epoxidation then ring opening"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "SeO₂ oxidation of 2-methylbut-2-ene gives mainly:",
+"hi": "2-methylbut-2-ene का SeO₂ oxidation मुख्यतः क्या देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Oxidation at the more substituted end, at the CH₃ trans to the chain.",
+"hi": "ज़्यादा substituted सिरे पर, chain से trans CH₃ पर oxidation।"
+}
+],
+"why_not": {
+"en": "A: the less substituted end; C: singlet-O₂-type product; D: not formed.",
+"hi": "A: कम substituted सिरा; C: singlet-O₂ प्रकार का product; D: नहीं बनता।"
+},
+"options": [
+{
+"en": "3-methylbut-2-en-1-ol",
+"hi": "3-methylbut-2-en-1-ol"
+},
+{
+"en": "(E)-2-methylbut-2-en-1-ol",
+"hi": "(E)-2-methylbut-2-en-1-ol"
+},
+{
+"en": "2-methylbut-3-en-2-ol",
+"hi": "2-methylbut-3-en-2-ol"
+},
+{
+"en": "3-methylbutan-2-one",
+"hi": "3-methylbutan-2-one"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Singlet oxygen converts alkenes into allylic hydroperoxides with a shifted double bond.\nReason (R): Singlet oxygen reacts with alkenes only by [4+2] cycloaddition.",
+"hi": "Assertion (A): Singlet oxygen, alkenes को खिसके double bond वाले allylic hydroperoxides में बदलता है।\nReason (R): Singlet oxygen, alkenes से सिर्फ [4+2] cycloaddition से react करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (ene reaction); R false: [4+2] needs a diene.",
+"hi": "A सही (ene reaction); R गलत: [4+2] के लिए diene चाहिए।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Why is SeO₂ used catalytically with t-BuOOH, and what happens with excess SeO₂?",
+"hi": "SeO₂, t-BuOOH के साथ catalytically क्यों use होता है, और excess SeO₂ से क्या होता है?"
+},
+"answer": "Catalytic SeO₂ + t-BuOOH limits toxic selenium; excess SeO₂ gives the enal.",
+"steps": [
+{
+"en": "t-BuOOH reoxidizes the reduced selenium species, avoiding toxic Se residues and red selenium contamination.",
+"hi": "t-BuOOH, reduced selenium species को फिर oxidize करता है, विषैले Se अवशेष और लाल selenium से बचाते हुए।"
+},
+{
+"en": "Excess SeO₂ oxidizes the allylic alcohol on to the α,β-unsaturated aldehyde.",
+"hi": "Excess SeO₂, allylic alcohol को आगे α,β-unsaturated aldehyde तक oxidize करता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "SeO₂ converts an alkene into:",
+"hi": "SeO₂, alkene को बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An allylic alcohol.",
+"hi": "Allylic alcohol।"
+}
+],
+"why_not": {
+"en": "A: peracids. C: OsO₄. D: reduction.",
+"hi": "A: peracids। C: OsO₄। D: reduction।"
+},
+"options": [
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+},
+{
+"en": "an allylic alcohol",
+"hi": "an allylic alcohol"
+},
+{
+"en": "a 1,2-diol",
+"hi": "a 1,2-diol"
+},
+{
+"en": "an alkane",
+"hi": "an alkane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The mechanism of SeO₂ allylic oxidation involves:",
+"hi": "SeO₂ allylic oxidation के mechanism में शामिल हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ene then [2,3]-sigmatropic shift.",
+"hi": "Ene फिर [2,3]-sigmatropic shift।"
+}
+],
+"why_not": {
+"en": "A: NBS. B: not involved.",
+"hi": "A: NBS। B: शामिल नहीं।"
+},
+"options": [
+{
+"en": "radical chain bromination",
+"hi": "radical chain bromination"
+},
+{
+"en": "a carbocation",
+"hi": "a carbocation"
+},
+{
+"en": "a [4+2] cycloaddition only",
+"hi": "a [4+2] cycloaddition only"
+},
+{
+"en": "an ene reaction then a [2,3]-sigmatropic rearrangement",
+"hi": "an ene reaction then a [2,3]-sigmatropic rearrangement"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ene reaction of singlet oxygen with an alkene gives first:",
+"hi": "Singlet oxygen की alkene के साथ ene reaction, पहले देती है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An allylic hydroperoxide.",
+"hi": "Allylic hydroperoxide।"
+}
+],
+"why_not": {
+"en": "B, C, D: other oxidations.",
+"hi": "B, C, D: दूसरे oxidations।"
+},
+"options": [
+{
+"en": "an allylic hydroperoxide",
+"hi": "an allylic hydroperoxide"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "an ozonide",
+"hi": "an ozonide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "t-BuOOH is added to SeO₂ oxidations to:",
+"hi": "SeO₂ oxidations में t-BuOOH डाला जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Re-oxidize Se, making SeO₂ catalytic.",
+"hi": "Se को re-oxidize करके, SeO₂ को catalytic बनाने के लिए।"
+}
+],
+"why_not": {
+"en": "A, B, D: not its role.",
+"hi": "A, B, D: इसकी भूमिका नहीं।"
+},
+"options": [
+{
+"en": "act as solvent",
+"hi": "act as solvent"
+},
+{
+"en": "protect the alcohol",
+"hi": "protect the alcohol"
+},
+{
+"en": "re-oxidize selenium so SeO₂ can be catalytic",
+"hi": "re-oxidize selenium so SeO₂ can be catalytic"
+},
+{
+"en": "give an epoxide",
+"hi": "give an epoxide"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The allylic position of an alkene can be oxidized without touching the double bond. The most reliable reagent is selenium dioxide, which converts alkenes into allylic alcohols (and, with more reagent, into α,β-unsaturated aldehydes or ketones). The mechanism has two pericyclic steps: an ene reaction in which SeO₂ (as the enophile) removes an allylic hydrogen and forms an allylseleninic acid, then a [2,3]-sigmatropic rearrangement that moves the C=C back to its original position and transfers oxygen to the carbon that lost the hydrogen. Hydrolysis of the resulting selenite ester releases the allylic alcohol.",
+"hi": "Alkene की allylic position को double bond छुए बिना oxidize किया जा सकता है। सबसे भरोसेमंद reagent, selenium dioxide है, जो alkenes को allylic alcohols में बदलता है (और ज़्यादा reagent से α,β-unsaturated aldehydes या ketones में)। Mechanism में दो pericyclic steps हैं: एक ene reaction जिसमें SeO₂ (enophile के रूप में) एक allylic hydrogen हटाता है और allylseleninic acid बनाता है, फिर [2,3]-sigmatropic rearrangement जो C=C को उसकी मूल स्थिति में वापस लाता है और oxygen को उस carbon पर स्थानांतरित करता है जिसने hydrogen खोया। बने selenite ester का hydrolysis, allylic alcohol छोड़ता है।"
+},
+{
+"en": "This mechanism explains Guillemonat's empirical rules. Oxidation occurs at the more substituted end of the double bond, the order of reactivity of allylic groups is roughly CH₂ > CH₃ > CH, and in trisubstituted alkenes such as 2-methylbut-2-ene or prenyl derivatives a methyl group trans to the main chain is oxidized, giving the (E)-allylic alcohol or (E)-enal. This selectivity is used widely to functionalize the terminal isopropylidene group of terpenoids. Stoichiometric SeO₂ is toxic and leaves selenium residues, so a catalytic amount with t-BuOOH as the reoxidant is preferred; using excess SeO₂ deliberately carries the oxidation on to the aldehyde.",
+"hi": "यह mechanism, Guillemonat के अनुभवजन्य नियम समझाता है। Oxidation, double bond के ज़्यादा substituted सिरे पर होता है, allylic groups की reactivity का क्रम मोटे तौर पर CH₂ > CH₃ > CH है, और 2-methylbut-2-ene या prenyl derivatives जैसे trisubstituted alkenes में मुख्य chain से trans methyl group oxidize होता है, (E)-allylic alcohol या (E)-enal देते हुए। यह selectivity, terpenoids के terminal isopropylidene group को functionalize करने में व्यापक रूप से use होती है। Stoichiometric SeO₂ विषैला है और selenium अवशेष छोड़ता है, इसलिए reoxidant के रूप में t-BuOOH के साथ catalytic मात्रा पसंद की जाती है; जानबूझकर excess SeO₂ use करना, oxidation को aldehyde तक ले जाता है।"
+},
+{
+"en": "Other allylic functionalizations complement SeO₂. In the Kharasch–Sosnovsky reaction, a copper(I) salt and t-butyl perbenzoate give allylic benzoates by a radical pathway, and chiral copper complexes make it enantioselective for cyclic alkenes. Chromium(VI) reagents (CrO₃·2pyridine, or PCC with t-BuOOH) oxidize allylic CH₂ groups directly to enones, for example in steroids. Singlet oxygen undergoes an ene reaction to give allylic hydroperoxides with the double bond shifted, which are reduced to allylic alcohols. Sulfur and selenium diimides (TsN=S=NTs, TsN=Se=NTs) react by the same ene/[2,3] sequence as SeO₂ to give allylic amines, and allylic alcohols with a transposed double bond can also be made from β-hydroxy selenides by selenoxide elimination away from the OH group (ORG-15).",
+"hi": "दूसरे allylic functionalizations, SeO₂ के पूरक हैं। Kharasch–Sosnovsky reaction में, copper(I) salt और t-butyl perbenzoate, radical रास्ते से allylic benzoates देते हैं, और chiral copper complexes, cyclic alkenes के लिए इसे enantioselective बनाते हैं। Chromium(VI) reagents (CrO₃·2pyridine, या t-BuOOH के साथ PCC), allylic CH₂ groups को सीधे enones तक oxidize करते हैं, जैसे steroids में। Singlet oxygen, ene reaction से खिसके double bond वाले allylic hydroperoxides देता है, जो allylic alcohols तक reduce होते हैं। Sulfur और selenium diimides (TsN=S=NTs, TsN=Se=NTs), SeO₂ जैसे ही ene/[2,3] क्रम से react करके allylic amines देते हैं, और transposed double bond वाले allylic alcohols, OH group से दूर selenoxide elimination से β-hydroxy selenides से भी बनाए जा सकते हैं (ORG-15)।"
+}
+],
+"fig": "f03_seo2",
+"key": {
+"en": "SeO₂: ene reaction + [2,3] shift; oxidizes the more substituted end, CH₂ > CH₃ > CH, gives E-allylic alcohols/enals; use catalytic SeO₂ + t-BuOOH.",
+"hi": "SeO₂: ene reaction + [2,3] shift; ज़्यादा substituted सिरे को oxidize करता है, CH₂ > CH₃ > CH, E-allylic alcohols/enals देता है; catalytic SeO₂ + t-BuOOH use कीजिए।"
+},
+"figs": [
+"f03_seo2"
+]
+}
+]
+},
+"ORG-39-04": {
+"examples": [
+{
+"q": {
+"en": "What do primary and secondary alcohols give with Jones reagent?",
+"hi": "Jones reagent के साथ primary और secondary alcohols क्या देते हैं?"
+},
+"steps": [
+{
+"en": "Jones reagent is CrO₃ in aqueous H₂SO₄, added to the alcohol in acetone.",
+"hi": "Jones reagent, aqueous H₂SO₄ में CrO₃ है, जिसे acetone में alcohol में डाला जाता है।"
+},
+{
+"en": "Secondary alcohols stop at the ketone.",
+"hi": "Secondary alcohols, ketone पर रुकते हैं।"
+},
+{
+"en": "Primary alcohols go on to carboxylic acids (through the hydrate).",
+"hi": "Primary alcohols, carboxylic acids तक जाते हैं (hydrate के रास्ते)।"
+}
+],
+"a": {
+"en": "Ketones from 2° alcohols; acids from 1° alcohols.",
+"hi": "2° alcohols से ketones; 1° alcohols से acids।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which step of the Jones oxidation is rate-determining, and what evidence shows this?",
+"hi": "Jones oxidation का कौन सा step rate-determining है, और इसका सबूत क्या है?"
+},
+"steps": [
+{
+"en": "The alcohol first forms a chromate ester quickly.",
+"hi": "Alcohol पहले जल्दी chromate ester बनाता है।"
+},
+{
+"en": "Breaking the C–H bond as Cr leaves is slow.",
+"hi": "Cr के निकलते समय C–H bond का टूटना धीमा है।"
+},
+{
+"en": "Replacing that H by D slows the reaction about sevenfold: a primary kinetic isotope effect.",
+"hi": "उस H को D से बदलने पर reaction लगभग सात गुना धीमी होती है: primary kinetic isotope effect।"
+}
+],
+"a": {
+"en": "C–H cleavage; kH/kD ≈ 7.",
+"hi": "C–H टूटना; kH/kD ≈ 7।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which isomer of 4-t-butylcyclohexanol is oxidized faster by Cr(VI), and why?",
+"hi": "4-t-butylcyclohexanol का कौन सा isomer, Cr(VI) से तेज़ oxidize होता है, और क्यों?"
+},
+"steps": [
+{
+"en": "In the cis isomer the OH is axial; in the trans isomer it is equatorial.",
+"hi": "Cis isomer में OH axial है; trans isomer में equatorial।"
+},
+{
+"en": "The axial chromate ester suffers 1,3-diaxial strain.",
+"hi": "Axial chromate ester पर 1,3-diaxial strain है।"
+},
+{
+"en": "Forming the planar ketone relieves this strain, so the axial isomer reacts several times faster.",
+"hi": "Planar ketone बनने से यह strain हटता है, इसलिए axial isomer कई गुना तेज़ react करता है।"
+}
+],
+"a": {
+"en": "cis (axial OH) is faster.",
+"hi": "cis (axial OH) तेज़ है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does PCC in CH₂Cl₂ oxidize a primary alcohol only to the aldehyde?",
+"hi": "CH₂Cl₂ में PCC, primary alcohol को सिर्फ़ aldehyde तक क्यों oxidize करता है?"
+},
+"steps": [
+{
+"en": "PCC (pyridinium chlorochromate) is used in dry dichloromethane.",
+"hi": "PCC (pyridinium chlorochromate), सूखे dichloromethane में इस्तेमाल होता है।"
+},
+{
+"en": "Without water the aldehyde cannot form a hydrate.",
+"hi": "पानी के बिना aldehyde, hydrate नहीं बना सकता।"
+},
+{
+"en": "So no second oxidation occurs.",
+"hi": "इसलिए दूसरा oxidation नहीं होता।"
+}
+],
+"a": {
+"en": "No water, no hydrate, no acid.",
+"hi": "पानी नहीं, hydrate नहीं, acid नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A primary alcohol is treated with PDC in DMF instead of CH₂Cl₂. What changes?",
+"hi": "Primary alcohol को CH₂Cl₂ की जगह DMF में PDC से treat किया जाता है। क्या बदलता है?"
+},
+"steps": [
+{
+"en": "In CH₂Cl₂, PDC gives the aldehyde.",
+"hi": "CH₂Cl₂ में PDC, aldehyde देता है।"
+},
+{
+"en": "In polar DMF, saturated primary alcohols are oxidized on to carboxylic acids.",
+"hi": "Polar DMF में, saturated primary alcohols, carboxylic acids तक oxidize होते हैं।"
+},
+{
+"en": "Allylic and benzylic alcohols still tend to stop at the aldehyde.",
+"hi": "Allylic और benzylic alcohols फिर भी aldehyde पर रुकने लगते हैं।"
+}
+],
+"a": {
+"en": "Solvent switches aldehyde → acid.",
+"hi": "Solvent, aldehyde → acid बदल देता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A tertiary allylic alcohol is treated with PCC. What forms?",
+"hi": "Tertiary allylic alcohol को PCC से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The tertiary alcohol has no α-H, but it forms a chromate ester.",
+"hi": "Tertiary alcohol में α-H नहीं, पर यह chromate ester बनाता है।"
+},
+{
+"en": "A [3,3]-sigmatropic shift moves the chromate to the other end of the allyl system, now secondary.",
+"hi": "[3,3]-sigmatropic shift, chromate को allyl system के दूसरे सिरे पर ले जाता है, जो अब secondary है।"
+},
+{
+"en": "Oxidation of this secondary chromate gives a transposed enone.",
+"hi": "इस secondary chromate का oxidation, transposed enone देता है।"
+}
+],
+"a": {
+"en": "1,3-Transposed enone (Babler–Dauben).",
+"hi": "1,3-Transposed enone (Babler–Dauben)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent oxidizes butan-1-ol to butanal with little over-oxidation?",
+"hi": "कौन-सा reagent, butan-1-ol को कम over-oxidation के साथ butanal तक oxidize करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCC in dry CH₂Cl₂.",
+"hi": "सूखे CH₂Cl₂ में PCC।"
+}
+],
+"why_not": {
+"en": "A, B, C give butanoic acid.",
+"hi": "A, B, C, butanoic acid देते हैं।"
+},
+"options": [
+{
+"en": "Jones reagent",
+"hi": "Jones reagent"
+},
+{
+"en": "hot KMnO₄",
+"hi": "hot KMnO₄"
+},
+{
+"en": "PDC in DMF",
+"hi": "PDC in DMF"
+},
+{
+"en": "PCC in CH₂Cl₂",
+"hi": "PCC in CH₂Cl₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A primary kinetic isotope effect (kH/kD ≈ 7) in chromic acid oxidation of propan-2-ol (2-D) shows that:",
+"hi": "Propan-2-ol (2-D) के chromic acid oxidation में primary kinetic isotope effect (kH/kD ≈ 7) दिखाता है कि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C–H cleavage is rate-determining.",
+"hi": "C–H cleavage, rate-determining है।"
+}
+],
+"why_not": {
+"en": "B: fast and reversible; C: would give a solvent isotope effect; D: not indicated.",
+"hi": "B: तेज़ और reversible; C: solvent isotope effect देगा; D: संकेत नहीं।"
+},
+"options": [
+{
+"en": "C–H cleavage is rate-determining",
+"hi": "C–H cleavage is rate-determining"
+},
+{
+"en": "chromate ester formation is rate-determining",
+"hi": "chromate ester formation is rate-determining"
+},
+{
+"en": "O–H cleavage is rate-determining",
+"hi": "O–H cleavage is rate-determining"
+},
+{
+"en": "a radical chain operates",
+"hi": "a radical chain operates"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Axial cyclohexanols are oxidized by chromic acid faster than equatorial ones.\nReason (R): Axial alcohols form chromate esters faster because they are less hindered.",
+"hi": "Assertion (A): Axial cyclohexanols, chromic acid से equatorial वालों से तेज़ oxidize होते हैं।\nReason (R): Axial alcohols तेज़ chromate esters बनाते हैं क्योंकि वे कम hindered हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: axial esters are more hindered; strain relief speeds breakdown.",
+"hi": "A सही; R गलत: axial esters ज़्यादा hindered हैं; strain से राहत, टूटना तेज़ करती है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "1-Methylcyclohex-2-en-1-ol is treated with PCC. Predict the product and explain.",
+"hi": "1-Methylcyclohex-2-en-1-ol को PCC से treat किया जाता है। Product बताइए और समझाइए।"
+},
+"answer": "3-Methylcyclohex-2-enone, by oxidative transposition.",
+"steps": [
+{
+"en": "The tertiary allylic chromate ester undergoes a [3,3] shift to the secondary allylic chromate.",
+"hi": "Tertiary allylic chromate ester, secondary allylic chromate तक [3,3] shift करता है।"
+},
+{
+"en": "This is oxidized to the transposed enone, 3-methylcyclohex-2-enone.",
+"hi": "यह transposed enone, 3-methylcyclohex-2-enone, तक oxidize होता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To convert hexan-1-ol into hexanal, the best reagent is:",
+"hi": "Hexan-1-ol को hexanal में बदलने के लिए सबसे अच्छा reagent है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCC in dry CH₂Cl₂.",
+"hi": "सूखे CH₂Cl₂ में PCC।"
+}
+],
+"why_not": {
+"en": "A, B, C: give the acid.",
+"hi": "A, B, C: acid देते हैं।"
+},
+"options": [
+{
+"en": "Jones reagent",
+"hi": "Jones reagent"
+},
+{
+"en": "hot KMnO₄",
+"hi": "hot KMnO₄"
+},
+{
+"en": "PDC in DMF",
+"hi": "PDC in DMF"
+},
+{
+"en": "PCC in CH₂Cl₂",
+"hi": "PCC in CH₂Cl₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A kH/kD of about 7 in Cr(VI) oxidation of an alcohol shows that:",
+"hi": "Alcohol के Cr(VI) oxidation में लगभग 7 का kH/kD दिखाता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The α-C–H breaks in the slow step.",
+"hi": "धीमे step में α-C–H टूटता है।"
+}
+],
+"why_not": {
+"en": "A: fast step. C, D: no evidence.",
+"hi": "A: तेज़ step। C, D: कोई सबूत नहीं।"
+},
+"options": [
+{
+"en": "chromate ester formation is slow",
+"hi": "chromate ester formation is slow"
+},
+{
+"en": "the α-C–H bond breaks in the rate-determining step",
+"hi": "the α-C–H bond breaks in the rate-determining step"
+},
+{
+"en": "a radical chain operates",
+"hi": "a radical chain operates"
+},
+{
+"en": "water is involved",
+"hi": "water is involved"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-4-t-Butylcyclohexanol is oxidized faster than the trans isomer because:",
+"hi": "cis-4-t-Butylcyclohexanol, trans isomer से तेज़ oxidize होता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Axial OH: strain relieved.",
+"hi": "Axial OH: strain हटता है।"
+}
+],
+"why_not": {
+"en": "B: the cis OH is axial.",
+"hi": "B: cis OH, axial है।"
+},
+"options": [
+{
+"en": "it is more acidic",
+"hi": "it is more acidic"
+},
+{
+"en": "it is equatorial",
+"hi": "it is equatorial"
+},
+{
+"en": "its axial ester relieves 1,3-diaxial strain on oxidation",
+"hi": "its axial ester relieves 1,3-diaxial strain on oxidation"
+},
+{
+"en": "it forms a stable radical",
+"hi": "it forms a stable radical"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PCC converts a tertiary allylic alcohol into a transposed enone through:",
+"hi": "PCC, tertiary allylic alcohol को transposed enone में किसके रास्ते बदलता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "[3,3]-Sigmatropic shift of the chromate ester.",
+"hi": "Chromate ester का [3,3]-sigmatropic shift।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the route.",
+"hi": "B, C, D: यह रास्ता नहीं।"
+},
+"options": [
+{
+"en": "a [3,3]-sigmatropic shift of the chromate ester",
+"hi": "a [3,3]-sigmatropic shift of the chromate ester"
+},
+{
+"en": "a carbocation rearrangement only",
+"hi": "a carbocation rearrangement only"
+},
+{
+"en": "radical bromination",
+"hi": "radical bromination"
+},
+{
+"en": "a Baeyer–Villiger reaction",
+"hi": "a Baeyer–Villiger reaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Chromium(VI) reagents were the first general oxidants for alcohols and are still used, despite their toxicity, because they are cheap and reliable. Chromic acid (H₂CrO₄, from CrO₃ or Na₂Cr₂O₇ in aqueous sulfuric acid) added to a solution of the alcohol in acetone is the Jones reagent. Secondary alcohols give ketones rapidly and cleanly at 0–20 °C; the orange-red Cr(VI) turns green Cr(III), so dropwise addition until the red colour persists adds just enough oxidant. Primary alcohols are oxidized through the aldehyde hydrate to carboxylic acids. Tertiary alcohols are inert, but tertiary 1,2-diols that can form cyclic chromate esters are cleaved to ketones.",
+"hi": "Chromium(VI) reagents, alcohols के पहले सामान्य oxidants थे और अपनी विषाक्तता के बावजूद अब भी use होते हैं, क्योंकि ये सस्ते और भरोसेमंद हैं। Acetone में alcohol के solution में मिलाया गया chromic acid (H₂CrO₄, aqueous sulfuric acid में CrO₃ या Na₂Cr₂O₇ से), Jones reagent है। Secondary alcohols, 0–20 °C पर तेज़ी से और साफ़ ketones देते हैं; नारंगी-लाल Cr(VI), हरा Cr(III) बनता है, इसलिए लाल रंग बने रहने तक बूँद-बूँद मिलाना ठीक पर्याप्त oxidant देता है। Primary alcohols, aldehyde hydrate से होकर carboxylic acids तक oxidize होते हैं। Tertiary alcohols निष्क्रिय हैं, पर cyclic chromate esters बना सकने वाले tertiary 1,2-diols, ketones में टूटते हैं।"
+},
+{
+"en": "The mechanism begins with fast, reversible formation of a chromate ester. A base (water) then removes the hydrogen from the carbinol carbon while the O–Cr bond breaks, an E2-like elimination across the C–O bond that reduces Cr(VI) to Cr(IV); the Cr(IV) and Cr(V) species formed later also oxidize alcohol, so the overall stoichiometry is 2 Cr(VI) for 3 alcohol molecules. A large deuterium isotope effect (kH/kD ≈ 7 for propan-2-ol) shows that C–H cleavage is rate-determining. Steric strain in the ester speeds up its breakdown, so axial cyclohexanols are oxidized about three times faster than equatorial ones, and very hindered alcohols react unusually fast.",
+"hi": "Mechanism, chromate ester के तेज़, reversible बनने से शुरू होता है। फिर एक base (पानी), carbinol carbon से hydrogen हटाता है जबकि O–Cr bond टूटता है, C–O bond पर E2-जैसा elimination जो Cr(VI) को Cr(IV) तक reduce करता है; बाद में बनी Cr(IV) और Cr(V) species भी alcohol को oxidize करती हैं, इसलिए कुल stoichiometry, 3 alcohol molecules के लिए 2 Cr(VI) है। बड़ा deuterium isotope effect (propan-2-ol के लिए kH/kD ≈ 7) दिखाता है कि C–H cleavage, rate-determining है। Ester में steric strain, उसके टूटने को तेज़ करता है, इसलिए axial cyclohexanols, equatorial वालों से लगभग तीन गुना तेज़ oxidize होते हैं, और बहुत hindered alcohols असामान्य रूप से तेज़ react करते हैं।"
+},
+{
+"en": "Acid-sensitive substrates and aldehydes need non-aqueous chromium reagents. Collins reagent (CrO₃·2pyridine in CH₂Cl₂) oxidizes primary alcohols to aldehydes without over-oxidation because no water is present to form the hydrate, but a large excess is needed. Pyridinium chlorochromate (PCC, Corey) is easier to use in near-stoichiometric amounts; it is mildly acidic, so NaOAc is added as a buffer for sensitive compounds. Pyridinium dichromate (PDC) is almost neutral: in CH₂Cl₂ it gives aldehydes, but in DMF it oxidizes saturated primary alcohols on to carboxylic acids. Tertiary allylic alcohols cannot be oxidized normally, but with PCC their chromate esters undergo a [3,3] shift to a secondary allylic chromate, which is oxidized to the transposed enone (ORG-32).",
+"hi": "Acid-sensitive substrates और aldehydes को non-aqueous chromium reagents चाहिए। Collins reagent (CH₂Cl₂ में CrO₃·2pyridine), primary alcohols को over-oxidation के बिना aldehydes तक oxidize करता है क्योंकि hydrate बनाने के लिए पानी मौजूद नहीं है, पर बड़ा excess चाहिए। Pyridinium chlorochromate (PCC, Corey) को लगभग stoichiometric मात्रा में use करना आसान है; यह हल्का acidic है, इसलिए संवेदनशील compounds के लिए buffer के रूप में NaOAc मिलाया जाता है। Pyridinium dichromate (PDC) लगभग neutral है: CH₂Cl₂ में यह aldehydes देता है, पर DMF में saturated primary alcohols को आगे carboxylic acids तक oxidize करता है। Tertiary allylic alcohols सामान्य रूप से oxidize नहीं हो सकते, पर PCC के साथ उनके chromate esters, secondary allylic chromate तक [3,3] shift करते हैं, जो transposed enone तक oxidize होता है (ORG-32)।"
+}
+],
+"fig": "m01_chromate",
+"key": {
+"en": "Jones (aq. acid): 2° → ketone, 1° → acid. Collins, PCC, PDC/CH₂Cl₂ (anhydrous): 1° → aldehyde. PDC/DMF: 1° → acid. Mechanism: chromate ester then rate-determining C–H cleavage.",
+"hi": "Jones (aq. acid): 2° → ketone, 1° → acid। Collins, PCC, PDC/CH₂Cl₂ (anhydrous): 1° → aldehyde। PDC/DMF: 1° → acid। Mechanism: chromate ester फिर rate-determining C–H cleavage।"
+},
+"figs": [
+"m01_chromate",
+"f04_cr_reagents"
+]
+}
+]
+},
+"ORG-39-05": {
+"examples": [
+{
+"q": {
+"en": "Give the reagents and their order for a Swern oxidation, and its by-products.",
+"hi": "Swern oxidation के reagents और उनका क्रम, और इसके by-products बताइए।"
+},
+"steps": [
+{
+"en": "Oxalyl chloride and DMSO in CH₂Cl₂ at −78 °C.",
+"hi": "−78 °C पर CH₂Cl₂ में oxalyl chloride और DMSO।"
+},
+{
+"en": "Add the alcohol, then triethylamine, and warm.",
+"hi": "Alcohol डालिए, फिर triethylamine, और गर्म कीजिए।"
+},
+{
+"en": "By-products: CO, CO₂, dimethyl sulfide (smell!) and Et₃NH⁺Cl⁻.",
+"hi": "By-products: CO, CO₂, dimethyl sulfide (बदबू!) और Et₃NH⁺Cl⁻।"
+}
+],
+"a": {
+"en": "Aldehydes or ketones; no over-oxidation.",
+"hi": "Aldehydes या ketones; over-oxidation नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Outline the mechanism of the Swern oxidation.",
+"hi": "Swern oxidation का mechanism बताइए।"
+},
+"steps": [
+{
+"en": "DMSO + oxalyl chloride → chlorodimethylsulfonium ion (+ CO, CO₂).",
+"hi": "DMSO + oxalyl chloride → chlorodimethylsulfonium ion (+ CO, CO₂)।"
+},
+{
+"en": "The alcohol displaces chloride: an alkoxysulfonium ion forms.",
+"hi": "Alcohol, chloride को हटाता है: alkoxysulfonium ion बनता है।"
+},
+{
+"en": "Et₃N makes a sulfur ylide, which removes the α-H in a five-membered ring TS, releasing Me₂S.",
+"hi": "Et₃N, sulfur ylide बनाता है, जो पाँच-सदस्यीय ring TS में α-H हटाता है, Me₂S छोड़ते हुए।"
+}
+],
+"a": {
+"en": "Activated DMSO, alkoxysulfonium, intramolecular elimination.",
+"hi": "Activated DMSO, alkoxysulfonium, intramolecular elimination।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must the Swern be run at −78 °C?",
+"hi": "Swern को −78 °C पर क्यों चलाना चाहिए?"
+},
+"steps": [
+{
+"en": "The chlorosulfonium ion decomposes above about −60 °C.",
+"hi": "Chlorosulfonium ion, लगभग −60 °C से ऊपर टूट जाता है।"
+},
+{
+"en": "Warm conditions give Pummerer-type side products, e.g. MeSCH₂OR (methylthiomethyl ethers).",
+"hi": "गर्म परिस्थितियाँ, Pummerer जैसे side products देती हैं, जैसे MeSCH₂OR (methylthiomethyl ethers)।"
+},
+{
+"en": "Only after adding Et₃N is the mixture warmed.",
+"hi": "Et₃N डालने के बाद ही mixture को गर्म किया जाता है।"
+}
+],
+"a": {
+"en": "To prevent decomposition and MTM ethers.",
+"hi": "टूटने और MTM ethers से बचने के लिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the Parikh–Doering oxidation, and its advantage over the Swern?",
+"hi": "Parikh–Doering oxidation क्या है, और Swern पर इसका फ़ायदा क्या है?"
+},
+"steps": [
+{
+"en": "DMSO is activated by SO₃·pyridine instead of oxalyl chloride.",
+"hi": "DMSO को oxalyl chloride की जगह SO₃·pyridine से activate किया जाता है।"
+},
+{
+"en": "Et₃N or i-Pr₂NEt is the base.",
+"hi": "Et₃N या i-Pr₂NEt, base है।"
+},
+{
+"en": "It runs at 0 °C to room temperature: no cryogenic cooling.",
+"hi": "यह 0 °C से कमरे के तापमान पर चलता है: बहुत ठंडा करने की ज़रूरत नहीं।"
+}
+],
+"a": {
+"en": "Swern-type oxidation without −78 °C.",
+"hi": "−78 °C के बिना Swern जैसा oxidation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does the Corey–Kim oxidation make the same sulfonium intermediate?",
+"hi": "Corey–Kim oxidation, वही sulfonium intermediate कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "N-Chlorosuccinimide reacts with dimethyl sulfide.",
+"hi": "N-Chlorosuccinimide, dimethyl sulfide से react करता है।"
+},
+{
+"en": "This gives a chlorodimethylsulfonium species directly (no DMSO).",
+"hi": "इससे सीधे chlorodimethylsulfonium species मिलती है (बिना DMSO)।"
+},
+{
+"en": "Alcohol, then Et₃N, then elimination as in the Swern.",
+"hi": "Alcohol, फिर Et₃N, फिर Swern जैसा elimination।"
+}
+],
+"a": {
+"en": "Me₂S + NCS → same oxidant.",
+"hi": "Me₂S + NCS → वही oxidant।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzyl bromide is heated in DMSO with NaHCO₃. What forms (Kornblum)?",
+"hi": "Benzyl bromide को NaHCO₃ के साथ DMSO में गर्म किया जाता है। क्या बनता है (Kornblum)?"
+},
+"steps": [
+{
+"en": "DMSO oxygen displaces bromide (SN2): an alkoxysulfonium ion forms.",
+"hi": "DMSO का oxygen, bromide को हटाता है (SN2): alkoxysulfonium ion बनता है।"
+},
+{
+"en": "Base removes the benzylic H.",
+"hi": "Base, benzylic H हटाता है।"
+},
+{
+"en": "Me₂S leaves as C=O forms.",
+"hi": "C=O बनते समय Me₂S निकलता है।"
+}
+],
+"a": {
+"en": "Benzaldehyde.",
+"hi": "Benzaldehyde।"
+},
+"mols": [
+[
+"O=Cc1ccccc1",
+"benzaldehyde"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The by-products of a Swern oxidation include:",
+"hi": "Swern oxidation के by-products में शामिल हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Me₂S, CO, CO₂ and Et₃NH⁺Cl⁻.",
+"hi": "Me₂S, CO, CO₂ और Et₃NH⁺Cl⁻।"
+}
+],
+"why_not": {
+"en": "A: chromium; C: DMP/IBX; D: MnO₂.",
+"hi": "A: chromium; C: DMP/IBX; D: MnO₂।"
+},
+"options": [
+{
+"en": "Cr(III) salts",
+"hi": "Cr(III) salts"
+},
+{
+"en": "dimethyl sulfide, CO and CO₂",
+"hi": "dimethyl sulfide, CO and CO₂"
+},
+{
+"en": "iodobenzoic acid",
+"hi": "iodobenzoic acid"
+},
+{
+"en": "MnO(OH)",
+"hi": "MnO(OH)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why must the Swern activation be carried out at −78 °C?",
+"hi": "Swern activation −78 °C पर क्यों करना ज़रूरी है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The chlorosulfonium intermediate decomposes (Pummerer-type) above about −60 °C.",
+"hi": "Chlorosulfonium intermediate, लगभग −60 °C से ऊपर (Pummerer-प्रकार) टूट जाता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the reason.",
+"hi": "A, B, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "to freeze out water",
+"hi": "to freeze out water"
+},
+{
+"en": "to prevent epoxidation of alkenes",
+"hi": "to prevent epoxidation of alkenes"
+},
+{
+"en": "the activated DMSO species decomposes at higher temperature",
+"hi": "the activated DMSO species decomposes at higher temperature"
+},
+{
+"en": "oxalyl chloride boils at 0 °C",
+"hi": "oxalyl chloride boils at 0 °C"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Swern oxidation of primary alcohols stops at the aldehyde.\nReason (R): No water is present to form the aldehyde hydrate.",
+"hi": "Assertion (A): Primary alcohols का Swern oxidation, aldehyde पर रुकता है।\nReason (R): Aldehyde hydrate बनाने के लिए पानी मौजूद नहीं है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Compare the Corey–Kim and Kornblum oxidations with the Swern oxidation.",
+"hi": "Corey–Kim और Kornblum oxidations की Swern oxidation से तुलना कीजिए।"
+},
+"answer": "All share the alkoxysulfonium ylide fragmentation; they differ in how the S–O–C intermediate is made.",
+"steps": [
+{
+"en": "Corey–Kim: Me₂S + NCS forms the same chlorosulfonium ion; the alcohol and base then react as in Swern; useful for 2°-OH next to 3°-OH.",
+"hi": "Corey–Kim: Me₂S + NCS वही chlorosulfonium ion बनाते हैं; फिर alcohol और base, Swern जैसे react करते हैं; 3°-OH के बगल 2°-OH के लिए उपयोगी।"
+},
+{
+"en": "Kornblum: DMSO alkylated on O by a reactive halide; base fragments the alkoxysulfonium salt.",
+"hi": "Kornblum: reactive halide से O पर alkylated DMSO; base, alkoxysulfonium salt को तोड़ता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The unpleasant-smelling by-product of a Swern oxidation is:",
+"hi": "Swern oxidation का बदबूदार by-product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Dimethyl sulfide.",
+"hi": "Dimethyl sulfide।"
+}
+],
+"why_not": {
+"en": "A: odourless. C: trapped by base. D: reagent.",
+"hi": "A: गंधहीन। C: base से फँसता है। D: reagent।"
+},
+"options": [
+{
+"en": "CO₂",
+"hi": "CO₂"
+},
+{
+"en": "dimethyl sulfide",
+"hi": "dimethyl sulfide"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "triethylamine",
+"hi": "triethylamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Swern oxidation the α-H is removed by:",
+"hi": "Swern oxidation में α-H किससे हटता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The sulfur ylide, intramolecularly.",
+"hi": "Sulfur ylide से, intramolecular रूप से।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the base for this step.",
+"hi": "A, B, C: इस step का base नहीं।"
+},
+"options": [
+{
+"en": "chloride ion",
+"hi": "chloride ion"
+},
+{
+"en": "oxalyl chloride",
+"hi": "oxalyl chloride"
+},
+{
+"en": "DMSO",
+"hi": "DMSO"
+},
+{
+"en": "a sulfur ylide, intramolecularly",
+"hi": "a sulfur ylide, intramolecularly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Parikh–Doering oxidation activates DMSO with:",
+"hi": "Parikh–Doering oxidation, DMSO को किससे activate करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "SO₃·pyridine.",
+"hi": "SO₃·pyridine।"
+}
+],
+"why_not": {
+"en": "B: Swern. C: Pfitzner–Moffatt. D: Corey–Kim (with Me₂S).",
+"hi": "B: Swern। C: Pfitzner–Moffatt। D: Corey–Kim (Me₂S के साथ)।"
+},
+"options": [
+{
+"en": "SO₃·pyridine",
+"hi": "SO₃·pyridine"
+},
+{
+"en": "oxalyl chloride",
+"hi": "oxalyl chloride"
+},
+{
+"en": "DCC",
+"hi": "DCC"
+},
+{
+"en": "NCS",
+"hi": "NCS"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Warming a Swern mixture before adding Et₃N leads to:",
+"hi": "Et₃N डालने से पहले Swern mixture गर्म करने से:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Decomposition and MTM ether by-products.",
+"hi": "टूटना और MTM ether by-products।"
+}
+],
+"why_not": {
+"en": "A: no. B: Swern never gives acids. D: no.",
+"hi": "A: नहीं। B: Swern कभी acid नहीं देता। D: नहीं।"
+},
+"options": [
+{
+"en": "faster clean oxidation",
+"hi": "faster clean oxidation"
+},
+{
+"en": "over-oxidation to the acid",
+"hi": "over-oxidation to the acid"
+},
+{
+"en": "methylthiomethyl ether side products",
+"hi": "methylthiomethyl ether side products"
+},
+{
+"en": "epoxidation",
+"hi": "epoxidation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Dimethyl sulfoxide is the oxidant in a family of mild, metal-free methods. In each, DMSO is first activated by an electrophile at oxygen, the alcohol then displaces the activating group at sulfur to give an alkoxysulfonium salt, and a base forms a sulfonium ylide that collapses intramolecularly, through a five-membered cyclic transition state, to the carbonyl compound and dimethyl sulfide. The activators differ: dicyclohexylcarbodiimide with a proton source (Pfitzner–Moffatt), acetic or trifluoroacetic anhydride, the sulfur trioxide–pyridine complex (Parikh–Doering, which works at 0 °C to room temperature) and, best of all, oxalyl chloride (Swern).",
+"hi": "Dimethyl sulfoxide, हल्के, metal-free तरीकों के एक परिवार में oxidant है। हर एक में, DMSO पहले oxygen पर electrophile से activate होता है, फिर alcohol, sulfur पर activating group को हटाकर alkoxysulfonium salt देता है, और base एक sulfonium ylide बनाता है जो पाँच-सदस्यीय cyclic transition state से intramolecularly, carbonyl compound और dimethyl sulfide में टूटता है। Activators अलग हैं: proton स्रोत के साथ dicyclohexylcarbodiimide (Pfitzner–Moffatt), acetic या trifluoroacetic anhydride, sulfur trioxide–pyridine complex (Parikh–Doering, जो 0 °C से कमरे के तापमान पर काम करता है) और, सबसे अच्छा, oxalyl chloride (Swern)।"
+},
+{
+"en": "In the Swern procedure DMSO reacts with oxalyl chloride at −78 °C, losing CO and CO₂ to give the chlorodimethylsulfonium ion; the alcohol is added, then triethylamine, and the mixture is warmed to about −30 °C or above to complete the fragmentation. The method works for almost every primary and secondary alcohol, including allylic alcohols (which give enals without isomerization) and molecules with sulfides or other oxidizable groups. Because no water, acid or metal is present, aldehydes are not over-oxidized and an α-stereocentre is usually preserved; in the rare cases where epimerization occurs, Hünig's base (i-Pr₂NEt) instead of Et₃N helps. The low temperature is essential, because the activated species decomposes above about −60 °C, and the by-product Me₂S has a powerful smell.",
+"hi": "Swern procedure में DMSO, −78 °C पर oxalyl chloride से react करता है, CO और CO₂ खोकर chlorodimethylsulfonium ion देता है; alcohol मिलाया जाता है, फिर triethylamine, और fragmentation पूरा करने के लिए mixture को लगभग −30 °C या ऊपर गर्म किया जाता है। यह तरीका लगभग हर primary और secondary alcohol के लिए काम करता है, allylic alcohols (जो isomerization के बिना enals देते हैं) और sulfides या दूसरे oxidize होने वाले groups वाले molecules सहित। क्योंकि पानी, acid या metal मौजूद नहीं, aldehydes over-oxidize नहीं होते और α-stereocentre आम तौर पर बचा रहता है; उन दुर्लभ cases में जहाँ epimerization हो, Et₃N के बजाय Hünig's base (i-Pr₂NEt) मदद करता है। कम तापमान ज़रूरी है, क्योंकि activated species लगभग −60 °C से ऊपर टूट जाती है, और by-product Me₂S की गंध बहुत तेज़ है।"
+},
+{
+"en": "Two related reactions are worth knowing. In the Corey–Kim oxidation, dimethyl sulfide is activated by N-chlorosuccinimide (or Cl₂) instead of DMSO; it is especially useful for oxidizing the secondary OH of a 1,2-diol whose other OH is tertiary, giving an α-hydroxy ketone without C–C cleavage. In the Kornblum oxidation, a reactive alkyl halide or sulfonate (benzylic, α-halo ketone or primary iodide) is warmed in DMSO with NaHCO₃ or an amine: DMSO displaces the halide at oxygen, and the alkoxysulfonium salt fragments in the same way, giving the aldehyde or ketone. Secondary halides tend to eliminate instead.",
+"hi": "दो संबंधित reactions जानने लायक हैं। Corey–Kim oxidation में, DMSO के बजाय dimethyl sulfide को N-chlorosuccinimide (या Cl₂) से activate किया जाता है; यह विशेष रूप से उस 1,2-diol के secondary OH को oxidize करने के लिए उपयोगी है जिसका दूसरा OH tertiary है, C–C cleavage के बिना α-hydroxy ketone देते हुए। Kornblum oxidation में, reactive alkyl halide या sulfonate (benzylic, α-halo ketone या primary iodide) को NaHCO₃ या amine के साथ DMSO में गर्म किया जाता है: DMSO, oxygen पर halide को हटाता है, और alkoxysulfonium salt उसी तरह टूटकर aldehyde या ketone देता है। Secondary halides इसके बजाय eliminate होने की प्रवृत्ति रखते हैं।"
+}
+],
+"fig": "m02_swern",
+"key": {
+"en": "Activated DMSO: E⁺ on O, alcohol → alkoxysulfonium salt, base → ylide → C=O + Me₂S via a 5-membered TS. Swern ((COCl)₂, −78 °C, Et₃N): general, no over-oxidation, little epimerization.",
+"hi": "Activated DMSO: O पर E⁺, alcohol → alkoxysulfonium salt, base → ylide → 5-सदस्यीय TS से C=O + Me₂S। Swern ((COCl)₂, −78 °C, Et₃N): सामान्य, over-oxidation नहीं, epimerization कम।"
+},
+"figs": [
+"m02_swern"
+]
+}
+]
+},
+"ORG-39-06": {
+"examples": [
+{
+"q": {
+"en": "A molecule contains both an allylic and a saturated primary alcohol. How can only the allylic one be oxidized?",
+"hi": "एक molecule में allylic और saturated primary alcohol दोनों हैं। सिर्फ़ allylic वाले को कैसे oxidize करें?"
+},
+"steps": [
+{
+"en": "Use activated MnO₂ in CH₂Cl₂ or hexane.",
+"hi": "CH₂Cl₂ या hexane में activated MnO₂ इस्तेमाल कीजिए।"
+},
+{
+"en": "MnO₂ oxidizes allylic, benzylic and propargylic alcohols (weaker C–H, stabilized radical intermediates).",
+"hi": "MnO₂, allylic, benzylic और propargylic alcohols को oxidize करता है (कमज़ोर C–H, स्थिर radical intermediates)।"
+},
+{
+"en": "Saturated alcohols react very slowly and are untouched.",
+"hi": "Saturated alcohols बहुत धीरे react करते हैं और नहीं छुए जाते।"
+}
+],
+"a": {
+"en": "MnO₂: allylic → enal; saturated OH kept.",
+"hi": "MnO₂: allylic → enal; saturated OH बचता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Geraniol is stirred with MnO₂. What forms, and is the alkene geometry kept?",
+"hi": "Geraniol को MnO₂ के साथ हिलाया जाता है। क्या बनता है, और क्या alkene की geometry बचती है?"
+},
+"steps": [
+{
+"en": "The allylic CH₂OH is oxidized to CHO.",
+"hi": "Allylic CH₂OH, CHO में oxidize होता है।"
+},
+{
+"en": "The isolated trisubstituted alkene is not touched.",
+"hi": "अलग trisubstituted alkene नहीं छुआ जाता।"
+},
+{
+"en": "Under these mild neutral conditions the E geometry is retained.",
+"hi": "इन हल्की neutral परिस्थितियों में E geometry बचती है।"
+}
+],
+"a": {
+"en": "Geranial (E-citral).",
+"hi": "Geranial (E-citral)।"
+},
+"mols": [
+[
+"CC(C)=CCC/C(C)=C/C=O",
+"geranial"
+]
+]
+},
+{
+"q": {
+"en": "An α,β-unsaturated aldehyde is treated with MnO₂, NaCN and MeOH. What forms (Corey–Gilman–Ganem)?",
+"hi": "α,β-unsaturated aldehyde को MnO₂, NaCN और MeOH से treat किया जाता है। क्या बनता है (Corey–Gilman–Ganem)?"
+},
+"steps": [
+{
+"en": "Cyanide adds to the aldehyde to give a cyanohydrin.",
+"hi": "Cyanide, aldehyde में जुड़कर cyanohydrin देता है।"
+},
+{
+"en": "MnO₂ oxidizes this allylic alcohol to an acyl cyanide.",
+"hi": "MnO₂, इस allylic alcohol को acyl cyanide में oxidize करता है।"
+},
+{
+"en": "Methanol displaces cyanide, giving the methyl ester with the alkene geometry kept.",
+"hi": "Methanol, cyanide को हटाकर methyl ester देता है, alkene geometry बचाते हुए।"
+}
+],
+"a": {
+"en": "Methyl α,β-unsaturated ester, E retained.",
+"hi": "Methyl α,β-unsaturated ester, E बचा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butane-1,4-diol is heated with Fétizon's reagent (Ag₂CO₃ on Celite). What forms?",
+"hi": "Butane-1,4-diol को Fétizon reagent (Celite पर Ag₂CO₃) के साथ गर्म किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "One primary OH is oxidized to the aldehyde.",
+"hi": "एक primary OH, aldehyde में oxidize होता है।"
+},
+{
+"en": "The other OH closes a five-membered lactol (hemiacetal).",
+"hi": "दूसरा OH, पाँच-सदस्यीय lactol (hemiacetal) बंद करता है।"
+},
+{
+"en": "The lactol is oxidized to the lactone.",
+"hi": "Lactol, lactone में oxidize होता है।"
+}
+],
+"a": {
+"en": "γ-Butyrolactone.",
+"hi": "γ-Butyrolactone।"
+},
+"mols": [
+[
+"O=C1CCCO1",
+"γ-butyrolactone"
+]
+]
+},
+{
+"q": {
+"en": "What is TPAP and why is it convenient?",
+"hi": "TPAP क्या है और यह सुविधाजनक क्यों है?"
+},
+"steps": [
+{
+"en": "Tetrapropylammonium perruthenate, Pr₄N⁺RuO₄⁻, used at about 5 mol%.",
+"hi": "Tetrapropylammonium perruthenate, Pr₄N⁺RuO₄⁻, लगभग 5 mol% पर इस्तेमाल।"
+},
+{
+"en": "NMO is the stoichiometric co-oxidant; molecular sieves remove water.",
+"hi": "NMO, stoichiometric co-oxidant है; molecular sieves पानी हटाते हैं।"
+},
+{
+"en": "Mild, room temperature, gives aldehydes and ketones without over-oxidation.",
+"hi": "हल्का, कमरे का तापमान, over-oxidation के बिना aldehydes और ketones देता है।"
+}
+],
+"a": {
+"en": "Catalytic Ru, room temperature.",
+"hi": "Catalytic Ru, कमरे का तापमान।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cholesterol is heated with Al(Oi-Pr)₃ and excess acetone (or cyclohexanone). What forms (Oppenauer)?",
+"hi": "Cholesterol को Al(Oi-Pr)₃ और ज़्यादा acetone (या cyclohexanone) के साथ गर्म किया जाता है। क्या बनता है (Oppenauer)?"
+},
+"steps": [
+{
+"en": "Al binds the 3-OH; hydride passes to acetone through a six-membered cyclic TS (reverse MPV).",
+"hi": "Al, 3-OH से जुड़ता है; hydride, छह-सदस्यीय cyclic TS से acetone पर जाता है (उलटा MPV)।"
+},
+{
+"en": "Excess acetone drives the equilibrium towards the ketone.",
+"hi": "ज़्यादा acetone, equilibrium को ketone की ओर धकेलता है।"
+},
+{
+"en": "The β,γ-C=C then moves into conjugation.",
+"hi": "फिर β,γ-C=C, conjugation में खिसकता है।"
+}
+],
+"a": {
+"en": "Cholest-4-en-3-one.",
+"hi": "Cholest-4-en-3-one।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Activated MnO₂ oxidizes which class of alcohols selectively?",
+"hi": "Activated MnO₂, alcohols की कौन-सी class selectively oxidize करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Allylic, benzylic and propargylic OH.",
+"hi": "Allylic, benzylic और propargylic OH।"
+}
+],
+"why_not": {
+"en": "A: very slow; C: no carbinol H; D: not its main use.",
+"hi": "A: बहुत धीमा; C: carbinol H नहीं; D: मुख्य उपयोग नहीं।"
+},
+"options": [
+{
+"en": "saturated secondary alcohols",
+"hi": "saturated secondary alcohols"
+},
+{
+"en": "allylic and benzylic alcohols",
+"hi": "allylic and benzylic alcohols"
+},
+{
+"en": "tertiary alcohols",
+"hi": "tertiary alcohols"
+},
+{
+"en": "phenols to quinones only",
+"hi": "phenols to quinones only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Oppenauer oxidation uses:",
+"hi": "Oppenauer oxidation में use होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Al(Oi-Pr)₃ (or Al(Ot-Bu)₃) with excess acetone as hydride acceptor.",
+"hi": "Hydride acceptor के रूप में excess acetone के साथ Al(Oi-Pr)₃ (या Al(Ot-Bu)₃)।"
+}
+],
+"why_not": {
+"en": "A, B, C: other methods.",
+"hi": "A, B, C: दूसरे तरीके।"
+},
+"options": [
+{
+"en": "NaOCl and TEMPO",
+"hi": "NaOCl and TEMPO"
+},
+{
+"en": "RuCl₃ and NaIO₄",
+"hi": "RuCl₃ and NaIO₄"
+},
+{
+"en": "Pd(OAc)₂ and O₂",
+"hi": "Pd(OAc)₂ and O₂"
+},
+{
+"en": "aluminium alkoxide and excess acetone",
+"hi": "aluminium alkoxide and excess acetone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): TPAP is used in only about 5 mol%.\nReason (R): Molecular sieves reoxidize ruthenium after each turnover.",
+"hi": "Assertion (A): TPAP सिर्फ लगभग 5 mol% में use होता है।\nReason (R): Molecular sieves, हर turnover के बाद ruthenium को फिर oxidize करती हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: NMO is the reoxidant; sieves remove water.",
+"hi": "A सही; R गलत: NMO, reoxidant है; sieves पानी हटाती हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Hexane-1,5-diol is oxidized with Ag₂CO₃/Celite. How many atoms are in the ring of the lactone formed (including O)?",
+"hi": "Hexane-1,5-diol को Ag₂CO₃/Celite से oxidize किया जाता है। बने lactone की ring में कितने atoms हैं (O सहित)?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "C1 aldehyde + C5-OH gives a six-membered lactol (C1–C5 + O), then the δ-lactone.",
+"hi": "C1 aldehyde + C5-OH, छह-सदस्यीय lactol (C1–C5 + O), फिर δ-lactone देता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alcohol is oxidized fastest by MnO₂?",
+"hi": "MnO₂ से कौन सा alcohol सबसे तेज़ oxidize होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Allylic/benzylic.",
+"hi": "Allylic/benzylic।"
+}
+],
+"why_not": {
+"en": "A, B: saturated, slow. C: tertiary.",
+"hi": "A, B: saturated, धीमे। C: tertiary।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+},
+{
+"en": "cinnamyl alcohol",
+"hi": "cinnamyl alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Oppenauer oxidation the hydride acceptor is:",
+"hi": "Oppenauer oxidation में hydride acceptor है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Acetone (or cyclohexanone).",
+"hi": "Acetone (या cyclohexanone)।"
+}
+],
+"why_not": {
+"en": "A: the catalyst/Lewis acid. D: biology.",
+"hi": "A: catalyst/Lewis acid। D: biology।"
+},
+"options": [
+{
+"en": "Al(Oi-Pr)₃",
+"hi": "Al(Oi-Pr)₃"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "oxygen",
+"hi": "oxygen"
+},
+{
+"en": "NAD⁺",
+"hi": "NAD⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In TPAP oxidations, NMO serves as:",
+"hi": "TPAP oxidations में NMO काम करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The stoichiometric co-oxidant.",
+"hi": "Stoichiometric co-oxidant।"
+}
+],
+"why_not": {
+"en": "D: sieves dry the mixture.",
+"hi": "D: sieves, mixture को सुखाते हैं।"
+},
+"options": [
+{
+"en": "the solvent",
+"hi": "the solvent"
+},
+{
+"en": "a base for elimination",
+"hi": "a base for elimination"
+},
+{
+"en": "the stoichiometric co-oxidant",
+"hi": "the stoichiometric co-oxidant"
+},
+{
+"en": "a drying agent",
+"hi": "a drying agent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Corey–Gilman–Ganem method converts an enal into:",
+"hi": "Corey–Gilman–Ganem तरीका, enal को बदलता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A methyl ester, geometry retained.",
+"hi": "Methyl ester, geometry बची।"
+}
+],
+"why_not": {
+"en": "B, C, D: not formed.",
+"hi": "B, C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "a methyl α,β-unsaturated ester with retained geometry",
+"hi": "a methyl α,β-unsaturated ester with retained geometry"
+},
+{
+"en": "a saturated acid",
+"hi": "a saturated acid"
+},
+{
+"en": "an allylic alcohol",
+"hi": "an allylic alcohol"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Manganese dioxide is the classic chemoselective oxidant. Freshly 'activated' MnO₂, made from MnSO₄ and KMnO₄ and dried, oxidizes allylic, benzylic and propargylic alcohols to the corresponding aldehydes and ketones at room temperature in CH₂Cl₂, hexane or ether, while saturated alcohols react very slowly or not at all. The reaction is heterogeneous and needs a large excess (often 10–20 equivalents), but the work-up is just filtration. The selectivity reflects a radical mechanism on the oxide surface: the hydrogen removed is on a carbon next to a π system, so the intermediate radical is stabilized. Geometry of a C=C next to the alcohol is preserved, so (E)- and (Z)-allylic alcohols give (E)- and (Z)-enals respectively.",
+"hi": "Manganese dioxide, classic chemoselective oxidant है। ताज़ा 'activated' MnO₂, MnSO₄ और KMnO₄ से बनाकर सुखाया गया, CH₂Cl₂, hexane या ether में कमरे के तापमान पर allylic, benzylic और propargylic alcohols को संबंधित aldehydes और ketones तक oxidize करता है, जबकि saturated alcohols बहुत धीरे या बिल्कुल नहीं react करते। Reaction heterogeneous है और बड़ा excess चाहिए (अक्सर 10–20 equivalents), पर work-up सिर्फ filtration है। Selectivity, oxide सतह पर radical mechanism दर्शाती है: हटाया गया hydrogen, π system के बगल वाले carbon पर है, इसलिए intermediate radical stabilized है। Alcohol के बगल वाले C=C की geometry बचती है, इसलिए (E)- और (Z)-allylic alcohols क्रमशः (E)- और (Z)-enals देते हैं।"
+},
+{
+"en": "Several useful one-pot sequences rely on this mildness. In the Corey–Gilman–Ganem oxidation an α,β-unsaturated aldehyde is treated with MnO₂, NaCN and acetic acid in methanol: the cyanohydrin is oxidized to an acyl cyanide, which methanol converts into the methyl ester, without isomerizing the double bond. MnO₂ can also be combined with a stabilized phosphorane in the same flask, so that a sensitive or volatile aldehyde is made and trapped by a Wittig reaction as it forms (tandem oxidation process). Barium manganate and nickel peroxide behave similarly.",
+"hi": "कई उपयोगी one-pot क्रम, इसी नरमी पर निर्भर हैं। Corey–Gilman–Ganem oxidation में α,β-unsaturated aldehyde को methanol में MnO₂, NaCN और acetic acid से treat किया जाता है: cyanohydrin, acyl cyanide तक oxidize होता है, जिसे methanol, double bond को isomerize किए बिना methyl ester में बदलता है। MnO₂ को उसी flask में stabilized phosphorane के साथ भी मिलाया जा सकता है, ताकि संवेदनशील या वाष्पशील aldehyde बनते ही Wittig reaction से trap हो जाए (tandem oxidation process)। Barium manganate और nickel peroxide, ऐसा ही व्यवहार करते हैं।"
+},
+{
+"en": "Other metal-based oxidants fill specific niches. Silver carbonate on Celite (Fétizon's reagent), in refluxing benzene, is a mild, neutral oxidant that converts 1,4- and 1,5-diols into γ- and δ-lactones by way of the lactol, and generally oxidizes the less hindered OH. Tetra-n-propylammonium perruthenate (TPAP, Ley–Griffith) is used in catalytic amounts (about 5 mol%) with N-methylmorpholine N-oxide (NMO) as the stoichiometric oxidant and molecular sieves to remove water; it works at room temperature, tolerates alkenes, epoxides, silyl ethers and many other groups, and is often the reagent of choice when Swern conditions fail. Palladium(II) acetate with O₂ as the terminal oxidant (in DMSO or with pyridine) oxidizes alcohols aerobically, and with the chiral diamine (−)-sparteine it oxidizes one enantiomer of a secondary alcohol faster than the other, achieving a kinetic resolution. Finally, the Oppenauer oxidation transfers hydride from the alcohol to a ketone (acetone or cyclohexanone in excess) through a six-membered aluminium alkoxide transition state; it is the reverse of the Meerwein–Ponndorf–Verley reduction, and was historically used for steroidal allylic alcohols.",
+"hi": "दूसरे metal-आधारित oxidants विशेष जगहें भरते हैं। Celite पर silver carbonate (Fétizon's reagent), reflux होते benzene में, हल्का, neutral oxidant है जो 1,4- और 1,5-diols को lactol से होकर γ- और δ-lactones में बदलता है, और सामान्यतः कम hindered OH को oxidize करता है। Tetra-n-propylammonium perruthenate (TPAP, Ley–Griffith), stoichiometric oxidant के रूप में N-methylmorpholine N-oxide (NMO) और पानी हटाने के लिए molecular sieves के साथ catalytic मात्रा (लगभग 5 mol%) में use होता है; यह कमरे के तापमान पर काम करता है, alkenes, epoxides, silyl ethers और कई दूसरे groups सहता है, और Swern परिस्थितियाँ विफल होने पर अक्सर पसंदीदा reagent है। Terminal oxidant के रूप में O₂ के साथ palladium(II) acetate (DMSO में या pyridine के साथ), alcohols को aerobically oxidize करता है, और chiral diamine (−)-sparteine के साथ secondary alcohol के एक enantiomer को दूसरे से तेज़ oxidize करता है, kinetic resolution पाते हुए। अंत में, Oppenauer oxidation, छह-सदस्यीय aluminium alkoxide transition state से alcohol से hydride को ketone (excess में acetone या cyclohexanone) पर स्थानांतरित करता है; यह Meerwein–Ponndorf–Verley reduction का उल्टा है, और ऐतिहासिक रूप से steroidal allylic alcohols के लिए use होता था।"
+}
+],
+"fig": "f05_mno2",
+"key": {
+"en": "MnO₂: allylic/benzylic/propargylic OH only, geometry kept. Ag₂CO₃/Celite: diols → lactones. TPAP (cat.)/NMO: mild, general. Pd/O₂ (+ sparteine): aerobic, kinetic resolution. Oppenauer: Al(Oi-Pr)₃/acetone, reverse of MPV.",
+"hi": "MnO₂: सिर्फ allylic/benzylic/propargylic OH, geometry बचती है। Ag₂CO₃/Celite: diols → lactones। TPAP (cat.)/NMO: हल्का, सामान्य। Pd/O₂ (+ sparteine): aerobic, kinetic resolution। Oppenauer: Al(Oi-Pr)₃/acetone, MPV का उल्टा।"
+},
+"figs": [
+"f05_mno2",
+"f06_catalytic"
+]
+}
+]
+},
+"ORG-39-07": {
+"examples": [
+{
+"q": {
+"en": "How does Dess–Martin periodinane (DMP) oxidize an alcohol?",
+"hi": "Dess–Martin periodinane (DMP), alcohol को कैसे oxidize करता है?"
+},
+"steps": [
+{
+"en": "The alcohol replaces an acetate on the hypervalent iodine(V).",
+"hi": "Alcohol, hypervalent iodine(V) पर एक acetate की जगह लेता है।"
+},
+{
+"en": "An acetate removes the α-H as the I–O bond breaks.",
+"hi": "I–O bond टूटते समय एक acetate, α-H हटाता है।"
+},
+{
+"en": "Iodine(III) and acetic acid are released; NaHCO₃ is often added as a buffer.",
+"hi": "Iodine(III) और acetic acid छूटते हैं; अक्सर buffer के रूप में NaHCO₃ डाला जाता है।"
+}
+],
+"a": {
+"en": "Ligand exchange then elimination.",
+"hi": "Ligand exchange फिर elimination।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is DMP chosen for an aldehyde with a sensitive α-stereocentre?",
+"hi": "Sensitive α-stereocentre वाले aldehyde के लिए DMP क्यों चुना जाता है?"
+},
+"steps": [
+{
+"en": "It works at room temperature in CH₂Cl₂, under nearly neutral conditions.",
+"hi": "यह CH₂Cl₂ में कमरे के तापमान पर, लगभग neutral परिस्थितियों में काम करता है।"
+},
+{
+"en": "No strong base is present, so the α-stereocentre is not epimerized.",
+"hi": "कोई strong base नहीं, इसलिए α-stereocentre epimerize नहीं होता।"
+},
+{
+"en": "It does not over-oxidize aldehydes.",
+"hi": "यह aldehydes को over-oxidize नहीं करता।"
+}
+],
+"a": {
+"en": "Mild, neutral, no epimerization.",
+"hi": "हल्का, neutral, epimerization नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are IBX's practical features?",
+"hi": "IBX की व्यावहारिक विशेषताएँ क्या हैं?"
+},
+"steps": [
+{
+"en": "IBX (2-iodoxybenzoic acid) is insoluble in most solvents except DMSO.",
+"hi": "IBX (2-iodoxybenzoic acid), DMSO को छोड़कर ज़्यादातर solvents में अघुलनशील है।"
+},
+{
+"en": "It oxidizes alcohols to aldehydes and ketones; in refluxing EtOAc it can be filtered off afterwards.",
+"hi": "यह alcohols को aldehydes और ketones में oxidize करता है; refluxing EtOAc में बाद में इसे छानकर हटाया जा सकता है।"
+},
+{
+"en": "At higher temperature it dehydrogenates ketones to enones.",
+"hi": "ऊँचे तापमान पर यह ketones को enones में dehydrogenate करता है।"
+}
+],
+"a": {
+"en": "DMP's precursor; also makes enones.",
+"hi": "DMP का precursor; enones भी बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In TEMPO oxidations, what is the real oxidant?",
+"hi": "TEMPO oxidations में असली oxidant क्या है?"
+},
+"steps": [
+{
+"en": "TEMPO is a stable nitroxyl radical.",
+"hi": "TEMPO, एक स्थिर nitroxyl radical है।"
+},
+{
+"en": "NaOCl (with KBr) oxidizes it to the N-oxoammonium ion.",
+"hi": "NaOCl (KBr के साथ), इसे N-oxoammonium ion में oxidize करता है।"
+},
+{
+"en": "The oxoammonium ion oxidizes the alcohol and is reduced to the hydroxylamine, then re-oxidized.",
+"hi": "Oxoammonium ion, alcohol को oxidize करता है और hydroxylamine में reduce होता है, फिर re-oxidize होता है।"
+}
+],
+"a": {
+"en": "The oxoammonium ion.",
+"hi": "Oxoammonium ion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A diol has one primary and one secondary OH. Which is oxidized under Anelli conditions (TEMPO, NaOCl, KBr, pH 8.6, 0 °C)?",
+"hi": "एक diol में एक primary और एक secondary OH है। Anelli conditions (TEMPO, NaOCl, KBr, pH 8.6, 0 °C) में कौन oxidize होता है?"
+},
+"steps": [
+{
+"en": "The oxoammonium ion is bulky.",
+"hi": "Oxoammonium ion भारी है।"
+},
+{
+"en": "Primary alcohols react much faster than secondary ones.",
+"hi": "Primary alcohols, secondary से बहुत तेज़ react करते हैं।"
+},
+{
+"en": "In the biphasic system the aldehyde is not over-oxidized.",
+"hi": "Biphasic system में aldehyde, over-oxidize नहीं होता।"
+}
+],
+"a": {
+"en": "Selective primary → aldehyde.",
+"hi": "चुनिंदा primary → aldehyde।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a primary alcohol be taken directly to the carboxylic acid with TEMPO (Zhao)?",
+"hi": "TEMPO से primary alcohol को सीधे carboxylic acid तक कैसे ले जाएँ (Zhao)?"
+},
+"steps": [
+{
+"en": "Use catalytic TEMPO and catalytic NaOCl.",
+"hi": "Catalytic TEMPO और catalytic NaOCl इस्तेमाल कीजिए।"
+},
+{
+"en": "Add NaClO₂ as the stoichiometric oxidant.",
+"hi": "Stoichiometric oxidant के रूप में NaClO₂ डालिए।"
+},
+{
+"en": "TEMPO makes the aldehyde; chlorite oxidizes it to the acid and regenerates NaOCl.",
+"hi": "TEMPO, aldehyde बनाता है; chlorite उसे acid में oxidize करता है और NaOCl फिर बनाता है।"
+}
+],
+"a": {
+"en": "Alcohol → acid in one pot.",
+"hi": "एक pot में alcohol → acid।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the Dess–Martin oxidation, iodine changes oxidation state from:",
+"hi": "Dess–Martin oxidation में iodine का oxidation state किससे किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "I(V) to I(III).",
+"hi": "I(V) से I(III)।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong states.",
+"hi": "A, C, D: गलत states।"
+},
+"options": [
+{
+"en": "I(VII) to I(V)",
+"hi": "I(VII) to I(V)"
+},
+{
+"en": "I(V) to I(III)",
+"hi": "I(V) to I(III)"
+},
+{
+"en": "I(III) to I(I)",
+"hi": "I(III) to I(I)"
+},
+{
+"en": "I(I) to I(−I)",
+"hi": "I(I) to I(−I)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The species that actually oxidizes the alcohol in TEMPO catalysis is:",
+"hi": "TEMPO catalysis में alcohol को असल में oxidize करने वाली species है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The oxoammonium ion R₂N⁺=O.",
+"hi": "Oxoammonium ion R₂N⁺=O।"
+}
+],
+"why_not": {
+"en": "A: precursor; B: reduced form; D: the terminal oxidant only.",
+"hi": "A: precursor; B: reduced रूप; D: सिर्फ terminal oxidant।"
+},
+"options": [
+{
+"en": "the nitroxyl radical",
+"hi": "the nitroxyl radical"
+},
+{
+"en": "the hydroxylamine",
+"hi": "the hydroxylamine"
+},
+{
+"en": "the oxoammonium ion",
+"hi": "the oxoammonium ion"
+},
+{
+"en": "hypochlorite directly",
+"hi": "hypochlorite directly"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): TEMPO/NaOCl oxidizes primary alcohols selectively in the presence of secondary alcohols.\nReason (R): The oxoammonium ion is sterically hindered by its four α-methyl groups.",
+"hi": "Assertion (A): TEMPO/NaOCl, secondary alcohols की उपस्थिति में primary alcohols को selectively oxidize करता है।\nReason (R): Oxoammonium ion, अपने चार α-methyl groups से sterically hindered है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Why is DMP preferred over Jones for oxidizing an N-protected amino alcohol to the α-amino aldehyde?",
+"hi": "N-protected amino alcohol को α-amino aldehyde तक oxidize करने के लिए Jones के बजाय DMP क्यों पसंद है?"
+},
+"answer": "Neutral, anhydrous DMP stops at the aldehyde and preserves the α-stereocentre.",
+"steps": [
+{
+"en": "DMP works in neutral, anhydrous CH₂Cl₂ at rt: no hydrate, so no over-oxidation.",
+"hi": "DMP, rt पर neutral, anhydrous CH₂Cl₂ में काम करता है: hydrate नहीं, इसलिए over-oxidation नहीं।"
+},
+{
+"en": "No acid or base, so the configurationally labile α-stereocentre is not epimerized.",
+"hi": "Acid या base नहीं, इसलिए अस्थिर α-stereocentre epimerize नहीं होता।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dess–Martin periodinane contains:",
+"hi": "Dess–Martin periodinane में है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hypervalent iodine(V).",
+"hi": "Hypervalent iodine(V)।"
+}
+],
+"why_not": {
+"en": "A: PCC. C: TPAP. D: MnO₂.",
+"hi": "A: PCC। C: TPAP। D: MnO₂।"
+},
+"options": [
+{
+"en": "chromium(VI)",
+"hi": "chromium(VI)"
+},
+{
+"en": "iodine(V)",
+"hi": "iodine(V)"
+},
+{
+"en": "ruthenium(VII)",
+"hi": "ruthenium(VII)"
+},
+{
+"en": "manganese(IV)",
+"hi": "manganese(IV)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The active oxidant in TEMPO/NaOCl oxidations is:",
+"hi": "TEMPO/NaOCl oxidations में सक्रिय oxidant है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The N-oxoammonium ion.",
+"hi": "N-oxoammonium ion।"
+}
+],
+"why_not": {
+"en": "A: precursor. B, C: re-oxidants.",
+"hi": "A: precursor। B, C: re-oxidants।"
+},
+"options": [
+{
+"en": "TEMPO radical",
+"hi": "TEMPO radical"
+},
+{
+"en": "hypochlorite alone",
+"hi": "hypochlorite alone"
+},
+{
+"en": "bromine",
+"hi": "bromine"
+},
+{
+"en": "the N-oxoammonium ion",
+"hi": "the N-oxoammonium ion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Under Anelli conditions, a primary/secondary diol gives:",
+"hi": "Anelli conditions में primary/secondary diol देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The primary aldehyde selectively.",
+"hi": "चुनकर primary aldehyde।"
+}
+],
+"why_not": {
+"en": "B, C: TEMPO is sterically selective for primary.",
+"hi": "B, C: TEMPO, steric कारण primary के लिए selective है।"
+},
+"options": [
+{
+"en": "selective oxidation of the primary OH to the aldehyde",
+"hi": "selective oxidation of the primary OH to the aldehyde"
+},
+{
+"en": "oxidation of both OH groups",
+"hi": "oxidation of both OH groups"
+},
+{
+"en": "selective oxidation of the secondary OH",
+"hi": "selective oxidation of the secondary OH"
+},
+{
+"en": "a lactone only",
+"hi": "a lactone only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DMP is preferred to Jones for an aldehyde with an acid-sensitive acetal because DMP:",
+"hi": "Acid-sensitive acetal वाले aldehyde के लिए Jones की जगह DMP पसंद है क्योंकि DMP:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Works under nearly neutral conditions.",
+"hi": "लगभग neutral परिस्थितियों में काम करता है।"
+}
+],
+"why_not": {
+"en": "A: not cheaper. B: no over-oxidation. D: Swern.",
+"hi": "A: सस्ता नहीं। B: over-oxidation नहीं। D: Swern।"
+},
+"options": [
+{
+"en": "is cheaper",
+"hi": "is cheaper"
+},
+{
+"en": "gives the acid",
+"hi": "gives the acid"
+},
+{
+"en": "works under nearly neutral conditions",
+"hi": "works under nearly neutral conditions"
+},
+{
+"en": "needs −78 °C",
+"hi": "needs −78 °C"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Two hypervalent iodine(V) reagents have become standard for delicate oxidations. The Dess–Martin periodinane (DMP), the triacetoxy derivative of 2-iodoxybenzoic acid (IBX), is soluble in CH₂Cl₂ and oxidizes primary and secondary alcohols to aldehydes and ketones within an hour or two at room temperature. The mechanism is ligand exchange (the alcohol displaces an acetate on iodine), followed by intramolecular removal of the carbinol hydrogen by an acetate as the I–O bond breaks, so iodine(V) is reduced to iodine(III). The conditions are neutral (the acetic acid released can be buffered with NaHCO₃ or pyridine), and the reaction tolerates sulfides, vinyl ethers, amides and most protecting groups. Aldehydes with an epimerizable α-stereocentre, such as those made from amino alcohols, are obtained with essentially no loss of enantiomeric purity, and a little water accelerates the reaction.",
+"hi": "दो hypervalent iodine(V) reagents, नाज़ुक oxidations के लिए मानक बन गए हैं। Dess–Martin periodinane (DMP), 2-iodoxybenzoic acid (IBX) का triacetoxy derivative, CH₂Cl₂ में घुलनशील है और कमरे के तापमान पर एक-दो घंटे में primary और secondary alcohols को aldehydes और ketones तक oxidize करता है। Mechanism, ligand exchange है (alcohol, iodine पर एक acetate को हटाता है), फिर I–O bond टूटते हुए acetate द्वारा carbinol hydrogen का intramolecular हटना, इसलिए iodine(V), iodine(III) तक reduce होता है। परिस्थितियाँ neutral हैं (निकले acetic acid को NaHCO₃ या pyridine से buffer किया जा सकता है), और reaction, sulfides, vinyl ethers, amides और ज़्यादातर protecting groups सहती है। Epimerize होने वाले α-stereocentre वाले aldehydes, जैसे amino alcohols से बने, enantiomeric शुद्धता में लगभग बिना कमी के मिलते हैं, और थोड़ा पानी reaction को तेज़ करता है।"
+},
+{
+"en": "IBX itself is insoluble in most solvents except DMSO, and is shock-sensitive in the pure state, but it is cheap and has distinctive reactivity. In DMSO it oxidizes alcohols, including 1,2-diols without C–C cleavage, and on heating it dehydrogenates ketones and aldehydes to their α,β-unsaturated derivatives through a single-electron pathway, which offers a one-step alternative to the selenoxide and Saegusa routes. Stabilized formulations and polymer-supported versions make it safer to handle.",
+"hi": "IBX खुद, DMSO को छोड़कर ज़्यादातर solvents में अघुलनशील है, और शुद्ध अवस्था में shock-sensitive है, पर यह सस्ता है और इसकी विशिष्ट reactivity है। DMSO में यह alcohols को oxidize करता है, 1,2-diols को C–C cleavage के बिना भी, और गर्म करने पर single-electron रास्ते से ketones और aldehydes को उनके α,β-unsaturated derivatives तक dehydrogenate करता है, जो selenoxide और Saegusa रास्तों का एक-step विकल्प देता है। Stabilized formulations और polymer-supported रूप, इसे संभालना सुरक्षित बनाते हैं।"
+},
+{
+"en": "The nitroxyl radical TEMPO (2,2,6,6-tetramethylpiperidin-1-oxyl) is the basis of the most practical catalytic method. TEMPO is oxidized by a cheap terminal oxidant to the oxoammonium ion (R₂N⁺=O), which is the real oxidant: the alcohol adds to it and an intramolecular proton transfer releases the carbonyl compound and the hydroxylamine, which is reoxidized. In the Anelli procedure, about 1 mol% TEMPO, catalytic KBr and aqueous NaOCl buffered at pH 8.6–9.5 with NaHCO₃ oxidize primary alcohols to aldehydes in minutes at 0 °C in a two-phase CH₂Cl₂–water system. Because the oxoammonium ion is bulky, primary alcohols react much faster than secondary ones, so primary OH groups of carbohydrates and diols can be oxidized selectively. With a phase-transfer catalyst, or with NaClO₂ as the terminal oxidant and only a trace of NaOCl, the aldehyde is carried on to the carboxylic acid (Zhao's modification), and copper/TEMPO catalysts use air as the oxidant.",
+"hi": "Nitroxyl radical TEMPO (2,2,6,6-tetramethylpiperidin-1-oxyl), सबसे व्यावहारिक catalytic तरीके का आधार है। TEMPO, सस्ते terminal oxidant से oxoammonium ion (R₂N⁺=O) तक oxidize होता है, जो असली oxidant है: alcohol उससे जुड़ता है और intramolecular proton transfer, carbonyl compound और hydroxylamine छोड़ता है, जो फिर oxidize होता है। Anelli procedure में, लगभग 1 mol% TEMPO, catalytic KBr और NaHCO₃ से pH 8.6–9.5 पर buffered aqueous NaOCl, दो-phase CH₂Cl₂–पानी system में 0 °C पर मिनटों में primary alcohols को aldehydes तक oxidize करते हैं। क्योंकि oxoammonium ion भारी है, primary alcohols, secondary से बहुत तेज़ react करते हैं, इसलिए carbohydrates और diols के primary OH groups selectively oxidize किए जा सकते हैं। Phase-transfer catalyst के साथ, या terminal oxidant के रूप में NaClO₂ और सिर्फ थोड़े NaOCl के साथ, aldehyde आगे carboxylic acid तक जाता है (Zhao का संशोधन), और copper/TEMPO catalysts, हवा को oxidant के रूप में use करते हैं।"
+}
+],
+"fig": "f07_iodine",
+"key": {
+"en": "DMP: I(V), CH₂Cl₂, rt, neutral; ligand exchange then intramolecular H removal; no epimerization. IBX: DMSO; also ketone → enone. TEMPO/NaOCl/KBr (pH ~9): catalytic, 1° ≫ 2°; with NaClO₂ → acid.",
+"hi": "DMP: I(V), CH₂Cl₂, rt, neutral; ligand exchange फिर intramolecular H हटाना; epimerization नहीं। IBX: DMSO; ketone → enone भी। TEMPO/NaOCl/KBr (pH ~9): catalytic, 1° ≫ 2°; NaClO₂ के साथ → acid।"
+},
+"figs": [
+"f07_iodine"
+]
+}
+]
+},
+"ORG-39-08": {
+"examples": [
+{
+"q": {
+"en": "What reagents are used in a Pinnick oxidation?",
+"hi": "Pinnick oxidation में कौन से reagents इस्तेमाल होते हैं?"
+},
+"steps": [
+{
+"en": "NaClO₂ (sodium chlorite) as the oxidant.",
+"hi": "Oxidant के रूप में NaClO₂ (sodium chlorite)।"
+},
+{
+"en": "NaH₂PO₄ buffer in t-BuOH/water.",
+"hi": "t-BuOH/पानी में NaH₂PO₄ buffer।"
+},
+{
+"en": "2-Methylbut-2-ene as a scavenger.",
+"hi": "Scavenger के रूप में 2-methylbut-2-ene।"
+}
+],
+"a": {
+"en": "Aldehyde → carboxylic acid.",
+"hi": "Aldehyde → carboxylic acid।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 2-methylbut-2-ene added in a Pinnick oxidation?",
+"hi": "Pinnick oxidation में 2-methylbut-2-ene क्यों डाला जाता है?"
+},
+"steps": [
+{
+"en": "Each oxidation releases HOCl.",
+"hi": "हर oxidation, HOCl छोड़ता है।"
+},
+{
+"en": "HOCl would chlorinate alkenes or destroy chlorite.",
+"hi": "HOCl, alkenes को chlorinate कर देता या chlorite को नष्ट करता।"
+},
+{
+"en": "The electron-rich alkene reacts with HOCl first and removes it.",
+"hi": "Electron-rich alkene, पहले HOCl से react करके उसे हटा देता है।"
+}
+],
+"a": {
+"en": "It scavenges HOCl.",
+"hi": "यह HOCl को सोखता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cinnamaldehyde undergoes a Pinnick oxidation. What forms?",
+"hi": "Cinnamaldehyde का Pinnick oxidation होता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Chlorous acid adds to the aldehyde C=O.",
+"hi": "Chlorous acid, aldehyde C=O में जुड़ता है।"
+},
+{
+"en": "A pericyclic fragmentation gives the acid and HOCl.",
+"hi": "Pericyclic fragmentation, acid और HOCl देता है।"
+},
+{
+"en": "The conjugated C=C and its E geometry are untouched.",
+"hi": "Conjugated C=C और उसकी E geometry नहीं छुए जाते।"
+}
+],
+"a": {
+"en": "(E)-Cinnamic acid.",
+"hi": "(E)-Cinnamic acid।"
+},
+"mols": [
+[
+"OC(=O)/C=C/c1ccccc1",
+"(E)-cinnamic acid"
+]
+]
+},
+{
+"q": {
+"en": "THF is treated with catalytic RuCl₃ and NaIO₄. What forms?",
+"hi": "THF को catalytic RuCl₃ और NaIO₄ से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "NaIO₄ oxidizes Ru to RuO₄, a very powerful oxidant.",
+"hi": "NaIO₄, Ru को RuO₄ में oxidize करता है, बहुत ताकतवर oxidant।"
+},
+{
+"en": "RuO₄ oxidizes the CH₂ next to the ether oxygen.",
+"hi": "RuO₄, ether oxygen के पास वाले CH₂ को oxidize करता है।"
+},
+{
+"en": "A cyclic ether becomes a lactone.",
+"hi": "Cyclic ether, lactone बनता है।"
+}
+],
+"a": {
+"en": "γ-Butyrolactone.",
+"hi": "γ-Butyrolactone।"
+},
+"mols": [
+[
+"O=C1CCCO1",
+"γ-butyrolactone"
+]
+]
+},
+{
+"q": {
+"en": "How can a 1,5-diol be converted into a δ-lactone?",
+"hi": "1,5-Diol को δ-lactone में कैसे बदलें?"
+},
+"steps": [
+{
+"en": "Oxidize one primary OH to the aldehyde (e.g. TEMPO, Fétizon).",
+"hi": "एक primary OH को aldehyde में oxidize कीजिए (जैसे TEMPO, Fétizon)।"
+},
+{
+"en": "The other OH adds to give a six-membered lactol.",
+"hi": "दूसरा OH जुड़कर छह-सदस्यीय lactol देता है।"
+},
+{
+"en": "Further oxidation of the lactol gives the lactone.",
+"hi": "Lactol का आगे oxidation, lactone देता है।"
+}
+],
+"a": {
+"en": "Via the lactol.",
+"hi": "Lactol के रास्ते।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give two ways to oxidize a primary alcohol straight to a carboxylic acid.",
+"hi": "Primary alcohol को सीधे carboxylic acid में oxidize करने के दो तरीके बताइए।"
+},
+"steps": [
+{
+"en": "Jones reagent (CrO₃, H₂SO₄, acetone), if the molecule tolerates acid.",
+"hi": "Jones reagent (CrO₃, H₂SO₄, acetone), अगर molecule acid सह सके।"
+},
+{
+"en": "TEMPO/NaOCl/NaClO₂ (Zhao) under mild conditions.",
+"hi": "हल्की परिस्थितियों में TEMPO/NaOCl/NaClO₂ (Zhao)।"
+},
+{
+"en": "Or two steps: aldehyde (Swern/DMP), then Pinnick.",
+"hi": "या दो steps: aldehyde (Swern/DMP), फिर Pinnick।"
+}
+],
+"a": {
+"en": "Jones, TEMPO/chlorite, or aldehyde then Pinnick.",
+"hi": "Jones, TEMPO/chlorite, या aldehyde फिर Pinnick।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the Pinnick oxidation, 2-methylbut-2-ene is added to:",
+"hi": "Pinnick oxidation में 2-methylbut-2-ene किसलिए मिलाया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Scavenge HOCl.",
+"hi": "HOCl को scavenge करना।"
+}
+],
+"why_not": {
+"en": "B: NaH₂PO₄ buffers; C, A: no.",
+"hi": "B: NaH₂PO₄ buffer करता है; C, A: नहीं।"
+},
+"options": [
+{
+"en": "act as co-solvent",
+"hi": "act as co-solvent"
+},
+{
+"en": "buffer the pH",
+"hi": "buffer the pH"
+},
+{
+"en": "reduce the aldehyde",
+"hi": "reduce the aldehyde"
+},
+{
+"en": "scavenge hypochlorous acid",
+"hi": "scavenge hypochlorous acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "RuO₄ (cat. RuCl₃/NaIO₄) converts tetrahydrofuran into:",
+"hi": "RuO₄ (cat. RuCl₃/NaIO₄), tetrahydrofuran को किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Oxidation of the CH₂ next to O gives γ-butyrolactone.",
+"hi": "O के बगल CH₂ का oxidation, γ-butyrolactone देता है।"
+}
+],
+"why_not": {
+"en": "A: reduction; C: dehydrogenation; D: not the product.",
+"hi": "A: reduction; C: dehydrogenation; D: product नहीं।"
+},
+"options": [
+{
+"en": "butane-1,4-diol",
+"hi": "butane-1,4-diol"
+},
+{
+"en": "γ-butyrolactone",
+"hi": "γ-butyrolactone"
+},
+{
+"en": "furan",
+"hi": "furan"
+},
+{
+"en": "succinaldehyde",
+"hi": "succinaldehyde"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Oxidation of primary alcohols to acids requires water.\nReason (R): The aldehyde hydrate, not the aldehyde, is oxidized in the second stage.",
+"hi": "Assertion (A): Primary alcohols को acids तक oxidize करने के लिए पानी चाहिए।\nReason (R): दूसरे चरण में aldehyde नहीं, aldehyde hydrate oxidize होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "By how many oxidation levels does the reacting carbon rise when (E)-hex-2-en-1-ol is converted into (E)-hex-2-enoic acid?",
+"hi": "(E)-hex-2-en-1-ol को (E)-hex-2-enoic acid में बदलने पर reacting carbon का oxidation level कितना बढ़ता है?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Level 1 (alcohol) to level 3 (acid): 2.",
+"hi": "Level 1 (alcohol) से level 3 (acid): 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Pinnick oxidation converts:",
+"hi": "Pinnick oxidation बदलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Aldehydes into acids.",
+"hi": "Aldehydes को acids में।"
+}
+],
+"why_not": {
+"en": "A, B, C: other methods.",
+"hi": "A, B, C: दूसरे तरीके।"
+},
+"options": [
+{
+"en": "alcohols into ketones",
+"hi": "alcohols into ketones"
+},
+{
+"en": "alkenes into diols",
+"hi": "alkenes into diols"
+},
+{
+"en": "ketones into esters",
+"hi": "ketones into esters"
+},
+{
+"en": "aldehydes into carboxylic acids",
+"hi": "aldehydes into carboxylic acids"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylbut-2-ene in a Pinnick oxidation acts as:",
+"hi": "Pinnick oxidation में 2-methylbut-2-ene काम करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "HOCl scavenger.",
+"hi": "HOCl scavenger।"
+}
+],
+"why_not": {
+"en": "D: NaH₂PO₄ is the buffer.",
+"hi": "D: NaH₂PO₄, buffer है।"
+},
+"options": [
+{
+"en": "the substrate",
+"hi": "the substrate"
+},
+{
+"en": "an HOCl scavenger",
+"hi": "an HOCl scavenger"
+},
+{
+"en": "a ligand",
+"hi": "a ligand"
+},
+{
+"en": "the buffer",
+"hi": "the buffer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "RuO₄ (from RuCl₃/NaIO₄) converts tetrahydrofuran into:",
+"hi": "RuO₄ (RuCl₃/NaIO₄ से), tetrahydrofuran को बदलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "γ-Butyrolactone.",
+"hi": "γ-Butyrolactone।"
+}
+],
+"why_not": {
+"en": "A: dehydrogenation. B: reduction.",
+"hi": "A: dehydrogenation। B: reduction।"
+},
+"options": [
+{
+"en": "furan",
+"hi": "furan"
+},
+{
+"en": "butane-1,4-diol",
+"hi": "butane-1,4-diol"
+},
+{
+"en": "γ-butyrolactone",
+"hi": "γ-butyrolactone"
+},
+{
+"en": "succinic anhydride only",
+"hi": "succinic anhydride only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 1,4-diol is oxidized to a γ-lactone through which intermediate?",
+"hi": "1,4-Diol, किस intermediate के रास्ते γ-lactone में oxidize होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A lactol.",
+"hi": "Lactol।"
+}
+],
+"why_not": {
+"en": "B, C, D: not formed.",
+"hi": "B, C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "a lactol (cyclic hemiacetal)",
+"hi": "a lactol (cyclic hemiacetal)"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+},
+{
+"en": "a ketene",
+"hi": "a ketene"
+},
+{
+"en": "an enol ether",
+"hi": "an enol ether"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Aldehydes are oxidized to carboxylic acids more easily than alcohols are oxidized to aldehydes, so the problem is usually doing this cleanly in the presence of other groups. The best general method is the Pinnick (Lindgren–Kraus) oxidation: sodium chlorite with a phosphate buffer (NaH₂PO₄) in t-butanol and water. Chlorous acid adds to the carbonyl group and the adduct fragments in a pericyclic step that delivers the acid and hypochlorous acid. HOCl would attack alkenes and electron-rich rings and destroy chlorite, so a scavenger, usually a large excess of 2-methylbut-2-ene (or resorcinol, H₂O₂ or sulfamic acid), is added. The method converts α,β-unsaturated aldehydes into unsaturated acids without touching the alkene or its geometry, and does not epimerize α-stereocentres.",
+"hi": "Aldehydes, carboxylic acids तक, alcohols के aldehydes तक oxidize होने से आसानी से oxidize होते हैं, इसलिए समस्या आम तौर पर दूसरे groups की उपस्थिति में इसे साफ़ करना है। सबसे अच्छा सामान्य तरीका, Pinnick (Lindgren–Kraus) oxidation है: t-butanol और पानी में phosphate buffer (NaH₂PO₄) के साथ sodium chlorite। Chlorous acid, carbonyl group पर जुड़ता है और adduct, pericyclic step में टूटकर acid और hypochlorous acid देता है। HOCl, alkenes और electron-rich rings पर attack करेगा और chlorite को नष्ट करेगा, इसलिए एक scavenger, आम तौर पर 2-methylbut-2-ene का बड़ा excess (या resorcinol, H₂O₂ या sulfamic acid), मिलाया जाता है। यह तरीका α,β-unsaturated aldehydes को alkene या उसकी geometry छुए बिना unsaturated acids में बदलता है, और α-stereocentres को epimerize नहीं करता।"
+},
+{
+"en": "Primary alcohols can be taken directly to acids. Jones reagent does this for robust substrates; PDC in DMF and the TEMPO/NaClO₂ combination are milder; and ruthenium tetroxide, generated catalytically from RuCl₃ with NaIO₄ in a CCl₄–MeCN–water mixture (Sharpless), is so powerful that it oxidizes primary alcohols to acids, cleaves alkenes and even attacks aromatic rings and ethers. RuO₄ converts ethers into esters by oxidizing the C–H next to oxygen: dibutyl ether gives butyl butanoate in high yield, and cyclic ethers such as tetrahydrofurans give lactones. In each two-stage oxidation of a primary alcohol the aldehyde hydrate is the species oxidized in the second stage, so water is needed.",
+"hi": "Primary alcohols को सीधे acids तक ले जाया जा सकता है। Jones reagent, मज़बूत substrates के लिए यह करता है; DMF में PDC और TEMPO/NaClO₂ संयोजन हल्के हैं; और ruthenium tetroxide, CCl₄–MeCN–पानी mixture में NaIO₄ के साथ RuCl₃ से catalytically बना (Sharpless), इतना शक्तिशाली है कि primary alcohols को acids तक oxidize करता है, alkenes को तोड़ता है और aromatic rings और ethers पर भी attack करता है। RuO₄, oxygen के बगल वाले C–H को oxidize करके ethers को esters में बदलता है: dibutyl ether, अच्छी yield में butyl butanoate देता है, और tetrahydrofurans जैसे cyclic ethers, lactones देते हैं। Primary alcohol के हर दो-चरणीय oxidation में, दूसरे चरण में oxidize होने वाली species, aldehyde hydrate है, इसलिए पानी चाहिए।"
+},
+{
+"en": "Lactones are made by oxidizing diols whose hydroxyl groups are 1,4 or 1,5. The primary alcohol is oxidized first, the aldehyde cyclizes to the five- or six-membered lactol (a cyclic hemiacetal, which is a secondary alcohol), and that is oxidized to the lactone. Fétizon's reagent, TPAP/NMO, TEMPO/PhI(OAc)₂ and catalytic Pd or Ru methods all do this; when one OH is primary and the other secondary, the primary one usually reacts first, which decides which carbon ends up as the lactone carbonyl. Aldehydes can also be converted directly into esters without isolating the acid: MnO₂/NaCN/MeOH (Corey–Gilman–Ganem) for enals, or I₂/KOH in methanol and oxone in methanol for others.",
+"hi": "Lactones, ऐसे diols को oxidize करके बनाए जाते हैं जिनके hydroxyl groups 1,4 या 1,5 हैं। Primary alcohol पहले oxidize होता है, aldehyde, पाँच- या छह-सदस्यीय lactol (cyclic hemiacetal, जो secondary alcohol है) में cyclize होता है, और वह lactone तक oxidize होता है। Fétizon's reagent, TPAP/NMO, TEMPO/PhI(OAc)₂ और catalytic Pd या Ru तरीके, सभी यह करते हैं; जब एक OH primary और दूसरा secondary हो, तो primary आम तौर पर पहले react करता है, जो तय करता है कि कौन-सा carbon, lactone carbonyl बनता है। Aldehydes को acid अलग किए बिना सीधे esters में भी बदला जा सकता है: enals के लिए MnO₂/NaCN/MeOH (Corey–Gilman–Ganem), या दूसरों के लिए methanol में I₂/KOH और methanol में oxone।"
+}
+],
+"fig": "f08_acids",
+"key": {
+"en": "Aldehyde → acid: Pinnick (NaClO₂, NaH₂PO₄, 2-methylbut-2-ene scavenger). 1° alcohol → acid: Jones, PDC/DMF, TEMPO/NaClO₂, RuO₄. RuO₄: ethers → esters/lactones. 1,4-/1,5-diols → lactones via lactols.",
+"hi": "Aldehyde → acid: Pinnick (NaClO₂, NaH₂PO₄, 2-methylbut-2-ene scavenger)। 1° alcohol → acid: Jones, PDC/DMF, TEMPO/NaClO₂, RuO₄। RuO₄: ethers → esters/lactones। 1,4-/1,5-diols → lactols से lactones।"
+},
+"figs": [
+"f08_acids"
+]
+}
+]
+},
+"ORG-39-09": {
+"examples": [
+{
+"q": {
+"en": "How is cyclohexanone converted into cyclohex-2-enone by selenoxide elimination?",
+"hi": "Selenoxide elimination से cyclohexanone को cyclohex-2-enone में कैसे बदलते हैं?"
+},
+"steps": [
+{
+"en": "LDA forms the enolate; PhSeCl gives the α-phenylselanyl ketone.",
+"hi": "LDA, enolate बनाता है; PhSeCl, α-phenylselanyl ketone देता है।"
+},
+{
+"en": "H₂O₂ oxidizes Se to the selenoxide.",
+"hi": "H₂O₂, Se को selenoxide में oxidize करता है।"
+},
+{
+"en": "A syn elimination at room temperature gives the enone and PhSeOH.",
+"hi": "कमरे के तापमान पर syn elimination, enone और PhSeOH देता है।"
+}
+],
+"a": {
+"en": "Cyclohex-2-enone.",
+"hi": "Cyclohex-2-enone।"
+},
+"mols": [
+[
+"O=C1C=CCCC1",
+"cyclohex-2-enone"
+]
+]
+},
+{
+"q": {
+"en": "What is the Saegusa oxidation?",
+"hi": "Saegusa oxidation क्या है?"
+},
+"steps": [
+{
+"en": "A ketone is converted into its silyl enol ether.",
+"hi": "Ketone को उसके silyl enol ether में बदला जाता है।"
+},
+{
+"en": "Pd(OAc)₂ forms a Pd enolate (oxa-π-allyl).",
+"hi": "Pd(OAc)₂, Pd enolate (oxa-π-allyl) बनाता है।"
+},
+{
+"en": "β-Hydride elimination gives the enone and Pd(0).",
+"hi": "β-Hydride elimination, enone और Pd(0) देता है।"
+}
+],
+"a": {
+"en": "Silyl enol ether → enone with Pd(II).",
+"hi": "Pd(II) से silyl enol ether → enone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Methylcyclohexanone is converted into an enone by LDA/PhSeCl/H₂O₂. Which enone forms, and how could you get the other?",
+"hi": "2-Methylcyclohexanone को LDA/PhSeCl/H₂O₂ से enone में बदला जाता है। कौन सा enone बनता है, और दूसरा कैसे पाएँ?"
+},
+"steps": [
+{
+"en": "LDA at −78 °C gives the kinetic enolate on the less substituted side (C6).",
+"hi": "−78 °C पर LDA, कम substituted तरफ़ (C6) kinetic enolate देता है।"
+},
+{
+"en": "Selenation and elimination give 6-methylcyclohex-2-enone.",
+"hi": "Selenation और elimination से 6-methylcyclohex-2-enone मिलता है।"
+},
+{
+"en": "The thermodynamic enolate (more substituted, C2) would lead to 2-methylcyclohex-2-enone.",
+"hi": "Thermodynamic enolate (ज़्यादा substituted, C2), 2-methylcyclohex-2-enone देता।"
+}
+],
+"a": {
+"en": "Kinetic → 6-methyl; thermodynamic → 2-methyl.",
+"hi": "Kinetic → 6-methyl; thermodynamic → 2-methyl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the Rubottom oxidation.",
+"hi": "Rubottom oxidation बताइए।"
+},
+"steps": [
+{
+"en": "A silyl enol ether is epoxidized by mCPBA.",
+"hi": "Silyl enol ether, mCPBA से epoxidize होता है।"
+},
+{
+"en": "The silyloxy epoxide opens; the silyl group migrates to the new oxygen.",
+"hi": "Silyloxy epoxide खुलता है; silyl group नए oxygen पर जाता है।"
+},
+{
+"en": "Hydrolysis gives the α-hydroxy ketone.",
+"hi": "Hydrolysis से α-hydroxy ketone मिलता है।"
+}
+],
+"a": {
+"en": "Silyl enol ether → α-hydroxy ketone.",
+"hi": "Silyl enol ether → α-hydroxy ketone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a Davis oxaziridine hydroxylate an enolate?",
+"hi": "Davis oxaziridine, enolate को कैसे hydroxylate करता है?"
+},
+"steps": [
+{
+"en": "The enolate (from KHMDS or NaHMDS) attacks the oxaziridine oxygen.",
+"hi": "Enolate (KHMDS या NaHMDS से), oxaziridine के oxygen पर attack करता है।"
+},
+{
+"en": "The weak N–O bond breaks; a sulfonimine is released.",
+"hi": "कमज़ोर N–O bond टूटता है; sulfonimine छूटता है।"
+},
+{
+"en": "The α-alkoxide is protonated to the α-hydroxy carbonyl; chiral oxaziridines give enantioenriched products.",
+"hi": "α-alkoxide, protonate होकर α-hydroxy carbonyl देता है; chiral oxaziridines, enantioenriched products देते हैं।"
+}
+],
+"a": {
+"en": "Electrophilic O transfer to an enolate.",
+"hi": "Enolate पर electrophilic O transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does proline catalyse the α-oxygenation of an aldehyde with nitrosobenzene?",
+"hi": "Proline, nitrosobenzene के साथ aldehyde के α-oxygenation को कैसे catalyse करता है?"
+},
+"steps": [
+{
+"en": "The aldehyde forms an enamine with proline.",
+"hi": "Aldehyde, proline के साथ enamine बनाता है।"
+},
+{
+"en": "The enamine attacks the oxygen of PhN=O (acid-directed), giving an α-aminoxy aldehyde.",
+"hi": "Enamine, PhN=O के oxygen पर attack करता है (acid से निर्देशित), α-aminoxy aldehyde देते हुए।"
+},
+{
+"en": "The N–O bond can later be cut to free the α-hydroxy group, in high ee.",
+"hi": "N–O bond को बाद में काटकर α-hydroxy group मुक्त किया जा सकता है, ऊँचे ee में।"
+}
+],
+"a": {
+"en": "Asymmetric α-oxyamination.",
+"hi": "Asymmetric α-oxyamination।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylcyclohexanone → LDA, −78 °C → PhSeBr → H₂O₂ gives:",
+"hi": "2-Methylcyclohexanone → LDA, −78 °C → PhSeBr → H₂O₂ क्या देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Kinetic enolate at C6, so 6-methylcyclohex-2-enone.",
+"hi": "C6 पर kinetic enolate, इसलिए 6-methylcyclohex-2-enone।"
+}
+],
+"why_not": {
+"en": "A: thermodynamic route; B: exocyclic, not formed; C: wrong position.",
+"hi": "A: thermodynamic रास्ता; B: exocyclic, नहीं बनता; C: गलत स्थिति।"
+},
+"options": [
+{
+"en": "2-methylcyclohex-2-enone",
+"hi": "2-methylcyclohex-2-enone"
+},
+{
+"en": "2-methylenecyclohexanone",
+"hi": "2-methylenecyclohexanone"
+},
+{
+"en": "3-methylcyclohex-2-enone",
+"hi": "3-methylcyclohex-2-enone"
+},
+{
+"en": "6-methylcyclohex-2-enone",
+"hi": "6-methylcyclohex-2-enone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Saegusa oxidation converts a silyl enol ether into an enone using:",
+"hi": "Saegusa oxidation, silyl enol ether को किसके उपयोग से enone में बदलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Pd(OAc)₂; β-hydride elimination of the Pd enolate.",
+"hi": "Pd(OAc)₂; Pd enolate का β-hydride elimination।"
+}
+],
+"why_not": {
+"en": "A: allylic oxidation; B: Rubottom; C: alcohol oxidation.",
+"hi": "A: allylic oxidation; B: Rubottom; C: alcohol oxidation।"
+},
+"options": [
+{
+"en": "SeO₂",
+"hi": "SeO₂"
+},
+{
+"en": "mCPBA",
+"hi": "mCPBA"
+},
+{
+"en": "CrO₃·2py",
+"hi": "CrO₃·2py"
+},
+{
+"en": "Pd(OAc)₂",
+"hi": "Pd(OAc)₂"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Selenoxide elimination of 2-methyl-2-(phenylselanyl)cyclohexanone gives the endocyclic, conjugated enone.\nReason (R): Selenoxide elimination is an anti elimination requiring an antiperiplanar H.",
+"hi": "Assertion (A): 2-methyl-2-(phenylselanyl)cyclohexanone का selenoxide elimination, endocyclic, conjugated enone देता है।\nReason (R): Selenoxide elimination, antiperiplanar H वाला anti elimination है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (H at C3 or methyl; conjugated enone favoured); R false: it is a syn (Ei) elimination.",
+"hi": "A सही (C3 या methyl पर H; conjugated enone पसंद); R गलत: यह syn (Ei) elimination है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline the Rubottom oxidation of cyclohexanone to 2-hydroxycyclohexanone.",
+"hi": "Cyclohexanone के 2-hydroxycyclohexanone तक Rubottom oxidation की रूपरेखा दीजिए।"
+},
+"answer": "Silyl enol ether → mCPBA → silyloxy epoxide → rearrangement/hydrolysis → α-OH ketone.",
+"steps": [
+{
+"en": "Make the TMS enol ether (TMSCl, Et₃N).",
+"hi": "TMS enol ether बनाइए (TMSCl, Et₃N)।"
+},
+{
+"en": "mCPBA epoxidizes the electron-rich C=C; the silyloxy epoxide opens and the silyl group migrates; hydrolysis gives the α-hydroxy ketone.",
+"hi": "mCPBA, electron-rich C=C को epoxidize करता है; silyloxy epoxide खुलता है और silyl group खिसकता है; hydrolysis, α-hydroxy ketone देता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The selenoxide elimination is:",
+"hi": "Selenoxide elimination है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A syn elimination at low temperature.",
+"hi": "कम तापमान पर syn elimination।"
+}
+],
+"why_not": {
+"en": "A, C, D: other mechanisms.",
+"hi": "A, C, D: दूसरे mechanisms।"
+},
+"options": [
+{
+"en": "an anti E2",
+"hi": "an anti E2"
+},
+{
+"en": "a syn elimination at room temperature",
+"hi": "a syn elimination at room temperature"
+},
+{
+"en": "an E1 via a cation",
+"hi": "an E1 via a cation"
+},
+{
+"en": "an E1cB",
+"hi": "an E1cB"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Rubottom oxidation uses:",
+"hi": "Rubottom oxidation इस्तेमाल करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A silyl enol ether and mCPBA.",
+"hi": "Silyl enol ether और mCPBA।"
+}
+],
+"why_not": {
+"en": "A, B, C: other reactions.",
+"hi": "A, B, C: दूसरी reactions।"
+},
+"options": [
+{
+"en": "an enamine and O₂",
+"hi": "an enamine and O₂"
+},
+{
+"en": "a ketone and SeO₂",
+"hi": "a ketone and SeO₂"
+},
+{
+"en": "an alkene and OsO₄",
+"hi": "an alkene and OsO₄"
+},
+{
+"en": "a silyl enol ether and mCPBA",
+"hi": "a silyl enol ether and mCPBA"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Saegusa oxidation converts a silyl enol ether into an enone using:",
+"hi": "Saegusa oxidation, silyl enol ether को enone में बदलता है, इस्तेमाल करके:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Pd(OAc)₂.",
+"hi": "Pd(OAc)₂।"
+}
+],
+"why_not": {
+"en": "B: selenoxide route. D: alcohols.",
+"hi": "B: selenoxide रास्ता। D: alcohols।"
+},
+"options": [
+{
+"en": "Pd(OAc)₂",
+"hi": "Pd(OAc)₂"
+},
+{
+"en": "PhSeCl",
+"hi": "PhSeCl"
+},
+{
+"en": "DDQ only",
+"hi": "DDQ only"
+},
+{
+"en": "MnO₂",
+"hi": "MnO₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylcyclohexanone with LDA (−78 °C), PhSeCl, then H₂O₂ gives mainly:",
+"hi": "2-Methylcyclohexanone, LDA (−78 °C), PhSeCl, फिर H₂O₂ से मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Kinetic enolate at C6 → 6-methylcyclohex-2-enone.",
+"hi": "C6 पर kinetic enolate → 6-methylcyclohex-2-enone।"
+}
+],
+"why_not": {
+"en": "A: thermodynamic enolate route.",
+"hi": "A: thermodynamic enolate रास्ता।"
+},
+"options": [
+{
+"en": "2-methylcyclohex-2-enone",
+"hi": "2-methylcyclohex-2-enone"
+},
+{
+"en": "3-methylcyclohex-2-enone",
+"hi": "3-methylcyclohex-2-enone"
+},
+{
+"en": "6-methylcyclohex-2-enone",
+"hi": "6-methylcyclohex-2-enone"
+},
+{
+"en": "cyclohexenone",
+"hi": "cyclohexenone"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Introducing a C=C bond next to a ketone (dehydrogenation) is a formal oxidation, and the regiochemistry is decided by which enolate or enol derivative is formed first. The selenoxide method is the most widely used: the ketone enolate is trapped with PhSeBr or PhSeCl, and the α-phenylselanyl ketone is oxidized (H₂O₂, NaIO₄ or mCPBA) to the selenoxide, which undergoes a syn elimination below room temperature (ORG-15). For 2-methylcyclohexanone, LDA at −78 °C forms the less substituted (kinetic) enolate, and the sequence gives 6-methylcyclohex-2-enone; the more substituted (thermodynamic) enolate or the enol gives the 2-selanyl compound, which eliminates towards the ring CH₂ to give 2-methylcyclohex-2-enone. Since the elimination needs a syn β-hydrogen, it gives the conjugated enone rather than the exocyclic alkene.",
+"hi": "Ketone के बगल C=C bond लाना (dehydrogenation), औपचारिक oxidation है, और regiochemistry इससे तय होती है कि पहले कौन-सा enolate या enol derivative बनता है। Selenoxide तरीका सबसे व्यापक रूप से use होता है: ketone enolate को PhSeBr या PhSeCl से trap किया जाता है, और α-phenylselanyl ketone (H₂O₂, NaIO₄ या mCPBA से) selenoxide तक oxidize होता है, जो कमरे के तापमान से नीचे syn elimination करता है (ORG-15)। 2-methylcyclohexanone के लिए, −78 °C पर LDA, कम substituted (kinetic) enolate बनाता है, और क्रम 6-methylcyclohex-2-enone देता है; ज़्यादा substituted (thermodynamic) enolate या enol, 2-selanyl compound देता है, जो ring CH₂ की ओर eliminate होकर 2-methylcyclohex-2-enone देता है। चूँकि elimination को syn β-hydrogen चाहिए, यह exocyclic alkene के बजाय conjugated enone देता है।"
+},
+{
+"en": "In the Saegusa (Ito–Saegusa) oxidation a silyl enol ether, prepared regioselectively, is treated with Pd(OAc)₂ (stoichiometric, or catalytic with benzoquinone or O₂ as reoxidant) in MeCN. The palladium(II) enolate undergoes β-hydride elimination to the enone, and Pd(0) is formed. It is mild and avoids selenium. IBX in DMSO, and DDQ for some steroidal and conjugated systems, are direct alternatives, and α-bromination followed by dehydrobromination (Li₂CO₃/LiBr in DMF) is the classical route.",
+"hi": "Saegusa (Ito–Saegusa) oxidation में, regioselectively बने silyl enol ether को MeCN में Pd(OAc)₂ (stoichiometric, या reoxidant के रूप में benzoquinone या O₂ के साथ catalytic) से treat किया जाता है। Palladium(II) enolate, β-hydride elimination से enone देता है, और Pd(0) बनता है। यह हल्का है और selenium से बचता है। DMSO में IBX, और कुछ steroidal और conjugated systems के लिए DDQ, सीधे विकल्प हैं, और α-bromination के बाद dehydrobromination (DMF में Li₂CO₃/LiBr), classical रास्ता है।"
+},
+{
+"en": "An oxygen atom can also be introduced at the α-carbon. In the Rubottom oxidation, a silyl enol ether is epoxidized by mCPBA; the silyloxy epoxide opens to an oxocarbenium ion, the silyl group migrates, and hydrolysis gives the α-hydroxy ketone. Enolates react directly with electrophilic oxygen sources: MoOPH (MoO₅·pyridine·HMPA) and, better, Davis N-sulfonyloxaziridines transfer oxygen to lithium or sodium enolates at −78 °C, and the camphor-derived chiral oxaziridines do so enantioselectively. Molecular oxygen with enolates is less useful because the hydroperoxide intermediate causes further oxidation and cleavage. Asymmetric catalytic versions include the L-proline-catalysed reaction of aldehydes or ketones with nitrosobenzene, which gives α-aminoxy carbonyl compounds (reducible to α-hydroxy compounds or 1,2-diols) in very high enantiomeric excess.",
+"hi": "α-carbon पर oxygen atom भी लाया जा सकता है। Rubottom oxidation में, silyl enol ether, mCPBA से epoxidize होता है; silyloxy epoxide, oxocarbenium ion में खुलता है, silyl group खिसकता है, और hydrolysis, α-hydroxy ketone देता है। Enolates, electrophilic oxygen स्रोतों से सीधे react करते हैं: MoOPH (MoO₅·pyridine·HMPA) और, बेहतर, Davis N-sulfonyloxaziridines, −78 °C पर lithium या sodium enolates को oxygen देते हैं, और camphor से बने chiral oxaziridines यह enantioselectively करते हैं। Enolates के साथ molecular oxygen कम उपयोगी है क्योंकि hydroperoxide intermediate, आगे oxidation और cleavage करता है। Asymmetric catalytic रूपों में aldehydes या ketones की nitrosobenzene के साथ L-proline-catalysed reaction शामिल है, जो बहुत ऊँचे enantiomeric excess में α-aminoxy carbonyl compounds देती है (α-hydroxy compounds या 1,2-diols तक reducible)।"
+}
+],
+"fig": "f09_enones",
+"key": {
+"en": "Ketone → enone: enolate + PhSeBr, then H₂O₂ (syn elimination); kinetic vs thermodynamic enolate sets regiochemistry. Saegusa: silyl enol ether + Pd(OAc)₂. α-OH: Rubottom (mCPBA on silyl enol ether), Davis oxaziridine, MoOPH, proline/PhNO.",
+"hi": "Ketone → enone: enolate + PhSeBr, फिर H₂O₂ (syn elimination); kinetic बनाम thermodynamic enolate, regiochemistry तय करता है। Saegusa: silyl enol ether + Pd(OAc)₂। α-OH: Rubottom (silyl enol ether पर mCPBA), Davis oxaziridine, MoOPH, proline/PhNO।"
+},
+"figs": [
+"f09_enones",
+"f10_alpha_oh"
+]
+}
+]
+},
+"ORG-39-10": {
+"examples": [
+{
+"q": {
+"en": "Outline the mechanism of the Baeyer–Villiger oxidation.",
+"hi": "Baeyer–Villiger oxidation का mechanism बताइए।"
+},
+"steps": [
+{
+"en": "The peracid adds to the ketone C=O, giving the Criegee intermediate.",
+"hi": "Peracid, ketone C=O में जुड़कर Criegee intermediate देता है।"
+},
+{
+"en": "One group migrates from carbon to oxygen as the weak O–O bond breaks (anti-periplanar).",
+"hi": "कमज़ोर O–O bond टूटते समय एक group, carbon से oxygen पर जाता है (anti-periplanar)।"
+},
+{
+"en": "The carboxylate leaves and the ester forms; the migrating group keeps its configuration.",
+"hi": "Carboxylate निकलता है और ester बनता है; migrate होने वाला group अपना configuration रखता है।"
+}
+],
+"a": {
+"en": "Criegee intermediate, migration with retention.",
+"hi": "Criegee intermediate, retention के साथ migration।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexyl methyl ketone is treated with mCPBA. What forms?",
+"hi": "Cyclohexyl methyl ketone को mCPBA से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Migratory aptitude: tertiary > secondary ≈ phenyl > primary > methyl.",
+"hi": "Migratory aptitude: tertiary > secondary ≈ phenyl > primary > methyl।"
+},
+{
+"en": "The secondary cyclohexyl group migrates, not methyl.",
+"hi": "Secondary cyclohexyl group migrate करता है, methyl नहीं।"
+},
+{
+"en": "Oxygen is inserted between the ring and the C=O.",
+"hi": "Oxygen, ring और C=O के बीच डाला जाता है।"
+}
+],
+"a": {
+"en": "Cyclohexyl acetate.",
+"hi": "Cyclohexyl acetate।"
+},
+"mols": [
+[
+"CC(=O)OC1CCCCC1",
+"cyclohexyl acetate"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone is treated with a peracid. What forms, and why is this important industrially?",
+"hi": "Cyclohexanone को peracid से treat किया जाता है। क्या बनता है, और यह उद्योग में महत्वपूर्ण क्यों है?"
+},
+"steps": [
+{
+"en": "Oxygen is inserted into the ring next to the C=O.",
+"hi": "Oxygen, C=O के पास ring में डाला जाता है।"
+},
+{
+"en": "A seven-membered lactone forms.",
+"hi": "सात-सदस्यीय lactone बनता है।"
+},
+{
+"en": "ε-Caprolactone is polymerized to the biodegradable polyester polycaprolactone.",
+"hi": "ε-Caprolactone को polymerize करके biodegradable polyester polycaprolactone बनाया जाता है।"
+}
+],
+"a": {
+"en": "ε-Caprolactone.",
+"hi": "ε-Caprolactone।"
+},
+"mols": [
+[
+"O=C1CCCCCO1",
+"ε-caprolactone"
+]
+]
+},
+{
+"q": {
+"en": "Oxidize the primary OH of a diol that also has a secondary OH, without touching the secondary one.",
+"hi": "एक diol के primary OH को oxidize कीजिए जिसमें secondary OH भी है, secondary को छुए बिना।"
+},
+"steps": [
+{
+"en": "Need selectivity for primary over secondary.",
+"hi": "Secondary पर primary के लिए selectivity चाहिए।"
+},
+{
+"en": "TEMPO/NaOCl is sterically selective for primary alcohols.",
+"hi": "TEMPO/NaOCl, steric कारण primary alcohols के लिए selective है।"
+},
+{
+"en": "Use Anelli conditions at 0 °C.",
+"hi": "0 °C पर Anelli conditions इस्तेमाल कीजिए।"
+}
+],
+"a": {
+"en": "TEMPO (Anelli).",
+"hi": "TEMPO (Anelli)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Oxidize an allylic alcohol to an enal in a molecule that also has a saturated secondary OH.",
+"hi": "एक molecule में allylic alcohol को enal में oxidize कीजिए जिसमें saturated secondary OH भी है।"
+},
+"steps": [
+{
+"en": "Need selectivity for allylic over saturated.",
+"hi": "Saturated पर allylic के लिए selectivity चाहिए।"
+},
+{
+"en": "Activated MnO₂ oxidizes allylic/benzylic alcohols only.",
+"hi": "Activated MnO₂, सिर्फ़ allylic/benzylic alcohols को oxidize करता है।"
+},
+{
+"en": "The saturated OH survives.",
+"hi": "Saturated OH बचता है।"
+}
+],
+"a": {
+"en": "MnO₂.",
+"hi": "MnO₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A secondary alcohol must be oxidized to a ketone in a molecule containing an acid-sensitive acetal. Choose a method.",
+"hi": "एक secondary alcohol को ketone में oxidize करना है, molecule में acid-sensitive acetal है। तरीका चुनिए।"
+},
+"steps": [
+{
+"en": "Jones reagent is strongly acidic and would cleave the acetal.",
+"hi": "Jones reagent बहुत acidic है और acetal तोड़ देगा।"
+},
+{
+"en": "Swern (basic work-up) or Dess–Martin (buffered with NaHCO₃) are mild.",
+"hi": "Swern (basic work-up) या Dess–Martin (NaHCO₃ से buffered) हल्के हैं।"
+},
+{
+"en": "TPAP/NMO is another neutral choice.",
+"hi": "TPAP/NMO, दूसरा neutral विकल्प है।"
+}
+],
+"a": {
+"en": "Swern, buffered DMP or TPAP, not Jones.",
+"hi": "Swern, buffered DMP या TPAP, Jones नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Baeyer–Villiger oxidation of acetophenone with mCPBA gives:",
+"hi": "mCPBA से acetophenone का Baeyer–Villiger oxidation क्या देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Phenyl migrates rather than methyl: phenyl acetate.",
+"hi": "Methyl के बजाय phenyl migrate करता है: phenyl acetate।"
+}
+],
+"why_not": {
+"en": "A: would need methyl migration; C, D: not formed.",
+"hi": "A: methyl migration चाहिए; C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "methyl benzoate",
+"hi": "methyl benzoate"
+},
+{
+"en": "phenyl acetate",
+"hi": "phenyl acetate"
+},
+{
+"en": "benzoic acid + methanol",
+"hi": "benzoic acid + methanol"
+},
+{
+"en": "2-hydroxyacetophenone",
+"hi": "2-hydroxyacetophenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹⁸O labelling experiment on benzophenone (Doering) showed that:",
+"hi": "Benzophenone पर ¹⁸O labelling प्रयोग (Doering) ने दिखाया कि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "All label stays in the C=O of phenyl benzoate: no symmetrical dioxirane.",
+"hi": "सारा label, phenyl benzoate के C=O में रहता है: symmetrical dioxirane नहीं।"
+}
+],
+"why_not": {
+"en": "B: would indicate a dioxirane; C, A: not observed.",
+"hi": "B: dioxirane दर्शाएगा; C, A: नहीं देखा गया।"
+},
+"options": [
+{
+"en": "the peracid oxygen becomes the C=O",
+"hi": "the peracid oxygen becomes the C=O"
+},
+{
+"en": "the label is scrambled between both oxygens",
+"hi": "the label is scrambled between both oxygens"
+},
+{
+"en": "the label is lost to water",
+"hi": "the label is lost to water"
+},
+{
+"en": "the carbonyl oxygen is retained in the C=O of the ester",
+"hi": "the carbonyl oxygen is retained in the C=O of the ester"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (S)-3-Phenylbutan-2-one gives (S)-1-phenylethyl acetate on Baeyer–Villiger oxidation.\nReason (R): The secondary alkyl group migrates with retention of configuration.",
+"hi": "Assertion (A): (S)-3-Phenylbutan-2-one, Baeyer–Villiger oxidation पर (S)-1-phenylethyl acetate देता है।\nReason (R): Secondary alkyl group, configuration के retention के साथ migrate करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Suggest reagents for: (a) 4-t-butylcyclohexanol → ketone on 100 g scale cheaply; (b) a 1° alcohol → aldehyde next to a labile stereocentre; (c) an allylic 1° OH in a molecule with a saturated 2° OH.",
+"hi": "इनके लिए reagents सुझाइए: (a) 100 g scale पर सस्ते में 4-t-butylcyclohexanol → ketone; (b) अस्थिर stereocentre के बगल 1° alcohol → aldehyde; (c) saturated 2° OH वाले molecule में allylic 1° OH।"
+},
+"answer": "(a) Jones/TEMPO–bleach; (b) DMP or Swern (i-Pr₂NEt); (c) MnO₂.",
+"steps": [
+{
+"en": "(a) Jones or TEMPO/NaOCl (cheap, robust substrate).",
+"hi": "(a) Jones या TEMPO/NaOCl (सस्ता, मज़बूत substrate)।"
+},
+{
+"en": "(b) DMP or Swern with i-Pr₂NEt.",
+"hi": "(b) DMP या i-Pr₂NEt के साथ Swern।"
+},
+{
+"en": "(c) Activated MnO₂.",
+"hi": "(c) Activated MnO₂।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Baeyer–Villiger oxidation of cyclohexanone gives:",
+"hi": "Cyclohexanone का Baeyer–Villiger oxidation देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ε-Caprolactone.",
+"hi": "ε-Caprolactone।"
+}
+],
+"why_not": {
+"en": "A: reduction. C: stronger oxidation. D: from cyclohexene.",
+"hi": "A: reduction। C: ज़्यादा ताकतवर oxidation। D: cyclohexene से।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "ε-caprolactone",
+"hi": "ε-caprolactone"
+},
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+},
+{
+"en": "cyclohexene oxide",
+"hi": "cyclohexene oxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Baeyer–Villiger oxidation of t-butyl methyl ketone, the group that migrates is:",
+"hi": "t-Butyl methyl ketone के Baeyer–Villiger oxidation में migrate होने वाला group है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tertiary > methyl.",
+"hi": "Tertiary > methyl।"
+}
+],
+"why_not": {
+"en": "A: lowest aptitude.",
+"hi": "A: सबसे कम aptitude।"
+},
+"options": [
+{
+"en": "methyl",
+"hi": "methyl"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "neither",
+"hi": "neither"
+},
+{
+"en": "t-butyl",
+"hi": "t-butyl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To oxidize an allylic OH selectively in the presence of a saturated secondary OH, use:",
+"hi": "Saturated secondary OH की मौजूदगी में allylic OH को चुनकर oxidize करने के लिए इस्तेमाल कीजिए:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "MnO₂.",
+"hi": "MnO₂।"
+}
+],
+"why_not": {
+"en": "B, C, D: oxidize both.",
+"hi": "B, C, D: दोनों को oxidize करते हैं।"
+},
+"options": [
+{
+"en": "activated MnO₂",
+"hi": "activated MnO₂"
+},
+{
+"en": "Jones reagent",
+"hi": "Jones reagent"
+},
+{
+"en": "PCC",
+"hi": "PCC"
+},
+{
+"en": "Swern",
+"hi": "Swern"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Baeyer–Villiger reaction, a migrating stereocentre:",
+"hi": "Baeyer–Villiger reaction में migrate होने वाला stereocentre:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Retains its configuration.",
+"hi": "अपना configuration रखता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: migration is concerted and suprafacial.",
+"hi": "A, B, D: migration, concerted और suprafacial है।"
+},
+"options": [
+{
+"en": "inverts",
+"hi": "inverts"
+},
+{
+"en": "racemizes",
+"hi": "racemizes"
+},
+{
+"en": "retains its configuration",
+"hi": "retains its configuration"
+},
+{
+"en": "is destroyed",
+"hi": "is destroyed"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The Baeyer–Villiger oxidation converts ketones into esters and cyclic ketones into lactones by inserting an oxygen atom next to the carbonyl group. Peracids are the usual oxidants: mCPBA (often buffered with NaHCO₃ or Na₂HPO₄), peracetic acid, and the much more reactive trifluoroperacetic acid. The peracid adds to the carbonyl group to give a tetrahedral peroxy hemiketal, the Criegee intermediate; then, in the rate-determining step, one of the two groups on the former carbonyl carbon migrates from carbon to the proximal oxygen as the weak O–O bond breaks and the carboxylate leaves. Doering's labelling experiment confirmed this: benzophenone labelled with ¹⁸O gave phenyl benzoate with all the label in the carbonyl oxygen, ruling out a symmetrical dioxirane intermediate.",
+"hi": "Baeyer–Villiger oxidation, carbonyl group के बगल oxygen atom डालकर ketones को esters में और cyclic ketones को lactones में बदलता है। Peracids सामान्य oxidants हैं: mCPBA (अक्सर NaHCO₃ या Na₂HPO₄ से buffered), peracetic acid, और कहीं अधिक reactive trifluoroperacetic acid। Peracid, carbonyl group पर जुड़कर tetrahedral peroxy hemiketal, Criegee intermediate, देता है; फिर rate-determining step में, पूर्व carbonyl carbon पर दो groups में से एक, carbon से निकटवर्ती oxygen पर migrate करता है जब कमज़ोर O–O bond टूटता है और carboxylate निकलता है। Doering के labelling प्रयोग ने इसकी पुष्टि की: ¹⁸O से labelled benzophenone ने phenyl benzoate दिया जिसमें सारा label, carbonyl oxygen में था, symmetrical dioxirane intermediate को खारिज करते हुए।"
+},
+{
+"en": "Which group migrates is decided by its ability to stabilize a partial positive charge in the transition state, and also by stereoelectronics, since the migrating bond must be antiperiplanar to the breaking O–O bond. The approximate order is tertiary alkyl > cyclohexyl ≈ secondary alkyl ≈ benzyl ≈ phenyl > primary alkyl > methyl, so methyl ketones always give acetates, and unsymmetrical cyclic ketones give lactones in which oxygen is inserted on the more substituted side. Aryl groups with electron-donating substituents migrate better. The balance between secondary alkyl and phenyl is fine: cyclohexyl phenyl ketone gives a mixture of cyclohexyl benzoate and phenyl cyclohexanecarboxylate. Migration occurs with complete retention of configuration at the migrating carbon, so (S)-3-phenylbutan-2-one gives (S)-1-phenylethyl acetate, and bicyclic ketones give lactones whose stereocentres are unchanged.",
+"hi": "कौन-सा group migrate करता है, यह transition state में आंशिक धनात्मक charge stabilize करने की उसकी क्षमता से, और stereoelectronics से भी तय होता है, क्योंकि migrate होने वाला bond, टूटते O–O bond से antiperiplanar होना चाहिए। अनुमानित क्रम है tertiary alkyl > cyclohexyl ≈ secondary alkyl ≈ benzyl ≈ phenyl > primary alkyl > methyl, इसलिए methyl ketones हमेशा acetates देते हैं, और unsymmetrical cyclic ketones ऐसे lactones देते हैं जिनमें oxygen, ज़्यादा substituted तरफ़ डाला जाता है। Electron-donating substituents वाले aryl groups बेहतर migrate करते हैं। Secondary alkyl और phenyl के बीच संतुलन बारीक है: cyclohexyl phenyl ketone, cyclohexyl benzoate और phenyl cyclohexanecarboxylate का mixture देता है। Migration, migrate होने वाले carbon पर configuration के पूर्ण retention के साथ होता है, इसलिए (S)-3-phenylbutan-2-one, (S)-1-phenylethyl acetate देता है, और bicyclic ketones ऐसे lactones देते हैं जिनके stereocentres अपरिवर्तित रहते हैं।"
+},
+{
+"en": "Alkenes compete with ketones for peracids, and they usually win, since epoxidation of an electron-rich C=C is fast. Selective Baeyer–Villiger oxidation of an unsaturated ketone therefore needs a reagent that attacks the carbonyl group by nucleophilic addition: basic hydrogen peroxide works for strained cyclobutanones, and bis(trimethylsilyl) peroxide with a Lewis acid (SnCl₄ or BF₃) or Sn-zeolite/H₂O₂ oxidizes ketones without epoxidizing alkenes. Enzymes (Baeyer–Villiger monooxygenases) oxidize prochiral cyclic ketones to enantiomerically pure lactones, and chiral metal catalysts have been developed for the same purpose. Aldehydes also undergo the reaction, but hydrogen migrates fastest, so they usually give acids; electron-rich aryl aldehydes give aryl formates, and hydrolysis to the phenol (the Dakin reaction with basic H₂O₂) is a useful way to convert ArCHO into ArOH.",
+"hi": "Alkenes, peracids के लिए ketones से होड़ करते हैं, और आम तौर पर जीतते हैं, क्योंकि electron-rich C=C का epoxidation तेज़ है। इसलिए unsaturated ketone के selective Baeyer–Villiger oxidation के लिए ऐसा reagent चाहिए जो nucleophilic addition से carbonyl group पर attack करे: strained cyclobutanones के लिए basic hydrogen peroxide काम करता है, और Lewis acid (SnCl₄ या BF₃) के साथ bis(trimethylsilyl) peroxide या Sn-zeolite/H₂O₂, alkenes को epoxidize किए बिना ketones को oxidize करते हैं। Enzymes (Baeyer–Villiger monooxygenases), prochiral cyclic ketones को enantiomerically शुद्ध lactones तक oxidize करते हैं, और इसी उद्देश्य के लिए chiral metal catalysts विकसित हुए हैं। Aldehydes भी यह reaction करते हैं, पर hydrogen सबसे तेज़ migrate करता है, इसलिए वे आम तौर पर acids देते हैं; electron-rich aryl aldehydes, aryl formates देते हैं, और phenol तक hydrolysis (basic H₂O₂ के साथ Dakin reaction), ArCHO को ArOH में बदलने का उपयोगी तरीका है।"
+},
+{
+"en": "Bringing the chapter together, a few rules of thumb guide the choice of oxidant. For an ordinary secondary alcohol, Jones is cheapest if the molecule is acid-stable; otherwise Swern, DMP or TPAP. For a primary alcohol to the aldehyde, use Swern, DMP, TPAP or TEMPO, choosing DMP or Swern (with i-Pr₂NEt) when an α-stereocentre must survive and TEMPO when a secondary OH must be left alone. For allylic or benzylic alcohols in the presence of other OH groups, use MnO₂. To reach the acid, oxidize to the aldehyde and then use Pinnick conditions, or use TEMPO/NaClO₂ directly. To desaturate a ketone, choose the enolate first and then the selenoxide, Saegusa or IBX method. Finally, catalytic and metal-free reagents (TEMPO, TPAP, Swern, DMP) are preferred over stoichiometric chromium on grounds of safety and waste.",
+"hi": "Chapter को समेटते हुए, कुछ अनुभव-सिद्ध नियम oxidant के चुनाव में मार्गदर्शन करते हैं। सामान्य secondary alcohol के लिए, अगर molecule, acid-stable है तो Jones सबसे सस्ता है; नहीं तो Swern, DMP या TPAP। Primary alcohol से aldehyde के लिए, Swern, DMP, TPAP या TEMPO use कीजिए; जब α-stereocentre बचना चाहिए तो DMP या Swern (i-Pr₂NEt के साथ), और जब secondary OH छोड़ना हो तो TEMPO चुनिए। दूसरे OH groups की उपस्थिति में allylic या benzylic alcohols के लिए, MnO₂ use कीजिए। Acid तक पहुँचने के लिए, aldehyde तक oxidize करके फिर Pinnick परिस्थितियाँ use कीजिए, या सीधे TEMPO/NaClO₂। Ketone को desaturate करने के लिए, पहले enolate चुनिए और फिर selenoxide, Saegusa या IBX तरीका। अंत में, सुरक्षा और अपशिष्ट के आधार पर stoichiometric chromium के बजाय catalytic और metal-free reagents (TEMPO, TPAP, Swern, DMP) पसंद किए जाते हैं।"
+}
+],
+"fig": "m03_baeyer_villiger",
+"key": {
+"en": "Baeyer–Villiger: Criegee intermediate, group antiperiplanar to O–O migrates with retention; 3° > 2° ≈ Ph > 1° > Me; peracids epoxidize alkenes first, use (Me₃SiO)₂/Lewis acid for chemoselectivity; Dakin: ArCHO → ArOH.",
+"hi": "Baeyer–Villiger: Criegee intermediate, O–O से antiperiplanar group, retention के साथ migrate करता है; 3° > 2° ≈ Ph > 1° > Me; peracids पहले alkenes को epoxidize करते हैं, chemoselectivity के लिए (Me₃SiO)₂/Lewis acid use कीजिए; Dakin: ArCHO → ArOH।"
+},
+"figs": [
+"m03_baeyer_villiger"
+]
+}
+]
+}
+}
+}
