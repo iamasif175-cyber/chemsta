@@ -1,0 +1,4654 @@
+{
+"chapter": "ORG-38",
+"topics": {
+"ORG-38-01": {
+"examples": [
+{
+"q": {
+"en": "What are the three parts of a nucleotide, and how does a nucleoside differ?",
+"hi": "Nucleotide के तीन हिस्से क्या हैं, और nucleoside कैसे अलग है?"
+},
+"steps": [
+{
+"en": "A heterocyclic base (purine or pyrimidine).",
+"hi": "एक heterocyclic base (purine या pyrimidine)।"
+},
+{
+"en": "A sugar: ribose in RNA, 2-deoxyribose in DNA, joined to the base at C1′.",
+"hi": "एक sugar: RNA में ribose, DNA में 2-deoxyribose, जो C1′ पर base से जुड़ी है।"
+},
+{
+"en": "One or more phosphates on the 5′-OH. A nucleoside is base + sugar, with no phosphate.",
+"hi": "5′-OH पर एक या ज़्यादा phosphates। Nucleoside = base + sugar, बिना phosphate।"
+}
+],
+"a": {
+"en": "Base + sugar + phosphate; nucleoside lacks the phosphate.",
+"hi": "Base + sugar + phosphate; nucleoside में phosphate नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify A, G, C, T and U as purines or pyrimidines.",
+"hi": "A, G, C, T और U को purines या pyrimidines में बाँटिए।"
+},
+"steps": [
+{
+"en": "Purines have a fused six- and five-membered ring: adenine and guanine.",
+"hi": "Purines में जुड़ी छह- और पाँच-सदस्यीय rings हैं: adenine और guanine।"
+},
+{
+"en": "Pyrimidines have a single six-membered ring: cytosine, thymine, uracil.",
+"hi": "Pyrimidines में एक छह-सदस्यीय ring है: cytosine, thymine, uracil।"
+},
+{
+"en": "Thymine is in DNA; uracil replaces it in RNA.",
+"hi": "Thymine, DNA में है; RNA में इसकी जगह uracil है।"
+}
+],
+"a": {
+"en": "Purines A, G; pyrimidines C, T, U.",
+"hi": "Purines A, G; pyrimidines C, T, U।"
+},
+"mols": [
+[
+"Nc1ncnc2[nH]cnc12",
+"adenine"
+]
+]
+},
+{
+"q": {
+"en": "How does ATP activate a carboxylic acid inside a cell?",
+"hi": "Cell के अंदर ATP, carboxylic acid को कैसे activate करता है?"
+},
+"steps": [
+{
+"en": "The carboxylate attacks the α-phosphorus of ATP.",
+"hi": "Carboxylate, ATP के α-phosphorus पर attack करता है।"
+},
+{
+"en": "An acyl adenylate (a mixed anhydride) forms and pyrophosphate leaves.",
+"hi": "Acyl adenylate (mixed anhydride) बनता है और pyrophosphate निकलता है।"
+},
+{
+"en": "Hydrolysis of pyrophosphate drives the step; a nucleophile (e.g. CoA-SH) then attacks the acyl group.",
+"hi": "Pyrophosphate का hydrolysis इस step को आगे बढ़ाता है; फिर nucleophile (जैसे CoA-SH) acyl group पर attack करता है।"
+}
+],
+"a": {
+"en": "Via an acyl adenylate, like an acid anhydride.",
+"hi": "Acyl adenylate से, acid anhydride की तरह।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is S-adenosylmethionine (SAM) such a good methylating agent?",
+"hi": "S-adenosylmethionine (SAM) इतना अच्छा methylating agent क्यों है?"
+},
+"steps": [
+{
+"en": "Its sulfur carries three groups and a positive charge: a sulfonium ion.",
+"hi": "इसके sulfur पर तीन groups और positive charge है: sulfonium ion।"
+},
+{
+"en": "A nucleophile attacks the S–CH₃ carbon in an SN2 reaction.",
+"hi": "Nucleophile, SN2 reaction में S–CH₃ carbon पर attack करता है।"
+},
+{
+"en": "The leaving group is a neutral sulfide (S-adenosylhomocysteine).",
+"hi": "Leaving group, neutral sulfide (S-adenosylhomocysteine) है।"
+}
+],
+"a": {
+"en": "A biological equivalent of MeI or Me₃O⁺.",
+"hi": "MeI या Me₃O⁺ का biological रूप।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Theobromine (cocoa) is converted into caffeine in tea and coffee plants. What does SAM do?",
+"hi": "Theobromine (cocoa), चाय और कॉफ़ी के पौधों में caffeine में बदलता है। SAM क्या करता है?"
+},
+"steps": [
+{
+"en": "Theobromine has one N–H at N1.",
+"hi": "Theobromine में N1 पर एक N–H है।"
+},
+{
+"en": "The deprotonated nitrogen attacks the methyl of SAM.",
+"hi": "Deprotonated nitrogen, SAM के methyl पर attack करता है।"
+},
+{
+"en": "A third N-methyl group is added.",
+"hi": "तीसरा N-methyl group जुड़ता है।"
+}
+],
+"a": {
+"en": "Caffeine: 1,3,7-trimethylxanthine.",
+"hi": "Caffeine: 1,3,7-trimethylxanthine।"
+},
+"mols": [
+[
+"Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+"caffeine"
+]
+]
+},
+{
+"q": {
+"en": "How is adrenaline made from noradrenaline in the adrenal gland?",
+"hi": "Adrenal gland में noradrenaline से adrenaline कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Noradrenaline has a primary amine NH₂.",
+"hi": "Noradrenaline में primary amine NH₂ है।"
+},
+{
+"en": "The amine attacks SAM's methyl group (SN2).",
+"hi": "Amine, SAM के methyl group पर attack करता है (SN2)।"
+},
+{
+"en": "An N-methyl secondary amine forms; the stereocentre is untouched.",
+"hi": "N-methyl secondary amine बनता है; stereocentre नहीं छुआ जाता।"
+}
+],
+"a": {
+"en": "(R)-Adrenaline by N-methylation.",
+"hi": "N-methylation से (R)-adrenaline।"
+},
+"mols": [
+[
+"CNC[C@H](O)c1ccc(O)c(O)c1",
+"(R)-adrenaline"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A nucleotide consists of:",
+"hi": "Nucleotide किससे बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Base + sugar + phosphate.",
+"hi": "Base + sugar + phosphate।"
+}
+],
+"why_not": {
+"en": "A: nucleoside; B: backbone fragment only; D: not a nucleotide.",
+"hi": "A: nucleoside; B: सिर्फ backbone का टुकड़ा; D: nucleotide नहीं।"
+},
+"options": [
+{
+"en": "base + sugar",
+"hi": "base + sugar"
+},
+{
+"en": "sugar + phosphate",
+"hi": "sugar + phosphate"
+},
+{
+"en": "base + sugar + phosphate",
+"hi": "base + sugar + phosphate"
+},
+{
+"en": "amino acid + sugar",
+"hi": "amino acid + sugar"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In SAM-dependent methylation, the nucleophile attacks:",
+"hi": "SAM-dependent methylation में, nucleophile किस पर attack करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The methyl carbon attached to S⁺ (SN2).",
+"hi": "S⁺ से जुड़े methyl carbon पर (SN2)।"
+}
+],
+"why_not": {
+"en": "B: S is the leaving group; C, D: not electrophilic sites for methyl transfer.",
+"hi": "B: S, leaving group है; C, D: methyl transfer के लिए electrophilic sites नहीं।"
+},
+"options": [
+{
+"en": "the methyl carbon on the sulfonium sulfur",
+"hi": "the methyl carbon on the sulfonium sulfur"
+},
+{
+"en": "the sulfur atom",
+"hi": "the sulfur atom"
+},
+{
+"en": "the adenine ring",
+"hi": "the adenine ring"
+},
+{
+"en": "the carboxylate",
+"hi": "the carboxylate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Reaction with ATP is often the first step in activating a biological substrate.\nReason (R): Phosphate and pyrophosphate anions are good leaving groups.",
+"hi": "Assertion (A): ATP के साथ reaction, biological substrate को activate करने का अक्सर पहला step है।\nReason (R): Phosphate और pyrophosphate anions, अच्छे leaving groups हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many phosphorus atoms are there in one molecule of ATP?",
+"hi": "ATP के एक molecule में कितने phosphorus atoms हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Triphosphate: 3.",
+"hi": "Triphosphate: 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which base is a purine?",
+"hi": "कौन सा base, purine है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Guanine has the fused bicyclic ring.",
+"hi": "Guanine में जुड़ी bicyclic ring है।"
+}
+],
+"why_not": {
+"en": "A, C, D: pyrimidines.",
+"hi": "A, C, D: pyrimidines।"
+},
+"options": [
+{
+"en": "cytosine",
+"hi": "cytosine"
+},
+{
+"en": "guanine",
+"hi": "guanine"
+},
+{
+"en": "thymine",
+"hi": "thymine"
+},
+{
+"en": "uracil",
+"hi": "uracil"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In SAM methylation, the leaving group is:",
+"hi": "SAM methylation में leaving group है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A neutral sulfide.",
+"hi": "Neutral sulfide।"
+}
+],
+"why_not": {
+"en": "A, B, C: not involved.",
+"hi": "A, B, C: शामिल नहीं।"
+},
+"options": [
+{
+"en": "methanol",
+"hi": "methanol"
+},
+{
+"en": "a phosphate",
+"hi": "a phosphate"
+},
+{
+"en": "water",
+"hi": "water"
+},
+{
+"en": "a neutral sulfide (S-adenosylhomocysteine)",
+"hi": "a neutral sulfide (S-adenosylhomocysteine)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When ATP activates a carboxylate, the intermediate formed is:",
+"hi": "जब ATP, carboxylate को activate करता है, तो बना intermediate है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An acyl adenylate.",
+"hi": "Acyl adenylate।"
+}
+],
+"why_not": {
+"en": "B, C, D: not formed.",
+"hi": "B, C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "an acyl adenylate (mixed anhydride)",
+"hi": "an acyl adenylate (mixed anhydride)"
+},
+{
+"en": "an ester of ribose",
+"hi": "an ester of ribose"
+},
+{
+"en": "an acyl chloride",
+"hi": "an acyl chloride"
+},
+{
+"en": "a ketene",
+"hi": "a ketene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): SAM transfers a methyl group by an SN2 mechanism.\nReason (R): The methyl carbon of SAM is attached to a positively charged sulfur.",
+"hi": "Assertion (A): SAM, SN2 mechanism से methyl group transfer करता है।\nReason (R): SAM का methyl carbon, positive charge वाले sulfur से जुड़ा है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Nucleotides are the building blocks of nucleic acids. Each has three parts: a heterocyclic aromatic base, a sugar (ribose in RNA, 2′-deoxyribose in DNA) and one or more phosphate groups. The base attached to the sugar is a nucleoside; adding phosphate gives a nucleotide. Adenine plus ribose is adenosine, and with one 5′-phosphate it is adenosine monophosphate (AMP). Two purine bases (adenine and guanine) and three pyrimidines (cytosine, thymine and uracil) occur in nucleic acids; thymine is found only in DNA and uracil only in RNA.",
+"hi": "Nucleotides, nucleic acids के building blocks हैं। हर एक के तीन हिस्से हैं: एक heterocyclic aromatic base, एक sugar (RNA में ribose, DNA में 2′-deoxyribose) और एक या ज़्यादा phosphate groups। Sugar से जुड़ा base, nucleoside है; phosphate जोड़ने पर nucleotide बनता है। Adenine और ribose मिलकर adenosine है, और एक 5′-phosphate के साथ यह adenosine monophosphate (AMP) है। Nucleic acids में दो purine bases (adenine और guanine) और तीन pyrimidines (cytosine, thymine और uracil) होते हैं; thymine सिर्फ DNA में और uracil सिर्फ RNA में मिलता है।"
+},
+{
+"en": "Adenosine triphosphate (ATP) is nature's universal activating agent. Phosphate anions are stable and are good leaving groups, so the anhydride-like P–O–P links make ATP reactive. Hard nucleophiles (alkoxides, carboxylates) attack phosphorus, usually the terminal one, giving phosphorylated products; soft nucleophiles can attack the C5′ CH₂ group, displacing the whole triphosphate. Very often the first step of a biochemical reaction is a reaction with ATP to make the substrate more reactive, much as a chemist converts an alcohol into a tosylate or an acid into an acid chloride.",
+"hi": "Adenosine triphosphate (ATP), प्रकृति का सार्वभौमिक activating agent है। Phosphate anions, stable हैं और अच्छे leaving groups हैं, इसलिए anhydride-जैसे P–O–P links, ATP को reactive बनाते हैं। Hard nucleophiles (alkoxides, carboxylates), phosphorus पर, आम तौर पर आखिरी वाले पर, attack करके phosphorylated products देते हैं; soft nucleophiles, C5′ CH₂ group पर attack करके पूरा triphosphate हटा सकते हैं। बहुत बार biochemical reaction का पहला step, substrate को ज़्यादा reactive बनाने के लिए ATP से reaction होता है, जैसे chemist, alcohol को tosylate में या acid को acid chloride में बदलता है।"
+},
+{
+"en": "A good example is methylation. Chemists use methyl iodide or dimethyl sulfate; nature uses (S)-adenosylmethionine (SAM). SAM is formed when the soft sulfur nucleophile of methionine attacks C5′ of ATP and displaces triphosphate. The product is a sulfonium salt, and the best electrophilic carbon attached to the positive sulfur is the methyl group, ideal for SN2. Nucleophiles such as amines, phenoxides and enolates are methylated by SAM. In the coffee plant, theobromine (also found in cocoa) is N-methylated by SAM to give caffeine; the enzyme holds the two molecules together so that the correct nitrogen reacts.",
+"hi": "एक अच्छा उदाहरण methylation है। Chemists, methyl iodide या dimethyl sulfate use करते हैं; प्रकृति (S)-adenosylmethionine (SAM) use करती है। SAM तब बनता है जब methionine का soft sulfur nucleophile, ATP के C5′ पर attack करके triphosphate हटाता है। Product एक sulfonium salt है, और positive sulfur से जुड़ा सबसे अच्छा electrophilic carbon, methyl group है, SN2 के लिए आदर्श। Amines, phenoxides और enolates जैसे nucleophiles, SAM से methylate होते हैं। Coffee के पौधे में, theobromine (cocoa में भी मिलता है), SAM से N-methylate होकर caffeine देता है; enzyme दोनों molecules को साथ रखता है ताकि सही nitrogen react करे।"
+},
+{
+"en": "Throughout this chapter, it helps to distinguish three kinds of molecule involved in enzymatic reactions: substrates, which are incorporated into the product; reagents or coenzymes (ATP, SAM, NADH, coenzyme A, pyridoxal), which take part in the chemistry but are recycled elsewhere; and the enzyme, the catalyst, which binds and orients everything. All the mechanisms in this course apply; the enzyme simply makes them fast and selective.",
+"hi": "इस पूरे chapter में, enzymatic reactions में शामिल तीन तरह के molecules में फर्क करना मददगार है: substrates, जो product में शामिल होते हैं; reagents या coenzymes (ATP, SAM, NADH, coenzyme A, pyridoxal), जो chemistry में भाग लेते हैं पर कहीं और recycle होते हैं; और enzyme, catalyst, जो सबको बाँधता और दिशा देता है। इस course के सभी mechanisms लागू होते हैं; enzyme बस उन्हें तेज़ और selective बनाता है।"
+},
+{
+"en": "Phosphate esters are ideal linkers for living systems. A phosphodiester carries a negative charge at physiological pH, which keeps nucleic acids in water and inside the cell, and makes the ester resistant to attack by nucleophiles such as hydroxide. Yet enzymes can still cleave or form these bonds when needed. The same chemistry explains why so many metabolites are phosphorylated: the charged phosphate prevents them leaking through membranes and provides a handle that enzymes recognize.",
+"hi": "Phosphate esters, जीवित systems के लिए आदर्श जोड़ने वाले हैं। Phosphodiester, physiological pH पर negative charge रखता है, जो nucleic acids को पानी में और cell के अंदर रखता है, और ester को hydroxide जैसे nucleophiles के attack से प्रतिरोधी बनाता है। फिर भी ज़रूरत पड़ने पर enzymes इन bonds को तोड़ या बना सकते हैं। यही chemistry समझाती है कि इतने metabolites phosphorylated क्यों हैं: charged phosphate उन्हें membranes से रिसने से रोकता है और enzymes के पहचानने लायक हैंडल देता है।"
+}
+],
+"fig": "b01_bases",
+"key": {
+"en": "Nucleotide = base + sugar + phosphate; bases: purines A, G; pyrimidines C, T (DNA), U (RNA). ATP activates substrates (phosphate = good leaving group). SAM (methionine + ATP) is a sulfonium salt that transfers CH₃ by SN2 (theobromine → caffeine).",
+"hi": "Nucleotide = base + sugar + phosphate; bases: purines A, G; pyrimidines C, T (DNA), U (RNA)। ATP, substrates को activate करता है (phosphate = अच्छा leaving group)। SAM (methionine + ATP) एक sulfonium salt है जो SN2 से CH₃ transfer करता है (theobromine → caffeine)।"
+},
+"figs": [
+"b01_bases",
+"m01_sam"
+]
+}
+]
+},
+"ORG-38-02": {
+"examples": [
+{
+"q": {
+"en": "How many hydrogen bonds hold an A–T pair and a G–C pair?",
+"hi": "A–T pair और G–C pair को कितने hydrogen bonds पकड़ते हैं?"
+},
+"steps": [
+{
+"en": "A–T: two hydrogen bonds.",
+"hi": "A–T: दो hydrogen bonds।"
+},
+{
+"en": "G–C: three hydrogen bonds.",
+"hi": "G–C: तीन hydrogen bonds।"
+},
+{
+"en": "So DNA rich in G–C melts at a higher temperature.",
+"hi": "इसलिए G–C से भरपूर DNA ज़्यादा तापमान पर पिघलता है।"
+}
+],
+"a": {
+"en": "A–T 2; G–C 3.",
+"hi": "A–T 2; G–C 3।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Write the complementary strand of 5′-ATGC-3′.",
+"hi": "5′-ATGC-3′ का complementary strand लिखिए।"
+},
+"steps": [
+{
+"en": "Pair each base: A–T, T–A, G–C, C–G, giving 3′-TACG-5′.",
+"hi": "हर base को जोड़िए: A–T, T–A, G–C, C–G, जिससे 3′-TACG-5′ मिलता है।"
+},
+{
+"en": "The strands are antiparallel.",
+"hi": "Strands, antiparallel हैं।"
+},
+{
+"en": "Written 5′ → 3′: GCAT.",
+"hi": "5′ → 3′ लिखने पर: GCAT।"
+}
+],
+"a": {
+"en": "5′-GCAT-3′.",
+"hi": "5′-GCAT-3′।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A DNA sample contains 30% adenine. What are the percentages of T, G and C?",
+"hi": "एक DNA sample में 30% adenine है। T, G और C के percentages क्या हैं?"
+},
+"steps": [
+{
+"en": "A pairs with T, so T = 30%.",
+"hi": "A, T से जुड़ता है, इसलिए T = 30%।"
+},
+{
+"en": "G + C = 100 − 60 = 40%.",
+"hi": "G + C = 100 − 60 = 40%।"
+},
+{
+"en": "G = C, so each is 20%.",
+"hi": "G = C, इसलिए हर एक 20%।"
+}
+],
+"a": {
+"en": "T 30%, G 20%, C 20%.",
+"hi": "T 30%, G 20%, C 20%।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is RNA hydrolysed by base much faster than DNA?",
+"hi": "RNA, base से DNA की तुलना में बहुत तेज़ी से hydrolyse क्यों होता है?"
+},
+"steps": [
+{
+"en": "RNA has a 2′-OH next to each 3′-phosphate.",
+"hi": "RNA में हर 3′-phosphate के पास 2′-OH है।"
+},
+{
+"en": "In base, the 2′-alkoxide attacks the phosphorus intramolecularly, giving a 2′,3′-cyclic phosphate and cutting the chain.",
+"hi": "Base में 2′-alkoxide, phosphorus पर intramolecular attack करके 2′,3′-cyclic phosphate देता है और chain काटता है।"
+},
+{
+"en": "DNA has no 2′-OH, so it is far more stable: suited to storing information.",
+"hi": "DNA में 2′-OH नहीं, इसलिए यह बहुत ज़्यादा स्थिर है: जानकारी संभालने के लिए उपयुक्त।"
+}
+],
+"a": {
+"en": "Neighbouring 2′-OH participation.",
+"hi": "पड़ोसी 2′-OH की भागीदारी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does AZT stop HIV replication?",
+"hi": "AZT, HIV replication को कैसे रोकता है?"
+},
+"steps": [
+{
+"en": "AZT is thymidine with an azide in place of the 3′-OH.",
+"hi": "AZT, thymidine है जिसमें 3′-OH की जगह azide है।"
+},
+{
+"en": "Viral reverse transcriptase incorporates its triphosphate into the DNA chain.",
+"hi": "Viral reverse transcriptase, इसके triphosphate को DNA chain में जोड़ता है।"
+},
+{
+"en": "With no 3′-OH, the next nucleotide cannot be attached.",
+"hi": "3′-OH न होने से अगला nucleotide नहीं जुड़ सकता।"
+}
+],
+"a": {
+"en": "Chain termination.",
+"hi": "Chain termination।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is acyclovir toxic to herpes-infected cells but not to healthy ones?",
+"hi": "Acyclovir, herpes से संक्रमित cells के लिए ज़हरीला पर स्वस्थ cells के लिए क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Acyclovir is guanine with an open-chain mimic of the sugar.",
+"hi": "Acyclovir, guanine है जिसमें sugar की खुली-chain नकल है।"
+},
+{
+"en": "Only the viral thymidine kinase phosphorylates it efficiently.",
+"hi": "सिर्फ़ viral thymidine kinase इसे प्रभावी रूप से phosphorylate करता है।"
+},
+{
+"en": "So the active triphosphate (a chain terminator) forms mainly in infected cells.",
+"hi": "इसलिए सक्रिय triphosphate (chain terminator) मुख्यतः संक्रमित cells में बनता है।"
+}
+],
+"a": {
+"en": "Selective activation by a viral enzyme.",
+"hi": "Viral enzyme से चुनिंदा activation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which base pair is held by three hydrogen bonds?",
+"hi": "कौन-सा base pair तीन hydrogen bonds से जुड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "G–C.",
+"hi": "G–C।"
+}
+],
+"why_not": {
+"en": "A, B: two H-bonds; C: purine–purine does not pair.",
+"hi": "A, B: दो H-bonds; C: purine–purine जोड़ी नहीं बनाते।"
+},
+"options": [
+{
+"en": "A–T",
+"hi": "A–T"
+},
+{
+"en": "A–U",
+"hi": "A–U"
+},
+{
+"en": "A–G",
+"hi": "A–G"
+},
+{
+"en": "G–C",
+"hi": "G–C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "RNA is hydrolysed in base much faster than DNA because:",
+"hi": "RNA, base में DNA से बहुत तेज़ hydrolyse क्यों होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The cis 2′-OH attacks the neighbouring phosphate intramolecularly.",
+"hi": "cis 2′-OH, पड़ोसी phosphate पर intramolecularly attack करता है।"
+}
+],
+"why_not": {
+"en": "A: uracil is not involved; C: not the chemical cause; D: false.",
+"hi": "A: uracil शामिल नहीं; C: chemical कारण नहीं; D: गलत।"
+},
+"options": [
+{
+"en": "RNA contains uracil",
+"hi": "RNA contains uracil"
+},
+{
+"en": "the 2′-OH of ribose attacks the adjacent phosphate",
+"hi": "the 2′-OH of ribose attacks the adjacent phosphate"
+},
+{
+"en": "RNA is single-stranded",
+"hi": "RNA is single-stranded"
+},
+{
+"en": "RNA has more phosphate groups",
+"hi": "RNA has more phosphate groups"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In double-stranded DNA a purine always pairs with a pyrimidine.\nReason (R): Only a purine–pyrimidine pair fits the fixed distance between the two backbones.",
+"hi": "Assertion (A): Double-stranded DNA में purine हमेशा pyrimidine से जोड़ी बनाता है।\nReason (R): सिर्फ purine–pyrimidine जोड़ी, दो backbones के बीच तय दूरी में फिट होती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (together with H-bond complementarity).",
+"hi": "दोनों सही; R, A को समझाता है (H-bond पूरकता के साथ)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain how AZT acts as an anti-HIV drug.",
+"hi": "समझाइए कि AZT, anti-HIV drug के रूप में कैसे काम करता है।"
+},
+"answer": "Nucleoside mimic that terminates DNA chains.",
+"steps": [
+{
+"en": "AZT (3′-azidothymidine) is phosphorylated in the cell and accepted by viral reverse transcriptase as a thymidine analogue.",
+"hi": "AZT (3′-azidothymidine), cell में phosphorylate होता है और viral reverse transcriptase इसे thymidine analogue के रूप में स्वीकार करता है।"
+},
+{
+"en": "Once incorporated, it has no 3′-OH (an azide instead), so the next phosphodiester bond cannot form: chain termination.",
+"hi": "शामिल होने के बाद इसमें 3′-OH नहीं होता (azide होता है), इसलिए अगला phosphodiester bond नहीं बन सकता: chain termination।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A DNA sample has 22% guanine. The percentage of thymine is:",
+"hi": "एक DNA sample में 22% guanine है। Thymine का percentage है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C = 22, A + T = 56, T = 28.",
+"hi": "C = 22, A + T = 56, T = 28।"
+}
+],
+"why_not": {
+"en": "A: equals G, not T. C: A + T together.",
+"hi": "A: G के बराबर, T नहीं। C: A + T मिलाकर।"
+},
+"options": [
+{
+"en": "22%",
+"hi": "22%"
+},
+{
+"en": "44%",
+"hi": "44%"
+},
+{
+"en": "56%",
+"hi": "56%"
+},
+{
+"en": "28%",
+"hi": "28%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "RNA is less stable than DNA to base because of:",
+"hi": "Base के प्रति RNA, DNA से कम स्थिर है, इसका कारण:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The 2′-OH attacks the phosphate.",
+"hi": "2′-OH, phosphate पर attack करता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: not the chemical cause.",
+"hi": "A, C, D: रासायनिक कारण नहीं।"
+},
+"options": [
+{
+"en": "uracil instead of thymine",
+"hi": "uracil instead of thymine"
+},
+{
+"en": "the 2′-OH group",
+"hi": "the 2′-OH group"
+},
+{
+"en": "single strands",
+"hi": "single strands"
+},
+{
+"en": "fewer phosphates",
+"hi": "fewer phosphates"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "AZT acts as a chain terminator because it lacks:",
+"hi": "AZT, chain terminator की तरह काम करता है क्योंकि इसमें नहीं है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A 3′-OH.",
+"hi": "3′-OH।"
+}
+],
+"why_not": {
+"en": "B: it needs the 5′-OH to be phosphorylated.",
+"hi": "B: phosphorylate होने के लिए इसे 5′-OH चाहिए।"
+},
+"options": [
+{
+"en": "a base",
+"hi": "a base"
+},
+{
+"en": "a 5′-OH",
+"hi": "a 5′-OH"
+},
+{
+"en": "a 3′-OH",
+"hi": "a 3′-OH"
+},
+{
+"en": "a ring oxygen",
+"hi": "a ring oxygen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The complementary strand of 5′-GGAT-3′, written 5′→3′, is:",
+"hi": "5′-GGAT-3′ का complementary strand, 5′→3′ लिखने पर है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "3′-CCTA-5′ = 5′-ATCC-3′.",
+"hi": "3′-CCTA-5′ = 5′-ATCC-3′।"
+}
+],
+"why_not": {
+"en": "B: forgets the antiparallel direction.",
+"hi": "B: antiparallel दिशा भूलता है।"
+},
+"options": [
+{
+"en": "5′-ATCC-3′",
+"hi": "5′-ATCC-3′"
+},
+{
+"en": "5′-CCTA-3′",
+"hi": "5′-CCTA-3′"
+},
+{
+"en": "5′-TAGG-3′",
+"hi": "5′-TAGG-3′"
+},
+{
+"en": "5′-GGAT-3′",
+"hi": "5′-GGAT-3′"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "DNA is a polymer of 2′-deoxyribonucleotides linked by phosphate diesters between the 3′-OH of one sugar and the 5′-OH of the next. In 1953 Watson and Crick showed that two strands coil into a double helix held together by hydrogen bonds between bases. Adenine pairs with thymine through two hydrogen bonds and guanine with cytosine through three. A purine always pairs with a pyrimidine because only a large two-ring base plus a small one-ring base exactly spans the gap between the two sugar–phosphate backbones, and only one pattern of hydrogen-bond donors and acceptors matches for each pair.",
+"hi": "DNA, 2′-deoxyribonucleotides का polymer है जो एक sugar के 3′-OH और अगले के 5′-OH के बीच phosphate diesters से जुड़े हैं। 1953 में Watson और Crick ने दिखाया कि दो strands, double helix में लिपटते हैं जो bases के बीच hydrogen bonds से जुड़े रहते हैं। Adenine, thymine से दो hydrogen bonds से और guanine, cytosine से तीन से जोड़ी बनाता है। Purine हमेशा pyrimidine से जोड़ी बनाता है क्योंकि सिर्फ बड़ा दो-ring base और छोटा एक-ring base मिलकर दो sugar–phosphate backbones के बीच का gap ठीक भरते हैं, और हर जोड़ी के लिए hydrogen-bond donors और acceptors का सिर्फ एक pattern मेल खाता है।"
+},
+{
+"en": "Complementary pairing allows copying. When RNA is made from DNA, each base is matched with its partner, so a DNA triplet such as TAC becomes the RNA codon AUG. Each codon tells the ribosome which amino acid to add to a growing protein: AUG codes for methionine and also signals the start. The genetic information is thus stored in a sequence of four bases and read three at a time.",
+"hi": "पूरक pairing, नकल करने देती है। जब DNA से RNA बनता है, हर base अपने partner से मिलाया जाता है, इसलिए TAC जैसा DNA triplet, RNA codon AUG बनता है। हर codon, ribosome को बताता है कि बढ़ते protein में कौन-सा amino acid जोड़ना है: AUG, methionine को code करता है और शुरुआत का संकेत भी देता है। इस तरह genetic जानकारी, चार bases के क्रम में संग्रहीत है और तीन-तीन करके पढ़ी जाती है।"
+},
+{
+"en": "DNA is far more stable than RNA because it lacks the 2′-OH group. In RNA the 2′- and 3′-OH groups are cis on the furanose ring. In base, the 2′-alkoxide attacks the neighbouring phosphate intramolecularly, a reaction possible only because the five-membered ring that forms is cis-fused. Breakdown of the pentacovalent phosphorus intermediate expels the 5′-oxygen of the next nucleotide and gives a 2′,3′-cyclic phosphate, which is hydrolysed in turn. Cyclic phosphates also have a signalling role: cyclic AMP (cAMP), made from ATP by intramolecular attack of the 3′-OH, is a second messenger inside cells.",
+"hi": "DNA, RNA से कहीं ज़्यादा stable है क्योंकि इसमें 2′-OH group नहीं है। RNA में 2′- और 3′-OH groups, furanose ring पर cis हैं। Base में, 2′-alkoxide पड़ोसी phosphate पर intramolecularly attack करता है, जो reaction सिर्फ इसलिए संभव है क्योंकि बनने वाली five-membered ring, cis-fused है। Pentacovalent phosphorus intermediate का टूटना, अगले nucleotide का 5′-oxygen बाहर निकालता है और 2′,3′-cyclic phosphate देता है, जो बदले में hydrolyse होता है। Cyclic phosphates की signalling भूमिका भी है: cyclic AMP (cAMP), 3′-OH के intramolecular attack से ATP से बना, cells के अंदर second messenger है।"
+},
+{
+"en": "Modified nucleosides are important antiviral drugs because viral enzymes mistake them for natural building blocks. AZT (zidovudine) is 3′-azidothymidine: once incorporated into viral DNA it has no 3′-OH to continue the chain, so synthesis stops. Lamivudine (3TC) replaces the sugar CH₂ by sulfur in an oxathiolane ring yet keeps a recognizably nucleoside-like shape and stereochemistry, and is active against AZT-resistant HIV. Acyclovir, used against herpes viruses, keeps only an acyclic fragment of the sugar and has no stereocentre at all.",
+"hi": "Modified nucleosides ज़रूरी antiviral drugs हैं क्योंकि viral enzymes उन्हें प्राकृतिक building blocks समझ लेते हैं। AZT (zidovudine), 3′-azidothymidine है: viral DNA में शामिल होने के बाद इसमें chain आगे बढ़ाने के लिए 3′-OH नहीं होता, इसलिए synthesis रुक जाता है। Lamivudine (3TC), oxathiolane ring में sugar CH₂ को sulfur से बदलता है फिर भी पहचानने लायक nucleoside-जैसा आकार और stereochemistry रखता है, और AZT-resistant HIV पर active है। Herpes viruses के विरुद्ध use होने वाला acyclovir, sugar का सिर्फ एक acyclic टुकड़ा रखता है और इसमें कोई stereocentre नहीं है।"
+},
+{
+"en": "The bases are aromatic heterocycles drawn in their keto (lactam) and amino tautomers, which provide the correct pattern of hydrogen-bond donors and acceptors. A rare tautomer, for instance the imino form of adenine, can pair with the wrong partner, and such mispairing is one source of mutations. Chemical mutagens such as nitrous acid, which converts cytosine to uracil by diazotization of the amino group, act by changing the pairing pattern.",
+"hi": "Bases, aromatic heterocycles हैं जो अपने keto (lactam) और amino tautomers में बनाए जाते हैं, जो hydrogen-bond donors और acceptors का सही pattern देते हैं। कोई दुर्लभ tautomer, जैसे adenine का imino रूप, गलत partner से जोड़ी बना सकता है, और ऐसी गलत जोड़ी mutations का एक स्रोत है। Nitrous acid जैसे chemical mutagens, जो amino group के diazotization से cytosine को uracil में बदलता है, pairing pattern बदलकर काम करते हैं।"
+}
+],
+"fig": "b02_base_pairs",
+"key": {
+"en": "DNA: 3′,5′-phosphodiester polymer of deoxynucleotides; double helix; A–T (2 H-bonds), G–C (3 H-bonds), purine + pyrimidine. RNA is base-labile because the cis 2′-OH attacks the phosphate (cyclic phosphate). Codons (triplets) specify amino acids. Nucleoside analogues (AZT, 3TC, acyclovir) are antivirals.",
+"hi": "DNA: deoxynucleotides का 3′,5′-phosphodiester polymer; double helix; A–T (2 H-bonds), G–C (3 H-bonds), purine + pyrimidine। RNA, base में अस्थिर है क्योंकि cis 2′-OH, phosphate पर attack करता है (cyclic phosphate)। Codons (triplets), amino acids तय करते हैं। Nucleoside analogues (AZT, 3TC, acyclovir), antivirals हैं।"
+},
+"figs": [
+"b02_base_pairs",
+"b03_antivirals"
+]
+}
+]
+},
+"ORG-38-03": {
+"examples": [
+{
+"q": {
+"en": "Draw the dipeptide Gly-Ala and name its ends.",
+"hi": "Dipeptide Gly-Ala बनाइए और उसके सिरों के नाम बताइए।"
+},
+"steps": [
+{
+"en": "By convention the N-terminus (free NH₂) is written on the left: glycine.",
+"hi": "परंपरा से N-terminus (मुक्त NH₂) बाईं ओर लिखा जाता है: glycine।"
+},
+{
+"en": "Glycine's CO is joined to alanine's NH by an amide (peptide) bond.",
+"hi": "Glycine का CO, alanine के NH से amide (peptide) bond से जुड़ा है।"
+},
+{
+"en": "Alanine carries the free CO₂H: the C-terminus.",
+"hi": "Alanine पर मुक्त CO₂H है: C-terminus।"
+}
+],
+"a": {
+"en": "H₂N-CH₂-CO-NH-CH(CH₃)-CO₂H.",
+"hi": "H₂N-CH₂-CO-NH-CH(CH₃)-CO₂H।"
+},
+"mols": [
+[
+"NCC(=O)N[C@@H](C)C(=O)O",
+"Gly-L-Ala"
+]
+]
+},
+{
+"q": {
+"en": "Why is the peptide bond planar, and why does that matter?",
+"hi": "Peptide bond planar क्यों है, और इसका महत्व क्या है?"
+},
+"steps": [
+{
+"en": "The nitrogen lone pair is delocalized into the C=O.",
+"hi": "Nitrogen lone pair, C=O में delocalize होता है।"
+},
+{
+"en": "The C–N bond gains partial double-bond character, so rotation is slow; the trans form is preferred.",
+"hi": "C–N bond में आंशिक double-bond character आता है, इसलिए rotation धीमा है; trans रूप पसंद है।"
+},
+{
+"en": "Rigid planar units shape protein secondary structures (α-helix, β-sheet).",
+"hi": "कठोर planar इकाइयाँ, protein की secondary structures (α-helix, β-sheet) बनाती हैं।"
+}
+],
+"a": {
+"en": "Amide resonance; rigid, mostly trans.",
+"hi": "Amide resonance; कठोर, ज़्यादातर trans।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What makes glutathione (γ-Glu-Cys-Gly) a cellular protector?",
+"hi": "Glutathione (γ-Glu-Cys-Gly) को cell का रक्षक क्या बनाता है?"
+},
+"steps": [
+{
+"en": "Its cysteine thiol is a soft, strong nucleophile.",
+"hi": "इसका cysteine thiol, नरम और मज़बूत nucleophile है।"
+},
+{
+"en": "It traps electrophiles such as epoxides and Michael acceptors (detoxification).",
+"hi": "यह epoxides और Michael acceptors जैसे electrophiles को फँसाता है (detoxification)।"
+},
+{
+"en": "Two molecules are oxidized to the disulfide GSSG, mopping up oxidants.",
+"hi": "दो molecules, disulfide GSSG में oxidize होकर oxidants को सोखते हैं।"
+}
+],
+"a": {
+"en": "Nucleophilic and reducing SH group.",
+"hi": "Nucleophilic और reducing SH group।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are simple peptides usually poor oral drugs?",
+"hi": "सरल peptides, आमतौर पर कमज़ोर oral दवाएँ क्यों हैं?"
+},
+"steps": [
+{
+"en": "Proteases in the gut hydrolyse peptide bonds.",
+"hi": "आंत के proteases, peptide bonds को hydrolyse करते हैं।"
+},
+{
+"en": "Many polar amides and charges limit absorption through membranes.",
+"hi": "कई polar amides और charges, membranes से अवशोषण सीमित करते हैं।"
+},
+{
+"en": "Chemists design peptide mimics that keep the binding groups but resist hydrolysis.",
+"hi": "Chemists, ऐसे peptide mimics बनाते हैं जो binding groups रखते हैं पर hydrolysis सहते हैं।"
+}
+],
+"a": {
+"en": "Hydrolysis and poor absorption.",
+"hi": "Hydrolysis और कमज़ोर अवशोषण।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do ACE inhibitors such as lisinopril mimic a peptide?",
+"hi": "Lisinopril जैसे ACE inhibitors, peptide की नकल कैसे करते हैं?"
+},
+"steps": [
+{
+"en": "ACE is a zinc protease that cuts angiotensin I to the blood-pressure-raising angiotensin II.",
+"hi": "ACE, zinc protease है जो angiotensin I को काटकर blood pressure बढ़ाने वाला angiotensin II बनाता है।"
+},
+{
+"en": "Lisinopril resembles the dipeptide end of the substrate (it contains proline and lysine parts).",
+"hi": "Lisinopril, substrate के dipeptide सिरे जैसा है (इसमें proline और lysine हिस्से हैं)।"
+},
+{
+"en": "A carboxylate binds the zinc, but there is no cleavable amide at that site.",
+"hi": "एक carboxylate, zinc से जुड़ता है, पर उस जगह कटने लायक amide नहीं है।"
+}
+],
+"a": {
+"en": "A non-cleavable substrate mimic: lower blood pressure.",
+"hi": "न कटने वाली substrate नकल: blood pressure कम।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does penicillin kill bacteria?",
+"hi": "Penicillin, bacteria को कैसे मारता है?"
+},
+"steps": [
+{
+"en": "Bacterial transpeptidase cross-links cell wall peptides by recognizing a D-Ala-D-Ala end.",
+"hi": "Bacterial transpeptidase, D-Ala-D-Ala सिरे को पहचानकर cell wall peptides को cross-link करता है।"
+},
+{
+"en": "Penicillin's shape mimics D-Ala-D-Ala; its strained β-lactam acylates the enzyme's serine.",
+"hi": "Penicillin का आकार, D-Ala-D-Ala जैसा है; इसका तनाव वाला β-lactam, enzyme के serine को acylate करता है।"
+},
+{
+"en": "The acyl-enzyme is not released, so the wall cannot be built.",
+"hi": "Acyl-enzyme नहीं छूटता, इसलिए wall नहीं बन पाती।"
+}
+],
+"a": {
+"en": "Irreversible acylation of transpeptidase.",
+"hi": "Transpeptidase का irreversible acylation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Glutathione protects cells mainly through its:",
+"hi": "Glutathione मुख्यतः किससे cells की रक्षा करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Cysteine thiol (oxidized to disulfide; captures electrophiles).",
+"hi": "Cysteine thiol (disulfide तक oxidize होता है; electrophiles पकड़ता है)।"
+}
+],
+"why_not": {
+"en": "A–D: not redox-active.",
+"hi": "A–D: redox-active नहीं।"
+},
+"options": [
+{
+"en": "glycine carboxylate",
+"hi": "glycine carboxylate"
+},
+{
+"en": "cysteine thiol group",
+"hi": "cysteine thiol group"
+},
+{
+"en": "γ-glutamyl amide",
+"hi": "γ-glutamyl amide"
+},
+{
+"en": "N-terminal amine",
+"hi": "N-terminal amine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Penicillin kills growing bacteria because it:",
+"hi": "Penicillin बढ़ते bacteria को क्यों मारता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acylates the active-site serine of the D-Ala–D-Ala transpeptidase.",
+"hi": "D-Ala–D-Ala transpeptidase के active-site serine को acylate करता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: not penicillin's mode of action.",
+"hi": "A, B, D: penicillin का काम करने का तरीका नहीं।"
+},
+"options": [
+{
+"en": "dissolves the cell membrane",
+"hi": "dissolves the cell membrane"
+},
+{
+"en": "blocks DNA synthesis",
+"hi": "blocks DNA synthesis"
+},
+{
+"en": "acylates the serine of the cell-wall cross-linking enzyme",
+"hi": "acylates the serine of the cell-wall cross-linking enzyme"
+},
+{
+"en": "reduces disulfide bonds",
+"hi": "reduces disulfide bonds"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lisinopril inhibits angiotensin-converting enzyme.\nReason (R): Lisinopril contains only natural amide bonds that ACE hydrolyses rapidly.",
+"hi": "Assertion (A): Lisinopril, angiotensin-converting enzyme को रोकता है।\nReason (R): Lisinopril में सिर्फ प्राकृतिक amide bonds हैं जिन्हें ACE तेज़ी से hydrolyse करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the key link is an amine, which ACE cannot cleave.",
+"hi": "A सही; R गलत: मुख्य कड़ी एक amine है, जिसे ACE नहीं काट सकता।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many amino acid residues are in glutathione?",
+"hi": "Glutathione में कितने amino acid residues हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "γ-Glu, Cys, Gly: 3.",
+"hi": "γ-Glu, Cys, Gly: 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the dipeptide Ala-Gly, the free NH₂ belongs to:",
+"hi": "Dipeptide Ala-Gly में मुक्त NH₂ किसका है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The N-terminus is written first: Ala.",
+"hi": "N-terminus पहले लिखा जाता है: Ala।"
+}
+],
+"why_not": {
+"en": "A: glycine is the C-terminus here.",
+"hi": "A: यहाँ glycine, C-terminus है।"
+},
+"options": [
+{
+"en": "glycine",
+"hi": "glycine"
+},
+{
+"en": "alanine",
+"hi": "alanine"
+},
+{
+"en": "both",
+"hi": "both"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rotation about the peptide C–N bond is slow because:",
+"hi": "Peptide C–N bond पर rotation धीमा है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Partial double-bond character.",
+"hi": "आंशिक double-bond character।"
+}
+],
+"why_not": {
+"en": "C: N is effectively sp². A, B: minor.",
+"hi": "C: N असल में sp² है। A, B: गौण।"
+},
+"options": [
+{
+"en": "of steric hindrance only",
+"hi": "of steric hindrance only"
+},
+{
+"en": "of hydrogen bonding",
+"hi": "of hydrogen bonding"
+},
+{
+"en": "nitrogen is sp³",
+"hi": "nitrogen is sp³"
+},
+{
+"en": "of N lone-pair delocalization into C=O",
+"hi": "of N lone-pair delocalization into C=O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Penicillin inactivates bacterial transpeptidase by:",
+"hi": "Penicillin, bacterial transpeptidase को निष्क्रिय करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Acylating the active-site serine.",
+"hi": "Active-site serine को acylate करके।"
+}
+],
+"why_not": {
+"en": "B: ACE inhibitors. C, D: no.",
+"hi": "B: ACE inhibitors। C, D: नहीं।"
+},
+"options": [
+{
+"en": "acylating its serine with the β-lactam",
+"hi": "acylating its serine with the β-lactam"
+},
+{
+"en": "binding to zinc",
+"hi": "binding to zinc"
+},
+{
+"en": "methylating a histidine",
+"hi": "methylating a histidine"
+},
+{
+"en": "cleaving a disulfide",
+"hi": "cleaving a disulfide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The functional group of glutathione responsible for detoxifying electrophiles is:",
+"hi": "Electrophiles का detoxification करने वाला glutathione का functional group है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The cysteine thiol.",
+"hi": "Cysteine thiol।"
+}
+],
+"why_not": {
+"en": "A, B, D: weaker or non-nucleophilic.",
+"hi": "A, B, D: कमज़ोर या non-nucleophilic।"
+},
+"options": [
+{
+"en": "the γ-carboxylate",
+"hi": "the γ-carboxylate"
+},
+{
+"en": "the glycine amide",
+"hi": "the glycine amide"
+},
+{
+"en": "the cysteine SH",
+"hi": "the cysteine SH"
+},
+{
+"en": "the N-terminal amine",
+"hi": "the N-terminal amine"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Proteins are polymers of α-amino acids joined by amide (peptide) bonds. All the protein amino acids except glycine are chiral and have the same configuration at the α-carbon (L, usually S), and differ only in their side chain R. The amide bonds are planar and rigid because of conjugation between the nitrogen lone pair and the carbonyl group (ORG-09), so a protein chain has a well-defined shape that folds further into helices and sheets. Short chains are called peptides.",
+"hi": "Proteins, amide (peptide) bonds से जुड़े α-amino acids के polymers हैं। Glycine को छोड़कर सभी protein amino acids chiral हैं और α-carbon पर उनका configuration एक है (L, आम तौर पर S), और ये सिर्फ अपनी side chain R में अलग हैं। Nitrogen lone pair और carbonyl group के बीच conjugation (ORG-09) के कारण amide bonds, planar और rigid हैं, इसलिए protein chain का एक निश्चित आकार होता है जो आगे helices और sheets में मुड़ता है। छोटी chains को peptides कहते हैं।"
+},
+{
+"en": "Glutathione is an important tripeptide, γ-Glu–Cys–Gly, unusual because glutamic acid is linked through its side-chain γ-carboxyl group. Its cysteine thiol is the business end: two molecules are oxidized to a disulfide as they reduce dangerous oxidants such as hydrogen peroxide, and the disulfide is later reduced back with NADPH. Glutathione is also a soft nucleophile that captures electrophilic toxins such as Michael acceptors and 2,4-dinitrohalobenzenes, which are then excreted as harmless conjugates.",
+"hi": "Glutathione एक ज़रूरी tripeptide है, γ-Glu–Cys–Gly, असामान्य क्योंकि glutamic acid अपने side-chain γ-carboxyl group से जुड़ा है। इसका cysteine thiol, काम का हिस्सा है: hydrogen peroxide जैसे खतरनाक oxidants को reduce करते समय दो molecules oxidize होकर disulfide बनते हैं, और disulfide बाद में NADPH से वापस reduce होता है। Glutathione एक soft nucleophile भी है जो Michael acceptors और 2,4-dinitrohalobenzenes जैसे electrophilic toxins को पकड़ता है, जो फिर हानिरहित conjugates के रूप में बाहर निकलते हैं।"
+},
+{
+"en": "Peptide hormones control many processes. Angiotensin II raises blood pressure and is formed when angiotensin-converting enzyme (ACE), a zinc protease, removes two amino acids from angiotensin I. ACE inhibitors such as lisinopril treat hypertension. Lisinopril is a Lys–Pro dipeptide joined to a phenylbutanoic acid unit through an amine rather than an amide: it binds to ACE like a natural peptide, but cannot be cleaved, so it blocks the enzyme. Structural proteins have different requirements. Collagen, in tendons, skin and bone, is rich in glycine, proline and hydroxyproline and forms a triple helix. Hydroxyproline is made after the chain is assembled by an oxidation that needs vitamin C, which is why vitamin C deficiency causes scurvy.",
+"hi": "Peptide hormones, कई प्रक्रियाएँ नियंत्रित करते हैं। Angiotensin II, blood pressure बढ़ाता है और तब बनता है जब angiotensin-converting enzyme (ACE), एक zinc protease, angiotensin I से दो amino acids हटाता है। Lisinopril जैसे ACE inhibitors, hypertension का इलाज करते हैं। Lisinopril, एक Lys–Pro dipeptide है जो amide के बजाय amine से phenylbutanoic acid unit से जुड़ा है: यह प्राकृतिक peptide की तरह ACE से बंधता है, पर काटा नहीं जा सकता, इसलिए enzyme को रोक देता है। Structural proteins की अलग ज़रूरतें हैं। Tendons, त्वचा और हड्डी में मिलने वाला collagen, glycine, proline और hydroxyproline से भरपूर है और triple helix बनाता है। Hydroxyproline, chain बनने के बाद vitamin C पर निर्भर oxidation से बनता है, इसीलिए vitamin C की कमी से scurvy होता है।"
+},
+{
+"en": "Bacteria differ from us in useful ways. Their cell walls contain peptides with D-alanine, and the final cross-linking step joins a glycine to a D-Ala–D-Ala terminus, releasing one D-alanine; a serine OH in the transpeptidase active site catalyses this. Penicillin mimics D-Ala–D-Ala, binds to the enzyme, and its strained, reactive β-lactam acylates that serine irreversibly. The cell wall cannot be completed and new bacterial cells burst, while human cells, which have no cell walls, are unaffected.",
+"hi": "Bacteria, हमसे उपयोगी तरीकों से अलग हैं। उनकी cell walls में D-alanine वाले peptides हैं, और आखिरी cross-linking step एक glycine को D-Ala–D-Ala सिरे से जोड़ता है, एक D-alanine छोड़ते हुए; transpeptidase active site में एक serine OH इसे catalyse करता है। Penicillin, D-Ala–D-Ala की नकल करता है, enzyme से बंधता है, और इसका strained, reactive β-lactam उस serine को irreversibly acylate करता है। Cell wall पूरी नहीं हो सकती और नए bacterial cells फट जाते हैं, जबकि मानव cells, जिनमें cell walls नहीं हैं, अप्रभावित रहते हैं।"
+},
+{
+"en": "Enzymes themselves are proteins whose side chains do the chemistry: the imidazole of histidine as acid or base, the hydroxyl of serine and the thiol of cysteine as nucleophiles, and carboxylates of aspartate and glutamate as bases or for binding metal ions. The folded protein holds these groups in exactly the right positions around the bound substrate, which is why enzymes are so fast and selective.",
+"hi": "Enzymes खुद proteins हैं जिनकी side chains, chemistry करती हैं: histidine का imidazole acid या base के रूप में, serine का hydroxyl और cysteine का thiol nucleophiles के रूप में, और aspartate व glutamate के carboxylates bases के रूप में या metal ions बाँधने के लिए। मुड़ा हुआ protein इन groups को बंधे substrate के चारों ओर ठीक सही स्थानों पर रखता है, इसीलिए enzymes इतने तेज़ और selective हैं।"
+}
+],
+"fig": "b04_peptides",
+"key": {
+"en": "Proteins: L-α-amino acids joined by planar amide bonds. Glutathione (γ-Glu–Cys–Gly) protects cells by thiol oxidation and conjugation. Drugs mimic peptides: lisinopril (ACE inhibitor, non-hydrolysable), penicillin (β-lactam acylates the serine of the D-Ala–D-Ala transpeptidase). Collagen needs vitamin C for hydroxyproline.",
+"hi": "Proteins: planar amide bonds से जुड़े L-α-amino acids। Glutathione (γ-Glu–Cys–Gly), thiol oxidation और conjugation से cells की रक्षा करता है। Drugs, peptides की नकल करती हैं: lisinopril (ACE inhibitor, hydrolyse न होने वाला), penicillin (β-lactam, D-Ala–D-Ala transpeptidase के serine को acylate करता है)। Collagen को hydroxyproline के लिए vitamin C चाहिए।"
+},
+"figs": [
+"b04_peptides"
+]
+}
+]
+},
+"ORG-38-04": {
+"examples": [
+{
+"q": {
+"en": "How does open-chain glucose form a pyranose ring?",
+"hi": "खुली-chain glucose, pyranose ring कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "The C5-OH attacks the C1 aldehyde intramolecularly.",
+"hi": "C5-OH, C1 aldehyde पर intramolecular attack करता है।"
+},
+{
+"en": "A six-membered cyclic hemiacetal forms.",
+"hi": "छह-सदस्यीय cyclic hemiacetal बनता है।"
+},
+{
+"en": "C1 becomes a new stereocentre, the anomeric carbon: α or β.",
+"hi": "C1 नया stereocentre बनता है, anomeric carbon: α या β।"
+}
+],
+"a": {
+"en": "Glucopyranose; two anomers.",
+"hi": "Glucopyranose; दो anomers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "α-Glucose has [α] = +112 and β-glucose +18.7. At equilibrium [α] = +52.7. What fraction is β?",
+"hi": "α-Glucose का [α] = +112 और β-glucose का +18.7 है। Equilibrium पर [α] = +52.7। β का हिस्सा कितना है?"
+},
+"steps": [
+{
+"en": "Let x be the α fraction: 112x + 18.7(1 − x) = 52.7.",
+"hi": "मान लीजिए α का हिस्सा x: 112x + 18.7(1 − x) = 52.7।"
+},
+{
+"en": "93.3x = 34.0, so x = 0.364.",
+"hi": "93.3x = 34.0, इसलिए x = 0.364।"
+},
+{
+"en": "β = 1 − 0.364 = 0.636.",
+"hi": "β = 1 − 0.364 = 0.636।"
+}
+],
+"a": {
+"en": "About 64% β, 36% α.",
+"hi": "लगभग 64% β, 36% α।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is β-glucopyranose the major anomer in water, even though the anomeric effect favours axial OR at C1?",
+"hi": "Anomeric effect, C1 पर axial OR को पसंद करता है, फिर भी पानी में β-glucopyranose major anomer क्यों है?"
+},
+"steps": [
+{
+"en": "In β-glucose every substituent, including the C1-OH, is equatorial.",
+"hi": "β-glucose में हर substituent, C1-OH सहित, equatorial है।"
+},
+{
+"en": "A free OH has a small anomeric effect, and water solvates the equatorial OH well.",
+"hi": "मुक्त OH का anomeric effect छोटा है, और पानी equatorial OH को अच्छी तरह solvate करता है।"
+},
+{
+"en": "With more electronegative groups (OMe, Cl, OAc) the axial α anomer becomes more important.",
+"hi": "ज़्यादा electronegative groups (OMe, Cl, OAc) के साथ axial α anomer ज़्यादा महत्वपूर्ण होता है।"
+}
+],
+"a": {
+"en": "Sterics and solvation win for the free sugar.",
+"hi": "मुक्त sugar में sterics और solvation जीतते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Glucose is heated in methanol with HCl. Which OH reacts and why?",
+"hi": "Glucose को methanol में HCl के साथ गर्म किया जाता है। कौन सा OH react करता है और क्यों?"
+},
+"steps": [
+{
+"en": "Only the anomeric (hemiacetal) OH can leave to give a stabilized oxocarbenium ion.",
+"hi": "सिर्फ़ anomeric (hemiacetal) OH निकलकर stabilized oxocarbenium ion दे सकता है।"
+},
+{
+"en": "Methanol adds to this cation.",
+"hi": "Methanol इस cation में जुड़ता है।"
+},
+{
+"en": "Methyl glucosides (acetals) form; the other OH groups are unchanged.",
+"hi": "Methyl glucosides (acetals) बनते हैं; बाकी OH groups नहीं बदलते।"
+}
+],
+"a": {
+"en": "Methyl α- and β-glucopyranosides.",
+"hi": "Methyl α- और β-glucopyranosides।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is sucrose a non-reducing sugar while maltose is reducing?",
+"hi": "Sucrose non-reducing sugar क्यों है जबकि maltose reducing है?"
+},
+"steps": [
+{
+"en": "A reducing sugar has a free hemiacetal that can open to an aldehyde.",
+"hi": "Reducing sugar में मुक्त hemiacetal है जो खुलकर aldehyde बन सकता है।"
+},
+{
+"en": "In sucrose the glycosidic bond joins both anomeric carbons (glucose C1 and fructose C2).",
+"hi": "Sucrose में glycosidic bond, दोनों anomeric carbons (glucose C1 और fructose C2) को जोड़ता है।"
+},
+{
+"en": "Maltose keeps one free hemiacetal.",
+"hi": "Maltose में एक मुक्त hemiacetal बचता है।"
+}
+],
+"a": {
+"en": "No free hemiacetal in sucrose.",
+"hi": "Sucrose में मुक्त hemiacetal नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Glucose reacts with benzaldehyde and ZnCl₂. What forms?",
+"hi": "Glucose, benzaldehyde और ZnCl₂ से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Aldehydes prefer to form six-membered 1,3-dioxanes.",
+"hi": "Aldehydes, छह-सदस्यीय 1,3-dioxanes बनाना पसंद करते हैं।"
+},
+{
+"en": "The primary 6-OH and the 4-OH form such a ring with PhCHO.",
+"hi": "Primary 6-OH और 4-OH, PhCHO के साथ ऐसी ring बनाते हैं।"
+},
+{
+"en": "A 4,6-O-benzylidene acetal protects them, leaving the 2- and 3-OH free.",
+"hi": "4,6-O-benzylidene acetal उन्हें बचाता है, 2- और 3-OH मुक्त छोड़ते हुए।"
+}
+],
+"a": {
+"en": "4,6-O-Benzylidene acetal.",
+"hi": "4,6-O-Benzylidene acetal।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In aqueous solution D-glucose exists mainly as:",
+"hi": "Aqueous solution में D-glucose मुख्यतः किस रूप में होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "β-pyranose (~64%), with α-pyranose (~36%).",
+"hi": "β-pyranose (~64%), α-pyranose (~36%) के साथ।"
+}
+],
+"why_not": {
+"en": "A: <0.1%; C: minor; D: not significant.",
+"hi": "A: <0.1%; C: मामूली; D: महत्वपूर्ण नहीं।"
+},
+"options": [
+{
+"en": "the open-chain aldehyde",
+"hi": "the open-chain aldehyde"
+},
+{
+"en": "β-D-glucopyranose",
+"hi": "β-D-glucopyranose"
+},
+{
+"en": "α-D-glucofuranose",
+"hi": "α-D-glucofuranose"
+},
+{
+"en": "a dimer",
+"hi": "a dimer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Glucose + acetone + acid gives a di-O-isopropylidene derivative of:",
+"hi": "Glucose + acetone + acid किसका di-O-isopropylidene derivative देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The furanose form, which has two cis-diol pairs.",
+"hi": "Furanose रूप, जिसमें दो cis-diol जोड़े हैं।"
+}
+],
+"why_not": {
+"en": "A: no cis diols; B: thiols give open-chain derivatives; C: wrong sugar.",
+"hi": "A: कोई cis diols नहीं; B: thiols, open-chain derivatives देते हैं; C: गलत sugar।"
+},
+"options": [
+{
+"en": "glucopyranose",
+"hi": "glucopyranose"
+},
+{
+"en": "open-chain glucose",
+"hi": "open-chain glucose"
+},
+{
+"en": "fructose",
+"hi": "fructose"
+},
+{
+"en": "glucofuranose",
+"hi": "glucofuranose"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methyl glucoside formed under thermodynamic control is mainly the α anomer, with an axial OMe group.\nReason (R): Axial substituents on a cyclohexane chair are always more stable than equatorial ones.",
+"hi": "Assertion (A): Thermodynamic control में बना methyl glucoside, मुख्यतः axial OMe group वाला α anomer है।\nReason (R): Cyclohexane chair पर axial substituents, हमेशा equatorial से ज़्यादा stable होते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (anomeric effect); R false: equatorial is usually preferred.",
+"hi": "A सही (anomeric effect); R गलत: आम तौर पर equatorial पसंद होता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Why can humans digest starch but not cellulose, although both are polymers of glucose?",
+"hi": "मनुष्य starch पचा सकते हैं पर cellulose नहीं, जबकि दोनों glucose के polymers हैं, क्यों?"
+},
+"answer": "α versus β glycosidic linkage and enzyme specificity.",
+"steps": [
+{
+"en": "Cellulose has β-1,4 links (all equatorial), giving straight, H-bonded, rigid chains; starch has α-1,4 links giving helical chains.",
+"hi": "Cellulose में β-1,4 links हैं (सब equatorial), जो सीधी, H-bonded, rigid chains देते हैं; starch में α-1,4 links हैं जो helical chains देते हैं।"
+},
+{
+"en": "Human enzymes (amylases) hydrolyse α-glycosidic bonds but not β; cellulose-digesting animals rely on microbial cellulases.",
+"hi": "मानव enzymes (amylases), α-glycosidic bonds hydrolyse करते हैं पर β नहीं; cellulose पचाने वाले जानवर microbial cellulases पर निर्भर हैं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which sugar is non-reducing?",
+"hi": "कौन सा sugar, non-reducing है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Sucrose: both anomeric carbons are bonded.",
+"hi": "Sucrose: दोनों anomeric carbons जुड़े हैं।"
+}
+],
+"why_not": {
+"en": "A, B, C: contain a free hemiacetal.",
+"hi": "A, B, C: मुक्त hemiacetal रखते हैं।"
+},
+"options": [
+{
+"en": "glucose",
+"hi": "glucose"
+},
+{
+"en": "maltose",
+"hi": "maltose"
+},
+{
+"en": "lactose",
+"hi": "lactose"
+},
+{
+"en": "sucrose",
+"hi": "sucrose"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The anomeric carbon of glucopyranose is:",
+"hi": "Glucopyranose का anomeric carbon है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C1, the former aldehyde carbon.",
+"hi": "C1, पहले का aldehyde carbon।"
+}
+],
+"why_not": {
+"en": "A: provides the ring O. C, D: not acetal carbons.",
+"hi": "A: ring O देता है। C, D: acetal carbons नहीं।"
+},
+"options": [
+{
+"en": "C5",
+"hi": "C5"
+},
+{
+"en": "C1",
+"hi": "C1"
+},
+{
+"en": "C6",
+"hi": "C6"
+},
+{
+"en": "C2",
+"hi": "C2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In β-D-glucopyranose (chair), the substituents are:",
+"hi": "β-D-glucopyranose (chair) में substituents हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "All equatorial.",
+"hi": "सभी equatorial।"
+}
+],
+"why_not": {
+"en": "D: describes α.",
+"hi": "D: α का वर्णन।"
+},
+"options": [
+{
+"en": "all axial",
+"hi": "all axial"
+},
+{
+"en": "alternately axial and equatorial",
+"hi": "alternately axial and equatorial"
+},
+{
+"en": "all equatorial",
+"hi": "all equatorial"
+},
+{
+"en": "only C1-OH axial",
+"hi": "only C1-OH axial"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Glucose with MeOH/HCl reacts selectively at:",
+"hi": "Glucose, MeOH/HCl के साथ चुनकर react करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The anomeric OH via an oxocarbenium ion.",
+"hi": "Oxocarbenium ion के रास्ते anomeric OH पर।"
+}
+],
+"why_not": {
+"en": "B, C, D: ordinary OH groups do not ionize.",
+"hi": "B, C, D: सामान्य OH groups ionize नहीं होते।"
+},
+"options": [
+{
+"en": "the anomeric OH",
+"hi": "the anomeric OH"
+},
+{
+"en": "the primary 6-OH",
+"hi": "the primary 6-OH"
+},
+{
+"en": "all OH groups",
+"hi": "all OH groups"
+},
+{
+"en": "the 2-OH",
+"hi": "the 2-OH"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sugars are oxygen heterocycles in which every carbon carries an oxygen function; they exist in equilibrium with open-chain hydroxy aldehydes or ketones. D-Glucose, the most important sugar, is a six-membered ring (a pyranose) in which nearly all substituents are equatorial. Because C1 is a hemiacetal, the ring opens and closes, and both anomers form: in water about 36% α (C1–OH axial) and 64% β (C1–OH equatorial), with only a trace of open chain. Ribose prefers the five-membered furanose form.",
+"hi": "Sugars, ऐसे oxygen heterocycles हैं जिनमें हर carbon पर oxygen function होता है; ये open-chain hydroxy aldehydes या ketones के साथ equilibrium में रहते हैं। D-Glucose, सबसे ज़रूरी sugar, six-membered ring (pyranose) है जिसमें लगभग सभी substituents equatorial हैं। क्योंकि C1 एक hemiacetal है, ring खुलती और बंद होती है, और दोनों anomers बनते हैं: पानी में लगभग 36% α (C1–OH axial) और 64% β (C1–OH equatorial), open chain की सिर्फ थोड़ी मात्रा के साथ। Ribose, five-membered furanose रूप पसंद करता है।"
+},
+{
+"en": "Acetal formation fixes a sugar in one form, and because it is under thermodynamic control it reveals the most stable arrangement. With methanol and acid, glucose gives mainly methyl α-glucoside with an axial OMe group, stabilized by the anomeric effect (ORG-28): an axial lone pair on the ring oxygen overlaps with the σ* orbital of the C–OMe bond. Benzaldehyde forms a six-membered acetal from the 4- and 6-OH groups, trans-fused to the pyranose and all-chair, with the phenyl group equatorial. Acetone prefers five-membered acetals from cis-1,2-diols; pyranose glucose has none, so it reacts in the furanose form to give a bis(acetonide). A thiol traps the open-chain form as a dithioacetal.",
+"hi": "Acetal बनना, sugar को एक रूप में स्थिर करता है, और thermodynamic control में होने से सबसे stable व्यवस्था दिखाता है। Methanol और acid के साथ, glucose मुख्यतः axial OMe group वाला methyl α-glucoside देता है, जो anomeric effect (ORG-28) से stable है: ring oxygen पर axial lone pair, C–OMe bond के σ* orbital से overlap करता है। Benzaldehyde, 4- और 6-OH groups से six-membered acetal बनाता है, pyranose से trans-fused और पूरी तरह chair, phenyl group equatorial के साथ। Acetone, cis-1,2-diols से five-membered acetals पसंद करता है; pyranose glucose में ऐसा कोई नहीं, इसलिए यह furanose रूप में react करके bis(acetonide) देता है। Thiol, open-chain रूप को dithioacetal के रूप में पकड़ता है।"
+},
+{
+"en": "Nature often attaches glucose to alcohols, phenols, thiols and amines as glycosides (acetals at C1), improving solubility or acting as a protecting group. The anthocyanin pigment of red roses is a glucoside, and the hot taste of mustard comes from sinigrin, an S-glycoside: when the plant tissue is damaged, an enzyme removes the glucose and the released anion rearranges, in a Beckmann-like step, to allyl isothiocyanate. A related compound from broccoli gives sulforaphane. Vitamin C (ascorbic acid) is a sugar-derived antioxidant.",
+"hi": "प्रकृति अक्सर glucose को alcohols, phenols, thiols और amines से glycosides (C1 पर acetals) के रूप में जोड़ती है, solubility बढ़ाते हुए या protecting group की तरह काम करते हुए। लाल गुलाब का anthocyanin pigment एक glucoside है, और सरसों का तीखा स्वाद sinigrin से आता है, एक S-glycoside: जब पौधे का ऊतक क्षतिग्रस्त होता है, एक enzyme glucose हटाता है और छूटा anion, Beckmann-जैसे step में, allyl isothiocyanate में rearrange होता है। Broccoli का एक संबंधित compound, sulforaphane देता है। Vitamin C (ascorbic acid), sugar से बना antioxidant है।"
+},
+{
+"en": "Sugars join through glycosidic bonds into disaccharides and polysaccharides. Sucrose is an acetal of glucose and fructose; replacing three OH groups by Cl gives sucralose, about 600 times sweeter and poorly metabolized. Cellulose, made at around 10¹⁵ kg a year, is a polymer of glucose joined β-1,4: every glycosidic bond is equatorial, so the chain is linear and rigid, reinforced by hydrogen bonds, and humans lack the enzymes to digest it. Chitin, in insect and crab shells, is the analogous polymer of N-acetylglucosamine, and glycoproteins in cell membranes carry amino sugars attached to serine, threonine or asparagine.",
+"hi": "Sugars, glycosidic bonds से जुड़कर disaccharides और polysaccharides बनाते हैं। Sucrose, glucose और fructose का acetal है; तीन OH groups को Cl से बदलने पर sucralose मिलता है, लगभग 600 गुना मीठा और कम metabolize होने वाला। Cellulose, जो हर साल लगभग 10¹⁵ kg बनता है, β-1,4 जुड़े glucose का polymer है: हर glycosidic bond equatorial है, इसलिए chain सीधी और rigid है, hydrogen bonds से मज़बूत, और मनुष्यों में इसे पचाने वाले enzymes नहीं हैं। Chitin, कीड़ों और केकड़ों के खोल में, N-acetylglucosamine का समान polymer है, और cell membranes के glycoproteins पर serine, threonine या asparagine से जुड़े amino sugars होते हैं।"
+}
+],
+"fig": "b05_glucose",
+"key": {
+"en": "Glucose: pyranose (β 64%, α 36%) via hemiacetal equilibrium; ribose: furanose. Acetals under thermodynamic control: methyl α-glucoside (anomeric effect), 4,6-benzylidene (6-ring, trans-fused), acetonides from cis diols (furanose), dithioacetal (open chain). Glycosides (O-, S-, N-); sucrose; cellulose (β-1,4, all equatorial).",
+"hi": "Glucose: hemiacetal equilibrium से pyranose (β 64%, α 36%); ribose: furanose। Thermodynamic control में acetals: methyl α-glucoside (anomeric effect), 4,6-benzylidene (6-ring, trans-fused), cis diols से acetonides (furanose), dithioacetal (open chain)। Glycosides (O-, S-, N-); sucrose; cellulose (β-1,4, सब equatorial)।"
+},
+"figs": [
+"b05_glucose",
+"b06_sugars"
+]
+}
+]
+},
+"ORG-38-05": {
+"examples": [
+{
+"q": {
+"en": "A triglyceride is boiled with aqueous NaOH. What forms?",
+"hi": "Triglyceride को aqueous NaOH के साथ उबाला जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Each of the three ester groups is hydrolysed (saponification).",
+"hi": "तीनों ester groups का hydrolysis होता है (saponification)।"
+},
+{
+"en": "Glycerol is released.",
+"hi": "Glycerol छूटता है।"
+},
+{
+"en": "Three sodium carboxylates (soaps) form.",
+"hi": "तीन sodium carboxylates (soaps) बनते हैं।"
+}
+],
+"a": {
+"en": "Glycerol + 3 RCO₂Na.",
+"hi": "Glycerol + 3 RCO₂Na।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Glycerol is achiral, yet glycerol kinase makes only one enantiomer of glycerol 3-phosphate. How?",
+"hi": "Glycerol achiral है, फिर भी glycerol kinase, glycerol 3-phosphate का सिर्फ़ एक enantiomer बनाता है। कैसे?"
+},
+"steps": [
+{
+"en": "C2 of glycerol carries two identical CH₂OH groups: it is prochiral.",
+"hi": "Glycerol के C2 पर दो एक जैसे CH₂OH groups हैं: यह prochiral है।"
+},
+{
+"en": "The two CH₂OH groups are enantiotopic.",
+"hi": "दोनों CH₂OH groups, enantiotopic हैं।"
+},
+{
+"en": "A chiral enzyme distinguishes them and phosphorylates only one.",
+"hi": "Chiral enzyme उनमें भेद करके सिर्फ़ एक को phosphorylate करता है।"
+}
+],
+"a": {
+"en": "Enzymes tell enantiotopic groups apart.",
+"hi": "Enzymes, enantiotopic groups में भेद करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does oleic acid melt at 13 °C but stearic acid at 69 °C?",
+"hi": "Oleic acid 13 °C पर पर stearic acid 69 °C पर क्यों पिघलता है?"
+},
+"steps": [
+{
+"en": "Both have 18 carbons; oleic acid has one cis C=C.",
+"hi": "दोनों में 18 carbons हैं; oleic acid में एक cis C=C है।"
+},
+{
+"en": "The cis double bond puts a kink in the chain.",
+"hi": "Cis double bond, chain में मोड़ डालता है।"
+},
+{
+"en": "Kinked chains pack poorly, so van der Waals forces are weaker.",
+"hi": "मुड़ी chains ठीक से नहीं सटतीं, इसलिए van der Waals forces कमज़ोर हैं।"
+}
+],
+"a": {
+"en": "Cis kink, poor packing, lower mp.",
+"hi": "Cis मोड़, कमज़ोर packing, कम mp।"
+},
+"mols": [
+[
+"CCCCCCCC/C=C\\CCCCCCCC(=O)O",
+"oleic acid"
+]
+]
+},
+{
+"q": {
+"en": "How does soap remove grease?",
+"hi": "Soap, grease कैसे हटाता है?"
+},
+"steps": [
+{
+"en": "A soap anion has a polar head (CO₂⁻) and a long hydrocarbon tail.",
+"hi": "Soap anion में polar head (CO₂⁻) और लंबी hydrocarbon tail है।"
+},
+{
+"en": "In water they form micelles: tails inside, heads outside.",
+"hi": "पानी में वे micelles बनाते हैं: tails अंदर, heads बाहर।"
+},
+{
+"en": "Grease dissolves in the hydrocarbon core and is washed away.",
+"hi": "Grease, hydrocarbon core में घुलकर धुल जाता है।"
+}
+],
+"a": {
+"en": "Micelles carry grease into water.",
+"hi": "Micelles, grease को पानी में ले जाते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do phospholipids form bilayers but soaps form micelles?",
+"hi": "Phospholipids, bilayers पर soaps, micelles क्यों बनाते हैं?"
+},
+"steps": [
+{
+"en": "A soap has one tail: a cone shape that packs into a sphere.",
+"hi": "Soap की एक tail है: शंकु आकार जो गोले में सटता है।"
+},
+{
+"en": "A phospholipid has two tails: a roughly cylindrical shape.",
+"hi": "Phospholipid की दो tails हैं: लगभग बेलनाकार आकार।"
+},
+{
+"en": "Cylinders pack side by side into a flat double layer.",
+"hi": "बेलन, साथ-साथ सटकर सपाट double layer बनाते हैं।"
+}
+],
+"a": {
+"en": "Shape decides the assembly.",
+"hi": "आकार, assembly तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do soaps form scum in hard water while sulfonate detergents do not?",
+"hi": "कठोर पानी में soaps, scum क्यों बनाते हैं जबकि sulfonate detergents नहीं?"
+},
+"steps": [
+{
+"en": "Hard water contains Ca²⁺ and Mg²⁺.",
+"hi": "कठोर पानी में Ca²⁺ और Mg²⁺ हैं।"
+},
+{
+"en": "Calcium carboxylates are insoluble and precipitate.",
+"hi": "Calcium carboxylates अघुलनशील हैं और अवक्षेपित होते हैं।"
+},
+{
+"en": "Calcium alkylbenzenesulfonates stay soluble.",
+"hi": "Calcium alkylbenzenesulfonates घुले रहते हैं।"
+}
+],
+"a": {
+"en": "Insoluble Ca carboxylates; soluble sulfonates.",
+"hi": "अघुलनशील Ca carboxylates; घुलनशील sulfonates।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which feature is typical of natural fatty acids?",
+"hi": "कौन-सा गुण प्राकृतिक fatty acids में typical है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Even number of carbons, unbranched; cis alkenes.",
+"hi": "Carbons की सम संख्या, शाखाहीन; cis alkenes।"
+}
+],
+"why_not": {
+"en": "B, C, A: not typical.",
+"hi": "B, C, A: typical नहीं।"
+},
+"options": [
+{
+"en": "an odd number of carbon atoms",
+"hi": "an odd number of carbon atoms"
+},
+{
+"en": "branched chains",
+"hi": "branched chains"
+},
+{
+"en": "conjugated trans double bonds",
+"hi": "conjugated trans double bonds"
+},
+{
+"en": "an even number of carbon atoms",
+"hi": "an even number of carbon atoms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Glycerol is achiral, but its two CH₂OH groups are:",
+"hi": "Glycerol achiral है, पर इसके दो CH₂OH groups हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Enantiotopic: related by a mirror plane.",
+"hi": "Enantiotopic: mirror plane से संबंधित।"
+}
+],
+"why_not": {
+"en": "A: would need a C₂ axis; C: needs a stereocentre; D: they are constitutionally equivalent.",
+"hi": "A: C₂ axis चाहिए होता; C: stereocentre चाहिए; D: ये constitutionally समान हैं।"
+},
+"options": [
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+},
+{
+"en": "constitutionally different",
+"hi": "constitutionally different"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Soap anions form micelles in water.\nReason (R): Saponification converts triglycerides into glycerol and fatty acid salts.",
+"hi": "Assertion (A): साबुन के anions, पानी में micelles बनाते हैं।\nReason (R): Saponification, triglycerides को glycerol और fatty acid salts में बदलता है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R (how soap is made) does not explain A (amphiphilic self-assembly).",
+"hi": "दोनों सही, पर R (साबुन कैसे बनता है), A (amphiphilic self-assembly) को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many moles of NaOH are needed to saponify one mole of a triglyceride completely?",
+"hi": "एक mole triglyceride को पूरी तरह saponify करने के लिए कितने moles NaOH चाहिए?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Three ester groups: 3.",
+"hi": "तीन ester groups: 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Saponification of a triglyceride gives:",
+"hi": "Triglyceride का saponification देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Glycerol + three carboxylates.",
+"hi": "Glycerol + तीन carboxylates।"
+}
+],
+"why_not": {
+"en": "A: three esters per triglyceride.",
+"hi": "A: हर triglyceride में तीन esters।"
+},
+"options": [
+{
+"en": "glycerol + one soap",
+"hi": "glycerol + one soap"
+},
+{
+"en": "glycerol + three soap molecules",
+"hi": "glycerol + three soap molecules"
+},
+{
+"en": "an alcohol + a ketone",
+"hi": "an alcohol + a ketone"
+},
+{
+"en": "a polymer",
+"hi": "a polymer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phospholipids form bilayers rather than micelles because they have:",
+"hi": "Phospholipids, micelles की जगह bilayers बनाते हैं क्योंकि उनमें हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two tails: cylindrical shape.",
+"hi": "दो tails: बेलनाकार आकार।"
+}
+],
+"why_not": {
+"en": "A, B, C: would favour micelles or no assembly.",
+"hi": "A, B, C: micelles या कोई assembly नहीं।"
+},
+"options": [
+{
+"en": "no charge",
+"hi": "no charge"
+},
+{
+"en": "short tails",
+"hi": "short tails"
+},
+{
+"en": "one tail",
+"hi": "one tail"
+},
+{
+"en": "two hydrocarbon tails",
+"hi": "two hydrocarbon tails"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two CH₂OH groups of glycerol are:",
+"hi": "Glycerol के दो CH₂OH groups हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Enantiotopic.",
+"hi": "Enantiotopic।"
+}
+],
+"why_not": {
+"en": "B: no; replacement gives enantiomers. C: no other stereocentre.",
+"hi": "B: नहीं; बदलने पर enantiomers मिलते हैं। C: दूसरा stereocentre नहीं।"
+},
+"options": [
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+},
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+},
+{
+"en": "constitutionally different",
+"hi": "constitutionally different"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Oleic acid has a lower melting point than stearic acid because:",
+"hi": "Oleic acid का melting point, stearic acid से कम है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The cis C=C kink stops close packing.",
+"hi": "Cis C=C मोड़, घना packing रोकता है।"
+}
+],
+"why_not": {
+"en": "A: both C18. B: it is cis. D: irrelevant.",
+"hi": "A: दोनों C18। B: यह cis है। D: असंबंधित।"
+},
+"options": [
+{
+"en": "it has fewer carbons",
+"hi": "it has fewer carbons"
+},
+{
+"en": "it has a trans C=C",
+"hi": "it has a trans C=C"
+},
+{
+"en": "its cis C=C prevents close packing",
+"hi": "its cis C=C prevents close packing"
+},
+{
+"en": "it is more acidic",
+"hi": "it is more acidic"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Lipids are the main components of cell membranes. The commonest are esters of glycerol, propane-1,2,3-triol. Glycerol itself is achiral (it has a plane of symmetry), but its two CH₂OH groups are enantiotopic, so converting one of them into an ester or phosphate creates a stereocentre. Enzymes do this selectively: natural sn-glycerol 3-phosphate is the (R) enantiomer, and it is the starting point for the phospholipids of membranes.",
+"hi": "Lipids, cell membranes के मुख्य घटक हैं। सबसे आम, glycerol, propane-1,2,3-triol, के esters हैं। Glycerol खुद achiral है (इसका plane of symmetry है), पर इसके दो CH₂OH groups, enantiotopic हैं, इसलिए उनमें से एक को ester या phosphate में बदलने से stereocentre बनता है। Enzymes यह selectively करते हैं: प्राकृतिक sn-glycerol 3-phosphate, (R) enantiomer है, और यह membranes के phospholipids का आरंभ बिंदु है।"
+},
+{
+"en": "Fats and oils are triglycerides: glycerol esterified with three fatty acids. Natural fatty acids have unbranched chains, even numbers of carbon atoms (because they are built from two-carbon units, topic 09), and, if unsaturated, cis double bonds that are not conjugated with each other or with the carboxyl group. Palmitic acid (C16, saturated) is the commonest; oleic acid (C18, one cis double bond at C9) is the main acid of olive oil; arachidonic acid (C20, four cis double bonds) is the precursor of the eicosanoids. A cis alkene puts a kink in the chain, so unsaturated fats pack less well and are liquid (oils) while saturated fats are solid.",
+"hi": "Fats और oils, triglycerides हैं: तीन fatty acids से esterified glycerol। प्राकृतिक fatty acids की chains शाखाहीन हैं, carbon atoms की संख्या सम है (क्योंकि वे दो-carbon units से बनते हैं, topic 09), और unsaturated होने पर cis double bonds होते हैं जो आपस में या carboxyl group से conjugated नहीं होते। Palmitic acid (C16, saturated) सबसे आम है; oleic acid (C18, C9 पर एक cis double bond) olive oil का मुख्य acid है; arachidonic acid (C20, चार cis double bonds), eicosanoids का precursor है। Cis alkene, chain में मोड़ लाता है, इसलिए unsaturated fats कम अच्छी तरह पैक होते हैं और liquid (oils) होते हैं जबकि saturated fats, solid।"
+},
+{
+"en": "A triglyceride has its polar ester groups at one end and its hydrocarbon chains bunched together, so a drop of oil spreads on water as a thin film with the esters in the water and the chains pointing out. Membrane phospholipids are even more amphiphilic: a charged phosphate head group carries two fatty acid tails, and in water the molecules form a bilayer with the tails inside and the heads facing the water on both sides. Cholesterol (topic 10) sits among the tails and regulates the fluidity of the membrane.",
+"hi": "Triglyceride के polar ester groups एक सिरे पर होते हैं और इसकी hydrocarbon chains साथ गुच्छे में, इसलिए तेल की बूँद पानी पर पतली परत की तरह फैलती है, esters पानी में और chains बाहर की ओर। Membrane phospholipids और भी amphiphilic हैं: charged phosphate head group पर दो fatty acid tails होती हैं, और पानी में molecules एक bilayer बनाते हैं जिसमें tails अंदर और heads दोनों तरफ़ पानी की ओर होते हैं। Cholesterol (topic 10), tails के बीच बैठता है और membrane की fluidity नियंत्रित करता है।"
+},
+{
+"en": "Boiling a triglyceride with sodium hydroxide hydrolyses the three esters (saponification) to glycerol and the sodium salts of the fatty acids: soap. In water, soap anions form micelles, spheres with the carboxylate groups outside in the water and the hydrocarbon tails inside, which dissolve grease. The same ester chemistry is used to make biodiesel, by transesterification of vegetable oils with methanol.",
+"hi": "Triglyceride को sodium hydroxide के साथ उबालने से तीनों esters hydrolyse होते हैं (saponification), glycerol और fatty acids के sodium salts देते हुए: साबुन। पानी में साबुन के anions, micelles बनाते हैं, ऐसे गोले जिनमें carboxylate groups बाहर पानी में और hydrocarbon tails अंदर, जो चिकनाई घोलते हैं। यही ester chemistry, methanol के साथ vegetable oils के transesterification से biodiesel बनाने में use होती है।"
+},
+{
+"en": "Membranes must not be impermeable: water and nutrients must pass, and signals must be transmitted. Proteins embedded in the lipid bilayer act as channels and receptors, and glycoproteins and glycolipids on the outer surface carry carbohydrate chains that act as recognition signals, for example in fertilization and in the binding of viruses to cells. The lipid bilayer is therefore a dynamic, fluid structure rather than a simple wall.",
+"hi": "Membranes, अभेद्य नहीं होनी चाहिए: पानी और पोषक तत्वों को गुज़रना चाहिए, और संकेत भेजे जाने चाहिए। Lipid bilayer में धँसे proteins, channels और receptors का काम करते हैं, और बाहरी सतह पर glycoproteins और glycolipids पर carbohydrate chains होती हैं जो पहचान संकेतों का काम करती हैं, जैसे निषेचन में और viruses के cells से बंधने में। इसलिए lipid bilayer, सरल दीवार के बजाय एक गतिशील, fluid structure है।"
+}
+],
+"fig": "b07_lipids",
+"key": {
+"en": "Lipids: glycerol esters (triglycerides, phospholipids). Glycerol is achiral but its CH₂OH groups are enantiotopic; sn-glycerol 3-phosphate is (R). Fatty acids: unbranched, even-numbered, cis, non-conjugated alkenes (palmitic, oleic, arachidonic). Amphiphiles form films, bilayers and micelles; saponification gives soap.",
+"hi": "Lipids: glycerol esters (triglycerides, phospholipids)। Glycerol achiral है पर इसके CH₂OH groups enantiotopic हैं; sn-glycerol 3-phosphate, (R) है। Fatty acids: शाखाहीन, सम संख्या, cis, non-conjugated alkenes (palmitic, oleic, arachidonic)। Amphiphiles, परतें, bilayers और micelles बनाते हैं; saponification से साबुन।"
+},
+"figs": [
+"b07_lipids"
+]
+}
+]
+},
+"ORG-38-06": {
+"examples": [
+{
+"q": {
+"en": "Where does the hydride come from when NADH reduces a ketone, and what drives the transfer?",
+"hi": "NADH जब ketone को reduce करता है तो hydride कहाँ से आता है, और transfer को क्या आगे बढ़ाता है?"
+},
+"steps": [
+{
+"en": "NADH is a 1,4-dihydropyridine; C4 carries two hydrogens.",
+"hi": "NADH, 1,4-dihydropyridine है; C4 पर दो hydrogens हैं।"
+},
+{
+"en": "One C4-H is delivered as hydride to the carbonyl carbon; an acid in the enzyme protonates the oxygen.",
+"hi": "एक C4-H, hydride के रूप में carbonyl carbon पर जाता है; enzyme का acid, oxygen को protonate करता है।"
+},
+{
+"en": "The ring becomes the aromatic pyridinium NAD⁺: aromaticity drives the reaction.",
+"hi": "Ring, aromatic pyridinium NAD⁺ बनती है: aromaticity reaction को आगे बढ़ाती है।"
+}
+],
+"a": {
+"en": "Hydride from C4; gain of aromaticity.",
+"hi": "C4 से hydride; aromaticity का लाभ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lactate dehydrogenase reduces pyruvate with NADH. What is the product?",
+"hi": "Lactate dehydrogenase, NADH से pyruvate को reduce करता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "The ketone C=O of pyruvate is reduced; the carboxylate is untouched.",
+"hi": "Pyruvate का ketone C=O reduce होता है; carboxylate नहीं छुआ जाता।"
+},
+{
+"en": "The enzyme delivers hydride to one face only.",
+"hi": "Enzyme, hydride को सिर्फ़ एक face पर देता है।"
+},
+{
+"en": "A single enantiomer of lactate forms (in muscle during intense exercise).",
+"hi": "Lactate का एक ही enantiomer बनता है (तेज़ व्यायाम के दौरान मांसपेशी में)।"
+}
+],
+"a": {
+"en": "(S)-Lactate (L-lactate).",
+"hi": "(S)-Lactate (L-lactate)।"
+},
+"mols": [
+[
+"C[C@H](O)C(=O)O",
+"(S)-lactic acid"
+]
+]
+},
+{
+"q": {
+"en": "How does the liver oxidize ethanol?",
+"hi": "Liver, ethanol को कैसे oxidize करता है?"
+},
+"steps": [
+{
+"en": "Alcohol dehydrogenase uses NAD⁺ as the hydride acceptor.",
+"hi": "Alcohol dehydrogenase, NAD⁺ को hydride acceptor के रूप में इस्तेमाल करता है।"
+},
+{
+"en": "Ethanol loses a hydride from CH₂ and a proton from OH.",
+"hi": "Ethanol, CH₂ से hydride और OH से proton खोता है।"
+},
+{
+"en": "Acetaldehyde forms, and NAD⁺ becomes NADH.",
+"hi": "Acetaldehyde बनता है, और NAD⁺, NADH बनता है।"
+}
+],
+"a": {
+"en": "Ethanol → acetaldehyde, the reverse of an NADH reduction.",
+"hi": "Ethanol → acetaldehyde, NADH reduction का उलटा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the first step when pyridoxal phosphate (PLP) meets an amino acid?",
+"hi": "Pyridoxal phosphate (PLP) जब amino acid से मिलता है तो पहला step क्या है?"
+},
+"steps": [
+{
+"en": "PLP is held in the enzyme as an imine with a lysine.",
+"hi": "PLP, enzyme में lysine के साथ imine के रूप में रहता है।"
+},
+{
+"en": "The amino acid's NH₂ swaps in (transimination), forming a new imine (aldimine).",
+"hi": "Amino acid का NH₂ उसकी जगह लेता है (transimination), नया imine (aldimine) बनाते हुए।"
+},
+{
+"en": "The protonated pyridine ring now acts as an electron sink for bonds to the α-carbon.",
+"hi": "Protonated pyridine ring अब α-carbon के bonds के लिए electron sink का काम करती है।"
+}
+],
+"a": {
+"en": "An amino acid–PLP imine.",
+"hi": "Amino acid–PLP imine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does PLP turn L-DOPA into dopamine?",
+"hi": "PLP, L-DOPA को dopamine में कैसे बदलता है?"
+},
+"steps": [
+{
+"en": "DOPA forms an imine with PLP.",
+"hi": "DOPA, PLP के साथ imine बनाता है।"
+},
+{
+"en": "The C–CO₂⁻ bond breaks: CO₂ leaves and the electrons flow into the pyridinium sink.",
+"hi": "C–CO₂⁻ bond टूटता है: CO₂ निकलता है और electrons, pyridinium sink में जाते हैं।"
+},
+{
+"en": "Reprotonation and hydrolysis of the imine give the amine.",
+"hi": "Reprotonation और imine के hydrolysis से amine मिलता है।"
+}
+],
+"a": {
+"en": "PLP-dependent decarboxylation → dopamine.",
+"hi": "PLP-dependent decarboxylation → dopamine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In transamination, alanine gives pyruvate. What happens to PLP?",
+"hi": "Transamination में alanine से pyruvate मिलता है। PLP का क्या होता है?"
+},
+"steps": [
+{
+"en": "The α-H is removed; the imine double bond moves (tautomerization).",
+"hi": "α-H हटता है; imine double bond खिसकता है (tautomerization)।"
+},
+{
+"en": "Hydrolysis gives pyruvate and pyridoxamine phosphate (PMP), which now holds the NH₂.",
+"hi": "Hydrolysis से pyruvate और pyridoxamine phosphate (PMP) मिलते हैं, जिसके पास अब NH₂ है।"
+},
+{
+"en": "PMP passes the NH₂ to a keto acid (e.g. α-ketoglutarate → glutamate), regenerating PLP.",
+"hi": "PMP, NH₂ को keto acid को देता है (जैसे α-ketoglutarate → glutamate), PLP फिर बनाते हुए।"
+}
+],
+"a": {
+"en": "PLP ⇌ PMP shuttles the amino group.",
+"hi": "PLP ⇌ PMP, amino group को आगे-पीछे ले जाते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "NADH reduces carbonyl compounds by delivering:",
+"hi": "NADH, carbonyl compounds को क्या देकर reduce करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A hydride from C4 of the dihydropyridine ring.",
+"hi": "Dihydropyridine ring के C4 से hydride।"
+}
+],
+"why_not": {
+"en": "A: N lone pair pushes, but H⁻ is transferred; B: H⁻ not H⁺; C: ionic, not radical.",
+"hi": "A: N lone pair धकेलता है, पर H⁻ transfer होता है; B: H⁻ न कि H⁺; C: ionic, radical नहीं।"
+},
+"options": [
+{
+"en": "an electron pair from nitrogen to oxygen",
+"hi": "an electron pair from nitrogen to oxygen"
+},
+{
+"en": "a proton from C4",
+"hi": "a proton from C4"
+},
+{
+"en": "a hydrogen atom radical",
+"hi": "a hydrogen atom radical"
+},
+{
+"en": "a hydride from C4 of the dihydropyridine",
+"hi": "a hydride from C4 of the dihydropyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyridoxal phosphate can catalyse decarboxylation of amino acids because:",
+"hi": "Pyridoxal phosphate, amino acids के decarboxylation को catalyse कर सकता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "As an imine, its pyridinium ring is an electron sink stabilizing the carbanion.",
+"hi": "Imine के रूप में, इसकी pyridinium ring, carbanion को stable करने वाला electron sink है।"
+}
+],
+"why_not": {
+"en": "A–C: incorrect roles.",
+"hi": "A–C: गलत भूमिकाएँ।"
+},
+"options": [
+{
+"en": "it is a strong acid",
+"hi": "it is a strong acid"
+},
+{
+"en": "it is a radical initiator",
+"hi": "it is a radical initiator"
+},
+{
+"en": "it oxidizes the carboxyl group",
+"hi": "it oxidizes the carboxyl group"
+},
+{
+"en": "the imine with the pyridinium ring acts as an electron sink",
+"hi": "the imine with the pyridinium ring acts as an electron sink"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lactate dehydrogenase converts pyruvate into a single enantiomer of lactic acid.\nReason (R): The two faces of the pyruvate carbonyl group are homotopic.",
+"hi": "Assertion (A): Lactate dehydrogenase, pyruvate को lactic acid के एक enantiomer में बदलता है।\nReason (R): Pyruvate carbonyl group के दो faces, homotopic हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the faces are enantiotopic, which a chiral enzyme can distinguish.",
+"hi": "A सही; R गलत: faces enantiotopic हैं, जिन्हें chiral enzyme पहचान सकता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline how pyridoxamine converts an α-keto acid into an α-amino acid.",
+"hi": "बताइए कि pyridoxamine, α-keto acid को α-amino acid में कैसे बदलता है।"
+},
+"answer": "Imine, tautomerization, hydrolysis.",
+"steps": [
+{
+"en": "Pyridoxamine NH₂ + keto acid C=O → imine; loss of the acidic benzylic proton gives a conjugated dihydropyridine.",
+"hi": "Pyridoxamine NH₂ + keto acid C=O → imine; acidic benzylic proton हटने से conjugated dihydropyridine मिलता है।"
+},
+{
+"en": "Enzyme protonates the carbon next to CO₂⁻ from one face → pyridoxal imine of the amino acid; hydrolysis gives the amino acid (single enantiomer) and pyridoxal.",
+"hi": "Enzyme, CO₂⁻ के बगल वाले carbon को एक face से protonate करता है → amino acid का pyridoxal imine; hydrolysis, amino acid (एक enantiomer) और pyridoxal देता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The driving force for hydride transfer from NADH is:",
+"hi": "NADH से hydride transfer की प्रेरक शक्ति है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Formation of aromatic NAD⁺.",
+"hi": "Aromatic NAD⁺ बनना।"
+}
+],
+"why_not": {
+"en": "A, C, D: not involved.",
+"hi": "A, C, D: शामिल नहीं।"
+},
+"options": [
+{
+"en": "loss of phosphate",
+"hi": "loss of phosphate"
+},
+{
+"en": "formation of an aromatic pyridinium ring",
+"hi": "formation of an aromatic pyridinium ring"
+},
+{
+"en": "release of CO₂",
+"hi": "release of CO₂"
+},
+{
+"en": "ring strain",
+"hi": "ring strain"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In PLP reactions, the electron sink is:",
+"hi": "PLP reactions में electron sink है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The protonated pyridine (pyridinium) ring.",
+"hi": "Protonated pyridine (pyridinium) ring।"
+}
+],
+"why_not": {
+"en": "A: anchors the coenzyme. B: forms the resting imine.",
+"hi": "A: coenzyme को बाँधता है। B: resting imine बनाता है।"
+},
+"options": [
+{
+"en": "the phosphate",
+"hi": "the phosphate"
+},
+{
+"en": "the lysine",
+"hi": "the lysine"
+},
+{
+"en": "the carboxylate",
+"hi": "the carboxylate"
+},
+{
+"en": "the pyridinium ring",
+"hi": "the pyridinium ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PLP-dependent decarboxylation of histidine gives:",
+"hi": "Histidine का PLP-dependent decarboxylation देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Loss of CO₂: histamine.",
+"hi": "CO₂ का निकलना: histamine।"
+}
+],
+"why_not": {
+"en": "A: too much degradation. B: elimination product. D: different amino acid.",
+"hi": "A: बहुत ज़्यादा टूटना। B: elimination product। D: अलग amino acid।"
+},
+"options": [
+{
+"en": "imidazole",
+"hi": "imidazole"
+},
+{
+"en": "urocanic acid",
+"hi": "urocanic acid"
+},
+{
+"en": "histamine",
+"hi": "histamine"
+},
+{
+"en": "glutamate",
+"hi": "glutamate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Reduction of pyruvate by lactate dehydrogenase gives:",
+"hi": "Lactate dehydrogenase से pyruvate का reduction देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One enantiomer: (S)-lactate.",
+"hi": "एक enantiomer: (S)-lactate।"
+}
+],
+"why_not": {
+"en": "B: enzyme is chiral. C, D: other pathways.",
+"hi": "B: enzyme chiral है। C, D: दूसरे रास्ते।"
+},
+"options": [
+{
+"en": "(S)-lactate only",
+"hi": "(S)-lactate only"
+},
+{
+"en": "racemic lactate",
+"hi": "racemic lactate"
+},
+{
+"en": "ethanol",
+"hi": "ethanol"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Nature's equivalent of sodium borohydride is a nucleotide. Nicotinamide adenine dinucleotide (NAD⁺) links AMP through a pyrophosphate to a second nucleotide whose base is a pyridinium ring carrying a carboxamide group; NADP⁺ has an extra phosphate on the adenosine but reacts in the same way. Only the pyridinium ring takes part in the chemistry. NAD⁺ accepts a hydride ion at C4 of the ring to give NADH, a 1,4-dihydropyridine, and the reaction is reversible: NAD⁺ is an oxidizing agent and NADH a reducing agent.",
+"hi": "Sodium borohydride का प्रकृति का समकक्ष, एक nucleotide है। Nicotinamide adenine dinucleotide (NAD⁺), AMP को pyrophosphate से एक दूसरे nucleotide से जोड़ता है जिसका base, carboxamide group वाली pyridinium ring है; NADP⁺ में adenosine पर एक अतिरिक्त phosphate है पर यह उसी तरह react करता है। सिर्फ pyridinium ring, chemistry में भाग लेती है। NAD⁺, ring के C4 पर hydride ion लेकर NADH देता है, एक 1,4-dihydropyridine, और reaction reversible है: NAD⁺, oxidizing agent और NADH, reducing agent है।"
+},
+{
+"en": "In the reduction of pyruvate to lactate by lactate dehydrogenase, the nitrogen lone pair of NADH pushes a hydride from C4 onto the carbonyl carbon while a protonated histidine supplies a proton to the oxygen. The driving force is the formation of the aromatic pyridinium ring of NAD⁺. With NaBH₄ in the laboratory pyruvate gives racemic lactate, because the two faces of the ketone are enantiotopic and nothing distinguishes them. The enzyme binds pyruvate so that only one face is exposed to NADH, and the product is (S)-lactic acid as a single enantiomer.",
+"hi": "Lactate dehydrogenase द्वारा pyruvate के lactate तक reduction में, NADH का nitrogen lone pair, C4 से hydride को carbonyl carbon पर धकेलता है जबकि एक protonated histidine, oxygen को proton देता है। प्रेरक शक्ति, NAD⁺ की aromatic pyridinium ring का बनना है। Laboratory में NaBH₄ के साथ pyruvate, racemic lactate देता है, क्योंकि ketone के दो faces, enantiotopic हैं और उनमें कुछ भी फर्क नहीं करता। Enzyme, pyruvate को इस तरह बाँधता है कि सिर्फ एक face NADH के सामने हो, और product, single enantiomer के रूप में (S)-lactic acid है।"
+},
+{
+"en": "Reductive amination makes amines from carbonyl compounds in the laboratory (ORG-10), but gives racemic products. Nature converts α-keto acids into α-amino acids enantioselectively and reversibly using vitamin B₆, as the pair pyridoxamine and pyridoxal. Pyridoxamine (an amine) condenses with the keto acid to form an imine. The proton next to the pyridinium-conjugated imine is now very acidic; its removal gives a dihydropyridine, and reprotonation on the other carbon, adjacent to the carboxylate, moves the C=N bond. This protonation is delivered by the enzyme to one face only. Hydrolysis of the new imine releases the amino acid as a single enantiomer and pyridoxal, which is converted back to pyridoxamine by reaction with another amino acid.",
+"hi": "Laboratory में reductive amination, carbonyl compounds से amines बनाता है (ORG-10), पर racemic products देता है। प्रकृति, vitamin B₆ use करके, pyridoxamine और pyridoxal की जोड़ी के रूप में, α-keto acids को enantioselectively और reversibly α-amino acids में बदलती है। Pyridoxamine (एक amine), keto acid के साथ condense होकर imine बनाता है। Pyridinium-conjugated imine के बगल वाला proton अब बहुत acidic है; इसके हटने से dihydropyridine मिलता है, और carboxylate के बगल वाले दूसरे carbon पर फिर से protonation, C=N bond को खिसकाता है। यह protonation, enzyme सिर्फ एक face पर करता है। नए imine का hydrolysis, amino acid को single enantiomer के रूप में और pyridoxal को छोड़ता है, जो दूसरे amino acid से reaction करके वापस pyridoxamine बनता है।"
+},
+{
+"en": "Pyridoxal phosphate is remarkably versatile. Its pyridinium ring acts as an electron sink, stabilizing negative charge at the carbon attached to the imine nitrogen, so it also catalyses decarboxylation of amino acids (dopa to dopamine, ornithine to putrescine) and racemization. We will meet it again in alkaloid biosynthesis (topic 08).",
+"hi": "Pyridoxal phosphate आश्चर्यजनक रूप से बहुउपयोगी है। इसकी pyridinium ring, electron sink का काम करती है, imine nitrogen से जुड़े carbon पर negative charge को stable करते हुए, इसलिए यह amino acids के decarboxylation (dopa से dopamine, ornithine से putrescine) और racemization को भी catalyse करता है। हम इससे alkaloid biosynthesis में फिर मिलेंगे (topic 08)।"
+},
+{
+"en": "Other coenzymes extend nature's reagent kit. Thiamine pyrophosphate (vitamin B₁) uses a thiazolium ylide, closely related to an N-heterocyclic carbene (ORG-35), to reverse the polarity of carbonyl groups in decarboxylations and acyl transfers. Flavins (FAD) carry out oxidations, including dehydrogenation of C–C bonds next to carbonyl groups, and biotin carries CO₂ for carboxylations such as acetyl CoA to malonyl CoA.",
+"hi": "दूसरे coenzymes, प्रकृति के reagent kit को बढ़ाते हैं। Thiamine pyrophosphate (vitamin B₁), N-heterocyclic carbene (ORG-35) से नज़दीकी से संबंधित thiazolium ylide use करके, decarboxylations और acyl transfers में carbonyl groups की polarity उलटता है। Flavins (FAD), oxidations करते हैं, जिनमें carbonyl groups के बगल के C–C bonds का dehydrogenation शामिल है, और biotin, acetyl CoA से malonyl CoA जैसे carboxylations के लिए CO₂ ले जाता है।"
+}
+],
+"fig": "m02_nadh",
+"key": {
+"en": "NAD(P)H: 1,4-dihydropyridine that delivers H⁻ from C4 (driving force: aromatic NAD⁺); enzymes make reductions enantioselective (pyruvate → (S)-lactate). Pyridoxal/pyridoxamine (B₆): imine formation, tautomerization with face-selective protonation, hydrolysis → enantiopure amino acids; also decarboxylation.",
+"hi": "NAD(P)H: C4 से H⁻ देने वाला 1,4-dihydropyridine (प्रेरक शक्ति: aromatic NAD⁺); enzymes, reductions को enantioselective बनाते हैं (pyruvate → (S)-lactate)। Pyridoxal/pyridoxamine (B₆): imine बनना, face-selective protonation के साथ tautomerization, hydrolysis → enantiopure amino acids; decarboxylation भी।"
+},
+"figs": [
+"m02_nadh",
+"b08_nadh_b6"
+]
+}
+]
+},
+"ORG-38-07": {
+"examples": [
+{
+"q": {
+"en": "How does a class I aldolase make an enol equivalent without strong base?",
+"hi": "Class I aldolase, बिना strong base के enol equivalent कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "A lysine NH₂ condenses with the ketone of dihydroxyacetone phosphate to give an iminium ion.",
+"hi": "Lysine NH₂, dihydroxyacetone phosphate के ketone से condense होकर iminium ion देता है।"
+},
+{
+"en": "Loss of an α-H gives an enamine, a neutral nucleophile.",
+"hi": "α-H के निकलने से enamine बनता है, एक neutral nucleophile।"
+},
+{
+"en": "The enamine adds to glyceraldehyde 3-phosphate (aldol); hydrolysis gives fructose 1,6-bisphosphate.",
+"hi": "Enamine, glyceraldehyde 3-phosphate में जुड़ता है (aldol); hydrolysis से fructose 1,6-bisphosphate मिलता है।"
+}
+],
+"a": {
+"en": "Enamine catalysis by lysine.",
+"hi": "Lysine द्वारा enamine catalysis।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does nature use thioesters (acetyl-CoA) rather than oxygen esters?",
+"hi": "Nature, oxygen esters की जगह thioesters (acetyl-CoA) क्यों इस्तेमाल करती है?"
+},
+"steps": [
+{
+"en": "Sulfur's 3p lone pair overlaps poorly with the C=O π*, so there is little resonance stabilization.",
+"hi": "Sulfur का 3p lone pair, C=O π* से ठीक से overlap नहीं करता, इसलिए resonance स्थिरता कम है।"
+},
+{
+"en": "The C=O is more electrophilic and RS⁻ is a better leaving group.",
+"hi": "C=O ज़्यादा electrophilic है और RS⁻ बेहतर leaving group है।"
+},
+{
+"en": "The α-H is more acidic (pKa about 21 vs 25 for esters), so enolization is easier.",
+"hi": "α-H ज़्यादा acidic है (pKa लगभग 21 बनाम esters का 25), इसलिए enolization आसान है।"
+}
+],
+"a": {
+"en": "More electrophilic and more enolizable.",
+"hi": "ज़्यादा electrophilic और ज़्यादा enolizable।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does citrate synthase join acetyl-CoA to oxaloacetate?",
+"hi": "Citrate synthase, acetyl-CoA को oxaloacetate से कैसे जोड़ता है?"
+},
+"steps": [
+{
+"en": "A histidine/aspartate pair removes an α-H of acetyl-CoA to form its enol.",
+"hi": "Histidine/aspartate जोड़ा, acetyl-CoA का α-H हटाकर उसका enol बनाता है।"
+},
+{
+"en": "The enol attacks the ketone of oxaloacetate (an aldol reaction).",
+"hi": "Enol, oxaloacetate के ketone पर attack करता है (aldol reaction)।"
+},
+{
+"en": "The citryl thioester is hydrolysed, releasing CoA and driving the reaction.",
+"hi": "Citryl thioester का hydrolysis, CoA छोड़ता है और reaction आगे बढ़ाता है।"
+}
+],
+"a": {
+"en": "Citrate by aldol then thioester hydrolysis.",
+"hi": "Aldol फिर thioester hydrolysis से citrate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is phosphoenolpyruvate (PEP) a high-energy compound?",
+"hi": "Phosphoenolpyruvate (PEP) high-energy compound क्यों है?"
+},
+"steps": [
+{
+"en": "PEP is an enol phosphate: the enol form of pyruvate is trapped.",
+"hi": "PEP एक enol phosphate है: pyruvate का enol रूप फँसा हुआ है।"
+},
+{
+"en": "Transfer of the phosphate to ADP releases the enol.",
+"hi": "ADP को phosphate देने पर enol छूटता है।"
+},
+{
+"en": "Tautomerization of the enol to the keto form (pyruvate) is strongly downhill.",
+"hi": "Enol का keto रूप (pyruvate) में tautomerization बहुत downhill है।"
+}
+],
+"a": {
+"en": "Enol → ketone tautomerization drives it.",
+"hi": "Enol → ketone tautomerization इसे आगे बढ़ाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must humans eat phenylalanine and tryptophan?",
+"hi": "इंसानों को phenylalanine और tryptophan खाना क्यों ज़रूरी है?"
+},
+"steps": [
+{
+"en": "These aromatic amino acids are made by the shikimate pathway.",
+"hi": "ये aromatic amino acids, shikimate pathway से बनते हैं।"
+},
+{
+"en": "Plants and microbes have this pathway; animals do not.",
+"hi": "पौधों और microbes में यह pathway है; जानवरों में नहीं।"
+},
+{
+"en": "So they are essential amino acids in our diet.",
+"hi": "इसलिए वे हमारे भोजन में essential amino acids हैं।"
+}
+],
+"a": {
+"en": "No shikimate pathway in animals.",
+"hi": "जानवरों में shikimate pathway नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does the herbicide glyphosate work, and why is it fairly selective?",
+"hi": "Herbicide glyphosate कैसे काम करता है, और यह काफ़ी selective क्यों है?"
+},
+"steps": [
+{
+"en": "It inhibits EPSP synthase, which adds PEP to shikimate 3-phosphate.",
+"hi": "यह EPSP synthase को रोकता है, जो PEP को shikimate 3-phosphate में जोड़ता है।"
+},
+{
+"en": "Glyphosate mimics the cationic transition state formed from PEP.",
+"hi": "Glyphosate, PEP से बनने वाले cationic transition state की नकल करता है।"
+},
+{
+"en": "Animals lack the enzyme, so the direct target is only in plants and microbes.",
+"hi": "जानवरों में यह enzyme नहीं, इसलिए सीधा लक्ष्य सिर्फ़ पौधों और microbes में है।"
+}
+],
+"a": {
+"en": "EPSP synthase inhibitor.",
+"hi": "EPSP synthase inhibitor।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the aldolase reaction, the nucleophile is:",
+"hi": "Aldolase reaction में nucleophile है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An enamine from DHAP and a lysine residue.",
+"hi": "DHAP और lysine residue से बना enamine।"
+}
+],
+"why_not": {
+"en": "A, C: not available at pH 7; D: it is the electrophile.",
+"hi": "A, C: pH 7 पर उपलब्ध नहीं; D: यह electrophile है।"
+},
+"options": [
+{
+"en": "a lithium enolate",
+"hi": "a lithium enolate"
+},
+{
+"en": "an enamine formed with a lysine residue",
+"hi": "an enamine formed with a lysine residue"
+},
+{
+"en": "a free carbanion",
+"hi": "a free carbanion"
+},
+{
+"en": "glyceraldehyde 3-phosphate",
+"hi": "glyceraldehyde 3-phosphate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with oxygen esters, CoA thioesters are:",
+"hi": "Oxygen esters की तुलना में, CoA thioesters हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Less conjugated: more electrophilic and more easily enolized.",
+"hi": "कम conjugated: ज़्यादा electrophilic और ज़्यादा आसानी से enolize।"
+}
+],
+"why_not": {
+"en": "B: reversed; C: they are good acylating agents; D: false.",
+"hi": "B: उलटा; C: ये अच्छे acylating agents हैं; D: गलत।"
+},
+"options": [
+{
+"en": "more electrophilic and more easily enolized",
+"hi": "more electrophilic and more easily enolized"
+},
+{
+"en": "less electrophilic and less acidic",
+"hi": "less electrophilic and less acidic"
+},
+{
+"en": "unreactive to nucleophiles",
+"hi": "unreactive to nucleophiles"
+},
+{
+"en": "aromatic",
+"hi": "aromatic"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the shikimate pathway the C5 alcohol is temporarily oxidized to a ketone before ring closure.\nReason (R): The ketone makes the neighbouring proton acidic enough for an E1cB elimination of phosphate.",
+"hi": "Assertion (A): Shikimate pathway में ring closure से पहले C5 alcohol अस्थायी रूप से ketone तक oxidize होता है।\nReason (R): Ketone, पड़ोसी proton को phosphate के E1cB elimination लायक acidic बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many carbon atoms does the aldol product of PEP (C₃) and erythrose 4-phosphate (C₄) contain?",
+"hi": "PEP (C₃) और erythrose 4-phosphate (C₄) के aldol product में कितने carbon atoms हैं?"
+},
+"answer": "7",
+"steps": [
+{
+"en": "3 + 4 = 7 (DAHP).",
+"hi": "3 + 4 = 7 (DAHP)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The shikimate pathway produces:",
+"hi": "Shikimate pathway बनाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Aromatic amino acids.",
+"hi": "Aromatic amino acids।"
+}
+],
+"why_not": {
+"en": "A, B, C: other pathways.",
+"hi": "A, B, C: दूसरे pathways।"
+},
+"options": [
+{
+"en": "fatty acids",
+"hi": "fatty acids"
+},
+{
+"en": "terpenes",
+"hi": "terpenes"
+},
+{
+"en": "nucleotides",
+"hi": "nucleotides"
+},
+{
+"en": "aromatic amino acids",
+"hi": "aromatic amino acids"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with an oxygen ester, a thioester has:",
+"hi": "Oxygen ester की तुलना में thioester में है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Less resonance; more acidic α-H.",
+"hi": "कम resonance; ज़्यादा acidic α-H।"
+}
+],
+"why_not": {
+"en": "A, C: opposite. D: false.",
+"hi": "A, C: उलटा। D: गलत।"
+},
+"options": [
+{
+"en": "a less electrophilic C=O",
+"hi": "a less electrophilic C=O"
+},
+{
+"en": "a more acidic α-H and a more electrophilic C=O",
+"hi": "a more acidic α-H and a more electrophilic C=O"
+},
+{
+"en": "a stronger C–S π-overlap",
+"hi": "a stronger C–S π-overlap"
+},
+{
+"en": "no α-H",
+"hi": "no α-H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In class I aldolases, the nucleophile is:",
+"hi": "Class I aldolases में nucleophile है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An enamine from lysine.",
+"hi": "Lysine से बना enamine।"
+}
+],
+"why_not": {
+"en": "A: too basic for cells. D: class II.",
+"hi": "A: cells के लिए बहुत basic। D: class II।"
+},
+"options": [
+{
+"en": "a free enolate",
+"hi": "a free enolate"
+},
+{
+"en": "a thiolate",
+"hi": "a thiolate"
+},
+{
+"en": "an enamine formed with lysine",
+"hi": "an enamine formed with lysine"
+},
+{
+"en": "a metal enolate",
+"hi": "a metal enolate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phosphate transfer from PEP to ADP is strongly favourable mainly because:",
+"hi": "PEP से ADP को phosphate transfer मुख्यतः अनुकूल है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The released enol tautomerizes to pyruvate.",
+"hi": "छूटा enol, pyruvate में tautomerize होता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: not true.",
+"hi": "A, C, D: सही नहीं।"
+},
+"options": [
+{
+"en": "PEP is aromatic",
+"hi": "PEP is aromatic"
+},
+{
+"en": "the enol product tautomerizes to the ketone",
+"hi": "the enol product tautomerizes to the ketone"
+},
+{
+"en": "CO₂ is lost",
+"hi": "CO₂ is lost"
+},
+{
+"en": "a ring is opened",
+"hi": "a ring is opened"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Nature makes C–C bonds with enolate chemistry, but strong bases such as LDA are unavailable in water at pH 7. Instead it uses enol equivalents. In glycolysis and gluconeogenesis the enzyme aldolase joins dihydroxyacetone phosphate (DHAP) and glyceraldehyde 3-phosphate (G3P) to give fructose-1,6-bisphosphate. No enolate forms. A lysine side-chain amine condenses with DHAP to give an imine (iminium), proton transfers convert it to an enamine, and the enamine attacks the aldehyde. The enzyme holds the two partners so that the syn aldol forms, and hydrolysis of the product imine releases the sugar.",
+"hi": "प्रकृति, enolate chemistry से C–C bonds बनाती है, पर pH 7 पर पानी में LDA जैसे मज़बूत bases उपलब्ध नहीं हैं। इसके बजाय यह enol equivalents use करती है। Glycolysis और gluconeogenesis में enzyme aldolase, dihydroxyacetone phosphate (DHAP) और glyceraldehyde 3-phosphate (G3P) को जोड़कर fructose-1,6-bisphosphate देता है। कोई enolate नहीं बनता। Lysine side-chain amine, DHAP के साथ condense होकर imine (iminium) देता है, proton transfers इसे enamine में बदलते हैं, और enamine, aldehyde पर attack करता है। Enzyme दोनों partners को ऐसे रखता है कि syn aldol बने, और product imine का hydrolysis, sugar छोड़ता है।"
+},
+{
+"en": "The other general enol equivalent is a thioester of coenzyme A (CoASH), a large molecule built from ADP, pantothenic acid and an aminoethanethiol whose SH group is the reactive site. Thioesters are less conjugated than ordinary esters, because the larger sulfur 3p orbital overlaps poorly with the carbonyl π system. They are therefore more electrophilic (acylating agents) and enolize more readily, since less conjugation is lost. In the citric acid cycle, citrate synthase combines acetyl CoA with oxaloacetate: one histidine removes a proton to form the enol, another protonates the ketone oxygen as the C–C bond forms, and the thioester is then hydrolysed to citric acid. Histidine is ideal here because its imidazole (pKaH about 7) acts as either acid or base at neutral pH.",
+"hi": "दूसरा सामान्य enol equivalent, coenzyme A (CoASH) का thioester है, ADP, pantothenic acid और aminoethanethiol से बना एक बड़ा molecule जिसका SH group, reactive site है। Thioesters, साधारण esters से कम conjugated हैं, क्योंकि बड़ा sulfur 3p orbital, carbonyl π system से कम overlap करता है। इसलिए ये ज़्यादा electrophilic हैं (acylating agents) और ज़्यादा आसानी से enolize होते हैं, क्योंकि कम conjugation खोता है। Citric acid cycle में, citrate synthase, acetyl CoA को oxaloacetate से जोड़ता है: एक histidine proton हटाकर enol बनाता है, दूसरा C–C bond बनते समय ketone oxygen को protonate करता है, और फिर thioester hydrolyse होकर citric acid बनता है। Histidine यहाँ आदर्श है क्योंकि इसका imidazole (pKaH लगभग 7), neutral pH पर acid या base दोनों का काम करता है।"
+},
+{
+"en": "A third enol equivalent is phosphoenolpyruvate (PEP), the enol phosphate of pyruvic acid. In glycolysis PEP transfers its phosphate to ADP, making ATP, because the enol is a good leaving group that tautomerizes to pyruvate. PEP is made not by phosphorylating an enol but by E1cB dehydration of 2-phosphoglycerate. PEP is also a carbon nucleophile: in the shikimic acid pathway, it adds as an enol to erythrose 4-phosphate in an aldol reaction, giving a seven-carbon α-keto acid (DAHP).",
+"hi": "तीसरा enol equivalent, phosphoenolpyruvate (PEP) है, pyruvic acid का enol phosphate। Glycolysis में PEP अपना phosphate ADP को देकर ATP बनाता है, क्योंकि enol एक अच्छा leaving group है जो pyruvate में tautomerize होता है। PEP, enol को phosphorylate करके नहीं बल्कि 2-phosphoglycerate के E1cB dehydration से बनता है। PEP एक carbon nucleophile भी है: shikimic acid pathway में, यह enol के रूप में erythrose 4-phosphate पर aldol reaction में जुड़कर सात-carbon α-keto acid (DAHP) देता है।"
+},
+{
+"en": "DAHP then cyclizes. The ring is closed by an intramolecular aldol after loss of phosphate, but the necessary enol would require removing a non-acidic proton. Nature solves this by first oxidizing the C5 alcohol to a ketone with NAD⁺, which makes the neighbouring proton acidic; elimination of phosphate by an E1cB mechanism follows, then cyclization and reduction back to the alcohol. Further steps lead to shikimic acid and then to phenylalanine, tyrosine and tryptophan. Plants and microorganisms make these aromatic amino acids, but humans cannot, so they are essential in our diet; the herbicide glyphosate works by blocking an enzyme of this pathway.",
+"hi": "फिर DAHP, cyclize होता है। Ring, phosphate निकलने के बाद intramolecular aldol से बंद होती है, पर ज़रूरी enol के लिए एक non-acidic proton हटाना पड़ता। प्रकृति इसे पहले NAD⁺ से C5 alcohol को ketone तक oxidize करके हल करती है, जो पड़ोसी proton को acidic बनाता है; फिर E1cB mechanism से phosphate का elimination, उसके बाद cyclization और वापस alcohol तक reduction। आगे के steps, shikimic acid और फिर phenylalanine, tyrosine और tryptophan तक ले जाते हैं। पौधे और सूक्ष्मजीव ये aromatic amino acids बनाते हैं, पर मनुष्य नहीं बना सकते, इसलिए ये हमारे भोजन में आवश्यक हैं; herbicide glyphosate, इस pathway के एक enzyme को रोककर काम करता है।"
+}
+],
+"fig": "b09_enol_equivalents",
+"key": {
+"en": "Enol equivalents in nature: lysine enamines (aldolase: DHAP + G3P → fructose-1,6-bisphosphate), CoA thioesters (less conjugated, enolize and acylate easily; citrate synthase with His as acid/base), PEP (enol phosphate; makes ATP; aldol with E4P → DAHP → shikimic acid → Phe, Tyr, Trp).",
+"hi": "प्रकृति में enol equivalents: lysine enamines (aldolase: DHAP + G3P → fructose-1,6-bisphosphate), CoA thioesters (कम conjugated, आसानी से enolize और acylate; His को acid/base के रूप में लेकर citrate synthase), PEP (enol phosphate; ATP बनाता है; E4P के साथ aldol → DAHP → shikimic acid → Phe, Tyr, Trp)।"
+},
+"figs": [
+"b09_enol_equivalents",
+"b10_shikimate"
+]
+}
+]
+},
+"ORG-38-08": {
+"examples": [
+{
+"q": {
+"en": "What is an alkaloid?",
+"hi": "Alkaloid क्या है?"
+},
+"steps": [
+{
+"en": "A nitrogen-containing natural product, usually basic.",
+"hi": "Nitrogen वाला natural product, आमतौर पर basic।"
+},
+{
+"en": "Mostly from plants, often with strong biological activity.",
+"hi": "ज़्यादातर पौधों से, अक्सर तेज़ biological activity के साथ।"
+},
+{
+"en": "Built mainly from amino acids such as ornithine, lysine, tyrosine and tryptophan.",
+"hi": "मुख्यतः ornithine, lysine, tyrosine और tryptophan जैसे amino acids से बने।"
+}
+],
+"a": {
+"en": "Basic N natural products from amino acids.",
+"hi": "Amino acids से बने basic N natural products।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can feeding experiments show that a plant makes an alkaloid from ornithine?",
+"hi": "Feeding experiments कैसे दिखा सकते हैं कि पौधा, ornithine से alkaloid बनाता है?"
+},
+"steps": [
+{
+"en": "Feed the plant ornithine labelled with ¹⁴C or ¹³C at a known position.",
+"hi": "पौधे को ज्ञात स्थान पर ¹⁴C या ¹³C से labelled ornithine खिलाइए।"
+},
+{
+"en": "Isolate the alkaloid and find where the label ends up (radioactivity or ¹³C NMR).",
+"hi": "Alkaloid अलग कीजिए और पता कीजिए label कहाँ पहुँचा (radioactivity या ¹³C NMR)।"
+},
+{
+"en": "Label at a specific carbon proves the pathway.",
+"hi": "किसी खास carbon पर label, pathway साबित करता है।"
+}
+],
+"a": {
+"en": "Isotope labelling traces the precursor.",
+"hi": "Isotope labelling, precursor का पता लगाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which amino acids give the two rings of nicotine?",
+"hi": "Nicotine की दोनों rings, किन amino acids से आती हैं?"
+},
+"steps": [
+{
+"en": "The pyridine ring comes from nicotinic acid (made from aspartate in plants).",
+"hi": "Pyridine ring, nicotinic acid से आती है (पौधों में aspartate से बनी)।"
+},
+{
+"en": "The N-methylpyrrolidine ring comes from ornithine via the N-methyl-Δ¹-pyrrolinium ion.",
+"hi": "N-methylpyrrolidine ring, N-methyl-Δ¹-pyrrolinium ion के रास्ते ornithine से आती है।"
+},
+{
+"en": "The N-methyl group comes from SAM.",
+"hi": "N-methyl group, SAM से आता है।"
+}
+],
+"a": {
+"en": "Nicotinic acid + ornithine (+ SAM).",
+"hi": "Nicotinic acid + ornithine (+ SAM)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Robinson made tropinone in one pot. What were the components?",
+"hi": "Robinson ने एक pot में tropinone बनाया। घटक क्या थे?"
+},
+"steps": [
+{
+"en": "Succinaldehyde, methylamine and acetonedicarboxylic acid in buffered water.",
+"hi": "Buffered पानी में succinaldehyde, methylamine और acetonedicarboxylic acid।"
+},
+{
+"en": "Methylamine forms iminium ions with both aldehydes; the dicarboxylic acid enol attacks each (two Mannich reactions).",
+"hi": "Methylamine, दोनों aldehydes के साथ iminium ions बनाता है; dicarboxylic acid का enol हर एक पर attack करता है (दो Mannich reactions)।"
+},
+{
+"en": "Double decarboxylation gives the bicyclic ketone.",
+"hi": "Double decarboxylation से bicyclic ketone मिलता है।"
+}
+],
+"a": {
+"en": "Tropinone by a biomimetic double Mannich.",
+"hi": "Biomimetic double Mannich से tropinone।"
+},
+"mols": [
+[
+"CN1C2CCC1CC(=O)C2",
+"tropinone"
+]
+]
+},
+{
+"q": {
+"en": "How does a Pictet–Spengler reaction build isoquinoline alkaloids from dopamine?",
+"hi": "Pictet–Spengler reaction, dopamine से isoquinoline alkaloids कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "Dopamine condenses with an aldehyde to give an iminium ion.",
+"hi": "Dopamine, एक aldehyde से condense होकर iminium ion देता है।"
+},
+{
+"en": "The electron-rich catechol ring attacks the iminium (an intramolecular Mannich).",
+"hi": "Electron-rich catechol ring, iminium पर attack करती है (intramolecular Mannich)।"
+},
+{
+"en": "A tetrahydroisoquinoline forms: the core of papaverine and morphine precursors.",
+"hi": "Tetrahydroisoquinoline बनता है: papaverine और morphine precursors का केंद्र।"
+}
+],
+"a": {
+"en": "Iminium + aromatic ring → tetrahydroisoquinoline.",
+"hi": "Iminium + aromatic ring → tetrahydroisoquinoline।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is hygrine formed in plants?",
+"hi": "पौधों में hygrine कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Ornithine gives the N-methyl-Δ¹-pyrrolinium ion (an electrophile).",
+"hi": "Ornithine, N-methyl-Δ¹-pyrrolinium ion देता है (एक electrophile)।"
+},
+{
+"en": "An enol or enolate from acetoacetyl-CoA attacks it (Mannich reaction).",
+"hi": "Acetoacetyl-CoA का enol या enolate इस पर attack करता है (Mannich reaction)।"
+},
+{
+"en": "Hydrolysis and decarboxylation give hygrine, a precursor of tropane alkaloids.",
+"hi": "Hydrolysis और decarboxylation से hygrine मिलता है, tropane alkaloids का precursor।"
+}
+],
+"a": {
+"en": "Mannich reaction on a pyrrolinium ion.",
+"hi": "Pyrrolinium ion पर Mannich reaction।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Alkaloids are best defined as natural products that:",
+"hi": "Alkaloids को सबसे अच्छी तरह ऐसे natural products के रूप में परिभाषित किया जाता है जो:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Contain basic nitrogen and are made from amino acids.",
+"hi": "Basic nitrogen रखते हैं और amino acids से बनते हैं।"
+}
+],
+"why_not": {
+"en": "A: polyketides; B: hydrocarbons/terpenes; C: carbohydrates.",
+"hi": "A: polyketides; B: hydrocarbons/terpenes; C: carbohydrates।"
+},
+"options": [
+{
+"en": "are made from acetate only",
+"hi": "are made from acetate only"
+},
+{
+"en": "contain only carbon and hydrogen",
+"hi": "contain only carbon and hydrogen"
+},
+{
+"en": "are sugars",
+"hi": "are sugars"
+},
+{
+"en": "contain basic nitrogen and derive from amino acids",
+"hi": "contain basic nitrogen and derive from amino acids"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Robinson's one-pot tropinone synthesis involves which key reaction twice?",
+"hi": "Robinson के one-pot tropinone synthesis में कौन-सी मुख्य reaction दो बार होती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mannich reaction of an enol with an iminium ion.",
+"hi": "Iminium ion के साथ enol की Mannich reaction।"
+}
+],
+"why_not": {
+"en": "A, B, D: not involved.",
+"hi": "A, B, D: शामिल नहीं।"
+},
+"options": [
+{
+"en": "Diels–Alder reaction",
+"hi": "Diels–Alder reaction"
+},
+{
+"en": "Wittig reaction",
+"hi": "Wittig reaction"
+},
+{
+"en": "Mannich reaction",
+"hi": "Mannich reaction"
+},
+{
+"en": "Friedel–Crafts acylation",
+"hi": "Friedel–Crafts acylation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Pictet–Spengler reaction of dopamine with an aldehyde works at pH 6 without protecting the phenols.\nReason (R): Under these conditions an iminium ion forms and is attacked by the electron-rich catechol ring.",
+"hi": "Assertion (A): Aldehyde के साथ dopamine की Pictet–Spengler reaction, phenols को protect किए बिना pH 6 पर काम करती है।\nReason (R): इन परिस्थितियों में iminium ion बनता है जिस पर electron-rich catechol ring attack करती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Labelling shows that papaverine is built from two molecules of tyrosine. Outline how the two halves are formed and joined.",
+"hi": "Labelling दिखाती है कि papaverine, tyrosine के दो molecules से बनता है। बताइए कि दोनों हिस्से कैसे बनते और जुड़ते हैं।"
+},
+"answer": "Amine half + carbonyl half joined by a Pictet–Spengler-type cyclization.",
+"steps": [
+{
+"en": "One tyrosine → dopa → (PLP decarboxylation) dopamine; the other → (transamination) aryl pyruvic acid.",
+"hi": "एक tyrosine → dopa → (PLP decarboxylation) dopamine; दूसरा → (transamination) aryl pyruvic acid।"
+},
+{
+"en": "Dopamine + keto acid → iminium ion → intramolecular Mannich/SEAr closes the isoquinoline; decarboxylation, SAM methylation and oxidation give papaverine.",
+"hi": "Dopamine + keto acid → iminium ion → intramolecular Mannich/SEAr, isoquinoline बंद करता है; decarboxylation, SAM methylation और oxidation से papaverine।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Robinson's one-pot tropinone synthesis is based on:",
+"hi": "Robinson का one-pot tropinone synthesis आधारित है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A double Mannich reaction.",
+"hi": "Double Mannich reaction।"
+}
+],
+"why_not": {
+"en": "A, B, D: not used.",
+"hi": "A, B, D: इस्तेमाल नहीं।"
+},
+"options": [
+{
+"en": "Diels–Alder reactions",
+"hi": "Diels–Alder reactions"
+},
+{
+"en": "Wittig reactions",
+"hi": "Wittig reactions"
+},
+{
+"en": "a double Mannich reaction",
+"hi": "a double Mannich reaction"
+},
+{
+"en": "Friedel–Crafts reactions",
+"hi": "Friedel–Crafts reactions"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pyrrolidine ring of nicotine and of tropane alkaloids comes from:",
+"hi": "Nicotine और tropane alkaloids की pyrrolidine ring आती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ornithine.",
+"hi": "Ornithine से।"
+}
+],
+"why_not": {
+"en": "A: isoquinolines. B: indole alkaloids. C: no.",
+"hi": "A: isoquinolines। B: indole alkaloids। C: नहीं।"
+},
+"options": [
+{
+"en": "tyrosine",
+"hi": "tyrosine"
+},
+{
+"en": "tryptophan",
+"hi": "tryptophan"
+},
+{
+"en": "phenylalanine",
+"hi": "phenylalanine"
+},
+{
+"en": "ornithine",
+"hi": "ornithine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Pictet–Spengler reaction, the electrophile attacked by the aromatic ring is:",
+"hi": "Pictet–Spengler reaction में, aromatic ring द्वारा attack किया जाने वाला electrophile है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An iminium ion.",
+"hi": "Iminium ion।"
+}
+],
+"why_not": {
+"en": "A: Friedel–Crafts. C, D: not formed.",
+"hi": "A: Friedel–Crafts। C, D: नहीं बनते।"
+},
+"options": [
+{
+"en": "an acylium ion",
+"hi": "an acylium ion"
+},
+{
+"en": "an iminium ion",
+"hi": "an iminium ion"
+},
+{
+"en": "a carbene",
+"hi": "a carbene"
+},
+{
+"en": "a diazonium ion",
+"hi": "a diazonium ion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Feeding a plant ¹³C-labelled precursor and examining the alkaloid by ¹³C NMR is used to:",
+"hi": "पौधे को ¹³C-labelled precursor खिलाकर alkaloid को ¹³C NMR से जाँचना, इसलिए किया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Trace the biosynthetic origin of each carbon.",
+"hi": "हर carbon के biosynthetic स्रोत का पता लगाने के लिए।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the purpose.",
+"hi": "A, B, C: उद्देश्य नहीं।"
+},
+"options": [
+{
+"en": "increase the yield",
+"hi": "increase the yield"
+},
+{
+"en": "measure the pKa",
+"hi": "measure the pKa"
+},
+{
+"en": "kill the plant",
+"hi": "kill the plant"
+},
+{
+"en": "trace which atoms come from the precursor",
+"hi": "trace which atoms come from the precursor"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Natural products are the compounds of secondary metabolism, made by relatively few organisms and often valued by humans as flavours, perfumes, poisons and drugs. They are classified by how they are made: alkaloids (from amino acids), polyketides (from acetyl and malonyl CoA) and terpenes and steroids (from mevalonate). Alkaloids were the first to be isolated, because extracting crushed plants with aqueous acid and then neutralizing precipitates these 'alkali-like' amines; Meissner named them in 1819. Their names usually end in '-ine': nicotine, coniine (the hemlock poison), atropine, cocaine, morphine and caffeine.",
+"hi": "Natural products, secondary metabolism के compounds हैं, जो अपेक्षाकृत कम organisms बनाते हैं और मनुष्य अक्सर इन्हें flavours, perfumes, विष और drugs के रूप में महत्व देते हैं। इन्हें बनने के तरीके से वर्गीकृत किया जाता है: alkaloids (amino acids से), polyketides (acetyl और malonyl CoA से) और terpenes व steroids (mevalonate से)। Alkaloids सबसे पहले अलग किए गए, क्योंकि कुचले पौधों को aqueous acid से extract करके neutralize करने पर ये 'alkali-जैसे' amines अवक्षेपित होते हैं; Meissner ने 1819 में इन्हें नाम दिया। इनके नाम आम तौर पर '-ine' पर खत्म होते हैं: nicotine, coniine (hemlock का विष), atropine, cocaine, morphine और caffeine।"
+},
+{
+"en": "Biosynthetic pathways are worked out by feeding isotopically labelled precursors to the living organism and finding where the labels end up (ORG-36). Pyrrolidine alkaloids such as hygrine, from coca, come from the non-protein amino acid ornithine. Feeding [2-¹⁴C]ornithine gives labelled hygrine; with ¹⁵N labels the α-amino group is lost and the δ-amino group retained. The carboxyl group is also lost, the three-carbon side chain comes from two acetyl CoA units, and the N-methyl group from SAM.",
+"hi": "Biosynthetic pathways, जीवित organism को isotopically labelled precursors खिलाकर और यह खोजकर निकाले जाते हैं कि labels कहाँ पहुँचते हैं (ORG-36)। Coca से hygrine जैसे pyrrolidine alkaloids, non-protein amino acid ornithine से आते हैं। [2-¹⁴C]Ornithine खिलाने से labelled hygrine मिलता है; ¹⁵N labels के साथ α-amino group खो जाता है और δ-amino group बना रहता है। Carboxyl group भी खो जाता है, तीन-carbon side chain, दो acetyl CoA units से और N-methyl group, SAM से आता है।"
+},
+{
+"en": "The sequence is a chain of familiar reactions. Pyridoxal-catalysed decarboxylation of ornithine gives putrescine; SAM methylates one amino group; and oxidation and cyclization give an N-methylpyrrolinium ion, an electrophilic iminium salt. Meanwhile two acetyl CoA molecules undergo a Claisen condensation to acetoacetyl CoA, whose enol attacks the iminium ion in a Mannich reaction. Hydrolysis of the thioester and decarboxylation of the β-keto acid give hygrine. A second, intramolecular Mannich reaction on the other side of the ring, after oxidation, gives tropinone, the core of atropine and cocaine. In 1917 Robinson made tropinone in one pot in water at pH 7 from succinaldehyde, methylamine and acetonedicarboxylic acid: a double Mannich reaction that anticipated nature's route.",
+"hi": "यह क्रम परिचित reactions की श्रृंखला है। Ornithine का pyridoxal-catalysed decarboxylation, putrescine देता है; SAM एक amino group को methylate करता है; और oxidation व cyclization, N-methylpyrrolinium ion देते हैं, एक electrophilic iminium salt। इस बीच दो acetyl CoA molecules, Claisen condensation से acetoacetyl CoA बनाते हैं, जिसका enol, Mannich reaction में iminium ion पर attack करता है। Thioester का hydrolysis और β-keto acid का decarboxylation, hygrine देते हैं। Oxidation के बाद ring के दूसरी ओर दूसरी, intramolecular Mannich reaction, tropinone देती है, atropine और cocaine का core। 1917 में Robinson ने succinaldehyde, methylamine और acetonedicarboxylic acid से pH 7 पर पानी में एक pot में tropinone बनाया: एक double Mannich reaction जिसने प्रकृति के रास्ते का पूर्वानुमान किया।"
+},
+{
+"en": "Benzylisoquinoline alkaloids such as papaverine, from the opium poppy, are made from two molecules of tyrosine. Labelling shows that one tyrosine becomes dopa and then, by pyridoxal-catalysed decarboxylation, dopamine; the other is transaminated to an aryl pyruvic acid. Dopamine and the keto acid form an iminium ion that is attacked intramolecularly by the electron-rich catechol ring: a Mannich reaction that is also an electrophilic aromatic substitution, closing the isoquinoline ring. Decarboxylation, methylation by SAM and oxidation complete papaverine. The laboratory analogue is the Pictet–Spengler reaction, which works at pH 6 without protecting the phenol groups.",
+"hi": "Opium poppy के papaverine जैसे benzylisoquinoline alkaloids, tyrosine के दो molecules से बनते हैं। Labelling दिखाता है कि एक tyrosine, dopa बनता है और फिर pyridoxal-catalysed decarboxylation से dopamine; दूसरा transaminate होकर aryl pyruvic acid बनता है। Dopamine और keto acid एक iminium ion बनाते हैं जिस पर electron-rich catechol ring intramolecularly attack करती है: एक Mannich reaction जो electrophilic aromatic substitution भी है, isoquinoline ring बंद करते हुए। Decarboxylation, SAM से methylation और oxidation, papaverine पूरा करते हैं। Laboratory समकक्ष, Pictet–Spengler reaction है, जो phenol groups को protect किए बिना pH 6 पर काम करती है।"
+}
+],
+"fig": "b11_alkaloids",
+"key": {
+"en": "Natural products: alkaloids (amino acids), polyketides (acetyl/malonyl CoA), terpenoids (mevalonate). Labelling reveals origins. Pyrrolidine/tropane alkaloids: ornithine → decarboxylation (PLP) → N-methylpyrrolinium → Mannich with acetoacetyl CoA → hygrine → tropinone (Robinson). Benzylisoquinolines: 2 × tyrosine → dopamine + keto acid → Mannich/SEAr (Pictet–Spengler).",
+"hi": "Natural products: alkaloids (amino acids), polyketides (acetyl/malonyl CoA), terpenoids (mevalonate)। Labelling, उत्पत्ति दिखाता है। Pyrrolidine/tropane alkaloids: ornithine → decarboxylation (PLP) → N-methylpyrrolinium → acetoacetyl CoA के साथ Mannich → hygrine → tropinone (Robinson)। Benzylisoquinolines: 2 × tyrosine → dopamine + keto acid → Mannich/SEAr (Pictet–Spengler)।"
+},
+"figs": [
+"b11_alkaloids",
+"b12_biomimetic"
+]
+}
+]
+},
+"ORG-38-09": {
+"examples": [
+{
+"q": {
+"en": "List the four steps of one fatty acid synthase cycle.",
+"hi": "Fatty acid synthase के एक cycle के चार steps बताइए।"
+},
+"steps": [
+{
+"en": "Decarboxylative Claisen condensation of malonyl-ACP with the acyl chain gives a β-keto thioester.",
+"hi": "Malonyl-ACP का acyl chain के साथ decarboxylative Claisen condensation, β-keto thioester देता है।"
+},
+{
+"en": "NADPH reduces the ketone to an alcohol; dehydration gives an E-enoyl thioester.",
+"hi": "NADPH, ketone को alcohol में reduce करता है; dehydration से E-enoyl thioester मिलता है।"
+},
+{
+"en": "NADPH reduces the C=C: the chain is now two carbons longer.",
+"hi": "NADPH, C=C को reduce करता है: chain अब दो carbons लंबी है।"
+}
+],
+"a": {
+"en": "Condense, reduce, dehydrate, reduce.",
+"hi": "Condense, reduce, dehydrate, reduce।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does fatty acid synthesis use malonyl-CoA rather than a second acetyl-CoA?",
+"hi": "Fatty acid synthesis, दूसरे acetyl-CoA की जगह malonyl-CoA क्यों इस्तेमाल करता है?"
+},
+"steps": [
+{
+"en": "Malonyl-CoA is made from acetyl-CoA + CO₂ (using ATP).",
+"hi": "Malonyl-CoA, acetyl-CoA + CO₂ से बनता है (ATP इस्तेमाल करके)।"
+},
+{
+"en": "In the Claisen step, loss of CO₂ generates the enolate nucleophile.",
+"hi": "Claisen step में CO₂ का निकलना, enolate nucleophile बनाता है।"
+},
+{
+"en": "Release of CO₂ makes the condensation irreversible.",
+"hi": "CO₂ का निकलना, condensation को irreversible बनाता है।"
+}
+],
+"a": {
+"en": "Decarboxylation drives the Claisen step.",
+"hi": "Decarboxylation, Claisen step को आगे बढ़ाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many malonyl-CoA units and NADPH are needed to make palmitic acid (C₁₆)?",
+"hi": "Palmitic acid (C₁₆) बनाने के लिए कितने malonyl-CoA units और NADPH चाहिए?"
+},
+"steps": [
+{
+"en": "Start with acetyl (C₂); each cycle adds C₂ from malonyl.",
+"hi": "Acetyl (C₂) से शुरू; हर cycle, malonyl से C₂ जोड़ता है।"
+},
+{
+"en": "(16 − 2)/2 = 7 cycles, so 7 malonyl-CoA.",
+"hi": "(16 − 2)/2 = 7 cycles, इसलिए 7 malonyl-CoA।"
+},
+{
+"en": "Each cycle uses 2 NADPH: 14 NADPH.",
+"hi": "हर cycle 2 NADPH लेता है: 14 NADPH।"
+}
+],
+"a": {
+"en": "1 acetyl-CoA + 7 malonyl-CoA + 14 NADPH.",
+"hi": "1 acetyl-CoA + 7 malonyl-CoA + 14 NADPH।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does aspirin stop prostaglandin formation?",
+"hi": "Aspirin, prostaglandin बनना कैसे रोकता है?"
+},
+"steps": [
+{
+"en": "Prostaglandins are made from arachidonic acid (C₂₀) by cyclooxygenase (COX).",
+"hi": "Prostaglandins, cyclooxygenase (COX) द्वारा arachidonic acid (C₂₀) से बनते हैं।"
+},
+{
+"en": "Aspirin transfers its acetyl group to a serine OH in the COX active site.",
+"hi": "Aspirin, अपना acetyl group COX active site के serine OH को देता है।"
+},
+{
+"en": "The acetylated enzyme cannot bind arachidonic acid: irreversible inhibition.",
+"hi": "Acetylated enzyme, arachidonic acid को नहीं बाँध सकता: irreversible inhibition।"
+}
+],
+"a": {
+"en": "Covalent acetylation of COX.",
+"hi": "COX का covalent acetylation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do polyketides differ from fatty acids in their biosynthesis?",
+"hi": "Polyketides, अपने biosynthesis में fatty acids से कैसे अलग हैं?"
+},
+"steps": [
+{
+"en": "Both are built by Claisen condensations of malonyl units.",
+"hi": "दोनों, malonyl units के Claisen condensations से बनते हैं।"
+},
+{
+"en": "In polyketides some or all of the reduction steps are skipped.",
+"hi": "Polyketides में कुछ या सभी reduction steps छोड़ दिए जाते हैं।"
+},
+{
+"en": "The poly-β-keto chain cyclizes by aldol or Claisen reactions, often to aromatic rings.",
+"hi": "Poly-β-keto chain, aldol या Claisen reactions से cyclize होती है, अक्सर aromatic rings में।"
+}
+],
+"a": {
+"en": "Skipped reductions → poly-β-ketones → aromatics.",
+"hi": "छोड़े reductions → poly-β-ketones → aromatics।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is resveratrol made in grapes?",
+"hi": "Grapes में resveratrol कैसे बनता है?"
+},
+"steps": [
+{
+"en": "p-Coumaroyl-CoA (from the shikimate pathway) is the starter unit.",
+"hi": "p-Coumaroyl-CoA (shikimate pathway से) starter unit है।"
+},
+{
+"en": "Three malonyl-CoA units extend it to a poly-β-keto chain (stilbene synthase).",
+"hi": "तीन malonyl-CoA units इसे poly-β-keto chain तक बढ़ाते हैं (stilbene synthase)।"
+},
+{
+"en": "An aldol cyclization with loss of CO₂, then aromatization, gives the stilbene.",
+"hi": "CO₂ के निकलने के साथ aldol cyclization, फिर aromatization, stilbene देता है।"
+}
+],
+"a": {
+"en": "Mixed shikimate–polyketide origin.",
+"hi": "मिश्रित shikimate–polyketide उत्पत्ति।"
+},
+"mols": [
+[
+"Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+"resveratrol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In fatty acid biosynthesis, the two-carbon extender unit is supplied as:",
+"hi": "Fatty acid biosynthesis में, दो-carbon extender unit किस रूप में आती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Malonyl CoA (with loss of CO₂).",
+"hi": "Malonyl CoA (CO₂ निकलने के साथ)।"
+}
+],
+"why_not": {
+"en": "A: starter only; C: terpenes; D: not directly.",
+"hi": "A: सिर्फ starter; C: terpenes; D: सीधे नहीं।"
+},
+"options": [
+{
+"en": "acetyl CoA",
+"hi": "acetyl CoA"
+},
+{
+"en": "malonyl CoA",
+"hi": "malonyl CoA"
+},
+{
+"en": "mevalonic acid",
+"hi": "mevalonic acid"
+},
+{
+"en": "pyruvate",
+"hi": "pyruvate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The correct order of events in one cycle of fatty acid chain extension is:",
+"hi": "Fatty acid chain extension के एक cycle में घटनाओं का सही क्रम है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Condensation, ketoreduction, dehydration, enoyl reduction.",
+"hi": "Condensation, ketoreduction, dehydration, enoyl reduction।"
+}
+],
+"why_not": {
+"en": "A–C: wrong order.",
+"hi": "A–C: गलत क्रम।"
+},
+"options": [
+{
+"en": "reduction, condensation, dehydration, reduction",
+"hi": "reduction, condensation, dehydration, reduction"
+},
+{
+"en": "dehydration, condensation, reduction, reduction",
+"hi": "dehydration, condensation, reduction, reduction"
+},
+{
+"en": "condensation, dehydration, reduction, reduction",
+"hi": "condensation, dehydration, reduction, reduction"
+},
+{
+"en": "condensation, reduction, dehydration, reduction",
+"hi": "condensation, reduction, dehydration, reduction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Linoleic acid is an essential fatty acid for humans.\nReason (R): Mammals cannot introduce double bonds beyond C9 of a fatty acid chain.",
+"hi": "Assertion (A): Linoleic acid, मनुष्यों के लिए essential fatty acid है।\nReason (R): Mammals, fatty acid chain के C9 से आगे double bonds नहीं ला सकते।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (linoleic acid has a C12 double bond).",
+"hi": "दोनों सही; R, A को समझाता है (linoleic acid में C12 double bond है)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many molecules of NADPH are used to make one molecule of stearic acid (C18) from acetyl CoA and malonyl CoA?",
+"hi": "Acetyl CoA और malonyl CoA से stearic acid (C18) का एक molecule बनाने में कितने NADPH molecules use होते हैं?"
+},
+"answer": "16",
+"steps": [
+{
+"en": "8 cycles (C2 → C18) × 2 NADPH = 16.",
+"hi": "8 cycles (C2 → C18) × 2 NADPH = 16।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Each cycle of fatty acid synthase lengthens the chain by:",
+"hi": "Fatty acid synthase का हर cycle, chain को बढ़ाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two carbons.",
+"hi": "दो carbons।"
+}
+],
+"why_not": {
+"en": "C: malonyl has three, but CO₂ is lost.",
+"hi": "C: malonyl में तीन, पर CO₂ निकलता है।"
+},
+"options": [
+{
+"en": "one carbon",
+"hi": "one carbon"
+},
+{
+"en": "two carbons",
+"hi": "two carbons"
+},
+{
+"en": "three carbons",
+"hi": "three carbons"
+},
+{
+"en": "four carbons",
+"hi": "four carbons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Making stearic acid (C₁₈) from acetyl-CoA needs how many NADPH?",
+"hi": "Acetyl-CoA से stearic acid (C₁₈) बनाने के लिए कितने NADPH चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "8 cycles × 2 = 16.",
+"hi": "8 cycles × 2 = 16।"
+}
+],
+"why_not": {
+"en": "A: one per cycle. B: palmitate.",
+"hi": "A: हर cycle में एक। B: palmitate।"
+},
+"options": [
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "14",
+"hi": "14"
+},
+{
+"en": "16",
+"hi": "16"
+},
+{
+"en": "18",
+"hi": "18"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aromatic polyketides form because:",
+"hi": "Aromatic polyketides बनते हैं क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reductions are skipped; the poly-β-keto chain cyclizes.",
+"hi": "Reductions छोड़े जाते हैं; poly-β-keto chain cyclize होती है।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the route.",
+"hi": "A, B, C: यह रास्ता नहीं।"
+},
+"options": [
+{
+"en": "benzene is incorporated",
+"hi": "benzene is incorporated"
+},
+{
+"en": "Diels–Alder reactions occur",
+"hi": "Diels–Alder reactions occur"
+},
+{
+"en": "terpenes are oxidized",
+"hi": "terpenes are oxidized"
+},
+{
+"en": "unreduced poly-β-keto chains cyclize and aromatize",
+"hi": "unreduced poly-β-keto chains cyclize and aromatize"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aspirin inhibits cyclooxygenase by:",
+"hi": "Aspirin, cyclooxygenase को रोकता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Acetylating a serine.",
+"hi": "Serine को acetylate करके।"
+}
+],
+"why_not": {
+"en": "B: other NSAIDs bind reversibly. C, D: no.",
+"hi": "B: दूसरे NSAIDs reversibly जुड़ते हैं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "acetylating an active-site serine",
+"hi": "acetylating an active-site serine"
+},
+{
+"en": "binding to heme reversibly",
+"hi": "binding to heme reversibly"
+},
+{
+"en": "reducing arachidonic acid",
+"hi": "reducing arachidonic acid"
+},
+{
+"en": "chelating iron",
+"hi": "chelating iron"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Two pathways lead from acetyl CoA to most of the remaining natural products. Through malonyl CoA come the fatty acids and polyketides; through mevalonic acid come the terpenes and steroids. Fatty acids have unbranched chains with an even number of carbons, which suggested a two-carbon building block. Feeding labelled acetate gives fatty acids labelled on alternate carbons, and further experiments showed that only the first two carbons (the starter unit) come from acetyl CoA itself; every other unit is added as malonyl CoA, made by carboxylation of acetyl CoA.",
+"hi": "दो pathways, acetyl CoA से ज़्यादातर बचे natural products तक ले जाते हैं। Malonyl CoA से होकर fatty acids और polyketides आते हैं; mevalonic acid से होकर terpenes और steroids। Fatty acids की chains शाखाहीन हैं और carbons की संख्या सम है, जिसने दो-carbon building block का संकेत दिया। Labelled acetate खिलाने से एक-छोड़-एक carbons पर labelled fatty acids मिलते हैं, और आगे के experiments ने दिखाया कि सिर्फ पहले दो carbons (starter unit), acetyl CoA से ही आते हैं; हर दूसरी unit, malonyl CoA के रूप में जुड़ती है, जो acetyl CoA के carboxylation से बनता है।"
+},
+{
+"en": "Each turn of the cycle adds two carbons. A Claisen-type condensation joins the starter acyl group to malonyl CoA, with loss of CO₂ as the new C–C bond forms; decarboxylation generates the enol nucleophile under mild conditions, just as chemists use malonates. The β-keto thioester is reduced by NADPH to a β-hydroxy thioester, which is dehydrated by an enzyme-catalysed E1cB elimination to give an E-α,β-unsaturated thioester. A second NADPH reduction saturates the double bond. The C₄ acyl chain then acts as the starter for the next cycle, and the process repeats until palmitate (C16) is released.",
+"hi": "Cycle का हर चक्कर दो carbons जोड़ता है। Claisen-type condensation, starter acyl group को malonyl CoA से जोड़ता है, नया C–C bond बनते समय CO₂ निकलते हुए; decarboxylation, हल्की परिस्थितियों में enol nucleophile बनाता है, जैसे chemists, malonates use करते हैं। β-Keto thioester, NADPH से β-hydroxy thioester तक reduce होता है, जो enzyme-catalysed E1cB elimination से dehydrate होकर E-α,β-unsaturated thioester देता है। दूसरा NADPH reduction, double bond को saturate करता है। फिर C₄ acyl chain, अगले cycle के लिए starter का काम करती है, और प्रक्रिया palmitate (C16) छूटने तक दोहराई जाती है।"
+},
+{
+"en": "Mammals can introduce a cis double bond only at C9 or closer to the carboxyl group, so linoleic (C18:2) and linolenic (C18:3) acids, with double bonds at C12 and C15, must come from the diet. They are needed to make arachidonic acid (C20:4), the precursor of the eicosanoids: the prostaglandins, with a five-membered ring; the thromboxanes; and the leukotrienes. These C20 compounds are made by oxidation of arachidonic acid and are short-lived local messengers in inflammation, blood clotting and immune responses. Aspirin and ibuprofen act by inhibiting cyclooxygenase, the enzyme that starts prostaglandin synthesis.",
+"hi": "Mammals सिर्फ C9 पर या carboxyl group के और करीब cis double bond ला सकते हैं, इसलिए C12 और C15 पर double bonds वाले linoleic (C18:2) और linolenic (C18:3) acids भोजन से आने चाहिए। ये arachidonic acid (C20:4) बनाने के लिए चाहिए, जो eicosanoids का precursor है: five-membered ring वाले prostaglandins; thromboxanes; और leukotrienes। ये C20 compounds, arachidonic acid के oxidation से बनते हैं और सूजन, खून जमने और immune responses में अल्पकालिक स्थानीय संदेशवाहक हैं। Aspirin और ibuprofen, cyclooxygenase को रोककर काम करते हैं, वह enzyme जो prostaglandin synthesis शुरू करता है।"
+},
+{
+"en": "If the reduction steps are skipped, the chain retains its carbonyl groups and becomes a poly-β-keto thioester, the precursor of the polyketides. Such chains cyclize by intramolecular aldol or Claisen reactions and then aromatize. With 4-hydroxycinnamoyl CoA (from the shikimate pathway) as starter, three malonyl units give a tetraketide that cyclizes by an aldol reaction, dehydrates and loses CO₂ to give resveratrol, the stilbene in red grape skins. Polyketide synthases in microorganisms build antibiotics such as erythromycin and tetracycline in the same modular way.",
+"hi": "अगर reduction steps छोड़ दिए जाएँ, chain अपने carbonyl groups रखती है और poly-β-keto thioester बनती है, polyketides का precursor। ऐसी chains, intramolecular aldol या Claisen reactions से cyclize होकर फिर aromatize होती हैं। Starter के रूप में 4-hydroxycinnamoyl CoA (shikimate pathway से) के साथ, तीन malonyl units एक tetraketide देती हैं जो aldol reaction से cyclize, dehydrate और CO₂ खोकर resveratrol देता है, लाल अंगूर के छिलकों का stilbene। सूक्ष्मजीवों में polyketide synthases, erythromycin और tetracycline जैसे antibiotics इसी modular तरीके से बनाते हैं।"
+},
+{
+"en": "Fatty acids are oxidized for energy by essentially the reverse sequence, β-oxidation: dehydrogenation to the E-enoyl thioester, hydration, oxidation of the alcohol to a β-keto thioester, and a retro-Claisen cleavage by CoASH that releases acetyl CoA. Each turn removes two carbons, and the acetyl CoA enters the citric acid cycle. Building and breaking down by similar but separately controlled pathways is a common strategy in metabolism.",
+"hi": "Fatty acids, energy के लिए लगभग उलटे क्रम, β-oxidation, से oxidize होते हैं: E-enoyl thioester तक dehydrogenation, hydration, alcohol का β-keto thioester तक oxidation, और CoASH द्वारा retro-Claisen cleavage जो acetyl CoA छोड़ता है। हर चक्कर दो carbons हटाता है, और acetyl CoA, citric acid cycle में जाता है। मिलते-जुलते पर अलग से नियंत्रित pathways से बनाना और तोड़ना, metabolism में एक आम रणनीति है।"
+}
+],
+"fig": "m03_fas_cycle",
+"key": {
+"en": "Fatty acids: acetyl CoA starter + malonyl CoA extenders (decarboxylative Claisen), then NADPH reduction, E1cB dehydration (E-alkene), NADPH reduction; repeat (+2 C). Labels on alternate carbons. Essential fatty acids → arachidonic acid → prostaglandins, thromboxanes, leukotrienes. Without reduction: poly-β-keto chains → aromatic polyketides (resveratrol).",
+"hi": "Fatty acids: acetyl CoA starter + malonyl CoA extenders (decarboxylative Claisen), फिर NADPH reduction, E1cB dehydration (E-alkene), NADPH reduction; दोहराएँ (+2 C)। एक-छोड़-एक carbons पर labels। Essential fatty acids → arachidonic acid → prostaglandins, thromboxanes, leukotrienes। Reduction के बिना: poly-β-keto chains → aromatic polyketides (resveratrol)।"
+},
+"figs": [
+"m03_fas_cycle"
+]
+}
+]
+},
+"ORG-38-10": {
+"examples": [
+{
+"q": {
+"en": "How is mevalonate made, and which step do statins block?",
+"hi": "Mevalonate कैसे बनता है, और statins किस step को रोकते हैं?"
+},
+"steps": [
+{
+"en": "Two acetyl-CoA give acetoacetyl-CoA (Claisen); a third adds by an aldol to give HMG-CoA.",
+"hi": "दो acetyl-CoA से acetoacetyl-CoA (Claisen); तीसरा aldol से जुड़कर HMG-CoA देता है।"
+},
+{
+"en": "HMG-CoA reductase reduces the thioester to a primary alcohol with 2 NADPH: mevalonate.",
+"hi": "HMG-CoA reductase, 2 NADPH से thioester को primary alcohol में reduce करता है: mevalonate।"
+},
+{
+"en": "Statins mimic the reduction intermediate and inhibit HMG-CoA reductase, lowering cholesterol.",
+"hi": "Statins, reduction intermediate की नकल करके HMG-CoA reductase को रोकते हैं, cholesterol घटाते हुए।"
+}
+],
+"a": {
+"en": "3 acetyl-CoA → HMG-CoA → mevalonate; statins block the reductase.",
+"hi": "3 acetyl-CoA → HMG-CoA → mevalonate; statins, reductase रोकते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does mevalonate become isopentenyl diphosphate (IPP)?",
+"hi": "Mevalonate, isopentenyl diphosphate (IPP) कैसे बनता है?"
+},
+"steps": [
+{
+"en": "ATP phosphorylates the primary OH twice, giving the diphosphate.",
+"hi": "ATP, primary OH को दो बार phosphorylate करके diphosphate देता है।"
+},
+{
+"en": "A third phosphorylation activates the tertiary OH.",
+"hi": "तीसरा phosphorylation, tertiary OH को activate करता है।"
+},
+{
+"en": "Decarboxylation with loss of phosphate (a concerted elimination) gives the C₅ alkene IPP.",
+"hi": "Phosphate के निकलने के साथ decarboxylation (concerted elimination), C₅ alkene IPP देता है।"
+}
+],
+"a": {
+"en": "Phosphorylate, then decarboxylative elimination.",
+"hi": "Phosphorylate, फिर decarboxylative elimination।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is IPP converted into dimethylallyl diphosphate (DMAPP)?",
+"hi": "IPP, dimethylallyl diphosphate (DMAPP) में कैसे बदलता है?"
+},
+"steps": [
+{
+"en": "IPP isomerase protonates the terminal CH₂= of IPP.",
+"hi": "IPP isomerase, IPP के अंतिम CH₂= को protonate करता है।"
+},
+{
+"en": "A tertiary carbocation forms.",
+"hi": "Tertiary carbocation बनता है।"
+},
+{
+"en": "Loss of a proton from the CH₂ next to the chain gives the more substituted, allylic alkene DMAPP.",
+"hi": "Chain के पास वाले CH₂ से proton निकलने पर ज़्यादा substituted, allylic alkene DMAPP मिलता है।"
+}
+],
+"a": {
+"en": "Protonation–deprotonation via a 3° cation.",
+"hi": "3° cation के रास्ते protonation–deprotonation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do DMAPP and IPP join to give geranyl diphosphate (GPP)?",
+"hi": "DMAPP और IPP जुड़कर geranyl diphosphate (GPP) कैसे देते हैं?"
+},
+"steps": [
+{
+"en": "Diphosphate leaves DMAPP, giving a stabilized allylic cation.",
+"hi": "DMAPP से diphosphate निकलता है, stabilized allylic cation देते हुए।"
+},
+{
+"en": "The C=C of IPP attacks the cation (head-to-tail).",
+"hi": "IPP का C=C, cation पर attack करता है (head-to-tail)।"
+},
+{
+"en": "Stereospecific loss of a proton gives the E-alkene of GPP (C₁₀).",
+"hi": "Proton का stereospecific निकलना, GPP (C₁₀) का E-alkene देता है।"
+}
+],
+"a": {
+"en": "Allylic cation + alkene, then lose H⁺.",
+"hi": "Allylic cation + alkene, फिर H⁺ निकलना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify the terpenes by carbon number and name their diphosphate precursors.",
+"hi": "Terpenes को carbon संख्या से बाँटिए और उनके diphosphate precursors के नाम बताइए।"
+},
+"steps": [
+{
+"en": "Monoterpenes C₁₀ from GPP; sesquiterpenes C₁₅ from FPP.",
+"hi": "Monoterpenes C₁₀, GPP से; sesquiterpenes C₁₅, FPP से।"
+},
+{
+"en": "Diterpenes C₂₀ from GGPP.",
+"hi": "Diterpenes C₂₀, GGPP से।"
+},
+{
+"en": "Triterpenes C₃₀ (squalene → steroids) from two FPP joined tail-to-tail.",
+"hi": "Triterpenes C₃₀ (squalene → steroids), दो FPP के tail-to-tail जुड़ने से।"
+}
+],
+"a": {
+"en": "C₁₀ GPP, C₁₅ FPP, C₂₀ GGPP, C₃₀ squalene.",
+"hi": "C₁₀ GPP, C₁₅ FPP, C₂₀ GGPP, C₃₀ squalene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is limonene formed from geranyl diphosphate?",
+"hi": "Geranyl diphosphate से limonene कैसे बनता है?"
+},
+"steps": [
+{
+"en": "GPP's E-alkene cannot reach C1, so it isomerizes to linalyl diphosphate (free rotation possible).",
+"hi": "GPP का E-alkene, C1 तक नहीं पहुँच सकता, इसलिए यह linalyl diphosphate में isomerize होता है (मुक्त rotation संभव)।"
+},
+{
+"en": "Loss of diphosphate gives an allylic cation, attacked by the remote C=C: the α-terpinyl cation forms.",
+"hi": "Diphosphate के निकलने से allylic cation बनता है, जिस पर दूर का C=C attack करता है: α-terpinyl cation बनता है।"
+},
+{
+"en": "Loss of a proton from a methyl group gives limonene.",
+"hi": "Methyl group से proton निकलने पर limonene मिलता है।"
+}
+],
+"a": {
+"en": "GPP → LPP → α-terpinyl cation → limonene.",
+"hi": "GPP → LPP → α-terpinyl cation → limonene।"
+},
+"mols": [
+[
+"CC1=CCC(CC1)C(C)=C",
+"limonene"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Statins lower cholesterol by inhibiting the enzyme that:",
+"hi": "Statins, cholesterol को उस enzyme को रोककर घटाती हैं जो:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "HMG-CoA reductase: HMG-CoA → mevalonate.",
+"hi": "HMG-CoA reductase: HMG-CoA → mevalonate।"
+}
+],
+"why_not": {
+"en": "B–D: other enzymes.",
+"hi": "B–D: दूसरे enzymes।"
+},
+"options": [
+{
+"en": "reduces HMG-CoA to mevalonic acid",
+"hi": "reduces HMG-CoA to mevalonic acid"
+},
+{
+"en": "couples IPP and DMAPP",
+"hi": "couples IPP and DMAPP"
+},
+{
+"en": "cyclizes squalene",
+"hi": "cyclizes squalene"
+},
+{
+"en": "makes malonyl CoA",
+"hi": "makes malonyl CoA"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why does geranyl pyrophosphate isomerize to linalyl pyrophosphate before forming cyclic monoterpenes?",
+"hi": "Cyclic monoterpenes बनाने से पहले geranyl pyrophosphate, linalyl pyrophosphate में isomerize क्यों होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The E C2=C3 bond prevents C1 reaching C6; in linalyl PP that bond is single and rotates.",
+"hi": "E C2=C3 bond, C1 को C6 तक पहुँचने से रोकता है; linalyl PP में वह bond single है और घूमता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the purpose.",
+"hi": "A, B, D: उद्देश्य नहीं।"
+},
+"options": [
+{
+"en": "to make a better nucleophile",
+"hi": "to make a better nucleophile"
+},
+{
+"en": "to lose a carbon atom",
+"hi": "to lose a carbon atom"
+},
+{
+"en": "to remove the E geometry that blocks cyclization",
+"hi": "to remove the E geometry that blocks cyclization"
+},
+{
+"en": "to add a methyl group",
+"hi": "to add a methyl group"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Terpenes contain multiples of five carbon atoms.\nReason (R): Terpenes are made by polymerization of isoprene gas in plants.",
+"hi": "Assertion (A): Terpenes में पाँच के गुणज carbon atoms होते हैं।\nReason (R): Terpenes, पौधों में isoprene gas के polymerization से बनते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: they are built from IPP and DMAPP (from mevalonate), not isoprene.",
+"hi": "A सही; R गलत: ये IPP और DMAPP (mevalonate से) से बनते हैं, isoprene से नहीं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many C₅ units make up squalene (C₃₀)?",
+"hi": "Squalene (C₃₀) कितनी C₅ units से बना है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "30/5 = 6.",
+"hi": "30/5 = 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A sesquiterpene contains how many carbon atoms?",
+"hi": "Sesquiterpene में कितने carbon atoms होते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Three C₅ units: 15.",
+"hi": "तीन C₅ units: 15।"
+}
+],
+"why_not": {
+"en": "A: mono. B: di. D: tri.",
+"hi": "A: mono। B: di। D: tri।"
+},
+"options": [
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "20",
+"hi": "20"
+},
+{
+"en": "15",
+"hi": "15"
+},
+{
+"en": "30",
+"hi": "30"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Statins lower cholesterol by inhibiting:",
+"hi": "Statins, cholesterol घटाते हैं, रोककर:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "HMG-CoA reductase.",
+"hi": "HMG-CoA reductase।"
+}
+],
+"why_not": {
+"en": "A: aspirin target. B, D: other enzymes.",
+"hi": "A: aspirin का लक्ष्य। B, D: दूसरे enzymes।"
+},
+"options": [
+{
+"en": "COX",
+"hi": "COX"
+},
+{
+"en": "squalene synthase",
+"hi": "squalene synthase"
+},
+{
+"en": "HMG-CoA reductase",
+"hi": "HMG-CoA reductase"
+},
+{
+"en": "fatty acid synthase",
+"hi": "fatty acid synthase"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IPP is isomerized to DMAPP through:",
+"hi": "IPP, DMAPP में किसके रास्ते isomerize होता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A tertiary carbocation.",
+"hi": "Tertiary carbocation।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the mechanism.",
+"hi": "B, C, D: mechanism नहीं।"
+},
+"options": [
+{
+"en": "a tertiary carbocation",
+"hi": "a tertiary carbocation"
+},
+{
+"en": "a radical",
+"hi": "a radical"
+},
+{
+"en": "a carbanion",
+"hi": "a carbanion"
+},
+{
+"en": "a [1,3]-sigmatropic shift",
+"hi": "a [1,3]-sigmatropic shift"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Squalene (C₃₀) is formed by joining:",
+"hi": "Squalene (C₃₀) बनता है, जोड़कर:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two FPP, tail-to-tail.",
+"hi": "दो FPP, tail-to-tail।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong building blocks or linkage.",
+"hi": "B, C, D: गलत building blocks या linkage।"
+},
+"options": [
+{
+"en": "two FPP units tail-to-tail",
+"hi": "two FPP units tail-to-tail"
+},
+{
+"en": "three GPP units head-to-tail",
+"hi": "three GPP units head-to-tail"
+},
+{
+"en": "six IPP units head-to-tail only",
+"hi": "six IPP units head-to-tail only"
+},
+{
+"en": "GGPP and GPP",
+"hi": "GGPP and GPP"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Terpenes were first defined as the volatile, often fragrant hydrocarbons and their oxygenated derivatives from plant essential oils: α-pinene from turpentine, camphor, limonene from citrus peel, geraniol from roses, and humulene from hops. They contain 5n carbon atoms, with many methyl groups and few functional groups, and their skeletons can be dissected into C₅ isoprene units joined head to tail. Isoprene itself is not an intermediate, however. Labelling showed that all terpenes are made from acetate, through mevalonic acid.",
+"hi": "Terpenes को पहले पौधों के essential oils के volatile, अक्सर सुगंधित hydrocarbons और उनके oxygenated derivatives के रूप में परिभाषित किया गया: turpentine से α-pinene, camphor, खट्टे फलों के छिलके से limonene, गुलाब से geraniol, और hops से humulene। इनमें 5n carbon atoms होते हैं, कई methyl groups और कम functional groups के साथ, और इनके skeletons को सिर-से-पूँछ जुड़ी C₅ isoprene units में बाँटा जा सकता है। पर isoprene खुद intermediate नहीं है। Labelling ने दिखाया कि सभी terpenes, mevalonic acid से होकर acetate से बनते हैं।"
+},
+{
+"en": "Two acetyl CoA molecules undergo a Claisen condensation to acetoacetyl CoA. A third acetyl CoA, as its enol, adds to the ketone in an aldol reaction to give HMG-CoA (3-hydroxy-3-methylglutaryl CoA); one of the two enantiotopic thioesters is hydrolysed on the enzyme, so a single enantiomer results. The remaining thioester is reduced by two NADPH to the primary alcohol, giving (R)-mevalonic acid. Statin drugs, which lower cholesterol, inhibit this reduction step (HMG-CoA reductase). Mevalonic acid has six carbons; the C₅ unit forms when the primary alcohol is pyrophosphorylated by ATP and the tertiary alcohol is phosphorylated and lost together with CO₂ in a concerted elimination, giving isopentenyl pyrophosphate (IPP).",
+"hi": "दो acetyl CoA molecules, Claisen condensation से acetoacetyl CoA बनाते हैं। तीसरा acetyl CoA, अपने enol के रूप में, aldol reaction में ketone पर जुड़कर HMG-CoA (3-hydroxy-3-methylglutaryl CoA) देता है; दो enantiotopic thioesters में से एक enzyme पर hydrolyse होता है, इसलिए single enantiomer मिलता है। बचा thioester, दो NADPH से primary alcohol तक reduce होकर (R)-mevalonic acid देता है। Cholesterol घटाने वाली statin drugs, इस reduction step (HMG-CoA reductase) को रोकती हैं। Mevalonic acid में छह carbons हैं; C₅ unit तब बनती है जब primary alcohol, ATP से pyrophosphorylate होता है और tertiary alcohol, phosphorylate होकर concerted elimination में CO₂ के साथ निकल जाता है, isopentenyl pyrophosphate (IPP) देते हुए।"
+},
+{
+"en": "IPP is in equilibrium, through an isomerase, with dimethylallyl pyrophosphate (DMAPP). The two have complementary roles. DMAPP is an allylic pyrophosphate, an excellent electrophile; IPP has an unhindered terminal alkene that attacks through its CH₂ end to give a tertiary cation. Head-to-tail coupling, followed by loss of a proton, gives geranyl pyrophosphate (GPP, C₁₀) with an E double bond; the enzymatic reaction is stereospecific and effectively concerted. Repeating the process gives farnesyl pyrophosphate (C₁₅), and two farnesyl units joined tail to tail give squalene (C₃₀), which cyclizes to lanosterol and then cholesterol and the steroid hormones.",
+"hi": "IPP, एक isomerase के ज़रिए dimethylallyl pyrophosphate (DMAPP) के साथ equilibrium में है। दोनों की पूरक भूमिकाएँ हैं। DMAPP एक allylic pyrophosphate है, बेहतरीन electrophile; IPP में unhindered terminal alkene है जो अपने CH₂ सिरे से attack करके tertiary cation देता है। सिर-से-पूँछ जुड़ाव, फिर proton निकलना, E double bond के साथ geranyl pyrophosphate (GPP, C₁₀) देता है; enzymatic reaction, stereospecific और व्यवहार में concerted है। प्रक्रिया दोहराने से farnesyl pyrophosphate (C₁₅) मिलता है, और पूँछ-से-पूँछ जुड़ी दो farnesyl units, squalene (C₃₀) देती हैं, जो cyclize होकर lanosterol और फिर cholesterol और steroid hormones देता है।"
+},
+{
+"en": "Cyclic monoterpenes pose a geometric problem: GPP has an E double bond, so its C1 cannot reach the far alkene. Nature does not isomerize it to the Z isomer. Instead, Mg²⁺-assisted ionization and recapture move the pyrophosphate to the tertiary carbon (linalyl pyrophosphate); the C2–C3 bond is now single and rotates freely, and reionization lets the allylic cation cyclize onto the remaining alkene to give the α-terpinyl cation. Loss of a proton gives limonene, and a further cyclization of the cation onto its own alkene gives the pinyl cation and α-pinene. Thousands of terpenes arise from such cation cascades.",
+"hi": "Cyclic monoterpenes, ज्यामितीय समस्या रखते हैं: GPP में E double bond है, इसलिए इसका C1 दूर वाले alkene तक नहीं पहुँच सकता। प्रकृति इसे Z isomer में isomerize नहीं करती। इसके बजाय, Mg²⁺-assisted ionization और फिर पकड़, pyrophosphate को tertiary carbon पर ले जाते हैं (linalyl pyrophosphate); C2–C3 bond अब single है और आज़ादी से घूमता है, और फिर ionization, allylic cation को बचे alkene पर cyclize होने देता है, α-terpinyl cation देते हुए। Proton निकलने से limonene मिलता है, और cation का अपने alkene पर आगे cyclization, pinyl cation और α-pinene देता है। हज़ारों terpenes ऐसे cation cascades से बनते हैं।"
+}
+],
+"fig": "b13_terpenes",
+"key": {
+"en": "Terpenes (C₅ₙ) and steroids come from acetyl CoA via HMG-CoA and (R)-mevalonate (statins block HMG-CoA reductase) → IPP ⇌ DMAPP. DMAPP (electrophile) + IPP (nucleophile) → GPP (C₁₀) → FPP (C₁₅) → squalene (C₃₀) → steroids. Cyclic monoterpenes form via linalyl PP and carbocation cyclizations (limonene, pinene).",
+"hi": "Terpenes (C₅ₙ) और steroids, acetyl CoA से HMG-CoA और (R)-mevalonate होकर आते हैं (statins, HMG-CoA reductase रोकती हैं) → IPP ⇌ DMAPP। DMAPP (electrophile) + IPP (nucleophile) → GPP (C₁₀) → FPP (C₁₅) → squalene (C₃₀) → steroids। Cyclic monoterpenes, linalyl PP और carbocation cyclizations से बनते हैं (limonene, pinene)।"
+},
+"figs": [
+"b13_terpenes",
+"b14_mevalonate",
+"m04_ipp_coupling"
+]
+}
+]
+}
+}
+}
