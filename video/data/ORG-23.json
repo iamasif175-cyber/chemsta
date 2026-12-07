@@ -1,0 +1,5200 @@
+{
+"chapter": "ORG-23",
+"topics": {
+"ORG-23-01": {
+"examples": [
+{
+"q": {
+"en": "Ethanal is treated with dilute NaOH at 5 °C. Give the product and the steps.",
+"hi": "Ethanal को 5 °C पर dilute NaOH से treat किया जाता है। Product और steps बताइए।"
+},
+"steps": [
+{
+"en": "HO⁻ removes an α-H from a little of the ethanal: the enolate.",
+"hi": "HO⁻, थोड़े ethanal से α-H हटाता है: enolate।"
+},
+{
+"en": "The enolate attacks the C=O of a second, unenolized ethanal.",
+"hi": "Enolate, दूसरे unenolized ethanal के C=O पर attack करता है।"
+},
+{
+"en": "The alkoxide takes a proton from water, regenerating HO⁻.",
+"hi": "Alkoxide, पानी से proton लेता है, HO⁻ फिर बनता है।"
+}
+],
+"a": {
+"en": "3-Hydroxybutanal (aldol).",
+"hi": "3-Hydroxybutanal (aldol)।"
+},
+"mols": [
+[
+"CC=O",
+"ethanal"
+],
+[
+"CC(O)CC=O",
+"3-hydroxybutanal"
+]
+]
+},
+{
+"q": {
+"en": "Propanal self-condenses with NaOH in the cold. Give the aldol.",
+"hi": "Propanal, ठंड में NaOH के साथ self-condense होता है। Aldol बताइए।"
+},
+"steps": [
+{
+"en": "The enolate forms at C2 (the CH₂ next to CHO).",
+"hi": "Enolate, C2 (CHO के बगल का CH₂) पर बनता है।"
+},
+{
+"en": "C2 of one molecule bonds to C1 of the other.",
+"hi": "एक molecule का C2, दूसरे के C1 से जुड़ता है।"
+},
+{
+"en": "Protonation gives the β-hydroxy aldehyde.",
+"hi": "Protonation से β-hydroxy aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "3-Hydroxy-2-methylpentanal.",
+"hi": "3-Hydroxy-2-methylpentanal।"
+},
+"mols": [
+[
+"CCC=O",
+"propanal"
+],
+[
+"CCC(O)C(C)C=O",
+"aldol"
+]
+]
+},
+{
+"q": {
+"en": "Why is only a catalytic amount of hydroxide needed for an aldol reaction?",
+"hi": "Aldol reaction के लिए सिर्फ़ catalytic hydroxide क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "Hydroxide (pKaH 15.7) deprotonates only a little of the aldehyde (pKa about 17).",
+"hi": "Hydroxide (pKaH 15.7), aldehyde (pKa लगभग 17) का थोड़ा ही भाग deprotonate करता है।"
+},
+{
+"en": "The alkoxide formed in the addition step is protonated by water.",
+"hi": "Addition step में बना alkoxide, पानी से protonate होता है।"
+},
+{
+"en": "That regenerates HO⁻, so the base is not used up.",
+"hi": "इससे HO⁻ फिर बनता है, इसलिए base खर्च नहीं होता।"
+}
+],
+"a": {
+"en": "The base is regenerated every cycle: it is a catalyst.",
+"hi": "Base हर cycle में फिर बनता है: यह catalyst है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "3-Hydroxybutanal is warmed with base. What forms and by which mechanism?",
+"hi": "3-Hydroxybutanal को base के साथ गरम किया जाता है। क्या बनता है और किस mechanism से?"
+},
+"steps": [
+{
+"en": "Base removes the α-H again, giving an enolate.",
+"hi": "Base फिर α-H हटाता है, enolate बनता है।"
+},
+{
+"en": "The enolate pushes out HO⁻ from the β-carbon (E1cB).",
+"hi": "Enolate, β-carbon से HO⁻ बाहर धकेलता है (E1cB)।"
+},
+{
+"en": "The new C=C is conjugated with C=O.",
+"hi": "नया C=C, C=O के साथ conjugated है।"
+}
+],
+"a": {
+"en": "But-2-enal (crotonaldehyde), by E1cB.",
+"hi": "But-2-enal (crotonaldehyde), E1cB से।"
+},
+"mols": [
+[
+"CC(O)CC=O",
+"aldol"
+],
+[
+"C/C=C/C=O",
+"but-2-enal"
+]
+]
+},
+{
+"q": {
+"en": "Acetone is heated with dilute HCl. What is the main product?",
+"hi": "Acetone को dilute HCl के साथ गरम किया जाता है। मुख्य product क्या है?"
+},
+"steps": [
+{
+"en": "Acid gives the enol, which attacks protonated acetone.",
+"hi": "Acid से enol बनता है, जो protonated acetone पर attack करता है।"
+},
+{
+"en": "The aldol (diacetone alcohol) is protonated on OH.",
+"hi": "Aldol (diacetone alcohol), OH पर protonate होता है।"
+},
+{
+"en": "Water leaves (E1 via the enol), giving a conjugated enone.",
+"hi": "पानी निकलता है (enol से E1), conjugated enone बनता है।"
+}
+],
+"a": {
+"en": "4-Methylpent-3-en-2-one (mesityl oxide).",
+"hi": "4-Methylpent-3-en-2-one (mesityl oxide)।"
+},
+"mols": [
+[
+"CC(=O)C",
+"acetone"
+],
+[
+"CC(=O)C=C(C)C",
+"mesityl oxide"
+]
+]
+},
+{
+"q": {
+"en": "Why is the aldol of acetone (diacetone alcohol) hard to make, while the aldehyde aldol is easy?",
+"hi": "Acetone का aldol (diacetone alcohol) बनाना मुश्किल क्यों है, जबकि aldehyde का aldol आसान है?"
+},
+"steps": [
+{
+"en": "Ketones are less electrophilic and more hindered than aldehydes.",
+"hi": "Ketones, aldehydes से कम electrophilic और ज़्यादा hindered हैं।"
+},
+{
+"en": "So the equilibrium for acetone lies on the side of starting material.",
+"hi": "इसलिए acetone के लिए equilibrium, starting material की तरफ़ है।"
+},
+{
+"en": "It is made by removing the product from the base as it forms (Soxhlet over Ba(OH)₂).",
+"hi": "इसे बनते ही base से product हटाकर बनाया जाता है (Ba(OH)₂ पर Soxhlet)।"
+}
+],
+"a": {
+"en": "Unfavourable equilibrium for ketones; the product must be removed.",
+"hi": "Ketones के लिए unfavourable equilibrium; product हटाना पड़ता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Acetaldehyde with dilute NaOH gives mainly:",
+"hi": "Dilute NaOH के साथ acetaldehyde मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Aldol: 3-hydroxybutanal.",
+"hi": "Aldol: 3-hydroxybutanal।"
+}
+],
+"why_not": {
+"en": "A is Cannizzaro (needs a non-enolizable aldehyde). C, D: no.",
+"hi": "A, Cannizzaro है (non-enolizable aldehyde चाहिए)। C, D: नहीं।"
+},
+"options": [
+{
+"en": "ethanol + acetate",
+"hi": "ethanol + acetate"
+},
+{
+"en": "3-hydroxybutanal",
+"hi": "3-hydroxybutanal"
+},
+{
+"en": "butanal",
+"hi": "butanal"
+},
+{
+"en": "acetic acid",
+"hi": "acetic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The base-catalysed dehydration of an aldol occurs by:",
+"hi": "Aldol का base-catalysed dehydration होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E1cB via the enolate.",
+"hi": "Enolate से E1cB।"
+}
+],
+"why_not": {
+"en": "A: HO⁻ is too poor for E2. B: in acid. C: no.",
+"hi": "A: E2 के लिए HO⁻ बहुत खराब है। B: acid में। C: नहीं।"
+},
+"options": [
+{
+"en": "E2 with HO⁻ as leaving group directly",
+"hi": "E2 with HO⁻ as leaving group directly"
+},
+{
+"en": "E1 via a carbocation",
+"hi": "E1 via a carbocation"
+},
+{
+"en": "SN2",
+"hi": "SN2"
+},
+{
+"en": "E1cB via an enolate",
+"hi": "E1cB via an enolate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The aldol reaction is catalytic in base.\nReason (R): The alkoxide formed in the addition step is protonated by water, regenerating hydroxide.",
+"hi": "Assertion (A): Aldol reaction, base में catalytic है।\nReason (R): Addition step में बना alkoxide, पानी से protonate होकर hydroxide फिर बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetone with Ba(OH)₂ gives diacetone alcohol; on heating with acid this gives:",
+"hi": "Ba(OH)₂ के साथ acetone, diacetone alcohol देता है; acid के साथ गरम करने पर यह देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Dehydration: mesityl oxide (4-methylpent-3-en-2-one).",
+"hi": "Dehydration: mesityl oxide (4-methylpent-3-en-2-one)।"
+}
+],
+"why_not": {
+"en": "B: reduction. A: retro-aldol is possible but not the main product. D needs a further aldol.",
+"hi": "B: reduction। A: retro-aldol संभव पर मुख्य product नहीं। D के लिए एक और aldol चाहिए।"
+},
+"options": [
+{
+"en": "acetone only",
+"hi": "acetone only"
+},
+{
+"en": "isopropanol",
+"hi": "isopropanol"
+},
+{
+"en": "mesityl oxide",
+"hi": "mesityl oxide"
+},
+{
+"en": "phorone",
+"hi": "phorone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Propanal + dilute NaOH (cold) gives:",
+"hi": "Propanal + dilute NaOH (ठंडा) देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C2 enolate adds to C1 of another molecule.",
+"hi": "C2 enolate, दूसरे molecule के C1 से जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A is the wrong connection. C is the dehydrated product (needs heat). D is Cannizzaro, not possible with α-H.",
+"hi": "A गलत जुड़ाव है। C, dehydrated product है (गरमी चाहिए)। D, Cannizzaro है, α-H के साथ संभव नहीं।"
+},
+"options": [
+{
+"en": "3-hydroxyhexanal",
+"hi": "3-hydroxyhexanal"
+},
+{
+"en": "3-hydroxy-2-methylpentanal",
+"hi": "3-hydroxy-2-methylpentanal"
+},
+{
+"en": "2-methylpent-2-enal",
+"hi": "2-methylpent-2-enal"
+},
+{
+"en": "propan-1-ol + propanoic acid",
+"hi": "propan-1-ol + propanoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In base, an aldol dehydrates mainly by:",
+"hi": "Base में aldol मुख्यतः किससे dehydrate होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Enolate expels HO⁻: E1cB.",
+"hi": "Enolate, HO⁻ बाहर निकालता है: E1cB।"
+}
+],
+"why_not": {
+"en": "A: HO⁻ is too poor for E2. B: needs acid. C is substitution.",
+"hi": "A: E2 के लिए HO⁻ बहुत खराब है। B: acid चाहिए। C, substitution है।"
+},
+"options": [
+{
+"en": "E2 with HO⁻ as leaving group",
+"hi": "E2 with HO⁻ as leaving group"
+},
+{
+"en": "E1 via a carbocation",
+"hi": "E1 via a carbocation"
+},
+{
+"en": "SN2",
+"hi": "SN2"
+},
+{
+"en": "E1cB",
+"hi": "E1cB"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetone heated with acid gives mainly:",
+"hi": "Acid के साथ गरम acetone मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Aldol then dehydration: mesityl oxide.",
+"hi": "Aldol फिर dehydration: mesityl oxide।"
+}
+],
+"why_not": {
+"en": "A dehydrates in acid. B is reduction. D needs methanol.",
+"hi": "A, acid में dehydrate होता है। B, reduction है। D के लिए methanol चाहिए।"
+},
+"options": [
+{
+"en": "diacetone alcohol only",
+"hi": "diacetone alcohol only"
+},
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "4-methylpent-3-en-2-one",
+"hi": "4-methylpent-3-en-2-one"
+},
+{
+"en": "2,2-dimethoxypropane",
+"hi": "2,2-dimethoxypropane"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many carbon atoms are in the aldol product of butanal with itself?",
+"hi": "Butanal के खुद के साथ aldol product में कितने carbon atoms हैं?"
+},
+"answer": "8",
+"steps": [
+{
+"en": "4 + 4 = 8.",
+"hi": "4 + 4 = 8।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Add a drop of dilute NaOH to acetaldehyde. Hydroxide is too weak a base to enolize the aldehyde completely, so a small amount of enolate forms, surrounded by unenolized aldehyde. The enolate attacks the carbonyl group of one of these molecules, and the alkoxide formed is protonated by water, regenerating hydroxide: the reaction is catalytic in base. The product, 3-hydroxybutanal, was given the trivial name aldol (ald-ehyde + alcoh-ol), and the name now covers the whole family of reactions between enols or enolates and aldehydes or ketones. Acetone does the same with insoluble Ba(OH)₂, giving diacetone alcohol.",
+"hi": "Acetaldehyde में dilute NaOH की एक बूँद डालिए। Hydroxide, aldehyde को पूरी तरह enolize करने के लिए बहुत कमज़ोर base है, इसलिए थोड़ा enolate बनता है, unenolized aldehyde से घिरा हुआ। Enolate इनमें से एक molecule के carbonyl group पर attack करता है, और बना alkoxide, पानी से protonate होकर hydroxide फिर बनाता है: reaction, base में catalytic है। Product, 3-hydroxybutanal, को trivial नाम aldol (ald-ehyde + alcoh-ol) दिया गया, और यह नाम अब enols या enolates और aldehydes या ketones के बीच की reactions के पूरे परिवार के लिए है। Insoluble Ba(OH)₂ के साथ acetone भी यही करता है, diacetone alcohol देते हुए।"
+},
+{
+"en": "Both reactions keep the base concentration low, because aldols dehydrate easily. Hydroxide is normally a bad leaving group, but here the carbonyl group makes elimination possible by the E1cB mechanism (ORG-15): a second enolization gives an enolate, which expels HO⁻ to form the conjugated enone (crotonaldehyde, mesityl oxide). Stronger base, higher temperature and longer times favour the enone. In acid, the enol (a weaker nucleophile than an enolate) attacks the protonated carbonyl compound, and the aldol is dehydrated even more readily (E1, often via a tertiary cation, with the C=O ensuring that only the conjugated enone forms). Acid-catalysed aldols therefore usually give the enone directly: cyclohexanone gives 2-cyclohexylidenecyclohexanone.",
+"hi": "दोनों reactions, base concentration कम रखती हैं, क्योंकि aldols आसानी से dehydrate होते हैं। Hydroxide सामान्यतः खराब leaving group है, पर यहाँ carbonyl group, E1cB mechanism (ORG-15) से elimination संभव बनाता है: दूसरा enolization, enolate देता है, जो HO⁻ निकालकर conjugated enone (crotonaldehyde, mesityl oxide) बनाता है। Stronger base, ऊँचा temperature और ज़्यादा समय, enone को favour करते हैं। Acid में enol (enolate से कमज़ोर nucleophile), protonated carbonyl compound पर attack करता है, और aldol और भी आसानी से dehydrate होता है (E1, अक्सर tertiary cation से, C=O यह पक्का करता है कि सिर्फ conjugated enone बने)। इसलिए acid-catalysed aldols आम तौर पर सीधे enone देते हैं: cyclohexanone, 2-cyclohexylidenecyclohexanone देता है।"
+}
+],
+"fig": "h01_base_aldol_mech",
+"key": {
+"en": "Aldol: enol/enolate + aldehyde/ketone → β-hydroxy carbonyl; base is catalytic. Dehydration to the conjugated enone: base (E1cB, via a second enolate) or acid (E1); vigorous conditions and acid favour the enone.",
+"hi": "Aldol: enol/enolate + aldehyde/ketone → β-hydroxy carbonyl; base catalytic है। Conjugated enone तक dehydration: base (E1cB, दूसरे enolate से) या acid (E1); कठोर conditions और acid, enone को favour करते हैं।"
+},
+"figs": [
+"h01_base_aldol_mech",
+"h02_acid_aldol_mech",
+"g01_aldol_basics"
+]
+}
+]
+},
+"ORG-23-02": {
+"examples": [
+{
+"q": {
+"en": "Pinacolone (3,3-dimethylbutan-2-one) undergoes a base-catalysed aldol with itself and dehydrates. Give the product.",
+"hi": "Pinacolone (3,3-dimethylbutan-2-one), base से खुद के साथ aldol और dehydration करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Only the CH₃ side has α-hydrogens (the t-Bu side has none).",
+"hi": "सिर्फ़ CH₃ तरफ़ α-hydrogens हैं (t-Bu तरफ़ नहीं)।"
+},
+{
+"en": "That enolate attacks the C=O of another molecule.",
+"hi": "वह enolate, दूसरे molecule के C=O पर attack करता है।"
+},
+{
+"en": "Dehydration gives one enone.",
+"hi": "Dehydration से एक enone मिलता है।"
+}
+],
+"a": {
+"en": "2,2,4,6,6-Pentamethylhept-4-en-3-one, a single product.",
+"hi": "2,2,4,6,6-Pentamethylhept-4-en-3-one, एक ही product।"
+},
+"mols": [
+[
+"CC(=O)C(C)(C)C",
+"pinacolone"
+],
+[
+"CC(C)(C)C(C)=CC(=O)C(C)(C)C",
+"enone"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone self-condenses with base. Why is there only one product?",
+"hi": "Cyclohexanone, base से self-condense होता है। सिर्फ़ एक product क्यों है?"
+},
+"steps": [
+{
+"en": "The ketone is symmetrical: both α-carbons are equivalent.",
+"hi": "Ketone symmetrical है: दोनों α-carbons समान हैं।"
+},
+{
+"en": "So only one enolate and one electrophile exist.",
+"hi": "इसलिए सिर्फ़ एक enolate और एक electrophile है।"
+},
+{
+"en": "Dehydration gives the conjugated enone.",
+"hi": "Dehydration से conjugated enone मिलता है।"
+}
+],
+"a": {
+"en": "2-Cyclohexylidenecyclohexanone (after dehydration).",
+"hi": "2-Cyclohexylidenecyclohexanone (dehydration के बाद)।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"cyclohexanone"
+],
+[
+"O=C1CCCCC1=C1CCCCC1",
+"enone"
+]
+]
+},
+{
+"q": {
+"en": "Why does butan-2-one give a mixture in a self-aldol, but acetophenone does not?",
+"hi": "Self-aldol में butan-2-one mixture क्यों देता है, पर acetophenone नहीं?"
+},
+"steps": [
+{
+"en": "Butan-2-one has α-H on both sides: two enolates.",
+"hi": "Butan-2-one में दोनों तरफ़ α-H है: दो enolates।"
+},
+{
+"en": "Acetophenone has α-H only on the methyl side.",
+"hi": "Acetophenone में सिर्फ़ methyl तरफ़ α-H है।"
+},
+{
+"en": "One enolate + one electrophile → one product.",
+"hi": "एक enolate + एक electrophile → एक product।"
+}
+],
+"a": {
+"en": "Blocked (one-sided) ketones give single self-aldols.",
+"hi": "Blocked (एक तरफ़ वाले) ketones, एक ही self-aldol देते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "γ-Butyrolactone is treated with LDA, then benzaldehyde. What forms?",
+"hi": "γ-Butyrolactone को LDA, फिर benzaldehyde से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "LDA forms the lactone enolate completely.",
+"hi": "LDA, lactone enolate पूरी तरह बनाता है।"
+},
+{
+"en": "It attacks benzaldehyde.",
+"hi": "यह benzaldehyde पर attack करता है।"
+},
+{
+"en": "Work-up gives the β-hydroxy lactone.",
+"hi": "Work-up से β-hydroxy lactone मिलता है।"
+}
+],
+"a": {
+"en": "3-(Hydroxy(phenyl)methyl)oxolan-2-one.",
+"hi": "3-(Hydroxy(phenyl)methyl)oxolan-2-one।"
+},
+"mols": [
+[
+"O=C1CCCO1",
+"γ-butyrolactone"
+],
+[
+"O=C1OCCC1C(O)c1ccccc1",
+"aldol"
+]
+]
+},
+{
+"q": {
+"en": "Why does a lactone enolate attacking another lactone not lose an alkoxide like an ester in a Claisen?",
+"hi": "Lactone enolate, दूसरे lactone पर attack करते समय ester की तरह Claisen में alkoxide क्यों नहीं खोता?"
+},
+"steps": [
+{
+"en": "In the tetrahedral intermediate the alkoxide is part of a ring.",
+"hi": "Tetrahedral intermediate में alkoxide, ring का हिस्सा है।"
+},
+{
+"en": "If it 'leaves', it stays tethered and can add straight back.",
+"hi": "अगर यह 'निकले', तो यह जुड़ा रहता है और तुरंत वापस जुड़ सकता है।"
+},
+{
+"en": "So lactone self-aldols can be done, but acyclic esters give Claisen products.",
+"hi": "इसलिए lactone self-aldols हो सकते हैं, पर acyclic esters, Claisen products देते हैं।"
+}
+],
+"a": {
+"en": "The tethered leaving group returns; lactones behave like ketones here.",
+"hi": "जुड़ा हुआ leaving group वापस आता है; यहाँ lactones, ketones जैसा व्यवहार करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethyl acetate + NaOEt: why is the product a β-keto ester, not an aldol?",
+"hi": "Ethyl acetate + NaOEt: product, aldol की जगह β-keto ester क्यों है?"
+},
+"steps": [
+{
+"en": "The ester enolate attacks another ester C=O.",
+"hi": "Ester enolate, दूसरे ester C=O पर attack करता है।"
+},
+{
+"en": "The tetrahedral intermediate expels EtO⁻ (a leaving group is present).",
+"hi": "Tetrahedral intermediate, EtO⁻ बाहर निकालता है (leaving group मौजूद है)।"
+},
+{
+"en": "This substitution gives ethyl acetoacetate.",
+"hi": "यह substitution, ethyl acetoacetate देता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-oxobutanoate (Claisen), not an aldol.",
+"hi": "Ethyl 3-oxobutanoate (Claisen), aldol नहीं।"
+},
+"mols": [
+[
+"CCOC(C)=O",
+"ethyl acetate"
+],
+[
+"CCOC(=O)CC(C)=O",
+"ethyl acetoacetate"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Pinacolone (t-BuCOCH₃) can enolize only towards:",
+"hi": "Pinacolone (t-BuCOCH₃) सिर्फ किसकी ओर enolize हो सकता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The methyl group (t-Bu has no α-H).",
+"hi": "Methyl group (t-Bu में α-H नहीं)।"
+}
+],
+"why_not": {
+"en": "A has no H. B, D wrong.",
+"hi": "A में H नहीं। B, D गलत।"
+},
+"options": [
+{
+"en": "the t-butyl group",
+"hi": "the t-butyl group"
+},
+{
+"en": "both sides",
+"hi": "both sides"
+},
+{
+"en": "the methyl group",
+"hi": "the methyl group"
+},
+{
+"en": "neither side",
+"hi": "neither side"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lactones give aldol condensation products with base.\nReason (R): In the tetrahedral intermediate the ring alkoxide cannot escape, so the ring closes again.",
+"hi": "Assertion (A): Lactones, base के साथ aldol condensation products देते हैं।\nReason (R): Tetrahedral intermediate में ring alkoxide निकल नहीं सकता, इसलिए ring फिर बंद हो जाती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone heated with acid gives mainly:",
+"hi": "Acid के साथ गरम cyclohexanone मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Aldol and dehydration: 2-cyclohexylidenecyclohexanone.",
+"hi": "Aldol और dehydration: 2-cyclohexylidenecyclohexanone।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "2-cyclohexylidenecyclohexanone",
+"hi": "2-cyclohexylidenecyclohexanone"
+},
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ethyl acetate with NaOEt gives a β-hydroxy ester (an aldol).\nReason (R): Ester enolates can attack ester carbonyl groups.",
+"hi": "Assertion (A): NaOEt के साथ ethyl acetate, β-hydroxy ester (एक aldol) देता है।\nReason (R): Ester enolates, ester carbonyl groups पर attack कर सकते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: EtO⁻ is expelled, giving the β-keto ester (Claisen). R true.",
+"hi": "A गलत: EtO⁻ निकलता है, β-keto ester देते हुए (Claisen)। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ketone gives a single self-aldol product?",
+"hi": "कौन सा ketone एक ही self-aldol product देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Only one enolizable side or symmetrical.",
+"hi": "सिर्फ़ एक enolizable तरफ़ या symmetrical।"
+}
+],
+"why_not": {
+"en": "B, C and D have α-H on both sides: two enolates.",
+"hi": "B, C और D में दोनों तरफ़ α-H है: दो enolates।"
+},
+"options": [
+{
+"en": "pinacolone",
+"hi": "pinacolone"
+},
+{
+"en": "butan-2-one",
+"hi": "butan-2-one"
+},
+{
+"en": "pentan-2-one",
+"hi": "pentan-2-one"
+},
+{
+"en": "3-methylbutan-2-one",
+"hi": "3-methylbutan-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl acetate with NaOEt gives mainly:",
+"hi": "NaOEt के साथ ethyl acetate मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Claisen: β-keto ester.",
+"hi": "Claisen: β-keto ester।"
+}
+],
+"why_not": {
+"en": "A would be an aldol (EtO⁻ leaves instead). B and D are not formed.",
+"hi": "A, aldol होता (इसकी जगह EtO⁻ निकलता है)। B और D नहीं बनते।"
+},
+"options": [
+{
+"en": "ethyl 3-hydroxybutanoate",
+"hi": "ethyl 3-hydroxybutanoate"
+},
+{
+"en": "but-2-enoic acid",
+"hi": "but-2-enoic acid"
+},
+{
+"en": "ethyl acetoacetate",
+"hi": "ethyl acetoacetate"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopentanone self-condensation (base, heat) gives:",
+"hi": "Cyclopentanone self-condensation (base, गरम) देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Symmetrical ketone: one enone.",
+"hi": "Symmetrical ketone: एक enone।"
+}
+],
+"why_not": {
+"en": "A and C are not aldol products. B: only one enolate is possible.",
+"hi": "A और C, aldol products नहीं। B: सिर्फ़ एक enolate संभव है।"
+},
+"options": [
+{
+"en": "cyclopentanol",
+"hi": "cyclopentanol"
+},
+{
+"en": "a mixture of four enones",
+"hi": "a mixture of four enones"
+},
+{
+"en": "cyclopentene",
+"hi": "cyclopentene"
+},
+{
+"en": "2-cyclopentylidenecyclopentanone",
+"hi": "2-cyclopentylidenecyclopentanone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lactone enolates can undergo aldol reactions with aldehydes.\nReason (R): Lactones have no leaving group.",
+"hi": "Assertion (A): Lactone enolates, aldehydes के साथ aldol reactions कर सकते हैं।\nReason (R): Lactones में कोई leaving group नहीं होता।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the ring O is a leaving group but stays tethered.",
+"hi": "A सही; R गलत: ring O, leaving group है पर जुड़ा रहता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Self-condensation is simplest when only one site can enolize. tert-Butyl methyl ketone (pinacolone) cannot enolize towards the t-butyl group, so its aldol (60–70%) is unambiguous. Lactones are blocked on one side by the ring oxygen and behave much like ketones (similar IR C=O frequencies, and unlike esters they are reduced by NaBH₄). γ-Butyrolactone with base gives an α-alkylidene lactone. The intermediate in the aldol step is a tetrahedral intermediate that could, in principle, expel the ring alkoxide as in ester substitution (ORG-09); but the alkoxide is tethered and simply closes back, while dehydration to the conjugated product is effectively irreversible. Open-chain esters behave differently: their alkoxide leaving group escapes, and the result is the Claisen condensation (topic 9).",
+"hi": "Self-condensation तब सबसे सरल है जब सिर्फ एक जगह enolize हो सके। tert-Butyl methyl ketone (pinacolone), t-butyl group की ओर enolize नहीं हो सकता, इसलिए उसका aldol (60–70%) स्पष्ट है। Lactones, ring oxygen से एक तरफ़ blocked हैं और ketones जैसा व्यवहार करते हैं (IR C=O frequencies समान, और esters के विपरीत NaBH₄ से reduce होते हैं)। Base के साथ γ-butyrolactone, α-alkylidene lactone देता है। Aldol step का intermediate एक tetrahedral intermediate है जो सिद्धांततः ester substitution (ORG-09) की तरह ring alkoxide निकाल सकता था; पर alkoxide बँधा हुआ है और बस वापस बंद हो जाता है, जबकि conjugated product तक dehydration व्यावहारिक रूप से irreversible है। Open-chain esters अलग व्यवहार करते हैं: उनका alkoxide leaving group निकल जाता है, और परिणाम Claisen condensation है (topic 9)।"
+},
+{
+"en": "Symmetrical cyclic ketones such as cyclohexanone also give a single self-condensation product: with acid or base, 2-cyclohexylidenecyclohexanone forms in good yield, through the acid-catalysed enol mechanism shown in topic 1 or through the base-catalysed aldol and E1cB. None of the intermediates is isolated; simple treatment of the ketone gives the enone.",
+"hi": "Cyclohexanone जैसे symmetrical cyclic ketones भी एक ही self-condensation product देते हैं: acid या base के साथ, topic 1 में दिखाए acid-catalysed enol mechanism से या base-catalysed aldol और E1cB से, 2-cyclohexylidenecyclohexanone अच्छी yield में बनता है। कोई intermediate अलग नहीं होता; ketone का सरल treatment, enone देता है।"
+}
+],
+"fig": "g02_selfcond",
+"key": {
+"en": "Self-condensations are clean when enolization is possible on only one side (t-Bu or aryl ketones, lactones, symmetrical ketones). Lactone aldols succeed because the tethered alkoxide cannot escape; open-chain esters do Claisen condensations instead.",
+"hi": "Self-condensations तब साफ़ होते हैं जब enolization सिर्फ एक तरफ़ संभव हो (t-Bu या aryl ketones, lactones, symmetrical ketones)। Lactone aldols सफल होते हैं क्योंकि बँधा alkoxide निकल नहीं सकता; open-chain esters इसकी जगह Claisen condensations करते हैं।"
+},
+"figs": [
+"g02_selfcond"
+]
+}
+]
+},
+"ORG-23-03": {
+"examples": [
+{
+"q": {
+"en": "Benzaldehyde and acetone (excess benzaldehyde) react with NaOH. Give the product.",
+"hi": "Benzaldehyde और acetone (ज़्यादा benzaldehyde) NaOH से react करते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "Only acetone can form an enolate.",
+"hi": "सिर्फ़ acetone, enolate बना सकता है।"
+},
+{
+"en": "Benzaldehyde is the better electrophile; each aldol dehydrates (conjugation with Ph).",
+"hi": "Benzaldehyde, बेहतर electrophile है; हर aldol dehydrate होता है (Ph के साथ conjugation)।"
+},
+{
+"en": "Both methyl groups react with excess PhCHO.",
+"hi": "ज़्यादा PhCHO के साथ दोनों methyl groups react करते हैं।"
+}
+],
+"a": {
+"en": "Dibenzylideneacetone (1,5-diphenylpenta-1,4-dien-3-one).",
+"hi": "Dibenzylideneacetone (1,5-diphenylpenta-1,4-dien-3-one)।"
+},
+"mols": [
+[
+"O=Cc1ccccc1",
+"benzaldehyde"
+],
+[
+"O=C(/C=C/c1ccccc1)/C=C/c1ccccc1",
+"dba"
+]
+]
+},
+{
+"q": {
+"en": "Acetophenone + benzaldehyde with NaOH in ethanol (Claisen–Schmidt). Give the product.",
+"hi": "Ethanol में NaOH के साथ acetophenone + benzaldehyde (Claisen–Schmidt)। Product बताइए।"
+},
+"steps": [
+{
+"en": "Acetophenone enolizes (CH₃ side); benzaldehyde cannot.",
+"hi": "Acetophenone enolize होता है (CH₃ तरफ़); benzaldehyde नहीं।"
+},
+{
+"en": "The enolate attacks the more electrophilic aldehyde.",
+"hi": "Enolate, ज़्यादा electrophilic aldehyde पर attack करता है।"
+},
+{
+"en": "Dehydration gives the E-enone.",
+"hi": "Dehydration से E-enone मिलता है।"
+}
+],
+"a": {
+"en": "Chalcone, (E)-1,3-diphenylprop-2-en-1-one.",
+"hi": "Chalcone, (E)-1,3-diphenylprop-2-en-1-one।"
+},
+"mols": [
+[
+"CC(=O)c1ccccc1",
+"acetophenone"
+],
+[
+"O=C(/C=C/c1ccccc1)c1ccccc1",
+"chalcone"
+]
+]
+},
+{
+"q": {
+"en": "Why does a crossed aldol between ethanal and propanal give a poor result?",
+"hi": "Ethanal और propanal के बीच crossed aldol खराब परिणाम क्यों देता है?"
+},
+"steps": [
+{
+"en": "Both aldehydes can enolize.",
+"hi": "दोनों aldehydes, enolize हो सकते हैं।"
+},
+{
+"en": "Both can act as electrophiles.",
+"hi": "दोनों electrophiles का काम कर सकते हैं।"
+},
+{
+"en": "So four aldols form (two self, two crossed).",
+"hi": "इसलिए चार aldols बनते हैं (दो self, दो crossed)।"
+}
+],
+"a": {
+"en": "A mixture of four products; a good crossed aldol needs one non-enolizable partner.",
+"hi": "चार products का mixture; अच्छे crossed aldol के लिए एक non-enolizable partner चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzaldehyde is heated with concentrated KOH. What forms?",
+"hi": "Benzaldehyde को concentrated KOH के साथ गरम किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "HO⁻ adds to C=O (no α-H, so no enolate).",
+"hi": "HO⁻, C=O से जुड़ता है (α-H नहीं, इसलिए enolate नहीं)।"
+},
+{
+"en": "The tetrahedral anion transfers H⁻ to a second benzaldehyde.",
+"hi": "Tetrahedral anion, दूसरे benzaldehyde को H⁻ देता है।"
+},
+{
+"en": "Proton exchange gives the carboxylate and the alcohol.",
+"hi": "Proton exchange से carboxylate और alcohol मिलते हैं।"
+}
+],
+"a": {
+"en": "Benzyl alcohol + potassium benzoate (Cannizzaro).",
+"hi": "Benzyl alcohol + potassium benzoate (Cannizzaro)।"
+},
+"mols": [
+[
+"OCc1ccccc1",
+"benzyl alcohol"
+],
+[
+"O=C([O-])c1ccccc1",
+"benzoate"
+]
+]
+},
+{
+"q": {
+"en": "Ethanal reacts with excess formaldehyde and Ca(OH)₂. Give the final product.",
+"hi": "Ethanal, ज़्यादा formaldehyde और Ca(OH)₂ से react करता है। अंतिम product बताइए।"
+},
+"steps": [
+{
+"en": "Three aldols with HCHO replace all three α-H by CH₂OH.",
+"hi": "HCHO के साथ तीन aldols, तीनों α-H को CH₂OH से बदलते हैं।"
+},
+{
+"en": "The product (no α-H left) undergoes a crossed Cannizzaro with HCHO.",
+"hi": "Product (α-H नहीं बचा), HCHO के साथ crossed Cannizzaro करता है।"
+},
+{
+"en": "HCHO is oxidised to formate; the aldehyde is reduced.",
+"hi": "HCHO, formate में oxidise होता है; aldehyde reduce होता है।"
+}
+],
+"a": {
+"en": "Pentaerythritol, C(CH₂OH)₄.",
+"hi": "Pentaerythritol, C(CH₂OH)₄।"
+},
+"mols": [
+[
+"OCC(CO)(CO)CO",
+"pentaerythritol"
+]
+]
+},
+{
+"q": {
+"en": "In a crossed Cannizzaro between benzaldehyde and formaldehyde, which aldehyde is oxidised and why?",
+"hi": "Benzaldehyde और formaldehyde के crossed Cannizzaro में कौन सा aldehyde oxidise होता है और क्यों?"
+},
+"steps": [
+{
+"en": "HO⁻ adds fastest to the most electrophilic aldehyde, HCHO.",
+"hi": "HO⁻ सबसे तेज़ सबसे electrophilic aldehyde, HCHO, से जुड़ता है।"
+},
+{
+"en": "That adduct is the hydride donor, so HCHO becomes formate.",
+"hi": "वह adduct, hydride donor है, इसलिए HCHO, formate बनता है।"
+},
+{
+"en": "Benzaldehyde accepts H⁻ and becomes benzyl alcohol.",
+"hi": "Benzaldehyde, H⁻ लेकर benzyl alcohol बनता है।"
+}
+],
+"a": {
+"en": "Formaldehyde is oxidised; useful to reduce ArCHO cleanly.",
+"hi": "Formaldehyde oxidise होता है; ArCHO को साफ़ reduce करने के लिए उपयोगी।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair gives a clean crossed aldol with catalytic NaOH?",
+"hi": "Catalytic NaOH के साथ कौन-सी जोड़ी साफ़ crossed aldol देती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Acetophenone (only enolizable) + benzaldehyde (non-enolizable, more electrophilic).",
+"hi": "Acetophenone (अकेला enolizable) + benzaldehyde (non-enolizable, ज़्यादा electrophilic)।"
+}
+],
+"why_not": {
+"en": "B: Ph₂CO is a poor electrophile. C, A: both enolizable.",
+"hi": "B: Ph₂CO खराब electrophile है। C, A: दोनों enolizable।"
+},
+"options": [
+{
+"en": "acetone + butanone",
+"hi": "acetone + butanone"
+},
+{
+"en": "acetaldehyde + benzophenone",
+"hi": "acetaldehyde + benzophenone"
+},
+{
+"en": "propanal + butanal",
+"hi": "propanal + butanal"
+},
+{
+"en": "acetophenone + benzaldehyde",
+"hi": "acetophenone + benzaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetaldehyde with excess formaldehyde and NaOH gives:",
+"hi": "Excess formaldehyde और NaOH के साथ acetaldehyde देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Three aldols then Cannizzaro: pentaerythritol.",
+"hi": "तीन aldols फिर Cannizzaro: pentaerythritol।"
+}
+],
+"why_not": {
+"en": "A: further aldols occur. B: not the product. D: wrong skeleton.",
+"hi": "A: आगे aldols होते हैं। B: product नहीं। D: गलत skeleton।"
+},
+"options": [
+{
+"en": "3-hydroxypropanal only",
+"hi": "3-hydroxypropanal only"
+},
+{
+"en": "acrolein",
+"hi": "acrolein"
+},
+{
+"en": "pentaerythritol",
+"hi": "pentaerythritol"
+},
+{
+"en": "glycerol",
+"hi": "glycerol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Benzaldehyde with concentrated NaOH gives benzyl alcohol and benzoate.\nReason (R): The hydrate anion of benzaldehyde transfers a hydride to another benzaldehyde.",
+"hi": "Assertion (A): Concentrated NaOH के साथ benzaldehyde, benzyl alcohol और benzoate देता है।\nReason (R): Benzaldehyde का hydrate anion, दूसरे benzaldehyde को hydride देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked (Cannizzaro).",
+"hi": "दोनों सही और जुड़े (Cannizzaro)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which aldehyde CAN act as the enol partner?",
+"hi": "कौन-सा aldehyde enol partner बन सकता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only one with α-H: 2-methylpropanal.",
+"hi": "सिर्फ α-H वाला: 2-methylpropanal।"
+}
+],
+"why_not": {
+"en": "A, B, C have no α-H.",
+"hi": "A, B, C में α-H नहीं।"
+},
+"options": [
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "pivalaldehyde",
+"hi": "pivalaldehyde"
+},
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "2-methylpropanal",
+"hi": "2-methylpropanal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetophenone + benzaldehyde + NaOH/EtOH gives:",
+"hi": "Acetophenone + benzaldehyde + NaOH/EtOH देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Claisen–Schmidt: chalcone.",
+"hi": "Claisen–Schmidt: chalcone।"
+}
+],
+"why_not": {
+"en": "A needs cyanide. C is Tishchenko. D comes from acetone.",
+"hi": "A के लिए cyanide चाहिए। C, Tishchenko है। D, acetone से बनता है।"
+},
+"options": [
+{
+"en": "benzoin",
+"hi": "benzoin"
+},
+{
+"en": "chalcone",
+"hi": "chalcone"
+},
+{
+"en": "benzyl benzoate",
+"hi": "benzyl benzoate"
+},
+{
+"en": "dibenzylideneacetone",
+"hi": "dibenzylideneacetone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethanal + excess HCHO + Ca(OH)₂ gives:",
+"hi": "Ethanal + ज़्यादा HCHO + Ca(OH)₂ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Three aldols + crossed Cannizzaro.",
+"hi": "तीन aldols + crossed Cannizzaro।"
+}
+],
+"why_not": {
+"en": "A and B stop too early. C has only three carbons.",
+"hi": "A और B बहुत जल्दी रुकते हैं। C में सिर्फ़ तीन carbons हैं।"
+},
+"options": [
+{
+"en": "3-hydroxypropanal",
+"hi": "3-hydroxypropanal"
+},
+{
+"en": "acrolein",
+"hi": "acrolein"
+},
+{
+"en": "glycerol",
+"hi": "glycerol"
+},
+{
+"en": "pentaerythritol",
+"hi": "pentaerythritol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which aldehyde undergoes the Cannizzaro reaction?",
+"hi": "कौन सा aldehyde, Cannizzaro reaction देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No α-H: 2,2-dimethylpropanal.",
+"hi": "α-H नहीं: 2,2-dimethylpropanal।"
+}
+],
+"why_not": {
+"en": "B, C and D have α-H and undergo aldol instead.",
+"hi": "B, C और D में α-H है और ये इसकी जगह aldol देते हैं।"
+},
+"options": [
+{
+"en": "2,2-dimethylpropanal",
+"hi": "2,2-dimethylpropanal"
+},
+{
+"en": "propanal",
+"hi": "propanal"
+},
+{
+"en": "2-methylpropanal",
+"hi": "2-methylpropanal"
+},
+{
+"en": "phenylethanal",
+"hi": "phenylethanal"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many different aldol products (ignoring stereoisomers) can form from a mixture of ethanal and propanal with NaOH?",
+"hi": "Ethanal और propanal के mixture से NaOH के साथ कितने अलग aldol products (stereoisomers छोड़कर) बन सकते हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "2 enolates × 2 electrophiles = 4.",
+"hi": "2 enolates × 2 electrophiles = 4।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Crossed (mixed) aldols between two different carbonyl compounds are far more useful, but need thought. Acetophenone and 4-nitrobenzaldehyde with NaOH in aqueous ethanol give the enone quantitatively. Only the ketone can enolize (the aldehyde has no α-H), and its enolate prefers to attack the aldehyde, which is more electrophilic than another ketone molecule (more so because of the nitro group). Contrast acetaldehyde and benzophenone: only acetaldehyde can enolize, but benzophenone is hindered and conjugated, a worse electrophile than acetaldehyde itself, so the acetaldehyde just condenses with itself.",
+"hi": "दो अलग carbonyl compounds के बीच crossed (mixed) aldols कहीं ज़्यादा उपयोगी हैं, पर सोच चाहिए। Aqueous ethanol में NaOH के साथ acetophenone और 4-nitrobenzaldehyde, quantitatively enone देते हैं। सिर्फ ketone enolize हो सकता है (aldehyde में α-H नहीं), और उसका enolate, aldehyde पर attack करना पसंद करता है, जो दूसरे ketone molecule से ज़्यादा electrophilic है (nitro group के कारण और भी)। Acetaldehyde और benzophenone से तुलना कीजिए: सिर्फ acetaldehyde enolize हो सकता है, पर benzophenone hindered और conjugated है, खुद acetaldehyde से खराब electrophile, इसलिए acetaldehyde बस अपने आप से condense होता है।"
+},
+{
+"en": "So a crossed aldol using catalytic base or acid works well only if (1) one partner alone can enolize, and (2) the other cannot enolize and is more electrophilic than the enolizable partner. Everyone remembers the first condition; the second is easily forgotten. Useful non-enolizable electrophiles include formaldehyde, aryl and heteroaryl aldehydes (benzaldehyde, furfural) and aldehydes with a tertiary α-carbon (pivalaldehyde); diaryl ketones are too unreactive, and esters and amides acylate enolates rather than doing aldols.",
+"hi": "इसलिए catalytic base या acid वाला crossed aldol तभी अच्छा काम करता है जब (1) अकेले एक partner enolize हो सके, और (2) दूसरा enolize न हो सके और enolizable partner से ज़्यादा electrophilic हो। पहली शर्त सबको याद रहती है; दूसरी आसानी से भूल जाती है। उपयोगी non-enolizable electrophiles में formaldehyde, aryl और heteroaryl aldehydes (benzaldehyde, furfural) और tertiary α-carbon वाले aldehydes (pivalaldehyde) हैं; diaryl ketones बहुत unreactive हैं, और esters और amides, aldols करने की बजाय enolates को acylate करते हैं।"
+}
+],
+"fig": "g03_crossed",
+"key": null,
+"figs": [
+"g03_crossed"
+]
+},
+{
+"heading": {
+"en": "Formaldehyde: too much of a good thing",
+"hi": "Formaldehyde: अच्छी चीज़ की अति"
+},
+"paras": [
+{
+"en": "Formaldehyde cannot enolize and is the most electrophilic aldehyde, but it is too reactive. With acetaldehyde and NaOH, three successive aldols replace all three α-hydrogens by CH₂OH groups. A fourth formaldehyde then reduces the remaining aldehyde by the Cannizzaro reaction: hydroxide adds to a non-enolizable aldehyde to give a hydrate anion (or dianion), which transfers a hydride to another aldehyde molecule, giving a carboxylate and an alcohol. Here formaldehyde is the hydride donor (giving formate), and the product is pentaerythritol, C(CH₂OH)₄ (80–90%), an important industrial chemical.",
+"hi": "Formaldehyde enolize नहीं हो सकता और सबसे electrophilic aldehyde है, पर बहुत reactive है। Acetaldehyde और NaOH के साथ, तीन लगातार aldols तीनों α-hydrogens को CH₂OH groups से बदल देते हैं। फिर चौथा formaldehyde, बचे aldehyde को Cannizzaro reaction से reduce करता है: hydroxide, non-enolizable aldehyde में जुड़कर hydrate anion (या dianion) देता है, जो दूसरे aldehyde molecule को hydride देता है, carboxylate और alcohol देते हुए। यहाँ formaldehyde hydride donor है (formate देते हुए), और product pentaerythritol, C(CH₂OH)₄ (80–90%), एक महत्वपूर्ण industrial chemical है।"
+}
+],
+"fig": "g04_pentaerythritol",
+"key": {
+"en": "Crossed aldol with catalytic base works if: only one partner enolizes, and the other is non-enolizable and more electrophilic. HCHO is too reactive (multiple aldols, then Cannizzaro: hydride transfer from a hydrate anion).",
+"hi": "Catalytic base वाला crossed aldol तब काम करता है जब: सिर्फ एक partner enolize हो, और दूसरा non-enolizable और ज़्यादा electrophilic हो। HCHO बहुत reactive है (कई aldols, फिर Cannizzaro: hydrate anion से hydride transfer)।"
+},
+"figs": [
+"g04_pentaerythritol",
+"h03_cannizzaro_mech"
+]
+}
+]
+},
+"ORG-23-04": {
+"examples": [
+{
+"q": {
+"en": "Acetophenone, formaldehyde and dimethylamine hydrochloride are heated together. Give the product.",
+"hi": "Acetophenone, formaldehyde और dimethylamine hydrochloride को साथ गरम किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Me₂NH and CH₂O form the iminium ion CH₂=NMe₂⁺.",
+"hi": "Me₂NH और CH₂O, iminium ion CH₂=NMe₂⁺ बनाते हैं।"
+},
+{
+"en": "The enol of acetophenone attacks the iminium.",
+"hi": "Acetophenone का enol, iminium पर attack करता है।"
+},
+{
+"en": "A β-amino ketone (Mannich base) results.",
+"hi": "β-amino ketone (Mannich base) बनता है।"
+}
+],
+"a": {
+"en": "3-(Dimethylamino)-1-phenylpropan-1-one.",
+"hi": "3-(Dimethylamino)-1-phenylpropan-1-one।"
+},
+"mols": [
+[
+"CN(C)CCC(=O)c1ccccc1",
+"Mannich base"
+]
+]
+},
+{
+"q": {
+"en": "The Mannich base of cyclohexanone (2-(dimethylaminomethyl)cyclohexanone) is treated with MeI, then base. What forms?",
+"hi": "Cyclohexanone के Mannich base को MeI, फिर base से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "MeI quaternises the nitrogen: a good leaving group (NMe₃).",
+"hi": "MeI, nitrogen को quaternise करता है: अच्छा leaving group (NMe₃)।"
+},
+{
+"en": "Base forms the enolate.",
+"hi": "Base, enolate बनाता है।"
+},
+{
+"en": "E1cB expels NMe₃.",
+"hi": "E1cB, NMe₃ बाहर निकालता है।"
+}
+],
+"a": {
+"en": "2-Methylenecyclohexanone (an exo-methylene ketone).",
+"hi": "2-Methylenecyclohexanone (exo-methylene ketone)।"
+},
+"mols": [
+[
+"CN(C)CC1CCCCC1=O",
+"Mannich base"
+],
+[
+"C=C1CCCCC1=O",
+"exo-methylene"
+]
+]
+},
+{
+"q": {
+"en": "Why is formaldehyde used as an iminium rather than directly in an aldol with a ketone?",
+"hi": "Ketone के साथ formaldehyde को aldol में सीधे की जगह iminium के रूप में क्यों इस्तेमाल करते हैं?"
+},
+"steps": [
+{
+"en": "HCHO in base adds many times and gives polymers and Cannizzaro products.",
+"hi": "Base में HCHO कई बार जुड़ता है और polymers और Cannizzaro products देता है।"
+},
+{
+"en": "The iminium reacts once under acid conditions, giving the amine.",
+"hi": "Iminium, acid conditions में एक बार react करता है, amine देता है।"
+},
+{
+"en": "The amine product is no longer electrophilic, so it stops there.",
+"hi": "Amine product अब electrophilic नहीं है, इसलिए यह वहीं रुकता है।"
+}
+],
+"a": {
+"en": "The Mannich reaction is a controlled single CH₂ transfer.",
+"hi": "Mannich reaction, एक नियंत्रित CH₂ transfer है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nitromethane and benzaldehyde react with NaOH, then acid. What forms?",
+"hi": "Nitromethane और benzaldehyde, NaOH फिर acid से react करते हैं। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The nitronate adds to benzaldehyde (Henry reaction).",
+"hi": "Nitronate, benzaldehyde से जुड़ता है (Henry reaction)।"
+},
+{
+"en": "The β-nitro alcohol loses water easily (conjugation with Ph and NO₂).",
+"hi": "β-nitro alcohol आसानी से पानी खोता है (Ph और NO₂ के साथ conjugation)।"
+},
+{
+"en": "This gives a nitroalkene.",
+"hi": "इससे nitroalkene मिलता है।"
+}
+],
+"a": {
+"en": "(E)-(2-Nitrovinyl)benzene (β-nitrostyrene).",
+"hi": "(E)-(2-Nitrovinyl)benzene (β-nitrostyrene)।"
+},
+"mols": [
+[
+"[O-][N+](=O)/C=C/c1ccccc1",
+"β-nitrostyrene"
+]
+]
+},
+{
+"q": {
+"en": "Nitromethane and acetone react with a little base. Why does the nitroalkane, not acetone, form the anion?",
+"hi": "Nitromethane और acetone, थोड़े base से react करते हैं। Acetone की जगह nitroalkane, anion क्यों बनाता है?"
+},
+"steps": [
+{
+"en": "Nitromethane pKa ≈ 10; acetone pKa ≈ 20.",
+"hi": "Nitromethane pKa ≈ 10; acetone pKa ≈ 20।"
+},
+{
+"en": "A weak base removes only the much more acidic proton.",
+"hi": "कमज़ोर base सिर्फ़ ज़्यादा acidic proton हटाता है।"
+},
+{
+"en": "The nitronate adds to acetone's C=O.",
+"hi": "Nitronate, acetone के C=O से जुड़ता है।"
+}
+],
+"a": {
+"en": "2-Methyl-1-nitropropan-2-ol.",
+"hi": "2-Methyl-1-nitropropan-2-ol।"
+},
+"mols": [
+[
+"CC(C)(O)C[N+](=O)[O-]",
+"nitro alcohol"
+]
+]
+},
+{
+"q": {
+"en": "How can the Henry product 2-nitro-1-phenylethanol be turned into 2-amino-1-phenylethanol?",
+"hi": "Henry product 2-nitro-1-phenylethanol को 2-amino-1-phenylethanol में कैसे बदला जा सकता है?"
+},
+"steps": [
+{
+"en": "Keep the alcohol; reduce only NO₂.",
+"hi": "Alcohol रखिए; सिर्फ़ NO₂ reduce कीजिए।"
+},
+{
+"en": "H₂ over Pd or Raney Ni (or Fe/HCl) reduces NO₂ to NH₂.",
+"hi": "Pd या Raney Ni पर H₂ (या Fe/HCl), NO₂ को NH₂ में reduce करता है।"
+},
+{
+"en": "This gives a 1,2-amino alcohol.",
+"hi": "इससे 1,2-amino alcohol मिलता है।"
+}
+],
+"a": {
+"en": "Henry + reduction is a route to β-amino alcohols.",
+"hi": "Henry + reduction, β-amino alcohols का रास्ता है।"
+},
+"mols": [
+[
+"OC(C[N+](=O)[O-])c1ccccc1",
+"nitro alcohol"
+],
+[
+"NCC(O)c1ccccc1",
+"amino alcohol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The electrophile in the Mannich reaction is:",
+"hi": "Mannich reaction में electrophile है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The iminium ion CH₂=NR₂⁺.",
+"hi": "Iminium ion CH₂=NR₂⁺।"
+}
+],
+"why_not": {
+"en": "A, C, D: not the electrophile.",
+"hi": "A, C, D: electrophile नहीं।"
+},
+"options": [
+{
+"en": "formaldehyde hydrate",
+"hi": "formaldehyde hydrate"
+},
+{
+"en": "an iminium ion CH₂=NR₂⁺",
+"hi": "an iminium ion CH₂=NR₂⁺"
+},
+{
+"en": "the enolate",
+"hi": "the enolate"
+},
+{
+"en": "the ammonium salt",
+"hi": "the ammonium salt"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Mannich base R–CO–CH₂CH₂NMe₂ is converted into the enone RCOCH=CH₂ by:",
+"hi": "Mannich base R–CO–CH₂CH₂NMe₂ को enone RCOCH=CH₂ में बदला जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "MeI (quaternize), then base (E1cB).",
+"hi": "MeI (quaternize), फिर base (E1cB)।"
+}
+],
+"why_not": {
+"en": "A, B reduce. D: NMe₂ is a poor leaving group.",
+"hi": "A, B reduce करते हैं। D: NMe₂ खराब leaving group है।"
+},
+"options": [
+{
+"en": "H₂, Pd",
+"hi": "H₂, Pd"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "MeI, then base",
+"hi": "MeI, then base"
+},
+{
+"en": "HCl, heat only",
+"hi": "HCl, heat only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A mixture of cyclohexanone and nitromethane with NaOH gives the nitro-aldol, not the cyclohexanone self-aldol.\nReason (R): Nitromethane (pKa 10) is far more acidic than cyclohexanone (pKa ≈ 20).",
+"hi": "Assertion (A): NaOH के साथ cyclohexanone और nitromethane का mixture, cyclohexanone self-aldol नहीं, nitro-aldol देता है।\nReason (R): Nitromethane (pKa 10), cyclohexanone (pKa ≈ 20) से कहीं ज़्यादा acidic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many molecules of formaldehyde are incorporated in the Mannich product of cyclohexanone, Me₂NH and CH₂O?",
+"hi": "Cyclohexanone, Me₂NH और CH₂O के Mannich product में formaldehyde के कितने molecules शामिल होते हैं?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "Exactly one (as the CH₂ of CH₂NMe₂).",
+"hi": "ठीक एक (CH₂NMe₂ के CH₂ के रूप में)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetophenone + CH₂O + Me₂NH·HCl gives:",
+"hi": "Acetophenone + CH₂O + Me₂NH·HCl देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mannich base.",
+"hi": "Mannich base।"
+}
+],
+"why_not": {
+"en": "A forms only after quaternisation and elimination. B and D are not formed.",
+"hi": "A सिर्फ़ quaternisation और elimination के बाद बनता है। B और D नहीं बनते।"
+},
+"options": [
+{
+"en": "1-phenylprop-2-en-1-one",
+"hi": "1-phenylprop-2-en-1-one"
+},
+{
+"en": "N,N-dimethylbenzamide",
+"hi": "N,N-dimethylbenzamide"
+},
+{
+"en": "3-(dimethylamino)-1-phenylpropan-1-one",
+"hi": "3-(dimethylamino)-1-phenylpropan-1-one"
+},
+{
+"en": "2-phenylpropanal",
+"hi": "2-phenylpropanal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Mannich base treated with MeI and then base gives:",
+"hi": "MeI फिर base से treat किया गया Mannich base देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "E1cB loss of NMe₃: α-methylene ketone.",
+"hi": "NMe₃ का E1cB निकलना: α-methylene ketone।"
+}
+],
+"why_not": {
+"en": "B is not formed. C eliminates in base. D is unrelated.",
+"hi": "B नहीं बनता। C, base में eliminate होता है। D असंबंधित है।"
+},
+"options": [
+{
+"en": "an α-methylene ketone",
+"hi": "an α-methylene ketone"
+},
+{
+"en": "an N-methyl amide",
+"hi": "an N-methyl amide"
+},
+{
+"en": "a quaternary ammonium only",
+"hi": "a quaternary ammonium only"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nitromethane + benzaldehyde, base then acid, gives:",
+"hi": "Nitromethane + benzaldehyde, base फिर acid, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Henry then dehydration: nitrostyrene.",
+"hi": "Henry फिर dehydration: nitrostyrene।"
+}
+],
+"why_not": {
+"en": "A, C and D are not formed.",
+"hi": "A, C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "benzyl nitrite",
+"hi": "benzyl nitrite"
+},
+{
+"en": "β-nitrostyrene",
+"hi": "β-nitrostyrene"
+},
+{
+"en": "phenylacetic acid",
+"hi": "phenylacetic acid"
+},
+{
+"en": "nitrobenzene",
+"hi": "nitrobenzene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In a mixture of nitromethane and acetone with a weak base, nitromethane is deprotonated.\nReason (R): Nitromethane (pKa ≈ 10) is far more acidic than acetone (pKa ≈ 20).",
+"hi": "Assertion (A): कमज़ोर base के साथ nitromethane और acetone के mixture में nitromethane deprotonate होता है।\nReason (R): Nitromethane (pKa ≈ 10), acetone (pKa ≈ 20) से कहीं ज़्यादा acidic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The Mannich reaction adds one, and only one, CH₂ unit from formaldehyde. An enolizable ketone (e.g. cyclohexanone), a secondary amine (e.g. Me₂NH), aqueous formaldehyde and catalytic HCl give a β-amino ketone (a Mannich base). The amine adds to the more electrophilic carbonyl compound, formaldehyde; acid-catalysed loss of water gives the iminium ion CH₂=NMe₂⁺ (stable enough to be sold as its iodide, Eschenmoser's salt). The iminium ion is attacked by the enol of the ketone, a nitrogen analogue of the aldol reaction.",
+"hi": "Mannich reaction, formaldehyde से एक, और सिर्फ एक, CH₂ unit जोड़ती है। Enolizable ketone (जैसे cyclohexanone), secondary amine (जैसे Me₂NH), aqueous formaldehyde और catalytic HCl, β-amino ketone (Mannich base) देते हैं। Amine, ज़्यादा electrophilic carbonyl compound, formaldehyde, में जुड़ता है; acid-catalysed पानी का निकलना iminium ion CH₂=NMe₂⁺ देता है (इतना stable कि उसके iodide, Eschenmoser's salt, के रूप में बिकता है)। Iminium ion पर ketone का enol attack करता है, aldol reaction का nitrogen analogue।"
+},
+{
+"en": "Mannich bases are useful in their own right (many drugs are β-amino ketones or derived from them), and they are convenient precursors of exo-methylene ketones, enones with a CH₂= terminus that are too reactive to make by aldol reactions with formaldehyde or to store. Methylating the amine (MeI) gives a quaternary ammonium salt; base then forms the enolate, which expels Me₃N by E1cB, like aldol dehydration but with a better leaving group. The Mannich base is stored and the enone released only when needed, for example for a Michael addition (ORG-22). Any secondary amine will do; piperidine and pyrrolidine are less volatile and less smelly than Me₂NH.",
+"hi": "Mannich bases अपने आप में उपयोगी हैं (कई drugs, β-amino ketones हैं या उनसे बनती हैं), और वे exo-methylene ketones के सुविधाजनक precursors हैं, CH₂= सिरे वाले enones जो formaldehyde के साथ aldol reactions से बनाने या रखने के लिए बहुत reactive हैं। Amine को methylate (MeI) करने पर quaternary ammonium salt मिलता है; फिर base, enolate बनाता है, जो E1cB से Me₃N निकालता है, aldol dehydration जैसा पर बेहतर leaving group के साथ। Mannich base रखा जाता है और enone सिर्फ ज़रूरत पर छोड़ा जाता है, जैसे Michael addition (ORG-22) के लिए। कोई भी secondary amine चलेगा; piperidine और pyrrolidine, Me₂NH से कम volatile और कम बदबूदार हैं।"
+}
+],
+"fig": "h04_mannich_mech",
+"key": null,
+"figs": [
+"h04_mannich_mech",
+"g05_mannich"
+]
+},
+{
+"heading": {
+"en": "Nitroalkanes: enolizable but not electrophilic",
+"hi": "Nitroalkanes: enolizable पर electrophilic नहीं"
+},
+"paras": [
+{
+"en": "The complementary trick is a partner that can form an 'enolate' but cannot act as an electrophile: a nitroalkane (ORG-22). Cyclohexanone and nitromethane with NaOH in methanol give the nitro-aldol (Henry reaction) product, not the cyclohexanone self-aldol, because the base removes the much more acidic proton of nitromethane (pKa 10) rather than that of the ketone (pKa ≈ 20); even an amine is basic enough. With aromatic aldehydes, elimination is hard to stop and gives nitroalkenes, excellent Michael acceptors. Soldier termites of Prorhinotermes simplex spray (E)-1-nitropentadec-1-ene at enemies; a radiolabelled sample, made by a nitro-aldol of nitromethane and the aldehyde followed by elimination, showed that worker termites of the same species detoxify it by enzymatic reduction to the nitroalkane.",
+"hi": "पूरक तरकीब ऐसा partner है जो 'enolate' बना सके पर electrophile न बन सके: nitroalkane (ORG-22)। Methanol में NaOH के साथ cyclohexanone और nitromethane, nitro-aldol (Henry reaction) product देते हैं, cyclohexanone self-aldol नहीं, क्योंकि base, ketone (pKa ≈ 20) की बजाय nitromethane का कहीं ज़्यादा acidic proton (pKa 10) हटाता है; amine भी पर्याप्त basic है। Aromatic aldehydes के साथ elimination रोकना कठिन है और nitroalkenes देता है, उत्कृष्ट Michael acceptors। Prorhinotermes simplex के soldier termites दुश्मनों पर (E)-1-nitropentadec-1-ene छिड़कते हैं; nitromethane और aldehyde के nitro-aldol और फिर elimination से बने radiolabelled sample ने दिखाया कि उसी species के worker termites इसे enzymatic reduction से nitroalkane में बदलकर निष्क्रिय करते हैं।"
+}
+],
+"fig": "g06_henry",
+"key": {
+"en": "Mannich: R₂NH + CH₂O → CH₂=NR₂⁺; enol attacks → β-amino ketone; MeI then base (E1cB) → exo-methylene ketone. Henry: nitroalkane (pKa 10) deprotonated selectively, adds to C=O; ArCHO gives nitroalkenes.",
+"hi": "Mannich: R₂NH + CH₂O → CH₂=NR₂⁺; enol attack → β-amino ketone; MeI फिर base (E1cB) → exo-methylene ketone। Henry: nitroalkane (pKa 10) चुनकर deprotonate, C=O में जुड़ता है; ArCHO से nitroalkenes।"
+},
+"figs": [
+"g06_henry"
+]
+}
+]
+},
+"ORG-23-05": {
+"examples": [
+{
+"q": {
+"en": "Acetone is treated with LDA at −78 °C, then with propanal. Give the product after work-up.",
+"hi": "Acetone को −78 °C पर LDA, फिर propanal से treat किया जाता है। Work-up के बाद product बताइए।"
+},
+"steps": [
+{
+"en": "LDA converts all the acetone into its lithium enolate.",
+"hi": "LDA, सारे acetone को lithium enolate में बदलता है।"
+},
+{
+"en": "Propanal is added last, so it meets only enolate, not base.",
+"hi": "Propanal आखिर में डाला जाता है, इसलिए यह सिर्फ़ enolate से मिलता है, base से नहीं।"
+},
+{
+"en": "Addition through a six-membered Li chelate; work-up gives the aldol.",
+"hi": "छह सदस्यों वाले Li chelate से addition; work-up से aldol मिलता है।"
+}
+],
+"a": {
+"en": "4-Hydroxyhexan-2-one.",
+"hi": "4-Hydroxyhexan-2-one।"
+},
+"mols": [
+[
+"CC(C)=O",
+"acetone"
+],
+[
+"CCC(O)CC(C)=O",
+"4-hydroxyhexan-2-one"
+]
+]
+},
+{
+"q": {
+"en": "Why can an enolizable aldehyde be the electrophile in a lithium enolate aldol, but not in a NaOH aldol?",
+"hi": "Lithium enolate aldol में enolizable aldehyde electrophile क्यों हो सकता है, पर NaOH aldol में नहीं?"
+},
+"steps": [
+{
+"en": "With NaOH, both partners are in equilibrium with their enolates: mixtures.",
+"hi": "NaOH के साथ, दोनों partners अपने enolates के साथ equilibrium में हैं: mixtures।"
+},
+{
+"en": "With LDA, the ketone is fully enolized before the aldehyde is added.",
+"hi": "LDA के साथ, aldehyde डालने से पहले ketone पूरी तरह enolize हो जाता है।"
+},
+{
+"en": "At −78 °C, addition to the aldehyde is faster than proton transfer.",
+"hi": "−78 °C पर, aldehyde पर addition, proton transfer से तेज़ है।"
+}
+],
+"a": {
+"en": "Pre-formed enolate + fast addition = one crossed product.",
+"hi": "पहले बना enolate + तेज़ addition = एक crossed product।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The lithium enolate of acetophenone is added to but-2-enal. Does it add 1,2 or 1,4?",
+"hi": "Acetophenone का lithium enolate, but-2-enal में डाला जाता है। यह 1,2 जुड़ता है या 1,4?"
+},
+"steps": [
+{
+"en": "Lithium enolates react fast and irreversibly at low temperature.",
+"hi": "Lithium enolates, कम temperature पर तेज़ और irreversibly react करते हैं।"
+},
+{
+"en": "The aldehyde C=O is the most electrophilic site.",
+"hi": "Aldehyde C=O सबसे electrophilic site है।"
+},
+{
+"en": "So direct (1,2) addition occurs.",
+"hi": "इसलिए direct (1,2) addition होता है।"
+}
+],
+"a": {
+"en": "1,2-Addition: 3-hydroxy-1-phenylhex-4-en-1-one.",
+"hi": "1,2-Addition: 3-hydroxy-1-phenylhex-4-en-1-one।"
+},
+"mols": [
+[
+"C/C=C/C(O)CC(=O)c1ccccc1",
+"1,2-adduct"
+]
+]
+},
+{
+"q": {
+"en": "1-(Trimethylsilyloxy)cyclohexene reacts with benzaldehyde and TiCl₄ at −78 °C. Give the product after work-up.",
+"hi": "1-(Trimethylsilyloxy)cyclohexene, −78 °C पर benzaldehyde और TiCl₄ से react करता है। Work-up के बाद product बताइए।"
+},
+"steps": [
+{
+"en": "TiCl₄ binds the aldehyde oxygen, making it very electrophilic.",
+"hi": "TiCl₄, aldehyde oxygen से जुड़कर उसे बहुत electrophilic बनाता है।"
+},
+{
+"en": "The silyl enol ether attacks through carbon.",
+"hi": "Silyl enol ether, carbon से attack करता है।"
+},
+{
+"en": "Work-up removes Ti and Si, giving the aldol.",
+"hi": "Work-up, Ti और Si हटाता है, aldol मिलता है।"
+}
+],
+"a": {
+"en": "2-(Hydroxy(phenyl)methyl)cyclohexan-1-one.",
+"hi": "2-(Hydroxy(phenyl)methyl)cyclohexan-1-one।"
+},
+"mols": [
+[
+"C[Si](C)(C)OC1=CCCCC1",
+"silyl enol ether"
+],
+[
+"O=C1CCCCC1C(O)c1ccccc1",
+"aldol"
+]
+]
+},
+{
+"q": {
+"en": "Why is a Lewis acid needed in the Mukaiyama aldol?",
+"hi": "Mukaiyama aldol में Lewis acid क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "A silyl enol ether is a weak, neutral nucleophile.",
+"hi": "Silyl enol ether, कमज़ोर, neutral nucleophile है।"
+},
+{
+"en": "An ordinary aldehyde is not electrophilic enough for it.",
+"hi": "सामान्य aldehyde, इसके लिए पर्याप्त electrophilic नहीं है।"
+},
+{
+"en": "The Lewis acid activates the aldehyde, not the enol ether.",
+"hi": "Lewis acid, aldehyde को activate करता है, enol ether को नहीं।"
+}
+],
+"a": {
+"en": "Lewis acid activation of the electrophile.",
+"hi": "Electrophile का Lewis acid activation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Can the Mukaiyama aldol use an enolizable aldehyde such as propanal? Explain.",
+"hi": "क्या Mukaiyama aldol, propanal जैसे enolizable aldehyde का इस्तेमाल कर सकता है? समझाइए।"
+},
+"steps": [
+{
+"en": "No base is present, so propanal does not enolize.",
+"hi": "कोई base नहीं है, इसलिए propanal enolize नहीं होता।"
+},
+{
+"en": "Only the silyl enol ether can be the nucleophile.",
+"hi": "सिर्फ़ silyl enol ether, nucleophile हो सकता है।"
+},
+{
+"en": "So the crossed aldol is clean.",
+"hi": "इसलिए crossed aldol साफ़ होता है।"
+}
+],
+"a": {
+"en": "Yes: one nucleophile, one electrophile.",
+"hi": "हाँ: एक nucleophile, एक electrophile।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diethyl ketone is treated with Bu₂BOTf and i-Pr₂NEt, then benzaldehyde, then H₂O₂. What kind of product forms?",
+"hi": "Diethyl ketone को Bu₂BOTf और i-Pr₂NEt, फिर benzaldehyde, फिर H₂O₂ से treat किया जाता है। किस तरह का product बनता है?"
+},
+"steps": [
+{
+"en": "Bu₂BOTf and the amine give the Z boron enolate.",
+"hi": "Bu₂BOTf और amine, Z boron enolate देते हैं।"
+},
+{
+"en": "Short B–O bonds give a tight chair TS.",
+"hi": "छोटे B–O bonds, कसा हुआ chair TS देते हैं।"
+},
+{
+"en": "Oxidative work-up (H₂O₂) frees the aldol.",
+"hi": "Oxidative work-up (H₂O₂), aldol मुक्त करता है।"
+}
+],
+"a": {
+"en": "The syn aldol, 1-hydroxy-2-methyl-1-phenylpentan-3-one, highly selective.",
+"hi": "Syn aldol, 1-hydroxy-2-methyl-1-phenylpentan-3-one, बहुत selective।"
+},
+"mols": [
+[
+"CCC(=O)C(C)C(O)c1ccccc1",
+"aldol"
+]
+]
+},
+{
+"q": {
+"en": "Why are boron enolates more stereoselective than lithium enolates in aldols?",
+"hi": "Aldols में boron enolates, lithium enolates से ज़्यादा stereoselective क्यों हैं?"
+},
+"steps": [
+{
+"en": "B–O bonds are shorter than Li–O bonds.",
+"hi": "B–O bonds, Li–O bonds से छोटे हैं।"
+},
+{
+"en": "This gives a compact chair transition state.",
+"hi": "इससे compact chair transition state बनता है।"
+},
+{
+"en": "Steric differences are magnified, so one diastereomer dominates.",
+"hi": "Steric अंतर बढ़ जाते हैं, इसलिए एक diastereomer हावी होता है।"
+}
+],
+"a": {
+"en": "Tighter TS, higher selectivity.",
+"hi": "कसा हुआ TS, ज़्यादा selectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name three directed-aldol methods and the reagent that makes each enol equivalent.",
+"hi": "तीन directed-aldol तरीके और हर enol equivalent बनाने वाला reagent बताइए।"
+},
+"steps": [
+{
+"en": "Lithium enolate: LDA, THF, −78 °C.",
+"hi": "Lithium enolate: LDA, THF, −78 °C।"
+},
+{
+"en": "Boron enolate: R₂BOTf + i-Pr₂NEt.",
+"hi": "Boron enolate: R₂BOTf + i-Pr₂NEt।"
+},
+{
+"en": "Silyl enol ether: Me₃SiCl/Et₃N, used with TiCl₄ (Mukaiyama).",
+"hi": "Silyl enol ether: Me₃SiCl/Et₃N, TiCl₄ के साथ (Mukaiyama)।"
+}
+],
+"a": {
+"en": "Li (simple), B (selective), Si + Lewis acid (neutral).",
+"hi": "Li (सरल), B (selective), Si + Lewis acid (neutral)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why does a lithium enolate add to cinnamaldehyde 1,2 (at C=O) rather than 1,4?",
+"hi": "Lithium enolate, cinnamaldehyde में 1,4 की बजाय 1,2 (C=O पर) क्यों जुड़ता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The cyclic Li-chelated TS delivers the enolate to the coordinated C=O (kinetic, irreversible).",
+"hi": "Cyclic Li-chelated TS, enolate को coordinated C=O तक पहुँचाता है (kinetic, irreversible)।"
+}
+],
+"why_not": {
+"en": "A, C, D false.",
+"hi": "A, C, D गलत।"
+},
+"options": [
+{
+"en": "cinnamaldehyde has no β-carbon",
+"hi": "cinnamaldehyde has no β-carbon"
+},
+{
+"en": "the reaction goes through a Li-chelated cyclic TS at the C=O",
+"hi": "the reaction goes through a Li-chelated cyclic TS at the C=O"
+},
+{
+"en": "1,4-addition is impossible for aldehydes",
+"hi": "1,4-addition is impossible for aldehydes"
+},
+{
+"en": "LDA reduces the C=C",
+"hi": "LDA reduces the C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Mukaiyama aldol, TiCl₄:",
+"hi": "Mukaiyama aldol में TiCl₄:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Activates the aldehyde by coordination (Lewis acid).",
+"hi": "Coordination से aldehyde को activate करता है (Lewis acid)।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "deprotonates the ketone",
+"hi": "deprotonates the ketone"
+},
+{
+"en": "reduces the aldehyde",
+"hi": "reduces the aldehyde"
+},
+{
+"en": "coordinates and activates the aldehyde C=O",
+"hi": "coordinates and activates the aldehyde C=O"
+},
+{
+"en": "makes the lithium enolate",
+"hi": "makes the lithium enolate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lithium enolates can be used to make crossed aldols with enolizable aldehydes.\nReason (R): The enolate is made completely first, and the aldehyde is added afterwards.",
+"hi": "Assertion (A): Lithium enolates से enolizable aldehydes के साथ crossed aldols बनाए जा सकते हैं।\nReason (R): Enolate पहले पूरी तरह बनाया जाता है, और aldehyde बाद में डाला जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Silyl enol ethers react with aldehydes without any catalyst at −78 °C.\nReason (R): The Si–O bond is very strong.",
+"hi": "Assertion (A): Silyl enol ethers, −78 °C पर बिना किसी catalyst के aldehydes से react करते हैं।\nReason (R): Si–O bond बहुत मज़बूत है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: a Lewis acid (TiCl₄) is needed. R true but irrelevant.",
+"hi": "A गलत: Lewis acid (TiCl₄) चाहिए। R सही पर अप्रासंगिक।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is an oxidative work-up (H₂O₂) used at the end of a boron-mediated aldol reaction?",
+"hi": "Boron-mediated aldol reaction के अंत में oxidative work-up (H₂O₂) क्यों use होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The product is a boron aldolate (B–O bond); H₂O₂ cleaves the B–C/B–O bonds and releases the free β-hydroxy ketone.",
+"hi": "Product, boron aldolate (B–O bond) है; H₂O₂, B–C/B–O bonds तोड़कर मुक्त β-hydroxy ketone छोड़ता है।"
+}
+],
+"why_not": {
+"en": "A: the alcohol survives. B, C: not the purpose.",
+"hi": "A: alcohol बचता है। B, C: उद्देश्य नहीं।"
+},
+"options": [
+{
+"en": "To oxidize the β-hydroxyl group to a ketone",
+"hi": "To oxidize the β-hydroxyl group to a ketone"
+},
+{
+"en": "To destroy excess aldehyde",
+"hi": "To destroy excess aldehyde"
+},
+{
+"en": "To convert the amine base into its N-oxide",
+"hi": "To convert the amine base into its N-oxide"
+},
+{
+"en": "To cleave the boron from the aldolate and release the β-hydroxy carbonyl product",
+"hi": "To cleave the boron from the aldolate and release the β-hydroxy carbonyl product"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetone + LDA (−78 °C), then propanal, then H₃O⁺ gives:",
+"hi": "Acetone + LDA (−78 °C), फिर propanal, फिर H₃O⁺ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Acetone enolate adds to propanal.",
+"hi": "Acetone enolate, propanal से जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A is propanal self-aldol. C is acetone self-condensation. D is not an aldol.",
+"hi": "A, propanal का self-aldol है। C, acetone self-condensation है। D, aldol नहीं है।"
+},
+"options": [
+{
+"en": "3-hydroxy-2-methylpentanal",
+"hi": "3-hydroxy-2-methylpentanal"
+},
+{
+"en": "4-hydroxyhexan-2-one",
+"hi": "4-hydroxyhexan-2-one"
+},
+{
+"en": "4-methylpent-3-en-2-one",
+"hi": "4-methylpent-3-en-2-one"
+},
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Mukaiyama aldol, TiCl₄:",
+"hi": "Mukaiyama aldol में TiCl₄:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Activates the aldehyde.",
+"hi": "Aldehyde को activate करता है।"
+}
+],
+"why_not": {
+"en": "A: no base. B: not a reductant. C: the silyl enol ether attacks intact.",
+"hi": "A: कोई base नहीं। B: reductant नहीं। C: silyl enol ether बरकरार रहकर attack करता है।"
+},
+"options": [
+{
+"en": "deprotonates the ketone",
+"hi": "deprotonates the ketone"
+},
+{
+"en": "reduces the aldehyde",
+"hi": "reduces the aldehyde"
+},
+{
+"en": "removes the silyl group first",
+"hi": "removes the silyl group first"
+},
+{
+"en": "activates the aldehyde as a Lewis acid",
+"hi": "activates the aldehyde as a Lewis acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Boron enolates give higher aldol diastereoselectivity than lithium enolates because:",
+"hi": "Boron enolates, lithium enolates से ज़्यादा aldol diastereoselectivity इसलिए देते हैं क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Shorter B–O bonds: tighter chair TS.",
+"hi": "छोटे B–O bonds: कसा हुआ chair TS।"
+}
+],
+"why_not": {
+"en": "B is false. C: B–O is covalent. D is not the reason.",
+"hi": "B गलत है। C: B–O covalent है। D कारण नहीं है।"
+},
+"options": [
+{
+"en": "B–O bonds are shorter, giving a tighter TS",
+"hi": "B–O bonds are shorter, giving a tighter TS"
+},
+{
+"en": "boron is more electropositive",
+"hi": "boron is more electropositive"
+},
+{
+"en": "boron enolates are ionic",
+"hi": "boron enolates are ionic"
+},
+{
+"en": "they react at higher temperature",
+"hi": "they react at higher temperature"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Most aldol reactions don't meet the conditions of topic 3: both partners are enolizable aldehydes or ketones. Then one partner must be converted completely into a specific enol equivalent before the other is added, in two separate steps. As in ORG-22, a specific enol equivalent has the reactivity of an enol or enolate but can be made in good yield, and now we add one more requirement: no aldol reaction may occur while it is being made.",
+"hi": "ज़्यादातर aldol reactions, topic 3 की शर्तें पूरी नहीं करतीं: दोनों partners enolizable aldehydes या ketones हैं। तब दूसरा डालने से पहले, दो अलग steps में, एक partner को पूरी तरह specific enol equivalent में बदलना होता है। ORG-22 की तरह, specific enol equivalent में enol या enolate की reactivity होती है पर उसे अच्छी yield में बनाया जा सकता है, और अब एक और शर्त: उसके बनने के दौरान कोई aldol reaction नहीं होनी चाहिए।"
+},
+{
+"en": "Lithium enolates (LDA, THF, −78 °C) form so fast that the partly formed enolate has no time to attack unenolized ketone. When the aldehyde is added, it coordinates to the same lithium, and the aldol occurs intramolecularly through a six-membered cyclic transition state (a Zimmerman–Traxler arrangement), giving the lithium aldolate; work-up gives the aldol. This works even with enolizable aldehydes as electrophiles: pinacolone's lithium enolate and butanal give the crossed aldol with no self-condensation of the aldehyde. The cyclic mechanism also ensures direct (1,2) addition to enals such as cinnamaldehyde, not conjugate addition.",
+"hi": "Lithium enolates (LDA, THF, −78 °C) इतनी तेज़ी से बनते हैं कि आधा बना enolate, unenolized ketone पर attack करने का समय नहीं पाता। जब aldehyde डाला जाता है, तो वह उसी lithium से coordinate करता है, और aldol, six-membered cyclic transition state (Zimmerman–Traxler व्यवस्था) से intramolecularly होता है, lithium aldolate देते हुए; work-up, aldol देता है। यह electrophiles के रूप में enolizable aldehydes के साथ भी काम करता है: pinacolone का lithium enolate और butanal, aldehyde के self-condensation के बिना crossed aldol देते हैं। Cyclic mechanism, cinnamaldehyde जैसे enals में conjugate नहीं, direct (1,2) addition भी पक्का करता है।"
+}
+],
+"fig": "h05_li_aldol_mech",
+"key": null,
+"figs": [
+"h05_li_aldol_mech",
+"g07_li_aldol"
+]
+},
+{
+"heading": {
+"en": "Silyl enol ethers: the Mukaiyama aldol",
+"hi": "Silyl enol ethers: Mukaiyama aldol"
+},
+"paras": [
+{
+"en": "Silyl enol ethers are neutral, non-basic and only weakly nucleophilic, like reactive alkenes; they do not react with aldehydes on their own. A Lewis acid, usually TiCl₄, coordinates to the aldehyde oxygen and makes it electrophilic enough to be attacked. Chloride (or the titanium alkoxide) then takes the silyl group, and the immediate product is the silyl ether of the aldol, hydrolysed on work-up. This is the Mukaiyama aldol. The ant trail pheromone manicone was made this way: the silyl enol ether of pentan-3-one with TiCl₄ and 2-methylbutanal gave the aldol (92%, no significant self-condensation of either partner), and TsOH dehydrated it to the enone (83%).",
+"hi": "Silyl enol ethers, neutral, non-basic और सिर्फ हल्के nucleophilic हैं, reactive alkenes जैसे; वे अपने आप aldehydes से react नहीं करते। Lewis acid, आम तौर पर TiCl₄, aldehyde oxygen से coordinate करके उसे attack होने लायक electrophilic बनाता है। फिर chloride (या titanium alkoxide) silyl group ले लेता है, और तात्कालिक product, aldol का silyl ether है, जो work-up पर hydrolyse होता है। यह Mukaiyama aldol है। Ant trail pheromone manicone ऐसे बनाया गया: TiCl₄ और 2-methylbutanal के साथ pentan-3-one का silyl enol ether, aldol देता है (92%, किसी भी partner का कोई महत्वपूर्ण self-condensation नहीं), और TsOH ने उसे enone में dehydrate किया (83%)।"
+},
+{
+"en": "Each metal brings its own strengths to the directed aldol. Lithium enolates are the easiest to make, but the products can equilibrate (retro-aldol) and stereoselectivity is modest. Boron enolates, made from the ketone with a dialkylboron triflate or chloride and a tertiary amine, react with aldehydes cleanly at −78 °C; the boron aldolate is cleaved at the end by oxidative work-up (H₂O₂, buffer). The short B–O bonds give a tight cyclic transition state, which is why boron enolates give the highest diastereoselectivity (ORG-30). Titanium and tin(II) enolates, made with TiCl₄ or Sn(OTf)₂ and an amine, are useful alternatives.",
+"hi": "Directed aldol में हर metal की अपनी खूबियाँ हैं। Lithium enolates बनाने में सबसे आसान हैं, पर products, equilibrate (retro-aldol) हो सकते हैं और stereoselectivity मामूली है। Boron enolates, ketone से dialkylboron triflate या chloride और tertiary amine के साथ बनते हैं, और −78 °C पर aldehydes से साफ़ react करते हैं; अंत में boron aldolate को oxidative work-up (H₂O₂, buffer) से तोड़ा जाता है। छोटे B–O bonds, कसी cyclic transition state देते हैं, इसीलिए boron enolates सबसे ज़्यादा diastereoselectivity देते हैं (ORG-30)। TiCl₄ या Sn(OTf)₂ और amine से बने titanium और tin(II) enolates, उपयोगी विकल्प हैं।"
+},
+{
+"en": "The Mukaiyama aldol complements these methods because it can use the more substituted (thermodynamic) silyl enol ether, which is hard to exploit as a lithium enolate without equilibration. With TiCl₄ in CH₂Cl₂, the silyl enol ether of 2-methylcyclohexanone adds to benzaldehyde through the more substituted carbon. The classical version is not very stereoselective, but catalytic variants (for example Ph₂BOH in water) give good syn selectivity.",
+"hi": "Mukaiyama aldol इन तरीकों का पूरक है क्योंकि यह ज़्यादा substituted (thermodynamic) silyl enol ether use कर सकता है, जिसे equilibration के बिना lithium enolate के रूप में use करना कठिन है। CH₂Cl₂ में TiCl₄ के साथ, 2-methylcyclohexanone का silyl enol ether, ज़्यादा substituted carbon से benzaldehyde पर add होता है। Classical version बहुत stereoselective नहीं है, पर catalytic variants (जैसे पानी में Ph₂BOH) अच्छी syn selectivity देते हैं।"
+}
+],
+"fig": "h06_mukaiyama_mech",
+"key": {
+"en": "Specific enol equivalents: make one partner's enolate completely, then add the electrophile. Lithium enolates: basic and reactive; aldol via a 6-membered Li-chelated TS; 1,2 to enals. Silyl enol ethers: neutral; need TiCl₄ (Mukaiyama aldol); give silylated aldols.",
+"hi": "Specific enol equivalents: एक partner का enolate पूरा बनाइए, फिर electrophile डालिए। Lithium enolates: basic और reactive; 6-membered Li-chelated TS से aldol; enals पर 1,2। Silyl enol ethers: neutral; TiCl₄ चाहिए (Mukaiyama aldol); silylated aldols देते हैं।"
+},
+"figs": [
+"h06_mukaiyama_mech",
+"g08_mukaiyama"
+]
+}
+]
+},
+"ORG-23-06": {
+"examples": [
+{
+"q": {
+"en": "Benzaldehyde reacts with Ph₃P=CHCO₂Et. Give the product.",
+"hi": "Benzaldehyde, Ph₃P=CHCO₂Et से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The stabilized ylid adds to C=O like an enolate.",
+"hi": "Stabilized ylid, enolate की तरह C=O से जुड़ता है।"
+},
+{
+"en": "An oxaphosphetane forms and loses Ph₃P=O.",
+"hi": "Oxaphosphetane बनता है और Ph₃P=O खोता है।"
+},
+{
+"en": "Stabilized ylids give mainly the E-alkene.",
+"hi": "Stabilized ylids, मुख्यतः E-alkene देते हैं।"
+}
+],
+"a": {
+"en": "Ethyl (E)-cinnamate.",
+"hi": "Ethyl (E)-cinnamate।"
+},
+"mols": [
+[
+"CCOC(=O)/C=C/c1ccccc1",
+"ethyl cinnamate"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone reacts with triethyl phosphonoacetate and NaH (HWE). Give the product.",
+"hi": "Cyclohexanone, triethyl phosphonoacetate और NaH (HWE) से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "NaH deprotonates the phosphonate (between P=O and C=O).",
+"hi": "NaH, phosphonate (P=O और C=O के बीच) को deprotonate करता है।"
+},
+{
+"en": "The anion adds to the ketone C=O.",
+"hi": "Anion, ketone C=O से जुड़ता है।"
+},
+{
+"en": "Phosphate leaves, giving the C=C.",
+"hi": "Phosphate निकलता है, C=C बनता है।"
+}
+],
+"a": {
+"en": "Ethyl 2-cyclohexylideneacetate (water-soluble phosphate by-product).",
+"hi": "Ethyl 2-cyclohexylideneacetate (पानी में घुलने वाला phosphate by-product)।"
+},
+"mols": [
+[
+"CCOC(=O)C=C1CCCCC1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Why is an HWE reagent better than a direct aldol to make an α,β-unsaturated ester from an aldehyde?",
+"hi": "Aldehyde से α,β-unsaturated ester बनाने के लिए HWE reagent, direct aldol से बेहतर क्यों है?"
+},
+"steps": [
+{
+"en": "Ester enolates in base cause Claisen and aldehyde self-aldol.",
+"hi": "Base में ester enolates, Claisen और aldehyde self-aldol कराते हैं।"
+},
+{
+"en": "The phosphonate anion is formed selectively (pKa ≈ 13).",
+"hi": "Phosphonate anion selectively बनता है (pKa ≈ 13)।"
+},
+{
+"en": "Elimination is built in, giving the E-alkene directly.",
+"hi": "Elimination अंदर ही है, सीधे E-alkene मिलता है।"
+}
+],
+"a": {
+"en": "A selective, built-in condensation.",
+"hi": "एक selective, अंदर से जुड़ा condensation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzaldehyde, diethyl malonate, a little piperidine and acetic acid are heated. Give the product.",
+"hi": "Benzaldehyde, diethyl malonate, थोड़ा piperidine और acetic acid गरम किए जाते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "Piperidine (with AcOH) forms an iminium from benzaldehyde and also deprotonates malonate.",
+"hi": "Piperidine (AcOH के साथ), benzaldehyde से iminium बनाता है और malonate को deprotonate भी करता है।"
+},
+{
+"en": "Malonate adds; the amine is eliminated.",
+"hi": "Malonate जुड़ता है; amine निकलती है।"
+},
+{
+"en": "The product has a C=C between the aryl carbon and the malonate carbon.",
+"hi": "Product में aryl carbon और malonate carbon के बीच C=C है।"
+}
+],
+"a": {
+"en": "Diethyl benzylidenemalonate (Knoevenagel).",
+"hi": "Diethyl benzylidenemalonate (Knoevenagel)।"
+},
+"mols": [
+[
+"CCOC(=O)C(=Cc1ccccc1)C(=O)OCC",
+"benzylidenemalonate"
+]
+]
+},
+{
+"q": {
+"en": "Benzaldehyde and malonic acid are heated in pyridine with a little piperidine (Doebner). Give the product.",
+"hi": "Benzaldehyde और malonic acid को थोड़े piperidine के साथ pyridine में गरम किया जाता है (Doebner)। Product बताइए।"
+},
+"steps": [
+{
+"en": "Knoevenagel condensation gives benzylidenemalonic acid.",
+"hi": "Knoevenagel condensation से benzylidenemalonic acid बनता है।"
+},
+{
+"en": "Heating causes loss of CO₂.",
+"hi": "गरम करने पर CO₂ निकलता है।"
+},
+{
+"en": "The E-acid is formed.",
+"hi": "E-acid बनता है।"
+}
+],
+"a": {
+"en": "(E)-Cinnamic acid.",
+"hi": "(E)-Cinnamic acid।"
+},
+"mols": [
+[
+"OC(=O)/C=C/c1ccccc1",
+"cinnamic acid"
+]
+]
+},
+{
+"q": {
+"en": "Why do Knoevenagel reactions need only weak bases such as piperidine?",
+"hi": "Knoevenagel reactions को सिर्फ़ piperidine जैसे कमज़ोर bases क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "1,3-Dicarbonyls have pKa ≈ 9–13.",
+"hi": "1,3-Dicarbonyls का pKa ≈ 9–13 है।"
+},
+{
+"en": "A weak amine base is enough to make some enolate.",
+"hi": "थोड़ा enolate बनाने के लिए कमज़ोर amine base पर्याप्त है।"
+},
+{
+"en": "The aldehyde is not enolized, so it does not self-condense.",
+"hi": "Aldehyde enolize नहीं होता, इसलिए self-condense नहीं होता।"
+}
+],
+"a": {
+"en": "Acidic donors + weak base = selective condensation.",
+"hi": "Acidic donors + कमज़ोर base = selective condensation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Benzaldehyde + malonic acid in pyridine/piperidine (heat) gives:",
+"hi": "Pyridine/piperidine (गरम) में benzaldehyde + malonic acid देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Doebner: E-cinnamic acid.",
+"hi": "Doebner: E-cinnamic acid।"
+}
+],
+"why_not": {
+"en": "A: reduced. B: E is favoured. C: oxidation.",
+"hi": "A: reduced। B: E favoured है। C: oxidation।"
+},
+"options": [
+{
+"en": "benzylmalonic acid",
+"hi": "benzylmalonic acid"
+},
+{
+"en": "Z-cinnamic acid",
+"hi": "Z-cinnamic acid"
+},
+{
+"en": "benzoic acid",
+"hi": "benzoic acid"
+},
+{
+"en": "E-cinnamic acid",
+"hi": "E-cinnamic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a Knoevenagel reaction of diethyl malonate with butanal, why is piperidine/AcOH used rather than NaOEt?",
+"hi": "Butanal के साथ diethyl malonate की Knoevenagel reaction में NaOEt की बजाय piperidine/AcOH क्यों use होता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A weak base enolizes the malonate (pKa 13) but not the aldehyde (pKa 20), avoiding self-aldol.",
+"hi": "कमज़ोर base, malonate (pKa 13) को enolize करता है पर aldehyde (pKa 20) को नहीं, self-aldol से बचते हुए।"
+}
+],
+"why_not": {
+"en": "A, C, D false.",
+"hi": "A, C, D गलत।"
+},
+"options": [
+{
+"en": "it reduces the aldehyde",
+"hi": "it reduces the aldehyde"
+},
+{
+"en": "it enolizes the malonate but not the aldehyde",
+"hi": "it enolizes the malonate but not the aldehyde"
+},
+{
+"en": "it hydrolyses the esters",
+"hi": "it hydrolyses the esters"
+},
+{
+"en": "NaOEt is too weak",
+"hi": "NaOEt is too weak"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ph₃P=CHCHO is a commercially available, stable 'enolate of acetaldehyde'.\nReason (R): The carbanion is stabilized by both the C=O and the Ph₃P⁺ group.",
+"hi": "Assertion (A): Ph₃P=CHCHO, व्यावसायिक रूप से उपलब्ध, stable 'acetaldehyde का enolate' है।\nReason (R): Carbanion, C=O और Ph₃P⁺ group दोनों से stabilized है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent is best for converting cyclohexanone into ethyl cyclohexylideneacetate?",
+"hi": "Cyclohexanone को ethyl cyclohexylideneacetate में बदलने के लिए कौन-सा reagent सबसे अच्छा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "HWE: (EtO)₂P(O)CH₂CO₂Et + base (stabilized ylids react poorly with ketones).",
+"hi": "HWE: (EtO)₂P(O)CH₂CO₂Et + base (stabilized ylids, ketones से खराब react करते हैं)।"
+}
+],
+"why_not": {
+"en": "A: poor with ketones. C: Claisen. D: gives the β-hydroxy ester.",
+"hi": "A: ketones के साथ खराब। C: Claisen। D: β-hydroxy ester देता है।"
+},
+"options": [
+{
+"en": "Ph₃P=CHCO₂Et",
+"hi": "Ph₃P=CHCO₂Et"
+},
+{
+"en": "(EtO)₂P(O)CH₂CO₂Et + NaH",
+"hi": "(EtO)₂P(O)CH₂CO₂Et + NaH"
+},
+{
+"en": "ethyl acetate + NaOEt",
+"hi": "ethyl acetate + NaOEt"
+},
+{
+"en": "ethyl bromoacetate + Zn",
+"hi": "ethyl bromoacetate + Zn"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzaldehyde + malonic acid, pyridine/piperidine, heat gives:",
+"hi": "Benzaldehyde + malonic acid, pyridine/piperidine, गरम देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Knoevenagel + decarboxylation (Doebner).",
+"hi": "Knoevenagel + decarboxylation (Doebner)।"
+}
+],
+"why_not": {
+"en": "A and B are not condensation products. D would need reduction.",
+"hi": "A और B, condensation products नहीं। D के लिए reduction चाहिए।"
+},
+"options": [
+{
+"en": "benzoic acid",
+"hi": "benzoic acid"
+},
+{
+"en": "phenylacetic acid",
+"hi": "phenylacetic acid"
+},
+{
+"en": "(E)-cinnamic acid",
+"hi": "(E)-cinnamic acid"
+},
+{
+"en": "benzylmalonic acid",
+"hi": "benzylmalonic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone + (EtO)₂P(O)CH₂CO₂Et + NaH gives:",
+"hi": "Cyclohexanone + (EtO)₂P(O)CH₂CO₂Et + NaH देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "HWE olefination.",
+"hi": "HWE olefination।"
+}
+],
+"why_not": {
+"en": "B is the intermediate stage, which eliminates. C and D are not formed.",
+"hi": "B, बीच की अवस्था है, जो eliminate होती है। C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "ethyl cyclohexylideneacetate",
+"hi": "ethyl cyclohexylideneacetate"
+},
+{
+"en": "ethyl 2-(1-hydroxycyclohexyl)acetate only",
+"hi": "ethyl 2-(1-hydroxycyclohexyl)acetate only"
+},
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "ethyl 2-oxocyclohexanecarboxylate",
+"hi": "ethyl 2-oxocyclohexanecarboxylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzaldehyde + diethyl malonate + piperidine/AcOH gives:",
+"hi": "Benzaldehyde + diethyl malonate + piperidine/AcOH देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Knoevenagel: alkylidene malonate.",
+"hi": "Knoevenagel: alkylidene malonate।"
+}
+],
+"why_not": {
+"en": "A needs decarboxylation of an acid. C is an ester exchange. D needs reduction.",
+"hi": "A के लिए acid का decarboxylation चाहिए। C, ester exchange है। D के लिए reduction चाहिए।"
+},
+"options": [
+{
+"en": "ethyl cinnamate",
+"hi": "ethyl cinnamate"
+},
+{
+"en": "diethyl benzylidenemalonate",
+"hi": "diethyl benzylidenemalonate"
+},
+{
+"en": "benzyl ethyl malonate",
+"hi": "benzyl ethyl malonate"
+},
+{
+"en": "diethyl benzylmalonate",
+"hi": "diethyl benzylmalonate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Stabilized phosphorus ylids behave like enolates towards aldehydes.\nReason (R): Their carbanion is stabilized by conjugation with the carbonyl group.",
+"hi": "Assertion (A): Stabilized phosphorus ylids, aldehydes के प्रति enolates जैसा व्यवहार करते हैं।\nReason (R): उनका carbanion, carbonyl group के साथ conjugation से stabilize होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Some enol equivalents are stabilized by a second group and give unsaturated products directly. Wittig reagents made from α-halo carbonyl compounds are enolates stabilized by a Ph₃P⁺ group: only a weak base is needed to form them, and Ph₃P=CHCHO (the 'enolate of acetaldehyde', a solid, m.p. 185–188 °C) and its ketone and ester analogues are stable enough to buy. The first step of the Wittig reaction is an aldol-like attack on the aldehyde; instead of an aldol, the adduct eliminates Ph₃P=O to give the α,β-unsaturated carbonyl compound (ORG-24). These neutral ylids react well with aldehydes, even enolizable ones, but poorly with ketones. Phosphonate-stabilized enolates (Horner–Wadsworth–Emmons, HWE) are anionic and more nucleophilic: triethyl phosphonoacetate with NaOEt (or NaH) and an aldehyde or ketone gives E-unsaturated esters.",
+"hi": "कुछ enol equivalents दूसरे group से stabilized होते हैं और सीधे unsaturated products देते हैं। α-Halo carbonyl compounds से बने Wittig reagents, Ph₃P⁺ group से stabilized enolates हैं: इन्हें बनाने के लिए बस कमज़ोर base चाहिए, और Ph₃P=CHCHO ('acetaldehyde का enolate', solid, m.p. 185–188 °C) और उसके ketone और ester analogues खरीदने लायक stable हैं। Wittig reaction का पहला step, aldehyde पर aldol जैसा attack है; aldol की बजाय adduct, Ph₃P=O eliminate करके α,β-unsaturated carbonyl compound देता है (ORG-24)। ये neutral ylids, aldehydes से, enolizable वालों से भी, अच्छे से react करते हैं, पर ketones से खराब। Phosphonate-stabilized enolates (Horner–Wadsworth–Emmons, HWE) anionic और ज़्यादा nucleophilic हैं: NaOEt (या NaH) के साथ triethyl phosphonoacetate और aldehyde या ketone, E-unsaturated esters देते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "1,3-Dicarbonyl compounds: the Knoevenagel and Doebner reactions",
+"hi": "1,3-Dicarbonyl compounds: Knoevenagel और Doebner reactions"
+},
+"paras": [
+{
+"en": "1,3-Dicarbonyl compounds are the oldest specific enol equivalents and need no special conditions. Ethyl acetoacetate does not self-condense, although it is partly enolized: its enol is very stable, and the unenolized fraction has only poorly electrophilic ester and ketone groups. With an aldehyde and a weak base, usually a secondary amine buffered by a carboxylic acid (piperidine and acetic acid), malonates and acetoacetates give alkylidene products: the Knoevenagel reaction. The amine (pKaH ≈ 10) can enolize the 1,3-dicarbonyl compound (pKa ≈ 13) but not the aldehyde (pKa ≈ 20); the enolate adds to the aldehyde, and since one acidic proton remains between the carbonyl groups, E1cB dehydration is easy.",
+"hi": "1,3-Dicarbonyl compounds सबसे पुराने specific enol equivalents हैं और उन्हें कोई विशेष conditions नहीं चाहिए। Ethyl acetoacetate self-condense नहीं होता, हालाँकि आंशिक रूप से enolized है: उसका enol बहुत stable है, और unenolized हिस्से में सिर्फ कमज़ोर electrophilic ester और ketone groups हैं। Aldehyde और कमज़ोर base के साथ, आम तौर पर carboxylic acid से buffered secondary amine (piperidine और acetic acid), malonates और acetoacetates, alkylidene products देते हैं: Knoevenagel reaction। Amine (pKaH ≈ 10), 1,3-dicarbonyl compound (pKa ≈ 13) को enolize कर सकता है पर aldehyde (pKa ≈ 20) को नहीं; enolate, aldehyde में जुड़ता है, और चूँकि carbonyl groups के बीच एक acidic proton बचता है, E1cB dehydration आसान है।"
+},
+{
+"en": "If one ester group is not wanted, use malonic acid itself with a more basic mixture of pyridine and piperidine (the Doebner modification): after the aldol and dehydration, decarboxylation through a cyclic transition state occurs during the reaction, and benzaldehyde gives E-cinnamic acid. Decarboxylation could give either alkene geometry, but the transition state leading to the more stable E isomer is lower in energy.",
+"hi": "अगर एक ester group नहीं चाहिए, तो pyridine और piperidine के ज़्यादा basic mixture के साथ खुद malonic acid use कीजिए (Doebner modification): aldol और dehydration के बाद, reaction के दौरान ही cyclic transition state से decarboxylation होता है, और benzaldehyde, E-cinnamic acid देता है। Decarboxylation कोई भी alkene geometry दे सकता था, पर ज़्यादा stable E isomer तक ले जाने वाला transition state नीची energy का है।"
+},
+{
+"en": "Knoevenagel condensations are often run with an amine (pyridine or piperidine), sometimes with TiCl₄ as a Lewis acid; the initial adduct dehydrates under the conditions. When the two activating groups on the methylene compound differ, E and Z products are possible and the more stable isomer usually dominates. With unhindered products a second molecule of the dicarbonyl compound can add in a Michael reaction, so the stoichiometry needs care. A related three-component process, the Baylis–Hillman reaction, joins an acrylate and an aldehyde using a nucleophilic amine catalyst such as DABCO (ORG-28).",
+"hi": "Knoevenagel condensations अक्सर amine (pyridine या piperidine) के साथ, कभी Lewis acid के रूप में TiCl₄ के साथ, चलाई जाती हैं; शुरुआती adduct इन परिस्थितियों में dehydrate होता है। जब methylene compound पर दो activating groups अलग हों, E और Z products संभव हैं और आम तौर पर ज़्यादा stable isomer प्रभावी रहता है। बिना hindrance वाले products के साथ, dicarbonyl compound का दूसरा molecule, Michael reaction में add हो सकता है, इसलिए stoichiometry का ध्यान रखना होता है। एक संबंधित प्रक्रिया, Baylis–Hillman reaction, DABCO जैसे nucleophilic amine catalyst से acrylate और aldehyde को जोड़ती है (ORG-28)।"
+}
+],
+"fig": "h07_knoevenagel_mech",
+"key": {
+"en": "Stabilized enolates give unsaturated products directly: Ph₃P=CHCOR (aldehydes), (EtO)₂P(O)CH⁻COR (also ketones; E-alkenes), Knoevenagel (1,3-dicarbonyl + RCHO, R₂NH/AcOH), Doebner (malonic acid, pyridine/piperidine → E-cinnamic acids, −CO₂).",
+"hi": "Stabilized enolates सीधे unsaturated products देते हैं: Ph₃P=CHCOR (aldehydes), (EtO)₂P(O)CH⁻COR (ketones भी; E-alkenes), Knoevenagel (1,3-dicarbonyl + RCHO, R₂NH/AcOH), Doebner (malonic acid, pyridine/piperidine → E-cinnamic acids, −CO₂)।"
+},
+"figs": [
+"h07_knoevenagel_mech",
+"g09_stabilized"
+]
+}
+]
+},
+"ORG-23-07": {
+"examples": [
+{
+"q": {
+"en": "Ethyl bromoacetate, zinc and acetone are warmed together (Reformatsky). Give the product after work-up.",
+"hi": "Ethyl bromoacetate, zinc और acetone को साथ गरम किया जाता है (Reformatsky)। Work-up के बाद product बताइए।"
+},
+"steps": [
+{
+"en": "Zn inserts into C–Br, giving a zinc enolate.",
+"hi": "Zn, C–Br में घुसता है, zinc enolate बनता है।"
+},
+{
+"en": "The zinc enolate is too weak to attack esters, but adds to the ketone.",
+"hi": "Zinc enolate, esters पर attack करने के लिए बहुत कमज़ोर है, पर ketone से जुड़ता है।"
+},
+{
+"en": "Work-up gives the β-hydroxy ester.",
+"hi": "Work-up से β-hydroxy ester मिलता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-hydroxy-3-methylbutanoate.",
+"hi": "Ethyl 3-hydroxy-3-methylbutanoate।"
+},
+"mols": [
+[
+"CCOC(=O)CBr",
+"bromoester"
+],
+[
+"CCOC(=O)CC(C)(C)O",
+"β-hydroxy ester"
+]
+]
+},
+{
+"q": {
+"en": "Ethyl acetate is treated with LDA at −78 °C, then benzaldehyde. Give the product.",
+"hi": "Ethyl acetate को −78 °C पर LDA, फिर benzaldehyde से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "LDA forms the ester enolate quickly and completely (no Claisen at −78 °C).",
+"hi": "LDA, ester enolate तेज़ी से और पूरी तरह बनाता है (−78 °C पर Claisen नहीं)।"
+},
+{
+"en": "Benzaldehyde is added; the enolate attacks it.",
+"hi": "Benzaldehyde डाला जाता है; enolate उस पर attack करता है।"
+},
+{
+"en": "Work-up gives the aldol.",
+"hi": "Work-up से aldol मिलता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-hydroxy-3-phenylpropanoate.",
+"hi": "Ethyl 3-hydroxy-3-phenylpropanoate।"
+},
+"mols": [
+[
+"CCOC(=O)CC(O)c1ccccc1",
+"β-hydroxy ester"
+]
+]
+},
+{
+"q": {
+"en": "How can an aldehyde be used as the enol partner in a crossed aldol with another aldehyde?",
+"hi": "दूसरे aldehyde के साथ crossed aldol में aldehyde को enol partner के रूप में कैसे इस्तेमाल किया जा सकता है?"
+},
+"steps": [
+{
+"en": "Aldehyde lithium enolates self-condense too fast to be useful.",
+"hi": "Aldehyde lithium enolates इतनी तेज़ी से self-condense होते हैं कि उपयोगी नहीं।"
+},
+{
+"en": "Instead make its silyl enol ether and use TiCl₄ (Mukaiyama).",
+"hi": "इसकी जगह इसका silyl enol ether बनाइए और TiCl₄ इस्तेमाल कीजिए (Mukaiyama)।"
+},
+{
+"en": "Or make an imine, deprotonate it (aza-enolate), react, and hydrolyse.",
+"hi": "या imine बनाइए, उसे deprotonate कीजिए (aza-enolate), react कराइए, और hydrolyse कीजिए।"
+}
+],
+"a": {
+"en": "Silyl enol ethers or aza-enolates as aldehyde enol equivalents.",
+"hi": "Aldehyde enol equivalents के रूप में silyl enol ethers या aza-enolates।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butan-2-one is treated with LDA at −78 °C, then benzaldehyde. Where does the new C–C bond form?",
+"hi": "Butan-2-one को −78 °C पर LDA, फिर benzaldehyde से treat किया जाता है। नया C–C bond कहाँ बनता है?"
+},
+"steps": [
+{
+"en": "LDA removes a proton from the less hindered CH₃ (kinetic enolate).",
+"hi": "LDA, कम hindered CH₃ से proton हटाता है (kinetic enolate)।"
+},
+{
+"en": "That enolate attacks benzaldehyde.",
+"hi": "वह enolate, benzaldehyde पर attack करता है।"
+},
+{
+"en": "The new bond is at C1.",
+"hi": "नया bond, C1 पर है।"
+}
+],
+"a": {
+"en": "1-Hydroxy-1-phenylpentan-3-one.",
+"hi": "1-Hydroxy-1-phenylpentan-3-one।"
+},
+"mols": [
+[
+"CCC(C)=O",
+"butan-2-one"
+],
+[
+"CCC(=O)CC(O)c1ccccc1",
+"C1 aldol"
+]
+]
+},
+{
+"q": {
+"en": "How would you make the aldol of butan-2-one with benzaldehyde on the CH₂ side instead?",
+"hi": "Butan-2-one और benzaldehyde का aldol, CH₂ तरफ़ कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "Make the thermodynamic (more substituted) silyl enol ether: Me₃SiCl, Et₃N, heat.",
+"hi": "Thermodynamic (ज़्यादा substituted) silyl enol ether बनाइए: Me₃SiCl, Et₃N, गरम।"
+},
+{
+"en": "React it with benzaldehyde and TiCl₄.",
+"hi": "इसे benzaldehyde और TiCl₄ से react कराइए।"
+},
+{
+"en": "The new bond forms at C3.",
+"hi": "नया bond, C3 पर बनता है।"
+}
+],
+"a": {
+"en": "4-Hydroxy-3-methyl-4-phenylbutan-2-one.",
+"hi": "4-Hydroxy-3-methyl-4-phenylbutan-2-one।"
+},
+"mols": [
+[
+"CC(=O)C(C)C(O)c1ccccc1",
+"C3 aldol"
+]
+]
+},
+{
+"q": {
+"en": "In base, butan-2-one condenses with benzaldehyde mainly on the CH₃ side. Why?",
+"hi": "Base में butan-2-one, benzaldehyde के साथ मुख्यतः CH₃ तरफ़ condense होता है। क्यों?"
+},
+"steps": [
+{
+"en": "Both enolates form reversibly in NaOH.",
+"hi": "NaOH में दोनों enolates reversibly बनते हैं।"
+},
+{
+"en": "Aldols are reversible too; the outcome is decided by the dehydrated enone.",
+"hi": "Aldols भी reversible हैं; परिणाम dehydrated enone से तय होता है।"
+},
+{
+"en": "The CH₃-side product dehydrates easily to a conjugated enone.",
+"hi": "CH₃-तरफ़ का product आसानी से conjugated enone में dehydrate होता है।"
+}
+],
+"a": {
+"en": "Under equilibrium the irreversible dehydration step decides.",
+"hi": "Equilibrium में irreversible dehydration step तय करता है।"
+},
+"mols": [
+[
+"CCC(=O)/C=C/c1ccccc1",
+"CH₃-side enone"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The Reformatsky reaction uses:",
+"hi": "Reformatsky reaction use करती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Zinc enolates from α-bromo esters + Zn.",
+"hi": "α-Bromo esters + Zn से zinc enolates।"
+}
+],
+"why_not": {
+"en": "A, B, D wrong.",
+"hi": "A, B, D गलत।"
+},
+"options": [
+{
+"en": "lithium enolates of aldehydes",
+"hi": "lithium enolates of aldehydes"
+},
+{
+"en": "Grignard reagents of ketones",
+"hi": "Grignard reagents of ketones"
+},
+{
+"en": "zinc enolates of α-bromo esters",
+"hi": "zinc enolates of α-bromo esters"
+},
+{
+"en": "silyl enol ethers of ketones",
+"hi": "silyl enol ethers of ketones"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To make a crossed aldol with an aldehyde as the enol partner, the best choice is:",
+"hi": "Aldehyde को enol partner बनाकर crossed aldol बनाने का सबसे अच्छा चुनाव है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Its silyl enol ether (Me₃SiCl, R₃N) + TiCl₄.",
+"hi": "उसका silyl enol ether (Me₃SiCl, R₃N) + TiCl₄।"
+}
+],
+"why_not": {
+"en": "B: self-condenses. C: poor for aldols. A: mixtures.",
+"hi": "B: self-condense होता है। C: aldols के लिए खराब। A: mixtures।"
+},
+"options": [
+{
+"en": "NaOH and both aldehydes",
+"hi": "NaOH and both aldehydes"
+},
+{
+"en": "its lithium enolate from LDA",
+"hi": "its lithium enolate from LDA"
+},
+{
+"en": "its enamine",
+"hi": "its enamine"
+},
+{
+"en": "its silyl enol ether with TiCl₄",
+"hi": "its silyl enol ether with TiCl₄"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Butan-2-one with LDA at −78 °C, then butanal, gives one main aldol (on the methyl side).\nReason (R): The methyl protons are more acidic, more numerous and less hindered.",
+"hi": "Assertion (A): −78 °C पर LDA के साथ butan-2-one, फिर butanal, एक मुख्य aldol (methyl तरफ़) देता है।\nReason (R): Methyl protons ज़्यादा acidic, ज़्यादा संख्या में और कम hindered हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Zinc enolates of esters are ideal for aldols with ketones.\nReason (R): Zinc enolates react rapidly with esters.",
+"hi": "Assertion (A): Esters के zinc enolates, ketones के साथ aldols के लिए आदर्श हैं।\nReason (R): Zinc enolates, esters से तेज़ी से react करते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true. R false: they do not react with esters (no self-condensation).",
+"hi": "A सही। R गलत: वे esters से react नहीं करते (कोई self-condensation नहीं)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl bromoacetate + Zn + acetone, then H₃O⁺ (Reformatsky) gives:",
+"hi": "Ethyl bromoacetate + Zn + acetone, फिर H₃O⁺ (Reformatsky) देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Zinc enolate adds to ketone.",
+"hi": "Zinc enolate, ketone से जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A is Claisen (Zn enolates don't attack esters). B needs dehydration. C is a Wurtz-type coupling.",
+"hi": "A, Claisen है (Zn enolates, esters पर attack नहीं करते)। B के लिए dehydration चाहिए। C, Wurtz-type coupling है।"
+},
+"options": [
+{
+"en": "ethyl acetoacetate",
+"hi": "ethyl acetoacetate"
+},
+{
+"en": "ethyl 3-methylbut-2-enoate only",
+"hi": "ethyl 3-methylbut-2-enoate only"
+},
+{
+"en": "diethyl succinate",
+"hi": "diethyl succinate"
+},
+{
+"en": "ethyl 3-hydroxy-3-methylbutanoate",
+"hi": "ethyl 3-hydroxy-3-methylbutanoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-2-one + LDA (−78 °C), then PhCHO, then H₃O⁺ gives:",
+"hi": "Butan-2-one + LDA (−78 °C), फिर PhCHO, फिर H₃O⁺ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Kinetic enolate at CH₃.",
+"hi": "CH₃ पर kinetic enolate।"
+}
+],
+"why_not": {
+"en": "A is the C3 product. B is not formed. D is the dehydrated C3 product.",
+"hi": "A, C3 product है। B नहीं बनता। D, dehydrated C3 product है।"
+},
+"options": [
+{
+"en": "4-hydroxy-3-methyl-4-phenylbutan-2-one",
+"hi": "4-hydroxy-3-methyl-4-phenylbutan-2-one"
+},
+{
+"en": "benzyl alcohol",
+"hi": "benzyl alcohol"
+},
+{
+"en": "1-hydroxy-1-phenylpentan-3-one",
+"hi": "1-hydroxy-1-phenylpentan-3-one"
+},
+{
+"en": "3-methyl-4-phenylbut-3-en-2-one",
+"hi": "3-methyl-4-phenylbut-3-en-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which enol equivalent is best for an aldehyde partner in a crossed aldol?",
+"hi": "Crossed aldol में aldehyde partner के लिए कौन सा enol equivalent सबसे अच्छा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Silyl enol ether (Mukaiyama) or aza-enolate.",
+"hi": "Silyl enol ether (Mukaiyama) या aza-enolate।"
+}
+],
+"why_not": {
+"en": "A self-condenses too fast. C gives mixtures. D is not an enol equivalent.",
+"hi": "A बहुत तेज़ self-condense होता है। C, mixtures देता है। D, enol equivalent नहीं है।"
+},
+"options": [
+{
+"en": "its lithium enolate from LDA",
+"hi": "its lithium enolate from LDA"
+},
+{
+"en": "its silyl enol ether with TiCl₄",
+"hi": "its silyl enol ether with TiCl₄"
+},
+{
+"en": "its sodium enolate in water",
+"hi": "its sodium enolate in water"
+},
+{
+"en": "its Cannizzaro product",
+"hi": "its Cannizzaro product"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Zinc enolates of esters add to aldehydes and ketones but not to esters.\nReason (R): Zinc enolates are less reactive than lithium enolates.",
+"hi": "Assertion (A): Esters के zinc enolates, aldehydes और ketones से जुड़ते हैं पर esters से नहीं।\nReason (R): Zinc enolates, lithium enolates से कम reactive हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Each class of carbonyl compound needs its own enol equivalent when it is the nucleophilic partner. Ester enolates cannot be made in the presence of an aldehyde or ketone, which is both more enolizable and more electrophilic; use the lithium enolate (or silyl enol ether made from it), which adds cleanly even to crowded aldehydes through the cyclic mechanism (Oppolzer's himalchene synthesis). Zinc enolates of esters, made from α-bromo esters and zinc (the Reformatsky reaction, like Grignard formation), are an excellent alternative: they do not react with esters, so there is no self-condensation, but add cleanly to aldehydes and ketones. They are special to esters: α-bromo aldehydes and ketones would self-condense.",
+"hi": "जब कोई carbonyl compound, nucleophilic partner हो तो हर class को अपना enol equivalent चाहिए। Ester enolates, aldehyde या ketone की मौजूदगी में नहीं बनाए जा सकते, जो ज़्यादा enolizable और ज़्यादा electrophilic दोनों है; lithium enolate (या उससे बना silyl enol ether) use कीजिए, जो cyclic mechanism से भीड़भरे aldehydes में भी साफ़ जुड़ता है (Oppolzer का himalchene synthesis)। Esters के zinc enolates, α-bromo esters और zinc से बने (Reformatsky reaction, Grignard बनने जैसा), उत्कृष्ट विकल्प हैं: वे esters से react नहीं करते, इसलिए self-condensation नहीं होता, पर aldehydes और ketones में साफ़ जुड़ते हैं। वे esters के लिए ही ख़ास हैं: α-bromo aldehydes और ketones, self-condense हो जाते।"
+},
+{
+"en": "Aldehydes are the most troublesome enol partners: their lithium enolates self-condense even at −78 °C as fast as LDA forms them. Silyl enol ethers, made with Me₃SiCl and an amine base (each enolate molecule is trapped as it forms), are the best choice: the silyl enol ether of isobutyraldehyde and 3-phenylpropanal (very enolizable) with TiCl₄ give the crossed aldol in 95% yield. Aza-enolates are also good: the cyclohexylimine of acetaldehyde, lithiated with LDA, adds to another enolizable aldehyde, and acidic work-up hydrolyses the imine and dehydrates the aldol to the enal (65%). The key is that the imine is formed under weakly basic conditions faster than self-condensation, and LDA is added only when no aldehyde remains. Enamines are rarely used for aldols (they are too unreactive and in equilibrium with the carbonyl compound), but they are excellent for acylation (topic 10).",
+"hi": "Aldehydes सबसे परेशान करने वाले enol partners हैं: उनके lithium enolates, −78 °C पर भी उतनी तेज़ी से self-condense होते हैं जितनी तेज़ी से LDA उन्हें बनाता है। Me₃SiCl और amine base से बने silyl enol ethers (हर enolate molecule बनते ही पकड़ लिया जाता है) सबसे अच्छा चुनाव हैं: TiCl₄ के साथ isobutyraldehyde का silyl enol ether और 3-phenylpropanal (बहुत enolizable), 95% yield में crossed aldol देते हैं। Aza-enolates भी अच्छे हैं: LDA से lithiate किया acetaldehyde का cyclohexylimine, दूसरे enolizable aldehyde में जुड़ता है, और acidic work-up, imine को hydrolyse करके aldol को enal में dehydrate करता है (65%)। कुंजी यह है कि imine, कमज़ोर basic conditions में self-condensation से तेज़ बनता है, और LDA तभी डाला जाता है जब कोई aldehyde न बचे। Enamines, aldols के लिए शायद ही use होते हैं (बहुत unreactive और carbonyl compound के साथ equilibrium में), पर acylation के लिए उत्कृष्ट हैं (topic 10)।"
+}
+],
+"fig": "g10_ester_aldehyde",
+"key": null,
+"figs": [
+"g10_ester_aldehyde"
+]
+},
+{
+"heading": {
+"en": "Unsymmetrical ketones",
+"hi": "Unsymmetrical ketones"
+},
+"paras": [
+{
+"en": "Methyl ketones with LDA give the kinetic enolate on the methyl side (more acidic, more numerous and less hindered protons; ORG-22). Stork's 1974 report showed the power of this: butan-2-one, LDA at −78 °C, then butanal gave a single crossed aldol, dehydrated by acid to oct-4-en-3-one, whereas catalytic base gives mixtures of the 'wrong-side' aldol and aldehyde self-condensation. Kinetic lithium enolates survive only briefly at −78 °C but can be stored as their silyl enol ethers. In a synthesis of gingerol, the pungent principle of ginger, the kinetic enolate of a methyl ketone (made with LiHMDS, slightly more hindered and less basic than LDA, after protecting the phenol OH as a silyl ether) gave only 57% of the aldol with the aldehyde; the corresponding silyl enol ether with TiCl₄ gave 92%. Thermodynamic silyl enol ethers (Me₃SiCl, Et₃N) give aldols on the more substituted side, for example the conjugated enol ether of 1-phenylpropan-2-one.",
+"hi": "LDA के साथ methyl ketones, methyl तरफ़ kinetic enolate देते हैं (ज़्यादा acidic, ज़्यादा संख्या में और कम hindered protons; ORG-22)। Stork की 1974 की report ने इसकी ताकत दिखाई: butan-2-one, −78 °C पर LDA, फिर butanal ने एक ही crossed aldol दिया, जो acid से oct-4-en-3-one में dehydrate हुआ, जबकि catalytic base, 'गलत-तरफ़' aldol और aldehyde self-condensation के mixtures देता है। Kinetic lithium enolates, −78 °C पर थोड़ी देर ही टिकते हैं पर उनके silyl enol ethers के रूप में रखे जा सकते हैं। Ginger के तीखे तत्व gingerol के एक synthesis में, methyl ketone के kinetic enolate (phenol OH को silyl ether के रूप में protect करने के बाद, LDA से थोड़ा ज़्यादा hindered और कम basic LiHMDS से बना) ने aldehyde के साथ सिर्फ 57% aldol दिया; संबंधित silyl enol ether ने TiCl₄ के साथ 92% दिया। Thermodynamic silyl enol ethers (Me₃SiCl, Et₃N), ज़्यादा substituted तरफ़ aldols देते हैं, जैसे 1-phenylpropan-2-one का conjugated enol ether।"
+}
+],
+"fig": "g11_kinetic",
+"key": {
+"en": "Esters: Li or Zn (Reformatsky) enolates. Aldehydes: silyl enol ethers (Mukaiyama) or aza-enolates, never Li enolates. Methyl ketones: kinetic Li enolate (LDA) or its silyl enol ether; more substituted side: thermodynamic silyl enol ether.",
+"hi": "Esters: Li या Zn (Reformatsky) enolates। Aldehydes: silyl enol ethers (Mukaiyama) या aza-enolates, कभी Li enolates नहीं। Methyl ketones: kinetic Li enolate (LDA) या उसका silyl enol ether; ज़्यादा substituted तरफ़: thermodynamic silyl enol ether।"
+},
+"figs": [
+"g11_kinetic"
+]
+}
+]
+},
+"ORG-23-08": {
+"examples": [
+{
+"q": {
+"en": "Hexane-2,5-dione is heated with aqueous base. Give the product.",
+"hi": "Hexane-2,5-dione को aqueous base के साथ गरम किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Enolates can form at C1 (CH₃) or C3 (CH₂).",
+"hi": "Enolates, C1 (CH₃) या C3 (CH₂) पर बन सकते हैं।"
+},
+{
+"en": "C1 enolate attacking C5 makes a five-membered ring; C3 attacking C5 would make a strained three-ring.",
+"hi": "C1 enolate का C5 पर attack पाँच सदस्यों वाली ring बनाता है; C3 का C5 पर attack तनाव वाली three-ring बनाता।"
+},
+{
+"en": "The five-ring aldol dehydrates to a conjugated cyclopentenone.",
+"hi": "Five-ring aldol, conjugated cyclopentenone में dehydrate होता है।"
+}
+],
+"a": {
+"en": "3-Methylcyclopent-2-en-1-one.",
+"hi": "3-Methylcyclopent-2-en-1-one।"
+},
+"mols": [
+[
+"CC(=O)CCC(C)=O",
+"hexane-2,5-dione"
+],
+[
+"CC1=CC(=O)CC1",
+"3-methylcyclopentenone"
+]
+]
+},
+{
+"q": {
+"en": "Heptane-2,6-dione is treated with base. Give the product.",
+"hi": "Heptane-2,6-dione को base से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Enolate at C1 attacks C6: a six-membered ring.",
+"hi": "C1 पर enolate, C6 पर attack: छह सदस्यों वाली ring।"
+},
+{
+"en": "Alternative rings (four-membered) are disfavoured.",
+"hi": "दूसरी rings (चार सदस्यों वाली) disfavoured हैं।"
+},
+{
+"en": "Dehydration gives the conjugated enone.",
+"hi": "Dehydration से conjugated enone मिलता है।"
+}
+],
+"a": {
+"en": "3-Methylcyclohex-2-en-1-one.",
+"hi": "3-Methylcyclohex-2-en-1-one।"
+},
+"mols": [
+[
+"CC(=O)CCCC(C)=O",
+"heptane-2,6-dione"
+],
+[
+"CC1=CC(=O)CCC1",
+"3-methylcyclohexenone"
+]
+]
+},
+{
+"q": {
+"en": "Why do intramolecular aldols give 5- or 6-membered rings even when other enolates form faster?",
+"hi": "जब दूसरे enolates तेज़ी से बनते हैं, तब भी intramolecular aldols, 5 या 6 सदस्यों वाली rings क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "All enolate formations and aldol additions are reversible.",
+"hi": "सभी enolate बनना और aldol additions, reversible हैं।"
+},
+{
+"en": "Strained small-ring aldols revert to starting material.",
+"hi": "तनाव वाले छोटी ring के aldols, starting material में लौटते हैं।"
+},
+{
+"en": "The unstrained ring dehydrates irreversibly to the enone, pulling the equilibrium.",
+"hi": "बिना तनाव वाली ring, irreversibly enone में dehydrate होती है, equilibrium खींचती है।"
+}
+],
+"a": {
+"en": "Thermodynamic control funnels everything to the stable conjugated ring.",
+"hi": "Thermodynamic control, सब कुछ stable conjugated ring की ओर ले जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexanone is treated with methyl vinyl ketone and NaOEt (Robinson annulation). Give the product.",
+"hi": "Cyclohexanone को methyl vinyl ketone और NaOEt से treat किया जाता है (Robinson annulation)। Product बताइए।"
+},
+"steps": [
+{
+"en": "Michael: the cyclohexanone enolate adds to MVK, giving a 1,5-diketone.",
+"hi": "Michael: cyclohexanone enolate, MVK से जुड़कर 1,5-diketone देता है।"
+},
+{
+"en": "Intramolecular aldol: the CH₃ of the side chain attacks the ring C=O.",
+"hi": "Intramolecular aldol: side chain का CH₃, ring C=O पर attack करता है।"
+},
+{
+"en": "Dehydration gives a fused cyclohexenone.",
+"hi": "Dehydration से fused cyclohexenone मिलता है।"
+}
+],
+"a": {
+"en": "Δ¹⁽⁹⁾-Octal-2-one (4,4a,5,6,7,8-hexahydronaphthalen-2(3H)-one).",
+"hi": "Δ¹⁽⁹⁾-Octal-2-one (4,4a,5,6,7,8-hexahydronaphthalen-2(3H)-one)।"
+},
+"mols": [
+[
+"CC(=O)CCC1CCCCC1=O",
+"1,5-diketone"
+],
+[
+"O=C1CCC2CCCCC2=C1",
+"octalone"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylcyclohexane-1,3-dione is treated with MVK, then with an amine catalyst (or acid). What important ketone forms?",
+"hi": "2-Methylcyclohexane-1,3-dione को MVK, फिर amine catalyst (या acid) से treat किया जाता है। कौन सा महत्वपूर्ण ketone बनता है?"
+},
+"steps": [
+{
+"en": "Michael addition at C2 gives the triketone.",
+"hi": "C2 पर Michael addition से triketone बनता है।"
+},
+{
+"en": "The side-chain methyl ketone forms an enol/enamine and attacks a ring C=O.",
+"hi": "Side-chain methyl ketone, enol/enamine बनाकर ring C=O पर attack करता है।"
+},
+{
+"en": "Dehydration closes the enone ring.",
+"hi": "Dehydration, enone ring बंद करता है।"
+}
+],
+"a": {
+"en": "Wieland–Miescher ketone (a steroid building block); proline gives it enantioselectively.",
+"hi": "Wieland–Miescher ketone (steroid building block); proline इसे enantioselectively देता है।"
+},
+"mols": [
+[
+"CC(=O)CCC1(C)C(=O)CCCC1=O",
+"triketone"
+],
+[
+"CC12CCC(=O)C=C1CCCC2=O",
+"Wieland–Miescher"
+]
+]
+},
+{
+"q": {
+"en": "Benzaldehyde and ethyl chloroacetate react with NaOEt (Darzens). Give the product.",
+"hi": "Benzaldehyde और ethyl chloroacetate, NaOEt से react करते हैं (Darzens)। Product बताइए।"
+},
+"steps": [
+{
+"en": "The chloroester enolate adds to benzaldehyde (aldol).",
+"hi": "Chloroester enolate, benzaldehyde से जुड़ता है (aldol)।"
+},
+{
+"en": "The alkoxide displaces the neighbouring chloride (intramolecular SN2).",
+"hi": "Alkoxide, पड़ोसी chloride को हटाता है (intramolecular SN2)।"
+},
+{
+"en": "An epoxide forms.",
+"hi": "Epoxide बनता है।"
+}
+],
+"a": {
+"en": "Ethyl 3-phenyloxirane-2-carboxylate (glycidic ester).",
+"hi": "Ethyl 3-phenyloxirane-2-carboxylate (glycidic ester)।"
+},
+"mols": [
+[
+"CCOC(=O)CCl",
+"chloroester"
+],
+[
+"CCOC(=O)C1OC1c1ccccc1",
+"glycidic ester"
+]
+]
+},
+{
+"q": {
+"en": "Why does MVK with NaOEt often give poor Robinson annulation yields?",
+"hi": "NaOEt के साथ MVK, अक्सर Robinson annulation में कम yield क्यों देता है?"
+},
+"steps": [
+{
+"en": "MVK polymerizes under basic conditions.",
+"hi": "Basic conditions में MVK polymerize होता है।"
+},
+{
+"en": "The Michael adduct is itself an enolizable ketone that competes for MVK.",
+"hi": "Michael adduct खुद एक enolizable ketone है जो MVK के लिए मुकाबला करता है।"
+},
+{
+"en": "Double addition products result.",
+"hi": "Double addition products बनते हैं।"
+}
+],
+"a": {
+"en": "Polymerization and over-addition.",
+"hi": "Polymerization और over-addition।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can enamines improve a Robinson annulation with MVK?",
+"hi": "Enamines, MVK के साथ Robinson annulation को कैसे बेहतर बना सकते हैं?"
+},
+"steps": [
+{
+"en": "The pyrrolidine enamine adds cleanly to MVK under neutral conditions.",
+"hi": "Pyrrolidine enamine, neutral conditions में MVK से साफ़ जुड़ता है।"
+},
+{
+"en": "No strong base: MVK does not polymerize.",
+"hi": "Strong base नहीं: MVK polymerize नहीं होता।"
+},
+{
+"en": "Hydrolysis, then base or acid, completes the aldol and dehydration.",
+"hi": "Hydrolysis, फिर base या acid, aldol और dehydration पूरा करता है।"
+}
+],
+"a": {
+"en": "Enamine Michael, then aldol: clean annulation.",
+"hi": "Enamine Michael, फिर aldol: साफ़ annulation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Suggest a Lewis-acid version of the Michael step for a Robinson annulation.",
+"hi": "Robinson annulation के Michael step का Lewis-acid version सुझाइए।"
+},
+"steps": [
+{
+"en": "Convert the ketone into its silyl enol ether.",
+"hi": "Ketone को उसके silyl enol ether में बदलिए।"
+},
+{
+"en": "Add MVK with TiCl₄ or BF₃ (Mukaiyama–Michael).",
+"hi": "TiCl₄ या BF₃ के साथ MVK डालिए (Mukaiyama–Michael)।"
+},
+{
+"en": "Then base-catalysed aldol and dehydration.",
+"hi": "फिर base-catalysed aldol और dehydration।"
+}
+],
+"a": {
+"en": "Silyl enol ether + MVK/Lewis acid, then base.",
+"hi": "Silyl enol ether + MVK/Lewis acid, फिर base।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Hexane-2,5-dione with aqueous NaOH gives mainly:",
+"hi": "Aqueous NaOH के साथ hexane-2,5-dione मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Intramolecular aldol, 5-ring: 3-methylcyclopent-2-enone.",
+"hi": "Intramolecular aldol, 5-ring: 3-methylcyclopent-2-enone।"
+}
+],
+"why_not": {
+"en": "A: 3-ring disfavoured. C wrong. D needs acid (Paal–Knorr).",
+"hi": "A: 3-ring disfavoured। C गलत। D के लिए acid चाहिए (Paal–Knorr)।"
+},
+"options": [
+{
+"en": "cyclopropane derivative",
+"hi": "cyclopropane derivative"
+},
+{
+"en": "3-methylcyclopent-2-enone",
+"hi": "3-methylcyclopent-2-enone"
+},
+{
+"en": "cyclohexane-1,3-dione",
+"hi": "cyclohexane-1,3-dione"
+},
+{
+"en": "2,5-dimethylfuran",
+"hi": "2,5-dimethylfuran"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Robinson annulation combines:",
+"hi": "Robinson annulation किसे जोड़ता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Michael addition and intramolecular aldol condensation.",
+"hi": "Michael addition और intramolecular aldol condensation।"
+}
+],
+"why_not": {
+"en": "A, B, C wrong pairs.",
+"hi": "A, B, C गलत जोड़ियाँ।"
+},
+"options": [
+{
+"en": "Diels–Alder and aldol",
+"hi": "Diels–Alder and aldol"
+},
+{
+"en": "Claisen and Michael",
+"hi": "Claisen and Michael"
+},
+{
+"en": "Wittig and aldol",
+"hi": "Wittig and aldol"
+},
+{
+"en": "Michael addition and intramolecular aldol",
+"hi": "Michael addition and intramolecular aldol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bridged aldols formed from diketones under equilibrium conditions revert to the starting material.\nReason (R): They cannot dehydrate, because an enone at a bridgehead is impossible (Bredt's rule).",
+"hi": "Assertion (A): Equilibrium conditions में diketones से बने bridged aldols, starting material में लौट जाते हैं।\nReason (R): वे dehydrate नहीं हो सकते, क्योंकि bridgehead पर enone असंभव है (Bredt's rule)।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Darzens reaction of cyclohexanone with ethyl chloroacetate and NaOEt gives:",
+"hi": "NaOEt के साथ cyclohexanone और ethyl chloroacetate की Darzens reaction देती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Aldol then intramolecular O-alkylation: a glycidic (epoxy) ester.",
+"hi": "Aldol फिर intramolecular O-alkylation: glycidic (epoxy) ester।"
+}
+],
+"why_not": {
+"en": "A is the intermediate alkoxide's parent (no). B is conjugate addition + C-alkylation. D is Claisen.",
+"hi": "A, intermediate alkoxide का parent (नहीं)। B, conjugate addition + C-alkylation है। D, Claisen है।"
+},
+"options": [
+{
+"en": "a β-hydroxy ester",
+"hi": "a β-hydroxy ester"
+},
+{
+"en": "a cyclopropane",
+"hi": "a cyclopropane"
+},
+{
+"en": "an α,β-epoxy ester",
+"hi": "an α,β-epoxy ester"
+},
+{
+"en": "a β-keto ester",
+"hi": "a β-keto ester"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which change most improves a low-yielding base-catalysed Robinson annulation with methyl vinyl ketone?",
+"hi": "Methyl vinyl ketone के साथ कम yield वाले base-catalysed Robinson annulation को कौन सा बदलाव सबसे ज़्यादा सुधारता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A Lewis-acid Michael addition of the silyl enol ether avoids base-induced MVK polymerization and double addition.",
+"hi": "Silyl enol ether का Lewis-acid Michael addition, base से MVK polymerization और double addition से बचाता है।"
+}
+],
+"why_not": {
+"en": "A: more polymer and double addition. B: no help. D: not a Michael acceptor.",
+"hi": "A: ज़्यादा polymer और double addition। B: कोई मदद नहीं। D: Michael acceptor नहीं।"
+},
+"options": [
+{
+"en": "Using a large excess of MVK and stronger base",
+"hi": "Using a large excess of MVK and stronger base"
+},
+{
+"en": "Heating the ketone with NaOH before adding MVK",
+"hi": "Heating the ketone with NaOH before adding MVK"
+},
+{
+"en": "Making the silyl enol ether and adding MVK with BF₃·OEt₂, then closing the ring with base",
+"hi": "Making the silyl enol ether and adding MVK with BF₃·OEt₂, then closing the ring with base"
+},
+{
+"en": "Replacing MVK with but-3-en-2-ol",
+"hi": "Replacing MVK with but-3-en-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hexane-2,5-dione + aqueous NaOH, heat gives:",
+"hi": "Hexane-2,5-dione + aqueous NaOH, गरम देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Five-ring intramolecular aldol, dehydration.",
+"hi": "Five-ring intramolecular aldol, dehydration।"
+}
+],
+"why_not": {
+"en": "A needs acid (Paal–Knorr). B is not formed. D is a strained ring.",
+"hi": "A के लिए acid चाहिए (Paal–Knorr)। B नहीं बनता। D तनाव वाली ring है।"
+},
+"options": [
+{
+"en": "2,5-dimethylfuran",
+"hi": "2,5-dimethylfuran"
+},
+{
+"en": "cyclohexane-1,3-dione",
+"hi": "cyclohexane-1,3-dione"
+},
+{
+"en": "3-methylcyclopent-2-enone",
+"hi": "3-methylcyclopent-2-enone"
+},
+{
+"en": "2-methylcyclobutanone",
+"hi": "2-methylcyclobutanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Robinson annulation consists of:",
+"hi": "Robinson annulation में होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Michael, then intramolecular aldol (and dehydration).",
+"hi": "Michael, फिर intramolecular aldol (और dehydration)।"
+}
+],
+"why_not": {
+"en": "A, B and C are other sequences.",
+"hi": "A, B और C, दूसरे क्रम हैं।"
+},
+"options": [
+{
+"en": "aldol, then Claisen",
+"hi": "aldol, then Claisen"
+},
+{
+"en": "Diels–Alder, then aldol",
+"hi": "Diels–Alder, then aldol"
+},
+{
+"en": "Claisen, then Michael",
+"hi": "Claisen, then Michael"
+},
+{
+"en": "Michael, then intramolecular aldol",
+"hi": "Michael, then intramolecular aldol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzaldehyde + ethyl chloroacetate + NaOEt gives:",
+"hi": "Benzaldehyde + ethyl chloroacetate + NaOEt देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Darzens: glycidic ester.",
+"hi": "Darzens: glycidic ester।"
+}
+],
+"why_not": {
+"en": "B needs loss of HOCl. C needs reduction. D is transesterification.",
+"hi": "B के लिए HOCl निकलना चाहिए। C के लिए reduction चाहिए। D, transesterification है।"
+},
+"options": [
+{
+"en": "ethyl 3-phenyloxirane-2-carboxylate",
+"hi": "ethyl 3-phenyloxirane-2-carboxylate"
+},
+{
+"en": "ethyl cinnamate",
+"hi": "ethyl cinnamate"
+},
+{
+"en": "ethyl 2-chloro-3-phenylpropanoate",
+"hi": "ethyl 2-chloro-3-phenylpropanoate"
+},
+{
+"en": "benzyl chloroacetate",
+"hi": "benzyl chloroacetate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When an aldol can form a five- or six-membered ring, there is no need for specific enol equivalents: weak acid or base at equilibrium is enough, because intramolecular reactions are faster than intermolecular ones and only a small fraction of molecules is enolized at any moment (so two enolates rarely meet). Cyclodecane-1,6-dione gives a bicyclic enone in almost 100% yield, all four enols being equivalent. Nonane-2,8-dione could cyclize through a six- or an eight-membered transition state; only the six-membered ring forms, giving 1-acetyl-2-methylcyclohexene. With unsymmetrical diketones that have four possible enolates and two electrophilic C=O groups, the outcome can still be predicted: only the pathway giving a conjugated enone in a five- or six-membered ring can complete. The alternatives give strained four-membered rings or bridged aldols that cannot dehydrate (no planar enolate or enone at a bridgehead, Bredt's rule), so they revert under the equilibrating conditions and everything funnels into the one irreversible dehydration.",
+"hi": "जब aldol, five- या six-membered ring बना सकता है, तो specific enol equivalents की ज़रूरत नहीं: equilibrium पर कमज़ोर acid या base काफ़ी है, क्योंकि intramolecular reactions, intermolecular से तेज़ हैं और किसी भी क्षण molecules का छोटा हिस्सा ही enolized होता है (इसलिए दो enolates शायद ही मिलते हैं)। Cyclodecane-1,6-dione, लगभग 100% yield में bicyclic enone देता है, चारों enols समान होने से। Nonane-2,8-dione, six- या eight-membered transition state से cyclize हो सकता था; सिर्फ six-membered ring बनती है, 1-acetyl-2-methylcyclohexene देते हुए। चार संभावित enolates और दो electrophilic C=O groups वाले unsymmetrical diketones के साथ भी परिणाम predict किया जा सकता है: सिर्फ five- या six-membered ring में conjugated enone देने वाला रास्ता पूरा हो सकता है। विकल्प strained four-membered rings या bridged aldols देते हैं जो dehydrate नहीं हो सकते (bridgehead पर planar enolate या enone नहीं, Bredt's rule), इसलिए equilibrating conditions में वे लौट जाते हैं और सब कुछ एक irreversible dehydration में समा जाता है।"
+}
+],
+"fig": "g12_intramolecular",
+"key": null,
+"figs": [
+"g12_intramolecular"
+]
+},
+{
+"heading": {
+"en": "The Robinson annulation",
+"hi": "Robinson annulation"
+},
+"paras": [
+{
+"en": "The most important application is ring-building (annulation, or annelation) in two steps, both involving enols: a Michael addition followed by an intramolecular aldol. 2-Methylcyclohexane-1,3-dione forms a stable enolate with weak base and adds 1,4 to methyl vinyl ketone (ORG-22) to give a triketone. The methyl-ketone enolate then attacks a ring ketone to form a new six-membered ring (the alternatives are four-membered or bridged); the hydroxy ketone can be isolated and eliminates by E1cB, or a secondary amine and then acid can be used. The product, the Wieland–Miescher ketone, contains rings A and B of the steroids. Any easily enolized compound and an enone can do a Robinson annulation; even ethyl acetoacetate and a non-enolizable enone give a cyclohexenone.",
+"hi": "सबसे महत्वपूर्ण उपयोग दो steps में ring बनाना (annulation, या annelation) है, दोनों में enols: Michael addition और फिर intramolecular aldol। 2-Methylcyclohexane-1,3-dione, कमज़ोर base से stable enolate बनाकर methyl vinyl ketone में 1,4 जुड़ता है (ORG-22), triketone देते हुए। फिर methyl-ketone enolate, ring ketone पर attack करके नई six-membered ring बनाता है (विकल्प four-membered या bridged हैं); hydroxy ketone अलग किया जा सकता है और E1cB से eliminate होता है, या secondary amine और फिर acid use हो सकता है। Product, Wieland–Miescher ketone, में steroids की rings A और B हैं। कोई भी आसानी से enolize होने वाला compound और enone, Robinson annulation कर सकते हैं; ethyl acetoacetate और non-enolizable enone भी cyclohexenone देते हैं।"
+},
+{
+"en": "Tandem reactions of enolates can also make three-membered rings. Conjugate addition followed by C-alkylation gives cyclopropanes (ORG-22); aldol addition followed by O-alkylation gives epoxides. In the Darzens reaction the enolate of an α-chloro ester adds to a ketone or aldehyde, and the alkoxide displaces chloride intramolecularly to give an α,β-epoxy (glycidic) ester. Unlike epoxidation of an alkene with m-CPBA, this makes a C–C bond as well.",
+"hi": "Enolates की tandem reactions, three-membered rings भी बना सकती हैं। Conjugate addition और फिर C-alkylation, cyclopropanes देते हैं (ORG-22); aldol addition और फिर O-alkylation, epoxides देते हैं। Darzens reaction में α-chloro ester का enolate, ketone या aldehyde में जुड़ता है, और alkoxide intramolecularly chloride हटाकर α,β-epoxy (glycidic) ester देता है। m-CPBA से alkene के epoxidation के विपरीत, यह C–C bond भी बनाता है।"
+},
+{
+"en": "Robinson annulations with methyl vinyl ketone have two practical problems: MVK polymerizes under basic conditions, and the Michael adduct is about as acidic as the starting ketone, so it can add to a second molecule of MVK. Remedies include acid catalysis (H₂SO₄ promotes both the Michael and the aldol steps), adding the silyl enol ether of the ketone to MVK with a Lewis acid (BF₃·OEt₂ or a lanthanide triflate) before a separate base-promoted aldol closure, and using a masked MVK equivalent. The enamine version reacts at the less substituted α-carbon, so it gives the regioisomeric annulation product.",
+"hi": "Methyl vinyl ketone के साथ Robinson annulations में दो व्यावहारिक समस्याएँ हैं: MVK, basic परिस्थितियों में polymerize होता है, और Michael adduct लगभग starting ketone जितना acidic है, इसलिए यह MVK के दूसरे molecule पर add हो सकता है। उपायों में acid catalysis (H₂SO₄, Michael और aldol दोनों steps को बढ़ाता है), अलग base-promoted aldol closure से पहले Lewis acid (BF₃·OEt₂ या lanthanide triflate) के साथ ketone के silyl enol ether को MVK पर add करना, और masked MVK equivalent use करना शामिल हैं। Enamine version, कम substituted α-carbon पर react करता है, इसलिए यह regioisomeric annulation product देता है।"
+}
+],
+"fig": "h09_robinson_mech",
+"key": {
+"en": "Intramolecular aldols under equilibrium select 5- and 6-membered rings that can dehydrate to conjugated enones; strained or bridged alternatives revert. Robinson annulation = Michael + intramolecular aldol (+ E1cB) → cyclohexenones (Wieland–Miescher ketone). Darzens = aldol + intramolecular O-alkylation → epoxy esters.",
+"hi": "Equilibrium में intramolecular aldols, conjugated enones तक dehydrate हो सकने वाली 5- और 6-membered rings चुनते हैं; strained या bridged विकल्प लौट जाते हैं। Robinson annulation = Michael + intramolecular aldol (+ E1cB) → cyclohexenones (Wieland–Miescher ketone)। Darzens = aldol + intramolecular O-alkylation → epoxy esters।"
+},
+"figs": [
+"h09_robinson_mech",
+"g13_robinson"
+]
+}
+]
+},
+"ORG-23-09": {
+"examples": [
+{
+"q": {
+"en": "Ethyl propanoate is treated with one equivalent of NaOEt, then acid. Give the product.",
+"hi": "Ethyl propanoate को NaOEt के एक equivalent, फिर acid से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The ester enolate (at C2) attacks another ester C=O.",
+"hi": "Ester enolate (C2 पर), दूसरे ester C=O पर attack करता है।"
+},
+{
+"en": "EtO⁻ is expelled, giving a β-keto ester.",
+"hi": "EtO⁻ बाहर निकलता है, β-keto ester बनता है।"
+},
+{
+"en": "The product is deprotonated by EtO⁻ (drives the reaction); acid work-up.",
+"hi": "Product, EtO⁻ से deprotonate होता है (reaction को आगे बढ़ाता है); acid work-up।"
+}
+],
+"a": {
+"en": "Ethyl 2-methyl-3-oxopentanoate.",
+"hi": "Ethyl 2-methyl-3-oxopentanoate।"
+},
+"mols": [
+[
+"CCC(=O)OCC",
+"ethyl propanoate"
+],
+[
+"CCC(=O)C(C)C(=O)OCC",
+"β-keto ester"
+]
+]
+},
+{
+"q": {
+"en": "Why does the Claisen condensation need a full equivalent of base?",
+"hi": "Claisen condensation को base का पूरा equivalent क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "The condensation step itself is uphill (ester → ketone).",
+"hi": "Condensation step खुद uphill है (ester → ketone)।"
+},
+{
+"en": "The β-keto ester (pKa ≈ 11) is deprotonated by EtO⁻ (pKaH ≈ 16).",
+"hi": "β-keto ester (pKa ≈ 11), EtO⁻ (pKaH ≈ 16) से deprotonate होता है।"
+},
+{
+"en": "This irreversible step uses up the base and drives the equilibrium.",
+"hi": "यह irreversible step, base खर्च करता है और equilibrium को आगे बढ़ाता है।"
+}
+],
+"a": {
+"en": "Deprotonation of the product is the driving force.",
+"hi": "Product का deprotonation, driving force है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethyl 2-methylpropanoate fails to give a Claisen product with NaOEt. Why?",
+"hi": "NaOEt के साथ ethyl 2-methylpropanoate, Claisen product नहीं देता। क्यों?"
+},
+"steps": [
+{
+"en": "The product would have no H between the two C=O groups.",
+"hi": "Product में दोनों C=O के बीच कोई H नहीं होता।"
+},
+{
+"en": "So it cannot be deprotonated to drive the reaction.",
+"hi": "इसलिए इसे reaction आगे बढ़ाने के लिए deprotonate नहीं किया जा सकता।"
+},
+{
+"en": "The equilibrium lies back towards starting ester (a stronger base, e.g. Ph₃CNa, is needed).",
+"hi": "Equilibrium, starting ester की ओर है (ज़्यादा strong base, जैसे Ph₃CNa, चाहिए)।"
+}
+],
+"a": {
+"en": "No acidic H in the product: no driving force.",
+"hi": "Product में acidic H नहीं: कोई driving force नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethyl acetate is mixed with excess diethyl oxalate and NaOEt. Give the product.",
+"hi": "Ethyl acetate को ज़्यादा diethyl oxalate और NaOEt के साथ मिलाया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Only ethyl acetate can enolize; oxalate cannot.",
+"hi": "सिर्फ़ ethyl acetate enolize हो सकता है; oxalate नहीं।"
+},
+{
+"en": "Oxalate is very electrophilic (two adjacent C=O).",
+"hi": "Oxalate बहुत electrophilic है (दो पास-पास C=O)।"
+},
+{
+"en": "The acetate enolate is acylated by oxalate.",
+"hi": "Acetate enolate, oxalate से acylate होता है।"
+}
+],
+"a": {
+"en": "Diethyl 2-oxobutanedioate (diethyl oxaloacetate).",
+"hi": "Diethyl 2-oxobutanedioate (diethyl oxaloacetate)।"
+},
+"mols": [
+[
+"CCOC(=O)C(=O)OCC",
+"diethyl oxalate"
+],
+[
+"CCOC(=O)CC(=O)C(=O)OCC",
+"oxaloacetate"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone is treated with ethyl formate and NaOEt. Give the product.",
+"hi": "Cyclohexanone को ethyl formate और NaOEt से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The ketone enolate attacks the formate C=O.",
+"hi": "Ketone enolate, formate C=O पर attack करता है।"
+},
+{
+"en": "EtO⁻ leaves, giving a β-keto aldehyde.",
+"hi": "EtO⁻ निकलता है, β-keto aldehyde बनता है।"
+},
+{
+"en": "It exists largely as the enol (hydroxymethylene ketone).",
+"hi": "यह ज़्यादातर enol (hydroxymethylene ketone) के रूप में है।"
+}
+],
+"a": {
+"en": "2-Formylcyclohexanone (2-(hydroxymethylene)cyclohexanone).",
+"hi": "2-Formylcyclohexanone (2-(hydroxymethylene)cyclohexanone)।"
+},
+"mols": [
+[
+"O=CC1CCCCC1=O",
+"2-formylcyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Butan-2-one is acylated with diethyl carbonate and NaH. On which side does it react, and why?",
+"hi": "Butan-2-one को diethyl carbonate और NaH से acylate किया जाता है। यह किस तरफ़ react करता है, और क्यों?"
+},
+"steps": [
+{
+"en": "Both sides can be acylated reversibly.",
+"hi": "दोनों तरफ़ reversibly acylate हो सकती हैं।"
+},
+{
+"en": "The CH₃-side product has a CH₂ between its C=O groups; the other has only a more hindered CH.",
+"hi": "CH₃-तरफ़ के product में C=O के बीच CH₂ है; दूसरे में सिर्फ़ ज़्यादा hindered CH है।"
+},
+{
+"en": "The more stable product anion decides: acylation at the less substituted side.",
+"hi": "ज़्यादा stable product anion तय करता है: कम substituted तरफ़ acylation।"
+}
+],
+"a": {
+"en": "Ethyl 3-oxopentanoate (CH₃ side).",
+"hi": "Ethyl 3-oxopentanoate (CH₃ तरफ़)।"
+},
+"mols": [
+[
+"CCC(=O)CC(=O)OCC",
+"ethyl 3-oxopentanoate"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The Claisen condensation of ethyl acetate requires:",
+"hi": "Ethyl acetate के Claisen condensation के लिए चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "At least one equivalent of NaOEt (product deprotonation drives it).",
+"hi": "कम से कम एक equivalent NaOEt (product deprotonation इसे चलाता है)।"
+}
+],
+"why_not": {
+"en": "A: base is consumed. C hydrolyses. D: no.",
+"hi": "A: base खप जाता है। C, hydrolyse करता है। D: नहीं।"
+},
+"options": [
+{
+"en": "a catalytic amount of NaOEt",
+"hi": "a catalytic amount of NaOEt"
+},
+{
+"en": "a full equivalent of NaOEt",
+"hi": "a full equivalent of NaOEt"
+},
+{
+"en": "aqueous NaOH",
+"hi": "aqueous NaOH"
+},
+{
+"en": "an acid catalyst",
+"hi": "an acid catalyst"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl 2-methylpropanoate fails to undergo Claisen self-condensation with NaOEt because:",
+"hi": "NaOEt के साथ ethyl 2-methylpropanoate, Claisen self-condensation में विफल होता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The product has no H between the carbonyls, so the driving deprotonation can't occur.",
+"hi": "Product में carbonyls के बीच H नहीं, इसलिए प्रेरक deprotonation नहीं हो सकता।"
+}
+],
+"why_not": {
+"en": "A false (one α-H). B false. C false.",
+"hi": "A गलत (एक α-H)। B गलत। C गलत।"
+},
+"options": [
+{
+"en": "it has no α-H",
+"hi": "it has no α-H"
+},
+{
+"en": "it is too hindered to form any enolate",
+"hi": "it is too hindered to form any enolate"
+},
+{
+"en": "NaOEt hydrolyses it",
+"hi": "NaOEt hydrolyses it"
+},
+{
+"en": "the product cannot form a stable enolate",
+"hi": "the product cannot form a stable enolate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Diethyl carbonate is a good acylating partner in crossed Claisen reactions.\nReason (R): It cannot enolize and is more electrophilic than ordinary esters.",
+"hi": "Assertion (A): Crossed Claisen reactions में diethyl carbonate अच्छा acylating partner है।\nReason (R): यह enolize नहीं हो सकता और साधारण esters से ज़्यादा electrophilic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-2-one with diethyl carbonate and NaOEt gives mainly:",
+"hi": "NaOEt के साथ butan-2-one और diethyl carbonate मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acylation on the less substituted side: ethyl 3-oxopentanoate.",
+"hi": "कम substituted तरफ़ acylation: ethyl 3-oxopentanoate।"
+}
+],
+"why_not": {
+"en": "A: the more substituted product can't form a stable enolate as easily and equilibrates away. B, D wrong.",
+"hi": "A: ज़्यादा substituted product उतनी आसानी से stable enolate नहीं बना सकता और equilibrate हो जाता है। B, D गलत।"
+},
+"options": [
+{
+"en": "ethyl 2-methyl-3-oxobutanoate",
+"hi": "ethyl 2-methyl-3-oxobutanoate"
+},
+{
+"en": "diethyl butane-2,2-dicarboxylate",
+"hi": "diethyl butane-2,2-dicarboxylate"
+},
+{
+"en": "ethyl 3-oxopentanoate",
+"hi": "ethyl 3-oxopentanoate"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl propanoate + NaOEt (1 equiv), then H₃O⁺ gives:",
+"hi": "Ethyl propanoate + NaOEt (1 equiv), फिर H₃O⁺ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Claisen at C2.",
+"hi": "C2 पर Claisen।"
+}
+],
+"why_not": {
+"en": "A has no methyl at C2. C is an aldol. D needs decarboxylation.",
+"hi": "A में C2 पर methyl नहीं। C, aldol है। D के लिए decarboxylation चाहिए।"
+},
+"options": [
+{
+"en": "ethyl 3-oxopentanoate",
+"hi": "ethyl 3-oxopentanoate"
+},
+{
+"en": "ethyl 2-methyl-3-oxopentanoate",
+"hi": "ethyl 2-methyl-3-oxopentanoate"
+},
+{
+"en": "ethyl 3-hydroxy-2-methylpentanoate",
+"hi": "ethyl 3-hydroxy-2-methylpentanoate"
+},
+{
+"en": "pentan-3-one",
+"hi": "pentan-3-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Claisen condensation is driven mainly by:",
+"hi": "Claisen condensation मुख्यतः किससे आगे बढ़ता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Deprotonation of the β-keto ester.",
+"hi": "β-keto ester का deprotonation।"
+}
+],
+"why_not": {
+"en": "A, B and C do not happen in the Claisen.",
+"hi": "A, B और C, Claisen में नहीं होते।"
+},
+"options": [
+{
+"en": "loss of water",
+"hi": "loss of water"
+},
+{
+"en": "loss of CO₂",
+"hi": "loss of CO₂"
+},
+{
+"en": "formation of a C=C bond",
+"hi": "formation of a C=C bond"
+},
+{
+"en": "deprotonation of the β-keto ester product",
+"hi": "deprotonation of the β-keto ester product"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone + HCO₂Et + NaOEt gives:",
+"hi": "Cyclohexanone + HCO₂Et + NaOEt देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Crossed Claisen with formate.",
+"hi": "Formate के साथ crossed Claisen।"
+}
+],
+"why_not": {
+"en": "B and C are not formed. D needs HCHO.",
+"hi": "B और C नहीं बनते। D के लिए HCHO चाहिए।"
+},
+"options": [
+{
+"en": "cyclohexyl formate",
+"hi": "cyclohexyl formate"
+},
+{
+"en": "2-formylcyclohexanone",
+"hi": "2-formylcyclohexanone"
+},
+{
+"en": "ethyl cyclohexanecarboxylate",
+"hi": "ethyl cyclohexanecarboxylate"
+},
+{
+"en": "cyclohexanone formaldehyde aldol",
+"hi": "cyclohexanone formaldehyde aldol"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the approximate pKa of ethyl acetoacetate (the CH₂ between the C=O groups)?",
+"hi": "Ethyl acetoacetate (C=O के बीच का CH₂) का लगभग pKa क्या है?"
+},
+"answer": "11",
+"steps": [
+{
+"en": "About 11.",
+"hi": "लगभग 11।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Treat ethyl acetate with sodium ethoxide (not hydroxide, which would hydrolyse it). The first steps are just like the aldol: a small amount of enolate forms and attacks an unenolized ester. But the adduct is a tetrahedral intermediate carrying a leaving group, EtO⁻, so instead of being protonated it collapses to give a ketone: ethyl acetoacetate. This is the Claisen (ester) condensation, an acylation of an enolate at carbon. Every Claisen product has a 1,3-dicarbonyl relationship.",
+"hi": "Ethyl acetate को sodium ethoxide से treat कीजिए (hydroxide से नहीं, जो उसे hydrolyse कर देगा)। पहले steps बिल्कुल aldol जैसे हैं: थोड़ा enolate बनता है और unenolized ester पर attack करता है। पर adduct एक tetrahedral intermediate है जिसमें leaving group, EtO⁻, है, इसलिए protonate होने की बजाय वह टूटकर ketone देता है: ethyl acetoacetate। यह Claisen (ester) condensation है, carbon पर enolate का acylation। हर Claisen product में 1,3-dicarbonyl संबंध होता है।"
+},
+{
+"en": "Unlike the aldol, the Claisen condensation is not catalytic in base. Every step up to the β-keto ester is an unfavourable equilibrium, because EtO⁻ (pKa of EtOH ≈ 16) cannot enolize the ester (pKa ≈ 25) completely. The reaction works because the product, with a CH₂ between two carbonyl groups (pKa ≈ 11), is deprotonated essentially irreversibly by ethoxide, consuming a full equivalent of base; acidic work-up then gives the neutral keto ester. The proof: esters with two α-substituents, such as ethyl isobutyrate, give a product with no H between the carbonyls, and fail with NaOEt. They condense only with a base strong enough to form the ester enolate completely, such as triphenylmethylsodium (Ph₃C⁻Na⁺, from Ph₃CCl and Na).",
+"hi": "Aldol के विपरीत, Claisen condensation base में catalytic नहीं है। β-keto ester तक हर step एक प्रतिकूल equilibrium है, क्योंकि EtO⁻ (EtOH का pKa ≈ 16), ester (pKa ≈ 25) को पूरी तरह enolize नहीं कर सकता। Reaction इसलिए काम करती है क्योंकि product, जिसमें दो carbonyl groups के बीच CH₂ है (pKa ≈ 11), ethoxide से लगभग irreversibly deprotonate होता है, base का पूरा equivalent खपाते हुए; फिर acidic work-up, neutral keto ester देता है। प्रमाण: ethyl isobutyrate जैसे दो α-substituents वाले esters ऐसा product देते हैं जिसमें carbonyls के बीच H नहीं, और NaOEt के साथ विफल होते हैं। वे सिर्फ ester enolate पूरी तरह बनाने लायक मज़बूत base के साथ condense होते हैं, जैसे triphenylmethylsodium (Ph₃C⁻Na⁺, Ph₃CCl और Na से)।"
+},
+{
+"en": "Crossed Claisen condensations follow the same logic as crossed aldols: one ester (or ketone) enolizes; the other cannot enolize and is more electrophilic. Four non-enolizable esters are especially useful, in decreasing order of reactivity: diethyl oxalate (each C=O activates the other; the LUMO is low), ethyl formate (like an aldehyde, but its ester character dominates), diethyl carbonate (two oxygens give a summed inductive effect while their lone pairs must share one π*, so carbonates are more electrophilic than ordinary esters; they add a CO₂Et group) and ethyl benzoate (less reactive, conjugated). Ethyl phenylacetate with diethyl carbonate and NaOEt gives diethyl phenylmalonate, which cannot be made by arylating malonate because aryl halides don't do SN2. Ketones are excellent enol partners: cyclooctanone with diethyl carbonate gives a β-keto ester; methyl ketones with ethyl formate give hydroxymethylene ketones (stable enols of 1,3-keto aldehydes) and with diethyl oxalate give 2,4-diketo esters (a step in the synthesis of the lipid-lowering drug Acifran). Unsymmetrical ketones react on the less substituted side, because only that product can form the stable enolate that pulls the equilibrium.",
+"hi": "Crossed Claisen condensations, crossed aldols जैसे तर्क पर चलते हैं: एक ester (या ketone) enolize होता है; दूसरा enolize नहीं हो सकता और ज़्यादा electrophilic है। चार non-enolizable esters ख़ास उपयोगी हैं, घटती reactivity के क्रम में: diethyl oxalate (हर C=O दूसरे को activate करता है; LUMO नीचा है), ethyl formate (aldehyde जैसा, पर ester चरित्र हावी), diethyl carbonate (दो oxygens का inductive effect जुड़ता है जबकि उनके lone pairs को एक π* बाँटना पड़ता है, इसलिए carbonates साधारण esters से ज़्यादा electrophilic हैं; ये CO₂Et group जोड़ते हैं) और ethyl benzoate (कम reactive, conjugated)। NaOEt के साथ ethyl phenylacetate और diethyl carbonate, diethyl phenylmalonate देते हैं, जो malonate को arylate करके नहीं बनाया जा सकता क्योंकि aryl halides SN2 नहीं करते। Ketones उत्कृष्ट enol partners हैं: diethyl carbonate के साथ cyclooctanone, β-keto ester देता है; ethyl formate के साथ methyl ketones, hydroxymethylene ketones (1,3-keto aldehydes के stable enols) देते हैं और diethyl oxalate के साथ 2,4-diketo esters (lipid घटाने वाली drug Acifran के synthesis का एक step)। Unsymmetrical ketones कम substituted तरफ़ react करते हैं, क्योंकि सिर्फ वही product, equilibrium को खींचने वाला stable enolate बना सकता है।"
+},
+{
+"en": "The Claisen condensation is driven by the last step, deprotonation of the β-keto ester product (pKa about 11) by the alkoxide; this is why a full equivalent of base is needed and why esters with only one α-hydrogen fail under ordinary conditions. It works best for self-condensation or when one partner cannot enolize; two different enolizable esters give up to four products. If an ester enolate is made with LDA at −78 °C and an aldehyde is added at once, an aldol occurs instead; allowing the enolate to warm without an electrophile leads to self-Claisen condensation.",
+"hi": "Claisen condensation अंतिम step से चलता है, alkoxide द्वारा β-keto ester product (pKa लगभग 11) का deprotonation; इसीलिए पूरा equivalent base चाहिए और सामान्य परिस्थितियों में सिर्फ एक α-hydrogen वाले esters विफल होते हैं। यह self-condensation के लिए, या जब एक partner enolize न कर सके, सबसे अच्छा काम करता है; दो अलग enolizable esters चार तक products देते हैं। अगर ester enolate, −78 °C पर LDA से बनाकर तुरंत aldehyde डाला जाए, तो aldol होता है; बिना electrophile के enolate को गर्म होने देने से self-Claisen condensation होता है।"
+}
+],
+"fig": "h08_claisen_mech",
+"key": {
+"en": "Claisen: ester enolate + ester → β-keto ester + EtO⁻; needs a full equivalent of base because the product's irreversible deprotonation (pKa 11) drives it; α,α-disubstituted esters need Ph₃CNa. Crossed Claisen: non-enolizable acylating esters (oxalate > formate > carbonate > benzoate) with ester or ketone enolates; ketones react on the less substituted side.",
+"hi": "Claisen: ester enolate + ester → β-keto ester + EtO⁻; base का पूरा equivalent चाहिए क्योंकि product का irreversible deprotonation (pKa 11) इसे चलाता है; α,α-disubstituted esters को Ph₃CNa चाहिए। Crossed Claisen: ester या ketone enolates के साथ non-enolizable acylating esters (oxalate > formate > carbonate > benzoate); ketones कम substituted तरफ़ react करते हैं।"
+},
+"figs": [
+"h08_claisen_mech",
+"g14_claisen",
+"g15_crossed_claisen"
+]
+}
+]
+},
+"ORG-23-10": {
+"examples": [
+{
+"q": {
+"en": "The pyrrolidine enamine of cyclohexanone reacts with acetyl chloride, then aqueous acid. Give the product.",
+"hi": "Cyclohexanone का pyrrolidine enamine, acetyl chloride, फिर aqueous acid से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "N-acylation is reversible; C-acylation is not.",
+"hi": "N-acylation reversible है; C-acylation नहीं।"
+},
+{
+"en": "C-acylation gives an acyl iminium, which loses H⁺ to a new enamine.",
+"hi": "C-acylation से acyl iminium बनता है, जो H⁺ खोकर नया enamine बनता है।"
+},
+{
+"en": "Hydrolysis gives the 1,3-diketone.",
+"hi": "Hydrolysis से 1,3-diketone मिलता है।"
+}
+],
+"a": {
+"en": "2-Acetylcyclohexanone.",
+"hi": "2-Acetylcyclohexanone।"
+},
+"mols": [
+[
+"CC(=O)C1CCCCC1=O",
+"2-acetylcyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Why do lithium enolates of ketones often give O-acylation with acyl chlorides, while magnesium enolates give C-acylation?",
+"hi": "Ketones के lithium enolates, acyl chlorides के साथ अक्सर O-acylation क्यों देते हैं, जबकि magnesium enolates, C-acylation देते हैं?"
+},
+"steps": [
+{
+"en": "Acyl chlorides are hard, reactive electrophiles that attack the O-rich charge.",
+"hi": "Acyl chlorides, hard, reactive electrophiles हैं जो O पर ज़्यादा charge पर attack करते हैं।"
+},
+{
+"en": "Mg²⁺ binds oxygen tightly, blocking it.",
+"hi": "Mg²⁺, oxygen से कसकर जुड़कर उसे रोकता है।"
+},
+{
+"en": "So attack shifts to carbon.",
+"hi": "इसलिए attack, carbon पर चला जाता है।"
+}
+],
+"a": {
+"en": "A tightly bound metal on O favours C-acylation.",
+"hi": "O पर कसकर जुड़ा metal, C-acylation को favour करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetone is acylated with acetic anhydride and BF₃. Give the product.",
+"hi": "Acetone को acetic anhydride और BF₃ से acylate किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "BF₃ activates the anhydride and helps enolization.",
+"hi": "BF₃, anhydride को activate करता है और enolization में मदद करता है।"
+},
+{
+"en": "The enol attacks the acylium-like electrophile at carbon.",
+"hi": "Enol, acylium जैसे electrophile पर carbon से attack करता है।"
+},
+{
+"en": "The product is a BF₂ chelate of the 1,3-diketone; work-up releases it.",
+"hi": "Product, 1,3-diketone का BF₂ chelate है; work-up इसे मुक्त करता है।"
+}
+],
+"a": {
+"en": "Pentane-2,4-dione (acetylacetone).",
+"hi": "Pentane-2,4-dione (acetylacetone)।"
+},
+"mols": [
+[
+"CC(=O)CC(C)=O",
+"acetylacetone"
+]
+]
+},
+{
+"q": {
+"en": "Diethyl adipate (diethyl hexanedioate) is treated with NaOEt, then acid. Give the product.",
+"hi": "Diethyl adipate (diethyl hexanedioate) को NaOEt, फिर acid से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "An enolate at C2 attacks the ester at C6 (intramolecular Claisen).",
+"hi": "C2 पर enolate, C6 के ester पर attack करता है (intramolecular Claisen)।"
+},
+{
+"en": "EtO⁻ leaves, closing a five-membered ring.",
+"hi": "EtO⁻ निकलता है, पाँच सदस्यों वाली ring बंद होती है।"
+},
+{
+"en": "The β-keto ester is deprotonated; acid work-up.",
+"hi": "β-keto ester deprotonate होता है; acid work-up।"
+}
+],
+"a": {
+"en": "Ethyl 2-oxocyclopentane-1-carboxylate (Dieckmann).",
+"hi": "Ethyl 2-oxocyclopentane-1-carboxylate (Dieckmann)।"
+},
+"mols": [
+[
+"CCOC(=O)CCCCC(=O)OCC",
+"diethyl adipate"
+],
+[
+"CCOC(=O)C1CCCC1=O",
+"Dieckmann product"
+]
+]
+},
+{
+"q": {
+"en": "Diethyl heptanedioate (pimelate) undergoes the Dieckmann reaction. Give the product.",
+"hi": "Diethyl heptanedioate (pimelate), Dieckmann reaction देता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Counting from the enolate carbon to the other ester C=O gives six ring atoms.",
+"hi": "Enolate carbon से दूसरे ester C=O तक गिनने पर छह ring atoms मिलते हैं।"
+},
+{
+"en": "A six-membered ring closes.",
+"hi": "छह सदस्यों वाली ring बंद होती है।"
+},
+{
+"en": "The β-keto ester is formed.",
+"hi": "β-keto ester बनता है।"
+}
+],
+"a": {
+"en": "Ethyl 2-oxocyclohexane-1-carboxylate.",
+"hi": "Ethyl 2-oxocyclohexane-1-carboxylate।"
+},
+"mols": [
+[
+"CCOC(=O)C1CCCCC1=O",
+"six-ring product"
+]
+]
+},
+{
+"q": {
+"en": "How is 2-methylcyclopentanone made from diethyl adipate?",
+"hi": "Diethyl adipate से 2-methylcyclopentanone कैसे बनाते हैं?"
+},
+"steps": [
+{
+"en": "Dieckmann (NaOEt) gives the cyclic β-keto ester.",
+"hi": "Dieckmann (NaOEt) से cyclic β-keto ester बनता है।"
+},
+{
+"en": "NaOEt, MeI methylates the carbon between the C=O groups.",
+"hi": "NaOEt, MeI, C=O के बीच वाले carbon को methylate करता है।"
+},
+{
+"en": "Hydrolysis and heating remove CO₂.",
+"hi": "Hydrolysis और गरम करने से CO₂ निकलता है।"
+}
+],
+"a": {
+"en": "2-Methylcyclopentanone.",
+"hi": "2-Methylcyclopentanone।"
+},
+"mols": [
+[
+"CCOC(=O)C1(C)CCCC1=O",
+"methylated"
+],
+[
+"CC1CCCC1=O",
+"2-methylcyclopentanone"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl adipate with NaOEt (then H₃O⁺) gives:",
+"hi": "NaOEt (फिर H₃O⁺) के साथ diethyl adipate देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Dieckmann: ethyl 2-oxocyclopentanecarboxylate.",
+"hi": "Dieckmann: ethyl 2-oxocyclopentanecarboxylate।"
+}
+],
+"why_not": {
+"en": "A from pimelate. C, D: no.",
+"hi": "A, pimelate से। C, D: नहीं।"
+},
+"options": [
+{
+"en": "ethyl 2-oxocyclohexanecarboxylate",
+"hi": "ethyl 2-oxocyclohexanecarboxylate"
+},
+{
+"en": "ethyl 2-oxocyclopentanecarboxylate",
+"hi": "ethyl 2-oxocyclopentanecarboxylate"
+},
+{
+"en": "cyclopentane-1,2-diol",
+"hi": "cyclopentane-1,2-diol"
+},
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A lithium enolate treated with acetyl chloride often gives mainly:",
+"hi": "Acetyl chloride से treat किया lithium enolate अक्सर मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "O-acylation: the enol acetate.",
+"hi": "O-acylation: enol acetate।"
+}
+],
+"why_not": {
+"en": "A needs a softer enol equivalent. C, D no.",
+"hi": "A के लिए softer enol equivalent चाहिए। C, D नहीं।"
+},
+"options": [
+{
+"en": "the 1,3-diketone only",
+"hi": "the 1,3-diketone only"
+},
+{
+"en": "the enol acetate (O-acylation)",
+"hi": "the enol acetate (O-acylation)"
+},
+{
+"en": "a tertiary alcohol",
+"hi": "a tertiary alcohol"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Enamines are C-acylated cleanly by acid chlorides.\nReason (R): N-Acylation is reversible, whereas C-acylation is irreversible.",
+"hi": "Assertion (A): Enamines, acid chlorides से साफ़ C-acylate होते हैं।\nReason (R): N-Acylation reversible है, जबकि C-acylation irreversible है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Compare the aldol and Claisen reactions: explain why the aldol is catalytic in base but the Claisen needs a stoichiometric amount, and why esters with two α-substituents fail in the Claisen.",
+"hi": "Aldol और Claisen reactions की तुलना कीजिए: समझाइए कि aldol, base में catalytic क्यों है पर Claisen को stoichiometric मात्रा क्यों चाहिए, और दो α-substituents वाले esters, Claisen में क्यों विफल होते हैं।"
+},
+"answer": "Aldol: base regenerated; Claisen: product deprotonation consumes base and drives the equilibrium; no α-H in product → fails with NaOEt.",
+"steps": [
+{
+"en": "Both start with a small equilibrium amount of enolate attacking a carbonyl. In the aldol the alkoxide is protonated by water/alcohol, regenerating the base. In the Claisen the tetrahedral intermediate expels EtO⁻ to give the β-keto ester; all these steps are unfavourable equilibria, and the reaction is pulled through only because EtO⁻ deprotonates the doubly activated C–H of the product (pKa 11) irreversibly, consuming one equivalent of base. Esters R₂CHCO₂Et give products with no H between the carbonyls, so this driving step is impossible; a strong base (Ph₃CNa) that enolizes the ester completely is needed.",
+"hi": "दोनों में संतुलन मात्रा का थोड़ा enolate, carbonyl पर attack करता है। Aldol में alkoxide, पानी/alcohol से protonate होकर base फिर बनाता है। Claisen में tetrahedral intermediate, EtO⁻ निकालकर β-keto ester देता है; ये सभी steps प्रतिकूल equilibria हैं, और reaction इसलिए पूरी होती है क्योंकि EtO⁻, product के doubly activated C–H (pKa 11) को irreversibly deprotonate करता है, base का एक equivalent खपाते हुए। R₂CHCO₂Et esters ऐसे products देते हैं जिनमें carbonyls के बीच H नहीं, इसलिए यह प्रेरक step असंभव है; ester को पूरी तरह enolize करने वाला strong base (Ph₃CNa) चाहिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl adipate + NaOEt, then H₃O⁺ gives:",
+"hi": "Diethyl adipate + NaOEt, फिर H₃O⁺ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Dieckmann: five-ring β-keto ester.",
+"hi": "Dieckmann: five-ring β-keto ester।"
+}
+],
+"why_not": {
+"en": "A comes from pimelate. B needs decarboxylation of a different ester. D is hydrolysis.",
+"hi": "A, pimelate से बनता है। B के लिए अलग ester का decarboxylation चाहिए। D, hydrolysis है।"
+},
+"options": [
+{
+"en": "ethyl 2-oxocyclohexanecarboxylate",
+"hi": "ethyl 2-oxocyclohexanecarboxylate"
+},
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "ethyl 2-oxocyclopentanecarboxylate",
+"hi": "ethyl 2-oxocyclopentanecarboxylate"
+},
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone pyrrolidine enamine + AcCl, then H₃O⁺ gives:",
+"hi": "Cyclohexanone pyrrolidine enamine + AcCl, फिर H₃O⁺ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C-acylation, hydrolysis.",
+"hi": "C-acylation, hydrolysis।"
+}
+],
+"why_not": {
+"en": "A: N-acylation is reversible. C is O-acylation. D is not formed.",
+"hi": "A: N-acylation reversible है। C, O-acylation है। D नहीं बनता।"
+},
+"options": [
+{
+"en": "N-acetylpyrrolidine + cyclohexanone only",
+"hi": "N-acetylpyrrolidine + cyclohexanone only"
+},
+{
+"en": "2-acetylcyclohexanone",
+"hi": "2-acetylcyclohexanone"
+},
+{
+"en": "cyclohexenyl acetate",
+"hi": "cyclohexenyl acetate"
+},
+{
+"en": "1-acetylcyclohexene",
+"hi": "1-acetylcyclohexene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl adipate → (1) NaOEt (2) NaOEt, MeI (3) H₃O⁺, heat gives:",
+"hi": "Diethyl adipate → (1) NaOEt (2) NaOEt, MeI (3) H₃O⁺, गरम देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Dieckmann, alkylation, decarboxylation.",
+"hi": "Dieckmann, alkylation, decarboxylation।"
+}
+],
+"why_not": {
+"en": "A: methyl on the wrong carbon. B: no methyl. C: wrong ring size.",
+"hi": "A: गलत carbon पर methyl। B: methyl नहीं। C: गलत ring size।"
+},
+"options": [
+{
+"en": "3-methylcyclopentanone",
+"hi": "3-methylcyclopentanone"
+},
+{
+"en": "cyclopentanone",
+"hi": "cyclopentanone"
+},
+{
+"en": "2-methylcyclohexanone",
+"hi": "2-methylcyclohexanone"
+},
+{
+"en": "2-methylcyclopentanone",
+"hi": "2-methylcyclopentanone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Enamines are C-acylated by acyl chlorides.\nReason (R): N-acylation of enamines is irreversible.",
+"hi": "Assertion (A): Enamines, acyl chlorides से C-acylate होते हैं।\nReason (R): Enamines का N-acylation irreversible है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false (N-acylation is reversible).",
+"hi": "A सही; R गलत (N-acylation reversible है)।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Acylation of enolates has a problem the aldol does not: O-acylation. Reactive enolates and reactive acylating agents (a lithium enolate and an acid chloride, or a 'naked' enolate with an anhydride) tend to react at oxygen to give enol esters. In the aldol, O-attack on an aldehyde gives an intermediate whose only leaving group is the enolate oxygen, so it simply reverses; with acylating agents O-acylation is irreversible. C-acylation is obtained in two ways: unreactive enol equivalents (enamines, silyl enol ethers) with reactive acid chlorides, or reactive enolates with less reactive acylating agents (esters, as in the Claisen condensation).",
+"hi": "Enolates के acylation में एक समस्या है जो aldol में नहीं: O-acylation। Reactive enolates और reactive acylating agents (lithium enolate और acid chloride, या anhydride के साथ 'naked' enolate) oxygen पर react करके enol esters देने की ओर झुकते हैं। Aldol में aldehyde पर O-attack ऐसा intermediate देता है जिसका एकमात्र leaving group enolate oxygen है, इसलिए वह बस लौट जाता है; acylating agents के साथ O-acylation irreversible है। C-acylation दो तरह से मिलता है: reactive acid chlorides के साथ unreactive enol equivalents (enamines, silyl enol ethers), या कम reactive acylating agents (esters, Claisen condensation जैसे) के साथ reactive enolates।"
+},
+{
+"en": "Metals that bind oxygen strongly help: magnesium enolates of 1,3-dicarbonyl compounds (Mg chelated by both oxygens) are cleanly C-acylated by acid chlorides, and lithium enolates of simple ketones can be C-acylated too. In a synthesis of the sponge metabolite pallescensin A, the lithium enolate of 4-tert-butylcyclohexanone was acylated by a chloro acid chloride; the acid chloride, more electrophilic than the alkyl chloride, reacted first, with lithium holding the reagents together. Dilithio carboxylates (2 LDA) also react with acid chlorides under kinetic control. Enamines are especially good: N-acylation gives unstable salts and is reversible, whereas C-acylation is irreversible, so all the material ends up C-acylated (Oppolzer's longifolene synthesis used a morpholine enamine of cyclopentanone, 82%). Aza-enolates of dimethylhydrazones form on the less substituted side, even primary versus secondary, and are acylated cleanly; the acyl-enamine tautomerizes (with an internal H-bond) and acidic methanol releases the 1,3-diketone (83% in one flask). Ketones can also be acylated by anhydrides with BF₃, through a boron enolate that holds the reagents together; aqueous sodium acetate then frees the diketone.",
+"hi": "Oxygen को मज़बूती से बाँधने वाले metals मदद करते हैं: 1,3-dicarbonyl compounds के magnesium enolates (दोनों oxygens से chelated Mg), acid chlorides से साफ़ C-acylate होते हैं, और simple ketones के lithium enolates भी C-acylate हो सकते हैं। Sponge metabolite pallescensin A के एक synthesis में, 4-tert-butylcyclohexanone के lithium enolate को एक chloro acid chloride से acylate किया गया; alkyl chloride से ज़्यादा electrophilic acid chloride ने पहले react किया, lithium ने reagents को साथ पकड़े रखा। Dilithio carboxylates (2 LDA) भी kinetic control में acid chlorides से react करते हैं। Enamines ख़ास तौर पर अच्छे हैं: N-acylation अस्थिर salts देता है और reversible है, जबकि C-acylation irreversible है, इसलिए सारा material C-acylated हो जाता है (Oppolzer के longifolene synthesis में cyclopentanone का morpholine enamine use हुआ, 82%)। Dimethylhydrazones के aza-enolates कम substituted तरफ़ बनते हैं, primary बनाम secondary में भी, और साफ़ acylate होते हैं; acyl-enamine tautomerize होता है (आंतरिक H-bond के साथ) और acidic methanol, 1,3-diketone छोड़ता है (एक flask में 83%)। Ketones को BF₃ के साथ anhydrides से भी acylate किया जा सकता है, boron enolate के ज़रिए जो reagents को साथ पकड़ता है; फिर aqueous sodium acetate, diketone मुक्त करता है।"
+}
+],
+"fig": "h10_enamine_acyl_mech",
+"key": null,
+"figs": [
+"h10_enamine_acyl_mech",
+"g16_acylation"
+]
+},
+{
+"heading": {
+"en": "Intramolecular Claisen (Dieckmann) condensations",
+"hi": "Intramolecular Claisen (Dieckmann) condensations"
+},
+"paras": [
+{
+"en": "As with aldols, intramolecular Claisen condensations under equilibrating conditions need little control, provided one product (a five- or six-membered ring that can form a stable enolate) is clearly favoured. Diethyl adipate with NaOEt gives ethyl 2-oxocyclopentanecarboxylate (the Dieckmann condensation), and hydrolysis and decarboxylation give cyclopentanone. A keto ester such as methyl 5-oxohexanoate cyclizes through the methyl enolate to cyclohexane-1,3-dione (enolization on the other side would give a four-membered ring). When two products could form, only the one that can form a stable enolate (a proton between the two carbonyls) survives; fused products are formed rather than bridged ones. A clever trick uses symmetry: if both possible Dieckmann products give the same ketone after decarboxylation, the lack of selectivity does not matter. Occasionally two enolizable partners can even be combined under equilibrating conditions, for example a methyl ketone and a lactone with NaH, the ketone's kinetic enolate being acylated by the more electrophilic lactone.",
+"hi": "Aldols की तरह, equilibrating conditions में intramolecular Claisen condensations को कम नियंत्रण चाहिए, बशर्ते एक product (stable enolate बना सकने वाली five- या six-membered ring) साफ़ तौर पर favoured हो। NaOEt के साथ diethyl adipate, ethyl 2-oxocyclopentanecarboxylate देता है (Dieckmann condensation), और hydrolysis और decarboxylation, cyclopentanone देते हैं। Methyl 5-oxohexanoate जैसा keto ester, methyl enolate के ज़रिए cyclohexane-1,3-dione में cyclize होता है (दूसरी तरफ़ enolization, four-membered ring देता)। जब दो products बन सकते हों, तो सिर्फ वही बचता है जो stable enolate बना सके (दो carbonyls के बीच proton); bridged की बजाय fused products बनते हैं। एक चतुर तरकीब symmetry use करती है: अगर दोनों संभावित Dieckmann products, decarboxylation के बाद एक ही ketone देते हैं, तो selectivity की कमी मायने नहीं रखती। कभी-कभी दो enolizable partners को भी equilibrating conditions में जोड़ा जा सकता है, जैसे NaH के साथ methyl ketone और lactone, ketone का kinetic enolate, ज़्यादा electrophilic lactone से acylate होता है।"
+}
+],
+"fig": "g17_dieckmann",
+"key": {
+"en": "C- versus O-acylation: use enamines, silyl enol ethers, hydrazone aza-enolates, Mg or Li enolates with acid chlorides, or ester acylating agents (Claisen). Enamine N-acylation is reversible, C-acylation is not. Dieckmann = intramolecular Claisen, giving 5- and 6-membered β-keto esters that can form stable enolates.",
+"hi": "C- बनाम O-acylation: acid chlorides के साथ enamines, silyl enol ethers, hydrazone aza-enolates, Mg या Li enolates use करें, या ester acylating agents (Claisen)। Enamine का N-acylation reversible है, C-acylation नहीं। Dieckmann = intramolecular Claisen, stable enolates बना सकने वाले 5- और 6-membered β-keto esters देते हुए।"
+},
+"figs": [
+"g17_dieckmann"
+]
+}
+]
+}
+}
+}
