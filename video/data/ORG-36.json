@@ -1,0 +1,4485 @@
+{
+"chapter": "ORG-36",
+"topics": {
+"ORG-36-01": {
+"examples": [
+{
+"q": {
+"en": "Can a mechanism ever be proved correct?",
+"hi": "क्या किसी mechanism को कभी सही साबित किया जा सकता है?"
+},
+"steps": [
+{
+"en": "A mechanism is a hypothesis that explains all the evidence.",
+"hi": "Mechanism एक hypothesis है जो सारे सबूत समझाती है।"
+},
+{
+"en": "New experiments can disprove it, but cannot prove it absolutely.",
+"hi": "नए experiments इसे गलत साबित कर सकते हैं, पर पूरी तरह सही साबित नहीं।"
+},
+{
+"en": "We accept the simplest mechanism consistent with all the data.",
+"hi": "हम सारे data से मेल खाने वाला सबसे सरल mechanism मानते हैं।"
+}
+],
+"a": {
+"en": "No; it can only be supported or disproved.",
+"hi": "नहीं; इसे सिर्फ़ support या disprove किया जा सकता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "List the main kinds of evidence used to study mechanisms.",
+"hi": "Mechanisms समझने के लिए इस्तेमाल होने वाले मुख्य सबूत बताइए।"
+},
+"steps": [
+{
+"en": "Product structure and stereochemistry; isotopic labels.",
+"hi": "Product structure और stereochemistry; isotopic labels।"
+},
+{
+"en": "Kinetics: rate laws, Hammett plots, isotope effects, activation parameters.",
+"hi": "Kinetics: rate laws, Hammett plots, isotope effects, activation parameters।"
+},
+{
+"en": "Detection or trapping of intermediates; crossover experiments.",
+"hi": "Intermediates की पहचान या trapping; crossover experiments।"
+}
+],
+"a": {
+"en": "Products, labels, kinetics, intermediates.",
+"hi": "Products, labels, kinetics, intermediates।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must a proposed mechanism agree with the rate law?",
+"hi": "प्रस्तावित mechanism को rate law से मेल क्यों खाना चाहिए?"
+},
+"steps": [
+{
+"en": "The rate law shows which species are in the rate-determining TS.",
+"hi": "Rate law दिखाता है कि rate-determining TS में कौन सी species हैं।"
+},
+{
+"en": "A mechanism predicting a different rate law is wrong.",
+"hi": "अलग rate law predict करने वाला mechanism गलत है।"
+},
+{
+"en": "Several mechanisms may still fit the same rate law.",
+"hi": "फिर भी कई mechanisms, एक ही rate law में fit हो सकते हैं।"
+}
+],
+"a": {
+"en": "Rate law = composition of the slow TS.",
+"hi": "Rate law = धीमे TS की बनावट।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The Cannizzaro reaction of PhCHO has rate = k[PhCHO]²[HO⁻]. What does this tell us?",
+"hi": "PhCHO के Cannizzaro reaction का rate = k[PhCHO]²[HO⁻] है। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "Two aldehyde molecules and one hydroxide are in the rate-determining TS.",
+"hi": "Rate-determining TS में दो aldehyde molecules और एक hydroxide हैं।"
+},
+{
+"en": "HO⁻ adds to one aldehyde first (fast equilibrium).",
+"hi": "HO⁻ पहले एक aldehyde में जुड़ता है (तेज़ equilibrium)।"
+},
+{
+"en": "The slow step: hydride transfer from this adduct to a second aldehyde.",
+"hi": "धीमा step: इस adduct से दूसरे aldehyde पर hydride transfer।"
+}
+],
+"a": {
+"en": "Hydride transfer is rate-determining; overall third order.",
+"hi": "Hydride transfer, rate-determining है; कुल third order।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The Cannizzaro is run in D₂O. Is deuterium found on the CH₂ of benzyl alcohol? What does that show?",
+"hi": "Cannizzaro को D₂O में चलाया जाता है। क्या benzyl alcohol के CH₂ पर deuterium मिलता है? इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "No: the new C–H of PhCH₂OH contains no D.",
+"hi": "नहीं: PhCH₂OH के नए C–H में D नहीं है।"
+},
+{
+"en": "So the H did not come from the solvent.",
+"hi": "इसलिए H, solvent से नहीं आया।"
+},
+{
+"en": "It was transferred directly from the other aldehyde as hydride.",
+"hi": "यह सीधे दूसरे aldehyde से hydride के रूप में आया।"
+}
+],
+"a": {
+"en": "Direct intermolecular hydride transfer.",
+"hi": "सीधा intermolecular hydride transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why was the ESR detection of a radical anion in the Cannizzaro not taken as proof of a radical mechanism?",
+"hi": "Cannizzaro में radical anion की ESR पहचान को radical mechanism का सबूत क्यों नहीं माना गया?"
+},
+"steps": [
+{
+"en": "ESR is extremely sensitive: tiny amounts of side species are seen.",
+"hi": "ESR बहुत संवेदनशील है: बहुत थोड़ी side species भी दिखती हैं।"
+},
+{
+"en": "A detectable species need not be on the main pathway.",
+"hi": "दिखने वाली species, मुख्य रास्ते पर हो यह ज़रूरी नहीं।"
+},
+{
+"en": "Other evidence (labels, kinetics) supports hydride transfer.",
+"hi": "दूसरे सबूत (labels, kinetics), hydride transfer का समर्थन करते हैं।"
+}
+],
+"a": {
+"en": "Detection ≠ involvement.",
+"hi": "पहचान ≠ भागीदारी।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For the Cannizzaro reaction of benzaldehyde, the observed rate law is:",
+"hi": "Benzaldehyde की Cannizzaro reaction के लिए observed rate law है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Second order in aldehyde, first order in hydroxide.",
+"hi": "Aldehyde में second order, hydroxide में first order।"
+}
+],
+"why_not": {
+"en": "A, C, D do not match the measured orders.",
+"hi": "A, C, D, मापे गए orders से मेल नहीं खाते।"
+},
+"options": [
+{
+"en": "rate = k[ArCHO][HO⁻]",
+"hi": "rate = k[ArCHO][HO⁻]"
+},
+{
+"en": "rate = k[ArCHO]²[HO⁻]",
+"hi": "rate = k[ArCHO]²[HO⁻]"
+},
+{
+"en": "rate = k[ArCHO]",
+"hi": "rate = k[ArCHO]"
+},
+{
+"en": "rate = k[HO⁻]²",
+"hi": "rate = k[HO⁻]²"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzyl benzoate can be isolated from a cooled Cannizzaro reaction. Why was the ester mechanism still rejected?",
+"hi": "ठंडी Cannizzaro reaction से benzyl benzoate अलग किया जा सकता है। फिर भी ester mechanism क्यों खारिज हुआ?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Its measured concentration was too low to supply products at the observed rate, given its known hydrolysis rate.",
+"hi": "ज्ञात hydrolysis rate के हिसाब से, इसकी मापी गई concentration, observed rate पर products देने के लिए बहुत कम थी।"
+}
+],
+"why_not": {
+"en": "A: it hydrolyses rapidly; B: it can be isolated; D: that was the test of mechanism B.",
+"hi": "A: यह तेज़ी से hydrolyse होता है; B: इसे अलग किया जा सकता है; D: वह mechanism B का test था।"
+},
+"options": [
+{
+"en": "the ester does not hydrolyse in base",
+"hi": "the ester does not hydrolyse in base"
+},
+{
+"en": "the ester is not formed under any conditions",
+"hi": "the ester is not formed under any conditions"
+},
+{
+"en": "too little ester is present to account for the rate of product formation",
+"hi": "too little ester is present to account for the rate of product formation"
+},
+{
+"en": "the ester would give benzyl methyl ether",
+"hi": "the ester would give benzyl methyl ether"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Detecting a radical anion by ESR during the Cannizzaro reaction does not establish a radical mechanism.\nReason (R): A species detected in a reaction mixture need not lie on the main pathway to the products.",
+"hi": "Assertion (A): Cannizzaro reaction के दौरान ESR से radical anion पकड़ना, radical mechanism स्थापित नहीं करता।\nReason (R): Reaction mixture में पकड़ी गई species का products तक मुख्य रास्ते पर होना ज़रूरी नहीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the overall order of the Cannizzaro reaction of benzaldehyde (rate = k[ArCHO]²[HO⁻])?",
+"hi": "Benzaldehyde की Cannizzaro reaction (rate = k[ArCHO]²[HO⁻]) का कुल order क्या है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "2 + 1 = 3.",
+"hi": "2 + 1 = 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Running the Cannizzaro reaction in D₂O gives PhCH₂OH with no D on carbon. This shows:",
+"hi": "D₂O में Cannizzaro चलाने पर carbon पर D के बिना PhCH₂OH मिलता है। यह दिखाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Direct hydride transfer.",
+"hi": "सीधा hydride transfer।"
+}
+],
+"why_not": {
+"en": "A, B, C: would incorporate D or need other evidence.",
+"hi": "A, B, C: D शामिल करते या दूसरा सबूत चाहिए।"
+},
+"options": [
+{
+"en": "a radical chain",
+"hi": "a radical chain"
+},
+{
+"en": "protonation by solvent",
+"hi": "protonation by solvent"
+},
+{
+"en": "an enol intermediate",
+"hi": "an enol intermediate"
+},
+{
+"en": "direct hydride transfer between aldehydes",
+"hi": "direct hydride transfer between aldehydes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A reaction mechanism is best described as:",
+"hi": "Reaction mechanism को सबसे अच्छी तरह बताया जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A hypothesis consistent with evidence.",
+"hi": "सबूत से मेल खाती hypothesis।"
+}
+],
+"why_not": {
+"en": "A: cannot be proved. C, D: parts of the evidence.",
+"hi": "A: साबित नहीं हो सकता। C, D: सबूत के हिस्से।"
+},
+"options": [
+{
+"en": "a proven fact",
+"hi": "a proven fact"
+},
+{
+"en": "a hypothesis consistent with all the evidence",
+"hi": "a hypothesis consistent with all the evidence"
+},
+{
+"en": "the rate law",
+"hi": "the rate law"
+},
+{
+"en": "the product structure",
+"hi": "the product structure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rate law tells us:",
+"hi": "Rate law हमें बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Composition of the rate-determining TS.",
+"hi": "Rate-determining TS की बनावट।"
+}
+],
+"why_not": {
+"en": "A, B, D: other information.",
+"hi": "A, B, D: दूसरी जानकारी।"
+},
+"options": [
+{
+"en": "the product",
+"hi": "the product"
+},
+{
+"en": "the stereochemistry",
+"hi": "the stereochemistry"
+},
+{
+"en": "which species are in the rate-determining TS",
+"hi": "which species are in the rate-determining TS"
+},
+{
+"en": "the equilibrium constant",
+"hi": "the equilibrium constant"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Cannizzaro reaction of benzaldehyde is second order in aldehyde.\nReason (R): The rate-determining step is hydride transfer from the hydroxide adduct to a second aldehyde.",
+"hi": "Assertion (A): Benzaldehyde का Cannizzaro reaction, aldehyde में second order है।\nReason (R): Rate-determining step, hydroxide adduct से दूसरे aldehyde पर hydride transfer है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "There are two kinds of answer to the question 'what is the mechanism of this reaction?'. The first is to recognize the reaction type and draw the accepted mechanism; this is what you have done for most of this course. The second is to find the mechanism experimentally: propose every reasonable possibility, then design experiments that distinguish between them. A mechanism that survives all the tests becomes the accepted one, but only until a new observation contradicts it. In this sense mechanisms are like structures: the evidence can force us to revise them.",
+"hi": "'इस reaction का mechanism क्या है?' सवाल के दो तरह के जवाब हैं। पहला है reaction type पहचानकर स्वीकृत mechanism बनाना; इस course के ज़्यादातर हिस्से में आपने यही किया है। दूसरा है mechanism को experimentally खोजना: हर उचित संभावना प्रस्तावित करना, फिर उनके बीच फर्क करने वाले experiments design करना। सभी tests से बचा mechanism स्वीकृत बनता है, पर तभी तक जब तक कोई नया observation उसका खंडन न करे। इस अर्थ में mechanisms, structures जैसे हैं: सबूत हमें उन्हें बदलने पर मजबूर कर सकता है।"
+},
+{
+"en": "The Cannizzaro reaction is a good case study. In concentrated hydroxide, an aldehyde with no α-hydrogens disproportionates: half is reduced to the primary alcohol and half oxidized to the carboxylate. For benzaldehyde the rate law is rate = k[ArCHO]²[HO⁻], third order overall, and for some aldehydes a fourth-order term in [HO⁻]² also appears. The rate law tells us which species are involved up to and including the rate-determining step, not that they all collide at once. When the reaction is run in D₂O, the alcohol contains no C–D bonds, so the hydrogen that is transferred comes from the aldehyde, not from the solvent. In H₂¹⁸O the aldehyde oxygen exchanges with the solvent much faster than the Cannizzaro reaction, so addition of hydroxide to C=O is a fast, reversible equilibrium and cannot be the slow step.",
+"hi": "Cannizzaro reaction एक अच्छा case study है। Concentrated hydroxide में, α-hydrogens रहित aldehyde disproportionate होता है: आधा primary alcohol तक reduce होता है और आधा carboxylate तक oxidize। Benzaldehyde के लिए rate law, rate = k[ArCHO]²[HO⁻] है, कुल third order, और कुछ aldehydes के लिए [HO⁻]² वाला fourth-order term भी आता है। Rate law बताता है कि rate-determining step तक और उसे मिलाकर कौन-सी species शामिल हैं, यह नहीं कि वे सब एक साथ टकराती हैं। D₂O में reaction चलाने पर alcohol में कोई C–D bond नहीं होता, इसलिए transfer होने वाला hydrogen aldehyde से आता है, solvent से नहीं। H₂¹⁸O में aldehyde oxygen, Cannizzaro reaction से कहीं तेज़ solvent से exchange होता है, इसलिए C=O पर hydroxide का जुड़ना तेज़, reversible equilibrium है और slow step नहीं हो सकता।"
+},
+{
+"en": "Several mechanisms were proposed and then eliminated. A radical chain was ruled out because radical initiators and inhibitors do not change the rate. A mechanism in which the tetrahedral anion adds to a second aldehyde to give a dimeric adduct, which then transfers hydride, predicts that with methoxide in methanol the product would be benzyl methyl ether; none is formed. A mechanism through benzyl benzoate was attractive because the ester can actually be isolated when the reaction is cooled. However, by measuring how fast the ester is hydrolysed under the reaction conditions, chemists calculated how much ester would have to be present to supply the products at the observed rate. The real concentration was always too small, so the ester is a by-product, not the main intermediate.",
+"hi": "कई mechanisms प्रस्तावित हुए और फिर हटाए गए। Radical chain खारिज हुई क्योंकि radical initiators और inhibitors, rate नहीं बदलते। जिस mechanism में tetrahedral anion दूसरे aldehyde पर जुड़कर dimeric adduct देता है, जो फिर hydride transfer करता है, वह अनुमान लगाता है कि methanol में methoxide के साथ product benzyl methyl ether होगा; ऐसा कुछ नहीं बनता। Benzyl benzoate से होकर जाने वाला mechanism आकर्षक था क्योंकि reaction ठंडा करने पर ester सचमुच अलग किया जा सकता है। पर reaction परिस्थितियों में ester कितनी तेज़ी से hydrolyse होता है, यह मापकर chemists ने गणना की कि observed rate पर products देने के लिए कितना ester मौजूद होना चाहिए। असली concentration हमेशा बहुत कम थी, इसलिए ester एक by-product है, मुख्य intermediate नहीं।"
+},
+{
+"en": "The surviving mechanism has a fast addition of hydroxide, then a rate-determining transfer of hydride from the tetrahedral anion to a second aldehyde. A second hydroxide can deprotonate the anion to a dianion, which transfers hydride faster still; this explains the [HO⁻]² term. Substituents support the picture: electron-withdrawing para groups speed the reaction and donors slow it, as expected when negative charge builds up near the ring. Even so, an ESR spectrometer detects a small amount of the aldehyde radical anion during the reaction. Most chemists regard it as a side product, which illustrates an important point: detecting a species in a reaction mixture does not prove that it is on the main pathway.",
+"hi": "बचे हुए mechanism में hydroxide का तेज़ जुड़ना है, फिर tetrahedral anion से दूसरे aldehyde पर hydride का rate-determining transfer। दूसरा hydroxide, anion को deprotonate करके dianion दे सकता है, जो और तेज़ hydride transfer करता है; यह [HO⁻]² term को समझाता है। Substituents इस तस्वीर का समर्थन करते हैं: electron-withdrawing para groups, reaction तेज़ करते हैं और donors धीमा, जैसा तब अपेक्षित है जब ring के पास negative charge बनता है। फिर भी, ESR spectrometer reaction के दौरान aldehyde radical anion की थोड़ी मात्रा पकड़ता है। ज़्यादातर chemists इसे side product मानते हैं, जो एक ज़रूरी बात दिखाता है: reaction mixture में किसी species को पकड़ना यह साबित नहीं करता कि वह मुख्य रास्ते पर है।"
+}
+],
+"fig": "h01_cannizzaro_tests",
+"key": {
+"en": "A mechanism is a hypothesis that survives tests; it can be disproved, never proved. Key evidence: the rate law (species up to the rate-determining step), labelling (D₂O, ¹⁸O), and tests of each alternative's predictions. A detected species is not necessarily an intermediate.",
+"hi": "Mechanism, tests से बची hypothesis है; इसे गलत साबित किया जा सकता है, कभी साबित नहीं। मुख्य सबूत: rate law (rate-determining step तक की species), labelling (D₂O, ¹⁸O), और हर विकल्प के अनुमानों के tests। पकड़ी गई species ज़रूरी नहीं कि intermediate हो।"
+},
+"figs": [
+"h01_cannizzaro_tests",
+"m01_cannizzaro_mech"
+]
+}
+]
+},
+"ORG-36-02": {
+"examples": [
+{
+"q": {
+"en": "Why must the product structure be firmly established before studying a mechanism?",
+"hi": "Mechanism पढ़ने से पहले product structure पक्का करना क्यों ज़रूरी है?"
+},
+"steps": [
+{
+"en": "A mechanism must explain the actual product.",
+"hi": "Mechanism को असली product समझाना चाहिए।"
+},
+{
+"en": "Misidentified products lead to wrong mechanisms.",
+"hi": "गलत पहचाने products, गलत mechanisms की ओर ले जाते हैं।"
+},
+{
+"en": "Stereochemistry and regiochemistry of the product are powerful clues.",
+"hi": "Product की stereochemistry और regiochemistry, शक्तिशाली संकेत हैं।"
+}
+],
+"a": {
+"en": "Wrong product, wrong mechanism.",
+"hi": "गलत product, गलत mechanism।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bromination of a p-methoxybenzyl alkyne gives a Z-dibromoalkene, but the unsubstituted one gives E. What does this suggest?",
+"hi": "p-methoxybenzyl alkyne का bromination, Z-dibromoalkene देता है, पर unsubstituted वाला E। यह क्या सुझाता है?"
+},
+"steps": [
+{
+"en": "Different stereochemistry means different mechanisms.",
+"hi": "अलग stereochemistry मतलब अलग mechanisms।"
+},
+{
+"en": "The electron-rich aryl group can stabilize an open (vinyl) cation, allowing syn addition.",
+"hi": "Electron-rich aryl group, open (vinyl) cation को stabilize कर सकता है, syn addition होने देता है।"
+},
+{
+"en": "Without it, a bridged bromonium gives anti addition (E).",
+"hi": "इसके बिना, bridged bromonium, anti addition (E) देता है।"
+}
+],
+"a": {
+"en": "Open cation vs bridged bromonium.",
+"hi": "Open cation बनाम bridged bromonium।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction gives a mixture of regioisomers in a fixed ratio regardless of conditions. What might that indicate?",
+"hi": "एक reaction, conditions कुछ भी हों, regioisomers का तय अनुपात देती है। यह क्या दर्शा सकता है?"
+},
+"steps": [
+{
+"en": "A common intermediate partitions between two pathways.",
+"hi": "एक common intermediate, दो रास्तों में बँटता है।"
+},
+{
+"en": "For example, a symmetrical intermediate such as benzyne.",
+"hi": "जैसे benzyne जैसा symmetrical intermediate।"
+},
+{
+"en": "Test with labels to see whether the ratio arises from symmetry.",
+"hi": "Labels से जाँचिए कि अनुपात symmetry से आता है या नहीं।"
+}
+],
+"a": {
+"en": "A shared intermediate.",
+"hi": "साझा intermediate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Chlorobenzene with ¹⁴C at C1 reacts with NaNH₂/NH₃. Where is the label in the aniline?",
+"hi": "C1 पर ¹⁴C वाला chlorobenzene, NaNH₂/NH₃ से react करता है। Aniline में label कहाँ है?"
+},
+"steps": [
+{
+"en": "Elimination of HCl gives benzyne; the label is at one end of the triple bond.",
+"hi": "HCl का elimination, benzyne देता है; label, triple bond के एक सिरे पर है।"
+},
+{
+"en": "NH₂⁻ adds equally to either end.",
+"hi": "NH₂⁻, किसी भी सिरे पर बराबर जुड़ता है।"
+},
+{
+"en": "Half the aniline has the label at C1 (ipso), half at C2 (ortho).",
+"hi": "आधे aniline में label C1 (ipso) पर, आधे में C2 (ortho) पर।"
+}
+],
+"a": {
+"en": "50:50 C1 and C2: evidence for benzyne.",
+"hi": "50:50 C1 और C2: benzyne का सबूत।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which isotopes are commonly used as labels, and how are they detected?",
+"hi": "Labels के रूप में आमतौर पर कौन से isotopes इस्तेमाल होते हैं, और कैसे पहचाने जाते हैं?"
+},
+"steps": [
+{
+"en": "²H (D): by ¹H NMR (signal disappears), ²H NMR or MS.",
+"hi": "²H (D): ¹H NMR से (signal गायब), ²H NMR या MS।"
+},
+{
+"en": "¹³C: by ¹³C NMR (enhanced signal) or MS; ¹⁸O: by MS.",
+"hi": "¹³C: ¹³C NMR (बढ़ा signal) या MS से; ¹⁸O: MS से।"
+},
+{
+"en": "¹⁴C (radioactive): by radioactivity counting after degradation.",
+"hi": "¹⁴C (radioactive): degradation के बाद radioactivity गिनकर।"
+}
+],
+"a": {
+"en": "D, ¹³C, ¹⁸O (stable); ¹⁴C (radioactive).",
+"hi": "D, ¹³C, ¹⁸O (stable); ¹⁴C (radioactive)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁸O-labelled water is used in ester hydrolysis. The ¹⁸O ends up in the acid, not the alcohol. What does this show?",
+"hi": "Ester hydrolysis में ¹⁸O-labelled पानी इस्तेमाल होता है। ¹⁸O, alcohol में नहीं, acid में जाता है। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "Water attacks the carbonyl carbon (acyl–oxygen cleavage).",
+"hi": "पानी, carbonyl carbon पर attack करता है (acyl–oxygen cleavage)।"
+},
+{
+"en": "The alkyl–oxygen bond is not broken.",
+"hi": "Alkyl–oxygen bond नहीं टूटता।"
+},
+{
+"en": "This supports addition–elimination at C=O, not SN2 at the alkyl carbon.",
+"hi": "यह C=O पर addition–elimination का समर्थन करता है, alkyl carbon पर SN2 का नहीं।"
+}
+],
+"a": {
+"en": "Acyl–oxygen cleavage.",
+"hi": "Acyl–oxygen cleavage।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which isotope is NOT normally used as a stable, non-radioactive label?",
+"hi": "कौन-सा isotope आम तौर पर stable, non-radioactive label के रूप में use नहीं होता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁴C is radioactive; D, ¹³C and ¹⁸O are stable.",
+"hi": "¹⁴C radioactive है; D, ¹³C और ¹⁸O stable हैं।"
+}
+],
+"why_not": {
+"en": "A–C: stable isotopes found by MS/NMR.",
+"hi": "A–C: MS/NMR से पकड़े जाने वाले stable isotopes।"
+},
+"options": [
+{
+"en": "²H",
+"hi": "²H"
+},
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "¹⁸O",
+"hi": "¹⁸O"
+},
+{
+"en": "¹⁴C",
+"hi": "¹⁴C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chlorobenzene labelled with ¹⁴C at C1 reacts with NaNH₂/NH₃. The aniline formed has:",
+"hi": "C1 पर ¹⁴C से labelled chlorobenzene, NaNH₂/NH₃ से react करता है। बनी aniline में:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Benzyne makes C1 and C2 equivalent: label 50% at C–N carbon, 50% ortho.",
+"hi": "Benzyne, C1 और C2 को समतुल्य बनाता है: label 50% C–N carbon पर, 50% ortho।"
+}
+],
+"why_not": {
+"en": "A: direct SNAr; C: needs full scrambling, not observed; D: the carbon is retained.",
+"hi": "A: सीधा SNAr; C: पूरा फैलाव चाहिए, नहीं दिखा; D: carbon बना रहता है।"
+},
+"options": [
+{
+"en": "all the label at the C–NH₂ carbon",
+"hi": "all the label at the C–NH₂ carbon"
+},
+{
+"en": "about half the label at the C–NH₂ carbon and half ortho to it",
+"hi": "about half the label at the C–NH₂ carbon and half ortho to it"
+},
+{
+"en": "the label spread equally over all six carbons",
+"hi": "the label spread equally over all six carbons"
+},
+{
+"en": "no label",
+"hi": "no label"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In D₂O/D⁺, (Z)-1-phenylbutadiene isomerizes to the E diene with deuterium incorporated at C4.\nReason (R): Protonation occurs at C2 to give a benzylic cation.",
+"hi": "Assertion (A): D₂O/D⁺ में (Z)-1-phenylbutadiene, C4 पर deuterium के साथ E diene में isomerize होता है।\nReason (R): Protonation, C2 पर होकर benzylic cation देता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: protonation is at C4, giving a conjugated cation.",
+"hi": "A सही; R गलत: protonation, C4 पर होकर conjugated cation देता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Bromination of a benzyl alkyne bearing p-OMe gives the Z-dibromoalkene, whereas the p-CF₃ analogue gives the E isomer. Explain.",
+"hi": "p-OMe वाले benzyl alkyne का bromination, Z-dibromoalkene देता है, जबकि p-CF₃ analogue, E isomer। समझाइए।"
+},
+"answer": "Different intermediates, revealed only by product stereochemistry.",
+"steps": [
+{
+"en": "p-CF₃: a bromonium ion is opened anti by Br⁻ → E (anti addition).",
+"hi": "p-CF₃: bromonium ion, Br⁻ से anti खुलता है → E (anti addition)।"
+},
+{
+"en": "p-OMe: the electron-rich ring participates, giving a three-membered carbocyclic cation; two inversions give overall syn addition → Z.",
+"hi": "p-OMe: electron-rich ring भाग लेती है, three-membered carbocyclic cation देते हुए; दो inversions से कुल syn addition → Z।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹⁴C-1-Chlorobenzene with NaNH₂ gives aniline labelled:",
+"hi": "¹⁴C-1-Chlorobenzene, NaNH₂ के साथ aniline देता है, label:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "50% C1, 50% C2.",
+"hi": "50% C1, 50% C2।"
+}
+],
+"why_not": {
+"en": "A: direct SNAr. B, D: no.",
+"hi": "A: direct SNAr। B, D: नहीं।"
+},
+"options": [
+{
+"en": "only at C1",
+"hi": "only at C1"
+},
+{
+"en": "only at C4",
+"hi": "only at C4"
+},
+{
+"en": "about equally at C1 and C2",
+"hi": "about equally at C1 and C2"
+},
+{
+"en": "randomly at all positions",
+"hi": "randomly at all positions"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In basic hydrolysis of an ester in H₂¹⁸O, the label appears in the:",
+"hi": "H₂¹⁸O में ester के basic hydrolysis में, label किसमें दिखता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Carboxylate.",
+"hi": "Carboxylate।"
+}
+],
+"why_not": {
+"en": "A: alkyl–O cleavage (not seen). C, D: no.",
+"hi": "A: alkyl–O cleavage (नहीं दिखता)। C, D: नहीं।"
+},
+"options": [
+{
+"en": "alcohol",
+"hi": "alcohol"
+},
+{
+"en": "carboxylate",
+"hi": "carboxylate"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Different stereochemistry of products from closely related substrates suggests:",
+"hi": "मिलते-जुलते substrates से products की अलग stereochemistry सुझाती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Different mechanisms.",
+"hi": "अलग mechanisms।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the usual conclusion.",
+"hi": "A, B, C: सामान्य निष्कर्ष नहीं।"
+},
+"options": [
+{
+"en": "experimental error",
+"hi": "experimental error"
+},
+{
+"en": "identical mechanisms",
+"hi": "identical mechanisms"
+},
+{
+"en": "racemization only",
+"hi": "racemization only"
+},
+{
+"en": "a change in mechanism",
+"hi": "a change in mechanism"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹⁴C labelling showed that chlorobenzene reacts with NaNH₂ via benzyne.\nReason (R): The label was distributed equally between C1 and C2 of the aniline.",
+"hi": "Assertion (A): ¹⁴C labelling ने दिखाया कि chlorobenzene, NaNH₂ से benzyne के ज़रिए react करता है।\nReason (R): Label, aniline के C1 और C2 में बराबर बँटा था।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The first rule of any mechanistic study is to be sure of the product, including its connectivity and stereochemistry. When HCl was added to a bicyclic eight-membered-ring enol ether ketone, the expected investigation into which alkene carbon was protonated proved unnecessary: the NMR spectrum showed a (CH₂)₃Cl chain and a five-membered ring. A transannular reaction had occurred, with the ether oxygen attacking across the eight-membered ring, a well-known behaviour of medium rings. Knowing the true product immediately suggested the mechanism.",
+"hi": "किसी भी mechanistic study का पहला नियम है product के बारे में निश्चित होना, उसकी connectivity और stereochemistry सहित। जब एक bicyclic eight-membered-ring enol ether ketone पर HCl जोड़ा गया, तो कौन-सा alkene carbon protonate हुआ इसकी अपेक्षित जाँच अनावश्यक निकली: NMR spectrum ने (CH₂)₃Cl chain और five-membered ring दिखाई। एक transannular reaction हुई थी, जिसमें ether oxygen ने eight-membered ring के आर-पार attack किया, जो medium rings का जाना-माना व्यवहार है। असली product जानते ही mechanism सूझ गया।"
+},
+{
+"en": "Stereochemistry can be equally revealing. Bromination of a series of benzyl-substituted alkynes in acetic acid gave 1,2-dibromoalkenes whose NMR spectra looked alike. Careful analysis showed that the p-CF₃ compound gave the E dibromoalkene (anti addition through a bromonium ion), whereas the p-OMe compound gave the Z isomer. The electron-rich ring had participated, forming a three-membered carbocyclic cation that was opened with inversion: two successive inversions give overall syn addition. The difference would have been missed if only the constitution of the product had been checked.",
+"hi": "Stereochemistry भी उतनी ही खुलासा करने वाली हो सकती है। Acetic acid में benzyl-substituted alkynes की एक series का bromination, 1,2-dibromoalkenes देता था जिनके NMR spectra एक जैसे दिखते थे। ध्यान से analysis ने दिखाया कि p-CF₃ compound, E dibromoalkene देता था (bromonium ion से anti addition), जबकि p-OMe compound, Z isomer। Electron-rich ring ने भाग लिया था, three-membered carbocyclic cation बनाते हुए जो inversion के साथ खुला: दो लगातार inversions कुल मिलाकर syn addition देते हैं। अगर सिर्फ product की constitution जाँची जाती, तो यह फर्क छूट जाता।"
+},
+{
+"en": "When atoms in the product cannot be matched with those in the starting material, isotopic labels help. A neutron more or less changes the mass and the nuclear properties of an atom but hardly its chemistry. Deuterium, ¹³C and ¹⁸O are stable and are located by mass spectrometry or NMR; older work used radioactive tritium and ¹⁴C. Acid-catalysed isomerization of (Z)-1-phenylbuta-1,3-diene to the E isomer seems to need protonation at C2 to give a benzylic cation that can rotate. In D₂O, however, deuterium appears at C4. Protonation occurs at the end of the diene, giving a cation delocalized over C3, C1 and the ring; rotation about the C1–C2 bond, which now has partial single-bond character, then allows the E diene to form when a proton is lost from C4.",
+"hi": "जब product के atoms को starting material के atoms से मिलाया न जा सके, तो isotopic labels मदद करते हैं। एक neutron ज़्यादा या कम, atom का mass और nuclear गुण बदलता है पर उसकी chemistry लगभग नहीं। Deuterium, ¹³C और ¹⁸O stable हैं और mass spectrometry या NMR से पकड़े जाते हैं; पुराने काम में radioactive tritium और ¹⁴C use होते थे। (Z)-1-Phenylbuta-1,3-diene का E isomer में acid-catalysed isomerization, ऐसा लगता है कि C2 पर protonation चाहता है ताकि घूम सकने वाला benzylic cation बने। पर D₂O में deuterium, C4 पर आता है। Protonation, diene के सिरे पर होता है, C3, C1 और ring पर delocalized cation देते हुए; C1–C2 bond, जिसमें अब आंशिक single-bond character है, के चारों ओर rotation, फिर C4 से proton निकलने पर E diene बनने देता है।"
+},
+{
+"en": "A classic example is the reaction of chlorobenzene with sodium amide in liquid ammonia. With ¹⁴C at C1, direct substitution would put all the label at the carbon bearing NH₂. Instead, careful degradation of the aniline showed that the label was divided almost exactly 50:50 between C1 and the ortho carbons. This was the first strong evidence, in 1953, for benzyne, a symmetrical intermediate in which C1 and C2 have become equivalent. Today such questions are answered quickly by ¹³C NMR, but the logic is identical.",
+"hi": "एक classic उदाहरण, liquid ammonia में sodium amide के साथ chlorobenzene की reaction है। C1 पर ¹⁴C के साथ, सीधा substitution सारा label NH₂ वाले carbon पर रखता। इसके बजाय, aniline के सावधान degradation ने दिखाया कि label, C1 और ortho carbons के बीच लगभग ठीक 50:50 बँटा था। यह 1953 में benzyne का पहला मज़बूत सबूत था, एक symmetrical intermediate जिसमें C1 और C2 समतुल्य हो जाते हैं। आज ऐसे सवालों का जवाब ¹³C NMR से जल्दी मिलता है, पर तर्क वही है।"
+},
+{
+"en": "Oxygen-18 answers different questions. In acid-catalysed esterification of a carboxylic acid with ¹⁸O-labelled methanol, the label appears in the ester, not in the water, which shows that the C–O bond of the acid, not that of the alcohol, is broken. Similarly, base hydrolysis of an ester labelled in the alkoxy oxygen releases labelled alcohol, confirming acyl–oxygen cleavage. Such simple label experiments underpin the mechanisms of ORG-09.",
+"hi": "Oxygen-18 अलग सवालों का जवाब देता है। ¹⁸O-labelled methanol के साथ carboxylic acid के acid-catalysed esterification में label, ester में आता है, पानी में नहीं, जो दिखाता है कि acid का C–O bond टूटता है, alcohol का नहीं। इसी तरह, alkoxy oxygen में labelled ester का base hydrolysis, labelled alcohol छोड़ता है, acyl–oxygen cleavage की पुष्टि करते हुए। ऐसे सरल label experiments, ORG-09 के mechanisms की नींव हैं।"
+}
+],
+"fig": "h02_labels",
+"key": {
+"en": "First establish the product's full structure and stereochemistry. Isotopic labels (D, ¹³C, ¹⁸O; older ³H, ¹⁴C) track individual atoms by MS or NMR without changing the chemistry; label scrambling reveals symmetrical intermediates such as benzyne.",
+"hi": "पहले product की पूरी structure और stereochemistry स्थापित कीजिए। Isotopic labels (D, ¹³C, ¹⁸O; पुराने ³H, ¹⁴C), chemistry बदले बिना MS या NMR से हर atom को track करते हैं; label का फैलना, benzyne जैसे symmetrical intermediates दिखाता है।"
+},
+"figs": [
+"h02_labels",
+"m02_benzyne_label"
+]
+}
+]
+},
+"ORG-36-03": {
+"examples": [
+{
+"q": {
+"en": "How can double ¹³C labelling show that two carbons remain bonded during a reaction?",
+"hi": "Double ¹³C labelling कैसे दिखा सकती है कि reaction के दौरान दो carbons जुड़े रहते हैं?"
+},
+"steps": [
+{
+"en": "Label two adjacent carbons with ¹³C in the starting material.",
+"hi": "Starting material में दो पास के carbons को ¹³C से label कीजिए।"
+},
+{
+"en": "In the product, adjacent ¹³C atoms show ¹³C–¹³C coupling (¹J ≈ 35–70 Hz).",
+"hi": "Product में, पास के ¹³C atoms, ¹³C–¹³C coupling (¹J ≈ 35–70 Hz) दिखाते हैं।"
+},
+{
+"en": "If the coupling is still there, the bond survived.",
+"hi": "अगर coupling अभी भी है, तो bond बचा रहा।"
+}
+],
+"a": {
+"en": "¹³C–¹³C coupling = still bonded.",
+"hi": "¹³C–¹³C coupling = अभी भी जुड़े।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In an acid-catalysed rearrangement, a ¹³CO₂H labelled carbon ends up coupled to a different carbon. What does that show?",
+"hi": "Acid-catalysed rearrangement में, ¹³CO₂H labelled carbon, अलग carbon से coupled मिलता है। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "The CO₂H group has moved to a new carbon.",
+"hi": "CO₂H group, नए carbon पर चला गया है।"
+},
+{
+"en": "Its new ¹J coupling partner reveals where it went.",
+"hi": "इसका नया ¹J coupling partner बताता है कि यह कहाँ गया।"
+},
+{
+"en": "Here the CO₂H migrated, in preference to Me or Ph.",
+"hi": "यहाँ CO₂H ने, Me या Ph की जगह migrate किया।"
+}
+],
+"a": {
+"en": "CO₂H migration identified.",
+"hi": "CO₂H migration पहचाना गया।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹³C preferred to ¹⁴C for modern labelling?",
+"hi": "आधुनिक labelling के लिए ¹⁴C की जगह ¹³C क्यों पसंद है?"
+},
+"steps": [
+{
+"en": "¹³C is stable (not radioactive).",
+"hi": "¹³C, stable है (radioactive नहीं)।"
+},
+{
+"en": "Its position can be read directly by NMR without degrading the molecule.",
+"hi": "इसकी position, molecule तोड़े बिना NMR से सीधे पढ़ी जा सकती है।"
+},
+{
+"en": "Coupling between labels gives connectivity.",
+"hi": "Labels के बीच coupling, connectivity देती है।"
+}
+],
+"a": {
+"en": "Safe, and NMR-readable.",
+"hi": "सुरक्षित, और NMR से पढ़ने लायक।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe a crossover experiment.",
+"hi": "Crossover experiment बताइए।"
+},
+"steps": [
+{
+"en": "Mix two similar reactants: one doubly labelled (A*B*) and one unlabelled (AB).",
+"hi": "दो समान reactants मिलाइए: एक doubly labelled (A*B*) और एक unlabelled (AB)।"
+},
+{
+"en": "If the reaction is intramolecular, products are only A*B* and AB.",
+"hi": "अगर reaction intramolecular है, तो products सिर्फ़ A*B* और AB हैं।"
+},
+{
+"en": "If fragments separate and recombine, crossed products A*B and AB* also appear.",
+"hi": "अगर टुकड़े अलग होकर फिर जुड़ते हैं, तो crossed products A*B और AB* भी दिखते हैं।"
+}
+],
+"a": {
+"en": "Crossover = fragments leave the cage.",
+"hi": "Crossover = टुकड़े cage से बाहर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "With fully random fragment exchange, what are the product ratios?",
+"hi": "पूरी तरह random fragment exchange के साथ, product अनुपात क्या हैं?"
+},
+"steps": [
+{
+"en": "Four combinations: A*B*, A*B, AB*, AB.",
+"hi": "चार combinations: A*B*, A*B, AB*, AB।"
+},
+{
+"en": "Each forms equally: 1:1:1:1.",
+"hi": "हर एक बराबर बनता है: 1:1:1:1।"
+},
+{
+"en": "So 50% of the product is crossed.",
+"hi": "इसलिए 50% product, crossed है।"
+}
+],
+"a": {
+"en": "1:1:1:1; 50% crossover.",
+"hi": "1:1:1:1; 50% crossover।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A rearrangement gives no crossover products. What can you conclude?",
+"hi": "एक rearrangement, कोई crossover products नहीं देता। आप क्या निष्कर्ष निकाल सकते हैं?"
+},
+"steps": [
+{
+"en": "The migrating group never becomes free in solution.",
+"hi": "Migrating group, कभी solution में मुक्त नहीं होता।"
+},
+{
+"en": "The reaction is intramolecular (or occurs within a solvent cage).",
+"hi": "Reaction, intramolecular है (या solvent cage के अंदर होती है)।"
+},
+{
+"en": "A dissociation–recombination mechanism is ruled out.",
+"hi": "Dissociation–recombination mechanism, ख़ारिज है।"
+}
+],
+"a": {
+"en": "Intramolecular.",
+"hi": "Intramolecular।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a crossover experiment, a 1:1 mixture of doubly labelled and unlabelled reactant gives only doubly labelled and unlabelled products. The reaction is:",
+"hi": "Crossover experiment में, doubly labelled और unlabelled reactant का 1:1 mixture सिर्फ doubly labelled और unlabelled products देता है। Reaction है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No crossover products: intramolecular.",
+"hi": "कोई crossover products नहीं: intramolecular।"
+}
+],
+"why_not": {
+"en": "B, C: would give singly labelled crossover products (1:2:1); D: the result is clear.",
+"hi": "B, C: singly labelled crossover products (1:2:1) देते; D: नतीजा स्पष्ट है।"
+},
+"options": [
+{
+"en": "intramolecular",
+"hi": "intramolecular"
+},
+{
+"en": "intermolecular with random exchange",
+"hi": "intermolecular with random exchange"
+},
+{
+"en": "a radical chain",
+"hi": "a radical chain"
+},
+{
+"en": "impossible to classify",
+"hi": "impossible to classify"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a doubly ¹³C-labelled product, how is it shown that the two labelled carbons are directly bonded?",
+"hi": "Doubly ¹³C-labelled product में, कैसे दिखाया जाता है कि दोनों labelled carbons सीधे जुड़े हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A large one-bond ¹³C–¹³C coupling (¹J ≈ 35–70 Hz) appears between them.",
+"hi": "उनके बीच बड़ा one-bond ¹³C–¹³C coupling (¹J ≈ 35–70 Hz) दिखता है।"
+}
+],
+"why_not": {
+"en": "A: shows two labels are present, not where; B, D: unrelated to connectivity of labels.",
+"hi": "A: दो labels की मौजूदगी दिखाता है, कहाँ नहीं; B, D: labels की connectivity से असंबंधित।"
+},
+"options": [
+{
+"en": "by the molecular ion in EI-MS alone",
+"hi": "by the molecular ion in EI-MS alone"
+},
+{
+"en": "by IR carbonyl frequency",
+"hi": "by IR carbonyl frequency"
+},
+{
+"en": "by a one-bond ¹³C–¹³C coupling in the ¹³C NMR spectrum",
+"hi": "by a one-bond ¹³C–¹³C coupling in the ¹³C NMR spectrum"
+},
+{
+"en": "by optical rotation",
+"hi": "by optical rotation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In acid, a CO₂H group can migrate in preference to methyl or phenyl in a cationic rearrangement.\nReason (R): Migration of the other groups would leave a very unstable cation adjacent to the electron-withdrawing CO₂H group.",
+"hi": "Assertion (A): Acid में, cationic rearrangement में CO₂H group, methyl या phenyl की जगह migrate कर सकता है।\nReason (R): दूसरे groups का migration, electron-withdrawing CO₂H group के बगल में बहुत unstable cation छोड़ता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A ('cannot bear to be left behind').",
+"hi": "दोनों सही; R, A को समझाता है ('पीछे छूटना सह नहीं सकता')।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In a crossover experiment with fully random fragment exchange, what percentage of the product is singly labelled?",
+"hi": "पूरे random fragment exchange वाले crossover experiment में, product का कितना प्रतिशत singly labelled है?"
+},
+"answer": "50",
+"steps": [
+{
+"en": "1:2:1 → 50%.",
+"hi": "1:2:1 → 50%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A crossover experiment gives only A*B* and AB. The reaction is:",
+"hi": "Crossover experiment सिर्फ़ A*B* और AB देता है। Reaction है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Intramolecular.",
+"hi": "Intramolecular।"
+}
+],
+"why_not": {
+"en": "A: would give crossover. C, D: no.",
+"hi": "A: crossover देता। C, D: नहीं।"
+},
+"options": [
+{
+"en": "intermolecular",
+"hi": "intermolecular"
+},
+{
+"en": "intramolecular",
+"hi": "intramolecular"
+},
+{
+"en": "radical chain",
+"hi": "radical chain"
+},
+{
+"en": "uncatalysed",
+"hi": "uncatalysed"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two adjacent ¹³C labels in a product are revealed by:",
+"hi": "Product में दो पास के ¹³C labels किससे पहचाने जाते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹³C–¹³C coupling in the ¹³C NMR.",
+"hi": "¹³C NMR में ¹³C–¹³C coupling।"
+}
+],
+"why_not": {
+"en": "A, B, C: not diagnostic.",
+"hi": "A, B, C: diagnostic नहीं।"
+},
+"options": [
+{
+"en": "IR stretching frequency",
+"hi": "IR stretching frequency"
+},
+{
+"en": "UV absorbance",
+"hi": "UV absorbance"
+},
+{
+"en": "melting point",
+"hi": "melting point"
+},
+{
+"en": "¹³C–¹³C coupling in the ¹³C NMR spectrum",
+"hi": "¹³C–¹³C coupling in the ¹³C NMR spectrum"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A typical one-bond ¹³C–¹³C coupling constant is about:",
+"hi": "आम one-bond ¹³C–¹³C coupling constant लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "35–70 Hz.",
+"hi": "35–70 Hz।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "1–2 Hz",
+"hi": "1–2 Hz"
+},
+{
+"en": "7 Hz",
+"hi": "7 Hz"
+},
+{
+"en": "35–70 Hz",
+"hi": "35–70 Hz"
+},
+{
+"en": "500 Hz",
+"hi": "500 Hz"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A crossover experiment can distinguish intramolecular from intermolecular mechanisms.\nReason (R): Crossed products form only if fragments separate and recombine with partners from other molecules.",
+"hi": "Assertion (A): Crossover experiment, intramolecular और intermolecular mechanisms में भेद कर सकता है।\nReason (R): Crossed products तभी बनते हैं जब टुकड़े अलग होकर दूसरे molecules के partners से जुड़ें।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sometimes one label is not enough. A hydroxy acid with a quaternary benzylic centre rearranged in strong acid to a product that looked as if the CO₂H group had moved from one carbon to the next. Received wisdom (ORG-33) says that groups able to stabilize positive charge, such as phenyl and methyl, migrate best, and an alternative path with two methyl shifts and a phenyl shift could also reach the same skeleton. To decide, the compound was made with two ¹³C labels, one in the CO₂H carbon and one in the benzylic carbon. In the product the two labelled carbons were bonded to each other, shown by a large one-bond ¹³C–¹³C coupling (¹J ≈ 71 Hz) in the ¹³C NMR spectrum. The CO₂H group had migrated.",
+"hi": "कभी-कभी एक label काफ़ी नहीं होता। Quaternary benzylic centre वाले एक hydroxy acid ने strong acid में ऐसे product में rearrange किया जो ऐसा दिखता था कि CO₂H group एक carbon से अगले पर गया। प्रचलित समझ (ORG-33) कहती है कि positive charge stable करने वाले groups, जैसे phenyl और methyl, सबसे अच्छा migrate करते हैं, और दो methyl shifts व एक phenyl shift वाला वैकल्पिक रास्ता भी उसी skeleton तक पहुँच सकता था। तय करने के लिए, compound दो ¹³C labels के साथ बनाया गया, एक CO₂H carbon में और एक benzylic carbon में। Product में दोनों labelled carbons एक-दूसरे से जुड़े थे, जो ¹³C NMR spectrum में बड़े one-bond ¹³C–¹³C coupling (¹J ≈ 71 Hz) से दिखा। CO₂H group migrate हुआ था।"
+},
+{
+"en": "Why should a poor migrating group move? Because the alternative cation, with the positive charge next to the electron-withdrawing CO₂H group, is extremely unstable, whereas migration of CO₂H leaves a stable tertiary cation. The group moved because it could not bear to be left behind. One doubt remained: could the CO₂H have left one molecule as protonated CO₂ and been captured by a different alkene molecule? That would be intermolecular, and no migration in the usual sense would be involved.",
+"hi": "एक कमज़ोर migrating group क्यों चले? क्योंकि वैकल्पिक cation, जिसमें positive charge electron-withdrawing CO₂H group के बगल में है, बेहद unstable है, जबकि CO₂H का migration एक stable tertiary cation छोड़ता है। Group इसलिए चला क्योंकि वह पीछे छूटना सह नहीं सकता था। एक संदेह बाकी था: क्या CO₂H, protonated CO₂ के रूप में एक molecule छोड़कर किसी दूसरे alkene molecule द्वारा पकड़ा जा सकता था? वह intermolecular होता, और सामान्य अर्थ में कोई migration शामिल नहीं होता।"
+},
+{
+"en": "The test is a crossover experiment. A 50:50 mixture of doubly labelled and unlabelled starting material is allowed to react. If the migrating group never leaves its molecule, the products are only doubly labelled and unlabelled (1:0:1). If fragments separate and recombine at random, singly labelled 'crossover' products appear, and statistically the ratio of unlabelled : singly labelled : doubly labelled is 1:2:1. In the hydroxy-acid rearrangement no singly labelled product was found, so the migration is intramolecular.",
+"hi": "Test एक crossover experiment है। Doubly labelled और unlabelled starting material के 50:50 mixture को react होने दिया जाता है। अगर migrating group कभी अपना molecule नहीं छोड़ता, products सिर्फ doubly labelled और unlabelled होते हैं (1:0:1)। अगर fragments अलग होकर randomly फिर जुड़ते हैं, singly labelled 'crossover' products आते हैं, और statistically unlabelled : singly labelled : doubly labelled का अनुपात 1:2:1 होता है। Hydroxy-acid rearrangement में कोई singly labelled product नहीं मिला, इसलिए migration intramolecular है।"
+},
+{
+"en": "The labels need not be isotopes. In a light-induced isomerization of an allylic aryl sulfide, which could formally be a [1,3]-sigmatropic shift of ArS, one partner carried two phenyl groups and the other two p-tolyl groups. The p-methyl group is a 'silent' label: too remote to change the chemistry but easy to see by mass spectrometry. The products appeared in a roughly 1:2:1 ratio, so the ArS group must become free. The most likely mechanism is a radical chain started by a little ArS• formed by light (ORG-34), not a concerted sigmatropic shift, which for a [1,3] suprafacial shift would in any case be thermally forbidden.",
+"hi": "Labels का isotopes होना ज़रूरी नहीं। Allylic aryl sulfide के light-induced isomerization में, जो formally ArS का [1,3]-sigmatropic shift हो सकता था, एक partner पर दो phenyl groups और दूसरे पर दो p-tolyl groups थे। p-Methyl group एक 'silent' label है: chemistry बदलने के लिए बहुत दूर पर mass spectrometry से देखने में आसान। Products लगभग 1:2:1 अनुपात में आए, इसलिए ArS group को मुक्त होना चाहिए। सबसे संभावित mechanism, light से बने थोड़े ArS• से शुरू होने वाली radical chain है (ORG-34), concerted sigmatropic shift नहीं, जो [1,3] suprafacial shift के लिए वैसे भी thermally forbidden होता।"
+},
+{
+"en": "Crossover experiments are used widely. They showed, for example, that the Claisen and Cope rearrangements (ORG-32) are intramolecular, as expected for concerted pericyclic reactions, whereas many photochemical or metal-catalysed 'rearrangements' involve fragments that separate. The design is always the same: label two parts of the molecule distinguishably, mix with unlabelled material, and count the products.",
+"hi": "Crossover experiments बड़े पैमाने पर use होते हैं। उदाहरण के लिए, इन्होंने दिखाया कि Claisen और Cope rearrangements (ORG-32) intramolecular हैं, जैसा concerted pericyclic reactions से अपेक्षित है, जबकि कई photochemical या metal-catalysed 'rearrangements' में fragments अलग होते हैं। Design हमेशा एक जैसा है: molecule के दो हिस्सों को अलग पहचाने जा सकने वाले labels दीजिए, unlabelled material के साथ मिलाइए, और products गिनिए।"
+}
+],
+"fig": "h03_crossover",
+"key": {
+"en": "Double labelling locates two atoms at once (¹J(CC) shows bonded ¹³C labels). Crossover experiment: react a 1:1 mix of doubly labelled and unlabelled material; 1:0:1 products = intramolecular, 1:2:1 = fragments separate (intermolecular). Labels may be isotopes or remote substituents.",
+"hi": "Double labelling, दो atoms को एक साथ locate करता है (¹J(CC), जुड़े ¹³C labels दिखाता है)। Crossover experiment: doubly labelled और unlabelled material का 1:1 mix react कराइए; 1:0:1 products = intramolecular, 1:2:1 = fragments अलग होते हैं (intermolecular)। Labels, isotopes या दूर के substituents हो सकते हैं।"
+},
+"figs": [
+"h03_crossover"
+]
+}
+]
+},
+"ORG-36-04": {
+"examples": [
+{
+"q": {
+"en": "Replacing a CH₃ by CF₃ next to an allylic leaving group slows an SN1 reaction greatly. Why is CF₃ a useful probe?",
+"hi": "Allylic leaving group के बगल CH₃ को CF₃ से बदलने पर SN1 reaction बहुत धीमी होती है। CF₃ उपयोगी probe क्यों है?"
+},
+"steps": [
+{
+"en": "CF₃ has a similar size to CH₃ (sterics hardly change).",
+"hi": "CF₃ का आकार, CH₃ जैसा है (sterics मुश्किल से बदलता है)।"
+},
+{
+"en": "CF₃ is strongly electron-withdrawing and destabilizes a nearby cation.",
+"hi": "CF₃, बहुत electron-withdrawing है और पास के cation को destabilize करता है।"
+},
+{
+"en": "A big rate drop shows positive charge builds up in the TS.",
+"hi": "Rate में बड़ी गिरावट दिखाती है कि TS में positive charge बनता है।"
+}
+],
+"a": {
+"en": "Electronic probe with little steric change.",
+"hi": "थोड़े steric बदलाव के साथ electronic probe।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do chemists use meta- and para-substituted benzene rings as probes?",
+"hi": "Chemists, meta- और para-substituted benzene rings को probes के रूप में क्यों इस्तेमाल करते हैं?"
+},
+"steps": [
+{
+"en": "The substituent is far from the reaction centre: no steric effect.",
+"hi": "Substituent, reaction centre से दूर है: कोई steric effect नहीं।"
+},
+{
+"en": "Only its electronic effect is felt through the ring.",
+"hi": "सिर्फ़ इसका electronic effect, ring से महसूस होता है।"
+},
+{
+"en": "Ortho positions are avoided because of steric effects.",
+"hi": "Ortho positions से बचा जाता है क्योंकि steric effects होते हैं।"
+}
+],
+"a": {
+"en": "Pure electronic effects.",
+"hi": "शुद्ध electronic effects।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction rate is unchanged when a remote substituent is changed from OMe to NO₂. What does that suggest?",
+"hi": "Remote substituent को OMe से NO₂ में बदलने पर reaction rate नहीं बदलता। यह क्या सुझाता है?"
+},
+"steps": [
+{
+"en": "Little charge develops at the probed position in the rate-determining TS.",
+"hi": "Rate-determining TS में probed position पर बहुत कम charge बनता है।"
+},
+{
+"en": "Or effects cancel (e.g. opposing pre-equilibrium and slow step).",
+"hi": "या effects एक-दूसरे को काटते हैं (जैसे उलटे pre-equilibrium और धीमा step)।"
+},
+{
+"en": "Further tests are needed.",
+"hi": "और जाँच चाहिए।"
+}
+],
+"a": {
+"en": "ρ ≈ 0: little charge or cancellation.",
+"hi": "ρ ≈ 0: थोड़ा charge या cancellation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A substituted benzoic acid has pKa 3.83; benzoic acid has pKa 4.20. Calculate σ.",
+"hi": "एक substituted benzoic acid का pKa 3.83 है; benzoic acid का 4.20। σ निकालिए।"
+},
+"steps": [
+{
+"en": "σ = log(Kₓ/K_H) = pKa(H) − pKa(X).",
+"hi": "σ = log(Kₓ/K_H) = pKa(H) − pKa(X)।"
+},
+{
+"en": "σ = 4.20 − 3.83.",
+"hi": "σ = 4.20 − 3.83।"
+},
+{
+"en": "σ = +0.37.",
+"hi": "σ = +0.37।"
+}
+],
+"a": {
+"en": "σ = +0.37 (electron-withdrawing, like m-Cl).",
+"hi": "σ = +0.37 (electron-withdrawing, m-Cl जैसा)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is σp for OMe negative (−0.27) while σm is positive (+0.12)?",
+"hi": "OMe के लिए σp negative (−0.27) क्यों है जबकि σm positive (+0.12)?"
+},
+"steps": [
+{
+"en": "At para, the O lone pair donates by resonance (conjugation reaches the ring carbon bearing the group).",
+"hi": "Para पर, O lone pair resonance से donate करता है।"
+},
+{
+"en": "At meta, resonance cannot reach the reaction site; only the σ-withdrawing inductive effect of O is felt.",
+"hi": "Meta पर, resonance, reaction site तक नहीं पहुँचता; सिर्फ़ O का σ-withdrawing inductive effect महसूस होता है।"
+},
+{
+"en": "Resonance wins at para; induction at meta.",
+"hi": "Para पर resonance जीतता है; meta पर induction।"
+}
+],
+"a": {
+"en": "Para: resonance donation; meta: inductive withdrawal.",
+"hi": "Para: resonance donation; meta: inductive withdrawal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Arrange σp: NO₂, Cl, H, CH₃, NMe₂.",
+"hi": "σp क्रम लगाइए: NO₂, Cl, H, CH₃, NMe₂।"
+},
+"steps": [
+{
+"en": "Strong acceptors have large positive σ: NO₂ ≈ +0.78.",
+"hi": "Strong acceptors का बड़ा positive σ है: NO₂ ≈ +0.78।"
+},
+{
+"en": "Cl +0.23, H 0, CH₃ −0.17.",
+"hi": "Cl +0.23, H 0, CH₃ −0.17।"
+},
+{
+"en": "Strong donors are most negative: NMe₂ ≈ −0.83.",
+"hi": "Strong donors सबसे negative हैं: NMe₂ ≈ −0.83।"
+}
+],
+"a": {
+"en": "NO₂ > Cl > H > CH₃ > NMe₂.",
+"hi": "NO₂ > Cl > H > CH₃ > NMe₂।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A substituent with a positive Hammett σ value:",
+"hi": "Positive Hammett σ मान वाला substituent:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Makes benzoic acid stronger: electron-withdrawing.",
+"hi": "Benzoic acid को ज़्यादा strong बनाता है: electron-withdrawing।"
+}
+],
+"why_not": {
+"en": "A, C: describe negative σ; B: σ = 0.",
+"hi": "A, C: negative σ बताते हैं; B: σ = 0।"
+},
+"options": [
+{
+"en": "donates electrons",
+"hi": "donates electrons"
+},
+{
+"en": "has no electronic effect",
+"hi": "has no electronic effect"
+},
+{
+"en": "makes benzoic acid weaker",
+"hi": "makes benzoic acid weaker"
+},
+{
+"en": "withdraws electrons and strengthens benzoic acid",
+"hi": "withdraws electrons and strengthens benzoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is σp for OMe negative while σm for OMe is positive?",
+"hi": "OMe के लिए σp negative जबकि σm positive क्यों है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Para: lone-pair donation by conjugation dominates; meta: only inductive withdrawal operates.",
+"hi": "Para: conjugation से lone-pair donation हावी; meta: सिर्फ inductive withdrawal।"
+}
+],
+"why_not": {
+"en": "A: sterics are excluded at meta/para; C, D: irrelevant.",
+"hi": "A: meta/para पर sterics नहीं; C, D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "steric hindrance at the meta position",
+"hi": "steric hindrance at the meta position"
+},
+{
+"en": "conjugative donation operates from para but not meta; induction dominates at meta",
+"hi": "conjugative donation operates from para but not meta; induction dominates at meta"
+},
+{
+"en": "the meta isomer is more soluble",
+"hi": "the meta isomer is more soluble"
+},
+{
+"en": "OMe is protonated in the meta acid",
+"hi": "OMe is protonated in the meta acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Replacing CH₃ by CF₃ next to an allylic leaving group slows an SN2 reaction by about 10⁵ times.\nReason (R): CF₃ strongly destabilizes an adjacent developing positive charge.",
+"hi": "Assertion (A): Allylic leaving group के बगल में CH₃ को CF₃ से बदलना, SN2 reaction को लगभग 10⁵ गुना धीमा करता है।\nReason (R): CF₃, बगल में बनते positive charge को बहुत destabilize करता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: the ~10⁵ effect is seen for SN1; the SN2 reaction changes little. R true.",
+"hi": "A गलत: ~10⁵ effect, SN1 के लिए दिखता है; SN2 reaction कम बदलती है। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A substituted benzoic acid has pKa 3.83; benzoic acid has pKa 4.20. What is σ (two decimal places)?",
+"hi": "एक substituted benzoic acid का pKa 3.83 है; benzoic acid का 4.20। σ (दो दशमलव) क्या है?"
+},
+"answer": "0.37",
+"steps": [
+{
+"en": "σ = 4.20 − 3.83 = 0.37.",
+"hi": "σ = 4.20 − 3.83 = 0.37।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A substituent with a negative σp value is:",
+"hi": "Negative σp value वाला substituent है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Electron-donating.",
+"hi": "Electron-donating।"
+}
+],
+"why_not": {
+"en": "B: positive σ. A, D: no.",
+"hi": "B: positive σ। A, D: नहीं।"
+},
+"options": [
+{
+"en": "bulky",
+"hi": "bulky"
+},
+{
+"en": "electron-withdrawing",
+"hi": "electron-withdrawing"
+},
+{
+"en": "electron-donating",
+"hi": "electron-donating"
+},
+{
+"en": "neutral",
+"hi": "neutral"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "4-Nitrobenzoic acid has pKa 3.42 and benzoic acid 4.20. Calculate σp(NO₂).",
+"hi": "4-Nitrobenzoic acid का pKa 3.42 और benzoic acid का 4.20 है। σp(NO₂) निकालिए।"
+},
+"answer": "0.78",
+"steps": [
+{
+"en": "4.20 − 3.42 = 0.78.",
+"hi": "4.20 − 3.42 = 0.78।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CF₃ is a useful mechanistic probe in place of CH₃ because it:",
+"hi": "CH₃ की जगह CF₃, उपयोगी mechanistic probe है क्योंकि यह:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Similar size, very different electronics.",
+"hi": "समान आकार, बहुत अलग electronics।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "is much larger",
+"hi": "is much larger"
+},
+{
+"en": "is a better leaving group",
+"hi": "is a better leaving group"
+},
+{
+"en": "is radioactive",
+"hi": "is radioactive"
+},
+{
+"en": "has similar size but is strongly electron-withdrawing",
+"hi": "has similar size but is strongly electron-withdrawing"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hammett studies use meta and para substituents, not ortho.\nReason (R): Ortho substituents introduce steric effects as well as electronic ones.",
+"hi": "Assertion (A): Hammett studies, meta और para substituents इस्तेमाल करती हैं, ortho नहीं।\nReason (R): Ortho substituents, electronic के साथ steric effects भी लाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Labels are chosen to change nothing. The opposite strategy is to make a deliberate structural change and see how the rate responds. Allylic substitutions can go by SN1 or SN2 (ORG-21). Replacing a methyl group conjugated with the reacting centre by CF₃, which has a similar size but is strongly electron-withdrawing, slowed one reaction by a factor of about 5 × 10⁵ but changed the other by only a factor of about 11. The first must involve a carbocation (SN1), which CF₃ destabilizes strongly; the second must be SN2, where little charge develops. The CF₃ group is a good probe because the rigid π system holds it away from the reaction site while transmitting its electronic effect.",
+"hi": "Labels इस तरह चुने जाते हैं कि कुछ न बदलें। उलटी रणनीति है जान-बूझकर structural बदलाव करके देखना कि rate कैसे बदलता है। Allylic substitutions, SN1 या SN2 से हो सकते हैं (ORG-21)। Reacting centre से conjugated methyl group को CF₃ से बदलना, जो आकार में समान पर बहुत electron-withdrawing है, एक reaction को लगभग 5 × 10⁵ गुना धीमा करता है पर दूसरे को सिर्फ लगभग 11 गुना बदलता है। पहले में carbocation (SN1) होना चाहिए, जिसे CF₃ बहुत destabilize करता है; दूसरा SN2 होना चाहिए, जहाँ कम charge बनता है। CF₃ group अच्छा probe है क्योंकि rigid π system इसे reaction site से दूर रखता है जबकि इसका electronic effect पहुँचाता है।"
+},
+{
+"en": "Hammett turned this idea into a general method. He needed a scale for how strongly a substituent donates or withdraws electrons, and chose the ionization of substituted benzoic acids in water at 25 °C as the standard. First attempts to correlate ester hydrolysis rates with acid pKa gave a scatter. Removing aliphatic acids (flexible, with variable steric effects) and ortho-substituted aromatics (steric hindrance) left meta- and para-substituted benzoic derivatives, where the substituent is held away from the reaction site on a rigid ring yet communicates with it electronically. These gave a good straight line.",
+"hi": "Hammett ने इस विचार को सामान्य method में बदला। उसे एक scale चाहिए थी कि कोई substituent कितना electrons donate या withdraw करता है, और उसने standard के रूप में 25 °C पर पानी में substituted benzoic acids का ionization चुना। Ester hydrolysis rates को acid pKa से correlate करने की पहली कोशिशें बिखरे points देती थीं। Aliphatic acids (flexible, बदलते steric effects के साथ) और ortho-substituted aromatics (steric hindrance) हटाने पर meta- और para-substituted benzoic derivatives बचे, जहाँ substituent rigid ring पर reaction site से दूर रहता है फिर भी उससे electronically जुड़ा रहता है। इन्होंने अच्छी सीधी line दी।"
+},
+{
+"en": "The substituent constant is defined as σ = pKa(benzoic acid) − pKa(substituted benzoic acid) = log(KX/KH). A positive σ means the substituted acid is stronger, so the group withdraws electrons; a negative σ means a donor; σ = 0 for hydrogen. Separate values are needed for the meta and para positions. Inductive effects fall off with distance, so they are larger at meta: for Cl, σm = +0.37 > σp = +0.23. Conjugation works best from para: NO₂ (σp = +0.78) and COMe (σp = +0.50) withdraw more from para than meta. Lone-pair donors show the biggest difference. NH₂ has σp = −0.66, because its lone pair conjugates with the carboxyl group from para, but σm is only −0.16. OMe even changes sign: σp = −0.27 (donation by conjugation wins) but σm = +0.12 (only the inductive withdrawal of oxygen is felt).",
+"hi": "Substituent constant की परिभाषा σ = pKa(benzoic acid) − pKa(substituted benzoic acid) = log(KX/KH) है। Positive σ का मतलब substituted acid ज़्यादा strong है, इसलिए group electrons withdraw करता है; negative σ का मतलब donor; hydrogen के लिए σ = 0। Meta और para positions के लिए अलग मान चाहिए। Inductive effects दूरी के साथ घटते हैं, इसलिए meta पर बड़े होते हैं: Cl के लिए σm = +0.37 > σp = +0.23। Conjugation, para से सबसे अच्छा काम करता है: NO₂ (σp = +0.78) और COMe (σp = +0.50), meta की तुलना में para से ज़्यादा withdraw करते हैं। Lone-pair donors सबसे बड़ा फर्क दिखाते हैं। NH₂ का σp = −0.66 है, क्योंकि इसका lone pair, para से carboxyl group के साथ conjugate होता है, पर σm सिर्फ −0.16 है। OMe का तो sign भी बदलता है: σp = −0.27 (conjugation से donation जीतता है) पर σm = +0.12 (सिर्फ oxygen का inductive withdrawal महसूस होता है)।"
+},
+{
+"en": "You do not need to memorize σ values, but you should be able to predict their sign and rough size from what you know about inductive and conjugative effects (ORG-18). Alkyl groups are weak donors (σ about −0.1 to −0.2); halogens are moderate inductive acceptors; carbonyl, cyano and nitro groups are strong acceptors; and amino and alkoxy groups are strong para donors.",
+"hi": "आपको σ मान याद करने की ज़रूरत नहीं, पर inductive और conjugative effects की अपनी समझ (ORG-18) से उनका sign और मोटा आकार बता सकना चाहिए। Alkyl groups कमज़ोर donors हैं (σ लगभग −0.1 से −0.2); halogens मध्यम inductive acceptors हैं; carbonyl, cyano और nitro groups मज़बूत acceptors हैं; और amino व alkoxy groups मज़बूत para donors हैं।"
+},
+{
+"en": "When a substituent can conjugate directly with a charge that develops at the reaction centre, ordinary σ values underestimate its effect. Modified scales are then used: σ⁺ for reactions that create a cation conjugated with the ring (p-OMe has σp⁺ about −0.78) and σ⁻ for anions conjugated with the ring (p-NO₂ has σp⁻ about +1.27). Which scale gives the better straight line is itself mechanistic evidence.",
+"hi": "जब कोई substituent, reaction centre पर बनने वाले charge के साथ सीधे conjugate हो सकता है, सामान्य σ मान उसके effect को कम आँकते हैं। तब modified scales use होते हैं: ring से conjugated cation बनाने वाली reactions के लिए σ⁺ (p-OMe का σp⁺ लगभग −0.78) और ring से conjugated anions के लिए σ⁻ (p-NO₂ का σp⁻ लगभग +1.27)। कौन-सा scale बेहतर सीधी line देता है, यह खुद mechanistic सबूत है।"
+}
+],
+"fig": "h04_sigma",
+"key": {
+"en": "Structural probes: a deliberate change (e.g. CH₃ → CF₃) reveals charge in the TS; a huge rate change means a charged intermediate. Hammett σ = pKa(PhCO₂H) − pKa(XC₆H₄CO₂H): + for acceptors, − for donors; σm reflects induction, σp adds conjugation; only meta and para substituents are used.",
+"hi": "Structural probes: जान-बूझकर बदलाव (जैसे CH₃ → CF₃), TS में charge दिखाता है; rate में बहुत बड़ा बदलाव, charged intermediate दिखाता है। Hammett σ = pKa(PhCO₂H) − pKa(XC₆H₄CO₂H): acceptors के लिए +, donors के लिए −; σm, induction दिखाता है, σp में conjugation जुड़ता है; सिर्फ meta और para substituents use होते हैं।"
+},
+"figs": [
+"h04_sigma"
+]
+}
+]
+},
+"ORG-36-05": {
+"examples": [
+{
+"q": {
+"en": "For a reaction with ρ = −3.0, calculate log(kX/kH) for p-OMe (σp = −0.27).",
+"hi": "ρ = −3.0 वाली reaction के लिए, p-OMe (σp = −0.27) का log(kX/kH) निकालिए।"
+},
+"steps": [
+{
+"en": "Hammett: log(kX/kH) = ρσ.",
+"hi": "Hammett: log(kX/kH) = ρσ।"
+},
+{
+"en": "= (−3.0)(−0.27) = +0.81.",
+"hi": "= (−3.0)(−0.27) = +0.81।"
+},
+{
+"en": "kX/kH = 10^0.81 ≈ 6.5: p-OMe speeds the reaction.",
+"hi": "kX/kH = 10^0.81 ≈ 6.5: p-OMe, reaction तेज़ करता है।"
+}
+],
+"a": {
+"en": "log = +0.81; about 6.5 times faster.",
+"hi": "log = +0.81; लगभग 6.5 गुना तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the sign of ρ tell you?",
+"hi": "ρ का sign क्या बताता है?"
+},
+"steps": [
+{
+"en": "ρ > 0: electron-withdrawing groups accelerate: negative charge builds (or positive is lost) at the reaction site.",
+"hi": "ρ > 0: electron-withdrawing groups तेज़ करते हैं: reaction site पर negative charge बनता है।"
+},
+{
+"en": "ρ < 0: electron donors accelerate: positive charge builds.",
+"hi": "ρ < 0: electron donors तेज़ करते हैं: positive charge बनता है।"
+},
+{
+"en": "ρ is measured relative to benzoic acid ionization (ρ = 1).",
+"hi": "ρ को benzoic acid ionization (ρ = 1) के सापेक्ष मापा जाता है।"
+}
+],
+"a": {
+"en": "Sign = direction of charge change.",
+"hi": "Sign = charge बदलाव की दिशा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Saponification of ethyl benzoates has ρ ≈ +2.5. Interpret.",
+"hi": "Ethyl benzoates के saponification का ρ ≈ +2.5 है। व्याख्या कीजिए।"
+},
+"steps": [
+{
+"en": "Positive ρ: negative charge builds in the TS.",
+"hi": "Positive ρ: TS में negative charge बनता है।"
+},
+{
+"en": "Hydroxide adds to C=O, forming a tetrahedral alkoxide.",
+"hi": "Hydroxide, C=O में जुड़कर tetrahedral alkoxide बनाता है।"
+},
+{
+"en": "Electron-withdrawing groups stabilize it, speeding the reaction.",
+"hi": "Electron-withdrawing groups इसे stabilize करके reaction तेज़ करते हैं।"
+}
+],
+"a": {
+"en": "Rate-limiting addition of HO⁻ (negative charge builds).",
+"hi": "Rate-limiting HO⁻ addition (negative charge बनता है)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Solvolysis of cumyl chlorides (ArCMe₂Cl) has ρ ≈ −4.5. What does the size tell you?",
+"hi": "Cumyl chlorides (ArCMe₂Cl) के solvolysis का ρ ≈ −4.5 है। आकार क्या बताता है?"
+},
+"steps": [
+{
+"en": "Large negative ρ: a lot of positive charge builds close to the ring.",
+"hi": "बड़ा negative ρ: ring के पास बहुत positive charge बनता है।"
+},
+{
+"en": "Consistent with a full carbocation in the rate-determining step (SN1).",
+"hi": "Rate-determining step में पूरे carbocation (SN1) से मेल।"
+},
+{
+"en": "These values define σ⁺ (for direct conjugation with a cation).",
+"hi": "ये values, σ⁺ परिभाषित करती हैं (cation से सीधे conjugation के लिए)।"
+}
+],
+"a": {
+"en": "Large ρ: big charge change near the ring.",
+"hi": "बड़ा ρ: ring के पास बड़ा charge बदलाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acid-catalysed hydrolysis of ethyl benzoates has ρ ≈ +0.1. Why so small?",
+"hi": "Ethyl benzoates के acid-catalysed hydrolysis का ρ ≈ +0.1 है। इतना छोटा क्यों?"
+},
+"steps": [
+{
+"en": "Protonation of the C=O (pre-equilibrium) is favoured by donors (ρ negative).",
+"hi": "C=O का protonation (pre-equilibrium), donors से favoured है (ρ negative)।"
+},
+{
+"en": "Water attack on the protonated ester is favoured by acceptors (ρ positive).",
+"hi": "Protonated ester पर पानी का attack, acceptors से favoured है (ρ positive)।"
+},
+{
+"en": "The two effects almost cancel.",
+"hi": "दोनों effects लगभग एक-दूसरे को काट देते हैं।"
+}
+],
+"a": {
+"en": "Cancelling contributions.",
+"hi": "एक-दूसरे को काटने वाले योगदान।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rank by |ρ|: benzoic acid ionization, SNAr of nitroaryl halides, cumyl chloride solvolysis.",
+"hi": "|ρ| से रैंक कीजिए: benzoic acid ionization, nitroaryl halides का SNAr, cumyl chloride solvolysis।"
+},
+"steps": [
+{
+"en": "Benzoic acid ionization: ρ = 1 (by definition).",
+"hi": "Benzoic acid ionization: ρ = 1 (परिभाषा से)।"
+},
+{
+"en": "SNAr: ρ ≈ +4 to +5 (negative charge in the ring).",
+"hi": "SNAr: ρ ≈ +4 से +5 (ring में negative charge)।"
+},
+{
+"en": "Cumyl solvolysis: ρ ≈ −4.5.",
+"hi": "Cumyl solvolysis: ρ ≈ −4.5।"
+}
+],
+"a": {
+"en": "Benzoic acid (1) < cumyl ≈ SNAr (4–5).",
+"hi": "Benzoic acid (1) < cumyl ≈ SNAr (4–5)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A large negative ρ value (about −6) indicates:",
+"hi": "बड़ा negative ρ मान (लगभग −6) दर्शाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Positive charge delocalized into the ring in the TS.",
+"hi": "TS में ring में delocalized positive charge।"
+}
+],
+"why_not": {
+"en": "B: positive ρ; C: small ρ; D: radicals give small ρ.",
+"hi": "B: positive ρ; C: छोटा ρ; D: radicals छोटा ρ देते हैं।"
+},
+"options": [
+{
+"en": "positive charge delocalized into the ring in the rate-determining step",
+"hi": "positive charge delocalized into the ring in the rate-determining step"
+},
+{
+"en": "negative charge builds in the ring",
+"hi": "negative charge builds in the ring"
+},
+{
+"en": "no charge development",
+"hi": "no charge development"
+},
+{
+"en": "a radical intermediate",
+"hi": "a radical intermediate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acid-catalysed hydrolysis of ethyl benzoates has ρ ≈ +0.1 although the slow step is attack of water on C=O. Why?",
+"hi": "Ethyl benzoates के acid-catalysed hydrolysis का ρ ≈ +0.1 है, हालाँकि slow step C=O पर पानी का attack है। क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The pre-equilibrium protonation (ρ ≈ −2.5) cancels the addition step (ρ ≈ +2.5).",
+"hi": "Pre-equilibrium protonation (ρ ≈ −2.5), addition step (ρ ≈ +2.5) को रद्द कर देता है।"
+}
+],
+"why_not": {
+"en": "A: the ring is conjugated with C=O; B: it is not pericyclic; D: O–H proton transfers are fast.",
+"hi": "A: ring, C=O से conjugated है; B: pericyclic नहीं; D: O–H proton transfers तेज़ हैं।"
+},
+"options": [
+{
+"en": "the ring is too far from the carbonyl",
+"hi": "the ring is too far from the carbonyl"
+},
+{
+"en": "the reaction is pericyclic",
+"hi": "the reaction is pericyclic"
+},
+{
+"en": "opposing ρ values of the protonation equilibrium and the addition step cancel",
+"hi": "opposing ρ values of the protonation equilibrium and the addition step cancel"
+},
+{
+"en": "proton transfer is rate determining",
+"hi": "proton transfer is rate determining"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): SNAr reactions of nitro-activated aryl halides have large positive ρ values.\nReason (R): Hammett plots use only meta- and para-substituted compounds.",
+"hi": "Assertion (A): Nitro-activated aryl halides की SNAr reactions के बड़े positive ρ मान होते हैं।\nReason (R): Hammett plots, सिर्फ meta- और para-substituted compounds use करते हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R does not explain A (A is due to an anionic Meisenheimer-type TS).",
+"hi": "दोनों सही, पर R, A को नहीं समझाता (A, anionic Meisenheimer-type TS के कारण है)।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For a reaction with ρ = −3.0, calculate log(kX/kH) for a p-Me group (σp = −0.17), to two decimal places.",
+"hi": "ρ = −3.0 वाली reaction के लिए, p-Me group (σp = −0.17) के लिए log(kX/kH) दो दशमलव तक निकालिए।"
+},
+"answer": "0.51",
+"steps": [
+{
+"en": "ρσ = (−3.0)(−0.17) = +0.51.",
+"hi": "ρσ = (−3.0)(−0.17) = +0.51।"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A reaction has ρ = +2.0. Calculate log(kX/kH) for p-NO₂ (σp = +0.78).",
+"hi": "एक reaction का ρ = +2.0 है। p-NO₂ (σp = +0.78) के लिए log(kX/kH) निकालिए।"
+},
+"answer": "1.56",
+"steps": [
+{
+"en": "2.0 × 0.78 = 1.56.",
+"hi": "2.0 × 0.78 = 1.56।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Saponification of substituted ethyl benzoates has a positive ρ. This means:",
+"hi": "Substituted ethyl benzoates के saponification का ρ positive है। इसका मतलब:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Negative charge builds in the TS.",
+"hi": "TS में negative charge बनता है।"
+}
+],
+"why_not": {
+"en": "A: negative ρ. C: ρ ≈ 0. D: no.",
+"hi": "A: negative ρ। C: ρ ≈ 0। D: नहीं।"
+},
+"options": [
+{
+"en": "positive charge builds in the TS",
+"hi": "positive charge builds in the TS"
+},
+{
+"en": "negative charge builds in the TS",
+"hi": "negative charge builds in the TS"
+},
+{
+"en": "no charge change",
+"hi": "no charge change"
+},
+{
+"en": "a radical mechanism",
+"hi": "a radical mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A small ρ value close to zero can result from:",
+"hi": "शून्य के पास छोटा ρ value किससे हो सकता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cancelling effects.",
+"hi": "काटने वाले effects।"
+}
+],
+"why_not": {
+"en": "A: large ρ. B, C: not general.",
+"hi": "A: बड़ा ρ। B, C: सामान्य नहीं।"
+},
+"options": [
+{
+"en": "a very large charge change",
+"hi": "a very large charge change"
+},
+{
+"en": "a radical chain only",
+"hi": "a radical chain only"
+},
+{
+"en": "steric hindrance",
+"hi": "steric hindrance"
+},
+{
+"en": "opposing effects on a pre-equilibrium and the slow step",
+"hi": "opposing effects on a pre-equilibrium and the slow step"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cumyl chloride solvolysis has a large negative ρ.\nReason (R): A carbocation forms next to the aromatic ring in the rate-determining step.",
+"hi": "Assertion (A): Cumyl chloride solvolysis का बड़ा negative ρ है।\nReason (R): Rate-determining step में aromatic ring के बगल में carbocation बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For any reaction of a series of meta- and para-substituted benzene derivatives, a plot of log(kX/kH) against σ is usually close to a straight line. Its slope is the reaction constant ρ, defined by the Hammett equation log(kX/kH) = ρσ. For the ionization of benzoic acids, ρ = 1 by definition. For alkaline hydrolysis of ethyl benzoates, ρ = +2.6: the reaction responds to substituents in the same direction as benzoic acid ionization but about 10^1.6 ≈ 40 times more strongly per unit of σ. That fits a rate-determining attack of hydroxide on the carbonyl group, which builds up negative charge on an oxygen conjugated with the ring.",
+"hi": "Meta- और para-substituted benzene derivatives की series की किसी भी reaction के लिए, σ के विरुद्ध log(kX/kH) का plot आम तौर पर सीधी line के करीब होता है। इसकी slope, reaction constant ρ है, जो Hammett equation log(kX/kH) = ρσ से परिभाषित है। Benzoic acids के ionization के लिए, परिभाषा से ρ = 1। Ethyl benzoates के alkaline hydrolysis के लिए ρ = +2.6: reaction, substituents पर benzoic acid ionization की ही दिशा में प्रतिक्रिया देती है पर σ की प्रति इकाई लगभग 10^1.6 ≈ 40 गुना ज़्यादा तेज़ी से। यह carbonyl group पर hydroxide के rate-determining attack से मेल खाता है, जो ring से conjugated oxygen पर negative charge बनाता है।"
+},
+{
+"en": "The sign of ρ shows the direction of electron flow in the rate-determining step relative to the starting material. A positive ρ means electrons flow towards the ring, so negative charge increases (or positive charge decreases) at the transition state; electron-withdrawing groups speed the reaction. A negative ρ means electrons flow away from the ring, so positive charge builds up; donors speed the reaction. The size of ρ shows how close the charge comes to the ring. Moving the carboxyl group further away lowers ρ for ionization (ArCH₂CO₂H about 0.5, ArCH₂CH₂CO₂H about 0.2), and a double bond restores communication (ArCH=CHCO₂H about 0.5). When the charge is delocalized into the ring itself, ρ becomes large: phenol ionization has ρ ≈ +2.3 and anilinium ionization ρ ≈ +3.2.",
+"hi": "ρ का sign, starting material के सापेक्ष rate-determining step में electron प्रवाह की दिशा दिखाता है। Positive ρ का मतलब electrons ring की ओर बहते हैं, इसलिए transition state पर negative charge बढ़ता है (या positive charge घटता है); electron-withdrawing groups, reaction तेज़ करते हैं। Negative ρ का मतलब electrons ring से दूर बहते हैं, इसलिए positive charge बनता है; donors, reaction तेज़ करते हैं। ρ का आकार दिखाता है कि charge, ring के कितने करीब आता है। Carboxyl group को और दूर ले जाने से ionization के लिए ρ घटता है (ArCH₂CO₂H लगभग 0.5, ArCH₂CH₂CO₂H लगभग 0.2), और एक double bond संपर्क लौटाता है (ArCH=CHCO₂H लगभग 0.5)। जब charge ring में ही delocalize होता है, ρ बड़ा हो जाता है: phenol ionization का ρ ≈ +2.3 और anilinium ionization का ρ ≈ +3.2।"
+},
+{
+"en": "Large positive values arise when an anion is delocalized into the ring. SNAr of nitro-activated aryl halides has ρ ≈ +4.9, even though the nitro group carries much of the charge; an addition–elimination substitution at a vinylic carbon without a nitro group has ρ ≈ +9. Large negative values arise when a cation is delocalized into the ring: SN1 ionization at a benzylic carbon has ρ ≈ −4.5 and electrophilic aromatic substitution typically −5 to −9 (nitration about −6.4). Moderate negative values, such as −1 for SN2 of phenoxide anions with ethyl iodide, show electrons leaving the ring as a nucleophile reacts.",
+"hi": "बड़े positive मान तब आते हैं जब anion, ring में delocalize होता है। Nitro-activated aryl halides के SNAr का ρ ≈ +4.9 है, हालाँकि nitro group, charge का बड़ा हिस्सा उठाता है; nitro group के बिना vinylic carbon पर addition–elimination substitution का ρ ≈ +9 है। बड़े negative मान तब आते हैं जब cation, ring में delocalize होता है: benzylic carbon पर SN1 ionization का ρ ≈ −4.5 और electrophilic aromatic substitution का आम तौर पर −5 से −9 (nitration लगभग −6.4)। मध्यम negative मान, जैसे ethyl iodide के साथ phenoxide anions के SN2 का −1, nucleophile के react करते समय ring से electrons निकलते दिखाते हैं।"
+},
+{
+"en": "Small ρ values arise in three ways. The ring may be too far away; the reaction may involve no charge development, as in the Diels–Alder reaction of 1-arylbutadienes with maleic anhydride (ρ ≈ −0.6, slightly negative because donors raise the diene HOMO); or two steps with opposite ρ may cancel. Acid-catalysed hydrolysis of ethyl benzoates has ρ ≈ +0.1. The rate-determining step is attack of water on the protonated ester (ρ ≈ +2.5), but it is preceded by an equilibrium protonation with ρ of roughly −2.5. All steps up to the rate-determining step contribute to the observed ρ, just as they appear in the rate law.",
+"hi": "छोटे ρ मान तीन तरह से आते हैं। Ring बहुत दूर हो सकती है; reaction में कोई charge न बनता हो, जैसे maleic anhydride के साथ 1-arylbutadienes की Diels–Alder reaction (ρ ≈ −0.6, थोड़ा negative क्योंकि donors, diene HOMO उठाते हैं); या उलटे ρ वाले दो steps एक-दूसरे को रद्द कर दें। Ethyl benzoates के acid-catalysed hydrolysis का ρ ≈ +0.1 है। Rate-determining step, protonated ester पर पानी का attack है (ρ ≈ +2.5), पर इससे पहले लगभग −2.5 ρ वाला equilibrium protonation होता है। Rate-determining step तक के सभी steps, observed ρ में योगदान करते हैं, जैसे वे rate law में आते हैं।"
+}
+],
+"fig": "h05_hammett_plot",
+"key": {
+"en": "Hammett equation: log(kX/kH) = ρσ. +ρ: electrons flow into the ring system in the rate-determining step (negative charge builds); −ρ: electrons flow out (positive charge builds). |ρ| < 1 little charge; 2–3 charge on an atom conjugated with the ring; 4–9 charge delocalized in the ring. Pre-equilibria contribute to ρ.",
+"hi": "Hammett equation: log(kX/kH) = ρσ। +ρ: rate-determining step में electrons, ring system में बहते हैं (negative charge बनता है); −ρ: electrons बाहर बहते हैं (positive charge बनता है)। |ρ| < 1 कम charge; 2–3 ring से conjugated atom पर charge; 4–9 ring में delocalized charge। Pre-equilibria, ρ में योगदान करते हैं।"
+},
+"figs": [
+"h05_hammett_plot",
+"h06_rho_scale"
+]
+}
+]
+},
+"ORG-36-06": {
+"examples": [
+{
+"q": {
+"en": "Bromination of styrenes has ρ ≈ −5.7; addition of PhSCl has ρ ≈ −2.7. What does the comparison suggest?",
+"hi": "Styrenes के bromination का ρ ≈ −5.7 है; PhSCl addition का ρ ≈ −2.7। तुलना क्या सुझाती है?"
+},
+"steps": [
+{
+"en": "Both build positive charge (negative ρ).",
+"hi": "दोनों positive charge बनाते हैं (negative ρ)।"
+},
+{
+"en": "Bromination puts more positive charge on the benzylic carbon: an open, carbocation-like intermediate.",
+"hi": "Bromination, benzylic carbon पर ज़्यादा positive charge रखता है: open, carbocation जैसा intermediate।"
+},
+{
+"en": "PhSCl gives a bridged episulfonium ion: charge is shared with S, so ρ is smaller.",
+"hi": "PhSCl, bridged episulfonium ion देता है: charge, S के साथ बँटा है, इसलिए ρ छोटा है।"
+}
+],
+"a": {
+"en": "Open cation vs bridged ion.",
+"hi": "Open cation बनाम bridged ion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why compare ρ values for related reactions rather than look at one alone?",
+"hi": "एक ρ अकेले देखने की जगह संबंधित reactions के ρ values की तुलना क्यों करें?"
+},
+"steps": [
+{
+"en": "ρ depends on solvent, temperature and distance from the ring.",
+"hi": "ρ, solvent, तापमान और ring से दूरी पर निर्भर है।"
+},
+{
+"en": "Comparing similar systems cancels these factors.",
+"hi": "समान systems की तुलना, इन factors को काटती है।"
+},
+{
+"en": "Differences then reflect real changes in charge distribution.",
+"hi": "तब अंतर, charge distribution में असली बदलाव दिखाते हैं।"
+}
+],
+"a": {
+"en": "Relative comparison is more reliable.",
+"hi": "Relative तुलना ज़्यादा भरोसेमंद है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction centre is moved one CH₂ further from the ring. What happens to |ρ|?",
+"hi": "Reaction centre को ring से एक CH₂ और दूर किया जाता है। |ρ| का क्या होता है?"
+},
+"steps": [
+{
+"en": "Electronic effects fall off with distance.",
+"hi": "Electronic effects, दूरी के साथ घटते हैं।"
+},
+{
+"en": "Each CH₂ reduces ρ by roughly half.",
+"hi": "हर CH₂, ρ को लगभग आधा करता है।"
+},
+{
+"en": "E.g. ArCH₂CO₂H ionization has ρ ≈ 0.5.",
+"hi": "जैसे ArCH₂CO₂H ionization का ρ ≈ 0.5।"
+}
+],
+"a": {
+"en": "Smaller ρ (about halved).",
+"hi": "छोटा ρ (लगभग आधा)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hydrolysis of benzoyl chlorides gives a V-shaped Hammett plot. Interpret.",
+"hi": "Benzoyl chlorides के hydrolysis से V-shaped Hammett plot मिलता है। व्याख्या कीजिए।"
+},
+"steps": [
+{
+"en": "With acceptors, ρ is positive: addition–elimination (negative charge builds).",
+"hi": "Acceptors के साथ, ρ positive है: addition–elimination (negative charge बनता है)।"
+},
+{
+"en": "With donors, ρ is negative: an SN1-like acylium ion pathway.",
+"hi": "Donors के साथ, ρ negative है: SN1 जैसा acylium ion रास्ता।"
+},
+{
+"en": "A V shape means a change in mechanism.",
+"hi": "V shape मतलब mechanism में बदलाव।"
+}
+],
+"a": {
+"en": "Mechanism changes across the series.",
+"hi": "Series में mechanism बदलता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a Λ-shaped (concave-down) Hammett plot usually mean?",
+"hi": "Λ-shaped (concave-down) Hammett plot का आमतौर पर क्या मतलब है?"
+},
+"steps": [
+{
+"en": "The mechanism is the same, but the rate-determining step changes.",
+"hi": "Mechanism वही है, पर rate-determining step बदलता है।"
+},
+{
+"en": "One step has positive ρ, another negative ρ.",
+"hi": "एक step का ρ positive, दूसरे का negative है।"
+},
+{
+"en": "The slower step dominates at each end of the plot.",
+"hi": "Plot के हर सिरे पर धीमा step हावी है।"
+}
+],
+"a": {
+"en": "Change in rate-determining step.",
+"hi": "Rate-determining step में बदलाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a V-shaped plot indicate a change of mechanism rather than of rate-determining step?",
+"hi": "V-shaped plot, rate-determining step की जगह mechanism में बदलाव क्यों दिखाता है?"
+},
+"steps": [
+{
+"en": "Each mechanism gives its own straight line.",
+"hi": "हर mechanism अपनी सीधी line देता है।"
+},
+{
+"en": "The faster mechanism operates for each substituent.",
+"hi": "हर substituent के लिए तेज़ mechanism चलता है।"
+},
+{
+"en": "The upper envelope of two lines is V-shaped (concave up).",
+"hi": "दो lines का ऊपरी envelope, V-shaped (concave up) है।"
+}
+],
+"a": {
+"en": "Faster of two pathways wins.",
+"hi": "दो रास्तों में तेज़ जीतता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A V-shaped (concave-up) Hammett plot usually indicates:",
+"hi": "V-आकार (concave-up) Hammett plot आम तौर पर दर्शाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A change of mechanism; each substrate uses the faster path.",
+"hi": "Mechanism में बदलाव; हर substrate तेज़ रास्ता use करता है।"
+}
+],
+"why_not": {
+"en": "A: gives a Λ shape; B: curvature is real; C: ortho groups are excluded.",
+"hi": "A: Λ आकार देता है; B: curvature असली है; C: ortho groups बाहर हैं।"
+},
+"options": [
+{
+"en": "a change in the rate-determining step",
+"hi": "a change in the rate-determining step"
+},
+{
+"en": "experimental error",
+"hi": "experimental error"
+},
+{
+"en": "steric hindrance by ortho groups",
+"hi": "steric hindrance by ortho groups"
+},
+{
+"en": "a change of mechanism",
+"hi": "a change of mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Styrene bromination has ρ ≈ −5.7 but addition of PhSCl has ρ ≈ −2.7. The best conclusion is:",
+"hi": "Styrene bromination का ρ ≈ −5.7 है पर PhSCl के addition का ρ ≈ −2.7। सबसे अच्छा निष्कर्ष है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Br₂ gives an open benzylic cation; PhSCl a bridged episulfonium ion.",
+"hi": "Br₂ खुला benzylic cation देता है; PhSCl, bridged episulfonium ion।"
+}
+],
+"why_not": {
+"en": "A, B: the ρ values differ greatly; C: reversed.",
+"hi": "A, B: ρ मान बहुत अलग हैं; C: उलटा।"
+},
+"options": [
+{
+"en": "both form bridged ions",
+"hi": "both form bridged ions"
+},
+{
+"en": "both form open cations",
+"hi": "both form open cations"
+},
+{
+"en": "PhSCl forms an open cation, Br₂ a bridged ion",
+"hi": "PhSCl forms an open cation, Br₂ a bridged ion"
+},
+{
+"en": "Br₂ forms an open benzylic cation, PhSCl a bridged ion",
+"hi": "Br₂ forms an open benzylic cation, PhSCl a bridged ion"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A Λ-shaped Hammett plot can arise from a single mechanism.\nReason (R): The rate-determining step can change from one step to another as substituents change.",
+"hi": "Assertion (A): Λ-आकार Hammett plot, एक ही mechanism से आ सकता है।\nReason (R): Substituents बदलने के साथ rate-determining step एक step से दूसरे पर बदल सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Hydrolysis of substituted benzoyl chlorides gives a Hammett plot with ρ ≈ +2.5 for acceptors and ρ ≈ −4.4 for donors, both lines rising away from the break. Interpret.",
+"hi": "Substituted benzoyl chlorides का hydrolysis, acceptors के लिए ρ ≈ +2.5 और donors के लिए ρ ≈ −4.4 वाला Hammett plot देता है, दोनों lines break से दूर बढ़ती हैं। व्याख्या कीजिए।"
+},
+"answer": "Change of mechanism (V-shaped plot).",
+"steps": [
+{
+"en": "Acceptors: rate-determining attack of water on C=O (negative charge builds, +ρ).",
+"hi": "Acceptors: C=O पर पानी का rate-determining attack (negative charge बनता है, +ρ)।"
+},
+{
+"en": "Donors: SN1-like loss of Cl⁻ to an acylium ion (positive charge, −ρ). Rates rise on both sides, so two mechanisms compete and the faster wins.",
+"hi": "Donors: acylium ion तक Cl⁻ का SN1-जैसा निकलना (positive charge, −ρ)। दोनों ओर rate बढ़ता है, इसलिए दो mechanisms होड़ करते हैं और तेज़ जीतता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A concave-up (V-shaped) Hammett plot usually indicates:",
+"hi": "Concave-up (V-shaped) Hammett plot आमतौर पर दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A change in mechanism.",
+"hi": "Mechanism में बदलाव।"
+}
+],
+"why_not": {
+"en": "A: concave-down. C, D: no.",
+"hi": "A: concave-down। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a change in rate-determining step",
+"hi": "a change in rate-determining step"
+},
+{
+"en": "a change in mechanism",
+"hi": "a change in mechanism"
+},
+{
+"en": "experimental error",
+"hi": "experimental error"
+},
+{
+"en": "a radical mechanism",
+"hi": "a radical mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moving the reaction centre further from the ring makes |ρ|:",
+"hi": "Reaction centre को ring से दूर करने पर |ρ|:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Smaller.",
+"hi": "छोटा।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "larger",
+"hi": "larger"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "smaller",
+"hi": "smaller"
+},
+{
+"en": "change sign",
+"hi": "change sign"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The smaller |ρ| of PhSCl addition compared with Br₂ addition to styrenes suggests:",
+"hi": "Styrenes में Br₂ addition की तुलना में PhSCl addition का छोटा |ρ| सुझाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A bridged episulfonium ion.",
+"hi": "Bridged episulfonium ion।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "a radical mechanism",
+"hi": "a radical mechanism"
+},
+{
+"en": "a free carbocation",
+"hi": "a free carbocation"
+},
+{
+"en": "no intermediate",
+"hi": "no intermediate"
+},
+{
+"en": "a bridged ion sharing the charge with sulfur",
+"hi": "a bridged ion sharing the charge with sulfur"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A Λ-shaped Hammett plot can arise from a single mechanism.\nReason (R): The rate-determining step can change from one with positive ρ to one with negative ρ.",
+"hi": "Assertion (A): Λ-shaped Hammett plot, एक ही mechanism से आ सकता है।\nReason (R): Rate-determining step, positive ρ वाले से negative ρ वाले में बदल सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hammett ρ values become most useful when two similar-looking reactions are compared. Styrenes react with bromine and with phenylsulfenyl chloride, PhSCl, to give 1,2-addition products. Bromination has ρ ≈ −5.7, a large negative value: positive charge is delocalized into the ring, so the intermediate is an open secondary benzylic cation rather than a bridged bromonium ion. Sulfenylation has ρ ≈ −2.7, only moderate: electrons flow out of the ring, but the charge is not delocalized into it, which fits a bridged three-membered episulfonium ion. This is why PhSCl adds to alkenes more stereospecifically than bromine does in such systems.",
+"hi": "Hammett ρ मान सबसे उपयोगी तब होते हैं जब दो एक जैसी दिखने वाली reactions की तुलना हो। Styrenes, bromine और phenylsulfenyl chloride, PhSCl, से react करके 1,2-addition products देते हैं। Bromination का ρ ≈ −5.7 है, बड़ा negative मान: positive charge, ring में delocalize होता है, इसलिए intermediate, bridged bromonium ion के बजाय खुला secondary benzylic cation है। Sulfenylation का ρ ≈ −2.7 है, सिर्फ मध्यम: electrons ring से बाहर बहते हैं, पर charge उसमें delocalize नहीं होता, जो bridged three-membered episulfonium ion से मेल खाता है। इसीलिए ऐसे systems में PhSCl, bromine से ज़्यादा stereospecifically alkenes पर जुड़ता है।"
+},
+{
+"en": "A fuller picture comes from placing substituents in both reaction partners. For the acylation of anilines by benzoyl chlorides, varying the acid chloride gives ρ ≈ +1.2, typical of nucleophilic attack at a carbonyl group, while varying the aniline gives ρ ≈ −3.2, typical of a nucleophile whose lone pair is conjugated with the ring and leaves it to form the new bond. The rate is therefore far more sensitive to the nucleophile's electron density than to the electrophilicity of the acid chloride.",
+"hi": "दोनों reaction partners में substituents रखने से पूरी तस्वीर मिलती है। Benzoyl chlorides से anilines के acylation में, acid chloride बदलने पर ρ ≈ +1.2 मिलता है, carbonyl group पर nucleophilic attack के लिए typical, जबकि aniline बदलने पर ρ ≈ −3.2, उस nucleophile के लिए typical जिसका lone pair ring से conjugated है और नया bond बनाने के लिए उसे छोड़ता है। इसलिए rate, acid chloride की electrophilicity से कहीं ज़्यादा nucleophile की electron density पर निर्भर है।"
+},
+{
+"en": "Sometimes a Hammett plot is made of two straight lines. If it is concave upwards (V-shaped), the reaction gets faster on both sides of the break. That can only mean a change of mechanism: every compound reacts by whichever mechanism is faster for it. Hydrolysis of substituted benzoyl chlorides in aqueous acetone shows this. With electron-withdrawing groups the slope is about +2.5, consistent with rate-determining attack of water on C=O. With donors the slope becomes about −4.4, consistent with SN1-like ionization to an acylium ion, which donors stabilize.",
+"hi": "कभी-कभी Hammett plot दो सीधी lines से बना होता है। अगर यह ऊपर की ओर concave (V-आकार) है, तो break के दोनों ओर reaction तेज़ होती है। इसका एक ही अर्थ हो सकता है: mechanism बदलता है; हर compound उसी mechanism से react करता है जो उसके लिए तेज़ है। Aqueous acetone में substituted benzoyl chlorides का hydrolysis यह दिखाता है। Electron-withdrawing groups के साथ slope लगभग +2.5 है, C=O पर पानी के rate-determining attack से मेल खाता। Donors के साथ slope लगभग −4.4 हो जाता है, acylium ion तक SN1-जैसे ionization से मेल खाता, जिसे donors stable करते हैं।"
+},
+{
+"en": "If the plot is concave downwards (Λ-shaped), the rate falls on both sides of the break. Then a single mechanism operates but the rate-determining step changes. An intramolecular Friedel–Crafts alkylation through a stable tertiary diarylmethyl cation is an example. With weak donors, forming the cation is slow (negative ρ). Strong donors make cation formation so fast that the subsequent ring closure, in which electrons flow back into the cationic carbon, becomes slower and rate determining (positive ρ of similar size). The rule is: a reaction goes by the faster of two possible mechanisms, but at the rate of the slower of two consecutive steps.",
+"hi": "अगर plot नीचे की ओर concave (Λ-आकार) है, तो break के दोनों ओर rate घटता है। तब एक ही mechanism चलता है पर rate-determining step बदलता है। Stable tertiary diarylmethyl cation से होकर intramolecular Friedel–Crafts alkylation इसका उदाहरण है। कमज़ोर donors के साथ cation बनना धीमा है (negative ρ)। मज़बूत donors, cation बनना इतना तेज़ कर देते हैं कि बाद का ring closure, जिसमें electrons वापस cationic carbon में बहते हैं, धीमा और rate determining हो जाता है (समान आकार का positive ρ)। नियम है: reaction दो संभव mechanisms में से तेज़ वाले से होती है, पर दो लगातार steps में से धीमे वाले के rate पर।"
+},
+{
+"en": "Curvature therefore carries information rather than signalling a failed experiment. A smooth curve, rather than two straight lines, often means that the transition state itself shifts gradually as substituents change, for instance from a loose to a tight SN2 transition state. Plotting the same data against σ, σ⁺ and σ⁻ and seeing which gives the best line helps to decide what kind of charge develops.",
+"hi": "इसलिए curvature, असफल experiment का संकेत देने के बजाय जानकारी देता है। दो सीधी lines के बजाय एक smooth curve का अक्सर मतलब है कि substituents बदलने के साथ transition state खुद धीरे-धीरे खिसकता है, जैसे loose से tight SN2 transition state तक। उसी data को σ, σ⁺ और σ⁻ के विरुद्ध plot करके देखना कि कौन सबसे अच्छी line देता है, यह तय करने में मदद करता है कि किस तरह का charge बनता है।"
+}
+],
+"fig": "h07_curved_hammett",
+"key": {
+"en": "Compare ρ values to distinguish similar reactions (styrene + Br₂, ρ ≈ −5.7, open cation; + PhSCl, ρ ≈ −2.7, bridged ion). Vary both partners to see which controls the rate. V-shaped (concave-up) plots: change of mechanism; Λ-shaped (concave-down): change of rate-determining step.",
+"hi": "मिलती-जुलती reactions में फर्क के लिए ρ मानों की तुलना कीजिए (styrene + Br₂, ρ ≈ −5.7, खुला cation; + PhSCl, ρ ≈ −2.7, bridged ion)। कौन rate नियंत्रित करता है, यह देखने के लिए दोनों partners बदलिए। V-आकार (concave-up) plots: mechanism में बदलाव; Λ-आकार (concave-down): rate-determining step में बदलाव।"
+},
+"figs": [
+"h07_curved_hammett"
+]
+}
+]
+},
+"ORG-36-07": {
+"examples": [
+{
+"q": {
+"en": "Why is a C–D bond broken more slowly than a C–H bond?",
+"hi": "C–D bond, C–H bond से धीरे क्यों टूटता है?"
+},
+"steps": [
+{
+"en": "D is heavier, so the C–D bond has a lower zero-point energy.",
+"hi": "D भारी है, इसलिए C–D bond की zero-point energy कम है।"
+},
+{
+"en": "In the TS for breaking, this bond's vibration is largely lost.",
+"hi": "तोड़ने के TS में, इस bond का vibration ज़्यादातर खो जाता है।"
+},
+{
+"en": "So C–D needs more energy to reach the TS: kH/kD up to ~7 at 25 °C.",
+"hi": "इसलिए C–D को TS तक पहुँचने के लिए ज़्यादा energy चाहिए: 25 °C पर kH/kD ~7 तक।"
+}
+],
+"a": {
+"en": "Zero-point energy difference.",
+"hi": "Zero-point energy अंतर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An E2 reaction has kH = 3.5 × 10⁻³ s⁻¹ and kD = 5.0 × 10⁻⁴ s⁻¹. Calculate the KIE.",
+"hi": "एक E2 reaction का kH = 3.5 × 10⁻³ s⁻¹ और kD = 5.0 × 10⁻⁴ s⁻¹ है। KIE निकालिए।"
+},
+"steps": [
+{
+"en": "KIE = kH/kD.",
+"hi": "KIE = kH/kD।"
+},
+{
+"en": "= 3.5 × 10⁻³ / 5.0 × 10⁻⁴.",
+"hi": "= 3.5 × 10⁻³ / 5.0 × 10⁻⁴।"
+},
+{
+"en": "= 7.0.",
+"hi": "= 7.0।"
+}
+],
+"a": {
+"en": "kH/kD = 7: C–H broken in the rate-determining step.",
+"hi": "kH/kD = 7: rate-determining step में C–H टूटता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is a secondary kinetic isotope effect?",
+"hi": "Secondary kinetic isotope effect क्या है?"
+},
+"steps": [
+{
+"en": "The labelled C–H bond is not broken in the reaction.",
+"hi": "Labelled C–H bond, reaction में नहीं टूटता।"
+},
+{
+"en": "Its hybridization or environment changes (e.g. sp³ → sp²).",
+"hi": "इसका hybridization या environment बदलता है (जैसे sp³ → sp²)।"
+},
+{
+"en": "kH/kD is small, typically 0.8–1.25.",
+"hi": "kH/kD छोटा है, आमतौर पर 0.8–1.25।"
+}
+],
+"a": {
+"en": "Small effect, bond not broken.",
+"hi": "छोटा effect, bond नहीं टूटता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₆H₆ and C₆D₆ are nitrated at the same rate. What does that show?",
+"hi": "C₆H₆ और C₆D₆, एक ही rate पर nitrate होते हैं। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "No primary KIE: C–H is not broken in the rate-determining step.",
+"hi": "कोई primary KIE नहीं: rate-determining step में C–H नहीं टूटता।"
+},
+{
+"en": "The slow step is attack of NO₂⁺ to form the Wheland intermediate.",
+"hi": "धीमा step, NO₂⁺ का attack, Wheland intermediate बनाते हुए।"
+},
+{
+"en": "Loss of H⁺ afterwards is fast.",
+"hi": "बाद में H⁺ का निकलना तेज़ है।"
+}
+],
+"a": {
+"en": "Addition is rate-determining.",
+"hi": "Addition, rate-determining है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Iodination of phenol shows kH/kD ≈ 4. What does that suggest?",
+"hi": "Phenol के iodination में kH/kD ≈ 4 दिखता है। यह क्या सुझाता है?"
+},
+"steps": [
+{
+"en": "Here C–H breaking is (at least partly) rate-determining.",
+"hi": "यहाँ C–H टूटना (कम से कम आंशिक रूप से) rate-determining है।"
+},
+{
+"en": "Iodine is a weak electrophile; the Wheland intermediate reverts easily.",
+"hi": "Iodine, कमज़ोर electrophile है; Wheland intermediate आसानी से उलटता है।"
+},
+{
+"en": "So deprotonation becomes slow.",
+"hi": "इसलिए deprotonation धीमा होता है।"
+}
+],
+"a": {
+"en": "Deprotonation rate-determining.",
+"hi": "Deprotonation, rate-determining।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a large KIE in an E2 reaction support a concerted mechanism?",
+"hi": "E2 reaction में बड़ा KIE, concerted mechanism का समर्थन कैसे करता है?"
+},
+"steps": [
+{
+"en": "The β-C–H is broken in the rate-determining step.",
+"hi": "β-C–H, rate-determining step में टूटता है।"
+},
+{
+"en": "In E1, C–H breaks after the slow ionization (small KIE).",
+"hi": "E1 में, C–H, धीमे ionization के बाद टूटता है (छोटा KIE)।"
+},
+{
+"en": "So kH/kD ≈ 3–7 points to E2 (or E1cB with slow deprotonation).",
+"hi": "इसलिए kH/kD ≈ 3–7, E2 (या धीमे deprotonation वाले E1cB) की ओर इशारा करता है।"
+}
+],
+"a": {
+"en": "Large KIE: C–H breaks in slow step.",
+"hi": "बड़ा KIE: धीमे step में C–H टूटता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A primary kinetic isotope effect kH/kD ≈ 6 shows that:",
+"hi": "Primary kinetic isotope effect kH/kD ≈ 6 दिखाता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A bond to H is broken in the rate-determining step.",
+"hi": "Rate-determining step में H से bond टूटता है।"
+}
+],
+"why_not": {
+"en": "A: E1 shows no primary KIE; C: unrelated; D: wrong direction.",
+"hi": "A: E1 कोई primary KIE नहीं दिखाता; C: असंबंधित; D: गलत दिशा।"
+},
+"options": [
+{
+"en": "the reaction is E1",
+"hi": "the reaction is E1"
+},
+{
+"en": "a C–H bond is broken in the rate-determining step",
+"hi": "a C–H bond is broken in the rate-determining step"
+},
+{
+"en": "the reaction is diffusion controlled",
+"hi": "the reaction is diffusion controlled"
+},
+{
+"en": "deuterium is a better leaving group",
+"hi": "deuterium is a better leaving group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₆H₆ and C₆D₆ are nitrated at the same rate. This shows that:",
+"hi": "C₆H₆ और C₆D₆ एक ही rate से nitrate होते हैं। इससे पता चलता है कि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Formation of the Wheland intermediate is slow; loss of H⁺ is fast.",
+"hi": "Wheland intermediate का बनना धीमा है; H⁺ का निकलना तेज़।"
+}
+],
+"why_not": {
+"en": "B: would show a KIE; C, D: not supported.",
+"hi": "B: KIE दिखाता; C, D: समर्थित नहीं।"
+},
+"options": [
+{
+"en": "attack of NO₂⁺ is rate determining and C–H cleavage is fast",
+"hi": "attack of NO₂⁺ is rate determining and C–H cleavage is fast"
+},
+{
+"en": "C–H cleavage is rate determining",
+"hi": "C–H cleavage is rate determining"
+},
+{
+"en": "nitration is a radical reaction",
+"hi": "nitration is a radical reaction"
+},
+{
+"en": "the reaction is concerted",
+"hi": "the reaction is concerted"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A C–D bond is broken more slowly than a C–H bond.\nReason (R): The C–D bond has a higher zero-point energy than the C–H bond.",
+"hi": "Assertion (A): C–D bond, C–H bond से धीमे टूटता है।\nReason (R): C–D bond की zero-point energy, C–H bond से ज़्यादा है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: C–D has the lower zero-point energy, so more energy is needed to reach the TS.",
+"hi": "A सही; R गलत: C–D की zero-point energy कम है, इसलिए TS तक पहुँचने में ज़्यादा energy लगती है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An E2 reaction has k(H) = 3.5 × 10⁻³ s⁻¹ and k(D) = 5.0 × 10⁻⁴ s⁻¹. Calculate kH/kD.",
+"hi": "एक E2 reaction का k(H) = 3.5 × 10⁻³ s⁻¹ और k(D) = 5.0 × 10⁻⁴ s⁻¹ है। kH/kD निकालिए।"
+},
+"answer": "7",
+"steps": [
+{
+"en": "3.5 × 10⁻³ / 5.0 × 10⁻⁴ = 7.",
+"hi": "3.5 × 10⁻³ / 5.0 × 10⁻⁴ = 7।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzene and hexadeuterobenzene are nitrated at the same rate because:",
+"hi": "Benzene और hexadeuterobenzene एक ही rate पर nitrate होते हैं क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C–H is not broken in the slow step.",
+"hi": "धीमे step में C–H नहीं टूटता।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "D is lighter than H",
+"hi": "D is lighter than H"
+},
+{
+"en": "nitration is radical",
+"hi": "nitration is radical"
+},
+{
+"en": "C–H bond breaking is not rate-determining",
+"hi": "C–H bond breaking is not rate-determining"
+},
+{
+"en": "NO₂⁺ is not involved",
+"hi": "NO₂⁺ is not involved"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A secondary KIE typically has kH/kD of about:",
+"hi": "Secondary KIE का kH/kD आमतौर पर लगभग होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "0.8–1.25.",
+"hi": "0.8–1.25।"
+}
+],
+"why_not": {
+"en": "A: primary. C, D: tunnelling or wrong.",
+"hi": "A: primary। C, D: tunnelling या गलत।"
+},
+"options": [
+{
+"en": "3–7",
+"hi": "3–7"
+},
+{
+"en": "0.8–1.25",
+"hi": "0.8–1.25"
+},
+{
+"en": "10–20",
+"hi": "10–20"
+},
+{
+"en": "100",
+"hi": "100"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "kH = 6.0 × 10⁻⁴ s⁻¹ and kD = 1.0 × 10⁻⁴ s⁻¹. What is kH/kD?",
+"hi": "kH = 6.0 × 10⁻⁴ s⁻¹ और kD = 1.0 × 10⁻⁴ s⁻¹। kH/kD क्या है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "6.0/1.0 = 6.",
+"hi": "6.0/1.0 = 6।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): E1 reactions show only a small primary KIE.\nReason (R): In E1 the C–H bond is broken after the rate-determining ionization.",
+"hi": "Assertion (A): E1 reactions सिर्फ़ छोटा primary KIE दिखाती हैं।\nReason (R): E1 में C–H bond, rate-determining ionization के बाद टूटता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Isotopes are usually chemically identical, but hydrogen is an exception because deuterium is twice as heavy as protium. A bond never stops vibrating: even in its lowest state it has a zero-point energy, which depends on the masses of the atoms. A C–D bond has a lower zero-point energy than a C–H bond, so more energy is needed to break it. If a C–H bond is broken in the rate-determining step, replacing H by D slows the reaction. This primary kinetic isotope effect, kH/kD, can be up to about 7 at room temperature.",
+"hi": "Isotopes आम तौर पर chemically एक जैसे होते हैं, पर hydrogen अपवाद है क्योंकि deuterium, protium से दोगुना भारी है। Bond कभी vibrate करना बंद नहीं करता: अपनी सबसे निचली state में भी इसकी zero-point energy होती है, जो atoms के masses पर निर्भर है। C–D bond की zero-point energy, C–H bond से कम है, इसलिए इसे तोड़ने में ज़्यादा energy लगती है। अगर rate-determining step में C–H bond टूटता है, H की जगह D लगाने से reaction धीमी होती है। यह primary kinetic isotope effect, kH/kD, कमरे के तापमान पर लगभग 7 तक हो सकता है।"
+},
+{
+"en": "The isotope effect therefore tells us whether a bond to hydrogen is made or broken in the rate-determining step. E2 eliminations show large effects (kH/kD around 3–7), because the base removes the β-proton as the leaving group departs. E1 eliminations show essentially none, since the slow step is ionization. Nitration of benzene and of hexadeuterobenzene goes at the same rate, which confirms that attack of NO₂⁺ to form the Wheland intermediate is rate determining and loss of H⁺ is fast. By contrast, iodination of phenol in base shows kH/kD = 4.1: the phenoxide is so reactive that the first step becomes faster than the loss of the proton, which is now slow.",
+"hi": "इसलिए isotope effect बताता है कि rate-determining step में hydrogen से bond बनता या टूटता है या नहीं। E2 eliminations बड़े effects दिखाते हैं (kH/kD लगभग 3–7), क्योंकि base, leaving group के निकलते समय β-proton हटाता है। E1 eliminations लगभग कोई effect नहीं दिखाते, क्योंकि slow step ionization है। Benzene और hexadeuterobenzene का nitration एक ही rate से होता है, जो पुष्टि करता है कि Wheland intermediate बनाने के लिए NO₂⁺ का attack rate determining है और H⁺ का निकलना तेज़। इसके विपरीत, base में phenol का iodination kH/kD = 4.1 दिखाता है: phenoxide इतना reactive है कि पहला step, proton के निकलने से तेज़ हो जाता है, जो अब धीमा है।"
+},
+{
+"en": "Isotope effects combine well with Hammett studies. For an E2 elimination of a 2-arylethyl arenesulfonate by aryloxide bases, kH/kD ≈ 7 confirms that C–H bond breaking is rate determining. Three ρ values can be measured: varying the base gives a negative ρ (electrons leave the base), varying the leaving group gives a positive ρ (negative charge builds on the sulfonate), and varying the aryl group on the carbon losing the proton gives a moderate positive ρ. The last result shows that some carbanion character develops at that carbon: proton removal is slightly ahead of departure of the leaving group, so the transition state lies a little towards the E1cB end of the E2 spectrum.",
+"hi": "Isotope effects, Hammett studies के साथ अच्छी तरह जुड़ते हैं। Aryloxide bases से 2-arylethyl arenesulfonate के E2 elimination में, kH/kD ≈ 7 पुष्टि करता है कि C–H bond टूटना rate determining है। तीन ρ मान मापे जा सकते हैं: base बदलने पर negative ρ (electrons base से निकलते हैं), leaving group बदलने पर positive ρ (sulfonate पर negative charge बनता है), और proton खोने वाले carbon पर aryl group बदलने पर मध्यम positive ρ। आखिरी नतीजा दिखाता है कि उस carbon पर कुछ carbanion character बनता है: proton हटना, leaving group के निकलने से थोड़ा आगे है, इसलिए transition state, E2 spectrum के E1cB सिरे की ओर थोड़ा झुका है।"
+},
+{
+"en": "Smaller secondary isotope effects (kH/kD about 0.8–1.2) arise when the C–H bond is not broken but its carbon changes hybridization in the rate-determining step. Going from sp³ to sp², as in SN1 ionization, gives a normal secondary effect slightly above 1; going from sp² to sp³, as in nucleophilic addition to C=O, gives an inverse effect slightly below 1. These small effects can reveal changes at carbons that carry no breaking bonds.",
+"hi": "छोटे secondary isotope effects (kH/kD लगभग 0.8–1.2) तब आते हैं जब C–H bond नहीं टूटता पर rate-determining step में उसका carbon hybridization बदलता है। sp³ से sp² तक जाना, जैसे SN1 ionization में, 1 से थोड़ा ऊपर normal secondary effect देता है; sp² से sp³ तक, जैसे C=O पर nucleophilic addition में, 1 से थोड़ा नीचे inverse effect देता है। ये छोटे effects, उन carbons पर बदलाव दिखा सकते हैं जिन पर कोई bond नहीं टूट रहा।"
+}
+],
+"fig": "h08_kie",
+"key": {
+"en": "Primary KIE: kH/kD > 1 (typically 2–7, max ≈ 7 at 25 °C) when a bond to H is broken or formed in the rate-determining step, because C–D has a lower zero-point energy. No KIE: H transfer is not rate determining (E1; SEAr nitration). Combine with ρ values to map the TS.",
+"hi": "Primary KIE: kH/kD > 1 (आम तौर पर 2–7, 25 °C पर अधिकतम ≈ 7) जब rate-determining step में H से bond टूटता या बनता है, क्योंकि C–D की zero-point energy कम है। कोई KIE नहीं: H transfer rate determining नहीं (E1; SEAr nitration)। TS का नक्शा बनाने के लिए ρ मानों के साथ मिलाइए।"
+},
+"figs": [
+"h08_kie",
+"m07_e2_ts"
+]
+}
+]
+},
+"ORG-36-08": {
+"examples": [
+{
+"q": {
+"en": "A reaction has ΔH‡ = 80 kJ mol⁻¹ and ΔS‡ = +40 J mol⁻¹ K⁻¹. Calculate ΔG‡ at 300 K.",
+"hi": "एक reaction का ΔH‡ = 80 kJ mol⁻¹ और ΔS‡ = +40 J mol⁻¹ K⁻¹ है। 300 K पर ΔG‡ निकालिए।"
+},
+"steps": [
+{
+"en": "ΔG‡ = ΔH‡ − TΔS‡.",
+"hi": "ΔG‡ = ΔH‡ − TΔS‡।"
+},
+{
+"en": "TΔS‡ = 300 × 0.040 = 12 kJ mol⁻¹.",
+"hi": "TΔS‡ = 300 × 0.040 = 12 kJ mol⁻¹।"
+},
+{
+"en": "ΔG‡ = 80 − 12 = 68 kJ mol⁻¹.",
+"hi": "ΔG‡ = 80 − 12 = 68 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "68 kJ mol⁻¹.",
+"hi": "68 kJ mol⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a large negative ΔS‡ indicate?",
+"hi": "बड़ा negative ΔS‡ क्या दर्शाता है?"
+},
+"steps": [
+{
+"en": "The TS is more ordered than the reactants.",
+"hi": "TS, reactants से ज़्यादा ordered है।"
+},
+{
+"en": "Typical of bimolecular reactions (two molecules → one TS) and cyclic TSs.",
+"hi": "Bimolecular reactions (दो molecules → एक TS) और cyclic TSs के लिए आम।"
+},
+{
+"en": "Diels–Alder: ΔS‡ ≈ −150 J mol⁻¹ K⁻¹.",
+"hi": "Diels–Alder: ΔS‡ ≈ −150 J mol⁻¹ K⁻¹।"
+}
+],
+"a": {
+"en": "Ordered, associative TS.",
+"hi": "Ordered, associative TS।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is ΔS‡ measured?",
+"hi": "ΔS‡ कैसे मापा जाता है?"
+},
+"steps": [
+{
+"en": "Measure rate constants at several temperatures.",
+"hi": "कई तापमानों पर rate constants मापिए।"
+},
+{
+"en": "Plot ln(k/T) against 1/T (Eyring plot).",
+"hi": "ln(k/T) को 1/T के विरुद्ध plot कीजिए (Eyring plot)।"
+},
+{
+"en": "Slope gives ΔH‡; intercept gives ΔS‡.",
+"hi": "Slope से ΔH‡; intercept से ΔS‡ मिलता है।"
+}
+],
+"a": {
+"en": "Eyring plot.",
+"hi": "Eyring plot।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Match typical ΔS‡ values to mechanisms: unimolecular ionization, SN2, Diels–Alder.",
+"hi": "Typical ΔS‡ values को mechanisms से मिलाइए: unimolecular ionization, SN2, Diels–Alder।"
+},
+"steps": [
+{
+"en": "Unimolecular fragmentation or ionization: ΔS‡ near 0 or positive.",
+"hi": "Unimolecular fragmentation या ionization: ΔS‡ लगभग 0 या positive।"
+},
+{
+"en": "Bimolecular SN2: about −50 to −100 J mol⁻¹ K⁻¹.",
+"hi": "Bimolecular SN2: लगभग −50 से −100 J mol⁻¹ K⁻¹।"
+},
+{
+"en": "Cyclic bimolecular (Diels–Alder): about −120 to −180.",
+"hi": "Cyclic bimolecular (Diels–Alder): लगभग −120 से −180।"
+}
+],
+"a": {
+"en": "More order → more negative ΔS‡.",
+"hi": "ज़्यादा order → ज़्यादा negative ΔS‡।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acid-catalysed methanolysis of styrene oxide has ρ ≈ −4, attack at the benzylic carbon, and ΔS‡ near zero. Interpret.",
+"hi": "Styrene oxide के acid-catalysed methanolysis का ρ ≈ −4, benzylic carbon पर attack, और ΔS‡ लगभग शून्य है। व्याख्या कीजिए।"
+},
+"steps": [
+{
+"en": "Large negative ρ: big positive charge at the benzylic carbon.",
+"hi": "बड़ा negative ρ: benzylic carbon पर बड़ा positive charge।"
+},
+{
+"en": "ΔS‡ ≈ 0: methanol is not tightly bound in the TS.",
+"hi": "ΔS‡ ≈ 0: TS में methanol कसकर बँधा नहीं है।"
+},
+{
+"en": "SN1-like opening of the protonated epoxide.",
+"hi": "Protonated epoxide का SN1 जैसा opening।"
+}
+],
+"a": {
+"en": "SN1-like (borderline) mechanism.",
+"hi": "SN1 जैसा (borderline) mechanism।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are very large positive ΔS‡ values (> +150) rare in solution?",
+"hi": "Solution में बहुत बड़े positive ΔS‡ values (> +150) दुर्लभ क्यों हैं?"
+},
+"steps": [
+{
+"en": "Positive ΔS‡ means the TS is looser than the reactants.",
+"hi": "Positive ΔS‡ मतलब TS, reactants से ढीला है।"
+},
+{
+"en": "Even homolysis or fragmentation only gains modest freedom in the TS.",
+"hi": "Homolysis या fragmentation भी TS में थोड़ी ही आज़ादी पाते हैं।"
+},
+{
+"en": "Solvent reorganization also limits the value.",
+"hi": "Solvent reorganization भी value को सीमित करता है।"
+}
+],
+"a": {
+"en": "TSs are rarely much looser than reactants.",
+"hi": "TSs शायद ही reactants से बहुत ढीले होते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which reaction type typically has the most negative entropy of activation?",
+"hi": "किस reaction type का entropy of activation आम तौर पर सबसे ज़्यादा negative होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Bimolecular cycloaddition with an ordered cyclic TS (Diels–Alder, −120 to −160).",
+"hi": "व्यवस्थित cyclic TS वाला bimolecular cycloaddition (Diels–Alder, −120 से −160)।"
+}
+],
+"why_not": {
+"en": "A, B, D: one molecule breaks apart, so ΔS‡ is positive or small.",
+"hi": "A, B, D: एक molecule टूटता है, इसलिए ΔS‡ positive या छोटा है।"
+},
+"options": [
+{
+"en": "unimolecular fragmentation",
+"hi": "unimolecular fragmentation"
+},
+{
+"en": "SN1 ionization",
+"hi": "SN1 ionization"
+},
+{
+"en": "Diels–Alder cycloaddition",
+"hi": "Diels–Alder cycloaddition"
+},
+{
+"en": "decarboxylation",
+"hi": "decarboxylation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acid-catalysed methanolysis of styrene oxide shows ρ ≈ −4, attack at the benzylic carbon, inversion and ΔS‡ ≈ −48 J mol⁻¹ K⁻¹. The best description is:",
+"hi": "Styrene oxide का acid-catalysed methanolysis, ρ ≈ −4, benzylic carbon पर attack, inversion और ΔS‡ ≈ −48 J mol⁻¹ K⁻¹ दिखाता है। सबसे अच्छा वर्णन है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SN2 with a loose TS having much positive charge at the benzylic carbon.",
+"hi": "Benzylic carbon पर काफ़ी positive charge वाले loose TS के साथ SN2।"
+}
+],
+"why_not": {
+"en": "A: would racemize and have positive ΔS‡; C, D: inconsistent with the data.",
+"hi": "A: racemize करता और ΔS‡ positive होता; C, D: data से असंगत।"
+},
+"options": [
+{
+"en": "a free carbocation (SN1) with racemization",
+"hi": "a free carbocation (SN1) with racemization"
+},
+{
+"en": "an SN2 reaction with a loose, cation-like transition state",
+"hi": "an SN2 reaction with a loose, cation-like transition state"
+},
+{
+"en": "a radical chain",
+"hi": "a radical chain"
+},
+{
+"en": "a concerted pericyclic reaction",
+"hi": "a concerted pericyclic reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Large positive entropies of activation (above +150 J mol⁻¹ K⁻¹) are common for bimolecular reactions.\nReason (R): A positive ΔS‡ means the transition state is less ordered than the reactants.",
+"hi": "Assertion (A): Bimolecular reactions के लिए बड़े positive entropies of activation (+150 J mol⁻¹ K⁻¹ से ऊपर) आम हैं।\nReason (R): Positive ΔS‡ का मतलब है कि transition state, reactants से कम व्यवस्थित है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: bimolecular reactions have negative ΔS‡ and large positive values are rare. R true.",
+"hi": "A गलत: bimolecular reactions का ΔS‡ negative होता है और बड़े positive मान दुर्लभ हैं। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A reaction has ΔH‡ = 80 kJ mol⁻¹ and ΔS‡ = +40 J mol⁻¹ K⁻¹. Calculate ΔG‡ at 300 K in kJ mol⁻¹.",
+"hi": "एक reaction का ΔH‡ = 80 kJ mol⁻¹ और ΔS‡ = +40 J mol⁻¹ K⁻¹ है। 300 K पर ΔG‡, kJ mol⁻¹ में निकालिए।"
+},
+"answer": "68",
+"steps": [
+{
+"en": "ΔG‡ = 80 − 300 × 0.040 = 68.",
+"hi": "ΔG‡ = 80 − 300 × 0.040 = 68।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reaction has the most negative ΔS‡?",
+"hi": "किस reaction का ΔS‡ सबसे negative है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diels–Alder.",
+"hi": "Diels–Alder।"
+}
+],
+"why_not": {
+"en": "A, B, C: near zero or positive.",
+"hi": "A, B, C: लगभग शून्य या positive।"
+},
+"options": [
+{
+"en": "SN1 ionization",
+"hi": "SN1 ionization"
+},
+{
+"en": "homolysis of a peroxide",
+"hi": "homolysis of a peroxide"
+},
+{
+"en": "unimolecular fragmentation",
+"hi": "unimolecular fragmentation"
+},
+{
+"en": "a Diels–Alder reaction",
+"hi": "a Diels–Alder reaction"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "ΔH‡ = 60 kJ mol⁻¹ and ΔS‡ = −100 J mol⁻¹ K⁻¹. Calculate ΔG‡ (kJ mol⁻¹) at 300 K.",
+"hi": "ΔH‡ = 60 kJ mol⁻¹ और ΔS‡ = −100 J mol⁻¹ K⁻¹। 300 K पर ΔG‡ (kJ mol⁻¹) निकालिए।"
+},
+"answer": "90",
+"steps": [
+{
+"en": "60 − 300 × (−0.100) = 60 + 30 = 90.",
+"hi": "60 − 300 × (−0.100) = 60 + 30 = 90।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "ΔH‡ and ΔS‡ are obtained from:",
+"hi": "ΔH‡ और ΔS‡ किससे मिलते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An Eyring plot.",
+"hi": "Eyring plot से।"
+}
+],
+"why_not": {
+"en": "A, C, D: other data.",
+"hi": "A, C, D: दूसरा data।"
+},
+"options": [
+{
+"en": "a Hammett plot",
+"hi": "a Hammett plot"
+},
+{
+"en": "an Eyring plot of ln(k/T) vs 1/T",
+"hi": "an Eyring plot of ln(k/T) vs 1/T"
+},
+{
+"en": "a crossover experiment",
+"hi": "a crossover experiment"
+},
+{
+"en": "a KIE",
+"hi": "a KIE"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Bimolecular reactions usually have negative ΔS‡.\nReason (R): Two molecules lose translational freedom in forming one TS.",
+"hi": "Assertion (A): Bimolecular reactions का आमतौर पर negative ΔS‡ होता है।\nReason (R): एक TS बनाने में दो molecules, translational freedom खोते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The temperature dependence of a rate constant gives two activation parameters through the Eyring equation (ORG-11): the enthalpy of activation ΔH‡ and the entropy of activation ΔS‡. The entropy term reports the change in order on going from reactants to the transition state. A positive ΔS‡ means the transition state is less ordered than the starting materials, typically because one molecule is breaking into two or more fragments. A negative ΔS‡ means increased order, because molecules come together, or because a flexible molecule must adopt a precise geometry, or because solvent becomes organized around developing charges.",
+"hi": "Rate constant की temperature पर निर्भरता, Eyring equation (ORG-11) से दो activation parameters देती है: enthalpy of activation ΔH‡ और entropy of activation ΔS‡। Entropy term, reactants से transition state तक जाने में व्यवस्था का बदलाव बताता है। Positive ΔS‡ का मतलब transition state, starting materials से कम व्यवस्थित है, आम तौर पर क्योंकि एक molecule दो या ज़्यादा fragments में टूट रहा है। Negative ΔS‡ का मतलब बढ़ी व्यवस्था, क्योंकि molecules पास आते हैं, या flexible molecule को सटीक geometry अपनानी पड़ती है, या बनते charges के चारों ओर solvent व्यवस्थित होता है।"
+},
+{
+"en": "Values fall into characteristic ranges. Unimolecular fragmentations and ionizations have small positive values, rarely more than about +50 to +70 J mol⁻¹ K⁻¹; a decarboxylation that splits one molecule into three is a typical example. Bimolecular reactions have negative values, and cycloadditions are the most negative of all because two molecules must combine in a precise orientation: Diels–Alder reactions typically have ΔS‡ of −120 to −160 J mol⁻¹ K⁻¹, and cyclopentadiene plus maleic anhydride has −144. Termolecular transition states, as in general base catalysis (topic 09), can reach about −170.",
+"hi": "मान विशिष्ट सीमाओं में आते हैं। Unimolecular fragmentations और ionizations के छोटे positive मान होते हैं, शायद ही +50 से +70 J mol⁻¹ K⁻¹ से ज़्यादा; एक molecule को तीन में तोड़ने वाला decarboxylation इसका typical उदाहरण है। Bimolecular reactions के negative मान होते हैं, और cycloadditions सबसे ज़्यादा negative हैं क्योंकि दो molecules को सटीक दिशा में जुड़ना पड़ता है: Diels–Alder reactions का ΔS‡ आम तौर पर −120 से −160 J mol⁻¹ K⁻¹ है, और cyclopentadiene व maleic anhydride का −144। Termolecular transition states, जैसे general base catalysis में (topic 09), लगभग −170 तक पहुँच सकते हैं।"
+},
+{
+"en": "Reactions with solvent as a reactant give intermediate values, because the solvent is already present around the substrate and little extra order is lost. The acid-catalysed opening of styrene oxides in methanol is a good example of how several pieces of evidence must be combined. The Hammett ρ of about −4 and the attack of methanol at the benzylic carbon both suggest a carbocation. But the reaction occurs with inversion of configuration, and ΔS‡ is only moderately negative (about −48 J mol⁻¹ K⁻¹), pointing to a bimolecular step. The best description is an SN2 reaction with a loose transition state in which much positive charge has developed on the benzylic carbon. No single measurement would have shown this.",
+"hi": "Solvent को reactant के रूप में रखने वाली reactions बीच के मान देती हैं, क्योंकि solvent पहले से substrate के चारों ओर होता है और ज़्यादा अतिरिक्त व्यवस्था नहीं खोती। Methanol में styrene oxides का acid-catalysed opening, इस बात का अच्छा उदाहरण है कि कई सबूतों को कैसे मिलाना पड़ता है। लगभग −4 का Hammett ρ और benzylic carbon पर methanol का attack, दोनों carbocation का सुझाव देते हैं। पर reaction, configuration के inversion के साथ होती है, और ΔS‡ सिर्फ मध्यम negative है (लगभग −48 J mol⁻¹ K⁻¹), bimolecular step की ओर इशारा करते हुए। सबसे अच्छा वर्णन एक loose transition state वाली SN2 reaction है जिसमें benzylic carbon पर काफ़ी positive charge बन चुका है। अकेला कोई माप यह नहीं दिखाता।"
+},
+{
+"en": "ΔS‡ can also identify the rate-determining step. In the Favorskii rearrangement of an α-chloro aryl ketone, ΔS‡ ≈ +64 J mol⁻¹ K⁻¹ shows that one species is breaking into two in the slow step: ionization of the enolate to an oxyallyl cation and chloride, rather than enolate formation (bimolecular) or attack of methoxide.",
+"hi": "ΔS‡, rate-determining step भी पहचान सकता है। α-Chloro aryl ketone के Favorskii rearrangement में, ΔS‡ ≈ +64 J mol⁻¹ K⁻¹ दिखाता है कि slow step में एक species दो में टूट रही है: enolate का oxyallyl cation और chloride में ionization, न कि enolate का बनना (bimolecular) या methoxide का attack।"
+},
+{
+"en": "Intramolecular reactions illustrate the importance of entropy. Joining two reacting groups in one molecule removes most of the translational entropy that a bimolecular reaction must lose, so ring closures often have much less negative ΔS‡ than their intermolecular counterparts. This is one reason for the large effective molarities of intramolecular reactions and of enzyme catalysis, which holds the reacting groups together before the reaction starts.",
+"hi": "Intramolecular reactions, entropy का महत्व दिखाती हैं। दो reacting groups को एक molecule में जोड़ने से वह ज़्यादातर translational entropy हट जाती है जो bimolecular reaction को खोनी पड़ती है, इसलिए ring closures का ΔS‡ अक्सर intermolecular समकक्षों से कहीं कम negative होता है। Intramolecular reactions और enzyme catalysis, जो reaction शुरू होने से पहले reacting groups को साथ रखता है, की बड़ी effective molarities का यह एक कारण है।"
+}
+],
+"fig": "h09_entropy",
+"key": {
+"en": "ΔS‡ (from Eyring analysis) measures order gained or lost on reaching the TS. Small positive (≤ +70 J mol⁻¹ K⁻¹): one molecule breaks into two or more. Moderately negative: bimolecular with solvent, or one-to-one. Large negative (−100 to −170): two or three molecules combine, cyclic ordered TS (Diels–Alder, GBC).",
+"hi": "ΔS‡ (Eyring analysis से), TS तक पहुँचने में पाई या खोई व्यवस्था मापता है। छोटा positive (≤ +70 J mol⁻¹ K⁻¹): एक molecule दो या ज़्यादा में टूटता है। मध्यम negative: solvent के साथ bimolecular, या एक-से-एक। बड़ा negative (−100 से −170): दो या तीन molecules जुड़ते हैं, cyclic व्यवस्थित TS (Diels–Alder, GBC)।"
+},
+"figs": [
+"h09_entropy"
+]
+}
+]
+},
+"ORG-36-09": {
+"examples": [
+{
+"q": {
+"en": "What is specific acid catalysis, and how is it recognized?",
+"hi": "Specific acid catalysis क्या है, और कैसे पहचाना जाता है?"
+},
+"steps": [
+{
+"en": "The rate depends only on [H₃O⁺] (pH), not on the concentration of other acids.",
+"hi": "Rate सिर्फ़ [H₃O⁺] (pH) पर निर्भर है, दूसरे acids के concentration पर नहीं।"
+},
+{
+"en": "A fast pre-equilibrium protonates the substrate before the slow step.",
+"hi": "तेज़ pre-equilibrium, धीमे step से पहले substrate को protonate करता है।"
+},
+{
+"en": "Changing buffer concentration at fixed pH has no effect.",
+"hi": "Fixed pH पर buffer concentration बदलने का असर नहीं।"
+}
+],
+"a": {
+"en": "Rate ∝ [H₃O⁺] only.",
+"hi": "Rate ∝ सिर्फ़ [H₃O⁺]।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction is faster in D₂O/D₃O⁺ than in H₂O/H₃O⁺. Why?",
+"hi": "एक reaction, H₂O/H₃O⁺ की तुलना में D₂O/D₃O⁺ में तेज़ है। क्यों?"
+},
+"steps": [
+{
+"en": "This inverse solvent isotope effect is typical of specific acid catalysis.",
+"hi": "यह inverse solvent isotope effect, specific acid catalysis के लिए आम है।"
+},
+{
+"en": "D₃O⁺ is a stronger acid than H₃O⁺ relative to the substrate, so more protonated substrate forms.",
+"hi": "Substrate के सापेक्ष D₃O⁺, H₃O⁺ से मज़बूत acid है, इसलिए ज़्यादा protonated substrate बनता है।"
+},
+{
+"en": "The slow step then proceeds faster.",
+"hi": "फिर धीमा step तेज़ होता है।"
+}
+],
+"a": {
+"en": "Inverse SIE → pre-equilibrium protonation.",
+"hi": "Inverse SIE → pre-equilibrium protonation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Formation of an epoxide from a 2-chloroalkoxide shows only specific base catalysis. Why?",
+"hi": "2-chloroalkoxide से epoxide बनना सिर्फ़ specific base catalysis दिखाता है। क्यों?"
+},
+"steps": [
+{
+"en": "The OH must be fully deprotonated before the intramolecular SN2.",
+"hi": "Intramolecular SN2 से पहले OH को पूरी तरह deprotonate होना चाहिए।"
+},
+{
+"en": "Deprotonation is a fast pre-equilibrium with HO⁻.",
+"hi": "Deprotonation, HO⁻ के साथ तेज़ pre-equilibrium है।"
+},
+{
+"en": "Rate depends on [HO⁻] only.",
+"hi": "Rate सिर्फ़ [HO⁻] पर निर्भर है।"
+}
+],
+"a": {
+"en": "Pre-equilibrium deprotonation.",
+"hi": "Pre-equilibrium deprotonation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is general base catalysis recognized?",
+"hi": "General base catalysis कैसे पहचाना जाता है?"
+},
+"steps": [
+{
+"en": "At constant pH, increasing the buffer base concentration increases the rate.",
+"hi": "Constant pH पर, buffer base concentration बढ़ाने से rate बढ़ता है।"
+},
+{
+"en": "The base removes a proton in the rate-determining step.",
+"hi": "Base, rate-determining step में proton हटाता है।"
+},
+{
+"en": "A normal solvent isotope effect (kH₂O/kD₂O ≈ 2–4) is often seen.",
+"hi": "आमतौर पर normal solvent isotope effect (kH₂O/kD₂O ≈ 2–4) दिखता है।"
+}
+],
+"a": {
+"en": "Buffer dependence at constant pH.",
+"hi": "Constant pH पर buffer निर्भरता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetate catalyses the reaction of an alcohol with acetic anhydride. Is it nucleophilic or general base catalysis?",
+"hi": "Acetate, alcohol और acetic anhydride की reaction को catalyse करता है। यह nucleophilic है या general base catalysis?"
+},
+"steps": [
+{
+"en": "Acetate attacking the anhydride gives back acetic anhydride (no new intermediate).",
+"hi": "Anhydride पर acetate का attack, फिर acetic anhydride देता है (कोई नया intermediate नहीं)।"
+},
+{
+"en": "So nucleophilic catalysis cannot help here.",
+"hi": "इसलिए nucleophilic catalysis यहाँ मदद नहीं कर सकता।"
+},
+{
+"en": "Acetate acts as a general base, removing the O–H proton as the alcohol attacks.",
+"hi": "Acetate, general base का काम करता है, alcohol के attack के दौरान O–H proton हटाते हुए।"
+}
+],
+"a": {
+"en": "General base catalysis.",
+"hi": "General base catalysis।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do enzymes often use general acid and base catalysis?",
+"hi": "Enzymes अक्सर general acid और base catalysis क्यों इस्तेमाल करते हैं?"
+},
+"steps": [
+{
+"en": "At pH 7, [H₃O⁺] and [HO⁻] are tiny.",
+"hi": "pH 7 पर, [H₃O⁺] और [HO⁻] बहुत कम हैं।"
+},
+{
+"en": "Side chains such as His, Asp and Glu can donate or accept protons directly.",
+"hi": "His, Asp और Glu जैसी side chains, सीधे protons दे या ले सकती हैं।"
+},
+{
+"en": "Proton transfer in the TS avoids building up unstable charges.",
+"hi": "TS में proton transfer, unstable charges बनने से बचाता है।"
+}
+],
+"a": {
+"en": "Efficient catalysis at neutral pH.",
+"hi": "Neutral pH पर कुशल catalysis।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A reaction is faster in D₂O/D₃O⁺ than in H₂O/H₃O⁺. This inverse solvent isotope effect suggests:",
+"hi": "एक reaction, H₂O/H₃O⁺ से D₂O/D₃O⁺ में तेज़ है। यह inverse solvent isotope effect सुझाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Specific acid catalysis: pre-equilibrium protonation is more favourable in D₂O.",
+"hi": "Specific acid catalysis: D₂O में pre-equilibrium protonation ज़्यादा अनुकूल है।"
+}
+],
+"why_not": {
+"en": "B, C: normal isotope effects (slower in D₂O); D: unrelated.",
+"hi": "B, C: normal isotope effects (D₂O में धीमा); D: असंबंधित।"
+},
+"options": [
+{
+"en": "specific acid catalysis",
+"hi": "specific acid catalysis"
+},
+{
+"en": "general acid catalysis",
+"hi": "general acid catalysis"
+},
+{
+"en": "rate-determining proton transfer",
+"hi": "rate-determining proton transfer"
+},
+{
+"en": "radical mechanism",
+"hi": "radical mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which observation best identifies general base catalysis?",
+"hi": "कौन-सा observation general base catalysis की सबसे अच्छी पहचान करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The rate rises with buffer base concentration at constant pH.",
+"hi": "Constant pH पर buffer base concentration के साथ rate बढ़ता है।"
+}
+],
+"why_not": {
+"en": "A, B: specific catalysis; C: GBC has very negative ΔS‡.",
+"hi": "A, B: specific catalysis; C: GBC का ΔS‡ बहुत negative है।"
+},
+"options": [
+{
+"en": "the rate depends only on pH",
+"hi": "the rate depends only on pH"
+},
+{
+"en": "an inverse solvent isotope effect",
+"hi": "an inverse solvent isotope effect"
+},
+{
+"en": "a positive ΔS‡",
+"hi": "a positive ΔS‡"
+},
+{
+"en": "the rate increases with buffer base concentration at constant pH",
+"hi": "the rate increases with buffer base concentration at constant pH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Acetate catalyses the reaction of an alcohol with acetic anhydride although it cannot deprotonate the alcohol beforehand.\nReason (R): The O–H proton becomes more acidic as the O–C bond forms, so acetate removes it during the rate-determining step.",
+"hi": "Assertion (A): Acetate, acetic anhydride के साथ alcohol की reaction catalyse करता है, हालाँकि यह पहले alcohol को deprotonate नहीं कर सकता।\nReason (R): O–C bond बनते समय O–H proton ज़्यादा acidic होता है, इसलिए acetate उसे rate-determining step के दौरान हटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (general base catalysis).",
+"hi": "दोनों सही; R, A को समझाता है (general base catalysis)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Formation of an epoxide from a 2-chloroalkoxide shows only specific base catalysis, whereas formation of THF from 4-chlorobutanol is also general-base catalysed. Explain.",
+"hi": "2-Chloroalkoxide से epoxide बनना सिर्फ specific base catalysis दिखाता है, जबकि 4-chlorobutanol से THF बनना general-base catalysed भी है। समझाइए।"
+},
+"answer": "Strain decides how much catalytic help is needed.",
+"steps": [
+{
+"en": "Epoxide closure is very strained; only the fully formed alkoxide (SBC) is reactive enough.",
+"hi": "Epoxide closure बहुत strained है; सिर्फ पूरी तरह बना alkoxide (SBC) पर्याप्त reactive है।"
+},
+{
+"en": "The five-membered ring TS is unstrained; partial deprotonation during the slow step (GBC, kH/kD ≈ 1.4) is enough help.",
+"hi": "Five-membered ring TS, unstrained है; slow step के दौरान आंशिक deprotonation (GBC, kH/kD ≈ 1.4) पर्याप्त मदद है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "General base catalysis is identified by:",
+"hi": "General base catalysis किससे पहचाना जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Rate increases with buffer base concentration at constant pH.",
+"hi": "Constant pH पर buffer base concentration के साथ rate बढ़ता है।"
+}
+],
+"why_not": {
+"en": "A, B: specific catalysis. D: no.",
+"hi": "A, B: specific catalysis। D: नहीं।"
+},
+"options": [
+{
+"en": "rate depends only on pH",
+"hi": "rate depends only on pH"
+},
+{
+"en": "an inverse solvent isotope effect",
+"hi": "an inverse solvent isotope effect"
+},
+{
+"en": "rate increases with buffer base concentration at constant pH",
+"hi": "rate increases with buffer base concentration at constant pH"
+},
+{
+"en": "no isotope effect",
+"hi": "no isotope effect"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An inverse solvent isotope effect (faster in D₂O) suggests:",
+"hi": "Inverse solvent isotope effect (D₂O में तेज़) सुझाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Specific acid catalysis.",
+"hi": "Specific acid catalysis।"
+}
+],
+"why_not": {
+"en": "A: normal SIE. C, D: no.",
+"hi": "A: normal SIE। C, D: नहीं।"
+},
+"options": [
+{
+"en": "general base catalysis",
+"hi": "general base catalysis"
+},
+{
+"en": "specific acid catalysis with pre-equilibrium protonation",
+"hi": "specific acid catalysis with pre-equilibrium protonation"
+},
+{
+"en": "a radical mechanism",
+"hi": "a radical mechanism"
+},
+{
+"en": "no proton transfer",
+"hi": "no proton transfer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetate catalysis of alcohol acetylation by acetic anhydride is:",
+"hi": "Acetic anhydride से alcohol acetylation का acetate catalysis है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "General base catalysis.",
+"hi": "General base catalysis।"
+}
+],
+"why_not": {
+"en": "A: gives back the same anhydride. B, C: no.",
+"hi": "A: वही anhydride वापस देता है। B, C: नहीं।"
+},
+"options": [
+{
+"en": "nucleophilic catalysis",
+"hi": "nucleophilic catalysis"
+},
+{
+"en": "specific acid catalysis",
+"hi": "specific acid catalysis"
+},
+{
+"en": "radical catalysis",
+"hi": "radical catalysis"
+},
+{
+"en": "general base catalysis",
+"hi": "general base catalysis"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Under specific acid catalysis, changing buffer concentration at constant pH does not change the rate.\nReason (R): Only H₃O⁺ protonates the substrate in a fast pre-equilibrium.",
+"hi": "Assertion (A): Specific acid catalysis में, constant pH पर buffer concentration बदलने से rate नहीं बदलता।\nReason (R): सिर्फ़ H₃O⁺, तेज़ pre-equilibrium में substrate को protonate करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Acid and base catalysis come in two kinds (first met in ORG-11). In specific acid catalysis (SAC), the substrate is protonated in a fast pre-equilibrium and the protonated species then reacts in the rate-determining step. Only H₃O⁺ matters, so the rate depends on pH alone and is not changed by adding other acids at constant pH. Examples are the methanolysis of epoxides, acetal hydrolysis and the dienone–phenol rearrangement. SAC works only at pH values near or below the pKa of the protonated substrate. Specific base catalysis (SBC) is the mirror image: fast deprotonation, then reaction of the anion. Ester hydrolysis by HO⁻ and the opening of an epoxide by a thiolate formed in situ are examples. The pH–rate profile for ethyl acetate hydrolysis consists of an SAC line and an SBC line meeting near neutrality.",
+"hi": "Acid और base catalysis दो तरह के होते हैं (पहली बार ORG-11 में मिले)। Specific acid catalysis (SAC) में substrate, तेज़ pre-equilibrium में protonate होता है और फिर protonated species, rate-determining step में react करती है। सिर्फ H₃O⁺ मायने रखता है, इसलिए rate सिर्फ pH पर निर्भर है और constant pH पर दूसरे acids जोड़ने से नहीं बदलता। उदाहरण हैं epoxides का methanolysis, acetal hydrolysis और dienone–phenol rearrangement। SAC सिर्फ protonated substrate के pKa के पास या उससे नीचे के pH पर काम करता है। Specific base catalysis (SBC) इसका प्रतिबिंब है: तेज़ deprotonation, फिर anion की reaction। HO⁻ से ester hydrolysis और in situ बने thiolate से epoxide का खुलना इसके उदाहरण हैं। Ethyl acetate hydrolysis का pH–rate profile, neutrality के पास मिलने वाली SAC line और SBC line से बना है।"
+},
+{
+"en": "A curious fingerprint of specific catalysis is the inverse solvent isotope effect: the reaction goes faster in D₂O than in H₂O. In SAC the rate is kK[H₃O⁺][S], where K is the protonation equilibrium constant. The slow step does not break a bond to hydrogen, so k is unchanged, but K is larger in D₂O because D₃O⁺ in D₂O is a stronger acid than H₃O⁺ in H₂O. O–H bonds are longer and form stronger hydrogen bonds than O–D bonds, so H₂O solvates H₃O⁺ better, making it less eager to protonate the substrate. The dehydration of a Z allylic alcohol to an E diene with ρ ≈ −6 (a cation), positive ΔS‡ (one molecule to two) and an inverse solvent isotope effect is a textbook SAC reaction.",
+"hi": "Specific catalysis की एक अनोखी पहचान inverse solvent isotope effect है: reaction, H₂O से ज़्यादा D₂O में तेज़ होती है। SAC में rate kK[H₃O⁺][S] है, जहाँ K, protonation equilibrium constant है। Slow step, hydrogen से कोई bond नहीं तोड़ता, इसलिए k अपरिवर्तित है, पर D₂O में K बड़ा है क्योंकि D₂O में D₃O⁺, H₂O में H₃O⁺ से ज़्यादा strong acid है। O–H bonds, O–D bonds से लंबे हैं और मज़बूत hydrogen bonds बनाते हैं, इसलिए H₂O, H₃O⁺ को बेहतर solvate करता है, जिससे वह substrate को protonate करने के लिए कम उत्सुक होता है। ρ ≈ −6 (cation), positive ΔS‡ (एक molecule से दो) और inverse solvent isotope effect के साथ Z allylic alcohol का E diene में dehydration, एक textbook SAC reaction है।"
+},
+{
+"en": "In general acid or base catalysis (GAC, GBC) the proton is transferred during the rate-determining step, so any acid HA or base B present accelerates the reaction, not just H₃O⁺ or HO⁻. Acetate catalyses the reaction of alcohols with acetic anhydride although it is far too weak a base (pKaH 4.7) to deprotonate an alcohol (pKa about 16). As the O–C bond forms, the O–H proton becomes much more acidic, and somewhere along the reaction coordinate its pKa falls below that of acetic acid; acetate removes it then. The rate-determining step involves three molecules, so ΔS‡ is very negative (about −168 J mol⁻¹ K⁻¹), and there is a normal isotope effect (kH/kD ≈ 2.4 for ROH versus ROD). GAC appears when the intermediate cation is unusually stable, as in orthoester hydrolysis at pH 5–6, or when protonation occurs at carbon, as in the isomerization of (Z)-1-phenylbutadiene (kH/kD ≈ 2.5, ΔS‡ ≈ −36).",
+"hi": "General acid या base catalysis (GAC, GBC) में proton, rate-determining step के दौरान transfer होता है, इसलिए मौजूद कोई भी acid HA या base B reaction को तेज़ करता है, सिर्फ H₃O⁺ या HO⁻ नहीं। Acetate, acetic anhydride के साथ alcohols की reaction catalyse करता है, हालाँकि यह alcohol (pKa लगभग 16) को deprotonate करने के लिए बहुत कमज़ोर base (pKaH 4.7) है। O–C bond बनते समय O–H proton कहीं ज़्यादा acidic हो जाता है, और reaction coordinate पर कहीं इसका pKa, acetic acid से नीचे गिर जाता है; तब acetate इसे हटाता है। Rate-determining step में तीन molecules शामिल हैं, इसलिए ΔS‡ बहुत negative है (लगभग −168 J mol⁻¹ K⁻¹), और normal isotope effect है (ROH बनाम ROD के लिए kH/kD ≈ 2.4)। GAC तब दिखता है जब intermediate cation असामान्य रूप से stable हो, जैसे pH 5–6 पर orthoester hydrolysis, या जब protonation carbon पर हो, जैसे (Z)-1-phenylbutadiene का isomerization (kH/kD ≈ 2.5, ΔS‡ ≈ −36)।"
+},
+{
+"en": "To detect general catalysis, measure the rate at constant pH while varying the buffer concentration; specific catalysis gives no change. Ring closures contrast nicely. Formation of an epoxide from a 2-haloalkoxide is SBC only: highly strained, it needs the full alkoxide. Formation of THF from a 4-chlorobutanol is also accelerated by buffer bases at constant pH (GBC, kH/kD ≈ 1.4), because the unstrained transition state needs only a little help. Enzymes use general catalysis, with histidine, aspartate and glutamate side chains, because it works near pH 7.",
+"hi": "General catalysis पकड़ने के लिए, buffer concentration बदलते हुए constant pH पर rate मापिए; specific catalysis कोई बदलाव नहीं देता। Ring closures अच्छा विरोधाभास दिखाते हैं। 2-Haloalkoxide से epoxide बनना सिर्फ SBC है: बहुत strained होने से इसे पूरा alkoxide चाहिए। 4-Chlorobutanol से THF बनना, constant pH पर buffer bases से भी तेज़ होता है (GBC, kH/kD ≈ 1.4), क्योंकि unstrained transition state को थोड़ी ही मदद चाहिए। Enzymes, general catalysis use करते हैं, histidine, aspartate और glutamate side chains के साथ, क्योंकि यह pH 7 के पास काम करता है।"
+}
+],
+"fig": "m03_sac",
+"key": {
+"en": "SAC/SBC: fast pre-equilibrium (de)protonation, then slow step; rate depends on pH only; inverse solvent isotope effect (faster in D₂O); moderate ΔS‡. GAC/GBC: proton transferred in the slow step; any acid/base catalyses (test: buffer dependence at constant pH); normal kH/kD; very negative ΔS‡; works near neutral pH.",
+"hi": "SAC/SBC: तेज़ pre-equilibrium (de)protonation, फिर slow step; rate सिर्फ pH पर निर्भर; inverse solvent isotope effect (D₂O में तेज़); मध्यम ΔS‡। GAC/GBC: slow step में proton transfer; कोई भी acid/base catalyse करता है (test: constant pH पर buffer पर निर्भरता); normal kH/kD; बहुत negative ΔS‡; neutral pH के पास काम करता है।"
+},
+"figs": [
+"m03_sac",
+"m04_gbc",
+"h10_catalysis"
+]
+}
+]
+},
+"ORG-36-10": {
+"examples": [
+{
+"q": {
+"en": "What evidence shows that a species is a true intermediate?",
+"hi": "कौन से सबूत दिखाते हैं कि कोई species असली intermediate है?"
+},
+"steps": [
+{
+"en": "It is detected (spectroscopy) during the reaction.",
+"hi": "Reaction के दौरान इसकी पहचान (spectroscopy) होती है।"
+},
+{
+"en": "When made independently, it gives the same products under the same conditions.",
+"hi": "अलग से बनाने पर, यह उन्हीं conditions में वही products देता है।"
+},
+{
+"en": "It reacts fast enough to be on the pathway (kinetic competence), and can be trapped.",
+"hi": "यह रास्ते पर होने लायक तेज़ react करता है (kinetic competence), और trap हो सकता है।"
+}
+],
+"a": {
+"en": "Detection, independent generation, kinetic competence, trapping.",
+"hi": "पहचान, अलग से बनना, kinetic competence, trapping।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How was the cyclopropanone intermediate of the Favorskii reaction supported?",
+"hi": "Favorskii reaction के cyclopropanone intermediate का समर्थन कैसे हुआ?"
+},
+"steps": [
+{
+"en": "Two isomeric α-chloroketones give the same ester (common intermediate).",
+"hi": "दो isomeric α-chloroketones, एक ही ester देते हैं (common intermediate)।"
+},
+{
+"en": "Labelling showed the α and α′ carbons become equivalent.",
+"hi": "Labelling ने दिखाया कि α और α′ carbons, equivalent बनते हैं।"
+},
+{
+"en": "Isolated cyclopropanones react with alkoxide to give the same esters.",
+"hi": "अलग किए cyclopropanones, alkoxide से react करके वही esters देते हैं।"
+}
+],
+"a": {
+"en": "Common product + labels + independent generation.",
+"hi": "Common product + labels + अलग से बनना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A Ritter reaction (cis-decalin tertiary alcohol, MeCN, H₂SO₄) gives a trans-decalin amide. What does this show?",
+"hi": "Ritter reaction (cis-decalin tertiary alcohol, MeCN, H₂SO₄), trans-decalin amide देती है। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "The alcohol ionizes to a planar tertiary carbocation.",
+"hi": "Alcohol, planar tertiary carbocation में ionize होता है।"
+},
+{
+"en": "The cation can relax and be attacked from the less hindered face.",
+"hi": "Cation, relax होकर कम hindered face से attack हो सकता है।"
+},
+{
+"en": "Loss of the original stereochemistry is evidence for a free cation.",
+"hi": "मूल stereochemistry का खोना, free cation का सबूत है।"
+}
+],
+"a": {
+"en": "Free carbocation intermediate.",
+"hi": "Free carbocation intermediate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Substitution at a stereocentre gives complete inversion. What mechanism is most likely?",
+"hi": "Stereocentre पर substitution, पूरा inversion देता है। सबसे संभावित mechanism क्या है?"
+},
+"steps": [
+{
+"en": "SN2 backside attack inverts the centre.",
+"hi": "SN2 backside attack, centre को invert करता है।"
+},
+{
+"en": "SN1 would give racemization (or partial).",
+"hi": "SN1, racemization (या आंशिक) देता।"
+},
+{
+"en": "Complete inversion points to a single concerted SN2 step.",
+"hi": "पूरा inversion, एक concerted SN2 step की ओर इशारा करता है।"
+}
+],
+"a": {
+"en": "SN2.",
+"hi": "SN2।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Substitution gives complete retention. What does that suggest?",
+"hi": "Substitution, पूरा retention देता है। यह क्या सुझाता है?"
+},
+"steps": [
+{
+"en": "Two inversions (double SN2), e.g. neighbouring group participation.",
+"hi": "दो inversions (double SN2), जैसे neighbouring group participation।"
+},
+{
+"en": "Or a front-side mechanism (e.g. SNi with SOCl₂).",
+"hi": "या front-side mechanism (जैसे SOCl₂ के साथ SNi)।"
+},
+{
+"en": "Not a simple SN1 or SN2.",
+"hi": "सरल SN1 या SN2 नहीं।"
+}
+],
+"a": {
+"en": "Double inversion or SNi.",
+"hi": "Double inversion या SNi।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(S)-Epichlorohydrin reacts with sodium phenoxide. Two different pathways give opposite enantiomers of the glycidyl ether. How can stereochemistry decide which operates?",
+"hi": "(S)-Epichlorohydrin, sodium phenoxide से react करता है। दो अलग रास्ते, glycidyl ether के उलटे enantiomers देते हैं। Stereochemistry कैसे तय कर सकती है कि कौन चलता है?"
+},
+"steps": [
+{
+"en": "Path 1: direct SN2 at the CH₂Cl carbon keeps the epoxide stereocentre unchanged.",
+"hi": "रास्ता 1: CH₂Cl carbon पर direct SN2, epoxide stereocentre को नहीं बदलता।"
+},
+{
+"en": "Path 2: phenoxide opens the epoxide, then the alkoxide closes a new epoxide by displacing Cl⁻: the stereocentre ends up inverted in sense.",
+"hi": "रास्ता 2: phenoxide, epoxide खोलता है, फिर alkoxide, Cl⁻ हटाकर नया epoxide बंद करता है: stereocentre का अर्थ उलट जाता है।"
+},
+{
+"en": "Measuring the product's configuration (or ee) tells which path dominates.",
+"hi": "Product का configuration (या ee) मापकर पता चलता है कि कौन सा रास्ता हावी है।"
+}
+],
+"a": {
+"en": "Product configuration distinguishes the pathways.",
+"hi": "Product configuration, रास्तों में भेद करता है।"
+},
+"mols": [
+[
+"ClC[C@@H]1CO1",
+"(S)-epichlorohydrin"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Complete retention of configuration in a substitution at a stereocentre most likely indicates:",
+"hi": "Stereocentre पर substitution में configuration का पूरा retention सबसे संभवतः दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two inversions: neighbouring-group participation.",
+"hi": "दो inversions: neighbouring-group participation।"
+}
+],
+"why_not": {
+"en": "A: inversion; C: racemization; D: usually racemization.",
+"hi": "A: inversion; C: racemization; D: आम तौर पर racemization।"
+},
+"options": [
+{
+"en": "a single SN2 step",
+"hi": "a single SN2 step"
+},
+{
+"en": "neighbouring-group participation (double inversion)",
+"hi": "neighbouring-group participation (double inversion)"
+},
+{
+"en": "a free carbocation",
+"hi": "a free carbocation"
+},
+{
+"en": "a radical chain",
+"hi": "a radical chain"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is NOT part of convincing evidence that a species is a true intermediate?",
+"hi": "कौन-सा इस बात का विश्वसनीय सबूत नहीं है कि कोई species असली intermediate है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Merely being able to prepare the species separately is not enough.",
+"hi": "सिर्फ species को अलग से बना पाना काफ़ी नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, D: all required parts of the evidence.",
+"hi": "A, B, D: सबूत के सभी आवश्यक हिस्से।"
+},
+"options": [
+{
+"en": "trapping it in the reaction mixture",
+"hi": "trapping it in the reaction mixture"
+},
+{
+"en": "showing it gives the products under the reaction conditions",
+"hi": "showing it gives the products under the reaction conditions"
+},
+{
+"en": "showing it can be prepared by an unrelated method",
+"hi": "showing it can be prepared by an unrelated method"
+},
+{
+"en": "showing it forms and reacts fast enough",
+"hi": "showing it forms and reacts fast enough"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ritter reactions of cis-decalin tertiary alcohols give trans-decalin amides.\nReason (R): The Ritter reaction is a concerted SN2 displacement with inversion.",
+"hi": "Assertion (A): cis-Decalin tertiary alcohols की Ritter reactions, trans-decalin amides देती हैं।\nReason (R): Ritter reaction, inversion के साथ concerted SN2 displacement है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (planar cation attacked axially); R false (a carbocation is involved).",
+"hi": "A सही (planar cation पर axial attack); R गलत (carbocation शामिल है)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "(S)-Epichlorohydrin reacts with sodium phenoxide to give a glycidyl phenyl ether. Explain how the configuration of the product distinguishes direct SN2 at CH₂Cl from epoxide opening followed by ring closure.",
+"hi": "(S)-Epichlorohydrin, sodium phenoxide से react करके glycidyl phenyl ether देता है। समझाइए कि product का configuration, CH₂Cl पर सीधे SN2 और epoxide opening के बाद ring closure में कैसे फर्क करता है।"
+},
+"answer": "Opposite enantiomers from the two paths.",
+"steps": [
+{
+"en": "Direct SN2 at CH₂Cl keeps the epoxide: (S)-glycidyl ether.",
+"hi": "CH₂Cl पर सीधा SN2, epoxide रखता है: (S)-glycidyl ether।"
+},
+{
+"en": "Attack at the epoxide CH₂ then closure onto CH₂Cl swaps the roles of the two CH₂ groups: (R)-glycidyl ether. The enantiomer formed reveals the path (the epoxide is attacked first).",
+"hi": "Epoxide CH₂ पर attack फिर CH₂Cl पर closure, दोनों CH₂ groups की भूमिका बदलता है: (R)-glycidyl ether। बना enantiomer रास्ता बताता है (पहले epoxide पर attack)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Complete inversion at a stereocentre in a substitution indicates:",
+"hi": "Substitution में stereocentre पर पूरा inversion दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SN2.",
+"hi": "SN2।"
+}
+],
+"why_not": {
+"en": "A: racemization. C, D: retention.",
+"hi": "A: racemization। C, D: retention।"
+},
+"options": [
+{
+"en": "SN1",
+"hi": "SN1"
+},
+{
+"en": "SN2",
+"hi": "SN2"
+},
+{
+"en": "neighbouring group participation",
+"hi": "neighbouring group participation"
+},
+{
+"en": "SNi",
+"hi": "SNi"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To show a species is a true intermediate, it should be:",
+"hi": "यह दिखाने के लिए कि कोई species असली intermediate है, इसे होना चाहिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Kinetically competent and give the same products.",
+"hi": "Kinetically competent और वही products दे।"
+}
+],
+"why_not": {
+"en": "A, B, D: not required.",
+"hi": "A, B, D: ज़रूरी नहीं।"
+},
+"options": [
+{
+"en": "coloured",
+"hi": "coloured"
+},
+{
+"en": "stable at room temperature",
+"hi": "stable at room temperature"
+},
+{
+"en": "formed fast enough and converted into the same products",
+"hi": "formed fast enough and converted into the same products"
+},
+{
+"en": "detectable by IR only",
+"hi": "detectable by IR only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Loss of the original stereochemistry in a Ritter reaction suggests:",
+"hi": "Ritter reaction में मूल stereochemistry का खोना सुझाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A free carbocation.",
+"hi": "Free carbocation।"
+}
+],
+"why_not": {
+"en": "A, B: keep stereochemistry. D: no.",
+"hi": "A, B: stereochemistry रखते हैं। D: नहीं।"
+},
+"options": [
+{
+"en": "an SN2 mechanism",
+"hi": "an SN2 mechanism"
+},
+{
+"en": "a concerted rearrangement",
+"hi": "a concerted rearrangement"
+},
+{
+"en": "a free planar carbocation",
+"hi": "a free planar carbocation"
+},
+{
+"en": "radical chain",
+"hi": "radical chain"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Detecting a species spectroscopically is enough to prove it is an intermediate.\nReason (R): Any species present during a reaction must lie on the main pathway.",
+"hi": "Assertion (A): किसी species को spectroscopically पहचानना, उसे intermediate साबित करने के लिए काफ़ी है।\nReason (R): Reaction के दौरान मौजूद कोई भी species, मुख्य रास्ते पर ही होगी।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Both false: detection alone is not enough; side species exist.",
+"hi": "दोनों गलत: सिर्फ़ पहचान काफ़ी नहीं; side species होती हैं।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An intermediate that can be made independently is reassuring, but its existence does not prove that it lies on the reaction pathway. Convincing evidence for an intermediate includes: detecting it in the reaction mixture, for example by trapping; showing that, when added, it gives the normal products under the reaction conditions; showing kinetically that it forms and reacts fast enough; and agreement with other evidence such as isotope effects and ρ values. Intramolecular traps are particularly persuasive. A substrate with a built-in nucleophile can capture the Wheland intermediate of an aromatic nitration, and a furan tethered next to a benzyne-generating group gives an intramolecular Diels–Alder adduct in high yield.",
+"hi": "स्वतंत्र रूप से बनाया जा सकने वाला intermediate भरोसा देता है, पर उसका अस्तित्व यह साबित नहीं करता कि वह reaction pathway पर है। Intermediate के लिए विश्वसनीय सबूत में शामिल है: reaction mixture में उसे पकड़ना, जैसे trapping से; दिखाना कि जोड़ने पर वह reaction परिस्थितियों में सामान्य products देता है; kinetically दिखाना कि वह पर्याप्त तेज़ी से बनता और react करता है; और isotope effects व ρ मानों जैसे दूसरे सबूतों से मेल। Intramolecular traps ख़ास तौर पर प्रभावशाली हैं। Built-in nucleophile वाला substrate, aromatic nitration के Wheland intermediate को पकड़ सकता है, और benzyne बनाने वाले group के बगल में tethered furan, ऊँची yield में intramolecular Diels–Alder adduct देता है।"
+},
+{
+"en": "The strongest case comes from a network of reactions linked by common intermediates. In the Favorskii rearrangement, deuterium exchange shows fast, reversible enolate formation; ΔS‡ and a ρ of about −5 point to rate-determining ionization to an oxyallyl cation; the same cation, made from a dibromoketone and zinc, is trapped by dienes in [4+3] cycloadditions; an allene oxide rearranges to an isolable cyclopropanone; and cyclopropanones give Favorskii products with methoxide. Each link supports the others, so doubting one would mean doubting them all.",
+"hi": "सबसे मज़बूत मामला, साझा intermediates से जुड़ी reactions के network से आता है। Favorskii rearrangement में, deuterium exchange, तेज़ और reversible enolate formation दिखाता है; ΔS‡ और लगभग −5 का ρ, oxyallyl cation तक rate-determining ionization की ओर इशारा करते हैं; dibromoketone और zinc से बना वही cation, [4+3] cycloadditions में dienes से पकड़ा जाता है; एक allene oxide, अलग किए जा सकने वाले cyclopropanone में rearrange होता है; और cyclopropanones, methoxide के साथ Favorskii products देते हैं। हर कड़ी दूसरी का समर्थन करती है, इसलिए एक पर संदेह का मतलब सब पर संदेह होगा।"
+},
+{
+"en": "The Ritter reaction and the Beckmann fragmentation form another network. A tertiary alcohol in strong acid gives a carbocation that is captured by a nitrile; the nitrilium ion is then attacked by water to give an N-tert-alkyl amide. A Beckmann fragmentation of an oxime with a tertiary group anti to OH gives the same cation and nitrile, and so the same amide. Stereochemistry confirms the free cation: cis-decalin starting materials give trans-decalin amides, because the planar cation is attacked axially to give the more stable product. Families of isomeric alcohols also give identical products after cation rearrangements.",
+"hi": "Ritter reaction और Beckmann fragmentation एक और network बनाते हैं। Strong acid में tertiary alcohol, carbocation देता है जिसे nitrile पकड़ता है; फिर nitrilium ion पर पानी attack करके N-tert-alkyl amide देता है। OH के anti tertiary group वाले oxime का Beckmann fragmentation, वही cation और nitrile देता है, और इसलिए वही amide। Stereochemistry, free cation की पुष्टि करती है: cis-decalin starting materials, trans-decalin amides देते हैं, क्योंकि planar cation पर axial attack होकर ज़्यादा stable product बनता है। Isomeric alcohols के परिवार भी cation rearrangements के बाद एक जैसे products देते हैं।"
+},
+{
+"en": "Stereochemistry is often the decisive tool. Inversion marks SN2, retention suggests neighbouring-group participation, and pericyclic reactions have characteristic stereospecificity. Phenoxides react with epichlorohydrin either by direct SN2 at CH₂Cl or by opening the epoxide and re-closing it at the other end. Both give the same glycidyl ether constitution, but with enantiopure epichlorohydrin they give opposite enantiomers, and experiments showed that the epoxide is attacked first. This matters in making single-enantiomer β-blockers such as propranolol. Similarly, Merck's route to cis-1-amino-2-indanol for the HIV protease inhibitor indinavir (Crixivan) relies on a Ritter-type reaction of indene oxide with acetonitrile in acid, in which only the nitrilium ion formed on the face syn to the OH can be trapped to give the cis-fused oxazoline.",
+"hi": "Stereochemistry अक्सर निर्णायक tool होती है। Inversion, SN2 की पहचान है, retention, neighbouring-group participation का सुझाव देता है, और pericyclic reactions की विशिष्ट stereospecificity होती है। Phenoxides, epichlorohydrin से या तो CH₂Cl पर सीधे SN2 से react करते हैं या epoxide खोलकर उसे दूसरे सिरे पर फिर बंद करके। दोनों एक ही glycidyl ether constitution देते हैं, पर enantiopure epichlorohydrin के साथ उलटे enantiomers देते हैं, और experiments ने दिखाया कि epoxide पर पहले attack होता है। Propranolol जैसे single-enantiomer β-blockers बनाने में यह मायने रखता है। इसी तरह, HIV protease inhibitor indinavir (Crixivan) के लिए cis-1-amino-2-indanol तक Merck का रास्ता, acid में acetonitrile के साथ indene oxide की Ritter-type reaction पर टिका है, जिसमें सिर्फ OH के syn face पर बना nitrilium ion पकड़ा जाकर cis-fused oxazoline देता है।"
+}
+],
+"fig": "m06_ritter",
+"key": {
+"en": "Evidence for an intermediate: detect or trap it, show it gives the products, show it forms and reacts fast enough, and fit other data. Networks of reactions sharing intermediates (Favorskii, Ritter/Beckmann) are very convincing. Stereochemistry (inversion, retention, cis/trans, enantiomer formed) often decides between mechanisms.",
+"hi": "Intermediate का सबूत: उसे पकड़िए या trap कीजिए, दिखाइए कि वह products देता है, दिखाइए कि वह पर्याप्त तेज़ी से बनता और react करता है, और दूसरे data से मेल। साझा intermediates वाली reactions के networks (Favorskii, Ritter/Beckmann) बहुत विश्वसनीय हैं। Stereochemistry (inversion, retention, cis/trans, बना enantiomer) अक्सर mechanisms के बीच फैसला करती है।"
+},
+"figs": [
+"m06_ritter",
+"m05_epichlorohydrin"
+]
+}
+]
+}
+}
+}
