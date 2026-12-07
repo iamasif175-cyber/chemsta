@@ -99,12 +99,22 @@ def _extra_scenes(tid, chapter, scenes):
     return out
 
 def _sentences(text, lang):
+    """Split a paragraph into narration beats that each fit in two caption lines (about 30 words)."""
     import re
-    parts = re.split(r"(?<=[.!?।])\s+", text.strip())
+    parts = [p for p in re.split(r"(?<=[.!?।])\s+", text.strip()) if p]
+    pieces = []
+    for p in parts:                       # break very long sentences at a semicolon or comma near the middle
+        while len(p.split()) > 32:
+            w = p.split(); mid = len(w) // 2
+            cut = next((i for d in range(mid) for i in (mid - d, mid + d) if 0 < i < len(w) and w[i - 1][-1:] in ";,:"), mid)
+            pieces.append(" ".join(w[:cut])); p = " ".join(w[cut:])
+        pieces.append(p)
     beats, cur = [], ""
-    for p in parts:                      # two sentences per beat, so the screen changes at a calm pace
-        cur = (cur + " " + p).strip()
-        if cur.count(".") + cur.count("।") + cur.count("?") >= 2: beats.append(cur); cur = ""
+    for p in pieces:                      # join short sentences, up to ~30 words per beat
+        if cur and len((cur + " " + p).split()) > 30:
+            beats.append(cur); cur = p
+        else:
+            cur = (cur + " " + p).strip()
     if cur: beats.append(cur)
     return beats
 
@@ -149,8 +159,9 @@ def build(tid, chapter, topic_label, scenes, fill=True):
         while extra and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
             scenes.insert(at, extra.pop(0)); at += 1
         lesson = _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in scenes if s.get("fig")})     # still short: read the written lesson, before the extra examples
-        while lesson and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
-            for sc in lesson.pop(0): scenes.insert(at0, sc); at0 += 1
+        parts = [sc for group in lesson for sc in group]      # one part at a time: stop as soon as the video is long enough
+        while parts and estimate(_build(tid, chapter, topic_label, scenes)["en"], "en") < MIN_SEC:
+            scenes.insert(at0, parts.pop(0)); at0 += 1
     return _build(tid, chapter, topic_label, scenes)
 
 def _build(tid, chapter, topic_label, scenes):
@@ -195,11 +206,11 @@ def lengthen(tid, videos):
     en_v, hi_v = videos["en"], videos["hi"]
     fake = [{"kind": "example", "q": {"en": s.get("q", "")}} for s in en_v["scenes"] if s["kind"] in ("example", "quiz")]
     pool = _extra_scenes(tid, en_v["chapter"], fake)
-    lesson = _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in en_v["scenes"] if s.get("fig")})
+    lesson = [sc for g in _lesson_scenes(tid, {_os.path.basename(s["fig"]) for s in en_v["scenes"] if s.get("fig")}) for sc in g]
     at = next((i for i, s in enumerate(en_v["scenes"]) if s["kind"] in ("recap", "end")), len(en_v["scenes"]))
     nex = sum(1 for s in en_v["scenes"] if s["kind"] == "example")
     while (pool or lesson) and estimate(en_v, "en") < MIN_SEC:
-        group = [pool.pop(0)] if pool else lesson.pop(0)
+        group = [pool.pop(0)] if pool else [lesson.pop(0)]
         b = _build(tid, en_v["chapter"], en_v["topic_label"], group)
         for j, sc in enumerate(group):
             for lang, V in (("en", en_v), ("hi", hi_v)):
