@@ -5,6 +5,11 @@ name: Video QA contact sheets
 on:
   push:
     branches: [ "qa-req/**" ]
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: "Chapter id, e.g. ORG-38"
+        required: true
 permissions:
   contents: write
 jobs:
@@ -15,7 +20,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          CH="${GITHUB_REF_NAME#qa-req/}"
+          CH="${{ inputs.chapter }}"; [ -n "$CH" ] || CH="${GITHUB_REF_NAME#qa-req/}"
           for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
           mkdir -p v "qa/$CH"
           gh release download "v-$CH" -R "$GITHUB_REPOSITORY" -D v -p "*.mp4"
@@ -26,8 +31,9 @@ jobs:
           ls -la "qa/$CH"
       - name: Push to the qa branch
         run: |
+          CH="${{ inputs.chapter }}"; [ -n "$CH" ] || CH="${GITHUB_REF_NAME#qa-req/}"
           cd qa/..
           git init -q -b qa && git add qa
-          git -c user.name="Chemsta bot" -c user.email="bot@chemsta.in" commit -q -m "QA sheets: ${GITHUB_REF_NAME#qa-req/}"
+          git -c user.name="Chemsta bot" -c user.email="bot@chemsta.in" commit -q -m "QA sheets: $CH"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" qa
-          git push "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" --delete "${GITHUB_REF_NAME}" || true
+          case "$GITHUB_REF_NAME" in qa-req/*) git push "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" --delete "${GITHUB_REF_NAME}" || true;; esac
