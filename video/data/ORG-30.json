@@ -1,0 +1,5107 @@
+{
+"chapter": "ORG-30",
+"topics": {
+"ORG-30-01": {
+"examples": [
+{
+"q": {
+"en": "(Z)-But-2-ene and (E)-but-2-ene are each treated with Br₂. Give the stereochemistry of each product.",
+"hi": "(Z)-But-2-ene और (E)-but-2-ene को अलग-अलग Br₂ से treat किया जाता है। हर product की stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "Br₂ adds anti, through a bromonium ion.",
+"hi": "Br₂, bromonium ion से anti जुड़ता है।"
+},
+{
+"en": "Anti addition to the E-alkene puts the two Br atoms so that the molecule has a mirror plane: meso.",
+"hi": "E-alkene पर anti addition, दोनों Br को ऐसे रखता है कि molecule में mirror plane हो: meso।"
+},
+{
+"en": "Anti addition to the Z-alkene gives the chiral (±) pair.",
+"hi": "Z-alkene पर anti addition, chiral (±) जोड़ी देता है।"
+}
+],
+"a": {
+"en": "E → meso-2,3-dibromobutane; Z → (±)-2,3-dibromobutane.",
+"hi": "E → meso-2,3-dibromobutane; Z → (±)-2,3-dibromobutane।"
+},
+"mols": [
+[
+"C/C=C/C",
+"(E)-but-2-ene"
+],
+[
+"C[C@@H](Br)[C@H](C)Br",
+"meso-dibromide"
+]
+]
+},
+{
+"q": {
+"en": "Why is bromination of but-2-ene called stereospecific?",
+"hi": "But-2-ene के bromination को stereospecific क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "The two starting isomers (E and Z) give different product stereoisomers.",
+"hi": "दोनों starting isomers (E और Z), अलग product stereoisomers देते हैं।"
+},
+{
+"en": "The mechanism forces this outcome: there is no choice.",
+"hi": "Mechanism यह परिणाम मजबूर करता है: कोई विकल्प नहीं।"
+},
+{
+"en": "Stereospecific = the starting stereochemistry decides the product stereochemistry.",
+"hi": "Stereospecific = starting stereochemistry, product stereochemistry तय करती है।"
+}
+],
+"a": {
+"en": "Different isomers → different products, by mechanism.",
+"hi": "अलग isomers → अलग products, mechanism से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name three other stereospecific reactions.",
+"hi": "तीन दूसरी stereospecific reactions बताइए।"
+},
+"steps": [
+{
+"en": "SN2: inversion at the reacting carbon.",
+"hi": "SN2: reacting carbon पर inversion।"
+},
+{
+"en": "E2: anti-periplanar H and leaving group decide the alkene geometry.",
+"hi": "E2: anti-periplanar H और leaving group, alkene geometry तय करते हैं।"
+},
+{
+"en": "Epoxidation and OsO₄ dihydroxylation: syn additions that keep the alkene geometry.",
+"hi": "Epoxidation और OsO₄ dihydroxylation: syn additions जो alkene geometry बनाए रखते हैं।"
+}
+],
+"a": {
+"en": "SN2, E2, peracid epoxidation (also Diels–Alder, OsO₄).",
+"hi": "SN2, E2, peracid epoxidation (Diels–Alder, OsO₄ भी)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NaBH₄ reduces 4-tert-butylcyclohexanone to 90% trans alcohol. Is this stereospecific or stereoselective?",
+"hi": "NaBH₄, 4-tert-butylcyclohexanone को 90% trans alcohol में reduce करता है। यह stereospecific है या stereoselective?"
+},
+"steps": [
+{
+"en": "There is only one starting material (no stereoisomeric pair).",
+"hi": "सिर्फ़ एक starting material है (कोई stereoisomeric जोड़ी नहीं)।"
+},
+{
+"en": "Two products are possible; one is formed faster.",
+"hi": "दो products संभव हैं; एक तेज़ बनता है।"
+},
+{
+"en": "That is a preference, not a requirement.",
+"hi": "यह पसंद है, ज़रूरत नहीं।"
+}
+],
+"a": {
+"en": "Stereoselective.",
+"hi": "Stereoselective।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Dehydration of 3-phenylbutan-2-ol (E1) gives mainly the E-alkene. Stereospecific or stereoselective?",
+"hi": "3-phenylbutan-2-ol का dehydration (E1), मुख्यतः E-alkene देता है। Stereospecific या stereoselective?"
+},
+"steps": [
+{
+"en": "E1 goes through a planar carbocation, which loses stereochemical memory.",
+"hi": "E1, planar carbocation से होता है, जो stereochemical memory खो देता है।"
+},
+{
+"en": "Both diastereomers of the alcohol give the same E/Z mixture.",
+"hi": "Alcohol के दोनों diastereomers, एक ही E/Z mixture देते हैं।"
+},
+{
+"en": "The E-alkene is formed because it is more stable.",
+"hi": "E-alkene बनता है क्योंकि यह ज़्यादा stable है।"
+}
+],
+"a": {
+"en": "Stereoselective (thermodynamic preference).",
+"hi": "Stereoselective (thermodynamic पसंद)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Can a reaction be both stereospecific and stereoselective?",
+"hi": "क्या एक reaction, stereospecific और stereoselective दोनों हो सकती है?"
+},
+"steps": [
+{
+"en": "Yes: an E2 on one diastereomer is stereospecific in the H/LG relationship.",
+"hi": "हाँ: एक diastereomer पर E2, H/LG संबंध में stereospecific है।"
+},
+{
+"en": "If there are two different anti-periplanar H's, a choice between them is stereoselective.",
+"hi": "अगर दो अलग anti-periplanar H हैं, तो उनमें चुनाव stereoselective है।"
+},
+{
+"en": "Many reactions combine both features.",
+"hi": "कई reactions, दोनों गुणों को मिलाती हैं।"
+}
+],
+"a": {
+"en": "Yes: the terms describe different aspects.",
+"hi": "हाँ: ये शब्द अलग पहलुओं को बताते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Bromination of (E)-but-2-ene gives:",
+"hi": "(E)-But-2-ene का bromination देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti addition to a trans alkene: meso-2,3-dibromobutane.",
+"hi": "Trans alkene पर anti addition: meso-2,3-dibromobutane।"
+}
+],
+"why_not": {
+"en": "A: from the Z-alkene; B: wrong regiochemistry; D: the reaction is stereospecific.",
+"hi": "A: Z-alkene से; B: गलत regiochemistry; D: reaction stereospecific है।"
+},
+"options": [
+{
+"en": "(±)-2,3-dibromobutane",
+"hi": "(±)-2,3-dibromobutane"
+},
+{
+"en": "1,2-dibromobutane",
+"hi": "1,2-dibromobutane"
+},
+{
+"en": "meso-2,3-dibromobutane",
+"hi": "meso-2,3-dibromobutane"
+},
+{
+"en": "a 1:1 mixture of meso and (±)",
+"hi": "a 1:1 mixture of meso and (±)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement is correct?",
+"hi": "कौन-सा कथन सही है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stereospecific: the stereochemistry of the reactant dictates that of the product by mechanism.",
+"hi": "Stereospecific: reactant की stereochemistry, mechanism से product की stereochemistry तय करती है।"
+}
+],
+"why_not": {
+"en": "A: a common misconception; C: E1 is stereoselective; D: racemic in, racemic out.",
+"hi": "A: आम गलतफहमी; C: E1 stereoselective है; D: racemic अंदर, racemic बाहर।"
+},
+"options": [
+{
+"en": "a stereospecific reaction is simply a 100% stereoselective one",
+"hi": "a stereospecific reaction is simply a 100% stereoselective one"
+},
+{
+"en": "in a stereospecific reaction, different stereoisomers of the reactant give different stereoisomers of the product",
+"hi": "in a stereospecific reaction, different stereoisomers of the reactant give different stereoisomers of the product"
+},
+{
+"en": "E1 reactions are stereospecific",
+"hi": "E1 reactions are stereospecific"
+},
+{
+"en": "racemic starting materials give optically active products if the reaction is stereoselective",
+"hi": "racemic starting materials give optically active products if the reaction is stereoselective"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (Z)-But-2-ene and OsO₄ give meso-butane-2,3-diol.\nReason (R): OsO₄ dihydroxylation is a syn addition.",
+"hi": "Assertion (A): (Z)-But-2-ene और OsO₄, meso-butane-2,3-diol देते हैं।\nReason (R): OsO₄ dihydroxylation, syn addition है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; cis + syn = meso.",
+"hi": "दोनों सही; cis + syn = meso।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereoisomers (counting meso forms once) does 2,3-dibromobutane have?",
+"hi": "2,3-Dibromobutane के कितने stereoisomers हैं (meso forms को एक बार गिनते हुए)?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Three: (R,R), (S,S) and meso.",
+"hi": "तीन: (R,R), (S,S) और meso।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A reaction of one starting material gives two diastereomers in a 9:1 ratio. It is:",
+"hi": "एक starting material की reaction, 9:1 अनुपात में दो diastereomers देती है। यह है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stereoselective.",
+"hi": "Stereoselective।"
+}
+],
+"why_not": {
+"en": "A needs two starting isomers. C, D: no.",
+"hi": "A के लिए दो starting isomers चाहिए। C, D: नहीं।"
+},
+"options": [
+{
+"en": "stereospecific",
+"hi": "stereospecific"
+},
+{
+"en": "stereoselective",
+"hi": "stereoselective"
+},
+{
+"en": "regiospecific",
+"hi": "regiospecific"
+},
+{
+"en": "racemic",
+"hi": "racemic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-But-2-ene + mCPBA gives:",
+"hi": "(Z)-But-2-ene + mCPBA देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Syn addition keeps cis: cis-epoxide (meso).",
+"hi": "Syn addition, cis बनाए रखता है: cis-epoxide (meso)।"
+}
+],
+"why_not": {
+"en": "A: from E. B, C: no.",
+"hi": "A: E से। B, C: नहीं।"
+},
+"options": [
+{
+"en": "trans-2,3-epoxybutane",
+"hi": "trans-2,3-epoxybutane"
+},
+{
+"en": "a racemic diol",
+"hi": "a racemic diol"
+},
+{
+"en": "a 1:1 cis/trans mixture",
+"hi": "a 1:1 cis/trans mixture"
+},
+{
+"en": "cis-2,3-epoxybutane",
+"hi": "cis-2,3-epoxybutane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reaction is NOT stereospecific?",
+"hi": "कौन सी reaction stereospecific नहीं है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "SN1 via a planar cation.",
+"hi": "Planar cation से SN1।"
+}
+],
+"why_not": {
+"en": "A, C, D: mechanism fixes the outcome.",
+"hi": "A, C, D: mechanism, परिणाम तय करता है।"
+},
+"options": [
+{
+"en": "SN2",
+"hi": "SN2"
+},
+{
+"en": "SN1 at a stereocentre",
+"hi": "SN1 at a stereocentre"
+},
+{
+"en": "E2",
+"hi": "E2"
+},
+{
+"en": "OsO₄ dihydroxylation",
+"hi": "OsO₄ dihydroxylation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Acid-catalysed dehydration of either diastereomer of 3-phenylbutan-2-ol gives the same E/Z ratio.\nReason (R): E1 passes through a planar carbocation.",
+"hi": "Assertion (A): 3-phenylbutan-2-ol के किसी भी diastereomer का acid-catalysed dehydration, एक ही E/Z अनुपात देता है।\nReason (R): E1, planar carbocation से गुज़रता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Two terms are often confused. A stereospecific reaction is one in which the mechanism dictates that the stereochemistry of the starting material determines the stereochemistry of the product; there is no choice. A stereoselective reaction is one in which a choice of pathways exists and one stereoisomer forms predominantly because its pathway is lower in energy. Stereospecific does not mean 'very stereoselective': a stereospecific reaction exchanges one form of stereochemical 'currency' for another, while a stereoselective reaction creates new stereochemical value.",
+"hi": "दो terms अक्सर मिला दिए जाते हैं। Stereospecific reaction वह है जिसमें mechanism तय करता है कि starting material की stereochemistry, product की stereochemistry निर्धारित करेगी; कोई विकल्प नहीं। Stereoselective reaction वह है जिसमें pathways का विकल्प होता है और एक stereoisomer इसलिए ज़्यादा बनता है क्योंकि उसका pathway कम energy का है। Stereospecific का अर्थ 'बहुत stereoselective' नहीं है: stereospecific reaction, stereochemical 'मुद्रा' के एक रूप को दूसरे से बदलती है, जबकि stereoselective reaction नया stereochemical मूल्य बनाती है।"
+},
+{
+"en": "Familiar stereospecific reactions include SN2 (inversion: the absolute configuration of the substrate fixes that of the product) and E2 (anti-periplanar: the relative configuration of a dibromide or bromoalkane fixes the alkene geometry, ORG-15). Both keep the stereochemical information while changing the functional group. We can run this idea backwards: start with an alkene of known geometry and use a stereospecific addition to create a single diastereoisomer.",
+"hi": "जाने-पहचाने stereospecific reactions में SN2 (inversion: substrate का absolute configuration, product का तय करता है) और E2 (anti-periplanar: dibromide या bromoalkane का relative configuration, alkene geometry तय करता है, ORG-15) शामिल हैं। दोनों functional group बदलते हुए stereochemical जानकारी रखते हैं। हम इस विचार को उल्टा चला सकते हैं: ज्ञात geometry वाले alkene से शुरू करके stereospecific addition से एक single diastereoisomer बनाइए।"
+},
+{
+"en": "Bromination is anti addition through a bromonium ion (ORG-16). (E)-But-2-ene therefore gives meso-2,3-dibromobutane, and (Z)-but-2-ene gives the racemic (±) dibromide. Epoxidation is syn addition and keeps the geometry: the E-alkene gives the trans (racemic) epoxide, the Z-alkene the cis (meso) epoxide. Iodolactonization (ORG-29) works the same way: the alkene geometry defines the relative configuration of the iodide and the lactone oxygen. In each case you choose the starting alkene that leads to the diastereoisomer you want, and no further 'rules' are needed.",
+"hi": "Bromination, bromonium ion के ज़रिए anti addition है (ORG-16)। इसलिए (E)-but-2-ene, meso-2,3-dibromobutane देता है, और (Z)-but-2-ene racemic (±) dibromide देता है। Epoxidation syn addition है और geometry रखता है: E-alkene, trans (racemic) epoxide देता है, Z-alkene cis (meso) epoxide। Iodolactonization (ORG-29) भी इसी तरह काम करता है: alkene geometry, iodide और lactone oxygen का relative configuration तय करती है। हर case में आप वह starting alkene चुनते हैं जो मनचाहे diastereoisomer तक ले जाए, और किसी और 'नियम' की ज़रूरत नहीं।"
+},
+{
+"en": "Why is the product of (E)-but-2-ene meso? In the bromonium ion both carbons carry the bridge on the same face; bromide must attack one carbon from the opposite face, and inversion at that carbon puts the two bromines on opposite faces of the original alkene plane. Since the alkene was trans, the two halves of the product are mirror images of each other across an internal mirror plane: meso. Starting from the cis alkene, the same mechanism gives a chiral product, formed as a racemate because attack at either carbon (or on either face of the alkene) is equally likely.",
+"hi": "(E)-But-2-ene का product meso क्यों है? Bromonium ion में दोनों carbons पर bridge एक ही face पर है; bromide को एक carbon पर विपरीत face से attack करना पड़ता है, और उस carbon पर inversion, दोनों bromines को मूल alkene plane के विपरीत faces पर रखता है। क्योंकि alkene trans था, product के दोनों हिस्से एक internal mirror plane के पार एक-दूसरे की mirror images हैं: meso। cis alkene से शुरू करने पर यही mechanism chiral product देता है, racemate के रूप में, क्योंकि किसी भी carbon (या alkene के किसी भी face) पर attack समान रूप से संभव है।"
+},
+{
+"en": "Stereospecificity is not limited to alkenes. SN2 displacement of a secondary mesylate by azide or a thiolate inverts the centre cleanly, so an alcohol of known configuration becomes an amine or sulfide of the opposite configuration; the Mitsunobu reaction (ORG-14) does the same for esters. E2 eliminations of the diastereoisomers of 1,2-diphenylpropyl bromide give different alkene isomers (ORG-15). Concerted pericyclic reactions such as the Diels–Alder reaction (ORG-31) are stereospecific too: the geometry of each component is reproduced in the product.",
+"hi": "Stereospecificity सिर्फ alkenes तक सीमित नहीं। Azide या thiolate द्वारा secondary mesylate का SN2 displacement, centre को साफ़-साफ़ उलटता है, इसलिए ज्ञात configuration वाला alcohol, विपरीत configuration वाला amine या sulfide बन जाता है; Mitsunobu reaction (ORG-14) esters के लिए यही करता है। 1,2-Diphenylpropyl bromide के diastereoisomers के E2 eliminations, अलग alkene isomers देते हैं (ORG-15)। Diels–Alder reaction (ORG-31) जैसी concerted pericyclic reactions भी stereospecific हैं: हर component की geometry, product में दोहराई जाती है।"
+}
+],
+"fig": "y01_stereospecific",
+"key": {
+"en": "Stereospecific: the mechanism links starting-material and product stereochemistry (SN2 inversion, E2 anti, Br₂ anti addition, epoxidation syn). Stereoselective: one of several possible pathways is preferred. For stereospecific alkene reactions, choose the alkene geometry to choose the diastereoisomer.",
+"hi": "Stereospecific: mechanism, starting-material और product की stereochemistry को जोड़ता है (SN2 inversion, E2 anti, Br₂ anti addition, epoxidation syn)। Stereoselective: कई संभावित pathways में से एक पसंद किया जाता है। Stereospecific alkene reactions में, diastereoisomer चुनने के लिए alkene geometry चुनिए।"
+},
+"figs": [
+"y01_stereospecific",
+"n01_bromination_mech"
+]
+}
+]
+},
+"ORG-30-02": {
+"examples": [
+{
+"q": {
+"en": "(E)-But-2-ene is epoxidized, then opened with NaN₃. What is the relative stereochemistry of the azido alcohol?",
+"hi": "(E)-But-2-ene को epoxidize करके NaN₃ से खोला जाता है। Azido alcohol की relative stereochemistry क्या है?"
+},
+"steps": [
+{
+"en": "mCPBA keeps the geometry: trans-epoxide.",
+"hi": "mCPBA, geometry बनाए रखता है: trans-epoxide।"
+},
+{
+"en": "Azide opens it by SN2: inversion at one carbon.",
+"hi": "Azide इसे SN2 से खोलता है: एक carbon पर inversion।"
+},
+{
+"en": "Overall this is an anti addition of N₃ and OH across the E-alkene.",
+"hi": "कुल मिलाकर यह E-alkene पर N₃ और OH का anti addition है।"
+}
+],
+"a": {
+"en": "anti-3-Azidobutan-2-ol (racemic).",
+"hi": "anti-3-Azidobutan-2-ol (racemic)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is an epoxide called a 'stereochemical relay'?",
+"hi": "Epoxide को 'stereochemical relay' क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "Its formation (syn) transfers alkene geometry into ring stereochemistry.",
+"hi": "इसका बनना (syn), alkene geometry को ring stereochemistry में ले जाता है।"
+},
+{
+"en": "Its opening (SN2, anti) transfers ring stereochemistry into two adjacent stereocentres.",
+"hi": "इसका खुलना (SN2, anti), ring stereochemistry को दो पास के stereocentres में ले जाता है।"
+},
+{
+"en": "Each step is stereospecific, so the information passes unchanged.",
+"hi": "हर step stereospecific है, इसलिए जानकारी बिना बदले आगे जाती है।"
+}
+],
+"a": {
+"en": "Alkene geometry → two stereocentres, with no loss.",
+"hi": "Alkene geometry → दो stereocentres, बिना नुकसान।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do you make the syn diastereomer instead?",
+"hi": "इसकी जगह syn diastereomer कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "Start from the other alkene isomer.",
+"hi": "दूसरे alkene isomer से शुरू कीजिए।"
+},
+{
+"en": "(Z)-But-2-ene → cis-epoxide → syn azido alcohol.",
+"hi": "(Z)-But-2-ene → cis-epoxide → syn azido alcohol।"
+},
+{
+"en": "So alkene geometry chooses the product diastereomer.",
+"hi": "इसलिए alkene geometry, product diastereomer चुनती है।"
+}
+],
+"a": {
+"en": "Use the Z-alkene (via Lindlar reduction of the alkyne).",
+"hi": "Z-alkene इस्तेमाल कीजिए (alkyne के Lindlar reduction से)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Glutathione opens leukotriene A₄ (an epoxide) to give LTC₄. Which stereochemical feature of LTC₄ reveals the epoxide geometry?",
+"hi": "Glutathione, leukotriene A₄ (एक epoxide) को खोलकर LTC₄ देता है। LTC₄ का कौन सा stereochemical गुण, epoxide geometry बताता है?"
+},
+"steps": [
+{
+"en": "Opening is SN2 with inversion at the attacked carbon.",
+"hi": "Opening, attack किए carbon पर inversion के साथ SN2 है।"
+},
+{
+"en": "The relative configuration of the S and OH carbons in LTC₄ is known.",
+"hi": "LTC₄ में S और OH carbons का relative configuration ज्ञात है।"
+},
+{
+"en": "Working backwards with one inversion shows the epoxide must be trans.",
+"hi": "एक inversion के साथ पीछे जाने पर पता चलता है कि epoxide, trans होना चाहिए।"
+}
+],
+"a": {
+"en": "Back-analysis via one SN2 inversion: trans-epoxide.",
+"hi": "एक SN2 inversion से उलटा विश्लेषण: trans-epoxide।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a synthesis of a trans-epoxide begin with an E-alkene?",
+"hi": "trans-epoxide की synthesis, E-alkene से क्यों शुरू होती है?"
+},
+"steps": [
+{
+"en": "Epoxidation is stereospecific (syn).",
+"hi": "Epoxidation, stereospecific (syn) है।"
+},
+{
+"en": "E-alkene → trans-epoxide; Z-alkene → cis-epoxide.",
+"hi": "E-alkene → trans-epoxide; Z-alkene → cis-epoxide।"
+},
+{
+"en": "So geometry must be set before epoxidation.",
+"hi": "इसलिए geometry, epoxidation से पहले तय होनी चाहिए।"
+}
+],
+"a": {
+"en": "Set geometry first, then relay it.",
+"hi": "पहले geometry तय कीजिए, फिर relay।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is an E-allylic alcohol made from a propargylic alcohol?",
+"hi": "Propargylic alcohol से E-allylic alcohol कैसे बनाया जाता है?"
+},
+"steps": [
+{
+"en": "LiAlH₄ (or Red-Al) reduces a propargylic alcohol's alkyne.",
+"hi": "LiAlH₄ (या Red-Al), propargylic alcohol के alkyne को reduce करता है।"
+},
+{
+"en": "The alkoxide-aluminium directs trans hydride delivery.",
+"hi": "Alkoxide-aluminium, trans hydride delivery निर्देशित करता है।"
+},
+{
+"en": "The product is the E-alkene; Lindlar would give Z.",
+"hi": "Product, E-alkene है; Lindlar, Z देता।"
+}
+],
+"a": {
+"en": "LiAlH₄ → E; H₂/Lindlar → Z.",
+"hi": "LiAlH₄ → E; H₂/Lindlar → Z।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "SN2 opening of trans-2,3-epoxybutane by PhS⁻ gives:",
+"hi": "PhS⁻ द्वारा trans-2,3-epoxybutane का SN2 opening देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Inversion at one carbon: anti-3-(phenylthio)butan-2-ol (racemic).",
+"hi": "एक carbon पर inversion: anti-3-(phenylthio)butan-2-ol (racemic)।"
+}
+],
+"why_not": {
+"en": "B: from the cis epoxide; C: SN2 is stereospecific; A: wrong skeleton.",
+"hi": "B: cis epoxide से; C: SN2 stereospecific है; A: गलत skeleton।"
+},
+"options": [
+{
+"en": "2-(phenylthio)butan-1-ol",
+"hi": "2-(phenylthio)butan-1-ol"
+},
+{
+"en": "syn-3-(phenylthio)butan-2-ol",
+"hi": "syn-3-(phenylthio)butan-2-ol"
+},
+{
+"en": "a 1:1 syn/anti mixture",
+"hi": "a 1:1 syn/anti mixture"
+},
+{
+"en": "anti-3-(phenylthio)butan-2-ol",
+"hi": "anti-3-(phenylthio)butan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To make an E-allylic alcohol for a trans epoxide (as in Corey's LTA₄ work), a propargylic alcohol is reduced with:",
+"hi": "Trans epoxide के लिए E-allylic alcohol बनाने में (Corey के LTA₄ काम की तरह), propargylic alcohol को किससे reduce किया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "LiAlH₄ (trans hydroalumination).",
+"hi": "LiAlH₄ (trans hydroalumination)।"
+}
+],
+"why_not": {
+"en": "A: Z-alkene; B: alkane; C: no reaction with the alkyne.",
+"hi": "A: Z-alkene; B: alkane; C: alkyne से कोई reaction नहीं।"
+},
+"options": [
+{
+"en": "H₂, Lindlar catalyst",
+"hi": "H₂, Lindlar catalyst"
+},
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Leukotriene A₄ must be a trans epoxide.\nReason (R): LTC₄, formed by SN2 opening of LTA₄ with glutathione, has an anti relationship between S and OH.",
+"hi": "Assertion (A): Leukotriene A₄ को trans epoxide होना चाहिए।\nReason (R): Glutathione से LTA₄ के SN2 opening से बना LTC₄, S और OH के बीच anti संबंध रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (trans → anti by SN2).",
+"hi": "दोनों सही; R, A को समझाता है (SN2 से trans → anti)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Plan a synthesis of (±)-syn-3-azidobutan-2-ol from but-2-yne.",
+"hi": "But-2-yne से (±)-syn-3-azidobutan-2-ol का synthesis plan कीजिए।"
+},
+"answer": "Lindlar → m-CPBA → NaN₃.",
+"steps": [
+{
+"en": "syn 1,2-product ⇐ cis epoxide ⇐ (Z)-but-2-ene.",
+"hi": "syn 1,2-product ⇐ cis epoxide ⇐ (Z)-but-2-ene।"
+},
+{
+"en": "But-2-yne + H₂/Lindlar → (Z)-but-2-ene; m-CPBA → cis-2,3-epoxybutane (meso); NaN₃/NH₄Cl → (±)-syn azido alcohol (inversion at one carbon).",
+"hi": "But-2-yne + H₂/Lindlar → (Z)-but-2-ene; m-CPBA → cis-2,3-epoxybutane (meso); NaN₃/NH₄Cl → (±)-syn azido alcohol (एक carbon पर inversion)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-2,3-Epoxybutane + NaOMe/MeOH gives:",
+"hi": "cis-2,3-Epoxybutane + NaOMe/MeOH देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "SN2 inversion at one carbon: racemic anti product.",
+"hi": "एक carbon पर SN2 inversion: racemic anti product।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "the meso product",
+"hi": "the meso product"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "retention at both carbons",
+"hi": "retention at both carbons"
+},
+{
+"en": "a racemic product from inversion at one carbon",
+"hi": "a racemic product from inversion at one carbon"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To make a cis-epoxide stereospecifically from an alkyne you would use:",
+"hi": "Alkyne से stereospecifically cis-epoxide बनाने के लिए इस्तेमाल करेंगे:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Lindlar (Z) then peracid.",
+"hi": "Lindlar (Z) फिर peracid।"
+}
+],
+"why_not": {
+"en": "A, C give E alkenes → trans. D: no.",
+"hi": "A, C, E alkenes देते हैं → trans। D: नहीं।"
+},
+"options": [
+{
+"en": "Na/NH₃ then mCPBA",
+"hi": "Na/NH₃ then mCPBA"
+},
+{
+"en": "H₂/Lindlar then mCPBA",
+"hi": "H₂/Lindlar then mCPBA"
+},
+{
+"en": "LiAlH₄ then mCPBA",
+"hi": "LiAlH₄ then mCPBA"
+},
+{
+"en": "HBr then base",
+"hi": "HBr then base"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An epoxide formed by a peracid and opened by a nucleophile has undergone:",
+"hi": "Peracid से बना और nucleophile से खुला epoxide, गुज़रा है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Syn addition then anti opening.",
+"hi": "Syn addition फिर anti opening।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "two syn steps",
+"hi": "two syn steps"
+},
+{
+"en": "two anti steps",
+"hi": "two anti steps"
+},
+{
+"en": "a syn step then an anti step",
+"hi": "a syn step then an anti step"
+},
+{
+"en": "random steps",
+"hi": "random steps"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Reduction of a propargylic alcohol with LiAlH₄ gives the E-allylic alcohol.\nReason (R): Lindlar hydrogenation adds H₂ syn.",
+"hi": "Assertion (A): Propargylic alcohol का LiAlH₄ से reduction, E-allylic alcohol देता है।\nReason (R): Lindlar hydrogenation, H₂ को syn जोड़ता है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; R is unrelated to A.",
+"hi": "दोनों सही; R, A से असंबंधित है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Epoxides are especially useful stereochemical relays because both their formation and their opening are stereospecific. Epoxidation keeps the alkene geometry (cis → cis, trans → trans), and opening by a nucleophile is an SN2 reaction with inversion at the carbon attacked. A single diastereoisomer of an epoxide therefore gives a single diastereoisomer of a 1,2-difunctional product: a trans epoxide gives an anti product, a cis epoxide a syn product (with the main chain drawn zig-zag).",
+"hi": "Epoxides ख़ासकर उपयोगी stereochemical relays हैं क्योंकि उनका बनना और खुलना दोनों stereospecific हैं। Epoxidation, alkene geometry रखता है (cis → cis, trans → trans), और nucleophile द्वारा opening, attack किए गए carbon पर inversion के साथ SN2 reaction है। इसलिए epoxide का एक diastereoisomer, 1,2-difunctional product का एक diastereoisomer देता है: trans epoxide, anti product देता है, cis epoxide, syn product (main chain zig-zag बनाकर)।"
+},
+{
+"en": "Leukotrienes, lipid mediators of inflammation and asthma, illustrate the principle in nature and in synthesis. Leukotriene C₄ (LTC₄) carries a glutathione sulfur and a hydroxyl group on adjacent carbons in an anti relationship. It is made in the body by SN2 opening of the epoxide of leukotriene A₄ (LTA₄) by glutathione, so LTA₄ must be a trans epoxide. When Corey synthesized these compounds in the early 1980s, he needed a reliable trans epoxide. He made it from an E-allylic alcohol, and the E-alkene came from LiAlH₄ reduction of a propargylic alcohol (ORG-24), which gives trans geometry stereospecifically. The chain was assembled by enolate alkylation with prenyl bromide, reduction and tosylation, then alkylation of a THP-protected lithium acetylide.",
+"hi": "Leukotrienes, inflammation और asthma के lipid mediators, प्रकृति और synthesis दोनों में इस सिद्धांत को दिखाते हैं। Leukotriene C₄ (LTC₄) में पड़ोसी carbons पर glutathione sulfur और hydroxyl group anti संबंध में हैं। यह शरीर में glutathione द्वारा leukotriene A₄ (LTA₄) के epoxide के SN2 opening से बनता है, इसलिए LTA₄ को trans epoxide होना चाहिए। जब Corey ने 1980s की शुरुआत में ये compounds बनाए, उन्हें भरोसेमंद trans epoxide चाहिए था। उन्होंने इसे E-allylic alcohol से बनाया, और E-alkene, propargylic alcohol के LiAlH₄ reduction (ORG-24) से आया, जो stereospecifically trans geometry देता है। Chain, prenyl bromide से enolate alkylation, reduction और tosylation, फिर THP-protected lithium acetylide के alkylation से बनाई गई।"
+},
+{
+"en": "Stereoselective reactions met earlier are summarized here, because the rest of the chapter extends them to open chains. E1 eliminations form mainly the more stable (E) alkene; nucleophiles attack cyclohexanones axially if small and equatorially if large; cyclic enolates are alkylated on the less hindered face (four- and five-membered rings) or axially (six-membered rings); and cyclic alkenes are epoxidized on the less hindered face unless a hydroxyl group directs the reagent. All of them involve a planar, trigonal atom becoming a new tetrahedral stereocentre, and the existing stereochemistry makes the two faces of that atom different.",
+"hi": "पहले मिली stereoselective reactions का सारांश यहाँ है, क्योंकि chapter का बाकी हिस्सा उन्हें open chains तक बढ़ाता है। E1 eliminations मुख्य रूप से ज़्यादा stable (E) alkene बनाते हैं; nucleophiles, cyclohexanones पर छोटे हों तो axially और बड़े हों तो equatorially attack करते हैं; cyclic enolates कम hindered face पर (चार- और पाँच-membered rings) या axially (six-membered rings) alkylate होते हैं; और cyclic alkenes, कम hindered face पर epoxidize होते हैं जब तक hydroxyl group reagent को direct न करे। इन सब में planar, trigonal atom नया tetrahedral stereocentre बनता है, और मौजूदा stereochemistry उस atom के दोनों faces को अलग बनाती है।"
+},
+{
+"en": "The same relay works with other three-membered rings and with halonium ions. Aziridines, made stereospecifically from alkenes or from 1,2-amino alcohols, open with inversion to give anti 1,2-diamines or amino thioethers. Halohydrins formed by anti addition of HOBr to an alkene close to epoxides with inversion at the carbon bearing bromine, so the net result is the same epoxide that a peroxy-acid would give from that alkene. Cyclic sulfates of 1,2-diols are another stereospecific electrophile; together these reagents let chemists move a heteroatom from one face to the other at will.",
+"hi": "यही relay दूसरी three-membered rings और halonium ions के साथ भी काम करता है। Aziridines, जो alkenes से या 1,2-amino alcohols से stereospecifically बनते हैं, inversion के साथ खुलकर anti 1,2-diamines या amino thioethers देते हैं। Alkene पर HOBr के anti addition से बने halohydrins, bromine वाले carbon पर inversion के साथ epoxides में बंद होते हैं, इसलिए कुल नतीजा वही epoxide है जो peroxy-acid उस alkene से देता। 1,2-Diols के cyclic sulfates एक और stereospecific electrophile हैं; ये reagents मिलकर chemists को heteroatom को एक face से दूसरे पर मनचाहे ढंग से ले जाने देते हैं।"
+}
+],
+"fig": "y02_epoxide_relay",
+"key": {
+"en": "Epoxides relay stereochemistry: syn epoxidation keeps alkene geometry, SN2 opening inverts one carbon, so trans epoxides give anti and cis epoxides give syn 1,2-products. To make an anti 1,2-product from scratch, make an E-alkene (e.g. LiAlH₄ reduction of a propargylic alcohol), epoxidize, and open.",
+"hi": "Epoxides stereochemistry आगे पहुँचाते हैं: syn epoxidation, alkene geometry रखता है, SN2 opening एक carbon को उलटता है, इसलिए trans epoxides, anti और cis epoxides, syn 1,2-products देते हैं। शुरू से anti 1,2-product बनाने के लिए E-alkene बनाइए (जैसे propargylic alcohol का LiAlH₄ reduction), epoxidize कीजिए, और खोलिए।"
+},
+"figs": [
+"y02_epoxide_relay"
+]
+}
+]
+},
+"ORG-30-03": {
+"examples": [
+{
+"q": {
+"en": "Which of these is prochiral: propanone, butanone or 3-pentanone? Toward which reagent?",
+"hi": "इनमें से कौन prochiral है: propanone, butanone या 3-pentanone? किस reagent की ओर?"
+},
+"steps": [
+{
+"en": "A prochiral sp² carbon becomes a stereocentre after one addition.",
+"hi": "Prochiral sp² carbon, एक addition के बाद stereocentre बनता है।"
+},
+{
+"en": "Butanone + NaBH₄ → butan-2-ol (chiral).",
+"hi": "Butanone + NaBH₄ → butan-2-ol (chiral)।"
+},
+{
+"en": "Propanone and 3-pentanone give achiral alcohols with hydride (two identical groups remain).",
+"hi": "Propanone और 3-pentanone, hydride से achiral alcohols देते हैं (दो एक जैसे groups बचते हैं)।"
+}
+],
+"a": {
+"en": "Butanone (towards hydride); 3-pentanone is prochiral towards MeMgBr.",
+"hi": "Butanone (hydride की ओर); 3-pentanone, MeMgBr की ओर prochiral है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Are the two H atoms of the CH₂ in ethanol enantiotopic or homotopic?",
+"hi": "Ethanol के CH₂ के दो H atoms, enantiotopic हैं या homotopic?"
+},
+"steps": [
+{
+"en": "Replace one H by D: CH₃CHDOH is chiral.",
+"hi": "एक H को D से बदलिए: CH₃CHDOH, chiral है।"
+},
+{
+"en": "Replacing the other gives the enantiomer.",
+"hi": "दूसरे को बदलने से enantiomer मिलता है।"
+},
+{
+"en": "So the H's are enantiotopic (pro-R and pro-S).",
+"hi": "इसलिए H, enantiotopic हैं (pro-R और pro-S)।"
+}
+],
+"a": {
+"en": "Enantiotopic.",
+"hi": "Enantiotopic।"
+},
+"mols": [
+[
+"CCO",
+"ethanol"
+]
+]
+},
+{
+"q": {
+"en": "Why does alcohol dehydrogenase remove only one specific H from ethanol?",
+"hi": "Alcohol dehydrogenase, ethanol से सिर्फ़ एक खास H क्यों हटाता है?"
+},
+"steps": [
+{
+"en": "The enzyme is chiral.",
+"hi": "Enzyme, chiral है।"
+},
+{
+"en": "Enantiotopic H's become diastereotopic in a chiral environment.",
+"hi": "Chiral environment में enantiotopic H, diastereotopic बन जाते हैं।"
+},
+{
+"en": "So the enzyme distinguishes pro-R from pro-S.",
+"hi": "इसलिए enzyme, pro-R को pro-S से अलग पहचानता है।"
+}
+],
+"a": {
+"en": "Chiral environments distinguish enantiotopic groups.",
+"hi": "Chiral environments, enantiotopic groups को अलग करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign the Re and Si faces of acetophenone's carbonyl carbon as you look at it.",
+"hi": "जैसे आप देखते हैं, acetophenone के carbonyl carbon की Re और Si faces बताइए।"
+},
+"steps": [
+{
+"en": "Rank the three groups on C: O > Ph > CH₃.",
+"hi": "C पर तीन groups की रैंक: O > Ph > CH₃।"
+},
+{
+"en": "Looking at one face, if O → Ph → CH₃ runs clockwise, that face is Re.",
+"hi": "एक face से देखते हुए, अगर O → Ph → CH₃ clockwise है, तो वह face Re है।"
+},
+{
+"en": "The opposite face is Si.",
+"hi": "उलटी face Si है।"
+}
+],
+"a": {
+"en": "Clockwise priority = Re; anticlockwise = Si.",
+"hi": "Clockwise priority = Re; anticlockwise = Si।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(R)-2-Phenylpropanal reacts with MeMgI. Are the two faces of its C=O enantiotopic or diastereotopic?",
+"hi": "(R)-2-Phenylpropanal, MeMgI से react करता है। इसके C=O की दोनों faces enantiotopic हैं या diastereotopic?"
+},
+"steps": [
+{
+"en": "The molecule already has a stereocentre.",
+"hi": "Molecule में पहले से stereocentre है।"
+},
+{
+"en": "Attack on either face gives two diastereomers.",
+"hi": "किसी भी face पर attack, दो diastereomers देता है।"
+},
+{
+"en": "So the faces are diastereotopic and react at different rates.",
+"hi": "इसलिए faces diastereotopic हैं और अलग rates पर react करती हैं।"
+}
+],
+"a": {
+"en": "Diastereotopic.",
+"hi": "Diastereotopic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do diastereotopic CH₂ protons often appear as separate signals in ¹H NMR?",
+"hi": "Diastereotopic CH₂ protons, ¹H NMR में अक्सर अलग signals क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "Diastereotopic groups are in different environments, even in achiral solvent.",
+"hi": "Diastereotopic groups, achiral solvent में भी अलग environments में हैं।"
+},
+{
+"en": "They have different chemical shifts.",
+"hi": "इनके chemical shifts अलग हैं।"
+},
+{
+"en": "They often couple to each other (geminal, ~12–15 Hz): an AB pattern.",
+"hi": "ये अक्सर एक-दूसरे से couple करते हैं (geminal, ~12–15 Hz): AB pattern।"
+}
+],
+"a": {
+"en": "Different environments → different shifts.",
+"hi": "अलग environments → अलग shifts।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbonyl carbon is prochiral towards EtMgBr?",
+"hi": "कौन-सा carbonyl carbon, EtMgBr के प्रति prochiral है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Acetaldehyde: addition of Et gives a stereocentre (butan-2-ol).",
+"hi": "Acetaldehyde: Et जोड़ने से stereocentre बनता है (butan-2-ol)।"
+}
+],
+"why_not": {
+"en": "A: gives propan-1-ol; C: gives 3-ethylpentan-3-ol (no stereocentre); D: two Ph groups.",
+"hi": "A: propan-1-ol देता है; C: 3-ethylpentan-3-ol (stereocentre नहीं); D: दो Ph groups।"
+},
+"options": [
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "pentan-3-one",
+"hi": "pentan-3-one"
+},
+{
+"en": "benzophenone",
+"hi": "benzophenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two faces of the C=O group of (R)-2-phenylpropanal, towards MeMgI, are:",
+"hi": "(R)-2-Phenylpropanal के C=O group के दोनों faces, MeMgI के प्रति, हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Diastereotopic: attack on each gives a different diastereoisomer.",
+"hi": "Diastereotopic: हर एक पर attack अलग diastereoisomer देता है।"
+}
+],
+"why_not": {
+"en": "A: would give one product; B: would give enantiomers; D: rotation does not make them equivalent.",
+"hi": "A: एक product देता; B: enantiomers देता; D: rotation उन्हें equivalent नहीं बनाता।"
+},
+"options": [
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+},
+{
+"en": "equivalent by rotation",
+"hi": "equivalent by rotation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NaBH₄ reduces acetophenone to racemic 1-phenylethanol.\nReason (R): The two faces of acetophenone's C=O are enantiotopic and an achiral reagent cannot distinguish them.",
+"hi": "Assertion (A): NaBH₄, acetophenone को racemic 1-phenylethanol में reduce करता है।\nReason (R): Acetophenone के C=O के दोनों faces enantiotopic हैं और achiral reagent उन्हें अलग नहीं कर सकता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many prochiral CH₂ groups (whose H's are enantiotopic or diastereotopic) are there in butan-2-ol?",
+"hi": "Butan-2-ol में कितने prochiral CH₂ groups (जिनके H's, enantiotopic या diastereotopic हैं) हैं?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "One: the C3 CH₂ (diastereotopic H's, since the molecule is chiral).",
+"hi": "एक: C3 CH₂ (diastereotopic H's, क्योंकि molecule chiral है)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two H atoms of the CH₂ group of ethanol are:",
+"hi": "Ethanol के CH₂ group के दो H atoms हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Enantiotopic.",
+"hi": "Enantiotopic।"
+}
+],
+"why_not": {
+"en": "A: replacement gives a chiral product. B: no stereocentre. C: no.",
+"hi": "A: बदलने से chiral product। B: कोई stereocentre नहीं। C: नहीं।"
+},
+"options": [
+{
+"en": "homotopic",
+"hi": "homotopic"
+},
+{
+"en": "diastereotopic",
+"hi": "diastereotopic"
+},
+{
+"en": "constitutionally different",
+"hi": "constitutionally different"
+},
+{
+"en": "enantiotopic",
+"hi": "enantiotopic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A face of a trigonal carbon on which the substituents decrease in priority clockwise is the:",
+"hi": "Trigonal carbon की वह face, जिस पर substituents की priority clockwise घटती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Re face.",
+"hi": "Re face।"
+}
+],
+"why_not": {
+"en": "A: anticlockwise. C, D: other terms.",
+"hi": "A: anticlockwise। C, D: दूसरे शब्द।"
+},
+"options": [
+{
+"en": "Si face",
+"hi": "Si face"
+},
+{
+"en": "Re face",
+"hi": "Re face"
+},
+{
+"en": "pro-S face",
+"hi": "pro-S face"
+},
+{
+"en": "exo face",
+"hi": "exo face"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diastereotopic protons in an achiral solvent:",
+"hi": "Achiral solvent में diastereotopic protons:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Can have different shifts.",
+"hi": "अलग shifts हो सकते हैं।"
+}
+],
+"why_not": {
+"en": "A, B: describe enantiotopic protons. D: they often couple.",
+"hi": "A, B: enantiotopic protons बताते हैं। D: ये अक्सर couple करते हैं।"
+},
+"options": [
+{
+"en": "always have identical shifts",
+"hi": "always have identical shifts"
+},
+{
+"en": "appear only in chiral solvents",
+"hi": "appear only in chiral solvents"
+},
+{
+"en": "can have different chemical shifts",
+"hi": "can have different chemical shifts"
+},
+{
+"en": "never couple",
+"hi": "never couple"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An enzyme can distinguish the two enantiotopic H atoms of ethanol.\nReason (R): In a chiral environment enantiotopic groups become diastereotopic.",
+"hi": "Assertion (A): Enzyme, ethanol के दो enantiotopic H atoms में भेद कर सकता है।\nReason (R): Chiral environment में enantiotopic groups, diastereotopic बन जाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "All the diastereoselective reactions so far turn a planar, trigonal carbon into a new tetrahedral stereocentre. A trigonal carbon that is not itself stereogenic but can become a stereocentre in one step is called prochiral. The carbonyl carbon of acetaldehyde is prochiral (adding a nucleophile other than H or Me creates a stereocentre); that of acetone is not when the nucleophile is methyl (2-methylpropan-2-ol has no stereocentre), but it is prochiral towards, say, ethyl.",
+"hi": "अब तक की सभी diastereoselective reactions, planar, trigonal carbon को नया tetrahedral stereocentre बनाती हैं। जो trigonal carbon खुद stereogenic नहीं है पर एक step में stereocentre बन सकता है, उसे prochiral कहते हैं। Acetaldehyde का carbonyl carbon prochiral है (H या Me के अलावा कोई nucleophile जोड़ने से stereocentre बनता है); acetone का, nucleophile methyl हो तो नहीं (2-methylpropan-2-ol में stereocentre नहीं), पर ethyl जैसे nucleophile के लिए prochiral है।"
+},
+{
+"en": "Tetrahedral carbons can be prochiral too. A carbon carrying two identical groups is not a stereocentre, but replacing one of them by something different creates one. The CH₂ of glycine is prochiral: replacing one H by D gives a chiral glycine-d. The central carbon of a disubstituted malonate becomes a stereocentre when one ester is converted into an acid. These ideas match the definitions of ORG-28: replacing one of two enantiotopic groups gives one of two enantiomers; replacing one of two diastereotopic groups gives one of two diastereoisomers.",
+"hi": "Tetrahedral carbons भी prochiral हो सकते हैं। दो identical groups वाला carbon stereocentre नहीं है, पर उनमें से एक को कुछ अलग से बदलने पर बन जाता है। Glycine का CH₂ prochiral है: एक H को D से बदलने पर chiral glycine-d मिलता है। Disubstituted malonate का central carbon तब stereocentre बनता है जब एक ester को acid में बदला जाए। ये विचार ORG-28 की परिभाषाओं से मेल खाते हैं: दो enantiotopic groups में से एक बदलने पर दो enantiomers में से एक मिलता है; दो diastereotopic groups में से एक बदलने पर दो diastereoisomers में से एक।"
+},
+{
+"en": "The same language applies to the faces of a C=O or C=C group. If attack on the two faces gives enantiomers, the faces are enantiotopic (acetaldehyde + EtMgBr); if it gives diastereoisomers, the faces are diastereotopic (any carbonyl compound that already contains a stereocentre); if it gives the same compound, they are homotopic (acetone + MeLi). Achiral reagents cannot distinguish enantiotopic faces (racemic products), but they can distinguish diastereotopic faces, because the transition states are diastereomeric and have different energies. Almost every stereoselective reaction in ORG-29 used a double bond with diastereotopic faces, differentiated by steric hindrance or by a directing group.",
+"hi": "यही भाषा C=O या C=C group के faces पर लागू है। अगर दोनों faces पर attack, enantiomers देता है, तो faces enantiotopic हैं (acetaldehyde + EtMgBr); अगर diastereoisomers देता है, तो faces diastereotopic हैं (कोई भी carbonyl compound जिसमें पहले से stereocentre है); अगर वही compound देता है, तो homotopic हैं (acetone + MeLi)। Achiral reagents, enantiotopic faces को अलग नहीं कर सकते (racemic products), पर diastereotopic faces को कर सकते हैं, क्योंकि transition states diastereomeric हैं और उनकी energies अलग हैं। ORG-29 की लगभग हर stereoselective reaction में diastereotopic faces वाला double bond था, जिन्हें steric hindrance या directing group से अलग किया गया।"
+},
+{
+"en": "Groups and faces can be labelled. For enantiotopic groups at a prochiral tetrahedral centre, give the group in question an imaginary priority just above its twin (G > H) and assign R or S as usual: an H that would give an R centre is pro-R, otherwise pro-S. For the faces of a trigonal carbon, look at the carbon from one face and rank its three substituents by the CIP rules: if 1 → 2 → 3 runs clockwise the face is Re, if anticlockwise Si. In acetaldehyde viewed from the front with O at the top, CH₃ at lower left and H at lower right, the sequence runs anticlockwise, so that is the Si face. These labels, like R and S, are just names; enzymes, which are chiral, routinely distinguish pro-R and pro-S hydrogens and Re and Si faces (NADH reductions, for example).",
+"hi": "Groups और faces को label किया जा सकता है। Prochiral tetrahedral centre पर enantiotopic groups के लिए, संबंधित group को उसके जुड़वाँ से ठीक ऊपर काल्पनिक priority दीजिए (G > H) और सामान्य तरीके से R या S assign कीजिए: जो H, R centre देता, वह pro-R है, वरना pro-S। Trigonal carbon के faces के लिए, carbon को एक face से देखिए और उसके तीन substituents को CIP नियमों से rank कीजिए: अगर 1 → 2 → 3 clockwise है तो face Re, anticlockwise तो Si। Acetaldehyde को सामने से देखने पर, O ऊपर, CH₃ नीचे बाएँ और H नीचे दाएँ, sequence anticlockwise है, इसलिए वह Si face है। ये labels, R और S की तरह, सिर्फ नाम हैं; enzymes, जो chiral हैं, आम तौर पर pro-R और pro-S hydrogens और Re व Si faces को अलग करते हैं (उदाहरण के लिए NADH reductions)।"
+}
+],
+"fig": "y03_prochirality",
+"key": {
+"en": "Prochiral: a trigonal carbon (or a tetrahedral C with two identical groups) that becomes a stereocentre in one step. Faces or groups are homotopic, enantiotopic or diastereotopic; achiral reagents can distinguish only diastereotopic ones. Labels: pro-R/pro-S for groups, Re/Si for faces.",
+"hi": "Prochiral: trigonal carbon (या दो identical groups वाला tetrahedral C) जो एक step में stereocentre बनता है। Faces या groups homotopic, enantiotopic या diastereotopic होते हैं; achiral reagents सिर्फ diastereotopic वालों को अलग कर सकते हैं। Labels: groups के लिए pro-R/pro-S, faces के लिए Re/Si।"
+},
+"figs": [
+"y03_prochirality"
+]
+}
+]
+},
+"ORG-30-04": {
+"examples": [
+{
+"q": {
+"en": "Draw the Felkin–Anh reactive conformation for (S)-2-phenylpropanal reacting with a nucleophile.",
+"hi": "(S)-2-phenylpropanal की nucleophile से reaction के लिए Felkin–Anh reactive conformation बताइए।"
+},
+"steps": [
+{
+"en": "Groups on the α-carbon: Large = Ph, Medium = Me, Small = H.",
+"hi": "α-carbon पर groups: Large = Ph, Medium = Me, Small = H।"
+},
+{
+"en": "Place Ph perpendicular to the C=O plane.",
+"hi": "Ph को C=O plane के लंबवत रखिए।"
+},
+{
+"en": "Of the two such conformers, use the one where the nucleophile passes the small group (H).",
+"hi": "ऐसे दो conformers में, उसे लीजिए जिसमें nucleophile, छोटे group (H) के पास से गुज़रे।"
+}
+],
+"a": {
+"en": "Large perpendicular; Nu passes Small.",
+"hi": "Large लंबवत; Nu, Small के पास से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the large group placed perpendicular to the carbonyl?",
+"hi": "Large group को carbonyl के लंबवत क्यों रखा जाता है?"
+},
+"steps": [
+{
+"en": "This keeps it out of the path of the incoming nucleophile.",
+"hi": "इससे यह आने वाले nucleophile के रास्ते से बाहर रहता है।"
+},
+{
+"en": "It also removes eclipsing with the carbonyl substituents.",
+"hi": "यह carbonyl substituents से eclipsing भी हटाता है।"
+},
+{
+"en": "The σ* of the C–L bond is aligned to mix with π*, lowering the LUMO.",
+"hi": "C–L bond का σ*, π* से मिलने के लिए aligned है, LUMO घटाता है।"
+}
+],
+"a": {
+"en": "Steric and orbital reasons.",
+"hi": "Steric और orbital कारण।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "PhCH(Me)COMe is reduced by LiAlH₄. Which diastereomer forms mainly?",
+"hi": "PhCH(Me)COMe को LiAlH₄ से reduce किया जाता है। मुख्यतः कौन सा diastereomer बनता है?"
+},
+"steps": [
+{
+"en": "Felkin–Anh conformation: Ph perpendicular.",
+"hi": "Felkin–Anh conformation: Ph लंबवत।"
+},
+{
+"en": "Hydride attacks past H at the Bürgi–Dunitz angle.",
+"hi": "Hydride, Bürgi–Dunitz angle पर H के पास से attack करता है।"
+},
+{
+"en": "This gives the Felkin product, often called syn or anti depending on drawing (here anti in zig-zag).",
+"hi": "इससे Felkin product मिलता है (यहाँ zig-zag में anti)।"
+}
+],
+"a": {
+"en": "The Felkin diastereomer (about 3:1 to 4:1 with LiAlH₄).",
+"hi": "Felkin diastereomer (LiAlH₄ से लगभग 3:1 से 4:1)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the nucleophile approach at about 107°, not 90°?",
+"hi": "Nucleophile, 90° की जगह लगभग 107° पर क्यों आता है?"
+},
+"steps": [
+{
+"en": "It attacks the π* orbital, which is largest on carbon and points away from O.",
+"hi": "यह π* orbital पर attack करता है, जो carbon पर सबसे बड़ा है और O से दूर है।"
+},
+{
+"en": "Electron repulsion from the oxygen pushes the path obtuse.",
+"hi": "Oxygen से electron repulsion, रास्ते को obtuse धकेलता है।"
+},
+{
+"en": "This is the Bürgi–Dunitz trajectory.",
+"hi": "यह Bürgi–Dunitz trajectory है।"
+}
+],
+"a": {
+"en": "Bürgi–Dunitz angle ≈ 107°.",
+"hi": "Bürgi–Dunitz angle ≈ 107°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Because of the 107° angle, which α-substituent does the nucleophile pass closest to?",
+"hi": "107° angle के कारण, nucleophile किस α-substituent के सबसे पास से गुज़रता है?"
+},
+"steps": [
+{
+"en": "The obtuse path brings the Nu over the α-carbon.",
+"hi": "Obtuse रास्ता, Nu को α-carbon के ऊपर लाता है।"
+},
+{
+"en": "It passes between the two non-perpendicular groups.",
+"hi": "यह दो non-perpendicular groups के बीच से गुज़रता है।"
+},
+{
+"en": "It prefers to pass the Small group rather than the Medium.",
+"hi": "यह Medium की जगह Small group के पास से गुज़रना पसंद करता है।"
+}
+],
+"a": {
+"en": "Past the small group.",
+"hi": "Small group के पास से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does increasing the size of the ketone R group (R–CO–CH(Me)Ph) affect Felkin selectivity?",
+"hi": "Ketone R group (R–CO–CH(Me)Ph) का आकार बढ़ाने से Felkin selectivity पर क्या असर होता है?"
+},
+"steps": [
+{
+"en": "A bigger R group clashes more with the medium group in the non-Felkin TS.",
+"hi": "बड़ा R group, non-Felkin TS में medium group से ज़्यादा टकराता है।"
+},
+{
+"en": "Selectivity increases (Me < Et < i-Pr < t-Bu).",
+"hi": "Selectivity बढ़ती है (Me < Et < i-Pr < t-Bu)।"
+},
+{
+"en": "Aldehydes (R = H) are the least selective.",
+"hi": "Aldehydes (R = H) सबसे कम selective हैं।"
+}
+],
+"a": {
+"en": "Larger R → higher selectivity.",
+"hi": "बड़ा R → ज़्यादा selectivity।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the Felkin–Anh model the reactive conformation places which group perpendicular to C=O?",
+"hi": "Felkin–Anh model में reactive conformation किस group को C=O के लंबवत रखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The largest group (L) on the α-carbon.",
+"hi": "α-carbon पर सबसे बड़ा group (L)।"
+}
+],
+"why_not": {
+"en": "A–C: wrong group.",
+"hi": "A–C: गलत group।"
+},
+"options": [
+{
+"en": "the smallest group",
+"hi": "the smallest group"
+},
+{
+"en": "the carbonyl R group",
+"hi": "the carbonyl R group"
+},
+{
+"en": "the medium group",
+"hi": "the medium group"
+},
+{
+"en": "the largest α-group",
+"hi": "the largest α-group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Felkin–Anh transition state, the nucleophile approaches:",
+"hi": "Felkin–Anh transition state में nucleophile आता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "At ≈ 107° to C=O, anti to L, passing the small group S.",
+"hi": "C=O से ≈ 107° पर, L के anti, small group S के पास से।"
+}
+],
+"why_not": {
+"en": "A: not the Bürgi–Dunitz angle; C, D: more hindered paths.",
+"hi": "A: Bürgi–Dunitz angle नहीं; C, D: ज़्यादा hindered रास्ते।"
+},
+"options": [
+{
+"en": "along the C=O axis, from the side opposite to O",
+"hi": "along the C=O axis, from the side opposite to O"
+},
+{
+"en": "at ≈ 107° to C=O, anti to L and past S",
+"hi": "at ≈ 107° to C=O, anti to L and past S"
+},
+{
+"en": "syn to L, to avoid S",
+"hi": "syn to L, to avoid S"
+},
+{
+"en": "perpendicular to C=O, past M",
+"hi": "perpendicular to C=O, past M"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Felkin–Anh selectivity does not require the reactive conformer to be the most stable one.\nReason (R): Conformers interconvert much faster than they react, so product ratios reflect transition-state energies (Curtin–Hammett).",
+"hi": "Assertion (A): Felkin–Anh selectivity के लिए reactive conformer का सबसे stable होना ज़रूरी नहीं।\nReason (R): Conformers, react करने से बहुत तेज़ी से आपस में बदलते हैं, इसलिए product ratios, transition-state energies दिखाते हैं (Curtin–Hammett)।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why LiAlH₄ reduction of 2-phenylpentan-3-one gives mainly the anti alcohol, but EtMgBr addition to 2-phenylpropanal gives mainly the syn alcohol.",
+"hi": "समझाइए कि 2-phenylpentan-3-one का LiAlH₄ reduction मुख्य रूप से anti alcohol क्यों देता है, पर 2-phenylpropanal में EtMgBr addition मुख्य रूप से syn alcohol।"
+},
+"answer": "Same Felkin face; swapping the incoming and resident groups swaps the product.",
+"steps": [
+{
+"en": "Both substrates react in the Felkin–Anh conformation with Ph (L) perpendicular to C=O, and the nucleophile attacks anti to Ph, past H.",
+"hi": "दोनों substrates, Ph (L) को C=O के लंबवत रखते हुए Felkin–Anh conformation में react करते हैं, और nucleophile, Ph के anti, H के पास से attack करता है।"
+},
+{
+"en": "The same face is attacked, but in one case Et is already on the carbonyl carbon and H arrives, in the other H is already there and Et arrives, so the products are opposite diastereoisomers (≈ 3:1 each).",
+"hi": "वही face attack होता है, पर एक case में Et पहले से carbonyl carbon पर है और H आता है, दूसरे में H पहले से है और Et आता है, इसलिए products उल्टे diastereoisomers हैं (हर एक ≈ 3:1)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Bürgi–Dunitz angle for nucleophilic attack on C=O is about:",
+"hi": "C=O पर nucleophilic attack का Bürgi–Dunitz angle लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "107°.",
+"hi": "107°।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "107°",
+"hi": "107°"
+},
+{
+"en": "180°",
+"hi": "180°"
+},
+{
+"en": "60°",
+"hi": "60°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In 2-phenylpropanal, the 'medium' group in the Felkin–Anh model is:",
+"hi": "2-phenylpropanal में, Felkin–Anh model में 'medium' group है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Methyl.",
+"hi": "Methyl।"
+}
+],
+"why_not": {
+"en": "A: large. B: small. D: the reacting group.",
+"hi": "A: large। B: small। D: reacting group।"
+},
+"options": [
+{
+"en": "phenyl",
+"hi": "phenyl"
+},
+{
+"en": "hydrogen",
+"hi": "hydrogen"
+},
+{
+"en": "methyl",
+"hi": "methyl"
+},
+{
+"en": "the CHO group",
+"hi": "the CHO group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Felkin selectivity for R–CO–CH(Me)Ph is highest for R =",
+"hi": "R–CO–CH(Me)Ph के लिए Felkin selectivity सबसे ज़्यादा है, R ="
+},
+"answer": "D",
+"steps": [
+{
+"en": "t-Bu.",
+"hi": "t-Bu।"
+}
+],
+"why_not": {
+"en": "A, B, C: smaller R, lower selectivity.",
+"hi": "A, B, C: छोटा R, कम selectivity।"
+},
+"options": [
+{
+"en": "H",
+"hi": "H"
+},
+{
+"en": "Me",
+"hi": "Me"
+},
+{
+"en": "Et",
+"hi": "Et"
+},
+{
+"en": "t-Bu",
+"hi": "t-Bu"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the Felkin–Anh model the largest α-group is placed perpendicular to C=O.\nReason (R): This aligns σ*(C–L) with π* and keeps L away from the nucleophile.",
+"hi": "Assertion (A): Felkin–Anh model में सबसे बड़ा α-group, C=O के लंबवत रखा जाता है।\nReason (R): इससे σ*(C–L), π* से aligned होता है और L, nucleophile से दूर रहता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When the stereocentre is directly next to a carbonyl group, an open-chain compound can react with useful selectivity. Reduction of 2-phenylpentan-3-one with LiAlH₄ gives about three times as much of the anti alcohol as the syn; addition of EtMgBr to 2-phenylpropanal gives the same two alcohols, but now about 3:1 in favour of syn. The nucleophile in each case attacks the same face of the carbonyl group as drawn; the products differ because the group that arrives (H or Et) and the group already present have swapped roles.",
+"hi": "जब stereocentre सीधे carbonyl group के पास हो, तो open-chain compound भी उपयोगी selectivity से react कर सकता है। LiAlH₄ से 2-phenylpentan-3-one का reduction, syn की तुलना में लगभग तीन गुना anti alcohol देता है; 2-phenylpropanal में EtMgBr का addition वही दो alcohols देता है, पर अब लगभग 3:1 syn के पक्ष में। हर case में nucleophile, drawing के अनुसार carbonyl group के एक ही face पर attack करता है; products इसलिए अलग हैं क्योंकि आने वाले group (H या Et) और पहले से मौजूद group की भूमिकाएँ बदल गई हैं।"
+},
+{
+"en": "Explaining this needs two steps: decide which conformations of the carbonyl compound matter, and then decide which of them is the most reactive and along which path. View the molecule down the bond from the stereocentre to the carbonyl carbon, with the carbonyl carbon in front. Staggered conformations with the largest group (L) perpendicular to the C=O bond are the important ones; there are two, mirror-related in their arrangement of the medium (M) and small (S) groups. Nucleophiles approach the carbonyl carbon at the Bürgi–Dunitz angle of about 107° to the C=O bond (ORG-07), which means from either face, somewhat away from oxygen.",
+"hi": "इसे समझाने के दो steps हैं: तय कीजिए कि carbonyl compound के कौन-से conformations मायने रखते हैं, और फिर कौन-सा सबसे reactive है और किस रास्ते से। Molecule को stereocentre से carbonyl carbon तक के bond के साथ देखिए, carbonyl carbon सामने। सबसे बड़े group (L) को C=O bond के लंबवत रखने वाले staggered conformations ज़रूरी हैं; ऐसे दो हैं, medium (M) और small (S) groups की व्यवस्था में एक-दूसरे के दर्पण। Nucleophiles, carbonyl carbon तक C=O bond से लगभग 107° के Bürgi–Dunitz angle पर आते हैं (ORG-07), यानी किसी भी face से, oxygen से थोड़ा दूर।"
+},
+{
+"en": "Of the four possible trajectories (two conformers, two faces each), three pass within about 30° of L or M. Only one passes the small group S (usually H): attack anti to L and past S. That conformer reacts, and it does not matter whether it is the more populated one, because the conformers interconvert much faster than they react (Curtin–Hammett). This is the Felkin–Anh model, supported by calculations and many experiments. With L = Ph, M = Me and S = H for 2-phenylpropanal, attack of Et along the favoured path gives the syn alcohol; with the ketone, H⁻ arriving along the same path gives the anti alcohol.",
+"hi": "चार संभावित trajectories (दो conformers, हर एक के दो faces) में से तीन, L या M के लगभग 30° के भीतर से गुज़रती हैं। सिर्फ एक small group S (आम तौर पर H) के पास से गुज़रती है: L के anti और S के पास से attack। वही conformer react करता है, और इससे फर्क नहीं पड़ता कि वह ज़्यादा populated है या नहीं, क्योंकि conformers, react करने से बहुत तेज़ी से आपस में बदलते हैं (Curtin–Hammett)। यही Felkin–Anh model है, जिसे calculations और कई experiments का समर्थन है। 2-Phenylpropanal के लिए L = Ph, M = Me और S = H के साथ, पसंदीदा रास्ते से Et का attack, syn alcohol देता है; ketone के साथ, उसी रास्ते से आने वाला H⁻, anti alcohol देता है।"
+},
+{
+"en": "Earlier models were different. Cram's rule (1952) placed the large group eclipsing the R group of the carbonyl and predicted attack past the small group; it gives the same answer as Felkin–Anh in simple cases but for the wrong reason. Felkin (1968) pointed out that torsional strain favours staggered transition states, and Anh added the Bürgi–Dunitz trajectory, which explains why attack anti to L and past S is preferred. The Felkin–Anh model also explains why selectivity increases with the size difference between L and M, and why bulky nucleophiles (trialkylborohydrides, t-BuMgBr) can be more selective than small ones.",
+"hi": "पहले के models अलग थे। Cram का नियम (1952) बड़े group को carbonyl के R group को eclipse करते हुए रखता था और small group के पास से attack predict करता था; simple cases में यह Felkin–Anh जैसा ही उत्तर देता है पर गलत कारण से। Felkin (1968) ने बताया कि torsional strain, staggered transition states को पसंद करता है, और Anh ने Bürgi–Dunitz trajectory जोड़ी, जो समझाती है कि L के anti और S के पास से attack क्यों पसंद है। Felkin–Anh model यह भी समझाता है कि L और M के size अंतर के साथ selectivity क्यों बढ़ती है, और bulky nucleophiles (trialkylborohydrides, t-BuMgBr) छोटे वालों से ज़्यादा selective क्यों हो सकते हैं।"
+}
+],
+"fig": "y04_felkin_examples",
+"key": {
+"en": "Felkin–Anh: in the reactive conformation the largest α-group is perpendicular to C=O, and the nucleophile attacks anti to it along the Bürgi–Dunitz trajectory, passing the smallest group. Acyclic selectivities are modest (≈ 3:1) because the L/M/S distinction is small.",
+"hi": "Felkin–Anh: reactive conformation में सबसे बड़ा α-group, C=O के लंबवत है, और nucleophile, Bürgi–Dunitz trajectory से उसके anti, सबसे छोटे group के पास से attack करता है। Acyclic selectivities मध्यम (≈ 3:1) हैं क्योंकि L/M/S अंतर छोटा है।"
+},
+"figs": [
+"y04_felkin_examples",
+"n02_felkin_anh_model"
+]
+}
+]
+},
+"ORG-30-05": {
+"examples": [
+{
+"q": {
+"en": "In 2-methoxypropanal, which group is placed perpendicular in the polar Felkin–Anh model?",
+"hi": "2-methoxypropanal में, polar Felkin–Anh model में कौन सा group लंबवत रखा जाता है?"
+},
+"steps": [
+{
+"en": "The groups are OMe, Me and H.",
+"hi": "Groups हैं OMe, Me और H।"
+},
+{
+"en": "The electronegative OMe is placed perpendicular, even though Me is similar in size.",
+"hi": "Electronegative OMe लंबवत रखा जाता है, भले ही Me आकार में समान हो।"
+},
+{
+"en": "Its σ*(C–O) is low in energy and mixes best with π*.",
+"hi": "इसका σ*(C–O), कम energy का है और π* से सबसे अच्छा मिलता है।"
+}
+],
+"a": {
+"en": "OMe perpendicular.",
+"hi": "OMe लंबवत।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does σ*/π* mixing make the C=O more reactive?",
+"hi": "σ*/π* mixing, C=O को ज़्यादा reactive क्यों बनाती है?"
+},
+"steps": [
+{
+"en": "Mixing two empty orbitals gives a new lower-energy combination.",
+"hi": "दो खाली orbitals मिलकर, नया कम energy वाला combination देते हैं।"
+},
+{
+"en": "A lower LUMO interacts better with the nucleophile's HOMO.",
+"hi": "कम LUMO, nucleophile के HOMO से बेहतर interact करता है।"
+},
+{
+"en": "The C–X bond must be parallel to the π system for this.",
+"hi": "इसके लिए C–X bond, π system के समानांतर होना चाहिए।"
+}
+],
+"a": {
+"en": "Lower LUMO, faster attack.",
+"hi": "कम LUMO, तेज़ attack।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are α-halo ketones very reactive in SN2 reactions?",
+"hi": "α-halo ketones, SN2 reactions में बहुत reactive क्यों हैं?"
+},
+"steps": [
+{
+"en": "The C=O π* and C–X σ* are aligned.",
+"hi": "C=O π* और C–X σ* aligned हैं।"
+},
+{
+"en": "They mix to give a low LUMO at the CH₂X carbon.",
+"hi": "ये मिलकर CH₂X carbon पर कम LUMO देते हैं।"
+},
+{
+"en": "Attack at that carbon is accelerated (up to ~10⁴ times).",
+"hi": "उस carbon पर attack तेज़ होता है (~10⁴ गुना तक)।"
+}
+],
+"a": {
+"en": "Same orbital mixing, seen in SN2.",
+"hi": "वही orbital mixing, SN2 में दिखती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An N,N-dibenzyl α-amino aldehyde reacts with a Grignard reagent. Which diastereomer forms?",
+"hi": "N,N-dibenzyl α-amino aldehyde, Grignard reagent से react करता है। कौन सा diastereomer बनता है?"
+},
+"steps": [
+{
+"en": "Bn₂N is bulky and electronegative.",
+"hi": "Bn₂N, bulky और electronegative है।"
+},
+{
+"en": "It cannot chelate well (too hindered), so polar Felkin–Anh applies.",
+"hi": "यह ठीक से chelate नहीं कर सकता (बहुत hindered), इसलिए polar Felkin–Anh लागू होता है।"
+},
+{
+"en": "The nucleophile attacks anti to NBn₂, past H.",
+"hi": "Nucleophile, NBn₂ के anti, H के पास से attack करता है।"
+}
+],
+"a": {
+"en": "The anti (Felkin) amino alcohol, high selectivity.",
+"hi": "anti (Felkin) amino alcohol, ज़्यादा selectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction gives 95:5 diastereomers. What is the de?",
+"hi": "एक reaction, 95:5 diastereomers देती है। de क्या है?"
+},
+"steps": [
+{
+"en": "de = (major − minor)/(major + minor) × 100.",
+"hi": "de = (major − minor)/(major + minor) × 100।"
+},
+{
+"en": "(95 − 5)/100 × 100 = 90.",
+"hi": "(95 − 5)/100 × 100 = 90।"
+},
+{
+"en": "So de = 90%.",
+"hi": "इसलिए de = 90%।"
+}
+],
+"a": {
+"en": "90% de.",
+"hi": "90% de।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does an α-OTBS aldehyde follow polar Felkin–Anh while an α-OBn aldehyde with MgBr₂ follows chelation?",
+"hi": "α-OTBS aldehyde, polar Felkin–Anh क्यों मानता है जबकि MgBr₂ के साथ α-OBn aldehyde, chelation?"
+},
+"steps": [
+{
+"en": "OTBS is bulky and its O is a poor Lewis base.",
+"hi": "OTBS bulky है और इसका O, कमज़ोर Lewis base है।"
+},
+{
+"en": "It cannot chelate, so polar Felkin–Anh decides.",
+"hi": "यह chelate नहीं कर सकता, इसलिए polar Felkin–Anh तय करता है।"
+},
+{
+"en": "OBn can chelate with Mg²⁺, locking a different conformation.",
+"hi": "OBn, Mg²⁺ से chelate कर सकता है, एक अलग conformation lock करता है।"
+}
+],
+"a": {
+"en": "Protecting group switches the model.",
+"hi": "Protecting group, model बदलता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the polar Felkin–Anh model, an α-OR group is placed perpendicular to C=O because:",
+"hi": "Polar Felkin–Anh model में α-OR group को C=O के लंबवत रखा जाता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "σ*(C–O) mixes with π*(C=O), lowering the LUMO, only in that geometry.",
+"hi": "सिर्फ उस geometry में σ*(C–O), π*(C=O) से मिलकर LUMO घटाता है।"
+}
+],
+"why_not": {
+"en": "B: size is not the reason; C: no H-bond donor; A: chelation is a different model.",
+"hi": "B: size कारण नहीं; C: कोई H-bond donor नहीं; A: chelation अलग model है।"
+},
+"options": [
+{
+"en": "it chelates lithium",
+"hi": "it chelates lithium"
+},
+{
+"en": "OR is always the largest group",
+"hi": "OR is always the largest group"
+},
+{
+"en": "it hydrogen-bonds to the nucleophile",
+"hi": "it hydrogen-bonds to the nucleophile"
+},
+{
+"en": "σ*(C–O) and π*(C=O) mix to lower the LUMO",
+"hi": "σ*(C–O) and π*(C=O) mix to lower the LUMO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An N,N-dibenzyl α-amino aldehyde reacts with the lithium enolate of methyl acetate with ≈ 20:1 selectivity. The group perpendicular to C=O in the reactive conformation is:",
+"hi": "N,N-dibenzyl α-amino aldehyde, methyl acetate के lithium enolate से ≈ 20:1 selectivity के साथ react करता है। Reactive conformation में C=O के लंबवत group है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NBn₂ (electronegative, polar Felkin–Anh).",
+"hi": "NBn₂ (electronegative, polar Felkin–Anh)।"
+}
+],
+"why_not": {
+"en": "A: would be 'large' only sterically; B: the small group; D: the nucleophile.",
+"hi": "A: सिर्फ sterically 'large' होता; B: small group; D: nucleophile।"
+},
+"options": [
+{
+"en": "the sec-butyl group",
+"hi": "the sec-butyl group"
+},
+{
+"en": "H",
+"hi": "H"
+},
+{
+"en": "NBn₂",
+"hi": "NBn₂"
+},
+{
+"en": "the enolate",
+"hi": "the enolate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): α-Chloro ketones react with nucleophiles in SN2 reactions much faster than alkyl chlorides.\nReason (R): The C–Cl σ* and C=O π* orbitals mix when C–Cl is perpendicular to C=O, giving a lower LUMO.",
+"hi": "Assertion (A): α-Chloro ketones, nucleophiles से SN2 reactions में alkyl chlorides से बहुत तेज़ react करते हैं।\nReason (R): C–Cl, C=O के लंबवत होने पर C–Cl σ* और C=O π* orbitals मिलते हैं, कम LUMO देते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (≈ 5000× faster for chloroacetone vs MeCl, ORG-14).",
+"hi": "दोनों सही; R, A को समझाता है (MeCl की तुलना में chloroacetone ≈ 5000× तेज़, ORG-14)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A reaction gives a 20:1 ratio of diastereoisomers. What is the diastereomeric excess (de, %) to the nearest whole number?",
+"hi": "एक reaction, diastereoisomers का 20:1 ratio देती है। Diastereomeric excess (de, %) निकटतम पूर्णांक तक क्या है?"
+},
+"answer": "90",
+"steps": [
+{
+"en": "de = (20 − 1)/(20 + 1) × 100 = 90.5% ≈ 90%.",
+"hi": "de = (20 − 1)/(20 + 1) × 100 = 90.5% ≈ 90%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the polar Felkin–Anh model the group placed perpendicular to C=O is the:",
+"hi": "Polar Felkin–Anh model में C=O के लंबवत रखा जाने वाला group है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Most electronegative.",
+"hi": "सबसे electronegative।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "smallest group",
+"hi": "smallest group"
+},
+{
+"en": "most electronegative group",
+"hi": "most electronegative group"
+},
+{
+"en": "group that chelates",
+"hi": "group that chelates"
+},
+{
+"en": "most electropositive group",
+"hi": "most electropositive group"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A reaction gives a 95:5 ratio of diastereomers. What is the de (%)?",
+"hi": "एक reaction, 95:5 अनुपात में diastereomers देती है। de (%) क्या है?"
+},
+"answer": "90",
+"steps": [
+{
+"en": "(95 − 5)/100 × 100 = 90.",
+"hi": "(95 − 5)/100 × 100 = 90।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "α-Chloroketones are fast SN2 substrates because:",
+"hi": "α-Chloroketones तेज़ SN2 substrates हैं क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "σ*/π* mixing lowers the LUMO.",
+"hi": "σ*/π* mixing, LUMO घटाती है।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "the C=O is a leaving group",
+"hi": "the C=O is a leaving group"
+},
+{
+"en": "they form carbocations",
+"hi": "they form carbocations"
+},
+{
+"en": "they are sterically unhindered",
+"hi": "they are sterically unhindered"
+},
+{
+"en": "σ*(C–Cl) mixes with π*(C=O), lowering the LUMO",
+"hi": "σ*(C–Cl) mixes with π*(C=O), lowering the LUMO"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): N,N-Dibenzyl α-amino aldehydes give Felkin products with Grignard reagents.\nReason (R): Bn₂N is too hindered to chelate effectively.",
+"hi": "Assertion (A): N,N-Dibenzyl α-amino aldehydes, Grignard reagents से Felkin products देते हैं।\nReason (R): Bn₂N, प्रभावी chelation के लिए बहुत hindered है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When the α-substituent is an electronegative atom, its size no longer decides which group lies perpendicular to the carbonyl. The C=O π* orbital and the σ* orbital of an adjacent C–X bond can mix to give a new, lower-energy LUMO, but only when the C–X bond is perpendicular to the C=O plane, so that the orbitals are parallel. The same overlap explains why α-halo ketones undergo SN2 reactions thousands of times faster than simple alkyl halides (ORG-14): there, X is a leaving group and is displaced.",
+"hi": "जब α-substituent electronegative atom हो, तो उसका size यह तय नहीं करता कि कौन-सा group carbonyl के लंबवत रहेगा। C=O का π* orbital और पड़ोसी C–X bond का σ* orbital मिलकर नया, कम-energy LUMO दे सकते हैं, पर सिर्फ तब जब C–X bond, C=O plane के लंबवत हो, ताकि orbitals parallel हों। यही overlap समझाता है कि α-halo ketones, simple alkyl halides से हज़ारों गुना तेज़ SN2 reactions क्यों करते हैं (ORG-14): वहाँ X leaving group है और हटा दिया जाता है।"
+},
+{
+"en": "If X is not a good leaving group (OR, NR₂, SR), a nucleophile attacking this mixed LUMO simply adds to the carbonyl group. Conformations with C–X perpendicular to C=O are therefore the most reactive ones, whatever the size of X, and we treat X as the 'large' group in the Felkin–Anh model. This is often called the polar (or electronic) Felkin–Anh model. Because the electronegative group both activates and orients, selectivities are often higher than in the purely steric case.",
+"hi": "अगर X अच्छा leaving group नहीं है (OR, NR₂, SR), तो इस mixed LUMO पर attack करने वाला nucleophile बस carbonyl group पर जुड़ जाता है। इसलिए C–X को C=O के लंबवत रखने वाले conformations सबसे reactive हैं, X का size चाहे जो हो, और हम X को Felkin–Anh model में 'large' group मानते हैं। इसे अक्सर polar (या electronic) Felkin–Anh model कहते हैं। क्योंकि electronegative group activate भी करता है और दिशा भी देता है, selectivities अक्सर शुद्ध steric case से ज़्यादा होती हैं।"
+},
+{
+"en": "The marine anticancer agent dolastatin contains an unusual amino acid with three stereocentres. Chemists made it from the common amino acid isoleucine: the amino group was protected as NBn₂, the acid converted into the aldehyde, and the aldehyde treated with the lithium enolate of methyl acetate. The aldol product formed with about 20:1 selectivity. Working back from the product shows that the NBn₂ group, not the branched alkyl group, lies perpendicular to C=O in the reactive conformation, and the high selectivity reflects the extra activation from σ*(C–N)/π* mixing. Because isoleucine is enantiopure, the product is a single enantiomer.",
+"hi": "Marine anticancer agent dolastatin में तीन stereocentres वाला एक असामान्य amino acid है। Chemists ने इसे आम amino acid isoleucine से बनाया: amino group को NBn₂ के रूप में protect किया गया, acid को aldehyde में बदला गया, और aldehyde को methyl acetate के lithium enolate से treat किया गया। Aldol product लगभग 20:1 selectivity से बना। Product से पीछे की ओर सोचने पर दिखता है कि reactive conformation में branched alkyl group नहीं, बल्कि NBn₂ group, C=O के लंबवत है, और ऊँची selectivity, σ*(C–N)/π* mixing से अतिरिक्त activation दिखाती है। क्योंकि isoleucine enantiopure है, product single enantiomer है।"
+},
+{
+"en": "α-Thio and α-alkoxy carbonyl compounds behave the same way with non-chelating reagents. An α-phenylthio ketone reacting with an organolithium places the C–S bond perpendicular to C=O and is attacked past the small group. As the next topic shows, changing the metal to one that can chelate can turn this selectivity completely round.",
+"hi": "α-Thio और α-alkoxy carbonyl compounds, non-chelating reagents के साथ इसी तरह behave करते हैं। Organolithium से react करने वाला α-phenylthio ketone, C–S bond को C=O के लंबवत रखता है और small group के पास से attack होता है। जैसा अगला topic दिखाता है, metal को chelate करने वाले में बदलने से यह selectivity पूरी तरह उलट सकती है।"
+},
+{
+"en": "Which group counts as 'perpendicular' therefore depends on the substituent's electronic character as much as its size. A rough ranking for the group that prefers the perpendicular position is: halogen, OR, NR₂, SR (electronegative, low σ*) before aryl and large alkyl groups. When both an electronegative group and a very large group are present the outcome can be finely balanced, and experiments or calculations are needed. In practice the polar Felkin–Anh model correctly predicts the non-chelation outcome for most α-alkoxy, α-amino and α-halo aldehydes and ketones.",
+"hi": "इसलिए कौन-सा group 'लंबवत' माना जाए, यह substituent के size जितना ही उसके electronic स्वभाव पर निर्भर है। लंबवत position पसंद करने वाले group का मोटा क्रम: halogen, OR, NR₂, SR (electronegative, नीचा σ*), aryl और बड़े alkyl groups से पहले। जब electronegative group और बहुत बड़ा group दोनों मौजूद हों, नतीजा बारीकी से संतुलित हो सकता है, और experiments या calculations चाहिए। व्यवहार में polar Felkin–Anh model, ज़्यादातर α-alkoxy, α-amino और α-halo aldehydes व ketones के non-chelation नतीजे को सही predict करता है।"
+}
+],
+"fig": "y05_polar_felkin",
+"key": {
+"en": "Polar Felkin–Anh: an α-heteroatom (O, N, S, halogen) is placed perpendicular to C=O in the reactive conformation because σ*(C–X) mixes with π*(C=O) to lower the LUMO; the nucleophile then attacks anti to C–X, past the smallest group. Selectivities can be high (≈ 20:1 for an NBn₂ aldehyde).",
+"hi": "Polar Felkin–Anh: α-heteroatom (O, N, S, halogen) को reactive conformation में C=O के लंबवत रखा जाता है क्योंकि σ*(C–X), π*(C=O) से मिलकर LUMO घटाता है; फिर nucleophile, C–X के anti, सबसे छोटे group के पास से attack करता है। Selectivities ऊँची हो सकती हैं (NBn₂ aldehyde के लिए ≈ 20:1)।"
+},
+"figs": [
+"y05_polar_felkin"
+]
+}
+]
+},
+"ORG-30-06": {
+"examples": [
+{
+"q": {
+"en": "2-Benzyloxypropanal is treated with MeMgBr. Predict the major product using the chelation model.",
+"hi": "2-Benzyloxypropanal को MeMgBr से treat किया जाता है। Chelation model से मुख्य product बताइए।"
+},
+"steps": [
+{
+"en": "Mg²⁺ binds both the C=O oxygen and the OBn oxygen: a five-membered chelate.",
+"hi": "Mg²⁺, C=O oxygen और OBn oxygen दोनों से जुड़ता है: five-membered chelate।"
+},
+{
+"en": "The chelate is rigid; Me and H on the stereocentre point to opposite faces.",
+"hi": "Chelate कठोर है; stereocentre पर Me और H उलटी faces की ओर हैं।"
+},
+{
+"en": "The nucleophile attacks from the face of H.",
+"hi": "Nucleophile, H वाली face से attack करता है।"
+}
+],
+"a": {
+"en": "The chelation (syn) diol monoether, high selectivity.",
+"hi": "Chelation (syn) diol monoether, ज़्यादा selectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does the chelation product compare with the polar Felkin–Anh product?",
+"hi": "Chelation product, polar Felkin–Anh product से कैसे तुलना करता है?"
+},
+"steps": [
+{
+"en": "In polar Felkin–Anh, the OR group is perpendicular, anti to the nucleophile.",
+"hi": "Polar Felkin–Anh में, OR group लंबवत है, nucleophile के anti।"
+},
+{
+"en": "In the chelate, OR is syn-periplanar to the C=O oxygen.",
+"hi": "Chelate में, OR, C=O oxygen के syn-periplanar है।"
+},
+{
+"en": "They give opposite diastereomers.",
+"hi": "ये उलटे diastereomers देते हैं।"
+}
+],
+"a": {
+"en": "Opposite diastereomers.",
+"hi": "उलटे diastereomers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does chelation accelerate the reaction as well as controlling it?",
+"hi": "Chelation, reaction को नियंत्रित करने के साथ तेज़ भी क्यों करता है?"
+},
+"steps": [
+{
+"en": "The metal acts as a Lewis acid on the C=O oxygen.",
+"hi": "Metal, C=O oxygen पर Lewis acid का काम करता है।"
+},
+{
+"en": "This lowers the LUMO.",
+"hi": "इससे LUMO घटता है।"
+},
+{
+"en": "The chelated pathway is faster than the non-chelated one (Curtin–Hammett).",
+"hi": "Chelated रास्ता, non-chelated से तेज़ है (Curtin–Hammett)।"
+}
+],
+"a": {
+"en": "Lewis acid activation.",
+"hi": "Lewis acid activation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which metals chelate well and which do not?",
+"hi": "कौन से metals अच्छे से chelate करते हैं और कौन से नहीं?"
+},
+"steps": [
+{
+"en": "Good: Mg²⁺, Zn²⁺, Ti⁴⁺ (TiCl₄), Ce³⁺ — they accept two donors.",
+"hi": "अच्छे: Mg²⁺, Zn²⁺, Ti⁴⁺ (TiCl₄), Ce³⁺ — ये दो donors लेते हैं।"
+},
+{
+"en": "Poor: Li⁺ in THF, K⁺, and boron (only one free site).",
+"hi": "कमज़ोर: THF में Li⁺, K⁺, और boron (सिर्फ़ एक खाली site)।"
+},
+{
+"en": "BF₃ binds one O only.",
+"hi": "BF₃ सिर्फ़ एक O से जुड़ता है।"
+}
+],
+"a": {
+"en": "Mg, Zn, Ti chelate; Li (in THF), B do not.",
+"hi": "Mg, Zn, Ti chelate करते हैं; Li (THF में), B नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which α-protecting groups allow chelation?",
+"hi": "कौन से α-protecting groups, chelation होने देते हैं?"
+},
+"steps": [
+{
+"en": "Small ethers: OMe, OBn, OMOM.",
+"hi": "छोटे ethers: OMe, OBn, OMOM।"
+},
+{
+"en": "Bulky silyl ethers (OTBS, OTIPS) block chelation.",
+"hi": "Bulky silyl ethers (OTBS, OTIPS), chelation रोकते हैं।"
+},
+{
+"en": "Free OH can also chelate after deprotonation.",
+"hi": "Free OH भी deprotonation के बाद chelate कर सकता है।"
+}
+],
+"a": {
+"en": "OMe/OBn chelate; OSiR₃ does not.",
+"hi": "OMe/OBn chelate करते हैं; OSiR₃ नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can both diastereomers of a tertiary alcohol be made from one α-alkoxy ketone?",
+"hi": "एक α-alkoxy ketone से tertiary alcohol के दोनों diastereomers कैसे बनाए जा सकते हैं?"
+},
+"steps": [
+{
+"en": "Chelation conditions (OBn, MeMgBr or TiCl₄) give one.",
+"hi": "Chelation conditions (OBn, MeMgBr या TiCl₄) एक देती हैं।"
+},
+{
+"en": "Non-chelating conditions (OTBS, or non-chelating metal) give the other.",
+"hi": "Non-chelating conditions (OTBS, या non-chelating metal) दूसरा देती हैं।"
+},
+{
+"en": "Or swap which group is in the ketone and which is the nucleophile.",
+"hi": "या ketone और nucleophile के groups को आपस में बदलिए।"
+}
+],
+"a": {
+"en": "Change protecting group/metal, or the order of groups.",
+"hi": "Protecting group/metal, या groups का क्रम बदलिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination is most likely to give chelation control?",
+"hi": "किस combination से chelation control की सबसे ज़्यादा संभावना है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An α-benzyloxy ketone with MeMgBr in Et₂O.",
+"hi": "Et₂O में MeMgBr के साथ α-benzyloxy ketone।"
+}
+],
+"why_not": {
+"en": "A: bulky silyl, Li⁺, THF; C: bulky silyl and HMPA; D: no heteroatom.",
+"hi": "A: bulky silyl, Li⁺, THF; C: bulky silyl और HMPA; D: कोई heteroatom नहीं।"
+},
+"options": [
+{
+"en": "α-OTBS ketone + MeLi in THF",
+"hi": "α-OTBS ketone + MeLi in THF"
+},
+{
+"en": "α-OBn ketone + MeMgBr in Et₂O",
+"hi": "α-OBn ketone + MeMgBr in Et₂O"
+},
+{
+"en": "α-OTIPS ketone + MeMgBr in HMPA",
+"hi": "α-OTIPS ketone + MeMgBr in HMPA"
+},
+{
+"en": "α-methyl ketone + MeMgBr",
+"hi": "α-methyl ketone + MeMgBr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the chelation model, the α-heteroatom X is:",
+"hi": "Chelation model में α-heteroatom X:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Nearly eclipsed with the carbonyl O, bridged by the metal.",
+"hi": "Carbonyl O के लगभग eclipsed, metal से जुड़ा।"
+}
+],
+"why_not": {
+"en": "A: polar Felkin–Anh; B: impossible with a bridging metal; C: not the defining feature.",
+"hi": "A: polar Felkin–Anh; B: जोड़ने वाले metal के साथ असंभव; C: परिभाषित feature नहीं।"
+},
+"options": [
+{
+"en": "perpendicular to C=O",
+"hi": "perpendicular to C=O"
+},
+{
+"en": "anti to the carbonyl O",
+"hi": "anti to the carbonyl O"
+},
+{
+"en": "anti to the nucleophile",
+"hi": "anti to the nucleophile"
+},
+{
+"en": "nearly eclipsed with the carbonyl oxygen",
+"hi": "nearly eclipsed with the carbonyl oxygen"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): As the protecting group of an α-hydroxy ketone is changed from OMe to bulkier silyl ethers, addition of Me₂Mg becomes slower and less selective.\nReason (R): Bulky protecting groups prevent chelation of Mg²⁺, removing Lewis-acid activation and the rigid cyclic TS.",
+"hi": "Assertion (A): α-Hydroxy ketone का protecting group, OMe से bulkier silyl ethers में बदलने पर Me₂Mg का addition धीमा और कम selective होता है।\nReason (R): Bulky protecting groups, Mg²⁺ का chelation रोकते हैं, Lewis-acid activation और rigid cyclic TS हटाते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain how a single α-alkoxy ketone can be converted into either diastereoisomer of a tertiary alcohol by choice of protecting group and reagent.",
+"hi": "समझाइए कि एक ही α-alkoxy ketone को protecting group और reagent के चुनाव से tertiary alcohol के किसी भी diastereoisomer में कैसे बदला जा सकता है।"
+},
+"answer": "OBn + chelating metal → chelation product; OTBS → Felkin product.",
+"steps": [
+{
+"en": "OBn (or OMOM) with RMgBr/ZnR₂ in Et₂O: chelation, X eclipsing C=O, attack past the small group → chelation product (> 95:5).",
+"hi": "Et₂O में RMgBr/ZnR₂ के साथ OBn (या OMOM): chelation, X, C=O को eclipse करता है, small group के पास से attack → chelation product (> 95:5)।"
+},
+{
+"en": "OTBS with RLi or RMgBr in THF: no chelation; polar Felkin–Anh (OTBS ⊥ C=O) → the other diastereoisomer (lower selectivity).",
+"hi": "THF में RLi या RMgBr के साथ OTBS: कोई chelation नहीं; polar Felkin–Anh (OTBS ⊥ C=O) → दूसरा diastereoisomer (कम selectivity)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent is least likely to give chelation control with an α-benzyloxy ketone?",
+"hi": "α-benzyloxy ketone के साथ कौन सा reagent, chelation control की सबसे कम संभावना देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "BF₃ binds one O only.",
+"hi": "BF₃ सिर्फ़ एक O से जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: chelating metals.",
+"hi": "A, B, C: chelating metals।"
+},
+"options": [
+{
+"en": "MeMgBr",
+"hi": "MeMgBr"
+},
+{
+"en": "TiCl₄ then Me₂Zn",
+"hi": "TiCl₄ then Me₂Zn"
+},
+{
+"en": "ZnCl₂/Bu₃SnH",
+"hi": "ZnCl₂/Bu₃SnH"
+},
+{
+"en": "BF₃·OEt₂/MeLi",
+"hi": "BF₃·OEt₂/MeLi"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Changing an α-OBn group to α-OTBS usually:",
+"hi": "α-OBn group को α-OTBS में बदलना आमतौर पर:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Switches to Felkin control.",
+"hi": "Felkin control में बदलता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "increases chelation",
+"hi": "increases chelation"
+},
+{
+"en": "switches from chelation to polar Felkin–Anh control",
+"hi": "switches from chelation to polar Felkin–Anh control"
+},
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "stops the reaction",
+"hi": "stops the reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with the polar Felkin–Anh product, the chelation product is:",
+"hi": "Polar Felkin–Anh product की तुलना में, chelation product है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The other diastereomer.",
+"hi": "दूसरा diastereomer।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "the same diastereomer",
+"hi": "the same diastereomer"
+},
+{
+"en": "an enantiomer",
+"hi": "an enantiomer"
+},
+{
+"en": "the opposite diastereomer",
+"hi": "the opposite diastereomer"
+},
+{
+"en": "a constitutional isomer",
+"hi": "a constitutional isomer"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): MeMgBr adds to 2-benzyloxypropanal with high diastereoselectivity.\nReason (R): Mg²⁺ forms a rigid five-membered chelate with the two oxygen atoms.",
+"hi": "Assertion (A): MeMgBr, 2-benzyloxypropanal में ज़्यादा diastereoselectivity से जुड़ता है।\nReason (R): Mg²⁺, दो oxygen atoms के साथ कठोर five-membered chelate बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Changing the metal can reverse the selectivity of an addition to an α-heteroatom-substituted carbonyl compound. An α-phenylthio ketone gives one diastereoisomer with an organolithium (polar Felkin–Anh) but the other with the corresponding organozinc reagent. The reason is chelation: zinc coordinates both the carbonyl oxygen and the sulfur at once, forming a five-membered ring. That changes the conformation that matters. The heteroatom no longer lies perpendicular to C=O; it nearly eclipses the carbonyl oxygen, with the metal bridging the two.",
+"hi": "Metal बदलने से α-heteroatom-substituted carbonyl compound पर addition की selectivity उलट सकती है। α-Phenylthio ketone, organolithium के साथ एक diastereoisomer देता है (polar Felkin–Anh) पर संबंधित organozinc reagent के साथ दूसरा। कारण chelation है: zinc एक साथ carbonyl oxygen और sulfur दोनों से coordinate होकर पाँच-membered ring बनाता है। इससे मायने रखने वाला conformation बदल जाता है। Heteroatom अब C=O के लंबवत नहीं रहता; यह लगभग carbonyl oxygen को eclipse करता है, और metal दोनों को जोड़ता है।"
+},
+{
+"en": "The chelated conformation is both the most populated (it is stabilized by the chelate) and the most reactive (the Lewis-acidic metal activates the carbonyl group). The nucleophile still attacks along the least hindered Bürgi–Dunitz trajectory, past the smallest group, but because the conformation is different, that path now leads to the opposite face of the carbonyl group. Chelation-controlled additions are typically much more selective (often > 95:5) than Felkin–Anh additions, as expected for a reaction through a cyclic transition state (ORG-29).",
+"hi": "Chelated conformation सबसे ज़्यादा populated (chelate से stabilized) और सबसे reactive (Lewis-acidic metal, carbonyl group को activate करता है) दोनों है। Nucleophile अब भी सबसे कम hindered Bürgi–Dunitz trajectory से, सबसे छोटे group के पास से, attack करता है, पर क्योंकि conformation अलग है, वह रास्ता अब carbonyl group के विपरीत face पर ले जाता है। Chelation-controlled additions आम तौर पर Felkin–Anh additions से बहुत ज़्यादा selective होते हैं (अक्सर > 95:5), जैसा cyclic transition state (ORG-29) वाली reaction से अपेक्षित है।"
+},
+{
+"en": "Chelation needs two things: a heteroatom whose lone pairs are available to coordinate (OR, OBn, NR₂, SR; not a bulky silyl ether), and a metal ion that likes to bind two ligands at once, typically a more highly charged ion such as Mg²⁺, Zn²⁺, Ti⁴⁺ or Ce³⁺, rather than Li⁺, Na⁺ or K⁺. A neat demonstration used Me₂Mg and a series of protected α-hydroxy ketones. As the protecting group was changed from methyl ether to trimethylsilyl and then to increasingly bulky silyl ethers, both the rate and the selectivity fell: with small groups the reaction runs through the activated chelate, but bulky silyl groups prevent chelation and the slower, less selective Felkin–Anh pathway takes over.",
+"hi": "Chelation को दो चीज़ें चाहिए: ऐसा heteroatom जिसके lone pairs coordinate करने को उपलब्ध हों (OR, OBn, NR₂, SR; bulky silyl ether नहीं), और ऐसा metal ion जो एक साथ दो ligands बाँधना पसंद करे, आम तौर पर Mg²⁺, Zn²⁺, Ti⁴⁺ या Ce³⁺ जैसा ज़्यादा charge वाला ion, Li⁺, Na⁺ या K⁺ नहीं। एक सुंदर प्रदर्शन में Me₂Mg और protected α-hydroxy ketones की series use हुई। जैसे-जैसे protecting group को methyl ether से trimethylsilyl और फिर लगातार bulky silyl ethers में बदला गया, rate और selectivity दोनों घटे: छोटे groups के साथ reaction activated chelate से चलता है, पर bulky silyl groups chelation रोकते हैं और धीमा, कम selective Felkin–Anh pathway हावी होता है।"
+},
+{
+"en": "Chelation also works through six-membered rings. Reduction of a β-alkoxy or β-hydroxy ketone with NaBH₄ alone follows a non-chelated model, but adding CeCl₃ (Ce³⁺ bridges the two oxygens) reverses the selectivity, and the reaction is fast enough to be run at −78 °C. Related 1,3-chelation strategies (for example Et₂BOMe/NaBH₄ for syn-1,3-diols) are standard in polyketide synthesis.",
+"hi": "Chelation, six-membered rings से भी काम करता है। β-Alkoxy या β-hydroxy ketone का अकेले NaBH₄ से reduction, non-chelated model मानता है, पर CeCl₃ जोड़ने से (Ce³⁺ दोनों oxygens को जोड़ता है) selectivity उलट जाती है, और reaction इतना तेज़ है कि −78 °C पर किया जा सकता है। संबंधित 1,3-chelation strategies (उदाहरण के लिए syn-1,3-diols के लिए Et₂BOMe/NaBH₄) polyketide synthesis में standard हैं।"
+},
+{
+"en": "Chelation control is widely used with α-amino and α-alkoxy carbonyl compounds from the chiral pool. Reduction of N-protected α-amino ketones with Zn(BH₄)₂ gives the chelation product, while bulky L-Selectride gives the Felkin product, so both diastereoisomers of a 1,2-amino alcohol (common in protease inhibitors) are accessible. TiCl₄ and SnCl₄ chelate α- and β-alkoxy aldehydes in Mukaiyama aldol and allylsilane additions, extending the idea to Lewis-acid-promoted carbon–carbon bond formation.",
+"hi": "Chelation control का chiral pool से आए α-amino और α-alkoxy carbonyl compounds के साथ व्यापक उपयोग है। N-protected α-amino ketones का Zn(BH₄)₂ से reduction, chelation product देता है, जबकि bulky L-Selectride, Felkin product देता है, इसलिए 1,2-amino alcohol (protease inhibitors में आम) के दोनों diastereoisomers मिल सकते हैं। TiCl₄ और SnCl₄, Mukaiyama aldol और allylsilane additions में α- और β-alkoxy aldehydes को chelate करते हैं, इस विचार को Lewis-acid-promoted carbon–carbon bond formation तक बढ़ाते हुए।"
+}
+],
+"fig": "n03_chelation_model",
+"key": {
+"en": "Chelation control: a metal that binds two ligands (Mg²⁺, Zn²⁺, Ti⁴⁺, Ce³⁺) and an available α- or β-heteroatom lock the C=O and C–X nearly eclipsed in a ring; attack past the small group then gives the opposite diastereoisomer to Felkin–Anh, faster and more selectively (> 95:5). Bulky silyl ethers and Li⁺/Na⁺/K⁺ switch chelation off.",
+"hi": "Chelation control: दो ligands बाँधने वाला metal (Mg²⁺, Zn²⁺, Ti⁴⁺, Ce³⁺) और उपलब्ध α- या β-heteroatom, C=O और C–X को ring में लगभग eclipsed lock करते हैं; फिर small group के पास से attack, Felkin–Anh के विपरीत diastereoisomer देता है, तेज़ और ज़्यादा selective (> 95:5)। Bulky silyl ethers और Li⁺/Na⁺/K⁺ chelation बंद करते हैं।"
+},
+"figs": [
+"n03_chelation_model",
+"y06_chelation",
+"y07_decision_chart"
+]
+}
+]
+},
+"ORG-30-07": {
+"examples": [
+{
+"q": {
+"en": "In Houk's model, which conformation does an alkene with an allylic stereocentre adopt?",
+"hi": "Houk के model में, allylic stereocentre वाला alkene कौन सा conformation लेता है?"
+},
+"steps": [
+{
+"en": "Rotation about the allylic C–C bond is possible.",
+"hi": "Allylic C–C bond पर rotation संभव है।"
+},
+{
+"en": "The lowest-energy conformer has the allylic C–H eclipsing the C=C (H 'inside', in the plane).",
+"hi": "सबसे कम energy वाले conformer में allylic C–H, C=C को eclipse करता है (H 'inside', plane में)।"
+},
+{
+"en": "The two larger groups then sit above and below the alkene plane.",
+"hi": "तब दो बड़े groups, alkene plane के ऊपर और नीचे होते हैं।"
+}
+],
+"a": {
+"en": "H eclipsed with C=C; L and M on the two faces.",
+"hi": "H, C=C से eclipsed; L और M दोनों faces पर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Using Houk's conformation, which face of the alkene is attacked?",
+"hi": "Houk conformation से, alkene की किस face पर attack होता है?"
+},
+"steps": [
+{
+"en": "The large group blocks one face.",
+"hi": "Large group एक face रोकता है।"
+},
+{
+"en": "The medium group sits on the other face.",
+"hi": "Medium group दूसरी face पर है।"
+},
+{
+"en": "The reagent attacks the face of the medium group, anti to the large group.",
+"hi": "Reagent, medium group की face पर, large group के anti attack करता है।"
+}
+],
+"a": {
+"en": "Anti to the large group.",
+"hi": "Large group के anti।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is selectivity often modest for terminal alkenes with an allylic stereocentre?",
+"hi": "Allylic stereocentre वाले terminal alkenes के लिए selectivity अक्सर कम क्यों होती है?"
+},
+"steps": [
+{
+"en": "Without a cis substituent, the H-eclipsed conformer is only slightly favoured.",
+"hi": "Cis substituent के बिना, H-eclipsed conformer थोड़ा ही favoured है।"
+},
+{
+"en": "Other conformers are also populated.",
+"hi": "दूसरे conformers भी मौजूद हैं।"
+},
+{
+"en": "So the faces are not well differentiated.",
+"hi": "इसलिए faces ठीक से अलग नहीं होतीं।"
+}
+],
+"a": {
+"en": "Weak conformational preference.",
+"hi": "कमज़ोर conformational पसंद।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a cis (Z) substituent on the alkene greatly increase selectivity?",
+"hi": "Alkene पर cis (Z) substituent, selectivity बहुत क्यों बढ़ाता है?"
+},
+"steps": [
+{
+"en": "A cis substituent clashes with anything but H at the allylic position: A¹,³-strain.",
+"hi": "Cis substituent, allylic position पर H के अलावा किसी से भी टकराता है: A¹,³-strain।"
+},
+{
+"en": "This forces the H-eclipsed conformation strongly.",
+"hi": "यह H-eclipsed conformation को मज़बूती से मजबूर करता है।"
+},
+{
+"en": "The two faces then become very different.",
+"hi": "तब दोनों faces बहुत अलग हो जाती हैं।"
+}
+],
+"a": {
+"en": "A¹,³-strain locks the conformation.",
+"hi": "A¹,³-strain, conformation lock करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A Z-allylic alcohol is epoxidized with mCPBA. How do H-bonding and A¹,³-strain combine?",
+"hi": "Z-allylic alcohol को mCPBA से epoxidize किया जाता है। H-bonding और A¹,³-strain कैसे मिलते हैं?"
+},
+"steps": [
+{
+"en": "A¹,³-strain fixes the H-eclipsed conformer.",
+"hi": "A¹,³-strain, H-eclipsed conformer तय करता है।"
+},
+{
+"en": "The OH, now held on one face, hydrogen-bonds the peracid.",
+"hi": "OH, अब एक face पर टिका, peracid से hydrogen-bond करता है।"
+},
+{
+"en": "Oxygen is delivered syn to OH: high selectivity (~95:5).",
+"hi": "Oxygen, OH के syn दिया जाता है: ज़्यादा selectivity (~95:5)।"
+}
+],
+"a": {
+"en": "Directed, conformationally controlled syn epoxidation.",
+"hi": "Directed, conformationally controlled syn epoxidation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens if the OH is protected as a TBS ether?",
+"hi": "अगर OH को TBS ether के रूप में protect किया जाए तो क्या होता है?"
+},
+"steps": [
+{
+"en": "No H-bond: no direction.",
+"hi": "कोई H-bond नहीं: कोई direction नहीं।"
+},
+{
+"en": "The bulky OTBS blocks its face.",
+"hi": "Bulky OTBS, अपनी face रोकता है।"
+},
+{
+"en": "The epoxide forms anti to the oxygen instead.",
+"hi": "इसकी जगह epoxide, oxygen के anti बनता है।"
+}
+],
+"a": {
+"en": "Selectivity reverses.",
+"hi": "Selectivity उलटती है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "According to Houk, the lowest-energy conformation of an alkene with an allylic stereocentre has:",
+"hi": "Houk के अनुसार, allylic stereocentre वाले alkene के सबसे कम-energy conformation में:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The allylic H eclipsing the C=C.",
+"hi": "Allylic H, C=C को eclipse करता है।"
+}
+],
+"why_not": {
+"en": "B: clashes (A¹,³); A, C: not minima.",
+"hi": "B: टकराव (A¹,³); A, C: minima नहीं।"
+},
+"options": [
+{
+"en": "the C=C perpendicular to the allylic C–H",
+"hi": "the C=C perpendicular to the allylic C–H"
+},
+{
+"en": "the largest group eclipsing the C=C",
+"hi": "the largest group eclipsing the C=C"
+},
+{
+"en": "all groups staggered with respect to the C=C",
+"hi": "all groups staggered with respect to the C=C"
+},
+{
+"en": "the allylic H eclipsing the C=C",
+"hi": "the allylic H eclipsing the C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Epoxidation of a chiral alkene is much more diastereoselective when the alkene carries a substituent cis to the stereocentre because:",
+"hi": "Chiral alkene का epoxidation तब बहुत ज़्यादा diastereoselective है जब alkene पर stereocentre के cis substituent हो, क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A¹,³-strain leaves only the H-eclipsed conformation.",
+"hi": "A¹,³-strain सिर्फ H-eclipsed conformation छोड़ता है।"
+}
+],
+"why_not": {
+"en": "A: a cis alkyl cannot H-bond; B: minor; D: it acts through conformation.",
+"hi": "A: cis alkyl, H-bond नहीं कर सकता; B: गौण; D: यह conformation के ज़रिए काम करता है।"
+},
+"options": [
+{
+"en": "the cis group directs the peroxy-acid by hydrogen bonding",
+"hi": "the cis group directs the peroxy-acid by hydrogen bonding"
+},
+{
+"en": "the alkene becomes more electron-rich",
+"hi": "the alkene becomes more electron-rich"
+},
+{
+"en": "A¹,³-strain leaves only one reactive conformation",
+"hi": "A¹,³-strain leaves only one reactive conformation"
+},
+{
+"en": "the cis group blocks one face directly",
+"hi": "the cis group blocks one face directly"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A cis-substituted chiral allylic alcohol is epoxidized by m-CPBA with about 95:5 selectivity.\nReason (R): The H-eclipsed conformation is the only important one, and the OH hydrogen-bonds the peroxy-acid onto its own face.",
+"hi": "Assertion (A): cis-substituted chiral allylic alcohol, m-CPBA से लगभग 95:5 selectivity के साथ epoxidize होता है।\nReason (R): H-eclipsed conformation अकेला ज़रूरी है, और OH, peroxy-acid को hydrogen bond से अपने face पर रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A second conformer lies 3.1 kJ mol⁻¹ above the H-eclipsed one. What percentage of molecules are in the higher conformer at 298 K (two-state model; RT = 2.48 kJ mol⁻¹)? Give a whole number.",
+"hi": "दूसरा conformer, H-eclipsed वाले से 3.1 kJ mol⁻¹ ऊपर है। 298 K पर कितने प्रतिशत molecules ऊँचे conformer में हैं (two-state model; RT = 2.48 kJ mol⁻¹)? पूर्णांक दीजिए।"
+},
+"answer": "22",
+"steps": [
+{
+"en": "K = e^(−3.1/2.48) = e^(−1.25) = 0.287; fraction = 0.287/1.287 = 0.22 → 22%.",
+"hi": "K = e^(−3.1/2.48) = e^(−1.25) = 0.287; fraction = 0.287/1.287 = 0.22 → 22%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A¹,³-strain arises between:",
+"hi": "A¹,³-strain किसके बीच होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A cis alkene substituent and an allylic substituent.",
+"hi": "Cis alkene substituent और allylic substituent।"
+}
+],
+"why_not": {
+"en": "A, C, D: other strains.",
+"hi": "A, C, D: दूसरे strains।"
+},
+"options": [
+{
+"en": "two geminal groups",
+"hi": "two geminal groups"
+},
+{
+"en": "a cis alkene substituent and an allylic substituent",
+"hi": "a cis alkene substituent and an allylic substituent"
+},
+{
+"en": "two axial groups on a ring",
+"hi": "two axial groups on a ring"
+},
+{
+"en": "trans groups on an alkene",
+"hi": "trans groups on an alkene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Houk's model, the reagent attacks a chiral alkene:",
+"hi": "Houk के model में, reagent chiral alkene पर attack करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Anti to the large group.",
+"hi": "Large group के anti।"
+}
+],
+"why_not": {
+"en": "A: hindered. B, C: no.",
+"hi": "A: hindered। B, C: नहीं।"
+},
+"options": [
+{
+"en": "syn to the large group",
+"hi": "syn to the large group"
+},
+{
+"en": "in the plane",
+"hi": "in the plane"
+},
+{
+"en": "at random",
+"hi": "at random"
+},
+{
+"en": "anti to the large allylic group",
+"hi": "anti to the large allylic group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TBS protection of a Z-allylic alcohol before mCPBA epoxidation:",
+"hi": "mCPBA epoxidation से पहले Z-allylic alcohol का TBS protection:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Reverses selectivity.",
+"hi": "Selectivity उलटता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "increases syn selectivity",
+"hi": "increases syn selectivity"
+},
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "reverses the selectivity",
+"hi": "reverses the selectivity"
+},
+{
+"en": "prevents epoxidation",
+"hi": "prevents epoxidation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Allylic stereocentres on terminal alkenes give only modest selectivity.\nReason (R): Without a cis substituent the H-eclipsed conformer is only weakly preferred.",
+"hi": "Assertion (A): Terminal alkenes पर allylic stereocentres, कम selectivity देते हैं।\nReason (R): Cis substituent के बिना, H-eclipsed conformer कमज़ोर रूप से preferred है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Stereospecific reactions of alkenes give single diastereoisomers when the alkene geometry is fixed, but if the alkene also carries a stereocentre next to it (an allylic stereocentre) its two faces are diastereotopic, and a stereoselective question arises: which face reacts? To answer it we need the important conformations of the alkene. Calculations by Houk on model alkenes gave clear conclusions.",
+"hi": "Alkene geometry fix हो तो alkenes की stereospecific reactions single diastereoisomers देती हैं, पर अगर alkene के पास stereocentre भी हो (allylic stereocentre), तो उसके दोनों faces diastereotopic हैं, और stereoselective सवाल उठता है: कौन-सा face react करता है? इसका उत्तर देने के लिए alkene के ज़रूरी conformations चाहिए। Model alkenes पर Houk की calculations ने साफ़ निष्कर्ष दिए।"
+},
+{
+"en": "The lowest-energy conformations are those in which a substituent on the allylic stereocentre eclipses the double bond. For a simple chiral alkene with no substituent cis to the stereocentre, the best conformation has H eclipsing the C=C, but another, with a methyl eclipsing it, is only about 3.1 kJ mol⁻¹ higher and also contributes. If there is a substituent cis to the stereocentre at the far end of the alkene, any group other than H that eclipsed the double bond would clash with it (allylic 1,3-strain, A¹,³-strain). Then the conformation with H eclipsing is the only important one.",
+"hi": "सबसे कम-energy conformations वे हैं जिनमें allylic stereocentre का कोई substituent, double bond को eclipse करता है। Stereocentre के cis कोई substituent न रखने वाले simple chiral alkene के लिए, सबसे अच्छे conformation में H, C=C को eclipse करता है, पर दूसरा, जिसमें methyl उसे eclipse करता है, सिर्फ लगभग 3.1 kJ mol⁻¹ ऊँचा है और योगदान देता है। अगर alkene के दूर वाले सिरे पर stereocentre के cis कोई substituent हो, तो double bond को eclipse करने वाला H के अलावा कोई भी group उससे टकराएगा (allylic 1,3-strain, A¹,³-strain)। तब H eclipsing वाला conformation ही अकेला ज़रूरी है।"
+},
+{
+"en": "With that conformation in hand, the reagent attacks the less hindered face, the one on the side of the medium rather than the large group. A chiral alkene with a cis substituent is epoxidized by m-CPBA with good selectivity; remove the cis substituent and the selectivity falls, because two conformations (H eclipsing and Me eclipsing) now compete and give opposite results. Hydroxyl groups direct the reagent here exactly as in rings (ORG-29): an allylic alcohol with a cis substituent is epoxidized by m-CPBA syn to OH with 95:5 selectivity. A trans substituent at the far end has no influence, because it is too far from the stereocentre to affect the conformation.",
+"hi": "वह conformation मिल जाने पर, reagent कम hindered face पर attack करता है, large के बजाय medium group वाली तरफ़। Cis substituent वाला chiral alkene, m-CPBA से अच्छी selectivity के साथ epoxidize होता है; cis substituent हटा दीजिए और selectivity घट जाती है, क्योंकि अब दो conformations (H eclipsing और Me eclipsing) मुकाबला करते हैं और उल्टे नतीजे देते हैं। Hydroxyl groups यहाँ reagent को बिल्कुल rings (ORG-29) की तरह direct करते हैं: cis substituent वाला allylic alcohol, m-CPBA से OH के syn 95:5 selectivity के साथ epoxidize होता है। दूर वाले सिरे पर trans substituent का कोई असर नहीं, क्योंकि वह stereocentre से इतना दूर है कि conformation को प्रभावित नहीं करता।"
+},
+{
+"en": "Allylic strain controls many other reactions of chiral alkenes: hydroboration, Simmons–Smith cyclopropanation, dihydroxylation and conjugate additions to chiral enoates. For hydroboration the bulky borane attacks anti to the larger allylic group in the H-eclipsed conformation, and for Simmons–Smith reactions of allylic alcohols the zinc reagent is delivered syn to the OH, exactly as in directed epoxidation. Because the rule depends only on the allylic stereocentre and the cis substituent, it can be applied to complex molecules with confidence.",
+"hi": "Allylic strain, chiral alkenes की कई दूसरी reactions को control करता है: hydroboration, Simmons–Smith cyclopropanation, dihydroxylation और chiral enoates पर conjugate additions। Hydroboration में bulky borane, H-eclipsed conformation में बड़े allylic group के anti attack करता है, और allylic alcohols की Simmons–Smith reactions में zinc reagent, OH के syn पहुँचाया जाता है, बिल्कुल directed epoxidation की तरह। क्योंकि नियम सिर्फ allylic stereocentre और cis substituent पर निर्भर है, इसे complex molecules पर भरोसे से लगाया जा सकता है।"
+}
+],
+"fig": "n06_chiral_alkene_model",
+"key": {
+"en": "Chiral alkenes (Houk): in the reactive conformation the allylic H eclipses the C=C; a cis substituent makes this the only conformation (A¹,³-strain) and gives high selectivity. Reagents attack the face away from the larger allylic group, or syn to an allylic OH (H-bond or metal delivery).",
+"hi": "Chiral alkenes (Houk): reactive conformation में allylic H, C=C को eclipse करता है; cis substituent इसे अकेला conformation बनाता है (A¹,³-strain) और ऊँची selectivity देता है। Reagents बड़े allylic group से दूर वाले face पर, या allylic OH के syn (H-bond या metal delivery) attack करते हैं।"
+},
+"figs": [
+"n06_chiral_alkene_model"
+]
+}
+]
+},
+"ORG-30-08": {
+"examples": [
+{
+"q": {
+"en": "The lithium enolate of methyl 3-phenylbutanoate is methylated. Predict the major diastereomer.",
+"hi": "Methyl 3-phenylbutanoate का lithium enolate methylate होता है। मुख्य diastereomer बताइए।"
+},
+"steps": [
+{
+"en": "The β-stereocentre has H, Me and Ph.",
+"hi": "β-stereocentre पर H, Me और Ph हैं।"
+},
+{
+"en": "A¹,³-strain puts the H eclipsing the enolate C=C.",
+"hi": "A¹,³-strain, H को enolate C=C से eclipse कराता है।"
+},
+{
+"en": "Ph and Me lie on opposite faces; MeI attacks anti to Ph.",
+"hi": "Ph और Me उलटी faces पर हैं; MeI, Ph के anti attack करता है।"
+}
+],
+"a": {
+"en": "Methylation anti to phenyl: one main diastereomer.",
+"hi": "Phenyl के anti methylation: एक मुख्य diastereomer।"
+},
+"mols": [
+[
+"COC(=O)CC(C)c1ccccc1",
+"methyl 3-phenylbutanoate"
+]
+]
+},
+{
+"q": {
+"en": "Why is the selectivity higher for Ph than for Et at the β-position?",
+"hi": "β-position पर Et की तुलना में Ph के लिए selectivity ज़्यादा क्यों है?"
+},
+"steps": [
+{
+"en": "Ph and Me differ more in size than Et and Me.",
+"hi": "Ph और Me में आकार का अंतर, Et और Me से ज़्यादा है।"
+},
+{
+"en": "The two faces are therefore more different.",
+"hi": "इसलिए दोनों faces ज़्यादा अलग हैं।"
+},
+{
+"en": "Ph gives much higher de.",
+"hi": "Ph, बहुत ज़्यादा de देता है।"
+}
+],
+"a": {
+"en": "Bigger size difference, higher selectivity.",
+"hi": "बड़ा आकार अंतर, ज़्यादा selectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A cyclic enolate (lactone enolate) with a γ-substituent is alkylated. Which face is attacked?",
+"hi": "γ-substituent वाले cyclic enolate (lactone enolate) को alkylate किया जाता है। किस face पर attack होता है?"
+},
+"steps": [
+{
+"en": "The ring holds the enolate flat.",
+"hi": "Ring, enolate को flat रखती है।"
+},
+{
+"en": "The γ-substituent blocks one face.",
+"hi": "γ-substituent एक face रोकता है।"
+},
+{
+"en": "Alkylation occurs trans to it.",
+"hi": "Alkylation, उसके trans होता है।"
+}
+],
+"a": {
+"en": "trans product.",
+"hi": "trans product।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Methylation then allylation of an ester enolate gives one diastereomer. How do you make the other?",
+"hi": "Ester enolate का पहले methylation फिर allylation, एक diastereomer देता है। दूसरा कैसे बनाएँगे?"
+},
+"steps": [
+{
+"en": "The second group added enters anti to the large β-group.",
+"hi": "दूसरा जोड़ा गया group, बड़े β-group के anti आता है।"
+},
+{
+"en": "Reverse the order: allylate first, then methylate.",
+"hi": "क्रम उलटिए: पहले allylate, फिर methylate।"
+},
+{
+"en": "Now methyl enters anti to the large group.",
+"hi": "अब methyl, बड़े group के anti आता है।"
+}
+],
+"a": {
+"en": "Swap the order of introduction.",
+"hi": "जोड़ने का क्रम बदलिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the order of introduction matter?",
+"hi": "जोड़ने का क्रम क्यों मायने रखता है?"
+},
+"steps": [
+{
+"en": "The new stereocentre is formed only in the second alkylation.",
+"hi": "नया stereocentre, सिर्फ़ दूसरे alkylation में बनता है।"
+},
+{
+"en": "The incoming electrophile always takes the less hindered face.",
+"hi": "आने वाला electrophile, हमेशा कम hindered face लेता है।"
+},
+{
+"en": "So whichever group comes last ends up on that face.",
+"hi": "इसलिए जो group आखिर में आता है, वही उस face पर होता है।"
+}
+],
+"a": {
+"en": "Last group in takes the open face.",
+"hi": "आखिरी group, खुली face लेता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the first alkylation not stereoselective at the α-carbon?",
+"hi": "पहला alkylation, α-carbon पर stereoselective क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "After one alkylation, the α-carbon has H, R, CO₂Me and the β-carbon.",
+"hi": "एक alkylation के बाद, α-carbon पर H, R, CO₂Me और β-carbon हैं।"
+},
+{
+"en": "It is still enolizable, so it can epimerize.",
+"hi": "यह अभी भी enolizable है, इसलिए epimerize हो सकता है।"
+},
+{
+"en": "The second enolization erases its configuration anyway.",
+"hi": "दूसरा enolization, वैसे भी इसका configuration मिटा देता है।"
+}
+],
+"a": {
+"en": "It is reset by the second enolization.",
+"hi": "दूसरे enolization से reset होता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Ester enolates with a stereocentre at the β-carbon react mainly in the conformation with H eclipsing the C=C because:",
+"hi": "β-carbon पर stereocentre वाले ester enolates मुख्य रूप से H से C=C eclipse वाले conformation में react करते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One of O⁻/OR is always cis to the stereocentre (A¹,³-strain).",
+"hi": "O⁻/OR में से एक हमेशा stereocentre के cis है (A¹,³-strain)।"
+}
+],
+"why_not": {
+"en": "A: no chelating group; C: true but not the reason; D: not the reason.",
+"hi": "A: कोई chelating group नहीं; C: सही पर कारण नहीं; D: कारण नहीं।"
+},
+"options": [
+{
+"en": "lithium chelates the stereocentre",
+"hi": "lithium chelates the stereocentre"
+},
+{
+"en": "one oxygen substituent is always cis to the stereocentre",
+"hi": "one oxygen substituent is always cis to the stereocentre"
+},
+{
+"en": "enolates are planar",
+"hi": "enolates are planar"
+},
+{
+"en": "the ester is bulky",
+"hi": "the ester is bulky"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To obtain the other diastereoisomer of an α-methylated product of a chiral ester enolate, you could:",
+"hi": "Chiral ester enolate के α-methylated product का दूसरा diastereoisomer पाने के लिए आप:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reverse the order: enolize the α-methyl ester and protonate.",
+"hi": "क्रम उलटिए: α-methyl ester को enolize करके protonate कीजिए।"
+}
+],
+"why_not": {
+"en": "A–C: do not reverse the facial preference.",
+"hi": "A–C: face की पसंद नहीं उलटते।"
+},
+"options": [
+{
+"en": "use a larger alkyl halide",
+"hi": "use a larger alkyl halide"
+},
+{
+"en": "warm the reaction",
+"hi": "warm the reaction"
+},
+{
+"en": "add HMPA",
+"hi": "add HMPA"
+},
+{
+"en": "make the enolate of the α-methyl compound and protonate it",
+"hi": "make the enolate of the α-methyl compound and protonate it"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Alkylation of the enolate of RCH(Me)CH₂CO₂Me is more selective for R = Ph than for R = Et.\nReason (R): Protonation of chiral enolates is more selective than alkylation.",
+"hi": "Assertion (A): RCH(Me)CH₂CO₂Me के enolate का alkylation, R = Et की तुलना में R = Ph के लिए ज़्यादा selective है।\nReason (R): Chiral enolates का protonation, alkylation से ज़्यादा selective है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (larger size difference). R false: protonation is less selective.",
+"hi": "A सही (बड़ा size अंतर)। R गलत: protonation कम selective है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Draw the reactive conformation of the lithium enolate of methyl 3-phenylbutanoate and use it to predict the product of methylation.",
+"hi": "Methyl 3-phenylbutanoate के lithium enolate का reactive conformation बनाइए और उससे methylation का product predict कीजिए।"
+},
+"answer": "Methylation anti to Ph in the H-eclipsed enolate.",
+"steps": [
+{
+"en": "Newman along C3–C2: the β-H eclipses the enolate C=C; Ph and Me project above and below the enolate plane.",
+"hi": "C3–C2 के साथ Newman: β-H, enolate C=C को eclipse करता है; Ph और Me, enolate plane के ऊपर और नीचे निकलते हैं।"
+},
+{
+"en": "MeI attacks the face shielded only by Me (anti to Ph), giving the anti/syn isomer defined by that geometry as the major product; the selectivity is moderate to good.",
+"hi": "MeI, सिर्फ Me से ढके face पर (Ph के anti) attack करता है, उस geometry से तय isomer को मुख्य product के रूप में देते हुए; selectivity मध्यम से अच्छी है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A β-stereocentre controls alkylation of an ester enolate because:",
+"hi": "β-stereocentre, ester enolate के alkylation को नियंत्रित करता है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A¹,³-strain fixes the conformation.",
+"hi": "A¹,³-strain, conformation तय करता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "it chelates the lithium",
+"hi": "it chelates the lithium"
+},
+{
+"en": "it is planar",
+"hi": "it is planar"
+},
+{
+"en": "it forms a carbocation",
+"hi": "it forms a carbocation"
+},
+{
+"en": "A¹,³-strain puts its H eclipsing the enolate C=C",
+"hi": "A¹,³-strain puts its H eclipsing the enolate C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In sequential α,α-dialkylation of a chiral ester, the stereocentre is set in:",
+"hi": "Chiral ester के sequential α,α-dialkylation में, stereocentre बनता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The second alkylation.",
+"hi": "दूसरे alkylation में।"
+}
+],
+"why_not": {
+"en": "A: reset by the second enolization. C, D: no.",
+"hi": "A: दूसरे enolization से reset। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the first alkylation",
+"hi": "the first alkylation"
+},
+{
+"en": "the second alkylation",
+"hi": "the second alkylation"
+},
+{
+"en": "the workup",
+"hi": "the workup"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Alkylation of a γ-substituted lactone enolate occurs:",
+"hi": "γ-substituted lactone enolate का alkylation होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans to the substituent.",
+"hi": "Substituent के trans।"
+}
+],
+"why_not": {
+"en": "A: hindered. B, D: no.",
+"hi": "A: hindered। B, D: नहीं।"
+},
+"options": [
+{
+"en": "cis to the substituent",
+"hi": "cis to the substituent"
+},
+{
+"en": "on oxygen",
+"hi": "on oxygen"
+},
+{
+"en": "trans to the substituent",
+"hi": "trans to the substituent"
+},
+{
+"en": "unselectively",
+"hi": "unselectively"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Reversing the order of two alkylations gives the other diastereomer.\nReason (R): The second electrophile always enters anti to the large β-group.",
+"hi": "Assertion (A): दो alkylations का क्रम उलटने से दूसरा diastereomer मिलता है।\nReason (R): दूसरा electrophile, हमेशा बड़े β-group के anti आता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An enolate is an alkene, so the same analysis applies to enolates with a stereocentre next to the C=C, that is, enolates derived from carbonyl compounds with a stereocentre at the β-position. Deprotonation puts the stereocentre directly next to the enolate double bond, where it can control the face of attack by electrophiles. An ester enolate has O⁻ and OR on the same carbon, so one of them is always cis to the stereocentre: the enolate is automatically a cis-substituted alkene, and only the conformation with H eclipsing the C=C matters.",
+"hi": "Enolate एक alkene है, इसलिए यही analysis उन enolates पर लागू है जिनमें C=C के पास stereocentre है, यानी β-position पर stereocentre वाले carbonyl compounds से बने enolates। Deprotonation, stereocentre को सीधे enolate double bond के पास रखता है, जहाँ वह electrophiles के attack का face control कर सकता है। Ester enolate में O⁻ और OR एक ही carbon पर हैं, इसलिए उनमें से एक हमेशा stereocentre के cis है: enolate अपने आप cis-substituted alkene है, और सिर्फ H से C=C eclipse वाला conformation मायने रखता है।"
+},
+{
+"en": "In this conformation the stereocentre presents a methyl group on one face of the enolate and a larger group R on the other. Electrophiles (MeI, allyl bromide and so on) add to the face of the methyl group, anti to R. The selectivity increases as R becomes larger compared with methyl: with R = ethyl it is modest, with phenyl or t-butyl it is high. This is a common way to set two adjacent stereocentres in an open chain.",
+"hi": "इस conformation में stereocentre, enolate के एक face पर methyl group और दूसरे पर बड़ा group R प्रस्तुत करता है। Electrophiles (MeI, allyl bromide आदि) methyl group वाले face पर, R के anti जुड़ते हैं। Selectivity तब बढ़ती है जब R, methyl की तुलना में बड़ा होता है: R = ethyl के साथ मध्यम, phenyl या t-butyl के साथ ऊँची। Open chain में दो पड़ोसी stereocentres तय करने का यह आम तरीका है।"
+},
+{
+"en": "The other diastereoisomer can be obtained by reversing the order in which the groups are introduced. If the methyl group is already present at the α-carbon and the enolate is then protonated, the proton (rather than the methyl) is the group that adds anti to R, giving the epimer. Selectivities for protonation are lower, because a proton is small and its transition state is early, but the principle, that the group added second ends up anti to the controlling group, is general and was also seen for cis-fused rings in ORG-29.",
+"hi": "Groups लाने का क्रम उलटकर दूसरा diastereoisomer पाया जा सकता है। अगर methyl group पहले से α-carbon पर हो और फिर enolate को protonate किया जाए, तो proton (methyl के बजाय) वह group है जो R के anti जुड़ता है, epimer देते हुए। Protonation की selectivities कम हैं, क्योंकि proton छोटा है और उसकी transition state जल्दी (early) है, पर सिद्धांत, कि दूसरे नंबर पर जोड़ा गया group, controlling group के anti पहुँचता है, सामान्य है और ORG-29 में cis-fused rings के लिए भी दिखा।"
+},
+{
+"en": "The same models explain conjugate additions and other reactions of chiral enoates and enones (γ-stereocentres), and they underlie the use of chiral auxiliaries (ORG-37), in which a removable stereocentre is placed close to an enolate so that it controls the face of alkylation completely, as in Evans oxazolidinone enolates.",
+"hi": "यही models, chiral enoates और enones (γ-stereocentres) के conjugate additions और दूसरी reactions समझाते हैं, और chiral auxiliaries (ORG-37) के उपयोग की नींव हैं, जिनमें हटाने योग्य stereocentre को enolate के पास रखा जाता है ताकि वह alkylation के face को पूरी तरह control करे, जैसे Evans oxazolidinone enolates में।"
+},
+{
+"en": "A closely related case is the alkylation of the dianions of β-hydroxy esters (Fráter–Seebach alkylation). Deprotonation of the OH and the α-CH gives a chelated dianion in which lithium bridges the alkoxide and the enolate oxygen; the electrophile then adds anti to the β-substituent, giving anti-2-alkyl-3-hydroxy esters with high selectivity. Here a chelate, rather than A¹,³-strain alone, fixes the reactive conformation.",
+"hi": "एक करीबी case, β-hydroxy esters के dianions का alkylation है (Fráter–Seebach alkylation)। OH और α-CH के deprotonation से chelated dianion मिलता है जिसमें lithium, alkoxide और enolate oxygen को जोड़ता है; फिर electrophile, β-substituent के anti जुड़ता है, ऊँची selectivity से anti-2-alkyl-3-hydroxy esters देते हुए। यहाँ सिर्फ A¹,³-strain नहीं, chelate reactive conformation को fix करता है।"
+}
+],
+"fig": "y08_chiral_enolate",
+"key": {
+"en": "Enolates with an adjacent (allylic) stereocentre react in the H-eclipsed conformation (ester enolates are always 'cis-substituted'). The electrophile adds anti to the larger group; selectivity grows with the size difference. Reversing the order of introduction (alkylate first, then protonate) gives the other diastereoisomer.",
+"hi": "पड़ोसी (allylic) stereocentre वाले enolates, H-eclipsed conformation में react करते हैं (ester enolates हमेशा 'cis-substituted' होते हैं)। Electrophile, बड़े group के anti जुड़ता है; selectivity, size अंतर के साथ बढ़ती है। लाने का क्रम उलटने से (पहले alkylate, फिर protonate) दूसरा diastereoisomer मिलता है।"
+},
+"figs": [
+"y08_chiral_enolate"
+]
+}
+]
+},
+"ORG-30-09": {
+"examples": [
+{
+"q": {
+"en": "The Z (cis) lithium enolate of pentan-3-one adds to benzaldehyde. Which aldol diastereomer forms?",
+"hi": "Pentan-3-one का Z (cis) lithium enolate, benzaldehyde में जुड़ता है। कौन सा aldol diastereomer बनता है?"
+},
+"steps": [
+{
+"en": "Zimmerman–Traxler: a chair-like six-membered TS including Li.",
+"hi": "Zimmerman–Traxler: Li सहित chair जैसा six-membered TS।"
+},
+{
+"en": "The aldehyde Ph is pseudo-equatorial.",
+"hi": "Aldehyde Ph, pseudo-equatorial है।"
+},
+{
+"en": "A Z-enolate places its methyl so that Me and OH end up syn.",
+"hi": "Z-enolate, अपने methyl को ऐसे रखता है कि Me और OH, syn हों।"
+}
+],
+"a": {
+"en": "syn-Aldol.",
+"hi": "syn-Aldol।"
+},
+"mols": [
+[
+"CCC(=O)C(C)C(O)c1ccccc1",
+"aldol product"
+]
+]
+},
+{
+"q": {
+"en": "Why is the aldehyde substituent pseudo-equatorial in the Zimmerman–Traxler TS?",
+"hi": "Zimmerman–Traxler TS में aldehyde substituent, pseudo-equatorial क्यों है?"
+},
+"steps": [
+{
+"en": "Axial R would suffer 1,3-diaxial interactions with the metal's ligands and the enolate.",
+"hi": "Axial R, metal के ligands और enolate से 1,3-diaxial interactions झेलता।"
+},
+{
+"en": "As in cyclohexane, large groups prefer equatorial.",
+"hi": "Cyclohexane की तरह, बड़े groups equatorial पसंद करते हैं।"
+},
+{
+"en": "This fixes which aldehyde face reacts.",
+"hi": "इससे तय होता है कि aldehyde की कौन सी face react करे।"
+}
+],
+"a": {
+"en": "Avoids 1,3-diaxial strain.",
+"hi": "1,3-diaxial strain से बचाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An E (trans) boron enolate reacts with an aldehyde. Which aldol forms?",
+"hi": "E (trans) boron enolate, aldehyde से react करता है। कौन सा aldol बनता है?"
+},
+"steps": [
+{
+"en": "Same chair TS with R equatorial.",
+"hi": "R equatorial के साथ वही chair TS।"
+},
+{
+"en": "The enolate methyl now points the other way.",
+"hi": "Enolate methyl अब दूसरी ओर है।"
+},
+{
+"en": "Me and OH end up anti.",
+"hi": "Me और OH, anti होते हैं।"
+}
+],
+"a": {
+"en": "anti-Aldol.",
+"hi": "anti-Aldol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do boron enolates give higher aldol selectivity than lithium enolates?",
+"hi": "Boron enolates, lithium enolates से ज़्यादा aldol selectivity क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "B–O bonds are shorter than Li–O bonds.",
+"hi": "B–O bonds, Li–O bonds से छोटे हैं।"
+},
+{
+"en": "The chair TS is tighter.",
+"hi": "Chair TS ज़्यादा कसा हुआ है।"
+},
+{
+"en": "Steric differences between the two chairs are magnified.",
+"hi": "दोनों chairs के बीच steric अंतर बढ़ जाता है।"
+}
+],
+"a": {
+"en": "Tighter TS.",
+"hi": "कसा हुआ TS।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a bulky ketone such as 2,2-dimethylpentan-3-one give the Z-lithium enolate?",
+"hi": "2,2-dimethylpentan-3-one जैसा bulky ketone, Z-lithium enolate क्यों देता है?"
+},
+"steps": [
+{
+"en": "In the E-enolate the methyl would clash with the large t-Bu group.",
+"hi": "E-enolate में methyl, बड़े t-Bu group से टकराता।"
+},
+{
+"en": "Z avoids this clash (methyl cis to O).",
+"hi": "Z इस टकराव से बचाता है (methyl, O के cis)।"
+},
+{
+"en": "So Z forms almost exclusively: syn aldols.",
+"hi": "इसलिए लगभग सिर्फ़ Z बनता है: syn aldols।"
+}
+],
+"a": {
+"en": "Bulky ketone → Z enolate → syn aldol.",
+"hi": "Bulky ketone → Z enolate → syn aldol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many atoms are in the Zimmerman–Traxler ring, and which?",
+"hi": "Zimmerman–Traxler ring में कितने atoms हैं, और कौन से?"
+},
+"steps": [
+{
+"en": "Metal, enolate O, enolate C=C (two carbons), aldehyde C and O.",
+"hi": "Metal, enolate O, enolate C=C (दो carbons), aldehyde C और O।"
+},
+{
+"en": "Count: M, O, C, C, C, O.",
+"hi": "गिनती: M, O, C, C, C, O।"
+},
+{
+"en": "Six atoms.",
+"hi": "छह atoms।"
+}
+],
+"a": {
+"en": "Six (M–O–C=C···C=O).",
+"hi": "छह (M–O–C=C···C=O)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which reagents give the Z boron enolate from pentan-3-one?",
+"hi": "Pentan-3-one से Z boron enolate कौन से reagents देते हैं?"
+},
+"steps": [
+{
+"en": "Bu₂BOTf with i-Pr₂NEt (Hünig's base).",
+"hi": "i-Pr₂NEt (Hünig's base) के साथ Bu₂BOTf।"
+},
+{
+"en": "Small boron, triflate leaving group, tertiary amine.",
+"hi": "छोटा boron, triflate leaving group, tertiary amine।"
+},
+{
+"en": "This gives Z enolate → syn aldol.",
+"hi": "इससे Z enolate → syn aldol।"
+}
+],
+"a": {
+"en": "Bu₂BOTf, i-Pr₂NEt → Z → syn.",
+"hi": "Bu₂BOTf, i-Pr₂NEt → Z → syn।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which reagents give the E boron enolate?",
+"hi": "कौन से reagents E boron enolate देते हैं?"
+},
+"steps": [
+{
+"en": "Cy₂BCl with Et₃N.",
+"hi": "Et₃N के साथ Cy₂BCl।"
+},
+{
+"en": "Bulky boron and chloride leaving group.",
+"hi": "Bulky boron और chloride leaving group।"
+},
+{
+"en": "This gives E enolate → anti aldol.",
+"hi": "इससे E enolate → anti aldol।"
+}
+],
+"a": {
+"en": "Cy₂BCl, Et₃N → E → anti.",
+"hi": "Cy₂BCl, Et₃N → E → anti।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "You need the anti aldol from pentan-3-one and isobutyraldehyde. Choose the conditions.",
+"hi": "Pentan-3-one और isobutyraldehyde से anti aldol चाहिए। Conditions चुनिए।"
+},
+"steps": [
+{
+"en": "anti needs an E enolate.",
+"hi": "anti के लिए E enolate चाहिए।"
+},
+{
+"en": "Cy₂BCl/Et₃N gives the E boron enolate.",
+"hi": "Cy₂BCl/Et₃N, E boron enolate देता है।"
+},
+{
+"en": "Add the aldehyde at −78 °C, then oxidative workup (H₂O₂).",
+"hi": "−78 °C पर aldehyde डालिए, फिर oxidative workup (H₂O₂)।"
+}
+],
+"a": {
+"en": "Cy₂BCl, Et₃N; then i-PrCHO; H₂O₂.",
+"hi": "Cy₂BCl, Et₃N; फिर i-PrCHO; H₂O₂।"
+},
+"mols": [
+[
+"CCC(=O)CC",
+"pentan-3-one"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In most lithium and boron aldol reactions, a cis enolate gives:",
+"hi": "ज़्यादातर lithium और boron aldol reactions में, cis enolate देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The syn aldol.",
+"hi": "Syn aldol।"
+}
+],
+"why_not": {
+"en": "A: from trans enolates; C: the reaction is selective; D: not under these conditions.",
+"hi": "A: trans enolates से; C: reaction selective है; D: इन conditions में नहीं।"
+},
+"options": [
+{
+"en": "the anti aldol",
+"hi": "the anti aldol"
+},
+{
+"en": "the syn aldol",
+"hi": "the syn aldol"
+},
+{
+"en": "a 1:1 syn/anti mixture",
+"hi": "a 1:1 syn/anti mixture"
+},
+{
+"en": "the dehydrated enone only",
+"hi": "the dehydrated enone only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagents convert pentan-3-one into its trans boron enolate (giving anti aldols)?",
+"hi": "कौन-से reagents, pentan-3-one को उसके trans boron enolate में बदलते हैं (anti aldols देते हुए)?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Cy₂BCl, Et₃N.",
+"hi": "Cy₂BCl, Et₃N।"
+}
+],
+"why_not": {
+"en": "A, B: give cis enolates; D: gives mostly trans for 3-pentanone but less selectively, and it is not a boron enolate.",
+"hi": "A, B: cis enolates देते हैं; D: 3-pentanone के लिए ज़्यादातर trans देता है पर कम selectively, और boron enolate नहीं है।"
+},
+"options": [
+{
+"en": "Bu₂BOTf, i-Pr₂NEt",
+"hi": "Bu₂BOTf, i-Pr₂NEt"
+},
+{
+"en": "9-BBN-OTf, i-Pr₂NEt",
+"hi": "9-BBN-OTf, i-Pr₂NEt"
+},
+{
+"en": "Cy₂BCl, Et₃N",
+"hi": "Cy₂BCl, Et₃N"
+},
+{
+"en": "LDA, THF, −78 °C",
+"hi": "LDA, THF, −78 °C"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the Zimmerman–Traxler transition state, the aldehyde substituent occupies a pseudo-equatorial position.\nReason (R): The enolate substituent can choose freely between pseudo-axial and pseudo-equatorial positions.",
+"hi": "Assertion (A): Zimmerman–Traxler transition state में aldehyde substituent, pseudo-equatorial position में रहता है।\nReason (R): Enolate substituent, pseudo-axial और pseudo-equatorial positions में स्वतंत्र रूप से चुन सकता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (avoids 1,3-diaxial strain). R false: the enolate geometry fixes its substituent's position.",
+"hi": "A सही (1,3-diaxial strain से बचता है)। R गलत: enolate geometry उसके substituent की position fix करती है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many atoms form the ring of the Zimmerman–Traxler transition state?",
+"hi": "Zimmerman–Traxler transition state की ring कितने atoms से बनती है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "Six: M, O, C, C (enolate), C, O (aldehyde).",
+"hi": "छह: M, O, C, C (enolate), C, O (aldehyde)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which conditions give mainly the anti aldol from pentan-3-one and an aldehyde?",
+"hi": "Pentan-3-one और aldehyde से मुख्यतः anti aldol कौन सी परिस्थितियाँ देती हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Bulky B ligands, chloride and Et₃N form the E enolate, which gives anti via a chair TS.",
+"hi": "भारी B ligands, chloride और Et₃N, E enolate बनाते हैं, जो chair TS से anti देता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: all give Z enolates and hence syn aldols.",
+"hi": "A, B, D: सभी Z enolates और इसलिए syn aldols देते हैं।"
+},
+"options": [
+{
+"en": "Bu₂BOTf, i-Pr₂NEt, −78 °C",
+"hi": "Bu₂BOTf, i-Pr₂NEt, −78 °C"
+},
+{
+"en": "TiCl₄, Bu₃N",
+"hi": "TiCl₄, Bu₃N"
+},
+{
+"en": "(c-C₆H₁₁)₂BCl, Et₃N",
+"hi": "(c-C₆H₁₁)₂BCl, Et₃N"
+},
+{
+"en": "Sn(OTf)₂, N-ethylpiperidine",
+"hi": "Sn(OTf)₂, N-ethylpiperidine"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Boron enolates give higher aldol diastereoselectivity than lithium enolates.\nReason (R): B–O bonds are shorter than Li–O bonds, giving a tighter chair transition state in which steric effects are magnified.",
+"hi": "Assertion (A): Boron enolates, lithium enolates से ज़्यादा aldol diastereoselectivity देते हैं।\nReason (R): B–O bonds, Li–O bonds से छोटे हैं, जिससे कसी chair transition state बनती है जिसमें steric प्रभाव बढ़ जाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A tighter Zimmerman–Traxler chair amplifies 1,3-diaxial-type interactions.",
+"hi": "कसा Zimmerman–Traxler chair, 1,3-diaxial-प्रकार के interactions बढ़ाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bu₂BOTf/i-Pr₂NEt converts pentan-3-one mainly into the:",
+"hi": "Bu₂BOTf/i-Pr₂NEt, pentan-3-one को मुख्यतः किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Z boron enolate.",
+"hi": "Z boron enolate।"
+}
+],
+"why_not": {
+"en": "A: Cy₂BCl/Et₃N. C, D: other reagents.",
+"hi": "A: Cy₂BCl/Et₃N। C, D: दूसरे reagents।"
+},
+"options": [
+{
+"en": "E boron enolate",
+"hi": "E boron enolate"
+},
+{
+"en": "Z boron enolate",
+"hi": "Z boron enolate"
+},
+{
+"en": "silyl enol ether",
+"hi": "silyl enol ether"
+},
+{
+"en": "enamine",
+"hi": "enamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,2-Dimethylpentan-3-one with LDA gives mainly:",
+"hi": "2,2-Dimethylpentan-3-one, LDA के साथ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Z enolate.",
+"hi": "Z enolate।"
+}
+],
+"why_not": {
+"en": "A: clashes with t-Bu. B: no α-H there. C: no.",
+"hi": "A: t-Bu से टकराव। B: वहाँ α-H नहीं। C: नहीं।"
+},
+"options": [
+{
+"en": "E enolate",
+"hi": "E enolate"
+},
+{
+"en": "the enolate on the t-Bu side",
+"hi": "the enolate on the t-Bu side"
+},
+{
+"en": "a 1:1 mixture",
+"hi": "a 1:1 mixture"
+},
+{
+"en": "Z enolate",
+"hi": "Z enolate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a simple aldol reaction of an unsubstituted enolate only one new stereocentre forms, and diastereoselectivity is not an issue. With a substituted enolate (from an ethyl ketone, for example) two new stereocentres form, and the products are syn and anti diastereoisomers. By convention, syn and anti refer to the enolate substituent (usually the α-methyl group) and the new OH, with the main chain drawn zig-zag in the plane of the paper.",
+"hi": "Unsubstituted enolate की simple aldol reaction में सिर्फ एक नया stereocentre बनता है, और diastereoselectivity मुद्दा नहीं। Substituted enolate (उदाहरण के लिए ethyl ketone से) के साथ दो नए stereocentres बनते हैं, और products, syn और anti diastereoisomers हैं। Convention के अनुसार, syn और anti, enolate substituent (आम तौर पर α-methyl group) और नए OH को बताते हैं, main chain को paper के plane में zig-zag बनाकर।"
+},
+{
+"en": "Substituted enolates exist as two geometrical isomers. To avoid the confusion of E/Z (for ester enolates the CIP label flips between OLi and OSiR₃), we call an enolate cis when the substituent is cis to the oxygen carrying the metal and trans when it is trans. The experimental rule, true for most lithium and boron enolates, is: cis enolates give syn aldols, and trans enolates give anti aldols. A cyclohexanone enolate, which can only be trans, gives anti aldols; the lithium enolate of a t-butyl ethyl ketone, which forms only as the cis isomer because the t-butyl group forces the methyl away, gives only the syn aldol.",
+"hi": "Substituted enolates दो geometrical isomers के रूप में होते हैं। E/Z की उलझन से बचने के लिए (ester enolates में CIP label, OLi और OSiR₃ के बीच पलट जाता है), हम enolate को cis कहते हैं जब substituent, metal वाले oxygen के cis हो और trans जब trans हो। Experimental नियम, ज़्यादातर lithium और boron enolates के लिए सही: cis enolates, syn aldols देते हैं, और trans enolates, anti aldols। Cyclohexanone enolate, जो सिर्फ trans हो सकता है, anti aldols देता है; t-butyl ethyl ketone का lithium enolate, जो सिर्फ cis isomer के रूप में बनता है क्योंकि t-butyl group, methyl को दूर धकेलता है, सिर्फ syn aldol देता है।"
+},
+{
+"en": "The explanation is a cyclic transition state, the Zimmerman–Traxler model. As the enolate carbon attacks the aldehyde, the metal is transferred from the enolate oxygen to the aldehyde oxygen through a six-membered ring: M, O(enolate), C=C, C=O(aldehyde). This ring adopts a chair. The enolate's three ring atoms fix its methyl group: pseudoequatorial in a trans enolate, pseudoaxial in a cis enolate. The aldehyde has a free choice and puts its R group equatorial to avoid 1,3-diaxial interactions. Working out the product from each chair gives anti from the trans enolate and syn from the cis enolate.",
+"hi": "व्याख्या cyclic transition state है, Zimmerman–Traxler model। जैसे enolate carbon, aldehyde पर attack करता है, metal, enolate oxygen से aldehyde oxygen तक six-membered ring के ज़रिए जाता है: M, O(enolate), C=C, C=O(aldehyde)। यह ring chair अपनाती है। Enolate के तीन ring atoms उसका methyl group fix करते हैं: trans enolate में pseudoequatorial, cis enolate में pseudoaxial। Aldehyde के पास स्वतंत्र चुनाव है और वह 1,3-diaxial interactions से बचने के लिए अपना R group equatorial रखता है। हर chair से product निकालने पर trans enolate से anti और cis enolate से syn मिलता है।"
+},
+{
+"en": "Since enolate geometry decides the aldol stereochemistry, we need ways to make one enolate geometry. For lithium enolates of ketones, the size of the group on the other side of the carbonyl decides: a large group (t-Bu, 2,6-dimethylphenyl, a protected tertiary alcohol) forces the cis enolate, while small groups give mixtures. Boron enolates give more control, because we choose the groups on boron. They are made from the ketone with R₂B–X (X = Cl or OTf) and an amine base (Et₃N or i-Pr₂NEt). With bulky groups on boron, such as two cyclohexyls (Cy₂BCl), most ketones give trans enolates and hence anti aldols; with groups tied back behind boron (9-BBN-OTf) or with Bu₂BOTf, cis enolates and syn aldols form. Short B–O bonds make the boron chair tight, so boron aldols are usually more selective than lithium ones.",
+"hi": "क्योंकि enolate geometry, aldol stereochemistry तय करती है, हमें एक enolate geometry बनाने के तरीके चाहिए। Ketones के lithium enolates के लिए, carbonyl की दूसरी तरफ़ वाले group का size तय करता है: बड़ा group (t-Bu, 2,6-dimethylphenyl, protected tertiary alcohol) cis enolate मजबूर करता है, जबकि छोटे groups mixtures देते हैं। Boron enolates ज़्यादा control देते हैं, क्योंकि boron पर groups हम चुनते हैं। ये ketone से R₂B–X (X = Cl या OTf) और amine base (Et₃N या i-Pr₂NEt) से बनते हैं। Boron पर bulky groups, जैसे दो cyclohexyls (Cy₂BCl), के साथ ज़्यादातर ketones trans enolates और इसलिए anti aldols देते हैं; boron के पीछे बँधे groups (9-BBN-OTf) या Bu₂BOTf के साथ cis enolates और syn aldols बनते हैं। छोटे B–O bonds, boron chair को tight बनाते हैं, इसलिए boron aldols आम तौर पर lithium वालों से ज़्यादा selective हैं।"
+},
+{
+"en": "Enolate geometry is therefore the first thing to control, and the reagent table shows how. With lithium, a simple ethyl ketone gives a mixture of Z and E enolates and a poor syn : anti ratio; a bulky group on the other side of the ketone (t-Bu) forces the Z enolate and gives almost pure syn product. With boron the geometry can be chosen at will: small boron ligands (n-Bu), a good leaving group (triflate) and a hindered amine (i-Pr₂NEt) give the Z enolate, whereas bulky ligands (cyclohexyl), chloride and the less hindered Et₃N give the E enolate. Titanium and tin(II) enolates are Z-selective. Esters are harder: LDA gives mostly the E ester enolate but a nearly 1 : 1 aldol mixture, unless a very bulky aryl ester (2,6-di-t-butyl-4-methylphenyl) or a thioester is used: S-t-Bu thioesters with Bu₂BOTf give anti products, S-phenyl thioesters with 9-BBNOTf give syn.",
+"hi": "इसलिए enolate geometry पहली चीज़ है जिसे नियंत्रित करना है, और reagent table दिखाती है कैसे। Lithium के साथ, सरल ethyl ketone, Z और E enolates का mixture और खराब syn : anti अनुपात देता है; ketone की दूसरी तरफ़ भारी group (t-Bu), Z enolate को मजबूर करता है और लगभग शुद्ध syn product देता है। Boron के साथ geometry अपनी इच्छा से चुनी जा सकती है: छोटे boron ligands (n-Bu), अच्छा leaving group (triflate) और hindered amine (i-Pr₂NEt), Z enolate देते हैं, जबकि भारी ligands (cyclohexyl), chloride और कम hindered Et₃N, E enolate देते हैं। Titanium और tin(II) enolates, Z-selective हैं। Esters कठिन हैं: LDA ज़्यादातर E ester enolate देता है पर लगभग 1 : 1 aldol mixture, जब तक बहुत भारी aryl ester (2,6-di-t-butyl-4-methylphenyl) या thioester use न हो: Bu₂BOTf के साथ S-t-Bu thioesters, anti products देते हैं, 9-BBNOTf के साथ S-phenyl thioesters, syn।"
+},
+{
+"en": "A note on naming: in aldol chemistry the enolate O–metal group is always given the higher priority when deciding Z or E, even for ester and thioester enolates where the CIP rules would rank OR or SR higher. Using this convention, Z enolates give syn aldols and E enolates give anti aldols throughout.",
+"hi": "Naming पर एक नोट: aldol chemistry में Z या E तय करते समय enolate के O–metal group को हमेशा ज़्यादा priority दी जाती है, ester और thioester enolates के लिए भी जहाँ CIP rules, OR या SR को ऊपर रखते। इस convention से, हर जगह Z enolates, syn aldols देते हैं और E enolates, anti aldols।"
+},
+{
+"en": "With an α-chiral aldehyde the aldol creates three stereocentres. The enolate geometry fixes C2/C3 (syn or anti), while the face of the aldehyde that is attacked fixes C3/C4; the Felkin–Anh model usually predicts the major isomer, although Z enolates with α-branched aldehydes often prefer the anti-Felkin product. When both partners are chiral, their preferences may reinforce each other (a matched pair, very high selectivity) or oppose each other (a mismatched pair); this double stereodifferentiation is exploited with chiral boron reagents (ORG-37).",
+"hi": "α-chiral aldehyde के साथ aldol, तीन stereocentres बनाता है। Enolate geometry, C2/C3 (syn या anti) तय करती है, जबकि aldehyde का कौन सा face attack होता है, वह C3/C4 तय करता है; Felkin–Anh model आम तौर पर मुख्य isomer बताता है, हालाँकि α-branched aldehydes के साथ Z enolates अक्सर anti-Felkin product पसंद करते हैं। जब दोनों partners chiral हों, उनकी पसंद एक-दूसरे को मज़बूत कर सकती है (matched pair, बहुत उच्च selectivity) या विरोध कर सकती है (mismatched pair); इस double stereodifferentiation का उपयोग chiral boron reagents के साथ किया जाता है (ORG-37)।"
+}
+],
+"fig": "n04_zimmerman_traxler",
+"key": {
+"en": "Aldol diastereoselectivity: cis enolate → syn aldol, trans enolate → anti aldol, through a chair-like six-membered (Zimmerman–Traxler) TS with the aldehyde R equatorial. Control enolate geometry with a bulky ketone substituent (Li) or the boron reagent (Bu₂BOTf/9-BBN-OTf → cis; Cy₂BCl → trans).",
+"hi": "Aldol diastereoselectivity: cis enolate → syn aldol, trans enolate → anti aldol, chair-जैसी six-membered (Zimmerman–Traxler) TS के ज़रिए, aldehyde का R equatorial। Enolate geometry को bulky ketone substituent (Li) या boron reagent (Bu₂BOTf/9-BBN-OTf → cis; Cy₂BCl → trans) से control कीजिए।"
+},
+"figs": [
+"n04_zimmerman_traxler",
+"y09_aldol_geometry",
+"k01_aldol_reagent_table"
+]
+}
+]
+},
+"ORG-30-10": {
+"examples": [
+{
+"q": {
+"en": "What is the chiral pool, and give three common members.",
+"hi": "Chiral pool क्या है, और तीन सामान्य सदस्य बताइए।"
+},
+"steps": [
+{
+"en": "Cheap, enantiopure natural compounds used as starting materials.",
+"hi": "सस्ते, enantiopure प्राकृतिक compounds, जो starting materials के रूप में इस्तेमाल होते हैं।"
+},
+{
+"en": "Amino acids (L-alanine, L-serine), hydroxy acids (lactic, tartaric), sugars (D-mannitol, glucose).",
+"hi": "Amino acids (L-alanine, L-serine), hydroxy acids (lactic, tartaric), sugars (D-mannitol, glucose)।"
+},
+{
+"en": "Also terpenes (camphor, carvone, citronellal).",
+"hi": "Terpenes भी (camphor, carvone, citronellal)।"
+}
+],
+"a": {
+"en": "Amino acids, sugars, hydroxy acids, terpenes.",
+"hi": "Amino acids, sugars, hydroxy acids, terpenes।"
+},
+"mols": [
+[
+"C[C@H](N)C(=O)O",
+"L-alanine"
+]
+]
+},
+{
+"q": {
+"en": "How can one chiral-pool stereocentre control the formation of several more?",
+"hi": "एक chiral-pool stereocentre, कई और के बनने को कैसे नियंत्रित कर सकता है?"
+},
+"steps": [
+{
+"en": "The first centre makes the substrate chiral.",
+"hi": "पहला centre, substrate को chiral बनाता है।"
+},
+{
+"en": "Each new reaction is then diastereoselective (Felkin, chelation, Houk).",
+"hi": "तब हर नई reaction, diastereoselective है (Felkin, chelation, Houk)।"
+},
+{
+"en": "All products are single enantiomers if each step is selective.",
+"hi": "अगर हर step selective है, तो सभी products, एक enantiomer हैं।"
+}
+],
+"a": {
+"en": "Relay by diastereoselective steps.",
+"hi": "Diastereoselective steps से relay।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a racemic starting material always give a racemic product, however selective the reaction?",
+"hi": "Racemic starting material, reaction कितनी भी selective हो, हमेशा racemic product क्यों देता है?"
+},
+"steps": [
+{
+"en": "Each enantiomer reacts with the achiral reagent at the same rate.",
+"hi": "हर enantiomer, achiral reagent से एक ही rate पर react करता है।"
+},
+{
+"en": "Each gives the mirror-image diastereomer.",
+"hi": "हर एक, mirror-image diastereomer देता है।"
+},
+{
+"en": "The product is one diastereomer, but racemic.",
+"hi": "Product एक diastereomer है, पर racemic।"
+}
+],
+"a": {
+"en": "Diastereoselective but racemic.",
+"hi": "Diastereoselective पर racemic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "L-Alanine is diazotized (NaNO₂, dilute H₂SO₄). What is the configuration of the lactic acid?",
+"hi": "L-Alanine को diazotize (NaNO₂, dilute H₂SO₄) किया जाता है। Lactic acid का configuration क्या है?"
+},
+"steps": [
+{
+"en": "The carboxylate displaces N₂ intramolecularly (inversion) forming an α-lactone.",
+"hi": "Carboxylate, intramolecularly N₂ को हटाता है (inversion), α-lactone बनाता है।"
+},
+{
+"en": "Water opens the α-lactone at the same carbon (second inversion).",
+"hi": "पानी, α-lactone को उसी carbon पर खोलता है (दूसरा inversion)।"
+},
+{
+"en": "Two inversions = retention.",
+"hi": "दो inversions = retention।"
+}
+],
+"a": {
+"en": "(S)-Lactic acid (retention).",
+"hi": "(S)-Lactic acid (retention)।"
+},
+"mols": [
+[
+"C[C@H](O)C(=O)O",
+"(S)-lactic acid"
+]
+]
+},
+{
+"q": {
+"en": "(S)-Lactic acid is converted to its mesylate, then treated with NaN₃. What is the azide's configuration?",
+"hi": "(S)-Lactic acid के mesylate को NaN₃ से treat किया जाता है। Azide का configuration क्या है?"
+},
+"steps": [
+{
+"en": "Mesylation does not touch the stereocentre (retention).",
+"hi": "Mesylation, stereocentre को नहीं छूता (retention)।"
+},
+{
+"en": "Azide displaces OMs by SN2: one inversion.",
+"hi": "Azide, SN2 से OMs को हटाता है: एक inversion।"
+},
+{
+"en": "The spatial arrangement is inverted.",
+"hi": "Spatial arrangement उलट जाता है।"
+}
+],
+"a": {
+"en": "Inverted: (R)-2-azidopropanoic acid.",
+"hi": "Inverted: (R)-2-azidopropanoic acid।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a double inversion be used to keep configuration while replacing OH with another nucleophile?",
+"hi": "Configuration बनाए रखते हुए OH को दूसरे nucleophile से बदलने के लिए double inversion कैसे इस्तेमाल हो सकता है?"
+},
+"steps": [
+{
+"en": "First SN2: e.g. OMs + I⁻ gives the inverted iodide.",
+"hi": "पहला SN2: जैसे OMs + I⁻, inverted iodide देता है।"
+},
+{
+"en": "Second SN2: iodide + Nu⁻ inverts again.",
+"hi": "दूसरा SN2: iodide + Nu⁻, फिर से invert करता है।"
+},
+{
+"en": "Net: retention.",
+"hi": "कुल: retention।"
+}
+],
+"a": {
+"en": "Two SN2 steps = retention.",
+"hi": "दो SN2 steps = retention।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A racemic starting material reacts with an achiral reagent in a completely diastereoselective reaction. The product is:",
+"hi": "Racemic starting material, achiral reagent के साथ पूरी तरह diastereoselective reaction में react करता है। Product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One diastereoisomer, racemic.",
+"hi": "एक diastereoisomer, racemic।"
+}
+],
+"why_not": {
+"en": "A: needs enantiopure input; C: contradicts 'completely diastereoselective'; D: not necessarily.",
+"hi": "A: enantiopure input चाहिए; C: 'पूरी तरह diastereoselective' के विपरीत; D: ज़रूरी नहीं।"
+},
+"options": [
+{
+"en": "one diastereoisomer, a single enantiomer",
+"hi": "one diastereoisomer, a single enantiomer"
+},
+{
+"en": "one diastereoisomer, racemic",
+"hi": "one diastereoisomer, racemic"
+},
+{
+"en": "a mixture of diastereoisomers",
+"hi": "a mixture of diastereoisomers"
+},
+{
+"en": "meso, always",
+"hi": "meso, always"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diazotization of L-alanine (NaNO₂, dilute H₂SO₄) gives lactic acid with:",
+"hi": "L-Alanine का diazotization (NaNO₂, dilute H₂SO₄) lactic acid देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Retention via an α-lactone (two inversions).",
+"hi": "α-Lactone के ज़रिए retention (दो inversions)।"
+}
+],
+"why_not": {
+"en": "B: would need a single SN2; A: no free cation; D: it reacts.",
+"hi": "B: एक SN2 चाहिए होता; A: कोई free cation नहीं; D: यह react करता है।"
+},
+"options": [
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "inversion of configuration",
+"hi": "inversion of configuration"
+},
+{
+"en": "retention of configuration",
+"hi": "retention of configuration"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): To make an enantiopure compound with five stereocentres, only one needs to come from the chiral pool.\nReason (R): Diastereoselective reactions fix new stereocentres relative to existing ones, so all absolute configurations follow from the first.",
+"hi": "Assertion (A): पाँच stereocentres वाला enantiopure compound बनाने के लिए, chiral pool से सिर्फ एक आना ज़रूरी है।\nReason (R): Diastereoselective reactions, नए stereocentres को मौजूदा के सापेक्ष fix करती हैं, इसलिए सभी absolute configurations पहले से निकलते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (methyl mycaminoside from lactic acid).",
+"hi": "दोनों सही; R, A को समझाता है (lactic acid से methyl mycaminoside)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "In the penaresidin synthesis, why was the free allylic alcohol protected as a TBS ether before epoxidation with m-CPBA, and how was the relative stereochemistry of the side chain finally established?",
+"hi": "Penaresidin synthesis में m-CPBA से epoxidation से पहले free allylic alcohol को TBS ether के रूप में protect क्यों किया गया, और side chain का relative stereochemistry आखिर में कैसे स्थापित हुआ?"
+},
+"answer": "TBS switches directed (syn) to blocked (anti) epoxidation; synthesis of both isomers settled the remote stereochemistry.",
+"steps": [
+{
+"en": "A free OH would direct the peroxy-acid syn (hydrogen bonding), giving the wrong relative configuration; the bulky TBS group blocks that face instead, so some of the desired anti epoxide forms.",
+"hi": "Free OH, peroxy-acid को syn direct करता (hydrogen bonding), गलत relative configuration देते हुए; bulky TBS group इसके बजाय उस face को block करता है, इसलिए कुछ मनचाहा anti epoxide बनता है।"
+},
+{
+"en": "The remote side-chain centres (from L-isoleucine, via a retentive diazotization and epoxide) could not be related to the ring by NMR; both side-chain diastereoisomers were synthesized and the one matching the natural product's spectra (syn) identified.",
+"hi": "दूर के side-chain centres (L-isoleucine से, retentive diazotization और epoxide के ज़रिए) को NMR से ring से नहीं जोड़ा जा सकता था; दोनों side-chain diastereoisomers बनाए गए और natural product के spectra से मेल खाने वाला (syn) पहचाना गया।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these is NOT a common chiral-pool starting material?",
+"hi": "इनमें से कौन सामान्य chiral-pool starting material नहीं है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Glycine is achiral.",
+"hi": "Glycine, achiral है।"
+}
+],
+"why_not": {
+"en": "A, B, C: chiral natural compounds.",
+"hi": "A, B, C: chiral प्राकृतिक compounds।"
+},
+"options": [
+{
+"en": "L-serine",
+"hi": "L-serine"
+},
+{
+"en": "D-mannitol",
+"hi": "D-mannitol"
+},
+{
+"en": "(S)-lactic acid",
+"hi": "(S)-lactic acid"
+},
+{
+"en": "glycine",
+"hi": "glycine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(S)-Lactic acid → mesylate → NaN₃ gives the azide with:",
+"hi": "(S)-Lactic acid → mesylate → NaN₃, azide देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One SN2: inversion.",
+"hi": "एक SN2: inversion।"
+}
+],
+"why_not": {
+"en": "A: needs two inversions. B, D: no.",
+"hi": "A: दो inversions चाहिए। B, D: नहीं।"
+},
+"options": [
+{
+"en": "retention",
+"hi": "retention"
+},
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "inversion",
+"hi": "inversion"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diazotization of L-alanine gives lactic acid with retention because of:",
+"hi": "L-alanine का diazotization, retention के साथ lactic acid देता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Neighbouring-group participation: double inversion.",
+"hi": "Neighbouring-group participation: double inversion।"
+}
+],
+"why_not": {
+"en": "A: would racemize. B: inverts. D: no.",
+"hi": "A: racemize करता। B: invert करता है। D: नहीं।"
+},
+"options": [
+{
+"en": "an SN1 mechanism",
+"hi": "an SN1 mechanism"
+},
+{
+"en": "a single SN2",
+"hi": "a single SN2"
+},
+{
+"en": "participation by the carboxylate (double inversion)",
+"hi": "participation by the carboxylate (double inversion)"
+},
+{
+"en": "a radical mechanism",
+"hi": "a radical mechanism"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many SN2 inversions occur at the stereocentre when L-alanine is diazotized in water to lactic acid?",
+"hi": "L-alanine को पानी में diazotize करके lactic acid बनाने में, stereocentre पर कितने SN2 inversions होते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two (α-lactone formation and opening).",
+"hi": "दो (α-lactone बनना और खुलना)।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A racemic starting material and achiral reagents always give a racemic product, however diastereoselective the reaction. If the starting material is a single enantiomer, a diastereoselective reaction gives a single enantiomer of the product: one enantiomer of an allylic alcohol gives one enantiomer of its epoxide, the other gives the other. So diastereoselective reactions become a route to single enantiomers once one stereocentre of known absolute configuration is present.",
+"hi": "Racemic starting material और achiral reagents हमेशा racemic product देते हैं, reaction कितनी भी diastereoselective हो। अगर starting material single enantiomer है, तो diastereoselective reaction, product का single enantiomer देती है: allylic alcohol का एक enantiomer उसके epoxide का एक enantiomer देता है, दूसरा दूसरा। इसलिए ज्ञात absolute configuration वाला एक stereocentre मौजूद हो, तो diastereoselective reactions, single enantiomers तक का रास्ता बन जाती हैं।"
+},
+{
+"en": "Nature supplies many cheap enantiopure compounds: amino acids, hydroxy acids (lactic, malic, tartaric), sugars and terpenes. Collectively they are the chiral pool. Only one stereocentre needs to come from the pool if the others can be introduced diastereoselectively, because each new centre is then fixed relative to one of known absolute configuration. The aldol in the dolastatin route (Topic 05) is an example: isoleucine provided the first centres, and Felkin–Anh control added the next.",
+"hi": "प्रकृति कई सस्ते enantiopure compounds देती है: amino acids, hydroxy acids (lactic, malic, tartaric), sugars और terpenes। इन्हें सामूहिक रूप से chiral pool कहते हैं। अगर बाकी centres diastereoselectively लाए जा सकें, तो pool से सिर्फ एक stereocentre आना ज़रूरी है, क्योंकि हर नया centre तब ज्ञात absolute configuration वाले centre के सापेक्ष fix होता है। Dolastatin route (Topic 05) का aldol इसका उदाहरण है: isoleucine ने पहले centres दिए, और Felkin–Anh control ने अगला जोड़ा।"
+},
+{
+"en": "A synthesis of the rare sugar methyl mycaminoside, with five stereocentres, takes only one from nature: (S)-lactic acid. A cyclization forms the pyranose ring with the methyl group pseudoequatorial and the anomeric OMe axial (anomeric effect, ORG-28). Axial reduction of a ring ketone gives an equatorial alcohol; that alcohol then directs an epoxidation, setting two more centres; finally Me₂NH opens the epoxide with inversion (trans-diaxially). Every substituent ends up equatorial except the anomeric OMe, and the product is a single enantiomer.",
+"hi": "पाँच stereocentres वाली दुर्लभ sugar methyl mycaminoside का synthesis, प्रकृति से सिर्फ एक लेता है: (S)-lactic acid। एक cyclization, pyranose ring बनाता है, methyl group pseudoequatorial और anomeric OMe axial (anomeric effect, ORG-28)। Ring ketone का axial reduction, equatorial alcohol देता है; फिर वह alcohol एक epoxidation को direct करता है, दो और centres तय करते हुए; आखिर में Me₂NH, epoxide को inversion (trans-diaxially) के साथ खोलता है। Anomeric OMe के अलावा हर substituent equatorial रहता है, और product single enantiomer है।"
+},
+{
+"en": "The sponge alkaloid penaresidin A shows how synthesis settles stereochemistry that spectroscopy cannot. The relative configuration of its azetidine ring was clear from NMR (ORG-28), but its relation to two stereocentres ten CH₂ groups away was not. Mori made candidate isomers unambiguously: L-serine (as a protected aldehyde) underwent Felkin–Anh addition of an alkynyllithium; the alkyne was reduced to an E-alkene; a TBS group was used to block, rather than direct, an epoxidation; and an SN2 ring closure formed the azetidine. The side chain came from L-isoleucine. Comparing the NMR spectra of the synthetic isomers with the natural product identified the correct one, which required the syn side-chain isomer.",
+"hi": "Sponge alkaloid penaresidin A दिखाता है कि synthesis वह stereochemistry कैसे तय करता है जो spectroscopy नहीं कर पाती। इसकी azetidine ring का relative configuration NMR (ORG-28) से साफ़ था, पर दस CH₂ groups दूर के दो stereocentres से इसका संबंध नहीं। Mori ने संभावित isomers स्पष्ट रूप से बनाए: L-serine (protected aldehyde के रूप में) पर alkynyllithium का Felkin–Anh addition हुआ; alkyne को E-alkene में reduce किया गया; epoxidation को direct करने के बजाय block करने के लिए TBS group use हुआ; और SN2 ring closure ने azetidine बनाई। Side chain, L-isoleucine से आई। Synthetic isomers के NMR spectra की natural product से तुलना ने सही वाला पहचाना, जिसके लिए syn side-chain isomer चाहिए था।"
+},
+{
+"en": "One step in that route is worth a closer look. Treating L-isoleucine with NaNO₂ in dilute acid replaces NH₂ by OH with retention of configuration, not inversion. The diazonium ion is displaced intramolecularly by the neighbouring carboxylate (inversion 1) to give a strained α-lactone, which water then opens at the same carbon (inversion 2). Two inversions make a retention, a typical sign of neighbouring-group participation (ORG-33). The α-hydroxy acid was then reduced to a diol, the primary OH tosylated, and base closed an epoxide stereospecifically.",
+"hi": "उस route का एक step करीब से देखने लायक है। Dilute acid में NaNO₂ से L-isoleucine को treat करने पर NH₂ की जगह OH, inversion नहीं बल्कि retention of configuration के साथ आता है। Diazonium ion को पड़ोसी carboxylate intramolecularly हटाता है (inversion 1), strained α-lactone देते हुए, जिसे फिर पानी उसी carbon पर खोलता है (inversion 2)। दो inversions मिलकर retention बनाते हैं, neighbouring-group participation का आम संकेत (ORG-33)। फिर α-hydroxy acid को diol में reduce किया गया, primary OH को tosylate किया गया, और base ने stereospecifically epoxide बंद किया।"
+}
+],
+"fig": "y10_chiral_pool",
+"key": {
+"en": "Enantiopure starting material + diastereoselective reactions → enantiopure products. The chiral pool (amino acids, lactic acid, sugars, terpenes) supplies one centre; Felkin–Anh, chelation, directed epoxidation and SN2 steps add the rest. Retentive substitutions usually mean two inversions (α-lactone in amino acid diazotization).",
+"hi": "Enantiopure starting material + diastereoselective reactions → enantiopure products। Chiral pool (amino acids, lactic acid, sugars, terpenes) एक centre देता है; Felkin–Anh, chelation, directed epoxidation और SN2 steps बाकी जोड़ते हैं। Retentive substitutions का आम तौर पर अर्थ दो inversions है (amino acid diazotization में α-lactone)।"
+},
+"figs": [
+"y10_chiral_pool",
+"n05_diazotization_mech"
+]
+}
+]
+},
+"ORG-30-11": {
+"examples": [
+{
+"q": {
+"en": "(E)-Crotylboronate reacts with an aldehyde. Which diastereomer of the homoallylic alcohol forms?",
+"hi": "(E)-Crotylboronate, aldehyde से react करता है। Homoallylic alcohol का कौन सा diastereomer बनता है?"
+},
+"steps": [
+{
+"en": "Allylboronates react through a closed, chair-like six-membered TS (B coordinated to the C=O oxygen).",
+"hi": "Allylboronates, बंद, chair जैसे six-membered TS से react करते हैं (B, C=O oxygen से जुड़ा)।"
+},
+{
+"en": "Aldehyde R is pseudo-equatorial.",
+"hi": "Aldehyde R, pseudo-equatorial है।"
+},
+{
+"en": "E-crotyl puts methyl equatorial: Me and OH anti.",
+"hi": "E-crotyl, methyl को equatorial रखता है: Me और OH anti।"
+}
+],
+"a": {
+"en": "anti-Homoallylic alcohol.",
+"hi": "anti-Homoallylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "And the (Z)-crotylboronate?",
+"hi": "और (Z)-crotylboronate?"
+},
+"steps": [
+{
+"en": "Same closed chair TS.",
+"hi": "वही बंद chair TS।"
+},
+{
+"en": "Z-crotyl puts the methyl axial.",
+"hi": "Z-crotyl, methyl को axial रखता है।"
+},
+{
+"en": "Me and OH end up syn.",
+"hi": "Me और OH, syn होते हैं।"
+}
+],
+"a": {
+"en": "syn-Homoallylic alcohol.",
+"hi": "syn-Homoallylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are crotylsilanes (with a Lewis acid) less predictable than crotylboronates?",
+"hi": "Crotylsilanes (Lewis acid के साथ), crotylboronates से कम predictable क्यों हैं?"
+},
+"steps": [
+{
+"en": "Si cannot bind the aldehyde oxygen; the Lewis acid does.",
+"hi": "Si, aldehyde oxygen से नहीं जुड़ सकता; Lewis acid जुड़ता है।"
+},
+{
+"en": "The reaction goes through an open (acyclic) TS.",
+"hi": "Reaction, खुले (acyclic) TS से होती है।"
+},
+{
+"en": "Both E- and Z-crotylsilanes tend to give syn products.",
+"hi": "E- और Z-crotylsilanes दोनों, syn products देने लगते हैं।"
+}
+],
+"a": {
+"en": "Open TS: geometry not transmitted.",
+"hi": "खुला TS: geometry आगे नहीं जाती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do Brown's Ipc₂B(allyl) reagents give enantioselective allylation?",
+"hi": "Brown के Ipc₂B(allyl) reagents, enantioselective allylation कैसे देते हैं?"
+},
+"steps": [
+{
+"en": "Ipc groups come from α-pinene (chiral pool).",
+"hi": "Ipc groups, α-pinene (chiral pool) से आते हैं।"
+},
+{
+"en": "They make the two faces of the aldehyde diastereotopic in the chair TS.",
+"hi": "ये chair TS में aldehyde की दोनों faces को diastereotopic बनाते हैं।"
+},
+{
+"en": "Homoallylic alcohols form with high ee (often > 90%).",
+"hi": "Homoallylic alcohols, ज़्यादा ee (अक्सर > 90%) के साथ बनते हैं।"
+}
+],
+"a": {
+"en": "Chiral boron ligands from pinene.",
+"hi": "Pinene से chiral boron ligands।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is (+)- or (−)-α-pinene useful for this?",
+"hi": "इसके लिए (+)- या (−)-α-pinene उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "Both enantiomers are available cheaply.",
+"hi": "दोनों enantiomers सस्ते मिलते हैं।"
+},
+{
+"en": "So either product enantiomer can be made.",
+"hi": "इसलिए किसी भी product enantiomer को बनाया जा सकता है।"
+},
+{
+"en": "Hydroboration of pinene gives Ipc₂BH directly.",
+"hi": "Pinene का hydroboration, सीधे Ipc₂BH देता है।"
+}
+],
+"a": {
+"en": "Both enantiomers accessible.",
+"hi": "दोनों enantiomers उपलब्ध।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a catalytic asymmetric allylation differ from a stoichiometric one?",
+"hi": "Catalytic asymmetric allylation, stoichiometric से कैसे अलग है?"
+},
+"steps": [
+{
+"en": "A chiral Lewis acid (e.g. Ti–BINOL) activates the aldehyde.",
+"hi": "Chiral Lewis acid (जैसे Ti–BINOL), aldehyde को activate करता है।"
+},
+{
+"en": "An achiral allylstannane or allylsilane delivers the allyl group.",
+"hi": "Achiral allylstannane या allylsilane, allyl group देता है।"
+},
+{
+"en": "Only a small amount of chiral material is needed.",
+"hi": "सिर्फ़ थोड़ी chiral material चाहिए।"
+}
+],
+"a": {
+"en": "Chiral catalyst + achiral allylmetal.",
+"hi": "Chiral catalyst + achiral allylmetal।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-Crotylboronic acid pinacol ester reacts with an aldehyde at −78 °C without any catalyst. The main product is:",
+"hi": "(Z)-Crotylboronic acid pinacol ester, −78 °C पर बिना catalyst aldehyde से react करता है। मुख्य product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Closed chair TS with R equatorial copies Z geometry into the syn product.",
+"hi": "R equatorial वाला closed chair TS, Z geometry को syn product में copy करता है।"
+}
+],
+"why_not": {
+"en": "A: from the E-isomer. C: allylboration occurs at γ. D: boronates react uncatalysed.",
+"hi": "A: E-isomer से। C: allylboration, γ पर होता है। D: boronates बिना catalyst react करते हैं।"
+},
+"options": [
+{
+"en": "the anti homoallylic alcohol",
+"hi": "the anti homoallylic alcohol"
+},
+{
+"en": "the syn homoallylic alcohol",
+"hi": "the syn homoallylic alcohol"
+},
+{
+"en": "the linear (α) adduct",
+"hi": "the linear (α) adduct"
+},
+{
+"en": "no reaction without a Lewis acid",
+"hi": "no reaction without a Lewis acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination gives a catalytic asymmetric allylation of an aldehyde?",
+"hi": "कौन सा combination, aldehyde का catalytic asymmetric allylation देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ti(Oi-Pr)₄/BINOL (10 mol%) is a chiral Lewis acid that activates the aldehyde towards allyl-SnBu₃.",
+"hi": "Ti(Oi-Pr)₄/BINOL (10 mol%), chiral Lewis acid है जो aldehyde को allyl-SnBu₃ के प्रति activate करता है।"
+}
+],
+"why_not": {
+"en": "A, B: achiral. C: asymmetric but stoichiometric.",
+"hi": "A, B: achiral। C: asymmetric पर stoichiometric।"
+},
+"options": [
+{
+"en": "allylmagnesium bromide in THF",
+"hi": "allylmagnesium bromide in THF"
+},
+{
+"en": "allyltrimethylsilane with BF₃·OEt₂",
+"hi": "allyltrimethylsilane with BF₃·OEt₂"
+},
+{
+"en": "(Ipc)₂B-allyl, 1 equivalent",
+"hi": "(Ipc)₂B-allyl, 1 equivalent"
+},
+{
+"en": "allyltributylstannane with 10 mol% Ti(Oi-Pr)₄/(R)-BINOL",
+"hi": "allyltributylstannane with 10 mol% Ti(Oi-Pr)₄/(R)-BINOL"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-Crotylboronate + RCHO gives mainly the:",
+"hi": "(E)-Crotylboronate + RCHO मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "anti product (closed chair TS).",
+"hi": "anti product (बंद chair TS)।"
+}
+],
+"why_not": {
+"en": "A: from Z. B, D: no.",
+"hi": "A: Z से। B, D: नहीं।"
+},
+"options": [
+{
+"en": "syn product",
+"hi": "syn product"
+},
+{
+"en": "1:1 mixture",
+"hi": "1:1 mixture"
+},
+{
+"en": "anti product",
+"hi": "anti product"
+},
+{
+"en": "allylic alcohol",
+"hi": "allylic alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Crotylsilanes with TiCl₄ react through:",
+"hi": "TiCl₄ के साथ crotylsilanes, किससे react करते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An open transition state.",
+"hi": "खुला transition state।"
+}
+],
+"why_not": {
+"en": "B: Si can't coordinate. C, D: no.",
+"hi": "B: Si coordinate नहीं कर सकता। C, D: नहीं।"
+},
+"options": [
+{
+"en": "an open transition state",
+"hi": "an open transition state"
+},
+{
+"en": "a closed chair TS with Si–O",
+"hi": "a closed chair TS with Si–O"
+},
+{
+"en": "a radical chain",
+"hi": "a radical chain"
+},
+{
+"en": "a pericyclic ene reaction",
+"hi": "a pericyclic ene reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Brown's Ipc₂B(allyl) reagent gets its chirality from:",
+"hi": "Brown का Ipc₂B(allyl) reagent, chirality कहाँ से पाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "α-Pinene.",
+"hi": "α-Pinene।"
+}
+],
+"why_not": {
+"en": "A, B, D: other chiral sources.",
+"hi": "A, B, D: दूसरे chiral sources।"
+},
+"options": [
+{
+"en": "BINOL",
+"hi": "BINOL"
+},
+{
+"en": "tartaric acid",
+"hi": "tartaric acid"
+},
+{
+"en": "α-pinene",
+"hi": "α-pinene"
+},
+{
+"en": "proline",
+"hi": "proline"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a catalytic asymmetric allylation, the chiral component is usually:",
+"hi": "Catalytic asymmetric allylation में, chiral component आमतौर पर है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The Lewis acid catalyst.",
+"hi": "Lewis acid catalyst।"
+}
+],
+"why_not": {
+"en": "B: stoichiometric methods. C, D: no.",
+"hi": "B: stoichiometric methods। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the Lewis acid catalyst",
+"hi": "the Lewis acid catalyst"
+},
+{
+"en": "the allylmetal reagent",
+"hi": "the allylmetal reagent"
+},
+{
+"en": "the solvent",
+"hi": "the solvent"
+},
+{
+"en": "the aldehyde",
+"hi": "the aldehyde"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (Z)-Crotylboronates give syn homoallylic alcohols.\nReason (R): In the closed chair TS the Z-methyl is axial.",
+"hi": "Assertion (A): (Z)-Crotylboronates, syn homoallylic alcohols देते हैं।\nReason (R): बंद chair TS में Z-methyl, axial है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many atoms are in the ring of the closed transition state for allylboration of an aldehyde?",
+"hi": "Aldehyde के allylboration के बंद transition state की ring में कितने atoms हैं?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "B, O, C, C, C, C: six.",
+"hi": "B, O, C, C, C, C: छह।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Adding an allyl group to an aldehyde makes a homoallylic alcohol, and oxidative cleavage of its C=C (ozonolysis, ORG-16) then gives a β-hydroxy carbonyl compound, so allylation is a stereocontrolled alternative to the aldol reaction. With a γ-substituted ('crotyl') reagent two new stereocentres form, and their relationship (syn or anti) depends on the metal and on whether a Lewis acid is used.",
+"hi": "Aldehyde पर allyl group add करने से homoallylic alcohol बनता है, और फिर उसके C=C का oxidative cleavage (ozonolysis, ORG-16), β-hydroxy carbonyl compound देता है, इसलिए allylation, aldol reaction का stereocontrolled विकल्प है। γ-substituted ('crotyl') reagent के साथ दो नए stereocentres बनते हैं, और उनका संबंध (syn या anti), metal पर और Lewis acid use होने पर निर्भर है।"
+},
+{
+"en": "Allylboranes and allylboronates react with aldehydes without a catalyst, even at −78 °C, through a closed six-membered chair in which boron is bonded to the aldehyde oxygen, just as in the Zimmerman–Traxler aldol model. The aldehyde R group sits pseudo-equatorial, so the alkene geometry is transferred faithfully: an E-crotylboronate gives the anti product and a Z-crotylboronate the syn product, each with about 95 : 5 selectivity. Allylstannanes behave the same way when heated alone. With a Lewis acid (TiCl₄, BF₃·OEt₂), allylsilanes and allylstannanes react through an open transition state instead, and both crotyl isomers favour the syn product.",
+"hi": "Allylboranes और allylboronates, −78 °C पर भी बिना catalyst के aldehydes से react करते हैं, एक closed छह-सदस्यीय chair से जिसमें boron, aldehyde oxygen से जुड़ा है, ठीक Zimmerman–Traxler aldol model की तरह। Aldehyde का R group, pseudo-equatorial रहता है, इसलिए alkene geometry ईमानदारी से स्थानांतरित होती है: E-crotylboronate, anti product देता है और Z-crotylboronate, syn product, हर एक लगभग 95 : 5 selectivity से। Allylstannanes अकेले गर्म करने पर इसी तरह व्यवहार करते हैं। Lewis acid (TiCl₄, BF₃·OEt₂) के साथ, allylsilanes और allylstannanes इसके बजाय open transition state से react करते हैं, और दोनों crotyl isomers, syn product favour करते हैं।"
+},
+{
+"en": "These reactions can also be made enantioselective. Brown's B-allyldiisopinocampheylborane, (Ipc)₂B-allyl, made from either enantiomer of α-pinene, adds to aldehydes in high ee, and its crotyl versions give either enantiomer of the anti or syn product. Keck's catalytic method uses allyltributylstannane with 10 mol% of a Ti(Oi-Pr)₄–BINOL complex as a chiral Lewis acid, giving homoallylic alcohols in about 96% ee.",
+"hi": "इन reactions को enantioselective भी बनाया जा सकता है। Brown का B-allyldiisopinocampheylborane, (Ipc)₂B-allyl, α-pinene के किसी भी enantiomer से बना, उच्च ee में aldehydes पर add होता है, और इसके crotyl versions, anti या syn product का कोई भी enantiomer देते हैं। Keck का catalytic तरीका, chiral Lewis acid के रूप में 10 mol% Ti(Oi-Pr)₄–BINOL complex के साथ allyltributylstannane use करता है, लगभग 96% ee में homoallylic alcohols देते हुए।"
+}
+],
+"fig": "k02_allylmetal",
+"key": null,
+"figs": [
+"k02_allylmetal"
+]
+}
+]
+}
+}
+}
