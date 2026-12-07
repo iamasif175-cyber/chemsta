@@ -1,0 +1,5173 @@
+{
+"chapter": "ORG-20",
+"topics": {
+"ORG-20-01": {
+"examples": [
+{
+"q": {
+"en": "Arrange benzaldehyde, acetophenone, methyl benzoate and benzamide in order of reactivity towards NaBH₄.",
+"hi": "Benzaldehyde, acetophenone, methyl benzoate और benzamide को NaBH₄ के प्रति reactivity के क्रम में लगाइए।"
+},
+"steps": [
+{
+"en": "Aldehydes have one small H on the C=O carbon: least hindered and most δ+.",
+"hi": "Aldehydes में C=O carbon पर एक छोटा H है: सबसे कम hindered और सबसे ज़्यादा δ+।"
+},
+{
+"en": "Ketones have two carbon groups, which donate electrons and add bulk.",
+"hi": "Ketones में दो carbon groups हैं, जो electrons देते हैं और bulk बढ़ाते हैं।"
+},
+{
+"en": "In esters and amides, lone pairs on O and N donate into C=O, so NaBH₄ does not reduce them.",
+"hi": "Esters और amides में O और N के lone pairs, C=O में donate करते हैं, इसलिए NaBH₄ इन्हें reduce नहीं करता।"
+}
+],
+"a": {
+"en": "PhCHO > PhCOMe ≫ PhCO₂Me > PhCONH₂ (the last two are not reduced).",
+"hi": "PhCHO > PhCOMe ≫ PhCO₂Me > PhCONH₂ (आखिरी दो reduce नहीं होते)।"
+},
+"mols": [
+[
+"O=Cc1ccccc1",
+"fastest"
+],
+[
+"NC(=O)c1ccccc1",
+"slowest"
+]
+]
+},
+{
+"q": {
+"en": "Name the type of selectivity: (a) NaBH₄ reduces an aldehyde but not a ketone in the same molecule at −78 °C; (b) HBr adds to propene to give 2-bromopropane; (c) L-Selectride gives mainly the axial alcohol from 4-tert-butylcyclohexanone.",
+"hi": "Selectivity का प्रकार बताइए: (a) −78 °C पर NaBH₄, एक ही molecule में aldehyde को reduce करता है पर ketone को नहीं; (b) HBr, propene से 2-bromopropane देता है; (c) L-Selectride, 4-tert-butylcyclohexanone से मुख्यतः axial alcohol देता है।"
+},
+"steps": [
+{
+"en": "(a) chooses between two functional groups: chemoselectivity.",
+"hi": "(a) दो functional groups में से चुनता है: chemoselectivity।"
+},
+{
+"en": "(b) chooses which end of one group reacts: regioselectivity.",
+"hi": "(b) एक ही group के किस सिरे पर reaction हो, यह चुनता है: regioselectivity।"
+},
+{
+"en": "(c) chooses the 3D arrangement of the product: stereoselectivity.",
+"hi": "(c) product की 3D व्यवस्था चुनता है: stereoselectivity।"
+}
+],
+"a": {
+"en": "(a) chemo-, (b) regio-, (c) stereoselective.",
+"hi": "(a) chemo-, (b) regio-, (c) stereoselective।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "4-Oxocyclohexane-1-carbaldehyde is treated with one equivalent of NaBH₄ at −78 °C. What forms?",
+"hi": "4-Oxocyclohexane-1-carbaldehyde को −78 °C पर NaBH₄ के एक equivalent से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The molecule has an aldehyde and a ketone.",
+"hi": "Molecule में एक aldehyde और एक ketone है।"
+},
+{
+"en": "At low temperature, NaBH₄ reacts much faster with the aldehyde.",
+"hi": "कम temperature पर NaBH₄, aldehyde से बहुत तेज़ react करता है।"
+},
+{
+"en": "Limiting the reagent stops the ketone being reduced.",
+"hi": "Reagent सीमित रखने से ketone reduce नहीं होता।"
+}
+],
+"a": {
+"en": "4-(Hydroxymethyl)cyclohexan-1-one.",
+"hi": "4-(Hydroxymethyl)cyclohexan-1-one।"
+},
+"mols": [
+[
+"O=CC1CCC(=O)CC1",
+"keto aldehyde"
+],
+[
+"OCC1CCC(=O)CC1",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Write the mechanism of the reduction of cyclohexanone by NaBH₄ in ethanol.",
+"hi": "Ethanol में NaBH₄ से cyclohexanone के reduction का mechanism लिखिए।"
+},
+"steps": [
+{
+"en": "A B–H bond delivers hydride to the carbonyl carbon.",
+"hi": "एक B–H bond, carbonyl carbon पर hydride देता है।"
+},
+{
+"en": "At the same time ethanol protonates the oxygen as it becomes negative.",
+"hi": "उसी समय ethanol, negative होते oxygen को protonate करता है।"
+},
+{
+"en": "The EtO–BH₃⁻ formed can reduce more ketone.",
+"hi": "बना हुआ EtO–BH₃⁻, और ketone reduce कर सकता है।"
+}
+],
+"a": {
+"en": "Cyclohexanol; H on carbon comes from boron, H on oxygen from ethanol.",
+"hi": "Cyclohexanol; carbon वाला H, boron से आता है, oxygen वाला H, ethanol से।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"cyclohexanone"
+],
+[
+"OC1CCCCC1",
+"cyclohexanol"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone is reduced with NaBD₄ in CH₃OH. Where does deuterium end up?",
+"hi": "Cyclohexanone को CH₃OH में NaBD₄ से reduce किया जाता है। Deuterium कहाँ पहुँचता है?"
+},
+"steps": [
+{
+"en": "The nucleophile delivered to carbon is D⁻ from boron.",
+"hi": "Carbon पर पहुँचने वाला nucleophile, boron से आया D⁻ है।"
+},
+{
+"en": "The proton on oxygen comes from the solvent CH₃OH, so it is H.",
+"hi": "Oxygen पर proton, solvent CH₃OH से आता है, इसलिए वह H है।"
+},
+{
+"en": "This labelling experiment shows where each hydrogen comes from.",
+"hi": "यह labelling experiment दिखाता है कि हर hydrogen कहाँ से आता है।"
+}
+],
+"a": {
+"en": "Cyclohexan-1-d-ol: D on C1, H on O.",
+"hi": "Cyclohexan-1-d-ol: D, C1 पर; H, O पर।"
+},
+"mols": [
+[
+"[2H]C1(O)CCCCC1",
+"D on carbon"
+]
+]
+},
+{
+"q": {
+"en": "What mass of NaBH₄ (M = 37.8) is needed, in theory, to reduce 4.90 g of cyclohexanone (M = 98.1)?",
+"hi": "4.90 g cyclohexanone (M = 98.1) को reduce करने के लिए सिद्धांत रूप में कितना NaBH₄ (M = 37.8) चाहिए?"
+},
+"steps": [
+{
+"en": "Moles of ketone: 4.90 / 98.1 = 0.0500 mol.",
+"hi": "Ketone के moles: 4.90 / 98.1 = 0.0500 mol।"
+},
+{
+"en": "Each BH₄⁻ has four hydrides, so it can reduce four ketones: 0.0500 / 4 = 0.0125 mol.",
+"hi": "हर BH₄⁻ में चार hydrides हैं, इसलिए यह चार ketones reduce कर सकता है: 0.0500 / 4 = 0.0125 mol।"
+},
+{
+"en": "Mass: 0.0125 × 37.8 = 0.47 g.",
+"hi": "Mass: 0.0125 × 37.8 = 0.47 g।"
+}
+],
+"a": {
+"en": "0.47 g in theory; in practice an excess is used because NaBH₄ slowly reacts with the solvent.",
+"hi": "सिद्धांत में 0.47 g; व्यवहार में ज़्यादा लेते हैं क्योंकि NaBH₄ solvent से धीरे-धीरे react करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbonyl compound is most reactive towards nucleophiles?",
+"hi": "Nucleophiles के प्रति कौन-सा carbonyl compound सबसे reactive है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Aldehydes are the least hindered and not stabilized by conjugation.",
+"hi": "Aldehydes सबसे कम hindered हैं और conjugation से stabilized नहीं।"
+}
+],
+"why_not": {
+"en": "B, C, D are stabilized by lone-pair conjugation or charge.",
+"hi": "B, C, D, lone-pair conjugation या charge से stabilized हैं।"
+},
+"options": [
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "an ester",
+"hi": "an ester"
+},
+{
+"en": "an amide",
+"hi": "an amide"
+},
+{
+"en": "a carboxylate",
+"hi": "a carboxylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyl 4-oxopentanoate with NaBH₄ in methanol gives:",
+"hi": "Methanol में NaBH₄ के साथ methyl 4-oxopentanoate देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NaBH₄ reduces the ketone, not the ester.",
+"hi": "NaBH₄, ketone reduce करता है, ester नहीं।"
+}
+],
+"why_not": {
+"en": "A needs LiAlH₄. B is an ester reduction to aldehyde. D: ketones are reduced.",
+"hi": "A के लिए LiAlH₄ चाहिए। B, ester का aldehyde तक reduction है। D: ketones reduce होते हैं।"
+},
+"options": [
+{
+"en": "pentane-1,4-diol",
+"hi": "pentane-1,4-diol"
+},
+{
+"en": "4-oxopentanal",
+"hi": "4-oxopentanal"
+},
+{
+"en": "methyl 4-hydroxypentanoate",
+"hi": "methyl 4-hydroxypentanoate"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 4-Aminophenol with one equivalent of Ac₂O gives paracetamol.\nReason (R): The NH₂ group is more nucleophilic than the OH group.",
+"hi": "Assertion (A): Ac₂O के एक equivalent के साथ 4-aminophenol, paracetamol देता है।\nReason (R): NH₂ group, OH group से ज़्यादा nucleophilic है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many moles of acetone can, in principle, be reduced by one mole of NaBH₄?",
+"hi": "एक mole NaBH₄ से सिद्धांततः कितने moles acetone reduce हो सकते हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "All four hydrogens can be transferred: 4.",
+"hi": "चारों hydrogens transfer हो सकते हैं: 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The order of reactivity of carbonyl compounds towards NaBH₄ is:",
+"hi": "NaBH₄ के प्रति carbonyl compounds की reactivity का क्रम है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Aldehyde > ketone > ester > amide.",
+"hi": "Aldehyde > ketone > ester > amide।"
+}
+],
+"why_not": {
+"en": "A, C and D ignore donation from O and N and the bulk of ketones.",
+"hi": "A, C और D, O और N के donation और ketones के bulk को नहीं मानते।"
+},
+"options": [
+{
+"en": "ketone > aldehyde > amide > ester",
+"hi": "ketone > aldehyde > amide > ester"
+},
+{
+"en": "aldehyde > ketone > ester > amide",
+"hi": "aldehyde > ketone > ester > amide"
+},
+{
+"en": "ester > aldehyde > ketone > amide",
+"hi": "ester > aldehyde > ketone > amide"
+},
+{
+"en": "amide > ester > ketone > aldehyde",
+"hi": "amide > ester > ketone > aldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Oxocyclohexane-1-carbaldehyde with one equivalent of NaBH₄ at −78 °C gives mainly:",
+"hi": "−78 °C पर NaBH₄ के एक equivalent के साथ 4-oxocyclohexane-1-carbaldehyde मुख्यतः देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The aldehyde is reduced first.",
+"hi": "पहले aldehyde reduce होता है।"
+}
+],
+"why_not": {
+"en": "B reduces the ketone instead. C needs two equivalents. D is oxidation.",
+"hi": "B में ketone reduce हुआ है। C के लिए दो equivalents चाहिए। D, oxidation है।"
+},
+"options": [
+{
+"en": "4-(hydroxymethyl)cyclohexan-1-one",
+"hi": "4-(hydroxymethyl)cyclohexan-1-one"
+},
+{
+"en": "4-hydroxycyclohexane-1-carbaldehyde",
+"hi": "4-hydroxycyclohexane-1-carbaldehyde"
+},
+{
+"en": "4-(hydroxymethyl)cyclohexan-1-ol",
+"hi": "4-(hydroxymethyl)cyclohexan-1-ol"
+},
+{
+"en": "cyclohexane-1,4-dicarboxylic acid",
+"hi": "cyclohexane-1,4-dicarboxylic acid"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What mass (g) of NaBH₄ (M = 37.8) can in theory reduce 0.0500 mol of a ketone? (2 d.p.)",
+"hi": "NaBH₄ (M = 37.8) का कितना mass (g), सिद्धांत रूप में 0.0500 mol ketone को reduce कर सकता है? (2 d.p.)"
+},
+"answer": "0.47",
+"steps": [
+{
+"en": "0.0500 / 4 = 0.0125 mol; × 37.8 = 0.47 g.",
+"hi": "0.0500 / 4 = 0.0125 mol; × 37.8 = 0.47 g।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone is reduced by NaBD₄ in CH₃OH. Deuterium is found:",
+"hi": "Cyclohexanone को CH₃OH में NaBD₄ से reduce किया जाता है। Deuterium मिलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D⁻ goes to carbon; the O–H proton comes from CH₃OH.",
+"hi": "D⁻, carbon पर जाता है; O–H proton, CH₃OH से आता है।"
+}
+],
+"why_not": {
+"en": "A and D forget that the solvent supplies the O–H proton. B: C2 is not attacked.",
+"hi": "A और D भूलते हैं कि O–H proton solvent देता है। B: C2 पर attack नहीं होता।"
+},
+"options": [
+{
+"en": "only on oxygen",
+"hi": "only on oxygen"
+},
+{
+"en": "on C2",
+"hi": "on C2"
+},
+{
+"en": "on C1 only",
+"hi": "on C1 only"
+},
+{
+"en": "on both C1 and oxygen",
+"hi": "on both C1 and oxygen"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A simple example: 4-aminophenol has an NH₂ and an OH group. Heated with excess acetic anhydride it is acetylated on both, giving an amide-ester. But with one equivalent of Ac₂O and pyridine only the more nucleophilic NH₂ reacts, giving paracetamol. The doubly acetylated compound can also be converted into paracetamol with aqueous NaOH, because the ester is hydrolysed much more easily than the amide. Both are chemoselective reactions.",
+"hi": "एक सरल उदाहरण: 4-aminophenol में NH₂ और OH group हैं। Excess acetic anhydride के साथ गर्म करने पर दोनों acetylate होते हैं, amide-ester देते हुए। पर Ac₂O के एक equivalent और pyridine के साथ सिर्फ ज़्यादा nucleophilic NH₂ react करता है, paracetamol देते हुए। Doubly acetylated compound को aqueous NaOH से भी paracetamol में बदला जा सकता है, क्योंकि ester, amide से कहीं आसानी से hydrolyse होता है। दोनों chemoselective reactions हैं।"
+},
+{
+"en": "Carbonyl groups can be ranked by their reactivity towards nucleophiles: aldehyde > ketone > ester > amide > carboxylate. Aldehydes are least hindered; ketones lack the lone-pair conjugation that stabilizes esters and amides (ORG-09); carboxylate anions are deactivated by their charge. A reagent will usually react with a group on the left in the presence of one on the right. For example, lithium acetylide adds to a ketone and leaves an ester in the same molecule untouched.",
+"hi": "Carbonyl groups को nucleophiles के प्रति उनकी reactivity से क्रम में रखा जा सकता है: aldehyde > ketone > ester > amide > carboxylate। Aldehydes सबसे कम hindered हैं; ketones में वह lone-pair conjugation नहीं जो esters और amides को stabilize करता है (ORG-09); carboxylate anions अपने charge से deactivated हैं। Reagent आमतौर पर बाईं ओर वाले group से दाईं ओर वाले की मौजूदगी में react करेगा। जैसे lithium acetylide, ketone में जुड़ता है और उसी molecule का ester अछूता छोड़ता है।"
+}
+],
+"fig": "t01_chemoselectivity",
+"key": null,
+"figs": [
+"t01_chemoselectivity"
+]
+},
+{
+"heading": {
+"en": "Sodium borohydride: how it works",
+"hi": "Sodium borohydride: यह कैसे काम करता है"
+},
+"paras": [
+{
+"en": "Sodium borohydride reduces aldehydes to primary alcohols and ketones to secondary alcohols. It works only in protic solvents (EtOH, MeOH) or with electrophilic cations (LiBH₄ works in THF). A hydrogen atom with its pair of electrons moves from boron to the carbonyl carbon (hydride transfer, though no free H⁻ is involved), and the developing alkoxide is protonated by the solvent. The alkoxyborohydride formed is still a reducing agent, so each BH₄⁻ can deliver all four hydrogens. NaBH₄ reduces esters only very slowly, so it reduces a ketone chemoselectively in the presence of an ester. LiAlH₄, much more reactive (and dangerous: it ignites with water), reduces almost every carbonyl group; the mildest reagent that does the job is usually the best choice.",
+"hi": "Sodium borohydride, aldehydes को primary alcohols और ketones को secondary alcohols में reduce करता है। यह सिर्फ protic solvents (EtOH, MeOH) में या electrophilic cations के साथ काम करता है (LiBH₄, THF में काम करता है)। एक hydrogen atom अपने electron pair के साथ boron से carbonyl carbon पर जाता है (hydride transfer, हालाँकि कोई मुक्त H⁻ शामिल नहीं), और बनता alkoxide, solvent से protonate होता है। बना alkoxyborohydride अब भी reducing agent है, इसलिए हर BH₄⁻ चारों hydrogens दे सकता है। NaBH₄, esters को बहुत धीरे reduce करता है, इसलिए यह ester की मौजूदगी में ketone को चुनकर reduce करता है। LiAlH₄, कहीं ज़्यादा reactive (और ख़तरनाक: पानी से आग पकड़ता है), लगभग हर carbonyl group reduce करता है; काम करने वाला सबसे हल्का reagent आमतौर पर सबसे अच्छा विकल्प है।"
+}
+],
+"fig": "n01_nabh4_mech",
+"key": {
+"en": "Chemoselectivity: which group reacts. Reactivity to nucleophiles: RCHO > R₂CO > RCO₂R > RCONR₂ > RCO₂⁻. NaBH₄ (protic solvent) transfers H from B to C; it reduces aldehydes and ketones but not esters.",
+"hi": "Chemoselectivity: कौन-सा group react करता है। Nucleophiles के प्रति reactivity: RCHO > R₂CO > RCO₂R > RCONR₂ > RCO₂⁻। NaBH₄ (protic solvent), H को B से C पर ले जाता है; यह aldehydes और ketones को reduce करता है पर esters को नहीं।"
+},
+"figs": [
+"n01_nabh4_mech"
+]
+}
+]
+},
+"ORG-20-02": {
+"examples": [
+{
+"q": {
+"en": "1-Methylpiperidin-2-one (a lactam) is reduced with LiAlH₄ and worked up with water. Give the product.",
+"hi": "1-Methylpiperidin-2-one (एक lactam) को LiAlH₄ से reduce करके पानी से work up किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Hydride adds to the C=O carbon: a tetrahedral O–Al intermediate.",
+"hi": "Hydride, C=O carbon से जुड़ता है: tetrahedral O–Al intermediate।"
+},
+{
+"en": "Nitrogen pushes out the O–Al group, giving a cyclic iminium ion.",
+"hi": "Nitrogen, O–Al group को बाहर धकेलता है, cyclic iminium ion बनता है।"
+},
+{
+"en": "A second hydride reduces the iminium ion; the ring stays intact.",
+"hi": "दूसरा hydride, iminium ion को reduce करता है; ring बनी रहती है।"
+}
+],
+"a": {
+"en": "1-Methylpiperidine: the C=O becomes CH₂.",
+"hi": "1-Methylpiperidine: C=O, CH₂ बन जाता है।"
+},
+"mols": [
+[
+"CN1CCCCC1=O",
+"lactam"
+],
+[
+"CN1CCCCC1",
+"cyclic amine"
+]
+]
+},
+{
+"q": {
+"en": "γ-Butyrolactone is reduced with excess LiAlH₄. What is the product after work-up?",
+"hi": "γ-Butyrolactone को ज़्यादा LiAlH₄ से reduce किया जाता है। Work-up के बाद product क्या है?"
+},
+"steps": [
+{
+"en": "A lactone is a cyclic ester: hydride adds to C=O.",
+"hi": "Lactone, एक cyclic ester है: hydride, C=O से जुड़ता है।"
+},
+{
+"en": "The ring O leaves as an alkoxide, opening the ring to an aldehyde.",
+"hi": "Ring का O, alkoxide बनकर निकलता है, ring खुलकर aldehyde बनता है।"
+},
+{
+"en": "The aldehyde is reduced at once; work-up protonates both alkoxides.",
+"hi": "Aldehyde तुरंत reduce होता है; work-up दोनों alkoxides को protonate करता है।"
+}
+],
+"a": {
+"en": "Butane-1,4-diol.",
+"hi": "Butane-1,4-diol।"
+},
+"mols": [
+[
+"O=C1CCCO1",
+"γ-butyrolactone"
+],
+[
+"OCCCCO",
+"butane-1,4-diol"
+]
+]
+},
+{
+"q": {
+"en": "Acetanilide (N-phenylacetamide) is reduced with LiAlH₄. What is the product?",
+"hi": "Acetanilide (N-phenylacetamide) को LiAlH₄ से reduce किया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "As for any amide, the C=O is reduced through an iminium ion.",
+"hi": "हर amide की तरह, C=O, iminium ion के ज़रिए reduce होता है।"
+},
+{
+"en": "The N–C bonds are kept; only C=O becomes CH₂.",
+"hi": "N–C bonds बने रहते हैं; सिर्फ़ C=O, CH₂ बनता है।"
+},
+{
+"en": "CH₃–C(=O)–NHPh becomes CH₃–CH₂–NHPh.",
+"hi": "CH₃–C(=O)–NHPh, CH₃–CH₂–NHPh बन जाता है।"
+}
+],
+"a": {
+"en": "N-Ethylaniline.",
+"hi": "N-Ethylaniline।"
+},
+"mols": [
+[
+"CC(=O)Nc1ccccc1",
+"acetanilide"
+],
+[
+"CCNc1ccccc1",
+"N-ethylaniline"
+]
+]
+},
+{
+"q": {
+"en": "How would you convert methyl 4-oxocyclohexane-1-carboxylate into (a) methyl 4-hydroxycyclohexane-1-carboxylate and (b) 4-(hydroxymethyl)cyclohexan-1-ol?",
+"hi": "Methyl 4-oxocyclohexane-1-carboxylate को (a) methyl 4-hydroxycyclohexane-1-carboxylate और (b) 4-(hydroxymethyl)cyclohexan-1-ol में कैसे बदलेंगे?"
+},
+"steps": [
+{
+"en": "(a) Only the ketone must be reduced: NaBH₄ in MeOH leaves the ester.",
+"hi": "(a) सिर्फ़ ketone reduce करना है: MeOH में NaBH₄, ester को छोड़ देता है।"
+},
+{
+"en": "(b) Both groups must be reduced: LiAlH₄ reduces the ketone and the ester.",
+"hi": "(b) दोनों groups reduce करने हैं: LiAlH₄, ketone और ester दोनों को reduce करता है।"
+},
+{
+"en": "Work up with water or dilute acid.",
+"hi": "पानी या dilute acid से work up कीजिए।"
+}
+],
+"a": {
+"en": "(a) NaBH₄. (b) LiAlH₄.",
+"hi": "(a) NaBH₄। (b) LiAlH₄।"
+},
+"mols": [
+[
+"COC(=O)C1CCC(=O)CC1",
+"keto ester"
+],
+[
+"COC(=O)C1CCC(O)CC1",
+"(a)"
+],
+[
+"OCC1CCC(O)CC1",
+"(b)"
+]
+]
+},
+{
+"q": {
+"en": "4-Methoxy-4-oxobutanoic acid (the monomethyl ester of succinic acid) is treated with LiBH₄. Which group is reduced?",
+"hi": "4-Methoxy-4-oxobutanoic acid (succinic acid का monomethyl ester) को LiBH₄ से treat किया जाता है। कौन सा group reduce होता है?"
+},
+"steps": [
+{
+"en": "LiBH₄ is more reactive than NaBH₄: Li⁺ activates the ester C=O.",
+"hi": "LiBH₄, NaBH₄ से ज़्यादा reactive है: Li⁺, ester C=O को activate करता है।"
+},
+{
+"en": "The acid is first deprotonated to a carboxylate, which is not electrophilic.",
+"hi": "Acid पहले deprotonate होकर carboxylate बनता है, जो electrophilic नहीं है।"
+},
+{
+"en": "So only the ester becomes CH₂OH.",
+"hi": "इसलिए सिर्फ़ ester, CH₂OH बनता है।"
+}
+],
+"a": {
+"en": "4-Hydroxybutanoic acid (which closes to γ-butyrolactone on warming with acid).",
+"hi": "4-Hydroxybutanoic acid (जो acid के साथ गरम करने पर γ-butyrolactone बनाता है)।"
+},
+"mols": [
+[
+"COC(=O)CCC(=O)O",
+"half ester"
+],
+[
+"OCCCC(=O)O",
+"hydroxy acid"
+]
+]
+},
+{
+"q": {
+"en": "How would you reduce only the ketone of 4-acetylbenzonitrile?",
+"hi": "4-Acetylbenzonitrile के सिर्फ़ ketone को कैसे reduce करेंगे?"
+},
+"steps": [
+{
+"en": "LiAlH₄ would also reduce C≡N to CH₂NH₂.",
+"hi": "LiAlH₄, C≡N को भी CH₂NH₂ में reduce करता।"
+},
+{
+"en": "NaBH₄ in methanol reduces ketones but not nitriles.",
+"hi": "Methanol में NaBH₄, ketones को reduce करता है पर nitriles को नहीं।"
+},
+{
+"en": "Work-up gives the secondary alcohol.",
+"hi": "Work-up से secondary alcohol मिलता है।"
+}
+],
+"a": {
+"en": "NaBH₄/MeOH: 4-(1-hydroxyethyl)benzonitrile.",
+"hi": "NaBH₄/MeOH: 4-(1-hydroxyethyl)benzonitrile।"
+},
+"mols": [
+[
+"CC(=O)c1ccc(C#N)cc1",
+"keto nitrile"
+],
+[
+"CC(O)c1ccc(C#N)cc1",
+"product"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "N,N-Dimethylacetamide with LiAlH₄ then water gives:",
+"hi": "LiAlH₄ फिर पानी के साथ N,N-dimethylacetamide देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Amide → iminium → amine: CH₃CH₂NMe₂.",
+"hi": "Amide → iminium → amine: CH₃CH₂NMe₂।"
+}
+],
+"why_not": {
+"en": "A would need C–N cleavage. C needs controlled conditions. D is not a reduction.",
+"hi": "A के लिए C–N cleavage चाहिए। C के लिए नियंत्रित conditions चाहिए। D, reduction नहीं।"
+},
+"options": [
+{
+"en": "ethanol + dimethylamine",
+"hi": "ethanol + dimethylamine"
+},
+{
+"en": "N,N-dimethylethylamine",
+"hi": "N,N-dimethylethylamine"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "acetic acid",
+"hi": "acetic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why can't the aldehyde be isolated from LiAlH₄ reduction of an ester?",
+"hi": "Ester के LiAlH₄ reduction से aldehyde क्यों अलग नहीं हो सकता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The aldehyde is more reactive than the ester and is reduced as soon as it forms.",
+"hi": "Aldehyde, ester से ज़्यादा reactive है और बनते ही reduce हो जाता है।"
+}
+],
+"why_not": {
+"en": "A, B, C are not the reason.",
+"hi": "A, B, C कारण नहीं हैं।"
+},
+"options": [
+{
+"en": "the aldehyde is unstable to water",
+"hi": "the aldehyde is unstable to water"
+},
+{
+"en": "LiAlH₄ never forms aldehydes",
+"hi": "LiAlH₄ never forms aldehydes"
+},
+{
+"en": "the aldehyde polymerizes",
+"hi": "the aldehyde polymerizes"
+},
+{
+"en": "the aldehyde is more reactive than the ester",
+"hi": "the aldehyde is more reactive than the ester"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): LiAlH₄ reduces amides to amines, not to alcohols.\nReason (R): In the tetrahedral intermediate, R₂N⁻ is a better leaving group than O⁻ bound to aluminium.",
+"hi": "Assertion (A): LiAlH₄, amides को alcohols नहीं, amines में reduce करता है।\nReason (R): Tetrahedral intermediate में R₂N⁻, aluminium से बंधे O⁻ से बेहतर leaving group है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true. R false: oxygen (as O–Al) leaves, pushed by the N lone pair.",
+"hi": "A सही। R गलत: oxygen (O–Al के रूप में) निकलता है, N lone pair के धक्के से।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent reduces an ester in the presence of a carboxylic acid?",
+"hi": "कौन-सा reagent, carboxylic acid की मौजूदगी में ester reduce करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "LiBH₄ reduces esters but not acids.",
+"hi": "LiBH₄, esters reduce करता है पर acids नहीं।"
+}
+],
+"why_not": {
+"en": "B reduces the acid. C reduces neither well. A reduces neither.",
+"hi": "B, acid reduce करता है। C दोनों में से कोई ठीक से नहीं। A कोई नहीं।"
+},
+"options": [
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+},
+{
+"en": "BH₃",
+"hi": "BH₃"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "LiBH₄",
+"hi": "LiBH₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "γ-Butyrolactone with excess LiAlH₄, then water, gives:",
+"hi": "γ-Butyrolactone, ज़्यादा LiAlH₄ और फिर पानी के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The lactone is reduced and opened to a diol.",
+"hi": "Lactone reduce होकर खुलता है और diol बनता है।"
+}
+],
+"why_not": {
+"en": "A would need loss of O. B is the intermediate, reduced further by excess LiAlH₄. C is oxidation.",
+"hi": "A के लिए O निकलना चाहिए। B, intermediate है, जो ज़्यादा LiAlH₄ से आगे reduce होता है। C, oxidation है।"
+},
+"options": [
+{
+"en": "tetrahydrofuran",
+"hi": "tetrahydrofuran"
+},
+{
+"en": "4-hydroxybutanal",
+"hi": "4-hydroxybutanal"
+},
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "butane-1,4-diol",
+"hi": "butane-1,4-diol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetanilide is reduced by LiAlH₄ to:",
+"hi": "Acetanilide को LiAlH₄ reduce करके देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Amide C=O → CH₂: CH₃CH₂NHPh.",
+"hi": "Amide C=O → CH₂: CH₃CH₂NHPh।"
+}
+],
+"why_not": {
+"en": "B: amides are not cleaved by LiAlH₄. C has one carbon too few. D keeps an O.",
+"hi": "B: LiAlH₄, amides को नहीं तोड़ता। C में एक carbon कम है। D में O बचा है।"
+},
+"options": [
+{
+"en": "N-ethylaniline",
+"hi": "N-ethylaniline"
+},
+{
+"en": "aniline and ethanol",
+"hi": "aniline and ethanol"
+},
+{
+"en": "N-methylaniline",
+"hi": "N-methylaniline"
+},
+{
+"en": "2-anilinoethanol",
+"hi": "2-anilinoethanol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): LiBH₄ reduces an ester in the presence of a carboxylic acid.\nReason (R): The acid is deprotonated to a carboxylate, which is not electrophilic.",
+"hi": "Assertion (A): LiBH₄, carboxylic acid की मौजूदगी में ester को reduce करता है।\nReason (R): Acid deprotonate होकर carboxylate बनता है, जो electrophilic नहीं है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mechanism",
+"stem": {
+"en": "Draw the mechanism for the reduction of 1-methylpiperidin-2-one by LiAlH₄.",
+"hi": "LiAlH₄ से 1-methylpiperidin-2-one के reduction का mechanism बनाइए।"
+},
+"answer": "Product: 1-methylpiperidine.",
+"steps": [
+{
+"en": "Al–H delivers H⁻ to C=O; O binds Al.",
+"hi": "Al–H, C=O पर H⁻ देता है; O, Al से जुड़ता है।"
+},
+{
+"en": "The N lone pair pushes out O–Al⁻, forming the cyclic iminium ion.",
+"hi": "N का lone pair, O–Al⁻ को बाहर धकेलता है, cyclic iminium ion बनता है।"
+},
+{
+"en": "A second H⁻ adds to the iminium carbon.",
+"hi": "दूसरा H⁻, iminium carbon से जुड़ता है।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "LiAlH₄ reduces esters to primary alcohols (releasing the alkoxy part as an alcohol) and amides to amines. The mechanisms start the same way: hydride adds to C=O to give a tetrahedral intermediate. They differ in what leaves. From an ester, the alkoxide is expelled and an aldehyde forms, which is more reactive than the ester and is immediately reduced again, so the aldehyde cannot be isolated. From an amide, R₂N⁻ is a very poor leaving group; instead the oxygen, coordinated to aluminium, is expelled, pushed out by the nitrogen lone pair, to give an iminium ion, which is reduced to the amine.",
+"hi": "LiAlH₄, esters को primary alcohols में (alkoxy हिस्से को alcohol के रूप में छोड़ते हुए) और amides को amines में reduce करता है। Mechanisms एक ही तरह शुरू होते हैं: hydride, C=O में जुड़कर tetrahedral intermediate देता है। अंतर इसमें है कि क्या निकलता है। Ester से alkoxide निकलता है और aldehyde बनता है, जो ester से ज़्यादा reactive है और तुरंत फिर reduce होता है, इसलिए aldehyde अलग नहीं किया जा सकता। Amide से R₂N⁻ बहुत कमज़ोर leaving group है; इसकी जगह aluminium से coordinated oxygen, nitrogen lone pair के धक्के से निकलता है, iminium ion देते हुए, जो amine में reduce होता है।"
+},
+{
+"en": "Milder alternatives have useful selectivities. Lithium borohydride in alcohol reduces esters but not carboxylic acids or amides. Borane (next topic) has the opposite selectivity. These reagents can be combined on one molecule: NaBH₄ reduces a ketone but not an ester; LiAlH₄ then reduces the ester. In the industrial synthesis of the anti-asthma drug salmefamol, Glaxo chemists used exactly this sequence (NaBH₄ for a ketone, catalytic hydrogenation, then LiAlH₄ for an ester).",
+"hi": "हल्के विकल्पों की उपयोगी selectivities हैं। Alcohol में lithium borohydride, esters को reduce करता है पर carboxylic acids या amides को नहीं। Borane (अगला topic) की selectivity उल्टी है। इन reagents को एक molecule पर मिलाया जा सकता है: NaBH₄, ketone को reduce करता है पर ester को नहीं; फिर LiAlH₄, ester को reduce करता है। Anti-asthma drug salmefamol के industrial synthesis में Glaxo chemists ने ठीक यही sequence use किया (ketone के लिए NaBH₄, catalytic hydrogenation, फिर ester के लिए LiAlH₄)।"
+}
+],
+"fig": "n02_lialh4_mech",
+"key": {
+"en": "LiAlH₄: ester → RCH₂OH (via an aldehyde, not isolable); amide → amine (via an iminium ion: O⁻–Al leaves). LiBH₄ reduces esters but not acids or amides.",
+"hi": "LiAlH₄: ester → RCH₂OH (aldehyde से, अलग नहीं होता); amide → amine (iminium ion से: O⁻–Al निकलता है)। LiBH₄, esters को reduce करता है पर acids या amides को नहीं।"
+},
+"figs": [
+"n02_lialh4_mech",
+"t02_reagent_pairs"
+]
+}
+]
+},
+"ORG-20-03": {
+"examples": [
+{
+"q": {
+"en": "4-Methoxy-4-oxobutanoic acid is treated with BH₃·THF. Which group is reduced? Compare with LiBH₄.",
+"hi": "4-Methoxy-4-oxobutanoic acid को BH₃·THF से treat किया जाता है। कौन सा group reduce होता है? LiBH₄ से तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "Borane is a Lewis acid: it attacks electron-rich C=O groups fastest.",
+"hi": "Borane एक Lewis acid है: यह electron-rich C=O groups पर सबसे तेज़ attack करता है।"
+},
+{
+"en": "The acid reacts with BH₃ to give an acyloxyborane, which is reduced quickly; the ester reacts slowly.",
+"hi": "Acid, BH₃ से react करके acyloxyborane बनाता है, जो जल्दी reduce होता है; ester धीरे react करता है।"
+},
+{
+"en": "LiBH₄ does the opposite: it reduces the ester and leaves the carboxylate.",
+"hi": "LiBH₄ उलटा करता है: ester को reduce करता है और carboxylate को छोड़ता है।"
+}
+],
+"a": {
+"en": "Borane gives methyl 4-hydroxybutanoate; LiBH₄ gives 4-hydroxybutanoic acid.",
+"hi": "Borane से methyl 4-hydroxybutanoate; LiBH₄ से 4-hydroxybutanoic acid।"
+},
+"mols": [
+[
+"COC(=O)CCC(=O)O",
+"half ester"
+],
+[
+"COC(=O)CCCO",
+"BH₃ product"
+]
+]
+},
+{
+"q": {
+"en": "Why does borane reduce amides readily but acyl chlorides only slowly, the opposite of LiAlH₄?",
+"hi": "Borane, amides को आसानी से पर acyl chlorides को धीरे-धीरे क्यों reduce करता है, LiAlH₄ के उलटा?"
+},
+"steps": [
+{
+"en": "BH₃ is electron-poor; it first binds to the carbonyl oxygen.",
+"hi": "BH₃ electron-poor है; यह पहले carbonyl oxygen से जुड़ता है।"
+},
+{
+"en": "An amide oxygen is very electron-rich (N donates), so it binds BH₃ strongly.",
+"hi": "Amide oxygen बहुत electron-rich है (N donate करता है), इसलिए यह BH₃ से मज़बूती से जुड़ता है।"
+},
+{
+"en": "An acyl chloride oxygen is electron-poor (Cl withdraws), so it binds BH₃ weakly.",
+"hi": "Acyl chloride का oxygen electron-poor है (Cl खींचता है), इसलिए यह BH₃ से कमज़ोर जुड़ता है।"
+}
+],
+"a": {
+"en": "Borane is electrophilic: electron-rich carbonyls react first.",
+"hi": "Borane electrophilic है: electron-rich carbonyls पहले react करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "4-Nitrobenzoic acid is reduced with BH₃·THF. What is the product?",
+"hi": "4-Nitrobenzoic acid को BH₃·THF से reduce किया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "Borane reduces CO₂H quickly to CH₂OH.",
+"hi": "Borane, CO₂H को जल्दी CH₂OH में reduce करता है।"
+},
+{
+"en": "The nitro group is not attacked by borane.",
+"hi": "Borane, nitro group पर attack नहीं करता।"
+},
+{
+"en": "LiAlH₄ would be a poor choice: it also attacks the nitro group.",
+"hi": "LiAlH₄ खराब choice होता: यह nitro group पर भी attack करता है।"
+}
+],
+"a": {
+"en": "(4-Nitrophenyl)methanol.",
+"hi": "(4-Nitrophenyl)methanol।"
+},
+"mols": [
+[
+"O=C(O)c1ccc([N+](=O)[O-])cc1",
+"acid"
+],
+[
+"OCc1ccc([N+](=O)[O-])cc1",
+"alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Benzonitrile is treated with DIBAL and then aqueous acid. What forms?",
+"hi": "Benzonitrile को DIBAL और फिर aqueous acid से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "One hydride adds to the C≡N carbon, giving an N–Al imine anion.",
+"hi": "एक hydride, C≡N carbon से जुड़ता है, N–Al imine anion बनता है।"
+},
+{
+"en": "This species does not react with more DIBAL at low temperature.",
+"hi": "यह species, कम temperature पर और DIBAL से react नहीं करती।"
+},
+{
+"en": "Aqueous acid hydrolyses the imine to the aldehyde.",
+"hi": "Aqueous acid, imine को aldehyde में hydrolyse करता है।"
+}
+],
+"a": {
+"en": "Benzaldehyde.",
+"hi": "Benzaldehyde।"
+},
+"mols": [
+[
+"N#Cc1ccccc1",
+"benzonitrile"
+],
+[
+"O=Cc1ccccc1",
+"benzaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "δ-Valerolactone is reduced with one equivalent of DIBAL at −78 °C. What is isolated?",
+"hi": "δ-Valerolactone को −78 °C पर DIBAL के एक equivalent से reduce किया जाता है। क्या मिलता है?"
+},
+"steps": [
+{
+"en": "Hydride adds to C=O; the tetrahedral intermediate is stable at −78 °C.",
+"hi": "Hydride, C=O से जुड़ता है; tetrahedral intermediate, −78 °C पर stable है।"
+},
+{
+"en": "Work-up gives a cyclic hemiacetal (a lactol), not the open aldehyde.",
+"hi": "Work-up से cyclic hemiacetal (lactol) मिलता है, खुला aldehyde नहीं।"
+},
+{
+"en": "The lactol is in equilibrium with a little 5-hydroxypentanal.",
+"hi": "Lactol, थोड़े 5-hydroxypentanal के साथ equilibrium में है।"
+}
+],
+"a": {
+"en": "Tetrahydro-2H-pyran-2-ol (the lactol).",
+"hi": "Tetrahydro-2H-pyran-2-ol (lactol)।"
+},
+"mols": [
+[
+"O=C1CCCCO1",
+"lactone"
+],
+[
+"OC1CCCCO1",
+"lactol"
+]
+]
+},
+{
+"q": {
+"en": "Ethyl cinnamate is treated (a) with 1 equivalent of DIBAL at −78 °C, (b) with excess DIBAL at room temperature. Give both products.",
+"hi": "Ethyl cinnamate को (a) −78 °C पर DIBAL के 1 equivalent से, (b) room temperature पर ज़्यादा DIBAL से treat किया जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "(a) At −78 °C the tetrahedral intermediate survives until work-up, which releases the aldehyde.",
+"hi": "(a) −78 °C पर tetrahedral intermediate, work-up तक बचा रहता है, जो aldehyde देता है।"
+},
+{
+"en": "(b) Warm, the intermediate collapses to the aldehyde, which is reduced again.",
+"hi": "(b) गरम पर intermediate टूटकर aldehyde बनता है, जो फिर reduce होता है।"
+},
+{
+"en": "The C=C is kept in both cases.",
+"hi": "दोनों में C=C बना रहता है।"
+}
+],
+"a": {
+"en": "(a) Cinnamaldehyde. (b) Cinnamyl alcohol.",
+"hi": "(a) Cinnamaldehyde। (b) Cinnamyl alcohol।"
+},
+"mols": [
+[
+"CCOC(=O)/C=C/c1ccccc1",
+"ethyl cinnamate"
+],
+[
+"O=C/C=C/c1ccccc1",
+"(a)"
+],
+[
+"OC/C=C/c1ccccc1",
+"(b)"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Borane (BH₃·THF) reduces fastest:",
+"hi": "Borane (BH₃·THF) सबसे तेज़ reduce करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Electron-rich carbonyls: carboxylic acids (and amides).",
+"hi": "Electron-rich carbonyls: carboxylic acids (और amides)।"
+}
+],
+"why_not": {
+"en": "A not touched; C slow; D not reduced by BH₃.",
+"hi": "A को नहीं छूता; C धीमा; D, BH₃ से reduce नहीं।"
+},
+"options": [
+{
+"en": "acyl chlorides",
+"hi": "acyl chlorides"
+},
+{
+"en": "carboxylic acids",
+"hi": "carboxylic acids"
+},
+{
+"en": "esters",
+"hi": "esters"
+},
+{
+"en": "nitro groups",
+"hi": "nitro groups"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl dodecanoate with DIBAL at −70 °C, then aqueous work-up, gives mainly:",
+"hi": "−70 °C पर DIBAL और फिर aqueous work-up के साथ ethyl dodecanoate मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The stable tetrahedral intermediate collapses only on work-up: dodecanal.",
+"hi": "Stable tetrahedral intermediate सिर्फ work-up पर टूटता है: dodecanal।"
+}
+],
+"why_not": {
+"en": "A at higher temperature/excess. B is hydrolysis. D: DIBAL reacts.",
+"hi": "A, ऊँचे temperature/excess पर। B, hydrolysis है। D: DIBAL react करता है।"
+},
+"options": [
+{
+"en": "dodecan-1-ol",
+"hi": "dodecan-1-ol"
+},
+{
+"en": "dodecanoic acid",
+"hi": "dodecanoic acid"
+},
+{
+"en": "dodecanal",
+"hi": "dodecanal"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Borane reduces a carboxylic acid faster than an ester.\nReason (R): In the triacyloxyborane, oxygen shares its lone pair with boron, making the carbonyl more electrophilic.",
+"hi": "Assertion (A): Borane, carboxylic acid को ester से तेज़ reduce करता है।\nReason (R): Triacyloxyborane में oxygen अपना lone pair, boron से बाँटता है, carbonyl को ज़्यादा electrophilic बनाते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A lactone is reduced with DIBAL at −70 °C. The product is a:",
+"hi": "−70 °C पर एक lactone को DIBAL से reduce किया जाता है। Product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Lactol (cyclic hemiacetal).",
+"hi": "Lactol (cyclic hemiacetal)।"
+}
+],
+"why_not": {
+"en": "A needs LiAlH₄. B, C are not formed.",
+"hi": "A के लिए LiAlH₄ चाहिए। B, C नहीं बनते।"
+},
+"options": [
+{
+"en": "diol",
+"hi": "diol"
+},
+{
+"en": "cyclic ether",
+"hi": "cyclic ether"
+},
+{
+"en": "hydroxy acid",
+"hi": "hydroxy acid"
+},
+{
+"en": "lactol (cyclic hemiacetal)",
+"hi": "lactol (cyclic hemiacetal)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Nitrobenzoic acid with BH₃·THF gives:",
+"hi": "4-Nitrobenzoic acid, BH₃·THF के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Borane reduces CO₂H to CH₂OH and leaves NO₂.",
+"hi": "Borane, CO₂H को CH₂OH में reduce करता है और NO₂ को छोड़ता है।"
+}
+],
+"why_not": {
+"en": "A and C reduce NO₂. D stops at the aldehyde.",
+"hi": "A और C में NO₂ reduce हुआ है। D, aldehyde पर रुका है।"
+},
+"options": [
+{
+"en": "4-aminobenzoic acid",
+"hi": "4-aminobenzoic acid"
+},
+{
+"en": "(4-nitrophenyl)methanol",
+"hi": "(4-nitrophenyl)methanol"
+},
+{
+"en": "4-aminobenzyl alcohol",
+"hi": "4-aminobenzyl alcohol"
+},
+{
+"en": "4-nitrobenzaldehyde",
+"hi": "4-nitrobenzaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzonitrile with DIBAL, then H₃O⁺, gives:",
+"hi": "Benzonitrile, DIBAL और फिर H₃O⁺ के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One hydride gives an imine anion; hydrolysis gives the aldehyde.",
+"hi": "एक hydride से imine anion; hydrolysis से aldehyde।"
+}
+],
+"why_not": {
+"en": "A needs two hydrides (LiAlH₄). B and D are not formed from a nitrile this way.",
+"hi": "A के लिए दो hydrides चाहिए (LiAlH₄)। B और D, nitrile से इस तरह नहीं बनते।"
+},
+"options": [
+{
+"en": "benzylamine",
+"hi": "benzylamine"
+},
+{
+"en": "benzyl alcohol",
+"hi": "benzyl alcohol"
+},
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "benzamide",
+"hi": "benzamide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "δ-Valerolactone with one equivalent of DIBAL at −78 °C, then work-up, gives mainly:",
+"hi": "−78 °C पर DIBAL के एक equivalent के साथ δ-valerolactone, work-up के बाद मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A lactol (cyclic hemiacetal).",
+"hi": "एक lactol (cyclic hemiacetal)।"
+}
+],
+"why_not": {
+"en": "A needs excess reagent and warming. B is not a reduction product. C would need full deoxygenation.",
+"hi": "A के लिए ज़्यादा reagent और गरम करना चाहिए। B, reduction product नहीं है। C के लिए पूरा deoxygenation चाहिए।"
+},
+"options": [
+{
+"en": "pentane-1,5-diol",
+"hi": "pentane-1,5-diol"
+},
+{
+"en": "pentanoic acid",
+"hi": "pentanoic acid"
+},
+{
+"en": "tetrahydropyran",
+"hi": "tetrahydropyran"
+},
+{
+"en": "tetrahydro-2H-pyran-2-ol",
+"hi": "tetrahydro-2H-pyran-2-ol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Borane reduces amides faster than acyl chlorides.\nReason (R): Borane is a nucleophilic reducing agent that attacks the most electrophilic carbonyl group first.",
+"hi": "Assertion (A): Borane, amides को acyl chlorides से तेज़ reduce करता है।\nReason (R): Borane एक nucleophilic reducing agent है जो सबसे electrophilic carbonyl group पर पहले attack करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: borane is a Lewis acid (electrophilic) and binds electron-rich C=O first.",
+"hi": "A सही है। R गलत: borane एक Lewis acid (electrophilic) है और electron-rich C=O से पहले जुड़ता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Borane, BH₃ (a gas, B₂H₆, used as complexes with THF or Me₂S), is not charged, and its reactivity is governed by its empty p orbital: it first coordinates to a Lewis-basic oxygen. It therefore reduces electron-rich carbonyl groups fastest. It does not touch acyl chlorides and reduces esters only slowly, but it reduces carboxylic acids and amides very effectively. With an acid it first forms a triacyloxyborane, releasing H₂; in this boron ester, the oxygen next to boron shares its lone pair with boron's empty orbital, so the carbonyl group is unusually electrophilic and is reduced. Borane thus reduces a CO₂H group in the presence of an ester, or even a ketone. With an amide, borane complexes to the electron-rich carbonyl oxygen, delivers hydride, and the intermediate collapses to an iminium ion, which is reduced again to the amine. LiBH₄ and BH₃ are therefore a complementary pair: one reduces an ester and spares an acid, the other does the reverse.",
+"hi": "Borane, BH₃ (एक gas, B₂H₆, THF या Me₂S के complexes के रूप में use), charged नहीं है, और इसकी reactivity इसके खाली p orbital से तय होती है: यह पहले Lewis-basic oxygen से coordinate होता है। इसलिए यह electron-rich carbonyl groups को सबसे तेज़ reduce करता है। यह acyl chlorides को नहीं छूता और esters को धीरे reduce करता है, पर carboxylic acids और amides को बहुत प्रभावी ढंग से reduce करता है। Acid के साथ यह पहले triacyloxyborane बनाता है, H₂ छोड़ते हुए; इस boron ester में boron के बगल वाला oxygen अपना lone pair, boron के खाली orbital के साथ बाँटता है, इसलिए carbonyl group असामान्य रूप से electrophilic है और reduce होता है। इस तरह borane, ester या ketone की मौजूदगी में भी CO₂H group reduce करता है। Amide के साथ borane, electron-rich carbonyl oxygen से complex बनाकर hydride देता है, और intermediate टूटकर iminium ion देता है, जो फिर amine में reduce होता है। इसलिए LiBH₄ और BH₃ एक पूरक जोड़ी हैं: एक ester reduce करता है और acid छोड़ता है, दूसरा उल्टा।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Stopping at the aldehyde: DIBAL",
+"hi": "Aldehyde पर रुकना: DIBAL"
+},
+"paras": [
+{
+"en": "Reducing an ester to an aldehyde is difficult because the aldehyde is more reactive than the ester. One option is to reduce fully with LiAlH₄ and oxidize the alcohol back. A one-step alternative, not completely general, is diisobutylaluminium hydride (DIBAL, i-Bu₂AlH). Like borane it is a Lewis acid that reduces only after coordinating to the carbonyl oxygen. At −70 °C the tetrahedral intermediate it forms with an ester is stable and does not expel the alkoxide; only on aqueous work-up (which also destroys excess DIBAL) does it collapse to the aldehyde. DIBAL works best for lactones (giving lactols, cyclic hemiacetals) and nitriles (giving aldehydes after hydrolysis of the imine). Amides can also give aldehydes with LiAlH₄ at 0 °C and quick quenching, because their tetrahedral intermediates are more stable.",
+"hi": "Ester को aldehyde तक reduce करना कठिन है क्योंकि aldehyde, ester से ज़्यादा reactive है। एक विकल्प है LiAlH₄ से पूरी तरह reduce करके alcohol को वापस oxidize करना। एक-step विकल्प, पूरी तरह general नहीं, diisobutylaluminium hydride (DIBAL, i-Bu₂AlH) है। Borane की तरह यह एक Lewis acid है जो carbonyl oxygen से coordinate होने के बाद ही reduce करता है। −70 °C पर ester के साथ बना इसका tetrahedral intermediate stable है और alkoxide नहीं निकालता; सिर्फ aqueous work-up पर (जो excess DIBAL को भी नष्ट करता है) यह aldehyde में टूटता है। DIBAL, lactones (lactols, cyclic hemiacetals देते हुए) और nitriles (imine के hydrolysis के बाद aldehydes देते हुए) के लिए सबसे अच्छा है। Amides भी 0 °C पर LiAlH₄ और जल्दी quench से aldehydes दे सकते हैं, क्योंकि उनके tetrahedral intermediates ज़्यादा stable हैं।"
+}
+],
+"fig": "t04_dibal",
+"key": {
+"en": "BH₃ (Lewis acid) reduces electron-rich C=O fastest: acids and amides, not acyl chlorides; esters slowly. DIBAL at −70 °C: ester → aldehyde, lactone → lactol, nitrile → aldehyde (stable tetrahedral intermediate until work-up).",
+"hi": "BH₃ (Lewis acid), electron-rich C=O को सबसे तेज़ reduce करता है: acids और amides, acyl chlorides नहीं; esters धीरे। −70 °C पर DIBAL: ester → aldehyde, lactone → lactol, nitrile → aldehyde (work-up तक stable tetrahedral intermediate)।"
+},
+"figs": [
+"t04_dibal",
+"t03_reduction_table"
+]
+}
+]
+},
+"ORG-20-04": {
+"examples": [
+{
+"q": {
+"en": "1-Methylcyclohexene is shaken with D₂ over Pd/C. Where do the deuterium atoms go, and how are they related?",
+"hi": "1-Methylcyclohexene को Pd/C पर D₂ के साथ हिलाया जाता है। Deuterium atoms कहाँ जाते हैं, और आपस में कैसे हैं?"
+},
+"steps": [
+{
+"en": "The alkene lies flat on the metal surface, which carries adsorbed D atoms.",
+"hi": "Alkene, metal surface पर सपाट बैठता है, जिस पर adsorbed D atoms हैं।"
+},
+{
+"en": "Both D atoms are delivered from the metal, to the same face of the C=C.",
+"hi": "दोनों D atoms, metal से C=C की एक ही face पर पहुँचते हैं।"
+},
+{
+"en": "So the addition is syn.",
+"hi": "इसलिए addition syn है।"
+}
+],
+"a": {
+"en": "D on C1 and C2, cis to each other: cis-1,2-dideuterio-1-methylcyclohexane (racemic).",
+"hi": "D, C1 और C2 पर, एक-दूसरे के cis: cis-1,2-dideuterio-1-methylcyclohexane (racemic)।"
+},
+"mols": [
+[
+"CC1=CCCCC1",
+"alkene"
+]
+]
+},
+{
+"q": {
+"en": "H₂ over Pd/C at 1 atm reduces cyclohexene quickly but leaves cyclohexanone untouched. Why?",
+"hi": "1 atm पर Pd/C पर H₂, cyclohexene को जल्दी reduce करता है पर cyclohexanone को नहीं छूता। क्यों?"
+},
+"steps": [
+{
+"en": "The C=C π bond binds well to the metal surface.",
+"hi": "C=C π bond, metal surface से अच्छी तरह जुड़ता है।"
+},
+{
+"en": "The polar C=O binds poorly, and its π bond is stronger.",
+"hi": "Polar C=O कमज़ोर जुड़ता है, और उसका π bond ज़्यादा मज़बूत है।"
+},
+{
+"en": "So under mild conditions only C=C (and C≡C) are hydrogenated.",
+"hi": "इसलिए mild conditions में सिर्फ़ C=C (और C≡C) hydrogenate होते हैं।"
+}
+],
+"a": {
+"en": "Catalytic hydrogenation is selective for C=C over C=O.",
+"hi": "Catalytic hydrogenation, C=O की तुलना में C=C के लिए selective है।"
+},
+"mols": [
+[
+"C1=CCCCC1",
+"reduced"
+],
+[
+"O=C1CCCCC1",
+"not reduced"
+]
+]
+},
+{
+"q": {
+"en": "How can toluene be converted into methylcyclohexane?",
+"hi": "Toluene को methylcyclohexane में कैसे बदला जा सकता है?"
+},
+"steps": [
+{
+"en": "Pd/C and H₂ at 1 atm and room temperature do not touch an aromatic ring.",
+"hi": "1 atm और room temperature पर Pd/C और H₂, aromatic ring को नहीं छूते।"
+},
+{
+"en": "Aromatic stability must be overcome: use Rh or Pt, high H₂ pressure and heat.",
+"hi": "Aromatic stability को पार करना होता है: Rh या Pt, ज़्यादा H₂ pressure और गरम करना।"
+},
+{
+"en": "Three molecules of H₂ are added.",
+"hi": "H₂ के तीन molecules जुड़ते हैं।"
+}
+],
+"a": {
+"en": "H₂ (high pressure), Rh/C or Pt, heat: methylcyclohexane.",
+"hi": "H₂ (ज़्यादा pressure), Rh/C या Pt, गरम: methylcyclohexane।"
+},
+"mols": [
+[
+"Cc1ccccc1",
+"toluene"
+],
+[
+"CC1CCCCC1",
+"methylcyclohexane"
+]
+]
+},
+{
+"q": {
+"en": "4-Nitroacetophenone is hydrogenated over Pd/C. What forms?",
+"hi": "4-Nitroacetophenone को Pd/C पर hydrogenate किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Aromatic nitro groups are reduced easily by H₂ on Pd (three H₂ per NO₂).",
+"hi": "Aromatic nitro groups, Pd पर H₂ से आसानी से reduce होते हैं (हर NO₂ के लिए तीन H₂)।"
+},
+{
+"en": "The ketone C=O is not reduced under these conditions.",
+"hi": "इन conditions में ketone C=O reduce नहीं होता।"
+},
+{
+"en": "The ring is not touched.",
+"hi": "Ring को कुछ नहीं होता।"
+}
+],
+"a": {
+"en": "4-Aminoacetophenone.",
+"hi": "4-Aminoacetophenone।"
+},
+"mols": [
+[
+"CC(=O)c1ccc([N+](=O)[O-])cc1",
+"nitro ketone"
+],
+[
+"CC(=O)c1ccc(N)cc1",
+"amino ketone"
+]
+]
+},
+{
+"q": {
+"en": "Benzoyl chloride is hydrogenated over Pd on BaSO₄ that has been partly poisoned (the Rosenmund reduction). Why is the catalyst poisoned?",
+"hi": "Benzoyl chloride को आंशिक रूप से poisoned Pd/BaSO₄ पर hydrogenate किया जाता है (Rosenmund reduction)। Catalyst को poison क्यों किया जाता है?"
+},
+"steps": [
+{
+"en": "H₂/Pd replaces Cl by H, giving the aldehyde.",
+"hi": "H₂/Pd, Cl की जगह H लगाता है, aldehyde बनता है।"
+},
+{
+"en": "An active catalyst would reduce the aldehyde further to the alcohol.",
+"hi": "Active catalyst, aldehyde को आगे alcohol तक reduce कर देता।"
+},
+{
+"en": "A less active (poisoned) catalyst stops at the aldehyde.",
+"hi": "कम active (poisoned) catalyst, aldehyde पर रुक जाता है।"
+}
+],
+"a": {
+"en": "Benzaldehyde; the poison prevents over-reduction to benzyl alcohol.",
+"hi": "Benzaldehyde; poison, benzyl alcohol तक over-reduction रोकता है।"
+},
+"mols": [
+[
+"O=C(Cl)c1ccccc1",
+"benzoyl chloride"
+],
+[
+"O=Cc1ccccc1",
+"benzaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone is stirred with ammonia and H₂ over Raney nickel. What is the product?",
+"hi": "Cyclohexanone को ammonia और Raney nickel पर H₂ के साथ हिलाया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "Ketone and NH₃ form an imine in equilibrium.",
+"hi": "Ketone और NH₃, equilibrium में imine बनाते हैं।"
+},
+{
+"en": "H₂/Ni reduces the C=N bond as it forms.",
+"hi": "H₂/Ni, बनते ही C=N bond को reduce करता है।"
+},
+{
+"en": "This is reductive amination.",
+"hi": "यह reductive amination है।"
+}
+],
+"a": {
+"en": "Cyclohexylamine.",
+"hi": "Cyclohexylamine।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"ketone"
+],
+[
+"NC1CCCCC1",
+"cyclohexylamine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "But-2-yne with H₂ and Lindlar's catalyst gives:",
+"hi": "H₂ और Lindlar's catalyst के साथ but-2-yne देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Syn addition, stopping at the alkene: (Z)-but-2-ene.",
+"hi": "Syn addition, alkene पर रुकते हुए: (Z)-but-2-ene।"
+}
+],
+"why_not": {
+"en": "A needs Na/NH₃. C: over-reduction is slow. D: no isomerization intended.",
+"hi": "A के लिए Na/NH₃ चाहिए। C: over-reduction धीमा है। D: isomerization अपेक्षित नहीं।"
+},
+"options": [
+{
+"en": "(E)-but-2-ene",
+"hi": "(E)-but-2-ene"
+},
+{
+"en": "(Z)-but-2-ene",
+"hi": "(Z)-but-2-ene"
+},
+{
+"en": "butane",
+"hi": "butane"
+},
+{
+"en": "but-1-ene",
+"hi": "but-1-ene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "H₂/Pd-C reduces which bond of 4-phenylbut-3-en-2-one fastest?",
+"hi": "H₂/Pd-C, 4-phenylbut-3-en-2-one के किस bond को सबसे तेज़ reduce करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C=C is hydrogenated; C=O and the ring survive.",
+"hi": "C=C hydrogenate होता है; C=O और ring बचते हैं।"
+}
+],
+"why_not": {
+"en": "A, B are much slower.",
+"hi": "A, B कहीं धीमे हैं।"
+},
+"options": [
+{
+"en": "C=O",
+"hi": "C=O"
+},
+{
+"en": "the benzene ring",
+"hi": "the benzene ring"
+},
+{
+"en": "C=C",
+"hi": "C=C"
+},
+{
+"en": "all three equally",
+"hi": "all three equally"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hydrogenation of 1,2-dimethylcyclohexene gives mainly cis-1,2-dimethylcyclohexane.\nReason (R): Both H atoms are delivered from the catalyst surface to the same face of the alkene.",
+"hi": "Assertion (A): 1,2-dimethylcyclohexene का hydrogenation मुख्यतः cis-1,2-dimethylcyclohexane देता है।\nReason (R): दोनों H atoms, catalyst surface से alkene के एक ही face पर पहुँचाए जाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Rosenmund reaction converts:",
+"hi": "Rosenmund reaction बदलती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "RCOCl + H₂ (Pd/BaSO₄, quinoline) → RCHO.",
+"hi": "RCOCl + H₂ (Pd/BaSO₄, quinoline) → RCHO।"
+}
+],
+"why_not": {
+"en": "A (DIBAL), B (H₂ or LiAlH₄), C (Lindlar) are other reactions.",
+"hi": "A (DIBAL), B (H₂ या LiAlH₄), C (Lindlar), दूसरी reactions हैं।"
+},
+"options": [
+{
+"en": "esters into aldehydes",
+"hi": "esters into aldehydes"
+},
+{
+"en": "nitriles into amines",
+"hi": "nitriles into amines"
+},
+{
+"en": "alkynes into alkenes",
+"hi": "alkynes into alkenes"
+},
+{
+"en": "acyl chlorides into aldehydes",
+"hi": "acyl chlorides into aldehydes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Nitroacetophenone with H₂ over Pd/C gives:",
+"hi": "4-Nitroacetophenone, Pd/C पर H₂ के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NO₂ → NH₂; the ketone stays.",
+"hi": "NO₂ → NH₂; ketone बना रहता है।"
+}
+],
+"why_not": {
+"en": "A and B reduce the ketone instead. D is oxidation.",
+"hi": "A और B में ketone reduce हुआ है। D, oxidation है।"
+},
+"options": [
+{
+"en": "1-(4-nitrophenyl)ethanol",
+"hi": "1-(4-nitrophenyl)ethanol"
+},
+{
+"en": "4-ethylnitrobenzene",
+"hi": "4-ethylnitrobenzene"
+},
+{
+"en": "4-aminoacetophenone",
+"hi": "4-aminoacetophenone"
+},
+{
+"en": "4-nitrobenzoic acid",
+"hi": "4-nitrobenzoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Toluene with H₂ (1 atm) over Pd/C at room temperature gives:",
+"hi": "Room temperature पर Pd/C पर H₂ (1 atm) के साथ toluene देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Arenes need forcing conditions: no reaction here.",
+"hi": "Arenes के लिए कड़ी conditions चाहिए: यहाँ कोई reaction नहीं।"
+}
+],
+"why_not": {
+"en": "B needs Rh or Pt and high pressure. C is not isolated. D is not a hydrogenation product.",
+"hi": "B के लिए Rh या Pt और ज़्यादा pressure चाहिए। C, isolate नहीं होता। D, hydrogenation product नहीं है।"
+},
+"options": [
+{
+"en": "no reaction",
+"hi": "no reaction"
+},
+{
+"en": "methylcyclohexane",
+"hi": "methylcyclohexane"
+},
+{
+"en": "1-methylcyclohexene",
+"hi": "1-methylcyclohexene"
+},
+{
+"en": "benzene and methane",
+"hi": "benzene and methane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone with NH₃ and H₂ over Raney Ni gives:",
+"hi": "Cyclohexanone, NH₃ और Raney Ni पर H₂ के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reductive amination through the imine.",
+"hi": "Imine के ज़रिए reductive amination।"
+}
+],
+"why_not": {
+"en": "A ignores the amine. B needs hydroxylamine. C would need dehydrogenation.",
+"hi": "A, amine को नहीं मानता। B के लिए hydroxylamine चाहिए। C के लिए dehydrogenation चाहिए।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "cyclohexanone oxime",
+"hi": "cyclohexanone oxime"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+},
+{
+"en": "cyclohexylamine",
+"hi": "cyclohexylamine"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Deuteration of 1-methylcyclohexene with D₂/Pd puts the two D atoms cis to each other.\nReason (R): Both atoms are delivered from the metal surface to the same face of the alkene.",
+"hi": "Assertion (A): D₂/Pd से 1-methylcyclohexene के deuteration में दोनों D atoms एक-दूसरे के cis होते हैं।\nReason (R): दोनों atoms, metal surface से alkene की एक ही face पर पहुँचते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (syn addition).",
+"hi": "दोनों सही; R, A को समझाता है (syn addition)।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hydrogen itself is not nucleophilic enough to reduce C=O groups, but with a metal catalyst it reduces weaker multiple bonds: C=C, C≡C, C=N, C≡N and N=O (nitro groups). The catalyst is a finely divided metal, usually Pd or Pt (sometimes Ni, Rh or Ru), dispersed on a support (Pd/C is 5–10% Pd on charcoal; PtO₂, Adams' catalyst, is reduced to Pt in the reaction). H₂ is adsorbed on the metal surface, its H–H bond breaks, the alkene binds to the surface, and hydrogen atoms are transferred to it. Curly arrows describe this poorly, but the stereochemistry fits: both hydrogens are usually delivered to the same face. 1,2-Dimethylcyclohexene gives mainly cis-1,2-dimethylcyclohexane (82%). Partial hydrogenation can also isomerize alkenes on the surface, which is how trans fats form when vegetable oils are hydrogenated to make margarine.",
+"hi": "Hydrogen खुद C=O groups को reduce करने लायक nucleophilic नहीं, पर metal catalyst के साथ यह कमज़ोर multiple bonds reduce करता है: C=C, C≡C, C=N, C≡N और N=O (nitro groups)। Catalyst बारीक बँटा metal है, आमतौर पर Pd या Pt (कभी-कभी Ni, Rh या Ru), एक support पर फैला (Pd/C, charcoal पर 5–10% Pd है; PtO₂, Adams' catalyst, reaction में Pt में reduce होता है)। H₂, metal surface पर adsorb होता है, इसका H–H bond टूटता है, alkene surface से जुड़ता है, और hydrogen atoms उस पर transfer होते हैं। Curly arrows इसे ठीक से नहीं दिखाते, पर stereochemistry मेल खाती है: दोनों hydrogens आमतौर पर एक ही face पर पहुँचाए जाते हैं। 1,2-Dimethylcyclohexene मुख्यतः cis-1,2-dimethylcyclohexane (82%) देता है। Partial hydrogenation, surface पर alkenes को isomerize भी कर सकता है, और इसी तरह margarine बनाने के लिए vegetable oils के hydrogenation में trans fats बनते हैं।"
+},
+{
+"en": "Because C=O is hard to hydrogenate, catalytic hydrogenation is chemoselective in ways that complement hydrides. It reduces the C=C of an enone and leaves C=O (the flavouring raspberry ketone is made this way); for the opposite selectivity use NaBH₄/CeCl₃ (Luche, ORG-19). With Ni, Rh or Pt under pressure even benzene rings are reduced to cyclohexanes while esters and acids survive. Lindlar's catalyst (Pd/CaCO₃ poisoned with lead, often with quinoline) reduces alkynes to cis-alkenes without reducing the alkene further. The Rosenmund reaction hydrogenolyses an acyl chloride's C–Cl bond to give an aldehyde (Pd/BaSO₄, quinoline). Imines are hydrogenated easily, so a ketone, an amine and H₂/Pd achieve reductive amination; and aromatic nitro groups are reduced to anilines cleanly, a much easier work-up than Sn/HCl.",
+"hi": "क्योंकि C=O को hydrogenate करना कठिन है, catalytic hydrogenation ऐसे तरीकों से chemoselective है जो hydrides के पूरक हैं। यह enone का C=C reduce करता है और C=O छोड़ता है (flavouring raspberry ketone ऐसे बनता है); उल्टी selectivity के लिए NaBH₄/CeCl₃ (Luche, ORG-19) use कीजिए। Pressure पर Ni, Rh या Pt के साथ benzene rings भी cyclohexanes में reduce होती हैं जबकि esters और acids बचे रहते हैं। Lindlar's catalyst (lead से poisoned Pd/CaCO₃, अक्सर quinoline के साथ), alkynes को cis-alkenes में reduce करता है बिना alkene को आगे reduce किए। Rosenmund reaction, acyl chloride के C–Cl bond को hydrogenolyse करके aldehyde देती है (Pd/BaSO₄, quinoline)। Imines आसानी से hydrogenate होते हैं, इसलिए ketone, amine और H₂/Pd, reductive amination करते हैं; और aromatic nitro groups साफ तौर पर anilines में reduce होते हैं, Sn/HCl से कहीं आसान work-up।"
+}
+],
+"fig": "t05_hydrogenation",
+"key": {
+"en": "H₂ + metal (Pd/C, PtO₂, Ni, Rh): reduces C=C, C≡C, C=N, NO₂, C≡N, arenes (forcing); rarely C=O. Syn addition on the surface. Lindlar → cis-alkenes; Rosenmund: RCOCl → RCHO; enone C=C reduced selectively.",
+"hi": "H₂ + metal (Pd/C, PtO₂, Ni, Rh): C=C, C≡C, C=N, NO₂, C≡N, arenes (कठोर conditions) reduce करता है; C=O शायद ही। Surface पर syn addition। Lindlar → cis-alkenes; Rosenmund: RCOCl → RCHO; enone का C=C चुनकर reduce।"
+},
+"figs": [
+"t05_hydrogenation",
+"t06_selective_red"
+]
+}
+]
+},
+"ORG-20-05": {
+"examples": [
+{
+"q": {
+"en": "Benzyl acetate is hydrogenated over Pd/C. What are the products?",
+"hi": "Benzyl acetate को Pd/C पर hydrogenate किया जाता है। Products क्या हैं?"
+},
+"steps": [
+{
+"en": "The benzylic C–O bond is weak and binds to Pd through the ring.",
+"hi": "Benzylic C–O bond कमज़ोर है और ring के ज़रिए Pd से जुड़ता है।"
+},
+{
+"en": "H₂ cleaves it: the benzyl group becomes toluene.",
+"hi": "H₂ इसे तोड़ता है: benzyl group, toluene बन जाता है।"
+},
+{
+"en": "The acetate leaves as acetic acid.",
+"hi": "Acetate, acetic acid के रूप में निकलता है।"
+}
+],
+"a": {
+"en": "Acetic acid and toluene: benzyl esters are removed by hydrogenolysis.",
+"hi": "Acetic acid और toluene: benzyl esters, hydrogenolysis से हटते हैं।"
+},
+"mols": [
+[
+"CC(=O)OCc1ccccc1",
+"benzyl acetate"
+],
+[
+"CC(=O)O",
+"acetic acid"
+],
+[
+"Cc1ccccc1",
+"toluene"
+]
+]
+},
+{
+"q": {
+"en": "H₂/Pd in acidic ethanol converts 1-phenylethanol into ethylbenzene, but leaves cyclohexanol unchanged. Explain.",
+"hi": "Acidic ethanol में H₂/Pd, 1-phenylethanol को ethylbenzene में बदलता है, पर cyclohexanol को नहीं छूता। समझाइए।"
+},
+"steps": [
+{
+"en": "Hydrogenolysis needs a benzylic C–O bond.",
+"hi": "Hydrogenolysis के लिए benzylic C–O bond चाहिए।"
+},
+{
+"en": "In 1-phenylethanol the OH is on the carbon next to the ring.",
+"hi": "1-Phenylethanol में OH, ring के पास वाले carbon पर है।"
+},
+{
+"en": "Cyclohexanol has no aromatic ring next to C–O.",
+"hi": "Cyclohexanol में C–O के पास कोई aromatic ring नहीं है।"
+}
+],
+"a": {
+"en": "Only benzylic C–O bonds are cleaved: ethylbenzene from 1-phenylethanol.",
+"hi": "सिर्फ़ benzylic C–O bonds टूटते हैं: 1-phenylethanol से ethylbenzene।"
+},
+"mols": [
+[
+"CC(O)c1ccccc1",
+"benzylic OH"
+],
+[
+"CCc1ccccc1",
+"ethylbenzene"
+]
+]
+},
+{
+"q": {
+"en": "Ethyl N-benzylglycinate (PhCH₂NHCH₂CO₂Et) is hydrogenated over Pd/C. What forms?",
+"hi": "Ethyl N-benzylglycinate (PhCH₂NHCH₂CO₂Et) को Pd/C पर hydrogenate किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Benzylic C–N bonds are also cleaved by H₂/Pd.",
+"hi": "Benzylic C–N bonds भी H₂/Pd से टूटते हैं।"
+},
+{
+"en": "The benzyl group leaves as toluene.",
+"hi": "Benzyl group, toluene के रूप में निकलता है।"
+},
+{
+"en": "The ester is not touched.",
+"hi": "Ester को कुछ नहीं होता।"
+}
+],
+"a": {
+"en": "Ethyl glycinate (H₂NCH₂CO₂Et) and toluene: N-benzyl is a removable protecting group.",
+"hi": "Ethyl glycinate (H₂NCH₂CO₂Et) और toluene: N-benzyl एक हटाया जा सकने वाला protecting group है।"
+},
+"mols": [
+[
+"CCOC(=O)CNCc1ccccc1",
+"N-benzyl"
+],
+[
+"CCOC(=O)CN",
+"ethyl glycinate"
+]
+]
+},
+{
+"q": {
+"en": "Give two ways to convert propiophenone into propylbenzene.",
+"hi": "Propiophenone को propylbenzene में बदलने के दो तरीके बताइए।"
+},
+"steps": [
+{
+"en": "Wolff–Kishner: hydrazine and KOH, heated in a high-boiling solvent; N₂ is lost (basic conditions).",
+"hi": "Wolff–Kishner: hydrazine और KOH, high-boiling solvent में गरम; N₂ निकलता है (basic conditions)।"
+},
+{
+"en": "Clemmensen: zinc amalgam and concentrated HCl (acidic conditions).",
+"hi": "Clemmensen: zinc amalgam और concentrated HCl (acidic conditions)।"
+},
+{
+"en": "Choose the method the rest of the molecule can survive.",
+"hi": "वह तरीका चुनिए जिसे molecule का बाकी हिस्सा सह सके।"
+}
+],
+"a": {
+"en": "Wolff–Kishner (base) or Clemmensen (acid): C=O → CH₂.",
+"hi": "Wolff–Kishner (base) या Clemmensen (acid): C=O → CH₂।"
+},
+"mols": [
+[
+"CCC(=O)c1ccccc1",
+"propiophenone"
+],
+[
+"CCCc1ccccc1",
+"propylbenzene"
+]
+]
+},
+{
+"q": {
+"en": "Cyclohexanone is treated with ethane-1,2-dithiol and BF₃, then with Raney nickel. What forms, and why use this route?",
+"hi": "Cyclohexanone को ethane-1,2-dithiol और BF₃, फिर Raney nickel से treat किया जाता है। क्या बनता है, और यह route क्यों?"
+},
+"steps": [
+{
+"en": "The ketone forms a cyclic thioacetal (dithiolane).",
+"hi": "Ketone, cyclic thioacetal (dithiolane) बनाता है।"
+},
+{
+"en": "Raney nickel (with adsorbed H) cleaves both C–S bonds, replacing each by C–H.",
+"hi": "Raney nickel (adsorbed H के साथ), दोनों C–S bonds तोड़कर हर एक की जगह C–H लगाता है।"
+},
+{
+"en": "No strong acid or base is needed for the last step.",
+"hi": "आखिरी step के लिए strong acid या base नहीं चाहिए।"
+}
+],
+"a": {
+"en": "Cyclohexane, under nearly neutral conditions.",
+"hi": "Cyclohexane, लगभग neutral conditions में।"
+},
+"mols": [
+[
+"O=C1CCCCC1",
+"ketone"
+],
+[
+"C1CCC2(CC1)SCCS2",
+"thioacetal"
+],
+[
+"C1CCCCC1",
+"cyclohexane"
+]
+]
+},
+{
+"q": {
+"en": "How can the OH group of cyclohexanol be replaced by H?",
+"hi": "Cyclohexanol के OH group की जगह H कैसे लगाया जा सकता है?"
+},
+"steps": [
+{
+"en": "OH is a poor leaving group; convert it into a tosylate with TsCl and pyridine.",
+"hi": "OH खराब leaving group है; TsCl और pyridine से इसे tosylate बनाइए।"
+},
+{
+"en": "LiEt₃BH (Super-Hydride) delivers H⁻ by SN2, displacing TsO⁻.",
+"hi": "LiEt₃BH (Super-Hydride), SN2 से H⁻ देता है और TsO⁻ को हटाता है।"
+},
+{
+"en": "The product has no functional group left.",
+"hi": "Product में कोई functional group नहीं बचता।"
+}
+],
+"a": {
+"en": "TsCl/pyridine, then LiEt₃BH: cyclohexane.",
+"hi": "TsCl/pyridine, फिर LiEt₃BH: cyclohexane।"
+},
+"mols": [
+[
+"OC1CCCCC1",
+"cyclohexanol"
+],
+[
+"Cc1ccc(S(=O)(=O)OC2CCCCC2)cc1",
+"tosylate"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Benzyl butyl ether with H₂, Pd/C gives:",
+"hi": "H₂, Pd/C के साथ benzyl butyl ether देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Hydrogenolysis of the benzylic C–O bond: butan-1-ol + toluene.",
+"hi": "Benzylic C–O bond का hydrogenolysis: butan-1-ol + toluene।"
+}
+],
+"why_not": {
+"en": "B: the wrong C–O bond. C needs Pt/Rh. D: Pd cleaves benzyl ethers.",
+"hi": "B: गलत C–O bond। C के लिए Pt/Rh चाहिए। D: Pd, benzyl ethers काटता है।"
+},
+"options": [
+{
+"en": "butan-1-ol + toluene",
+"hi": "butan-1-ol + toluene"
+},
+{
+"en": "butane + benzyl alcohol",
+"hi": "butane + benzyl alcohol"
+},
+{
+"en": "cyclohexylmethyl butyl ether",
+"hi": "cyclohexylmethyl butyl ether"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Wolff–Kishner reduction is driven mainly by:",
+"hi": "Wolff–Kishner reduction मुख्यतः किससे चलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Irreversible loss of N₂ gas.",
+"hi": "N₂ gas का irreversible निकलना।"
+}
+],
+"why_not": {
+"en": "A, C, D are not the driving force (conditions are basic).",
+"hi": "A, C, D, प्रेरक शक्ति नहीं (conditions basic हैं)।"
+},
+"options": [
+{
+"en": "formation of H₂",
+"hi": "formation of H₂"
+},
+{
+"en": "loss of N₂",
+"hi": "loss of N₂"
+},
+{
+"en": "oxidation of hydrazine to water",
+"hi": "oxidation of hydrazine to water"
+},
+{
+"en": "an acid catalyst",
+"hi": "an acid catalyst"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Raney nickel converts a thioacetal of a ketone into a CH₂ group.\nReason (R): C–S bonds are weak and are cleaved by the hydrogen adsorbed on Raney nickel.",
+"hi": "Assertion (A): Raney nickel, ketone के thioacetal को CH₂ group में बदलता है।\nReason (R): C–S bonds कमज़ोर हैं और Raney nickel पर adsorbed hydrogen से कटते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which method removes the ketone C=O of a base-sensitive ester-containing compound without touching the ester?",
+"hi": "Base-sensitive, ester वाले compound के ketone C=O को ester को छुए बिना कौन-सा तरीका हटाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Thioacetal then Raney Ni: neutral conditions.",
+"hi": "Thioacetal फिर Raney Ni: neutral conditions।"
+}
+],
+"why_not": {
+"en": "A: hot KOH hydrolyses esters. B reduces the ester. D gives an alcohol, not CH₂.",
+"hi": "A: गर्म KOH, esters को hydrolyse करता है। B, ester reduce करता है। D, CH₂ नहीं, alcohol देता है।"
+},
+"options": [
+{
+"en": "Wolff–Kishner",
+"hi": "Wolff–Kishner"
+},
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+},
+{
+"en": "thioacetal, then Raney nickel",
+"hi": "thioacetal, then Raney nickel"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzyl acetate with H₂ over Pd/C gives:",
+"hi": "Benzyl acetate, Pd/C पर H₂ के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hydrogenolysis of the benzylic C–O bond.",
+"hi": "Benzylic C–O bond का hydrogenolysis।"
+}
+],
+"why_not": {
+"en": "A reduces the wrong bond. C rearranges atoms. D reduces the ring (needs forcing conditions).",
+"hi": "A में गलत bond reduce हुआ। C में atoms बदल गए। D में ring reduce हुई (कड़ी conditions चाहिए)।"
+},
+"options": [
+{
+"en": "benzyl alcohol and acetaldehyde",
+"hi": "benzyl alcohol and acetaldehyde"
+},
+{
+"en": "acetic acid and toluene",
+"hi": "acetic acid and toluene"
+},
+{
+"en": "ethyl benzoate",
+"hi": "ethyl benzoate"
+},
+{
+"en": "cyclohexylmethyl acetate",
+"hi": "cyclohexylmethyl acetate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent converts propiophenone into propylbenzene?",
+"hi": "कौन सा reagent propiophenone को propylbenzene में बदलता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Clemmensen reduction: Zn(Hg)/HCl.",
+"hi": "Clemmensen reduction: Zn(Hg)/HCl।"
+}
+],
+"why_not": {
+"en": "A, B and D give the alcohol, not CH₂.",
+"hi": "A, B और D, alcohol देते हैं, CH₂ नहीं।"
+},
+"options": [
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+},
+{
+"en": "Zn(Hg), conc. HCl",
+"hi": "Zn(Hg), conc. HCl"
+},
+{
+"en": "DIBAL",
+"hi": "DIBAL"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C–O bond is cleaved by H₂ over Pd/C?",
+"hi": "Pd/C पर H₂ से कौन सा C–O bond टूटता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Only benzylic C–O bonds.",
+"hi": "सिर्फ़ benzylic C–O bonds।"
+}
+],
+"why_not": {
+"en": "B and C are not benzylic. D is an aryl C–O bond, which is strong.",
+"hi": "B और C, benzylic नहीं हैं। D, aryl C–O bond है, जो मज़बूत है।"
+},
+"options": [
+{
+"en": "the C–O bond of 1-phenylethanol",
+"hi": "the C–O bond of 1-phenylethanol"
+},
+{
+"en": "the C–O bond of cyclohexanol",
+"hi": "the C–O bond of cyclohexanol"
+},
+{
+"en": "the C–O bond of diethyl ether",
+"hi": "the C–O bond of diethyl ether"
+},
+{
+"en": "the aryl C–O bond of anisole",
+"hi": "the aryl C–O bond of anisole"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline how to remove the OH group of cyclohexanol, replacing it by H, and explain each step.",
+"hi": "Cyclohexanol का OH group हटाकर उसकी जगह H लगाने का तरीका बताइए, और हर step समझाइए।"
+},
+"answer": "Cyclohexanol → cyclohexyl tosylate → cyclohexane.",
+"steps": [
+{
+"en": "TsCl/pyridine turns OH into OTs, a good leaving group.",
+"hi": "TsCl/pyridine, OH को OTs में बदलता है, जो अच्छा leaving group है।"
+},
+{
+"en": "LiEt₃BH delivers H⁻ by SN2, displacing TsO⁻.",
+"hi": "LiEt₃BH, SN2 से H⁻ देता है और TsO⁻ को हटाता है।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Under hydrogenation conditions, a C–O or C–N bond to a benzylic carbon (PhCH₂–OR, PhCH₂–NR₂) is cleaved: this is hydrogenolysis, breaking a σ bond rather than a π bond, and it releases the alcohol or amine plus toluene. It is the key to removing benzyl protecting groups (ORG-20-09, ORG-20-10). In the salmefamol synthesis the two N-benzyl groups were removed this way in the same step as a reductive amination. A rough order of ease of hydrogenation is RCOCl > alkyne > alkene ≈ benzylic C–O > nitro > nitrile > imine ≫ ketone > arene, but it depends on the catalyst: Pd cleaves benzyl ethers fastest, whereas Pt, Rh and Ru reduce aromatic rings in preference.",
+"hi": "Hydrogenation conditions में benzylic carbon से C–O या C–N bond (PhCH₂–OR, PhCH₂–NR₂) कटता है: यह hydrogenolysis है, π bond की जगह σ bond तोड़ना, और यह alcohol या amine के साथ toluene छोड़ता है। यह benzyl protecting groups हटाने की चाबी है (ORG-20-09, ORG-20-10)। Salmefamol synthesis में दो N-benzyl groups इसी तरह reductive amination वाले step में ही हटाए गए। Hydrogenation की आसानी का मोटा क्रम है RCOCl > alkyne > alkene ≈ benzylic C–O > nitro > nitrile > imine ≫ ketone > arene, पर यह catalyst पर निर्भर है: Pd, benzyl ethers को सबसे तेज़ काटता है, जबकि Pt, Rh और Ru, aromatic rings को प्राथमिकता से reduce करते हैं।"
+}
+],
+"fig": "t07_hydrogenolysis",
+"key": null,
+"figs": [
+"t07_hydrogenolysis"
+]
+},
+{
+"heading": {
+"en": "Getting rid of functional groups",
+"hi": "Functional groups हटाना"
+},
+"paras": [
+{
+"en": "Functional groups help build molecules but are not always wanted in the product. Alkynes are useful for joining chains (alkylation of acetylide anions, ORG-08) and are then hydrogenated to alkanes. Alcohols can be dehydrated and hydrogenated, or converted into tosylates and displaced by a hydride nucleophile such as LiEt₃BH (SN2). Carbonyl groups are harder to remove, and there are three main methods: (1) convert the ketone into a thioacetal (a dithiol and a Lewis acid such as BF₃) and remove sulfur with Raney nickel, whose adsorbed hydrogen cleaves the weak C–S bonds; (2) the Wolff–Kishner reduction (hydrazone, then KOH, heat); (3) the Clemmensen reduction (Zn amalgam, conc. HCl), a dissolving metal reduction that suits robust molecules.",
+"hi": "Functional groups, molecules बनाने में मदद करते हैं पर product में हमेशा नहीं चाहिए। Alkynes, chains जोड़ने में उपयोगी हैं (acetylide anions का alkylation, ORG-08) और फिर alkanes तक hydrogenate किए जाते हैं। Alcohols को dehydrate और hydrogenate किया जा सकता है, या tosylates में बदलकर LiEt₃BH जैसे hydride nucleophile से हटाया जा सकता है (SN2)। Carbonyl groups हटाना कठिन है, और तीन मुख्य तरीके हैं: (1) ketone को thioacetal में बदलिए (dithiol और BF₃ जैसा Lewis acid) और Raney nickel से sulfur हटाइए, जिसका adsorbed hydrogen कमज़ोर C–S bonds काटता है; (2) Wolff–Kishner reduction (hydrazone, फिर KOH, heat); (3) Clemmensen reduction (Zn amalgam, conc. HCl), एक dissolving metal reduction जो मज़बूत molecules के लिए ठीक है।"
+},
+{
+"en": "The Wolff–Kishner mechanism is driven by the loss of nitrogen gas. The ketone first forms a hydrazone with hydrazine. Hot concentrated hydroxide removes an N–H proton; the anion is delocalized onto carbon and is protonated there by water, giving a diazene, R₂CH–N=NH. A second deprotonation lets the molecule expel N₂, leaving a carbanion that is immediately protonated by water. The overall change is C=O → CH₂. Houseflies are trapped with the pheromone muscalure, (Z)-tricos-9-ene; one synthesis made it from erucic acid (MeLi to the methyl ketone, then Wolff–Kishner), another by alkylating 1-decyne and reducing the alkyne with Lindlar's catalyst.",
+"hi": "Wolff–Kishner mechanism, nitrogen gas के निकलने से चलता है। Ketone पहले hydrazine के साथ hydrazone बनाता है। गर्म concentrated hydroxide, एक N–H proton हटाता है; anion, carbon पर delocalize होता है और वहाँ पानी से protonate होता है, diazene, R₂CH–N=NH, देते हुए। दूसरा deprotonation molecule को N₂ निकालने देता है, एक carbanion छोड़ते हुए जो तुरंत पानी से protonate होता है। कुल बदलाव C=O → CH₂ है। घरेलू मक्खियों को pheromone muscalure, (Z)-tricos-9-ene, से फँसाया जाता है; एक synthesis ने इसे erucic acid से बनाया (MeLi से methyl ketone, फिर Wolff–Kishner), दूसरे ने 1-decyne को alkylate करके और alkyne को Lindlar's catalyst से reduce करके।"
+}
+],
+"fig": "t08_removing",
+"key": {
+"en": "Hydrogenolysis (H₂, Pd/C) cleaves benzylic C–O/C–N bonds → ROH/RNH₂ + toluene. Remove C=O: thioacetal + Raney Ni; Wolff–Kishner (N₂H₄, KOH, heat; base); Clemmensen (Zn/Hg, HCl; acid). Remove OH: OTs + LiEt₃BH.",
+"hi": "Hydrogenolysis (H₂, Pd/C), benzylic C–O/C–N bonds काटता है → ROH/RNH₂ + toluene। C=O हटाना: thioacetal + Raney Ni; Wolff–Kishner (N₂H₄, KOH, heat; base); Clemmensen (Zn/Hg, HCl; acid)। OH हटाना: OTs + LiEt₃BH।"
+},
+"figs": [
+"t08_removing",
+"n03_wolff_mech"
+]
+}
+]
+},
+"ORG-20-06": {
+"examples": [
+{
+"q": {
+"en": "Show the four steps of the Birch reduction of benzene with Na in liquid NH₃ and ethanol.",
+"hi": "Liquid NH₃ और ethanol में Na से benzene के Birch reduction के चार steps दिखाइए।"
+},
+"steps": [
+{
+"en": "Na gives one electron to the ring: a radical anion.",
+"hi": "Na, ring को एक electron देता है: radical anion।"
+},
+{
+"en": "Ethanol protonates it: a neutral cyclohexadienyl radical.",
+"hi": "Ethanol इसे protonate करता है: neutral cyclohexadienyl radical।"
+},
+{
+"en": "A second electron gives a pentadienyl anion, which ethanol protonates at the central carbon.",
+"hi": "दूसरा electron, pentadienyl anion देता है, जिसे ethanol बीच वाले carbon पर protonate करता है।"
+}
+],
+"a": {
+"en": "Electron, proton, electron, proton: cyclohexa-1,4-diene.",
+"hi": "Electron, proton, electron, proton: cyclohexa-1,4-diene।"
+},
+"mols": [
+[
+"c1ccccc1",
+"benzene"
+],
+[
+"C1=CCC=CC1",
+"cyclohexa-1,4-diene"
+]
+]
+},
+{
+"q": {
+"en": "Why is the Birch reduction done in liquid ammonia with a little ethanol, and not in water?",
+"hi": "Birch reduction, थोड़े ethanol के साथ liquid ammonia में क्यों होता है, पानी में क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Na dissolves in NH₃ to give solvated electrons (deep blue), which reduce the ring.",
+"hi": "Na, NH₃ में घुलकर solvated electrons (गहरा नीला) देता है, जो ring को reduce करते हैं।"
+},
+{
+"en": "Ethanol is acidic enough to protonate the anions but reacts only slowly with Na.",
+"hi": "Ethanol, anions को protonate करने लायक acidic है, पर Na से धीरे react करता है।"
+},
+{
+"en": "Water would react rapidly with Na to give H₂ and NaOH, wasting the metal.",
+"hi": "पानी, Na से तेज़ी से react करके H₂ और NaOH देता, metal बर्बाद होता।"
+}
+],
+"a": {
+"en": "NH₃ carries the electrons; ethanol is a mild proton source; water destroys the metal.",
+"hi": "NH₃, electrons रखता है; ethanol, हल्का proton source है; पानी metal को नष्ट करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the Birch reduction give the non-conjugated 1,4-diene rather than the more stable 1,3-diene?",
+"hi": "Birch reduction, ज़्यादा stable 1,3-diene की जगह non-conjugated 1,4-diene क्यों देता है?"
+},
+"steps": [
+{
+"en": "The last intermediate is a pentadienyl anion.",
+"hi": "आखिरी intermediate, pentadienyl anion है।"
+},
+{
+"en": "It has the most negative charge on its central carbon, so it is protonated there fastest.",
+"hi": "इसके बीच वाले carbon पर सबसे ज़्यादा negative charge है, इसलिए वहीं सबसे तेज़ protonate होता है।"
+},
+{
+"en": "This kinetic product does not isomerise under the conditions.",
+"hi": "यह kinetic product, इन conditions में isomerise नहीं होता।"
+}
+],
+"a": {
+"en": "Kinetic protonation at the centre of the pentadienyl anion.",
+"hi": "Pentadienyl anion के बीच में kinetic protonation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict the Birch reduction product of toluene.",
+"hi": "Toluene के Birch reduction का product predict कीजिए।"
+},
+"steps": [
+{
+"en": "CH₃ is electron-donating: reduction occurs at the ortho and meta carbons.",
+"hi": "CH₃, electron-donating है: reduction, ortho और meta carbons पर होता है।"
+},
+{
+"en": "So the methyl stays on a remaining double bond.",
+"hi": "इसलिए methyl, बचे हुए double bond पर रहता है।"
+},
+{
+"en": "Two new CH₂ groups appear at C3 and C6.",
+"hi": "C3 और C6 पर दो नए CH₂ groups आते हैं।"
+}
+],
+"a": {
+"en": "1-Methylcyclohexa-1,4-diene.",
+"hi": "1-Methylcyclohexa-1,4-diene।"
+},
+"mols": [
+[
+"Cc1ccccc1",
+"toluene"
+],
+[
+"CC1=CCC=CC1",
+"Birch product"
+]
+]
+},
+{
+"q": {
+"en": "The Birch product of anisole (1-methoxycyclohexa-1,4-diene) is treated (a) with oxalic acid in water and (b) with strong HCl. Give both products.",
+"hi": "Anisole का Birch product (1-methoxycyclohexa-1,4-diene) (a) पानी में oxalic acid और (b) strong HCl से treat किया जाता है। दोनों products बताइए।"
+},
+"steps": [
+{
+"en": "Mild acid hydrolyses the enol ether to the ketone; the other C=C stays where it was.",
+"hi": "Mild acid, enol ether को ketone में hydrolyse करता है; दूसरा C=C अपनी जगह रहता है।"
+},
+{
+"en": "Strong acid also moves that C=C into conjugation with C=O.",
+"hi": "Strong acid, उस C=C को C=O के साथ conjugation में भी ले आता है।"
+},
+{
+"en": "The conjugated enone is the more stable isomer.",
+"hi": "Conjugated enone, ज़्यादा stable isomer है।"
+}
+],
+"a": {
+"en": "(a) Cyclohex-3-en-1-one. (b) Cyclohex-2-en-1-one.",
+"hi": "(a) Cyclohex-3-en-1-one। (b) Cyclohex-2-en-1-one।"
+},
+"mols": [
+[
+"COC1=CCC=CC1",
+"enol ether"
+],
+[
+"O=C1CC=CCC1",
+"(a)"
+],
+[
+"O=C1C=CCCC1",
+"(b)"
+]
+]
+},
+{
+"q": {
+"en": "Dec-5-yne is reduced with Na in liquid NH₃. What is the product?",
+"hi": "Dec-5-yne को liquid NH₃ में Na से reduce किया जाता है। Product क्या है?"
+},
+"steps": [
+{
+"en": "An electron adds to the alkyne, giving a radical anion.",
+"hi": "Alkyne में एक electron जुड़ता है, radical anion बनता है।"
+},
+{
+"en": "The vinyl radical and vinyl anion that follow adopt the trans arrangement, which keeps the alkyl groups apart.",
+"hi": "इसके बाद बनने वाले vinyl radical और vinyl anion, trans व्यवस्था अपनाते हैं, जिससे alkyl groups दूर रहते हैं।"
+},
+{
+"en": "Protonation fixes the E geometry.",
+"hi": "Protonation, E geometry को पक्का करता है।"
+}
+],
+"a": {
+"en": "(E)-Dec-5-ene (Lindlar would give the Z isomer).",
+"hi": "(E)-Dec-5-ene (Lindlar से Z isomer मिलता)।"
+},
+"mols": [
+[
+"CCCCC#CCCCC",
+"dec-5-yne"
+],
+[
+"CCCC/C=C/CCCC",
+"(E)-alkene"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Birch reduction of benzene gives:",
+"hi": "Benzene का Birch reduction देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cyclohexa-1,4-diene (protonation at the central carbon).",
+"hi": "Cyclohexa-1,4-diene (केंद्रीय carbon पर protonation)।"
+}
+],
+"why_not": {
+"en": "A, B over-reduce. C is the conjugated isomer, not formed.",
+"hi": "A, B ज़्यादा reduce करते हैं। C, conjugated isomer है, नहीं बनता।"
+},
+"options": [
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+},
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "cyclohexa-1,3-diene",
+"hi": "cyclohexa-1,3-diene"
+},
+{
+"en": "cyclohexa-1,4-diene",
+"hi": "cyclohexa-1,4-diene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Birch reduction of anisole, then aqueous acid, gives:",
+"hi": "Anisole का Birch reduction, फिर aqueous acid, देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1-Methoxycyclohexa-1,4-diene (OMe on C=C) → enol ether hydrolysis → cyclohex-2-enone (after isomerization).",
+"hi": "1-Methoxycyclohexa-1,4-diene (C=C पर OMe) → enol ether hydrolysis → cyclohex-2-enone (isomerization के बाद)।"
+}
+],
+"why_not": {
+"en": "B, A over-reduce. C would need demethylation.",
+"hi": "B, A ज़्यादा reduce करते हैं। C के लिए demethylation चाहिए।"
+},
+"options": [
+{
+"en": "methoxycyclohexane",
+"hi": "methoxycyclohexane"
+},
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "phenol",
+"hi": "phenol"
+},
+{
+"en": "cyclohex-2-enone",
+"hi": "cyclohex-2-enone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Na in liquid ammonia reduces oct-4-yne to (E)-oct-4-ene.\nReason (R): The intermediate vinyl anion adopts the more stable trans geometry before protonation.",
+"hi": "Assertion (A): Liquid ammonia में Na, oct-4-yne को (E)-oct-4-ene में reduce करता है।\nReason (R): Intermediate vinyl anion, protonation से पहले ज़्यादा stable trans geometry लेता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Birch reduction of benzoic acid, which ring carbons receive the new hydrogens?",
+"hi": "Benzoic acid के Birch reduction में किन ring carbons को नए hydrogens मिलते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "EWG: ipso (C1) and para (C4).",
+"hi": "EWG: ipso (C1) और para (C4)।"
+}
+],
+"why_not": {
+"en": "A is the EDG pattern. C, D wrong.",
+"hi": "A, EDG pattern है। C, D गलत।"
+},
+"options": [
+{
+"en": "ortho and meta",
+"hi": "ortho and meta"
+},
+{
+"en": "ipso and para",
+"hi": "ipso and para"
+},
+{
+"en": "ortho and para",
+"hi": "ortho and para"
+},
+{
+"en": "meta only",
+"hi": "meta only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Birch reduction of toluene gives:",
+"hi": "Toluene का Birch reduction देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "EDG: ortho/meta reduced; CH₃ stays on a C=C.",
+"hi": "EDG: ortho/meta reduce होते हैं; CH₃, C=C पर रहता है।"
+}
+],
+"why_not": {
+"en": "A puts CH₃ on a CH (sp³) carbon. C is full reduction. D is conjugated.",
+"hi": "A में CH₃, sp³ carbon पर है। C, पूरा reduction है। D, conjugated है।"
+},
+"options": [
+{
+"en": "3-methylcyclohexa-1,4-diene",
+"hi": "3-methylcyclohexa-1,4-diene"
+},
+{
+"en": "1-methylcyclohexa-1,4-diene",
+"hi": "1-methylcyclohexa-1,4-diene"
+},
+{
+"en": "methylcyclohexane",
+"hi": "methylcyclohexane"
+},
+{
+"en": "1-methylcyclohexa-1,3-diene",
+"hi": "1-methylcyclohexa-1,3-diene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Birch product of anisole, hydrolysed with mild aqueous acid (oxalic acid), gives:",
+"hi": "Anisole का Birch product, mild aqueous acid (oxalic acid) से hydrolyse होकर देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Enol ether → ketone; C=C not moved: cyclohex-3-enone.",
+"hi": "Enol ether → ketone; C=C नहीं खिसकता: cyclohex-3-enone।"
+}
+],
+"why_not": {
+"en": "A needs oxidation. B needs reduction. D forms with strong acid.",
+"hi": "A के लिए oxidation चाहिए। B के लिए reduction। D, strong acid से बनता है।"
+},
+"options": [
+{
+"en": "phenol",
+"hi": "phenol"
+},
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "cyclohex-3-en-1-one",
+"hi": "cyclohex-3-en-1-one"
+},
+{
+"en": "cyclohex-2-en-1-one",
+"hi": "cyclohex-2-en-1-one"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Birch reduction of benzene gives cyclohexa-1,4-diene.\nReason (R): The pentadienyl anion intermediate is protonated at its central carbon.",
+"hi": "Assertion (A): Benzene का Birch reduction, cyclohexa-1,4-diene देता है।\nReason (R): Pentadienyl anion intermediate, अपने बीच वाले carbon पर protonate होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Birch reduction, the role of ethanol is:",
+"hi": "Birch reduction में ethanol की भूमिका है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A mild proton source for the radical anion and anion.",
+"hi": "Radical anion और anion के लिए हल्का proton source।"
+}
+],
+"why_not": {
+"en": "A: Na supplies electrons. B: NH₃ dissolves Na. C: no H₂ is involved.",
+"hi": "A: Na, electrons देता है। B: NH₃, Na को घोलता है। C: कोई H₂ शामिल नहीं।"
+},
+"options": [
+{
+"en": "to supply electrons",
+"hi": "to supply electrons"
+},
+{
+"en": "to dissolve sodium",
+"hi": "to dissolve sodium"
+},
+{
+"en": "to act as a catalyst for H₂",
+"hi": "to act as a catalyst for H₂"
+},
+{
+"en": "to protonate the anionic intermediates",
+"hi": "to protonate the anionic intermediates"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Many metals react with acids to give H₂: the metal gives up electrons, which reduce H⁺. Very reactive metals (Li, Na, K) do this even with weak acids such as alcohols or liquid ammonia. Sodium dissolves in liquid ammonia to give an intense blue solution of solvated electrons; slowly these reduce NH₃ to NH₂⁻ and H₂ (this is how NaNH₂ is made). If a better electron acceptor is present, the electrons go to it instead: a dissolving metal reduction. Electrons are the simplest reducing agents and reduce any group with a low-lying π* orbital: carbonyl groups, alkynes, aromatic rings. Sn/HCl reduction of nitro groups and the Clemmensen reduction belong to this family.",
+"hi": "कई metals, acids से react करके H₂ देते हैं: metal electrons देता है, जो H⁺ को reduce करते हैं। बहुत reactive metals (Li, Na, K) यह alcohols या liquid ammonia जैसे कमज़ोर acids के साथ भी करते हैं। Sodium, liquid ammonia में घुलकर solvated electrons का गहरा नीला solution देता है; धीरे-धीरे ये NH₃ को NH₂⁻ और H₂ में reduce करते हैं (NaNH₂ ऐसे बनता है)। बेहतर electron acceptor मौजूद हो तो electrons उसके पास जाते हैं: एक dissolving metal reduction। Electrons सबसे सरल reducing agents हैं और कम ऊर्जा वाले π* orbital वाले किसी भी group को reduce करते हैं: carbonyl groups, alkynes, aromatic rings। Nitro groups का Sn/HCl reduction और Clemmensen reduction इसी परिवार के हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "The Birch reduction",
+"hi": "Birch reduction"
+},
+"paras": [
+{
+"en": "Benzene with Li or Na in liquid ammonia and ethanol gives cyclohexa-1,4-diene, a non-conjugated diene. An electron enters benzene's LUMO to give a radical anion, which is very basic and takes a proton from ethanol. The resulting radical accepts a second electron to give a pentadienyl anion, which is protonated by ethanol. Overall two electrons and two protons have been added. The last protonation occurs at the central carbon of the pentadienyl anion (kinetic control, for orbital reasons), so the product is the 1,4-diene rather than the more stable conjugated 1,3-diene, and the isolated C=C bonds of the product are not reduced further, because their π* orbitals are too high in energy.",
+"hi": "Liquid ammonia और ethanol में Li या Na के साथ benzene, cyclohexa-1,4-diene देता है, एक non-conjugated diene। एक electron, benzene के LUMO में जाकर radical anion देता है, जो बहुत basic है और ethanol से proton लेता है। बना radical दूसरा electron लेकर pentadienyl anion देता है, जो ethanol से protonate होता है। कुल मिलाकर दो electrons और दो protons जुड़े हैं। आखिरी protonation, pentadienyl anion के केंद्रीय carbon पर होता है (kinetic control, orbital कारणों से), इसलिए product, ज़्यादा stable conjugated 1,3-diene की जगह 1,4-diene है, और product के isolated C=C bonds आगे reduce नहीं होते, क्योंकि उनके π* orbitals बहुत ऊँची energy पर हैं।"
+},
+{
+"en": "Substituents control the regiochemistry. Electron-withdrawing groups (such as CO₂H) stabilize negative charge at the ipso and para positions, so these carbons are reduced: benzoic acid gives cyclohexa-2,5-diene-1-carboxylic acid (89–95%). Electron-donating groups (such as OMe) favour reduction at ortho and meta, leaving the substituent on a double bond: anisole gives 1-methoxycyclohexa-1,4-diene, an enol ether that is hydrolysed by aqueous acid to cyclohex-2-enone (after isomerization into conjugation). Anilines give conjugated dienamines directly. Alkynes are also reduced by Na/NH₃(l): the vinyl anion intermediate adopts the more stable trans geometry, so the product is the E-alkene, complementary to Lindlar hydrogenation (Z).",
+"hi": "Substituents, regiochemistry नियंत्रित करते हैं। Electron-withdrawing groups (जैसे CO₂H), ipso और para positions पर negative charge को stabilize करते हैं, इसलिए ये carbons reduce होते हैं: benzoic acid, cyclohexa-2,5-diene-1-carboxylic acid (89–95%) देता है। Electron-donating groups (जैसे OMe), ortho और meta पर reduction को favour करते हैं, substituent को double bond पर छोड़ते हुए: anisole, 1-methoxycyclohexa-1,4-diene देता है, एक enol ether जो aqueous acid से cyclohex-2-enone में hydrolyse होता है (conjugation में isomerization के बाद)। Anilines सीधे conjugated dienamines देते हैं। Alkynes भी Na/NH₃(l) से reduce होते हैं: vinyl anion intermediate ज़्यादा stable trans geometry लेता है, इसलिए product, E-alkene है, Lindlar hydrogenation (Z) का पूरक।"
+}
+],
+"fig": "n04_birch_mech",
+"key": {
+"en": "Dissolving metals (Li, Na in NH₃(l), EtOH) add e⁻, H⁺, e⁻, H⁺. Birch: arene → 1,4-diene (protonation at the centre of the pentadienyl anion). EWG: ipso/para reduced; EDG (OMe): ortho/meta, giving an enol ether → enone. Alkynes → E-alkenes.",
+"hi": "Dissolving metals (NH₃(l), EtOH में Li, Na), e⁻, H⁺, e⁻, H⁺ जोड़ते हैं। Birch: arene → 1,4-diene (pentadienyl anion के केंद्र पर protonation)। EWG: ipso/para reduce; EDG (OMe): ortho/meta, enol ether → enone देते हुए। Alkynes → E-alkenes।"
+},
+"figs": [
+"n04_birch_mech",
+"t09_birch"
+]
+}
+]
+},
+"ORG-20-07": {
+"examples": [
+{
+"q": {
+"en": "Propan-2-ol is treated with Jones reagent (CrO₃, H₂SO₄, acetone). What is the product, and what colour change is seen?",
+"hi": "Propan-2-ol को Jones reagent (CrO₃, H₂SO₄, acetone) से treat किया जाता है। Product क्या है, और कौन सा रंग बदलाव दिखता है?"
+},
+"steps": [
+{
+"en": "The alcohol forms a chromate ester with Cr(VI).",
+"hi": "Alcohol, Cr(VI) के साथ chromate ester बनाता है।"
+},
+{
+"en": "A base removes the C–H as C=O forms; Cr(VI) is reduced, finally to Cr(III).",
+"hi": "एक base, C=O बनते समय C–H हटाता है; Cr(VI) reduce होता है, अंत में Cr(III) तक।"
+},
+{
+"en": "Cr(VI) is orange; Cr(III) is green.",
+"hi": "Cr(VI) नारंगी है; Cr(III) हरा।"
+}
+],
+"a": {
+"en": "Acetone; the solution turns from orange to green.",
+"hi": "Acetone; solution नारंगी से हरा हो जाता है।"
+},
+"mols": [
+[
+"CC(C)O",
+"propan-2-ol"
+],
+[
+"CC(C)=O",
+"acetone"
+]
+]
+},
+{
+"q": {
+"en": "Why is 2-methylpropan-2-ol not oxidised by Jones reagent?",
+"hi": "2-Methylpropan-2-ol, Jones reagent से oxidise क्यों नहीं होता?"
+},
+"steps": [
+{
+"en": "Oxidation to C=O needs an H on the carbon carrying OH.",
+"hi": "C=O तक oxidation के लिए OH वाले carbon पर H चाहिए।"
+},
+{
+"en": "A tertiary alcohol has three carbon groups and no H on that carbon.",
+"hi": "Tertiary alcohol में उस carbon पर तीन carbon groups हैं और कोई H नहीं।"
+},
+{
+"en": "Forming C=O would mean breaking a C–C bond.",
+"hi": "C=O बनाने के लिए C–C bond तोड़ना पड़ता।"
+}
+],
+"a": {
+"en": "No α-H, so no oxidation (the solution stays orange).",
+"hi": "कोई α-H नहीं, इसलिए oxidation नहीं (solution नारंगी रहता है)।"
+},
+"mols": [
+[
+"CC(C)(C)O",
+"tertiary alcohol"
+]
+]
+},
+{
+"q": {
+"en": "How many moles of CrO₃ are needed to oxidise 0.30 mol of cyclohexanol to cyclohexanone?",
+"hi": "0.30 mol cyclohexanol को cyclohexanone में oxidise करने के लिए CrO₃ के कितने moles चाहिए?"
+},
+"steps": [
+{
+"en": "Each alcohol loses 2 electrons when it becomes a ketone.",
+"hi": "हर alcohol, ketone बनते समय 2 electrons खोता है।"
+},
+{
+"en": "Each Cr(VI) gains 3 electrons when it becomes Cr(III).",
+"hi": "हर Cr(VI), Cr(III) बनते समय 3 electrons लेता है।"
+},
+{
+"en": "Ratio: 2 Cr per 3 alcohols, so 0.30 × 2/3 = 0.20 mol.",
+"hi": "अनुपात: 3 alcohols के लिए 2 Cr, इसलिए 0.30 × 2/3 = 0.20 mol।"
+}
+],
+"a": {
+"en": "0.20 mol CrO₃.",
+"hi": "0.20 mol CrO₃।"
+},
+"mols": [
+[
+"OC1CCCCC1",
+"cyclohexanol"
+],
+[
+"O=C1CCCCC1",
+"cyclohexanone"
+]
+]
+},
+{
+"q": {
+"en": "Hexan-1-ol is oxidised by the Swern method. Give the reagents and the product.",
+"hi": "Hexan-1-ol को Swern method से oxidise किया जाता है। Reagents और product बताइए।"
+},
+"steps": [
+{
+"en": "DMSO is activated with oxalyl chloride at −78 °C.",
+"hi": "−78 °C पर DMSO को oxalyl chloride से activate किया जाता है।"
+},
+{
+"en": "The alcohol adds to sulfur; Et₃N then removes a proton, and the C–H is lost as C=O forms.",
+"hi": "Alcohol, sulfur से जुड़ता है; फिर Et₃N एक proton हटाता है, और C=O बनते समय C–H निकलता है।"
+},
+{
+"en": "No water is present, so the aldehyde is not over-oxidised.",
+"hi": "पानी नहीं है, इसलिए aldehyde आगे oxidise नहीं होता।"
+}
+],
+"a": {
+"en": "DMSO, (COCl)₂, then Et₃N: hexanal.",
+"hi": "DMSO, (COCl)₂, फिर Et₃N: hexanal।"
+},
+"mols": [
+[
+"CCCCCCO",
+"hexan-1-ol"
+],
+[
+"CCCCCC=O",
+"hexanal"
+]
+]
+},
+{
+"q": {
+"en": "Why does aqueous Cr(VI) oxidise a primary alcohol all the way to the carboxylic acid?",
+"hi": "Aqueous Cr(VI), primary alcohol को carboxylic acid तक क्यों oxidise करता है?"
+},
+"steps": [
+{
+"en": "The first product is the aldehyde.",
+"hi": "पहला product, aldehyde है।"
+},
+{
+"en": "In water the aldehyde forms its hydrate, RCH(OH)₂, which is itself an alcohol.",
+"hi": "पानी में aldehyde अपना hydrate, RCH(OH)₂, बनाता है, जो खुद एक alcohol है।"
+},
+{
+"en": "The hydrate is oxidised like any alcohol, giving RCO₂H.",
+"hi": "Hydrate, किसी भी alcohol की तरह oxidise होकर RCO₂H देता है।"
+}
+],
+"a": {
+"en": "Through the aldehyde hydrate; anhydrous reagents (PCC, DMP, Swern) stop at the aldehyde.",
+"hi": "Aldehyde hydrate के ज़रिए; anhydrous reagents (PCC, DMP, Swern), aldehyde पर रुकते हैं।"
+},
+"mols": [
+[
+"CCCC=O",
+"aldehyde"
+],
+[
+"CCCC(O)O",
+"hydrate"
+],
+[
+"CCCC(=O)O",
+"acid"
+]
+]
+},
+{
+"q": {
+"en": "Pent-4-en-1-ol is to be oxidised to pent-4-enal without touching the C=C. Choose a reagent and say what KMnO₄ would do.",
+"hi": "Pent-4-en-1-ol को C=C छुए बिना pent-4-enal में oxidise करना है। Reagent चुनिए और बताइए कि KMnO₄ क्या करता।"
+},
+"steps": [
+{
+"en": "PCC in CH₂Cl₂ (or DMP) oxidises the primary alcohol to the aldehyde only.",
+"hi": "CH₂Cl₂ में PCC (या DMP), primary alcohol को सिर्फ़ aldehyde तक oxidise करता है।"
+},
+{
+"en": "Neither reagent attacks the isolated C=C.",
+"hi": "दोनों में से कोई reagent, isolated C=C पर attack नहीं करता।"
+},
+{
+"en": "KMnO₄ would also attack the C=C and oxidise the aldehyde to the acid.",
+"hi": "KMnO₄, C=C पर भी attack करता और aldehyde को acid तक oxidise करता।"
+}
+],
+"a": {
+"en": "PCC (or DMP): pent-4-enal.",
+"hi": "PCC (या DMP): pent-4-enal।"
+},
+"mols": [
+[
+"C=CCCCO",
+"pent-4-en-1-ol"
+],
+[
+"C=CCCC=O",
+"pent-4-enal"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent oxidizes a primary alcohol to an aldehyde without further oxidation?",
+"hi": "कौन-सा reagent, primary alcohol को बिना आगे oxidize किए aldehyde में oxidize करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anhydrous oxidant: Dess–Martin periodinane.",
+"hi": "Anhydrous oxidant: Dess–Martin periodinane।"
+}
+],
+"why_not": {
+"en": "A, B give the acid via the hydrate. D attacks C=C.",
+"hi": "A, B, hydrate से acid देते हैं। D, C=C पर attack करता है।"
+},
+"options": [
+{
+"en": "Jones reagent (aqueous)",
+"hi": "Jones reagent (aqueous)"
+},
+{
+"en": "KMnO₄ (aqueous)",
+"hi": "KMnO₄ (aqueous)"
+},
+{
+"en": "Dess–Martin periodinane",
+"hi": "Dess–Martin periodinane"
+},
+{
+"en": "OsO₄",
+"hi": "OsO₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the chromate-ester mechanism, the bond broken to the chromium atom leaves chromium as:",
+"hi": "Chromate-ester mechanism में, chromium से टूटा bond, chromium को किस रूप में छोड़ता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The O–Cr electrons move onto Cr: Cr(VI) → Cr(IV).",
+"hi": "O–Cr electrons, Cr पर जाते हैं: Cr(VI) → Cr(IV)।"
+}
+],
+"why_not": {
+"en": "A, B, C are wrong oxidation states.",
+"hi": "A, B, C गलत oxidation states हैं।"
+},
+"options": [
+{
+"en": "Cr(VII)",
+"hi": "Cr(VII)"
+},
+{
+"en": "Cr(VI)",
+"hi": "Cr(VI)"
+},
+{
+"en": "Cr(0)",
+"hi": "Cr(0)"
+},
+{
+"en": "Cr(IV)",
+"hi": "Cr(IV)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Aqueous Jones reagent oxidizes primary alcohols to carboxylic acids.\nReason (R): The aldehyde formed is hydrated, and the hydrate is oxidized like an alcohol.",
+"hi": "Assertion (A): Aqueous Jones reagent, primary alcohols को carboxylic acids में oxidize करता है।\nReason (R): बना aldehyde hydrate बनाता है, और hydrate, alcohol की तरह oxidize होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent is chemoselective for C=C and does not oxidize an alcohol?",
+"hi": "कौन-सा reagent, C=C के लिए chemoselective है और alcohol को oxidize नहीं करता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "m-CPBA epoxidizes C=C.",
+"hi": "m-CPBA, C=C को epoxidize करता है।"
+}
+],
+"why_not": {
+"en": "A, C, D oxidize alcohols.",
+"hi": "A, C, D, alcohols को oxidize करते हैं।"
+},
+"options": [
+{
+"en": "PCC",
+"hi": "PCC"
+},
+{
+"en": "m-CPBA",
+"hi": "m-CPBA"
+},
+{
+"en": "TPAP/NMO",
+"hi": "TPAP/NMO"
+},
+{
+"en": "Jones reagent",
+"hi": "Jones reagent"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many moles of CrO₃ are needed to oxidise 0.30 mol of a secondary alcohol to the ketone, with chromium ending as Cr(III)? (2 d.p.)",
+"hi": "0.30 mol secondary alcohol को ketone तक oxidise करने में, chromium के Cr(III) बनने पर, CrO₃ के कितने moles चाहिए? (2 d.p.)"
+},
+"answer": "0.20",
+"steps": [
+{
+"en": "2 e⁻ per alcohol, 3 e⁻ per Cr: 0.30 × 2/3 = 0.20.",
+"hi": "हर alcohol के 2 e⁻, हर Cr के 3 e⁻: 0.30 × 2/3 = 0.20।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hexan-1-ol with DMSO/(COCl)₂ at −78 °C, then Et₃N, gives:",
+"hi": "−78 °C पर DMSO/(COCl)₂ और फिर Et₃N के साथ hexan-1-ol देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Swern oxidation stops at the aldehyde.",
+"hi": "Swern oxidation, aldehyde पर रुकता है।"
+}
+],
+"why_not": {
+"en": "B needs water and a strong oxidant. C and D are not oxidation products.",
+"hi": "B के लिए पानी और strong oxidant चाहिए। C और A, oxidation products नहीं हैं।"
+},
+"options": [
+{
+"en": "1-chlorohexane",
+"hi": "1-chlorohexane"
+},
+{
+"en": "hexanoic acid",
+"hi": "hexanoic acid"
+},
+{
+"en": "hex-1-ene",
+"hi": "hex-1-ene"
+},
+{
+"en": "hexanal",
+"hi": "hexanal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent converts pent-4-en-1-ol into pent-4-enal?",
+"hi": "कौन सा reagent pent-4-en-1-ol को pent-4-enal में बदलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PCC in CH₂Cl₂: anhydrous, does not attack C=C.",
+"hi": "CH₂Cl₂ में PCC: anhydrous, C=C पर attack नहीं करता।"
+}
+],
+"why_not": {
+"en": "A attacks C=C and over-oxidises. C gives the acid. D cleaves the C=C.",
+"hi": "A, C=C पर attack करता है और over-oxidise करता है। C, acid देता है। D, C=C को तोड़ता है।"
+},
+"options": [
+{
+"en": "hot aqueous KMnO₄",
+"hi": "hot aqueous KMnO₄"
+},
+{
+"en": "PCC in CH₂Cl₂",
+"hi": "PCC in CH₂Cl₂"
+},
+{
+"en": "Jones reagent",
+"hi": "Jones reagent"
+},
+{
+"en": "O₃, then Me₂S",
+"hi": "O₃, then Me₂S"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 2-Methylpropan-2-ol is not oxidised by Jones reagent.\nReason (R): Tertiary alcohols cannot form chromate esters.",
+"hi": "Assertion (A): 2-Methylpropan-2-ol, Jones reagent से oxidise नहीं होता।\nReason (R): Tertiary alcohols, chromate esters नहीं बना सकते।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: the ester can form; the problem is that there is no C–H to remove.",
+"hi": "A सही है। R गलत: ester बन सकता है; समस्या यह है कि हटाने के लिए कोई C–H नहीं।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Oxidants are also chemoselective. Peroxy-acids, OsO₄ and O₃ attack C=C bonds but not alcohols; chromium(VI), manganese(VII) and some high-valent iodine, sulfur and nitrogen reagents oxidize alcohols but leave alkenes alone. Secondary alcohols give ketones, and the oxidation stops there. Primary alcohols give aldehydes, which can be oxidized further to carboxylic acids; the choice of reagent decides which.",
+"hi": "Oxidants भी chemoselective हैं। Peroxy-acids, OsO₄ और O₃, C=C bonds पर attack करते हैं पर alcohols पर नहीं; chromium(VI), manganese(VII) और कुछ high-valent iodine, sulfur और nitrogen reagents, alcohols को oxidize करते हैं पर alkenes को छोड़ देते हैं। Secondary alcohols, ketones देते हैं, और oxidation वहीं रुकता है। Primary alcohols, aldehydes देते हैं, जो आगे carboxylic acids तक oxidize हो सकते हैं; reagent का चुनाव तय करता है कि क्या होगा।"
+},
+{
+"en": "In the Jones oxidation (Na₂Cr₂O₇ or CrO₃, H₂SO₄, acetone) the alcohol forms a chromate ester with HCrO₄⁻. An elimination follows: a base (water) removes the H on the carbinol carbon, the C=O double bond forms, and the electrons of the O–Cr bond move onto chromium, reducing Cr(VI) to Cr(IV). Further steps give Cr(III); the colour changes from orange to green. For acid-sensitive alcohols, pyridinium chlorochromate (PCC) in CH₂Cl₂ is used instead.",
+"hi": "Jones oxidation (Na₂Cr₂O₇ या CrO₃, H₂SO₄, acetone) में alcohol, HCrO₄⁻ के साथ chromate ester बनाता है। फिर elimination होता है: base (पानी), carbinol carbon का H हटाता है, C=O double bond बनता है, और O–Cr bond के electrons, chromium पर जाते हैं, Cr(VI) को Cr(IV) में reduce करते हुए। आगे के steps, Cr(III) देते हैं; रंग नारंगी से हरा होता है। Acid-sensitive alcohols के लिए CH₂Cl₂ में pyridinium chlorochromate (PCC) use होता है।"
+},
+{
+"en": "Aqueous Cr(VI) is no good for making aldehydes from primary alcohols: the aldehyde forms a hydrate (ORG-07), which is itself an alcohol and is oxidized to the carboxylic acid. To stop at the aldehyde, avoid water: PCC or PDC in CH₂Cl₂, the Dess–Martin periodinane (an iodine(V) reagent made from 2-iodobenzoic acid; explosive when dry and handled in solution), the Swern oxidation (DMSO, oxalyl chloride, Et₃N; sulfur(IV) is reduced to Me₂S, ORG-24), or catalytic TPAP (Pr₄N⁺RuO₄⁻) with NMO as the stoichiometric oxidant. Dess–Martin is mild enough to oxidize a cis-allylic alcohol to a cis-enal without isomerization. Conversely, when the acid is wanted, use aqueous Cr(VI) or KMnO₄, which oxidizes aldehydes through their hydrates (and even benzylic methyl groups, ORG-18).",
+"hi": "Primary alcohols से aldehydes बनाने के लिए aqueous Cr(VI) बेकार है: aldehyde एक hydrate बनाता है (ORG-07), जो खुद एक alcohol है और carboxylic acid तक oxidize होता है। Aldehyde पर रुकने के लिए पानी से बचिए: CH₂Cl₂ में PCC या PDC, Dess–Martin periodinane (2-iodobenzoic acid से बना iodine(V) reagent; सूखने पर explosive और solution में संभाला जाता है), Swern oxidation (DMSO, oxalyl chloride, Et₃N; sulfur(IV), Me₂S में reduce होता है, ORG-24), या stoichiometric oxidant के रूप में NMO के साथ catalytic TPAP (Pr₄N⁺RuO₄⁻)। Dess–Martin इतना हल्का है कि cis-allylic alcohol को बिना isomerization के cis-enal में oxidize कर दे। इसके उलट, जब acid चाहिए, तो aqueous Cr(VI) या KMnO₄ use कीजिए, जो aldehydes को उनके hydrates के ज़रिए oxidize करता है (और benzylic methyl groups को भी, ORG-18)।"
+}
+],
+"fig": "n05_chromate_mech",
+"key": {
+"en": "Cr(VI): chromate ester, then E2-like loss of C–H with Cr(VI) → Cr(IV). 2° alcohol → ketone (Jones, PCC). 1° → aldehyde only without water (PCC, PDC, Dess–Martin, Swern, TPAP/NMO); with water (Jones, KMnO₄) → acid via the hydrate. RCO₃H, OsO₄, O₃ attack C=C, not OH.",
+"hi": "Cr(VI): chromate ester, फिर Cr(VI) → Cr(IV) के साथ C–H का E2 जैसा निकलना। 2° alcohol → ketone (Jones, PCC)। 1° → aldehyde सिर्फ पानी के बिना (PCC, PDC, Dess–Martin, Swern, TPAP/NMO); पानी के साथ (Jones, KMnO₄) → hydrate से acid। RCO₃H, OsO₄, O₃, C=C पर attack करते हैं, OH पर नहीं।"
+},
+"figs": [
+"n05_chromate_mech",
+"t10_oxidation"
+]
+}
+]
+},
+"ORG-20-08": {
+"examples": [
+{
+"q": {
+"en": "2-Aminoethanol is treated with one equivalent of acetic anhydride (no added acid). What is the main product?",
+"hi": "2-Aminoethanol को एक equivalent acetic anhydride से treat किया जाता है (कोई acid नहीं)। मुख्य product क्या है?"
+},
+"steps": [
+{
+"en": "The NH₂ is more nucleophilic than the OH.",
+"hi": "NH₂, OH से ज़्यादा nucleophilic है।"
+},
+{
+"en": "It attacks the anhydride faster, giving the amide.",
+"hi": "यह anhydride पर तेज़ attack करता है, amide बनता है।"
+},
+{
+"en": "The amide is also the more stable product.",
+"hi": "Amide, ज़्यादा stable product भी है।"
+}
+],
+"a": {
+"en": "N-(2-Hydroxyethyl)acetamide.",
+"hi": "N-(2-Hydroxyethyl)acetamide।"
+},
+"mols": [
+[
+"NCCO",
+"2-aminoethanol"
+],
+[
+"CC(=O)NCCO",
+"amide"
+]
+]
+},
+{
+"q": {
+"en": "The hydrochloride of 2-aminoethyl acetate (an O-acyl amino alcohol) is neutralised with NaHCO₃. What happens?",
+"hi": "2-Aminoethyl acetate (एक O-acyl amino alcohol) के hydrochloride को NaHCO₃ से neutralise किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "While protonated, the amine cannot attack, so the ester survives.",
+"hi": "Protonated रहने तक amine attack नहीं कर सकती, इसलिए ester बचा रहता है।"
+},
+{
+"en": "Freed by the base, the NH₂ attacks the ester C=O through a five-membered ring.",
+"hi": "Base से मुक्त होकर NH₂, पाँच सदस्यों वाली ring के ज़रिए ester C=O पर attack करता है।"
+},
+{
+"en": "The acetyl group moves from O to N: the more stable amide forms.",
+"hi": "Acetyl group, O से N पर जाता है: ज़्यादा stable amide बनता है।"
+}
+],
+"a": {
+"en": "O → N acyl migration gives N-(2-hydroxyethyl)acetamide.",
+"hi": "O → N acyl migration से N-(2-hydroxyethyl)acetamide बनता है।"
+},
+"mols": [
+[
+"CC(=O)OCC[NH3+]",
+"O-acyl salt"
+],
+[
+"CC(=O)NCCO",
+"amide"
+]
+]
+},
+{
+"q": {
+"en": "Why is an amide more stable than the isomeric ester, so that acyl groups end up on nitrogen when they can move?",
+"hi": "Amide, isomeric ester से ज़्यादा stable क्यों है, कि acyl groups हिल सकें तो nitrogen पर पहुँचते हैं?"
+},
+"steps": [
+{
+"en": "N is less electronegative than O, so its lone pair donates more strongly into C=O.",
+"hi": "N, O से कम electronegative है, इसलिए इसका lone pair, C=O में ज़्यादा ज़ोर से donate करता है।"
+},
+{
+"en": "This gives the C–N bond partial double-bond character (about 80 kJ mol⁻¹ of stabilisation).",
+"hi": "इससे C–N bond में आंशिक double-bond character आता है (लगभग 80 kJ mol⁻¹ stabilisation)।"
+},
+{
+"en": "Ester resonance is weaker, so the amide is lower in energy.",
+"hi": "Ester resonance कमज़ोर है, इसलिए amide कम energy पर है।"
+}
+],
+"a": {
+"en": "Stronger amide resonance makes the amide the thermodynamic product.",
+"hi": "मज़बूत amide resonance, amide को thermodynamic product बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How would you convert methyl 4-oxopentanoate into 5-hydroxypentan-2-one (reduce the ester, keep the ketone)?",
+"hi": "Methyl 4-oxopentanoate को 5-hydroxypentan-2-one में कैसे बदलेंगे (ester reduce करें, ketone रखें)?"
+},
+"steps": [
+{
+"en": "Any reagent that reduces the ester reduces the ketone faster, so protect the ketone.",
+"hi": "जो reagent ester को reduce करे, वह ketone को और तेज़ reduce करेगा, इसलिए ketone को protect कीजिए।"
+},
+{
+"en": "Ethane-1,2-diol and TsOH make a cyclic acetal; then LiAlH₄ reduces the ester to CH₂OH.",
+"hi": "Ethane-1,2-diol और TsOH से cyclic acetal बनता है; फिर LiAlH₄, ester को CH₂OH में reduce करता है।"
+},
+{
+"en": "Aqueous acid removes the acetal, giving back the ketone.",
+"hi": "Aqueous acid, acetal हटाता है और ketone वापस मिलता है।"
+}
+],
+"a": {
+"en": "Protect (acetal), reduce (LiAlH₄), deprotect (H₃O⁺): 5-hydroxypentan-2-one.",
+"hi": "Protect (acetal), reduce (LiAlH₄), deprotect (H₃O⁺): 5-hydroxypentan-2-one।"
+},
+"mols": [
+[
+"COC(=O)CCC(C)=O",
+"keto ester"
+],
+[
+"COC(=O)CCC1(C)OCCO1",
+"acetal"
+],
+[
+"CC(=O)CCCO",
+"product"
+]
+]
+},
+{
+"q": {
+"en": "Methyl acetoacetate is treated with two equivalents of LDA and then one equivalent of 1-bromobutane. Where does alkylation occur?",
+"hi": "Methyl acetoacetate को LDA के दो equivalents और फिर 1-bromobutane के एक equivalent से treat किया जाता है। Alkylation कहाँ होता है?"
+},
+"steps": [
+{
+"en": "The first LDA removes the most acidic H, between the two C=O groups.",
+"hi": "पहला LDA, दोनों C=O के बीच वाला सबसे acidic H हटाता है।"
+},
+{
+"en": "The second removes an H from the terminal CH₃: a dianion.",
+"hi": "दूसरा, terminal CH₃ से H हटाता है: dianion।"
+},
+{
+"en": "The last-formed anion is the more basic and reactive, so it is alkylated.",
+"hi": "आखिर में बना anion ज़्यादा basic और reactive है, इसलिए वही alkylate होता है।"
+}
+],
+"a": {
+"en": "At the terminal carbon: methyl 3-oxooctanoate.",
+"hi": "Terminal carbon पर: methyl 3-oxooctanoate।"
+},
+"mols": [
+[
+"COC(=O)CC(C)=O",
+"methyl acetoacetate"
+],
+[
+"CCCCCC(=O)CC(=O)OC",
+"methyl 3-oxooctanoate"
+]
+]
+},
+{
+"q": {
+"en": "Plan a synthesis of 4-formylbenzoic acid from 4-bromobenzaldehyde using a Grignard reagent.",
+"hi": "Grignard reagent से 4-bromobenzaldehyde से 4-formylbenzoic acid बनाने की योजना बनाइए।"
+},
+"steps": [
+{
+"en": "A Grignard reagent cannot be made in the presence of an aldehyde: it would attack it.",
+"hi": "Aldehyde की मौजूदगी में Grignard reagent नहीं बन सकता: वह उस पर attack करेगा।"
+},
+{
+"en": "Protect the CHO as a cyclic acetal, then form ArMgBr with Mg.",
+"hi": "CHO को cyclic acetal के रूप में protect कीजिए, फिर Mg से ArMgBr बनाइए।"
+},
+{
+"en": "Add CO₂, then aqueous acid: this gives CO₂H and removes the acetal.",
+"hi": "CO₂ डालिए, फिर aqueous acid: इससे CO₂H बनता है और acetal हटता है।"
+}
+],
+"a": {
+"en": "Acetal; Mg; CO₂; H₃O⁺: 4-formylbenzoic acid.",
+"hi": "Acetal; Mg; CO₂; H₃O⁺: 4-formylbenzoic acid।"
+},
+"mols": [
+[
+"O=Cc1ccc(Br)cc1",
+"start"
+],
+[
+"Brc1ccc(C2OCCO2)cc1",
+"protected"
+],
+[
+"O=Cc1ccc(C(=O)O)cc1",
+"product"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "An amino alcohol + PhCOCl under acidic conditions gives mainly the ester because:",
+"hi": "Acidic conditions में amino alcohol + PhCOCl मुख्यतः ester देता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The amine is protonated and cannot act as a nucleophile.",
+"hi": "Amine protonate है और nucleophile नहीं बन सकता।"
+}
+],
+"why_not": {
+"en": "A, B false. D is not the reason.",
+"hi": "A, B गलत। D कारण नहीं।"
+},
+"options": [
+{
+"en": "O is more nucleophilic than N",
+"hi": "O is more nucleophilic than N"
+},
+{
+"en": "esters are more stable than amides",
+"hi": "esters are more stable than amides"
+},
+{
+"en": "the amine is protonated",
+"hi": "the amine is protonated"
+},
+{
+"en": "acid destroys the amide",
+"hi": "acid destroys the amide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Prop-2-yn-1-ol + 2 equivalents of BuLi, then 1 equivalent of EtI, gives:",
+"hi": "Prop-2-yn-1-ol + BuLi के 2 equivalents, फिर EtI का 1 equivalent, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The last-formed anion (alkynyl) reacts first: pent-2-yn-1-ol.",
+"hi": "आखिर में बना anion (alkynyl) पहले react करता है: pent-2-yn-1-ol।"
+}
+],
+"why_not": {
+"en": "A is O-alkylation. C wrong skeleton. D: dianions react.",
+"hi": "A, O-alkylation है। C, गलत skeleton। D: dianions react करते हैं।"
+},
+"options": [
+{
+"en": "3-ethoxyprop-1-yne",
+"hi": "3-ethoxyprop-1-yne"
+},
+{
+"en": "pent-2-yn-1-ol",
+"hi": "pent-2-yn-1-ol"
+},
+{
+"en": "pent-1-yn-3-ol",
+"hi": "pent-1-yn-3-ol"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An acetal protects a ketone from Grignard reagents.\nReason (R): Acetals are stable to bases and nucleophiles but hydrolysed by aqueous acid.",
+"hi": "Assertion (A): Acetal, ketone को Grignard reagents से बचाता है।\nReason (R): Acetals, bases और nucleophiles के प्रति stable हैं पर aqueous acid से hydrolyse होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Acetylating both OH groups of a diol and then treating with K₂CO₃/MeOH can leave only the secondary OH acetylated.\nReason (R): Primary alcohols are more acidic than secondary alcohols.",
+"hi": "Assertion (A): Diol के दोनों OH groups को acetylate करके फिर K₂CO₃/MeOH से treat करने पर सिर्फ secondary OH acetylated बच सकता है।\nReason (R): Primary alcohols, secondary alcohols से ज़्यादा acidic हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A is true (the less hindered primary acetate is cleaved faster). R may be roughly true but is not the explanation: sterics are.",
+"hi": "A सही है (कम hindered primary acetate तेज़ कटता है)। R मोटे तौर पर सही हो सकता है पर व्याख्या नहीं: sterics हैं।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Aminoethanol with one equivalent of Ac₂O (no added acid) gives mainly:",
+"hi": "2-Aminoethanol, Ac₂O के एक equivalent के साथ (कोई acid नहीं) मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "N is more nucleophilic; the amide is also more stable.",
+"hi": "N ज़्यादा nucleophilic है; amide ज़्यादा stable भी है।"
+}
+],
+"why_not": {
+"en": "B is the product in acid. C needs two equivalents. D needs dehydration.",
+"hi": "B, acid में product है। C के लिए दो equivalents चाहिए। D के लिए dehydration चाहिए।"
+},
+"options": [
+{
+"en": "oxazoline",
+"hi": "oxazoline"
+},
+{
+"en": "2-aminoethyl acetate",
+"hi": "2-aminoethyl acetate"
+},
+{
+"en": "the N,O-diacetyl compound",
+"hi": "the N,O-diacetyl compound"
+},
+{
+"en": "N-(2-hydroxyethyl)acetamide",
+"hi": "N-(2-hydroxyethyl)acetamide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyl acetoacetate with 2 equiv LDA, then 1 equiv BuBr, gives:",
+"hi": "Methyl acetoacetate, 2 equiv LDA और फिर 1 equiv BuBr के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The dianion reacts at the terminal (last-formed) carbanion.",
+"hi": "Dianion, terminal (आखिर में बने) carbanion पर react करता है।"
+}
+],
+"why_not": {
+"en": "A is the monoanion product. B is O-alkylation. D needs more BuBr.",
+"hi": "A, monoanion product है। B, O-alkylation है। D के लिए ज़्यादा BuBr चाहिए।"
+},
+"options": [
+{
+"en": "methyl 2-butyl-3-oxobutanoate",
+"hi": "methyl 2-butyl-3-oxobutanoate"
+},
+{
+"en": "the O-butyl enol ether",
+"hi": "the O-butyl enol ether"
+},
+{
+"en": "methyl 3-oxooctanoate",
+"hi": "methyl 3-oxooctanoate"
+},
+{
+"en": "methyl 2,2-dibutyl-3-oxobutanoate",
+"hi": "methyl 2,2-dibutyl-3-oxobutanoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To make 4-formylbenzoic acid from 4-bromobenzaldehyde via a Grignard reagent, you must first:",
+"hi": "Grignard reagent के ज़रिए 4-bromobenzaldehyde से 4-formylbenzoic acid बनाने के लिए पहले करना होगा:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Protect the aldehyde as an acetal.",
+"hi": "Aldehyde को acetal के रूप में protect करना।"
+}
+],
+"why_not": {
+"en": "A loses the aldehyde. C does not solve the problem. D: CO₂ needs the Grignard reagent first.",
+"hi": "A में aldehyde चला जाता है। C से समस्या हल नहीं होती। D: CO₂ से पहले Grignard reagent चाहिए।"
+},
+"options": [
+{
+"en": "reduce the aldehyde with NaBH₄",
+"hi": "reduce the aldehyde with NaBH₄"
+},
+{
+"en": "protect the aldehyde as an acetal",
+"hi": "protect the aldehyde as an acetal"
+},
+{
+"en": "convert Br into I",
+"hi": "convert Br into I"
+},
+{
+"en": "add CO₂ before Mg",
+"hi": "add CO₂ before Mg"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An O-acyl amino alcohol hydrochloride rearranges to the amide when neutralised.\nReason (R): The free amine attacks the ester C=O intramolecularly, giving the more stable amide.",
+"hi": "Assertion (A): O-acyl amino alcohol hydrochloride, neutralise करने पर amide में बदल जाता है।\nReason (R): मुक्त amine, ester C=O पर intramolecularly attack करती है, और ज़्यादा stable amide बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The selectivities so far are kinetic: one group simply reacts faster. Sometimes the products can interconvert, and then the more stable product wins (thermodynamic chemoselectivity). An amino alcohol treated with benzoyl chloride in acid gives the ester; in base it gives the amide. Either product can be converted into the other by acid or base, because the acyl group migrates between N and O through a cyclic tetrahedral intermediate. In base the amide, the more stable functional group, predominates; in acid the amine is protonated, cannot act as a nucleophile, and is removed from the equilibrium, so the ester is obtained.",
+"hi": "अब तक की selectivities, kinetic हैं: एक group बस तेज़ react करता है। कभी-कभी products आपस में बदल सकते हैं, और तब ज़्यादा stable product जीतता है (thermodynamic chemoselectivity)। Acid में benzoyl chloride से treat किया amino alcohol, ester देता है; base में amide। कोई भी product, acid या base से दूसरे में बदला जा सकता है, क्योंकि acyl group, cyclic tetrahedral intermediate के ज़रिए N और O के बीच migrate करता है। Base में amide, ज़्यादा stable functional group, प्रधान है; acid में amine protonate होता है, nucleophile नहीं बन सकता, और equilibrium से हट जाता है, इसलिए ester मिलता है।"
+}
+],
+"fig": "t11_thermo",
+"key": null,
+"figs": [
+"t11_thermo"
+]
+},
+{
+"heading": {
+"en": "How to react the less reactive group",
+"hi": "कम reactive group को कैसे react कराएँ"
+},
+"paras": [
+{
+"en": "Reacting the more reactive of two groups is easy. Reacting the less reactive one needs a trick. One is to react both and then reverse the reaction at one: to acetylate only the hindered secondary OH of a diol, acetylate both, then treat with K₂CO₃ in methanol at 20 °C, which removes only the less hindered primary acetate (65% in the original example). Steric hindrance that made the secondary OH react slowly also makes its acetate slow to react back.",
+"hi": "दो groups में ज़्यादा reactive को react कराना आसान है। कम reactive को react कराने के लिए एक तरकीब चाहिए। एक है दोनों को react कराना और फिर एक पर reaction उलटना: diol के सिर्फ hindered secondary OH को acetylate करने के लिए दोनों को acetylate कीजिए, फिर 20 °C पर methanol में K₂CO₃ से treat कीजिए, जो सिर्फ कम hindered primary acetate हटाता है (मूल उदाहरण में 65%)। Steric hindrance जिसने secondary OH को धीरे react कराया, वही उसके acetate को भी वापस react करने में धीमा बनाता है।"
+},
+{
+"en": "Dianions show a related rule: the anion formed last reacts first. Prop-2-yn-1-ol has two acidic protons, O–H (pKa ≈ 16) and the alkyne C–H (pKa ≈ 25). Two equivalents of strong base remove both; the dianion reacts with one equivalent of EtI at the less stable, more reactive carbanion (formed last), not at the alkoxide, giving pent-2-yn-1-ol. The same idea, with a trianion, was used in Vollhardt's synthesis of oestrone.",
+"hi": "Dianions एक संबंधित नियम दिखाते हैं: जो anion आखिर में बनता है वह पहले react करता है। Prop-2-yn-1-ol में दो acidic protons हैं, O–H (pKa ≈ 16) और alkyne C–H (pKa ≈ 25)। Strong base के दो equivalents दोनों हटाते हैं; dianion, EtI के एक equivalent से कम stable, ज़्यादा reactive carbanion (आखिर में बना) पर react करता है, alkoxide पर नहीं, pent-2-yn-1-ol देते हुए। यही विचार, एक trianion के साथ, Vollhardt के oestrone synthesis में use हुआ।"
+}
+],
+"fig": "t12_less_reactive",
+"key": null,
+"figs": [
+"t12_less_reactive"
+]
+},
+{
+"heading": {
+"en": "Protecting groups",
+"hi": "Protecting groups"
+},
+"paras": [
+{
+"en": "The most general solution is a protecting group: temporarily convert the more reactive group into something unreactive under the planned conditions, do the reaction, then remove the protection. To make a Grignard reagent attack the ester of ethyl acetoacetate rather than its ketone (which it attacks preferentially), the ketone is first converted into a cyclic acetal (a dioxolane) with ethylene glycol and acid. Acetals are stable to bases and nucleophiles, so two equivalents of PhMgBr add to the ester; aqueous acid then removes the acetal and restores the ketone. Protecting groups cost two extra steps and some yield, so sometimes it is better to avoid them: for example, a large excess of a cheap Grignard reagent can first remove acidic OH and NH protons and then still add to an ester.",
+"hi": "सबसे general हल protecting group है: ज़्यादा reactive group को अस्थायी रूप से ऐसी चीज़ में बदलिए जो planned conditions में unreactive हो, reaction कीजिए, फिर protection हटाइए। Grignard reagent को ethyl acetoacetate के ketone (जिस पर यह प्राथमिकता से attack करता है) की जगह ester पर attack कराने के लिए, पहले ketone को ethylene glycol और acid से cyclic acetal (dioxolane) में बदला जाता है। Acetals, bases और nucleophiles के प्रति stable हैं, इसलिए PhMgBr के दो equivalents, ester में जुड़ते हैं; फिर aqueous acid, acetal हटाकर ketone वापस देता है। Protecting groups दो अतिरिक्त steps और कुछ yield की कीमत लेते हैं, इसलिए कभी-कभी इनसे बचना बेहतर है: जैसे सस्ते Grignard reagent का बड़ा excess पहले acidic OH और NH protons हटा सकता है और फिर भी ester में जुड़ सकता है।"
+}
+],
+"fig": "t13_acetal_protect",
+"key": {
+"en": "Kinetic chemoselectivity: faster group reacts. Thermodynamic: products equilibrate (N⇌O acyl shift: amide in base, ester in acid). React the less reactive group by: react both then undo one; dianions (last-formed anion reacts first); or protecting groups (acetal for C=O, stable to base/nucleophiles, removed by H₃O⁺).",
+"hi": "Kinetic chemoselectivity: तेज़ group react करता है। Thermodynamic: products equilibrate होते हैं (N⇌O acyl shift: base में amide, acid में ester)। कम reactive group को react कराना: दोनों react कराकर एक उलटना; dianions (आखिर में बना anion पहले react करता है); या protecting groups (C=O के लिए acetal, base/nucleophiles के प्रति stable, H₃O⁺ से हटता है)।"
+},
+"figs": [
+"t13_acetal_protect"
+]
+}
+]
+},
+"ORG-20-09": {
+"examples": [
+{
+"q": {
+"en": "Butane-1,3-diol is treated with one equivalent of TBDMSCl and imidazole. Which OH is protected?",
+"hi": "Butane-1,3-diol को TBDMSCl और imidazole के एक equivalent से treat किया जाता है। कौन सा OH protect होता है?"
+},
+"steps": [
+{
+"en": "TBDMSCl is bulky (a tert-butyl group on Si).",
+"hi": "TBDMSCl bulky है (Si पर tert-butyl group)।"
+},
+{
+"en": "It reacts much faster with the less hindered primary OH.",
+"hi": "यह कम hindered primary OH से बहुत तेज़ react करता है।"
+},
+{
+"en": "The secondary OH is left free for the next step.",
+"hi": "Secondary OH अगले step के लिए खाली रहता है।"
+}
+],
+"a": {
+"en": "4-(tert-Butyldimethylsilyloxy)butan-2-ol: the primary OH is silylated.",
+"hi": "4-(tert-Butyldimethylsilyloxy)butan-2-ol: primary OH silylate होता है।"
+},
+"mols": [
+[
+"CC(O)CCO",
+"diol"
+],
+[
+"CC(O)CCO[Si](C)(C)C(C)(C)C",
+"primary TBS ether"
+]
+]
+},
+{
+"q": {
+"en": "Why does fluoride (TBAF) remove a TBDMS group so easily?",
+"hi": "Fluoride (TBAF), TBDMS group को इतनी आसानी से क्यों हटाता है?"
+},
+"steps": [
+{
+"en": "Silicon can accept a fifth ligand, so F⁻ attacks Si directly.",
+"hi": "Silicon पाँचवाँ ligand ले सकता है, इसलिए F⁻ सीधे Si पर attack करता है।"
+},
+{
+"en": "The Si–F bond is much stronger than Si–O.",
+"hi": "Si–F bond, Si–O से बहुत मज़बूत है।"
+},
+{
+"en": "The alkoxide leaves and is protonated on work-up.",
+"hi": "Alkoxide निकलता है और work-up पर protonate होता है।"
+}
+],
+"a": {
+"en": "Attack at Si and a very strong Si–F bond drive the cleavage.",
+"hi": "Si पर attack और बहुत मज़बूत Si–F bond, cleavage को चलाते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A chiral secondary alcohol is protected as its THP ether. Why does the NMR spectrum become more complicated?",
+"hi": "एक chiral secondary alcohol को THP ether के रूप में protect किया जाता है। NMR spectrum ज़्यादा जटिल क्यों हो जाता है?"
+},
+"steps": [
+{
+"en": "Dihydropyran adds to the alcohol through an oxonium ion, creating a new acetal carbon.",
+"hi": "Dihydropyran, oxonium ion के ज़रिए alcohol से जुड़ता है, नया acetal carbon बनता है।"
+},
+{
+"en": "This acetal carbon is a new stereocentre, formed in both configurations.",
+"hi": "यह acetal carbon एक नया stereocentre है, जो दोनों configurations में बनता है।"
+},
+{
+"en": "With the existing stereocentre, two diastereomers result, each with its own signals.",
+"hi": "पहले वाले stereocentre के साथ, दो diastereomers बनते हैं, हर एक के अपने signals।"
+}
+],
+"a": {
+"en": "A mixture of diastereomers: a known drawback of THP ethers.",
+"hi": "Diastereomers का mixture: THP ethers की एक जानी-मानी कमी।"
+},
+"mols": [
+[
+"C1=COCCC1",
+"dihydropyran"
+],
+[
+"CC(OC1CCCCO1)c1ccccc1",
+"THP ether"
+]
+]
+},
+{
+"q": {
+"en": "Protect cyclohexanol as its benzyl ether, and say how to remove the group later.",
+"hi": "Cyclohexanol को benzyl ether के रूप में protect कीजिए, और बताइए कि group बाद में कैसे हटेगा।"
+},
+"steps": [
+{
+"en": "NaH removes the O–H proton, giving the alkoxide (and H₂).",
+"hi": "NaH, O–H proton हटाता है, alkoxide (और H₂) बनता है।"
+},
+{
+"en": "The alkoxide attacks BnBr by SN2: Williamson ether synthesis.",
+"hi": "Alkoxide, SN2 से BnBr पर attack करता है: Williamson ether synthesis।"
+},
+{
+"en": "Later, H₂ over Pd/C cleaves the benzylic C–O bond, releasing the alcohol and toluene.",
+"hi": "बाद में Pd/C पर H₂, benzylic C–O bond तोड़ता है, alcohol और toluene मिलते हैं।"
+}
+],
+"a": {
+"en": "NaH, BnBr on; H₂/Pd off.",
+"hi": "NaH, BnBr से लगाइए; H₂/Pd से हटाइए।"
+},
+"mols": [
+[
+"OC1CCCCC1",
+"cyclohexanol"
+],
+[
+"C1CCC(OCc2ccccc2)CC1",
+"benzyl ether"
+]
+]
+},
+{
+"q": {
+"en": "4-Methylanisole is treated with BBr₃ and then water. Give the product and the mechanism in outline.",
+"hi": "4-Methylanisole को BBr₃ और फिर पानी से treat किया जाता है। Product और mechanism संक्षेप में बताइए।"
+},
+"steps": [
+{
+"en": "BBr₃ (a Lewis acid) binds to the ether oxygen.",
+"hi": "BBr₃ (एक Lewis acid), ether oxygen से जुड़ता है।"
+},
+{
+"en": "Br⁻ attacks the methyl group by SN2; the aryl–O bond is untouched.",
+"hi": "Br⁻, SN2 से methyl group पर attack करता है; aryl–O bond को कुछ नहीं होता।"
+},
+{
+"en": "Water hydrolyses the ArO–B bond, giving the phenol.",
+"hi": "पानी, ArO–B bond को hydrolyse करता है, phenol मिलता है।"
+}
+],
+"a": {
+"en": "4-Methylphenol (p-cresol) and CH₃Br.",
+"hi": "4-Methylphenol (p-cresol) और CH₃Br।"
+},
+"mols": [
+[
+"COc1ccc(C)cc1",
+"4-methylanisole"
+],
+[
+"Cc1ccc(O)cc1",
+"4-methylphenol"
+]
+]
+},
+{
+"q": {
+"en": "An alcohol must survive LiAlH₄ and then aqueous HCl, and be released at the end by hydrogenation. Which protecting group fits?",
+"hi": "एक alcohol को LiAlH₄ और फिर aqueous HCl सहना है, और अंत में hydrogenation से मुक्त होना है। कौन सा protecting group ठीक है?"
+},
+"steps": [
+{
+"en": "Silyl and THP ethers are removed by aqueous acid.",
+"hi": "Silyl और THP ethers, aqueous acid से हट जाते हैं।"
+},
+{
+"en": "Esters (e.g. acetate) are cleaved by LiAlH₄.",
+"hi": "Esters (जैसे acetate), LiAlH₄ से टूट जाते हैं।"
+},
+{
+"en": "A benzyl ether is stable to both, and H₂/Pd removes it.",
+"hi": "Benzyl ether दोनों के प्रति stable है, और H₂/Pd इसे हटाता है।"
+}
+],
+"a": {
+"en": "A benzyl (Bn) ether.",
+"hi": "Benzyl (Bn) ether।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A TBDMS ether is best removed with:",
+"hi": "TBDMS ether को सबसे अच्छा हटाया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fluoride (TBAF): very strong Si–F bond.",
+"hi": "Fluoride (TBAF): बहुत मज़बूत Si–F bond।"
+}
+],
+"why_not": {
+"en": "A removes benzyl groups. B, C leave silyl ethers.",
+"hi": "A, benzyl groups हटाता है। B, C, silyl ethers छोड़ते हैं।"
+},
+"options": [
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+},
+{
+"en": "NaH",
+"hi": "NaH"
+},
+{
+"en": "LiAlH₄",
+"hi": "LiAlH₄"
+},
+{
+"en": "Bu₄N⁺F⁻",
+"hi": "Bu₄N⁺F⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "THP ethers are made from an alcohol and:",
+"hi": "THP ethers, alcohol और किससे बनते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Dihydropyran with acid catalysis (via the oxonium ion).",
+"hi": "Acid catalysis के साथ dihydropyran (oxonium ion से)।"
+}
+],
+"why_not": {
+"en": "A, B, D are not the method.",
+"hi": "A, B, D, तरीका नहीं।"
+},
+"options": [
+{
+"en": "tetrahydropyran and base",
+"hi": "tetrahydropyran and base"
+},
+{
+"en": "THP-Cl and NaH",
+"hi": "THP-Cl and NaH"
+},
+{
+"en": "dihydropyran and catalytic acid",
+"hi": "dihydropyran and catalytic acid"
+},
+{
+"en": "pyran and H₂",
+"hi": "pyran and H₂"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Benzyl ethers survive both acidic and basic conditions.\nReason (R): They can be removed by hydrogenolysis over palladium.",
+"hi": "Assertion (A): Benzyl ethers, acidic और basic दोनों conditions में बचे रहते हैं।\nReason (R): इन्हें palladium पर hydrogenolysis से हटाया जा सकता है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R (how to remove it) does not explain A (its stability).",
+"hi": "दोनों सही, पर R (कैसे हटाएँ), A (इसकी stability) को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent cleaves an aryl methyl ether (ArOMe) to the phenol?",
+"hi": "कौन-सा reagent, aryl methyl ether (ArOMe) को phenol तक काटता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "BBr₃ (or HBr): Br attacks CH₃; ArO is a good leaving group.",
+"hi": "BBr₃ (या HBr): Br, CH₃ पर attack करता है; ArO अच्छा leaving group है।"
+}
+],
+"why_not": {
+"en": "A, C: no reaction. D does not cleave methyl ethers.",
+"hi": "A, C: कोई reaction नहीं। D, methyl ethers नहीं काटता।"
+},
+"options": [
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "BBr₃",
+"hi": "BBr₃"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Butane-1,3-diol with one equivalent of TBDMSCl and imidazole gives mainly:",
+"hi": "Butane-1,3-diol, TBDMSCl और imidazole के एक equivalent के साथ मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The bulky silyl chloride reacts with the primary OH.",
+"hi": "Bulky silyl chloride, primary OH से react करता है।"
+}
+],
+"why_not": {
+"en": "A: secondary OH is more hindered. B needs two equivalents. C needs a dichlorosilane.",
+"hi": "A: secondary OH ज़्यादा hindered है। B के लिए दो equivalents चाहिए। C के लिए dichlorosilane चाहिए।"
+},
+"options": [
+{
+"en": "the secondary TBDMS ether",
+"hi": "the secondary TBDMS ether"
+},
+{
+"en": "the bis-TBDMS ether",
+"hi": "the bis-TBDMS ether"
+},
+{
+"en": "a cyclic silylene",
+"hi": "a cyclic silylene"
+},
+{
+"en": "the primary TBDMS ether",
+"hi": "the primary TBDMS ether"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Methylanisole with BBr₃, then water, gives:",
+"hi": "4-Methylanisole, BBr₃ और फिर पानी के साथ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Demethylation: Br⁻ attacks CH₃.",
+"hi": "Demethylation: Br⁻, CH₃ पर attack करता है।"
+}
+],
+"why_not": {
+"en": "B would need aryl–O cleavage. C is benzylic bromination. D loses the oxygen.",
+"hi": "B के लिए aryl–O टूटना चाहिए। C, benzylic bromination है। D में oxygen चला जाता है।"
+},
+"options": [
+{
+"en": "4-bromotoluene",
+"hi": "4-bromotoluene"
+},
+{
+"en": "4-methylphenol",
+"hi": "4-methylphenol"
+},
+{
+"en": "4-methoxybenzyl bromide",
+"hi": "4-methoxybenzyl bromide"
+},
+{
+"en": "toluene",
+"hi": "toluene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The THP ether of a chiral secondary alcohol is formed as a mixture of diastereomers.\nReason (R): A new stereocentre is created at the acetal carbon.",
+"hi": "Assertion (A): Chiral secondary alcohol का THP ether, diastereomers के mixture के रूप में बनता है।\nReason (R): Acetal carbon पर एक नया stereocentre बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which protecting group for an alcohol survives LiAlH₄ and aqueous HCl, and is removed by H₂/Pd?",
+"hi": "Alcohol का कौन सा protecting group, LiAlH₄ और aqueous HCl सहता है, और H₂/Pd से हटता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Benzyl ether.",
+"hi": "Benzyl ether।"
+}
+],
+"why_not": {
+"en": "A and B are removed by aqueous acid. D is cleaved by LiAlH₄.",
+"hi": "A और B, aqueous acid से हटते हैं। D, LiAlH₄ से टूटता है।"
+},
+"options": [
+{
+"en": "TBDMS ether",
+"hi": "TBDMS ether"
+},
+{
+"en": "THP ether",
+"hi": "THP ether"
+},
+{
+"en": "benzyl ether",
+"hi": "benzyl ether"
+},
+{
+"en": "acetate ester",
+"hi": "acetate ester"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A good protecting group is easy to put on, stable to the planned conditions, and removable under mild conditions that leave the rest of the molecule intact. A simple methyl ether protects an alcohol very well but is too hard to remove; useful groups have an 'Achilles' heel', a specific feature that makes them vulnerable to one particular reagent.",
+"hi": "अच्छा protecting group लगाना आसान, planned conditions में stable, और ऐसी हल्की conditions में हटाने लायक होता है जो बाकी molecule को अछूता छोड़ें। Simple methyl ether, alcohol को बहुत अच्छी तरह protect करता है पर हटाना बहुत कठिन है; उपयोगी groups में एक 'Achilles' heel' होती है, एक ख़ास विशेषता जो उन्हें एक विशेष reagent के प्रति असुरक्षित बनाती है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Silyl ethers",
+"hi": "Silyl ethers"
+},
+"paras": [
+{
+"en": "Trialkylsilyl ethers are made from the alcohol and a silyl chloride, for example tert-butyldimethylsilyl chloride (TBDMSCl), with imidazole as weak base and nucleophilic catalyst. They survive carbon and nitrogen nucleophiles and bases, such as Grignard reagents, organolithiums and alkynyl anions. Silicon's high affinity for electronegative elements is their weakness: they are cleaved by aqueous acid or, most conveniently, by fluoride, as tetrabutylammonium fluoride (TBAF, soluble in organic solvents). Fluoride adds to silicon to give a five-coordinate anion, which expels the alkoxide; the very strong Si–F bond drives the reaction. Stability depends on the alkyl groups: TMS is removed even by methanol, TBDMS needs F⁻ or acid, and the most hindered need HF.",
+"hi": "Trialkylsilyl ethers, alcohol और silyl chloride, जैसे tert-butyldimethylsilyl chloride (TBDMSCl), से बनते हैं, imidazole को कमज़ोर base और nucleophilic catalyst के रूप में लेकर। ये carbon और nitrogen nucleophiles और bases, जैसे Grignard reagents, organolithiums और alkynyl anions, के प्रति टिकाऊ हैं। Electronegative elements के प्रति silicon का बड़ा आकर्षण इनकी कमज़ोरी है: ये aqueous acid से या, सबसे सुविधा से, fluoride से, tetrabutylammonium fluoride (TBAF, organic solvents में घुलनशील) के रूप में, टूटते हैं। Fluoride, silicon में जुड़कर five-coordinate anion देता है, जो alkoxide निकालता है; बहुत मज़बूत Si–F bond reaction को आगे बढ़ाता है। Stability, alkyl groups पर निर्भर है: TMS, methanol से भी हट जाता है, TBDMS को F⁻ या acid चाहिए, और सबसे hindered को HF।"
+}
+],
+"fig": "n07_tbaf_mech",
+"key": null,
+"figs": [
+"n07_tbaf_mech"
+]
+},
+{
+"heading": {
+"en": "THP ethers, benzyl ethers and aryl methyl ethers",
+"hi": "THP ethers, benzyl ethers और aryl methyl ethers"
+},
+"paras": [
+{
+"en": "The tetrahydropyranyl (THP) group is an acetal, so it is stable to base but removed by aqueous acid; its second oxygen is the 'safety catch'. It is put on by acid-catalysed addition of the alcohol to dihydropyran, an enol ether: protonation at carbon gives an oxonium ion, which the alcohol attacks (the reverse of enol ether hydrolysis, ORG-17). A drawback is that THP introduces a new stereocentre. The benzyl (Bn) ether, made with NaH and benzyl bromide (SN2), survives both acid and base; its weakness is the benzylic C–O bond, cleaved by hydrogenolysis (H₂, Pd/C; not Pt, which would reduce the ring) or by HBr, whose bromide attacks the reactive benzylic carbon. Methyl ethers are useful for phenols, because ArO⁻ is a much better leaving group than RO⁻: BBr₃, HBr, HI or Me₃SiI cleave ArOMe by attack at the methyl group. Groups that are removed by different conditions (for example THP by acid and Bn by hydrogenolysis) can be used together and removed one at a time; this was essential in a synthesis of the insecticide milbemycin.",
+"hi": "Tetrahydropyranyl (THP) group एक acetal है, इसलिए base के प्रति stable पर aqueous acid से हटता है; इसका दूसरा oxygen 'safety catch' है। इसे dihydropyran, एक enol ether, में alcohol के acid-catalysed addition से लगाया जाता है: carbon पर protonation, oxonium ion देता है, जिस पर alcohol attack करता है (enol ether hydrolysis का उल्टा, ORG-17)। एक कमी यह है कि THP एक नया stereocentre जोड़ता है। Benzyl (Bn) ether, NaH और benzyl bromide से बना (SN2), acid और base दोनों के प्रति टिकाऊ है; इसकी कमज़ोरी benzylic C–O bond है, जो hydrogenolysis (H₂, Pd/C; Pt नहीं, जो ring को reduce कर देगा) से या HBr से कटता है, जिसका bromide, reactive benzylic carbon पर attack करता है। Methyl ethers, phenols के लिए उपयोगी हैं, क्योंकि ArO⁻, RO⁻ से कहीं बेहतर leaving group है: BBr₃, HBr, HI या Me₃SiI, methyl group पर attack करके ArOMe को काटते हैं। अलग conditions से हटने वाले groups (जैसे acid से THP और hydrogenolysis से Bn) एक साथ use किए जा सकते हैं और एक-एक करके हटाए जा सकते हैं; insecticide milbemycin के एक synthesis में यह ज़रूरी था।"
+}
+],
+"fig": "n06_thp_mech",
+"key": {
+"en": "TBDMS: on with TBDMSCl/imidazole, off with F⁻ (Si–F) or acid. THP: acetal from dihydropyran/H⁺; off with H₃O⁺. Bn: NaH/BnBr; off by H₂/Pd (hydrogenolysis) or HBr. ArOMe: off with BBr₃/HBr. Choose groups removable under different conditions.",
+"hi": "TBDMS: TBDMSCl/imidazole से लगाना, F⁻ (Si–F) या acid से हटाना। THP: dihydropyran/H⁺ से acetal; H₃O⁺ से हटाना। Bn: NaH/BnBr; H₂/Pd (hydrogenolysis) या HBr से हटाना। ArOMe: BBr₃/HBr से हटाना। अलग conditions में हटने वाले groups चुनिए।"
+},
+"figs": [
+"n06_thp_mech"
+]
+}
+]
+},
+"ORG-20-10": {
+"examples": [
+{
+"q": {
+"en": "Why can't Ala-Gly be made simply by heating alanine with glycine?",
+"hi": "Ala-Gly सिर्फ़ alanine और glycine को गरम करके क्यों नहीं बनाया जा सकता?"
+},
+"steps": [
+{
+"en": "Both amino acids have an NH₂ and a CO₂H, so four dipeptides are possible (Ala-Ala, Ala-Gly, Gly-Ala, Gly-Gly), plus longer chains.",
+"hi": "दोनों amino acids में NH₂ और CO₂H हैं, इसलिए चार dipeptides संभव हैं (Ala-Ala, Ala-Gly, Gly-Ala, Gly-Gly), और लंबी chains भी।"
+},
+{
+"en": "Amino acids exist as zwitterions: the carboxylate is not electrophilic.",
+"hi": "Amino acids, zwitterions के रूप में होते हैं: carboxylate electrophilic नहीं है।"
+},
+{
+"en": "So one N and one C must be protected, and the free CO₂H activated.",
+"hi": "इसलिए एक N और एक C को protect करना, और free CO₂H को activate करना होता है।"
+}
+],
+"a": {
+"en": "No control and no activation: protect, activate, couple, deprotect.",
+"hi": "न control, न activation: protect, activate, couple, deprotect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a 4-nitrophenyl ester of an N-protected amino acid a good acylating agent for an amine?",
+"hi": "N-protected amino acid का 4-nitrophenyl ester, amine के लिए अच्छा acylating agent क्यों है?"
+},
+"steps": [
+{
+"en": "The amine attacks the ester C=O to give a tetrahedral intermediate.",
+"hi": "Amine, ester C=O पर attack करके tetrahedral intermediate बनाती है।"
+},
+{
+"en": "4-Nitrophenoxide (from a phenol of pKa ≈ 7) is a good leaving group.",
+"hi": "4-Nitrophenoxide (pKa ≈ 7 वाले phenol से) एक अच्छा leaving group है।"
+},
+{
+"en": "So the amide forms under mild conditions, without racemising the amino acid.",
+"hi": "इसलिए amide, mild conditions में बनता है, amino acid racemise हुए बिना।"
+}
+],
+"a": {
+"en": "A stable but activated ester: ArO⁻ leaves easily.",
+"hi": "Stable पर activated ester: ArO⁻ आसानी से निकलता है।"
+},
+"mols": [
+[
+"O=C(Oc1ccc([N+](=O)[O-])cc1)CNC(=O)OCc1ccccc1",
+"Cbz-Gly-ONp"
+]
+]
+},
+{
+"q": {
+"en": "How is a tert-butyl ester removed, and why does this not affect a methyl ester?",
+"hi": "Tert-butyl ester कैसे हटाया जाता है, और इससे methyl ester पर असर क्यों नहीं होता?"
+},
+"steps": [
+{
+"en": "Trifluoroacetic acid protonates the ester oxygen.",
+"hi": "Trifluoroacetic acid, ester oxygen को protonate करता है।"
+},
+{
+"en": "The C–O bond breaks by SN1: the stable tert-butyl cation leaves (it loses H⁺ to give isobutene).",
+"hi": "C–O bond, SN1 से टूटता है: stable tert-butyl cation निकलता है (H⁺ खोकर isobutene बनाता है)।"
+},
+{
+"en": "A methyl cation is far too unstable, so a methyl ester survives.",
+"hi": "Methyl cation बहुत unstable है, इसलिए methyl ester बचा रहता है।"
+}
+],
+"a": {
+"en": "TFA removes t-Bu esters by SN1; methyl esters need hydrolysis by base.",
+"hi": "TFA, SN1 से t-Bu esters हटाता है; methyl esters के लिए base से hydrolysis चाहिए।"
+},
+"mols": [
+[
+"CC(C)(C)OC(=O)CN",
+"Gly-OtBu"
+],
+[
+"C=C(C)C",
+"isobutene"
+]
+]
+},
+{
+"q": {
+"en": "Alanine is treated with Boc₂O and NaOH in water/dioxane. What is the product, and what are the by-products?",
+"hi": "Alanine को पानी/dioxane में Boc₂O और NaOH से treat किया जाता है। Product क्या है, और by-products क्या हैं?"
+},
+"steps": [
+{
+"en": "The NH₂ (freed by the base) attacks a C=O of Boc₂O.",
+"hi": "NH₂ (base से मुक्त), Boc₂O के एक C=O पर attack करता है।"
+},
+{
+"en": "tert-Butyl carbonate leaves and breaks down to CO₂ and tert-butanol.",
+"hi": "tert-Butyl carbonate निकलता है और CO₂ और tert-butanol में टूटता है।"
+},
+{
+"en": "The amine is now a carbamate, no longer nucleophilic.",
+"hi": "Amine अब carbamate है, nucleophilic नहीं रहा।"
+}
+],
+"a": {
+"en": "Boc-Ala; by-products CO₂ and t-BuOH.",
+"hi": "Boc-Ala; by-products CO₂ और t-BuOH।"
+},
+"mols": [
+[
+"CC(N)C(=O)O",
+"alanine"
+],
+[
+"CC(NC(=O)OC(C)(C)C)C(=O)O",
+"Boc-Ala"
+]
+]
+},
+{
+"q": {
+"en": "Fmoc-Gly-OtBu is to be deprotected at one end at a time. How is each group removed without touching the other?",
+"hi": "Fmoc-Gly-OtBu को एक बार में एक सिरे से deprotect करना है। हर group, दूसरे को छुए बिना कैसे हटेगा?"
+},
+"steps": [
+{
+"en": "Fmoc is removed by base (piperidine) by E1cB; the t-Bu ester is stable to base.",
+"hi": "Fmoc, base (piperidine) से E1cB द्वारा हटता है; t-Bu ester, base के प्रति stable है।"
+},
+{
+"en": "The t-Bu ester is removed by acid (TFA) by SN1; Fmoc is stable to acid.",
+"hi": "t-Bu ester, acid (TFA) से SN1 द्वारा हटता है; Fmoc, acid के प्रति stable है।"
+},
+{
+"en": "Groups removed by unrelated conditions are called orthogonal.",
+"hi": "अलग-अलग conditions से हटने वाले groups को orthogonal कहते हैं।"
+}
+],
+"a": {
+"en": "Piperidine → H-Gly-OtBu; TFA → Fmoc-Gly-OH. The pair is orthogonal.",
+"hi": "Piperidine → H-Gly-OtBu; TFA → Fmoc-Gly-OH। यह जोड़ी orthogonal है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A Cbz-protected amine is hydrogenated over Pd/C. What are the products?",
+"hi": "Cbz-protected amine को Pd/C पर hydrogenate किया जाता है। Products क्या हैं?"
+},
+"steps": [
+{
+"en": "H₂/Pd cleaves the benzylic C–O bond of the carbamate: toluene forms.",
+"hi": "H₂/Pd, carbamate का benzylic C–O bond तोड़ता है: toluene बनता है।"
+},
+{
+"en": "This leaves a carbamic acid, R–NH–CO₂H.",
+"hi": "इससे carbamic acid, R–NH–CO₂H, बचता है।"
+},
+{
+"en": "Carbamic acids lose CO₂ spontaneously, releasing the free amine.",
+"hi": "Carbamic acids अपने आप CO₂ खोते हैं, free amine मिलती है।"
+}
+],
+"a": {
+"en": "The free amine RNH₂, toluene and CO₂.",
+"hi": "Free amine RNH₂, toluene और CO₂।"
+},
+"mols": [
+[
+"O=C(NC)OCc1ccccc1",
+"Cbz-NHMe"
+],
+[
+"CN",
+"amine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The Boc group is removed by:",
+"hi": "Boc group हटाया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Acid (loss of t-Bu⁺, then CO₂).",
+"hi": "Acid (t-Bu⁺ का निकलना, फिर CO₂)।"
+}
+],
+"why_not": {
+"en": "B removes Fmoc. C removes Cbz. A: Boc is base-stable.",
+"hi": "B, Fmoc हटाता है। C, Cbz हटाता है। A: Boc, base में stable है।"
+},
+"options": [
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "piperidine",
+"hi": "piperidine"
+},
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+},
+{
+"en": "acid (HCl or TFA)",
+"hi": "acid (HCl or TFA)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Fmoc is removed by base because:",
+"hi": "Fmoc, base से इसलिए हटता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Its fluorenyl C–H is acidic (aromatic anion), and E1cB elimination follows.",
+"hi": "इसका fluorenyl C–H acidic है (aromatic anion), और E1cB elimination होता है।"
+}
+],
+"why_not": {
+"en": "A: not the pathway. B: no stable cation. D: not the key proton.",
+"hi": "A: यह रास्ता नहीं। B: कोई stable cation नहीं। D: मुख्य proton नहीं।"
+},
+"options": [
+{
+"en": "hydroxide attacks the carbonyl",
+"hi": "hydroxide attacks the carbonyl"
+},
+{
+"en": "it undergoes SN1",
+"hi": "it undergoes SN1"
+},
+{
+"en": "deprotonation gives an aromatic anion that eliminates the carbamate",
+"hi": "deprotonation gives an aromatic anion that eliminates the carbamate"
+},
+{
+"en": "the N–H is very acidic",
+"hi": "the N–H is very acidic"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cbz is cleaved by HBr in acetic acid.\nReason (R): Bromide attacks the benzylic carbon of the protonated carbamate in an SN2 reaction.",
+"hi": "Assertion (A): Acetic acid में HBr से Cbz कटता है।\nReason (R): Bromide, protonated carbamate के benzylic carbon पर SN2 reaction में attack करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Outline how to make the dipeptide Ala-Gly from alanine and glycine, naming protecting and activating groups and explaining why each is needed.",
+"hi": "Alanine और glycine से dipeptide Ala-Gly बनाने की रूपरेखा दीजिए, protecting और activating groups बताते हुए और हर एक की ज़रूरत समझाते हुए।"
+},
+"answer": "Boc-Ala-ONp + H-Gly-OBn (Et₃N) → Boc-Ala-Gly-OBn; TFA removes Boc; H₂/Pd removes Bn → Ala-Gly.",
+"steps": [
+{
+"en": "Protect Ala's NH₂ as a carbamate (e.g. Boc₂O → Boc-Ala) so it cannot act as a nucleophile; protect Gly's CO₂H as an ester (e.g. benzyl or ethyl ester, stored as the HCl salt) so it cannot be activated or compete. Activate Boc-Ala as a 4-nitrophenyl ester (good ArO⁻ leaving group); couple with Gly-OBn (released by Et₃N) to give Boc-Ala-Gly-OBn. Remove Boc with acid (TFA) and the benzyl ester by H₂/Pd (in either order: orthogonal groups).",
+"hi": "Ala के NH₂ को carbamate के रूप में protect कीजिए (जैसे Boc₂O → Boc-Ala) ताकि यह nucleophile न बने; Gly के CO₂H को ester के रूप में protect कीजिए (जैसे benzyl या ethyl ester, HCl salt के रूप में रखा) ताकि यह activate न हो या मुकाबला न करे। Boc-Ala को 4-nitrophenyl ester के रूप में activate कीजिए (अच्छा ArO⁻ leaving group); Gly-OBn (Et₃N से मुक्त) से जोड़कर Boc-Ala-Gly-OBn पाइए। Boc को acid (TFA) से और benzyl ester को H₂/Pd से हटाइए (किसी भी क्रम में: orthogonal groups)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Fmoc-Gly-OtBu is treated with piperidine in DMF. The product is:",
+"hi": "Fmoc-Gly-OtBu को DMF में piperidine से treat किया जाता है। Product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Base removes Fmoc only.",
+"hi": "Base सिर्फ़ Fmoc हटाता है।"
+}
+],
+"why_not": {
+"en": "A needs acid (TFA). C needs both. D: piperidine does remove Fmoc.",
+"hi": "A के लिए acid (TFA) चाहिए। C के लिए दोनों। D: piperidine, Fmoc हटाता है।"
+},
+"options": [
+{
+"en": "Fmoc-Gly-OH",
+"hi": "Fmoc-Gly-OH"
+},
+{
+"en": "H-Gly-OtBu",
+"hi": "H-Gly-OtBu"
+},
+{
+"en": "H-Gly-OH",
+"hi": "H-Gly-OH"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Cbz-protected amine is hydrogenated over Pd/C. The products are:",
+"hi": "Cbz-protected amine को Pd/C पर hydrogenate किया जाता है। Products हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Benzylic cleavage, then loss of CO₂.",
+"hi": "Benzylic cleavage, फिर CO₂ निकलना।"
+}
+],
+"why_not": {
+"en": "A and B have the wrong benzyl fragment. D adds a methyl group.",
+"hi": "A और B में benzyl fragment गलत है। D में methyl group जुड़ा है।"
+},
+"options": [
+{
+"en": "amine, benzyl alcohol and CO",
+"hi": "amine, benzyl alcohol and CO"
+},
+{
+"en": "amine and benzaldehyde",
+"hi": "amine and benzaldehyde"
+},
+{
+"en": "N-methyl amine and benzene",
+"hi": "N-methyl amine and benzene"
+},
+{
+"en": "amine, toluene and CO₂",
+"hi": "amine, toluene and CO₂"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "If unprotected glycine and alanine are coupled at random, how many different dipeptides can form?",
+"hi": "अगर बिना protection के glycine और alanine बेतरतीब जुड़ें, तो कितने अलग dipeptides बन सकते हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Ala-Ala, Ala-Gly, Gly-Ala, Gly-Gly: 4.",
+"hi": "Ala-Ala, Ala-Gly, Gly-Ala, Gly-Gly: 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Nitrophenyl esters of N-protected amino acids are used in peptide coupling because:",
+"hi": "Peptide coupling में N-protected amino acids के 4-nitrophenyl esters इसलिए इस्तेमाल होते हैं क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4-Nitrophenoxide is a good leaving group.",
+"hi": "4-Nitrophenoxide अच्छा leaving group है।"
+}
+],
+"why_not": {
+"en": "A: NO₂ does not protect N. B is not how coupling works. C is the opposite.",
+"hi": "A: NO₂, N को protect नहीं करता। B, coupling का तरीका नहीं। C उलटा है।"
+},
+"options": [
+{
+"en": "the nitro group protects the amine",
+"hi": "the nitro group protects the amine"
+},
+{
+"en": "they are reduced to amides by H₂",
+"hi": "they are reduced to amides by H₂"
+},
+{
+"en": "the aryl ring makes the ester less electrophilic",
+"hi": "the aryl ring makes the ester less electrophilic"
+},
+{
+"en": "4-nitrophenoxide is a good leaving group",
+"hi": "4-nitrophenoxide is a good leaving group"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Peptide synthesis shows protecting-group chemistry at its most systematic; it is reliable enough to be done by machines. To join leucine and glycine as LeuGly, leucine's CO₂H must be activated and glycine's NH₂ must be the nucleophile. Unprotected, both amines and both acids compete, giving LeuLeu, GlyGly and longer chains. So leucine's NH₂ and glycine's CO₂H must be protected, by groups removable under mild conditions that leave the new amide bond intact, and ideally by groups that come off under different conditions. Acyl chlorides are not used, because they cause racemization and diketopiperazine by-products.",
+"hi": "Peptide synthesis, protecting-group chemistry को सबसे व्यवस्थित रूप में दिखाता है; यह इतना भरोसेमंद है कि machines इसे करती हैं। Leucine और glycine को LeuGly के रूप में जोड़ने के लिए leucine का CO₂H activate होना चाहिए और glycine का NH₂ nucleophile होना चाहिए। Unprotected होने पर दोनों amines और दोनों acids मुकाबला करते हैं, LeuLeu, GlyGly और लंबी chains देते हुए। इसलिए leucine का NH₂ और glycine का CO₂H protect करने चाहिए, ऐसे groups से जो हल्की conditions में हटें और नया amide bond अछूता छोड़ें, और आदर्श रूप से अलग conditions में हटने वाले groups से। Acyl chlorides use नहीं होते, क्योंकि वे racemization और diketopiperazine by-products देते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Carboxylic acids: esters",
+"hi": "Carboxylic acids: esters"
+},
+"paras": [
+{
+"en": "Acids are protected as esters. Simple ethyl esters still react with amines, so an amino ester is stored as its hydrochloride salt. t-Butyl esters, made from the acid and isobutene with H₂SO₄ (via the t-butyl cation), resist nucleophiles and base because of their bulk, but are removed by acid by a different mechanism: protonation and loss of the stable t-butyl cation (SN1/E1). Benzyl esters are removed by hydrogenolysis.",
+"hi": "Acids को esters के रूप में protect किया जाता है। Simple ethyl esters फिर भी amines से react करते हैं, इसलिए amino ester को उसके hydrochloride salt के रूप में रखा जाता है। t-Butyl esters, acid और isobutene से H₂SO₄ के साथ (t-butyl cation के ज़रिए) बने, अपने bulk के कारण nucleophiles और base का विरोध करते हैं, पर acid से एक अलग mechanism द्वारा हटते हैं: protonation और stable t-butyl cation का निकलना (SN1/E1)। Benzyl esters, hydrogenolysis से हटते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Amines: carbamates (Cbz, Boc, Fmoc)",
+"hi": "Amines: carbamates (Cbz, Boc, Fmoc)"
+},
+"paras": [
+{
+"en": "Amines are protected as carbamates, whose nitrogen lone pair is tied up by conjugation with C=O, as in an amide. Cbz (Z, benzyloxycarbonyl) is put on with benzyl chloroformate and base, survives aqueous acid and base, and is removed like a benzyl ether: by H₂/Pd (hydrogenolysis) or by HBr in acetic acid, where Br⁻ attacks the benzylic carbon of the protonated carbamate (SN2). Either way a carbamic acid forms, which loses CO₂ to release the amine. Boc (t-butoxycarbonyl), put on with Boc₂O, cannot be attacked by hydroxide (too hindered) but is removed by any strong acid (HCl, TFA): protonation, loss of the t-butyl cation (SN1) and decarboxylation. Fmoc (9-fluorenylmethoxycarbonyl) is the reverse: stable to acid, because neither SN1 nor SN2 can occur at its primary, hindered carbon, but removed by base. Its fluorenyl C–H is unusually acidic (pKa ≈ 25) because the anion is aromatic (14 π electrons); a base such as piperidine removes it, and the carbamate is eliminated (E1cB), giving dibenzofulvene, CO₂ and the amine.",
+"hi": "Amines को carbamates के रूप में protect किया जाता है, जिनका nitrogen lone pair, amide की तरह, C=O के साथ conjugation में बँधा है। Cbz (Z, benzyloxycarbonyl), benzyl chloroformate और base से लगता है, aqueous acid और base में टिकता है, और benzyl ether की तरह हटता है: H₂/Pd (hydrogenolysis) से या acetic acid में HBr से, जहाँ Br⁻, protonated carbamate के benzylic carbon पर attack करता है (SN2)। दोनों तरह से एक carbamic acid बनता है, जो CO₂ खोकर amine छोड़ता है। Boc (t-butoxycarbonyl), Boc₂O से लगता है, hydroxide से attack नहीं होता (बहुत hindered) पर किसी भी strong acid (HCl, TFA) से हटता है: protonation, t-butyl cation का निकलना (SN1) और decarboxylation। Fmoc (9-fluorenylmethoxycarbonyl) उल्टा है: acid के प्रति stable, क्योंकि इसके primary, hindered carbon पर न SN1 न SN2 हो सकता है, पर base से हटता है। इसका fluorenyl C–H असामान्य रूप से acidic है (pKa ≈ 25) क्योंकि anion aromatic है (14 π electrons); piperidine जैसा base इसे हटाता है, और carbamate निकलता है (E1cB), dibenzofulvene, CO₂ और amine देते हुए।"
+}
+],
+"fig": "n08_cbz_boc_mech",
+"key": null,
+"figs": [
+"n08_cbz_boc_mech",
+"n09_fmoc_mech"
+]
+},
+{
+"heading": {
+"en": "Coupling: activated esters",
+"hi": "Coupling: activated esters"
+},
+"paras": [
+{
+"en": "For coupling, the N-protected amino acid is activated as an ester of an electron-poor phenol (4-nitrophenyl or 2,4,6-trichlorophenyl): ArO⁻ is a good leaving group, so the free amine of the next amino acid attacks that carbonyl group and no other. In the first synthesis of the hormone oxytocin (du Vigneaud, 1953), Cbz-Leu 4-nitrophenyl ester was coupled with glycine ethyl ester (released from its hydrochloride by Et₃N); HBr/AcOH then removed Cbz, and the cycle was repeated until all nine residues were in place. In a synthesis of the C-terminal tetrapeptide of gastrin, the dipeptide Asp-Phe methyl ester was found by accident to be about 200 times as sweet as sucrose: aspartame.",
+"hi": "Coupling के लिए N-protected amino acid को electron-poor phenol (4-nitrophenyl या 2,4,6-trichlorophenyl) के ester के रूप में activate किया जाता है: ArO⁻ अच्छा leaving group है, इसलिए अगले amino acid का मुक्त amine उसी carbonyl group पर attack करता है, किसी और पर नहीं। Hormone oxytocin के पहले synthesis (du Vigneaud, 1953) में Cbz-Leu 4-nitrophenyl ester को glycine ethyl ester (Et₃N से उसके hydrochloride से मुक्त) से जोड़ा गया; फिर HBr/AcOH ने Cbz हटाया, और cycle दोहराया गया जब तक सभी नौ residues नहीं लग गए। Gastrin के C-terminal tetrapeptide के एक synthesis में dipeptide Asp-Phe methyl ester संयोग से sucrose से लगभग 200 गुना मीठा पाया गया: aspartame।"
+}
+],
+"fig": "t15_peptide",
+"key": {
+"en": "Peptides: protect NH₂ (carbamate) and CO₂H (ester), activate the acid (ArO ester), couple, deprotect, repeat. Cbz: off by H₂/Pd or HBr (SN2 at CH₂Ph). Boc: off by acid (t-Bu⁺, SN1). Fmoc: off by base (E1cB via aromatic anion). Orthogonal groups can be removed independently.",
+"hi": "Peptides: NH₂ (carbamate) और CO₂H (ester) protect कीजिए, acid को activate कीजिए (ArO ester), जोड़िए, deprotect कीजिए, दोहराइए। Cbz: H₂/Pd या HBr से हटता है (CH₂Ph पर SN2)। Boc: acid से हटता है (t-Bu⁺, SN1)। Fmoc: base से हटता है (aromatic anion से E1cB)। Orthogonal groups स्वतंत्र रूप से हटाए जा सकते हैं।"
+},
+"figs": [
+"t15_peptide",
+"t14_pg_table"
+]
+}
+]
+}
+}
+}
