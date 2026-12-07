@@ -1,0 +1,4881 @@
+{
+"chapter": "ORG-32",
+"topics": {
+"ORG-32-01": {
+"examples": [
+{
+"q": {
+"en": "Name the sigmatropic shift in which a C–O bond at C1 of an allyl unit is replaced by a C–C bond at C3, with the new σ bond three atoms along on both fragments.",
+"hi": "उस sigmatropic shift का नाम बताइए जिसमें allyl unit के C1 पर C–O bond, C3 पर C–C bond से बदलता है, और नया σ bond दोनों टुकड़ों पर तीन atoms आगे है।"
+},
+"steps": [
+{
+"en": "Number each fragment from the atoms joined by the old σ bond (atom 1).",
+"hi": "हर टुकड़े को पुराने σ bond से जुड़े atoms (atom 1) से गिनिए।"
+},
+{
+"en": "The new bond joins atom 3 of one fragment to atom 3 of the other.",
+"hi": "नया bond, एक टुकड़े के atom 3 को दूसरे के atom 3 से जोड़ता है।"
+},
+{
+"en": "So it is a [3,3]-sigmatropic shift.",
+"hi": "इसलिए यह [3,3]-sigmatropic shift है।"
+}
+],
+"a": {
+"en": "[3,3] (the Claisen rearrangement).",
+"hi": "[3,3] (Claisen rearrangement)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A hydrogen moves from C1 to C5 of a pentadiene. What is the descriptor?",
+"hi": "Pentadiene के C1 से C5 पर hydrogen जाता है। Descriptor क्या है?"
+},
+"steps": [
+{
+"en": "The H stays on atom 1 of its own fragment (it has only one atom).",
+"hi": "H अपने टुकड़े के atom 1 पर रहता है (इसमें एक ही atom है)।"
+},
+{
+"en": "On the carbon fragment it moves from atom 1 to atom 5.",
+"hi": "Carbon टुकड़े पर यह atom 1 से atom 5 पर जाता है।"
+},
+{
+"en": "Descriptor: [1,5].",
+"hi": "Descriptor: [1,5]।"
+}
+],
+"a": {
+"en": "[1,5]H shift.",
+"hi": "[1,5]H shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a sigmatropic shift a pericyclic reaction?",
+"hi": "Sigmatropic shift, pericyclic reaction क्यों है?"
+},
+"steps": [
+{
+"en": "A σ bond moves along a π system in one step.",
+"hi": "एक σ bond, π system पर एक step में खिसकता है।"
+},
+{
+"en": "Electrons move in a cyclic transition state.",
+"hi": "Electrons, cyclic transition state में चलते हैं।"
+},
+{
+"en": "There are no intermediates.",
+"hi": "कोई intermediates नहीं।"
+}
+],
+"a": {
+"en": "Concerted, cyclic bond reorganization.",
+"hi": "Concerted, cyclic bond पुनर्व्यवस्था।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Allyl phenyl ether is heated to 200 °C. Give the product and mechanism.",
+"hi": "Allyl phenyl ether को 200 °C तक गर्म किया जाता है। Product और mechanism बताइए।"
+},
+"steps": [
+{
+"en": "A [3,3] shift moves the allyl group from O to the ortho carbon, giving a dienone.",
+"hi": "[3,3] shift, allyl group को O से ortho carbon पर ले जाता है, dienone देता है।"
+},
+{
+"en": "The dienone tautomerizes to regain aromaticity.",
+"hi": "Dienone, aromaticity पाने के लिए tautomerize होता है।"
+},
+{
+"en": "The product is 2-allylphenol.",
+"hi": "Product, 2-allylphenol है।"
+}
+],
+"a": {
+"en": "2-Allylphenol.",
+"hi": "2-Allylphenol।"
+},
+"mols": [
+[
+"C=CCOc1ccccc1",
+"allyl phenyl ether"
+],
+[
+"C=CCc1ccccc1O",
+"2-allylphenol"
+]
+]
+},
+{
+"q": {
+"en": "(E)-Crotyl phenyl ether undergoes Claisen rearrangement. Which carbon of the crotyl group bonds to the ring?",
+"hi": "(E)-Crotyl phenyl ether, Claisen rearrangement करता है। Crotyl group का कौन सा carbon, ring से जुड़ता है?"
+},
+"steps": [
+{
+"en": "In a [3,3] shift, the allyl unit is inverted: its C3 bonds to the ring.",
+"hi": "[3,3] shift में, allyl unit उलटा होता है: उसका C3, ring से जुड़ता है।"
+},
+{
+"en": "For crotyl, C3 carries the methyl group.",
+"hi": "Crotyl के लिए, C3 पर methyl group है।"
+},
+{
+"en": "Product: 2-(but-3-en-2-yl)phenol.",
+"hi": "Product: 2-(but-3-en-2-yl)phenol।"
+}
+],
+"a": {
+"en": "The methyl-bearing carbon: a branched chain.",
+"hi": "Methyl वाला carbon: branched chain।"
+},
+"mols": [
+[
+"C=CC(C)c1ccccc1O",
+"2-(but-3-en-2-yl)phenol"
+]
+]
+},
+{
+"q": {
+"en": "If both ortho positions are blocked, where does the allyl group end up?",
+"hi": "अगर दोनों ortho positions blocked हों, तो allyl group कहाँ जाता है?"
+},
+"steps": [
+{
+"en": "The first [3,3] shift still goes to the ortho carbon, but it cannot tautomerize.",
+"hi": "पहला [3,3] shift फिर भी ortho carbon पर जाता है, पर tautomerize नहीं कर सकता।"
+},
+{
+"en": "A second [3,3] (Cope) moves it to the para position.",
+"hi": "दूसरा [3,3] (Cope), इसे para position पर ले जाता है।"
+},
+{
+"en": "Two inversions restore the original allyl orientation.",
+"hi": "दो inversions, मूल allyl orientation वापस लाते हैं।"
+}
+],
+"a": {
+"en": "para-Allylphenol (para-Claisen).",
+"hi": "para-Allylphenol (para-Claisen)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Heating allyl phenyl ether at 200 °C gives mainly:",
+"hi": "Allyl phenyl ether को 200 °C पर गरम करने से मुख्य रूप से मिलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "[3,3] to the ortho carbon, then tautomerization: 2-allylphenol.",
+"hi": "Ortho carbon तक [3,3], फिर tautomerization: 2-allylphenol।"
+}
+],
+"why_not": {
+"en": "A, D: no fragmentation occurs; B: para product forms only when both ortho positions are blocked.",
+"hi": "A, D: कोई fragmentation नहीं; B: para product सिर्फ तब जब दोनों ortho positions blocked हों।"
+},
+"options": [
+{
+"en": "phenol + propene",
+"hi": "phenol + propene"
+},
+{
+"en": "4-allylphenol",
+"hi": "4-allylphenol"
+},
+{
+"en": "2-allylphenol",
+"hi": "2-allylphenol"
+},
+{
+"en": "allyl alcohol + benzene",
+"hi": "allyl alcohol + benzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A group migrates from C1 of an allyl unit to C3 while remaining attached through the same atom. The shift is classified as:",
+"hi": "एक group, allyl unit के C1 से C3 तक जाता है जबकि उसी atom से जुड़ा रहता है। Shift को classify किया जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Migrating atom is 1 at both bonds; the allyl end moves 1 → 3: [1,3].",
+"hi": "Migrate करने वाला atom दोनों bonds पर 1 है; allyl सिरा 1 → 3 जाता है: [1,3]।"
+}
+],
+"why_not": {
+"en": "A: both fragments would change; C: needs a five-membered TS; D: needs a pentadienyl unit.",
+"hi": "A: दोनों fragments बदलते; C: five-membered TS चाहिए; D: pentadienyl unit चाहिए।"
+},
+"options": [
+{
+"en": "[3,3]",
+"hi": "[3,3]"
+},
+{
+"en": "[1,3]",
+"hi": "[1,3]"
+},
+{
+"en": "[2,3]",
+"hi": "[2,3]"
+},
+{
+"en": "[1,5]",
+"hi": "[1,5]"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Claisen rearrangement of (E)-crotyl phenyl ether gives 2-(but-3-en-2-yl)phenol.\nReason (R): The new C–C bond forms from the terminal carbon of the allyl unit, so the group is attached 'inside out'.",
+"hi": "Assertion (A): (E)-Crotyl phenyl ether का Claisen rearrangement, 2-(but-3-en-2-yl)phenol देता है।\nReason (R): नया C–C bond, allyl unit के terminal carbon से बनता है, इसलिए group 'अंदर-बाहर' जुड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many atoms are in the cyclic transition state of a [2,3]-sigmatropic rearrangement?",
+"hi": "[2,3]-sigmatropic rearrangement की cyclic transition state में कितने atoms हैं?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "2 + 3 = 5.",
+"hi": "2 + 3 = 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,6-Dimethylphenyl allyl ether on heating gives mainly:",
+"hi": "2,6-Dimethylphenyl allyl ether गर्म करने पर मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Both ortho blocked: para product.",
+"hi": "दोनों ortho blocked: para product।"
+}
+],
+"why_not": {
+"en": "A: blocked. B: it reacts. C: no.",
+"hi": "A: blocked। B: react करता है। C: नहीं।"
+},
+"options": [
+{
+"en": "2-allyl product",
+"hi": "2-allyl product"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+},
+{
+"en": "the meta product",
+"hi": "the meta product"
+},
+{
+"en": "4-allyl-2,6-dimethylphenol",
+"hi": "4-allyl-2,6-dimethylphenol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A [1,5]H shift moves H:",
+"hi": "[1,5]H shift, H को ले जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "From C1 to C5.",
+"hi": "C1 से C5 पर।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "from C1 to C2",
+"hi": "from C1 to C2"
+},
+{
+"en": "from C1 to C5",
+"hi": "from C1 to C5"
+},
+{
+"en": "from O to C",
+"hi": "from O to C"
+},
+{
+"en": "between molecules",
+"hi": "between molecules"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The driving force for the final step of the aromatic Claisen rearrangement is:",
+"hi": "Aromatic Claisen rearrangement के अंतिम step का driving force है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Regaining aromaticity.",
+"hi": "Aromaticity वापस पाना।"
+}
+],
+"why_not": {
+"en": "A, B, D: not here.",
+"hi": "A, B, D: यहाँ नहीं।"
+},
+"options": [
+{
+"en": "loss of a gas",
+"hi": "loss of a gas"
+},
+{
+"en": "ring strain relief",
+"hi": "ring strain relief"
+},
+{
+"en": "regaining aromaticity",
+"hi": "regaining aromaticity"
+},
+{
+"en": "formation of a C=O bond",
+"hi": "formation of a C=O bond"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Claisen rearrangement of allyl phenyl ether is a [3,3]-sigmatropic shift.\nReason (R): The new σ bond joins atom 3 of each fragment counted from the old σ bond.",
+"hi": "Assertion (A): Allyl phenyl ether का Claisen rearrangement, [3,3]-sigmatropic shift है।\nReason (R): नया σ bond, पुराने σ bond से गिने गए हर टुकड़े के atom 3 को जोड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The first sigmatropic rearrangement was found when an allyl aryl ether was heated without solvent: an ortho-allyl phenol was formed. This is the Claisen rearrangement. Its key step is a one-step pericyclic reaction with three curly arrows round a six-membered ring, just like a Diels–Alder reaction, except that one arrow starts on a σ bond (the O–CH₂ bond) rather than on a π bond. No ions or charges are involved. The product of this step is a cyclohexa-2,4-dienone, which is simply a tautomer of a phenol; a fast ionic proton transfer then regenerates the aromatic ring.",
+"hi": "पहला sigmatropic rearrangement तब मिला जब allyl aryl ether को बिना solvent के गरम किया गया: ortho-allyl phenol बना। यह Claisen rearrangement है। इसका मुख्य step एक-step pericyclic reaction है जिसमें six-membered ring के चारों ओर तीन curly arrows हैं, बिल्कुल Diels–Alder reaction जैसा, सिवाय इसके कि एक arrow π bond की जगह σ bond (O–CH₂ bond) से शुरू होता है। कोई ion या charge शामिल नहीं। इस step का product cyclohexa-2,4-dienone है, जो बस phenol का tautomer है; फिर तेज़ ionic proton transfer, aromatic ring वापस बनाता है।"
+},
+{
+"en": "How do we know the allyl group does not simply fall off and re-attach? Label it. When the allyl unit carries a substituent at its far end, as in a crotyl (but-2-enyl) ether, the group is attached to the ring through what was its far end: it turns 'inside out'. A dissociation–recombination route would give mixtures; the cyclic mechanism forces the terminal carbon to form the new bond. Crossover experiments with two differently labelled ethers heated together also give no mixed products, confirming that the reaction is intramolecular.",
+"hi": "हम कैसे जानते हैं कि allyl group बस गिरकर फिर नहीं जुड़ता? उसे label कीजिए। जब allyl unit के दूर वाले सिरे पर substituent हो, जैसे crotyl (but-2-enyl) ether में, तो group ring से अपने दूर वाले सिरे से जुड़ता है: यह 'अंदर-बाहर' पलट जाता है। अलग होकर फिर जुड़ने वाला route mixtures देता; cyclic mechanism, terminal carbon को नया bond बनाने के लिए मजबूर करता है। दो अलग-अलग labelled ethers को साथ गरम करने वाले crossover experiments भी कोई mixed products नहीं देते, जिससे पुष्टि होती है कि reaction intramolecular है।"
+},
+{
+"en": "Reactions like this are called sigmatropic because a σ bond appears to move from one place to another. The numbers in square brackets describe how far it moves. Number both atoms of the old σ bond '1', then count along each fragment to the atoms that form the new σ bond. In the Claisen rearrangement both ends of the new bond are atom 3, so it is a [3,3]-sigmatropic rearrangement. The sum of the two numbers gives the size of the cyclic transition state: six atoms for [3,3], five for [2,3], six for [1,5].",
+"hi": "ऐसी reactions को sigmatropic कहते हैं क्योंकि एक σ bond एक जगह से दूसरी जगह जाता दिखता है। Square brackets में संख्याएँ बताती हैं कि यह कितना खिसकता है। पुराने σ bond के दोनों atoms को '1' number कीजिए, फिर हर fragment के साथ गिनते हुए उन atoms तक जाइए जो नया σ bond बनाते हैं। Claisen rearrangement में नए bond के दोनों सिरे atom 3 हैं, इसलिए यह [3,3]-sigmatropic rearrangement है। दोनों संख्याओं का जोड़ cyclic transition state का आकार देता है: [3,3] के लिए छह atoms, [2,3] के लिए पाँच, [1,5] के लिए छह।"
+},
+{
+"en": "The aromatic Claisen rearrangement usually needs 180–220 °C. If both ortho positions are blocked, the allyl group goes on to the para position by a second [3,3] shift, this time a Cope rearrangement of the dienone (topic 03), before tautomerization. Two inversions cancel, so in the para product the allyl group is attached through the same carbon that was originally bonded to oxygen. This double-inversion result is a neat test of the mechanism.",
+"hi": "Aromatic Claisen rearrangement को आम तौर पर 180–220 °C चाहिए। अगर दोनों ortho positions blocked हों, तो allyl group, tautomerization से पहले, दूसरे [3,3] shift से para position पर चला जाता है, इस बार dienone का Cope rearrangement (topic 03)। दो inversions एक-दूसरे को काट देते हैं, इसलिए para product में allyl group उसी carbon से जुड़ा होता है जो मूल रूप से oxygen से bonded था। यह double-inversion नतीजा mechanism की साफ़ जाँच है।"
+},
+{
+"en": "Sigmatropic rearrangements are also called sigmatropic shifts, and the two terms are used interchangeably. Like cycloadditions, they are concerted and stereospecific, and solvent and catalysts have only modest effects on their rates. Lewis acids such as BCl₃ do accelerate the aromatic Claisen, because coordination to oxygen weakens the C–O bond that breaks, and this allows the reaction to run near room temperature. Ortho-allyl phenols made in this way are useful intermediates. The allyl group can be isomerized, cleaved or cyclized onto the phenol oxygen to give benzofurans and chromans found in natural products.",
+"hi": "Sigmatropic rearrangements को sigmatropic shifts भी कहते हैं, और दोनों शब्द एक-दूसरे की जगह use होते हैं। Cycloadditions की तरह ये concerted और stereospecific हैं, और solvent व catalysts का इनकी rates पर मामूली असर होता है। BCl₃ जैसे Lewis acids, aromatic Claisen को तेज़ करते हैं, क्योंकि oxygen से coordination टूटने वाले C–O bond को कमज़ोर करता है, और इससे reaction लगभग room temperature पर चल सकती है। इस तरह बने ortho-allyl phenols उपयोगी intermediates हैं। Allyl group को isomerize, cleave या phenol oxygen पर cyclize करके natural products में मिलने वाले benzofurans और chromans बनाए जा सकते हैं।"
+}
+],
+"fig": "k01_claisen_mech",
+"key": {
+"en": "Sigmatropic rearrangement: one σ bond breaks as another forms, π bonds shift, one cyclic step. Claisen: allyl aryl (or vinyl) ether → [3,3] → ortho-allyl dienone → phenol. Label [i,j] by counting from the old σ bond (1,1) to the new one; ring size of the TS = i + j.",
+"hi": "Sigmatropic rearrangement: एक σ bond टूटता है जब दूसरा बनता है, π bonds खिसकते हैं, एक cyclic step। Claisen: allyl aryl (या vinyl) ether → [3,3] → ortho-allyl dienone → phenol। पुराने σ bond (1,1) से नए तक गिनकर [i,j] label कीजिए; TS की ring size = i + j।"
+},
+"figs": [
+"k01_claisen_mech",
+"g01_claisen_aromatic"
+]
+}
+]
+},
+"ORG-32-02": {
+"examples": [
+{
+"q": {
+"en": "Allyl vinyl ether is heated. Give the product.",
+"hi": "Allyl vinyl ether को गर्म किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "[3,3] shift: the C–O σ bond breaks and a C–C σ bond forms.",
+"hi": "[3,3] shift: C–O σ bond टूटता है और C–C σ bond बनता है।"
+},
+{
+"en": "The vinyl ether becomes a C=O.",
+"hi": "Vinyl ether, C=O बनता है।"
+},
+{
+"en": "The product is pent-4-enal, a γ,δ-unsaturated aldehyde.",
+"hi": "Product, pent-4-enal है, γ,δ-unsaturated aldehyde।"
+}
+],
+"a": {
+"en": "Pent-4-enal.",
+"hi": "Pent-4-enal।"
+},
+"mols": [
+[
+"C=COCC=C",
+"allyl vinyl ether"
+],
+[
+"C=CCCC=O",
+"pent-4-enal"
+]
+]
+},
+{
+"q": {
+"en": "Why does the aliphatic Claisen give E-alkenes selectively?",
+"hi": "Aliphatic Claisen, selectively E-alkenes क्यों देता है?"
+},
+"steps": [
+{
+"en": "The six-atom TS adopts a chair.",
+"hi": "Six-atom TS, chair लेता है।"
+},
+{
+"en": "A substituent on the allylic carbon prefers the equatorial position.",
+"hi": "Allylic carbon पर substituent, equatorial position पसंद करता है।"
+},
+{
+"en": "An equatorial substituent becomes trans on the new double bond: E.",
+"hi": "Equatorial substituent, नए double bond पर trans होता है: E।"
+}
+],
+"a": {
+"en": "Chair TS, equatorial R → E-alkene.",
+"hi": "Chair TS, equatorial R → E-alkene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the Claisen rearrangement essentially irreversible?",
+"hi": "Claisen rearrangement मूलतः irreversible क्यों है?"
+},
+"steps": [
+{
+"en": "A C=C and a C–O bond become a C–C and a C=O bond.",
+"hi": "एक C=C और एक C–O bond, एक C–C और एक C=O bond बनते हैं।"
+},
+{
+"en": "The C=O bond is much stronger than a C=C bond.",
+"hi": "C=O bond, C=C bond से बहुत मज़बूत है।"
+},
+{
+"en": "The reaction is strongly exothermic.",
+"hi": "Reaction बहुत exothermic है।"
+}
+],
+"a": {
+"en": "C=O formation drives it.",
+"hi": "C=O बनना इसे चलाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is an allyl vinyl ether made from an allylic alcohol?",
+"hi": "Allylic alcohol से allyl vinyl ether कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Heat the allylic alcohol with ethyl vinyl ether and Hg(OAc)₂ (vinyl exchange).",
+"hi": "Allylic alcohol को ethyl vinyl ether और Hg(OAc)₂ के साथ गर्म कीजिए (vinyl exchange)।"
+},
+{
+"en": "Or heat it with an acetal and acid: an alkoxy-exchange then elimination gives the vinyl ether.",
+"hi": "या acetal और acid के साथ गर्म कीजिए: alkoxy-exchange फिर elimination, vinyl ether देता है।"
+},
+{
+"en": "The ether rearranges in the same pot.",
+"hi": "Ether उसी pot में rearrange होता है।"
+}
+],
+"a": {
+"en": "Vinyl exchange or acetal exchange.",
+"hi": "Vinyl exchange या acetal exchange।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Prop-2-en-1-ol (allyl alcohol) is heated with 2,2-dimethoxypropane and a trace of acid. Give the final product.",
+"hi": "Prop-2-en-1-ol (allyl alcohol) को 2,2-dimethoxypropane और थोड़े acid के साथ गर्म किया जाता है। अंतिम product बताइए।"
+},
+"steps": [
+{
+"en": "Exchange and elimination give allyl isopropenyl ether.",
+"hi": "Exchange और elimination, allyl isopropenyl ether देते हैं।"
+},
+{
+"en": "[3,3] shift moves the allyl group to the vinyl CH₂ carbon.",
+"hi": "[3,3] shift, allyl group को vinyl CH₂ carbon पर ले जाता है।"
+},
+{
+"en": "The product is hex-5-en-2-one.",
+"hi": "Product, hex-5-en-2-one है।"
+}
+],
+"a": {
+"en": "Hex-5-en-2-one.",
+"hi": "Hex-5-en-2-one।"
+},
+"mols": [
+[
+"C=CCCC(C)=O",
+"hex-5-en-2-one"
+]
+]
+},
+{
+"q": {
+"en": "Why is methanol removed during the acetal exchange?",
+"hi": "Acetal exchange के दौरान methanol क्यों हटाया जाता है?"
+},
+"steps": [
+{
+"en": "Each step of vinyl ether formation releases MeOH.",
+"hi": "Vinyl ether बनने का हर step, MeOH छोड़ता है।"
+},
+{
+"en": "The equilibria are unfavourable unless MeOH is removed.",
+"hi": "MeOH हटाए बिना equilibria प्रतिकूल हैं।"
+},
+{
+"en": "Distilling it out pushes the reaction to the vinyl ether.",
+"hi": "इसे distill करने से reaction, vinyl ether की ओर जाती है।"
+}
+],
+"a": {
+"en": "Le Chatelier: remove MeOH.",
+"hi": "Le Chatelier: MeOH हटाइए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give the reagents and product of a Johnson–Claisen rearrangement of but-2-en-1-ol.",
+"hi": "But-2-en-1-ol के Johnson–Claisen rearrangement के reagents और product बताइए।"
+},
+"steps": [
+{
+"en": "Heat with triethyl orthoacetate, CH₃C(OEt)₃, and a trace of propanoic acid.",
+"hi": "Triethyl orthoacetate, CH₃C(OEt)₃, और थोड़े propanoic acid के साथ गर्म कीजिए।"
+},
+{
+"en": "A ketene acetal forms and undergoes [3,3].",
+"hi": "Ketene acetal बनता है और [3,3] करता है।"
+},
+{
+"en": "The product is a γ,δ-unsaturated ester: ethyl 3-methylpent-4-enoate.",
+"hi": "Product, γ,δ-unsaturated ester है: ethyl 3-methylpent-4-enoate।"
+}
+],
+"a": {
+"en": "Ethyl 3-methylpent-4-enoate.",
+"hi": "Ethyl 3-methylpent-4-enoate।"
+},
+"mols": [
+[
+"CC=CCO",
+"but-2-en-1-ol"
+],
+[
+"C=CC(C)CC(=O)OCC",
+"product ester"
+]
+]
+},
+{
+"q": {
+"en": "How does a Johnson–Claisen transfer chirality?",
+"hi": "Johnson–Claisen, chirality कैसे transfer करता है?"
+},
+"steps": [
+{
+"en": "Start from a single enantiomer of a secondary allylic alcohol.",
+"hi": "Secondary allylic alcohol के एक enantiomer से शुरू कीजिए।"
+},
+{
+"en": "The C–O stereocentre is destroyed, but in the chair TS the new C–C bond forms on one face only.",
+"hi": "C–O stereocentre नष्ट होता है, पर chair TS में नया C–C bond सिर्फ़ एक face पर बनता है।"
+},
+{
+"en": "The new stereocentre is created with high ee.",
+"hi": "नया stereocentre, ज़्यादा ee के साथ बनता है।"
+}
+],
+"a": {
+"en": "1,3-Chirality transfer through the chair.",
+"hi": "Chair से 1,3-chirality transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the Eschenmoser–Claisen give instead?",
+"hi": "Eschenmoser–Claisen इसकी जगह क्या देता है?"
+},
+"steps": [
+{
+"en": "It uses N,N-dimethylacetamide dimethyl acetal.",
+"hi": "यह N,N-dimethylacetamide dimethyl acetal इस्तेमाल करता है।"
+},
+{
+"en": "A ketene N,O-acetal forms and rearranges.",
+"hi": "Ketene N,O-acetal बनता है और rearrange होता है।"
+},
+{
+"en": "The product is a γ,δ-unsaturated amide.",
+"hi": "Product, γ,δ-unsaturated amide है।"
+}
+],
+"a": {
+"en": "γ,δ-Unsaturated amide.",
+"hi": "γ,δ-Unsaturated amide।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The aliphatic Claisen rearrangement is a general synthesis of:",
+"hi": "Aliphatic Claisen rearrangement किसका सामान्य synthesis है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "γ,δ-Unsaturated carbonyl compounds.",
+"hi": "γ,δ-Unsaturated carbonyl compounds।"
+}
+],
+"why_not": {
+"en": "A: conjugated enones come from aldol condensations; B: from Claisen condensations (a different reaction); C: these are starting materials.",
+"hi": "A: conjugated enones, aldol condensations से; B: Claisen condensations से (अलग reaction); C: ये starting materials हैं।"
+},
+"options": [
+{
+"en": "α,β-unsaturated carbonyl compounds",
+"hi": "α,β-unsaturated carbonyl compounds"
+},
+{
+"en": "1,3-dicarbonyl compounds",
+"hi": "1,3-dicarbonyl compounds"
+},
+{
+"en": "allylic alcohols",
+"hi": "allylic alcohols"
+},
+{
+"en": "γ,δ-unsaturated carbonyl compounds",
+"hi": "γ,δ-unsaturated carbonyl compounds"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A secondary allylic alcohol R–CH(OH)–CH=CH₂ is heated with MeCH(OMe)₂ and EtCO₂H. The new C=C in the product is mainly:",
+"hi": "Secondary allylic alcohol R–CH(OH)–CH=CH₂ को MeCH(OMe)₂ और EtCO₂H के साथ गरम किया गया। Product में नया C=C मुख्य रूप से है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "R equatorial in the chair TS → E.",
+"hi": "Chair TS में R equatorial → E।"
+}
+],
+"why_not": {
+"en": "A: from R axial (disfavoured); C: the chair is strongly preferred; D: no ring is formed.",
+"hi": "A: R axial से (नापसंद); C: chair बहुत पसंदीदा है; D: कोई ring नहीं बनती।"
+},
+"options": [
+{
+"en": "Z",
+"hi": "Z"
+},
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "a 1:1 mixture of E and Z",
+"hi": "a 1:1 mixture of E and Z"
+},
+{
+"en": "exocyclic",
+"hi": "exocyclic"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the acid-catalysed formation of an allyl vinyl ether from an acetal, the first methanol is displaced by an SN2 reaction.\nReason (R): Acetals lose protonated OR groups to form oxonium ions.",
+"hi": "Assertion (A): Acetal से allyl vinyl ether के acid-catalysed निर्माण में पहला methanol, SN2 reaction से हटाया जाता है।\nReason (R): Acetals, protonated OR groups खोकर oxonium ions बनाते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A is false (SN1 via oxonium ion); R is true.",
+"hi": "A गलत (oxonium ion से SN1); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Plan a synthesis of ethyl (E)-hex-4-enoate using a Johnson–Claisen rearrangement. Give the allylic alcohol needed.",
+"hi": "Johnson–Claisen rearrangement से ethyl (E)-hex-4-enoate का synthesis plan कीजिए। ज़रूरी allylic alcohol दीजिए।"
+},
+"answer": "But-3-en-2-ol + MeC(OEt)₃, EtCO₂H, heat.",
+"steps": [
+{
+"en": "Target ethyl (E)-hex-4-enoate: EtO₂C–CH₂–CH₂–CH=CH–CH₃. Disconnect C2–C3: the CH₂CO₂Et comes from MeC(OEt)₃; C3–C6 come from the allylic alcohol, attached to O through C5.",
+"hi": "Target ethyl (E)-hex-4-enoate: EtO₂C–CH₂–CH₂–CH=CH–CH₃। C2–C3 disconnect कीजिए: CH₂CO₂Et, MeC(OEt)₃ से आता है; C3–C6, allylic alcohol से, C5 के ज़रिए O से जुड़े।"
+},
+{
+"en": "Alcohol: but-3-en-2-ol, CH₂=CH–CH(OH)–CH₃. Heat with MeC(OEt)₃ and a little EtCO₂H; the Me goes equatorial in the chair, giving the E alkene.",
+"hi": "Alcohol: but-3-en-2-ol, CH₂=CH–CH(OH)–CH₃। MeC(OEt)₃ और थोड़े EtCO₂H के साथ गरम कीजिए; Me, chair में equatorial जाता है, E alkene देते हुए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-Hex-3-en-2-ol (single enantiomer) is heated with triethyl orthoacetate and a trace of propanoic acid. The product is:",
+"hi": "(E)-Hex-3-en-2-ol (एक enantiomer) को triethyl orthoacetate और थोड़े propanoic acid के साथ गर्म किया जाता है। Product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ketene acetal formation then [3,3] shift moves the C=C and transfers chirality to the new C3 stereocentre.",
+"hi": "Ketene acetal बनना फिर [3,3] shift, C=C को खिसकाता है और chirality को नए C3 stereocentre तक ले जाता है।"
+}
+],
+"why_not": {
+"en": "B: chirality is transferred, not lost. C: the orthoester exchange is only the first step. A: wrong connectivity.",
+"hi": "B: chirality स्थानांतरित होती है, खोती नहीं। C: orthoester exchange सिर्फ पहला step है। A: गलत connectivity।"
+},
+"options": [
+{
+"en": "ethyl 2-methylhex-3-enoate",
+"hi": "ethyl 2-methylhex-3-enoate"
+},
+{
+"en": "ethyl hex-3-enoate, racemic",
+"hi": "ethyl hex-3-enoate, racemic"
+},
+{
+"en": "the ethyl ether of the starting alcohol",
+"hi": "the ethyl ether of the starting alcohol"
+},
+{
+"en": "ethyl 3-ethylhex-4-enoate, E, enantiomerically enriched",
+"hi": "ethyl 3-ethylhex-4-enoate, E, enantiomerically enriched"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heating allyl vinyl ether gives:",
+"hi": "Allyl vinyl ether गर्म करने पर देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Pent-4-enal.",
+"hi": "Pent-4-enal।"
+}
+],
+"why_not": {
+"en": "A: conjugated isomer, not formed. C, D: no.",
+"hi": "A: conjugated isomer, नहीं बनता। C, D: नहीं।"
+},
+"options": [
+{
+"en": "pent-2-enal",
+"hi": "pent-2-enal"
+},
+{
+"en": "pent-4-enal",
+"hi": "pent-4-enal"
+},
+{
+"en": "pentan-2-one",
+"hi": "pentan-2-one"
+},
+{
+"en": "cyclopentanol",
+"hi": "cyclopentanol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Eschenmoser–Claisen rearrangement gives a γ,δ-unsaturated:",
+"hi": "Eschenmoser–Claisen rearrangement, γ,δ-unsaturated देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Amide.",
+"hi": "Amide।"
+}
+],
+"why_not": {
+"en": "A: Johnson. B: Ireland. D: vinyl ether route.",
+"hi": "A: Johnson। B: Ireland। D: vinyl ether route।"
+},
+"options": [
+{
+"en": "ester",
+"hi": "ester"
+},
+{
+"en": "acid",
+"hi": "acid"
+},
+{
+"en": "amide",
+"hi": "amide"
+},
+{
+"en": "aldehyde",
+"hi": "aldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The aliphatic Claisen gives E-alkenes because:",
+"hi": "Aliphatic Claisen, E-alkenes देता है क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Equatorial substituent in a chair TS.",
+"hi": "Chair TS में equatorial substituent।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "substituents are equatorial in a chair TS",
+"hi": "substituents are equatorial in a chair TS"
+},
+{
+"en": "the TS is a boat",
+"hi": "the TS is a boat"
+},
+{
+"en": "E-alkenes form by isomerization afterwards",
+"hi": "E-alkenes form by isomerization afterwards"
+},
+{
+"en": "the reaction is radical",
+"hi": "the reaction is radical"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The same reaction occurs without the aromatic ring. An allyl vinyl ether rearranges on heating to a γ,δ-unsaturated carbonyl compound; this is the aliphatic Claisen (or Claisen–Cope) rearrangement. The simplest example converts allyl vinyl ether into pent-4-enal. The [3,3] shift goes through a chair-like transition state, in which the two p orbitals that form the new σ bond point straight at each other while the remaining p orbitals are already parallel to the σ bond that breaks.",
+"hi": "यही reaction aromatic ring के बिना भी होती है। Allyl vinyl ether गरम करने पर γ,δ-unsaturated carbonyl compound में rearrange होता है; यह aliphatic Claisen (या Claisen–Cope) rearrangement है। सबसे सरल उदाहरण allyl vinyl ether को pent-4-enal में बदलता है। [3,3] shift, chair-जैसी transition state से होता है, जिसमें नया σ bond बनाने वाले दो p orbitals सीधे एक-दूसरे की ओर इशारा करते हैं जबकि बाकी p orbitals, टूटने वाले σ bond के पहले से parallel होते हैं।"
+},
+{
+"en": "The chair has stereochemical consequences. If the carbon next to oxygen in the allyl part carries a substituent R, R can be equatorial or axial in the chair. Equatorial is strongly preferred, and with R equatorial the two carbons that become the new C=C hold their substituents trans: the product is the E alkene. The trans geometry is already present in the preferred conformation of the starting material and is carried through the transition state into the product. Typical E:Z ratios exceed 90:10.",
+"hi": "Chair के stereochemical नतीजे हैं। अगर allyl हिस्से में oxygen के बगल वाले carbon पर substituent R हो, तो R, chair में equatorial या axial हो सकता है। Equatorial ज़ोरदार पसंद है, और R equatorial होने पर नया C=C बनने वाले दो carbons अपने substituents को trans रखते हैं: product E alkene है। Trans geometry, starting material की पसंदीदा conformation में पहले से मौजूद है और transition state से होकर product तक जाती है। आम E:Z ratios 90:10 से ऊपर होते हैं।"
+},
+{
+"en": "How do we make allyl vinyl ethers? The allyl half is easy, since allylic alcohols are stable. The vinyl half is the problem: 'vinyl alcohol' is only the enol of acetaldehyde. The solution is to heat the allylic alcohol with an acetal of the aldehyde and an acid catalyst. The alcohol first displaces one methoxy group (an SN1 acetal exchange via an oxonium ion; never an SN2), then a second methanol is lost by E1 elimination to give the vinyl ether. Methanol distils out, and the allyl vinyl ether rearranges as it forms, so it need not be isolated. Propanoic acid is the usual catalyst because its high boiling point lets the whole mixture be heated.",
+"hi": "Allyl vinyl ethers कैसे बनाएँ? Allyl हिस्सा आसान है, क्योंकि allylic alcohols stable हैं। Vinyl हिस्सा समस्या है: 'vinyl alcohol' सिर्फ acetaldehyde का enol है। हल है allylic alcohol को aldehyde के acetal और acid catalyst के साथ गरम करना। Alcohol पहले एक methoxy group को हटाता है (oxonium ion से SN1 acetal exchange; कभी SN2 नहीं), फिर दूसरा methanol, E1 elimination से निकलकर vinyl ether देता है। Methanol distil होकर निकलता है, और allyl vinyl ether बनते ही rearrange होता है, इसलिए उसे अलग करना ज़रूरी नहीं। Propanoic acid आम catalyst है क्योंकि उसका ऊँचा boiling point पूरे mixture को गरम करने देता है।"
+},
+{
+"en": "The method is flexible. Acetals of aldehydes give γ,δ-unsaturated aldehydes; ketone acetals (such as 2,2-dimethoxypropane) give ketones; orthoesters such as MeC(OEt)₃ give esters (the Johnson–Claisen variant); and amide acetals such as MeC(OMe)₂NMe₂ give amides (the Eschenmoser–Claisen variant). In every case the C=C ends up between the γ and δ carbons, counted from the carbonyl group. So whenever a target contains a γ,δ-unsaturated carbonyl group, think of a Claisen rearrangement; and because of the chair, think of it as a way of making E-alkenes too.",
+"hi": "तरीका लचीला है। Aldehydes के acetals, γ,δ-unsaturated aldehydes देते हैं; ketone acetals (जैसे 2,2-dimethoxypropane) ketones देते हैं; MeC(OEt)₃ जैसे orthoesters, esters देते हैं (Johnson–Claisen variant); और MeC(OMe)₂NMe₂ जैसे amide acetals, amides देते हैं (Eschenmoser–Claisen variant)। हर case में C=C, carbonyl group से गिनते हुए, γ और δ carbons के बीच पहुँचता है। इसलिए जब भी target में γ,δ-unsaturated carbonyl group हो, Claisen rearrangement सोचिए; और chair के कारण, इसे E-alkenes बनाने का तरीका भी मानिए।"
+},
+{
+"en": "Why does the reaction run only one way? Orbital symmetry allows a [3,3] shift in both directions. The Claisen product has a C=O π bond and a C–C σ bond, whereas the starting ether has a C=C π bond and a C–O σ bond. Exactly as for keto and enol tautomers, the carbonyl combination is more stable by roughly 70 kJ mol⁻¹, so the equilibrium lies far on the side of the carbonyl compound.",
+"hi": "Reaction सिर्फ एक दिशा में क्यों चलती है? Orbital symmetry, [3,3] shift को दोनों दिशाओं में allow करती है। Claisen product में C=O π bond और C–C σ bond है, जबकि starting ether में C=C π bond और C–O σ bond। बिल्कुल keto और enol tautomers की तरह, carbonyl combination लगभग 70 kJ mol⁻¹ ज़्यादा stable है, इसलिए equilibrium, carbonyl compound की तरफ़ बहुत दूर है।"
+},
+{
+"en": "The chair also transfers chirality. If the allylic alcohol is a single enantiomer, the stereocentre at the carbinol carbon is destroyed, but a new one is created at the other end of the allyl unit, on a defined face. A secondary allylic alcohol of known configuration therefore gives a product with a new stereocentre of predictable configuration, together with an E double bond. This '1,3-chirality transfer' is widely used in natural-product synthesis.",
+"hi": "Chair, chirality भी स्थानांतरित करती है। अगर allylic alcohol एक single enantiomer है, तो carbinol carbon का stereocentre नष्ट हो जाता है, पर allyl unit के दूसरे सिरे पर, एक तय face पर, नया stereocentre बनता है। इसलिए ज्ञात configuration वाला secondary allylic alcohol, E double bond के साथ, predictable configuration वाले नए stereocentre वाला product देता है। यह '1,3-chirality transfer', natural-product synthesis में व्यापक रूप से use होता है।"
+},
+{
+"en": "The Johnson orthoester Claisen is a convenient way to turn an allylic alcohol into a γ,δ-unsaturated ester: the alcohol is heated with triethyl orthoacetate and a trace of propanoic acid, a mixed orthoester loses ethanol to form a ketene acetal, and this rearranges in situ. The new C=C is formed with high E selectivity through a chair transition state, and a stereocentre at the allylic carbinol is transferred to the new C–C bond (chirality transfer), so an enantiomerically pure allylic alcohol gives an enantiomerically pure ester. Rearrangements of allyl vinyl ethers can be accelerated by water or by Lewis acids such as Pd(II), Al(III) and boron reagents, and chiral Lewis acids make some Claisen rearrangements enantioselective.",
+"hi": "Johnson orthoester Claisen, allylic alcohol को γ,δ-unsaturated ester में बदलने का सुविधाजनक तरीका है: alcohol को triethyl orthoacetate और थोड़े propanoic acid के साथ गर्म किया जाता है, mixed orthoester, ethanol खोकर ketene acetal बनाता है, और यह in situ rearrange होता है। Chair transition state से नया C=C उच्च E selectivity से बनता है, और allylic carbinol पर stereocentre, नए C–C bond तक स्थानांतरित होता है (chirality transfer), इसलिए enantiomerically शुद्ध allylic alcohol, enantiomerically शुद्ध ester देता है। Allyl vinyl ethers के rearrangements को पानी या Pd(II), Al(III) और boron reagents जैसे Lewis acids से तेज़ किया जा सकता है, और chiral Lewis acids, कुछ Claisen rearrangements को enantioselective बनाते हैं।"
+}
+],
+"fig": "k02_claisen_chair",
+"key": {
+"en": "Aliphatic Claisen: allyl vinyl ether → γ,δ-unsaturated carbonyl via a chair TS; a substituent next to O goes equatorial → E-alkene. Make the ether in situ from an allylic alcohol + acetal/orthoester/amide acetal (H⁺, heat). C=O formation drives the reaction.",
+"hi": "Aliphatic Claisen: allyl vinyl ether → chair TS से γ,δ-unsaturated carbonyl; O के बगल का substituent equatorial जाता है → E-alkene। Ether को allylic alcohol + acetal/orthoester/amide acetal (H⁺, heat) से in situ बनाइए। C=O बनना reaction को चलाता है।"
+},
+"figs": [
+"k02_claisen_chair",
+"g02_claisen_variants"
+]
+}
+]
+},
+"ORG-32-03": {
+"examples": [
+{
+"q": {
+"en": "Classify the [3,3] shift using Woodward–Hoffmann components.",
+"hi": "Woodward–Hoffmann components से [3,3] shift classify कीजिए।"
+},
+"steps": [
+{
+"en": "Components: π2s + σ2s + π2s (chair TS).",
+"hi": "Components: π2s + σ2s + π2s (chair TS)।"
+},
+{
+"en": "Three (4q+2)s components: count 3.",
+"hi": "तीन (4q+2)s components: गिनती 3।"
+},
+{
+"en": "Odd: thermally allowed.",
+"hi": "विषम: thermally allowed।"
+}
+],
+"a": {
+"en": "π2s + σ2s + π2s, count 3: allowed.",
+"hi": "π2s + σ2s + π2s, गिनती 3: allowed।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are thermal suprafacial [1,3]H shifts not observed?",
+"hi": "Thermal suprafacial [1,3]H shifts क्यों नहीं दिखते?"
+},
+"steps": [
+{
+"en": "Components: σ2s (C–H) + π2s: count 2, even.",
+"hi": "Components: σ2s (C–H) + π2s: गिनती 2, सम।"
+},
+{
+"en": "Suprafacial is forbidden; antarafacial would need the H to reach the opposite face of a short π system.",
+"hi": "Suprafacial forbidden है; antarafacial के लिए H को छोटे π system की उलटी face तक पहुँचना पड़ता।"
+},
+{
+"en": "Geometrically impossible, so [1,3]H shifts do not occur thermally.",
+"hi": "ज्यामितीय रूप से असंभव, इसलिए [1,3]H shifts thermally नहीं होते।"
+}
+],
+"a": {
+"en": "Forbidden suprafacially, impossible antarafacially.",
+"hi": "Suprafacially forbidden, antarafacially असंभव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can a [1,5]H shift occur suprafacially?",
+"hi": "[1,5]H shift, suprafacially क्यों हो सकता है?"
+},
+"steps": [
+{
+"en": "Components: σ2s + π4s.",
+"hi": "Components: σ2s + π4s।"
+},
+{
+"en": "Only σ2s counts: total 1, odd.",
+"hi": "सिर्फ़ σ2s गिना जाता है: कुल 1, विषम।"
+},
+{
+"en": "Thermally allowed suprafacially.",
+"hi": "Suprafacially thermally allowed।"
+}
+],
+"a": {
+"en": "Count 1: allowed.",
+"hi": "गिनती 1: allowed।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "3-Methylhexa-1,5-diene is heated. What does the Cope give?",
+"hi": "3-Methylhexa-1,5-diene को गर्म किया जाता है। Cope क्या देता है?"
+},
+"steps": [
+{
+"en": "[3,3] shift: break C3–C4, form C1–C6.",
+"hi": "[3,3] shift: C3–C4 तोड़िए, C1–C6 बनाइए।"
+},
+{
+"en": "The product is a new 1,5-diene.",
+"hi": "Product, एक नया 1,5-diene है।"
+},
+{
+"en": "Here the more substituted alkene forms: hepta-1,5-diene (with an internal C=C).",
+"hi": "यहाँ ज़्यादा substituted alkene बनता है: hepta-1,5-diene (अंदरूनी C=C के साथ)।"
+}
+],
+"a": {
+"en": "Hepta-1,5-diene (more substituted alkene favoured).",
+"hi": "Hepta-1,5-diene (ज़्यादा substituted alkene favoured)।"
+},
+"mols": [
+[
+"C=CCC(C)C=C",
+"3-methylhexa-1,5-diene"
+],
+[
+"C=CCCC=CC",
+"hepta-1,5-diene"
+]
+]
+},
+{
+"q": {
+"en": "Why does cis-1,2-divinylcyclopropane rearrange near room temperature?",
+"hi": "cis-1,2-divinylcyclopropane, कमरे के तापमान के पास क्यों rearrange होता है?"
+},
+"steps": [
+{
+"en": "It is a 1,5-diene whose central σ bond is in a strained cyclopropane.",
+"hi": "यह एक 1,5-diene है जिसका केंद्रीय σ bond, strained cyclopropane में है।"
+},
+{
+"en": "A Cope releases ~115 kJ mol⁻¹ of ring strain.",
+"hi": "Cope, ~115 kJ mol⁻¹ ring strain छोड़ता है।"
+},
+{
+"en": "Through a boat TS it gives cyclohepta-1,4-diene.",
+"hi": "Boat TS से यह cyclohepta-1,4-diene देता है।"
+}
+],
+"a": {
+"en": "Strain release; cyclohepta-1,4-diene.",
+"hi": "Strain release; cyclohepta-1,4-diene।"
+},
+"mols": [
+[
+"C1=CCC=CCC1",
+"cyclohepta-1,4-diene"
+]
+]
+},
+{
+"q": {
+"en": "Why is the Cope rearrangement of hexa-1,5-diene itself not useful?",
+"hi": "Hexa-1,5-diene का Cope rearrangement खुद उपयोगी क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "The product is identical to the starting material (degenerate).",
+"hi": "Product, starting material जैसा ही है (degenerate)।"
+},
+{
+"en": "There is no driving force.",
+"hi": "कोई driving force नहीं।"
+},
+{
+"en": "Useful Copes need strain release, conjugation or a C=O (oxy-Cope).",
+"hi": "उपयोगी Copes को strain release, conjugation या C=O (oxy-Cope) चाहिए।"
+}
+],
+"a": {
+"en": "Degenerate: needs a driving force.",
+"hi": "Degenerate: driving force चाहिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Heating hexa-1,5-diene causes a Cope rearrangement whose product is:",
+"hi": "Hexa-1,5-diene को गरम करने से Cope rearrangement होता है जिसका product है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Degenerate: the same molecule.",
+"hi": "Degenerate: वही molecule।"
+}
+],
+"why_not": {
+"en": "A: that would be a cyclization with loss of unsaturation; C: needs a [1,3]H shift; D: needs oxidation.",
+"hi": "A: वह unsaturation खोते हुए cyclization होता; C: [1,3]H shift चाहिए; D: oxidation चाहिए।"
+},
+"options": [
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "hexa-1,5-diene (identical to the starting material)",
+"hi": "hexa-1,5-diene (identical to the starting material)"
+},
+{
+"en": "hexa-1,3-diene",
+"hi": "hexa-1,3-diene"
+},
+{
+"en": "benzene",
+"hi": "benzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A σ bond that reacts with retention at one end and inversion at the other is a:",
+"hi": "जो σ bond एक सिरे पर retention और दूसरे पर inversion से react करे, वह है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mixed behaviour = antarafacial: σ2a.",
+"hi": "Mixed व्यवहार = antarafacial: σ2a।"
+}
+],
+"why_not": {
+"en": "A: σ2s needs retention/retention or inversion/inversion; B: ω is a single p orbital; D: it is a σ bond.",
+"hi": "A: σ2s को retention/retention या inversion/inversion चाहिए; B: ω एक p orbital है; D: यह σ bond है।"
+},
+"options": [
+{
+"en": "σ2s component",
+"hi": "σ2s component"
+},
+{
+"en": "ω2s component",
+"hi": "ω2s component"
+},
+{
+"en": "σ2a component",
+"hi": "σ2a component"
+},
+{
+"en": "π2a component",
+"hi": "π2a component"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): cis-1,2-Divinylcyclopropane rearranges to cyclohepta-1,4-diene near room temperature.\nReason (R): The [3,3] shift breaks a strained cyclopropane σ bond.",
+"hi": "Assertion (A): cis-1,2-Divinylcyclopropane, लगभग room temperature पर cyclohepta-1,4-diene में rearrange होता है।\nReason (R): [3,3] shift एक strained cyclopropane σ bond तोड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; strain relief is the driving force.",
+"hi": "दोनों सही; strain relief प्रेरक बल है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For the [3,3] shift described as π2s + σ2a + π2a, what is the Woodward–Hoffmann count of (4q+2)s plus (4r)a components?",
+"hi": "π2s + σ2a + π2a के रूप में वर्णित [3,3] shift के लिए (4q+2)s और (4r)a components की Woodward–Hoffmann गिनती क्या है?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "Only π2s counts: 1 (odd, allowed).",
+"hi": "सिर्फ π2s गिना जाता है: 1 (odd, allowed)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-1,2-Divinylcyclopropane rearranges to:",
+"hi": "cis-1,2-Divinylcyclopropane, किसमें rearrange होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cyclohepta-1,4-diene.",
+"hi": "Cyclohepta-1,4-diene।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "benzene",
+"hi": "benzene"
+},
+{
+"en": "hexa-1,3,5-triene",
+"hi": "hexa-1,3,5-triene"
+},
+{
+"en": "cyclohepta-1,4-diene",
+"hi": "cyclohepta-1,4-diene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A thermal suprafacial [1,5]H shift has a Woodward–Hoffmann count of:",
+"hi": "Thermal suprafacial [1,5]H shift की Woodward–Hoffmann गिनती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1 (odd): allowed.",
+"hi": "1 (विषम): allowed।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Cope rearrangement of hexa-1,5-diene is:",
+"hi": "Hexa-1,5-diene का Cope rearrangement है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Degenerate.",
+"hi": "Degenerate।"
+}
+],
+"why_not": {
+"en": "A: no driving force. B: allowed. D: thermal.",
+"hi": "A: कोई driving force नहीं। B: allowed। D: thermal।"
+},
+"options": [
+{
+"en": "strongly exothermic",
+"hi": "strongly exothermic"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "degenerate",
+"hi": "degenerate"
+},
+{
+"en": "photochemical",
+"hi": "photochemical"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Thermal [1,3]H shifts are not observed.\nReason (R): A suprafacial [1,3]H shift is forbidden and an antarafacial one is geometrically impossible.",
+"hi": "Assertion (A): Thermal [1,3]H shifts नहीं दिखते।\nReason (R): Suprafacial [1,3]H shift forbidden है और antarafacial ज्यामितीय रूप से असंभव।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A frontier-orbital description of [3,3] shifts is possible but awkward, because there are not two separate molecules finding each other across space. The Woodward–Hoffmann method works neatly. The components are two π2 bonds and one σ2 bond. Draw them in the chair geometry with orbitals only at their ends and join the ends that form or keep bonds. Labelled one way, the components are π2s + σ2a + π2a. Only π2s counts, as a (4q+2)s component; the a-components with 4q+2 electrons do not count. The total is one, which is odd, so the reaction is thermally allowed.",
+"hi": "[3,3] shifts का frontier-orbital वर्णन संभव पर अटपटा है, क्योंकि space के पार एक-दूसरे को ढूँढते दो अलग molecules नहीं हैं। Woodward–Hoffmann तरीका साफ़ काम करता है। Components दो π2 bonds और एक σ2 bond हैं। उन्हें chair geometry में, सिर्फ सिरों पर orbitals के साथ बनाइए, और जो सिरे bonds बनाते या रखते हैं उन्हें जोड़िए। एक तरह label करने पर components π2s + σ2a + π2a हैं। सिर्फ π2s, (4q+2)s component के रूप में गिना जाता है; 4q+2 electrons वाले a-components नहीं गिने जाते। कुल एक है, जो odd है, इसलिए reaction thermally allowed है।"
+},
+{
+"en": "What does s or a mean for a σ bond? A σ bond reacts at each end with either the large lobe of its sp³ orbital (retention) or the small back lobe (inversion). Retention at both ends, or inversion at both, is suprafacial; retention at one end and inversion at the other is antarafacial. If you join the orbitals differently, the labels change, but the count does not: making the σ bond σ2s also turns one π bond into π2a, and the total stays one. Any valid way of drawing it gives the same answer.",
+"hi": "σ bond के लिए s या a का क्या अर्थ है? σ bond हर सिरे पर अपने sp³ orbital के बड़े lobe (retention) या छोटे पिछले lobe (inversion) से react करता है। दोनों सिरों पर retention, या दोनों पर inversion, suprafacial है; एक सिरे पर retention और दूसरे पर inversion, antarafacial है। अगर आप orbitals को अलग तरह से जोड़ें, labels बदलते हैं पर गिनती नहीं: σ bond को σ2s बनाने से एक π bond, π2a बन जाता है, और कुल एक ही रहता है। बनाने का कोई भी सही तरीका वही उत्तर देता है।"
+},
+{
+"en": "The Cope rearrangement is the all-carbon [3,3] shift of a 1,5-diene. In its simplest form, hexa-1,5-diene, starting material and product are identical: the reaction is degenerate and can be detected only by labelling. To make a Cope rearrangement useful, something must make the product more stable than the starting material. Possibilities include strain released from a small ring, a more substituted or conjugated alkene in the product, or a carbonyl group formed at the end (topic 04).",
+"hi": "Cope rearrangement, 1,5-diene का all-carbon [3,3] shift है। इसके सबसे सरल रूप, hexa-1,5-diene, में starting material और product एक जैसे हैं: reaction degenerate है और सिर्फ labelling से पहचानी जा सकती है। Cope rearrangement को उपयोगी बनाने के लिए किसी चीज़ को product को starting material से ज़्यादा stable बनाना होगा। संभावनाएँ हैं छोटी ring से strain का निकलना, product में ज़्यादा substituted या conjugated alkene, या अंत में बनता carbonyl group (topic 04)।"
+},
+{
+"en": "cis-1,2-Divinylcyclopropane shows strain at work. It rearranges completely to cyclohepta-1,4-diene at about 35 °C, because breaking the weak, strained σ bond of the three-membered ring more than pays for the new σ bond. The cis isomer is needed so that the two vinyl groups can reach each other in a boat-like transition state. Nature uses the same reaction: a brown seaweed releases a divinylcyclopropane sex pheromone that switches itself off within minutes by Cope rearrangement to the inactive cycloheptadiene ectocarpene. This gives a precisely timed signal that does not linger in the sea.",
+"hi": "cis-1,2-Divinylcyclopropane, strain को काम करते दिखाता है। यह लगभग 35 °C पर पूरी तरह cyclohepta-1,4-diene में rearrange होता है, क्योंकि three-membered ring का कमज़ोर, strained σ bond टूटना, नए σ bond की कीमत से ज़्यादा चुका देता है। Cis isomer ज़रूरी है ताकि दोनों vinyl groups, boat-जैसी transition state में एक-दूसरे तक पहुँच सकें। प्रकृति यही reaction use करती है: एक brown seaweed, divinylcyclopropane sex pheromone छोड़ता है जो Cope rearrangement से निष्क्रिय cycloheptadiene ectocarpene में बदलकर मिनटों में खुद को बंद कर देता है। इससे ठीक समय वाला signal मिलता है जो समुद्र में टिका नहीं रहता।"
+},
+{
+"en": "Substitution also helps. A 1,5-diene with terminal (monosubstituted) alkenes rearranges towards an isomer with trisubstituted alkenes, because more substituted alkenes are more stable (ORG-15). Conjugation in the product has the same effect. In every case the rule for the direction is thermodynamic: orbital symmetry decides only whether the reaction is possible.",
+"hi": "Substitution भी मदद करता है। Terminal (monosubstituted) alkenes वाला 1,5-diene, trisubstituted alkenes वाले isomer की ओर rearrange होता है, क्योंकि ज़्यादा substituted alkenes ज़्यादा stable हैं (ORG-15)। Product में conjugation का भी यही असर है। हर case में दिशा का नियम thermodynamic है: orbital symmetry सिर्फ तय करती है कि reaction संभव है या नहीं।"
+},
+{
+"en": "Cope rearrangements usually prefer a chair transition state, just like the Claisen, so the geometry of the alkenes in the starting diene decides the relative configuration of new stereocentres. Rigid systems such as divinylcyclopropanes are the exception, because there the two vinyl groups can only reach each other in a boat.",
+"hi": "Cope rearrangements, Claisen की तरह, आम तौर पर chair transition state पसंद करते हैं, इसलिए starting diene के alkenes की geometry, नए stereocentres का relative configuration तय करती है। Divinylcyclopropanes जैसे rigid systems अपवाद हैं, क्योंकि वहाँ दोनों vinyl groups सिर्फ boat में एक-दूसरे तक पहुँच सकते हैं।"
+},
+{
+"en": "Most [3,3] shifts prefer a chair transition state, but ring constraints can force a boat. cis-1,2-Divinylcyclopropane rearranges to cyclohepta-1,4-diene below room temperature through a boat transition state, because the chair would lead to an impossibly strained E,E-cycloheptadiene; the release of cyclopropane strain makes the reaction fast and irreversible.",
+"hi": "ज़्यादातर [3,3] shifts, chair transition state पसंद करते हैं, पर ring बंधन boat को मजबूर कर सकते हैं। cis-1,2-Divinylcyclopropane, कमरे के तापमान से नीचे boat transition state से cyclohepta-1,4-diene में rearrange होता है, क्योंकि chair, असंभव रूप से strained E,E-cycloheptadiene देगा; cyclopropane strain से राहत, reaction को तेज़ और अपरिवर्तनीय बनाती है।"
+}
+],
+"fig": "g03_cope",
+"key": {
+"en": "[3,3] shifts are thermally allowed (π2s + σ2a + π2a: count = 1). The σ bond is s if it reacts with retention or inversion at both ends, a if mixed. Orbital symmetry allows both directions; product stability (C=O, strain relief, substitution, conjugation) decides which way it goes.",
+"hi": "[3,3] shifts thermally allowed हैं (π2s + σ2a + π2a: गिनती = 1)। σ bond s है अगर दोनों सिरों पर retention या inversion से react करे, mixed हो तो a। Orbital symmetry दोनों दिशाएँ allow करती है; product की stability (C=O, strain relief, substitution, conjugation) तय करती है कि वह किस ओर जाए।"
+},
+"figs": [
+"g03_cope"
+]
+}
+]
+},
+"ORG-32-04": {
+"examples": [
+{
+"q": {
+"en": "Hexa-1,5-dien-3-ol is heated. What does the oxy-Cope give?",
+"hi": "Hexa-1,5-dien-3-ol को गर्म किया जाता है। Oxy-Cope क्या देता है?"
+},
+"steps": [
+{
+"en": "[3,3] shift gives an enol.",
+"hi": "[3,3] shift, enol देता है।"
+},
+{
+"en": "The enol tautomerizes to a carbonyl compound.",
+"hi": "Enol, carbonyl compound में tautomerize होता है।"
+},
+{
+"en": "Product: hex-5-enal.",
+"hi": "Product: hex-5-enal।"
+}
+],
+"a": {
+"en": "Hex-5-enal (irreversible by tautomerization).",
+"hi": "Hex-5-enal (tautomerization से irreversible)।"
+},
+"mols": [
+[
+"C=CCC(O)C=C",
+"hexa-1,5-dien-3-ol"
+],
+[
+"C=CCCCC=O",
+"hex-5-enal"
+]
+]
+},
+{
+"q": {
+"en": "Why does KH and 18-crown-6 accelerate the oxy-Cope by up to 10¹⁷?",
+"hi": "KH और 18-crown-6, oxy-Cope को 10¹⁷ गुना तक तेज़ क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "KH forms the potassium alkoxide.",
+"hi": "KH, potassium alkoxide बनाता है।"
+},
+{
+"en": "18-Crown-6 binds K⁺, giving a 'naked', very electron-rich alkoxide.",
+"hi": "18-Crown-6, K⁺ को बाँधता है, 'नग्न', बहुत electron-rich alkoxide देता है।"
+},
+{
+"en": "O⁻ weakens the adjacent C–C σ bond and gives an enolate directly.",
+"hi": "O⁻, पास के C–C σ bond को कमज़ोर करता है और सीधे enolate देता है।"
+}
+],
+"a": {
+"en": "Anionic oxy-Cope: room temperature or below.",
+"hi": "Anionic oxy-Cope: कमरे के तापमान या कम।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can the anionic oxy-Cope expand a ring by four carbons?",
+"hi": "Anionic oxy-Cope, ring को चार carbons से कैसे बढ़ा सकता है?"
+},
+"steps": [
+{
+"en": "Add vinyl Grignard to a 2-vinylcycloalkanone: a 1,2-divinylcycloalkanol.",
+"hi": "2-vinylcycloalkanone में vinyl Grignard जोड़िए: 1,2-divinylcycloalkanol।"
+},
+{
+"en": "Anionic oxy-Cope breaks the ring C–C bond between the two vinyl-bearing carbons.",
+"hi": "Anionic oxy-Cope, दो vinyl वाले carbons के बीच ring C–C bond तोड़ता है।"
+},
+{
+"en": "The ring grows by four carbons, e.g. six → ten.",
+"hi": "Ring चार carbons से बढ़ती है, जैसे छह → दस।"
+}
+],
+"a": {
+"en": "Ring expansion by four.",
+"hi": "चार से ring expansion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Allyl propanoate is treated with LDA, then Me₃SiCl, then warmed and hydrolysed. Give the product.",
+"hi": "Allyl propanoate को LDA, फिर Me₃SiCl से treat करके, गर्म और hydrolyse किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "LDA forms the ester enolate; Me₃SiCl traps it as a silyl ketene acetal.",
+"hi": "LDA, ester enolate बनाता है; Me₃SiCl उसे silyl ketene acetal के रूप में trap करता है।"
+},
+{
+"en": "[3,3] shift (Ireland–Claisen) at room temperature gives a silyl ester.",
+"hi": "कमरे के तापमान पर [3,3] shift (Ireland–Claisen), silyl ester देता है।"
+},
+{
+"en": "Hydrolysis gives 2-methylpent-4-enoic acid.",
+"hi": "Hydrolysis, 2-methylpent-4-enoic acid देता है।"
+}
+],
+"a": {
+"en": "2-Methylpent-4-enoic acid.",
+"hi": "2-Methylpent-4-enoic acid।"
+},
+"mols": [
+[
+"CCC(=O)OCC=C",
+"allyl propanoate"
+],
+[
+"C=CCC(C)C(=O)O",
+"product acid"
+]
+]
+},
+{
+"q": {
+"en": "Why does the Ireland–Claisen run at room temperature while the ordinary Claisen needs ~150 °C?",
+"hi": "Ireland–Claisen कमरे के तापमान पर क्यों चलता है जबकि सामान्य Claisen को ~150 °C चाहिए?"
+},
+"steps": [
+{
+"en": "The silyl ketene acetal is very electron-rich.",
+"hi": "Silyl ketene acetal बहुत electron-rich है।"
+},
+{
+"en": "The extra donor (OSiR₃) on the vinyl ether accelerates the [3,3].",
+"hi": "Vinyl ether पर अतिरिक्त donor (OSiR₃), [3,3] को तेज़ करता है।"
+},
+{
+"en": "Like the anionic oxy-Cope, a donor at the right position lowers the barrier.",
+"hi": "Anionic oxy-Cope की तरह, सही position पर donor, barrier घटाता है।"
+}
+],
+"a": {
+"en": "Electron-rich ketene acetal.",
+"hi": "Electron-rich ketene acetal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is citral made industrially from prenol and prenal?",
+"hi": "Prenol और prenal से citral, औद्योगिक रूप से कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Prenol and prenal form a dienyl ether (mixed acetal → elimination).",
+"hi": "Prenol और prenal, dienyl ether बनाते हैं (mixed acetal → elimination)।"
+},
+{
+"en": "A Claisen rearrangement gives an aldehyde with a 1,5-diene.",
+"hi": "Claisen rearrangement, 1,5-diene वाला aldehyde देता है।"
+},
+{
+"en": "A Cope follows to give citral.",
+"hi": "उसके बाद Cope, citral देता है।"
+}
+],
+"a": {
+"en": "Claisen then Cope: citral.",
+"hi": "पहले Claisen फिर Cope: citral।"
+},
+"mols": [
+[
+"CC(C)=CCCC(C)=CC=O",
+"citral"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The anionic oxy-Cope rearrangement is accelerated by using:",
+"hi": "Anionic oxy-Cope rearrangement को तेज़ करने के लिए use होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "KH (often with 18-crown-6) to make the potassium alkoxide.",
+"hi": "Potassium alkoxide बनाने के लिए KH (अक्सर 18-crown-6 के साथ)।"
+}
+],
+"why_not": {
+"en": "B: acid gives no alkoxide; A: would hydrogenate the alkenes; D: a reducing agent, irrelevant.",
+"hi": "B: acid से alkoxide नहीं; A: alkenes को hydrogenate करता; D: reducing agent, अप्रासंगिक।"
+},
+"options": [
+{
+"en": "Pd/C and H₂",
+"hi": "Pd/C and H₂"
+},
+{
+"en": "dilute H₂SO₄",
+"hi": "dilute H₂SO₄"
+},
+{
+"en": "KH and 18-crown-6",
+"hi": "KH and 18-crown-6"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Allyl propanoate is treated with LDA and Me₃SiCl, warmed and then hydrolysed. The product is:",
+"hi": "Allyl propanoate को LDA और Me₃SiCl से treat करके गरम किया और फिर hydrolyse किया। Product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ireland–Claisen: 2-methylpent-4-enoic acid.",
+"hi": "Ireland–Claisen: 2-methylpent-4-enoic acid।"
+}
+],
+"why_not": {
+"en": "A: simple ester hydrolysis; B: wrong connectivity; C: the methyl ends up α to CO₂H, not β.",
+"hi": "A: सिर्फ ester hydrolysis; B: गलत connectivity; C: methyl, CO₂H के α पर पहुँचता है, β पर नहीं।"
+},
+"options": [
+{
+"en": "allyl alcohol + propanoic acid",
+"hi": "allyl alcohol + propanoic acid"
+},
+{
+"en": "hex-5-enoic acid",
+"hi": "hex-5-enoic acid"
+},
+{
+"en": "3-methylpent-4-enoic acid",
+"hi": "3-methylpent-4-enoic acid"
+},
+{
+"en": "2-methylpent-4-enoic acid",
+"hi": "2-methylpent-4-enoic acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the citral process the Cope step follows the Claisen step spontaneously on heating.\nReason (R): The Cope product has two trisubstituted alkenes and a conjugated enal in place of terminal alkenes.",
+"hi": "Assertion (A): Citral process में Cope step, गरम करने पर Claisen step के बाद अपने-आप होता है।\nReason (R): Cope product में terminal alkenes की जगह दो trisubstituted alkenes और conjugated enal है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why the potassium alkoxide of a 1,5-dien-3-ol rearranges up to 10¹⁷ times faster than the neutral alcohol, and give the product from hexa-1,5-dien-3-ol.",
+"hi": "समझाइए कि 1,5-dien-3-ol का potassium alkoxide, neutral alcohol से 10¹⁷ गुना तक तेज़ क्यों rearrange होता है, और hexa-1,5-dien-3-ol से product दीजिए।"
+},
+"answer": "Enolate conjugation stabilizes the TS; product hex-5-enal.",
+"steps": [
+{
+"en": "The product is an enolate in which O⁻ is conjugated with the new C=C; conjugation develops in the TS, stabilizing it more than the localized alkoxide starting material. A free K⁺–O⁻ (crown ether) maximizes this.",
+"hi": "Product enolate है जिसमें O⁻, नए C=C से conjugated है; TS में conjugation विकसित होता है, जो उसे localized alkoxide starting material से ज़्यादा stable करता है। Free K⁺–O⁻ (crown ether) इसे अधिकतम करता है।"
+},
+{
+"en": "Hexa-1,5-dien-3-ol → potassium enolate of hex-5-enal → H₂O → hex-5-enal.",
+"hi": "Hexa-1,5-dien-3-ol → hex-5-enal का potassium enolate → H₂O → hex-5-enal।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Ireland–Claisen rearrangement converts an allyl ester into:",
+"hi": "Ireland–Claisen rearrangement, allyl ester को किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "γ,δ-Unsaturated acid.",
+"hi": "γ,δ-Unsaturated acid।"
+}
+],
+"why_not": {
+"en": "A: Eschenmoser. C, D: no.",
+"hi": "A: Eschenmoser। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a γ,δ-unsaturated amide",
+"hi": "a γ,δ-unsaturated amide"
+},
+{
+"en": "a γ,δ-unsaturated carboxylic acid",
+"hi": "a γ,δ-unsaturated carboxylic acid"
+},
+{
+"en": "a lactone",
+"hi": "a lactone"
+},
+{
+"en": "an allyl alcohol",
+"hi": "an allyl alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The product of the oxy-Cope rearrangement is a:",
+"hi": "Oxy-Cope rearrangement का product है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "δ,ε-Unsaturated carbonyl.",
+"hi": "δ,ε-Unsaturated carbonyl।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "1,5-diol",
+"hi": "1,5-diol"
+},
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "allyl ether",
+"hi": "allyl ether"
+},
+{
+"en": "δ,ε-unsaturated carbonyl compound",
+"hi": "δ,ε-unsaturated carbonyl compound"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 1,2-divinylcyclohexanol undergoes anionic oxy-Cope. The ring size of the product is:",
+"hi": "1,2-divinylcyclohexanol, anionic oxy-Cope करता है। Product की ring size है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "6 + 4 = 10.",
+"hi": "6 + 4 = 10।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong count.",
+"hi": "A, B, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "12",
+"hi": "12"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Ireland–Claisen rearrangement occurs at room temperature.\nReason (R): The silyl ketene acetal is an electron-rich vinyl ether.",
+"hi": "Assertion (A): Ireland–Claisen rearrangement, कमरे के तापमान पर होता है।\nReason (R): Silyl ketene acetal, electron-rich vinyl ether है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Putting an OH group on carbon 3 of a 1,5-diene turns the Cope rearrangement into the oxy-Cope rearrangement. The [3,3] shift now gives an enol, which tautomerizes to a carbonyl compound, and the formation of C=O pulls the reaction forward. Hexa-1,5-dien-3-ol gives hex-5-enal. The neutral reaction still needs heating to about 200 °C. A dramatic improvement came when the alcohol was first converted to its potassium alkoxide with KH (often with 18-crown-6 to separate the ion pair). This anionic oxy-Cope rearrangement is 10¹⁰ to 10¹⁷ times faster and often runs at or below room temperature.",
+"hi": "1,5-diene के carbon 3 पर OH group लगाने से Cope rearrangement, oxy-Cope rearrangement बन जाता है। [3,3] shift अब enol देता है, जो carbonyl compound में tautomerize होता है, और C=O का बनना reaction को आगे खींचता है। Hexa-1,5-dien-3-ol, hex-5-enal देता है। Neutral reaction को अब भी लगभग 200 °C तक गरम करना पड़ता है। नाटकीय सुधार तब आया जब alcohol को पहले KH से उसके potassium alkoxide में बदला गया (अक्सर ion pair को अलग करने के लिए 18-crown-6 के साथ)। यह anionic oxy-Cope rearrangement 10¹⁰ से 10¹⁷ गुना तेज़ है और अक्सर room temperature या उससे नीचे चलता है।"
+},
+{
+"en": "The reason is that the product is a potassium enolate, in which the negative charge is delocalized onto carbon through the new π bond, whereas the starting alkoxide is localized. As the transition state develops, conjugation grows between O⁻ and the forming C=C, so the transition state is stabilized as well as the product. The reaction is powerful enough to make strained products. A four-membered ring can be expanded into an eight-membered ring containing a bridgehead trans alkene, which would normally be forbidden by Bredt's rule (ORG-15). Ring expansions by four carbons, for example from six- to ten-membered rings, are a standard use of the anionic oxy-Cope.",
+"hi": "कारण यह है कि product potassium enolate है, जिसमें negative charge नए π bond के ज़रिए carbon पर delocalized है, जबकि starting alkoxide localized है। जैसे-जैसे transition state बनती है, O⁻ और बनते C=C के बीच conjugation बढ़ता है, इसलिए product के साथ transition state भी stable होती है। Reaction इतनी शक्तिशाली है कि strained products बना सकती है। Four-membered ring को bridgehead trans alkene वाली eight-membered ring में बढ़ाया जा सकता है, जिसे आम तौर पर Bredt's rule (ORG-15) मना करता। चार carbons से ring expansion, जैसे six- से ten-membered rings, anionic oxy-Cope का मानक उपयोग है।"
+},
+{
+"en": "A related idea combines an oxygen in the ring with one outside it. Deprotonating an allyl ester with LDA gives an ester enolate. This is an allyl vinyl ether in which the vinyl carbon also carries O⁻, and it undergoes the Claisen rearrangement at or slightly above room temperature. This is the Ireland–Claisen rearrangement. The enolate is often trapped first as a silyl ketene acetal with Me₃SiCl, which is easier to handle; after the [3,3] shift, aqueous work-up gives a γ,δ-unsaturated carboxylic acid. The geometry of the enolate and the chair transition state control the relative configuration of the two new stereocentres, and an E-alkene is formed as in the ordinary Claisen.",
+"hi": "एक संबंधित विचार ring के अंदर एक oxygen और बाहर एक को जोड़ता है। Allyl ester को LDA से deprotonate करने पर ester enolate मिलता है। यह ऐसा allyl vinyl ether है जिसके vinyl carbon पर O⁻ भी है, और यह room temperature पर या थोड़ा ऊपर Claisen rearrangement करता है। यह Ireland–Claisen rearrangement है। Enolate को अक्सर पहले Me₃SiCl से silyl ketene acetal के रूप में पकड़ा जाता है, जिसे संभालना आसान है; [3,3] shift के बाद aqueous work-up, γ,δ-unsaturated carboxylic acid देता है। Enolate की geometry और chair transition state, दोनों नए stereocentres का relative configuration control करते हैं, और साधारण Claisen की तरह E-alkene बनता है।"
+},
+{
+"en": "Industry uses two [3,3] shifts in a row to make citral, a key intermediate for vitamin A and fragrances. Both halves come from one C₅ precursor: prenol (3-methylbut-2-en-1-ol) and 3-methylbut-2-enal. They condense to a dienyl allyl ether, which undergoes a Claisen rearrangement to give an aldehyde that is itself a 1,5-diene. A Cope rearrangement follows; it is favourable because the product has two trisubstituted alkenes in place of terminal ones, and its C=C is conjugated with C=O. In the process the prenyl group walks from one end of the molecule to the other, inverting twice.",
+"hi": "Industry, vitamin A और fragrances के मुख्य intermediate citral को बनाने के लिए लगातार दो [3,3] shifts use करती है। दोनों हिस्से एक C₅ precursor से आते हैं: prenol (3-methylbut-2-en-1-ol) और 3-methylbut-2-enal। ये जुड़कर dienyl allyl ether बनाते हैं, जो Claisen rearrangement से ऐसा aldehyde देता है जो खुद 1,5-diene है। फिर Cope rearrangement होता है; यह अनुकूल है क्योंकि product में terminal alkenes की जगह दो trisubstituted alkenes हैं, और इसका C=C, C=O से conjugated है। इस प्रक्रिया में prenyl group, molecule के एक सिरे से दूसरे तक चलता है, दो बार उलटते हुए।"
+},
+{
+"en": "The common feature of all these reactions is an oxygen substituent that becomes a carbonyl group, or an enolate, in the product. The oxy-Cope gives δ,ε-unsaturated carbonyl compounds and the Claisen family gives γ,δ-unsaturated ones. These two patterns are worth recognizing in target molecules, because each points straight to a [3,3] disconnection.",
+"hi": "इन सभी reactions की साझा विशेषता एक oxygen substituent है जो product में carbonyl group या enolate बनता है। Oxy-Cope, δ,ε-unsaturated carbonyl compounds देता है और Claisen परिवार γ,δ-unsaturated वाले। Target molecules में इन दो patterns को पहचानना फायदेमंद है, क्योंकि हर एक सीधे [3,3] disconnection की ओर इशारा करता है।"
+},
+{
+"en": "In the Ireland–Claisen rearrangement the ester enolate is trapped as its silyl ketene acetal before it can undergo aldol or Claisen condensation, and the rearrangement then occurs at or below room temperature through a chair transition state. Because E- and Z-enolates give different diastereomers, the enolization conditions matter: LDA in THF and LDA in THF–HMPA give opposite enolate geometries and therefore opposite relative configurations of the two new stereocentres. The anionic oxy-Cope rearrangement is similarly accelerated: the potassium alkoxide (KH, 18-crown-6) has a higher-energy ground state than the alcohol, and rearranges at or near room temperature with the same chair preference as the neutral reaction.",
+"hi": "Ireland–Claisen rearrangement में ester enolate को aldol या Claisen condensation से पहले उसके silyl ketene acetal के रूप में trap किया जाता है, और फिर rearrangement कमरे के तापमान या उससे नीचे chair transition state से होता है। क्योंकि E- और Z-enolates अलग diastereomers देते हैं, enolization परिस्थितियाँ मायने रखती हैं: THF में LDA और THF–HMPA में LDA, विपरीत enolate geometries और इसलिए दो नए stereocentres की विपरीत relative configurations देते हैं। Anionic oxy-Cope rearrangement इसी तरह तेज़ होता है: potassium alkoxide (KH, 18-crown-6) का ground state, alcohol से ऊँची energy का है, और यह neutral reaction जैसी chair पसंद के साथ कमरे के तापमान या उसके पास rearrange होता है।"
+}
+],
+"fig": "k03_oxycope_mech",
+"key": {
+"en": "Oxy-Cope: 3-hydroxy-1,5-diene → enol → carbonyl. Anionic oxy-Cope (KH, 18-crown-6) is 10¹⁰–10¹⁷ times faster and is used for four-carbon ring expansions. Ireland–Claisen: allyl ester + LDA (± Me₃SiCl) → [3,3] → γ,δ-unsaturated acid. Citral: Claisen then Cope.",
+"hi": "Oxy-Cope: 3-hydroxy-1,5-diene → enol → carbonyl। Anionic oxy-Cope (KH, 18-crown-6) 10¹⁰–10¹⁷ गुना तेज़ है और चार-carbon ring expansions में use होता है। Ireland–Claisen: allyl ester + LDA (± Me₃SiCl) → [3,3] → γ,δ-unsaturated acid। Citral: पहले Claisen फिर Cope।"
+},
+"figs": [
+"k03_oxycope_mech",
+"g04_ireland_citral"
+]
+}
+]
+},
+"ORG-32-05": {
+"examples": [
+{
+"q": {
+"en": "Which atoms form the six-membered ring in the [3,3] step of the Fischer indole synthesis?",
+"hi": "Fischer indole synthesis के [3,3] step में six-membered ring कौन से atoms बनाते हैं?"
+},
+"steps": [
+{
+"en": "The ene-hydrazine: C=C–N–N–C(aryl)=C(ortho).",
+"hi": "Ene-hydrazine: C=C–N–N–C(aryl)=C(ortho)।"
+},
+{
+"en": "The N–N σ bond breaks.",
+"hi": "N–N σ bond टूटता है।"
+},
+{
+"en": "A new C–C bond forms between the enamine carbon and the ortho carbon.",
+"hi": "Enamine carbon और ortho carbon के बीच नया C–C bond बनता है।"
+}
+],
+"a": {
+"en": "C–C–N–N–C–C ring; N–N breaks, C–C forms.",
+"hi": "C–C–N–N–C–C ring; N–N टूटता है, C–C बनता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does acetophenone phenylhydrazone give 2-phenylindole?",
+"hi": "Acetophenone phenylhydrazone, 2-phenylindole क्यों देता है?"
+},
+"steps": [
+{
+"en": "Only the methyl side can form the ene-hydrazine.",
+"hi": "सिर्फ़ methyl वाली तरफ़, ene-hydrazine बना सकती है।"
+},
+{
+"en": "The [3,3] then forms the C3–C3a bond.",
+"hi": "फिर [3,3], C3–C3a bond बनाता है।"
+},
+{
+"en": "The phenyl ends up at C2.",
+"hi": "Phenyl, C2 पर होता है।"
+}
+],
+"a": {
+"en": "2-Phenylindole.",
+"hi": "2-Phenylindole।"
+},
+"mols": [
+[
+"c1ccc(-c2cc3ccccc3[nH]2)cc1",
+"2-phenylindole"
+]
+]
+},
+{
+"q": {
+"en": "Why does benzophenone phenylhydrazone fail in the Fischer synthesis?",
+"hi": "Benzophenone phenylhydrazone, Fischer synthesis में क्यों fail होता है?"
+},
+"steps": [
+{
+"en": "The ketone has no α-H.",
+"hi": "Ketone में α-H नहीं है।"
+},
+{
+"en": "No ene-hydrazine can form.",
+"hi": "Ene-hydrazine नहीं बन सकता।"
+},
+{
+"en": "So the [3,3] step is impossible.",
+"hi": "इसलिए [3,3] step असंभव है।"
+}
+],
+"a": {
+"en": "No enolizable α-H, no indole.",
+"hi": "Enolizable α-H नहीं, indole नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Methylcyclohex-2-en-1-ol is treated with CrO₃/H⁺. Give the product.",
+"hi": "1-Methylcyclohex-2-en-1-ol को CrO₃/H⁺ से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "A tertiary alcohol cannot be oxidized directly.",
+"hi": "Tertiary alcohol, सीधे oxidise नहीं हो सकता।"
+},
+{
+"en": "The chromate ester undergoes a [3,3] shift, moving O to the other end of the allyl unit.",
+"hi": "Chromate ester, [3,3] shift करता है, O को allyl unit के दूसरे सिरे पर ले जाता है।"
+},
+{
+"en": "The new secondary chromate is oxidized: 3-methylcyclohex-2-enone.",
+"hi": "नया secondary chromate oxidise होता है: 3-methylcyclohex-2-enone।"
+}
+],
+"a": {
+"en": "3-Methylcyclohex-2-enone.",
+"hi": "3-Methylcyclohex-2-enone।"
+},
+"mols": [
+[
+"CC1(O)C=CCCC1",
+"tertiary allylic alcohol"
+],
+[
+"CC1=CC(=O)CCC1",
+"3-methylcyclohex-2-enone"
+]
+]
+},
+{
+"q": {
+"en": "Why is this called an 'oxidative transposition'?",
+"hi": "इसे 'oxidative transposition' क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "The oxygen moves (transposes) from C1 to C3 of the allyl system.",
+"hi": "Oxygen, allyl system के C1 से C3 पर खिसकता है।"
+},
+{
+"en": "The alkene moves too.",
+"hi": "Alkene भी खिसकता है।"
+},
+{
+"en": "Then oxidation gives an enone.",
+"hi": "फिर oxidation, enone देता है।"
+}
+],
+"a": {
+"en": "1,3-Oxygen shift then oxidation.",
+"hi": "1,3-Oxygen shift फिर oxidation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is PCC often used for this transposition?",
+"hi": "इस transposition के लिए अक्सर PCC क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "PCC is a mild Cr(VI) reagent in CH₂Cl₂.",
+"hi": "PCC, CH₂Cl₂ में mild Cr(VI) reagent है।"
+},
+{
+"en": "It forms the chromate ester readily.",
+"hi": "यह आसानी से chromate ester बनाता है।"
+},
+{
+"en": "Yields of transposed enones are high under mild conditions.",
+"hi": "Mild conditions में transposed enones की yields ज़्यादा हैं।"
+}
+],
+"a": {
+"en": "Mild, convenient Cr(VI).",
+"hi": "Mild, सुविधाजनक Cr(VI)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the Fischer indole synthesis, the bond broken in the [3,3] step is:",
+"hi": "Fischer indole synthesis में [3,3] step में टूटने वाला bond है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The weak N–N σ bond.",
+"hi": "कमज़ोर N–N σ bond।"
+}
+],
+"why_not": {
+"en": "A: C–H is lost later during rearomatization; C: tautomerizes before the shift; D: the ketone skeleton is kept.",
+"hi": "A: C–H बाद में rearomatization में निकलता है; C: shift से पहले tautomerize होता है; D: ketone skeleton बना रहता है।"
+},
+"options": [
+{
+"en": "an aromatic C–H bond",
+"hi": "an aromatic C–H bond"
+},
+{
+"en": "the N–N bond",
+"hi": "the N–N bond"
+},
+{
+"en": "the C=N bond",
+"hi": "the C=N bond"
+},
+{
+"en": "a C–C bond of the ketone",
+"hi": "a C–C bond of the ketone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Methylcyclohex-2-en-1-ol with CrO₃/H⁺ gives:",
+"hi": "1-Methylcyclohex-2-en-1-ol, CrO₃/H⁺ के साथ देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Chromate ester [3,3] then oxidation: 3-methylcyclohex-2-enone.",
+"hi": "Chromate ester [3,3] फिर oxidation: 3-methylcyclohex-2-enone।"
+}
+],
+"why_not": {
+"en": "A: the allylic system allows reaction; B: wrong position; D: Cr(VI) does not epoxidize here.",
+"hi": "A: allylic system reaction की अनुमति देता है; B: गलत position; D: Cr(VI) यहाँ epoxidize नहीं करता।"
+},
+"options": [
+{
+"en": "no reaction (tertiary alcohol)",
+"hi": "no reaction (tertiary alcohol)"
+},
+{
+"en": "2-methylcyclohex-2-enone",
+"hi": "2-methylcyclohex-2-enone"
+},
+{
+"en": "3-methylcyclohex-2-enone",
+"hi": "3-methylcyclohex-2-enone"
+},
+{
+"en": "1-methylcyclohexene oxide",
+"hi": "1-methylcyclohexene oxide"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Benzophenone phenylhydrazone gives no indole under Fischer conditions.\nReason (R): The ketone has no α-hydrogen, so no ene-hydrazine can form.",
+"hi": "Assertion (A): Benzophenone phenylhydrazone, Fischer conditions में कोई indole नहीं देता।\nReason (R): Ketone में α-hydrogen नहीं है, इसलिए ene-hydrazine नहीं बन सकता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many molecules of NH₃ are lost when one phenylhydrazone gives one indole in the Fischer synthesis?",
+"hi": "Fischer synthesis में एक phenylhydrazone से एक indole बनने पर NH₃ के कितने molecules निकलते हैं?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "One NH₃.",
+"hi": "एक NH₃।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetophenone phenylhydrazone under Fischer conditions gives:",
+"hi": "Fischer conditions में acetophenone phenylhydrazone देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2-Phenylindole.",
+"hi": "2-Phenylindole।"
+}
+],
+"why_not": {
+"en": "A: wrong regiochemistry. B, D: no.",
+"hi": "A: गलत regiochemistry। B, D: नहीं।"
+},
+"options": [
+{
+"en": "3-phenylindole",
+"hi": "3-phenylindole"
+},
+{
+"en": "carbazole",
+"hi": "carbazole"
+},
+{
+"en": "2-phenylindole",
+"hi": "2-phenylindole"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PCC with a tertiary allylic alcohol gives:",
+"hi": "Tertiary allylic alcohol के साथ PCC देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A transposed enone.",
+"hi": "Transposed enone।"
+}
+],
+"why_not": {
+"en": "A: [3,3] allows reaction. C, D: no.",
+"hi": "A: [3,3], reaction होने देता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "no reaction",
+"hi": "no reaction"
+},
+{
+"en": "a transposed enone",
+"hi": "a transposed enone"
+},
+{
+"en": "an epoxide",
+"hi": "an epoxide"
+},
+{
+"en": "a carboxylic acid",
+"hi": "a carboxylic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ketone that cannot be used in a Fischer indole synthesis is:",
+"hi": "Fischer indole synthesis में इस्तेमाल न हो सकने वाला ketone है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "No α-H: benzophenone.",
+"hi": "α-H नहीं: benzophenone।"
+}
+],
+"why_not": {
+"en": "A, B, C: enolizable.",
+"hi": "A, B, C: enolizable।"
+},
+"options": [
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "butan-2-one",
+"hi": "butan-2-one"
+},
+{
+"en": "benzophenone",
+"hi": "benzophenone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Tertiary allylic alcohols are oxidized by Cr(VI) to enones.\nReason (R): The chromate ester undergoes a [3,3]-sigmatropic shift to a secondary chromate.",
+"hi": "Assertion (A): Tertiary allylic alcohols, Cr(VI) से enones में oxidise होते हैं।\nReason (R): Chromate ester, [3,3]-sigmatropic shift से secondary chromate बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sigmatropic rearrangements are not limited to carbon and oxygen. The best-known heteroatom example is the key step of the Fischer indole synthesis (ORG-27). An aryl hydrazone of an enolizable ketone tautomerizes in acid to an ene-hydrazine. This contains exactly the 1,5-relationship a [3,3] shift needs: one π bond is the enamine C=C, the other is a C=C of the benzene ring, and the σ bond that breaks is the weak N–N bond. The [3,3] shift forms a C–C bond to the ortho carbon and gives a very unstable di-imine. A series of fast ionic steps follows. Rearomatization, attack of nitrogen on the imine to form a five-membered ring, and loss of ammonia give the aromatic indole.",
+"hi": "Sigmatropic rearrangements, carbon और oxygen तक सीमित नहीं हैं। सबसे प्रसिद्ध heteroatom उदाहरण Fischer indole synthesis (ORG-27) का मुख्य step है। Enolizable ketone का aryl hydrazone, acid में ene-hydrazine में tautomerize होता है। इसमें ठीक वही 1,5-संबंध है जो [3,3] shift को चाहिए: एक π bond enamine C=C है, दूसरा benzene ring का C=C, और टूटने वाला σ bond कमज़ोर N–N bond है। [3,3] shift, ortho carbon तक C–C bond बनाकर बहुत unstable di-imine देता है। फिर तेज़ ionic steps की एक श्रृंखला आती है। Rearomatization, imine पर nitrogen का attack करके five-membered ring बनाना, और ammonia का निकलना, aromatic indole देते हैं।"
+},
+{
+"en": "The driving force is clear: a weak N–N σ bond (about 160 kJ mol⁻¹) is replaced by a strong C–C σ bond, and the subsequent steps create an aromatic heterocycle. Like all [3,3] shifts, the step is intramolecular and needs a particular conformation, which is why unsymmetrical ketones give indoles from the enamine that can form; with a cyclic ketone such as cyclohexanone, the product is tetrahydrocarbazole. Industrially, the Fischer indole route makes sumatriptan, the anti-inflammatory indomethacin, and many dyes.",
+"hi": "प्रेरक बल साफ़ है: कमज़ोर N–N σ bond (लगभग 160 kJ mol⁻¹) की जगह मज़बूत C–C σ bond आता है, और बाद के steps aromatic heterocycle बनाते हैं। सभी [3,3] shifts की तरह, step intramolecular है और विशेष conformation चाहता है, इसीलिए unsymmetrical ketones उस enamine से indoles देते हैं जो बन सकता है; cyclohexanone जैसे cyclic ketone के साथ product tetrahydrocarbazole है। Industry में Fischer indole route से sumatriptan, anti-inflammatory indomethacin और कई dyes बनते हैं।"
+},
+{
+"en": "A metal can also be part of the six-membered ring. A tertiary allylic alcohol cannot be oxidized directly by Cr(VI), because the carbinol carbon has no hydrogen to lose. It still forms a chromate ester, however. The ester has an O–Cr=O unit and a C=C in the right places for a [3,3] shift, which transfers the chromate group to the other end of the allylic system. That carbon does carry a hydrogen, so a normal chromate oxidation follows and gives an α,β-unsaturated ketone with the C=O and C=C transposed. Orange Cr(VI) is reduced to Cr(IV), and then by disproportionation to green Cr(III). This 'oxidative transposition' is a useful way to make 3-substituted enones from tertiary alcohols, which in turn come from enones and organolithium reagents.",
+"hi": "Metal भी six-membered ring का हिस्सा हो सकता है। Tertiary allylic alcohol को Cr(VI) सीधे oxidize नहीं कर सकता, क्योंकि carbinol carbon पर खोने के लिए hydrogen नहीं है। फिर भी यह chromate ester बनाता है। Ester में O–Cr=O unit और C=C, [3,3] shift के लिए सही जगह पर हैं, जो chromate group को allylic system के दूसरे सिरे पर पहुँचाता है। उस carbon पर hydrogen है, इसलिए सामान्य chromate oxidation होता है और C=O व C=C की जगह बदलते हुए α,β-unsaturated ketone देता है। Orange Cr(VI), Cr(IV) में reduce होता है, फिर disproportionation से green Cr(III) में। यह 'oxidative transposition', tertiary alcohols से 3-substituted enones बनाने का उपयोगी तरीका है, और वे alcohols खुद enones व organolithium reagents से आते हैं।"
+},
+{
+"en": "These examples show the general recipe for spotting a [3,3] shift in an unfamiliar reaction. Look for six atoms in a chain, with π bonds at positions 1–2 and 5–6 and a weak σ bond between 3 and 4. The atoms may be C, O, N, S or even a metal. The new bond joins atoms 1 and 6. The weaker the bond that breaks and the more stable the bond that forms, the easier the reaction.",
+"hi": "ये उदाहरण अपरिचित reaction में [3,3] shift पहचानने का सामान्य नुस्खा दिखाते हैं। Chain में छह atoms ढूँढिए, positions 1–2 और 5–6 पर π bonds और 3 और 4 के बीच कमज़ोर σ bond के साथ। Atoms C, O, N, S या metal भी हो सकते हैं। नया bond, atoms 1 और 6 को जोड़ता है। टूटने वाला bond जितना कमज़ोर और बनने वाला bond जितना stable, reaction उतनी आसान।"
+},
+{
+"en": "Nitrogen versions of the Claisen rearrangement are also known: N-allyl enamines and N-allyl anilines rearrange on heating or with Lewis acids (aza-Claisen). Allylic trichloroacetimidates, made from allylic alcohols and trichloroacetonitrile, undergo the closely related Overman rearrangement, a [3,3] shift that converts an allylic alcohol into an allylic amine derivative with transposition of the double bond.",
+"hi": "Claisen rearrangement के nitrogen रूप भी ज्ञात हैं: N-allyl enamines और N-allyl anilines, गरम करने पर या Lewis acids के साथ rearrange होते हैं (aza-Claisen)। Allylic alcohols और trichloroacetonitrile से बने allylic trichloroacetimidates, निकट-संबंधी Overman rearrangement करते हैं, एक [3,3] shift जो double bond की जगह बदलते हुए allylic alcohol को allylic amine derivative में बदलता है।"
+}
+],
+"fig": "g05_hetero_sigmatropic",
+"key": {
+"en": "Heteroatom [3,3] shifts: Fischer indole (ene-hydrazine, weak N–N bond breaks, C–C forms to the ortho carbon) and the Cr(VI) oxidative transposition of tertiary allylic alcohols to enones (chromate ester [3,3], then oxidation).",
+"hi": "Heteroatom [3,3] shifts: Fischer indole (ene-hydrazine, कमज़ोर N–N bond टूटता है, ortho carbon तक C–C बनता है) और tertiary allylic alcohols का Cr(VI) से enones में oxidative transposition (chromate ester [3,3], फिर oxidation)।"
+},
+"figs": [
+"g05_hetero_sigmatropic"
+]
+}
+]
+},
+"ORG-32-06": {
+"examples": [
+{
+"q": {
+"en": "Allyl benzyl ether is treated with BuLi, then water. Give the product.",
+"hi": "Allyl benzyl ether को BuLi, फिर पानी से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "BuLi removes a benzylic H next to O, giving a carbanion.",
+"hi": "BuLi, O के बगल का benzylic H हटाता है, carbanion देता है।"
+},
+{
+"en": "[2,3]-Wittig: the carbanion attacks C3 of the allyl group as the C–O bond breaks.",
+"hi": "[2,3]-Wittig: carbanion, allyl group के C3 पर attack करता है जब C–O bond टूटता है।"
+},
+{
+"en": "After protonation: 1-phenylbut-3-en-1-ol.",
+"hi": "Protonation के बाद: 1-phenylbut-3-en-1-ol।"
+}
+],
+"a": {
+"en": "1-Phenylbut-3-en-1-ol (homoallylic alcohol).",
+"hi": "1-Phenylbut-3-en-1-ol (homoallylic alcohol)।"
+},
+"mols": [
+[
+"C=CCOCc1ccccc1",
+"allyl benzyl ether"
+],
+[
+"C=CCC(O)c1ccccc1",
+"1-phenylbut-3-en-1-ol"
+]
+]
+},
+{
+"q": {
+"en": "Why does the [2,3]-Wittig go forward even though a strong C–O bond is lost?",
+"hi": "मज़बूत C–O bond खोने पर भी [2,3]-Wittig आगे क्यों जाता है?"
+},
+"steps": [
+{
+"en": "A carbanion (very basic) becomes an alkoxide (much less basic).",
+"hi": "Carbanion (बहुत basic), alkoxide (बहुत कम basic) बनता है।"
+},
+{
+"en": "The negative charge moves to the more electronegative oxygen.",
+"hi": "Negative charge, ज़्यादा electronegative oxygen पर जाता है।"
+},
+{
+"en": "This more than compensates for C–O → C–C.",
+"hi": "यह C–O → C–C की भरपाई से ज़्यादा है।"
+}
+],
+"a": {
+"en": "Charge moves from C to O.",
+"hi": "Charge, C से O पर जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many atoms are in the cyclic TS of a [2,3] shift?",
+"hi": "[2,3] shift के cyclic TS में कितने atoms हैं?"
+},
+"steps": [
+{
+"en": "Two atoms from one fragment (C⁻ and O).",
+"hi": "एक टुकड़े से दो atoms (C⁻ और O)।"
+},
+{
+"en": "Three atoms from the allyl fragment.",
+"hi": "Allyl टुकड़े से तीन atoms।"
+},
+{
+"en": "Five in total: an envelope-shaped TS.",
+"hi": "कुल पाँच: envelope-shaped TS।"
+}
+],
+"a": {
+"en": "Five atoms.",
+"hi": "पाँच atoms।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An allylic sulfoxide equilibrates with an allylic sulfenate ester. Add P(OMe)₃: what forms?",
+"hi": "Allylic sulfoxide, allylic sulfenate ester के साथ equilibrate होता है। P(OMe)₃ डालिए: क्या बनता है?"
+},
+"steps": [
+{
+"en": "The [2,3] (Mislow–Evans) equilibrium favours the sulfoxide, but some sulfenate is present.",
+"hi": "[2,3] (Mislow–Evans) equilibrium, sulfoxide को favour करता है, पर कुछ sulfenate मौजूद है।"
+},
+{
+"en": "P(OMe)₃ is thiophilic and cleaves the O–S bond of the sulfenate.",
+"hi": "P(OMe)₃, thiophilic है और sulfenate का O–S bond तोड़ता है।"
+},
+{
+"en": "An allylic alcohol forms, with the OH transposed.",
+"hi": "Allylic alcohol बनता है, OH खिसका हुआ।"
+}
+],
+"a": {
+"en": "Transposed allylic alcohol.",
+"hi": "खिसका हुआ allylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does SeO₂ oxidize an alkene at the allylic position?",
+"hi": "SeO₂, alkene को allylic position पर कैसे oxidise करता है?"
+},
+"steps": [
+{
+"en": "First, an ene reaction with Se=O gives an allylseleninic acid.",
+"hi": "पहले, Se=O के साथ ene reaction, allylseleninic acid देती है।"
+},
+{
+"en": "Then a [2,3] shift moves the C–Se bond to C–O.",
+"hi": "फिर [2,3] shift, C–Se bond को C–O पर ले जाता है।"
+},
+{
+"en": "Hydrolysis gives the allylic alcohol.",
+"hi": "Hydrolysis, allylic alcohol देता है।"
+}
+],
+"a": {
+"en": "Ene + [2,3]: allylic alcohol.",
+"hi": "Ene + [2,3]: allylic alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Allyl sulfonium ylids rearrange. What type of shift is this?",
+"hi": "Allyl sulfonium ylids rearrange होते हैं। यह किस तरह का shift है?"
+},
+"steps": [
+{
+"en": "The ylid carbanion is next to S⁺.",
+"hi": "Ylid carbanion, S⁺ के बगल में है।"
+},
+{
+"en": "It attacks C3 of the allyl group as the S–C bond breaks.",
+"hi": "यह allyl group के C3 पर attack करता है जब S–C bond टूटता है।"
+},
+{
+"en": "This is a [2,3]-sigmatropic rearrangement (Doyle–Kirmse type).",
+"hi": "यह [2,3]-sigmatropic rearrangement है (Doyle–Kirmse type)।"
+}
+],
+"a": {
+"en": "[2,3] shift: homoallylic sulfide.",
+"hi": "[2,3] shift: homoallylic sulfide।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Allyl benzyl ether + BuLi, then H₂O, gives:",
+"hi": "Allyl benzyl ether + BuLi, फिर H₂O, देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "[2,3]-Wittig: 1-phenylbut-3-en-1-ol.",
+"hi": "[2,3]-Wittig: 1-phenylbut-3-en-1-ol।"
+}
+],
+"why_not": {
+"en": "B: no cleavage of this kind; C: O is retained as OH; A: wrong carbon bears OH.",
+"hi": "B: इस तरह का cleavage नहीं; C: O, OH के रूप में बना रहता है; A: गलत carbon पर OH।"
+},
+"options": [
+{
+"en": "2-phenylbut-3-en-1-ol",
+"hi": "2-phenylbut-3-en-1-ol"
+},
+{
+"en": "benzyl alcohol + propene",
+"hi": "benzyl alcohol + propene"
+},
+{
+"en": "allylbenzene",
+"hi": "allylbenzene"
+},
+{
+"en": "1-phenylbut-3-en-1-ol",
+"hi": "1-phenylbut-3-en-1-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the [2,3] rearrangement of an allylic sulfenate ester to an allylic sulfoxide, the oxidation state of sulfur changes from:",
+"hi": "Allylic sulfenate ester से allylic sulfoxide के [2,3] rearrangement में sulfur की oxidation state बदलती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "S(II) → S(IV).",
+"hi": "S(II) → S(IV)।"
+}
+],
+"why_not": {
+"en": "A: that is sulfoxide → sulfone; B: not involved; D: it does change; the arrow starts and ends on S.",
+"hi": "A: वह sulfoxide → sulfone है; B: शामिल नहीं; D: बदलती है; arrow, S पर शुरू और खत्म होता है।"
+},
+"options": [
+{
+"en": "S(IV) to S(VI)",
+"hi": "S(IV) to S(VI)"
+},
+{
+"en": "S(0) to S(II)",
+"hi": "S(0) to S(II)"
+},
+{
+"en": "S(II) to S(IV)",
+"hi": "S(II) to S(IV)"
+},
+{
+"en": "it does not change",
+"hi": "it does not change"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): SeO₂ oxidizes alkenes at an allylic position.\nReason (R): The reaction is an ene reaction followed by a [2,3]-sigmatropic rearrangement.",
+"hi": "Assertion (A): SeO₂, alkenes को allylic position पर oxidize करता है।\nReason (R): Reaction, ene reaction के बाद [2,3]-sigmatropic rearrangement है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why the [2,3]-Wittig rearrangement goes forward even though a C–O bond is exchanged for a weaker C–C bond, and classify it with the Woodward–Hoffmann rules.",
+"hi": "समझाइए कि [2,3]-Wittig rearrangement आगे क्यों बढ़ता है जबकि C–O bond, कमज़ोर C–C bond से बदला जाता है, और Woodward–Hoffmann नियमों से classify कीजिए।"
+},
+"answer": "Charge stabilization drives it; ω2a + σ2s + π2a, allowed.",
+"steps": [
+{
+"en": "The charge moves from carbon (carbanion, unstable) to oxygen (alkoxide, much more stable), which outweighs the bond-energy loss.",
+"hi": "Charge, carbon (carbanion, unstable) से oxygen (alkoxide, कहीं ज़्यादा stable) पर जाता है, जो bond-energy के नुकसान पर भारी पड़ता है।"
+},
+{
+"en": "Components: ω2a + σ2s + π2a; one (4q+2)s component, so it is thermally allowed (five-atom, six-electron TS).",
+"hi": "Components: ω2a + σ2s + π2a; एक (4q+2)s component, इसलिए thermally allowed (five-atom, six-electron TS)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The [2,3]-Wittig rearrangement converts an allyl ether carbanion into a:",
+"hi": "[2,3]-Wittig rearrangement, allyl ether carbanion को किसमें बदलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Homoallylic alkoxide.",
+"hi": "Homoallylic alkoxide।"
+}
+],
+"why_not": {
+"en": "A: different Wittig. B, C: no.",
+"hi": "A: दूसरा Wittig। B, C: नहीं।"
+},
+"options": [
+{
+"en": "phosphonium ylid",
+"hi": "phosphonium ylid"
+},
+{
+"en": "ketone",
+"hi": "ketone"
+},
+{
+"en": "allylic alcohol",
+"hi": "allylic alcohol"
+},
+{
+"en": "homoallylic alkoxide",
+"hi": "homoallylic alkoxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Mislow–Evans rearrangement, P(OMe)₃ is used to:",
+"hi": "Mislow–Evans rearrangement में, P(OMe)₃ इस्तेमाल होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Trap the sulfenate by cleaving O–S.",
+"hi": "O–S तोड़कर sulfenate को trap करने के लिए।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "oxidize the sulfide",
+"hi": "oxidize the sulfide"
+},
+{
+"en": "cleave the O–S bond of the sulfenate",
+"hi": "cleave the O–S bond of the sulfenate"
+},
+{
+"en": "reduce the alkene",
+"hi": "reduce the alkene"
+},
+{
+"en": "form the ylid",
+"hi": "form the ylid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two pericyclic steps in SeO₂ allylic oxidation are:",
+"hi": "SeO₂ allylic oxidation के दो pericyclic steps हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ene, then [2,3].",
+"hi": "Ene, फिर [2,3]।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "ene, then [2,3]",
+"hi": "ene, then [2,3]"
+},
+{
+"en": "[4+2], then retro-[4+2]",
+"hi": "[4+2], then retro-[4+2]"
+},
+{
+"en": "[3,3], then [1,5]",
+"hi": "[3,3], then [1,5]"
+},
+{
+"en": "[2+2], then ene",
+"hi": "[2+2], then ene"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many atoms are in the cyclic TS of a [2,3]-Wittig rearrangement?",
+"hi": "[2,3]-Wittig rearrangement के cyclic TS में कितने atoms हैं?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "2 + 3 = 5.",
+"hi": "2 + 3 = 5।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A [2,3]-sigmatropic rearrangement has a five-membered cyclic transition state. Three arrows cannot go round a five-membered ring if each must start and finish on a bond. One arrow therefore has to start or finish on an atom. That works when the atom is a carbanion, a carbocation, or an element that can change its oxidation state by two. The [2,3]-Wittig rearrangement is the carbanion case. BuLi deprotonates a benzyl allyl ether next to oxygen; the carbanion attacks the far end of the allyl group, and the C–O bond breaks to leave an alkoxide. The product is a homoallylic alcohol.",
+"hi": "[2,3]-sigmatropic rearrangement की five-membered cyclic transition state होती है। अगर हर arrow को bond पर शुरू और खत्म होना हो, तो तीन arrows five-membered ring के चारों ओर नहीं जा सकते। इसलिए एक arrow को किसी atom पर शुरू या खत्म होना पड़ता है। यह तब चलता है जब वह atom carbanion, carbocation, या ऐसा element हो जो अपनी oxidation state दो से बदल सके। [2,3]-Wittig rearrangement, carbanion वाला case है। BuLi, benzyl allyl ether को oxygen के बगल में deprotonate करता है; carbanion, allyl group के दूर वाले सिरे पर attack करता है, और C–O bond टूटकर alkoxide छोड़ता है। Product homoallylic alcohol है।"
+},
+{
+"en": "On bond energies alone this is a bad bargain, since a strong C–O bond is exchanged for a weaker C–C bond. The balance is tipped by the charge: an oxyanion is far more stable than a carbanion. The transition state is an envelope whose flap can be chair-like, so a substituent on the allyl carbon prefers a pseudo-equatorial position and the new C=C is formed trans when there is a choice. For the Woodward–Hoffmann analysis a new symbol is needed. ω stands for a single p orbital: a carbanion is ω2, and a carbocation ω0. Here the components are ω2a + σ2s + π2a. There is one (4q+2)s component, so the reaction is allowed.",
+"hi": "सिर्फ bond energies पर यह घाटे का सौदा है, क्योंकि मज़बूत C–O bond, कमज़ोर C–C bond से बदला जाता है। Charge संतुलन बदलता है: oxyanion, carbanion से कहीं ज़्यादा stable है। Transition state एक envelope है जिसका flap chair-जैसा हो सकता है, इसलिए allyl carbon पर substituent, pseudo-equatorial position पसंद करता है और चुनाव होने पर नया C=C trans बनता है। Woodward–Hoffmann analysis के लिए नया symbol चाहिए। ω एक p orbital के लिए है: carbanion ω2 है, और carbocation ω0। यहाँ components ω2a + σ2s + π2a हैं। एक (4q+2)s component है, इसलिए reaction allowed है।"
+},
+{
+"en": "Sulfur and selenium are ideal for [2,3] shifts, because they are stable as S(II)/Se(II), S(IV)/Se(IV) and S(VI)/Se(VI), so an arrow can both start and finish on them. An allylic alcohol reacts with PhSCl and pyridine to give an unstable sulfenate ester (R–O–SPh). On gentle warming this undergoes a [2,3] shift to an allylic sulfoxide, with sulfur going from S(II) to S(IV). The sulfoxide can be deprotonated and alkylated next to sulfur. The rearrangement is reversible, although the equilibrium lies on the sulfoxide side. A thiophile such as trimethyl phosphite in methanol traps the small amount of sulfenate ester and pulls the equilibrium back. The overall result, called the Mislow–Evans sequence, is an allylic alcohol alkylated at a position where direct alkylation would be impossible.",
+"hi": "Sulfur और selenium, [2,3] shifts के लिए आदर्श हैं, क्योंकि वे S(II)/Se(II), S(IV)/Se(IV) और S(VI)/Se(VI) के रूप में stable हैं, इसलिए arrow उन पर शुरू और खत्म दोनों हो सकता है। Allylic alcohol, PhSCl और pyridine से react करके unstable sulfenate ester (R–O–SPh) देता है। हल्का गरम करने पर यह [2,3] shift से allylic sulfoxide बनता है, sulfur S(II) से S(IV) में जाता है। Sulfoxide को sulfur के बगल में deprotonate और alkylate किया जा सकता है। Rearrangement reversible है, हालाँकि equilibrium, sulfoxide की तरफ़ है। Methanol में trimethyl phosphite जैसा thiophile, sulfenate ester की थोड़ी मात्रा को पकड़कर equilibrium को वापस खींचता है। कुल नतीजा, जिसे Mislow–Evans sequence कहते हैं, ऐसी position पर alkylated allylic alcohol है जहाँ सीधा alkylation असंभव होता।"
+},
+{
+"en": "Selenium dioxide oxidizes alkenes at an allylic CH₃ or CH₂ group. The first step is an ene reaction (ORG-31) between the alkene and Se=O, which gives an allylic seleninic acid. This undergoes a [2,3] shift, as an allylic sulfoxide would but faster, because the C–Se bond is weaker. The product is an unstable Se(II) ester that decomposes to an allylic alcohol. Methyl groups are often oxidized further to the enal. The double bond ends up back in its original position, and a methyl group trans to the larger substituent is usually the one oxidized, giving E products. Catalytic SeO₂ with t-BuOOH as the stoichiometric oxidant avoids large amounts of toxic, smelly selenium waste.",
+"hi": "Selenium dioxide, alkenes को allylic CH₃ या CH₂ group पर oxidize करता है। पहला step alkene और Se=O के बीच ene reaction (ORG-31) है, जो allylic seleninic acid देता है। यह allylic sulfoxide की तरह, पर तेज़, [2,3] shift करता है, क्योंकि C–Se bond कमज़ोर है। Product एक unstable Se(II) ester है जो टूटकर allylic alcohol देता है। Methyl groups अक्सर आगे enal तक oxidize हो जाते हैं। Double bond अपनी मूल जगह पर लौटता है, और आम तौर पर बड़े substituent के trans वाला methyl group oxidize होता है, E products देते हुए। t-BuOOH को stoichiometric oxidant बनाकर catalytic SeO₂ use करने से विषैले, बदबूदार selenium waste की बड़ी मात्रा से बचा जाता है।"
+},
+{
+"en": "Ammonium and sulfonium ylids undergo [2,3] shifts as well. A sulfonium ylid with an allyl group on sulfur rearranges to a homoallylic sulfide, forming a new C–C bond with transposition of the alkene, and the analogous nitrogen reaction converts allylammonium ylids into homoallylic amines.",
+"hi": "Ammonium और sulfonium ylids भी [2,3] shifts करते हैं। Sulfur पर allyl group वाला sulfonium ylid, homoallylic sulfide में rearrange होता है, alkene की जगह बदलते हुए नया C–C bond बनाता है, और समान nitrogen reaction, allylammonium ylids को homoallylic amines में बदलती है।"
+},
+{
+"en": "The [2,3]-Wittig rearrangement of an allyl ether α-carbanion (made with BuLi or LDA, or by tin–lithium exchange) goes through a five-membered envelope transition state and gives a homoallylic alcohol, usually with an E-alkene. When the carbanion is stabilized as an enolate (for example from an allyloxy acetate or an oxazoline) the endo transition state is often preferred, which decides the relative configuration of the two new stereocentres. Sulfonium and ammonium ylides undergo the analogous [2,3]-Stevens rearrangement; the ylides are made by deprotonation or desilylation of the onium salts, or by adding a metal carbenoid (Rh or Cu with a diazo compound) to an allyl sulfide or amine.",
+"hi": "Allyl ether α-carbanion (BuLi या LDA से, या tin–lithium exchange से बना) का [2,3]-Wittig rearrangement, पाँच-सदस्यीय envelope transition state से होकर homoallylic alcohol देता है, आम तौर पर E-alkene के साथ। जब carbanion, enolate के रूप में stabilized हो (जैसे allyloxy acetate या oxazoline से), तो endo transition state अक्सर पसंद की जाती है, जो दो नए stereocentres की relative configuration तय करती है। Sulfonium और ammonium ylides, analogous [2,3]-Stevens rearrangement करते हैं; ylides, onium salts के deprotonation या desilylation से, या allyl sulfide या amine पर metal carbenoid (diazo compound के साथ Rh या Cu) जोड़कर बनाए जाते हैं।"
+}
+],
+"fig": "k04_wittig23_mech",
+"key": {
+"en": "[2,3] shifts: five-atom cyclic TS; one arrow starts or ends on an atom (carbanion ω2, cation ω0, or S/Se changing oxidation state). [2,3]-Wittig gives homoallylic alcohols (ω2a + σ2s + π2a, allowed). Sulfenate ⇌ allylic sulfoxide (Mislow–Evans); SeO₂: ene then [2,3] → allylic alcohol or enal.",
+"hi": "[2,3] shifts: five-atom cyclic TS; एक arrow atom पर शुरू या खत्म होता है (carbanion ω2, cation ω0, या oxidation state बदलते S/Se)। [2,3]-Wittig, homoallylic alcohols देता है (ω2a + σ2s + π2a, allowed)। Sulfenate ⇌ allylic sulfoxide (Mislow–Evans); SeO₂: ene फिर [2,3] → allylic alcohol या enal।"
+},
+"figs": [
+"k04_wittig23_mech"
+]
+}
+]
+},
+"ORG-32-07": {
+"examples": [
+{
+"q": {
+"en": "5-Methylcyclopenta-1,3-diene is left at room temperature. What happens?",
+"hi": "5-Methylcyclopenta-1,3-diene को कमरे के तापमान पर छोड़ा जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "A [1,5]H shift moves the sp³ H to the neighbouring carbon.",
+"hi": "[1,5]H shift, sp³ H को पड़ोसी carbon पर ले जाता है।"
+},
+{
+"en": "Repeated shifts give the 1- and 2-methyl isomers.",
+"hi": "बार-बार shifts, 1- और 2-methyl isomers देते हैं।"
+},
+{
+"en": "The more substituted (more stable) diene isomers dominate at equilibrium.",
+"hi": "Equilibrium पर ज़्यादा substituted (ज़्यादा stable) diene isomers हावी होते हैं।"
+}
+],
+"a": {
+"en": "Mixture of 1-, 2- and 5-methylcyclopentadienes.",
+"hi": "1-, 2- और 5-methylcyclopentadienes का mixture।"
+},
+"mols": [
+[
+"CC1C=CC=C1",
+"5-methyl"
+],
+[
+"CC1=CC=CC1",
+"1-methyl"
+]
+]
+},
+{
+"q": {
+"en": "Is a suprafacial [1,5]H shift thermally allowed?",
+"hi": "क्या suprafacial [1,5]H shift, thermally allowed है?"
+},
+"steps": [
+{
+"en": "Components: σ2s (C–H) + π4s.",
+"hi": "Components: σ2s (C–H) + π4s।"
+},
+{
+"en": "Count 1: odd.",
+"hi": "गिनती 1: विषम।"
+},
+{
+"en": "Allowed: the H moves across one face of the diene.",
+"hi": "Allowed: H, diene की एक face पर चलता है।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the [1,5]H shift in cyclopentadienes so fast?",
+"hi": "Cyclopentadienes में [1,5]H shift इतना तेज़ क्यों है?"
+},
+"steps": [
+{
+"en": "The ring holds the diene s-cis.",
+"hi": "Ring, diene को s-cis में रखती है।"
+},
+{
+"en": "The migrating H is already close to C2 (= C5 of the pentadienyl unit).",
+"hi": "Migrate करने वाला H, पहले से C2 (= pentadienyl unit का C5) के पास है।"
+},
+{
+"en": "Shifts occur at room temperature, so substituted cyclopentadienes equilibrate.",
+"hi": "Shifts कमरे के तापमान पर होते हैं, इसलिए substituted cyclopentadienes equilibrate होते हैं।"
+}
+],
+"a": {
+"en": "Ring geometry: ideal for [1,5]H.",
+"hi": "Ring geometry: [1,5]H के लिए आदर्श।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Previtamin D₃ isomerizes to vitamin D₃ on warming. What shift is this?",
+"hi": "Previtamin D₃, गर्म होने पर vitamin D₃ में isomerize होता है। यह कौन सा shift है?"
+},
+"steps": [
+{
+"en": "A hydrogen moves from a methyl carbon to the far end of a triene.",
+"hi": "एक hydrogen, methyl carbon से triene के दूर के सिरे पर जाता है।"
+},
+{
+"en": "It crosses seven atoms: [1,7]H.",
+"hi": "यह सात atoms पार करता है: [1,7]H।"
+},
+{
+"en": "Thermally a [1,7]H shift must be antarafacial, which a long flexible triene allows.",
+"hi": "Thermally [1,7]H shift, antarafacial होना चाहिए, जो लंबा flexible triene होने देता है।"
+}
+],
+"a": {
+"en": "Antarafacial [1,7]H shift.",
+"hi": "Antarafacial [1,7]H shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can [1,7]H shifts be antarafacial while [1,3]H shifts cannot?",
+"hi": "[1,7]H shifts antarafacial क्यों हो सकते हैं जबकि [1,3]H shifts नहीं?"
+},
+"steps": [
+{
+"en": "Antarafacial: H leaves one face and arrives on the other.",
+"hi": "Antarafacial: H एक face छोड़कर दूसरी पर आता है।"
+},
+{
+"en": "A seven-atom chain can twist into a helix to allow this.",
+"hi": "Seven-atom chain, helix में मुड़कर यह होने दे सकती है।"
+},
+{
+"en": "A three-atom unit is too short to twist.",
+"hi": "Three-atom unit, मुड़ने के लिए बहुत छोटा है।"
+}
+],
+"a": {
+"en": "Long chains can twist.",
+"hi": "लंबी chains मुड़ सकती हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Under photochemical conditions, which H shifts become suprafacially allowed?",
+"hi": "Photochemical conditions में, कौन से H shifts suprafacially allowed होते हैं?"
+},
+"steps": [
+{
+"en": "Light reverses the Woodward–Hoffmann outcome.",
+"hi": "Light, Woodward–Hoffmann परिणाम उलटती है।"
+},
+{
+"en": "[1,3]H and [1,7]H become suprafacially allowed.",
+"hi": "[1,3]H और [1,7]H, suprafacially allowed होते हैं।"
+},
+{
+"en": "[1,5]H becomes forbidden suprafacially.",
+"hi": "[1,5]H, suprafacially forbidden होता है।"
+}
+],
+"a": {
+"en": "hν: [1,3] and [1,7] suprafacial.",
+"hi": "hν: [1,3] और [1,7] suprafacial।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A thermal [1,5]H shift in a cyclopentadiene is:",
+"hi": "Cyclopentadiene में thermal [1,5]H shift है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Suprafacial, allowed, fast.",
+"hi": "Suprafacial, allowed, तेज़।"
+}
+],
+"why_not": {
+"en": "A: H cannot reach the other face in a ring; B: σ2s + π4s is allowed; C: it is thermal.",
+"hi": "A: ring में H दूसरे face तक नहीं पहुँच सकता; B: σ2s + π4s allowed है; C: यह thermal है।"
+},
+"options": [
+{
+"en": "antarafacial and fast",
+"hi": "antarafacial and fast"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "possible only photochemically",
+"hi": "possible only photochemically"
+},
+{
+"en": "suprafacial and fast at room temperature",
+"hi": "suprafacial and fast at room temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Concerted thermal [1,3]H shifts are not observed because:",
+"hi": "Concerted thermal [1,3]H shifts नहीं दिखते क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "They must be antarafacial and the H cannot reach the opposite face of a three-carbon unit.",
+"hi": "उन्हें antarafacial होना चाहिए और H, तीन-carbon unit के विपरीत face तक नहीं पहुँच सकता।"
+}
+],
+"why_not": {
+"en": "A: antarafacial is allowed; C: [1,5]H shifts break the same bond; D: metals give stepwise isomerization, not a concerted shift.",
+"hi": "A: antarafacial allowed है; C: [1,5]H shifts वही bond तोड़ते हैं; D: metals, stepwise isomerization देते हैं, concerted shift नहीं।"
+},
+"options": [
+{
+"en": "they are symmetry-forbidden in every geometry",
+"hi": "they are symmetry-forbidden in every geometry"
+},
+{
+"en": "the allowed antarafacial geometry is geometrically impossible",
+"hi": "the allowed antarafacial geometry is geometrically impossible"
+},
+{
+"en": "C–H bonds are too strong",
+"hi": "C–H bonds are too strong"
+},
+{
+"en": "they need a metal catalyst",
+"hi": "they need a metal catalyst"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Previtamin D isomerizes to vitamin D without light.\nReason (R): The step is a [1,7]H shift, which is thermally allowed antarafacially and the triene is flexible enough.",
+"hi": "Assertion (A): Previtamin D, बिना light के vitamin D में isomerize होता है।\nReason (R): यह step [1,7]H shift है, जो antarafacially thermally allowed है और triene काफ़ी लचीला है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many isomeric methylcyclopentadienes (constitutional isomers) interconvert by [1,5]H shifts at room temperature?",
+"hi": "Room temperature पर [1,5]H shifts से कितने isomeric methylcyclopentadienes (constitutional isomers) आपस में बदलते हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Three: 1-, 2- and 5-methylcyclopentadiene.",
+"hi": "तीन: 1-, 2- और 5-methylcyclopentadiene।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The conversion of previtamin D₃ to vitamin D₃ is a:",
+"hi": "Previtamin D₃ का vitamin D₃ में बदलना है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Thermal antarafacial [1,7]H shift.",
+"hi": "Thermal antarafacial [1,7]H shift।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "[1,5]H shift",
+"hi": "[1,5]H shift"
+},
+{
+"en": "photochemical 6π closure",
+"hi": "photochemical 6π closure"
+},
+{
+"en": "thermal antarafacial [1,7]H shift",
+"hi": "thermal antarafacial [1,7]H shift"
+},
+{
+"en": "[3,3] shift",
+"hi": "[3,3] shift"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methylcyclopentadiene isomers interconvert at room temperature by:",
+"hi": "Methylcyclopentadiene isomers, कमरे के तापमान पर किससे आपस में बदलते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "[1,5]H shifts.",
+"hi": "[1,5]H shifts।"
+}
+],
+"why_not": {
+"en": "A, C: not needed. D: forbidden.",
+"hi": "A, C: ज़रूरी नहीं। D: forbidden।"
+},
+"options": [
+{
+"en": "radical chain",
+"hi": "radical chain"
+},
+{
+"en": "[1,5]H shifts",
+"hi": "[1,5]H shifts"
+},
+{
+"en": "acid catalysis only",
+"hi": "acid catalysis only"
+},
+{
+"en": "[1,3]H shifts",
+"hi": "[1,3]H shifts"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Photochemically, a suprafacial [1,5]H shift is:",
+"hi": "Photochemically, suprafacial [1,5]H shift है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Forbidden (rule reversed).",
+"hi": "Forbidden (नियम उलटा)।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "allowed",
+"hi": "allowed"
+},
+{
+"en": "faster than thermal",
+"hi": "faster than thermal"
+},
+{
+"en": "the same as thermal",
+"hi": "the same as thermal"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 5-Substituted cyclopentadienes isomerize at room temperature.\nReason (R): The suprafacial [1,5]H shift is thermally allowed and geometrically easy in the ring.",
+"hi": "Assertion (A): 5-Substituted cyclopentadienes, कमरे के तापमान पर isomerize होते हैं।\nReason (R): Suprafacial [1,5]H shift, thermally allowed है और ring में ज्यामितीय रूप से आसान।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When one of the bracketed numbers is 1, the same atom is at one end of both the old and the new σ bond: a group migrates along a π system. The most important case is the [1,5] hydrogen shift, written [1,5]H, with a six-membered cyclic transition state. Substituted cyclopentadienes undergo [1,5]H shifts at room temperature. 5-Methylcyclopenta-1,3-diene, made by methylating the aromatic cyclopentadienyl anion, rapidly equilibrates with the 1- and 2-methyl isomers. The latter two predominate because their methyl groups sit on double bonds.",
+"hi": "जब bracket की एक संख्या 1 हो, वही atom पुराने और नए दोनों σ bond के एक सिरे पर होता है: एक group, π system के साथ migrate करता है। सबसे ज़रूरी case [1,5] hydrogen shift है, जिसे [1,5]H लिखते हैं, six-membered cyclic transition state के साथ। Substituted cyclopentadienes, room temperature पर [1,5]H shifts करते हैं। 5-Methylcyclopenta-1,3-diene, जो aromatic cyclopentadienyl anion को methylate करके बनता है, तेज़ी से 1- और 2-methyl isomers के साथ equilibrate होता है। बाद वाले दो हावी होते हैं क्योंकि उनके methyl groups double bonds पर बैठे हैं।"
+},
+{
+"en": "This ruins an otherwise attractive plan. Alkylating the cyclopentadienyl anion and then carrying out a Diels–Alder reaction gives a mixture of three adducts, one from each diene. Intramolecular Diels–Alder reactions of cyclopentadienes are affected the same way. The diene often isomerizes by a [1,5]H shift to a more substituted isomer before it cycloadds, unless the dienophile is activated enough to react first. The ratio of products then reflects a competition between the two pericyclic steps.",
+"hi": "यह एक वरना आकर्षक योजना बिगाड़ देता है। Cyclopentadienyl anion को alkylate करके फिर Diels–Alder reaction करने से तीन adducts का mixture मिलता है, हर diene से एक। Cyclopentadienes की intramolecular Diels–Alder reactions पर भी ऐसा ही असर होता है। Diene अक्सर cycloaddition से पहले [1,5]H shift से ज़्यादा substituted isomer में isomerize हो जाता है, जब तक dienophile पहले react करने लायक activated न हो। तब products का ratio दोनों pericyclic steps के बीच की होड़ दिखाता है।"
+},
+{
+"en": "Frontier orbitals describe the shift well. Take the LUMO of the diene (ψ₃) and the filled C–H σ orbital. The hydrogen 1s orbital is spherical, so it can bond to whichever lobe is in phase, and the phases at C1 and C5 of the diene allow the hydrogen to slide across one face of the π system. That is a suprafacial migration. The Woodward–Hoffmann analysis agrees: σ2s + π4s has one (4q+2)s component and is allowed. The hydrogen necessarily migrates with retention at itself.",
+"hi": "Frontier orbitals इस shift का अच्छा वर्णन करते हैं। Diene का LUMO (ψ₃) और भरा C–H σ orbital लीजिए। Hydrogen का 1s orbital गोलाकार है, इसलिए वह जो भी lobe in phase हो उससे bond बना सकता है, और diene के C1 और C5 की phases, hydrogen को π system के एक face पर सरकने देती हैं। यह suprafacial migration है। Woodward–Hoffmann analysis सहमत है: σ2s + π4s में एक (4q+2)s component है और allowed है। Hydrogen अनिवार्य रूप से खुद पर retention के साथ migrate करता है।"
+},
+{
+"en": "The same analysis predicts the other hydrogen shifts. A thermal [1,3]H shift is allowed only antarafacially, but a three-carbon chain is far too short for the hydrogen to reach from the top face to the bottom, so it does not happen. If it did, double bonds would wander freely through molecules. A [1,7]H shift must also be antarafacial; a heptatrienyl chain is flexible enough for that, so thermal [1,7]H shifts do occur. Photochemically all these rules reverse: [1,7]H shifts in rigid rings go suprafacially under irradiation. Nature uses a thermal antarafacial [1,7]H shift in the last, light-independent step of vitamin D formation, in which previtamin D isomerizes to vitamin D in the skin. Dienes with a Z double bond and a cis-alkyl group, the E,Z-dienes that are rare in Diels–Alder chemistry, isomerize easily by [1,5]H shifts.",
+"hi": "यही analysis बाकी hydrogen shifts का अनुमान देता है। Thermal [1,3]H shift सिर्फ antarafacially allowed है, पर तीन-carbon chain इतनी छोटी है कि hydrogen ऊपरी face से निचले तक नहीं पहुँच सकता, इसलिए यह नहीं होता। अगर होता, तो double bonds, molecules में आज़ादी से घूमते। [1,7]H shift को भी antarafacial होना चाहिए; heptatrienyl chain इसके लायक लचीली है, इसलिए thermal [1,7]H shifts होते हैं। Photochemically ये सभी नियम उलट जाते हैं: rigid rings में [1,7]H shifts, irradiation में suprafacially होते हैं। प्रकृति, vitamin D बनने के आखिरी, light-independent step में thermal antarafacial [1,7]H shift use करती है, जिसमें skin में previtamin D, vitamin D में isomerize होता है। Z double bond और cis-alkyl group वाले dienes, यानी वे E,Z-dienes जो Diels–Alder chemistry में दुर्लभ हैं, [1,5]H shifts से आसानी से isomerize होते हैं।"
+},
+{
+"en": "Groups other than hydrogen can migrate too. Alkyl groups shift less readily than hydrogen because a carbon sp³ orbital overlaps less well than a hydrogen 1s orbital. Alkyl groups can also migrate with inversion at the migrating carbon, using the back lobe of its orbital, which opens up geometries that hydrogen cannot use.",
+"hi": "Hydrogen के अलावा groups भी migrate कर सकते हैं। Alkyl groups, hydrogen से कम आसानी से खिसकते हैं क्योंकि carbon का sp³ orbital, hydrogen के 1s orbital से कम अच्छा overlap करता है। Alkyl groups, migrate करने वाले carbon पर inversion के साथ, उसके orbital के पिछले lobe का उपयोग करके, भी migrate कर सकते हैं, जिससे ऐसी geometries खुलती हैं जो hydrogen use नहीं कर सकता।"
+}
+],
+"fig": "k05_15H_mech",
+"key": {
+"en": "[1,5]H shifts are thermally suprafacial and fast (substituted cyclopentadienes scramble at room temperature). [1,3]H and [1,7]H must be antarafacial: [1,3] cannot happen, [1,7] can. Light reverses the rules.",
+"hi": "[1,5]H shifts thermally suprafacial और तेज़ हैं (substituted cyclopentadienes, room temperature पर scramble होते हैं)। [1,3]H और [1,7]H को antarafacial होना चाहिए: [1,3] नहीं हो सकता, [1,7] हो सकता है। Light नियम उलट देती है।"
+},
+"figs": [
+"k05_15H_mech",
+"g06_15H"
+]
+}
+]
+},
+"ORG-32-08": {
+"examples": [
+{
+"q": {
+"en": "Hexa-1,3,5-triene is heated. What forms and how many σ bonds change?",
+"hi": "Hexa-1,3,5-triene को गर्म किया जाता है। क्या बनता है और कितने σ bonds बदलते हैं?"
+},
+"steps": [
+{
+"en": "The two ends of the triene bond together.",
+"hi": "Triene के दोनों सिरे आपस में जुड़ते हैं।"
+},
+{
+"en": "One new σ bond forms; one π bond is lost.",
+"hi": "एक नया σ bond बनता है; एक π bond खोता है।"
+},
+{
+"en": "The product is cyclohexa-1,3-diene.",
+"hi": "Product, cyclohexa-1,3-diene है।"
+}
+],
+"a": {
+"en": "Cyclohexa-1,3-diene; one σ bond gained.",
+"hi": "Cyclohexa-1,3-diene; एक σ bond मिला।"
+},
+"mols": [
+[
+"C=CC=CC=C",
+"hexatriene"
+],
+[
+"C1=CCCC=C1",
+"cyclohexa-1,3-diene"
+]
+]
+},
+{
+"q": {
+"en": "Cyclobutene opens to butadiene on heating. Why does it go this way, unlike hexatriene?",
+"hi": "Cyclobutene गर्म करने पर butadiene में खुलता है। Hexatriene के विपरीत यह इस तरफ़ क्यों जाता है?"
+},
+"steps": [
+{
+"en": "Ring opening releases the strain of the four-membered ring.",
+"hi": "Ring opening, four-membered ring का strain छोड़ती है।"
+},
+{
+"en": "A σ bond is lost and a π bond gained, normally uphill.",
+"hi": "एक σ bond खोता है और π bond मिलता है, सामान्यतः ऊपर।"
+},
+{
+"en": "Strain relief outweighs this.",
+"hi": "Strain relief इस पर भारी पड़ता है।"
+}
+],
+"a": {
+"en": "Strain drives ring opening.",
+"hi": "Strain, ring opening चलाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Define an electrocyclic reaction.",
+"hi": "Electrocyclic reaction परिभाषित कीजिए।"
+},
+"steps": [
+{
+"en": "A conjugated polyene closes to a ring, or a ring opens to a polyene.",
+"hi": "Conjugated polyene, ring में बंद होता है, या ring खुलकर polyene बनती है।"
+},
+{
+"en": "One σ bond is formed or broken between the termini.",
+"hi": "सिरों के बीच एक σ bond बनता या टूटता है।"
+},
+{
+"en": "The process is concerted and stereospecific.",
+"hi": "प्रक्रिया concerted और stereospecific है।"
+}
+],
+"a": {
+"en": "Ring closure/opening with one σ bond change.",
+"hi": "एक σ bond बदलाव के साथ ring closure/opening।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Apply the Woodward–Hoffmann rule to the thermal 4π closure of butadiene.",
+"hi": "Butadiene के thermal 4π closure पर Woodward–Hoffmann rule लगाइए।"
+},
+"steps": [
+{
+"en": "The only component is π4 (4r).",
+"hi": "एकमात्र component, π4 (4r) है।"
+},
+{
+"en": "To count 1 it must be π4a (antarafacial).",
+"hi": "1 गिनने के लिए यह π4a (antarafacial) होना चाहिए।"
+},
+{
+"en": "Antarafacial for an electrocyclic reaction = conrotatory.",
+"hi": "Electrocyclic reaction के लिए antarafacial = conrotatory।"
+}
+],
+"a": {
+"en": "Thermal 4π: conrotatory.",
+"hi": "Thermal 4π: conrotatory।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Apply the rule to the thermal 6π closure of hexatriene.",
+"hi": "Hexatriene के thermal 6π closure पर नियम लगाइए।"
+},
+"steps": [
+{
+"en": "Component π6 is (4q+2).",
+"hi": "Component π6, (4q+2) है।"
+},
+{
+"en": "π6s counts 1: allowed suprafacially.",
+"hi": "π6s, 1 गिना जाता है: suprafacially allowed।"
+},
+{
+"en": "Suprafacial for an electrocyclic reaction = disrotatory.",
+"hi": "Electrocyclic reaction के लिए suprafacial = disrotatory।"
+}
+],
+"a": {
+"en": "Thermal 6π: disrotatory.",
+"hi": "Thermal 6π: disrotatory।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Dewar benzene kinetically stable despite being much less stable than benzene?",
+"hi": "Dewar benzene, benzene से बहुत कम stable होने पर भी kinetically stable क्यों है?"
+},
+"steps": [
+{
+"en": "Opening to benzene is a 4π electrocyclic ring opening.",
+"hi": "Benzene में खुलना, 4π electrocyclic ring opening है।"
+},
+{
+"en": "Thermally it must be conrotatory.",
+"hi": "Thermally यह conrotatory होना चाहिए।"
+},
+{
+"en": "Conrotation in the fused bicycle would give a trans double bond in a six-membered ring: impossible. So it waits.",
+"hi": "Fused bicycle में conrotation, six-membered ring में trans double bond देता: असंभव। इसलिए यह रुका रहता है।"
+}
+],
+"a": {
+"en": "The allowed path is geometrically blocked.",
+"hi": "Allowed रास्ता, ज्यामितीय रूप से रुका है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In an electrocyclic reaction the number of σ bonds changes by:",
+"hi": "Electrocyclic reaction में σ bonds की संख्या बदलती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "±1.",
+"hi": "±1।"
+}
+],
+"why_not": {
+"en": "A: cycloaddition; B: sigmatropic; D: no common pericyclic class.",
+"hi": "A: cycloaddition; B: sigmatropic; D: कोई आम pericyclic class नहीं।"
+},
+"options": [
+{
+"en": "±2",
+"hi": "±2"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "±1",
+"hi": "±1"
+},
+{
+"en": "±3",
+"hi": "±3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "By Woodward–Hoffmann, the thermal electrocyclic closure of buta-1,3-diene is allowed when the π4 component reacts:",
+"hi": "Woodward–Hoffmann से buta-1,3-diene का thermal electrocyclic closure तब allowed है जब π4 component react करे:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "π4a: one (4r)a component, count 1.",
+"hi": "π4a: एक (4r)a component, गिनती 1।"
+}
+],
+"why_not": {
+"en": "B: π4s gives a count of 0, forbidden; C: only one mode is allowed; D: catalysts do not change symmetry.",
+"hi": "B: π4s से गिनती 0, forbidden; C: सिर्फ एक mode allowed है; D: catalysts, symmetry नहीं बदलते।"
+},
+"options": [
+{
+"en": "antarafacially (π4a)",
+"hi": "antarafacially (π4a)"
+},
+{
+"en": "suprafacially (π4s)",
+"hi": "suprafacially (π4s)"
+},
+{
+"en": "either way",
+"hi": "either way"
+},
+{
+"en": "only with a Lewis acid",
+"hi": "only with a Lewis acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cyclobutene opens to butadiene on heating.\nReason (R): A C–C σ bond is weaker than a C–C π bond.",
+"hi": "Assertion (A): Cyclobutene गरम करने पर butadiene में खुलता है।\nReason (R): C–C σ bond, C–C π bond से कमज़ोर है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (ring strain); R is false: the σ bond is stronger.",
+"hi": "A सही (ring strain); R गलत: σ bond ज़्यादा मज़बूत है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Dewar benzene (bicyclo[2.2.0]hexa-2,5-diene) survives for days at room temperature although its isomerization to benzene is very exothermic. Explain.",
+"hi": "Dewar benzene (bicyclo[2.2.0]hexa-2,5-diene), room temperature पर दिनों तक बचा रहता है जबकि उसका benzene में isomerization बहुत exothermic है। समझाइए।"
+},
+"answer": "The allowed conrotatory path is geometrically impossible; only a forbidden, slow path remains.",
+"steps": [
+{
+"en": "Opening is a cyclobutene → diene electrocyclic reaction (4π), which must be conrotatory thermally.",
+"hi": "Opening एक cyclobutene → diene electrocyclic reaction (4π) है, जो thermally conrotatory होनी चाहिए।"
+},
+{
+"en": "Conrotation would put a trans double bond into the six-membered ring of benzene, which is impossible; the disrotatory path is forbidden and slow.",
+"hi": "Conrotation, benzene की six-membered ring में trans double bond डाल देता, जो असंभव है; disrotatory रास्ता forbidden और धीमा है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A thermal 4π electrocyclic reaction is:",
+"hi": "Thermal 4π electrocyclic reaction है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Conrotatory.",
+"hi": "Conrotatory।"
+}
+],
+"why_not": {
+"en": "A: 6π thermal. C, D: no.",
+"hi": "A: 6π thermal। C, D: नहीं।"
+},
+"options": [
+{
+"en": "disrotatory",
+"hi": "disrotatory"
+},
+{
+"en": "conrotatory",
+"hi": "conrotatory"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "radical",
+"hi": "radical"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heating hexa-1,3,5-triene gives:",
+"hi": "Hexa-1,3,5-triene गर्म करने पर देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cyclohexa-1,3-diene.",
+"hi": "Cyclohexa-1,3-diene।"
+}
+],
+"why_not": {
+"en": "A: needs oxidation. B, C: wrong.",
+"hi": "A: oxidation चाहिए। B, C: गलत।"
+},
+"options": [
+{
+"en": "benzene",
+"hi": "benzene"
+},
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "cyclohexa-1,4-diene",
+"hi": "cyclohexa-1,4-diene"
+},
+{
+"en": "cyclohexa-1,3-diene",
+"hi": "cyclohexa-1,3-diene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dewar benzene survives at room temperature because:",
+"hi": "Dewar benzene, कमरे के तापमान पर क्यों बचा रहता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Allowed conrotatory opening would give a trans C=C in a 6-ring.",
+"hi": "Allowed conrotatory opening, 6-ring में trans C=C देता।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "it is aromatic",
+"hi": "it is aromatic"
+},
+{
+"en": "its ring opening is endothermic",
+"hi": "its ring opening is endothermic"
+},
+{
+"en": "the allowed conrotatory opening is geometrically impossible",
+"hi": "the allowed conrotatory opening is geometrically impossible"
+},
+{
+"en": "it has no π bonds",
+"hi": "it has no π bonds"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hexatriene cyclizes on heating, but cyclobutene opens.\nReason (R): The direction is controlled by the balance of bond energies and ring strain.",
+"hi": "Assertion (A): Hexatriene गर्म करने पर cyclize होता है, पर cyclobutene खुलता है।\nReason (R): दिशा, bond energies और ring strain के संतुलन से तय होती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The third class of pericyclic reaction is the electrocyclic reaction: a new σ bond forms between the two ends of a single conjugated π system, closing a ring, or the reverse ring opening takes place. The three classes can be distinguished by counting σ bonds. A cycloaddition makes or breaks two, a sigmatropic rearrangement makes one and breaks one, and an electrocyclic reaction makes or breaks exactly one. Do not confuse 'electrocyclic' with 'pericyclic': pericyclic is the family name, electrocyclic is one member of it.",
+"hi": "Pericyclic reaction की तीसरी class electrocyclic reaction है: एक conjugated π system के दोनों सिरों के बीच नया σ bond बनता है और ring बंद होती है, या उलटी ring opening होती है। σ bonds गिनकर तीनों classes को अलग पहचाना जा सकता है। Cycloaddition दो σ bonds बनाता या तोड़ता है, sigmatropic rearrangement एक बनाता और एक तोड़ता है, और electrocyclic reaction ठीक एक बनाती या तोड़ती है। 'Electrocyclic' को 'pericyclic' से मत मिलाइए: pericyclic परिवार का नाम है, electrocyclic उसका एक सदस्य।"
+},
+{
+"en": "Which way an electrocyclic reaction goes is again decided by thermodynamics. Hexa-1,3,5-triene closes to cyclohexa-1,3-diene at about 500 °C, because a σ bond is stronger than the π bond lost. Cyclobutene opens to butadiene on heating, because the ring strain of the four-membered ring outweighs that gain. In cycloheptatriene the two factors almost balance. It is in equilibrium with its bicyclic valence isomer norcaradiene (bicyclo[4.1.0]hepta-2,4-diene). Cycloheptatriene usually dominates, but electron-withdrawing substituents at C7 can favour the norcaradiene form.",
+"hi": "Electrocyclic reaction किस दिशा में जाए, यह फिर thermodynamics तय करती है। Hexa-1,3,5-triene लगभग 500 °C पर cyclohexa-1,3-diene में बंद होता है, क्योंकि σ bond, खोए गए π bond से मज़बूत है। Cyclobutene गरम करने पर butadiene में खुलता है, क्योंकि four-membered ring का ring strain उस फायदे पर भारी पड़ता है। Cycloheptatriene में दोनों कारक लगभग संतुलित हैं। यह अपने bicyclic valence isomer norcaradiene (bicyclo[4.1.0]hepta-2,4-diene) के साथ equilibrium में है। आम तौर पर cycloheptatriene हावी रहता है, पर C7 पर electron-withdrawing substituents, norcaradiene रूप को बढ़ावा दे सकते हैं।"
+},
+{
+"en": "For electrocyclic reactions the Woodward–Hoffmann method is the right tool. At least for ring closure there is only one molecule and one π system, so no HOMO–LUMO pair exists. Treat the whole polyene as one component and decide whether its two terminal p orbitals join on the same face (s) or on opposite faces (a). For hexatriene the component is π6. Joining the top lobes at both ends gives π6s, one (4q+2)s component, so the closure is allowed. For cyclobutene it is easier to analyse the reverse reaction, the closure of butadiene (π4). Joining the same faces gives π4s, which has no (4q+2)s and no (4r)a components: the total is zero, which is even, so that path is forbidden. Joining opposite faces gives π4a, one (4r)a component, so it is allowed.",
+"hi": "Electrocyclic reactions के लिए Woodward–Hoffmann तरीका सही tool है। कम से कम ring closure में सिर्फ एक molecule और एक π system होता है, इसलिए कोई HOMO–LUMO जोड़ा मौजूद नहीं। पूरे polyene को एक component मानिए और तय कीजिए कि उसके दोनों terminal p orbitals एक ही face (s) पर जुड़ते हैं या विपरीत faces (a) पर। Hexatriene के लिए component π6 है। दोनों सिरों के ऊपरी lobes जोड़ने से π6s मिलता है, एक (4q+2)s component, इसलिए closure allowed है। Cyclobutene के लिए उलटी reaction, butadiene (π4) का closure, analyse करना आसान है। एक ही faces जोड़ने से π4s मिलता है, जिसमें कोई (4q+2)s और कोई (4r)a component नहीं: कुल शून्य, जो even है, इसलिए वह रास्ता forbidden है। विपरीत faces जोड़ने से π4a मिलता है, एक (4r)a component, इसलिए allowed।"
+},
+{
+"en": "So every electrocyclic reaction is allowed, provided the π system reacts with itself suprafacially when it has 4n+2 electrons and antarafacially when it has 4n electrons. This looks like a rule with no content, since joining the ends one way or the other makes no difference for unsubstituted polyenes. With substituents at the termini, however, it decides which diastereoisomer forms. That is the subject of the next topic. The rules also apply equally to ring openings, because the reverse reaction passes through the same transition state.",
+"hi": "इसलिए हर electrocyclic reaction allowed है, बशर्ते π system में 4n+2 electrons होने पर वह खुद से suprafacially और 4n electrons होने पर antarafacially react करे। यह बिना सामग्री वाला नियम लगता है, क्योंकि unsubstituted polyenes के लिए सिरों को एक या दूसरी तरह जोड़ने से कोई फर्क नहीं पड़ता। पर सिरों पर substituents होने पर यह तय करता है कि कौन-सा diastereoisomer बनेगा। यही अगले topic का विषय है। ये नियम ring openings पर भी बराबर लागू होते हैं, क्योंकि उलटी reaction उसी transition state से गुज़रती है।"
+},
+{
+"en": "Many famous structural puzzles of the twentieth century turned out to be electrocyclic. Benzene valence isomers such as Dewar benzene (bicyclo[2.2.0]hexa-2,5-diene) survive for days at room temperature even though opening to benzene would release over 200 kJ mol⁻¹. The allowed conrotatory opening would put a trans double bond into the six-membered ring, so the molecule can only open by a forbidden pathway, which is very slow. Orbital symmetry can therefore protect a highly strained molecule.",
+"hi": "बीसवीं सदी की कई प्रसिद्ध structural पहेलियाँ electrocyclic निकलीं। Dewar benzene (bicyclo[2.2.0]hexa-2,5-diene) जैसे benzene valence isomers, room temperature पर दिनों तक बचे रहते हैं, जबकि benzene में खुलने से 200 kJ mol⁻¹ से ज़्यादा energy निकलती। Allowed conrotatory opening, six-membered ring में trans double bond डाल देती, इसलिए molecule सिर्फ forbidden रास्ते से खुल सकता है, जो बहुत धीमा है। इस तरह orbital symmetry, बहुत strained molecule की रक्षा कर सकती है।"
+}
+],
+"fig": "g07_electrocyclic",
+"key": {
+"en": "Electrocyclic reaction: one σ bond made or broken across the ends of one conjugated π system (Δσ = ±1). Thermodynamics sets the direction (σ bond vs strain). W–H: 4n+2 electrons react suprafacially, 4n antarafacially; then every electrocyclic reaction is allowed.",
+"hi": "Electrocyclic reaction: एक conjugated π system के सिरों के पार एक σ bond बनता या टूटता है (Δσ = ±1)। Thermodynamics दिशा तय करती है (σ bond बनाम strain)। W–H: 4n+2 electrons suprafacially, 4n antarafacially react करते हैं; तब हर electrocyclic reaction allowed है।"
+},
+"figs": [
+"g07_electrocyclic"
+]
+}
+]
+},
+"ORG-32-09": {
+"examples": [
+{
+"q": {
+"en": "Summarise the con/dis rules for thermal and photochemical electrocyclic reactions.",
+"hi": "Thermal और photochemical electrocyclic reactions के लिए con/dis rules का सार बताइए।"
+},
+"steps": [
+{
+"en": "4n electrons, heat: conrotatory; light: disrotatory.",
+"hi": "4n electrons, गर्मी: conrotatory; light: disrotatory।"
+},
+{
+"en": "4n+2 electrons, heat: disrotatory; light: conrotatory.",
+"hi": "4n+2 electrons, गर्मी: disrotatory; light: conrotatory।"
+},
+{
+"en": "Light swaps the answer because it changes the HOMO.",
+"hi": "Light उत्तर बदलती है क्योंकि यह HOMO बदलती है।"
+}
+],
+"a": {
+"en": "4n Δ con; 4n+2 Δ dis; hν reverses.",
+"hi": "4n Δ con; 4n+2 Δ dis; hν उलटता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the HOMO decide the sense of rotation?",
+"hi": "Rotation की दिशा HOMO क्यों तय करता है?"
+},
+"steps": [
+{
+"en": "The new σ bond forms from the terminal lobes of the HOMO.",
+"hi": "नया σ bond, HOMO के सिरे के lobes से बनता है।"
+},
+{
+"en": "They must rotate so that lobes of the same phase meet.",
+"hi": "उन्हें ऐसे घूमना है कि एक ही phase के lobes मिलें।"
+},
+{
+"en": "Butadiene's HOMO (ψ₂) needs conrotation; hexatriene's HOMO (ψ₃) needs disrotation.",
+"hi": "Butadiene का HOMO (ψ₂), conrotation चाहता है; hexatriene का HOMO (ψ₃), disrotation।"
+}
+],
+"a": {
+"en": "In-phase overlap of terminal lobes.",
+"hi": "सिरे के lobes का in-phase overlap।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Light excites butadiene. Which orbital is now the HOMO, and what rotation follows?",
+"hi": "Light, butadiene को excite करती है। अब कौन सा orbital HOMO है, और कौन सा rotation होता है?"
+},
+"steps": [
+{
+"en": "An electron moves from ψ₂ to ψ₃.",
+"hi": "एक electron, ψ₂ से ψ₃ पर जाता है।"
+},
+{
+"en": "ψ₃ is the new HOMO; its terminal lobes are in phase on the same face.",
+"hi": "ψ₃ नया HOMO है; इसके सिरे के lobes एक ही face पर in phase हैं।"
+},
+{
+"en": "Disrotation brings them together.",
+"hi": "Disrotation उन्हें साथ लाता है।"
+}
+],
+"a": {
+"en": "ψ₃: disrotatory.",
+"hi": "ψ₃: disrotatory।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis-3,4-Dimethylcyclobutene is heated. Which diene isomer forms?",
+"hi": "cis-3,4-Dimethylcyclobutene को गर्म किया जाता है। कौन सा diene isomer बनता है?"
+},
+"steps": [
+{
+"en": "Thermal 4π: conrotatory.",
+"hi": "Thermal 4π: conrotatory।"
+},
+{
+"en": "In conrotation, cis groups end up one 'out' and one 'in'.",
+"hi": "Conrotation में, cis groups एक 'out' और एक 'in' होते हैं।"
+},
+{
+"en": "Product: (2E,4Z)-hexa-2,4-diene.",
+"hi": "Product: (2E,4Z)-hexa-2,4-diene।"
+}
+],
+"a": {
+"en": "(E,Z)-Hexa-2,4-diene.",
+"hi": "(E,Z)-Hexa-2,4-diene।"
+},
+"mols": [
+[
+"C/C=C/C=C\\C",
+"(2E,4Z)-hexa-2,4-diene"
+]
+]
+},
+{
+"q": {
+"en": "trans-3,4-Dimethylcyclobutene is heated. Which diene forms?",
+"hi": "trans-3,4-Dimethylcyclobutene को गर्म किया जाता है। कौन सा diene बनता है?"
+},
+"steps": [
+{
+"en": "Conrotation again.",
+"hi": "फिर conrotation।"
+},
+{
+"en": "Two trans groups both rotate 'out' (the sterically better direction).",
+"hi": "दो trans groups दोनों 'out' घूमते हैं (sterically बेहतर दिशा)।"
+},
+{
+"en": "Product: (2E,4E)-hexa-2,4-diene.",
+"hi": "Product: (2E,4E)-hexa-2,4-diene।"
+}
+],
+"a": {
+"en": "(E,E)-Hexa-2,4-diene.",
+"hi": "(E,E)-Hexa-2,4-diene।"
+},
+"mols": [
+[
+"C/C=C/C=C/C",
+"(2E,4E)-hexa-2,4-diene"
+]
+]
+},
+{
+"q": {
+"en": "(2E,4Z,6E)-Octa-2,4,6-triene is heated. Are the methyls cis or trans in the cyclohexadiene?",
+"hi": "(2E,4Z,6E)-Octa-2,4,6-triene को गर्म किया जाता है। Cyclohexadiene में methyls cis हैं या trans?"
+},
+"steps": [
+{
+"en": "Thermal 6π: disrotatory.",
+"hi": "Thermal 6π: disrotatory।"
+},
+{
+"en": "Both terminal methyls are 'outside' (E,E ends).",
+"hi": "दोनों सिरे के methyls 'outside' हैं (E,E सिरे)।"
+},
+{
+"en": "Disrotation of two outside groups puts them cis.",
+"hi": "दो outside groups का disrotation, उन्हें cis रखता है।"
+}
+],
+"a": {
+"en": "cis-5,6-Dimethylcyclohexa-1,3-diene.",
+"hi": "cis-5,6-Dimethylcyclohexa-1,3-diene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the formation of previtamin D from 7-dehydrocholesterol photochemical?",
+"hi": "7-dehydrocholesterol से previtamin D बनना photochemical क्यों है?"
+},
+"steps": [
+{
+"en": "It is a 6π electrocyclic ring opening of a cyclohexadiene.",
+"hi": "यह cyclohexadiene का 6π electrocyclic ring opening है।"
+},
+{
+"en": "Thermally, opening would be disrotatory and uphill.",
+"hi": "Thermally, opening disrotatory और ऊपर की ओर होता।"
+},
+{
+"en": "Sunlight (UV-B) drives the conrotatory photochemical opening in skin.",
+"hi": "Sunlight (UV-B), त्वचा में conrotatory photochemical opening चलाती है।"
+}
+],
+"a": {
+"en": "Photochemical conrotatory 6π opening.",
+"hi": "Photochemical conrotatory 6π opening।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In Black's endiandric acid cascade, which electrocyclic steps occur in sequence?",
+"hi": "Black के endiandric acid cascade में कौन से electrocyclic steps क्रम से होते हैं?"
+},
+"steps": [
+{
+"en": "A conjugated tetraene undergoes 8π conrotatory closure.",
+"hi": "Conjugated tetraene, 8π conrotatory closure करता है।"
+},
+{
+"en": "The cyclooctatriene then undergoes 6π disrotatory closure.",
+"hi": "फिर cyclooctatriene, 6π disrotatory closure करता है।"
+},
+{
+"en": "An intramolecular Diels–Alder completes the skeleton.",
+"hi": "Intramolecular Diels–Alder, skeleton पूरा करता है।"
+}
+],
+"a": {
+"en": "8π con → 6π dis → IMDA.",
+"hi": "8π con → 6π dis → IMDA।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are thermal electrocyclic reactions described as stereospecific?",
+"hi": "Thermal electrocyclic reactions को stereospecific क्यों कहा जाता है?"
+},
+"steps": [
+{
+"en": "The sense of rotation is fixed by orbital symmetry.",
+"hi": "Rotation की दिशा, orbital symmetry से तय है।"
+},
+{
+"en": "Each stereoisomer of the starting material gives one specific product isomer.",
+"hi": "Starting material का हर stereoisomer, एक खास product isomer देता है।"
+},
+{
+"en": "cis and trans dimethylcyclobutenes give different dienes.",
+"hi": "cis और trans dimethylcyclobutenes, अलग dienes देते हैं।"
+}
+],
+"a": {
+"en": "Fixed rotation, fixed product.",
+"hi": "तय rotation, तय product।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A thermal 6π electrocyclic reaction is:",
+"hi": "Thermal 6π electrocyclic reaction है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4n+2 thermal: disrotatory.",
+"hi": "4n+2 thermal: disrotatory।"
+}
+],
+"why_not": {
+"en": "A: photochemical 6π; C: it is allowed; D: only one mode.",
+"hi": "A: photochemical 6π; C: यह allowed है; D: सिर्फ एक mode।"
+},
+"options": [
+{
+"en": "conrotatory",
+"hi": "conrotatory"
+},
+{
+"en": "disrotatory",
+"hi": "disrotatory"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "either con- or disrotatory",
+"hi": "either con- or disrotatory"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-3,4-Dimethylcyclobutene on heating gives:",
+"hi": "cis-3,4-Dimethylcyclobutene गरम करने पर देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Conrotatory: one Me outside, one inside → (2E,4Z)-hexa-2,4-diene.",
+"hi": "Conrotatory: एक Me बाहर, एक अंदर → (2E,4Z)-hexa-2,4-diene।"
+}
+],
+"why_not": {
+"en": "A: from the trans cyclobutene; B: disrotatory (photochemical) inward motion; C: the reaction is stereospecific.",
+"hi": "A: trans cyclobutene से; B: disrotatory (photochemical) अंदर की गति; C: reaction stereospecific है।"
+},
+"options": [
+{
+"en": "(2E,4E)-hexa-2,4-diene",
+"hi": "(2E,4E)-hexa-2,4-diene"
+},
+{
+"en": "(2Z,4Z)-hexa-2,4-diene",
+"hi": "(2Z,4Z)-hexa-2,4-diene"
+},
+{
+"en": "a 1:1:1 mixture of isomers",
+"hi": "a 1:1:1 mixture of isomers"
+},
+{
+"en": "(2E,4Z)-hexa-2,4-diene",
+"hi": "(2E,4Z)-hexa-2,4-diene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Formation of previtamin D from 7-dehydrocholesterol requires light.\nReason (R): The ring opening is a 6π conrotatory process, which is photochemically allowed; the thermal disrotatory mode would need a trans double bond in a six-membered ring.",
+"hi": "Assertion (A): 7-Dehydrocholesterol से previtamin D बनने के लिए light चाहिए।\nReason (R): Ring opening, 6π conrotatory प्रक्रिया है, जो photochemically allowed है; thermal disrotatory mode को six-membered ring में trans double bond चाहिए होता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The first step of Black's endiandric acid cascade is an electrocyclic closure of how many π electrons?",
+"hi": "Black के endiandric acid cascade का पहला step कितने π electrons का electrocyclic closure है?"
+},
+"answer": "8",
+"steps": [
+{
+"en": "8π (conrotatory), then 6π (disrotatory).",
+"hi": "8π (conrotatory), फिर 6π (disrotatory)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heating (2E,4Z,6E)-octa-2,4,6-triene gives mainly:",
+"hi": "(2E,4Z,6E)-octa-2,4,6-triene को गर्म करने से मुख्यतः क्या मिलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Thermal 6π electrocyclization is disrotatory; the two outer methyls end up cis.",
+"hi": "Thermal 6π electrocyclization, disrotatory है; दोनों बाहरी methyls, cis आते हैं।"
+}
+],
+"why_not": {
+"en": "A: the conrotatory (photochemical) product. C: the reaction is stereospecific. D: 4π closure is not involved.",
+"hi": "A: conrotatory (photochemical) product। C: reaction stereospecific है। D: 4π closure शामिल नहीं।"
+},
+"options": [
+{
+"en": "trans-5,6-dimethylcyclohexa-1,3-diene",
+"hi": "trans-5,6-dimethylcyclohexa-1,3-diene"
+},
+{
+"en": "cis-5,6-dimethylcyclohexa-1,3-diene",
+"hi": "cis-5,6-dimethylcyclohexa-1,3-diene"
+},
+{
+"en": "a 1 : 1 cis/trans mixture",
+"hi": "a 1 : 1 cis/trans mixture"
+},
+{
+"en": "3,4-dimethylcyclobutene",
+"hi": "3,4-dimethylcyclobutene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-3,4-Dimethylcyclobutene on heating gives:",
+"hi": "trans-3,4-Dimethylcyclobutene गर्म करने पर देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(E,E)-diene (conrotatory, both out).",
+"hi": "(E,E)-diene (conrotatory, दोनों out)।"
+}
+],
+"why_not": {
+"en": "A: sterically blocked. B: from cis. D: it reacts.",
+"hi": "A: sterically blocked। B: cis से। D: react करता है।"
+},
+"options": [
+{
+"en": "(Z,Z)-hexa-2,4-diene",
+"hi": "(Z,Z)-hexa-2,4-diene"
+},
+{
+"en": "(E,Z)-hexa-2,4-diene",
+"hi": "(E,Z)-hexa-2,4-diene"
+},
+{
+"en": "(E,E)-hexa-2,4-diene",
+"hi": "(E,E)-hexa-2,4-diene"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A photochemical 4π electrocyclic reaction is:",
+"hi": "Photochemical 4π electrocyclic reaction है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Disrotatory.",
+"hi": "Disrotatory।"
+}
+],
+"why_not": {
+"en": "A: thermal. B, C: no.",
+"hi": "A: thermal। B, C: नहीं।"
+},
+"options": [
+{
+"en": "conrotatory",
+"hi": "conrotatory"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "radical",
+"hi": "radical"
+},
+{
+"en": "disrotatory",
+"hi": "disrotatory"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first step of the endiandric acid cascade is an electrocyclic closure that is:",
+"hi": "Endiandric acid cascade का पहला step, electrocyclic closure है जो है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "8π conrotatory.",
+"hi": "8π conrotatory।"
+}
+],
+"why_not": {
+"en": "A: second step. C, D: no.",
+"hi": "A: दूसरा step। C, D: नहीं।"
+},
+"options": [
+{
+"en": "6π disrotatory",
+"hi": "6π disrotatory"
+},
+{
+"en": "8π conrotatory",
+"hi": "8π conrotatory"
+},
+{
+"en": "4π disrotatory",
+"hi": "4π disrotatory"
+},
+{
+"en": "photochemical",
+"hi": "photochemical"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Suprafacial and antarafacial ring closure have visible consequences for substituted polyenes. To join the terminal p orbitals on the same face, the two ends of a hexatriene must rotate in opposite senses, one clockwise and one anticlockwise. This is a disrotatory process. To join them on opposite faces, as a 4π system must, both ends rotate in the same sense, a conrotatory process. Heating (2E,4Z,6E)-octa-2,4,6-triene gives only cis-5,6-dimethylcyclohexa-1,3-diene, because disrotatory closure turns both outer methyl groups up. Heating cis-3,4-dimethylcyclobutene gives only (2E,4Z)-hexa-2,4-diene, by conrotatory opening.",
+"hi": "Suprafacial और antarafacial ring closure के substituted polyenes पर दिखने वाले नतीजे हैं। Terminal p orbitals को एक ही face पर जोड़ने के लिए, hexatriene के दोनों सिरों को विपरीत दिशाओं में घूमना पड़ता है, एक clockwise और एक anticlockwise। यह disrotatory प्रक्रिया है। उन्हें विपरीत faces पर जोड़ने के लिए, जैसा 4π system को करना पड़ता है, दोनों सिरे एक ही दिशा में घूमते हैं, conrotatory प्रक्रिया। (2E,4Z,6E)-Octa-2,4,6-triene को गरम करने से सिर्फ cis-5,6-dimethylcyclohexa-1,3-diene मिलता है, क्योंकि disrotatory closure दोनों बाहरी methyl groups को ऊपर घुमाता है। cis-3,4-Dimethylcyclobutene को गरम करने से conrotatory opening द्वारा सिर्फ (2E,4Z)-hexa-2,4-diene मिलता है।"
+},
+{
+"en": "Frontier orbitals give the same answer. The electrons that form the new σ bond in a thermal reaction are those in the HOMO. The HOMO of butadiene (ψ₂) has terminal lobes of opposite phase on the same face, so the ends must rotate in the same sense to bring lobes of the same phase together: conrotatory. The HOMO of hexatriene (ψ₃) has terminal lobes of the same phase, so the ends rotate in opposite senses: disrotatory. Irradiation promotes an electron into the next orbital, which has one more node. The new HOMO therefore has the opposite terminal symmetry, and the photochemical reactions are reversed: 6π conrotatory, 4π disrotatory.",
+"hi": "Frontier orbitals वही उत्तर देते हैं। Thermal reaction में नया σ bond बनाने वाले electrons, HOMO के होते हैं। Butadiene के HOMO (ψ₂) के terminal lobes एक ही face पर विपरीत phase के हैं, इसलिए समान phase के lobes को साथ लाने के लिए सिरों को एक ही दिशा में घूमना चाहिए: conrotatory। Hexatriene के HOMO (ψ₃) के terminal lobes समान phase के हैं, इसलिए सिरे विपरीत दिशाओं में घूमते हैं: disrotatory। Irradiation एक electron को अगले orbital में पहुँचाता है, जिसमें एक node ज़्यादा है। इसलिए नए HOMO की terminal symmetry उलटी होती है, और photochemical reactions उलट जाती हैं: 6π conrotatory, 4π disrotatory।"
+},
+{
+"en": "Vitamin D shows the rules at work. Sunlight on the skin opens the B-ring of 7-dehydrocholesterol (or of ergosterol, for vitamin D₂) to give previtamin D. This is a 6π electrocyclic ring opening, and inspecting the stereochemistry shows that it is conrotatory, as a photochemical 6π reaction must be. The thermal, disrotatory alternative would have to put a trans double bond into one of the six-membered rings, which is impossible. That is why the step needs light. The following [1,7]H shift (topic 07) is thermal. Vitamin D deficiency is common where winter sunlight is weak, and it is ultimately a consequence of orbital symmetry.",
+"hi": "Vitamin D इन नियमों को काम करते दिखाता है। Skin पर sunlight, 7-dehydrocholesterol (या vitamin D₂ के लिए ergosterol) की B-ring खोलकर previtamin D देती है। यह 6π electrocyclic ring opening है, और stereochemistry देखने पर पता चलता है कि यह conrotatory है, जैसा photochemical 6π reaction को होना चाहिए। Thermal, disrotatory विकल्प को six-membered rings में से एक में trans double bond डालना पड़ता, जो असंभव है। इसीलिए इस step को light चाहिए। उसके बाद का [1,7]H shift (topic 07) thermal है। जहाँ सर्दियों की sunlight कमज़ोर होती है वहाँ vitamin D की कमी आम है, और अंततः यह orbital symmetry का नतीजा है।"
+},
+{
+"en": "The endiandric acids, racemic natural products from an Australian tree, are a celebrated example. Because they are racemic, Black proposed that they form without enzymes from an achiral tetraene acid. The first step would be an 8π conrotatory closure to a cyclooctatriene, followed by a 6π disrotatory closure to a bicyclo[4.2.0]octadiene. The two possible disrotatory modes give the two diastereoisomers endiandric acids D and E. Endiandric acid E can then undergo an intramolecular Diels–Alder reaction to give endiandric acid A, which has four rings and eight stereocentres. In 1982 Nicolaou made the proposed polyene and obtained all three acids from it in one step, exactly as the Woodward–Hoffmann rules predict.",
+"hi": "Endiandric acids, एक Australian पेड़ से मिले racemic natural products, एक प्रसिद्ध उदाहरण हैं। क्योंकि वे racemic हैं, Black ने प्रस्ताव दिया कि वे बिना enzymes के एक achiral tetraene acid से बनते हैं। पहला step cyclooctatriene तक 8π conrotatory closure होगा, फिर bicyclo[4.2.0]octadiene तक 6π disrotatory closure। दो संभावित disrotatory modes, दो diastereoisomers endiandric acids D और E देते हैं। Endiandric acid E फिर intramolecular Diels–Alder reaction करके endiandric acid A दे सकता है, जिसमें चार rings और आठ stereocentres हैं। 1982 में Nicolaou ने प्रस्तावित polyene बनाया और उससे एक step में तीनों acids पाए, ठीक वैसे जैसा Woodward–Hoffmann नियम अनुमान लगाते हैं।"
+},
+{
+"en": "Ring openings follow the same rules as ring closures, in reverse, and torquoselectivity adds a further refinement. In a conrotatory cyclobutene opening the two ends can both turn clockwise or both anticlockwise. Donor substituents at C3 prefer to rotate outwards, and some acceptors prefer to rotate inwards, so the E/Z geometry of the diene formed can be controlled.",
+"hi": "Ring openings, ring closures के ही नियम उलटे क्रम में मानती हैं, और torquoselectivity एक और बारीकी जोड़ती है। Conrotatory cyclobutene opening में दोनों सिरे या तो clockwise या anticlockwise घूम सकते हैं। C3 पर donor substituents बाहर की ओर घूमना पसंद करते हैं, और कुछ acceptors अंदर की ओर, इसलिए बनने वाले diene की E/Z geometry control की जा सकती है।"
+},
+{
+"en": "Electrocyclic reactions can be completely stereospecific: an (E,Z,E)-octatriene closes thermally by the disrotatory mode to cis-5,6-dimethylcyclohexa-1,3-diene with more than 99.5% diastereomeric purity. The reverse type, ring opening of cyclobutenes, is conrotatory under thermal conditions; benzocyclobutenes open in this way to o-quinodimethanes that are trapped by dienophiles (ORG-31). The Nazarov cyclization is an electrocyclic ring closure of a pentadienyl cation generated by protonating or Lewis-acid complexing a divinyl ketone; it is a four-electron conrotatory process and gives cyclopentenones.",
+"hi": "Electrocyclic reactions पूरी तरह stereospecific हो सकती हैं: (E,Z,E)-octatriene, thermally disrotatory तरीके से 99.5% से ज़्यादा diastereomeric शुद्धता के साथ cis-5,6-dimethylcyclohexa-1,3-diene में बंद होता है। उल्टा प्रकार, cyclobutenes का ring opening, thermal परिस्थितियों में conrotatory है; benzocyclobutenes इसी तरह o-quinodimethanes में खुलते हैं जिन्हें dienophiles से trap किया जाता है (ORG-31)। Nazarov cyclization, divinyl ketone को protonate या Lewis-acid complex करके बने pentadienyl cation का electrocyclic ring closure है; यह चार-electron conrotatory प्रक्रिया है और cyclopentenones देती है।"
+}
+],
+"fig": "k06_condis_orbitals",
+"key": {
+"en": "Thermal: 4n electrons conrotatory, 4n+2 disrotatory; photochemical: reversed. Terminal substituents reveal the mode: (E,Z,E)-octatriene → cis-dimethylcyclohexadiene (heat); cis-dimethylcyclobutene → (E,Z)-hexadiene. Vitamin D: photochemical conrotatory 6π ring opening.",
+"hi": "Thermal: 4n electrons conrotatory, 4n+2 disrotatory; photochemical: उलटा। Terminal substituents, mode प्रकट करते हैं: (E,Z,E)-octatriene → cis-dimethylcyclohexadiene (heat); cis-dimethylcyclobutene → (E,Z)-hexadiene। Vitamin D: photochemical conrotatory 6π ring opening।"
+},
+"figs": [
+"k06_condis_orbitals",
+"g08_con_dis"
+]
+}
+]
+},
+"ORG-32-10": {
+"examples": [
+{
+"q": {
+"en": "Penta-1,4-dien-3-one (a divinyl ketone) is treated with a Lewis acid. Give the product type and the electrocyclic step.",
+"hi": "Penta-1,4-dien-3-one (divinyl ketone) को Lewis acid से treat किया जाता है। Product type और electrocyclic step बताइए।"
+},
+"steps": [
+{
+"en": "O-Complexation gives a pentadienyl cation.",
+"hi": "O-Complexation, pentadienyl cation देता है।"
+},
+{
+"en": "The cation has 4π electrons: thermal 4π conrotatory closure (Nazarov).",
+"hi": "Cation में 4π electrons हैं: thermal 4π conrotatory closure (Nazarov)।"
+},
+{
+"en": "Loss of H⁺ and tautomerization give a cyclopentenone.",
+"hi": "H⁺ खोने और tautomerization से cyclopentenone मिलता है।"
+}
+],
+"a": {
+"en": "Cyclopent-2-enone (Nazarov cyclization).",
+"hi": "Cyclopent-2-enone (Nazarov cyclization)।"
+},
+"mols": [
+[
+"C=CC(=O)C=C",
+"divinyl ketone"
+],
+[
+"O=C1C=CCC1",
+"cyclopentenone"
+]
+]
+},
+{
+"q": {
+"en": "Cyclopropyl tosylate is heated in acetic acid. What forms?",
+"hi": "Cyclopropyl tosylate को acetic acid में गर्म किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Ionization is concerted with ring opening: a 2π electrocyclic opening (disrotatory).",
+"hi": "Ionization, ring opening के साथ concerted है: 2π electrocyclic opening (disrotatory)।"
+},
+{
+"en": "The allyl cation forms.",
+"hi": "Allyl cation बनता है।"
+},
+{
+"en": "Acetic acid traps it: allyl acetate.",
+"hi": "Acetic acid इसे trap करता है: allyl acetate।"
+}
+],
+"a": {
+"en": "Allyl acetate.",
+"hi": "Allyl acetate।"
+},
+"mols": [
+[
+"CC(=O)OCC=C",
+"allyl acetate"
+]
+]
+},
+{
+"q": {
+"en": "How many π electrons does the pentadienyl cation have, and how many does the pentadienyl anion have?",
+"hi": "Pentadienyl cation में कितने π electrons हैं, और pentadienyl anion में कितने?"
+},
+"steps": [
+{
+"en": "Five p orbitals; the cation has 4 electrons.",
+"hi": "पाँच p orbitals; cation में 4 electrons।"
+},
+{
+"en": "The anion has 6 electrons.",
+"hi": "Anion में 6 electrons।"
+},
+{
+"en": "So the cation closes conrotatory and the anion disrotatory (thermally).",
+"hi": "इसलिए cation conrotatory और anion disrotatory बंद होता है (thermally)।"
+}
+],
+"a": {
+"en": "Cation 4π (con); anion 6π (dis).",
+"hi": "Cation 4π (con); anion 6π (dis)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In Schreiber's periplanone B synthesis, how is a six-membered ring expanded to ten?",
+"hi": "Schreiber की periplanone B synthesis में, six-membered ring को दस तक कैसे बढ़ाया जाता है?"
+},
+"steps": [
+{
+"en": "A vinyl group is added to a ketone next to a vinyl-bearing carbon.",
+"hi": "Vinyl group, vinyl वाले carbon के बगल के ketone में जोड़ा जाता है।"
+},
+{
+"en": "KH/18-crown-6 triggers an anionic oxy-Cope.",
+"hi": "KH/18-crown-6, anionic oxy-Cope शुरू करता है।"
+},
+{
+"en": "The ring grows by four carbons to a cyclodecenone.",
+"hi": "Ring चार carbons से बढ़कर cyclodecenone बनती है।"
+}
+],
+"a": {
+"en": "Anionic oxy-Cope ring expansion.",
+"hi": "Anionic oxy-Cope ring expansion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do syntheses often chain several pericyclic reactions together?",
+"hi": "Syntheses अक्सर कई pericyclic reactions क्यों जोड़ती हैं?"
+},
+"steps": [
+{
+"en": "Each step is stereospecific and predictable.",
+"hi": "हर step, stereospecific और predictable है।"
+},
+{
+"en": "They need no reagents beyond heat or light.",
+"hi": "इन्हें गर्मी या light के अलावा reagents नहीं चाहिए।"
+},
+{
+"en": "Cascades build complex rings in one operation (e.g. endiandric acids).",
+"hi": "Cascades, एक operation में complex rings बनाते हैं (जैसे endiandric acids)।"
+}
+],
+"a": {
+"en": "Predictable, clean, efficient.",
+"hi": "Predictable, साफ़, कुशल।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a Claisen and a Cope be combined, as in the citral process?",
+"hi": "Claisen और Cope कैसे जोड़े जा सकते हैं, जैसे citral process में?"
+},
+"steps": [
+{
+"en": "The Claisen product contains a new 1,5-diene.",
+"hi": "Claisen product में नया 1,5-diene है।"
+},
+{
+"en": "Heating further triggers a Cope.",
+"hi": "और गर्म करने पर Cope शुरू होता है।"
+},
+{
+"en": "Two [3,3] shifts give the final conjugated aldehyde.",
+"hi": "दो [3,3] shifts, अंतिम conjugated aldehyde देते हैं।"
+}
+],
+"a": {
+"en": "Claisen → Cope sequence.",
+"hi": "Claisen → Cope क्रम।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The Nazarov cyclization converts a divinyl ketone (with acid) into a:",
+"hi": "Nazarov cyclization, divinyl ketone को (acid के साथ) बदलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Cyclopentenone via a 4π conrotatory closure.",
+"hi": "4π conrotatory closure से cyclopentenone।"
+}
+],
+"why_not": {
+"en": "A: would need six ring atoms; B: four ring atoms; D: no O in the ring.",
+"hi": "A: छह ring atoms चाहिए; B: चार ring atoms; D: ring में O नहीं।"
+},
+"options": [
+{
+"en": "cyclohexenone",
+"hi": "cyclohexenone"
+},
+{
+"en": "cyclobutanone",
+"hi": "cyclobutanone"
+},
+{
+"en": "cyclopentenone",
+"hi": "cyclopentenone"
+},
+{
+"en": "furan",
+"hi": "furan"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopropyl tosylate in hot acetic acid gives mainly:",
+"hi": "गरम acetic acid में cyclopropyl tosylate मुख्य रूप से देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The incipient cyclopropyl cation opens (2π, disrotatory) to the allyl cation → allyl acetate.",
+"hi": "बनता cyclopropyl cation खुलता है (2π, disrotatory) allyl cation में → allyl acetate।"
+}
+],
+"why_not": {
+"en": "A: the cyclopropyl cation does not survive; C, D: no elimination product dominates.",
+"hi": "A: cyclopropyl cation टिकता नहीं; C, D: कोई elimination product हावी नहीं।"
+},
+"options": [
+{
+"en": "cyclopropyl acetate",
+"hi": "cyclopropyl acetate"
+},
+{
+"en": "allyl acetate",
+"hi": "allyl acetate"
+},
+{
+"en": "propene",
+"hi": "propene"
+},
+{
+"en": "cyclopropene",
+"hi": "cyclopropene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Nazarov cyclization is a 6π electrocyclic reaction because the cation has five p orbitals.\nReason (R): The hydroxypentadienyl cation contains four π electrons.",
+"hi": "Assertion (A): Nazarov cyclization, 6π electrocyclic reaction है क्योंकि cation में पाँच p orbitals हैं।\nReason (R): Hydroxypentadienyl cation में चार π electrons हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A is false (it is 4π); R is true.",
+"hi": "A गलत (यह 4π है); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "In Schreiber's periplanone B synthesis, identify the pericyclic step that expands a ten-membered ring to a twelve-membered ring, its electron count and its rotational mode, and explain why irradiation is used afterwards.",
+"hi": "Schreiber के periplanone B synthesis में वह pericyclic step पहचानिए जो ten-membered ring को twelve-membered ring में बढ़ाता है, उसकी electron count और rotational mode बताइए, और समझाइए कि बाद में irradiation क्यों use होता है।"
+},
+"answer": "4π conrotatory cyclobutene opening; hν converts Z to E.",
+"steps": [
+{
+"en": "Heating to 175 °C opens the fused cyclobutene: a 4π electrocyclic ring opening, thermally conrotatory, adding two carbons to the large ring.",
+"hi": "175 °C तक गरम करने से fused cyclobutene खुलता है: 4π electrocyclic ring opening, thermally conrotatory, बड़ी ring में दो carbons जोड़ते हुए।"
+},
+{
+"en": "The new ring C=C forms as an E/Z mixture (conrotation is not revealed because one end carries no substituent); hν isomerizes Z to the more stable E alkene in the twelve-membered ring.",
+"hi": "नया ring C=C, E/Z mixture के रूप में बनता है (conrotation दिखता नहीं क्योंकि एक सिरे पर substituent नहीं); hν, twelve-membered ring में Z को ज़्यादा stable E alkene में isomerize करता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Nazarov cyclization involves a thermal electrocyclic reaction of a:",
+"hi": "Nazarov cyclization में किसका thermal electrocyclic reaction होता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "4π pentadienyl cation, conrotatory.",
+"hi": "4π pentadienyl cation, conrotatory।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "4π pentadienyl cation (conrotatory)",
+"hi": "4π pentadienyl cation (conrotatory)"
+},
+{
+"en": "6π pentadienyl anion",
+"hi": "6π pentadienyl anion"
+},
+{
+"en": "2π allyl cation",
+"hi": "2π allyl cation"
+},
+{
+"en": "8π tetraene",
+"hi": "8π tetraene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The thermal ring opening of a cyclopropyl cation (ionization of a cyclopropyl tosylate) is:",
+"hi": "Cyclopropyl cation की thermal ring opening (cyclopropyl tosylate का ionization) है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2π: disrotatory.",
+"hi": "2π: disrotatory।"
+}
+],
+"why_not": {
+"en": "A: 4π systems. B, D: no.",
+"hi": "A: 4π systems। B, D: नहीं।"
+},
+"options": [
+{
+"en": "conrotatory",
+"hi": "conrotatory"
+},
+{
+"en": "forbidden",
+"hi": "forbidden"
+},
+{
+"en": "disrotatory",
+"hi": "disrotatory"
+},
+{
+"en": "photochemical only",
+"hi": "photochemical only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ring expansion in Schreiber's periplanone B synthesis uses:",
+"hi": "Schreiber की periplanone B synthesis में ring expansion इस्तेमाल करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Anionic oxy-Cope.",
+"hi": "Anionic oxy-Cope।"
+}
+],
+"why_not": {
+"en": "A, B, C: other reactions.",
+"hi": "A, B, C: दूसरी reactions।"
+},
+"options": [
+{
+"en": "a Nazarov cyclization",
+"hi": "a Nazarov cyclization"
+},
+{
+"en": "a Diels–Alder",
+"hi": "a Diels–Alder"
+},
+{
+"en": "a Claisen",
+"hi": "a Claisen"
+},
+{
+"en": "an anionic oxy-Cope",
+"hi": "an anionic oxy-Cope"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many π electrons are in the pentadienyl cation that cyclizes in the Nazarov reaction?",
+"hi": "Nazarov reaction में cyclize होने वाले pentadienyl cation में कितने π electrons हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Four.",
+"hi": "चार।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Cations and anions undergo electrocyclic reactions too, provided the electrons are counted correctly. The Nazarov cyclization converts a divinyl ketone into a cyclopentenone with acid. Protonation of the carbonyl oxygen gives a hydroxypentadienyl cation, an array of five p orbitals containing four π electrons. Its electrocyclic closure is therefore a 4π, thermally conrotatory reaction. It gives an oxyallyl cation, which loses a proton; tautomerization then gives the cyclopentenone. The stereochemistry confirms the mechanism. With two cyclohexenyl groups, the thermal acid-catalysed reaction gives the ring-fusion hydrogens trans (conrotatory), while photochemical cyclization gives them cis (disrotatory).",
+"hi": "Cations और anions भी electrocyclic reactions करते हैं, बशर्ते electrons सही गिने जाएँ। Nazarov cyclization, acid के साथ divinyl ketone को cyclopentenone में बदलता है। Carbonyl oxygen के protonation से hydroxypentadienyl cation बनता है, पाँच p orbitals का array जिसमें चार π electrons हैं। इसलिए इसका electrocyclic closure 4π, thermally conrotatory reaction है। यह oxyallyl cation देता है, जो proton खोता है; फिर tautomerization से cyclopentenone मिलता है। Stereochemistry mechanism की पुष्टि करती है। दो cyclohexenyl groups के साथ, thermal acid-catalysed reaction, ring-fusion hydrogens को trans देती है (conrotatory), जबकि photochemical cyclization उन्हें cis देता है (disrotatory)।"
+},
+{
+"en": "Pentadienyl anions have six π electrons, so they close in a disrotatory manner. Deprotonating cycloocta-1,3-diene with BuLi gives a cyclooctadienyl anion that is stable at −78 °C, even in daylight, but on warming to 0 °C closes disrotatorily to a cis-fused bicyclo[3.3.0]octenyl anion. The conrotatory alternative would need a strained trans-5,5 ring fusion. The allyl cation, with two π electrons, would close disrotatorily to a cyclopropyl cation, but here strain reverses the direction. Cyclopropyl cations are scarcely observable, because as soon as they begin to form they open to allyl cations. Attempted SN1 substitution on a cyclopropyl halide therefore gives allyl products.",
+"hi": "Pentadienyl anions में छह π electrons हैं, इसलिए वे disrotatory तरीके से बंद होते हैं। Cycloocta-1,3-diene को BuLi से deprotonate करने पर cyclooctadienyl anion मिलता है जो −78 °C पर, daylight में भी, stable है, पर 0 °C तक गरम करने पर disrotatorily cis-fused bicyclo[3.3.0]octenyl anion में बंद होता है। Conrotatory विकल्प को strained trans-5,5 ring fusion चाहिए होता। Allyl cation, दो π electrons के साथ, disrotatorily cyclopropyl cation में बंद होता, पर यहाँ strain दिशा उलट देता है। Cyclopropyl cations मुश्किल से दिखते हैं, क्योंकि बनना शुरू होते ही वे allyl cations में खुल जाते हैं। इसलिए cyclopropyl halide पर SN1 substitution की कोशिश allyl products देती है।"
+},
+{
+"en": "Aziridines with electron-withdrawing groups on both carbons open on heating to azomethine ylids, 1,3-dipoles with four π electrons spread over C–N–C. The opening is therefore conrotatory, which can be proved by trapping. Because the subsequent [3+2] cycloaddition with a dipolarophile is stereospecific (ORG-31), the relative configuration of the pyrrolidine product records the geometry of the ylid. A cis aziridine gives one ylid geometry and the trans aziridine the other, and in both cases the products match conrotatory opening.",
+"hi": "दोनों carbons पर electron-withdrawing groups वाली aziridines, गरम करने पर azomethine ylids में खुलती हैं, जो C–N–C पर फैले चार π electrons वाले 1,3-dipoles हैं। इसलिए opening conrotatory है, जिसे trapping से साबित किया जा सकता है। क्योंकि बाद का dipolarophile के साथ [3+2] cycloaddition stereospecific है (ORG-31), pyrrolidine product का relative configuration, ylid की geometry दर्ज करता है। Cis aziridine एक ylid geometry देती है और trans aziridine दूसरी, और दोनों cases में products, conrotatory opening से मेल खाते हैं।"
+},
+{
+"en": "Schreiber's 1984 synthesis of periplanone B, the sex pheromone of the American cockroach, brings much of ORG-31 and ORG-32 together. A photochemical [2+2] cycloaddition of an allene to a cyclohexenone builds a cyclobutane, and vinylmagnesium bromide adds to the ketone. An anionic oxy-Cope rearrangement (KH, 60 °C) then expands the six-membered ring to a ten-membered one. Heating to 175 °C causes a 4π electrocyclic opening of the cyclobutene, which expands the ring again to the twelve-membered carbocycle. Irradiation isomerizes the new Z alkene to the more stable E isomer, and epoxidations finish the target. Pericyclic reactions are especially powerful for making and reshaping rings with predictable stereochemistry.",
+"hi": "Schreiber का 1984 का periplanone B synthesis, जो American cockroach का sex pheromone है, ORG-31 और ORG-32 का बहुत कुछ एक साथ लाता है। Cyclohexenone पर allene का photochemical [2+2] cycloaddition, cyclobutane बनाता है, और vinylmagnesium bromide, ketone पर जुड़ता है। फिर anionic oxy-Cope rearrangement (KH, 60 °C), six-membered ring को ten-membered में बढ़ाता है। 175 °C तक गरम करने से cyclobutene की 4π electrocyclic opening होती है, जो ring को फिर बढ़ाकर twelve-membered carbocycle बनाती है। Irradiation नए Z alkene को ज़्यादा stable E isomer में isomerize करता है, और epoxidations target पूरा करते हैं। Pericyclic reactions, predictable stereochemistry के साथ rings बनाने और उनका आकार बदलने में ख़ास तौर पर शक्तिशाली हैं।"
+},
+{
+"en": "In practice the Nazarov cyclization is promoted by Brønsted acids or Lewis acids such as BF₃ or FeCl₃. Silicon-directed versions, in which a β-silyl group controls where the double bond ends up, avoid mixtures of alkene isomers. It is a standard route to cyclopentenones in prostaglandin and jasmone synthesis.",
+"hi": "व्यवहार में Nazarov cyclization को Brønsted acids या BF₃ या FeCl₃ जैसे Lewis acids बढ़ावा देते हैं। Silicon-directed versions, जिनमें β-silyl group तय करता है कि double bond कहाँ पहुँचे, alkene isomers के mixtures से बचाते हैं। यह prostaglandin और jasmone synthesis में cyclopentenones तक पहुँचने का मानक route है।"
+}
+],
+"fig": "k07_nazarov_mech",
+"key": {
+"en": "Count electrons in ions: pentadienyl cation (Nazarov) 4π conrotatory; pentadienyl anion 6π disrotatory; allyl cation 2π (cyclopropyl cations open at once); azomethine ylid 4π, conrotatory opening of aziridines. Strain can block one mode.",
+"hi": "Ions में electrons गिनिए: pentadienyl cation (Nazarov) 4π conrotatory; pentadienyl anion 6π disrotatory; allyl cation 2π (cyclopropyl cations तुरंत खुलते हैं); azomethine ylid 4π, aziridines की conrotatory opening। Strain एक mode को रोक सकता है।"
+},
+"figs": [
+"k07_nazarov_mech",
+"g09_ionic",
+"g10_synthesis"
+]
+}
+]
+}
+}
+}
