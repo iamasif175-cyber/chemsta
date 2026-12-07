@@ -1,0 +1,4915 @@
+{
+"chapter": "ORG-35",
+"topics": {
+"ORG-35-01": {
+"examples": [
+{
+"q": {
+"en": "Count the electrons around the carbon of :CH₂.",
+"hi": ":CH₂ के carbon के चारों ओर electrons गिनिए।"
+},
+"steps": [
+{
+"en": "Two C–H bonds contribute four electrons.",
+"hi": "दो C–H bonds, चार electrons देते हैं।"
+},
+{
+"en": "Two non-bonding electrons sit on carbon.",
+"hi": "दो non-bonding electrons, carbon पर हैं।"
+},
+{
+"en": "Total six: an electron-deficient, neutral species.",
+"hi": "कुल छह: electron-deficient, neutral species।"
+}
+],
+"a": {
+"en": "Six valence electrons: a carbene.",
+"hi": "छह valence electrons: carbene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a carbene differ from a carbocation and a carbanion?",
+"hi": "Carbene, carbocation और carbanion से कैसे अलग है?"
+},
+"steps": [
+{
+"en": "Carbocation: three bonds, six electrons, positive charge.",
+"hi": "Carbocation: तीन bonds, छह electrons, positive charge।"
+},
+{
+"en": "Carbanion: three bonds, eight electrons, negative charge.",
+"hi": "Carbanion: तीन bonds, आठ electrons, negative charge।"
+},
+{
+"en": "Carbene: two bonds, six electrons, neutral.",
+"hi": "Carbene: दो bonds, छह electrons, neutral।"
+}
+],
+"a": {
+"en": "Two bonds + two non-bonding electrons, neutral.",
+"hi": "दो bonds + दो non-bonding electrons, neutral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are most carbenes reactive intermediates?",
+"hi": "ज़्यादातर carbenes, reactive intermediates क्यों हैं?"
+},
+"steps": [
+{
+"en": "Carbon has only six electrons: electron-deficient.",
+"hi": "Carbon के पास सिर्फ़ छह electrons: electron-deficient।"
+},
+{
+"en": "It also has a non-bonding pair or two unpaired electrons.",
+"hi": "इसमें non-bonding pair या दो unpaired electrons भी हैं।"
+},
+{
+"en": "So carbenes react rapidly with alkenes, C–H bonds and nucleophiles.",
+"hi": "इसलिए carbenes, alkenes, C–H bonds और nucleophiles से तेज़ी से react करते हैं।"
+}
+],
+"a": {
+"en": "Electron deficiency.",
+"hi": "Electron deficiency।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzoic acid is treated with diazomethane. Give the mechanism and product.",
+"hi": "Benzoic acid को diazomethane से treat किया जाता है। Mechanism और product बताइए।"
+},
+"steps": [
+{
+"en": "The acid protonates CH₂N₂ on carbon, giving CH₃N₂⁺ and benzoate.",
+"hi": "Acid, CH₂N₂ को carbon पर protonate करता है, CH₃N₂⁺ और benzoate देते हुए।"
+},
+{
+"en": "Benzoate attacks the methyl group by SN2; N₂ leaves.",
+"hi": "Benzoate, SN2 से methyl group पर attack करता है; N₂ निकलता है।"
+},
+{
+"en": "Product: methyl benzoate.",
+"hi": "Product: methyl benzoate।"
+}
+],
+"a": {
+"en": "Methyl benzoate + N₂.",
+"hi": "Methyl benzoate + N₂।"
+},
+"mols": [
+[
+"COC(=O)c1ccccc1",
+"methyl benzoate"
+]
+]
+},
+{
+"q": {
+"en": "A compound has CO₂H, phenol OH and secondary alcohol OH. Which react with one equivalent of CH₂N₂?",
+"hi": "एक compound में CO₂H, phenol OH और secondary alcohol OH हैं। CH₂N₂ के एक equivalent से कौन react करते हैं?"
+},
+"steps": [
+{
+"en": "CH₂N₂ needs an acid strong enough to protonate it (pKa below ~10).",
+"hi": "CH₂N₂ को protonate करने लायक मज़बूत acid चाहिए (pKa लगभग 10 से कम)।"
+},
+{
+"en": "CO₂H (pKa ~4) reacts fastest; phenols (pKa ~10) react more slowly.",
+"hi": "CO₂H (pKa ~4) सबसे तेज़ react करता है; phenols (pKa ~10) धीरे।"
+},
+{
+"en": "The alcohol (pKa ~16) does not react.",
+"hi": "Alcohol (pKa ~16) react नहीं करता।"
+}
+],
+"a": {
+"en": "Only the CO₂H (selectively).",
+"hi": "सिर्फ़ CO₂H (selectively)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is TMS-diazomethane often used instead of diazomethane?",
+"hi": "Diazomethane की जगह अक्सर TMS-diazomethane क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "CH₂N₂ is a toxic, explosive gas.",
+"hi": "CH₂N₂, toxic, explosive gas है।"
+},
+{
+"en": "Me₃SiCHN₂ is a commercially available solution and much safer.",
+"hi": "Me₃SiCHN₂, बाज़ार में मिलने वाला solution और बहुत सुरक्षित है।"
+},
+{
+"en": "With MeOH it also methylates acids cleanly.",
+"hi": "MeOH के साथ यह भी acids को साफ़ methylate करता है।"
+}
+],
+"a": {
+"en": "Safer methylating agent.",
+"hi": "सुरक्षित methylating agent।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many valence electrons surround the central carbon of a carbene?",
+"hi": "Carbene के central carbon के चारों ओर कितने valence electrons होते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two bonds (4 e⁻) plus two non-bonding electrons = 6.",
+"hi": "दो bonds (4 e⁻) और दो non-bonding electrons = 6।"
+}
+],
+"why_not": {
+"en": "A: ignores the non-bonding pair; C: that is a radical; D: a full octet is not a carbene.",
+"hi": "A: non-bonding pair को अनदेखा करता है; C: वह radical है; D: पूरा octet, carbene नहीं।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "7",
+"hi": "7"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A compound contains CO₂H, a phenol OH and a secondary alcohol. With excess CH₂N₂ in ether (no catalyst), which groups are methylated?",
+"hi": "एक compound में CO₂H, phenol OH और secondary alcohol है। Ether में ज़्यादा CH₂N₂ के साथ (बिना catalyst), कौन-से groups methylate होते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only groups acidic enough to protonate CH₂N₂: CO₂H and phenol.",
+"hi": "सिर्फ CH₂N₂ को protonate करने लायक acidic groups: CO₂H और phenol।"
+}
+],
+"why_not": {
+"en": "A: alcohol is the least acidic; B: alcohol needs HBF₄; D: phenol (pKa 10) also reacts with excess reagent.",
+"hi": "A: alcohol सबसे कम acidic है; B: alcohol को HBF₄ चाहिए; D: ज़्यादा reagent के साथ phenol (pKa 10) भी react करता है।"
+},
+"options": [
+{
+"en": "only the alcohol",
+"hi": "only the alcohol"
+},
+{
+"en": "all three",
+"hi": "all three"
+},
+{
+"en": "the acid and the phenol",
+"hi": "the acid and the phenol"
+},
+{
+"en": "only the acid",
+"hi": "only the acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Diazomethane converts benzoic acid into methyl benzoate with evolution of N₂.\nReason (R): Protonation of CH₂N₂ gives CH₃N₂⁺, in which N₂ is an excellent leaving group for SN2 attack by benzoate.",
+"hi": "Assertion (A): Diazomethane, N₂ निकलने के साथ benzoic acid को methyl benzoate में बदलता है।\nReason (R): CH₂N₂ के protonation से CH₃N₂⁺ बनता है, जिसमें benzoate के SN2 attack के लिए N₂ बेहतरीन leaving group है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R is the mechanism.",
+"hi": "दोनों सही; R ही mechanism है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many moles of N₂ are released when 2.0 mol of benzoic acid is methylated completely with CH₂N₂?",
+"hi": "जब 2.0 mol benzoic acid को CH₂N₂ से पूरी तरह methylate किया जाता है, तो कितने mol N₂ निकलती है?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "One N₂ per methyl group transferred: 2.0 mol.",
+"hi": "हर methyl group transfer पर एक N₂: 2.0 mol।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diazomethane does NOT methylate:",
+"hi": "Diazomethane, किसे methylate नहीं करता:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ordinary alcohols (pKa ~16).",
+"hi": "सामान्य alcohols (pKa ~16)।"
+}
+],
+"why_not": {
+"en": "A, B, C: acidic enough.",
+"hi": "A, B, C: पर्याप्त acidic।"
+},
+"options": [
+{
+"en": "carboxylic acids",
+"hi": "carboxylic acids"
+},
+{
+"en": "phenols (slowly)",
+"hi": "phenols (slowly)"
+},
+{
+"en": "sulfonic acids",
+"hi": "sulfonic acids"
+},
+{
+"en": "simple alcohols",
+"hi": "simple alcohols"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A carbene carbon has how many bonds?",
+"hi": "Carbene carbon में कितने bonds हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two.",
+"hi": "दो।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "four",
+"hi": "four"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first step of RCO₂H + CH₂N₂ is:",
+"hi": "RCO₂H + CH₂N₂ का पहला step है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Proton transfer to carbon.",
+"hi": "Carbon पर proton transfer।"
+}
+],
+"why_not": {
+"en": "A: no free carbene. B: second step. D: no.",
+"hi": "A: free carbene नहीं। B: दूसरा step। D: नहीं।"
+},
+"options": [
+{
+"en": "carbene formation",
+"hi": "carbene formation"
+},
+{
+"en": "SN2 by the acid",
+"hi": "SN2 by the acid"
+},
+{
+"en": "protonation of CH₂N₂ at carbon",
+"hi": "protonation of CH₂N₂ at carbon"
+},
+{
+"en": "radical abstraction",
+"hi": "radical abstraction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Carbenes are electron-deficient.\nReason (R): The carbene carbon has only six valence electrons.",
+"hi": "Assertion (A): Carbenes, electron-deficient हैं।\nReason (R): Carbene carbon में सिर्फ़ छह valence electrons हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Diazomethane, CH₂N₂, converts carboxylic acids into methyl esters in excellent yield, with nitrogen gas as the only by-product. It is a 1,3-dipole, best drawn as H₂C=N⁺=N⁻ or ⁻H₂C–N⁺≡N. The carbon is basic, so a carboxylic acid protonates it to give the methyldiazonium ion, CH₃–N₂⁺. That ion has the best leaving group known, N₂, and the carboxylate displaces it at once by an SN2 reaction. Phenols (pKa about 10) are acidic enough to be methylated in the same way. Ordinary alcohols (pKa about 16) are not, unless a strong acid such as HBF₄ is added. This selectivity was used to methylate the phenolic OH of the steroid oestriol while leaving its two aliphatic OH groups untouched.",
+"hi": "Diazomethane, CH₂N₂, carboxylic acids को बेहतरीन yield में methyl esters में बदलता है, सिर्फ nitrogen gas by-product के साथ। यह एक 1,3-dipole है, जिसे H₂C=N⁺=N⁻ या ⁻H₂C–N⁺≡N के रूप में बनाना सबसे अच्छा है। Carbon basic है, इसलिए carboxylic acid उसे protonate करके methyldiazonium ion, CH₃–N₂⁺, देता है। उस ion में सबसे अच्छा ज्ञात leaving group, N₂, है, और carboxylate उसे तुरंत SN2 reaction से हटा देता है। Phenols (pKa लगभग 10) इसी तरह methylate होने लायक acidic हैं। साधारण alcohols (pKa लगभग 16) नहीं हैं, जब तक HBF₄ जैसा मज़बूत acid न जोड़ा जाए। इस selectivity का उपयोग steroid oestriol के phenolic OH को methylate करने के लिए किया गया, उसके दो aliphatic OH groups को छुए बिना।"
+},
+{
+"en": "Diazomethane is made by base-induced decomposition of an N-methyl-N-nitroso compound such as Diazald, and is distilled as a solution in ether. It is a toxic, carcinogenic and explosive yellow gas (bp −24 °C), so it is handled only in dilute solution, behind a shield, with smooth glassware. Trimethylsilyldiazomethane, Me₃SiCHN₂, is a safer, commercially available substitute for most methylations.",
+"hi": "Diazomethane, Diazald जैसे N-methyl-N-nitroso compound के base-induced decomposition से बनता है, और ether में solution के रूप में distil किया जाता है। यह विषैली, carcinogenic और explosive पीली gas (bp −24 °C) है, इसलिए इसे सिर्फ dilute solution में, shield के पीछे, चिकने glassware के साथ संभाला जाता है। ज़्यादातर methylations के लिए trimethylsilyldiazomethane, Me₃SiCHN₂, सुरक्षित, commercially उपलब्ध विकल्प है।"
+},
+{
+"en": "With light, diazomethane behaves quite differently. Irradiation breaks the C–N bond without protonation and releases N₂, leaving CH₂: a carbon with two hydrogens and only six electrons. This is methylene, the simplest carbene, usually written :CH₂, although the two non-bonding electrons are not always a lone pair, as topic 04 explains. Generated in ethanol, :CH₂ inserts into the O–H bond and gives ethyl methyl ether, a product that diazomethane alone cannot make. Carbenes insert into almost any σ or π bond: O–H, C–H, and especially C=C, which gives cyclopropanes.",
+"hi": "Light के साथ diazomethane बिल्कुल अलग व्यवहार करता है। Irradiation, protonation के बिना C–N bond तोड़ता है और N₂ छोड़ता है, CH₂ बचता है: दो hydrogens और सिर्फ छह electrons वाला carbon। यह methylene है, सबसे सरल carbene, जिसे आम तौर पर :CH₂ लिखते हैं, हालाँकि दो non-bonding electrons हमेशा lone pair नहीं होते, जैसा topic 04 समझाता है। Ethanol में बना :CH₂, O–H bond में insert होकर ethyl methyl ether देता है, जो product अकेला diazomethane नहीं बना सकता। Carbenes लगभग किसी भी σ या π bond में insert होते हैं: O–H, C–H, और ख़ास तौर पर C=C, जो cyclopropanes देता है।"
+},
+{
+"en": "Most carbenes are too reactive to isolate, but they can be observed by IR and ESR spectroscopy when generated in frozen argon below 77 K. In 1991 Arduengo isolated the first stable crystalline carbene, an N-heterocyclic carbene (NHC) with bulky N-aryl groups. Its X-ray structure shows a bond angle of only 102° at the carbene carbon. Such carbenes are now common ligands in catalysis, including the second-generation Grubbs metathesis catalyst (topic 10).",
+"hi": "ज़्यादातर carbenes अलग करने के लिए बहुत reactive हैं, पर 77 K से नीचे frozen argon में बनाने पर उन्हें IR और ESR spectroscopy से देखा जा सकता है। 1991 में Arduengo ने पहला stable crystalline carbene अलग किया, bulky N-aryl groups वाला N-heterocyclic carbene (NHC)। इसकी X-ray structure, carbene carbon पर सिर्फ 102° का bond angle दिखाती है। ऐसे carbenes अब catalysis में आम ligands हैं, second-generation Grubbs metathesis catalyst (topic 10) सहित।"
+},
+{
+"en": "Diazomethane can also act as a nucleophile towards carbonyl groups. It adds to aldehydes and ketones, and the resulting alkoxide-diazonium intermediate loses N₂ while an alkyl group migrates. Cyclohexanone gives cycloheptanone in this way: a ring expansion by one CH₂ group (the Büchner–Curtius–Schlotterbeck reaction). With acyl chlorides it gives diazoketones (topic 02). As a 1,3-dipole, it also adds to electron-poor alkenes in [3+2] cycloadditions to give pyrazolines, which lose N₂ on heating or irradiation to give cyclopropanes. These reactions show that the same reagent can be a base, a nucleophile, a dipole or a carbene source, depending on conditions.",
+"hi": "Diazomethane, carbonyl groups के प्रति nucleophile की तरह भी काम कर सकता है। यह aldehydes और ketones पर जुड़ता है, और बना alkoxide-diazonium intermediate, alkyl group के migrate होते समय N₂ खोता है। इस तरह cyclohexanone, cycloheptanone देता है: एक CH₂ group से ring expansion (Büchner–Curtius–Schlotterbeck reaction)। Acyl chlorides के साथ यह diazoketones देता है (topic 02)। 1,3-dipole के रूप में, यह electron-poor alkenes पर [3+2] cycloadditions में जुड़कर pyrazolines देता है, जो गरम करने या irradiation पर N₂ खोकर cyclopropanes देते हैं। ये reactions दिखाती हैं कि एक ही reagent, परिस्थितियों के अनुसार base, nucleophile, dipole या carbene source हो सकता है।"
+}
+],
+"fig": "p01_ch2n2_mech",
+"key": {
+"en": "Carbene: neutral, two-coordinate carbon with six valence electrons; very reactive and electrophilic; reacts by insertion into C=C, C–H and O–H bonds. CH₂N₂ methylates acids and phenols ionically (protonation, then SN2 loss of N₂), and gives :CH₂ on irradiation.",
+"hi": "Carbene: neutral, two-coordinate carbon, छह valence electrons के साथ; बहुत reactive और electrophilic; C=C, C–H और O–H bonds में insertion से react करता है। CH₂N₂, acids और phenols को ionically methylate करता है (protonation, फिर N₂ का SN2 निकलना), और irradiation पर :CH₂ देता है।"
+},
+"figs": [
+"p01_ch2n2_mech",
+"c01_diazomethane"
+]
+}
+]
+},
+"ORG-35-02": {
+"examples": [
+{
+"q": {
+"en": "Benzoyl chloride is added to excess CH₂N₂. Why are two equivalents needed?",
+"hi": "Benzoyl chloride को excess CH₂N₂ में डाला जाता है। दो equivalents क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "CH₂N₂ attacks the acyl chloride, giving PhCOCH₂N₂⁺ and Cl⁻.",
+"hi": "CH₂N₂, acyl chloride पर attack करके PhCOCH₂N₂⁺ और Cl⁻ देता है।"
+},
+{
+"en": "A second CH₂N₂ removes the acidic proton, giving PhCOCHN₂ and CH₃N₂⁺.",
+"hi": "दूसरा CH₂N₂, acidic proton हटाकर PhCOCHN₂ और CH₃N₂⁺ देता है।"
+},
+{
+"en": "The second equivalent also mops up HCl (as MeCl), which would destroy the diazoketone.",
+"hi": "दूसरा equivalent, HCl को भी (MeCl के रूप में) सोखता है, जो diazoketone को नष्ट कर देता।"
+}
+],
+"a": {
+"en": "α-Diazoacetophenone; extra CH₂N₂ removes HCl.",
+"hi": "α-Diazoacetophenone; अतिरिक्त CH₂N₂, HCl हटाता है।"
+},
+"mols": [
+[
+"[N-]=[N+]=CC(=O)c1ccccc1",
+"diazoacetophenone"
+]
+]
+},
+{
+"q": {
+"en": "Ethyl acetoacetate, TsN₃ and Et₃N react. Give the product.",
+"hi": "Ethyl acetoacetate, TsN₃ और Et₃N react करते हैं। Product बताइए।"
+},
+"steps": [
+{
+"en": "Et₃N forms the enolate of the 1,3-dicarbonyl.",
+"hi": "Et₃N, 1,3-dicarbonyl का enolate बनाता है।"
+},
+{
+"en": "The enolate attacks the terminal N of TsN₃.",
+"hi": "Enolate, TsN₃ के terminal N पर attack करता है।"
+},
+{
+"en": "TsNH⁻ is lost: diazo transfer gives ethyl 2-diazoacetoacetate.",
+"hi": "TsNH⁻ निकलता है: diazo transfer, ethyl 2-diazoacetoacetate देता है।"
+}
+],
+"a": {
+"en": "Ethyl 2-diazo-3-oxobutanoate (Regitz diazo transfer).",
+"hi": "Ethyl 2-diazo-3-oxobutanoate (Regitz diazo transfer)।"
+},
+"mols": [
+[
+"CCOC(=O)C(=[N+]=[N-])C(C)=O",
+"diazo ketoester"
+]
+]
+},
+{
+"q": {
+"en": "Why are diazocarbonyl compounds much more stable than diazomethane?",
+"hi": "Diazocarbonyl compounds, diazomethane से बहुत ज़्यादा stable क्यों हैं?"
+},
+"steps": [
+{
+"en": "The carbanion character of the diazo carbon is delocalized into C=O.",
+"hi": "Diazo carbon का carbanion character, C=O में delocalized है।"
+},
+{
+"en": "This lowers its basicity and reactivity.",
+"hi": "इससे इसकी basicity और reactivity घटती है।"
+},
+{
+"en": "Ethyl diazoacetate can even be distilled (carefully).",
+"hi": "Ethyl diazoacetate को (सावधानी से) distill भी किया जा सकता है।"
+}
+],
+"a": {
+"en": "Delocalization into the carbonyl.",
+"hi": "Carbonyl में delocalization।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens when ethyl diazoacetate meets Rh₂(OAc)₄?",
+"hi": "Ethyl diazoacetate जब Rh₂(OAc)₄ से मिलता है तो क्या होता है?"
+},
+"steps": [
+{
+"en": "The diazo carbon attacks Rh.",
+"hi": "Diazo carbon, Rh पर attack करता है।"
+},
+{
+"en": "N₂ is lost, leaving a rhodium carbenoid (Rh=CHCO₂Et).",
+"hi": "N₂ निकलता है, rhodium carbenoid (Rh=CHCO₂Et) छोड़ते हुए।"
+},
+{
+"en": "The carbenoid transfers the carbene to alkenes or C–H bonds.",
+"hi": "Carbenoid, carbene को alkenes या C–H bonds पर transfer करता है।"
+}
+],
+"a": {
+"en": "Rhodium carbenoid.",
+"hi": "Rhodium carbenoid।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are metal carbenoids more selective than free carbenes?",
+"hi": "Metal carbenoids, free carbenes से ज़्यादा selective क्यों हैं?"
+},
+"steps": [
+{
+"en": "The metal stabilizes the carbene, making it less reactive.",
+"hi": "Metal, carbene को stabilize करके कम reactive बनाता है।"
+},
+{
+"en": "Less reactive species are more selective.",
+"hi": "कम reactive species, ज़्यादा selective होती हैं।"
+},
+{
+"en": "Chiral ligands on the metal make the reaction enantioselective.",
+"hi": "Metal पर chiral ligands, reaction को enantioselective बनाते हैं।"
+}
+],
+"a": {
+"en": "Tamed reactivity, ligand control.",
+"hi": "नियंत्रित reactivity, ligand control।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Copper and rhodium catalysts decompose diazo compounds. Name a typical catalyst of each.",
+"hi": "Copper और rhodium catalysts, diazo compounds को decompose करते हैं। हर एक का typical catalyst बताइए।"
+},
+"steps": [
+{
+"en": "Rh: dirhodium tetraacetate, Rh₂(OAc)₄.",
+"hi": "Rh: dirhodium tetraacetate, Rh₂(OAc)₄।"
+},
+{
+"en": "Cu: Cu(acac)₂ or Cu(OTf) with bis(oxazoline) (box) ligands for asymmetric versions.",
+"hi": "Cu: Cu(acac)₂ या asymmetric versions के लिए bis(oxazoline) (box) ligands के साथ Cu(OTf)।"
+},
+{
+"en": "Both work at room temperature or below.",
+"hi": "दोनों कमरे के तापमान या कम पर काम करते हैं।"
+}
+],
+"a": {
+"en": "Rh₂(OAc)₄; Cu(acac)₂ or Cu–box.",
+"hi": "Rh₂(OAc)₄; Cu(acac)₂ या Cu–box।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why are two equivalents of CH₂N₂ used to convert RCOCl into RCOCHN₂?",
+"hi": "RCOCl को RCOCHN₂ में बदलने के लिए CH₂N₂ के दो equivalents क्यों use होते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The second equivalent removes the acidic proton of RCOCH₂N₂⁺ and is converted to MeCl.",
+"hi": "दूसरा equivalent, RCOCH₂N₂⁺ का acidic proton हटाता है और MeCl में बदलता है।"
+}
+],
+"why_not": {
+"en": "A: only one is incorporated; B: no reduction occurs; C: not the reason.",
+"hi": "A: सिर्फ एक जुड़ता है; B: कोई reduction नहीं; C: कारण नहीं।"
+},
+"options": [
+{
+"en": "both add to the carbonyl group",
+"hi": "both add to the carbonyl group"
+},
+{
+"en": "the second one reduces the acyl chloride",
+"hi": "the second one reduces the acyl chloride"
+},
+{
+"en": "one is always lost by decomposition",
+"hi": "one is always lost by decomposition"
+},
+{
+"en": "the second acts as a base and ends up as MeCl",
+"hi": "the second acts as a base and ends up as MeCl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl acetoacetate + TsN₃ + Et₃N gives:",
+"hi": "Ethyl acetoacetate + TsN₃ + Et₃N देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Diazo transfer to the doubly activated CH₂ gives CH₃COC(=N₂)CO₂Et + TsNH₂.",
+"hi": "दोहरे activated CH₂ पर diazo transfer, CH₃COC(=N₂)CO₂Et + TsNH₂ देता है।"
+}
+],
+"why_not": {
+"en": "A, C: no N–Ts bond in the product; D: no C–C cleavage or azide transfer.",
+"hi": "A, C: product में कोई N–Ts bond नहीं; D: कोई C–C cleavage या azide transfer नहीं।"
+},
+"options": [
+{
+"en": "an N-tosyl enamine",
+"hi": "an N-tosyl enamine"
+},
+{
+"en": "ethyl 2-diazo-3-oxobutanoate",
+"hi": "ethyl 2-diazo-3-oxobutanoate"
+},
+{
+"en": "a tosyl hydrazone",
+"hi": "a tosyl hydrazone"
+},
+{
+"en": "ethyl azidoacetate",
+"hi": "ethyl azidoacetate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Rh₂(OAc)₄-catalysed reactions of diazo esters are generally more selective than reactions of the corresponding free carbenes.\nReason (R): Rhodium forms a metal carbene (carbenoid) that transfers the carbene fragment and is less reactive than a free carbene.",
+"hi": "Assertion (A): Diazo esters की Rh₂(OAc)₄-catalysed reactions, आम तौर पर संबंधित free carbenes की reactions से ज़्यादा selective हैं।\nReason (R): Rhodium, metal carbene (carbenoid) बनाता है जो carbene fragment transfer करता है और free carbene से कम reactive है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why ethyl diazoacetate can be distilled and stored, whereas diazomethane is handled only in dilute solution.",
+"hi": "समझाइए कि ethyl diazoacetate को distil और store क्यों किया जा सकता है, जबकि diazomethane को सिर्फ dilute solution में संभाला जाता है।"
+},
+"answer": "Carbonyl delocalization stabilizes diazocarbonyl compounds.",
+"steps": [
+{
+"en": "In N₂CHCO₂Et the negative charge on the diazo carbon is delocalized onto the ester carbonyl oxygen.",
+"hi": "N₂CHCO₂Et में diazo carbon का negative charge, ester carbonyl oxygen पर delocalize होता है।"
+},
+{
+"en": "This lowers the energy of the diazo compound and slows N₂ loss; CH₂N₂ has no such stabilization, is volatile and explodes easily.",
+"hi": "यह diazo compound की energy घटाता है और N₂ का निकलना धीमा करता है; CH₂N₂ में ऐसा stabilization नहीं है, यह volatile है और आसानी से explode होता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diazo transfer from TsN₃ works best on:",
+"hi": "TsN₃ से diazo transfer सबसे अच्छा किस पर काम करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,3-Dicarbonyl compounds.",
+"hi": "1,3-Dicarbonyl compounds।"
+}
+],
+"why_not": {
+"en": "A, B, D: not acidic.",
+"hi": "A, B, D: acidic नहीं।"
+},
+"options": [
+{
+"en": "simple alkanes",
+"hi": "simple alkanes"
+},
+{
+"en": "alkenes",
+"hi": "alkenes"
+},
+{
+"en": "1,3-dicarbonyl compounds",
+"hi": "1,3-dicarbonyl compounds"
+},
+{
+"en": "ethers",
+"hi": "ethers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rh₂(OAc)₄ converts a diazo ester into a:",
+"hi": "Rh₂(OAc)₄, diazo ester को किसमें बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Metal carbenoid.",
+"hi": "Metal carbenoid।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "carbocation",
+"hi": "carbocation"
+},
+{
+"en": "rhodium carbenoid",
+"hi": "rhodium carbenoid"
+},
+{
+"en": "radical",
+"hi": "radical"
+},
+{
+"en": "nitrene",
+"hi": "nitrene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diazocarbonyl compounds are more stable than CH₂N₂ because:",
+"hi": "Diazocarbonyl compounds, CH₂N₂ से ज़्यादा stable हैं क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Delocalization into C=O.",
+"hi": "C=O में delocalization।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "they have no N₂",
+"hi": "they have no N₂"
+},
+{
+"en": "they are ionic",
+"hi": "they are ionic"
+},
+{
+"en": "they are gases",
+"hi": "they are gases"
+},
+{
+"en": "negative charge is delocalized into the C=O",
+"hi": "negative charge is delocalized into the C=O"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Chiral copper–bis(oxazoline) catalysts give enantioselective cyclopropanation.\nReason (R): The carbene is delivered from a metal carbenoid carrying the chiral ligand.",
+"hi": "Assertion (A): Chiral copper–bis(oxazoline) catalysts, enantioselective cyclopropanation देते हैं।\nReason (R): Carbene, chiral ligand वाले metal carbenoid से दिया जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Most carbenes are generated by losing a small, stable molecule, most often N₂, from a precursor. Simple diazoalkanes are dangerous, but diazocarbonyl compounds are much more stable, because the carbonyl group delocalizes the negative charge of the diazo dipole. They are made in two main ways. In the first, an acyl chloride reacts with two equivalents of diazomethane: the first acylates, and the second removes the acidic C–H between the carbonyl and diazonium groups, forming MeCl. In the second, diazo transfer, a 1,3-dicarbonyl compound reacts with tosyl azide (TsN₃) and a mild base. The enolate attacks the terminal nitrogen of the azide, and TsNH⁻ is lost, leaving the diazo group behind.",
+"hi": "ज़्यादातर carbenes, precursor से एक छोटा, stable molecule, अक्सर N₂, खोकर बनते हैं। सरल diazoalkanes खतरनाक हैं, पर diazocarbonyl compounds कहीं ज़्यादा stable हैं, क्योंकि carbonyl group, diazo dipole के negative charge को delocalize करता है। ये दो मुख्य तरीकों से बनते हैं। पहले में acyl chloride, diazomethane के दो equivalents से react करता है: पहला acylate करता है, और दूसरा carbonyl और diazonium groups के बीच के acidic C–H को हटाता है, MeCl बनाते हुए। दूसरे, diazo transfer, में 1,3-dicarbonyl compound, tosyl azide (TsN₃) और हल्के base से react करता है। Enolate, azide के terminal nitrogen पर attack करता है, और TsNH⁻ निकलता है, diazo group पीछे छोड़ते हुए।"
+},
+{
+"en": "Diazocarbonyl compounds lose N₂ on heating or irradiation to give free carbenes, but transition-metal catalysts are now used much more often. Rhodium(II) acetate, Rh₂(OAc)₄, and copper salts react with the diazo compound to give a metal carbene complex, called a carbenoid, which transfers the carbene fragment to alkenes or C–H bonds with much greater selectivity than a free carbene. Some metals, notably chromium and tungsten, form carbene complexes stable enough to isolate. These are the Fischer carbenes, for example (CO)₅Cr=C(OMe)Ph.",
+"hi": "Diazocarbonyl compounds गरम करने या irradiation पर N₂ खोकर free carbenes देते हैं, पर अब transition-metal catalysts कहीं ज़्यादा use होते हैं। Rhodium(II) acetate, Rh₂(OAc)₄, और copper salts, diazo compound से react करके metal carbene complex देते हैं, जिसे carbenoid कहते हैं, जो free carbene से कहीं ज़्यादा selectivity के साथ carbene fragment को alkenes या C–H bonds तक पहुँचाता है। कुछ metals, ख़ास तौर पर chromium और tungsten, अलग करने लायक stable carbene complexes बनाते हैं। ये Fischer carbenes हैं, उदाहरण के लिए (CO)₅Cr=C(OMe)Ph।"
+},
+{
+"en": "Diazo compounds that are too unstable to isolate can be generated and used in situ from tosylhydrazones, which are easily made from aldehydes and ketones and TsNHNH₂ (ORG-10). Treated with base and heated (the Bamford–Stevens reaction), a tosylhydrazone loses toluenesulfinate. The C=N–N⁻–Ts anion eliminates Ts⁻ to give the diazo compound, which loses N₂ to the carbene. The diazo compound is never isolated. Other small-molecule extrusions, such as loss of CO from ketenes or N₂ from azirines, also produce carbenes but are seldom used.",
+"hi": "जो diazo compounds अलग करने के लिए बहुत unstable हैं, उन्हें tosylhydrazones से in situ बनाकर use किया जा सकता है, जो aldehydes व ketones और TsNHNH₂ से आसानी से बनते हैं (ORG-10)। Base के साथ treat करके गरम करने पर (Bamford–Stevens reaction), tosylhydrazone, toluenesulfinate खोता है। C=N–N⁻–Ts anion, Ts⁻ eliminate करके diazo compound देता है, जो N₂ खोकर carbene देता है। Diazo compound कभी अलग नहीं किया जाता। दूसरे छोटे-molecule extrusions, जैसे ketenes से CO या azirines से N₂ का निकलना, भी carbenes बनाते हैं पर कम ही use होते हैं।"
+},
+{
+"en": "These methods give access to carbenes carrying many different substituents. A carbonyl group makes the carbene more electrophilic and stabilizes its diazo precursor, an aryl group conjugates with it, and alkyl groups encourage rapid 1,2-shifts (topic 07). The choice of precursor therefore depends on the carbene needed and on how its reactivity is to be controlled.",
+"hi": "ये तरीके कई अलग substituents वाले carbenes तक पहुँच देते हैं। Carbonyl group, carbene को ज़्यादा electrophilic बनाता है और उसके diazo precursor को stable करता है, aryl group उसके साथ conjugate होता है, और alkyl groups तेज़ 1,2-shifts को बढ़ावा देते हैं (topic 07)। इसलिए precursor का चुनाव इस पर निर्भर है कि कौन-सा carbene चाहिए और उसकी reactivity को कैसे नियंत्रित करना है।"
+},
+{
+"en": "Why are diazocarbonyl compounds safe enough to handle while diazomethane is not? In ethyl diazoacetate the negative charge of the diazo carbon is delocalized onto the ester oxygen, so the C–N bond has partial double-bond character and the compound behaves like an enolate attached to a diazonium group. It is a yellow liquid that can be distilled carefully under reduced pressure and is sold commercially. Diazo compounds with two carbonyl groups, such as diazomalonates, are more stable still and need rhodium catalysis or strong heating to lose N₂. Stability and reactivity are linked: the more stabilized the diazo compound, the more electrophilic, and the more selective, the carbenoid it gives.",
+"hi": "Diazocarbonyl compounds संभालने लायक सुरक्षित क्यों हैं जबकि diazomethane नहीं? Ethyl diazoacetate में diazo carbon का negative charge, ester oxygen पर delocalize होता है, इसलिए C–N bond में आंशिक double-bond character है और compound, diazonium group से जुड़े enolate जैसा व्यवहार करता है। यह पीला liquid है जिसे reduced pressure पर सावधानी से distil किया जा सकता है और commercially बिकता है। दो carbonyl groups वाले diazo compounds, जैसे diazomalonates, और भी stable हैं और N₂ खोने के लिए rhodium catalysis या तेज़ गरमी चाहिए। Stability और reactivity जुड़ी हैं: diazo compound जितना ज़्यादा stabilized, उससे बना carbenoid उतना ज़्यादा electrophilic और selective।"
+}
+],
+"fig": "c02_precursors",
+"key": {
+"en": "Diazo compounds (especially stabilized diazocarbonyls, from RCOCl + 2 CH₂N₂ or by TsN₃ diazo transfer) lose N₂ by heat, light or metal catalysis. Rh(II)/Cu give carbenoids with better selectivity; Cr/W give stable Fischer carbenes. Tosylhydrazone + base generates diazo compounds in situ.",
+"hi": "Diazo compounds (ख़ास तौर पर stabilized diazocarbonyls, RCOCl + 2 CH₂N₂ से या TsN₃ diazo transfer से), heat, light या metal catalysis से N₂ खोते हैं। Rh(II)/Cu, बेहतर selectivity वाले carbenoids देते हैं; Cr/W, stable Fischer carbenes देते हैं। Tosylhydrazone + base, in situ diazo compounds बनाता है।"
+},
+"figs": [
+"c02_precursors"
+]
+}
+]
+},
+"ORG-35-03": {
+"examples": [
+{
+"q": {
+"en": "Chloroform is treated with KOt-Bu. Show how dichlorocarbene forms.",
+"hi": "Chloroform को KOt-Bu से treat किया जाता है। Dichlorocarbene कैसे बनता है, दिखाइए।"
+},
+"steps": [
+{
+"en": "t-BuO⁻ removes the acidic H of CHCl₃ (made acidic by three Cl).",
+"hi": "t-BuO⁻, CHCl₃ का acidic H हटाता है (तीन Cl से acidic)।"
+},
+{
+"en": "The CCl₃⁻ anion loses Cl⁻ from the same carbon (α-elimination).",
+"hi": "CCl₃⁻ anion, उसी carbon से Cl⁻ खोता है (α-elimination)।"
+},
+{
+"en": ":CCl₂ forms.",
+"hi": ":CCl₂ बनता है।"
+}
+],
+"a": {
+"en": "Dichlorocarbene by α-elimination.",
+"hi": "α-elimination से dichlorocarbene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is dichlorocarbene made under phase-transfer conditions?",
+"hi": "Phase-transfer conditions में dichlorocarbene कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Use 50% aqueous NaOH, CHCl₃ and a quaternary ammonium salt.",
+"hi": "50% aqueous NaOH, CHCl₃ और quaternary ammonium salt इस्तेमाल कीजिए।"
+},
+{
+"en": "The R₄N⁺ carries HO⁻ (or CCl₃⁻) into the organic phase.",
+"hi": "R₄N⁺, HO⁻ (या CCl₃⁻) को organic phase में ले जाता है।"
+},
+{
+"en": ":CCl₂ forms in the organic layer and is trapped by the alkene.",
+"hi": ":CCl₂, organic layer में बनता है और alkene से trap होता है।"
+}
+],
+"a": {
+"en": "Makosza phase-transfer method.",
+"hi": "Makosza phase-transfer method।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is sodium trichloroacetate useful for dichlorocarbene?",
+"hi": "Dichlorocarbene के लिए sodium trichloroacetate उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "Heating Cl₃CCO₂Na releases CO₂ and CCl₃⁻.",
+"hi": "Cl₃CCO₂Na गर्म करने पर CO₂ और CCl₃⁻ निकलते हैं।"
+},
+{
+"en": "CCl₃⁻ loses Cl⁻: :CCl₂.",
+"hi": "CCl₃⁻, Cl⁻ खोता है: :CCl₂।"
+},
+{
+"en": "No strong base is needed: good for base-sensitive alkenes.",
+"hi": "Strong base की ज़रूरत नहीं: base-sensitive alkenes के लिए अच्छा।"
+}
+],
+"a": {
+"en": "Neutral, base-free generation.",
+"hi": "Neutral, base-free बनना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is an N-heterocyclic carbene (NHC) stable enough to bottle?",
+"hi": "N-heterocyclic carbene (NHC), bottle करने लायक stable क्यों है?"
+},
+"steps": [
+{
+"en": "Two adjacent N lone pairs donate into the empty p orbital of the carbene.",
+"hi": "दो पास के N lone pairs, carbene के खाली p orbital में donate करते हैं।"
+},
+{
+"en": "The ring can be aromatic (imidazol-2-ylidene: 6π).",
+"hi": "Ring aromatic हो सकती है (imidazol-2-ylidene: 6π)।"
+},
+{
+"en": "Bulky N-substituents (mesityl, adamantyl) block dimerization.",
+"hi": "Bulky N-substituents (mesityl, adamantyl), dimerization रोकते हैं।"
+}
+],
+"a": {
+"en": "π-donation + aromaticity + bulk.",
+"hi": "π-donation + aromaticity + bulk।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is an NHC made?",
+"hi": "NHC कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Start from an imidazolium salt.",
+"hi": "Imidazolium salt से शुरू कीजिए।"
+},
+{
+"en": "The C2–H is acidic (pKa ~ 20–24).",
+"hi": "C2–H acidic है (pKa ~ 20–24)।"
+},
+{
+"en": "Deprotonate with a strong base (KOt-Bu, NaH): the free carbene.",
+"hi": "Strong base (KOt-Bu, NaH) से deprotonate कीजिए: free carbene।"
+}
+],
+"a": {
+"en": "Deprotonate an imidazolium salt.",
+"hi": "Imidazolium salt को deprotonate कीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where are NHCs used?",
+"hi": "NHCs कहाँ इस्तेमाल होते हैं?"
+},
+"steps": [
+{
+"en": "As strong σ-donor ligands for metals (e.g. Grubbs II, Pd–NHC cross-coupling).",
+"hi": "Metals के लिए strong σ-donor ligands के रूप में (जैसे Grubbs II, Pd–NHC cross-coupling)।"
+},
+{
+"en": "As organocatalysts (benzoin, Stetter reactions).",
+"hi": "Organocatalysts के रूप में (benzoin, Stetter reactions)।"
+},
+{
+"en": "Thiamine (vitamin B1) works through a related thiazolium carbene.",
+"hi": "Thiamine (vitamin B1), संबंधित thiazolium carbene से काम करता है।"
+}
+],
+"a": {
+"en": "Ligands and organocatalysts.",
+"hi": "Ligands और organocatalysts।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent combination generates dichlorocarbene?",
+"hi": "कौन-सा reagent combination, dichlorocarbene बनाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CHCl₃ + KOt-Bu: deprotonation then loss of Cl⁻ (α-elimination).",
+"hi": "CHCl₃ + KOt-Bu: deprotonation फिर Cl⁻ का निकलना (α-elimination)।"
+}
+],
+"why_not": {
+"en": "B: Lewis acid, gives CCl₃⁺; C: CH₂Cl₂ is not acidic enough for hydroxide; A: gives Cl•.",
+"hi": "B: Lewis acid, CCl₃⁺ देता है; C: CH₂Cl₂, hydroxide के लिए पर्याप्त acidic नहीं; A: Cl• देता है।"
+},
+"options": [
+{
+"en": "Cl₂ + hν",
+"hi": "Cl₂ + hν"
+},
+{
+"en": "CCl₄ + AlCl₃",
+"hi": "CCl₄ + AlCl₃"
+},
+{
+"en": "CH₂Cl₂ + NaOH (aq)",
+"hi": "CH₂Cl₂ + NaOH (aq)"
+},
+{
+"en": "CHCl₃ + KOt-Bu",
+"hi": "CHCl₃ + KOt-Bu"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The carbene centre of an N-heterocyclic carbene (imidazol-2-ylidene) is stabilized mainly by:",
+"hi": "N-heterocyclic carbene (imidazol-2-ylidene) का carbene centre मुख्यतः किससे stable होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Donation of the two N lone pairs into the empty p orbital (plus steric shielding).",
+"hi": "दो N lone pairs का खाली p orbital में donation (और steric shielding)।"
+}
+],
+"why_not": {
+"en": "A: minor; B: NHCs are singlets; D: the free carbene is metal-free.",
+"hi": "A: मामूली; B: NHCs singlets हैं; D: free carbene, metal-free है।"
+},
+"options": [
+{
+"en": "hyperconjugation from methyl groups",
+"hi": "hyperconjugation from methyl groups"
+},
+{
+"en": "a triplet ground state",
+"hi": "a triplet ground state"
+},
+{
+"en": "π-donation from the two adjacent nitrogen atoms",
+"hi": "π-donation from the two adjacent nitrogen atoms"
+},
+{
+"en": "coordination to sodium",
+"hi": "coordination to sodium"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Dichloromethane is converted into :CHCl by aqueous NaOH under phase-transfer conditions.\nReason (R): A chlorine atom stabilizes an adjacent carbanion inductively.",
+"hi": "Assertion (A): Phase-transfer परिस्थितियों में aqueous NaOH, dichloromethane को :CHCl में बदलता है।\nReason (R): Chlorine atom, पड़ोसी carbanion को inductively stable करता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A is false: CH₂Cl₂ (pKa > 30) needs LDA or BuLi; R is true.",
+"hi": "A गलत है: CH₂Cl₂ (pKa > 30) को LDA या BuLi चाहिए; R सही है।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Why is sodium trichloroacetate useful for cyclopropanating base-sensitive alkenes? Write the steps that give :CCl₂.",
+"hi": "Base-sensitive alkenes को cyclopropanate करने के लिए sodium trichloroacetate क्यों उपयोगी है? :CCl₂ देने वाले steps लिखिए।"
+},
+"answer": "Thermal decarboxylation, then α-elimination of chloride.",
+"steps": [
+{
+"en": "Cl₃C–CO₂⁻ loses CO₂ on heating to give CCl₃⁻; this loses Cl⁻ to give :CCl₂.",
+"hi": "Cl₃C–CO₂⁻, गरम करने पर CO₂ खोकर CCl₃⁻ देता है; यह Cl⁻ खोकर :CCl₂ देता है।"
+},
+{
+"en": "No added strong base is needed, so esters and other base-sensitive groups survive.",
+"hi": "कोई मज़बूत base नहीं जोड़ना पड़ता, इसलिए esters और दूसरे base-sensitive groups बचे रहते हैं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dichlorocarbene is formed from CHCl₃ and base by:",
+"hi": "CHCl₃ और base से dichlorocarbene किससे बनता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α-Elimination.",
+"hi": "α-Elimination।"
+}
+],
+"why_not": {
+"en": "A: needs β-H. C, D: no.",
+"hi": "A: β-H चाहिए। C, D: नहीं।"
+},
+"options": [
+{
+"en": "β-elimination",
+"hi": "β-elimination"
+},
+{
+"en": "α-elimination",
+"hi": "α-elimination"
+},
+{
+"en": "homolysis",
+"hi": "homolysis"
+},
+{
+"en": "SN2",
+"hi": "SN2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Free NHCs are made from imidazolium salts by:",
+"hi": "Free NHCs, imidazolium salts से किससे बनते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Deprotonation at C2.",
+"hi": "C2 पर deprotonation।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "oxidation",
+"hi": "oxidation"
+},
+{
+"en": "reduction",
+"hi": "reduction"
+},
+{
+"en": "deprotonation at C2",
+"hi": "deprotonation at C2"
+},
+{
+"en": "photolysis",
+"hi": "photolysis"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Vitamin B1 (thiamine) catalysis involves a:",
+"hi": "Vitamin B1 (thiamine) catalysis में शामिल है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Thiazolium carbene.",
+"hi": "Thiazolium carbene।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "free radical",
+"hi": "free radical"
+},
+{
+"en": "nitrene",
+"hi": "nitrene"
+},
+{
+"en": "carbocation",
+"hi": "carbocation"
+},
+{
+"en": "thiazolium-derived carbene",
+"hi": "thiazolium-derived carbene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Sodium trichloroacetate generates :CCl₂ on heating by losing:",
+"hi": "Sodium trichloroacetate गर्म करने पर :CCl₂ बनाता है, खोकर:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CO₂ then Cl⁻.",
+"hi": "CO₂ फिर Cl⁻।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "CO₂ and then Cl⁻",
+"hi": "CO₂ and then Cl⁻"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "Cl₂",
+"hi": "Cl₂"
+},
+{
+"en": "CO",
+"hi": "CO"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The second general route is α-elimination: removal of a proton and a leaving group from the same carbon. It resembles an E1cB reaction, but the proton is on the same atom as the leaving group instead of the neighbouring one. Chloroform is acidic enough, because three chlorines stabilize the anion, to be deprotonated by hydroxide or t-butoxide. The trichloromethyl anion then loses chloride to give dichlorocarbene, :CCl₂. Because aqueous NaOH and organic substrates do not mix, the reaction is often run with a phase-transfer catalyst, such as a quaternary ammonium salt, that carries hydroxide or CCl₃⁻ into the organic phase. Bromoform gives :CBr₂ in the same way.",
+"hi": "दूसरा सामान्य रास्ता α-elimination है: एक ही carbon से proton और leaving group का हटना। यह E1cB reaction जैसा है, पर proton पड़ोसी atom के बजाय उसी atom पर है जिस पर leaving group है। Chloroform इतना acidic है, क्योंकि तीन chlorines anion को stable करते हैं, कि hydroxide या t-butoxide से deprotonate हो सके। फिर trichloromethyl anion, chloride खोकर dichlorocarbene, :CCl₂, देता है। क्योंकि aqueous NaOH और organic substrates नहीं मिलते, reaction अक्सर phase-transfer catalyst, जैसे quaternary ammonium salt, के साथ चलाई जाती है जो hydroxide या CCl₃⁻ को organic phase में ले जाता है। Bromoform इसी तरह :CBr₂ देता है।"
+},
+{
+"en": "Base-sensitive substrates can be cyclopropanated with dichlorocarbene made without strong base. Sodium trichloroacetate decarboxylates on heating, at about 80 °C in dimethoxyethane, to give CCl₃⁻, which loses chloride. Less acidic precursors need stronger bases. Dihaloalkanes are deprotonated by LDA, and even primary alkyl chlorides give carbenes with phenylsodium or Schlosser's base (t-BuLi with t-BuOK), one of the strongest bases known. With weaker bases these simply undergo E2 elimination.",
+"hi": "Base-sensitive substrates को, मज़बूत base के बिना बने dichlorocarbene से cyclopropanate किया जा सकता है। Sodium trichloroacetate, dimethoxyethane में लगभग 80 °C पर गरम करने पर decarboxylate होकर CCl₃⁻ देता है, जो chloride खोता है। कम acidic precursors को ज़्यादा मज़बूत bases चाहिए। Dihaloalkanes, LDA से deprotonate होते हैं, और primary alkyl chlorides भी phenylsodium या Schlosser's base (t-BuLi के साथ t-BuOK), जो सबसे मज़बूत ज्ञात bases में से एक है, के साथ carbenes देते हैं। कमज़ोर bases के साथ ये बस E2 elimination करते हैं।"
+},
+{
+"en": "Halogen–metal exchange gives carbenoids directly. A gem-dibromide with BuLi at −100 °C gives a lithium carbenoid, R₂C(Li)Br, with a nucleophilic metal and an electrophilic halogen on the same carbon. It can be observed by NMR and decomposes to the carbene above about −100 °C. The zinc analogue, ICH₂ZnI from diiodomethane and a zinc–copper couple, is much more stable and is the Simmons–Smith reagent (topic 06). Finally, the most stable carbenes are made by simple deprotonation of a cation. An imidazolium salt, made by N-alkylation or arylation of an imidazole, loses its C2 proton with NaH or KOt-Bu to give an N-heterocyclic carbene. The two neighbouring nitrogen lone pairs donate into the empty p orbital and stabilize it.",
+"hi": "Halogen–metal exchange सीधे carbenoids देता है। −100 °C पर BuLi के साथ gem-dibromide, lithium carbenoid, R₂C(Li)Br, देता है, जिसके एक ही carbon पर nucleophilic metal और electrophilic halogen हैं। इसे NMR से देखा जा सकता है और यह लगभग −100 °C से ऊपर carbene में decompose होता है। Zinc analogue, diiodomethane और zinc–copper couple से बना ICH₂ZnI, कहीं ज़्यादा stable है और Simmons–Smith reagent है (topic 06)। आखिर में, सबसे stable carbenes, cation के सरल deprotonation से बनते हैं। Imidazole के N-alkylation या arylation से बना imidazolium salt, NaH या KOt-Bu के साथ अपना C2 proton खोकर N-heterocyclic carbene देता है। दो पड़ोसी nitrogen lone pairs, खाली p orbital में donate करके उसे stable करते हैं।"
+},
+{
+"en": "The phase-transfer version of dichlorocarbene generation, introduced by Makosza, is particularly convenient. The alkene is dissolved in chloroform, concentrated aqueous sodium hydroxide is added, and a few mol% of benzyltriethylammonium chloride is stirred in. Deprotonation happens at the interface, and the lipophilic ammonium ion carries CCl₃⁻ into the organic layer, where it loses Cl⁻ next to the alkene. The carbene is consumed by the alkene faster than it is hydrolysed by water, which would otherwise convert it into carbon monoxide and formate. Cyclohexene gives 7,7-dichloronorcarane in high yield this way, without dry solvents or expensive bases.",
+"hi": "Makosza द्वारा पेश किया गया dichlorocarbene बनाने का phase-transfer रूप ख़ास तौर पर सुविधाजनक है। Alkene को chloroform में घोला जाता है, concentrated aqueous sodium hydroxide जोड़ा जाता है, और कुछ mol% benzyltriethylammonium chloride मिलाया जाता है। Deprotonation, interface पर होता है, और lipophilic ammonium ion, CCl₃⁻ को organic layer में ले जाता है, जहाँ यह alkene के पास Cl⁻ खोता है। Carbene, पानी से hydrolyse होने से पहले alkene द्वारा खप जाता है, वरना पानी उसे carbon monoxide और formate में बदल देता। इस तरह cyclohexene, सूखे solvents या महंगे bases के बिना, ऊँची yield में 7,7-dichloronorcarane देता है।"
+}
+],
+"fig": "p03_ccl2_mech",
+"key": {
+"en": "α-Elimination: CHCl₃ + base (often phase-transfer) or Cl₃CCO₂Na/heat → :CCl₂; strong bases (LDA, Schlosser's base) for less acidic precursors. gem-Dihalides + BuLi → Li carbenoids; CH₂I₂ + Zn(Cu) → ICH₂ZnI. Imidazolium salts + base → stable NHCs.",
+"hi": "α-Elimination: CHCl₃ + base (अक्सर phase-transfer) या Cl₃CCO₂Na/heat → :CCl₂; कम acidic precursors के लिए मज़बूत bases (LDA, Schlosser's base)। gem-Dihalides + BuLi → Li carbenoids; CH₂I₂ + Zn(Cu) → ICH₂ZnI। Imidazolium salts + base → stable NHCs।"
+},
+"figs": [
+"p03_ccl2_mech",
+"c03_making"
+]
+}
+]
+},
+"ORG-35-04": {
+"examples": [
+{
+"q": {
+"en": "Describe the electronic structure of a singlet carbene.",
+"hi": "Singlet carbene का electronic structure बताइए।"
+},
+"steps": [
+{
+"en": "The carbon is roughly sp² hybridized.",
+"hi": "Carbon लगभग sp² hybridized है।"
+},
+{
+"en": "Both non-bonding electrons are paired in the sp² orbital.",
+"hi": "दोनों non-bonding electrons, sp² orbital में paired हैं।"
+},
+{
+"en": "An empty p orbital lies perpendicular: it is both nucleophilic and electrophilic.",
+"hi": "एक खाली p orbital लंबवत है: यह nucleophilic और electrophilic दोनों है।"
+}
+],
+"a": {
+"en": "Paired electrons + empty p orbital; bent (~102°).",
+"hi": "Paired electrons + खाली p orbital; मुड़ा (~102°)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is :CCl₂ a ground-state singlet?",
+"hi": ":CCl₂, ground-state singlet क्यों है?"
+},
+"steps": [
+{
+"en": "The Cl lone pairs donate into the empty p orbital.",
+"hi": "Cl lone pairs, खाली p orbital में donate करते हैं।"
+},
+{
+"en": "This raises the p orbital energy, widening the gap to the σ orbital.",
+"hi": "इससे p orbital की energy बढ़ती है, σ orbital से gap बढ़ता है।"
+},
+{
+"en": "Pairing in σ becomes favourable: singlet.",
+"hi": "σ में pairing अनुकूल हो जाता है: singlet।"
+}
+],
+"a": {
+"en": "π-Donors stabilize singlets.",
+"hi": "π-Donors, singlets को stabilize करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do photolysis reactions first produce singlet carbenes?",
+"hi": "Photolysis reactions पहले singlet carbenes क्यों देती हैं?"
+},
+"steps": [
+{
+"en": "Diazo compounds have all electrons paired.",
+"hi": "Diazo compounds में सभी electrons paired हैं।"
+},
+{
+"en": "Losing N₂ conserves spin, so the carbene is formed paired: singlet.",
+"hi": "N₂ खोने से spin conserve होता है, इसलिए carbene paired बनता है: singlet।"
+},
+{
+"en": "It may later cross over to the triplet if that is lower.",
+"hi": "बाद में triplet में जा सकता है अगर वह नीचे हो।"
+}
+],
+"a": {
+"en": "Spin conservation.",
+"hi": "Spin conservation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe a triplet carbene.",
+"hi": "Triplet carbene बताइए।"
+},
+"steps": [
+{
+"en": "The two non-bonding electrons are unpaired, one in σ and one in p.",
+"hi": "दो non-bonding electrons unpaired हैं, एक σ में और एक p में।"
+},
+{
+"en": "It behaves like a 1,1-diradical.",
+"hi": "यह 1,1-diradical जैसा व्यवहार करता है।"
+},
+{
+"en": "It has a wider angle (~136° for CH₂) and is ESR-active.",
+"hi": "इसका angle चौड़ा है (CH₂ के लिए ~136°) और ESR-active है।"
+}
+],
+"a": {
+"en": "1,1-Diradical, ESR-active.",
+"hi": "1,1-Diradical, ESR-active।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is CH₂ itself singlet or triplet in its ground state?",
+"hi": "CH₂ खुद ground state में singlet है या triplet?"
+},
+"steps": [
+{
+"en": "With only H substituents, no π-donation raises the p orbital.",
+"hi": "सिर्फ़ H substituents के साथ, कोई π-donation, p orbital नहीं बढ़ाता।"
+},
+{
+"en": "Electron repulsion favours unpairing.",
+"hi": "Electron repulsion, unpairing को favour करता है।"
+},
+{
+"en": "Triplet CH₂ is ~38 kJ mol⁻¹ below singlet.",
+"hi": "Triplet CH₂, singlet से ~38 kJ mol⁻¹ नीचे है।"
+}
+],
+"a": {
+"en": "Triplet ground state.",
+"hi": "Triplet ground state।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many unpaired electrons and what multiplicity for a triplet carbene?",
+"hi": "Triplet carbene में कितने unpaired electrons और कौन सी multiplicity?"
+},
+"steps": [
+{
+"en": "Two unpaired electrons.",
+"hi": "दो unpaired electrons।"
+},
+{
+"en": "Total spin S = 1.",
+"hi": "कुल spin S = 1।"
+},
+{
+"en": "Multiplicity 2S + 1 = 3: triplet.",
+"hi": "Multiplicity 2S + 1 = 3: triplet।"
+}
+],
+"a": {
+"en": "Two unpaired; multiplicity 3.",
+"hi": "दो unpaired; multiplicity 3।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about the ground state of methylene, CH₂, is correct?",
+"hi": "Methylene, CH₂, के ground state के बारे में कौन-सा कथन सही है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Triplet, wide H–C–H angle (~130–150°), ESR active.",
+"hi": "Triplet, चौड़ा H–C–H angle (~130–150°), ESR active।"
+}
+],
+"why_not": {
+"en": "A, B: the singlet is ~40 kJ mol⁻¹ higher; C: triplets are ESR active.",
+"hi": "A, B: singlet ~40 kJ mol⁻¹ ऊपर है; C: triplets, ESR active हैं।"
+},
+"options": [
+{
+"en": "singlet, linear",
+"hi": "singlet, linear"
+},
+{
+"en": "singlet, angle about 105°",
+"hi": "singlet, angle about 105°"
+},
+{
+"en": "triplet, ESR silent",
+"hi": "triplet, ESR silent"
+},
+{
+"en": "triplet, angle about 130–150°",
+"hi": "triplet, angle about 130–150°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbene is expected to have a singlet ground state?",
+"hi": "किस carbene का singlet ground state अपेक्षित है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Lone-pair donors (O) stabilize the singlet: :C(OMe)₂.",
+"hi": "Lone-pair donors (O), singlet को stable करते हैं: :C(OMe)₂।"
+}
+],
+"why_not": {
+"en": "A, B: triplet ground states; D: alkyl groups do not reverse the order and the carbene undergoes 1,2-H shift.",
+"hi": "A, B: triplet ground states; D: alkyl groups क्रम नहीं बदलते और carbene, 1,2-H shift करता है।"
+},
+"options": [
+{
+"en": ":CH₂",
+"hi": ":CH₂"
+},
+{
+"en": ":CPh₂",
+"hi": ":CPh₂"
+},
+{
+"en": ":C(OMe)₂",
+"hi": ":C(OMe)₂"
+},
+{
+"en": ":CH(CH₃)",
+"hi": ":CH(CH₃)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Carbenes generated by photolysis of diazo compounds are initially formed as singlets, even when the triplet is the ground state.\nReason (R): The triplet state has a smaller bond angle than the singlet.",
+"hi": "Assertion (A): Diazo compounds के photolysis से बने carbenes, शुरू में singlets के रूप में बनते हैं, भले ही triplet, ground state हो।\nReason (R): Triplet state का bond angle, singlet से छोटा है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (spin conservation from a closed-shell precursor); R is false: the triplet angle is larger.",
+"hi": "A सही है (closed-shell precursor से spin conservation); R गलत है: triplet angle बड़ा है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many unpaired electrons does a triplet carbene have?",
+"hi": "Triplet carbene में कितने unpaired electrons होते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two, with parallel spins (2S + 1 = 3).",
+"hi": "दो, parallel spins के साथ (2S + 1 = 3)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A singlet carbene has:",
+"hi": "Singlet carbene में होता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Paired electrons and an empty p orbital.",
+"hi": "Paired electrons और खाली p orbital।"
+}
+],
+"why_not": {
+"en": "B: triplet. C, D: wrong.",
+"hi": "B: triplet। C, D: गलत।"
+},
+"options": [
+{
+"en": "paired electrons in an sp² orbital and an empty p orbital",
+"hi": "paired electrons in an sp² orbital and an empty p orbital"
+},
+{
+"en": "two unpaired electrons",
+"hi": "two unpaired electrons"
+},
+{
+"en": "a positive charge",
+"hi": "a positive charge"
+},
+{
+"en": "eight valence electrons",
+"hi": "eight valence electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground state of :CH₂ is:",
+"hi": ":CH₂ का ground state है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Triplet.",
+"hi": "Triplet।"
+}
+],
+"why_not": {
+"en": "A: higher. B, C: wrong.",
+"hi": "A: ऊँचा। B, C: गलत।"
+},
+"options": [
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Halogen substituents on a carbene favour the singlet state because they:",
+"hi": "Carbene पर halogen substituents, singlet state को favour करते हैं क्योंकि ये:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Donate lone pairs into the empty p orbital.",
+"hi": "खाली p orbital में lone pairs donate करते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the main reason.",
+"hi": "A, B, D: मुख्य कारण नहीं।"
+},
+"options": [
+{
+"en": "are bulky",
+"hi": "are bulky"
+},
+{
+"en": "withdraw σ electrons only",
+"hi": "withdraw σ electrons only"
+},
+{
+"en": "donate lone pairs into the empty p orbital",
+"hi": "donate lone pairs into the empty p orbital"
+},
+{
+"en": "make the carbene linear",
+"hi": "make the carbene linear"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Triplet carbenes can be observed by ESR.\nReason (R): Triplet carbenes have two unpaired electrons.",
+"hi": "Assertion (A): Triplet carbenes, ESR से देखे जा सकते हैं।\nReason (R): Triplet carbenes में दो unpaired electrons हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A carbene carbon has two bonds and two non-bonding electrons, and there are two ways to arrange them. If the carbon is roughly sp² hybridized, the two electrons can pair up in the sp² orbital, leaving the p orbital empty. This is a singlet carbene. It has a lone pair, like a carbanion, and an empty p orbital, like a carbocation, so it is both nucleophilic and electrophilic. Alternatively, the two electrons can occupy two different orbitals with parallel spins. This is a triplet carbene, which behaves like a diradical. The names come from spectroscopy: a species with two unpaired electrons of parallel spin has three possible spin states in a magnetic field and is detected by ESR, whereas a singlet is ESR silent.",
+"hi": "Carbene carbon के दो bonds और दो non-bonding electrons होते हैं, और उन्हें रखने के दो तरीके हैं। अगर carbon लगभग sp² hybridized है, तो दोनों electrons sp² orbital में जोड़ी बना सकते हैं, p orbital खाली छोड़ते हुए। यह singlet carbene है। इसमें carbanion जैसा lone pair और carbocation जैसा खाली p orbital है, इसलिए यह nucleophilic और electrophilic दोनों है। वैकल्पिक रूप से, दोनों electrons parallel spins के साथ दो अलग orbitals में हो सकते हैं। यह triplet carbene है, जो diradical जैसा व्यवहार करता है। नाम spectroscopy से आते हैं: parallel spin वाले दो unpaired electrons वाली species के magnetic field में तीन संभव spin states होते हैं और यह ESR से पकड़ी जाती है, जबकि singlet, ESR silent है।"
+},
+{
+"en": "Which state is lower in energy? Pairing two electrons costs repulsion energy, but placing one electron in the higher-energy p orbital also costs energy. For methylene, :CH₂, the triplet is the ground state; the singlet lies about 40 kJ mol⁻¹ higher. The two states also differ in shape. Triplet CH₂ has an H–C–H angle of about 130–150°, nearly linear, because widening the angle makes the two singly occupied orbitals closer in energy. Singlet CH₂ is bent, at about 100–110°, because more s character in the orbital that holds the lone pair lowers its energy.",
+"hi": "कौन-सा state कम energy वाला है? दो electrons की जोड़ी बनाने में repulsion energy लगती है, पर एक electron को ऊँची energy वाले p orbital में रखने में भी energy लगती है। Methylene, :CH₂, के लिए triplet, ground state है; singlet लगभग 40 kJ mol⁻¹ ऊपर है। दोनों states आकार में भी अलग हैं। Triplet CH₂ का H–C–H angle लगभग 130–150° है, लगभग linear, क्योंकि angle चौड़ा करने से दो singly occupied orbitals energy में करीब आ जाते हैं। Singlet CH₂ मुड़ा हुआ है, लगभग 100–110° पर, क्योंकि lone pair रखने वाले orbital में ज़्यादा s character उसकी energy घटाता है।"
+},
+{
+"en": "Substituents change the order. Groups with lone pairs, such as Cl, OR or NR₂, donate into the empty p orbital of the singlet and raise the energy of that orbital, so the gap between the σ and p orbitals widens and pairing becomes favourable. Dichlorocarbene, methoxy carbenes and N-heterocyclic carbenes are therefore ground-state singlets. The NHC angle of 102° is a typical singlet value. Conversely, carbenes with only alkyl or aryl substituents, such as diphenylcarbene, tend to be triplets.",
+"hi": "Substituents क्रम बदलते हैं। Cl, OR या NR₂ जैसे lone pairs वाले groups, singlet के खाली p orbital में donate करते हैं और उस orbital की energy बढ़ाते हैं, इसलिए σ और p orbitals के बीच का gap चौड़ा होता है और pairing अनुकूल हो जाती है। इसलिए dichlorocarbene, methoxy carbenes और N-heterocyclic carbenes, ground-state singlets हैं। NHC का 102° angle, typical singlet मान है। इसके उलट, सिर्फ alkyl या aryl substituents वाले carbenes, जैसे diphenylcarbene, triplets होते हैं।"
+},
+{
+"en": "Even when the triplet is lower in energy, the singlet is usually formed first. A diazo compound or a CCl₃⁻ anion is a closed-shell molecule with all its electrons paired, and spin is conserved when N₂ or Cl⁻ leaves, so the carbene is born as a singlet. It may then cross to the triplet, but if it meets an alkene first it reacts as a singlet. Diluting the reaction with an inert gas, or using a triplet photosensitizer such as benzophenone, increases the proportion of triplet reaction. The importance of this for stereochemistry is the subject of topic 05.",
+"hi": "Triplet कम energy वाला होने पर भी, आम तौर पर singlet पहले बनता है। Diazo compound या CCl₃⁻ anion, closed-shell molecule है जिसके सारे electrons paired हैं, और N₂ या Cl⁻ निकलने पर spin conserve रहता है, इसलिए carbene singlet के रूप में पैदा होता है। फिर यह triplet में जा सकता है, पर अगर पहले alkene से मिले तो singlet की तरह react करता है। Reaction को inert gas से dilute करने, या benzophenone जैसे triplet photosensitizer use करने से triplet reaction का अनुपात बढ़ता है। Stereochemistry के लिए इसका महत्व topic 05 का विषय है।"
+},
+{
+"en": "The two spin states also react differently with other reagents, which gives chemical tests for them. Singlet carbenes insert directly into C–H and O–H bonds in one step, and they are trapped by alcohols to give ethers. Triplet carbenes behave like radicals: they abstract hydrogen atoms to give pairs of radicals, react rapidly with dioxygen, which is itself a triplet, and add stepwise to alkenes. Carbenes with a small singlet–triplet gap, such as :CH₂ itself, can react through either state depending on how quickly they meet a substrate, so the outcome depends on concentration and on the medium.",
+"hi": "दोनों spin states दूसरे reagents से भी अलग तरह react करते हैं, जो उनके लिए chemical tests देता है। Singlet carbenes, C–H और O–H bonds में सीधे एक step में insert होते हैं, और alcohols से पकड़े जाकर ethers देते हैं। Triplet carbenes, radicals जैसा व्यवहार करते हैं: वे hydrogen atoms abstract करके radicals के जोड़े देते हैं, dioxygen से तेज़ी से react करते हैं, जो खुद triplet है, और alkenes पर stepwise जुड़ते हैं। छोटे singlet–triplet gap वाले carbenes, जैसे खुद :CH₂, इस पर निर्भर करते हुए किसी भी state से react कर सकते हैं कि वे substrate से कितनी जल्दी मिलते हैं, इसलिए नतीजा concentration और माध्यम पर निर्भर है।"
+}
+],
+"fig": "p02_singlet_triplet",
+"key": {
+"en": "Singlet carbene: lone pair in sp², empty p, angle ~100–110°, ESR silent; stabilized by π-donors (:CCl₂, NHCs). Triplet: two unpaired electrons, angle ~130–150°, ESR active; ground state of :CH₂ (singlet ~40 kJ mol⁻¹ higher). Carbenes are formed as singlets from closed-shell precursors.",
+"hi": "Singlet carbene: sp² में lone pair, खाली p, angle ~100–110°, ESR silent; π-donors से stable (:CCl₂, NHCs)। Triplet: दो unpaired electrons, angle ~130–150°, ESR active; :CH₂ का ground state (singlet ~40 kJ mol⁻¹ ऊपर)। Carbenes, closed-shell precursors से singlets के रूप में बनते हैं।"
+},
+"figs": [
+"p02_singlet_triplet"
+]
+}
+]
+},
+"ORG-35-05": {
+"examples": [
+{
+"q": {
+"en": "(Z)-But-2-ene reacts with :CCl₂ (CHCl₃/KOt-Bu). Give the product stereochemistry.",
+"hi": "(Z)-But-2-ene, :CCl₂ (CHCl₃/KOt-Bu) से react करता है। Product stereochemistry बताइए।"
+},
+"steps": [
+{
+"en": "Singlet :CCl₂ adds in one concerted step.",
+"hi": "Singlet :CCl₂, एक concerted step में जुड़ता है।"
+},
+{
+"en": "Both new C–C bonds form at once; no rotation is possible.",
+"hi": "दोनों नए C–C bonds एक साथ बनते हैं; कोई rotation संभव नहीं।"
+},
+{
+"en": "The cis methyls stay cis.",
+"hi": "cis methyls, cis रहते हैं।"
+}
+],
+"a": {
+"en": "cis-1,1-Dichloro-2,3-dimethylcyclopropane (meso).",
+"hi": "cis-1,1-Dichloro-2,3-dimethylcyclopropane (meso)।"
+},
+"mols": [
+[
+"C[C@H]1[C@@H](C)C1(Cl)Cl",
+"cis product"
+]
+]
+},
+{
+"q": {
+"en": "Why does :CCl₂ react faster with electron-rich alkenes?",
+"hi": ":CCl₂, electron-rich alkenes से तेज़ क्यों react करता है?"
+},
+"steps": [
+{
+"en": "The carbene's empty p orbital is electrophilic.",
+"hi": "Carbene का खाली p orbital, electrophilic है।"
+},
+{
+"en": "Electron-rich alkenes have high HOMOs.",
+"hi": "Electron-rich alkenes के HOMOs ऊँचे हैं।"
+},
+{
+"en": "So tetrasubstituted alkenes and enol ethers react fastest.",
+"hi": "इसलिए tetrasubstituted alkenes और enol ethers सबसे तेज़ react करते हैं।"
+}
+],
+"a": {
+"en": "Electrophilic singlet carbene.",
+"hi": "Electrophilic singlet carbene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexene + CHBr₃ + KOt-Bu. Product?",
+"hi": "Cyclohexene + CHBr₃ + KOt-Bu। Product?"
+},
+"steps": [
+{
+"en": "Bromoform gives :CBr₂ by α-elimination.",
+"hi": "Bromoform, α-elimination से :CBr₂ देता है।"
+},
+{
+"en": "It adds to cyclohexene concertedly.",
+"hi": "यह concertedly cyclohexene में जुड़ता है।"
+},
+{
+"en": "Product: 7,7-dibromobicyclo[4.1.0]heptane.",
+"hi": "Product: 7,7-dibromobicyclo[4.1.0]heptane।"
+}
+],
+"a": {
+"en": "7,7-Dibromonorcarane.",
+"hi": "7,7-Dibromonorcarane।"
+},
+"mols": [
+[
+"BrC1(Br)C2CCCCC21",
+"dibromonorcarane"
+]
+]
+},
+{
+"q": {
+"en": "Triplet CH₂ adds to (Z)-but-2-ene. Why is a cis/trans mixture of cyclopropanes formed?",
+"hi": "Triplet CH₂, (Z)-but-2-ene में जुड़ता है। cis/trans cyclopropanes का mixture क्यों बनता है?"
+},
+"steps": [
+{
+"en": "The triplet forms one C–C bond first, giving a 1,3-diradical.",
+"hi": "Triplet पहले एक C–C bond बनाता है, 1,3-diradical देते हुए।"
+},
+{
+"en": "The two unpaired electrons have parallel spins and cannot bond at once (spin flip needed).",
+"hi": "दो unpaired electrons के parallel spins हैं और तुरंत bond नहीं बना सकते (spin flip चाहिए)।"
+},
+{
+"en": "While waiting, the C–C bond rotates: stereochemistry is lost.",
+"hi": "इंतज़ार के दौरान C–C bond घूमता है: stereochemistry खो जाती है।"
+}
+],
+"a": {
+"en": "Stepwise: non-stereospecific.",
+"hi": "Stepwise: non-stereospecific।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can you tell experimentally whether a carbene addition is singlet or triplet?",
+"hi": "Experiment से कैसे बताएँ कि carbene addition singlet है या triplet?"
+},
+"steps": [
+{
+"en": "Use a pure Z (or E) alkene.",
+"hi": "Pure Z (या E) alkene इस्तेमाल कीजिए।"
+},
+{
+"en": "Singlet: geometry retained (stereospecific).",
+"hi": "Singlet: geometry बनी रहती है (stereospecific)।"
+},
+{
+"en": "Triplet: mixture of cis and trans cyclopropanes (Skell test).",
+"hi": "Triplet: cis और trans cyclopropanes का mixture (Skell test)।"
+}
+],
+"a": {
+"en": "Skell's stereochemical test.",
+"hi": "Skell का stereochemical test।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can triplet carbene reactions be favoured in a photolysis?",
+"hi": "Photolysis में triplet carbene reactions को कैसे favour किया जा सकता है?"
+},
+"steps": [
+{
+"en": "Use a triplet sensitizer (e.g. benzophenone).",
+"hi": "Triplet sensitizer (जैसे benzophenone) इस्तेमाल कीजिए।"
+},
+{
+"en": "Or dilute the reaction with an inert gas so the singlet decays to the triplet first.",
+"hi": "या reaction को inert gas से dilute कीजिए ताकि singlet पहले triplet में बदले।"
+},
+{
+"en": "Then addition becomes stepwise.",
+"hi": "तब addition stepwise होता है।"
+}
+],
+"a": {
+"en": "Sensitization or dilution.",
+"hi": "Sensitization या dilution।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-But-2-ene reacts with CHCl₃/KOt-Bu. The product is:",
+"hi": "(Z)-But-2-ene, CHCl₃/KOt-Bu से react करता है। Product है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Concerted singlet addition retains cis geometry: meso cis-1,1-dichloro-2,3-dimethylcyclopropane.",
+"hi": "Concerted singlet addition, cis geometry रखता है: meso cis-1,1-dichloro-2,3-dimethylcyclopropane।"
+}
+],
+"why_not": {
+"en": "B: from the E alkene; C: would indicate a triplet; D: not a cyclopropane.",
+"hi": "B: E alkene से; C: triplet दर्शाता; D: cyclopropane नहीं।"
+},
+"options": [
+{
+"en": "cis-1,1-dichloro-2,3-dimethylcyclopropane only",
+"hi": "cis-1,1-dichloro-2,3-dimethylcyclopropane only"
+},
+{
+"en": "trans-1,1-dichloro-2,3-dimethylcyclopropane only",
+"hi": "trans-1,1-dichloro-2,3-dimethylcyclopropane only"
+},
+{
+"en": "a 1:1 cis/trans mixture",
+"hi": "a 1:1 cis/trans mixture"
+},
+{
+"en": "2,3-dichloropentane",
+"hi": "2,3-dichloropentane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Triplet CH₂ adds to (Z)-but-2-ene to give a cis/trans cyclopropane mixture because:",
+"hi": "Triplet CH₂, (Z)-but-2-ene पर जुड़कर cis/trans cyclopropane mixture देता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stepwise: the 1,3-diradical rotates before the spin flip allows ring closure.",
+"hi": "Stepwise: spin flip से ring बंद होने से पहले 1,3-diradical घूमता है।"
+}
+],
+"why_not": {
+"en": "A, C: no evidence of isomerization; D: concerted addition is stereospecific.",
+"hi": "A, C: isomerization का कोई सबूत नहीं; D: concerted addition stereospecific है।"
+},
+"options": [
+{
+"en": "the alkene isomerizes before reaction",
+"hi": "the alkene isomerizes before reaction"
+},
+{
+"en": "a 1,3-diradical intermediate rotates before ring closure",
+"hi": "a 1,3-diradical intermediate rotates before ring closure"
+},
+{
+"en": "the product cyclopropane isomerizes",
+"hi": "the product cyclopropane isomerizes"
+},
+{
+"en": "the addition is concerted but reversible",
+"hi": "the addition is concerted but reversible"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Dichlorocarbene reacts faster with electron-rich alkenes such as enol ethers than with acrylates.\nReason (R): :CCl₂ is a ground-state triplet that abstracts hydrogen atoms.",
+"hi": "Assertion (A): Dichlorocarbene, acrylates की तुलना में enol ethers जैसे electron-rich alkenes से तेज़ react करता है।\nReason (R): :CCl₂, ground-state triplet है जो hydrogen atoms abstract करता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (electrophilic carbene); R false: :CCl₂ is a singlet.",
+"hi": "A सही (electrophilic carbene); R गलत: :CCl₂ singlet है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereoisomers (counting enantiomers separately) are formed when (E)-but-2-ene reacts with :CCl₂?",
+"hi": "(E)-but-2-ene के :CCl₂ से react करने पर कितने stereoisomers (enantiomers अलग गिनकर) बनते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Only the trans product, which is chiral and formed as a racemate: 2.",
+"hi": "सिर्फ trans product, जो chiral है और racemate के रूप में बनता है: 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene + CHBr₃/KOt-Bu gives:",
+"hi": "Cyclohexene + CHBr₃/KOt-Bu देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "7,7-Dibromonorcarane.",
+"hi": "7,7-Dibromonorcarane।"
+}
+],
+"why_not": {
+"en": "A: Br₂ addition. C, D: no.",
+"hi": "A: Br₂ addition। C, D: नहीं।"
+},
+"options": [
+{
+"en": "1,2-dibromocyclohexane",
+"hi": "1,2-dibromocyclohexane"
+},
+{
+"en": "7,7-dibromobicyclo[4.1.0]heptane",
+"hi": "7,7-dibromobicyclo[4.1.0]heptane"
+},
+{
+"en": "bromocyclohexane",
+"hi": "bromocyclohexane"
+},
+{
+"en": "cycloheptene",
+"hi": "cycloheptene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A triplet carbene adds to alkenes:",
+"hi": "Triplet carbene, alkenes में जुड़ता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Stepwise, non-stereospecifically.",
+"hi": "Stepwise, non-stereospecifically।"
+}
+],
+"why_not": {
+"en": "A: singlet. B, D: no.",
+"hi": "A: singlet। B, D: नहीं।"
+},
+"options": [
+{
+"en": "concertedly, with retention",
+"hi": "concertedly, with retention"
+},
+{
+"en": "only to alkynes",
+"hi": "only to alkynes"
+},
+{
+"en": "stepwise, losing alkene geometry",
+"hi": "stepwise, losing alkene geometry"
+},
+{
+"en": "not at all",
+"hi": "not at all"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": ":CCl₂ reacts fastest with:",
+"hi": ":CCl₂ सबसे तेज़ किससे react करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The most electron-rich alkene.",
+"hi": "सबसे electron-rich alkene।"
+}
+],
+"why_not": {
+"en": "A, C: electron-poor. B: less substituted.",
+"hi": "A, C: electron-poor। B: कम substituted।"
+},
+"options": [
+{
+"en": "acrylonitrile",
+"hi": "acrylonitrile"
+},
+{
+"en": "ethylene",
+"hi": "ethylene"
+},
+{
+"en": "methyl acrylate",
+"hi": "methyl acrylate"
+},
+{
+"en": "2,3-dimethylbut-2-ene",
+"hi": "2,3-dimethylbut-2-ene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Triplet carbenes add to (Z)-alkenes to give cis/trans mixtures.\nReason (R): A spin flip is needed before the second bond can form, allowing rotation.",
+"hi": "Assertion (A): Triplet carbenes, (Z)-alkenes में जुड़कर cis/trans mixtures देते हैं।\nReason (R): दूसरा bond बनने से पहले spin flip चाहिए, जो rotation होने देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The most important reaction of carbenes is addition to alkenes to give cyclopropanes. A singlet carbene adds in a single, concerted step. Its empty p orbital accepts electrons from the alkene π bond, while its lone pair donates into the alkene π*. To allow both interactions, the carbene approaches sideways, with its p orbital pointing at the alkene, and then rotates as the two new C–C bonds form. Because both bonds form at the same time, the alkene has no chance to rotate, and its geometry is preserved in the product.",
+"hi": "Carbenes की सबसे ज़रूरी reaction, alkenes पर addition से cyclopropanes देना है। Singlet carbene एक ही, concerted step में जुड़ता है। इसका खाली p orbital, alkene π bond से electrons लेता है, जबकि इसका lone pair, alkene π* में donate करता है। दोनों interactions के लिए carbene बगल से आता है, अपना p orbital alkene की ओर करके, और फिर दो नए C–C bonds बनते समय घूमता है। क्योंकि दोनों bonds एक साथ बनते हैं, alkene को घूमने का मौका नहीं मिलता, और उसकी geometry product में बनी रहती है।"
+},
+{
+"en": "The reaction is therefore stereospecific. Dichlorocarbene from chloroform and potassium t-butoxide adds to (Z)-but-2-ene to give only cis-1,1-dichloro-2,3-dimethylcyclopropane, a meso compound, and to (E)-but-2-ene to give only the trans isomer, a racemate. The same holds for any singlet carbene or carbenoid, so a cis alkene always gives a cis-disubstituted cyclopropane. Electron-rich alkenes react fastest, as expected for an electrophilic reagent, and dichlorocarbene even adds to enol ethers and to the more electron-rich double bond of a diene selectively.",
+"hi": "इसलिए reaction stereospecific है। Chloroform और potassium t-butoxide से बना dichlorocarbene, (Z)-but-2-ene पर जुड़कर सिर्फ cis-1,1-dichloro-2,3-dimethylcyclopropane देता है, जो meso compound है, और (E)-but-2-ene पर सिर्फ trans isomer, जो racemate है। यही किसी भी singlet carbene या carbenoid के लिए सच है, इसलिए cis alkene हमेशा cis-disubstituted cyclopropane देता है। Electron-rich alkenes सबसे तेज़ react करते हैं, जैसा electrophilic reagent से अपेक्षित है, और dichlorocarbene, enol ethers पर और diene के ज़्यादा electron-rich double bond पर selectively जुड़ता है।"
+},
+{
+"en": "Triplet carbenes behave differently. A triplet cannot form two bonds at once, because its two electrons have the same spin. It first forms one C–C bond, giving a 1,3-diradical in which both unpaired electrons still have parallel spins. Before the ring can close, one electron must flip its spin, and this is slow. During that time the diradical rotates about its central C–C single bond, so stereochemical information is lost. When :CH₂ is made photochemically in the presence of a large excess of an inert gas such as octafluoropropane, collisions convert the singlet into the triplet, and addition to (Z)-but-2-ene gives cis and trans dimethylcyclopropanes in a ratio of about 65:35 instead of 100:0.",
+"hi": "Triplet carbenes अलग व्यवहार करते हैं। Triplet एक साथ दो bonds नहीं बना सकता, क्योंकि उसके दो electrons का spin एक जैसा है। यह पहले एक C–C bond बनाकर 1,3-diradical देता है जिसमें दोनों unpaired electrons अभी भी parallel spins वाले हैं। Ring बंद होने से पहले, एक electron को अपना spin पलटना होगा, और यह धीमा है। उस दौरान diradical अपने केंद्रीय C–C single bond के चारों ओर घूमता है, इसलिए stereochemical जानकारी खो जाती है। जब :CH₂, octafluoropropane जैसी inert gas की बहुत ज़्यादा मात्रा में photochemically बनाया जाता है, टकराव singlet को triplet में बदलते हैं, और (Z)-but-2-ene पर addition, 100:0 के बजाय लगभग 65:35 के अनुपात में cis और trans dimethylcyclopropanes देता है।"
+},
+{
+"en": "The stereospecificity test is therefore a diagnostic tool for the spin state of a carbene in a given reaction. Dihalocyclopropanes are also useful intermediates: reduction with Bu₃SnH or sodium removes the halogens, and treatment with methyllithium causes ring opening to allenes (the Doering–Moore–Skattebøl reaction). Cyclopropanation of an electron-rich aromatic ring, the Buchner reaction, gives a norcaradiene that opens electrocyclically to a cycloheptatriene.",
+"hi": "इसलिए stereospecificity test, किसी reaction में carbene के spin state के लिए diagnostic tool है। Dihalocyclopropanes उपयोगी intermediates भी हैं: Bu₃SnH या sodium से reduction, halogens हटाता है, और methyllithium से treatment, allenes तक ring opening कराता है (Doering–Moore–Skattebøl reaction)। Electron-rich aromatic ring का cyclopropanation, Buchner reaction, norcaradiene देता है जो electrocyclically खुलकर cycloheptatriene देता है।"
+},
+{
+"en": "The concerted addition can be compared with other cycloadditions. In the language of ORG-31 it is a cheletropic [1+2] cycloaddition, in which two bonds form to the same atom of the carbene. A direct, head-on approach of the carbene's lone pair and empty orbital to the alkene would be forbidden, so the carbene arrives sideways, its empty p orbital overlapping the π bond first, and then rotates through about 90° as the ring closes. This non-linear approach explains why bulky substituents on the alkene slow the reaction and why addition usually occurs from the less hindered face of a cyclic alkene.",
+"hi": "Concerted addition की तुलना दूसरे cycloadditions से की जा सकती है। ORG-31 की भाषा में यह cheletropic [1+2] cycloaddition है, जिसमें carbene के एक ही atom से दो bonds बनते हैं। Carbene के lone pair और खाली orbital का alkene तक सीधा, आमने-सामने आना forbidden होगा, इसलिए carbene बगल से आता है, उसका खाली p orbital पहले π bond से overlap करता है, और फिर ring बंद होते समय लगभग 90° घूमता है। यह non-linear approach समझाता है कि alkene पर bulky substituents, reaction को धीमा क्यों करते हैं और cyclic alkene के कम hindered face से addition आम तौर पर क्यों होता है।"
+}
+],
+"fig": "c04_cyclopropanation",
+"key": {
+"en": "Singlet carbene + alkene: concerted [1+2] cycloaddition, sideways approach, stereospecific (cis → cis, trans → trans); faster with electron-rich alkenes. Triplet carbene: stepwise via a 1,3-diradical, spin flip needed, bond rotation scrambles stereochemistry.",
+"hi": "Singlet carbene + alkene: concerted [1+2] cycloaddition, बगल से आना, stereospecific (cis → cis, trans → trans); electron-rich alkenes के साथ तेज़। Triplet carbene: 1,3-diradical से stepwise, spin flip ज़रूरी, bond rotation stereochemistry को बिगाड़ देता है।"
+},
+"figs": [
+"c04_cyclopropanation"
+]
+}
+]
+},
+"ORG-35-06": {
+"examples": [
+{
+"q": {
+"en": "Cyclohexene is treated with CH₂I₂ and Zn–Cu. Give the product.",
+"hi": "Cyclohexene को CH₂I₂ और Zn–Cu से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Zn inserts into a C–I bond: ICH₂ZnI (a zinc carbenoid).",
+"hi": "Zn, C–I bond में घुसता है: ICH₂ZnI (zinc carbenoid)।"
+},
+{
+"en": "It delivers CH₂ to the alkene in a concerted, butterfly-shaped TS; ZnI₂ leaves.",
+"hi": "यह concerted, butterfly-shaped TS में alkene को CH₂ देता है; ZnI₂ निकलता है।"
+},
+{
+"en": "Product: bicyclo[4.1.0]heptane (norcarane).",
+"hi": "Product: bicyclo[4.1.0]heptane (norcarane)।"
+}
+],
+"a": {
+"en": "Norcarane.",
+"hi": "Norcarane।"
+},
+"mols": [
+[
+"C1CCC2CC2C1",
+"norcarane"
+]
+]
+},
+{
+"q": {
+"en": "Is the Simmons–Smith reagent a free carbene?",
+"hi": "क्या Simmons–Smith reagent, free carbene है?"
+},
+"steps": [
+{
+"en": "No: ICH₂ZnI is a carbenoid, a metal-bound reagent that behaves like a carbene.",
+"hi": "नहीं: ICH₂ZnI, carbenoid है, metal से जुड़ा reagent जो carbene जैसा व्यवहार करता है।"
+},
+{
+"en": "It does not insert into C–H bonds (no free carbene).",
+"hi": "यह C–H bonds में नहीं घुसता (कोई free carbene नहीं)।"
+},
+{
+"en": "It is stereospecific (cis/trans retained).",
+"hi": "यह stereospecific है (cis/trans बना रहता है)।"
+}
+],
+"a": {
+"en": "Carbenoid, not free carbene.",
+"hi": "Carbenoid, free carbene नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the Furukawa modification use?",
+"hi": "Furukawa modification क्या इस्तेमाल करता है?"
+},
+"steps": [
+{
+"en": "Et₂Zn instead of Zn–Cu.",
+"hi": "Zn–Cu की जगह Et₂Zn।"
+},
+{
+"en": "Et₂Zn + CH₂I₂ forms EtZnCH₂I quickly in solution.",
+"hi": "Et₂Zn + CH₂I₂, solution में तेज़ी से EtZnCH₂I बनाता है।"
+},
+{
+"en": "It is faster and more reproducible.",
+"hi": "यह तेज़ और ज़्यादा reproducible है।"
+}
+],
+"a": {
+"en": "Et₂Zn/CH₂I₂.",
+"hi": "Et₂Zn/CH₂I₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohex-2-en-1-ol is treated with CH₂I₂/Et₂Zn. Which face is cyclopropanated?",
+"hi": "Cyclohex-2-en-1-ol को CH₂I₂/Et₂Zn से treat किया जाता है। किस face पर cyclopropanation होता है?"
+},
+"steps": [
+{
+"en": "The OH coordinates to zinc.",
+"hi": "OH, zinc से coordinate करता है।"
+},
+{
+"en": "The carbenoid is delivered to the same face as the OH.",
+"hi": "Carbenoid, OH वाली face पर दिया जाता है।"
+},
+{
+"en": "Product: the cis (syn) cyclopropyl alcohol.",
+"hi": "Product: cis (syn) cyclopropyl alcohol।"
+}
+],
+"a": {
+"en": "syn-Bicyclo[4.1.0]heptan-2-ol.",
+"hi": "syn-Bicyclo[4.1.0]heptan-2-ol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does '-enoid' mean, as in carbenoid?",
+"hi": "'-enoid' का क्या मतलब है, जैसे carbenoid में?"
+},
+"steps": [
+{
+"en": "A reagent that is not the free reactive species but transfers it.",
+"hi": "ऐसा reagent जो free reactive species नहीं, पर उसे transfer करता है।"
+},
+{
+"en": "ICH₂ZnI is a carbenoid; a peracid is an 'oxenoid' (transfers O).",
+"hi": "ICH₂ZnI, carbenoid है; peracid, 'oxenoid' है (O transfer करता है)।"
+},
+{
+"en": "A sulfonium ylid is also a carbenoid in epoxide/cyclopropane formation.",
+"hi": "Sulfonium ylid भी epoxide/cyclopropane बनाने में carbenoid है।"
+}
+],
+"a": {
+"en": "Reagent equivalent of a reactive species.",
+"hi": "Reactive species का reagent equivalent।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is directed Simmons–Smith useful in synthesis?",
+"hi": "Directed Simmons–Smith, synthesis में उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "It gives high diastereoselectivity.",
+"hi": "यह ज़्यादा diastereoselectivity देता है।"
+},
+{
+"en": "It also accelerates reaction of allylic alcohols over other alkenes (chemoselectivity).",
+"hi": "यह दूसरे alkenes की तुलना में allylic alcohols की reaction तेज़ करता है (chemoselectivity)।"
+},
+{
+"en": "It parallels OH-directed epoxidation.",
+"hi": "यह OH-directed epoxidation जैसा है।"
+}
+],
+"a": {
+"en": "Selective and fast.",
+"hi": "Selective और तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Styrene + ethyl diazoacetate + Rh₂(OAc)₄. Give the product.",
+"hi": "Styrene + ethyl diazoacetate + Rh₂(OAc)₄। Product बताइए।"
+},
+"steps": [
+{
+"en": "Rh forms a carbenoid from the diazo ester.",
+"hi": "Rh, diazo ester से carbenoid बनाता है।"
+},
+{
+"en": "It transfers CHCO₂Et to the alkene.",
+"hi": "यह CHCO₂Et को alkene पर transfer करता है।"
+},
+{
+"en": "Product: ethyl 2-phenylcyclopropanecarboxylate (trans major).",
+"hi": "Product: ethyl 2-phenylcyclopropanecarboxylate (trans मुख्य)।"
+}
+],
+"a": {
+"en": "Ethyl 2-phenylcyclopropanecarboxylate.",
+"hi": "Ethyl 2-phenylcyclopropanecarboxylate।"
+},
+"mols": [
+[
+"CCOC(=O)C1CC1c1ccccc1",
+"cyclopropane ester"
+]
+]
+},
+{
+"q": {
+"en": "How is ethyl chrysanthemate (for pyrethroid insecticides) made?",
+"hi": "Ethyl chrysanthemate (pyrethroid insecticides के लिए) कैसे बनता है?"
+},
+"steps": [
+{
+"en": "2,5-Dimethylhexa-2,4-diene is the alkene.",
+"hi": "2,5-Dimethylhexa-2,4-diene, alkene है।"
+},
+{
+"en": "Ethyl diazoacetate with a Cu catalyst cyclopropanates one C=C.",
+"hi": "Cu catalyst के साथ ethyl diazoacetate, एक C=C को cyclopropanate करता है।"
+},
+{
+"en": "A chiral Cu catalyst gives one enantiomer.",
+"hi": "Chiral Cu catalyst, एक enantiomer देता है।"
+}
+],
+"a": {
+"en": "Cu-catalysed cyclopropanation.",
+"hi": "Cu-catalysed cyclopropanation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is Rh-catalysed cyclopropanation stereospecific for the alkene?",
+"hi": "क्या Rh-catalysed cyclopropanation, alkene के लिए stereospecific है?"
+},
+"steps": [
+{
+"en": "Yes: a cis alkene gives cis substituents on the ring.",
+"hi": "हाँ: cis alkene, ring पर cis substituents देता है।"
+},
+{
+"en": "The carbenoid adds concertedly (like a singlet).",
+"hi": "Carbenoid, concertedly जुड़ता है (singlet की तरह)।"
+},
+{
+"en": "The new ester-bearing carbon can be syn or anti (two diastereomers).",
+"hi": "नया ester वाला carbon, syn या anti हो सकता है (दो diastereomers)।"
+}
+],
+"a": {
+"en": "Alkene geometry kept; ester orientation can vary.",
+"hi": "Alkene geometry बनी रहती है; ester orientation बदल सकता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The Simmons–Smith reagent is best described as:",
+"hi": "Simmons–Smith reagent को सबसे अच्छी तरह किस रूप में बताया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "ICH₂ZnI, a zinc carbenoid; no free carbene.",
+"hi": "ICH₂ZnI, एक zinc carbenoid; कोई free carbene नहीं।"
+}
+],
+"why_not": {
+"en": "A: never free; B: no leaving group on carbon; C: that is Corey–Chaykovsky.",
+"hi": "A: कभी free नहीं; B: carbon पर leaving group नहीं; C: वह Corey–Chaykovsky है।"
+},
+"options": [
+{
+"en": "free singlet :CH₂",
+"hi": "free singlet :CH₂"
+},
+{
+"en": "CH₃ZnI",
+"hi": "CH₃ZnI"
+},
+{
+"en": "a sulfonium ylid",
+"hi": "a sulfonium ylid"
+},
+{
+"en": "ICH₂ZnI, a carbenoid",
+"hi": "ICH₂ZnI, a carbenoid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-en-1-ol + CH₂I₂/Et₂Zn gives the cyclopropane mainly:",
+"hi": "Cyclohex-2-en-1-ol + CH₂I₂/Et₂Zn मुख्यतः cyclopropane देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "OH coordinates Zn and delivers CH₂ to its own face: syn.",
+"hi": "OH, Zn से coordinate होकर CH₂ को अपने face पर पहुँचाता है: syn।"
+}
+],
+"why_not": {
+"en": "B: opposite to directing effect; C: high selectivity is observed; D: Simmons–Smith does not methylate OH.",
+"hi": "B: directing effect के उलट; C: ऊँची selectivity दिखती है; D: Simmons–Smith, OH को methylate नहीं करता।"
+},
+"options": [
+{
+"en": "syn to the OH",
+"hi": "syn to the OH"
+},
+{
+"en": "anti to the OH",
+"hi": "anti to the OH"
+},
+{
+"en": "as a 1:1 syn/anti mixture",
+"hi": "as a 1:1 syn/anti mixture"
+},
+{
+"en": "not at all; the alcohol is methylated instead",
+"hi": "not at all; the alcohol is methylated instead"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Simmons–Smith cyclopropanation of (E)-hex-3-ene gives only trans-1,2-diethylcyclopropane.\nReason (R): Both C–C bonds form in one concerted step through a butterfly transition state.",
+"hi": "Assertion (A): (E)-hex-3-ene का Simmons–Smith cyclopropanation, सिर्फ trans-1,2-diethylcyclopropane देता है।\nReason (R): दोनों C–C bonds, butterfly transition state से एक concerted step में बनते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain the term '-enoid' using ICH₂ZnI, a peracid and a sulfonium ylid as examples.",
+"hi": "ICH₂ZnI, peracid और sulfonium ylid को उदाहरण लेकर '-enoid' शब्द समझाइए।"
+},
+"answer": "Nucleophile and electrophile on one atom.",
+"steps": [
+{
+"en": "Each transfers one atom bearing both a nucleophilic feature (C–Zn bond, O lone pair, carbanion) and an electrophilic feature (C–I, O–O, C–S⁺ leaving group).",
+"hi": "हर एक, ऐसा atom transfer करता है जिसमें nucleophilic feature (C–Zn bond, O lone pair, carbanion) और electrophilic feature (C–I, O–O, C–S⁺ leaving group) दोनों हैं।"
+},
+{
+"en": "So they behave like carbenes or 'oxenes' and form three-membered rings without a free carbene.",
+"hi": "इसलिए वे carbenes या 'oxenes' जैसा व्यवहार करते हैं और free carbene के बिना three-membered rings बनाते हैं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl diazoacetate and (Z)-but-2-ene react with Rh₂(OAc)₄. Which statement is correct?",
+"hi": "Ethyl diazoacetate और (Z)-but-2-ene, Rh₂(OAc)₄ के साथ react करते हैं। कौन सा कथन सही है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The carbenoid adds concertedly, so the two methyls stay cis; the ester can be on either face (exo/endo).",
+"hi": "Carbenoid, concertedly add होता है, इसलिए दोनों methyls cis रहते हैं; ester किसी भी face पर हो सकता है (exo/endo)।"
+}
+],
+"why_not": {
+"en": "B: the reaction is stereospecific. C: the ester orientation is not fully controlled. D: cyclopropanation is the main reaction.",
+"hi": "B: reaction stereospecific है। C: ester की दिशा पूरी तरह नियंत्रित नहीं। D: cyclopropanation मुख्य reaction है।"
+},
+"options": [
+{
+"en": "The methyls stay cis, but the ester can be syn or anti to them",
+"hi": "The methyls stay cis, but the ester can be syn or anti to them"
+},
+{
+"en": "The methyl groups end up trans",
+"hi": "The methyl groups end up trans"
+},
+{
+"en": "A single diastereomer forms exclusively",
+"hi": "A single diastereomer forms exclusively"
+},
+{
+"en": "No reaction: Rh carbenoids only insert into C–H bonds",
+"hi": "No reaction: Rh carbenoids only insert into C–H bonds"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohex-2-en-1-ol + CH₂I₂/Et₂Zn gives the cyclopropane:",
+"hi": "Cyclohex-2-en-1-ol + CH₂I₂/Et₂Zn, cyclopropane देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "syn to the OH.",
+"hi": "OH के syn।"
+}
+],
+"why_not": {
+"en": "A: blocked/OTBS. B, D: no.",
+"hi": "A: blocked/OTBS। B, D: नहीं।"
+},
+"options": [
+{
+"en": "anti to the OH",
+"hi": "anti to the OH"
+},
+{
+"en": "as a 1:1 mixture",
+"hi": "as a 1:1 mixture"
+},
+{
+"en": "syn to the OH",
+"hi": "syn to the OH"
+},
+{
+"en": "with loss of OH",
+"hi": "with loss of OH"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Simmons–Smith reagent does not insert into C–H bonds because it is:",
+"hi": "Simmons–Smith reagent, C–H bonds में नहीं घुसता क्योंकि यह है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A carbenoid, not a free carbene.",
+"hi": "Carbenoid, free carbene नहीं।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "a triplet carbene",
+"hi": "a triplet carbene"
+},
+{
+"en": "a carbenoid, not a free carbene",
+"hi": "a carbenoid, not a free carbene"
+},
+{
+"en": "a radical",
+"hi": "a radical"
+},
+{
+"en": "a nucleophile",
+"hi": "a nucleophile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl chrysanthemate is made industrially by:",
+"hi": "Ethyl chrysanthemate, औद्योगिक रूप से किससे बनता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cu-catalysed cyclopropanation with ethyl diazoacetate.",
+"hi": "Ethyl diazoacetate से Cu-catalysed cyclopropanation।"
+}
+],
+"why_not": {
+"en": "A, B, C: other methods.",
+"hi": "A, B, C: दूसरे तरीके।"
+},
+"options": [
+{
+"en": "Simmons–Smith",
+"hi": "Simmons–Smith"
+},
+{
+"en": "dichlorocarbene addition",
+"hi": "dichlorocarbene addition"
+},
+{
+"en": "Wolff rearrangement",
+"hi": "Wolff rearrangement"
+},
+{
+"en": "Cu-catalysed cyclopropanation with ethyl diazoacetate",
+"hi": "Cu-catalysed cyclopropanation with ethyl diazoacetate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Free carbenes are often too reactive to be selective, so many cyclopropanations use a carbenoid instead: a species that transfers a carbene fragment without ever releasing it. The best known is the Simmons–Smith reagent, discovered at DuPont in 1958. Diiodomethane reacts with a zinc–copper couple to give iodomethylzinc iodide, ICH₂ZnI. In the Furukawa modification, diethylzinc replaces the couple and gives a more reproducible, more reactive reagent. The reagent cyclopropanates simple alkenes such as cyclohexene, which gives norcarane (bicyclo[4.1.0]heptane), in good yield and with complete retention of alkene geometry.",
+"hi": "Free carbenes अक्सर selective होने के लिए बहुत reactive होते हैं, इसलिए कई cyclopropanations, carbenoid use करते हैं: ऐसी species जो carbene fragment को कभी छोड़े बिना पहुँचाती है। सबसे जाना-माना, 1958 में DuPont में खोजा गया Simmons–Smith reagent है। Diiodomethane, zinc–copper couple से react करके iodomethylzinc iodide, ICH₂ZnI, देता है। Furukawa modification में diethylzinc, couple की जगह लेता है और ज़्यादा reproducible, ज़्यादा reactive reagent देता है। Reagent, cyclohexene जैसे सरल alkenes को cyclopropanate करता है, जो norcarane (bicyclo[4.1.0]heptane) देता है, अच्छी yield में और alkene geometry के पूरे retention के साथ।"
+},
+{
+"en": "No free carbene is involved. The alkene attacks the CH₂ group, which is electrophilic because it carries an iodide leaving group, while the C–Zn bond, which is nucleophilic, forms the second C–C bond. Zinc iodide is expelled. The transition state is often drawn as a butterfly, with the alkene and the CH₂ unit in a three-centre arrangement. Since both bonds form in one step, the reaction is stereospecific, as with a singlet carbene. The zinc is Lewis acidic, and this has an important consequence. A nearby OH group coordinates to zinc and delivers the CH₂ to its own face of the alkene. Cyclohex-2-enol therefore gives the cyclopropane syn to the OH, and the rate is more than one hundred times faster than for cyclohexene.",
+"hi": "कोई free carbene शामिल नहीं है। Alkene, CH₂ group पर attack करता है, जो electrophilic है क्योंकि इस पर iodide leaving group है, जबकि C–Zn bond, जो nucleophilic है, दूसरा C–C bond बनाता है। Zinc iodide निकल जाता है। Transition state को अक्सर butterfly की तरह बनाया जाता है, alkene और CH₂ unit एक three-centre व्यवस्था में। क्योंकि दोनों bonds एक step में बनते हैं, reaction stereospecific है, जैसे singlet carbene के साथ। Zinc, Lewis acidic है, और इसका एक ज़रूरी नतीजा है। पास का OH group, zinc से coordinate होकर CH₂ को alkene के अपने face पर पहुँचाता है। इसलिए cyclohex-2-enol, OH के syn cyclopropane देता है, और rate, cyclohexene से सौ गुना से ज़्यादा तेज़ है।"
+},
+{
+"en": "ICH₂ZnI belongs to a family of reagents that can be called '-enoids': each has a nucleophilic and an electrophilic feature on the same atom. A peracid transfers an oxygen atom that has both a lone pair and an O–O leaving group, and a sulfonium ylid transfers a CH₂ carrying a negative charge and a sulfonium leaving group. All three add to alkenes or carbonyls in related ways, giving three-membered rings. Rhodium and copper carbenoids from diazo esters follow the same pattern and are used industrially: rhodium-catalysed addition of ethyl diazoacetate to 2,5-dimethylhexa-2,4-diene gives ethyl chrysanthemate, the core of the pyrethrin insecticides.",
+"hi": "ICH₂ZnI, ऐसे reagents के परिवार से है जिन्हें '-enoids' कहा जा सकता है: हर एक के एक ही atom पर nucleophilic और electrophilic feature होता है। Peracid, ऐसा oxygen atom पहुँचाता है जिसमें lone pair और O–O leaving group दोनों हैं, और sulfonium ylid, ऐसा CH₂ पहुँचाता है जिस पर negative charge और sulfonium leaving group है। तीनों, alkenes या carbonyls पर मिलते-जुलते तरीकों से जुड़कर three-membered rings देते हैं। Diazo esters से बने rhodium और copper carbenoids भी इसी pattern का पालन करते हैं और industrially use होते हैं: 2,5-dimethylhexa-2,4-diene पर ethyl diazoacetate का rhodium-catalysed addition, ethyl chrysanthemate देता है, जो pyrethrin insecticides का core है।"
+},
+{
+"en": "Cyclopropanes are found widely in nature. Chrysanthemic acid esters from chrysanthemum flowers are natural insecticides, and synthetic pyrethroids such as deltamethrin are more stable analogues. Hypoglycin A, from unripe ackee fruit, is toxic. 1-Aminocyclopropane-1-carboxylic acid (ACC) is the biosynthetic precursor of ethylene, the plant hormone that ripens fruit. Chiral rhodium and copper catalysts allow many of these targets to be made as single enantiomers.",
+"hi": "Cyclopropanes प्रकृति में बड़े पैमाने पर मिलते हैं। Chrysanthemum फूलों से chrysanthemic acid esters, natural insecticides हैं, और deltamethrin जैसे synthetic pyrethroids, ज़्यादा stable analogues हैं। कच्चे ackee फल का hypoglycin A, विषैला है। 1-Aminocyclopropane-1-carboxylic acid (ACC), ethylene का biosynthetic precursor है, वह plant hormone जो फल पकाता है। Chiral rhodium और copper catalysts, इनमें से कई targets को single enantiomers के रूप में बनाने देते हैं।"
+},
+{
+"en": "Directed cyclopropanation also controls stereochemistry in acyclic systems. Allylic alcohols with a stereocentre next to the alkene give one diastereomer selectively, because the zinc is held by the oxygen and the CH₂ is delivered to the alkene face that brings the smallest substituent near the reagent. Ethers and some amides direct in the same way, more weakly. With chiral ligands on zinc, or with chiral rhodium carboxylates and copper bisoxazoline complexes for diazo esters, cyclopropanation can be made enantioselective, which is how optically active pyrethroids are manufactured.",
+"hi": "Directed cyclopropanation, acyclic systems में भी stereochemistry नियंत्रित करता है। Alkene के बगल में stereocentre वाले allylic alcohols, selectively एक diastereomer देते हैं, क्योंकि zinc, oxygen से पकड़ा रहता है और CH₂, alkene के उस face पर पहुँचता है जो सबसे छोटे substituent को reagent के पास लाता है। Ethers और कुछ amides भी इसी तरह, कमज़ोर रूप से, निर्देशित करते हैं। Zinc पर chiral ligands के साथ, या diazo esters के लिए chiral rhodium carboxylates और copper bisoxazoline complexes के साथ, cyclopropanation को enantioselective बनाया जा सकता है, और इसी तरह optically active pyrethroids बनाए जाते हैं।"
+},
+{
+"en": "Rhodium(II) carboxylates (Rh₂(OAc)₄) and copper salts decompose diazo carbonyl compounds to metal carbenoids, which are less energetic and more selective than free carbenes. Cyclopropanation of alkenes with ethyl diazoacetate is stereospecific with respect to the alkene geometry, but the trans : cis ratio of the cyclopropane is often modest (with styrene, for example). Chiral catalysts make the reaction enantioselective: copper(I) bis(oxazoline) complexes, chiral dirhodium carboxamidates and prolinates are the common choices, and the best catalyst depends on whether the reaction is inter- or intramolecular. Cyclopropanes are useful intermediates as well as targets: vinylcyclopropanes rearrange thermally to cyclopentenes, and donor–acceptor cyclopropanes open with nucleophiles or electrophiles.",
+"hi": "Rhodium(II) carboxylates (Rh₂(OAc)₄) और copper salts, diazo carbonyl compounds को metal carbenoids में decompose करते हैं, जो free carbenes से कम energetic और ज़्यादा selective हैं। Ethyl diazoacetate से alkenes का cyclopropanation, alkene geometry के संदर्भ में stereospecific है, पर cyclopropane का trans : cis अनुपात अक्सर मामूली होता है (जैसे styrene के साथ)। Chiral catalysts, reaction को enantioselective बनाते हैं: copper(I) bis(oxazoline) complexes, chiral dirhodium carboxamidates और prolinates आम विकल्प हैं, और सबसे अच्छा catalyst इस पर निर्भर है कि reaction inter- है या intramolecular। Cyclopropanes, targets के साथ-साथ उपयोगी intermediates भी हैं: vinylcyclopropanes, thermally cyclopentenes में rearrange होते हैं, और donor–acceptor cyclopropanes, nucleophiles या electrophiles से खुलते हैं।"
+}
+],
+"fig": "p04_simmons_smith",
+"key": {
+"en": "Simmons–Smith: CH₂I₂ + Zn(Cu) or Et₂Zn → ICH₂ZnI, a carbenoid; concerted 'butterfly' CH₂ transfer, stereospecific; allylic OH coordinates Zn and directs syn addition (>100× faster). Rh/Cu carbenoids from diazo esters make cyclopropanes such as ethyl chrysanthemate.",
+"hi": "Simmons–Smith: CH₂I₂ + Zn(Cu) या Et₂Zn → ICH₂ZnI, एक carbenoid; concerted 'butterfly' CH₂ transfer, stereospecific; allylic OH, Zn से coordinate होकर syn addition निर्देशित करता है (>100× तेज़)। Diazo esters से Rh/Cu carbenoids, ethyl chrysanthemate जैसे cyclopropanes बनाते हैं।"
+},
+"figs": [
+"p04_simmons_smith",
+"c10_enoids",
+"c09_cyclopropanes"
+]
+}
+]
+},
+"ORG-35-07": {
+"examples": [
+{
+"q": {
+"en": "Singlet :CH₂ (from CH₂N₂ photolysis) reacts with pentane. What products form?",
+"hi": "Singlet :CH₂ (CH₂N₂ photolysis से), pentane से react करता है। कौन से products बनते हैं?"
+},
+"steps": [
+{
+"en": "Free singlet CH₂ inserts into every C–H bond.",
+"hi": "Free singlet CH₂, हर C–H bond में घुसता है।"
+},
+{
+"en": "It is so reactive it barely discriminates (nearly statistical).",
+"hi": "यह इतना reactive है कि मुश्किल से भेद करता है (लगभग statistical)।"
+},
+{
+"en": "Mixture of hexane, 2-methylpentane and 3-methylpentane.",
+"hi": "Hexane, 2-methylpentane और 3-methylpentane का mixture।"
+}
+],
+"a": {
+"en": "Statistical C–H insertion mixture.",
+"hi": "Statistical C–H insertion mixture।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the stereochemistry of singlet carbene C–H insertion at a stereocentre?",
+"hi": "Stereocentre पर singlet carbene C–H insertion की stereochemistry क्या है?"
+},
+"steps": [
+{
+"en": "Insertion is concerted through a three-centre TS.",
+"hi": "Insertion, three-centre TS से concerted है।"
+},
+{
+"en": "The C–H bond is replaced by C–CH₂–H without breaking free.",
+"hi": "C–H bond, बिना पूरी तरह टूटे C–CH₂–H से बदलता है।"
+},
+{
+"en": "Configuration is retained.",
+"hi": "Configuration retain होता है।"
+}
+],
+"a": {
+"en": "Retention.",
+"hi": "Retention।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An α-diazo-β-keto ester with a long chain is treated with Rh₂(OAc)₄. What ring forms?",
+"hi": "लंबी chain वाले α-diazo-β-keto ester को Rh₂(OAc)₄ से treat किया जाता है। कौन सी ring बनती है?"
+},
+"steps": [
+{
+"en": "The Rh carbenoid inserts intramolecularly into a C–H bond.",
+"hi": "Rh carbenoid, intramolecularly C–H bond में घुसता है।"
+},
+{
+"en": "1,5-Insertion via a six-membered TS is strongly preferred.",
+"hi": "Six-membered TS से 1,5-insertion बहुत पसंद है।"
+},
+{
+"en": "A cyclopentanone forms.",
+"hi": "Cyclopentanone बनता है।"
+}
+],
+"a": {
+"en": "Cyclopentanone (1,5-C–H insertion).",
+"hi": "Cyclopentanone (1,5-C–H insertion)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Diazobutane is photolysed. Why is but-1-ene the main product?",
+"hi": "1-Diazobutane पर photolysis किया जाता है। But-1-ene मुख्य product क्यों है?"
+},
+"steps": [
+{
+"en": "The carbene CH₃CH₂CH₂CH: forms.",
+"hi": "Carbene CH₃CH₂CH₂CH: बनता है।"
+},
+{
+"en": "A hydrogen on the neighbouring carbon shifts to the carbene carbon (1,2-H shift).",
+"hi": "पड़ोसी carbon का hydrogen, carbene carbon पर खिसकता है (1,2-H shift)।"
+},
+{
+"en": "This gives the alkene faster than intermolecular reactions.",
+"hi": "यह intermolecular reactions से तेज़ alkene देता है।"
+}
+],
+"a": {
+"en": "But-1-ene by 1,2-H shift.",
+"hi": "1,2-H shift से but-1-ene।"
+},
+"mols": [
+[
+"C=CCC",
+"but-1-ene"
+]
+]
+},
+{
+"q": {
+"en": "Why do alkyl carbenes rarely undergo intermolecular reactions?",
+"hi": "Alkyl carbenes, intermolecular reactions शायद ही क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "1,2-H shifts are extremely fast (intramolecular).",
+"hi": "1,2-H shifts बहुत तेज़ हैं (intramolecular)।"
+},
+{
+"en": "They convert the carbene into a stable alkene.",
+"hi": "ये carbene को stable alkene में बदलते हैं।"
+},
+{
+"en": "Only carbenes without α-H (e.g. :CCl₂, :CH₂, carbonyl carbenes) are useful intermolecularly.",
+"hi": "सिर्फ़ α-H के बिना carbenes (जैसे :CCl₂, :CH₂, carbonyl carbenes), intermolecularly उपयोगी हैं।"
+}
+],
+"a": {
+"en": "Fast 1,2-H shifts.",
+"hi": "तेज़ 1,2-H shifts।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Chloropropane-1,1-d₂ + PhNa gives propene. Where is the D, and what does it show?",
+"hi": "1-Chloropropane-1,1-d₂ + PhNa, propene देता है। D कहाँ है, और यह क्या दिखाता है?"
+},
+"steps": [
+{
+"en": "α-Elimination of DCl gives the carbene CH₃CH₂CD:.",
+"hi": "DCl का α-elimination, carbene CH₃CH₂CD: देता है।"
+},
+{
+"en": "A 1,2-H shift from CH₂ to the carbene carbon gives CH₃CH=CHD.",
+"hi": "CH₂ से carbene carbon पर 1,2-H shift, CH₃CH=CHD देता है।"
+},
+{
+"en": "D stays at C1: evidence for a carbene, not direct β-elimination.",
+"hi": "D, C1 पर रहता है: carbene का सबूत, direct β-elimination नहीं।"
+}
+],
+"a": {
+"en": "CH₃CH=CHD: carbene + 1,2-H shift.",
+"hi": "CH₃CH=CHD: carbene + 1,2-H shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A ketone is treated with TMS-diazomethane anion (Me₃SiC(Li)N₂). What forms?",
+"hi": "Ketone को TMS-diazomethane anion (Me₃SiC(Li)N₂) से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The anion adds to the ketone; Peterson-type loss of Me₃SiO⁻ gives a diazoalkene.",
+"hi": "Anion, ketone में जुड़ता है; Peterson-type Me₃SiO⁻ का निकलना, diazoalkene देता है।"
+},
+{
+"en": "Loss of N₂ gives an alkylidene carbene R₂C=C:.",
+"hi": "N₂ खोने से alkylidene carbene R₂C=C: मिलता है।"
+},
+{
+"en": "It inserts into a C–H bond five atoms away: a cyclopentene.",
+"hi": "यह पाँच atoms दूर के C–H bond में घुसता है: cyclopentene।"
+}
+],
+"a": {
+"en": "Cyclopentene by 1,5-C–H insertion.",
+"hi": "1,5-C–H insertion से cyclopentene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is alkylidene carbene C–H insertion useful?",
+"hi": "Alkylidene carbene C–H insertion उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "It forms a ring at an unactivated C–H bond.",
+"hi": "यह unactivated C–H bond पर ring बनाता है।"
+},
+{
+"en": "Insertion into a tertiary stereocentre occurs with retention.",
+"hi": "Tertiary stereocentre में insertion, retention के साथ होता है।"
+},
+{
+"en": "It can make quaternary centres.",
+"hi": "यह quaternary centres बना सकता है।"
+}
+],
+"a": {
+"en": "C–H functionalization, retention.",
+"hi": "C–H functionalization, retention।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What competes with alkylidene carbene insertion if there is an aryl or H on the alkene carbon?",
+"hi": "अगर alkene carbon पर aryl या H हो, तो alkylidene carbene insertion से क्या मुकाबला करता है?"
+},
+"steps": [
+{
+"en": "A 1,2-shift of that group to the carbene carbon.",
+"hi": "उस group का carbene carbon पर 1,2-shift।"
+},
+{
+"en": "This gives an alkyne (Fritsch–Buttenberg–Wiechell rearrangement).",
+"hi": "इससे alkyne मिलता है (Fritsch–Buttenberg–Wiechell rearrangement)।"
+},
+{
+"en": "Dialkyl alkylidene carbenes prefer insertion.",
+"hi": "Dialkyl alkylidene carbenes, insertion पसंद करते हैं।"
+}
+],
+"a": {
+"en": "1,2-Shift to an alkyne.",
+"hi": "1,2-Shift से alkyne।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Photolysis of 1-diazobutane, CH₃CH₂CH₂CHN₂, gives mainly:",
+"hi": "1-Diazobutane, CH₃CH₂CH₂CHN₂, का photolysis मुख्यतः देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fast 1,2-H shift of the alkyl carbene: but-1-ene.",
+"hi": "Alkyl carbene का तेज़ 1,2-H shift: but-1-ene।"
+}
+],
+"why_not": {
+"en": "A: no water; C: minor at most; D: dimerization is too slow.",
+"hi": "A: पानी नहीं; C: अधिक से अधिक मामूली; D: dimerization बहुत धीमा है।"
+},
+"options": [
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "but-1-ene",
+"hi": "but-1-ene"
+},
+{
+"en": "methylcyclopropane only",
+"hi": "methylcyclopropane only"
+},
+{
+"en": "octane",
+"hi": "octane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rh₂(OAc)₄-catalysed decomposition of an α-diazo-β-keto ester with a long alkyl chain on the ketone gives mainly a:",
+"hi": "Ketone पर लंबी alkyl chain वाले α-diazo-β-keto ester का Rh₂(OAc)₄-catalysed decomposition मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1,5-C–H insertion closes a five-membered ring: a cyclopentanone.",
+"hi": "1,5-C–H insertion, five-membered ring बंद करता है: cyclopentanone।"
+}
+],
+"why_not": {
+"en": "A, B: strained rings, wrong insertion position; C: 1,6-insertion is minor.",
+"hi": "A, B: strained rings, गलत insertion position; C: 1,6-insertion मामूली है।"
+},
+"options": [
+{
+"en": "cyclopropanone",
+"hi": "cyclopropanone"
+},
+{
+"en": "cyclobutanone",
+"hi": "cyclobutanone"
+},
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "cyclopentanone",
+"hi": "cyclopentanone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Insertion of a singlet carbene into a C–H bond at a stereocentre occurs with retention of configuration.\nReason (R): Insertion is concerted through a three-centre transition state.",
+"hi": "Assertion (A): Stereocentre पर C–H bond में singlet carbene का insertion, configuration के retention के साथ होता है।\nReason (R): Insertion, three-centre transition state से concerted है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "1-Chloropropane-1,1-d₂ reacts with phenylsodium to give propene. Where is the deuterium in most of the product, and what does this show?",
+"hi": "1-Chloropropane-1,1-d₂, phenylsodium से react करके propene देता है। ज़्यादातर product में deuterium कहाँ है, और इससे क्या पता चलता है?"
+},
+"answer": "Deuterium labelling distinguishes α-elimination/1,2-shift from β-elimination.",
+"steps": [
+{
+"en": "α-Elimination removes D and Cl from C1 to give CH₃CH₂C̈D; a 1,2-H shift from C2 then gives CH₃CH=CHD.",
+"hi": "α-Elimination, C1 से D और Cl हटाकर CH₃CH₂C̈D देता है; फिर C2 से 1,2-H shift, CH₃CH=CHD देता है।"
+},
+{
+"en": "About 94% of the product has one D on C1 and an H moved from C2, proving a carbene and a 1,2-H shift rather than E2.",
+"hi": "लगभग 94% product में C1 पर एक D और C2 से गया H है, जो E2 के बजाय carbene और 1,2-H shift साबित करता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ketone R₂C=O with a stereogenic tertiary C–H four atoms away is treated with Me₃SiC(Li)N₂. The main product contains a new:",
+"hi": "R₂C=O ketone, जिसमें चार atoms दूर stereogenic tertiary C–H है, को Me₃SiC(Li)N₂ से treat किया जाता है। मुख्य product में नया क्या है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The alkylidene carbene inserts into the δ C–H bond with retention, closing a cyclopentene and creating a quaternary centre.",
+"hi": "Alkylidene carbene, retention से δ C–H bond में insert होता है, cyclopentene बंद करते हुए और quaternary centre बनाते हुए।"
+}
+],
+"why_not": {
+"en": "A: that needs a sulfur ylide. B: no alkene partner. C: possible side reaction but not when δ C–H insertion is available.",
+"hi": "A: उसके लिए sulfur ylide चाहिए। B: कोई alkene partner नहीं। C: संभव side reaction पर तब नहीं जब δ C–H insertion उपलब्ध हो।"
+},
+"options": [
+{
+"en": "epoxide",
+"hi": "epoxide"
+},
+{
+"en": "cyclopropane fused to the ketone",
+"hi": "cyclopropane fused to the ketone"
+},
+{
+"en": "alkyne by Fritsch–Buttenberg–Wiechell rearrangement only",
+"hi": "alkyne by Fritsch–Buttenberg–Wiechell rearrangement only"
+},
+{
+"en": "cyclopentene with a quaternary centre of retained configuration",
+"hi": "cyclopentene with a quaternary centre of retained configuration"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Photolysis of 1-diazobutane gives mainly:",
+"hi": "1-Diazobutane की photolysis मुख्यतः देती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "But-1-ene (1,2-H shift).",
+"hi": "But-1-ene (1,2-H shift)।"
+}
+],
+"why_not": {
+"en": "A, C, D: minor or no.",
+"hi": "A, C, D: गौण या नहीं।"
+},
+"options": [
+{
+"en": "cyclobutane",
+"hi": "cyclobutane"
+},
+{
+"en": "but-1-ene",
+"hi": "but-1-ene"
+},
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "octane",
+"hi": "octane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rh-carbenoid intramolecular C–H insertion usually forms:",
+"hi": "Rh-carbenoid intramolecular C–H insertion आमतौर पर बनाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Five-membered rings.",
+"hi": "Five-membered rings।"
+}
+],
+"why_not": {
+"en": "A, B, D: not preferred.",
+"hi": "A, B, D: पसंद नहीं।"
+},
+"options": [
+{
+"en": "three-membered rings",
+"hi": "three-membered rings"
+},
+{
+"en": "four-membered rings",
+"hi": "four-membered rings"
+},
+{
+"en": "five-membered rings",
+"hi": "five-membered rings"
+},
+{
+"en": "eight-membered rings",
+"hi": "eight-membered rings"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Alkylidene carbenes with a 1,2-aryl group often rearrange to:",
+"hi": "1,2-aryl group वाले alkylidene carbenes अक्सर किसमें rearrange होते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Alkynes (FBW).",
+"hi": "Alkynes (FBW)।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "cyclopropenes",
+"hi": "cyclopropenes"
+},
+{
+"en": "allenes",
+"hi": "allenes"
+},
+{
+"en": "ketenes",
+"hi": "ketenes"
+},
+{
+"en": "alkynes",
+"hi": "alkynes"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Carbenes also insert into C–H σ bonds. A singlet carbene inserts in one step through a three-centre transition state in which the empty p orbital accepts electron density from the C–H bond while the hydrogen moves to the carbene carbon. Because the step is concerted, insertion occurs with retention of configuration at the carbon attacked. Free carbenes such as photochemically generated :CH₂ are so reactive that they insert into primary, secondary and tertiary C–H bonds almost statistically, which makes them useless for synthesis. Rhodium carbenoids are much more selective.",
+"hi": "Carbenes, C–H σ bonds में भी insert होते हैं। Singlet carbene, three-centre transition state से एक step में insert होता है जिसमें खाली p orbital, C–H bond से electron density लेता है जबकि hydrogen, carbene carbon पर चला जाता है। क्योंकि step concerted है, insertion, attack हुए carbon पर configuration के retention के साथ होता है। Photochemically बना :CH₂ जैसे free carbenes इतने reactive हैं कि primary, secondary और tertiary C–H bonds में लगभग statistically insert होते हैं, जिससे वे synthesis के लिए बेकार हैं। Rhodium carbenoids कहीं ज़्यादा selective हैं।"
+},
+{
+"en": "With Rh₂(OAc)₄, an α-diazo-β-keto ester inserts intramolecularly into a C–H bond five atoms away from the carbene carbon, closing a five-membered ring. The result is a cyclopentanone, a reaction used by Cane and by Taber in syntheses of the antibiotic pentalenolactone, and in a short route to α-cuparenone. Insertion happens preferentially at tertiary and secondary C–H bonds and at positions next to oxygen, which can best stabilize the partial positive charge that builds up on the carbon. The five-membered ring is favoured because the transition state is a strain-free six-membered arrangement including the metal.",
+"hi": "Rh₂(OAc)₄ के साथ, α-diazo-β-keto ester, carbene carbon से पाँच atoms दूर के C–H bond में intramolecularly insert होकर five-membered ring बंद करता है। नतीजा cyclopentanone है, जो reaction Cane और Taber ने antibiotic pentalenolactone के syntheses में, और α-cuparenone के छोटे रास्ते में use की। Insertion, tertiary और secondary C–H bonds पर और oxygen के बगल वाली positions पर पसंदीदा होता है, जो carbon पर बनने वाले आंशिक positive charge को सबसे अच्छा stable कर सकती हैं। Five-membered ring इसलिए पसंदीदा है क्योंकि transition state, metal सहित, strain-free six-membered व्यवस्था है।"
+},
+{
+"en": "When a C–H bond is directly adjacent to the carbene carbon, insertion into it is so fast that it outcompetes almost every intermolecular reaction. The result is a 1,2-hydride shift that converts an alkyl carbene into an alkene: R–CH₂–C̈H becomes R–CH=CH₂. This is why alkyl carbenes are rarely useful for cyclopropanation. The shift can be proved by deuterium labelling. 1-Chloropropane-1,1-d₂ treated with phenylsodium undergoes α-elimination to the carbene CH₃CH₂C̈D, and about 94% of the resulting propene contains the hydrogen from C2 moved to C1.",
+"hi": "जब C–H bond सीधे carbene carbon के बगल में हो, उसमें insertion इतना तेज़ है कि लगभग हर intermolecular reaction को पीछे छोड़ देता है। नतीजा 1,2-hydride shift है जो alkyl carbene को alkene में बदलता है: R–CH₂–C̈H, R–CH=CH₂ बनता है। इसीलिए alkyl carbenes, cyclopropanation के लिए कम ही उपयोगी हैं। Shift को deuterium labelling से साबित किया जा सकता है। Phenylsodium के साथ treat किया गया 1-chloropropane-1,1-d₂, α-elimination से carbene CH₃CH₂C̈D देता है, और बने propene के लगभग 94% में C2 का hydrogen C1 पर गया होता है।"
+},
+{
+"en": "Insertion into O–H and N–H bonds is also common, though the mechanism is usually different. The lone pair of the alcohol or amine attacks the electrophilic carbene or carbenoid to give an ylid, which then transfers a proton. Merck used a rhodium-catalysed intramolecular N–H insertion of a diazo β-keto ester to close the strained four-membered ring fused to the five-membered ring in the synthesis of the carbapenem antibiotic thienamycin.",
+"hi": "O–H और N–H bonds में insertion भी आम है, हालाँकि mechanism आम तौर पर अलग है। Alcohol या amine का lone pair, electrophilic carbene या carbenoid पर attack करके ylid देता है, जो फिर proton transfer करता है। Merck ने carbapenem antibiotic thienamycin के synthesis में, five-membered ring से fused strained four-membered ring बंद करने के लिए diazo β-keto ester का rhodium-catalysed intramolecular N–H insertion use किया।"
+},
+{
+"en": "Carbenes adjacent to carbon groups also undergo 1,2-alkyl and 1,2-aryl shifts, though these are slower than hydride shifts. Cyclobutylidene, for example, gives methylenecyclopropane by migration of a ring C–C bond (ring contraction), alongside cyclobutene from a 1,2-hydride shift. In alkylidene carbenes, R₂C=C:, generated from aldehydes with Seyferth–Gilbert or Ohira–Bestmann reagents, a 1,2-shift converts the carbene into an alkyne. This is a useful way to make terminal alkynes from aldehydes with one extra carbon, comparable to the Corey–Fuchs method.",
+"hi": "Carbon groups के बगल वाले carbenes, 1,2-alkyl और 1,2-aryl shifts भी करते हैं, हालाँकि ये hydride shifts से धीमे हैं। उदाहरण के लिए, cyclobutylidene, ring C–C bond के migration से methylenecyclopropane देता है (ring contraction), 1,2-hydride shift से बने cyclobutene के साथ। Seyferth–Gilbert या Ohira–Bestmann reagents से aldehydes से बने alkylidene carbenes, R₂C=C:, में 1,2-shift, carbene को alkyne में बदलता है। यह aldehydes से एक अतिरिक्त carbon के साथ terminal alkynes बनाने का उपयोगी तरीका है, Corey–Fuchs method के तुल्य।"
+},
+{
+"en": "Intramolecular C–H insertion is far more useful than the indiscriminate intermolecular insertion of free methylene, and when an intramolecular path is available, intermolecular insertion is not seen. It occurs with retention of configuration at the C–H carbon, and rhodium carbenoids favour five-membered rings. Alkylidene carbenes, made by adding the lithium salt of trimethylsilyldiazomethane to a ketone (the intermediate diazoalkene loses N₂), insert into a δ C–H bond to give cyclopentenes; with a stereogenic tertiary C–H the configuration is retained, a route used to build the quaternary centre of the alkaloid mesembrine. Diazo ketones also have non-carbene uses: with acid (BF₃ or HBF₄) the protonated diazo compound alkylates a nearby alkene or arene intramolecularly, closing a ring.",
+"hi": "Intramolecular C–H insertion, free methylene के अंधाधुंध intermolecular insertion से कहीं ज़्यादा उपयोगी है, और जब intramolecular रास्ता उपलब्ध हो, intermolecular insertion नहीं दिखता। यह C–H carbon पर configuration के retention से होता है, और rhodium carbenoids, पाँच-सदस्यीय rings पसंद करते हैं। Alkylidene carbenes, trimethylsilyldiazomethane के lithium salt को ketone पर add करके बनते हैं (intermediate diazoalkene, N₂ खोता है), और δ C–H bond में insert होकर cyclopentenes देते हैं; stereogenic tertiary C–H के साथ configuration बनी रहती है, एक रास्ता जो alkaloid mesembrine के quaternary centre को बनाने में use हुआ। Diazo ketones के non-carbene उपयोग भी हैं: acid (BF₃ या HBF₄) के साथ protonated diazo compound, पास के alkene या arene को intramolecularly alkylate करता है, ring बंद करते हुए।"
+}
+],
+"fig": "c05_insertion",
+"key": {
+"en": "Singlet carbenes insert into C–H bonds concertedly with retention. Rh(II) carbenoids insert selectively into C–H bonds 1,5 to the carbene (→ cyclopentanones), preferring tertiary and α-oxygen C–H. Alkyl carbenes undergo rapid 1,2-H shifts to alkenes. O–H/N–H insertion goes via ylids.",
+"hi": "Singlet carbenes, retention के साथ concertedly C–H bonds में insert होते हैं। Rh(II) carbenoids, carbene से 1,5 पर C–H bonds में selectively insert होते हैं (→ cyclopentanones), tertiary और α-oxygen C–H को पसंद करते हुए। Alkyl carbenes, तेज़ 1,2-H shifts से alkenes देते हैं। O–H/N–H insertion, ylids से होता है।"
+},
+"figs": [
+"c05_insertion"
+]
+}
+]
+},
+"ORG-35-08": {
+"examples": [
+{
+"q": {
+"en": "α-Diazoacetophenone is heated with Ag₂O in water. Give the product.",
+"hi": "α-Diazoacetophenone को पानी में Ag₂O के साथ गर्म किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "N₂ is lost; the phenyl group migrates to the carbene carbon (Wolff rearrangement).",
+"hi": "N₂ निकलता है; phenyl group, carbene carbon पर migrate करता है (Wolff rearrangement)।"
+},
+{
+"en": "A ketene, PhCH=C=O, forms.",
+"hi": "Ketene, PhCH=C=O, बनता है।"
+},
+{
+"en": "Water adds to the ketene: phenylacetic acid.",
+"hi": "पानी, ketene में जुड़ता है: phenylacetic acid।"
+}
+],
+"a": {
+"en": "Phenylacetic acid.",
+"hi": "Phenylacetic acid।"
+},
+"mols": [
+[
+"OC(=O)Cc1ccccc1",
+"phenylacetic acid"
+]
+]
+},
+{
+"q": {
+"en": "What is the key intermediate of the Wolff rearrangement and how is it trapped?",
+"hi": "Wolff rearrangement का मुख्य intermediate क्या है और कैसे trap होता है?"
+},
+"steps": [
+{
+"en": "A ketene.",
+"hi": "Ketene।"
+},
+{
+"en": "Water gives acids, alcohols give esters, amines give amides.",
+"hi": "पानी, acids देता है, alcohols, esters, amines, amides।"
+},
+{
+"en": "Ketenes can also do [2+2] with alkenes or imines.",
+"hi": "Ketenes, alkenes या imines से [2+2] भी कर सकते हैं।"
+}
+],
+"a": {
+"en": "Ketene; trapped by nucleophiles.",
+"hi": "Ketene; nucleophiles से trap।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Does the migrating group in the Wolff rearrangement keep its configuration?",
+"hi": "Wolff rearrangement में migrating group अपना configuration रखता है?"
+},
+"steps": [
+{
+"en": "Migration is a concerted 1,2-shift.",
+"hi": "Migration, concerted 1,2-shift है।"
+},
+{
+"en": "The group moves with its bonding electrons.",
+"hi": "Group अपने bonding electrons के साथ चलता है।"
+},
+{
+"en": "Yes: retention.",
+"hi": "हाँ: retention।"
+}
+],
+"a": {
+"en": "Retention.",
+"hi": "Retention।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Convert benzoic acid into phenylacetic acid (Arndt–Eistert).",
+"hi": "Benzoic acid को phenylacetic acid में बदलिए (Arndt–Eistert)।"
+},
+"steps": [
+{
+"en": "SOCl₂: benzoyl chloride.",
+"hi": "SOCl₂: benzoyl chloride।"
+},
+{
+"en": "2 CH₂N₂: α-diazoacetophenone.",
+"hi": "2 CH₂N₂: α-diazoacetophenone।"
+},
+{
+"en": "Ag₂O, H₂O: Wolff rearrangement and hydration give PhCH₂CO₂H.",
+"hi": "Ag₂O, H₂O: Wolff rearrangement और hydration, PhCH₂CO₂H देते हैं।"
+}
+],
+"a": {
+"en": "One-carbon homologation: PhCO₂H → PhCH₂CO₂H.",
+"hi": "One-carbon homologation: PhCO₂H → PhCH₂CO₂H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Arndt–Eistert used to make β-amino acids from α-amino acids?",
+"hi": "α-amino acids से β-amino acids बनाने के लिए Arndt–Eistert क्यों इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "It inserts one CH₂ between the stereocentre and the carboxyl group.",
+"hi": "यह stereocentre और carboxyl group के बीच एक CH₂ डालता है।"
+},
+{
+"en": "The stereocentre migrates with retention.",
+"hi": "Stereocentre, retention के साथ migrate करता है।"
+},
+{
+"en": "Enantiopure β-amino acids are obtained.",
+"hi": "Enantiopure β-amino acids मिलते हैं।"
+}
+],
+"a": {
+"en": "Homologation with retention.",
+"hi": "Retention के साथ homologation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A cyclic α-diazoketone (2-diazocyclohexanone) undergoes Wolff rearrangement in methanol. Give the product.",
+"hi": "Cyclic α-diazoketone (2-diazocyclohexanone), methanol में Wolff rearrangement करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "A ring C–C bond migrates to the carbene carbon.",
+"hi": "एक ring C–C bond, carbene carbon पर migrate करता है।"
+},
+{
+"en": "The ring shrinks by one, forming a ketene outside the ring.",
+"hi": "Ring एक से छोटी होती है, ring के बाहर ketene बनता है।"
+},
+{
+"en": "Methanol traps it: methyl cyclopentanecarboxylate.",
+"hi": "Methanol उसे trap करता है: methyl cyclopentanecarboxylate।"
+}
+],
+"a": {
+"en": "Ring contraction: methyl cyclopentanecarboxylate.",
+"hi": "Ring contraction: methyl cyclopentanecarboxylate।"
+},
+"mols": [
+[
+"COC(=O)C1CCCC1",
+"ring-contracted ester"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The key intermediate of the Wolff rearrangement is a:",
+"hi": "Wolff rearrangement का मुख्य intermediate है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ketene, R–CH=C=O.",
+"hi": "Ketene, R–CH=C=O।"
+}
+],
+"why_not": {
+"en": "A, D: Curtius; B: pinacol.",
+"hi": "A, D: Curtius; B: pinacol।"
+},
+"options": [
+{
+"en": "nitrene",
+"hi": "nitrene"
+},
+{
+"en": "carbocation",
+"hi": "carbocation"
+},
+{
+"en": "ketene",
+"hi": "ketene"
+},
+{
+"en": "isocyanate",
+"hi": "isocyanate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Arndt–Eistert homologation of benzoic acid gives:",
+"hi": "Benzoic acid का Arndt–Eistert homologation देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One extra CH₂: phenylacetic acid.",
+"hi": "एक अतिरिक्त CH₂: phenylacetic acid।"
+}
+],
+"why_not": {
+"en": "A: reduction; C: no; D: Curtius/Hofmann removes a carbon.",
+"hi": "A: reduction; C: नहीं; D: Curtius/Hofmann एक carbon हटाता है।"
+},
+"options": [
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "phenylacetic acid",
+"hi": "phenylacetic acid"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Arndt–Eistert homologation of an enantiopure α-amino acid gives an enantiopure β-amino acid.\nReason (R): Ketenes are strong nucleophiles.",
+"hi": "Assertion (A): Enantiopure α-amino acid का Arndt–Eistert homologation, enantiopure β-amino acid देता है।\nReason (R): Ketenes, मज़बूत nucleophiles हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (migration with retention); R false: ketenes are electrophiles.",
+"hi": "A सही (retention के साथ migration); R गलत: ketenes, electrophiles हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many carbon atoms are in the ring of the ester formed by Wolff rearrangement of 2-diazocycloheptanone in methanol?",
+"hi": "Methanol में 2-diazocycloheptanone के Wolff rearrangement से बने ester की ring में कितने carbon atoms हैं?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "Ring contraction by one: cyclohexane ring, 6 carbons (methyl cyclohexanecarboxylate).",
+"hi": "एक से ring contraction: cyclohexane ring, 6 carbons (methyl cyclohexanecarboxylate)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Arndt–Eistert homologation converts RCO₂H into:",
+"hi": "Arndt–Eistert homologation, RCO₂H को किसमें बदलता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "RCH₂CO₂H.",
+"hi": "RCH₂CO₂H।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "RCH₂CO₂H",
+"hi": "RCH₂CO₂H"
+},
+{
+"en": "RCHO",
+"hi": "RCHO"
+},
+{
+"en": "RCH₂OH",
+"hi": "RCH₂OH"
+},
+{
+"en": "R–H",
+"hi": "R–H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Wolff rearrangement of a cyclic α-diazoketone gives:",
+"hi": "Cyclic α-diazoketone का Wolff rearrangement देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ring contraction.",
+"hi": "Ring contraction।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "ring expansion",
+"hi": "ring expansion"
+},
+{
+"en": "no change in ring size",
+"hi": "no change in ring size"
+},
+{
+"en": "ring opening",
+"hi": "ring opening"
+},
+{
+"en": "ring contraction by one carbon",
+"hi": "ring contraction by one carbon"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Wolff rearrangement, ketenes are trapped by alcohols to give:",
+"hi": "Wolff rearrangement में, ketenes alcohols से trap होकर देते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Esters.",
+"hi": "Esters।"
+}
+],
+"why_not": {
+"en": "A: water. C: amines. D: no.",
+"hi": "A: पानी। C: amines। D: नहीं।"
+},
+"options": [
+{
+"en": "acids",
+"hi": "acids"
+},
+{
+"en": "esters",
+"hi": "esters"
+},
+{
+"en": "amides",
+"hi": "amides"
+},
+{
+"en": "aldehydes",
+"hi": "aldehydes"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Arndt–Eistert homologation of an enantiopure α-amino acid gives an enantiopure β-amino acid.\nReason (R): The migrating group in the Wolff rearrangement keeps its configuration.",
+"hi": "Assertion (A): Enantiopure α-amino acid का Arndt–Eistert homologation, enantiopure β-amino acid देता है।\nReason (R): Wolff rearrangement में migrating group अपना configuration रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An acyl carbene, R–CO–C̈H, has a carbonyl group next to the carbene carbon. Its most characteristic reaction is the Wolff rearrangement. The R group migrates from the carbonyl carbon to the electron-deficient carbene carbon, taking its bonding pair with it, and a ketene, R–CH=C=O, is formed. This is a 1,2-shift, like the 1,2-hydride shift of alkyl carbenes, but of a carbon group. In practice the diazoketone is often treated with silver(I) oxide or silver benzoate, or irradiated, and there is evidence that loss of N₂ and migration can be concerted, with the group anti to the leaving N₂ moving.",
+"hi": "Acyl carbene, R–CO–C̈H, में carbene carbon के बगल में carbonyl group है। इसकी सबसे विशिष्ट reaction, Wolff rearrangement है। R group, carbonyl carbon से electron-deficient carbene carbon पर अपना bonding pair लेकर migrate करता है, और ketene, R–CH=C=O, बनता है। यह alkyl carbenes के 1,2-hydride shift जैसा 1,2-shift है, पर carbon group का। व्यवहार में diazoketone को अक्सर silver(I) oxide या silver benzoate से treat किया जाता है, या irradiate किया जाता है, और इसके सबूत हैं कि N₂ का निकलना और migration concerted हो सकते हैं, leaving N₂ के anti वाला group चलते हुए।"
+},
+{
+"en": "Ketenes are reactive electrophiles and are trapped by the solvent. Water gives a carboxylic acid, an alcohol gives an ester, and an amine gives an amide. The overall sequence, carboxylic acid → acyl chloride → diazoketone → Wolff rearrangement → acid, is the Arndt–Eistert homologation. It inserts one CH₂ group between R and the carboxyl group, so benzoic acid becomes phenylacetic acid. The migrating group keeps its configuration, so an α-amino acid derived from a chiral pool gives an enantiomerically pure β-amino acid. This route is widely used to make β-peptides.",
+"hi": "Ketenes, reactive electrophiles हैं और solvent से पकड़े जाते हैं। पानी carboxylic acid देता है, alcohol ester देता है, और amine amide देता है। पूरा क्रम, carboxylic acid → acyl chloride → diazoketone → Wolff rearrangement → acid, Arndt–Eistert homologation है। यह R और carboxyl group के बीच एक CH₂ group डालता है, इसलिए benzoic acid, phenylacetic acid बन जाता है। Migrating group अपना configuration रखता है, इसलिए chiral pool से बना α-amino acid, enantiomerically शुद्ध β-amino acid देता है। यह रास्ता β-peptides बनाने में बड़े पैमाने पर use होता है।"
+},
+{
+"en": "If the diazoketone is cyclic, the Wolff rearrangement contracts the ring by one carbon. Photolysis of 2-diazocyclohexanone in methanol gives methyl cyclopentanecarboxylate: the ring carbon that migrates takes the ring with it, and the carbonyl carbon becomes an exocyclic ester. Ring contraction of this kind is a good way to make strained small rings, such as cyclobutanes from cyclopentanones. It was used in a synthesis of grandisol, the boll weevil pheromone, which contains a cyclobutane ring.",
+"hi": "अगर diazoketone cyclic है, Wolff rearrangement ring को एक carbon छोटा करता है। Methanol में 2-diazocyclohexanone का photolysis, methyl cyclopentanecarboxylate देता है: migrate होने वाला ring carbon, ring को साथ ले जाता है, और carbonyl carbon, exocyclic ester बन जाता है। इस तरह का ring contraction, strained छोटी rings बनाने का अच्छा तरीका है, जैसे cyclopentanones से cyclobutanes। इसे grandisol के synthesis में use किया गया, जो boll weevil pheromone है और जिसमें cyclobutane ring है।"
+},
+{
+"en": "The Wolff rearrangement completes a family of 1,2-shifts to electron-deficient centres met in ORG-33: the pinacol (to a carbocation), Baeyer–Villiger (to oxygen) and Beckmann (to nitrogen) rearrangements. In each, a group migrates with its electron pair, with retention, to an atom that is losing a leaving group. The nitrogen versions with nitrenes follow in topic 09.",
+"hi": "Wolff rearrangement, ORG-33 में मिले electron-deficient centres पर 1,2-shifts के परिवार को पूरा करता है: pinacol (carbocation पर), Baeyer–Villiger (oxygen पर) और Beckmann (nitrogen पर) rearrangements। हर एक में, group अपने electron pair के साथ, retention सहित, ऐसे atom पर migrate करता है जो leaving group खो रहा है। Nitrenes वाले nitrogen रूप topic 09 में आते हैं।"
+},
+{
+"en": "The ketene intermediate can also be intercepted by alkenes rather than nucleophiles. Ketenes undergo thermal [2+2] cycloadditions with alkenes to give cyclobutanones, a reaction that is allowed because the ketene's orthogonal C=O π system lets it approach the alkene in an antarafacial way. Intramolecular versions of the Wolff–[2+2] sequence give bicyclic cyclobutanones. Vinyl diazoketones undergo a vinylogous Wolff rearrangement, and silver-catalysed Wolff reactions in the presence of amines are used to make β-amino amides directly.",
+"hi": "Ketene intermediate को nucleophiles के बजाय alkenes से भी पकड़ा जा सकता है। Ketenes, alkenes के साथ thermal [2+2] cycloadditions करके cyclobutanones देते हैं, जो reaction allowed है क्योंकि ketene का orthogonal C=O π system उसे alkene तक antarafacial तरीके से आने देता है। Wolff–[2+2] क्रम के intramolecular रूप, bicyclic cyclobutanones देते हैं। Vinyl diazoketones, vinylogous Wolff rearrangement करते हैं, और amines की मौजूदगी में silver-catalysed Wolff reactions, सीधे β-amino amides बनाने में use होती हैं।"
+}
+],
+"fig": "p05_wolff_mech",
+"key": {
+"en": "Wolff rearrangement: RCOCHN₂ (Ag⁺, hν or heat) → acyl carbene → 1,2-shift of R → ketene RCH=C=O; trapped by H₂O, ROH or RNH₂. Arndt–Eistert: RCO₂H → RCH₂CO₂H with retention at R. Cyclic α-diazoketones give ring contraction.",
+"hi": "Wolff rearrangement: RCOCHN₂ (Ag⁺, hν या heat) → acyl carbene → R का 1,2-shift → ketene RCH=C=O; H₂O, ROH या RNH₂ से पकड़ा जाता है। Arndt–Eistert: RCO₂H → RCH₂CO₂H, R पर retention के साथ। Cyclic α-diazoketones, ring contraction देते हैं।"
+},
+"figs": [
+"p05_wolff_mech",
+"c06_wolff"
+]
+}
+]
+},
+"ORG-35-09": {
+"examples": [
+{
+"q": {
+"en": "Benzoyl azide is heated in toluene, then water is added. Give the product.",
+"hi": "Benzoyl azide को toluene में गर्म करके पानी डाला जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Heat: loss of N₂ with concerted migration of Ph from C to N (Curtius).",
+"hi": "गर्मी: Ph के C से N पर concerted migration के साथ N₂ का निकलना (Curtius)।"
+},
+{
+"en": "Phenyl isocyanate, PhN=C=O, forms.",
+"hi": "Phenyl isocyanate, PhN=C=O, बनता है।"
+},
+{
+"en": "Water adds; the carbamic acid loses CO₂: aniline.",
+"hi": "पानी जुड़ता है; carbamic acid, CO₂ खोता है: aniline।"
+}
+],
+"a": {
+"en": "Aniline (one carbon shorter).",
+"hi": "Aniline (एक carbon छोटा)।"
+},
+"mols": [
+[
+"Nc1ccccc1",
+"aniline"
+]
+]
+},
+{
+"q": {
+"en": "What happens if the isocyanate is formed in benzyl alcohol?",
+"hi": "अगर isocyanate, benzyl alcohol में बने तो क्या होता है?"
+},
+"steps": [
+{
+"en": "The alcohol adds to the isocyanate C=N.",
+"hi": "Alcohol, isocyanate C=N में जुड़ता है।"
+},
+{
+"en": "A benzyl carbamate (Cbz-protected amine) forms.",
+"hi": "Benzyl carbamate (Cbz-protected amine) बनता है।"
+},
+{
+"en": "t-BuOH gives a Boc-protected amine.",
+"hi": "t-BuOH, Boc-protected amine देता है।"
+}
+],
+"a": {
+"en": "RNHCO₂Bn (Cbz carbamate).",
+"hi": "RNHCO₂Bn (Cbz carbamate)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a carboxylic acid be converted into an acyl azide in one pot?",
+"hi": "Carboxylic acid को एक pot में acyl azide में कैसे बदला जा सकता है?"
+},
+"steps": [
+{
+"en": "Use diphenylphosphoryl azide (DPPA) with Et₃N.",
+"hi": "Et₃N के साथ diphenylphosphoryl azide (DPPA) इस्तेमाल कीजिए।"
+},
+{
+"en": "The acid is activated as a mixed anhydride and azide displaces it.",
+"hi": "Acid, mixed anhydride के रूप में activate होता है और azide उसे हटाता है।"
+},
+{
+"en": "Heating then gives the isocyanate directly.",
+"hi": "फिर गर्म करने पर सीधे isocyanate मिलता है।"
+}
+],
+"a": {
+"en": "DPPA, Et₃N.",
+"hi": "DPPA, Et₃N।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzamide is treated with Br₂ and NaOH and warmed. Give the product.",
+"hi": "Benzamide को Br₂ और NaOH से treat करके गर्म किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "N-Bromination, then deprotonation gives the N-bromoamide anion.",
+"hi": "N-Bromination, फिर deprotonation, N-bromoamide anion देता है।"
+},
+{
+"en": "Loss of Br⁻ with Ph migration from C to N gives phenyl isocyanate (Hofmann).",
+"hi": "Br⁻ के निकलने के साथ C से N पर Ph migration, phenyl isocyanate देता है (Hofmann)।"
+},
+{
+"en": "Hydrolysis and loss of CO₂: aniline.",
+"hi": "Hydrolysis और CO₂ का निकलना: aniline।"
+}
+],
+"a": {
+"en": "Aniline.",
+"hi": "Aniline।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hexanamide undergoes Hofmann rearrangement. How many carbons in the amine?",
+"hi": "Hexanamide, Hofmann rearrangement करता है। Amine में कितने carbons हैं?"
+},
+"steps": [
+{
+"en": "Hexanamide has six carbons.",
+"hi": "Hexanamide में छह carbons हैं।"
+},
+{
+"en": "The C=O carbon is lost as CO₂.",
+"hi": "C=O carbon, CO₂ के रूप में निकलता है।"
+},
+{
+"en": "Pentan-1-amine: five carbons.",
+"hi": "Pentan-1-amine: पाँच carbons।"
+}
+],
+"a": {
+"en": "Pentylamine (five carbons).",
+"hi": "Pentylamine (पाँच carbons)।"
+},
+"mols": [
+[
+"CCCCCN",
+"pentan-1-amine"
+]
+]
+},
+{
+"q": {
+"en": "Do Curtius and Hofmann rearrangements go through free nitrenes?",
+"hi": "क्या Curtius और Hofmann rearrangements, free nitrenes से होते हैं?"
+},
+"steps": [
+{
+"en": "Thermal Curtius and Hofmann are concerted: migration occurs as N₂ or Br⁻ leaves.",
+"hi": "Thermal Curtius और Hofmann concerted हैं: N₂ या Br⁻ जाते समय migration होता है।"
+},
+{
+"en": "Evidence: complete retention and no nitrene-trapping products.",
+"hi": "सबूत: पूरा retention और कोई nitrene-trapping products नहीं।"
+},
+{
+"en": "Photochemical Curtius can involve free acyl nitrenes.",
+"hi": "Photochemical Curtius में free acyl nitrenes हो सकते हैं।"
+}
+],
+"a": {
+"en": "Concerted (thermal).",
+"hi": "Concerted (thermal)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Benzamide + Br₂ + NaOH (aq), warm, gives:",
+"hi": "Benzamide + Br₂ + NaOH (aq), गरम, देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Hofmann rearrangement: aniline + CO₂.",
+"hi": "Hofmann rearrangement: aniline + CO₂।"
+}
+],
+"why_not": {
+"en": "A: simple hydrolysis; B: no; C: would keep the carbon.",
+"hi": "A: सरल hydrolysis; B: नहीं; C: carbon रखता।"
+},
+"options": [
+{
+"en": "benzoic acid",
+"hi": "benzoic acid"
+},
+{
+"en": "bromobenzene",
+"hi": "bromobenzene"
+},
+{
+"en": "benzylamine",
+"hi": "benzylamine"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An acyl azide is heated in benzyl alcohol. The product is:",
+"hi": "Acyl azide को benzyl alcohol में गरम किया गया। Product है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Curtius to R–N=C=O, then BnOH adds: R–NH–CO₂Bn (Cbz carbamate).",
+"hi": "Curtius से R–N=C=O, फिर BnOH जुड़ता है: R–NH–CO₂Bn (Cbz carbamate)।"
+}
+],
+"why_not": {
+"en": "B: no migration; C: needs an amine; D: would require nucleophilic attack at C=O without rearrangement.",
+"hi": "B: कोई migration नहीं; C: amine चाहिए; D: rearrangement के बिना C=O पर attack चाहिए।"
+},
+"options": [
+{
+"en": "a benzyl carbamate, RNHCO₂Bn",
+"hi": "a benzyl carbamate, RNHCO₂Bn"
+},
+{
+"en": "a benzyl ester, RCO₂Bn",
+"hi": "a benzyl ester, RCO₂Bn"
+},
+{
+"en": "a urea",
+"hi": "a urea"
+},
+{
+"en": "an amide, RCONHBn",
+"hi": "an amide, RCONHBn"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Curtius and Hofmann rearrangements both convert RCO– derivatives into RNH₂ with one carbon fewer.\nReason (R): Low-molecular-weight acyl azides are potentially explosive.",
+"hi": "Assertion (A): Curtius और Hofmann rearrangements, दोनों RCO– derivatives को एक carbon कम वाले RNH₂ में बदलते हैं।\nReason (R): कम molecular weight वाले acyl azides, संभावित रूप से explosive हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R (a safety fact) does not explain the shared mechanism (R migrates to N, isocyanate, loss of CO₂).",
+"hi": "दोनों सही, पर R (एक safety तथ्य) साझा mechanism (R का N पर migrate होना, isocyanate, CO₂ का निकलना) को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Hofmann rearrangement of hexanamide gives an amine. How many carbon atoms does it contain?",
+"hi": "Hexanamide का Hofmann rearrangement, एक amine देता है। उसमें कितने carbon atoms हैं?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "Six minus one: pentan-1-amine, 5.",
+"hi": "छह में से एक कम: pentan-1-amine, 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An acyl azide heated in t-BuOH gives:",
+"hi": "t-BuOH में गर्म किया गया acyl azide देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Boc carbamate.",
+"hi": "Boc carbamate।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "a t-butyl ester",
+"hi": "a t-butyl ester"
+},
+{
+"en": "an amide",
+"hi": "an amide"
+},
+{
+"en": "a Boc-protected amine",
+"hi": "a Boc-protected amine"
+},
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Hofmann rearrangement, the carbon lost is:",
+"hi": "Hofmann rearrangement में, निकलने वाला carbon है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The carbonyl carbon (as CO₂).",
+"hi": "Carbonyl carbon (CO₂ के रूप में)।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "the α-carbon",
+"hi": "the α-carbon"
+},
+{
+"en": "the carbonyl carbon, as CO₂",
+"hi": "the carbonyl carbon, as CO₂"
+},
+{
+"en": "the terminal methyl",
+"hi": "the terminal methyl"
+},
+{
+"en": "none",
+"hi": "none"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DPPA is used to make:",
+"hi": "DPPA किसे बनाने के लिए इस्तेमाल होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Acyl azides from acids.",
+"hi": "Acids से acyl azides।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "diazo ketones",
+"hi": "diazo ketones"
+},
+{
+"en": "nitriles",
+"hi": "nitriles"
+},
+{
+"en": "amides",
+"hi": "amides"
+},
+{
+"en": "acyl azides directly from carboxylic acids",
+"hi": "acyl azides directly from carboxylic acids"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Thermal Curtius rearrangements occur with retention of configuration at the migrating carbon.\nReason (R): The migration is concerted with loss of N₂.",
+"hi": "Assertion (A): Thermal Curtius rearrangements, migrating carbon पर configuration retain करते हैं।\nReason (R): Migration, N₂ के निकलने के साथ concerted है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Nitrenes, R–N̈:, are the nitrogen analogues of carbenes: neutral, monovalent nitrogen with only six valence electrons. They are made, like carbenes, by losing N₂, in this case from an azide, R–N₃. Acyl nitrenes, R–CO–N̈, behave like acyl carbenes. Just as an acyl carbene rearranges to a ketene, an acyl nitrene rearranges to an isocyanate, R–N=C=O, with the R group moving from carbon to the electron-deficient nitrogen. This is the Curtius rearrangement, and as in the Wolff rearrangement, the migration is often concerted with loss of N₂, so a free nitrene may never form.",
+"hi": "Nitrenes, R–N̈:, carbenes के nitrogen analogues हैं: सिर्फ छह valence electrons वाला neutral, monovalent nitrogen। ये carbenes की तरह N₂ खोकर बनते हैं, इस मामले में azide, R–N₃, से। Acyl nitrenes, R–CO–N̈, acyl carbenes जैसा व्यवहार करते हैं। जैसे acyl carbene, ketene में rearrange होता है, वैसे ही acyl nitrene, isocyanate, R–N=C=O, में rearrange होता है, R group के carbon से electron-deficient nitrogen पर जाते हुए। यह Curtius rearrangement है, और Wolff rearrangement की तरह, migration अक्सर N₂ के निकलने के साथ concerted होता है, इसलिए free nitrene शायद कभी न बने।"
+},
+{
+"en": "The acyl azide is made from an acyl chloride and sodium azide, or directly from the carboxylic acid with diphenylphosphoryl azide (DPPA). Warming it gives the isocyanate, which is trapped. Water adds to give a carbamic acid that loses CO₂ to the amine, so the overall change is RCO₂H → RNH₂, with loss of one carbon. Alcohols give carbamates: benzyl alcohol gives the Cbz-protected amine, and t-butanol gives the Boc derivative. Amines give ureas. The migrating group keeps its configuration, so chiral acids give chiral amines with retention.",
+"hi": "Acyl azide, acyl chloride और sodium azide से, या सीधे carboxylic acid से diphenylphosphoryl azide (DPPA) के साथ बनता है। इसे गरम करने से isocyanate मिलता है, जो पकड़ा जाता है। पानी जुड़कर carbamic acid देता है जो CO₂ खोकर amine बनता है, इसलिए पूरा बदलाव RCO₂H → RNH₂ है, एक carbon की कमी के साथ। Alcohols, carbamates देते हैं: benzyl alcohol, Cbz-protected amine देता है, और t-butanol, Boc derivative। Amines, ureas देते हैं। Migrating group अपना configuration रखता है, इसलिए chiral acids, retention के साथ chiral amines देते हैं।"
+},
+{
+"en": "The Hofmann rearrangement achieves the same change from a primary amide, without an azide. The amide is treated with bromine and sodium hydroxide. The N–H is acidic enough, being next to a carbonyl group, to be deprotonated, and the anion is brominated on nitrogen. A second deprotonation gives the N-bromoamide anion. Now bromide leaves from nitrogen as R migrates from carbon to nitrogen, giving the isocyanate directly. In aqueous base this hydrolyses and loses CO₂, so benzamide gives aniline. The two reactions are mechanistically parallel: in the Curtius the leaving group on nitrogen is N₂, in the Hofmann it is Br⁻.",
+"hi": "Hofmann rearrangement, azide के बिना, primary amide से यही बदलाव करता है। Amide को bromine और sodium hydroxide से treat किया जाता है। Carbonyl group के बगल में होने से N–H इतना acidic है कि deprotonate हो सके, और anion, nitrogen पर brominate होता है। दूसरा deprotonation, N-bromoamide anion देता है। अब R के carbon से nitrogen पर migrate करते समय bromide, nitrogen से निकलता है, सीधे isocyanate देते हुए। Aqueous base में यह hydrolyse होकर CO₂ खोता है, इसलिए benzamide, aniline देता है। दोनों reactions mechanistically समान हैं: Curtius में nitrogen पर leaving group N₂ है, Hofmann में Br⁻।"
+},
+{
+"en": "Simple alkyl and aryl nitrenes, made by photolysis of alkyl or aryl azides, are less well behaved. Like carbenes they insert into C–H bonds and add to alkenes to give aziridines, but aryl nitrenes also ring-expand, and photolysis of aryl azides is used mainly to attach probes covalently to proteins (photoaffinity labelling). Metal-catalysed nitrene transfer, the nitrogen version of rhodium carbenoid chemistry, is now used for selective C–H amination.",
+"hi": "Alkyl या aryl azides के photolysis से बने सरल alkyl और aryl nitrenes, कम नियंत्रित हैं। Carbenes की तरह, ये C–H bonds में insert होते हैं और alkenes पर जुड़कर aziridines देते हैं, पर aryl nitrenes, ring-expand भी होते हैं, और aryl azides का photolysis मुख्यतः proteins से probes को covalently जोड़ने में use होता है (photoaffinity labelling)। Metal-catalysed nitrene transfer, rhodium carbenoid chemistry का nitrogen रूप, अब selective C–H amination के लिए use होता है।"
+},
+{
+"en": "The Lossen rearrangement is a third member of the family. Here an O-acyl hydroxamic acid, RCONH–OCOR′, is deprotonated and the carboxylate leaves from nitrogen as R migrates, again giving an isocyanate. The common pattern in Curtius, Hofmann and Lossen is a nitrogen bearing a leaving group next to a carbonyl group. In every case the migration is intramolecular, with complete retention of configuration in the migrating group, which is why these reactions are favoured for converting chiral carboxylic acids into chiral amines without racemization.",
+"hi": "Lossen rearrangement इस परिवार का तीसरा सदस्य है। यहाँ O-acyl hydroxamic acid, RCONH–OCOR′, deprotonate होता है और R के migrate होते समय carboxylate, nitrogen से निकलता है, फिर से isocyanate देते हुए। Curtius, Hofmann और Lossen में सामान्य pattern है carbonyl group के बगल में leaving group वाला nitrogen। हर मामले में migration intramolecular है, migrating group में configuration के पूरे retention के साथ, इसीलिए ये reactions, chiral carboxylic acids को racemization के बिना chiral amines में बदलने के लिए पसंद की जाती हैं।"
+}
+],
+"fig": "c07_curtius_hofmann",
+"key": {
+"en": "Nitrene: R–N̈, six-electron nitrogen, from azides (−N₂). Curtius: RCON₃ → R–N=C=O (R migrates, retention); then H₂O → RNH₂ + CO₂, ROH → carbamate (Cbz, Boc), R′NH₂ → urea. Hofmann: RCONH₂ + Br₂/NaOH → N-bromoamide anion → isocyanate → RNH₂ (one carbon fewer).",
+"hi": "Nitrene: R–N̈, छह-electron nitrogen, azides से (−N₂)। Curtius: RCON₃ → R–N=C=O (R migrate होता है, retention); फिर H₂O → RNH₂ + CO₂, ROH → carbamate (Cbz, Boc), R′NH₂ → urea। Hofmann: RCONH₂ + Br₂/NaOH → N-bromoamide anion → isocyanate → RNH₂ (एक carbon कम)।"
+},
+"figs": [
+"c07_curtius_hofmann",
+"p06_hofmann_mech"
+]
+}
+]
+},
+"ORG-35-10": {
+"examples": [
+{
+"q": {
+"en": "Outline the Chauvin mechanism for alkene metathesis.",
+"hi": "Alkene metathesis के लिए Chauvin mechanism बताइए।"
+},
+"steps": [
+{
+"en": "A metal carbene (M=CHR) and an alkene undergo [2+2] to form a metallacyclobutane.",
+"hi": "Metal carbene (M=CHR) और alkene, [2+2] करके metallacyclobutane बनाते हैं।"
+},
+{
+"en": "The ring breaks the other way (retro-[2+2]), giving a new alkene and a new metal carbene.",
+"hi": "Ring दूसरी तरह टूटती है (retro-[2+2]), नया alkene और नया metal carbene देते हुए।"
+},
+{
+"en": "Repeating this exchanges alkylidene partners.",
+"hi": "इसे दोहराने से alkylidene partners बदलते हैं।"
+}
+],
+"a": {
+"en": "Metallacyclobutane intermediate.",
+"hi": "Metallacyclobutane intermediate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name the two main families of metathesis catalysts.",
+"hi": "Metathesis catalysts के दो मुख्य परिवार बताइए।"
+},
+"steps": [
+{
+"en": "Grubbs catalysts: ruthenium carbenes with PCy₃ and/or NHC ligands.",
+"hi": "Grubbs catalysts: PCy₃ और/या NHC ligands वाले ruthenium carbenes।"
+},
+{
+"en": "Schrock catalysts: molybdenum or tungsten alkylidenes.",
+"hi": "Schrock catalysts: molybdenum या tungsten alkylidenes।"
+},
+{
+"en": "Ru tolerates air and functional groups; Mo is more reactive.",
+"hi": "Ru, air और functional groups सहता है; Mo ज़्यादा reactive है।"
+}
+],
+"a": {
+"en": "Grubbs (Ru) and Schrock (Mo/W).",
+"hi": "Grubbs (Ru) और Schrock (Mo/W)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is metathesis an equilibrium?",
+"hi": "Metathesis, equilibrium क्यों है?"
+},
+"steps": [
+{
+"en": "Each step is reversible: C=C bonds are exchanged, not created.",
+"hi": "हर step reversible है: C=C bonds बदले जाते हैं, बनाए नहीं।"
+},
+{
+"en": "ΔH is close to zero.",
+"hi": "ΔH शून्य के क़रीब है।"
+},
+{
+"en": "Products are driven by entropy (gas loss) or ring strain release.",
+"hi": "Products, entropy (gas निकलना) या ring strain release से चलते हैं।"
+}
+],
+"a": {
+"en": "Bond exchange; needs a driving force.",
+"hi": "Bond exchange; driving force चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diethyl diallylmalonate is treated with Grubbs catalyst. Give the product.",
+"hi": "Diethyl diallylmalonate को Grubbs catalyst से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "The two terminal alkenes react intramolecularly (RCM).",
+"hi": "दो terminal alkenes, intramolecularly react करते हैं (RCM)।"
+},
+{
+"en": "Ethylene gas is released.",
+"hi": "Ethylene gas निकलती है।"
+},
+{
+"en": "A cyclopentene forms: diethyl cyclopent-3-ene-1,1-dicarboxylate.",
+"hi": "Cyclopentene बनता है: diethyl cyclopent-3-ene-1,1-dicarboxylate।"
+}
+],
+"a": {
+"en": "Diethyl cyclopent-3-ene-1,1-dicarboxylate + ethylene.",
+"hi": "Diethyl cyclopent-3-ene-1,1-dicarboxylate + ethylene।"
+},
+"mols": [
+[
+"C=CCC(CC=C)(C(=O)OCC)C(=O)OCC",
+"diene"
+],
+[
+"CCOC(=O)C1(C(=O)OCC)CC=CC1",
+"cyclopentene"
+]
+]
+},
+{
+"q": {
+"en": "Why does RCM of terminal dienes go to completion?",
+"hi": "Terminal dienes का RCM पूरा क्यों होता है?"
+},
+"steps": [
+{
+"en": "Ethylene, a gas, escapes from solution.",
+"hi": "Ethylene, gas, solution से निकल जाती है।"
+},
+{
+"en": "One molecule becomes two (entropy gain).",
+"hi": "एक molecule, दो बनता है (entropy gain)।"
+},
+{
+"en": "Le Chatelier drives the equilibrium.",
+"hi": "Le Chatelier, equilibrium को चलाता है।"
+}
+],
+"a": {
+"en": "Loss of ethylene.",
+"hi": "Ethylene का निकलना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ts–N(CH₂CH=CH₂)₂ undergoes RCM. Give the product.",
+"hi": "Ts–N(CH₂CH=CH₂)₂, RCM करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Same as the malonate, but with N in the ring.",
+"hi": "Malonate जैसा, पर ring में N के साथ।"
+},
+{
+"en": "Ethylene is lost.",
+"hi": "Ethylene निकलती है।"
+},
+{
+"en": "Product: N-tosyl-2,5-dihydropyrrole (3-pyrroline).",
+"hi": "Product: N-tosyl-2,5-dihydropyrrole (3-pyrroline)।"
+}
+],
+"a": {
+"en": "N-Ts-3-pyrroline.",
+"hi": "N-Ts-3-pyrroline।"
+},
+"mols": [
+[
+"Cc1ccc(S(=O)(=O)N2CC=CC2)cc1",
+"N-Ts-3-pyrroline"
+]
+]
+},
+{
+"q": {
+"en": "Why does cross-metathesis of a terminal alkene with methyl acrylate give mainly the cross product?",
+"hi": "Terminal alkene का methyl acrylate के साथ cross-metathesis, मुख्यतः cross product क्यों देता है?"
+},
+"steps": [
+{
+"en": "Methyl acrylate hardly self-metathesizes (electron-poor, type II/III alkene).",
+"hi": "Methyl acrylate, मुश्किल से self-metathesize होता है (electron-poor, type II/III alkene)।"
+},
+{
+"en": "The terminal alkene's homodimer can re-enter the cycle.",
+"hi": "Terminal alkene का homodimer, cycle में फिर आ सकता है।"
+},
+{
+"en": "So the E-enoate cross product accumulates.",
+"hi": "इसलिए E-enoate cross product जमा होता है।"
+}
+],
+"a": {
+"en": "Different alkene reactivity types.",
+"hi": "अलग alkene reactivity types।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is ROMP?",
+"hi": "ROMP क्या है?"
+},
+"steps": [
+{
+"en": "Ring-opening metathesis polymerization of strained cycloalkenes (e.g. norbornene).",
+"hi": "Strained cycloalkenes (जैसे norbornene) का ring-opening metathesis polymerization।"
+},
+{
+"en": "Ring strain release drives it.",
+"hi": "Ring strain release इसे चलाता है।"
+},
+{
+"en": "Living polymers with defined lengths form.",
+"hi": "तय लंबाई वाले living polymers बनते हैं।"
+}
+],
+"a": {
+"en": "Strain-driven polymerization.",
+"hi": "Strain-driven polymerization।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Grubbs II more active than Grubbs I?",
+"hi": "Grubbs II, Grubbs I से ज़्यादा active क्यों है?"
+},
+"steps": [
+{
+"en": "One PCy₃ is replaced by an NHC.",
+"hi": "एक PCy₃ की जगह NHC है।"
+},
+{
+"en": "The NHC is a stronger σ-donor, favouring alkene binding after PCy₃ loss.",
+"hi": "NHC, ज़्यादा मज़बूत σ-donor है, PCy₃ के निकलने के बाद alkene binding को favour करता है।"
+},
+{
+"en": "It reacts with more hindered and electron-poor alkenes.",
+"hi": "यह ज़्यादा hindered और electron-poor alkenes से react करता है।"
+}
+],
+"a": {
+"en": "NHC ligand.",
+"hi": "NHC ligand।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The key intermediate in the Chauvin mechanism of alkene metathesis is a:",
+"hi": "Alkene metathesis के Chauvin mechanism का मुख्य intermediate है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Metallacyclobutane from [2+2] of M=C and C=C.",
+"hi": "M=C और C=C के [2+2] से metallacyclobutane।"
+}
+],
+"why_not": {
+"en": "A: alkene π complex; C: the carbene stays on the metal; D: not ionic.",
+"hi": "A: alkene π complex; C: carbene, metal पर रहता है; D: ionic नहीं।"
+},
+"options": [
+{
+"en": "metallacyclopropane",
+"hi": "metallacyclopropane"
+},
+{
+"en": "metallacyclobutane",
+"hi": "metallacyclobutane"
+},
+{
+"en": "free carbene",
+"hi": "free carbene"
+},
+{
+"en": "carbocation",
+"hi": "carbocation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ring-closing metathesis of diethyl diallylmalonate with Grubbs catalyst gives a ring of size:",
+"hi": "Grubbs catalyst के साथ diethyl diallylmalonate का ring-closing metathesis, कितने size की ring देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Delete the two terminal CH₂; C(CO₂Et)₂ + 2 CH₂ + 2 CH= : five.",
+"hi": "दो terminal CH₂ हटाइए; C(CO₂Et)₂ + 2 CH₂ + 2 CH= : पाँच।"
+}
+],
+"why_not": {
+"en": "B–D: miscounted; the two =CH₂ termini leave as ethylene.",
+"hi": "B–D: गलत गिनती; दो =CH₂ सिरे ethylene के रूप में निकलते हैं।"
+},
+"options": [
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "7",
+"hi": "7"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ring-closing metathesis of terminal dienes goes essentially to completion.\nReason (R): Each step of the Chauvin mechanism is irreversible.",
+"hi": "Assertion (A): Terminal dienes का ring-closing metathesis, लगभग पूरा होता है।\nReason (R): Chauvin mechanism का हर step irreversible है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (ethylene gas escapes); R false: every step is reversible.",
+"hi": "A सही (ethylene gas निकलती है); R गलत: हर step reversible है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Predict the product of RCM of Ts–N(CH₂CH=CH₂)₂ and explain the driving force.",
+"hi": "Ts–N(CH₂CH=CH₂)₂ के RCM का product बताइए और driving force समझाइए।"
+},
+"answer": "Ring formation + ethylene loss.",
+"steps": [
+{
+"en": "The two terminal alkenes join to give 1-tosyl-2,5-dihydropyrrole (a five-membered ring) and ethylene.",
+"hi": "दो terminal alkenes जुड़कर 1-tosyl-2,5-dihydropyrrole (five-membered ring) और ethylene देते हैं।"
+},
+{
+"en": "Every step is reversible; escape of gaseous ethylene shifts the equilibrium (entropy also favours two product molecules).",
+"hi": "हर step reversible है; gaseous ethylene का निकलना equilibrium को आगे बढ़ाता है (entropy भी दो product molecules को पसंद करती है)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why does cross-metathesis of a terminal alkene with methyl acrylate (Grubbs II) give high yields of the cross product despite self-metathesis?",
+"hi": "Methyl acrylate के साथ terminal alkene का cross-metathesis (Grubbs II), self-metathesis के बावजूद cross product की उच्च yield क्यों देता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The homodimer of the electron-rich alkene re-enters the cycle (reversible), while the acrylate hardly self-metathesizes, so the cross product accumulates.",
+"hi": "Electron-rich alkene का homodimer, cycle में फिर आता है (reversible), जबकि acrylate मुश्किल से self-metathesize होता है, इसलिए cross product जमा होता है।"
+}
+],
+"why_not": {
+"en": "A: the acrylate must react to give the cross product. C: ethylene, not the product, is volatile. D: the catalyst reacts first with the electron-rich alkene.",
+"hi": "A: cross product के लिए acrylate को react करना होगा। C: ethylene वाष्पशील है, product नहीं। D: catalyst पहले electron-rich alkene से react करता है।"
+},
+"options": [
+{
+"en": "Acrylates do not react with Ru carbenes at all",
+"hi": "Acrylates do not react with Ru carbenes at all"
+},
+{
+"en": "Self-metathesis of the electron-rich alkene is reversible and the acrylate rarely dimerizes",
+"hi": "Self-metathesis of the electron-rich alkene is reversible and the acrylate rarely dimerizes"
+},
+{
+"en": "The cross product is removed as a gas",
+"hi": "The cross product is removed as a gas"
+},
+{
+"en": "Grubbs II is selective for electron-poor alkenes only",
+"hi": "Grubbs II is selective for electron-poor alkenes only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "RCM of a terminal diene is driven by:",
+"hi": "Terminal diene का RCM किससे चलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Loss of ethylene.",
+"hi": "Ethylene का निकलना।"
+}
+],
+"why_not": {
+"en": "A: no. B: ROMP. D: no.",
+"hi": "A: नहीं। B: ROMP। D: नहीं।"
+},
+"options": [
+{
+"en": "formation of a strong C–O bond",
+"hi": "formation of a strong C–O bond"
+},
+{
+"en": "ring strain release",
+"hi": "ring strain release"
+},
+{
+"en": "loss of ethylene gas",
+"hi": "loss of ethylene gas"
+},
+{
+"en": "aromatization",
+"hi": "aromatization"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ring-opening metathesis polymerization (ROMP) works best with:",
+"hi": "Ring-opening metathesis polymerization (ROMP) सबसे अच्छा किसके साथ काम करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Strained cycloalkenes.",
+"hi": "Strained cycloalkenes।"
+}
+],
+"why_not": {
+"en": "A: unstrained. B, D: no.",
+"hi": "A: unstrained। B, D: नहीं।"
+},
+"options": [
+{
+"en": "cyclohexene",
+"hi": "cyclohexene"
+},
+{
+"en": "linear alkenes",
+"hi": "linear alkenes"
+},
+{
+"en": "strained cycloalkenes such as norbornene",
+"hi": "strained cycloalkenes such as norbornene"
+},
+{
+"en": "alkynes",
+"hi": "alkynes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Grubbs II differs from Grubbs I by having:",
+"hi": "Grubbs II, Grubbs I से अलग है क्योंकि इसमें है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An NHC ligand.",
+"hi": "NHC ligand।"
+}
+],
+"why_not": {
+"en": "A: Schrock. C, D: wrong.",
+"hi": "A: Schrock। C, D: गलत।"
+},
+"options": [
+{
+"en": "a Mo centre",
+"hi": "a Mo centre"
+},
+{
+"en": "an NHC ligand in place of one PCy₃",
+"hi": "an NHC ligand in place of one PCy₃"
+},
+{
+"en": "no carbene",
+"hi": "no carbene"
+},
+{
+"en": "a chiral diamine",
+"hi": "a chiral diamine"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Some transition-metal carbene complexes catalyse a remarkable reaction: alkene metathesis, in which two alkenes exchange their carbene halves, R¹CH=CHR¹ + R²CH=CHR² ⇌ 2 R¹CH=CHR². The most widely used catalysts are Grubbs' ruthenium carbenes, prepared from phenyldiazomethane and a ruthenium chloride complex. The first-generation catalyst carries two tricyclohexylphosphine ligands, and in the second generation one phosphine is replaced by an N-heterocyclic carbene. Schrock's molybdenum alkylidenes are more reactive but more air-sensitive. Chauvin, who proposed the mechanism, shared the 2005 Nobel Prize with Grubbs and Schrock.",
+"hi": "कुछ transition-metal carbene complexes एक अद्भुत reaction catalyse करते हैं: alkene metathesis, जिसमें दो alkenes अपने carbene आधे हिस्से बदलते हैं, R¹CH=CHR¹ + R²CH=CHR² ⇌ 2 R¹CH=CHR²। सबसे ज़्यादा use होने वाले catalysts, Grubbs के ruthenium carbenes हैं, जो phenyldiazomethane और ruthenium chloride complex से बनते हैं। First-generation catalyst पर दो tricyclohexylphosphine ligands हैं, और second generation में एक phosphine की जगह N-heterocyclic carbene है। Schrock के molybdenum alkylidenes ज़्यादा reactive पर ज़्यादा air-sensitive हैं। Mechanism प्रस्तावित करने वाले Chauvin ने 2005 का Nobel Prize, Grubbs और Schrock के साथ साझा किया।"
+},
+{
+"en": "The Chauvin mechanism is a sequence of [2+2] cycloadditions and retro-[2+2] cycloreversions. The metal carbene, [M]=CHR, adds across an alkene to form a four-membered metallacyclobutane. This ring then breaks in the other direction, releasing a new alkene and a new metal carbene. Repeating the process with a second alkene completes the exchange. Every step is reversible, so metathesis needs a driving force. In ring-closing metathesis (RCM) of a terminal diene, the by-product is ethylene, a gas that escapes from solution and pulls the equilibrium towards the ring.",
+"hi": "Chauvin mechanism, [2+2] cycloadditions और retro-[2+2] cycloreversions का क्रम है। Metal carbene, [M]=CHR, alkene पर जुड़कर four-membered metallacyclobutane बनाता है। यह ring फिर दूसरी दिशा में टूटकर नया alkene और नया metal carbene छोड़ती है। दूसरे alkene के साथ प्रक्रिया दोहराने से exchange पूरा होता है। हर step reversible है, इसलिए metathesis को driving force चाहिए। Terminal diene के ring-closing metathesis (RCM) में by-product ethylene है, एक gas जो solution से निकलकर equilibrium को ring की ओर खींचती है।"
+},
+{
+"en": "RCM is now one of the most reliable ring-forming reactions. Diethyl diallylmalonate gives diethyl cyclopent-3-ene-1,1-dicarboxylate with about 2 mol% of Grubbs catalyst in dichloromethane at room temperature. Five- to seven-membered rings form easily, and with high dilution, which suppresses intermolecular reaction, so do macrocycles of 12 to more than 20 atoms. Ruthenium catalysts tolerate esters, ketones, alcohols, amides and even water, so RCM is used late in syntheses of complex natural products and of drugs such as the hepatitis C protease inhibitors.",
+"hi": "RCM अब सबसे भरोसेमंद ring बनाने वाली reactions में से एक है। Diethyl diallylmalonate, कमरे के तापमान पर dichloromethane में लगभग 2 mol% Grubbs catalyst के साथ diethyl cyclopent-3-ene-1,1-dicarboxylate देता है। पाँच से सात सदस्यीय rings आसानी से बनती हैं, और high dilution के साथ, जो intermolecular reaction को दबाता है, 12 से 20 से ज़्यादा atoms वाले macrocycles भी। Ruthenium catalysts, esters, ketones, alcohols, amides और पानी तक सहते हैं, इसलिए RCM, जटिल natural products और hepatitis C protease inhibitors जैसी drugs के syntheses में देर से use होता है।"
+},
+{
+"en": "Other forms of metathesis follow the same mechanism. Cross metathesis joins two different alkenes; it works best when one partner does not dimerize easily, such as an acrylate. Ring-opening metathesis polymerization (ROMP) of strained cycloalkenes such as norbornene is driven by release of ring strain and gives polymers with alkenes in the backbone. In each case the metal carbene is the true catalyst, regenerated in every turnover.",
+"hi": "Metathesis के दूसरे रूप भी इसी mechanism का पालन करते हैं। Cross metathesis, दो अलग alkenes को जोड़ता है; यह सबसे अच्छा तब काम करता है जब एक partner आसानी से dimerize न हो, जैसे acrylate। Norbornene जैसे strained cycloalkenes का ring-opening metathesis polymerization (ROMP), ring strain के छूटने से चलता है और backbone में alkenes वाले polymers देता है। हर मामले में metal carbene असली catalyst है, जो हर turnover में फिर बनता है।"
+},
+{
+"en": "The geometry of the new alkene depends on ring size. In rings of up to about eight atoms only the Z alkene fits, so RCM gives Z-cycloalkenes. In macrocycles both isomers are possible and mixtures often form, although modern molybdenum and ruthenium catalysts can favour Z or E selectively. Alkyne metathesis, catalysed by metal alkylidynes, and enyne metathesis, which combines an alkene and an alkyne to give a 1,3-diene, extend the method further. Ruthenium residues are removed after the reaction, because they can catalyse unwanted isomerization of the product alkene.",
+"hi": "नए alkene की geometry, ring size पर निर्भर है। लगभग आठ atoms तक की rings में सिर्फ Z alkene फिट होता है, इसलिए RCM, Z-cycloalkenes देता है। Macrocycles में दोनों isomers संभव हैं और अक्सर mixtures बनते हैं, हालाँकि आधुनिक molybdenum और ruthenium catalysts, selectively Z या E को पसंद कर सकते हैं। Metal alkylidynes से catalysed alkyne metathesis, और enyne metathesis, जो alkene और alkyne को मिलाकर 1,3-diene देता है, method को और बढ़ाते हैं। Reaction के बाद ruthenium अवशेष हटाए जाते हैं, क्योंकि वे product alkene का अनचाहा isomerization catalyse कर सकते हैं।"
+},
+{
+"en": "Choosing conditions for metathesis is mostly a matter of catalyst and substrate design. The first-generation Grubbs catalyst is air-stable and tolerant of many functional groups but relatively slow; Schrock's molybdenum alkylidene is far more active but sensitive to air, moisture and some functional groups; second-generation ruthenium catalysts carrying an N-heterocyclic carbene combine high activity with good stability. With several alkenes in a molecule, the least hindered (usually monosubstituted) alkene reacts first, which helps to plan RCM. Medium rings (eight to eleven atoms) form well when a conformational constraint such as another ring pre-organizes the chain, and macrocycles, for example in syntheses of the anticancer epothilones, need high dilution. In cross-metathesis, a reactive electron-rich alkene that undergoes reversible self-metathesis can be paired with an electron-poor partner such as an acrylate: the reversible homodimer feeds back into the cycle, so the cross product accumulates, and 1,1-disubstituted alkenes as partners give trisubstituted alkenes.",
+"hi": "Metathesis की परिस्थितियाँ चुनना ज़्यादातर catalyst और substrate design का मामला है। पहली पीढ़ी का Grubbs catalyst, हवा में stable और कई functional groups सहनशील है पर अपेक्षाकृत धीमा; Schrock का molybdenum alkylidene कहीं ज़्यादा active है पर हवा, नमी और कुछ functional groups के प्रति संवेदनशील; N-heterocyclic carbene वाले दूसरी पीढ़ी के ruthenium catalysts, उच्च activity को अच्छी stability से जोड़ते हैं। Molecule में कई alkenes होने पर, सबसे कम hindered (आम तौर पर monosubstituted) alkene पहले react करता है, जो RCM की योजना में मदद करता है। Medium rings (आठ से ग्यारह atoms) अच्छी तरह बनते हैं जब दूसरी ring जैसा conformational बंधन chain को पहले से व्यवस्थित करे, और macrocycles, जैसे anticancer epothilones के syntheses में, उच्च dilution चाहते हैं। Cross-metathesis में, reversible self-metathesis करने वाले reactive electron-rich alkene को acrylate जैसे electron-poor partner से जोड़ा जा सकता है: reversible homodimer, cycle में वापस जाता है, इसलिए cross product जमा होता है, और 1,1-disubstituted alkenes partners के रूप में, trisubstituted alkenes देते हैं।"
+}
+],
+"fig": "p07_metathesis_cycle",
+"key": {
+"en": "Alkene metathesis: [M]=CHR (Grubbs Ru, Schrock Mo) + alkene ⇌ metallacyclobutane ⇌ new alkene + new [M]=CHR′ (Chauvin mechanism). RCM of terminal dienes is driven by loss of ethylene; cross metathesis and ROMP use the same cycle.",
+"hi": "Alkene metathesis: [M]=CHR (Grubbs Ru, Schrock Mo) + alkene ⇌ metallacyclobutane ⇌ नया alkene + नया [M]=CHR′ (Chauvin mechanism)। Terminal dienes का RCM, ethylene के निकलने से चलता है; cross metathesis और ROMP उसी cycle का use करते हैं।"
+},
+"figs": [
+"p07_metathesis_cycle",
+"c08_metathesis"
+]
+}
+]
+}
+}
+}
