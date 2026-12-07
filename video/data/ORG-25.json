@@ -1,0 +1,4866 @@
+{
+"chapter": "ORG-25",
+"topics": {
+"ORG-25-01": {
+"examples": [
+{
+"q": {
+"en": "Write a one-step retrosynthetic analysis for ethyl benzoate.",
+"hi": "Ethyl benzoate का एक-step retrosynthetic analysis लिखिए।"
+},
+"steps": [
+{
+"en": "Identify the target molecule (TM): an ester.",
+"hi": "Target molecule (TM) पहचानिए: एक ester।"
+},
+{
+"en": "Disconnect the C(O)–O bond (the reverse of esterification), drawn with ⇒.",
+"hi": "C(O)–O bond को तोड़िए (esterification का उलटा), ⇒ से दिखाइए।"
+},
+{
+"en": "Forward: PhCOCl + EtOH (pyridine).",
+"hi": "आगे: PhCOCl + EtOH (pyridine)।"
+}
+],
+"a": {
+"en": "PhCO₂Et ⇒ PhCOCl + EtOH.",
+"hi": "PhCO₂Et ⇒ PhCOCl + EtOH।"
+},
+"mols": [
+[
+"CCOC(=O)c1ccccc1",
+"TM"
+],
+[
+"O=C(Cl)c1ccccc1",
+"PhCOCl"
+]
+]
+},
+{
+"q": {
+"en": "What is the difference between the ⇒ arrow and the → arrow?",
+"hi": "⇒ arrow और → arrow में क्या अंतर है?"
+},
+"steps": [
+{
+"en": "⇒ means 'could be made from': analysis, working backwards.",
+"hi": "⇒ का मतलब 'से बनाया जा सकता है': analysis, पीछे की ओर।"
+},
+{
+"en": "→ means 'reacts to give': synthesis, working forwards.",
+"hi": "→ का मतलब 'react करके देता है': synthesis, आगे की ओर।"
+},
+{
+"en": "Every analysis is followed by a forward synthesis with real reagents and conditions.",
+"hi": "हर analysis के बाद असली reagents और conditions के साथ forward synthesis आता है।"
+}
+],
+"a": {
+"en": "⇒ for analysis, → for synthesis.",
+"hi": "⇒ analysis के लिए, → synthesis के लिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse dibutyl ether, Bu–O–Bu.",
+"hi": "Dibutyl ether, Bu–O–Bu का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Disconnect a C–O bond next to oxygen.",
+"hi": "Oxygen के बगल का C–O bond तोड़िए।"
+},
+{
+"en": "Synthons: BuO⁻ and Bu⁺.",
+"hi": "Synthons: BuO⁻ और Bu⁺।"
+},
+{
+"en": "Reagents: BuONa and BuBr (Williamson).",
+"hi": "Reagents: BuONa और BuBr (Williamson)।"
+}
+],
+"a": {
+"en": "Bu–O–Bu ⇒ BuO⁻ + Bu⁺; BuONa + BuBr.",
+"hi": "Bu–O–Bu ⇒ BuO⁻ + Bu⁺; BuONa + BuBr।"
+},
+"mols": [
+[
+"CCCCOCCCC",
+"dibutyl ether"
+]
+]
+},
+{
+"q": {
+"en": "Give the synthons and reagents for disconnecting 1-phenylethanol at the C–C bond to the methyl group.",
+"hi": "1-Phenylethanol को methyl group वाले C–C bond पर तोड़ने के synthons और reagents बताइए।"
+},
+"steps": [
+{
+"en": "Synthons: CH₃⁻ and PhCH(OH)⁺ (i.e. PhCHO).",
+"hi": "Synthons: CH₃⁻ और PhCH(OH)⁺ (यानी PhCHO)।"
+},
+{
+"en": "Reagent for CH₃⁻: MeMgBr or MeLi.",
+"hi": "CH₃⁻ के लिए reagent: MeMgBr या MeLi।"
+},
+{
+"en": "Reagent for the cation: benzaldehyde.",
+"hi": "Cation के लिए reagent: benzaldehyde।"
+}
+],
+"a": {
+"en": "MeMgBr + PhCHO, then H₃O⁺.",
+"hi": "MeMgBr + PhCHO, फिर H₃O⁺।"
+},
+"mols": [
+[
+"CC(O)c1ccccc1",
+"1-phenylethanol"
+]
+]
+},
+{
+"q": {
+"en": "Why is a synthon not a real compound?",
+"hi": "Synthon एक असली compound क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "A synthon is an idealized fragment such as Et⁺ or ⁻CH₂CO₂Et.",
+"hi": "Synthon, Et⁺ या ⁻CH₂CO₂Et जैसा एक आदर्श fragment है।"
+},
+{
+"en": "Such free ions cannot be put in a flask.",
+"hi": "ऐसे मुक्त ions को flask में नहीं रखा जा सकता।"
+},
+{
+"en": "We choose a reagent (synthetic equivalent) that behaves like it: EtBr for Et⁺.",
+"hi": "हम ऐसा reagent (synthetic equivalent) चुनते हैं जो उसकी तरह व्यवहार करे: Et⁺ के लिए EtBr।"
+}
+],
+"a": {
+"en": "Synthon = idea; reagent = the real chemical.",
+"hi": "Synthon = विचार; reagent = असली chemical।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Suggest a reagent for each synthon: (a) Ph⁻ (b) ⁻CN (c) CH₃C(O)⁺.",
+"hi": "हर synthon के लिए reagent सुझाइए: (a) Ph⁻ (b) ⁻CN (c) CH₃C(O)⁺।"
+},
+"steps": [
+{
+"en": "(a) PhMgBr or PhLi.",
+"hi": "(a) PhMgBr या PhLi।"
+},
+{
+"en": "(b) NaCN or KCN.",
+"hi": "(b) NaCN या KCN।"
+},
+{
+"en": "(c) CH₃COCl or Ac₂O.",
+"hi": "(c) CH₃COCl या Ac₂O।"
+}
+],
+"a": {
+"en": "PhMgBr; NaCN; AcCl.",
+"hi": "PhMgBr; NaCN; AcCl।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The symbol ⇒ in retrosynthetic analysis means:",
+"hi": "Retrosynthetic analysis में ⇒ का मतलब है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "'Can be made from'.",
+"hi": "'इससे बन सकता है'।"
+}
+],
+"why_not": {
+"en": "B is the reaction arrow; C ⇌; A ↔.",
+"hi": "B, reaction arrow है; C ⇌; A ↔।"
+},
+"options": [
+{
+"en": "is a resonance form of",
+"hi": "is a resonance form of"
+},
+{
+"en": "reacts to give",
+"hi": "reacts to give"
+},
+{
+"en": "is in equilibrium with",
+"hi": "is in equilibrium with"
+},
+{
+"en": "can be made from",
+"hi": "can be made from"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is a synthon rather than a reagent?",
+"hi": "इनमें से कौन reagent नहीं बल्कि synthon है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "CH₃C⁺=O is an idealized fragment; AcCl and Ac₂O are its reagents.",
+"hi": "CH₃C⁺=O आदर्श fragment है; AcCl और Ac₂O इसके reagents हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D are real compounds.",
+"hi": "A, B, D असली compounds हैं।"
+},
+"options": [
+{
+"en": "acetyl chloride",
+"hi": "acetyl chloride"
+},
+{
+"en": "acetic anhydride",
+"hi": "acetic anhydride"
+},
+{
+"en": "CH₃C⁺=O",
+"hi": "CH₃C⁺=O"
+},
+{
+"en": "ethyl acetate",
+"hi": "ethyl acetate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Reagents and conditions are written above the retrosynthetic arrow.\nReason (R): A synthon may correspond to several different reagents.",
+"hi": "Assertion (A): Reagents और conditions, retrosynthetic arrow के ऊपर लिखे जाते हैं।\nReason (R): एक synthon कई अलग reagents से मेल खा सकता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: the disconnection type is written there; reagents go in the forward synthesis. R true.",
+"hi": "A गलत: वहाँ disconnection का प्रकार लिखा जाता है; reagents forward synthesis में। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Write a retrosynthetic analysis and a forward synthesis of N-phenylbenzamide (benzanilide), labelling the disconnection and naming the synthons.",
+"hi": "N-Phenylbenzamide (benzanilide) का retrosynthetic analysis और forward synthesis लिखिए, disconnection पर label लगाकर और synthons के नाम देकर।"
+},
+"answer": "C–N amide: PhCO⁺ + PhNH⁻ ⇒ PhCOCl + PhNH₂.",
+"steps": [
+{
+"en": "PhCONHPh ⇒ (C–N amide) PhCO⁺ + ⁻NHPh synthons; reagents PhCOCl and aniline. Forward: PhNH₂ + PhCOCl, NaOH(aq) (Schotten–Baumann) or pyridine.",
+"hi": "PhCONHPh ⇒ (C–N amide) PhCO⁺ + ⁻NHPh synthons; reagents PhCOCl और aniline। Forward: PhNH₂ + PhCOCl, NaOH(aq) (Schotten–Baumann) या pyridine।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The retrosynthetic arrow ⇒ means:",
+"hi": "Retrosynthetic arrow ⇒ का मतलब है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "'could be made from'.",
+"hi": "'से बनाया जा सकता है'।"
+}
+],
+"why_not": {
+"en": "A is →. B is ⇌. D is ↔.",
+"hi": "A, → है। B, ⇌ है। D, ↔ है।"
+},
+"options": [
+{
+"en": "reacts to give",
+"hi": "reacts to give"
+},
+{
+"en": "is in equilibrium with",
+"hi": "is in equilibrium with"
+},
+{
+"en": "could be made from",
+"hi": "could be made from"
+},
+{
+"en": "is a resonance form of",
+"hi": "is a resonance form of"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A reagent for the synthon Et⁺ is:",
+"hi": "Synthon Et⁺ के लिए reagent है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An ethyl electrophile: EtBr.",
+"hi": "Ethyl electrophile: EtBr।"
+}
+],
+"why_not": {
+"en": "A is Et⁻. C needs activation. D is unreactive.",
+"hi": "A, Et⁻ है। C को activation चाहिए। D unreactive है।"
+},
+"options": [
+{
+"en": "EtMgBr",
+"hi": "EtMgBr"
+},
+{
+"en": "EtBr",
+"hi": "EtBr"
+},
+{
+"en": "EtOH",
+"hi": "EtOH"
+},
+{
+"en": "ethane",
+"hi": "ethane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhCH(OH)CH₃ ⇒ ? (C–C disconnection to the methyl). Reagents:",
+"hi": "PhCH(OH)CH₃ ⇒ ? (methyl से C–C disconnection)। Reagents:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "MeMgBr + PhCHO.",
+"hi": "MeMgBr + PhCHO।"
+}
+],
+"why_not": {
+"en": "A, B and C do not give the target.",
+"hi": "A, B और C, target नहीं देते।"
+},
+"options": [
+{
+"en": "PhMgBr + MeCO₂H",
+"hi": "PhMgBr + MeCO₂H"
+},
+{
+"en": "MeI + PhCH₂OH",
+"hi": "MeI + PhCH₂OH"
+},
+{
+"en": "PhCHO + CH₄",
+"hi": "PhCHO + CH₄"
+},
+{
+"en": "MeMgBr + PhCHO",
+"hi": "MeMgBr + PhCHO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bu–O–Bu ⇒ BuO⁻ + Bu⁺ corresponds to which forward reaction?",
+"hi": "Bu–O–Bu ⇒ BuO⁻ + Bu⁺ किस forward reaction से मेल खाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Williamson ether synthesis.",
+"hi": "Williamson ether synthesis।"
+}
+],
+"why_not": {
+"en": "B, C and D make other bonds.",
+"hi": "B, C और D दूसरे bonds बनाते हैं।"
+},
+"options": [
+{
+"en": "Williamson ether synthesis",
+"hi": "Williamson ether synthesis"
+},
+{
+"en": "Fischer esterification",
+"hi": "Fischer esterification"
+},
+{
+"en": "Grignard addition",
+"hi": "Grignard addition"
+},
+{
+"en": "aldol reaction",
+"hi": "aldol reaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Look at a target molecule (TM) and ask which bond could have been made last. Mentally breaking that bond is a disconnection, marked by a wavy line across the bond. The result is written with a retrosynthetic arrow, a double-shafted open arrow (⇒), which means 'can be made from'. It is the reverse of an ordinary reaction arrow and never describes a real reaction. Paracetamol, for example, is an amide. We know that amides are reliably made from amines and acylating agents, so we disconnect the C–N amide bond and arrive at 4-aminophenol and an acetyl group.",
+"hi": "Target molecule (TM) को देखिए और पूछिए कि कौन-सा bond आखिर में बना हो सकता है। उस bond को मन में तोड़ना disconnection है, जिसे bond के आर-पार wavy line से दिखाते हैं। परिणाम retrosynthetic arrow से लिखा जाता है, double-shafted खुला तीर (⇒), जिसका मतलब है 'इससे बनाया जा सकता है'। यह सामान्य reaction arrow का उलटा है और कभी असली reaction नहीं बताता। जैसे paracetamol एक amide है। हम जानते हैं कि amides, amines और acylating agents से भरोसेमंद ढंग से बनते हैं, इसलिए हम C–N amide bond disconnect करते हैं और 4-aminophenol और एक acetyl group तक पहुँचते हैं।"
+},
+{
+"en": "The acetyl fragment can be supplied by acetyl chloride or by acetic anhydride, and during planning we do not want to decide between them. So we write an idealized fragment with a charge that shows its polarity: CH₃C⁺=O, an electrophilic acetyl group. Such fragments are called synthons. They are not real compounds (an acylium ion is rarely an intermediate) but placeholders for the reagents we will choose later. Here the choice is practical: industry uses acetic anhydride because the by-product, acetic acid, is easier to handle than HCl. When an obvious reagent is unsuitable, another reagent for the same synthon is chosen. An acyl chloride that also carries a free CO₂H group, for instance, would cyclize to a cyclic anhydride, so the anhydride itself is used as the reagent.",
+"hi": "Acetyl fragment, acetyl chloride या acetic anhydride से दिया जा सकता है, और योजना बनाते समय हम इनमें से चुनना नहीं चाहते। इसलिए हम एक आदर्श fragment लिखते हैं जिस पर charge उसकी polarity दिखाता है: CH₃C⁺=O, एक electrophilic acetyl group। ऐसे fragments को synthons कहते हैं। ये असली compounds नहीं हैं (acylium ion शायद ही intermediate होता है) बल्कि उन reagents के प्रतिनिधि हैं जिन्हें हम बाद में चुनेंगे। यहाँ चुनाव व्यावहारिक है: industry acetic anhydride use करती है क्योंकि by-product, acetic acid, HCl से संभालने में आसान है। जब कोई स्पष्ट reagent अनुपयुक्त हो, तो उसी synthon के लिए दूसरा reagent चुना जाता है। जैसे मुक्त CO₂H group वाला acyl chloride, cyclic anhydride में cyclize हो जाएगा, इसलिए खुद anhydride को reagent के रूप में use किया जाता है।"
+},
+{
+"en": "A complete answer has two parts. The retrosynthetic analysis runs from the target back to available starting materials, with each step labelled by the type of disconnection (for example 'C–N amide', '1,2-diX', 'FGI'). The synthesis then runs forwards, giving reagents and conditions for each step. You will not be able to predict exact conditions, temperatures or yields without the literature and experiments; the aim is a plausible, short, reliable route. Labelling each arrow is a good habit, because it forces you to name the reaction you are relying on.",
+"hi": "पूरे उत्तर के दो हिस्से हैं। Retrosynthetic analysis, target से उपलब्ध starting materials तक पीछे चलता है, हर step पर disconnection के प्रकार का label लगाकर (जैसे 'C–N amide', '1,2-diX', 'FGI')। फिर synthesis आगे चलता है, हर step के लिए reagents और conditions देते हुए। Literature और experiments के बिना आप सटीक conditions, temperatures या yields नहीं बता पाएँगे; लक्ष्य एक संभव, छोटा, भरोसेमंद रास्ता है। हर arrow पर label लगाना अच्छी आदत है, क्योंकि यह आपको उस reaction का नाम लेने पर मजबूर करती है जिस पर आप निर्भर हैं।"
+},
+{
+"en": "Why bother with this formalism? A molecule with ten carbon atoms can be cut in dozens of ways, and most of them correspond to no reaction at all. Retrosynthetic analysis is a disciplined search. At each stage you list the possible disconnections, discard those with no reliable forward reaction, and prefer those that simplify the molecule most. You repeat this until you reach compounds you can buy. The best plans are short and convergent, joining large fragments late, and they avoid steps that might give mixtures.",
+"hi": "इस formalism की ज़रूरत क्यों? दस carbon atoms वाले molecule को दर्जनों तरीकों से काटा जा सकता है, और उनमें से ज़्यादातर किसी reaction से मेल नहीं खाते। Retrosynthetic analysis एक अनुशासित खोज है। हर stage पर आप संभव disconnections की सूची बनाते हैं, जिनकी कोई भरोसेमंद forward reaction नहीं उन्हें हटाते हैं, और उन्हें पसंद करते हैं जो molecule को सबसे ज़्यादा सरल बनाएँ। आप यह तब तक दोहराते हैं जब तक खरीदे जा सकने वाले compounds तक न पहुँचें। सबसे अच्छी योजनाएँ छोटी और convergent होती हैं, बड़े fragments को देर से जोड़ती हैं, और mixtures दे सकने वाले steps से बचती हैं।"
+}
+],
+"fig": "r01_language",
+"key": {
+"en": "Retrosynthesis works backwards from the TM. A disconnection (wavy line, ⇒) must be the reverse of a known reaction; synthons are idealized charged fragments, replaced later by real reagents. Write the analysis, then the forward synthesis.",
+"hi": "Retrosynthesis, TM से पीछे की ओर चलता है। Disconnection (wavy line, ⇒) किसी ज्ञात reaction का उलटा होना चाहिए; synthons, आदर्श charged fragments हैं, जिन्हें बाद में असली reagents से बदला जाता है। पहले analysis लिखिए, फिर forward synthesis।"
+},
+"figs": [
+"r01_language"
+]
+}
+]
+},
+"ORG-25-02": {
+"examples": [
+{
+"q": {
+"en": "Analyse N-benzylacetamide, CH₃CONHCH₂Ph.",
+"hi": "N-benzylacetamide, CH₃CONHCH₂Ph का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Amide formation is a reliable reaction.",
+"hi": "Amide बनना एक reliable reaction है।"
+},
+{
+"en": "Disconnect the C(O)–N bond.",
+"hi": "C(O)–N bond तोड़िए।"
+},
+{
+"en": "Reagents: acetyl chloride (or Ac₂O) + benzylamine.",
+"hi": "Reagents: acetyl chloride (या Ac₂O) + benzylamine।"
+}
+],
+"a": {
+"en": "CH₃CONHCH₂Ph ⇒ CH₃COCl + PhCH₂NH₂.",
+"hi": "CH₃CONHCH₂Ph ⇒ CH₃COCl + PhCH₂NH₂।"
+},
+"mols": [
+[
+"CC(=O)NCc1ccccc1",
+"TM"
+],
+[
+"NCc1ccccc1",
+"benzylamine"
+]
+]
+},
+{
+"q": {
+"en": "Why is 'disconnect the C–C bond between two CH₂ groups of hexane' not a useful disconnection?",
+"hi": "'Hexane के दो CH₂ groups के बीच C–C bond तोड़ना' उपयोगी disconnection क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "There is no functional group to guide the reaction.",
+"hi": "Reaction को दिशा देने के लिए कोई functional group नहीं है।"
+},
+{
+"en": "No reliable reaction joins two unfunctionalized alkyl groups cleanly.",
+"hi": "कोई reliable reaction, दो unfunctionalized alkyl groups को साफ़ नहीं जोड़ता।"
+},
+{
+"en": "Disconnections must be the reverse of a known, reliable reaction.",
+"hi": "Disconnections, किसी ज्ञात, reliable reaction का उलटा होने चाहिए।"
+}
+],
+"a": {
+"en": "Guideline 1: only disconnect where a reliable reaction exists.",
+"hi": "Guideline 1: सिर्फ़ वहीं तोड़िए जहाँ reliable reaction हो।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse isopropyl acetate.",
+"hi": "Isopropyl acetate का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "It is an ester: disconnect C(O)–O.",
+"hi": "यह ester है: C(O)–O तोड़िए।"
+},
+{
+"en": "Synthons: CH₃CO⁺ and i-PrO⁻.",
+"hi": "Synthons: CH₃CO⁺ और i-PrO⁻।"
+},
+{
+"en": "Reagents: Ac₂O or AcCl + propan-2-ol.",
+"hi": "Reagents: Ac₂O या AcCl + propan-2-ol।"
+}
+],
+"a": {
+"en": "CH₃CO₂CH(CH₃)₂ ⇒ AcCl + i-PrOH.",
+"hi": "CH₃CO₂CH(CH₃)₂ ⇒ AcCl + i-PrOH।"
+},
+"mols": [
+[
+"CC(=O)OC(C)C",
+"isopropyl acetate"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 1-ethoxy-4-nitrobenzene. Which C–O bond do you cut?",
+"hi": "4-Nitrophenyl ethyl ether (1-ethoxy-4-nitrobenzene) का analysis कीजिए। कौन सा C–O bond तोड़ेंगे?"
+},
+"steps": [
+{
+"en": "Normally cut the alkyl side: ArO⁻ + EtBr.",
+"hi": "सामान्यतः alkyl तरफ़ तोड़िए: ArO⁻ + EtBr।"
+},
+{
+"en": "Here the aryl side is also possible: NO₂ para activates SNAr.",
+"hi": "यहाँ aryl तरफ़ भी संभव है: para NO₂, SNAr को activate करता है।"
+},
+{
+"en": "Both routes work: 4-nitrophenol + EtBr/K₂CO₃, or 4-chloronitrobenzene + NaOEt.",
+"hi": "दोनों रास्ते काम करते हैं: 4-nitrophenol + EtBr/K₂CO₃, या 4-chloronitrobenzene + NaOEt।"
+}
+],
+"a": {
+"en": "Alkyl-side disconnection is general; aryl side only with SNAr activation.",
+"hi": "Alkyl-तरफ़ disconnection सामान्य है; aryl तरफ़ सिर्फ़ SNAr activation के साथ।"
+},
+"mols": [
+[
+"CCOc1ccc([N+](=O)[O-])cc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Why is diphenyl ether, Ph–O–Ph, hard to make by a simple SN2 reaction?",
+"hi": "Diphenyl ether, Ph–O–Ph, को सरल SN2 से बनाना मुश्किल क्यों है?"
+},
+"steps": [
+{
+"en": "Both C–O bonds are to aryl carbons.",
+"hi": "दोनों C–O bonds, aryl carbons से हैं।"
+},
+{
+"en": "SN2 at an aryl carbon is impossible; no activating group for SNAr.",
+"hi": "Aryl carbon पर SN2 असंभव है; SNAr के लिए कोई activating group नहीं।"
+},
+{
+"en": "A special method is needed (Cu-catalysed Ullmann coupling).",
+"hi": "एक ख़ास तरीका चाहिए (Cu-catalysed Ullmann coupling)।"
+}
+],
+"a": {
+"en": "Avoid aryl-side disconnections unless activated or metal-catalysed.",
+"hi": "Activated या metal-catalysed न हो तो aryl-तरफ़ disconnections से बचिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse ethyl phenyl sulfide, PhSEt.",
+"hi": "Ethyl phenyl sulfide, PhSEt का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Cut the C–S bond on the alkyl side.",
+"hi": "Alkyl तरफ़ का C–S bond तोड़िए।"
+},
+{
+"en": "Synthons: PhS⁻ + Et⁺.",
+"hi": "Synthons: PhS⁻ + Et⁺।"
+},
+{
+"en": "Reagents: PhSH/NaOH (or PhSNa) + EtBr.",
+"hi": "Reagents: PhSH/NaOH (या PhSNa) + EtBr।"
+}
+],
+"a": {
+"en": "PhSEt ⇒ PhS⁻ + EtBr.",
+"hi": "PhSEt ⇒ PhS⁻ + EtBr।"
+},
+"mols": [
+[
+"CCSc1ccccc1",
+"PhSEt"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The best disconnection of ethyl phenyl ether (PhOEt) is:",
+"hi": "Ethyl phenyl ether (PhOEt) का सबसे अच्छा disconnection है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Et–O bond: PhO⁻ + Et⁺ (EtBr or EtI).",
+"hi": "Et–O bond: PhO⁻ + Et⁺ (EtBr या EtI)।"
+}
+],
+"why_not": {
+"en": "A: no SNAr on benzene. C, D: no reliable reaction.",
+"hi": "A: benzene पर SNAr नहीं। C, D: कोई भरोसेमंद reaction नहीं।"
+},
+"options": [
+{
+"en": "Ph–O: Ph⁺ + EtO⁻",
+"hi": "Ph–O: Ph⁺ + EtO⁻"
+},
+{
+"en": "Et–O: PhO⁻ + Et⁺",
+"hi": "Et–O: PhO⁻ + Et⁺"
+},
+{
+"en": "C–C of the ethyl group",
+"hi": "C–C of the ethyl group"
+},
+{
+"en": "both C–O bonds at once",
+"hi": "both C–O bonds at once"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For which ether is disconnection of the aryl–O bond acceptable?",
+"hi": "किस ether के लिए aryl–O bond का disconnection स्वीकार्य है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "SNAr needs ortho/para EWGs: 4-nitrophenyl methyl ether (4-fluoronitrobenzene + MeO⁻).",
+"hi": "SNAr को ortho/para EWGs चाहिए: 4-nitrophenyl methyl ether (4-fluoronitrobenzene + MeO⁻)।"
+}
+],
+"why_not": {
+"en": "A–C: unactivated rings.",
+"hi": "A–C: unactivated rings।"
+},
+"options": [
+{
+"en": "anisole",
+"hi": "anisole"
+},
+{
+"en": "4-methylanisole",
+"hi": "4-methylanisole"
+},
+{
+"en": "3-methoxytoluene",
+"hi": "3-methoxytoluene"
+},
+{
+"en": "4-nitroanisole",
+"hi": "4-nitroanisole"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Esters, amides and sulfides are usually disconnected next to the heteroatom.\nReason (R): These links are usually made by reaction of a heteroatom nucleophile with a carbon electrophile.",
+"hi": "Assertion (A): Esters, amides और sulfides आम तौर पर heteroatom के बगल में disconnect होते हैं।\nReason (R): ये links आम तौर पर heteroatom nucleophile और carbon electrophile की reaction से बनते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzyl 4-chlorophenyl sulfide is best made from:",
+"hi": "Benzyl 4-chlorophenyl sulfide सबसे अच्छा बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "4-ClC₆H₄S⁻ + PhCH₂Cl (SN2).",
+"hi": "4-ClC₆H₄S⁻ + PhCH₂Cl (SN2)।"
+}
+],
+"why_not": {
+"en": "B: no SNAr. A gives a different isomer. D: no.",
+"hi": "B: SNAr नहीं। A अलग isomer देता है। D: नहीं।"
+},
+"options": [
+{
+"en": "thiophenol + 4-chlorobenzyl chloride",
+"hi": "thiophenol + 4-chlorobenzyl chloride"
+},
+{
+"en": "1,4-dichlorobenzene + PhCH₂SH",
+"hi": "1,4-dichlorobenzene + PhCH₂SH"
+},
+{
+"en": "4-chlorothiophenol + benzyl chloride, base",
+"hi": "4-chlorothiophenol + benzyl chloride, base"
+},
+{
+"en": "PhCH₂Cl + Na₂S + chlorobenzene",
+"hi": "PhCH₂Cl + Na₂S + chlorobenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For PhOCH₂CH₃ the best disconnection gives:",
+"hi": "PhOCH₂CH₃ के लिए सबसे अच्छा disconnection देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Alkyl side: PhO⁻ + EtBr.",
+"hi": "Alkyl तरफ़: PhO⁻ + EtBr।"
+}
+],
+"why_not": {
+"en": "B: no SN2 or SNAr at unactivated aryl. C and D are not sensible.",
+"hi": "B: unactivated aryl पर SN2 या SNAr नहीं। C और D सही नहीं।"
+},
+"options": [
+{
+"en": "PhONa + EtBr",
+"hi": "PhONa + EtBr"
+},
+{
+"en": "PhBr + EtONa",
+"hi": "PhBr + EtONa"
+},
+{
+"en": "PhMgBr + EtOOH",
+"hi": "PhMgBr + EtOOH"
+},
+{
+"en": "benzene + ethanol",
+"hi": "benzene + ethanol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Guideline 1 says disconnections must:",
+"hi": "Guideline 1 कहती है कि disconnections को:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Correspond to reliable reactions.",
+"hi": "Reliable reactions से मेल खाना चाहिए।"
+}
+],
+"why_not": {
+"en": "A, B and D are not the rule.",
+"hi": "A, B और D नियम नहीं हैं।"
+},
+"options": [
+{
+"en": "always break C–C bonds",
+"hi": "always break C–C bonds"
+},
+{
+"en": "give the smallest fragments",
+"hi": "give the smallest fragments"
+},
+{
+"en": "be the reverse of reliable reactions",
+"hi": "be the reverse of reliable reactions"
+},
+{
+"en": "avoid heteroatoms",
+"hi": "avoid heteroatoms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Ethoxy-4-nitrobenzene can be made by:",
+"hi": "1-Ethoxy-4-nitrobenzene किससे बनाया जा सकता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "SNAr on 4-chloronitrobenzene with NaOEt (or ArOH + EtBr).",
+"hi": "NaOEt के साथ 4-chloronitrobenzene पर SNAr (या ArOH + EtBr)।"
+}
+],
+"why_not": {
+"en": "A: chlorobenzene does not do SNAr. B and C don't react.",
+"hi": "A: chlorobenzene, SNAr नहीं करता। B और C react नहीं करते।"
+},
+"options": [
+{
+"en": "chlorobenzene + NaOEt, then nitration of the ether only",
+"hi": "chlorobenzene + NaOEt, then nitration of the ether only"
+},
+{
+"en": "nitrobenzene + EtOH",
+"hi": "nitrobenzene + EtOH"
+},
+{
+"en": "4-nitrophenol + ethane",
+"hi": "4-nitrophenol + ethane"
+},
+{
+"en": "4-chloronitrobenzene + NaOEt",
+"hi": "4-chloronitrobenzene + NaOEt"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Aryl alkyl ethers are usually disconnected on the alkyl side.\nReason (R): SN2 reactions do not occur at aryl carbons.",
+"hi": "Assertion (A): Aryl alkyl ethers आमतौर पर alkyl तरफ़ से तोड़े जाते हैं।\nReason (R): Aryl carbons पर SN2 reactions नहीं होतीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Guideline 1 is the most important rule of all: disconnections must correspond to known, reliable reactions. Reliable means a reaction that works for most substrates of that type without side reactions: SN2 at primary carbon, acylation of amines and alcohols, Grignard additions, aldol reactions, Michael additions and Wittig reactions. A disconnection that would need an unknown or capricious reaction is useless, however neat it looks on paper.",
+"hi": "Guideline 1 सबसे महत्वपूर्ण नियम है: disconnections ज्ञात, भरोसेमंद reactions से मेल खाने चाहिए। भरोसेमंद का मतलब है ऐसी reaction जो उस प्रकार के ज़्यादातर substrates पर side reactions के बिना काम करे: primary carbon पर SN2, amines और alcohols का acylation, Grignard additions, aldol reactions, Michael additions और Wittig reactions। जिस disconnection के लिए अज्ञात या अनिश्चित reaction चाहिए, वह बेकार है, कागज़ पर कितना भी सुंदर दिखे।"
+},
+{
+"en": "Guideline 2 tells you where to look first: for compounds consisting of two parts joined by a heteroatom, disconnect next to the heteroatom. Esters, amides, ethers, sulfides, amines and acetals are usually made by attaching a heteroatom nucleophile to a carbon electrophile, or vice versa, so the C–X bond is the natural place to cut. Guideline 1 then decides which C–X bond. The herbicide 2,4-D (2,4-dichlorophenoxyacetic acid) is an aryl alkyl ether. Disconnecting the alkyl C–O bond gives a phenoxide and a ⁺CH₂CO₂H synthon, and the reagents are 2,4-dichlorophenol and chloroacetic acid with NaOH (a Williamson ether synthesis). The aryl C–O bond is not cut, because an alkoxide does not displace a leaving group from an unactivated benzene ring (SNAr needs strong electron-withdrawing groups ortho or para, ORG-19).",
+"hi": "Guideline 2 बताता है कि पहले कहाँ देखें: heteroatom से जुड़े दो हिस्सों वाले compounds में heteroatom के बगल में disconnect कीजिए। Esters, amides, ethers, sulfides, amines और acetals आम तौर पर heteroatom nucleophile को carbon electrophile से जोड़कर, या इसके उलट, बनते हैं, इसलिए C–X bond काटने की स्वाभाविक जगह है। फिर Guideline 1 तय करती है कि कौन-सा C–X bond। Herbicide 2,4-D (2,4-dichlorophenoxyacetic acid) एक aryl alkyl ether है। Alkyl C–O bond disconnect करने पर phenoxide और ⁺CH₂CO₂H synthon मिलते हैं, और reagents हैं 2,4-dichlorophenol और chloroacetic acid, NaOH के साथ (Williamson ether synthesis)। Aryl C–O bond नहीं काटा जाता, क्योंकि alkoxide, unactivated benzene ring से leaving group नहीं हटाता (SNAr को ortho या para पर strong electron-withdrawing groups चाहिए, ORG-19)।"
+},
+{
+"en": "The same logic applies to sulfides. An aryl benzyl sulfide such as the acaricide chlorbenside is disconnected on the benzyl side: a thiophenolate is an excellent soft nucleophile (ORG-24) and benzylic chlorides are excellent SN2 electrophiles. Esters are disconnected at the acyl C–O bond, giving an acid derivative and an alcohol, for example benzocaine from 4-aminobenzoic acid and ethanol. When a target contains several heteroatom links, each is a candidate. A drug with an amine and an ester, for example, can be taken apart in two steps, each giving simpler and probably available compounds: an alkyl bromide, an amino ester and then an amino acid and ethanol.",
+"hi": "यही तर्क sulfides पर लागू होता है। Acaricide chlorbenside जैसा aryl benzyl sulfide, benzyl तरफ़ disconnect होता है: thiophenolate बेहतरीन soft nucleophile है (ORG-24) और benzylic chlorides बेहतरीन SN2 electrophiles हैं। Esters, acyl C–O bond पर disconnect होते हैं, acid derivative और alcohol देते हुए, जैसे 4-aminobenzoic acid और ethanol से benzocaine। जब target में कई heteroatom links हों, तो हर एक उम्मीदवार है। जैसे amine और ester वाली drug को दो steps में अलग किया जा सकता है, हर बार सरल और शायद उपलब्ध compounds देते हुए: एक alkyl bromide, एक amino ester और फिर एक amino acid और ethanol।"
+},
+{
+"en": "The same guideline covers sulfonamides (ArSO₂Cl + amine), carbamates (chloroformate or isocyanate + alcohol or amine) and acetals (carbonyl compound + alcohol). In each case the bond to the heteroatom is formed by attack of a nucleophile on an activated electrophile, and the disconnection simply reverses that step. Notice that a heteroatom in a ring can also be disconnected in this way: a cyclic ether, lactone or lactam is often formed by an intramolecular version of the same substitution, giving a single difunctional starting material instead of two.",
+"hi": "यही guideline, sulfonamides (ArSO₂Cl + amine), carbamates (chloroformate या isocyanate + alcohol या amine) और acetals (carbonyl compound + alcohol) पर लागू होती है। हर मामले में heteroatom तक का bond, activated electrophile पर nucleophile के attack से बनता है, और disconnection बस उस step को उलटता है। ध्यान दीजिए कि ring में heteroatom भी इसी तरह disconnect हो सकता है: cyclic ether, lactone या lactam अक्सर उसी substitution के intramolecular version से बनता है, दो की बजाय एक difunctional starting material देते हुए।"
+}
+],
+"fig": "r02_heteroatom",
+"key": {
+"en": "Guideline 1: every disconnection must match a known, reliable reaction. Guideline 2: where two parts are joined by O, N or S, disconnect next to the heteroatom, on the side that corresponds to a real substitution (usually the alkyl or acyl side, not the aryl side).",
+"hi": "Guideline 1: हर disconnection किसी ज्ञात, भरोसेमंद reaction से मेल खाना चाहिए। Guideline 2: जहाँ दो हिस्से O, N या S से जुड़े हों, heteroatom के बगल में, उस तरफ़ disconnect कीजिए जो असली substitution से मेल खाती है (आम तौर पर alkyl या acyl तरफ़, aryl नहीं)।"
+},
+"figs": [
+"r02_heteroatom"
+]
+}
+]
+},
+"ORG-25-03": {
+"examples": [
+{
+"q": {
+"en": "Plan paracetamol (4-acetamidophenol) from 4-aminophenol. Which group reacts with Ac₂O?",
+"hi": "4-Aminophenol से paracetamol (4-acetamidophenol) की योजना बनाइए। Ac₂O से कौन सा group react करता है?"
+},
+"steps": [
+{
+"en": "NH₂ is more nucleophilic than the phenolic OH.",
+"hi": "NH₂, phenolic OH से ज़्यादा nucleophilic है।"
+},
+{
+"en": "One equivalent of Ac₂O acylates nitrogen selectively.",
+"hi": "Ac₂O का एक equivalent, nitrogen को selectively acylate करता है।"
+},
+{
+"en": "Chemoselectivity solves the problem in one step.",
+"hi": "Chemoselectivity एक step में समस्या हल करती है।"
+}
+],
+"a": {
+"en": "Paracetamol ⇒ 4-aminophenol + Ac₂O.",
+"hi": "Paracetamol ⇒ 4-aminophenol + Ac₂O।"
+},
+"mols": [
+[
+"Nc1ccc(O)cc1",
+"4-aminophenol"
+],
+[
+"CC(=O)Nc1ccc(O)cc1",
+"paracetamol"
+]
+]
+},
+{
+"q": {
+"en": "A target contains both an ester and an amide made from the same amino alcohol. Which bond should be disconnected first (made last)?",
+"hi": "एक target में एक ही amino alcohol से बने ester और amide दोनों हैं। कौन सा bond पहले तोड़ना चाहिए (आखिर में बनाना)?"
+},
+"steps": [
+{
+"en": "Esters are more reactive than amides.",
+"hi": "Esters, amides से ज़्यादा reactive हैं।"
+},
+{
+"en": "Making the ester first would risk its aminolysis when the amide is formed.",
+"hi": "Ester पहले बनाने पर amide बनाते समय उसके aminolysis का ख़तरा।"
+},
+{
+"en": "So disconnect the ester first: it is introduced last.",
+"hi": "इसलिए ester पहले तोड़िए: यह आखिर में लगाया जाता है।"
+}
+],
+"a": {
+"en": "Guideline 3: disconnect the most reactive group first.",
+"hi": "Guideline 3: सबसे reactive group पहले तोड़िए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why should a ketone not be present when a Grignard reagent is used elsewhere in the molecule?",
+"hi": "जब molecule में कहीं और Grignard reagent इस्तेमाल हो, तब ketone क्यों मौजूद नहीं होना चाहिए?"
+},
+"steps": [
+{
+"en": "The Grignard would attack the ketone too.",
+"hi": "Grignard, ketone पर भी attack करेगा।"
+},
+{
+"en": "So either protect the ketone (acetal) or introduce it later.",
+"hi": "इसलिए या तो ketone को protect कीजिए (acetal) या बाद में लगाइए।"
+},
+{
+"en": "Planning the order avoids protecting groups where possible.",
+"hi": "क्रम की योजना, जहाँ संभव हो, protecting groups से बचाती है।"
+}
+],
+"a": {
+"en": "Order of events controls chemoselectivity.",
+"hi": "घटनाओं का क्रम, chemoselectivity तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Plan 4-aminobenzoic acid from toluene.",
+"hi": "Toluene से 4-aminobenzoic acid की योजना बनाइए।"
+},
+"steps": [
+{
+"en": "FGI: NH₂ ⇐ NO₂; CO₂H ⇐ CH₃ (oxidation).",
+"hi": "FGI: NH₂ ⇐ NO₂; CO₂H ⇐ CH₃ (oxidation)।"
+},
+{
+"en": "Nitrate toluene first (CH₃ directs para).",
+"hi": "पहले toluene को nitrate कीजिए (CH₃, para direct करता है)।"
+},
+{
+"en": "Oxidize CH₃ with KMnO₄, then reduce NO₂ (H₂/Pd or Sn/HCl).",
+"hi": "KMnO₄ से CH₃ को oxidise कीजिए, फिर NO₂ reduce (H₂/Pd या Sn/HCl)।"
+}
+],
+"a": {
+"en": "Toluene → 4-nitrotoluene → 4-nitrobenzoic acid → 4-aminobenzoic acid.",
+"hi": "Toluene → 4-nitrotoluene → 4-nitrobenzoic acid → 4-aminobenzoic acid।"
+},
+"mols": [
+[
+"Nc1ccc(C(=O)O)cc1",
+"PABA"
+]
+]
+},
+{
+"q": {
+"en": "Analyse (Z)-hex-3-en-1-ol ('leaf alcohol').",
+"hi": "(Z)-Hex-3-en-1-ol ('leaf alcohol') का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "FGI: Z-alkene ⇐ alkyne (Lindlar).",
+"hi": "FGI: Z-alkene ⇐ alkyne (Lindlar)।"
+},
+{
+"en": "Hex-3-yn-1-ol ⇒ but-1-yne anion + ethylene oxide.",
+"hi": "Hex-3-yn-1-ol ⇒ but-1-yne anion + ethylene oxide।"
+},
+{
+"en": "Forward: EtC≡CH, NaNH₂; ethylene oxide; H₂/Lindlar.",
+"hi": "आगे: EtC≡CH, NaNH₂; ethylene oxide; H₂/Lindlar।"
+}
+],
+"a": {
+"en": "Alkyne + epoxide, then Lindlar.",
+"hi": "Alkyne + epoxide, फिर Lindlar।"
+},
+"mols": [
+[
+"CCC#CCCO",
+"hex-3-yn-1-ol"
+],
+[
+"CC/C=C\\CCO",
+"leaf alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Why is FGI useful in retrosynthesis?",
+"hi": "Retrosynthesis में FGI उपयोगी क्यों है?"
+},
+"steps": [
+{
+"en": "Some targets have groups with no direct reliable disconnection.",
+"hi": "कुछ targets में ऐसे groups होते हैं जिनका कोई सीधा reliable disconnection नहीं।"
+},
+{
+"en": "FGI converts them into groups that can be disconnected (e.g. amine → nitro or amide).",
+"hi": "FGI उन्हें ऐसे groups में बदलता है जिन्हें तोड़ा जा सके (जैसे amine → nitro या amide)।"
+},
+{
+"en": "It can also change the directing effect or reactivity during the synthesis.",
+"hi": "यह synthesis के दौरान directing effect या reactivity भी बदल सकता है।"
+}
+],
+"a": {
+"en": "FGI changes the group to one that can be made reliably.",
+"hi": "FGI, group को ऐसे group में बदलता है जो reliably बन सके।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the synthesis of procaine, the aromatic NH₂ is carried as NO₂ because:",
+"hi": "Procaine के synthesis में aromatic NH₂ को NO₂ के रूप में रखा जाता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An aminobenzoyl chloride would acylate itself; NO₂ is inert and reduced at the end.",
+"hi": "Aminobenzoyl chloride खुद को acylate करेगा; NO₂ inert है और आखिर में reduce होता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "NO₂ is a better leaving group",
+"hi": "NO₂ is a better leaving group"
+},
+{
+"en": "NO₂ activates the ester",
+"hi": "NO₂ activates the ester"
+},
+{
+"en": "4-aminobenzoyl chloride would self-acylate",
+"hi": "4-aminobenzoyl chloride would self-acylate"
+},
+{
+"en": "NH₂ cannot be reduced",
+"hi": "NH₂ cannot be reduced"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which step is an FGI rather than a disconnection?",
+"hi": "कौन-सा step disconnection नहीं बल्कि FGI है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "RCOCl ⇐ RCO₂H: no bond to carbon is broken.",
+"hi": "RCOCl ⇐ RCO₂H: carbon तक कोई bond नहीं टूटता।"
+}
+],
+"why_not": {
+"en": "A, C, D break bonds.",
+"hi": "A, C, D bonds तोड़ते हैं।"
+},
+"options": [
+{
+"en": "ester ⇒ acid + alcohol",
+"hi": "ester ⇒ acid + alcohol"
+},
+{
+"en": "acyl chloride ⇒ carboxylic acid",
+"hi": "acyl chloride ⇒ carboxylic acid"
+},
+{
+"en": "ether ⇒ phenoxide + alkyl halide",
+"hi": "ether ⇒ phenoxide + alkyl halide"
+},
+{
+"en": "alcohol ⇒ RMgX + ketone",
+"hi": "alcohol ⇒ RMgX + ketone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): It is usually best to disconnect the most reactive functional group first.\nReason (R): The group disconnected first is introduced last in the forward synthesis, so it does not interfere with earlier steps.",
+"hi": "Assertion (A): आम तौर पर सबसे reactive functional group को पहले disconnect करना सबसे अच्छा है।\nReason (R): पहले disconnect हुआ group, forward synthesis में आखिर में आता है, इसलिए पहले के steps में दखल नहीं देता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Procaine is made by: 4-nitrobenzoic acid → acyl chloride → ester with 2-(diethylamino)ethanol → reduction. How many steps is this from 4-nitrobenzoic acid?",
+"hi": "Procaine बनता है: 4-nitrobenzoic acid → acyl chloride → 2-(diethylamino)ethanol के साथ ester → reduction। 4-Nitrobenzoic acid से यह कितने steps है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "SOCl₂ (1), esterification (2), reduction (3).",
+"hi": "SOCl₂ (1), esterification (2), reduction (3)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The best route to 4-nitrobenzoic acid from toluene is:",
+"hi": "Toluene से 4-nitrobenzoic acid का सबसे अच्छा रास्ता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nitrate (o/p by CH₃), then oxidize.",
+"hi": "Nitrate (CH₃ से o/p), फिर oxidise।"
+}
+],
+"why_not": {
+"en": "A: CO₂H directs meta (3-nitro). C and D give other products.",
+"hi": "A: CO₂H, meta direct करता है (3-nitro)। C और D दूसरे products देते हैं।"
+},
+"options": [
+{
+"en": "oxidize, then nitrate",
+"hi": "oxidize, then nitrate"
+},
+{
+"en": "nitrate, then oxidize",
+"hi": "nitrate, then oxidize"
+},
+{
+"en": "brominate, then oxidize",
+"hi": "brominate, then oxidize"
+},
+{
+"en": "sulfonate, then nitrate",
+"hi": "sulfonate, then nitrate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Aminophenol + 1 equiv Ac₂O gives:",
+"hi": "4-Aminophenol + 1 equiv Ac₂O देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "N-acetylation: paracetamol.",
+"hi": "N-acetylation: paracetamol।"
+}
+],
+"why_not": {
+"en": "A: O is less nucleophilic. B needs 2 equiv. D is wrong.",
+"hi": "A: O कम nucleophilic है। B के लिए 2 equiv चाहिए। D गलत है।"
+},
+"options": [
+{
+"en": "4-aminophenyl acetate",
+"hi": "4-aminophenyl acetate"
+},
+{
+"en": "4-acetoxyacetanilide",
+"hi": "4-acetoxyacetanilide"
+},
+{
+"en": "paracetamol",
+"hi": "paracetamol"
+},
+{
+"en": "phenol",
+"hi": "phenol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Z-disubstituted alkene in a target is often made by FGI from:",
+"hi": "Target में Z-disubstituted alkene अक्सर FGI से किससे बनता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An alkyne (Lindlar).",
+"hi": "Alkyne (Lindlar)।"
+}
+],
+"why_not": {
+"en": "B gives E. C gives mixtures. D is not selective.",
+"hi": "B, E देता है। C, mixtures देता है। D selective नहीं।"
+},
+"options": [
+{
+"en": "an alkyne + H₂/Lindlar",
+"hi": "an alkyne + H₂/Lindlar"
+},
+{
+"en": "an alkyne + Na/NH₃",
+"hi": "an alkyne + Na/NH₃"
+},
+{
+"en": "an alcohol + acid",
+"hi": "an alcohol + acid"
+},
+{
+"en": "an alkane + Br₂",
+"hi": "an alkane + Br₂"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The most reactive functional group should usually be introduced last.\nReason (R): It would otherwise react in later steps.",
+"hi": "Assertion (A): सबसे reactive functional group आमतौर पर आखिर में लगाना चाहिए।\nReason (R): नहीं तो यह बाद के steps में react करेगा।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When a molecule has several groups that could be disconnected, the order matters. Guideline 3: consider alternative disconnections and choose routes that avoid chemoselectivity problems, which usually means disconnecting the most reactive groups first (so that they are introduced last in the forward synthesis). If you introduce an amine early and later try to alkylate a phenol, the amine will compete for the alkylating agent; if you make an amide last, the amine needed for it can be introduced at any earlier stage.",
+"hi": "जब molecule में कई disconnect होने लायक groups हों, तो क्रम मायने रखता है। Guideline 3: वैकल्पिक disconnections पर विचार कीजिए और ऐसे रास्ते चुनिए जो chemoselectivity समस्याओं से बचें, जिसका मतलब आम तौर पर सबसे reactive groups को पहले disconnect करना है (ताकि forward synthesis में वे आखिर में आएँ)। अगर आप amine जल्दी लाते हैं और बाद में phenol को alkylate करने की कोशिश करते हैं, तो amine alkylating agent के लिए मुकाबला करेगा; अगर amide आखिर में बनाते हैं, तो उसके लिए ज़रूरी amine किसी भी पहले stage पर लाया जा सकता है।"
+},
+{
+"en": "Sometimes no order solves the problem directly, and we change a functional group first: functional group interconversion (FGI). FGI is written over a retrosynthetic arrow like a disconnection, but no bond is broken; a group is converted into another that is easier to disconnect or less troublesome. Common FGIs are acyl chloride ⇐ acid, amine ⇐ nitro or amide or imine, alcohol ⇐ ketone or ester, alkene ⇐ alkyne or alcohol, and alkyl halide ⇐ alcohol. Reactive groups such as acyl chlorides and alkyl halides are desirable in starting materials but undesirable in intermediates that still need work, so they are usually converted back to acids and alcohols by FGI.",
+"hi": "कभी कोई भी क्रम समस्या सीधे हल नहीं करता, और हम पहले एक functional group बदलते हैं: functional group interconversion (FGI)। FGI को retrosynthetic arrow के ऊपर disconnection की तरह लिखते हैं, पर कोई bond नहीं टूटता; एक group को दूसरे में बदला जाता है जो disconnect करने में आसान या कम परेशानी वाला हो। आम FGIs हैं acyl chloride ⇐ acid, amine ⇐ nitro या amide या imine, alcohol ⇐ ketone या ester, alkene ⇐ alkyne या alcohol, और alkyl halide ⇐ alcohol। Acyl chlorides और alkyl halides जैसे reactive groups, starting materials में वांछनीय हैं पर उन intermediates में अवांछनीय जिन पर अभी काम बाकी है, इसलिए आम तौर पर FGI से उन्हें वापस acids और alcohols में बदला जाता है।"
+},
+{
+"en": "Procaine (the local anaesthetic Novocaine) illustrates both ideas. It contains an aromatic amine, an ester and a tertiary amine. Disconnecting the ester gives 4-aminobenzoyl chloride, which is not a sensible reagent: its NH₂ group would acylate another molecule of itself. The solution is FGI of the NH₂ to NO₂ before the ester disconnection. 4-Nitrobenzoyl chloride (from 4-nitrobenzoic acid and SOCl₂) acylates 2-(diethylamino)ethanol cleanly, and the nitro group is reduced at the end. The amino alcohol itself has a 1,2-relationship between N and O and is made from diethylamine and ethylene oxide, a two-group disconnection we meet in topic 5.",
+"hi": "Procaine (local anaesthetic Novocaine) दोनों विचार दिखाता है। इसमें aromatic amine, ester और tertiary amine है। Ester disconnect करने पर 4-aminobenzoyl chloride मिलता है, जो समझदार reagent नहीं: उसका NH₂ group अपने ही दूसरे molecule को acylate कर देगा। समाधान है ester disconnection से पहले NH₂ का NO₂ में FGI। 4-Nitrobenzoyl chloride (4-nitrobenzoic acid और SOCl₂ से), 2-(diethylamino)ethanol को साफ़ acylate करता है, और nitro group आखिर में reduce होता है। Amino alcohol में खुद N और O के बीच 1,2-relationship है और यह diethylamine और ethylene oxide से बनता है, एक two-group disconnection जिसे हम topic 5 में देखेंगे।"
+},
+{
+"en": "A typical drug intermediate might contain a secondary amine, a phenol ether and a primary alkyl bromide. Listing every disconnection shows the problems at once. Alkylating a phenol while a free NH is present gives N-alkylation as well. Building a molecule that is itself an alkylating agent and then alkylating it invites polymerization. The bromoethyl group is the most reactive, so it is disconnected first, back to a phenol and 1,2-dibromoethane (used in excess). The amine is then introduced last, by SN2 of the bromide with an amine whose own nucleophilicity is reduced, or by reductive amination of an aldehyde made from the corresponding alcohol.",
+"hi": "एक आम drug intermediate में secondary amine, phenol ether और primary alkyl bromide हो सकता है। हर disconnection की सूची बनाने पर समस्याएँ तुरंत दिखती हैं। मुक्त NH की मौजूदगी में phenol को alkylate करने पर N-alkylation भी होता है। ऐसा molecule बनाना जो खुद alkylating agent हो और फिर उसे alkylate करना, polymerization को न्योता देता है। Bromoethyl group सबसे reactive है, इसलिए वह पहले disconnect होता है, वापस phenol और 1,2-dibromoethane (excess में use) तक। फिर amine आखिर में आता है, bromide के साथ कम nucleophilic amine के SN2 से, या संबंधित alcohol से बने aldehyde के reductive amination से।"
+}
+],
+"fig": "r03_procaine_fgi",
+"key": {
+"en": "Guideline 3: compare alternative disconnections and choose the order that avoids chemoselectivity problems, usually disconnecting the most reactive group first. FGI changes one group into another (no bond broken) to allow or ease a disconnection.",
+"hi": "Guideline 3: वैकल्पिक disconnections की तुलना कीजिए और ऐसा क्रम चुनिए जो chemoselectivity समस्याओं से बचे, आम तौर पर सबसे reactive group को पहले disconnect करके। FGI एक group को दूसरे में बदलता है (कोई bond नहीं टूटता) ताकि disconnection संभव या आसान हो।"
+},
+"figs": [
+"r03_procaine_fgi"
+]
+}
+]
+},
+"ORG-25-04": {
+"examples": [
+{
+"q": {
+"en": "Why does ethylamine + 1 equiv of bromoethane give a mixture?",
+"hi": "Ethylamine + bromoethane का 1 equiv, mixture क्यों देता है?"
+},
+"steps": [
+{
+"en": "The product, diethylamine, is more nucleophilic than ethylamine.",
+"hi": "Product, diethylamine, ethylamine से ज़्यादा nucleophilic है।"
+},
+{
+"en": "It competes for EtBr, giving triethylamine and the quaternary salt.",
+"hi": "यह EtBr के लिए मुकाबला करता है, triethylamine और quaternary salt देता है।"
+},
+{
+"en": "So direct alkylation is poorly controlled.",
+"hi": "इसलिए direct alkylation ठीक से नियंत्रित नहीं।"
+}
+],
+"a": {
+"en": "Over-alkylation: Et₂NH, Et₃N, Et₄N⁺.",
+"hi": "Over-alkylation: Et₂NH, Et₃N, Et₄N⁺।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When can direct N-alkylation work well? Give an example.",
+"hi": "Direct N-alkylation कब अच्छा काम कर सकता है? उदाहरण दीजिए।"
+},
+"steps": [
+{
+"en": "When the amine is used in large excess (e.g. NH₃ + RX for RNH₂).",
+"hi": "जब amine बहुत ज़्यादा मात्रा में हो (जैसे RNH₂ के लिए NH₃ + RX)।"
+},
+{
+"en": "When the product is hindered or less nucleophilic.",
+"hi": "जब product hindered या कम nucleophilic हो।"
+},
+{
+"en": "Example: morpholine (excess) + benzyl bromide → N-benzylmorpholine (tertiary, can't over-alkylate much).",
+"hi": "उदाहरण: morpholine (ज़्यादा) + benzyl bromide → N-benzylmorpholine।"
+}
+],
+"a": {
+"en": "Excess amine, hindrance or secondary → tertiary.",
+"hi": "ज़्यादा amine, hindrance या secondary → tertiary।"
+},
+"mols": [
+[
+"C1COCCN1Cc1ccccc1",
+"N-benzylmorpholine"
+]
+]
+},
+{
+"q": {
+"en": "Make pure benzylamine without over-alkylation.",
+"hi": "बिना over-alkylation के शुद्ध benzylamine बनाइए।"
+},
+"steps": [
+{
+"en": "Gabriel: potassium phthalimide + BnBr (only one alkylation possible).",
+"hi": "Gabriel: potassium phthalimide + BnBr (सिर्फ़ एक alkylation संभव)।"
+},
+{
+"en": "Hydrazine releases the primary amine.",
+"hi": "Hydrazine, primary amine मुक्त करता है।"
+},
+{
+"en": "Alternatives: NaN₃ + BnBr then reduction; or reduce benzonitrile.",
+"hi": "विकल्प: NaN₃ + BnBr फिर reduction; या benzonitrile reduce कीजिए।"
+}
+],
+"a": {
+"en": "Gabriel synthesis or azide route.",
+"hi": "Gabriel synthesis या azide route।"
+},
+"mols": [
+[
+"NCc1ccccc1",
+"benzylamine"
+]
+]
+},
+{
+"q": {
+"en": "Analyse N-benzylcyclohexylamine.",
+"hi": "N-benzylcyclohexylamine का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "FGI: amine ⇐ imine (reductive amination).",
+"hi": "FGI: amine ⇐ imine (reductive amination)।"
+},
+{
+"en": "C=N ⇒ cyclohexanone + benzylamine (or PhCHO + cyclohexylamine).",
+"hi": "C=N ⇒ cyclohexanone + benzylamine (या PhCHO + cyclohexylamine)।"
+},
+{
+"en": "Forward: mix, NaBH₃CN (or NaBH(OAc)₃).",
+"hi": "आगे: मिलाइए, NaBH₃CN (या NaBH(OAc)₃)।"
+}
+],
+"a": {
+"en": "Cyclohexanone + BnNH₂ + NaBH₃CN.",
+"hi": "Cyclohexanone + BnNH₂ + NaBH₃CN।"
+},
+"mols": [
+[
+"C1CCC(CC1)NCc1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Make N-ethylaniline cleanly from aniline.",
+"hi": "Aniline से N-ethylaniline साफ़ बनाइए।"
+},
+"steps": [
+{
+"en": "Acylate: aniline + AcCl → acetanilide.",
+"hi": "Acylate: aniline + AcCl → acetanilide।"
+},
+{
+"en": "Reduce the amide with LiAlH₄: C=O → CH₂.",
+"hi": "LiAlH₄ से amide reduce कीजिए: C=O → CH₂।"
+},
+{
+"en": "Only one ethyl group is introduced.",
+"hi": "सिर्फ़ एक ethyl group लगता है।"
+}
+],
+"a": {
+"en": "PhNH₂ → PhNHCOCH₃ → PhNHCH₂CH₃.",
+"hi": "PhNH₂ → PhNHCOCH₃ → PhNHCH₂CH₃।"
+},
+"mols": [
+[
+"CCNc1ccccc1",
+"N-ethylaniline"
+]
+]
+},
+{
+"q": {
+"en": "Make 1-phenylethylamine (PhCH(NH₂)CH₃) from acetophenone.",
+"hi": "Acetophenone से 1-phenylethylamine (PhCH(NH₂)CH₃) बनाइए।"
+},
+"steps": [
+{
+"en": "Acetophenone + NH₂OH → oxime.",
+"hi": "Acetophenone + NH₂OH → oxime।"
+},
+{
+"en": "Reduce the oxime (H₂/Ni, LiAlH₄ or Na/EtOH).",
+"hi": "Oxime को reduce कीजिए (H₂/Ni, LiAlH₄ या Na/EtOH)।"
+},
+{
+"en": "Or reductive amination with NH₄OAc/NaBH₃CN.",
+"hi": "या NH₄OAc/NaBH₃CN के साथ reductive amination।"
+}
+],
+"a": {
+"en": "Oxime reduction gives the primary amine.",
+"hi": "Oxime reduction, primary amine देता है।"
+},
+"mols": [
+[
+"CC(=NO)c1ccccc1",
+"oxime"
+],
+[
+"CC(N)c1ccccc1",
+"amine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The best way to make PhCH₂NHCy (Cy = cyclohexyl) is:",
+"hi": "PhCH₂NHCy (Cy = cyclohexyl) बनाने का सबसे अच्छा तरीका है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Reductive amination: PhCHO + CyNH₂, NaBH₃CN.",
+"hi": "Reductive amination: PhCHO + CyNH₂, NaBH₃CN।"
+}
+],
+"why_not": {
+"en": "A over-alkylates. C: no reaction. D gives a different compound.",
+"hi": "A over-alkylate करता है। C: reaction नहीं। D अलग compound देता है।"
+},
+"options": [
+{
+"en": "CyNH₂ + PhCH₂Br (1 equiv)",
+"hi": "CyNH₂ + PhCH₂Br (1 equiv)"
+},
+{
+"en": "PhCHO + CyNH₂, NaBH₃CN",
+"hi": "PhCHO + CyNH₂, NaBH₃CN"
+},
+{
+"en": "PhCH₂NH₂ + cyclohexene",
+"hi": "PhCH₂NH₂ + cyclohexene"
+},
+{
+"en": "PhNH₂ + CyCH₂Br",
+"hi": "PhNH₂ + CyCH₂Br"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The amide-reduction route can make an amine R–X–NR′₂ only if the carbon X next to N is:",
+"hi": "Amide-reduction route, amine R–X–NR′₂ तभी बना सकता है जब N के बगल वाला carbon X हो:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CH₂, which comes from C=O on LiAlH₄ reduction.",
+"hi": "CH₂, जो LiAlH₄ reduction पर C=O से आता है।"
+}
+],
+"why_not": {
+"en": "B, C, A cannot come from a C=O of an amide.",
+"hi": "B, C, A, amide के C=O से नहीं आ सकते।"
+},
+"options": [
+{
+"en": "an aromatic carbon",
+"hi": "an aromatic carbon"
+},
+{
+"en": "CH(CH₃)",
+"hi": "CH(CH₃)"
+},
+{
+"en": "a quaternary carbon",
+"hi": "a quaternary carbon"
+},
+{
+"en": "CH₂",
+"hi": "CH₂"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Alkylation of a primary amine with one equivalent of an alkyl halide gives mainly the secondary amine.\nReason (R): The secondary amine formed is more nucleophilic than the primary amine.",
+"hi": "Assertion (A): एक equivalent alkyl halide से primary amine का alkylation मुख्यतः secondary amine देता है।\nReason (R): बना secondary amine, primary amine से ज़्यादा nucleophilic है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false (mixtures, over-alkylation); R true and is why A fails.",
+"hi": "A गलत (mixtures, over-alkylation); R सही और A के विफल होने का कारण।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A primary amine R₂CH–NH₂ (R ≠ H) is conveniently made from the ketone R₂C=O via:",
+"hi": "Primary amine R₂CH–NH₂ (R ≠ H), ketone R₂C=O से सुविधा से बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The oxime (NH₂OH) then LiAlH₄ or H₂/cat.",
+"hi": "Oxime (NH₂OH) फिर LiAlH₄ या H₂/cat।"
+}
+],
+"why_not": {
+"en": "A: NH imines are unstable. B: the carbon is not CH₂. D: no.",
+"hi": "A: NH imines unstable हैं। B: carbon, CH₂ नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "the NH imine, isolated and reduced",
+"hi": "the NH imine, isolated and reduced"
+},
+{
+"en": "the amide",
+"hi": "the amide"
+},
+{
+"en": "the oxime, then reduction",
+"hi": "the oxime, then reduction"
+},
+{
+"en": "the Grignard reagent",
+"hi": "the Grignard reagent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexanone + benzylamine + NaBH₃CN gives:",
+"hi": "Cyclohexanone + benzylamine + NaBH₃CN देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reductive amination.",
+"hi": "Reductive amination।"
+}
+],
+"why_not": {
+"en": "A: NaBH₃CN reduces iminium faster than ketone. B is the imine before reduction. C is not formed.",
+"hi": "A: NaBH₃CN, ketone से तेज़ iminium reduce करता है। B, reduction से पहले imine है। C नहीं बनता।"
+},
+"options": [
+{
+"en": "cyclohexanol",
+"hi": "cyclohexanol"
+},
+{
+"en": "N-benzylidenecyclohexylamine",
+"hi": "N-benzylidenecyclohexylamine"
+},
+{
+"en": "dibenzylamine",
+"hi": "dibenzylamine"
+},
+{
+"en": "N-benzylcyclohexylamine",
+"hi": "N-benzylcyclohexylamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Direct alkylation of a primary amine with RX usually gives a mixture because:",
+"hi": "RX से primary amine का direct alkylation आमतौर पर mixture देता है क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Products are more nucleophilic.",
+"hi": "Products ज़्यादा nucleophilic हैं।"
+}
+],
+"why_not": {
+"en": "B, C and D are false.",
+"hi": "B, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "the products are more nucleophilic",
+"hi": "the products are more nucleophilic"
+},
+{
+"en": "RX is too unreactive",
+"hi": "RX is too unreactive"
+},
+{
+"en": "amines are not nucleophiles",
+"hi": "amines are not nucleophiles"
+},
+{
+"en": "elimination always wins",
+"hi": "elimination always wins"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhNHCH₂CH₃ is best made from aniline by:",
+"hi": "PhNHCH₂CH₃, aniline से सबसे अच्छा किससे बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acetylation, then LiAlH₄.",
+"hi": "Acetylation, फिर LiAlH₄।"
+}
+],
+"why_not": {
+"en": "A over-alkylates. B and D don't work.",
+"hi": "A, over-alkylate करता है। B और D काम नहीं करते।"
+},
+"options": [
+{
+"en": "EtBr (excess)",
+"hi": "EtBr (excess)"
+},
+{
+"en": "ethanol, heat",
+"hi": "ethanol, heat"
+},
+{
+"en": "AcCl, then LiAlH₄",
+"hi": "AcCl, then LiAlH₄"
+},
+{
+"en": "ethene, H⁺",
+"hi": "ethene, H⁺"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many ethyl groups are on nitrogen in the fully alkylated product of NH₃ with excess EtBr?",
+"hi": "NH₃ और ज़्यादा EtBr के पूरी तरह alkylated product में nitrogen पर कितने ethyl groups हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Et₄N⁺: 4.",
+"hi": "Et₄N⁺: 4।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Amines deserve special treatment. The obvious disconnection, C–N to an amine plus an alkyl halide, is usually a poor choice because the product is more nucleophilic than the starting amine (an extra alkyl group donates electrons). Alkylation of a primary amine with one equivalent of benzyl bromide gives a mixture of secondary and tertiary amines and some quaternary salt. Direct alkylation succeeds only in special cases: when steric hindrance stops further reaction, when the new alkyl group carries an electron-withdrawing substituent that makes the product less nucleophilic, or when a large excess of the amine is used.",
+"hi": "Amines को ख़ास व्यवहार चाहिए। स्पष्ट disconnection, C–N से amine और alkyl halide, आम तौर पर खराब चुनाव है क्योंकि product, शुरुआती amine से ज़्यादा nucleophilic होता है (अतिरिक्त alkyl group electrons देता है)। एक equivalent benzyl bromide से primary amine का alkylation, secondary और tertiary amines का mixture और कुछ quaternary salt देता है। Direct alkylation सिर्फ ख़ास मामलों में सफल होता है: जब steric hindrance आगे की reaction रोके, जब नए alkyl group पर electron-withdrawing substituent हो जो product को कम nucleophilic बनाए, या जब amine का बहुत ज़्यादा excess use हो।"
+},
+{
+"en": "Two FGI tricks solve the problem. (1) Amide route: FGI of the amine to an amide (the CH₂ next to N becomes C=O), disconnect the amide to an acyl chloride and an amine, and reduce the amide with LiAlH₄ in the forward synthesis. This works only if there is a CH₂ next to nitrogen. (2) Imine route (reductive amination): FGI of the amine to an imine, disconnect the C=N to a carbonyl compound and an amine, and reduce. In practice the imine is rarely isolated. Imines (and their protonated iminium ions) are reduced faster than aldehydes and ketones by NaBH₃CN or NaBH(OAc)₃, or by H₂ over a catalyst, so the carbonyl compound, amine and reducing agent are simply mixed at about pH 5–6.",
+"hi": "दो FGI तरकीबें समस्या हल करती हैं। (1) Amide route: amine का amide में FGI (N के बगल का CH₂, C=O बनता है), amide को acyl chloride और amine में disconnect करना, और forward synthesis में LiAlH₄ से amide reduce करना। यह तभी काम करता है जब nitrogen के बगल में CH₂ हो। (2) Imine route (reductive amination): amine का imine में FGI, C=N को carbonyl compound और amine में disconnect करना, और reduce करना। व्यवहार में imine शायद ही isolate होता है। Imines (और उनके protonated iminium ions), NaBH₃CN या NaBH(OAc)₃ से, या catalyst पर H₂ से, aldehydes और ketones से तेज़ reduce होते हैं, इसलिए carbonyl compound, amine और reducing agent बस लगभग pH 5–6 पर मिलाए जाते हैं।"
+},
+{
+"en": "Primary amines need one more adjustment. The NH imine R₂C=NH is unstable, so we use the oxime R₂C=NOH, a stable, crystalline compound made from the ketone and hydroxylamine. Oximes are reduced to primary amines by LiAlH₄, by H₂ over Pd or Raney Ni, or by sodium in ethanol. A primary amine on a carbon with no other branching (RCH₂NH₂) can also come from a nitrile (reduced by LiAlH₄ or H₂/catalyst), which itself is made by SN2 with cyanide. That adds one carbon, a useful point to remember for chain extension.",
+"hi": "Primary amines के लिए एक और समायोजन चाहिए। NH imine R₂C=NH unstable है, इसलिए हम oxime R₂C=NOH use करते हैं, ketone और hydroxylamine से बना stable, crystalline compound। Oximes, LiAlH₄, Pd या Raney Ni पर H₂, या ethanol में sodium से primary amines तक reduce होते हैं। बिना और branching वाले carbon पर primary amine (RCH₂NH₂), nitrile (LiAlH₄ या H₂/catalyst से reduce) से भी आ सकता है, जो खुद cyanide के साथ SN2 से बनता है। यह एक carbon जोड़ता है, chain extension के लिए याद रखने लायक बात।"
+},
+{
+"en": "Two further 'protected nitrogen' reagents are worth knowing for primary amines RCH₂NH₂ and R₂CHNH₂ made by SN2. In the Gabriel synthesis, potassium phthalimide is alkylated once (the product has no N–H left to react again) and hydrazine then releases the amine. Sodium azide is an excellent SN2 nucleophile, and the alkyl azide formed cannot be alkylated again; it is reduced to the amine with LiAlH₄, H₂/Pd or PPh₃/H₂O (Staudinger). Both are synthetic equivalents of the NH₂⁻ synthon that avoid over-alkylation, and azide substitution goes with clean inversion at secondary centres.",
+"hi": "SN2 से बनने वाले primary amines RCH₂NH₂ और R₂CHNH₂ के लिए दो और 'protected nitrogen' reagents जानने लायक हैं। Gabriel synthesis में potassium phthalimide एक बार alkylate होता है (product में फिर react करने के लिए N–H नहीं बचता) और फिर hydrazine, amine मुक्त करता है। Sodium azide बेहतरीन SN2 nucleophile है, और बना alkyl azide फिर alkylate नहीं हो सकता; यह LiAlH₄, H₂/Pd या PPh₃/H₂O (Staudinger) से amine तक reduce होता है। दोनों NH₂⁻ synthon के synthetic equivalents हैं जो over-alkylation से बचते हैं, और azide substitution, secondary centres पर साफ़ inversion के साथ होता है।"
+}
+],
+"fig": "r04_amines",
+"key": {
+"en": "Avoid C–N disconnections that need amine + alkyl halide (over-alkylation). Use FGI to an amide (reduce with LiAlH₄; needs CH₂ next to N), an imine (reductive amination, NaBH₃CN), an oxime (for NH₂), a nitrile or a nitro group.",
+"hi": "Amine + alkyl halide वाले C–N disconnections से बचिए (over-alkylation)। Amide (LiAlH₄ से reduce; N के बगल में CH₂ चाहिए), imine (reductive amination, NaBH₃CN), oxime (NH₂ के लिए), nitrile या nitro group तक FGI use कीजिए।"
+},
+"figs": [
+"r04_amines",
+"q01_reductive_amination_mech"
+]
+}
+]
+},
+"ORG-25-05": {
+"examples": [
+{
+"q": {
+"en": "Analyse 1-(benzylamino)propan-2-ol, PhCH₂NHCH₂CH(OH)CH₃.",
+"hi": "1-(Benzylamino)propan-2-ol, PhCH₂NHCH₂CH(OH)CH₃ का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "N and O are 1,2 related: think epoxide.",
+"hi": "N और O, 1,2 related हैं: epoxide सोचिए।"
+},
+{
+"en": "Disconnect C–N: BnNH₂ + propylene oxide.",
+"hi": "C–N तोड़िए: BnNH₂ + propylene oxide।"
+},
+{
+"en": "The amine attacks the less hindered CH₂ of the epoxide.",
+"hi": "Amine, epoxide के कम hindered CH₂ पर attack करती है।"
+}
+],
+"a": {
+"en": "BnNH₂ + 2-methyloxirane.",
+"hi": "BnNH₂ + 2-methyloxirane।"
+},
+"mols": [
+[
+"CC(O)CNCc1ccccc1",
+"TM"
+],
+[
+"CC1CO1",
+"propylene oxide"
+]
+]
+},
+{
+"q": {
+"en": "Propranolol is ArOCH₂CH(OH)CH₂NH-i-Pr (Ar = 1-naphthyl). Give a two-step synthesis.",
+"hi": "Propranolol, ArOCH₂CH(OH)CH₂NH-i-Pr (Ar = 1-naphthyl) है। दो-step synthesis बताइए।"
+},
+"steps": [
+{
+"en": "1,2-N,O: disconnect C–N to an epoxide + i-PrNH₂.",
+"hi": "1,2-N,O: C–N को epoxide + i-PrNH₂ में तोड़िए।"
+},
+{
+"en": "The epoxide comes from 1-naphthol + epichlorohydrin (base).",
+"hi": "Epoxide, 1-naphthol + epichlorohydrin (base) से आता है।"
+},
+{
+"en": "Forward: ArOH + epichlorohydrin/NaOH, then i-PrNH₂.",
+"hi": "आगे: ArOH + epichlorohydrin/NaOH, फिर i-PrNH₂।"
+}
+],
+"a": {
+"en": "1-Naphthol → glycidyl ether → propranolol.",
+"hi": "1-Naphthol → glycidyl ether → propranolol।"
+},
+"mols": [
+[
+"CC(C)NCC(O)COc1cccc2ccccc12",
+"propranolol"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 2-morpholino-1-phenylethan-1-one (PhCOCH₂N(CH₂CH₂)₂O).",
+"hi": "2-Morpholino-1-phenylethan-1-one का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "N is α to C=O: a 1,2-N,O relationship at the ketone level.",
+"hi": "N, C=O के α पर है: ketone level पर 1,2-N,O संबंध।"
+},
+{
+"en": "Disconnect C–N: morpholine + PhCOCH₂Br.",
+"hi": "C–N तोड़िए: morpholine + PhCOCH₂Br।"
+},
+{
+"en": "α-Haloketones are very good SN2 electrophiles.",
+"hi": "α-Haloketones बहुत अच्छे SN2 electrophiles हैं।"
+}
+],
+"a": {
+"en": "Morpholine + 2-bromoacetophenone.",
+"hi": "Morpholine + 2-bromoacetophenone।"
+},
+"mols": [
+[
+"O=C(CN1CCOCC1)c1ccccc1",
+"TM"
+],
+[
+"O=C(CBr)c1ccccc1",
+"phenacyl bromide"
+]
+]
+},
+{
+"q": {
+"en": "Analyse methyl 3-(piperidin-1-yl)propanoate.",
+"hi": "Methyl 3-(piperidin-1-yl)propanoate का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "N is 1,3 to the ester C=O (β-amino ester).",
+"hi": "N, ester C=O के 1,3 पर है (β-amino ester)।"
+},
+{
+"en": "Disconnect C–N: conjugate addition.",
+"hi": "C–N तोड़िए: conjugate addition।"
+},
+{
+"en": "Reagents: piperidine + methyl acrylate.",
+"hi": "Reagents: piperidine + methyl acrylate।"
+}
+],
+"a": {
+"en": "Piperidine + CH₂=CHCO₂Me (aza-Michael).",
+"hi": "Piperidine + CH₂=CHCO₂Me (aza-Michael)।"
+},
+"mols": [
+[
+"COC(=O)CCN1CCCCC1",
+"TM"
+],
+[
+"C=CC(=O)OC",
+"methyl acrylate"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 4-(phenylthio)butan-2-one.",
+"hi": "4-(Phenylthio)butan-2-one का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "S is 1,3 to the ketone C=O.",
+"hi": "S, ketone C=O के 1,3 पर है।"
+},
+{
+"en": "Disconnect C–S: PhSH + methyl vinyl ketone.",
+"hi": "C–S तोड़िए: PhSH + methyl vinyl ketone।"
+},
+{
+"en": "Thiols add easily with a trace of base.",
+"hi": "Thiols, थोड़े base से आसानी से जुड़ते हैं।"
+}
+],
+"a": {
+"en": "PhSH + MVK (cat. Et₃N).",
+"hi": "PhSH + MVK (cat. Et₃N)।"
+},
+"mols": [
+[
+"CC(=O)CCSc1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 3-methoxypropanenitrile.",
+"hi": "3-Methoxypropanenitrile का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "O is 1,3 to the nitrile carbon.",
+"hi": "O, nitrile carbon के 1,3 पर है।"
+},
+{
+"en": "Disconnect C–O: MeOH + acrylonitrile.",
+"hi": "C–O तोड़िए: MeOH + acrylonitrile।"
+},
+{
+"en": "Catalytic NaOMe promotes the oxa-Michael addition.",
+"hi": "Catalytic NaOMe, oxa-Michael addition कराता है।"
+}
+],
+"a": {
+"en": "MeOH + CH₂=CHCN (cat. NaOMe).",
+"hi": "MeOH + CH₂=CHCN (cat. NaOMe)।"
+},
+"mols": [
+[
+"COCCC#N",
+"TM"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A 2-amino alcohol R₂N–CH₂–CH(OH)–Ar is best disconnected to:",
+"hi": "2-Amino alcohol R₂N–CH₂–CH(OH)–Ar सबसे अच्छा disconnect होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1,2-diX: R₂NH + ArCH(–O–)CH₂ (aryl epoxide), attack at CH₂.",
+"hi": "1,2-diX: R₂NH + ArCH(–O–)CH₂ (aryl epoxide), CH₂ पर attack।"
+}
+],
+"why_not": {
+"en": "A: needs a halohydrin and still makes the epoxide. B, C possible but less direct.",
+"hi": "A: halohydrin चाहिए और फिर भी epoxide बनता है। B, C संभव पर कम सीधे।"
+},
+"options": [
+{
+"en": "R₂N⁻ + ArCH(OH)CH₂⁺ from an alkyl halide",
+"hi": "R₂N⁻ + ArCH(OH)CH₂⁺ from an alkyl halide"
+},
+{
+"en": "R₂NCH₂⁻ + ArCHO",
+"hi": "R₂NCH₂⁻ + ArCHO"
+},
+{
+"en": "ArMgBr + R₂NCH₂CHO",
+"hi": "ArMgBr + R₂NCH₂CHO"
+},
+{
+"en": "R₂NH + an aryl epoxide",
+"hi": "R₂NH + an aryl epoxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound is the best reagent for a 1,3-diX disconnection of PhS–CH₂CH₂–CO₂Me?",
+"hi": "PhS–CH₂CH₂–CO₂Me के 1,3-diX disconnection के लिए सबसे अच्छा reagent कौन-सा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Methyl acrylate (a³) + PhSH/base.",
+"hi": "Methyl acrylate (a³) + PhSH/base।"
+}
+],
+"why_not": {
+"en": "A: needs activation and gives an ether path. C gives a 1,2-product. D: no.",
+"hi": "A: activation चाहिए। C, 1,2-product देता है। D: नहीं।"
+},
+"options": [
+{
+"en": "methyl 3-hydroxypropanoate",
+"hi": "methyl 3-hydroxypropanoate"
+},
+{
+"en": "methyl acrylate",
+"hi": "methyl acrylate"
+},
+{
+"en": "methyl bromoacetate",
+"hi": "methyl bromoacetate"
+},
+{
+"en": "methyl propanoate",
+"hi": "methyl propanoate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): α-Halo ketones are excellent electrophiles for SN2 reactions with weak nucleophiles such as imidazole.\nReason (R): The adjacent C=O lowers the energy of the C–X σ* orbital.",
+"hi": "Assertion (A): α-Halo ketones, imidazole जैसे कमज़ोर nucleophiles के साथ SN2 के लिए बेहतरीन electrophiles हैं।\nReason (R): पड़ोसी C=O, C–X σ* orbital की energy घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Give a retrosynthetic analysis of propranolol, ArOCH₂CH(OH)CH₂NHiPr (Ar = 1-naphthyl), explaining the order of disconnections.",
+"hi": "Propranolol, ArOCH₂CH(OH)CH₂NHiPr (Ar = 1-naphthyl) का retrosynthetic analysis दीजिए, disconnections का क्रम समझाते हुए।"
+},
+"answer": "Amine first (epoxide + iPrNH₂), then ether (naphthol + epichlorohydrin).",
+"steps": [
+{
+"en": "Two 1,2-relationships (O–C–C–OH and N–C–C–OH). Disconnect the more reactive amine first (1,2-diX): ⇒ iPrNH₂ + ArOCH₂-oxirane. Then disconnect the ether (C–O, alkyl side): ⇒ ArO⁻ + epichlorohydrin. Forward: 1-naphthol, base, epichlorohydrin; then iPrNH₂ (opens at CH₂).",
+"hi": "दो 1,2-relationships (O–C–C–OH और N–C–C–OH)। पहले ज़्यादा reactive amine disconnect कीजिए (1,2-diX): ⇒ iPrNH₂ + ArOCH₂-oxirane। फिर ether (C–O, alkyl तरफ़): ⇒ ArO⁻ + epichlorohydrin। Forward: 1-naphthol, base, epichlorohydrin; फिर iPrNH₂ (CH₂ पर खोलता है)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhCH₂NHCH₂CH(OH)CH₃ ⇒ ?",
+"hi": "PhCH₂NHCH₂CH(OH)CH₃ ⇒ ?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1,2-N,O: amine + epoxide.",
+"hi": "1,2-N,O: amine + epoxide।"
+}
+],
+"why_not": {
+"en": "A over-alkylates. C and D don't give the target.",
+"hi": "A, over-alkylate करता है। C और D, target नहीं देते।"
+},
+"options": [
+{
+"en": "PhCH₂Br + 1-aminopropan-2-ol only",
+"hi": "PhCH₂Br + 1-aminopropan-2-ol only"
+},
+{
+"en": "PhCH₂NH₂ + 2-methyloxirane",
+"hi": "PhCH₂NH₂ + 2-methyloxirane"
+},
+{
+"en": "PhCHO + propan-2-ol",
+"hi": "PhCHO + propan-2-ol"
+},
+{
+"en": "PhCH₂OH + allylamine",
+"hi": "PhCH₂OH + allylamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "MeO₂CCH₂CH₂NR₂ is best disconnected to:",
+"hi": "MeO₂CCH₂CH₂NR₂ सबसे अच्छी तरह किसमें तोड़ा जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,3: amine + acrylate.",
+"hi": "1,3: amine + acrylate।"
+}
+],
+"why_not": {
+"en": "A works but via elimination to acrylate. B is unreal. D doesn't react.",
+"hi": "A काम करता है पर acrylate तक elimination से। B असंभव है। D react नहीं करता।"
+},
+"options": [
+{
+"en": "R₂NH + methyl 3-bromopropanoate only",
+"hi": "R₂NH + methyl 3-bromopropanoate only"
+},
+{
+"en": "R₂NCH₂⁻ + ClCO₂Me",
+"hi": "R₂NCH₂⁻ + ClCO₂Me"
+},
+{
+"en": "R₂NH + methyl acrylate",
+"hi": "R₂NH + methyl acrylate"
+},
+{
+"en": "R₂NH + methyl propanoate",
+"hi": "R₂NH + methyl propanoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In base, an amine opens 2-methyloxirane at:",
+"hi": "Base में amine, 2-methyloxirane को कहाँ खोलती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The less hindered CH₂.",
+"hi": "कम hindered CH₂।"
+}
+],
+"why_not": {
+"en": "B is acid-type opening. C and D are wrong.",
+"hi": "B, acid-type opening है। C और D गलत हैं।"
+},
+"options": [
+{
+"en": "the methyl carbon",
+"hi": "the methyl carbon"
+},
+{
+"en": "the CH(CH₃) carbon",
+"hi": "the CH(CH₃) carbon"
+},
+{
+"en": "oxygen",
+"hi": "oxygen"
+},
+{
+"en": "the CH₂ carbon",
+"hi": "the CH₂ carbon"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 1,3-Amino ketones can be disconnected to an amine and an enone.\nReason (R): Amines add to enones by conjugate addition.",
+"hi": "Assertion (A): 1,3-Amino ketones को amine और enone में तोड़ा जा सकता है।\nReason (R): Amines, conjugate addition से enones में जुड़ती हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "So far each disconnection has used one functional group. Much more powerful are two-group disconnections, in which two functional groups in a definite relationship are used together. Suppose the target has an OH on the carbon next to an ether or amine: X–C–C–OH, a 1,2-relationship. Disconnecting the C–X bond gives a synthon ⁺CH₂–CH(OH)R, and the perfect reagent for it is an epoxide. A nucleophile (amine, alkoxide, thiolate, cyanide, organometallic) opens a terminal epoxide at the less hindered CH₂ by SN2 and releases the OH on the next carbon. We label such a step '1,2-diX' and number the atoms to show the relationship.",
+"hi": "अब तक हर disconnection ने एक functional group use किया है। कहीं ज़्यादा शक्तिशाली two-group disconnections हैं, जिनमें निश्चित relationship वाले दो functional groups साथ use होते हैं। मान लीजिए target में ether या amine के बगल वाले carbon पर OH है: X–C–C–OH, एक 1,2-relationship। C–X bond disconnect करने पर synthon ⁺CH₂–CH(OH)R मिलता है, और इसका सही reagent epoxide है। Nucleophile (amine, alkoxide, thiolate, cyanide, organometallic), SN2 से terminal epoxide को कम hindered CH₂ पर खोलता है और अगले carbon पर OH छोड़ता है। ऐसे step को '1,2-diX' label देते हैं और relationship दिखाने के लिए atoms पर नंबर लगाते हैं।"
+},
+{
+"en": "2-Amino alcohols are common in drugs. Phenyramidol (a muscle relaxant) disconnects in one step to 2-aminopyridine and styrene oxide. Propranolol, the β-blocker, has two 1,2-relationships. Following Guideline 3 we disconnect the more reactive amine first, giving isopropylamine and an aryl glycidyl ether. That epoxide is not disconnected as an epoxide but as an ether, back to 1-naphthol and epichlorohydrin (ClCH₂-oxirane), the standard starting material for this whole class. In the forward direction naphthoxide displaces chloride (or opens the epoxide and recloses it), and isopropylamine then opens the new epoxide at its terminal carbon.",
+"hi": "2-Amino alcohols, drugs में आम हैं। Phenyramidol (muscle relaxant) एक step में 2-aminopyridine और styrene oxide तक disconnect होता है। β-Blocker propranolol में दो 1,2-relationships हैं। Guideline 3 के अनुसार हम पहले ज़्यादा reactive amine disconnect करते हैं, isopropylamine और aryl glycidyl ether पाते हुए। उस epoxide को epoxide की तरह नहीं बल्कि ether की तरह disconnect करते हैं, वापस 1-naphthol और epichlorohydrin (ClCH₂-oxirane) तक, जो इस पूरी class का मानक starting material है। Forward दिशा में naphthoxide, chloride हटाता है (या epoxide खोलकर फिर बंद करता है), और फिर isopropylamine नए epoxide को उसके terminal carbon पर खोलता है।"
+},
+{
+"en": "The second 1,2-relationship involves a carbonyl group: X–CH₂–C=O. The synthon ⁺CH₂–COR is supplied by an α-halo carbonyl compound, easily made by halogenating a ketone, ester or acid (ORG-17) and unusually reactive in SN2 because the adjacent C=O lowers the σ* energy (ORG-14). Even weak nucleophiles such as imidazole react: 2-(imidazol-1-yl)acetophenone, a building block for antifungal and anticonvulsant drugs, comes from imidazole and phenacyl chloride, which is itself made from acetophenone by chlorination. The activation is strong enough to allow SN2 even at a tertiary α-bromo aldehyde.",
+"hi": "दूसरी 1,2-relationship में carbonyl group है: X–CH₂–C=O। Synthon ⁺CH₂–COR, α-halo carbonyl compound से मिलता है, जो ketone, ester या acid के halogenation से आसानी से बनता है (ORG-17) और SN2 में असामान्य रूप से reactive है क्योंकि पड़ोसी C=O, σ* energy घटाता है (ORG-14)। Imidazole जैसे कमज़ोर nucleophiles भी react करते हैं: 2-(imidazol-1-yl)acetophenone, antifungal और anticonvulsant drugs का building block, imidazole और phenacyl chloride से आता है, जो खुद acetophenone के chlorination से बनता है। यह activation इतना मज़बूत है कि tertiary α-bromo aldehyde पर भी SN2 होने देता है।"
+},
+{
+"en": "A 1,3-relationship X–C–C–C=O is disconnected by the reverse of a conjugate addition: heteroatom nucleophile plus an α,β-unsaturated carbonyl compound (a Michael acceptor, the a³ synthon reagent). This '1,3-diX' disconnection works best with N, S and O nucleophiles, which add reliably 1,4 (ORG-19). The acceptor can also be an enal, acrylate, acrylonitrile or nitroalkene. β-Amino ketones of this type, related to the tropane alkaloids, are made by adding piperidine or another secondary amine to a vinyl ketone. They can also be made by a Mannich reaction (topic 9), because 1,3-N,O targets have two good disconnections.",
+"hi": "1,3-Relationship X–C–C–C=O, conjugate addition के उलटे से disconnect होती है: heteroatom nucleophile और α,β-unsaturated carbonyl compound (Michael acceptor, a³ synthon reagent)। यह '1,3-diX' disconnection, N, S और O nucleophiles के साथ सबसे अच्छा काम करता है, जो भरोसेमंद ढंग से 1,4 जुड़ते हैं (ORG-19)। Acceptor, enal, acrylate, acrylonitrile या nitroalkene भी हो सकता है। Tropane alkaloids से संबंधित इस तरह के β-amino ketones, vinyl ketone में piperidine या दूसरा secondary amine जोड़कर बनते हैं। ये Mannich reaction से भी बनाए जा सकते हैं (topic 9), क्योंकि 1,3-N,O targets के दो अच्छे disconnections होते हैं।"
+}
+],
+"fig": "r05_epoxide_12",
+"key": {
+"en": "Two-group disconnections (Guideline 4) simplify faster. 1,2-diX: X–C–C–OH from an epoxide + nucleophile; X–C–C=O from an α-halo carbonyl + nucleophile. 1,3-diX: X–C–C–C=O from a Michael acceptor + heteroatom nucleophile.",
+"hi": "Two-group disconnections (Guideline 4) तेज़ी से सरल बनाते हैं। 1,2-diX: epoxide + nucleophile से X–C–C–OH; α-halo carbonyl + nucleophile से X–C–C=O। 1,3-diX: Michael acceptor + heteroatom nucleophile से X–C–C–C=O।"
+},
+"figs": [
+"r05_epoxide_12",
+"q02_epoxide_amine_mech",
+"r06_halo_michael",
+"q03_aza_michael_mech"
+]
+}
+]
+},
+"ORG-25-06": {
+"examples": [
+{
+"q": {
+"en": "Analyse hept-2-yn-1-ol, CH₃(CH₂)₃C≡CCH₂OH.",
+"hi": "Hept-2-yn-1-ol, CH₃(CH₂)₃C≡CCH₂OH का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Disconnect the bond next to the alkyne on the CH₂OH side.",
+"hi": "Alkyne के बगल का bond, CH₂OH तरफ़, तोड़िए।"
+},
+{
+"en": "Synthons: BuC≡C⁻ and ⁺CH₂OH.",
+"hi": "Synthons: BuC≡C⁻ और ⁺CH₂OH।"
+},
+{
+"en": "Reagents: hex-1-yne/BuLi + formaldehyde.",
+"hi": "Reagents: hex-1-yne/BuLi + formaldehyde।"
+}
+],
+"a": {
+"en": "Hex-1-yne, BuLi; then (CH₂O)ₙ.",
+"hi": "Hex-1-yne, BuLi; फिर (CH₂O)ₙ।"
+},
+"mols": [
+[
+"CCCCC#CCO",
+"TM"
+],
+[
+"CCCCC#C",
+"hex-1-yne"
+]
+]
+},
+{
+"q": {
+"en": "Analyse (E)-dec-5-ene.",
+"hi": "(E)-Dec-5-ene का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "FGI: E-alkene ⇐ alkyne + Na/NH₃.",
+"hi": "FGI: E-alkene ⇐ alkyne + Na/NH₃।"
+},
+{
+"en": "Dec-5-yne ⇒ hex-1-yne anion + BuBr.",
+"hi": "Dec-5-yne ⇒ hex-1-yne anion + BuBr।"
+},
+{
+"en": "Forward: hex-1-yne, NaNH₂, BuBr; then Na/NH₃.",
+"hi": "आगे: hex-1-yne, NaNH₂, BuBr; फिर Na/NH₃।"
+}
+],
+"a": {
+"en": "Alkyne alkylation, then dissolving-metal reduction.",
+"hi": "Alkyne alkylation, फिर dissolving-metal reduction।"
+},
+"mols": [
+[
+"CCCCC#CCCCC",
+"dec-5-yne"
+],
+[
+"CCCC/C=C/CCCC",
+"E-dec-5-ene"
+]
+]
+},
+{
+"q": {
+"en": "Analyse pent-3-yn-1-ol, CH₃C≡CCH₂CH₂OH.",
+"hi": "Pent-3-yn-1-ol, CH₃C≡CCH₂CH₂OH का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "The OH is two carbons from the alkyne: think epoxide.",
+"hi": "OH, alkyne से दो carbons दूर है: epoxide सोचिए।"
+},
+{
+"en": "Disconnect: CH₃C≡C⁻ + ethylene oxide.",
+"hi": "तोड़िए: CH₃C≡C⁻ + ethylene oxide।"
+},
+{
+"en": "Forward: propyne, BuLi; ethylene oxide (BF₃ helps).",
+"hi": "आगे: propyne, BuLi; ethylene oxide (BF₃ मदद करता है)।"
+}
+],
+"a": {
+"en": "Propynyllithium + ethylene oxide.",
+"hi": "Propynyllithium + ethylene oxide।"
+},
+"mols": [
+[
+"CC#CCCO",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Analyse hexan-2-one using an acetone enolate equivalent.",
+"hi": "Acetone enolate equivalent से hexan-2-one का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Disconnect the C3–C4 bond, α to the carbonyl.",
+"hi": "C3–C4 bond तोड़िए, carbonyl के α पर।"
+},
+{
+"en": "Synthons: ⁻CH₂COCH₃ + Pr⁺.",
+"hi": "Synthons: ⁻CH₂COCH₃ + Pr⁺।"
+},
+{
+"en": "Reagents: ethyl acetoacetate/NaOEt + PrBr, then hydrolysis and decarboxylation.",
+"hi": "Reagents: ethyl acetoacetate/NaOEt + PrBr, फिर hydrolysis और decarboxylation।"
+}
+],
+"a": {
+"en": "Acetoacetate + PrBr, then H₃O⁺/heat.",
+"hi": "Acetoacetate + PrBr, फिर H₃O⁺/गरम।"
+},
+"mols": [
+[
+"CCCCC(C)=O",
+"hexan-2-one"
+],
+[
+"CCOC(=O)CC(C)=O",
+"acetoacetate"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 4-phenylbutanoic acid.",
+"hi": "4-Phenylbutanoic acid का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Disconnect C2–C3 (α to CO₂H).",
+"hi": "C2–C3 तोड़िए (CO₂H के α पर)।"
+},
+{
+"en": "Synthons: ⁻CH₂CO₂H + PhCH₂CH₂⁺.",
+"hi": "Synthons: ⁻CH₂CO₂H + PhCH₂CH₂⁺।"
+},
+{
+"en": "Reagents: diethyl malonate/NaOEt + 2-phenylethyl bromide, then hydrolysis, −CO₂.",
+"hi": "Reagents: diethyl malonate/NaOEt + 2-phenylethyl bromide, फिर hydrolysis, −CO₂।"
+}
+],
+"a": {
+"en": "Malonic ester synthesis.",
+"hi": "Malonic ester synthesis।"
+},
+"mols": [
+[
+"OC(=O)CCCc1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Why does Guideline 5 suggest converting a target into an O-based functional group before disconnecting C–C bonds?",
+"hi": "Guideline 5, C–C bonds तोड़ने से पहले target को O-based functional group में बदलने का सुझाव क्यों देती है?"
+},
+"steps": [
+{
+"en": "Most reliable C–C bond-forming reactions use carbonyl compounds.",
+"hi": "ज़्यादातर reliable C–C bond बनाने वाली reactions, carbonyl compounds इस्तेमाल करती हैं।"
+},
+{
+"en": "Alkenes, amines and halides can be made from alcohols or ketones by FGI.",
+"hi": "Alkenes, amines और halides, FGI से alcohols या ketones से बनाए जा सकते हैं।"
+},
+{
+"en": "So FGI to an O-group opens up enolate and Grignard disconnections.",
+"hi": "इसलिए O-group तक FGI, enolate और Grignard disconnections खोलता है।"
+}
+],
+"a": {
+"en": "Carbonyl-based chemistry is the most reliable for C–C bonds.",
+"hi": "C–C bonds के लिए carbonyl-based chemistry सबसे reliable है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-Oct-4-ene is best planned by FGI to:",
+"hi": "(Z)-Oct-4-ene की योजना सबसे अच्छी तरह किस तक FGI से बनती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Oct-4-yne, then Lindlar hydrogenation.",
+"hi": "Oct-4-yne, फिर Lindlar hydrogenation।"
+}
+],
+"why_not": {
+"en": "B, A: elimination gives E/Z and regio mixtures. D: no direct route.",
+"hi": "B, A: elimination, E/Z और regio mixtures देता है। D: कोई सीधा रास्ता नहीं।"
+},
+"options": [
+{
+"en": "4-bromooctane",
+"hi": "4-bromooctane"
+},
+{
+"en": "octan-4-ol",
+"hi": "octan-4-ol"
+},
+{
+"en": "oct-4-yne",
+"hi": "oct-4-yne"
+},
+{
+"en": "octan-4-one",
+"hi": "octan-4-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl acetoacetate is used as the synthetic equivalent of which synthon?",
+"hi": "Ethyl acetoacetate किस synthon का synthetic equivalent है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "⁻CH₂COCH₃ (acetone enolate), after alkylation and decarboxylation.",
+"hi": "⁻CH₂COCH₃ (acetone enolate), alkylation और decarboxylation के बाद।"
+}
+],
+"why_not": {
+"en": "A is malonate's role (as ⁻CH₂CO₂H). B, D: wrong polarity.",
+"hi": "A, malonate की भूमिका है (⁻CH₂CO₂H के रूप में)। B, D: गलत polarity।"
+},
+"options": [
+{
+"en": "⁻CH₂CO₂Et",
+"hi": "⁻CH₂CO₂Et"
+},
+{
+"en": "CH₃CO⁺",
+"hi": "CH₃CO⁺"
+},
+{
+"en": "⁻CH₂COCH₃",
+"hi": "⁻CH₂COCH₃"
+},
+{
+"en": "⁺CH₂COCH₃",
+"hi": "⁺CH₂COCH₃"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Before attempting C–C disconnections, unusual functional groups (halides, phosphonates) are often converted to oxygen-based groups.\nReason (R): O-based groups are easily interconverted and support many C–C bond-forming reactions.",
+"hi": "Assertion (A): C–C disconnections से पहले असामान्य functional groups (halides, phosphonates) को अक्सर oxygen-based groups में बदला जाता है।\nReason (R): O-based groups आसानी से interconvert होते हैं और कई C–C bond-forming reactions संभव करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked (Guideline 5).",
+"hi": "दोनों सही और जुड़े (Guideline 5)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Diethyl malonate is alkylated with 1-bromobutane, hydrolysed and decarboxylated. How many carbon atoms does the carboxylic acid product contain?",
+"hi": "Diethyl malonate को 1-bromobutane से alkylate, hydrolyse और decarboxylate किया जाता है। Carboxylic acid product में कितने carbon atoms हैं?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "BuCH₂CO₂H = hexanoic acid: 4 + 2 = 6.",
+"hi": "BuCH₂CO₂H = hexanoic acid: 4 + 2 = 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hexan-2-one is best made from ethyl acetoacetate and:",
+"hi": "Hexan-2-one, ethyl acetoacetate और किससे सबसे अच्छा बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "PrBr, then hydrolysis/decarboxylation.",
+"hi": "PrBr, फिर hydrolysis/decarboxylation।"
+}
+],
+"why_not": {
+"en": "A gives heptan-2-one. B gives pentan-2-one. D gives butan-2-one.",
+"hi": "A, heptan-2-one देता है। B, pentan-2-one। D, butan-2-one।"
+},
+"options": [
+{
+"en": "BuBr",
+"hi": "BuBr"
+},
+{
+"en": "EtBr",
+"hi": "EtBr"
+},
+{
+"en": "PrBr",
+"hi": "PrBr"
+},
+{
+"en": "MeI",
+"hi": "MeI"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-Dec-5-ene is best made from dec-5-yne with:",
+"hi": "(E)-Dec-5-ene, dec-5-yne से किससे सबसे अच्छा बनता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Na/NH₃ → E.",
+"hi": "Na/NH₃ → E।"
+}
+],
+"why_not": {
+"en": "A gives Z. C gives the alkane. D adds HBr.",
+"hi": "A, Z देता है। C, alkane देता है। D, HBr जोड़ता है।"
+},
+"options": [
+{
+"en": "H₂, Lindlar",
+"hi": "H₂, Lindlar"
+},
+{
+"en": "Na, NH₃(l)",
+"hi": "Na, NH₃(l)"
+},
+{
+"en": "H₂, Pd/C",
+"hi": "H₂, Pd/C"
+},
+{
+"en": "HBr",
+"hi": "HBr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The malonic ester synthesis gives:",
+"hi": "Malonic ester synthesis देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Substituted acetic acids.",
+"hi": "Substituted acetic acids।"
+}
+],
+"why_not": {
+"en": "A is the acetoacetate synthesis. B and C are not.",
+"hi": "A, acetoacetate synthesis है। B और C नहीं।"
+},
+"options": [
+{
+"en": "methyl ketones",
+"hi": "methyl ketones"
+},
+{
+"en": "aldehydes",
+"hi": "aldehydes"
+},
+{
+"en": "amines",
+"hi": "amines"
+},
+{
+"en": "substituted acetic acids",
+"hi": "substituted acetic acids"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CH₃C≡CCH₂CH₂OH ⇒ ?",
+"hi": "CH₃C≡CCH₂CH₂OH ⇒ ?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Propynyl anion + ethylene oxide.",
+"hi": "Propynyl anion + ethylene oxide।"
+}
+],
+"why_not": {
+"en": "B, C and D don't make the right bond.",
+"hi": "B, C और D सही bond नहीं बनाते।"
+},
+"options": [
+{
+"en": "acetylene + propan-1-ol",
+"hi": "acetylene + propan-1-ol"
+},
+{
+"en": "propyne + ethanol",
+"hi": "propyne + ethanol"
+},
+{
+"en": "but-2-yne + CH₂O",
+"hi": "but-2-yne + CH₂O"
+},
+{
+"en": "propynyllithium + ethylene oxide",
+"hi": "propynyllithium + ethylene oxide"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The most important reactions in synthesis build the carbon skeleton, so C–C disconnections are the heart of retrosynthesis. They follow the same rules: use a functional group to show where to cut, and make sure the cut matches a reliable reaction. The simplest case is a one-group C–C disconnection next to a functional group that makes the neighbouring carbon nucleophilic. Alkynes are the classic example. Terminal alkynes are deprotonated by NaNH₂ or BuLi, and the alkynyl anions are alkylated by primary alkyl halides and open epoxides, so any bond next to a C≡C is a candidate disconnection.",
+"hi": "Synthesis की सबसे महत्वपूर्ण reactions, carbon skeleton बनाती हैं, इसलिए C–C disconnections, retrosynthesis का दिल हैं। ये उन्हीं नियमों का पालन करते हैं: कहाँ काटना है यह दिखाने के लिए functional group use कीजिए, और पक्का कीजिए कि cut किसी भरोसेमंद reaction से मेल खाए। सबसे सरल मामला, ऐसे functional group के बगल में one-group C–C disconnection है जो पड़ोसी carbon को nucleophilic बनाता है। Alkynes classic उदाहरण हैं। Terminal alkynes, NaNH₂ या BuLi से deprotonate होते हैं, और alkynyl anions, primary alkyl halides से alkylate होते हैं और epoxides खोलते हैं, इसलिए C≡C के बगल का कोई भी bond, disconnection का उम्मीदवार है।"
+},
+{
+"en": "Alkynes are doubly useful because they can be reduced to either Z-alkenes (Lindlar) or E-alkenes (Na/NH₃), as in ORG-24. A target containing an isolated double bond and no other handle is therefore best approached by FGI to the alkyne. (Z)-Hex-3-en-1-ol, the 'leaf alcohol' responsible for the smell of cut grass, illustrates this. FGI gives hex-3-yn-1-ol, whose OH and alkyne are 1,2-related through the CH₂CH₂ unit. The C–C disconnection therefore uses ethylene oxide as the a² reagent and the anion of but-1-yne as the nucleophile, and but-1-yne itself comes from acetylene and ethyl bromide. Insect pheromones with E or Z alkenes are often planned this way, protecting hydroxy groups as THP ethers during the alkylation.",
+"hi": "Alkynes दोहरे उपयोगी हैं क्योंकि इन्हें Z-alkenes (Lindlar) या E-alkenes (Na/NH₃) दोनों तक reduce किया जा सकता है, जैसा ORG-24 में। इसलिए isolated double bond वाले और किसी दूसरे handle के बिना target पर alkyne तक FGI से पहुँचना सबसे अच्छा है। (Z)-Hex-3-en-1-ol, कटी घास की गंध वाला 'leaf alcohol', यह दिखाता है। FGI से hex-3-yn-1-ol मिलता है, जिसके OH और alkyne, CH₂CH₂ unit से 1,2-related हैं। इसलिए C–C disconnection, ethylene oxide को a² reagent और but-1-yne के anion को nucleophile के रूप में use करता है, और but-1-yne खुद acetylene और ethyl bromide से आता है। E या Z alkenes वाले insect pheromones की योजना अक्सर इसी तरह बनाई जाती है, alkylation के दौरान hydroxy groups को THP ethers के रूप में protect करते हुए।"
+},
+{
+"en": "Carbonyl groups make their α-carbon nucleophilic, so a bond between the α-carbon and an alkyl group can be disconnected to an enolate (a d² synthon) and an alkyl halide. We call this a 1,2 C–C disconnection because the new bond is two atoms from the carbonyl carbon (counting C=O as 1). Ethyl 2-phenylbutanoate, for example, comes from the enolate of ethyl phenylacetate (LDA or NaOEt) and ethyl bromide. All the rules of ORG-22 apply: the electrophile must be good for SN2, and unsymmetrical ketones need regiocontrol. When control is needed, a 1,3-dicarbonyl compound is the reagent of choice. Ethyl acetoacetate is the synthetic equivalent of the acetone enolate CH₃COCH₂⁻, and diethyl malonate of the acetic acid enolate ⁻CH₂CO₂H. Alkylation (NaOEt) is followed by hydrolysis and decarboxylation.",
+"hi": "Carbonyl groups अपने α-carbon को nucleophilic बनाते हैं, इसलिए α-carbon और alkyl group के बीच bond, enolate (d² synthon) और alkyl halide में disconnect किया जा सकता है। इसे 1,2 C–C disconnection कहते हैं क्योंकि नया bond, carbonyl carbon से दो atoms दूर है (C=O को 1 गिनकर)। जैसे ethyl 2-phenylbutanoate, ethyl phenylacetate के enolate (LDA या NaOEt) और ethyl bromide से आता है। ORG-22 के सभी नियम लागू होते हैं: electrophile, SN2 के लिए अच्छा होना चाहिए, और unsymmetrical ketones को regiocontrol चाहिए। जब नियंत्रण चाहिए, तो 1,3-dicarbonyl compound पसंदीदा reagent है। Ethyl acetoacetate, acetone enolate CH₃COCH₂⁻ का synthetic equivalent है, और diethyl malonate, acetic acid enolate ⁻CH₂CO₂H का। Alkylation (NaOEt) के बाद hydrolysis और decarboxylation होता है।"
+},
+{
+"en": "When the functional group in the target is not one that helps C–C disconnection (a phosphonate, a halide, a sulfide, an alkene with no handle), convert it to an oxygen-based group at the same oxidation level. Alcohols, aldehydes, ketones, esters and acids are easily interconverted by oxidation and reduction, are easily turned into leaving groups (OTs, Br), and support the widest range of C–C bond-forming reactions. So a cyclic phosphonate is disconnected back to a diol, the diol is converted by FGI into a diester, and the diester is recognized as a dialkylated malonate. This is Guideline 5: convert to oxygen-based functional groups to make C–C disconnections easier.",
+"hi": "जब target का functional group, C–C disconnection में मदद करने वाला न हो (phosphonate, halide, sulfide, बिना handle का alkene), तो उसे उसी oxidation level के oxygen-based group में बदलिए। Alcohols, aldehydes, ketones, esters और acids, oxidation और reduction से आसानी से एक-दूसरे में बदलते हैं, आसानी से leaving groups (OTs, Br) में बदलते हैं, और C–C bond बनाने वाली reactions की सबसे बड़ी श्रृंखला संभव करते हैं। इसलिए cyclic phosphonate को वापस diol तक disconnect किया जाता है, diol को FGI से diester में बदला जाता है, और diester को dialkylated malonate के रूप में पहचाना जाता है। यह Guideline 5 है: C–C disconnections आसान बनाने के लिए oxygen-based functional groups में बदलिए।"
+}
+],
+"fig": "r07_alkynes",
+"key": {
+"en": "One-group C–C disconnections: next to an alkyne (alkynyl anion + RX or epoxide; FGI alkene ⇐ alkyne); α to a carbonyl (enolate + RX; acetoacetate and malonate as controlled equivalents). Guideline 5: convert unusual groups to O-based groups first.",
+"hi": "One-group C–C disconnections: alkyne के बगल में (alkynyl anion + RX या epoxide; FGI alkene ⇐ alkyne); carbonyl के α पर (enolate + RX; नियंत्रित equivalents के रूप में acetoacetate और malonate)। Guideline 5: पहले असामान्य groups को O-based groups में बदलिए।"
+},
+"figs": [
+"r07_alkynes",
+"q04_alkynide_epoxide_mech",
+"r08_enolate_alkylation"
+]
+}
+]
+},
+"ORG-25-07": {
+"examples": [
+{
+"q": {
+"en": "Analyse 2-phenylbutan-2-ol. Give two Grignard routes.",
+"hi": "2-Phenylbutan-2-ol का analysis कीजिए। दो Grignard रास्ते बताइए।"
+},
+"steps": [
+{
+"en": "Disconnect any C–C bond to the carbinol carbon.",
+"hi": "Carbinol carbon से कोई भी C–C bond तोड़िए।"
+},
+{
+"en": "Route a: PhMgBr + butan-2-one.",
+"hi": "Route a: PhMgBr + butan-2-one।"
+},
+{
+"en": "Route b: EtMgBr + acetophenone (or MeMgBr + propiophenone).",
+"hi": "Route b: EtMgBr + acetophenone (या MeMgBr + propiophenone)।"
+}
+],
+"a": {
+"en": "Several 1,1 disconnections; choose the cheapest ketone.",
+"hi": "कई 1,1 disconnections; सबसे सस्ता ketone चुनिए।"
+},
+"mols": [
+[
+"CCC(C)(O)c1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Analyse triphenylmethanol using an ester.",
+"hi": "Ester से triphenylmethanol का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Two identical groups (Ph) on the carbinol carbon suggest an ester.",
+"hi": "Carbinol carbon पर दो समान groups (Ph), ester का संकेत देते हैं।"
+},
+{
+"en": "Ph₃COH ⇒ 2 PhMgBr + PhCO₂Me.",
+"hi": "Ph₃COH ⇒ 2 PhMgBr + PhCO₂Me।"
+},
+{
+"en": "The ketone formed first reacts again.",
+"hi": "पहले बना ketone फिर react करता है।"
+}
+],
+"a": {
+"en": "Methyl benzoate + 2 PhMgBr.",
+"hi": "Methyl benzoate + 2 PhMgBr।"
+},
+"mols": [
+[
+"OC(c1ccccc1)(c1ccccc1)c1ccccc1",
+"Ph₃COH"
+]
+]
+},
+{
+"q": {
+"en": "Make 1-phenylpentan-1-one using a Grignard without over-addition.",
+"hi": "Over-addition के बिना Grignard से 1-phenylpentan-1-one बनाइए।"
+},
+"steps": [
+{
+"en": "Option 1: BuMgBr + PhCHO → alcohol, then oxidize (PCC or Swern).",
+"hi": "Option 1: BuMgBr + PhCHO → alcohol, फिर oxidise (PCC या Swern)।"
+},
+{
+"en": "Option 2: BuMgBr + the Weinreb amide PhCON(OMe)Me.",
+"hi": "Option 2: BuMgBr + Weinreb amide PhCON(OMe)Me।"
+},
+{
+"en": "The Weinreb chelate stops at the ketone.",
+"hi": "Weinreb chelate, ketone पर रुकता है।"
+}
+],
+"a": {
+"en": "Alcohol + oxidation, or Weinreb amide.",
+"hi": "Alcohol + oxidation, या Weinreb amide।"
+},
+"mols": [
+[
+"CCCCC(=O)c1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Is 2-methylpentan-2-ol best made from two readily available pieces? Suggest them.",
+"hi": "क्या 2-methylpentan-2-ol को दो आसानी से मिलने वाले टुकड़ों से बनाना सबसे अच्छा है? उन्हें सुझाइए।"
+},
+"steps": [
+{
+"en": "Disconnect at the tertiary carbinol carbon.",
+"hi": "Tertiary carbinol carbon पर तोड़िए।"
+},
+{
+"en": "PrMgBr + acetone: both cheap, small (≤ 6 C, one FG).",
+"hi": "PrMgBr + acetone: दोनों सस्ते, छोटे (≤ 6 C, एक FG)।"
+},
+{
+"en": "Or 2 MeMgBr + ethyl butanoate.",
+"hi": "या 2 MeMgBr + ethyl butanoate।"
+}
+],
+"a": {
+"en": "PrMgBr + acetone.",
+"hi": "PrMgBr + acetone।"
+},
+"mols": [
+[
+"CCCC(C)(C)O",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Which of these are typical available starting materials: cyclohexanone, bromobenzene, 4-methyl-3-propylheptanal?",
+"hi": "इनमें से कौन से सामान्य उपलब्ध starting materials हैं: cyclohexanone, bromobenzene, 4-methyl-3-propylheptanal?"
+},
+"steps": [
+{
+"en": "Cyclohexanone: 5–8 ring with one FG: available.",
+"hi": "Cyclohexanone: एक FG वाली 5–8 ring: उपलब्ध।"
+},
+{
+"en": "Bromobenzene: simple aromatic: available.",
+"hi": "Bromobenzene: सरल aromatic: उपलब्ध।"
+},
+{
+"en": "The branched C₁₁ aldehyde: not a stock chemical; must be made.",
+"hi": "Branched C₁₁ aldehyde: stock chemical नहीं; बनाना पड़ेगा।"
+}
+],
+"a": {
+"en": "First two yes; the third must be synthesized.",
+"hi": "पहले दो हाँ; तीसरे को synthesize करना होगा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse 1-cyclohexylethanol and choose starting materials.",
+"hi": "1-Cyclohexylethanol का analysis कीजिए और starting materials चुनिए।"
+},
+"steps": [
+{
+"en": "Disconnect the C–C bond to CH₃: MeMgBr + cyclohexanecarbaldehyde.",
+"hi": "CH₃ से C–C bond तोड़िए: MeMgBr + cyclohexanecarbaldehyde।"
+},
+{
+"en": "Or cyclohexylMgBr (from bromocyclohexane) + ethanal.",
+"hi": "या cyclohexylMgBr (bromocyclohexane से) + ethanal।"
+},
+{
+"en": "Both sets are commercially available.",
+"hi": "दोनों sets व्यावसायिक रूप से उपलब्ध हैं।"
+}
+],
+"a": {
+"en": "c-HexMgBr + MeCHO (or MeMgBr + c-HexCHO).",
+"hi": "c-HexMgBr + MeCHO (या MeMgBr + c-HexCHO)।"
+},
+"mols": [
+[
+"CC(O)C1CCCCC1",
+"TM"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Triphenylmethanol is most simply made from:",
+"hi": "Triphenylmethanol सबसे सरलता से बनता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Methyl benzoate + 2 PhMgBr.",
+"hi": "Methyl benzoate + 2 PhMgBr।"
+}
+],
+"why_not": {
+"en": "A gives Ph₂CHOH. C, D: no.",
+"hi": "A, Ph₂CHOH देता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "benzaldehyde + PhMgBr",
+"hi": "benzaldehyde + PhMgBr"
+},
+{
+"en": "methyl benzoate + 2 PhMgBr",
+"hi": "methyl benzoate + 2 PhMgBr"
+},
+{
+"en": "benzene + CCl₄",
+"hi": "benzene + CCl₄"
+},
+{
+"en": "toluene + oxidant",
+"hi": "toluene + oxidant"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is PhCOCl + EtMgBr a poor route to propiophenone (PhCOEt)?",
+"hi": "Propiophenone (PhCOEt) तक PhCOCl + EtMgBr खराब रास्ता क्यों है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The ketone formed reacts with more Grignard → tertiary alcohol.",
+"hi": "बना ketone, और Grignard से react करता है → tertiary alcohol।"
+}
+],
+"why_not": {
+"en": "B, C, A: false.",
+"hi": "B, C, A: गलत।"
+},
+"options": [
+{
+"en": "PhCOCl is not available",
+"hi": "PhCOCl is not available"
+},
+{
+"en": "Grignard reagents do not react with acyl chlorides",
+"hi": "Grignard reagents do not react with acyl chlorides"
+},
+{
+"en": "EtMgBr cannot be made",
+"hi": "EtMgBr cannot be made"
+},
+{
+"en": "the ketone reacts further to give a tertiary alcohol",
+"hi": "the ketone reacts further to give a tertiary alcohol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hexan-2-one is a reasonable starting material to assume is commercially available.\nReason (R): Compounds with up to about six carbon atoms and one functional group are usually available.",
+"hi": "Assertion (A): Hexan-2-one को व्यावसायिक रूप से उपलब्ध मानना उचित है।\nReason (R): लगभग छह carbon atoms तक और एक functional group वाले compounds आम तौर पर उपलब्ध होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Phenylethanol, PhCH₂CH₂OH, can be made in one step from PhMgBr and:",
+"hi": "2-Phenylethanol, PhCH₂CH₂OH, PhMgBr और किससे एक step में बन सकता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ethylene oxide (adds CH₂CH₂OH).",
+"hi": "Ethylene oxide (CH₂CH₂OH जोड़ता है)।"
+}
+],
+"why_not": {
+"en": "A gives PhCH₂OH; B gives PhCH(OH)CH₃; C gives Ph₂CHOH.",
+"hi": "A, PhCH₂OH देता है; B, PhCH(OH)CH₃; C, Ph₂CHOH।"
+},
+"options": [
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "ethyl formate",
+"hi": "ethyl formate"
+},
+{
+"en": "ethylene oxide",
+"hi": "ethylene oxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Triphenylmethanol can be made from methyl benzoate and:",
+"hi": "Triphenylmethanol, methyl benzoate और किससे बन सकता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "2 equiv PhMgBr.",
+"hi": "2 equiv PhMgBr।"
+}
+],
+"why_not": {
+"en": "A stops nowhere useful (mixture). C is unclear. D is not a nucleophile.",
+"hi": "A, mixture देता है। C अस्पष्ट है। D, nucleophile नहीं।"
+},
+"options": [
+{
+"en": "1 equiv PhMgBr",
+"hi": "1 equiv PhMgBr"
+},
+{
+"en": "2 equiv PhMgBr",
+"hi": "2 equiv PhMgBr"
+},
+{
+"en": "PhLi then H₂O only once",
+"hi": "PhLi then H₂O only once"
+},
+{
+"en": "PhCHO",
+"hi": "PhCHO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ketone RCOR′ is made from a Grignard without over-addition using:",
+"hi": "Over-addition के बिना Grignard से ketone RCOR′ किससे बनाते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A Weinreb amide.",
+"hi": "Weinreb amide।"
+}
+],
+"why_not": {
+"en": "A and B over-add. C gives an alcohol.",
+"hi": "A और B, over-add करते हैं। C, alcohol देता है।"
+},
+"options": [
+{
+"en": "an ester",
+"hi": "an ester"
+},
+{
+"en": "an acid chloride at 25 °C",
+"hi": "an acid chloride at 25 °C"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "a Weinreb amide",
+"hi": "a Weinreb amide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Methylpentan-2-ol ⇒ ?",
+"hi": "2-Methylpentan-2-ol ⇒ ?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PrMgBr + acetone.",
+"hi": "PrMgBr + acetone।"
+}
+],
+"why_not": {
+"en": "A, C and D give secondary alcohols or the wrong skeleton.",
+"hi": "A, C और D, secondary alcohols या गलत skeleton देते हैं।"
+},
+"options": [
+{
+"en": "MeMgBr + pentanal",
+"hi": "MeMgBr + pentanal"
+},
+{
+"en": "PrMgBr + acetone",
+"hi": "PrMgBr + acetone"
+},
+{
+"en": "EtMgBr + propanal",
+"hi": "EtMgBr + propanal"
+},
+{
+"en": "PrMgBr + ethanal",
+"hi": "PrMgBr + ethanal"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many equivalents of PhMgBr react with one equivalent of methyl benzoate to give Ph₃COH?",
+"hi": "Ph₃COH देने के लिए methyl benzoate के एक equivalent से PhMgBr के कितने equivalents react करते हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two.",
+"hi": "दो।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The opposite polarity, a carbon nucleophile adding to a carbon electrophile in the target's functional group, gives C–C disconnections of alcohols. An alcohol carbon was once a carbonyl carbon, and the bond from it to one of its alkyl groups could have been made by adding an organometallic reagent (RMgX, RLi) to an aldehyde, ketone or ester. Because the bond broken is attached to the carbon bearing the OH, we call it a 1,1 C–C disconnection. For example, 2-methyl-1-phenylpropan-2-ol (a fragrance with a lilac note, useful in soap because, unlike aldehyde perfumes, it is stable to alkali) is disconnected to benzylmagnesium chloride and acetone.",
+"hi": "उलटी polarity, यानी target के functional group के carbon electrophile में carbon nucleophile का जुड़ना, alcohols के C–C disconnections देती है। Alcohol carbon कभी carbonyl carbon था, और उससे एक alkyl group तक का bond, aldehyde, ketone या ester में organometallic reagent (RMgX, RLi) जोड़कर बना हो सकता है। क्योंकि टूटा bond, OH वाले carbon से जुड़ा है, इसे 1,1 C–C disconnection कहते हैं। जैसे 2-methyl-1-phenylpropan-2-ol (lilac note वाली fragrance, soap में उपयोगी क्योंकि aldehyde perfumes के विपरीत यह alkali में stable है), benzylmagnesium chloride और acetone तक disconnect होता है।"
+},
+{
+"en": "A tertiary alcohol with three different groups has three possible 1,1 disconnections, and each gives a valid Grignard route. 2-Phenylbutan-2-ol can come from PhMgBr + butan-2-one, EtMgBr + acetophenone, or MeMgBr + propiophenone. The choice is made on practical grounds: which starting materials are cheapest and most available, and which addition is least hindered. When two groups on the carbinol carbon are identical, an ester and two equivalents of Grignard reagent are often best. Triphenylmethanol comes from methyl benzoate and 2 PhMgBr, and a diaryl alkyl carbinol from an alkyl ester and 2 ArMgBr.",
+"hi": "तीन अलग groups वाले tertiary alcohol के तीन संभव 1,1 disconnections हैं, और हर एक मान्य Grignard route देता है। 2-Phenylbutan-2-ol, PhMgBr + butan-2-one, EtMgBr + acetophenone, या MeMgBr + propiophenone से आ सकता है। चुनाव व्यावहारिक आधार पर होता है: कौन-से starting materials सबसे सस्ते और उपलब्ध हैं, और कौन-सा addition सबसे कम hindered है। जब carbinol carbon पर दो groups एक जैसे हों, तो ester और दो equivalents Grignard reagent अक्सर सबसे अच्छे हैं। Triphenylmethanol, methyl benzoate और 2 PhMgBr से आता है, और diaryl alkyl carbinol, alkyl ester और 2 ArMgBr से।"
+},
+{
+"en": "Ketones are trickier. A disconnection of a ketone to an acyl chloride or ester plus RMgX is unreliable, because the ketone formed reacts faster than the ester and a second equivalent adds. Two solutions are FGI to the secondary alcohol (disconnect as aldehyde + RMgX, then oxidize in the forward direction), or a special acylating agent such as a Weinreb amide or a nitrile (ORG-09). For aldehydes, a primary alcohol RCH₂OH can come from RMgX and formaldehyde, and RCH₂CH₂OH from RMgX and ethylene oxide.",
+"hi": "Ketones ज़्यादा कठिन हैं। Ketone को acyl chloride या ester + RMgX में disconnect करना भरोसेमंद नहीं है, क्योंकि बना ketone, ester से तेज़ react करता है और दूसरा equivalent जुड़ जाता है। दो समाधान हैं: secondary alcohol तक FGI (aldehyde + RMgX में disconnect, फिर forward में oxidize), या Weinreb amide या nitrile जैसा ख़ास acylating agent (ORG-09)। Aldehydes के लिए, primary alcohol RCH₂OH, RMgX और formaldehyde से, और RCH₂CH₂OH, RMgX और ethylene oxide से आ सकता है।"
+},
+{
+"en": "How do you know when to stop? The aim of retrosynthesis is to reach starting materials that can be bought. A practical rule of thumb: compounds with up to about six carbons and one functional group (alcohol, aldehyde, ketone, acid, amine, alkene, alkyl halide) are usually available. So are straight-chain compounds with these groups up to eight or more carbons, cyclic ketones and alcohols with five to eight ring atoms, simple aromatics (benzene, toluene, phenol, aniline, anisole, benzaldehyde, benzoic acid and their simple substituted versions), and common bifunctional reagents (malonates, acetoacetate, acrylates, MVK, epichlorohydrin, succinic and maleic anhydride, 1,2-dibromoethane). A supplier's catalogue, searchable by structure, gives the definitive answer.",
+"hi": "कब रुकना है यह कैसे जानें? Retrosynthesis का लक्ष्य, खरीदे जा सकने वाले starting materials तक पहुँचना है। व्यावहारिक नियम: लगभग छह carbons तक और एक functional group (alcohol, aldehyde, ketone, acid, amine, alkene, alkyl halide) वाले compounds आम तौर पर उपलब्ध हैं। इन groups वाले आठ या ज़्यादा carbons तक के straight-chain compounds भी, पाँच से आठ ring atoms वाले cyclic ketones और alcohols, simple aromatics (benzene, toluene, phenol, aniline, anisole, benzaldehyde, benzoic acid और उनके सरल substituted रूप), और आम bifunctional reagents (malonates, acetoacetate, acrylates, MVK, epichlorohydrin, succinic और maleic anhydride, 1,2-dibromoethane)। Structure से खोजा जा सकने वाला supplier's catalogue, निश्चित उत्तर देता है।"
+}
+],
+"fig": "r09_grignard_11",
+"key": {
+"en": "1,1 C–C: disconnect the bond from the carbinol carbon to an R group ⇒ RMgX/RLi + C=O (aldehyde, ketone; ester for two identical R). Make ketones via the alcohol (then oxidize) or a Weinreb amide. Stop at commercially available compounds (≤ 6 C, one functional group, simple aromatics).",
+"hi": "1,1 C–C: carbinol carbon से R group तक का bond disconnect कीजिए ⇒ RMgX/RLi + C=O (aldehyde, ketone; दो एक जैसे R के लिए ester)। Ketones, alcohol (फिर oxidize) या Weinreb amide से बनाइए। व्यावसायिक रूप से उपलब्ध compounds पर रुकिए (≤ 6 C, एक functional group, simple aromatics)।"
+},
+"figs": [
+"r09_grignard_11",
+"q05_grignard_mech"
+]
+}
+]
+},
+"ORG-25-08": {
+"examples": [
+{
+"q": {
+"en": "Classify these synthons: (a) ⁺C(OH)R₂ (b) ⁻CH₂COR (c) the β-carbon of an enone.",
+"hi": "इन synthons को classify कीजिए: (a) ⁺C(OH)R₂ (b) ⁻CH₂COR (c) enone का β-carbon।"
+},
+"steps": [
+{
+"en": "Number from the carbon bearing the heteroatom (C=O carbon = 1).",
+"hi": "Heteroatom वाले carbon (C=O carbon = 1) से गिनिए।"
+},
+{
+"en": "(a) acceptor at C1: a¹; (b) donor at C2 (enolate): d².",
+"hi": "(a) C1 पर acceptor: a¹; (b) C2 पर donor (enolate): d²।"
+},
+{
+"en": "(c) acceptor at C3: a³.",
+"hi": "(c) C3 पर acceptor: a³।"
+}
+],
+"a": {
+"en": "a¹ (carbonyl), d² (enolate), a³ (enone β-carbon).",
+"hi": "a¹ (carbonyl), d² (enolate), a³ (enone β-carbon)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the synthon type of an epoxide carbon, and of cyanide?",
+"hi": "Epoxide carbon और cyanide का synthon type क्या है?"
+},
+"steps": [
+{
+"en": "Counting from the C–O carbon as 1, the carbon a nucleophile attacks in an opened epoxide is C2: a².",
+"hi": "Epoxide carbon पर Nu attack करता है; यह C–O carbon के बगल का carbon है: a²।"
+},
+{
+"en": "Cyanide carbon becomes a carbonyl-level carbon (CO₂H) bearing the heteroatom: d¹.",
+"hi": "Cyanide carbon, heteroatom वाला carbonyl-level carbon (CO₂H) बनता है: d¹।"
+},
+{
+"en": "These are 'unnatural' (umpolung) synthons.",
+"hi": "ये 'unnatural' (umpolung) synthons हैं।"
+}
+],
+"a": {
+"en": "Epoxide: a²; CN⁻: d¹.",
+"hi": "Epoxide: a²; CN⁻: d¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are a¹, d² and a³ called natural synthons?",
+"hi": "a¹, d² और a³ को natural synthons क्यों कहते हैं?"
+},
+"steps": [
+{
+"en": "A carbonyl group makes its own carbon δ+ (a¹).",
+"hi": "Carbonyl group, अपने carbon को δ+ (a¹) बनाता है।"
+},
+{
+"en": "It makes the α-carbon nucleophilic via the enolate (d²).",
+"hi": "यह enolate से α-carbon को nucleophilic बनाता है (d²)।"
+},
+{
+"en": "Conjugation makes the β-carbon δ+ (a³): odd = acceptor, even = donor.",
+"hi": "Conjugation, β-carbon को δ+ बनाता है (a³): odd = acceptor, even = donor।"
+}
+],
+"a": {
+"en": "They follow the carbonyl's natural alternating polarity.",
+"hi": "ये carbonyl की प्राकृतिक बारी-बारी polarity का पालन करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse 4-hydroxy-4-phenylbutan-2-one.",
+"hi": "4-Hydroxy-4-phenylbutan-2-one का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "It is a 3-hydroxy carbonyl (1,3-diO).",
+"hi": "यह 3-hydroxy carbonyl (1,3-diO) है।"
+},
+{
+"en": "Aldol disconnection: C2–C3 bond ⇒ acetone enolate (d²) + PhCHO (a¹).",
+"hi": "Aldol disconnection: C2–C3 bond ⇒ acetone enolate (d²) + PhCHO (a¹)।"
+},
+{
+"en": "Forward: acetone + PhCHO, mild base (or LDA on acetone, then PhCHO).",
+"hi": "आगे: acetone + PhCHO, mild base (या acetone पर LDA, फिर PhCHO)।"
+}
+],
+"a": {
+"en": "Acetone + benzaldehyde (aldol).",
+"hi": "Acetone + benzaldehyde (aldol)।"
+},
+"mols": [
+[
+"CC(=O)CC(O)c1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Analyse chalcone (PhCOCH=CHPh).",
+"hi": "Chalcone (PhCOCH=CHPh) का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "α,β-Unsaturated ketone: FGI to the aldol.",
+"hi": "α,β-Unsaturated ketone: aldol तक FGI।"
+},
+{
+"en": "Disconnect C=C: acetophenone enolate + PhCHO.",
+"hi": "C=C तोड़िए: acetophenone enolate + PhCHO।"
+},
+{
+"en": "Forward: NaOH, EtOH (Claisen–Schmidt).",
+"hi": "आगे: NaOH, EtOH (Claisen–Schmidt)।"
+}
+],
+"a": {
+"en": "Acetophenone + benzaldehyde.",
+"hi": "Acetophenone + benzaldehyde।"
+},
+"mols": [
+[
+"O=C(/C=C/c1ccccc1)c1ccccc1",
+"chalcone"
+]
+]
+},
+{
+"q": {
+"en": "Analyse ethyl 3-hydroxy-3-methylbutanoate at the ester level.",
+"hi": "Ester level पर ethyl 3-hydroxy-3-methylbutanoate का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "1,3-diO at the ester level.",
+"hi": "Ester level पर 1,3-diO।"
+},
+{
+"en": "Disconnect C2–C3: ester enolate + acetone.",
+"hi": "C2–C3 तोड़िए: ester enolate + acetone।"
+},
+{
+"en": "Use the Reformatsky reagent (BrCH₂CO₂Et/Zn) or ethyl acetate + LDA.",
+"hi": "Reformatsky reagent (BrCH₂CO₂Et/Zn) या ethyl acetate + LDA इस्तेमाल कीजिए।"
+}
+],
+"a": {
+"en": "BrCH₂CO₂Et, Zn + acetone.",
+"hi": "BrCH₂CO₂Et, Zn + acetone।"
+},
+"mols": [
+[
+"CCOC(=O)CC(C)(C)O",
+"TM"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "An α,β-unsaturated ketone used as a Michael acceptor is classified as which synthon?",
+"hi": "Michael acceptor के रूप में use होने वाला α,β-unsaturated ketone किस synthon में वर्गीकृत है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Electrophilic at C3: a³.",
+"hi": "C3 पर electrophilic: a³।"
+}
+],
+"why_not": {
+"en": "A: attack at C=O. B: enolate. D: wrong polarity.",
+"hi": "A: C=O पर attack। B: enolate। D: गलत polarity।"
+},
+"options": [
+{
+"en": "a¹",
+"hi": "a¹"
+},
+{
+"en": "d²",
+"hi": "d²"
+},
+{
+"en": "a³",
+"hi": "a³"
+},
+{
+"en": "d³",
+"hi": "d³"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(E)-1,3-Diphenylprop-2-en-1-one (chalcone) is best disconnected to:",
+"hi": "(E)-1,3-Diphenylprop-2-en-1-one (chalcone) सबसे अच्छा disconnect होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α,β: acetophenone + benzaldehyde (Claisen–Schmidt).",
+"hi": "α,β: acetophenone + benzaldehyde (Claisen–Schmidt)।"
+}
+],
+"why_not": {
+"en": "A, C, D: no reliable reactions.",
+"hi": "A, C, D: भरोसेमंद reactions नहीं।"
+},
+"options": [
+{
+"en": "benzophenone + CH₂=CH₂",
+"hi": "benzophenone + CH₂=CH₂"
+},
+{
+"en": "acetophenone + benzaldehyde",
+"hi": "acetophenone + benzaldehyde"
+},
+{
+"en": "benzoyl chloride + styrene",
+"hi": "benzoyl chloride + styrene"
+},
+{
+"en": "cinnamaldehyde + benzene",
+"hi": "cinnamaldehyde + benzene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The aldol reaction produces compounds with two oxygen functions in a 1,3-relationship.\nReason (R): The aldol combines a d² synthon with an a¹ synthon.",
+"hi": "Assertion (A): Aldol reaction, 1,3-relationship में दो oxygen functions वाले compounds देती है।\nReason (R): Aldol, d² synthon को a¹ synthon से जोड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Disconnect 2-ethylhex-2-enal and explain why the forward reaction needs no special control.",
+"hi": "2-Ethylhex-2-enal को disconnect कीजिए और समझाइए कि forward reaction को कोई ख़ास नियंत्रण क्यों नहीं चाहिए।"
+},
+"answer": "Two molecules of butanal; self-condensation.",
+"steps": [
+{
+"en": "α,β disconnection across C2=C3: ⇒ butanal enolate (d², via C2) + butanal (a¹). Both partners are the same compound, so the self-aldol (NaOH) and dehydration give a single product; no cross-coupling issue arises.",
+"hi": "C2=C3 के आर-पार α,β disconnection: ⇒ butanal enolate (d², C2 से) + butanal (a¹)। दोनों partners एक ही compound हैं, इसलिए self-aldol (NaOH) और dehydration एक ही product देते हैं; कोई cross-coupling समस्या नहीं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An enolate carbon is classified as which synthon?",
+"hi": "Enolate carbon किस synthon के रूप में classify होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "d².",
+"hi": "d²।"
+}
+],
+"why_not": {
+"en": "A is the carbonyl. B is the enone β-carbon. D is acyl anion type.",
+"hi": "A, carbonyl है। B, enone β-carbon है। D, acyl anion type है।"
+},
+"options": [
+{
+"en": "a¹",
+"hi": "a¹"
+},
+{
+"en": "a³",
+"hi": "a³"
+},
+{
+"en": "d²",
+"hi": "d²"
+},
+{
+"en": "d¹",
+"hi": "d¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CH₃COCH₂CH(OH)Ph ⇒ ?",
+"hi": "CH₃COCH₂CH(OH)Ph ⇒ ?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Aldol: acetone + PhCHO.",
+"hi": "Aldol: acetone + PhCHO।"
+}
+],
+"why_not": {
+"en": "B gives a different skeleton. C is impractical. D is not an aldol pair.",
+"hi": "B अलग skeleton देता है। C अव्यावहारिक है। D, aldol pair नहीं।"
+},
+"options": [
+{
+"en": "acetaldehyde + acetophenone",
+"hi": "acetaldehyde + acetophenone"
+},
+{
+"en": "acetone + benzaldehyde",
+"hi": "acetone + benzaldehyde"
+},
+{
+"en": "PhMgBr + CH₃COCH₂CHO only",
+"hi": "PhMgBr + CH₃COCH₂CHO only"
+},
+{
+"en": "propanone + phenol",
+"hi": "propanone + phenol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The β-carbon of an α,β-unsaturated ketone is a:",
+"hi": "α,β-unsaturated ketone का β-carbon है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "a³ synthon.",
+"hi": "a³ synthon।"
+}
+],
+"why_not": {
+"en": "A is the α-carbon enolate. B is umpolung. C is like an epoxide.",
+"hi": "A, α-carbon enolate है। B, umpolung है। C, epoxide जैसा है।"
+},
+"options": [
+{
+"en": "d² synthon",
+"hi": "d² synthon"
+},
+{
+"en": "d³ synthon",
+"hi": "d³ synthon"
+},
+{
+"en": "a² synthon",
+"hi": "a² synthon"
+},
+{
+"en": "a³ synthon",
+"hi": "a³ synthon"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): α,β-Unsaturated carbonyl compounds can be disconnected like aldols.\nReason (R): They are formed by dehydration of aldols.",
+"hi": "Assertion (A): α,β-Unsaturated carbonyl compounds को aldols की तरह तोड़ा जा सकता है।\nReason (R): ये aldols के dehydration से बनते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "To discuss C–C disconnections efficiently we classify synthons by polarity and position. A synthon with a positive (electrophilic) site is an acceptor, a; one with a negative (nucleophilic) site is a donor, d. A number gives the position of the reactive site relative to the carbon bearing the functional group (that carbon is 1). A carbonyl compound attacked at C=O is an a¹ synthon. An enolate, nucleophilic at the α-carbon, is d². An epoxide (or α-halo carbonyl) is a². A Michael acceptor, electrophilic at the β-carbon, is a³. An organometallic or alkyl halide with no functional group is simply 'alkyl d' or 'alkyl a'.",
+"hi": "C–C disconnections पर कुशलता से चर्चा के लिए हम synthons को polarity और position से वर्गीकृत करते हैं। Positive (electrophilic) site वाला synthon, acceptor a है; negative (nucleophilic) site वाला donor d। एक संख्या, functional group वाले carbon (वह carbon 1 है) के सापेक्ष reactive site की position बताती है। C=O पर attack होने वाला carbonyl compound, a¹ synthon है। α-carbon पर nucleophilic enolate, d² है। Epoxide (या α-halo carbonyl), a² है। β-carbon पर electrophilic Michael acceptor, a³ है। बिना functional group का organometallic या alkyl halide, बस 'alkyl d' या 'alkyl a' है।"
+},
+{
+"en": "This shorthand strips a synthon to its essentials: its polarity and where that polarity sits relative to the functional group. The particular functional group matters less, because FGI can usually change one O-based group into another. With it we can describe the aldol reaction as d² + a¹, giving products with two oxygen functions in a 1,3-relationship. Whenever you see a 3-hydroxy carbonyl compound in a target, think aldol. The '1,3-diO' disconnection breaks the bond between C2 and C3 (α and β carbons), giving an enol or enolate and an aldehyde or ketone. The rules of ORG-23 then decide whether the forward reaction will be clean: one partner should be non-enolizable or more electrophilic, or a specific enol equivalent (lithium enolate, silyl enol ether) should be used.",
+"hi": "यह shorthand, synthon को उसकी अनिवार्य बातों तक सीमित करता है: उसकी polarity और functional group के सापेक्ष वह polarity कहाँ है। ख़ास functional group कम मायने रखता है, क्योंकि FGI आम तौर पर एक O-based group को दूसरे में बदल सकता है। इससे हम aldol reaction को d² + a¹ के रूप में बता सकते हैं, जो 1,3-relationship में दो oxygen functions वाले products देता है। जब भी target में 3-hydroxy carbonyl compound दिखे, aldol सोचिए। '1,3-diO' disconnection, C2 और C3 (α और β carbons) के बीच का bond तोड़ता है, enol या enolate और aldehyde या ketone देते हुए। फिर ORG-23 के नियम तय करते हैं कि forward reaction साफ़ होगी या नहीं: एक partner non-enolizable या ज़्यादा electrophilic होना चाहिए, या specific enol equivalent (lithium enolate, silyl enol ether) use होना चाहिए।"
+},
+{
+"en": "Because aldols dehydrate so easily, an α,β-unsaturated carbonyl compound is also an aldol product. FGI (adding water across the C=C) reveals the 1,3-diO relationship, and the two steps are often combined into one 'α,β' disconnection across the C=C. The chalcones (1,3-diaryl-prop-2-en-1-ones) disconnect to an acetophenone and a benzaldehyde, and the forward Claisen–Schmidt condensation (NaOH, EtOH) is clean because benzaldehyde cannot enolize. The same thinking applies at the ester and nitrile oxidation levels: β-hydroxy esters (Reformatsky or lithium ester enolates), α,β-unsaturated esters (Knoevenagel/Doebner, HWE) and unsaturated nitriles all come from aldol-type disconnections. Diethyl malonate is a convenient reagent for the d² 'ester enolate' synthon.",
+"hi": "क्योंकि aldols इतनी आसानी से dehydrate होते हैं, α,β-unsaturated carbonyl compound भी aldol product है। FGI (C=C पर पानी जोड़ना) 1,3-diO relationship प्रकट करता है, और दोनों steps अक्सर C=C के आर-पार एक 'α,β' disconnection में जोड़ दिए जाते हैं। Chalcones (1,3-diaryl-prop-2-en-1-ones), acetophenone और benzaldehyde में disconnect होते हैं, और forward Claisen–Schmidt condensation (NaOH, EtOH) साफ़ है क्योंकि benzaldehyde enolize नहीं हो सकता। यही सोच ester और nitrile oxidation levels पर भी लागू होती है: β-hydroxy esters (Reformatsky या lithium ester enolates), α,β-unsaturated esters (Knoevenagel/Doebner, HWE) और unsaturated nitriles सब aldol-type disconnections से आते हैं। Diethyl malonate, d² 'ester enolate' synthon के लिए सुविधाजनक reagent है।"
+},
+{
+"en": "Self-condensations are the simplest case. If both partners are the same compound, no special precautions are needed: 2-ethylhex-2-enal (from butanal, used to make the plasticizer alcohol 2-ethylhexanol) disconnects to two molecules of butanal. A related 'α,β' step from a dienone back to a ketone and an enal can be repeated along a polyene chain, which is how intermediates for carotenoids and vitamin A were built. Where the needed aldehyde enolate would be too reactive (acetaldehyde with a ketone), the step is done at the ester level (Reformatsky) and the ester is reduced to the aldehyde afterwards.",
+"hi": "Self-condensations सबसे सरल मामला हैं। अगर दोनों partners एक ही compound हों, तो कोई ख़ास सावधानी नहीं चाहिए: 2-ethylhex-2-enal (butanal से, plasticizer alcohol 2-ethylhexanol बनाने में use), butanal के दो molecules में disconnect होता है। Dienone से वापस ketone और enal तक का संबंधित 'α,β' step, polyene chain के साथ दोहराया जा सकता है, इसी तरह carotenoids और vitamin A के intermediates बनाए गए। जहाँ ज़रूरी aldehyde enolate बहुत reactive होगा (ketone के साथ acetaldehyde), वहाँ step, ester level पर किया जाता है (Reformatsky) और ester बाद में aldehyde तक reduce होता है।"
+}
+],
+"fig": "r10_synthons",
+"key": {
+"en": "Synthons: a (acceptor) or d (donor) + position number. Aldol = d² + a¹ → 1,3-diO. Disconnect 3-hydroxy carbonyls at C2–C3, and α,β-unsaturated carbonyls across the C=C ('α,β'); check that the forward aldol can be controlled.",
+"hi": "Synthons: a (acceptor) या d (donor) + position number। Aldol = d² + a¹ → 1,3-diO। 3-Hydroxy carbonyls को C2–C3 पर, और α,β-unsaturated carbonyls को C=C के आर-पार ('α,β') disconnect कीजिए; जाँचिए कि forward aldol नियंत्रित हो सकता है।"
+},
+"figs": [
+"r10_synthons",
+"r11_aldol_13"
+]
+}
+]
+},
+"ORG-25-09": {
+"examples": [
+{
+"q": {
+"en": "Analyse 3-(dimethylamino)-1-phenylpropan-1-one.",
+"hi": "3-(Dimethylamino)-1-phenylpropan-1-one का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "N and C=O are 1,3: a Mannich base.",
+"hi": "N और C=O, 1,3 हैं: Mannich base।"
+},
+{
+"en": "Disconnect: acetophenone enol + CH₂=NMe₂⁺.",
+"hi": "तोड़िए: acetophenone enol + CH₂=NMe₂⁺।"
+},
+{
+"en": "Reagents: acetophenone, CH₂O, Me₂NH·HCl.",
+"hi": "Reagents: acetophenone, CH₂O, Me₂NH·HCl।"
+}
+],
+"a": {
+"en": "Mannich reaction.",
+"hi": "Mannich reaction।"
+},
+"mols": [
+[
+"CN(C)CCC(=O)c1ccccc1",
+"Mannich base"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 1-(2-aminoethyl)cyclohexan-1-ol via a nitrile.",
+"hi": "Nitrile के ज़रिए 1-(2-aminoethyl)cyclohexan-1-ol का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "A 1,3-N,O relationship with NH₂ can come from reducing a nitrile.",
+"hi": "NH₂ वाला 1,3-N,O संबंध, nitrile reduce करने से आ सकता है।"
+},
+{
+"en": "HOC–CH₂–CN ⇒ ⁻CH₂CN + cyclohexanone.",
+"hi": "HOC–CH₂–CN ⇒ ⁻CH₂CN + cyclohexanone।"
+},
+{
+"en": "Forward: MeCN + LDA (or BuLi), cyclohexanone; then LiAlH₄ gives the 1,3-amino alcohol.",
+"hi": "आगे: MeCN + LDA (या BuLi), cyclohexanone; फिर LiAlH₄ से 1,3-amino alcohol।"
+}
+],
+"a": {
+"en": "Nitrile anion + ketone, then reduction.",
+"hi": "Nitrile anion + ketone, फिर reduction।"
+},
+"mols": [
+[
+"N#CCC1(O)CCCCC1",
+"nitrile aldol"
+],
+[
+"NCCC1(O)CCCCC1",
+"amino alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Why is venlafaxine-type structure (ArCH(CH₂NMe₂)C(OH) ring) disconnected via a nitrile?",
+"hi": "Venlafaxine-type structure को nitrile के ज़रिए क्यों तोड़ा जाता है?"
+},
+"steps": [
+{
+"en": "The CH₂NMe₂ carbon is 1,3 to the OH.",
+"hi": "CH₂NMe₂ carbon, OH के 1,3 पर है।"
+},
+{
+"en": "CH₂NR₂ ⇐ CN (reduction, then methylation).",
+"hi": "CH₂NR₂ ⇐ CN (reduction, फिर methylation)।"
+},
+{
+"en": "ArCH(CN)⁻ (from ArCH₂CN, base) adds to cyclohexanone.",
+"hi": "ArCH(CN)⁻ (ArCH₂CN, base से), cyclohexanone से जुड़ता है।"
+}
+],
+"a": {
+"en": "Arylacetonitrile anion + cyclohexanone, then reduce CN.",
+"hi": "Arylacetonitrile anion + cyclohexanone, फिर CN reduce।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Analyse 1-phenylbutane-1,3-dione.",
+"hi": "1-Phenylbutane-1,3-dione का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "1,3-Dicarbonyl: Claisen disconnection.",
+"hi": "1,3-Dicarbonyl: Claisen disconnection।"
+},
+{
+"en": "Disconnect the C2–C1 (acyl) bond: acetone enolate + PhCO₂Et.",
+"hi": "C2–C1 (acyl) bond तोड़िए: acetone enolate + PhCO₂Et।"
+},
+{
+"en": "Ethyl benzoate cannot enolize: a clean crossed Claisen (NaH or NaOEt).",
+"hi": "Ethyl benzoate enolize नहीं हो सकता: साफ़ crossed Claisen (NaH या NaOEt)।"
+}
+],
+"a": {
+"en": "Acetone + ethyl benzoate, base.",
+"hi": "Acetone + ethyl benzoate, base।"
+},
+"mols": [
+[
+"CC(=O)CC(=O)c1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 2-(3-oxobutyl)cyclohexanone.",
+"hi": "2-(3-Oxobutyl)cyclohexanone का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "The two C=O carbons are 1,5 related.",
+"hi": "दोनों C=O carbons, 1,5 related हैं।"
+},
+{
+"en": "Michael: cyclohexanone enolate (d²) + MVK (a³).",
+"hi": "Michael: cyclohexanone enolate (d²) + MVK (a³)।"
+},
+{
+"en": "Forward: the enamine or silyl enol ether of cyclohexanone + MVK.",
+"hi": "आगे: cyclohexanone का enamine या silyl enol ether + MVK।"
+}
+],
+"a": {
+"en": "Cyclohexanone (enamine) + methyl vinyl ketone.",
+"hi": "Cyclohexanone (enamine) + methyl vinyl ketone।"
+},
+"mols": [
+[
+"CC(=O)CCC1CCCCC1=O",
+"1,5-diketone"
+]
+]
+},
+{
+"q": {
+"en": "Analyse diethyl 2-(3-oxobutyl)malonate.",
+"hi": "Diethyl 2-(3-oxobutyl)malonate का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "Ketone C=O and ester C=O are 1,5 related.",
+"hi": "Ketone C=O और ester C=O, 1,5 related हैं।"
+},
+{
+"en": "Michael: malonate anion + MVK.",
+"hi": "Michael: malonate anion + MVK।"
+},
+{
+"en": "Catalytic NaOEt suffices.",
+"hi": "Catalytic NaOEt पर्याप्त है।"
+}
+],
+"a": {
+"en": "Diethyl malonate + MVK (cat. NaOEt).",
+"hi": "Diethyl malonate + MVK (cat. NaOEt)।"
+},
+"mols": [
+[
+"CCOC(=O)C(CCC(C)=O)C(=O)OCC",
+"TM"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "3-(Dimethylamino)-1-phenylpropan-1-one is made in one step by:",
+"hi": "3-(Dimethylamino)-1-phenylpropan-1-one एक step में बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mannich: acetophenone + CH₂O + Me₂NH·HCl.",
+"hi": "Mannich: acetophenone + CH₂O + Me₂NH·HCl।"
+}
+],
+"why_not": {
+"en": "A, B, D: unreliable or wrong.",
+"hi": "A, B, D: अविश्वसनीय या गलत।"
+},
+"options": [
+{
+"en": "acetophenone + Me₂NCH₂Cl, NaOEt",
+"hi": "acetophenone + Me₂NCH₂Cl, NaOEt"
+},
+{
+"en": "benzaldehyde + Me₂NCH₂CH₂MgBr",
+"hi": "benzaldehyde + Me₂NCH₂CH₂MgBr"
+},
+{
+"en": "acetophenone + formaldehyde + Me₂NH·HCl",
+"hi": "acetophenone + formaldehyde + Me₂NH·HCl"
+},
+{
+"en": "PhCOCl + Me₂NCH=CH₂",
+"hi": "PhCOCl + Me₂NCH=CH₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl 2-(3-oxobutyl)malonate is best disconnected to:",
+"hi": "Diethyl 2-(3-oxobutyl)malonate सबसे अच्छा disconnect होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1,5-diCO: diethyl malonate + methyl vinyl ketone (Michael).",
+"hi": "1,5-diCO: diethyl malonate + methyl vinyl ketone (Michael)।"
+}
+],
+"why_not": {
+"en": "A: umpolung, unnecessary. B possible but the bromo ketone eliminates to MVK anyway. C: no.",
+"hi": "A: umpolung, अनावश्यक। B संभव पर bromo ketone वैसे भी MVK में eliminate होता है। C: नहीं।"
+},
+"options": [
+{
+"en": "diethyl bromomalonate + butanone enolate",
+"hi": "diethyl bromomalonate + butanone enolate"
+},
+{
+"en": "diethyl malonate + 4-bromobutan-2-one",
+"hi": "diethyl malonate + 4-bromobutan-2-one"
+},
+{
+"en": "acetone + diethyl allylmalonate",
+"hi": "acetone + diethyl allylmalonate"
+},
+{
+"en": "diethyl malonate + methyl vinyl ketone",
+"hi": "diethyl malonate + methyl vinyl ketone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 1,3-Amino alcohols can be made from nitriles via aldol-type addition and reduction.\nReason (R): Nitrile anions add to carbonyl compounds and the C≡N group can be reduced to CH₂NH₂.",
+"hi": "Assertion (A): 1,3-Amino alcohols, aldol-type addition और reduction से nitriles से बन सकते हैं।\nReason (R): Nitrile anions, carbonyl compounds में जुड़ते हैं और C≡N group, CH₂NH₂ तक reduce हो सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked (venlafaxine).",
+"hi": "दोनों सही और जुड़े (venlafaxine)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For 1-phenylbutane-1,3-dione, the best Claisen disconnection uses:",
+"hi": "1-Phenylbutane-1,3-dione के लिए सबसे अच्छा Claisen disconnection use करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Acetone enolate + ethyl benzoate (non-enolizable ester).",
+"hi": "Acetone enolate + ethyl benzoate (non-enolizable ester)।"
+}
+],
+"why_not": {
+"en": "A, C: aldols, not 1,3-diketones. D: not a simple general method.",
+"hi": "A, C: aldols, 1,3-diketones नहीं। D: सरल सामान्य तरीका नहीं।"
+},
+"options": [
+{
+"en": "acetophenone + acetaldehyde",
+"hi": "acetophenone + acetaldehyde"
+},
+{
+"en": "acetone + ethyl benzoate",
+"hi": "acetone + ethyl benzoate"
+},
+{
+"en": "benzaldehyde + acetone",
+"hi": "benzaldehyde + acetone"
+},
+{
+"en": "benzene + diketene only",
+"hi": "benzene + diketene only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 1,5-dicarbonyl compound is best disconnected by:",
+"hi": "1,5-dicarbonyl compound सबसे अच्छी तरह किससे तोड़ा जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Michael (d² + a³).",
+"hi": "Michael (d² + a³)।"
+}
+],
+"why_not": {
+"en": "A gives 1,3-diO. C gives 1,3-diCO. D gives alkenes.",
+"hi": "A, 1,3-diO देता है। C, 1,3-diCO। D, alkenes।"
+},
+"options": [
+{
+"en": "an aldol",
+"hi": "an aldol"
+},
+{
+"en": "a Michael addition",
+"hi": "a Michael addition"
+},
+{
+"en": "a Claisen condensation",
+"hi": "a Claisen condensation"
+},
+{
+"en": "a Wittig reaction",
+"hi": "a Wittig reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhCOCH₂COCH₃ ⇒ ?",
+"hi": "PhCOCH₂COCH₃ ⇒ ?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acetone + PhCO₂Et (Claisen).",
+"hi": "Acetone + PhCO₂Et (Claisen)।"
+}
+],
+"why_not": {
+"en": "A and B are aldol pairs. D is wrong.",
+"hi": "A और B, aldol pairs हैं। D गलत है।"
+},
+"options": [
+{
+"en": "acetophenone + acetaldehyde",
+"hi": "acetophenone + acetaldehyde"
+},
+{
+"en": "benzaldehyde + acetone",
+"hi": "benzaldehyde + acetone"
+},
+{
+"en": "acetone + ethyl benzoate",
+"hi": "acetone + ethyl benzoate"
+},
+{
+"en": "PhMgBr + acetylacetone",
+"hi": "PhMgBr + acetylacetone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A β-amino ketone (Mannich base) is disconnected to:",
+"hi": "β-amino ketone (Mannich base) किसमें तोड़ा जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ketone + CH₂O + R₂NH.",
+"hi": "Ketone + CH₂O + R₂NH।"
+}
+],
+"why_not": {
+"en": "A, B and C are other disconnections.",
+"hi": "A, B और C, दूसरे disconnections हैं।"
+},
+"options": [
+{
+"en": "an amide + Grignard",
+"hi": "an amide + Grignard"
+},
+{
+"en": "an amine + alkyl halide",
+"hi": "an amine + alkyl halide"
+},
+{
+"en": "a nitrile + aldehyde",
+"hi": "a nitrile + aldehyde"
+},
+{
+"en": "a ketone, formaldehyde and an amine",
+"hi": "a ketone, formaldehyde and an amine"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In 2-(3-oxobutyl)cyclohexanone, the two carbonyl carbons have a 1,n relationship. What is n?",
+"hi": "2-(3-Oxobutyl)cyclohexanone में दोनों carbonyl carbons का 1,n संबंध है। n क्या है?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "1,5: n = 5.",
+"hi": "1,5: n = 5।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "1,3-Relationships between nitrogen and oxygen can also be disconnected in an aldol-like way. Nitrile anions (d², made with LDA or NaNH₂) add to aldehydes and ketones, and the nitrile can then be reduced to a CH₂NH₂ group. Venlafaxine, an antidepressant, is a 1,3-amino alcohol. Removing the two N-methyl groups (they can be put on at the end by Eschweiler–Clarke methylation) and converting CH₂NH₂ to C≡N by FGI reveals a nitrile 'aldol' product. That product disconnects to 4-methoxyphenylacetonitrile and cyclohexanone. In the actual synthesis the nitrile was reduced by H₂ over a rhodium catalyst. Cyanohydrins (from HCN and C=O) similarly give 1,2-amino alcohols after reduction.",
+"hi": "Nitrogen और oxygen के बीच 1,3-relationships भी aldol जैसे तरीके से disconnect की जा सकती हैं। Nitrile anions (d², LDA या NaNH₂ से बने), aldehydes और ketones में जुड़ते हैं, और फिर nitrile को CH₂NH₂ group तक reduce किया जा सकता है। Venlafaxine, एक antidepressant, 1,3-amino alcohol है। दो N-methyl groups हटाने (इन्हें आखिर में Eschweiler–Clarke methylation से लगाया जा सकता है) और FGI से CH₂NH₂ को C≡N में बदलने पर एक nitrile 'aldol' product प्रकट होता है। वह product, 4-methoxyphenylacetonitrile और cyclohexanone में disconnect होता है। असली synthesis में nitrile, rhodium catalyst पर H₂ से reduce किया गया। Cyanohydrins (HCN और C=O से) इसी तरह reduction के बाद 1,2-amino alcohols देते हैं।"
+},
+{
+"en": "The Mannich reaction gives 3-amino carbonyl compounds directly, with the dialkylamino group already in place: an enolizable ketone, formaldehyde and a secondary amine (as its hydrochloride) combine through an iminium ion (ORG-23). So a Me₂N–CH₂–CH₂–C(=O)R unit should prompt a '1,3-diX (Mannich)' disconnection at the bond between the CH₂N carbon and the α-carbon. A following 1,1 C–C step (Grignard addition to the Mannich base) turns these into 3-amino alcohols, a pattern found in antitussives and antidepressants. If the oxygen is an aryl ether that cannot be made by SNAr, disconnect on the alkyl side to a 3-chloro amine and recognize the ketone (by FGI) as a Mannich base.",
+"hi": "Mannich reaction, dialkylamino group पहले से लगे हुए 3-amino carbonyl compounds सीधे देती है: enolizable ketone, formaldehyde और secondary amine (hydrochloride के रूप में), iminium ion से मिलते हैं (ORG-23)। इसलिए Me₂N–CH₂–CH₂–C(=O)R unit, CH₂N carbon और α-carbon के बीच bond पर '1,3-diX (Mannich)' disconnection का संकेत होनी चाहिए। आगे का 1,1 C–C step (Mannich base में Grignard addition) इन्हें 3-amino alcohols में बदलता है, एक pattern जो antitussives और antidepressants में मिलता है। अगर oxygen एक aryl ether है जो SNAr से नहीं बन सकता, तो alkyl तरफ़ 3-chloro amine तक disconnect कीजिए और ketone (FGI से) को Mannich base के रूप में पहचानिए।"
+},
+{
+"en": "A 1,3-dicarbonyl compound is also d² + a¹, but now the a¹ partner is at the ester oxidation level: the forward reaction is a Claisen condensation or a C-acylation (ORG-23). With a 1,3-diketone you can usually disconnect on either side of the central CH₂. Choose the side that corresponds to the most reliable reaction (a non-enolizable ester such as a benzoate, formate, oxalate or carbonate as the acylating partner; or enamine acylation) and gives the simplest starting materials. 1-Phenylbutane-1,3-dione (benzoylacetone), for example, is made from acetone and ethyl benzoate with NaOEt or NaH. 1,3-Dicarbonyls are also hidden inside heterocycles: disconnecting the C–N bonds of a pyrimidine or pyrazole (removing guanidine, urea or hydrazine) reveals a β-keto ester or 1,3-diketone.",
+"hi": "1,3-Dicarbonyl compound भी d² + a¹ है, पर अब a¹ partner, ester oxidation level पर है: forward reaction, Claisen condensation या C-acylation है (ORG-23)। 1,3-Diketone के साथ आप आम तौर पर केंद्रीय CH₂ की किसी भी तरफ़ disconnect कर सकते हैं। वह तरफ़ चुनिए जो सबसे भरोसेमंद reaction (acylating partner के रूप में benzoate, formate, oxalate या carbonate जैसा non-enolizable ester; या enamine acylation) से मेल खाए और सबसे सरल starting materials दे। जैसे 1-phenylbutane-1,3-dione (benzoylacetone), NaOEt या NaH के साथ acetone और ethyl benzoate से बनता है। 1,3-Dicarbonyls, heterocycles के अंदर भी छिपे होते हैं: pyrimidine या pyrazole के C–N bonds disconnect करने (guanidine, urea या hydrazine हटाने) पर β-keto ester या 1,3-diketone प्रकट होता है।"
+},
+{
+"en": "Moving the acceptor one step further along gives the next 'natural' relationship. A 1,5-dicarbonyl compound disconnects (at the 2,3-bond counted from either carbonyl) to an enolate (d²) and an α,β-unsaturated carbonyl compound (a³): a Michael addition. The forward reaction works best when the donor is a stabilized enolate (malonate, acetoacetate, a β-keto ester) or an enamine, which add 1,4 rather than 1,2 (ORG-22). Diethyl 2-(3-oxobutyl)malonate, for example, comes from diethyl malonate and methyl vinyl ketone with a catalytic base. The sedative rogletimide was planned by two successive 1,5-diCO disconnections.",
+"hi": "Acceptor को एक step और आगे ले जाने पर अगली 'natural' relationship मिलती है। 1,5-Dicarbonyl compound (किसी भी carbonyl से गिने 2,3-bond पर), enolate (d²) और α,β-unsaturated carbonyl compound (a³) में disconnect होता है: Michael addition। Forward reaction सबसे अच्छी तब चलती है जब donor, stabilized enolate (malonate, acetoacetate, β-keto ester) या enamine हो, जो 1,2 की बजाय 1,4 जुड़ते हैं (ORG-22)। जैसे diethyl 2-(3-oxobutyl)malonate, catalytic base के साथ diethyl malonate और methyl vinyl ketone से आता है। Sedative rogletimide की योजना दो लगातार 1,5-diCO disconnections से बनी थी।"
+}
+],
+"fig": "r12_nitrile_mannich",
+"key": {
+"en": "1,3-N,O: Mannich (enol + CH₂=NR₂⁺) or nitrile anion + C=O then reduction. 1,3-diCO: Claisen/C-acylation (choose the more reliable side). 1,5-diCO: Michael addition of a stabilized enolate or enamine to an a³ acceptor.",
+"hi": "1,3-N,O: Mannich (enol + CH₂=NR₂⁺) या nitrile anion + C=O फिर reduction। 1,3-diCO: Claisen/C-acylation (ज़्यादा भरोसेमंद तरफ़ चुनिए)। 1,5-diCO: a³ acceptor में stabilized enolate या enamine का Michael addition।"
+},
+"figs": [
+"r12_nitrile_mannich",
+"q06_mannich_mech",
+"r13_claisen_michael"
+]
+}
+]
+},
+"ORG-25-10": {
+"examples": [
+{
+"q": {
+"en": "Why is a 1,3-diO compound easy to make from natural synthons, while a 1,2-diO compound is not?",
+"hi": "1,3-diO compound, natural synthons से बनाना आसान क्यों है, जबकि 1,2-diO नहीं?"
+},
+"steps": [
+{
+"en": "1,3: d² (enolate) + a¹ (C=O): both natural.",
+"hi": "1,3: d² (enolate) + a¹ (C=O): दोनों natural।"
+},
+{
+"en": "1,2: needs a¹ + d¹ or d² + a², so one partner must be unnatural.",
+"hi": "1,2: a¹ + d¹ या d² + a² चाहिए, इसलिए एक partner unnatural होना चाहिए।"
+},
+{
+"en": "Unnatural synthons require special reagents (umpolung).",
+"hi": "Unnatural synthons के लिए ख़ास reagents चाहिए (umpolung)।"
+}
+],
+"a": {
+"en": "Odd/even pattern: 1,3 and 1,5 natural; 1,2 and 1,4 need umpolung.",
+"hi": "Odd/even pattern: 1,3 और 1,5 natural; 1,2 और 1,4 को umpolung चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify the relationship in hexane-2,5-dione and say whether it can be made from natural synthons alone.",
+"hi": "Hexane-2,5-dione में संबंध classify कीजिए और बताइए कि क्या यह सिर्फ़ natural synthons से बन सकता है।"
+},
+"steps": [
+{
+"en": "The two C=O carbons are 1,4.",
+"hi": "दोनों C=O carbons, 1,4 हैं।"
+},
+{
+"en": "Disconnect C3–C4: d² + a² (one unnatural).",
+"hi": "C3–C4 तोड़िए: d² + a² (एक unnatural)।"
+},
+{
+"en": "So an umpolung reagent (α-halo ketone, nitroalkane, or d³) is needed.",
+"hi": "इसलिए umpolung reagent (α-halo ketone, nitroalkane, या d³) चाहिए।"
+}
+],
+"a": {
+"en": "1,4-Dicarbonyl: needs one unnatural synthon.",
+"hi": "1,4-Dicarbonyl: एक unnatural synthon चाहिए।"
+},
+"mols": [
+[
+"CC(=O)CCC(C)=O",
+"hexane-2,5-dione"
+]
+]
+},
+{
+"q": {
+"en": "Is 5-oxohexanoic acid (1,5) a 'natural' target?",
+"hi": "क्या 5-oxohexanoic acid (1,5) एक 'natural' target है?"
+},
+"steps": [
+{
+"en": "Counting from the acid carbon (C1), the ketone is at C5: a 1,5 relationship.",
+"hi": "Acid carbon (C1) से गिनने पर ketone, C5 पर है: 1,5 संबंध।"
+},
+{
+"en": "Michael: acetone enolate (d²) + acrylate (a³).",
+"hi": "Michael: acetone enolate (d²) + acrylate (a³)।"
+},
+{
+"en": "Both natural: an easy target.",
+"hi": "दोनों natural: आसान target।"
+}
+],
+"a": {
+"en": "Yes: d² + a³.",
+"hi": "हाँ: d² + a³।"
+},
+"mols": [
+[
+"CC(=O)CCCC(=O)O",
+"5-oxohexanoic acid"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 2-hydroxy-2-phenylacetic acid (mandelic acid).",
+"hi": "2-Hydroxy-2-phenylacetic acid (mandelic acid) का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "OH and CO₂H are 1,2: needs umpolung.",
+"hi": "OH और CO₂H, 1,2 हैं: umpolung चाहिए।"
+},
+{
+"en": "Cyanide is a d¹ synthon (⁻CO₂H equivalent).",
+"hi": "Cyanide, d¹ synthon है (⁻CO₂H equivalent)।"
+},
+{
+"en": "PhCHO + HCN → cyanohydrin; hydrolysis gives mandelic acid.",
+"hi": "PhCHO + HCN → cyanohydrin; hydrolysis से mandelic acid।"
+}
+],
+"a": {
+"en": "Benzaldehyde + cyanide, then hydrolysis.",
+"hi": "Benzaldehyde + cyanide, फिर hydrolysis।"
+},
+"mols": [
+[
+"OC(=O)C(O)c1ccccc1",
+"mandelic acid"
+]
+]
+},
+{
+"q": {
+"en": "Analyse 1-phenylpentane-1,4-dione.",
+"hi": "1-Phenylpentane-1,4-dione का analysis कीजिए।"
+},
+"steps": [
+{
+"en": "1,4-dicarbonyl: d² + a² (α-halo ketone).",
+"hi": "1,4-dicarbonyl: d² + a² (α-halo ketone)।"
+},
+{
+"en": "Acetone enolate equivalent (acetoacetate or enamine) + PhCOCH₂Br.",
+"hi": "Acetone enolate equivalent (acetoacetate या enamine) + PhCOCH₂Br।"
+},
+{
+"en": "Enamines avoid attack at the very reactive C=O of the bromoketone.",
+"hi": "Enamines, bromoketone के बहुत reactive C=O पर attack से बचाते हैं।"
+}
+],
+"a": {
+"en": "Ethyl acetoacetate + phenacyl bromide, then hydrolysis/−CO₂.",
+"hi": "Ethyl acetoacetate + phenacyl bromide, फिर hydrolysis/−CO₂।"
+},
+"mols": [
+[
+"CC(=O)CCC(=O)c1ccccc1",
+"TM"
+]
+]
+},
+{
+"q": {
+"en": "Give a d¹ synthon based on sulfur and one based on nitrogen.",
+"hi": "Sulfur पर आधारित एक d¹ synthon और nitrogen पर आधारित एक बताइए।"
+},
+"steps": [
+{
+"en": "Sulfur: 2-lithio-1,3-dithiane (acyl anion equivalent).",
+"hi": "Sulfur: 2-lithio-1,3-dithiane (acyl anion equivalent)।"
+},
+{
+"en": "Nitrogen: nitronate anion of a nitroalkane (C–NO₂ → C=O by Nef).",
+"hi": "Nitrogen: nitroalkane का nitronate anion (Nef से C–NO₂ → C=O)।"
+},
+{
+"en": "Also cyanide (carbon-based).",
+"hi": "Cyanide भी (carbon-based)।"
+}
+],
+"a": {
+"en": "Dithiane anion; nitronate (then Nef); CN⁻.",
+"hi": "Dithiane anion; nitronate (फिर Nef); CN⁻।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which relationship between two carbonyl groups can be made from two 'natural' synthons without umpolung?",
+"hi": "दो carbonyl groups के बीच कौन-सी relationship बिना umpolung के दो 'natural' synthons से बन सकती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Odd: 1,3 (a¹ + d²) or 1,5 (d² + a³).",
+"hi": "विषम: 1,3 (a¹ + d²) या 1,5 (d² + a³)।"
+}
+],
+"why_not": {
+"en": "A, B need umpolung; D needs ring cleavage or other tricks.",
+"hi": "A, B को umpolung चाहिए; D को ring cleavage या दूसरी तरकीबें।"
+},
+"options": [
+{
+"en": "1,2",
+"hi": "1,2"
+},
+{
+"en": "1,4",
+"hi": "1,4"
+},
+{
+"en": "1,5",
+"hi": "1,5"
+},
+{
+"en": "1,6",
+"hi": "1,6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent supplies a d¹ synthon?",
+"hi": "कौन-सा reagent d¹ synthon देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Cyanide (or a lithiated dithiane).",
+"hi": "Cyanide (या lithiated dithiane)।"
+}
+],
+"why_not": {
+"en": "B: a³. C: a². D: d².",
+"hi": "B: a³। C: a²। D: d²।"
+},
+"options": [
+{
+"en": "NaCN",
+"hi": "NaCN"
+},
+{
+"en": "methyl vinyl ketone",
+"hi": "methyl vinyl ketone"
+},
+{
+"en": "bromoacetone",
+"hi": "bromoacetone"
+},
+{
+"en": "LDA + acetone",
+"hi": "LDA + acetone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hexane-2,5-dione can be made from the enamine of acetone and bromoacetone.\nReason (R): A 1,4-dicarbonyl disconnection at the central bond requires a d² synthon and an a² synthon.",
+"hi": "Assertion (A): Hexane-2,5-dione, acetone के enamine और bromoacetone से बन सकता है।\nReason (R): केंद्रीय bond पर 1,4-dicarbonyl disconnection के लिए d² synthon और a² synthon चाहिए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Oxo-4-phenylbutanoic acid is made most directly by:",
+"hi": "4-Oxo-4-phenylbutanoic acid सबसे सीधे बनता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Friedel–Crafts acylation of benzene with succinic anhydride (disconnection outside the 1,4-unit).",
+"hi": "Succinic anhydride से benzene का Friedel–Crafts acylation (1,4-unit के बाहर disconnection)।"
+}
+],
+"why_not": {
+"en": "A: needs umpolung; C gives cinnamic acid; D: no.",
+"hi": "A: umpolung चाहिए; C, cinnamic acid देता है; D: नहीं।"
+},
+"options": [
+{
+"en": "acetophenone + acrylic acid",
+"hi": "acetophenone + acrylic acid"
+},
+{
+"en": "benzene + succinic anhydride, AlCl₃",
+"hi": "benzene + succinic anhydride, AlCl₃"
+},
+{
+"en": "benzaldehyde + malonic acid",
+"hi": "benzaldehyde + malonic acid"
+},
+{
+"en": "phenylacetic acid + acetic anhydride",
+"hi": "phenylacetic acid + acetic anhydride"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which relationship can be made using only natural synthons?",
+"hi": "कौन सा संबंध सिर्फ़ natural synthons से बन सकता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1,3 or 1,5.",
+"hi": "1,3 या 1,5।"
+}
+],
+"why_not": {
+"en": "A, C and D need an unnatural synthon.",
+"hi": "A, C और D को unnatural synthon चाहिए।"
+},
+"options": [
+{
+"en": "1,2-diol",
+"hi": "1,2-diol"
+},
+{
+"en": "1,5-dicarbonyl",
+"hi": "1,5-dicarbonyl"
+},
+{
+"en": "1,4-dicarbonyl",
+"hi": "1,4-dicarbonyl"
+},
+{
+"en": "α-hydroxy acid",
+"hi": "α-hydroxy acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Mandelic acid PhCH(OH)CO₂H ⇒ ?",
+"hi": "Mandelic acid PhCH(OH)CO₂H ⇒ ?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "PhCHO + CN⁻ (d¹).",
+"hi": "PhCHO + CN⁻ (d¹)।"
+}
+],
+"why_not": {
+"en": "A is possible but less simple. B and D don't work.",
+"hi": "A संभव है पर कम सरल। B और D काम नहीं करते।"
+},
+"options": [
+{
+"en": "PhMgBr + glyoxylic acid only",
+"hi": "PhMgBr + glyoxylic acid only"
+},
+{
+"en": "PhCH₂OH + CO₂",
+"hi": "PhCH₂OH + CO₂"
+},
+{
+"en": "PhCHO + HCN, then hydrolysis",
+"hi": "PhCHO + HCN, then hydrolysis"
+},
+{
+"en": "benzene + glycolic acid",
+"hi": "benzene + glycolic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An a² synthon reagent is:",
+"hi": "a² synthon का reagent है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α-Halo ketone or epoxide.",
+"hi": "α-Halo ketone या epoxide।"
+}
+],
+"why_not": {
+"en": "A is d². C is d¹. D is a³.",
+"hi": "A, d² है। C, d¹ है। D, a³ है।"
+},
+"options": [
+{
+"en": "an enolate",
+"hi": "an enolate"
+},
+{
+"en": "an α-bromo ketone",
+"hi": "an α-bromo ketone"
+},
+{
+"en": "a dithiane anion",
+"hi": "a dithiane anion"
+},
+{
+"en": "an enone",
+"hi": "an enone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 1,4-Dicarbonyl compounds need an umpolung step.\nReason (R): Natural synthons of a carbonyl group alternate acceptor (odd) and donor (even).",
+"hi": "Assertion (A): 1,4-Dicarbonyl compounds को umpolung step चाहिए।\nReason (R): Carbonyl group के natural synthons, acceptor (odd) और donor (even) बारी-बारी से होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Look back at the synthons used so far: a¹ (carbonyl), d² (enolate), a³ (Michael acceptor). Acceptor positions are odd and donor positions even. This alternation is the 'natural reactivity' of a carbonyl chain, because the C=O polarizes C1 positive, makes C2 nucleophilic as the enol(ate), and makes C3 electrophilic in the conjugated enone. Combining natural synthons always gives odd-numbered relationships: a¹ + d² → 1,3 and d² + a³ → 1,5. That is why 1,3- and 1,5-difunctional compounds are easy to plan.",
+"hi": "अब तक use हुए synthons पर नज़र डालिए: a¹ (carbonyl), d² (enolate), a³ (Michael acceptor)। Acceptor positions विषम हैं और donor positions सम। यह बारी-बारी, carbonyl chain की 'natural reactivity' है, क्योंकि C=O, C1 को positive polarize करता है, C2 को enol(ate) के रूप में nucleophilic बनाता है, और conjugated enone में C3 को electrophilic बनाता है। Natural synthons को जोड़ने पर हमेशा विषम relationships मिलती हैं: a¹ + d² → 1,3 और d² + a³ → 1,5। इसीलिए 1,3- और 1,5-difunctional compounds की योजना आसान है।"
+},
+{
+"en": "Even-numbered relationships, 1,2 and 1,4, cannot be made from two natural synthons. One partner must have reversed polarity, a d¹, a², d³ or a⁴ synthon, called umpolung (German for 'polarity reversal'). You have already met several umpolung reagents. Cyanide is a d¹ reagent: a carbon nucleophile that becomes a carbonyl-level carbon (CO₂H, CHO, CH₂NH₂) after hydrolysis or reduction. Lithiated 1,3-dithianes are d¹ acyl anion equivalents (ORG-24). Epoxides and α-halo carbonyl compounds are a² reagents. Nitroalkane anions and the benzoin condensation (cyanide or thiamine catalysis) provide further d¹ chemistry.",
+"hi": "सम relationships, 1,2 और 1,4, दो natural synthons से नहीं बन सकतीं। एक partner की polarity उलटी होनी चाहिए, d¹, a², d³ या a⁴ synthon, जिसे umpolung (German में 'polarity का उलटना') कहते हैं। आप कई umpolung reagents पहले देख चुके हैं। Cyanide एक d¹ reagent है: carbon nucleophile जो hydrolysis या reduction के बाद carbonyl-level carbon (CO₂H, CHO, CH₂NH₂) बनता है। Lithiated 1,3-dithianes, d¹ acyl anion equivalents हैं (ORG-24)। Epoxides और α-halo carbonyl compounds, a² reagents हैं। Nitroalkane anions और benzoin condensation (cyanide या thiamine catalysis) और d¹ chemistry देते हैं।"
+},
+{
+"en": "For 1,2-difunctional targets there are three strategies. (1) Start with the 1,2-relationship already in place: epoxides, α-halo ketones, α-amino acids, or electrophilic additions to an alkene (dihydroxylation, epoxidation, bromination). If the alkene comes from a Wittig reaction, the eventual disconnection lies between the two functionalized carbons, so a 1,2-diol can be traced back to two aldehydes via the alkene. (2) Use a¹ + d¹ with cyanide: mandelic acid is the hydrolysed cyanohydrin of benzaldehyde. A tertiary alcohol with two identical aryl groups next to a CH₂ can likewise be built by double Grignard addition to an ester whose CO₂Et came from a nitrile. (3) Use d¹ acyl anion equivalents (dithianes) with aldehydes to make α-hydroxy ketones.",
+"hi": "1,2-Difunctional targets के लिए तीन strategies हैं। (1) पहले से मौजूद 1,2-relationship से शुरू कीजिए: epoxides, α-halo ketones, α-amino acids, या alkene पर electrophilic additions (dihydroxylation, epoxidation, bromination)। अगर alkene, Wittig reaction से आए, तो आखिरी disconnection दो functionalized carbons के बीच होता है, इसलिए 1,2-diol को alkene के ज़रिए दो aldehydes तक ले जाया जा सकता है। (2) Cyanide के साथ a¹ + d¹ use कीजिए: mandelic acid, benzaldehyde का hydrolysed cyanohydrin है। CH₂ के बगल में दो एक जैसे aryl groups वाला tertiary alcohol भी, ऐसे ester में दोहरे Grignard addition से बन सकता है जिसका CO₂Et, nitrile से आया हो। (3) α-Hydroxy ketones बनाने के लिए aldehydes के साथ d¹ acyl anion equivalents (dithianes) use कीजिए।"
+},
+{
+"en": "1,4-Dicarbonyl compounds show that there is no escape from umpolung. Disconnecting the central C2–C3 bond needs d² + a²: an enolate equivalent and an α-halo carbonyl compound. The enol partner must be chosen carefully, because a simple enolate would also deprotonate or attack the bromo ketone at C=O. Enamines work well (Stork), so hexane-2,5-dione comes from the pyrrolidine enamine of acetone and bromoacetone. Disconnecting the C1–C2 bond instead needs d¹ + a³ (conjugate addition of cyanide to an enone gives a 4-oxonitrile) or a¹ + d³ (a homoenolate equivalent). The only way to avoid umpolung is to disconnect outside the 1,4-unit, when a suitable starting material already contains it. Friedel–Crafts acylation of benzene with succinic anhydride, for example, gives 4-oxo-4-phenylbutanoic acid directly.",
+"hi": "1,4-Dicarbonyl compounds दिखाते हैं कि umpolung से बचा नहीं जा सकता। केंद्रीय C2–C3 bond disconnect करने के लिए d² + a² चाहिए: enolate equivalent और α-halo carbonyl compound। Enol partner ध्यान से चुनना होगा, क्योंकि simple enolate, bromo ketone को deprotonate भी करेगा या C=O पर attack करेगा। Enamines अच्छा काम करते हैं (Stork), इसलिए hexane-2,5-dione, acetone के pyrrolidine enamine और bromoacetone से आता है। इसकी बजाय C1–C2 bond disconnect करने के लिए d¹ + a³ (enone में cyanide का conjugate addition, 4-oxonitrile देता है) या a¹ + d³ (homoenolate equivalent) चाहिए। Umpolung से बचने का एकमात्र तरीका 1,4-unit के बाहर disconnect करना है, जब कोई उपयुक्त starting material उसे पहले से रखता हो। जैसे succinic anhydride से benzene का Friedel–Crafts acylation, सीधे 4-oxo-4-phenylbutanoic acid देता है।"
+}
+],
+"fig": "r14_polarity",
+"key": {
+"en": "Natural polarity alternates (a¹, d², a³...): 1,3 and 1,5 targets need only natural synthons. 1,2 and 1,4 targets need one umpolung synthon: d¹ (CN⁻, dithiane), a² (epoxide, α-halo carbonyl), d³ (homoenolate) — or a starting material that already contains the relationship.",
+"hi": "Natural polarity बारी-बारी बदलती है (a¹, d², a³...): 1,3 और 1,5 targets को सिर्फ natural synthons चाहिए। 1,2 और 1,4 targets को एक umpolung synthon चाहिए: d¹ (CN⁻, dithiane), a² (epoxide, α-halo carbonyl), d³ (homoenolate), या ऐसा starting material जिसमें relationship पहले से हो।"
+},
+"figs": [
+"r14_polarity",
+"r15_umpolung_12",
+"q07_cyanide_mech",
+"r16_umpolung_14",
+"q08_enamine_bromoketone_mech"
+]
+}
+]
+}
+}
+}
