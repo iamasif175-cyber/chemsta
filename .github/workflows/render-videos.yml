@@ -65,7 +65,7 @@ jobs:
           ls -la
       - name: Tools
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
           pip install -q -r video/requirements.txt
           python -m playwright install --with-deps chromium > /dev/null
       - name: Render ${{ matrix.topic }} (${{ matrix.lang }})
@@ -81,6 +81,7 @@ jobs:
     needs: [plan, render]
     if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
         with:
@@ -102,7 +103,7 @@ jobs:
           gh release upload "$TAG" $FILES --clobber
       - name: Add them to the app's video index
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
           git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
           # Several chapters can finish together and videos.js is one line, so never rebase:
           # start again from the latest main, re-apply this chapter's entries and push; retry if someone pushed first.

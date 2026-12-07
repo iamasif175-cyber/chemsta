@@ -16,7 +16,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           CH="${GITHUB_REF_NAME#qa-req/}"
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
           mkdir -p v "qa/$CH"
           gh release download "v-$CH" -R "$GITHUB_REPOSITORY" -D v -p "*.mp4"
           for f in v/*.mp4; do
