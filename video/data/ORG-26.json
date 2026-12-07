@@ -1,0 +1,4916 @@
+{
+"chapter": "ORG-26",
+"topics": {
+"ORG-26-01": {
+"examples": [
+{
+"q": {
+"en": "How many π electrons does the nitrogen of pyridine give to the aromatic sextet, and where is its lone pair?",
+"hi": "Pyridine का nitrogen, aromatic sextet को कितने π electrons देता है, और उसका lone pair कहाँ है?"
+},
+"steps": [
+{
+"en": "Pyridine N is like a CH of benzene: one p electron in the ring.",
+"hi": "Pyridine N, benzene के CH जैसा है: ring में एक p electron।"
+},
+{
+"en": "Its lone pair is in an sp² orbital in the ring plane, pointing out.",
+"hi": "इसका lone pair, ring plane में sp² orbital में है, बाहर की ओर।"
+},
+{
+"en": "That lone pair is not part of the aromatic system.",
+"hi": "वह lone pair, aromatic system का हिस्सा नहीं है।"
+}
+],
+"a": {
+"en": "1 π electron; the lone pair is free (basic).",
+"hi": "1 π electron; lone pair मुक्त है (basic)।"
+},
+"mols": [
+[
+"c1ccncc1",
+"pyridine"
+]
+]
+},
+{
+"q": {
+"en": "How many π electrons does the NH of pyrrole contribute?",
+"hi": "Pyrrole का NH कितने π electrons देता है?"
+},
+"steps": [
+{
+"en": "Four C atoms give four p electrons.",
+"hi": "चार C atoms, चार p electrons देते हैं।"
+},
+{
+"en": "The N lone pair sits in a p orbital and joins the ring.",
+"hi": "N lone pair, p orbital में है और ring से जुड़ता है।"
+},
+{
+"en": "4 + 2 = 6: aromatic.",
+"hi": "4 + 2 = 6: aromatic।"
+}
+],
+"a": {
+"en": "2 π electrons (the lone pair); pyrrole N is not basic.",
+"hi": "2 π electrons (lone pair); pyrrole N, basic नहीं है।"
+},
+"mols": [
+[
+"c1cc[nH]c1",
+"pyrrole"
+]
+]
+},
+{
+"q": {
+"en": "Imidazole has two nitrogens. Classify each.",
+"hi": "Imidazole में दो nitrogens हैं। हर एक को classify कीजिए।"
+},
+"steps": [
+{
+"en": "The N–H nitrogen gives its lone pair to the ring: pyrrole-type.",
+"hi": "N–H nitrogen, अपना lone pair ring को देता है: pyrrole-type।"
+},
+{
+"en": "The other N has an in-plane lone pair: pyridine-type.",
+"hi": "दूसरे N का lone pair plane में है: pyridine-type।"
+},
+{
+"en": "The pyridine-type N is the basic site.",
+"hi": "Pyridine-type N, basic site है।"
+}
+],
+"a": {
+"en": "One pyrrole-type, one pyridine-type N.",
+"hi": "एक pyrrole-type, एक pyridine-type N।"
+},
+"mols": [
+[
+"c1c[nH]cn1",
+"imidazole"
+]
+]
+},
+{
+"q": {
+"en": "Name the six-membered ring with nitrogens at positions 1 and 3, and the five-membered ring with N and O adjacent.",
+"hi": "1 और 3 positions पर nitrogens वाली six-membered ring, और पास-पास N और O वाली five-membered ring का नाम बताइए।"
+},
+"steps": [
+{
+"en": "1,3-Diazine is pyrimidine.",
+"hi": "1,3-Diazine, pyrimidine है।"
+},
+{
+"en": "N–O adjacent in a five ring is isoxazole.",
+"hi": "Five ring में पास-पास N–O, isoxazole है।"
+},
+{
+"en": "Both are aromatic (6 π).",
+"hi": "दोनों aromatic हैं (6 π)।"
+}
+],
+"a": {
+"en": "Pyrimidine; isoxazole.",
+"hi": "Pyrimidine; isoxazole।"
+},
+"mols": [
+[
+"c1cncnc1",
+"pyrimidine"
+],
+[
+"c1cnoc1",
+"isoxazole"
+]
+]
+},
+{
+"q": {
+"en": "Why can an aromatic five-membered ring contain only one O or S, but several pyridine-type N atoms?",
+"hi": "Aromatic five-membered ring में सिर्फ़ एक O या S क्यों, पर कई pyridine-type N atoms हो सकते हैं?"
+},
+"steps": [
+{
+"en": "O or S gives two π electrons (a lone pair) each.",
+"hi": "O या S, हर एक दो π electrons (lone pair) देता है।"
+},
+{
+"en": "Two such atoms plus three carbons would give 7 π electrons.",
+"hi": "ऐसे दो atoms और तीन carbons, 7 π electrons देते।"
+},
+{
+"en": "Pyridine-type N gives one electron, just like CH.",
+"hi": "Pyridine-type N, CH की तरह एक electron देता है।"
+}
+],
+"a": {
+"en": "Only one 2-electron donor per ring; pyridine-type N replaces CH freely.",
+"hi": "हर ring में सिर्फ़ एक 2-electron donor; pyridine-type N, CH की जगह आसानी से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Draw (as SMILES) quinoline and indole, and say which ring each heteroatom is in.",
+"hi": "Quinoline और indole (SMILES के रूप में) बताइए, और हर heteroatom किस ring में है।"
+},
+"steps": [
+{
+"en": "Quinoline: benzene fused to pyridine (N in the 6-ring).",
+"hi": "Quinoline: pyridine से fused benzene (N, 6-ring में)।"
+},
+{
+"en": "Indole: benzene fused to pyrrole (NH in the 5-ring).",
+"hi": "Indole: pyrrole से fused benzene (NH, 5-ring में)।"
+},
+{
+"en": "Each behaves like its parent heterocycle.",
+"hi": "हर एक, अपने parent heterocycle जैसा व्यवहार करता है।"
+}
+],
+"a": {
+"en": "Quinoline (pyridine-like N); indole (pyrrole-like NH).",
+"hi": "Quinoline (pyridine-like N); indole (pyrrole-like NH)।"
+},
+"mols": [
+[
+"c1ccc2ncccc2c1",
+"quinoline"
+],
+[
+"c1ccc2[nH]ccc2c1",
+"indole"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In pyridine, the nitrogen lone pair is in:",
+"hi": "Pyridine में nitrogen lone pair है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An sp² orbital in the ring plane, orthogonal to the π system.",
+"hi": "Ring plane में sp² orbital, π system के orthogonal।"
+}
+],
+"why_not": {
+"en": "A describes pyrrole. C, D: no.",
+"hi": "A, pyrrole का वर्णन है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a p orbital, part of the sextet",
+"hi": "a p orbital, part of the sextet"
+},
+{
+"en": "an sp² orbital in the ring plane",
+"hi": "an sp² orbital in the ring plane"
+},
+{
+"en": "an sp³ orbital above the ring",
+"hi": "an sp³ orbital above the ring"
+},
+{
+"en": "an s orbital",
+"hi": "an s orbital"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many pyridine-type nitrogens does 1,2,4-triazole contain?",
+"hi": "1,2,4-Triazole में कितने pyridine-type nitrogens हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Three N: one pyrrole-type (N–H), two pyridine-type.",
+"hi": "तीन N: एक pyrrole-type (N–H), दो pyridine-type।"
+}
+],
+"why_not": {
+"en": "Only one N can be pyrrole-type.",
+"hi": "सिर्फ एक N, pyrrole-type हो सकता है।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An aromatic five-membered ring can contain at most one oxygen atom.\nReason (R): A neutral O has only two bonds and can only be pyrrole-type, and a 5-ring needs only one pyrrole-type atom.",
+"hi": "Assertion (A): Aromatic five-membered ring में ज़्यादा से ज़्यादा एक oxygen atom हो सकता है।\nReason (R): Neutral O के सिर्फ दो bonds हैं और वह सिर्फ pyrrole-type हो सकता है, और 5-ring को सिर्फ एक pyrrole-type atom चाहिए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many π electrons are in the aromatic system of indole?",
+"hi": "Indole के aromatic system में कितने π electrons हैं?"
+},
+"answer": "10",
+"steps": [
+{
+"en": "Four C=C (8) + N lone pair (2) = 10.",
+"hi": "चार C=C (8) + N lone pair (2) = 10।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In pyrrole, the nitrogen lone pair is:",
+"hi": "Pyrrole में nitrogen lone pair:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Part of the aromatic sextet.",
+"hi": "Aromatic sextet का हिस्सा।"
+}
+],
+"why_not": {
+"en": "A and B describe pyridine. D is wrong.",
+"hi": "A और B, pyridine का वर्णन है। D गलत है।"
+},
+"options": [
+{
+"en": "in an sp² orbital in the plane",
+"hi": "in an sp² orbital in the plane"
+},
+{
+"en": "available for protonation",
+"hi": "available for protonation"
+},
+{
+"en": "part of the aromatic sextet",
+"hi": "part of the aromatic sextet"
+},
+{
+"en": "in an sp³ orbital",
+"hi": "in an sp³ orbital"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many π electrons does pyridine's N contribute?",
+"hi": "Pyridine का N कितने π electrons देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One.",
+"hi": "एक।"
+}
+],
+"why_not": {
+"en": "B is pyrrole-type. C and D are wrong.",
+"hi": "B, pyrrole-type है। C और D गलत हैं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ring is a 1,3-diazine?",
+"hi": "कौन सी ring, 1,3-diazine है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Pyrimidine.",
+"hi": "Pyrimidine।"
+}
+],
+"why_not": {
+"en": "A is 1,4. C is 1,2. D is a five ring.",
+"hi": "A, 1,4 है। C, 1,2 है। D, five ring है।"
+},
+"options": [
+{
+"en": "pyrazine",
+"hi": "pyrazine"
+},
+{
+"en": "pyrimidine",
+"hi": "pyrimidine"
+},
+{
+"en": "pyridazine",
+"hi": "pyridazine"
+},
+{
+"en": "imidazole",
+"hi": "imidazole"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many π electrons are in the aromatic ring of furan?",
+"hi": "Furan की aromatic ring में कितने π electrons हैं?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "4 + 2 = 6.",
+"hi": "4 + 2 = 6।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "To keep aromaticity, a heteroatom must be trigonal (to keep the ring flat) and must provide a p orbital to the cyclic π system, which must still hold 4n + 2 electrons. Nitrogen can do this in two ways. In pyridine, N replaces a CH group. It uses one electron in the π system, as the carbon did, and its lone pair occupies the position of the old C–H bond, in an sp² orbital in the plane of the ring and orthogonal to the π system. Replacing further CH groups gives the diazines pyridazine (1,2), pyrimidine (1,3) and pyrazine (1,4), and then triazines. The ¹H NMR signals of pyridine (δ 7.3–8.6) show a ring current like benzene's (δ 7.27), and pyridine is stable to heat and to most reagents, so it is clearly aromatic.",
+"hi": "Aromaticity बनाए रखने के लिए heteroatom को trigonal होना चाहिए (ring को flat रखने के लिए) और cyclic π system को p orbital देना चाहिए, जिसमें अब भी 4n + 2 electrons हों। Nitrogen यह दो तरह से कर सकता है। Pyridine में N, एक CH group की जगह लेता है। यह π system में एक electron use करता है, जैसे carbon करता था, और इसका lone pair पुराने C–H bond की जगह, ring के plane में sp² orbital में होता है, π system के orthogonal। और CH groups बदलने पर diazines pyridazine (1,2), pyrimidine (1,3) और pyrazine (1,4), और फिर triazines मिलते हैं। Pyridine के ¹H NMR signals (δ 7.3–8.6), benzene (δ 7.27) जैसा ring current दिखाते हैं, और pyridine, heat और ज़्यादातर reagents के प्रति stable है, इसलिए यह साफ़ तौर पर aromatic है।"
+},
+{
+"en": "In pyrrole, a single N atom replaces a whole CH=CH unit. The ring now has five atoms, and the six π electrons come from two C=C bonds (four electrons) plus the nitrogen lone pair (two electrons) in a p orbital. The nitrogen is trigonal and carries an N–H in the ring plane. Furan (O) and thiophene (S) are built the same way; each uses one of its lone pairs in the π system and keeps the other in the ring plane. Pyrrole's protons (δ 6.2 and 6.5) appear upfield of benzene's because the ring is electron-rich, but still in the aromatic region, and pyrrole undergoes substitution rather than addition with electrophiles. Adding pyridine-type nitrogens to the five-membered ring gives the azoles: pyrazole (1,2), imidazole (1,3), triazoles and tetrazole. Oxazole and thiazole contain O or S plus a pyridine-type N.",
+"hi": "Pyrrole में एक N atom, पूरी CH=CH unit की जगह लेता है। अब ring में पाँच atoms हैं, और छह π electrons, दो C=C bonds (चार electrons) और p orbital में nitrogen lone pair (दो electrons) से आते हैं। Nitrogen trigonal है और ring plane में N–H रखता है। Furan (O) और thiophene (S) इसी तरह बने हैं; हर एक अपना एक lone pair π system में use करता है और दूसरा ring plane में रखता है। Pyrrole के protons (δ 6.2 और 6.5), benzene से upfield दिखते हैं क्योंकि ring electron-rich है, पर फिर भी aromatic region में, और pyrrole, electrophiles के साथ addition की बजाय substitution करता है। Five-membered ring में pyridine-type nitrogens जोड़ने पर azoles मिलते हैं: pyrazole (1,2), imidazole (1,3), triazoles और tetrazole। Oxazole और thiazole में O या S के साथ pyridine-type N है।"
+},
+{
+"en": "Only one pyrrole-type atom fits into a five-membered aromatic ring, because only one lone pair is needed to complete the sextet. Any other nitrogen in the ring must be pyridine-type. A neutral O or S, with only two bonds, can only be pyrrole-type, so an aromatic ring can contain several nitrogens but at most one O or S. Fused systems behave like their components. In indole, a pyrrole ring shares an edge with a benzene ring (a 10π system), and quinoline and isoquinoline are benzopyridines. Purines (adenine, guanine, caffeine) fuse imidazole to pyrimidine. The structures of important drugs show how often these rings recur.",
+"hi": "Five-membered aromatic ring में सिर्फ एक pyrrole-type atom आ सकता है, क्योंकि sextet पूरा करने के लिए सिर्फ एक lone pair चाहिए। Ring का कोई भी दूसरा nitrogen, pyridine-type होना चाहिए। सिर्फ दो bonds वाला neutral O या S सिर्फ pyrrole-type हो सकता है, इसलिए aromatic ring में कई nitrogens हो सकते हैं पर ज़्यादा से ज़्यादा एक O या S। Fused systems अपने हिस्सों जैसा व्यवहार करते हैं। Indole में pyrrole ring, benzene ring के साथ एक edge साझा करती है (10π system), और quinoline और isoquinoline, benzopyridines हैं। Purines (adenine, guanine, caffeine), imidazole को pyrimidine से जोड़ते हैं। महत्वपूर्ण drugs के structures दिखाते हैं कि ये rings कितनी बार आती हैं।"
+}
+],
+"fig": "s01_family",
+"key": {
+"en": "Pyridine-type N: replaces CH, 1 π electron, in-plane basic lone pair, electron-poor ring. Pyrrole-type N/O/S: replaces CH=CH in a 5-ring, lone pair in the sextet, electron-rich ring. Only one pyrrole-type atom per ring; any number of pyridine-type N.",
+"hi": "Pyridine-type N: CH की जगह, 1 π electron, in-plane basic lone pair, electron-poor ring। Pyrrole-type N/O/S: 5-ring में CH=CH की जगह, lone pair sextet में, electron-rich ring। हर ring में सिर्फ एक pyrrole-type atom; pyridine-type N कितने भी।"
+},
+"figs": [
+"s01_family",
+"s02_drugs"
+]
+}
+]
+},
+"ORG-26-02": {
+"examples": [
+{
+"q": {
+"en": "Arrange pyridine, piperidine and pyrrole in order of basicity.",
+"hi": "Pyridine, piperidine और pyrrole को basicity के क्रम में रखिए।"
+},
+"steps": [
+{
+"en": "Piperidine: sp³ lone pair, pKaH ≈ 11.",
+"hi": "Piperidine: sp³ lone pair, pKaH ≈ 11।"
+},
+{
+"en": "Pyridine: sp² lone pair (more s character), pKaH 5.2.",
+"hi": "Pyridine: sp² lone pair (ज़्यादा s character), pKaH 5.2।"
+},
+{
+"en": "Pyrrole: lone pair in the sextet, pKaH ≈ −4.",
+"hi": "Pyrrole: sextet में lone pair, pKaH ≈ −4।"
+}
+],
+"a": {
+"en": "Piperidine > pyridine > pyrrole.",
+"hi": "Piperidine > pyridine > pyrrole।"
+},
+"mols": [
+[
+"C1CCNCC1",
+"piperidine"
+],
+[
+"c1ccncc1",
+"pyridine"
+],
+[
+"c1cc[nH]c1",
+"pyrrole"
+]
+]
+},
+{
+"q": {
+"en": "Why is 4-(dimethylamino)pyridine (DMAP) much more basic than pyridine (pKaH 9.7 vs 5.2)?",
+"hi": "4-(Dimethylamino)pyridine (DMAP), pyridine से बहुत ज़्यादा basic क्यों है (pKaH 9.7 बनाम 5.2)?"
+},
+"steps": [
+{
+"en": "Protonation occurs on the ring N.",
+"hi": "Protonation, ring N पर होता है।"
+},
+{
+"en": "The NMe₂ lone pair delocalizes the positive charge onto itself.",
+"hi": "NMe₂ lone pair, positive charge को अपने ऊपर फैला लेता है।"
+},
+{
+"en": "The more stable conjugate acid means a stronger base.",
+"hi": "ज़्यादा stable conjugate acid मतलब ज़्यादा strong base।"
+}
+],
+"a": {
+"en": "Para donor stabilizes the pyridinium ion.",
+"hi": "Para donor, pyridinium ion को stabilize करता है।"
+},
+"mols": [
+[
+"CN(C)c1ccncc1",
+"DMAP"
+]
+]
+},
+{
+"q": {
+"en": "Pyridine is used as solvent in the acylation of an alcohol with AcCl. What two roles does it play?",
+"hi": "Alcohol के AcCl से acylation में pyridine, solvent के रूप में इस्तेमाल होता है। यह दो कौन सी भूमिकाएँ निभाता है?"
+},
+"steps": [
+{
+"en": "It mops up the HCl formed (base).",
+"hi": "यह बने HCl को सोखता है (base)।"
+},
+{
+"en": "It attacks AcCl to give a reactive N-acylpyridinium ion (nucleophilic catalyst).",
+"hi": "यह AcCl पर attack करके reactive N-acylpyridinium ion देता है (nucleophilic catalyst)।"
+},
+{
+"en": "The alcohol then attacks the acylpyridinium ion.",
+"hi": "फिर alcohol, acylpyridinium ion पर attack करता है।"
+}
+],
+"a": {
+"en": "Base and nucleophilic catalyst.",
+"hi": "Base और nucleophilic catalyst।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A tertiary alcohol is acetylated slowly with Ac₂O/Et₃N. What additive speeds it up, and how?",
+"hi": "Tertiary alcohol, Ac₂O/Et₃N से धीरे acetylate होता है। कौन सा additive इसे तेज़ करता है, और कैसे?"
+},
+"steps": [
+{
+"en": "Add a catalytic amount of DMAP.",
+"hi": "थोड़ा DMAP डालिए।"
+},
+{
+"en": "DMAP attacks Ac₂O, giving an N-acetylpyridinium ion stabilized by NMe₂.",
+"hi": "DMAP, Ac₂O पर attack करके NMe₂ से stabilized N-acetylpyridinium ion देता है।"
+},
+{
+"en": "This ion is a much better acylating agent; DMAP is regenerated.",
+"hi": "यह ion बहुत बेहतर acylating agent है; DMAP फिर बनता है।"
+}
+],
+"a": {
+"en": "DMAP (nucleophilic catalysis).",
+"hi": "DMAP (nucleophilic catalysis)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is pyridinium tribromide (py·HBr₃) used for?",
+"hi": "Pyridinium tribromide (py·HBr₃) का इस्तेमाल किसलिए होता है?"
+},
+"steps": [
+{
+"en": "It is a stable, weighable solid source of Br₂.",
+"hi": "यह Br₂ का stable, तौलने योग्य solid source है।"
+},
+{
+"en": "It brominates alkenes and ketones (α-bromination) like Br₂.",
+"hi": "यह Br₂ की तरह alkenes और ketones (α-bromination) को brominate करता है।"
+},
+{
+"en": "It is easier and safer to handle than liquid bromine.",
+"hi": "यह liquid bromine से आसान और सुरक्षित है।"
+}
+],
+"a": {
+"en": "A convenient solid bromine reagent.",
+"hi": "एक सुविधाजनक solid bromine reagent।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does PCC (pyridinium chlorochromate) oxidize primary alcohols only to aldehydes?",
+"hi": "PCC (pyridinium chlorochromate), primary alcohols को सिर्फ़ aldehydes तक क्यों oxidise करता है?"
+},
+"steps": [
+{
+"en": "It is used in dry CH₂Cl₂, with no water.",
+"hi": "यह सूखे CH₂Cl₂ में, बिना पानी के, इस्तेमाल होता है।"
+},
+{
+"en": "Without water the aldehyde cannot form a hydrate.",
+"hi": "पानी के बिना aldehyde, hydrate नहीं बना सकता।"
+},
+{
+"en": "The hydrate is what is oxidized further to the acid.",
+"hi": "Hydrate ही आगे acid तक oxidise होता है।"
+}
+],
+"a": {
+"en": "No water, no hydrate, no over-oxidation.",
+"hi": "पानी नहीं, hydrate नहीं, over-oxidation नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest base?",
+"hi": "सबसे strong base कौन-सा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Piperidine (pKaH 11) > DMAP (9.7) > imidazole (7) > pyridine (5.2).",
+"hi": "Piperidine (pKaH 11) > DMAP (9.7) > imidazole (7) > pyridine (5.2)।"
+}
+],
+"why_not": {
+"en": "B 5.2; C −4; A 1.3.",
+"hi": "B 5.2; C −4; A 1.3।"
+},
+"options": [
+{
+"en": "pyrimidine",
+"hi": "pyrimidine"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "pyrrole",
+"hi": "pyrrole"
+},
+{
+"en": "piperidine",
+"hi": "piperidine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DMAP accelerates acylation of alcohols mainly because it:",
+"hi": "DMAP, alcohols के acylation को मुख्यतः तेज़ करता है क्योंकि यह:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Forms a reactive N-acylpyridinium ion (nucleophilic catalysis), stabilized by NMe₂.",
+"hi": "Reactive N-acylpyridinium ion बनाता है (nucleophilic catalysis), NMe₂ से stabilized।"
+}
+],
+"why_not": {
+"en": "A: too weak a base. B, C: no.",
+"hi": "A: बहुत कमज़ोर base। B, C: नहीं।"
+},
+"options": [
+{
+"en": "deprotonates the alcohol completely",
+"hi": "deprotonates the alcohol completely"
+},
+{
+"en": "reduces the acyl chloride",
+"hi": "reduces the acyl chloride"
+},
+{
+"en": "acts as a Lewis acid",
+"hi": "acts as a Lewis acid"
+},
+{
+"en": "forms a reactive N-acylpyridinium ion",
+"hi": "forms a reactive N-acylpyridinium ion"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Pyridine is a much weaker base than piperidine.\nReason (R): Pyridine's lone pair is in an sp² orbital with more s character than piperidine's sp³ lone pair.",
+"hi": "Assertion (A): Pyridine, piperidine से कहीं कमज़ोर base है।\nReason (R): Pyridine का lone pair, piperidine के sp³ lone pair से ज़्यादा s character वाले sp² orbital में है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PCC oxidizes a primary alcohol to an aldehyde without over-oxidation mainly because:",
+"hi": "PCC, primary alcohol को over-oxidation के बिना aldehyde तक मुख्यतः क्यों oxidize करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anhydrous CH₂Cl₂: no aldehyde hydrate; the only acid is pyridinium.",
+"hi": "Anhydrous CH₂Cl₂: aldehyde hydrate नहीं; एकमात्र acid pyridinium।"
+}
+],
+"why_not": {
+"en": "A false; B, D: no.",
+"hi": "A गलत; B, D: नहीं।"
+},
+"options": [
+{
+"en": "Cr(VI) cannot oxidize aldehydes",
+"hi": "Cr(VI) cannot oxidize aldehydes"
+},
+{
+"en": "pyridine reduces the acid back",
+"hi": "pyridine reduces the acid back"
+},
+{
+"en": "no water is present, so no hydrate forms",
+"hi": "no water is present, so no hydrate forms"
+},
+{
+"en": "PCC is a reducing agent",
+"hi": "PCC is a reducing agent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The most basic of these is:",
+"hi": "इनमें सबसे basic है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "sp³ amine: piperidine.",
+"hi": "sp³ amine: piperidine।"
+}
+],
+"why_not": {
+"en": "A is not basic. B is sp². C is conjugated.",
+"hi": "A, basic नहीं। B, sp² है। C, conjugated है।"
+},
+"options": [
+{
+"en": "pyrrole",
+"hi": "pyrrole"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+},
+{
+"en": "piperidine",
+"hi": "piperidine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DMAP accelerates acylations because it:",
+"hi": "DMAP, acylations को तेज़ करता है क्योंकि यह:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Forms a reactive N-acylpyridinium ion.",
+"hi": "Reactive N-acylpyridinium ion बनाता है।"
+}
+],
+"why_not": {
+"en": "A, C and D are wrong.",
+"hi": "A, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "is a strong Brønsted acid",
+"hi": "is a strong Brønsted acid"
+},
+{
+"en": "forms a reactive N-acylpyridinium ion",
+"hi": "forms a reactive N-acylpyridinium ion"
+},
+{
+"en": "reduces the anhydride",
+"hi": "reduces the anhydride"
+},
+{
+"en": "dehydrates the alcohol",
+"hi": "dehydrates the alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pKaH of pyridine is about:",
+"hi": "Pyridine का pKaH लगभग है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "5.2.",
+"hi": "5.2।"
+}
+],
+"why_not": {
+"en": "B is an amine. C is pyrrole. D is too high.",
+"hi": "B, amine है। C, pyrrole है। D बहुत ज़्यादा है।"
+},
+"options": [
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "−4",
+"hi": "−4"
+},
+{
+"en": "15",
+"hi": "15"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Pyridine is a weaker base than triethylamine.\nReason (R): The pyridine lone pair is in an sp² orbital, held closer to N.",
+"hi": "Assertion (A): Pyridine, triethylamine से कमज़ोर base है।\nReason (R): Pyridine का lone pair, sp² orbital में है, N के ज़्यादा पास।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Pyridine's nitrogen lone pair is not part of the aromatic sextet. It sits in an sp² orbital in the ring plane, orthogonal to the π system, so no curly-arrow delocalization can involve it. Pyridine is therefore a base and a nucleophile at nitrogen, like an imine. Because the lone pair has more s character than an amine's sp³ pair, it is held more tightly. Pyridinium has pKa 5.2, comparable to a carboxylic acid, while piperidinium (the saturated analogue) has pKa about 11. Pyridine is used as a weakly basic solvent that mops up HCl in acylations and sulfonylations. Its N-alkylation (pyridinium salts), N-oxidation and N-acylation all happen at this lone pair.",
+"hi": "Pyridine का nitrogen lone pair, aromatic sextet का हिस्सा नहीं है। यह ring plane में sp² orbital में है, π system के orthogonal, इसलिए कोई curly-arrow delocalization इसे शामिल नहीं कर सकता। इसलिए pyridine, imine की तरह nitrogen पर base और nucleophile है। क्योंकि lone pair में amine के sp³ pair से ज़्यादा s character है, यह ज़्यादा कसकर बँधा है। Pyridinium का pKa 5.2 है, carboxylic acid जैसा, जबकि piperidinium (saturated analogue) का pKa लगभग 11 है। Pyridine, acylations और sulfonylations में HCl सोखने वाले कमज़ोर basic solvent के रूप में use होता है। इसका N-alkylation (pyridinium salts), N-oxidation और N-acylation, सब इसी lone pair पर होते हैं।"
+},
+{
+"en": "Pyridine is a better nucleophile towards acylating agents than an alcohol and a better leaving group than chloride, so it acts as a nucleophilic catalyst. It attacks an acyl chloride to form an N-acylpyridinium ion, which is more electrophilic than the acyl chloride and is attacked by the alcohol. 4-(Dimethylamino)pyridine (DMAP) is far better: the NMe₂ group, para to the ring nitrogen, donates electrons through the ring, making nitrogen more nucleophilic (pKaH 9.7) and stabilizing the acylpyridinium ion by delocalization. A few mol % of DMAP with Et₃N in CH₂Cl₂ acylates even hindered tertiary alcohols and is used with Boc₂O to protect N–H groups.",
+"hi": "Pyridine, acylating agents की तरफ़ alcohol से बेहतर nucleophile है और chloride से बेहतर leaving group, इसलिए यह nucleophilic catalyst की तरह काम करता है। यह acyl chloride पर attack करके N-acylpyridinium ion बनाता है, जो acyl chloride से ज़्यादा electrophilic है और जिस पर alcohol attack करता है। 4-(Dimethylamino)pyridine (DMAP) कहीं बेहतर है: ring nitrogen के para पर NMe₂ group, ring से electrons देता है, nitrogen को ज़्यादा nucleophilic बनाता है (pKaH 9.7) और delocalization से acylpyridinium ion को stabilize करता है। CH₂Cl₂ में Et₃N के साथ कुछ mol % DMAP, hindered tertiary alcohols को भी acylate करता है और N–H groups को protect करने के लिए Boc₂O के साथ use होता है।"
+},
+{
+"en": "The same nitrogen nucleophilicity is put to work in several reagents. A trace of pyridine catalyses bromination of arenes: it forms an N-bromopyridinium ion, a more reactive brominating agent than Br₂, and the arene attacks it. Pyridinium tribromide (py·H⁺ Br₃⁻) is a stable crystalline solid that releases Br₂ in solution and is easier to weigh and handle. Pyridinium chlorochromate (PCC) and pyridinium dichromate (PDC) are Cr(VI) oxidants in which the only acid is pyridinium (pKa 5). They oxidize primary alcohols to aldehydes in CH₂Cl₂ without over-oxidation. In all these cases pyridine's π system, being electron-poor, is left untouched by the reagent. 2,2′-Bipyridyl (bipy) is a chelating ligand that binds Fe(II), Ru(II) and many other metals strongly.",
+"hi": "यही nitrogen nucleophilicity कई reagents में काम आती है। Pyridine की थोड़ी मात्रा, arenes का bromination catalyse करती है: यह N-bromopyridinium ion बनाती है, Br₂ से ज़्यादा reactive brominating agent, और arene उस पर attack करता है। Pyridinium tribromide (py·H⁺ Br₃⁻) एक stable crystalline solid है जो solution में Br₂ छोड़ता है और तौलने और संभालने में आसान है। Pyridinium chlorochromate (PCC) और pyridinium dichromate (PDC), Cr(VI) oxidants हैं जिनमें एकमात्र acid pyridinium (pKa 5) है। ये CH₂Cl₂ में primary alcohols को over-oxidation के बिना aldehydes तक oxidize करते हैं। इन सभी मामलों में pyridine का electron-poor π system, reagent से अछूता रहता है। 2,2′-Bipyridyl (bipy) एक chelating ligand है जो Fe(II), Ru(II) और कई दूसरे metals को मज़बूती से बाँधता है।"
+}
+],
+"fig": "s03_pyridine_N",
+"key": {
+"en": "Pyridine's lone pair (sp², in plane) is basic (pKaH 5.2) and nucleophilic but not delocalized. N-acylpyridinium ions make pyridine and especially DMAP nucleophilic catalysts; pyridine also carries Br₂ (py·HBr₃) and Cr(VI) (PCC, PDC).",
+"hi": "Pyridine का lone pair (sp², in plane), basic (pKaH 5.2) और nucleophilic है पर delocalized नहीं। N-acylpyridinium ions, pyridine और ख़ासकर DMAP को nucleophilic catalysts बनाते हैं; pyridine, Br₂ (py·HBr₃) और Cr(VI) (PCC, PDC) भी ढोता है।"
+},
+"figs": [
+"s03_pyridine_N",
+"m04_dmap_mech"
+]
+}
+]
+},
+"ORG-26-03": {
+"examples": [
+{
+"q": {
+"en": "2-Chloropyridine is heated with NaOMe in methanol. Give the product and explain.",
+"hi": "2-Chloropyridine को methanol में NaOMe के साथ गरम किया जाता है। Product बताइए और समझाइए।"
+},
+"steps": [
+{
+"en": "MeO⁻ adds to C2, next to N.",
+"hi": "MeO⁻, N के बगल वाले C2 से जुड़ता है।"
+},
+{
+"en": "The negative charge in the intermediate sits on nitrogen (stabilized).",
+"hi": "Intermediate में negative charge, nitrogen पर है (stabilized)।"
+},
+{
+"en": "Cl⁻ leaves, restoring aromaticity.",
+"hi": "Cl⁻ निकलता है, aromaticity वापस आती है।"
+}
+],
+"a": {
+"en": "2-Methoxypyridine (SNAr).",
+"hi": "2-Methoxypyridine (SNAr)।"
+},
+"mols": [
+[
+"Clc1ccccn1",
+"2-chloropyridine"
+],
+[
+"COc1ccccn1",
+"2-methoxypyridine"
+]
+]
+},
+{
+"q": {
+"en": "Why is 3-chloropyridine much less reactive than 2- or 4-chloropyridine towards nucleophiles?",
+"hi": "3-Chloropyridine, 2- या 4-chloropyridine से nucleophiles के प्रति बहुत कम reactive क्यों है?"
+},
+"steps": [
+{
+"en": "Attack at C2 or C4 puts the negative charge on N in a resonance form.",
+"hi": "C2 या C4 पर attack, एक resonance form में negative charge को N पर रखता है।"
+},
+{
+"en": "Attack at C3 cannot place the charge on N.",
+"hi": "C3 पर attack, charge को N पर नहीं रख सकता।"
+},
+{
+"en": "So the C3 intermediate is far less stable.",
+"hi": "इसलिए C3 intermediate बहुत कम stable है।"
+}
+],
+"a": {
+"en": "Only 2- and 4-positions are activated for SNAr.",
+"hi": "सिर्फ़ 2- और 4-positions, SNAr के लिए activated हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does pyridine fail in Friedel–Crafts acylation?",
+"hi": "Pyridine, Friedel–Crafts acylation में fail क्यों होता है?"
+},
+"steps": [
+{
+"en": "The ring is electron-poor (low HOMO).",
+"hi": "Ring, electron-poor है (कम HOMO)।"
+},
+{
+"en": "The Lewis acid or electrophile attacks the N lone pair first.",
+"hi": "Lewis acid या electrophile, पहले N lone pair पर attack करता है।"
+},
+{
+"en": "The pyridinium ion formed is even less reactive.",
+"hi": "बना pyridinium ion और भी कम reactive है।"
+}
+],
+"a": {
+"en": "N is attacked; the ring is deactivated further.",
+"hi": "N पर attack होता है; ring और deactivate हो जाती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2-Hydroxypyridine exists mainly as which tautomer, and why?",
+"hi": "2-Hydroxypyridine मुख्यतः किस tautomer के रूप में है, और क्यों?"
+},
+"steps": [
+{
+"en": "It can be OH form (hydroxypyridine) or NH/C=O form (pyridone).",
+"hi": "यह OH रूप (hydroxypyridine) या NH/C=O रूप (pyridone) हो सकता है।"
+},
+{
+"en": "The pyridone is still aromatic (like an amide, the N lone pair joins the ring).",
+"hi": "Pyridone फिर भी aromatic है (amide की तरह, N lone pair ring से जुड़ता है)।"
+},
+{
+"en": "It also has a strong C=O bond.",
+"hi": "इसमें मज़बूत C=O bond भी है।"
+}
+],
+"a": {
+"en": "Pyridin-2(1H)-one (the pyridone).",
+"hi": "Pyridin-2(1H)-one (pyridone)।"
+},
+"mols": [
+[
+"O=c1cccc[nH]1",
+"2-pyridone"
+]
+]
+},
+{
+"q": {
+"en": "2-Pyridone is heated with POCl₃. What forms?",
+"hi": "2-Pyridone को POCl₃ के साथ गरम किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The C=O oxygen attacks P, becoming a good leaving group.",
+"hi": "C=O oxygen, P पर attack करके अच्छा leaving group बनता है।"
+},
+{
+"en": "Cl⁻ adds at C2 (SNAr-like).",
+"hi": "Cl⁻, C2 पर जुड़ता है (SNAr जैसा)।"
+},
+{
+"en": "The phosphate leaves; aromatic chloropyridine forms.",
+"hi": "Phosphate निकलता है; aromatic chloropyridine बनता है।"
+}
+],
+"a": {
+"en": "2-Chloropyridine.",
+"hi": "2-Chloropyridine।"
+},
+"mols": [
+[
+"Clc1ccccn1",
+"2-chloropyridine"
+]
+]
+},
+{
+"q": {
+"en": "How can 4-aminopyridine be made from 4-pyridone?",
+"hi": "4-Pyridone से 4-aminopyridine कैसे बनाया जा सकता है?"
+},
+"steps": [
+{
+"en": "POCl₃ converts the pyridone into 4-chloropyridine.",
+"hi": "POCl₃, pyridone को 4-chloropyridine में बदलता है।"
+},
+{
+"en": "NH₃ (heat) displaces chloride by SNAr at C4.",
+"hi": "NH₃ (गरम), C4 पर SNAr से chloride हटाता है।"
+},
+{
+"en": "4-Aminopyridine results.",
+"hi": "4-Aminopyridine बनता है।"
+}
+],
+"a": {
+"en": "Pyridone → chloride → SNAr.",
+"hi": "Pyridone → chloride → SNAr।"
+},
+"mols": [
+[
+"O=c1cc[nH]cc1",
+"4-pyridone"
+],
+[
+"Nc1ccncc1",
+"4-aminopyridine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which chloropyridine reacts fastest with NaOMe?",
+"hi": "NaOMe के साथ कौन-सा chloropyridine सबसे तेज़ react करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4- (or 2-): charge on N in the intermediate; 3- cannot.",
+"hi": "4- (या 2-): intermediate में N पर charge; 3- नहीं।"
+}
+],
+"why_not": {
+"en": "A, C, D: charge cannot reach N.",
+"hi": "A, C, D: charge, N तक नहीं पहुँच सकता।"
+},
+"options": [
+{
+"en": "3-chloropyridine",
+"hi": "3-chloropyridine"
+},
+{
+"en": "4-chloropyridine",
+"hi": "4-chloropyridine"
+},
+{
+"en": "chlorobenzene",
+"hi": "chlorobenzene"
+},
+{
+"en": "3-chlorotoluene",
+"hi": "3-chlorotoluene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Hydroxypyridine exists mainly as 2-pyridone because:",
+"hi": "2-Hydroxypyridine मुख्यतः 2-pyridone के रूप में होता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both tautomers are aromatic, and the pyridone also has a strong C=O.",
+"hi": "दोनों tautomers aromatic हैं, और pyridone में मज़बूत C=O भी है।"
+}
+],
+"why_not": {
+"en": "A false; C irrelevant; D false.",
+"hi": "A गलत; C अप्रासंगिक; D गलत।"
+},
+"options": [
+{
+"en": "the pyridone is not aromatic",
+"hi": "the pyridone is not aromatic"
+},
+{
+"en": "both forms are aromatic and the pyridone has a strong C=O bond",
+"hi": "both forms are aromatic and the pyridone has a strong C=O bond"
+},
+{
+"en": "O–H bonds are weaker than N–H",
+"hi": "O–H bonds are weaker than N–H"
+},
+{
+"en": "the hydroxy form cannot exist",
+"hi": "the hydroxy form cannot exist"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nitration of pyridine with HNO₃/H₂SO₄ is a poor method for making nitropyridines.\nReason (R): Pyridine is protonated under the conditions, and the pyridinium ion is extremely unreactive to electrophiles.",
+"hi": "Assertion (A): HNO₃/H₂SO₄ से pyridine का nitration, nitropyridines बनाने का खराब तरीका है।\nReason (R): Conditions में pyridine protonate होता है, और pyridinium ion, electrophiles के प्रति बेहद unreactive है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Pyridone + POCl₃ gives:",
+"hi": "4-Pyridone + POCl₃ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4-Chloropyridine (O activated by P, then Cl⁻ addition–elimination).",
+"hi": "4-Chloropyridine (O, P से activate, फिर Cl⁻ addition–elimination)।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "4-pyridyl ether",
+"hi": "4-pyridyl ether"
+},
+{
+"en": "N-chloropyridone",
+"hi": "N-chloropyridone"
+},
+{
+"en": "3-chloropyridine",
+"hi": "3-chloropyridine"
+},
+{
+"en": "4-chloropyridine",
+"hi": "4-chloropyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which chloropyridine reacts slowest with NaOMe?",
+"hi": "कौन सा chloropyridine, NaOMe से सबसे धीरे react करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "3-Chloro: no charge on N.",
+"hi": "3-Chloro: N पर charge नहीं।"
+}
+],
+"why_not": {
+"en": "A and B are activated. D is false.",
+"hi": "A और B activated हैं। D गलत है।"
+},
+"options": [
+{
+"en": "2-chloropyridine",
+"hi": "2-chloropyridine"
+},
+{
+"en": "4-chloropyridine",
+"hi": "4-chloropyridine"
+},
+{
+"en": "3-chloropyridine",
+"hi": "3-chloropyridine"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Pyridone + POCl₃ gives:",
+"hi": "2-Pyridone + POCl₃ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2-Chloropyridine.",
+"hi": "2-Chloropyridine।"
+}
+],
+"why_not": {
+"en": "A, B and C are not formed.",
+"hi": "A, B और C नहीं बनते।"
+},
+"options": [
+{
+"en": "pyridine N-oxide",
+"hi": "pyridine N-oxide"
+},
+{
+"en": "2-phosphopyridine",
+"hi": "2-phosphopyridine"
+},
+{
+"en": "3-chloropyridine",
+"hi": "3-chloropyridine"
+},
+{
+"en": "2-chloropyridine",
+"hi": "2-chloropyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyridine does not undergo Friedel–Crafts reactions mainly because:",
+"hi": "Pyridine मुख्यतः Friedel–Crafts reactions नहीं देता क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "N is attacked; ring deactivated.",
+"hi": "N पर attack; ring deactivated।"
+}
+],
+"why_not": {
+"en": "B and C are false. D is not the reason.",
+"hi": "B और C गलत हैं। D कारण नहीं।"
+},
+"options": [
+{
+"en": "the Lewis acid complexes N and deactivates the ring",
+"hi": "the Lewis acid complexes N and deactivates the ring"
+},
+{
+"en": "it is not aromatic",
+"hi": "it is not aromatic"
+},
+{
+"en": "it is too electron-rich",
+"hi": "it is too electron-rich"
+},
+{
+"en": "C–H bonds are too strong",
+"hi": "C–H bonds are too strong"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 2-Hydroxypyridine exists mainly as 2-pyridone.\nReason (R): 2-Pyridone is not aromatic.",
+"hi": "Assertion (A): 2-Hydroxypyridine मुख्यतः 2-pyridone के रूप में है।\nReason (R): 2-Pyridone, aromatic नहीं है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: pyridone is aromatic.",
+"hi": "A सही; R गलत: pyridone aromatic है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The electronegative nitrogen lowers the energy of all the π orbitals of pyridine. A lower HOMO means a poorer nucleophile, and a lower LUMO means a better electrophile, and these two facts govern the chemistry of the ring. Electrophilic substitution is very difficult. The ring is deactivated (rather like nitrobenzene), and the cationic intermediate is especially bad when the positive charge lands on nitrogen. Worse, the usual reagents are acidic or Lewis acidic and react first at nitrogen: HNO₃/H₂SO₄ simply protonates pyridine, and AlCl₃ complexes with it. The resulting pyridinium ion is even less reactive. Nitration, sulfonation, halogenation and Friedel–Crafts reactions of simple pyridines are therefore not useful.",
+"hi": "Electronegative nitrogen, pyridine के सभी π orbitals की energy घटाता है। कम HOMO का मतलब खराब nucleophile, और कम LUMO का मतलब बेहतर electrophile, और ये दो तथ्य ring की chemistry चलाते हैं। Electrophilic substitution बहुत कठिन है। Ring deactivated है (nitrobenzene जैसी), और cationic intermediate ख़ासकर तब खराब है जब positive charge nitrogen पर आए। और भी बुरा, सामान्य reagents acidic या Lewis acidic हैं और पहले nitrogen पर react करते हैं: HNO₃/H₂SO₄ बस pyridine को protonate करता है, और AlCl₃ उससे complex बनाता है। बना pyridinium ion और भी कम reactive है। इसलिए simple pyridines के nitration, sulfonation, halogenation और Friedel–Crafts reactions उपयोगी नहीं हैं।"
+},
+{
+"en": "Nucleophilic substitution, by contrast, is easy at C2 and C4. A nucleophile adds to the carbon carrying the leaving group, and the negative charge in the intermediate is delocalized onto nitrogen, just as an alkoxide forms on attack at a C=O group. The leaving group is then expelled and aromaticity is restored. 2- and 4-Chloropyridines therefore behave like acyl chlorides: amines, alkoxides and thiolates displace chloride readily. 2-Methoxypyridines, less reactive like esters, can be converted into 2-aminopyridines. 3-Chloropyridine reacts only slowly, because attack at C3 cannot place the charge on nitrogen. In the analgesic flupirtine synthesis, a 2-alkoxy-nitropyridine is aminated by SNAr, the nitro group is reduced without touching the ring, and the most nucleophilic NH₂ is acylated.",
+"hi": "इसके विपरीत nucleophilic substitution, C2 और C4 पर आसान है। Nucleophile, leaving group वाले carbon पर जुड़ता है, और intermediate का negative charge nitrogen पर delocalize होता है, ठीक वैसे जैसे C=O group पर attack से alkoxide बनता है। फिर leaving group निकलता है और aromaticity वापस आती है। इसलिए 2- और 4-chloropyridines, acyl chlorides जैसा व्यवहार करते हैं: amines, alkoxides और thiolates, chloride को आसानी से हटाते हैं। 2-Methoxypyridines, esters की तरह कम reactive, 2-aminopyridines में बदले जा सकते हैं। 3-Chloropyridine सिर्फ धीरे react करता है, क्योंकि C3 पर attack, charge को nitrogen पर नहीं रख सकता। Analgesic flupirtine के synthesis में 2-alkoxy-nitropyridine, SNAr से aminate होता है, nitro group ring को छुए बिना reduce होता है, और सबसे nucleophilic NH₂ acylate होता है।"
+},
+{
+"en": "Where do 2-chloropyridines come from? From pyridones. 2-Hydroxypyridine could exist as a 'phenol' or, by moving the proton from O to N, as 2-pyridone. Unlike phenol, both tautomers are aromatic, and the pyridone wins because it also has a strong C=O bond. Its nitrogen lone pair is delocalized in amide fashion, and the ring still has six π electrons. 4-Hydroxypyridine likewise exists as 4-pyridone, but 3-hydroxypyridine has no neutral amide tautomer and behaves as a phenol. Pyridones react with POCl₃ (or PCl₅) as amides do: the oxygen attacks phosphorus, and chloride then adds to C2 and expels the phosphate, giving the 2-chloropyridine. This is the heteroaromatic version of making an acid chloride from an acid.",
+"hi": "2-Chloropyridines कहाँ से आते हैं? Pyridones से। 2-Hydroxypyridine, 'phenol' के रूप में या, proton को O से N पर ले जाकर, 2-pyridone के रूप में हो सकता है। Phenol के विपरीत, दोनों tautomers aromatic हैं, और pyridone जीतता है क्योंकि उसमें मज़बूत C=O bond भी है। इसका nitrogen lone pair, amide की तरह delocalized है, और ring में अब भी छह π electrons हैं। 4-Hydroxypyridine भी 4-pyridone के रूप में होता है, पर 3-hydroxypyridine का कोई neutral amide tautomer नहीं और यह phenol जैसा व्यवहार करता है। Pyridones, POCl₃ (या PCl₅) से amides की तरह react करते हैं: oxygen, phosphorus पर attack करता है, और फिर chloride, C2 पर जुड़कर phosphate को निकालता है, 2-chloropyridine देते हुए। यह acid से acid chloride बनाने का heteroaromatic रूप है।"
+},
+{
+"en": "Electrophilic substitution does become possible when strong donors are present. Amino- and methoxypyridines raise the HOMO enough to react ortho and para to the donor, even though much of the material is protonated under the conditions. In flupirtine manufacture, a pyridine carrying both NH₂ and OMe is nitrated like a benzene ring, ortho to NH₂ and para to OMe.",
+"hi": "Strong donors मौजूद हों तो electrophilic substitution संभव हो जाता है। Amino- और methoxypyridines, HOMO को इतना उठाते हैं कि donor के ortho और para पर react हों, भले ही conditions में ज़्यादातर material protonated हो। Flupirtine के निर्माण में NH₂ और OMe दोनों वाला pyridine, benzene ring की तरह nitrate होता है, NH₂ के ortho और OMe के para पर।"
+}
+],
+"fig": "s04_snar_pyridine",
+"key": {
+"en": "Pyridine: SEAr is useless (deactivated ring, reagents attack N); SNAr at C2/C4 is easy (charge on N; like acyl substitution). 2- and 4-Pyridones are aromatic amides; POCl₃ converts them to 2-/4-chloropyridines. Donors (NH₂, OMe) restore SEAr.",
+"hi": "Pyridine: SEAr बेकार (deactivated ring, reagents N पर attack करते हैं); C2/C4 पर SNAr आसान (N पर charge; acyl substitution जैसा)। 2- और 4-Pyridones, aromatic amides हैं; POCl₃ उन्हें 2-/4-chloropyridines में बदलता है। Donors (NH₂, OMe), SEAr वापस लाते हैं।"
+},
+"figs": [
+"s04_snar_pyridine",
+"m01_snar_mech",
+"s05_pyridones",
+"m02_pocl3_mech"
+]
+}
+]
+},
+"ORG-26-04": {
+"examples": [
+{
+"q": {
+"en": "Pyridine is oxidized with a peracid, nitrated, then treated with PCl₃. Give the final product.",
+"hi": "Pyridine को peracid से oxidise, nitrate, फिर PCl₃ से treat किया जाता है। अंतिम product बताइए।"
+},
+"steps": [
+{
+"en": "Peracid gives pyridine N-oxide.",
+"hi": "Peracid, pyridine N-oxide देता है।"
+},
+{
+"en": "O⁻ pushes electrons to C4: nitration at C4.",
+"hi": "O⁻, C4 पर electrons धकेलता है: C4 पर nitration।"
+},
+{
+"en": "PCl₃ removes the oxygen.",
+"hi": "PCl₃, oxygen हटाता है।"
+}
+],
+"a": {
+"en": "4-Nitropyridine.",
+"hi": "4-Nitropyridine।"
+},
+"mols": [
+[
+"[O-][n+]1ccccc1",
+"N-oxide"
+],
+[
+"O=[N+]([O-])c1ccncc1",
+"4-nitropyridine"
+]
+]
+},
+{
+"q": {
+"en": "Why is pyridine N-oxide more reactive than pyridine towards electrophiles?",
+"hi": "Pyridine N-oxide, electrophiles के प्रति pyridine से ज़्यादा reactive क्यों है?"
+},
+"steps": [
+{
+"en": "The N lone pair is tied up with O, so electrophiles cannot attack N.",
+"hi": "N lone pair, O से बंधा है, इसलिए electrophiles, N पर attack नहीं कर सकते।"
+},
+{
+"en": "The O⁻ donates electrons into the ring (C2 and C4).",
+"hi": "O⁻, ring में electrons देता है (C2 और C4)।"
+},
+{
+"en": "C4 is attacked (less hindered than C2).",
+"hi": "C4 पर attack होता है (C2 से कम hindered)।"
+}
+],
+"a": {
+"en": "O⁻ donation activates C4.",
+"hi": "O⁻ donation, C4 को activate करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give a reagent that converts pyridine N-oxide back to pyridine.",
+"hi": "Pyridine N-oxide को वापस pyridine में बदलने वाला reagent बताइए।"
+},
+"steps": [
+{
+"en": "PCl₃ (or PPh₃) takes the oxygen.",
+"hi": "PCl₃ (या PPh₃), oxygen लेता है।"
+},
+{
+"en": "A strong P=O bond forms.",
+"hi": "मज़बूत P=O bond बनता है।"
+},
+{
+"en": "Pyridine is released.",
+"hi": "Pyridine मुक्त होता है।"
+}
+],
+"a": {
+"en": "PCl₃ → pyridine + POCl₃.",
+"hi": "PCl₃ → pyridine + POCl₃।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pyridine N-oxide is heated with POCl₃. What forms?",
+"hi": "Pyridine N-oxide को POCl₃ के साथ गरम किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "O attacks P: O becomes a leaving group and N⁺ activates C2.",
+"hi": "O, P पर attack करता है: O, leaving group बनता है और N⁺, C2 को activate करता है।"
+},
+{
+"en": "Cl⁻ adds at C2.",
+"hi": "Cl⁻, C2 पर जुड़ता है।"
+},
+{
+"en": "Loss of the phosphate and H⁺ gives the chloropyridine.",
+"hi": "Phosphate और H⁺ निकलने से chloropyridine बनता है।"
+}
+],
+"a": {
+"en": "2-Chloropyridine (plus some 4-).",
+"hi": "2-Chloropyridine (कुछ 4- भी)।"
+},
+"mols": [
+[
+"Clc1ccccn1",
+"2-chloropyridine"
+]
+]
+},
+{
+"q": {
+"en": "2-Picoline N-oxide is heated with acetic anhydride (Boekelheide). What forms?",
+"hi": "2-Picoline N-oxide को acetic anhydride के साथ गरम किया जाता है (Boekelheide)। क्या बनता है?"
+},
+"steps": [
+{
+"en": "O is acetylated.",
+"hi": "O, acetylate होता है।"
+},
+{
+"en": "Loss of H⁺ from CH₃ gives an anhydrobase; a [3,3] shift moves OAc to the CH₂.",
+"hi": "CH₃ से H⁺ निकलने पर anhydrobase बनता है; [3,3] shift, OAc को CH₂ पर ले जाता है।"
+},
+{
+"en": "Pyridine ring aromaticity returns.",
+"hi": "Pyridine ring की aromaticity वापस आती है।"
+}
+],
+"a": {
+"en": "(Pyridin-2-yl)methyl acetate.",
+"hi": "(Pyridin-2-yl)methyl acetate।"
+},
+"mols": [
+[
+"Cc1cccc[n+]1[O-]",
+"2-picoline N-oxide"
+],
+[
+"CC(=O)OCc1ccccn1",
+"acetate"
+]
+]
+},
+{
+"q": {
+"en": "Why are N-oxides useful for both electrophilic and nucleophilic substitution?",
+"hi": "N-oxides, electrophilic और nucleophilic substitution दोनों के लिए उपयोगी क्यों हैं?"
+},
+"steps": [
+{
+"en": "Free O⁻ donates electrons: electrophiles attack C4.",
+"hi": "मुक्त O⁻, electrons देता है: electrophiles, C4 पर attack करते हैं।"
+},
+{
+"en": "Once O is bonded to an electrophile (P, acyl), N⁺ strongly withdraws: nucleophiles attack C2.",
+"hi": "जब O किसी electrophile (P, acyl) से जुड़ जाए, N⁺ ज़ोर से खींचता है: nucleophiles, C2 पर attack करते हैं।"
+},
+{
+"en": "Finally O is removed or leaves.",
+"hi": "आखिर में O हटाया जाता है या निकल जाता है।"
+}
+],
+"a": {
+"en": "A switchable activating group.",
+"hi": "बदला जा सकने वाला activating group।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Nitration of pyridine N-oxide occurs mainly at:",
+"hi": "Pyridine N-oxide का nitration मुख्यतः होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C4: O⁻ donation, away from N⁺.",
+"hi": "C4: O⁻ donation, N⁺ से दूर।"
+}
+],
+"why_not": {
+"en": "A possible but minor; B no donation; D no.",
+"hi": "A संभव पर कम; B, donation नहीं; D नहीं।"
+},
+"options": [
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "C4",
+"hi": "C4"
+},
+{
+"en": "oxygen",
+"hi": "oxygen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reagent removes the oxygen from a pyridine N-oxide?",
+"hi": "Pyridine N-oxide से oxygen कौन-सा reagent हटाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCl₃ (forms P=O).",
+"hi": "PCl₃ (P=O बनाता है)।"
+}
+],
+"why_not": {
+"en": "B, C oxidize; A nitrates.",
+"hi": "B, C oxidize करते हैं; A nitrate करता है।"
+},
+"options": [
+{
+"en": "HNO₃",
+"hi": "HNO₃"
+},
+{
+"en": "m-CPBA",
+"hi": "m-CPBA"
+},
+{
+"en": "H₂O₂",
+"hi": "H₂O₂"
+},
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nicotinic acid N-oxide with PCl₃ gives 2-chloronicotinic acid.\nReason (R): O-activation of the N-oxide makes C2 electrophilic, and chloride adds there before elimination restores aromaticity.",
+"hi": "Assertion (A): PCl₃ के साथ nicotinic acid N-oxide, 2-chloronicotinic acid देता है।\nReason (R): N-oxide का O-activation, C2 को electrophilic बनाता है, और aromaticity वापस आने से पहले chloride वहाँ जुड़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain how one atom (oxygen) allows pyridine to undergo both electrophilic substitution at C4 and nucleophilic substitution at C2.",
+"hi": "समझाइए कि एक atom (oxygen), pyridine को C4 पर electrophilic और C2 पर nucleophilic substitution दोनों कैसे करने देता है।"
+},
+"answer": "Donor O⁻ for SEAr at C4; activated O as leaving group for Nu at C2.",
+"steps": [
+{
+"en": "N-oxide: N can no longer be protonated/complexed; O⁻ lone pairs delocalize into the ring (HOMO up, C2/C4 enriched) → SEAr at C4 (away from N⁺); PCl₃ removes O. With an O-electrophile (POCl₃, PCl₃, Ac₂O) the O becomes a leaving group, the ring is a pyridinium ion, a nucleophile adds at C2 and elimination of the O-group restores aromaticity.",
+"hi": "N-oxide: N अब protonate/complex नहीं हो सकता; O⁻ lone pairs ring में delocalize होते हैं (HOMO ऊपर, C2/C4 enriched) → C4 पर SEAr (N⁺ से दूर); PCl₃, O हटाता है। O-electrophile (POCl₃, PCl₃, Ac₂O) से O, leaving group बनता है, ring pyridinium ion है, nucleophile C2 पर जुड़ता है और O-group का elimination aromaticity लौटाता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyridine → mCPBA → HNO₃/H₂SO₄ → PCl₃ gives:",
+"hi": "Pyridine → mCPBA → HNO₃/H₂SO₄ → PCl₃ देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4-Nitropyridine.",
+"hi": "4-Nitropyridine।"
+}
+],
+"why_not": {
+"en": "A: direct nitration (very poor). C: not favoured. D: O is removed.",
+"hi": "A: direct nitration (बहुत खराब)। C: favoured नहीं। D: O हटाया जाता है।"
+},
+"options": [
+{
+"en": "3-nitropyridine",
+"hi": "3-nitropyridine"
+},
+{
+"en": "4-nitropyridine",
+"hi": "4-nitropyridine"
+},
+{
+"en": "2-nitropyridine",
+"hi": "2-nitropyridine"
+},
+{
+"en": "pyridine N-oxide",
+"hi": "pyridine N-oxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyridine N-oxide + POCl₃ gives mainly:",
+"hi": "Pyridine N-oxide + POCl₃ मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2-Chloropyridine.",
+"hi": "2-Chloropyridine।"
+}
+],
+"why_not": {
+"en": "A: wrong position. B: PCl₃ would do that. D: not with POCl₃.",
+"hi": "A: गलत position। B: यह PCl₃ करता। D: POCl₃ से नहीं।"
+},
+"options": [
+{
+"en": "3-chloropyridine",
+"hi": "3-chloropyridine"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "2-chloropyridine",
+"hi": "2-chloropyridine"
+},
+{
+"en": "2-pyridone",
+"hi": "2-pyridone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyridine N-oxide is deoxygenated by:",
+"hi": "Pyridine N-oxide किससे deoxygenate होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCl₃.",
+"hi": "PCl₃।"
+}
+],
+"why_not": {
+"en": "A and C make N-oxides. B nitrates.",
+"hi": "A और C, N-oxides बनाते हैं। B, nitrate करता है।"
+},
+"options": [
+{
+"en": "mCPBA",
+"hi": "mCPBA"
+},
+{
+"en": "HNO₃",
+"hi": "HNO₃"
+},
+{
+"en": "H₂O₂",
+"hi": "H₂O₂"
+},
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Picoline N-oxide + Ac₂O, heat gives:",
+"hi": "2-Picoline N-oxide + Ac₂O, गरम देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Side-chain acetoxylation.",
+"hi": "Side-chain acetoxylation।"
+}
+],
+"why_not": {
+"en": "B, C and D are not formed.",
+"hi": "B, C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "(pyridin-2-yl)methyl acetate",
+"hi": "(pyridin-2-yl)methyl acetate"
+},
+{
+"en": "2-acetyl-6-methylpyridine",
+"hi": "2-acetyl-6-methylpyridine"
+},
+{
+"en": "4-acetoxy-2-picoline",
+"hi": "4-acetoxy-2-picoline"
+},
+{
+"en": "2-picoline",
+"hi": "2-picoline"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "How can unactivated pyridine be nitrated? The trick is a single oxygen atom. Pyridine's nucleophilic nitrogen is oxidized by m-CPBA or H₂O₂ in acetic acid to pyridine N-oxide, a stable dipolar compound. The N-oxide does two things at once. The N⁺–O⁻ unit can no longer be protonated or complexed at nitrogen, and the oxygen lone pairs can be delocalized into the ring, raising the HOMO and placing electron density at C2 and C4 (as in a phenoxide). Nitration (HNO₃/H₂SO₄) occurs at C4, away from the positive nitrogen, giving 4-nitropyridine N-oxide. The oxygen is then removed with a trivalent phosphorus compound such as PCl₃ or P(OMe)₃, which takes it in one step to form a strong P=O bond.",
+"hi": "Unactivated pyridine को nitrate कैसे करें? तरकीब है एक oxygen atom। Pyridine का nucleophilic nitrogen, acetic acid में m-CPBA या H₂O₂ से pyridine N-oxide तक oxidize होता है, एक stable dipolar compound। N-oxide एक साथ दो काम करता है। N⁺–O⁻ unit अब nitrogen पर protonate या complex नहीं हो सकती, और oxygen lone pairs ring में delocalize हो सकते हैं, HOMO को उठाते हुए और C2 और C4 पर electron density रखते हुए (phenoxide की तरह)। Nitration (HNO₃/H₂SO₄), positive nitrogen से दूर C4 पर होता है, 4-nitropyridine N-oxide देते हुए। फिर oxygen, PCl₃ या P(OMe)₃ जैसे trivalent phosphorus compound से हटाया जाता है, जो इसे एक step में लेकर मज़बूत P=O bond बनाता है।"
+},
+{
+"en": "The same N-oxide also activates the ring towards nucleophiles. If the oxygen is converted into a leaving group by an electrophile at O (PCl₃, POCl₃, Ac₂O, TsCl), the ring becomes a pyridinium ion with a leaving group on nitrogen. A nucleophile, often the chloride just released, adds at C2. Elimination of the O-substituent and loss of H restore aromaticity, and the net result is substitution of a C–H by Cl. With nicotinic acid N-oxide, chloride adds at C2, between the two electron-withdrawing groups, and gives 2-chloronicotinic acid. The PCl₃ also converts the acid to its acid chloride, which is hydrolysed back at work-up. The 2-Cl can then be displaced by amines (SNAr), a route to several drugs.",
+"hi": "यही N-oxide, ring को nucleophiles के प्रति भी activate करता है। अगर O पर electrophile (PCl₃, POCl₃, Ac₂O, TsCl) से oxygen को leaving group में बदला जाए, तो ring, nitrogen पर leaving group वाला pyridinium ion बन जाती है। Nucleophile, अक्सर अभी निकला chloride, C2 पर जुड़ता है। O-substituent का elimination और H का निकलना aromaticity वापस लाते हैं, और कुल परिणाम C–H का Cl से substitution है। Nicotinic acid N-oxide के साथ chloride, दो electron-withdrawing groups के बीच C2 पर जुड़ता है और 2-chloronicotinic acid देता है। PCl₃, acid को उसके acid chloride में भी बदलता है, जो work-up पर वापस hydrolyse होता है। फिर 2-Cl को amines से हटाया जा सकता है (SNAr), कई drugs का रास्ता।"
+},
+{
+"en": "A 2-methyl group opens yet another path. With acetic anhydride, 2-picoline N-oxide is acylated on oxygen, and a proton is then lost from the methyl group to give a neutral exocyclic methylene compound. Migration of the acetate from N–O to the side-chain carbon, possibly through a [3,3]-sigmatropic rearrangement, restores aromaticity and gives 2-(acetoxymethyl)pyridine (the Boekelheide reaction). The side chain has been functionalized without any radical chemistry.",
+"hi": "2-Methyl group एक और रास्ता खोलता है। Acetic anhydride के साथ 2-picoline N-oxide, oxygen पर acylate होता है, और फिर methyl group से एक proton निकलकर neutral exocyclic methylene compound देता है। Acetate का N–O से side-chain carbon पर migration, संभवतः [3,3]-sigmatropic rearrangement से, aromaticity वापस लाता है और 2-(acetoxymethyl)pyridine देता है (Boekelheide reaction)। Side chain बिना किसी radical chemistry के functionalize हो गई।"
+},
+{
+"en": "Pyridine can even substitute a hydride without any activation, if the nucleophile is powerful enough. In the Chichibabin reaction, sodium amide in hot toluene or xylene adds to C2. The anionic adduct then loses hydride, which reacts with the N–H of the product to give H₂, and acidic work-up gives 2-aminopyridine. Organolithium reagents similarly add at C2, and the dihydropyridine formed is re-aromatized by air oxidation, giving 2-alkyl- or 2-arylpyridines. These reactions underline the electrophilic, imine-like character of the pyridine ring, the reverse of benzene's chemistry.",
+"hi": "Nucleophile पर्याप्त शक्तिशाली हो तो pyridine बिना किसी activation के hydride भी substitute कर सकता है। Chichibabin reaction में गरम toluene या xylene में sodium amide, C2 पर जुड़ता है। फिर anionic adduct, hydride खोता है, जो product के N–H से react करके H₂ देता है, और acidic work-up 2-aminopyridine देता है। Organolithium reagents भी इसी तरह C2 पर जुड़ते हैं, और बना dihydropyridine, हवा से oxidation द्वारा फिर aromatic होता है, 2-alkyl- या 2-arylpyridines देते हुए। ये reactions, pyridine ring के electrophilic, imine जैसे स्वभाव को रेखांकित करती हैं, benzene की chemistry के उलट।"
+}
+],
+"fig": "s06_n_oxides",
+"key": {
+"en": "Pyridine N-oxides: O⁻ donates into the ring (SEAr at C4) and blocks N; PCl₃/P(OR)₃ remove O. O-Activation (POCl₃, PCl₃, Ac₂O) makes C2 electrophilic: Cl⁻ or other nucleophiles add at C2. One trick, both kinds of substitution.",
+"hi": "Pyridine N-oxides: O⁻ ring में electrons देता है (C4 पर SEAr) और N को block करता है; PCl₃/P(OR)₃, O हटाते हैं। O-Activation (POCl₃, PCl₃, Ac₂O), C2 को electrophilic बनाता है: Cl⁻ या दूसरे nucleophiles C2 पर जुड़ते हैं। एक तरकीब, दोनों तरह का substitution।"
+},
+"figs": [
+"s06_n_oxides",
+"m03_noxide_mech"
+]
+}
+]
+},
+"ORG-26-05": {
+"examples": [
+{
+"q": {
+"en": "Pyrrole is treated with DMF and POCl₃, then aqueous base (Vilsmeier). Give the product.",
+"hi": "Pyrrole को DMF और POCl₃, फिर aqueous base (Vilsmeier) से treat किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "DMF + POCl₃ give the chloroiminium (Vilsmeier) electrophile.",
+"hi": "DMF + POCl₃, chloroiminium (Vilsmeier) electrophile देते हैं।"
+},
+{
+"en": "Pyrrole attacks at C2.",
+"hi": "Pyrrole, C2 पर attack करता है।"
+},
+{
+"en": "Hydrolysis of the iminium gives the aldehyde.",
+"hi": "Iminium के hydrolysis से aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "Pyrrole-2-carbaldehyde.",
+"hi": "Pyrrole-2-carbaldehyde।"
+},
+"mols": [
+[
+"O=Cc1ccc[nH]1",
+"pyrrole-2-carbaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "Why does pyrrole react with electrophiles at C2 rather than C3?",
+"hi": "Pyrrole, electrophiles के साथ C3 की जगह C2 पर क्यों react करता है?"
+},
+"steps": [
+{
+"en": "Attack at C2 gives a cation with three resonance forms.",
+"hi": "C2 पर attack, तीन resonance forms वाला cation देता है।"
+},
+{
+"en": "Attack at C3 gives only two (cross-conjugated).",
+"hi": "C3 पर attack सिर्फ़ दो देता है (cross-conjugated)।"
+},
+{
+"en": "The more delocalized C2 intermediate forms faster.",
+"hi": "ज़्यादा delocalized C2 intermediate तेज़ी से बनता है।"
+}
+],
+"a": {
+"en": "Linear conjugation favours C2.",
+"hi": "Linear conjugation, C2 को favour करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must strong acids be avoided with pyrrole?",
+"hi": "Pyrrole के साथ strong acids से क्यों बचना चाहिए?"
+},
+"steps": [
+{
+"en": "Protonation occurs at carbon (C2), not N.",
+"hi": "Protonation, carbon (C2) पर होता है, N पर नहीं।"
+},
+{
+"en": "The protonated pyrrole is an electrophile; another pyrrole attacks it.",
+"hi": "Protonated pyrrole एक electrophile है; दूसरा pyrrole उस पर attack करता है।"
+},
+{
+"en": "Polymerization ('pyrrole red') results.",
+"hi": "Polymerization ('pyrrole red') होता है।"
+}
+],
+"a": {
+"en": "Strong acid causes polymerization; use mild electrophiles.",
+"hi": "Strong acid, polymerization कराता है; mild electrophiles इस्तेमाल कीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pyrrole is treated with NaH, then methyl iodide. Where does methylation occur?",
+"hi": "Pyrrole को NaH, फिर methyl iodide से treat किया जाता है। Methylation कहाँ होता है?"
+},
+"steps": [
+{
+"en": "NaH removes the N–H (pKa 16.5).",
+"hi": "NaH, N–H हटाता है (pKa 16.5)।"
+},
+{
+"en": "The pyrrolyl anion (ionic Na salt) reacts at N.",
+"hi": "Pyrrolyl anion (ionic Na salt), N पर react करता है।"
+},
+{
+"en": "SN2 with MeI.",
+"hi": "MeI के साथ SN2।"
+}
+],
+"a": {
+"en": "1-Methylpyrrole.",
+"hi": "1-Methylpyrrole।"
+},
+"mols": [
+[
+"Cn1cccc1",
+"1-methylpyrrole"
+]
+]
+},
+{
+"q": {
+"en": "Is pyrrole a base? Compare with pyrrolidine.",
+"hi": "क्या pyrrole एक base है? Pyrrolidine से तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "Pyrrolidine (saturated) has a free sp³ lone pair: pKaH ≈ 11.",
+"hi": "Pyrrolidine (saturated) में मुक्त sp³ lone pair है: pKaH ≈ 11।"
+},
+{
+"en": "Pyrrole's lone pair is in the aromatic sextet: pKaH ≈ −4.",
+"hi": "Pyrrole का lone pair, aromatic sextet में है: pKaH ≈ −4।"
+},
+{
+"en": "Pyrrole is actually a weak acid (N–H pKa 16.5).",
+"hi": "Pyrrole असल में कमज़ोर acid है (N–H pKa 16.5)।"
+}
+],
+"a": {
+"en": "Pyrrole: essentially non-basic; a weak N–H acid.",
+"hi": "Pyrrole: लगभग non-basic; कमज़ोर N–H acid।"
+},
+"mols": [
+[
+"C1CCNC1",
+"pyrrolidine"
+]
+]
+},
+{
+"q": {
+"en": "Pyrrole reacts with formaldehyde and dimethylamine (Mannich). Give the product.",
+"hi": "Pyrrole, formaldehyde और dimethylamine (Mannich) से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "CH₂O + Me₂NH give the iminium ion.",
+"hi": "CH₂O + Me₂NH, iminium ion देते हैं।"
+},
+{
+"en": "Pyrrole attacks it at C2.",
+"hi": "Pyrrole उस पर C2 पर attack करता है।"
+},
+{
+"en": "Loss of H⁺ restores aromaticity.",
+"hi": "H⁺ निकलने से aromaticity वापस आती है।"
+}
+],
+"a": {
+"en": "2-(Dimethylaminomethyl)pyrrole.",
+"hi": "2-(Dimethylaminomethyl)pyrrole।"
+},
+"mols": [
+[
+"CN(C)Cc1ccc[nH]1",
+"Mannich product"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Pyrrole + DMF/POCl₃, then aqueous Na₂CO₃, gives:",
+"hi": "Pyrrole + DMF/POCl₃, फिर aqueous Na₂CO₃, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Pyrrole-2-carbaldehyde (Vilsmeier).",
+"hi": "Pyrrole-2-carbaldehyde (Vilsmeier)।"
+}
+],
+"why_not": {
+"en": "A minor; C: N is not nucleophilic in neutral pyrrole; D: no.",
+"hi": "A कम; C: neutral pyrrole में N nucleophilic नहीं; D: नहीं।"
+},
+"options": [
+{
+"en": "pyrrole-3-carbaldehyde",
+"hi": "pyrrole-3-carbaldehyde"
+},
+{
+"en": "pyrrole-2-carbaldehyde",
+"hi": "pyrrole-2-carbaldehyde"
+},
+{
+"en": "N-formylpyrrole",
+"hi": "N-formylpyrrole"
+},
+{
+"en": "2-chloropyrrole",
+"hi": "2-chloropyrrole"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyrrole protonates (in very strong acid) at:",
+"hi": "Pyrrole (बहुत strong acid में) protonate होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C2: N lone pair is in the sextet; C-protonation gives an iminium-type cation.",
+"hi": "C2: N lone pair sextet में है; C-protonation, iminium-type cation देता है।"
+}
+],
+"why_not": {
+"en": "A: would destroy aromaticity with no gain. B less favoured. D false.",
+"hi": "A: बिना लाभ aromaticity नष्ट करेगा। B कम पसंद। D गलत।"
+},
+"options": [
+{
+"en": "nitrogen",
+"hi": "nitrogen"
+},
+{
+"en": "C3 only",
+"hi": "C3 only"
+},
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "it cannot be protonated",
+"hi": "it cannot be protonated"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The pyrrolyl anion reacts with methyl iodide at nitrogen.\nReason (R): In the anion the in-plane sp² lone pair on nitrogen is the HOMO.",
+"hi": "Assertion (A): Pyrrolyl anion, methyl iodide से nitrogen पर react करता है।\nReason (R): Anion में nitrogen पर in-plane sp² lone pair, HOMO है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The pKa of pyrrolidine (N–H) is about 35 and that of pyrrole about 16.5. What is the difference in pKa units?",
+"hi": "Pyrrolidine (N–H) का pKa लगभग 35 और pyrrole का लगभग 16.5 है। pKa units में अंतर कितना है?"
+},
+"answer": "18.5",
+"steps": [
+{
+"en": "35 − 16.5 = 18.5, i.e. pyrrole is about 10¹⁸·⁵ times more acidic (aromatic anion).",
+"hi": "35 − 16.5 = 18.5, यानी pyrrole लगभग 10¹⁸·⁵ गुना ज़्यादा acidic है (aromatic anion)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyrrole + DMF/POCl₃, then H₂O gives:",
+"hi": "Pyrrole + DMF/POCl₃, फिर H₂O देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Vilsmeier: 2-CHO.",
+"hi": "Vilsmeier: 2-CHO।"
+}
+],
+"why_not": {
+"en": "A: wrong position. C: N not attacked. D: not formed.",
+"hi": "A: गलत position। C: N पर attack नहीं। D: नहीं बनता।"
+},
+"options": [
+{
+"en": "pyrrole-3-carbaldehyde",
+"hi": "pyrrole-3-carbaldehyde"
+},
+{
+"en": "pyrrole-2-carbaldehyde",
+"hi": "pyrrole-2-carbaldehyde"
+},
+{
+"en": "N-formylpyrrole",
+"hi": "N-formylpyrrole"
+},
+{
+"en": "2-chloropyrrole",
+"hi": "2-chloropyrrole"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pyrrole + NaH, then MeI gives:",
+"hi": "Pyrrole + NaH, फिर MeI देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "N-alkylation.",
+"hi": "N-alkylation।"
+}
+],
+"why_not": {
+"en": "A and B: C-alkylation needs other conditions. D: ring not reduced.",
+"hi": "A और B: C-alkylation के लिए दूसरी conditions चाहिए। D: ring reduce नहीं होती।"
+},
+"options": [
+{
+"en": "2-methylpyrrole",
+"hi": "2-methylpyrrole"
+},
+{
+"en": "3-methylpyrrole",
+"hi": "3-methylpyrrole"
+},
+{
+"en": "1-methylpyrrole",
+"hi": "1-methylpyrrole"
+},
+{
+"en": "N-methylpyrrolidine",
+"hi": "N-methylpyrrolidine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Electrophilic substitution of pyrrole occurs mainly at:",
+"hi": "Pyrrole का electrophilic substitution मुख्यतः कहाँ होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C2.",
+"hi": "C2।"
+}
+],
+"why_not": {
+"en": "A: N is non-basic. B: less stable intermediate. C: false.",
+"hi": "A: N, non-basic है। B: कम stable intermediate। C: गलत।"
+},
+"options": [
+{
+"en": "N",
+"hi": "N"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "all positions equally",
+"hi": "all positions equally"
+},
+{
+"en": "C2",
+"hi": "C2"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Pyrrole is a much weaker base than pyrrolidine.\nReason (R): Protonating pyrrole on N would destroy its aromaticity.",
+"hi": "Assertion (A): Pyrrole, pyrrolidine से बहुत कमज़ोर base है।\nReason (R): Pyrrole को N पर protonate करने से उसकी aromaticity खत्म हो जाएगी।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In pyrrole almost everything is the other way round. The nitrogen lone pair is part of the aromatic sextet and is pushed into the ring, so the ring carbons are electron-rich (the ¹H shifts are about 1 ppm upfield of benzene's) and the nitrogen is electron-poor. Pyrrole is not basic at nitrogen: its conjugate acid has pKa about −4, and protonation occurs on carbon (C2), destroying the aromaticity. The N–H is quite acidic (pKa 16.5 in water, compared with about 35 for pyrrolidine) because the anion keeps the aromatic sextet. Pyrrole cannot be N-oxidized, and nucleophilic substitution needs strong activating groups.",
+"hi": "Pyrrole में लगभग सब कुछ उलटा है। Nitrogen lone pair, aromatic sextet का हिस्सा है और ring में धकेला जाता है, इसलिए ring carbons electron-rich हैं (¹H shifts, benzene से लगभग 1 ppm upfield) और nitrogen electron-poor। Pyrrole, nitrogen पर basic नहीं है: इसके conjugate acid का pKa लगभग −4 है, और protonation, carbon (C2) पर होता है, aromaticity नष्ट करते हुए। N–H काफ़ी acidic है (पानी में pKa 16.5, pyrrolidine के लगभग 35 की तुलना में) क्योंकि anion, aromatic sextet बनाए रखता है। Pyrrole को N-oxidize नहीं किया जा सकता, और nucleophilic substitution को strong activating groups चाहिए।"
+},
+{
+"en": "Electrophilic substitution is extremely easy, often too easy. Bromine (no Lewis acid needed) substitutes all four C–H positions to give tetrabromopyrrole. Strong acids (pKa below about −4) protonate C2, and the resulting cation attacks another pyrrole molecule, leading to polymers, so the strongly acidic conditions of nitration and Friedel–Crafts reactions must be avoided. Mild, controllable electrophiles work well. In the Vilsmeier reaction, DMF and POCl₃ form the chloroiminium ion Me₂N⁺=CHCl; pyrrole attacks it, and aqueous work-up (Na₂CO₃) hydrolyses the iminium salt to pyrrole-2-carbaldehyde. The Mannich reaction (CH₂O, R₂NH, acetic acid) gives 2-aminomethyl pyrroles; it was used, for example, in making the anti-inflammatory tolmetin from N-methylpyrrole.",
+"hi": "Electrophilic substitution बहुत आसान है, अक्सर ज़रूरत से ज़्यादा। Bromine (Lewis acid की ज़रूरत नहीं) चारों C–H positions को substitute करके tetrabromopyrrole देता है। Strong acids (pKa लगभग −4 से कम), C2 को protonate करते हैं, और बना cation दूसरे pyrrole molecule पर attack करता है, polymers की ओर ले जाते हुए, इसलिए nitration और Friedel–Crafts reactions की बहुत acidic conditions से बचना चाहिए। हल्के, नियंत्रित electrophiles अच्छा काम करते हैं। Vilsmeier reaction में DMF और POCl₃, chloroiminium ion Me₂N⁺=CHCl बनाते हैं; pyrrole उस पर attack करता है, और aqueous work-up (Na₂CO₃), iminium salt को pyrrole-2-carbaldehyde तक hydrolyse करता है। Mannich reaction (CH₂O, R₂NH, acetic acid), 2-aminomethyl pyrroles देती है; जैसे N-methylpyrrole से anti-inflammatory tolmetin बनाने में use हुई।"
+},
+{
+"en": "Why C2 rather than C3? Both positions react easily, but C2 is somewhat better. Attack at C2 gives a cation in which the positive charge is delocalized over three atoms, including nitrogen, in a linear conjugated chain. Attack at C3 gives a cross-conjugated cation in which the charge is shared by only two positions, one of them nitrogen. Calculations also show that the HOMO has a larger coefficient at C2. If both C2 and C5 are blocked, as in 2,5-dimethylpyrrole, substitution occurs cleanly at C3. A removable blocking group can control the position. An ester at C2 (best a t-butyl ester) can be hydrolysed and the pyrrole-2-carboxylic acid decarboxylated by heating, a reverse Friedel–Crafts reaction with H⁺ as the electrophile and CO₂ as the leaving group.",
+"hi": "C3 की बजाय C2 क्यों? दोनों positions आसानी से react करती हैं, पर C2 कुछ बेहतर है। C2 पर attack ऐसा cation देता है जिसमें positive charge, nitrogen समेत तीन atoms पर linear conjugated chain में फैला है। C3 पर attack cross-conjugated cation देता है जिसमें charge सिर्फ दो positions पर बँटा है, उनमें से एक nitrogen। Calculations भी दिखाती हैं कि HOMO का coefficient C2 पर बड़ा है। अगर C2 और C5 दोनों block हों, जैसे 2,5-dimethylpyrrole में, तो substitution साफ़ C3 पर होता है। हटाने योग्य blocking group से position नियंत्रित की जा सकती है। C2 पर ester (सबसे अच्छा t-butyl ester) hydrolyse किया जा सकता है और pyrrole-2-carboxylic acid, गरम करके decarboxylate, एक उलटी Friedel–Crafts reaction जिसमें H⁺ electrophile और CO₂ leaving group है।"
+},
+{
+"en": "Deprotonation changes the site of reaction. The pyrrolyl anion (from NaH, KOH or even DMAP in equilibrium) has two lone pairs on nitrogen: one in the aromatic sextet and one in an sp² orbital in the ring plane. That in-plane pair is now the HOMO, so the anion reacts with alkyl halides, acyl chlorides, sulfonyl chlorides and Boc₂O at nitrogen. N-Acyl, N-sulfonyl and N-Boc pyrroles are less electron-rich and so are easier to handle; they even take part in Diels–Alder reactions (topic 7).",
+"hi": "Deprotonation, reaction की जगह बदल देता है। Pyrrolyl anion (NaH, KOH या equilibrium में DMAP से भी) के nitrogen पर दो lone pairs हैं: एक aromatic sextet में और एक ring plane में sp² orbital में। वह in-plane pair अब HOMO है, इसलिए anion, nitrogen पर alkyl halides, acyl chlorides, sulfonyl chlorides और Boc₂O से react करता है। N-Acyl, N-sulfonyl और N-Boc pyrroles कम electron-rich हैं और इसलिए संभालने में आसान हैं; ये Diels–Alder reactions में भी हिस्सा लेते हैं (topic 7)।"
+}
+],
+"fig": "s07_pyrrole_se",
+"key": {
+"en": "Pyrrole: lone pair in the sextet → electron-rich ring, non-basic N (protonates at C, pKaH −4), acidic N–H (pKa 16.5). SEAr is very fast, mainly at C2 (linear conjugation with N⁺); use mild electrophiles (Vilsmeier, Mannich, Ac₂O), not strong acids. The anion reacts at N.",
+"hi": "Pyrrole: lone pair sextet में → electron-rich ring, non-basic N (C पर protonate, pKaH −4), acidic N–H (pKa 16.5)। SEAr बहुत तेज़, मुख्यतः C2 पर (N⁺ के साथ linear conjugation); strong acids नहीं, हल्के electrophiles (Vilsmeier, Mannich, Ac₂O) use कीजिए। Anion, N पर react करता है।"
+},
+"figs": [
+"s07_pyrrole_se",
+"m05_pyrrole_mech",
+"s08_pyrrole_anion"
+]
+}
+]
+},
+"ORG-26-06": {
+"examples": [
+{
+"q": {
+"en": "Thiophene is acylated with acetic anhydride and a little H₃PO₄. Give the product.",
+"hi": "Thiophene को acetic anhydride और थोड़े H₃PO₄ से acylate किया जाता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "Thiophene is more reactive than benzene: mild conditions suffice.",
+"hi": "Thiophene, benzene से ज़्यादा reactive है: mild conditions पर्याप्त हैं।"
+},
+{
+"en": "Attack at C2 gives the better-delocalized cation.",
+"hi": "C2 पर attack, बेहतर delocalized cation देता है।"
+},
+{
+"en": "Loss of H⁺ restores aromaticity.",
+"hi": "H⁺ निकलने से aromaticity वापस आती है।"
+}
+],
+"a": {
+"en": "2-Acetylthiophene.",
+"hi": "2-Acetylthiophene।"
+},
+"mols": [
+[
+"c1ccsc1",
+"thiophene"
+],
+[
+"CC(=O)c1cccs1",
+"2-acetylthiophene"
+]
+]
+},
+{
+"q": {
+"en": "Furan is treated with BuLi, then DMF. What forms?",
+"hi": "Furan को BuLi, फिर DMF से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "BuLi removes the C2–H (next to O, most acidic).",
+"hi": "BuLi, C2–H हटाता है (O के बगल में, सबसे acidic)।"
+},
+{
+"en": "2-Furyllithium attacks DMF.",
+"hi": "2-Furyllithium, DMF पर attack करता है।"
+},
+{
+"en": "Work-up gives the aldehyde.",
+"hi": "Work-up से aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "Furan-2-carbaldehyde (furfural).",
+"hi": "Furan-2-carbaldehyde (furfural)।"
+},
+"mols": [
+[
+"O=Cc1ccco1",
+"furfural"
+]
+]
+},
+{
+"q": {
+"en": "Put pyrrole, furan and thiophene in order of reactivity towards electrophiles. Explain.",
+"hi": "Pyrrole, furan और thiophene को electrophiles के प्रति reactivity के क्रम में रखिए। समझाइए।"
+},
+"steps": [
+{
+"en": "Reactivity follows how well the heteroatom donates its lone pair.",
+"hi": "Reactivity, heteroatom के lone pair देने की क्षमता पर निर्भर है।"
+},
+{
+"en": "N donates best; O is more electronegative; S uses 3p (poorer overlap) but is more aromatic.",
+"hi": "N सबसे अच्छा देता है; O ज़्यादा electronegative है; S, 3p इस्तेमाल करता है (कम overlap) पर ज़्यादा aromatic है।"
+},
+{
+"en": "All are far more reactive than benzene.",
+"hi": "सभी, benzene से कहीं ज़्यादा reactive हैं।"
+}
+],
+"a": {
+"en": "Pyrrole > furan > thiophene > benzene.",
+"hi": "Pyrrole > furan > thiophene > benzene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2,5-Dimethylfuran is heated with dilute aqueous acid. What forms?",
+"hi": "2,5-Dimethylfuran को dilute aqueous acid के साथ गरम किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Protonation at C2/C3 and addition of water break the aromatic ring.",
+"hi": "C2/C3 पर protonation और पानी जुड़ने से aromatic ring टूटती है।"
+},
+{
+"en": "The ring opens to a 1,4-dicarbonyl compound.",
+"hi": "Ring खुलकर 1,4-dicarbonyl compound बनता है।"
+},
+{
+"en": "This is the reverse of the Paal–Knorr furan synthesis.",
+"hi": "यह Paal–Knorr furan synthesis का उलटा है।"
+}
+],
+"a": {
+"en": "Hexane-2,5-dione.",
+"hi": "Hexane-2,5-dione।"
+},
+"mols": [
+[
+"Cc1ccc(C)o1",
+"2,5-dimethylfuran"
+],
+[
+"CC(=O)CCC(C)=O",
+"hexane-2,5-dione"
+]
+]
+},
+{
+"q": {
+"en": "2-Methylthiophene is treated with Raney nickel. What forms?",
+"hi": "2-Methylthiophene को Raney nickel से treat किया जाता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Raney Ni removes sulfur (C–S → C–H).",
+"hi": "Raney Ni, sulfur हटाता है (C–S → C–H)।"
+},
+{
+"en": "Adsorbed hydrogen also saturates the C=C bonds.",
+"hi": "Adsorbed hydrogen, C=C bonds को भी saturate करता है।"
+},
+{
+"en": "A straight-chain alkane results.",
+"hi": "सीधी chain वाला alkane बनता है।"
+}
+],
+"a": {
+"en": "Pentane (five carbons).",
+"hi": "Pentane (पाँच carbons)।"
+},
+"mols": [
+[
+"Cc1cccs1",
+"2-methylthiophene"
+],
+[
+"CCCCC",
+"pentane"
+]
+]
+},
+{
+"q": {
+"en": "Furan reacts with Br₂ in methanol. What happens?",
+"hi": "Furan, methanol में Br₂ से react करता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Br⁺ attacks C2; the cation is trapped by MeOH at C5.",
+"hi": "Br⁺, C2 पर attack करता है; cation, C5 पर MeOH से पकड़ा जाता है।"
+},
+{
+"en": "Addition rather than substitution occurs (furan is weakly aromatic).",
+"hi": "Substitution की जगह addition होता है (furan कमज़ोर aromatic है)।"
+},
+{
+"en": "2,5-Dimethoxy-2,5-dihydrofuran forms (a masked 1,4-dialdehyde).",
+"hi": "2,5-Dimethoxy-2,5-dihydrofuran बनता है (छिपा हुआ 1,4-dialdehyde)।"
+}
+],
+"a": {
+"en": "2,5-Dimethoxy-2,5-dihydrofuran.",
+"hi": "2,5-Dimethoxy-2,5-dihydrofuran।"
+},
+"mols": [
+[
+"COC1OC(OC)C=C1",
+"dimethoxydihydrofuran"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The order of reactivity towards electrophiles is:",
+"hi": "Electrophiles के प्रति reactivity का क्रम है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Pyrrole > furan > thiophene > benzene.",
+"hi": "Pyrrole > furan > thiophene > benzene।"
+}
+],
+"why_not": {
+"en": "A reversed; B, C wrong.",
+"hi": "A उल्टा; B, C गलत।"
+},
+"options": [
+{
+"en": "benzene > thiophene > furan > pyrrole",
+"hi": "benzene > thiophene > furan > pyrrole"
+},
+{
+"en": "thiophene > furan > pyrrole > benzene",
+"hi": "thiophene > furan > pyrrole > benzene"
+},
+{
+"en": "furan > pyrrole > benzene > thiophene",
+"hi": "furan > pyrrole > benzene > thiophene"
+},
+{
+"en": "pyrrole > furan > thiophene > benzene",
+"hi": "pyrrole > furan > thiophene > benzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,5-Dimethylfuran in warm aqueous acid gives:",
+"hi": "2,5-Dimethylfuran गरम aqueous acid में देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hexane-2,5-dione (enol ethers hydrolysed).",
+"hi": "Hexane-2,5-dione (enol ethers hydrolyse)।"
+}
+],
+"why_not": {
+"en": "A, C: not hydrolysis products; D: furans open in acid.",
+"hi": "A, C: hydrolysis products नहीं; D: acid में furans खुलते हैं।"
+},
+"options": [
+{
+"en": "hex-3-ene-2,5-diol",
+"hi": "hex-3-ene-2,5-diol"
+},
+{
+"en": "hexane-2,5-dione",
+"hi": "hexane-2,5-dione"
+},
+{
+"en": "2,5-dimethyltetrahydrofuran",
+"hi": "2,5-dimethyltetrahydrofuran"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Thiophene is the least reactive of pyrrole, furan and thiophene towards electrophiles.\nReason (R): Sulfur is the most electronegative of N, O and S.",
+"hi": "Assertion (A): Pyrrole, furan और thiophene में thiophene, electrophiles के प्रति सबसे कम reactive है।\nReason (R): N, O और S में sulfur सबसे ज़्यादा electronegative है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (poor 3p–2p overlap). R false: O is the most electronegative.",
+"hi": "A सही (खराब 3p–2p overlap)। R गलत: O सबसे ज़्यादा electronegative है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Thiophene + BuLi, then CO₂, then H₃O⁺, gives:",
+"hi": "Thiophene + BuLi, फिर CO₂, फिर H₃O⁺, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Thiophene-2-carboxylic acid (C2 lithiation).",
+"hi": "Thiophene-2-carboxylic acid (C2 lithiation)।"
+}
+],
+"why_not": {
+"en": "A: C3 is not lithiated; C: needs Raney Ni; D: BuLi acts as a base.",
+"hi": "A: C3 lithiate नहीं होता; C: Raney Ni चाहिए; D: BuLi base का काम करता है।"
+},
+"options": [
+{
+"en": "thiophene-3-carboxylic acid",
+"hi": "thiophene-3-carboxylic acid"
+},
+{
+"en": "thiophene-2-carboxylic acid",
+"hi": "thiophene-2-carboxylic acid"
+},
+{
+"en": "pentanoic acid",
+"hi": "pentanoic acid"
+},
+{
+"en": "2-butylthiophene",
+"hi": "2-butylthiophene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Thiophene + Ac₂O/H₃PO₄ gives:",
+"hi": "Thiophene + Ac₂O/H₃PO₄ देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2-Acetylthiophene.",
+"hi": "2-Acetylthiophene।"
+}
+],
+"why_not": {
+"en": "B: wrong position. C and D: not formed.",
+"hi": "B: गलत position। C और D: नहीं बनते।"
+},
+"options": [
+{
+"en": "2-acetylthiophene",
+"hi": "2-acetylthiophene"
+},
+{
+"en": "3-acetylthiophene",
+"hi": "3-acetylthiophene"
+},
+{
+"en": "thiophene S-oxide",
+"hi": "thiophene S-oxide"
+},
+{
+"en": "tetrahydrothiophene",
+"hi": "tetrahydrothiophene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,5-Dimethylfuran + H₃O⁺, heat gives:",
+"hi": "2,5-Dimethylfuran + H₃O⁺, गरम देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1,4-Diketone.",
+"hi": "1,4-Diketone।"
+}
+],
+"why_not": {
+"en": "A needs NH₃. B: wrong oxidation level. D: needs base and heat afterwards.",
+"hi": "A के लिए NH₃ चाहिए। B: गलत oxidation level। D: बाद में base और गरमी चाहिए।"
+},
+"options": [
+{
+"en": "2,5-dimethylpyrrole",
+"hi": "2,5-dimethylpyrrole"
+},
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+},
+{
+"en": "hexane-2,5-dione",
+"hi": "hexane-2,5-dione"
+},
+{
+"en": "3-methylcyclopentenone",
+"hi": "3-methylcyclopentenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Raney Ni converts 2-methylthiophene into:",
+"hi": "Raney Ni, 2-methylthiophene को किसमें बदलता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Pentane.",
+"hi": "Pentane।"
+}
+],
+"why_not": {
+"en": "A keeps S. B loses a carbon. C is not saturated.",
+"hi": "A में S रहता है। B में एक carbon कम। C, saturated नहीं।"
+},
+"options": [
+{
+"en": "2-methylthiolane",
+"hi": "2-methylthiolane"
+},
+{
+"en": "butane",
+"hi": "butane"
+},
+{
+"en": "pent-1-ene",
+"hi": "pent-1-ene"
+},
+{
+"en": "pentane",
+"hi": "pentane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Reactivity towards electrophiles:",
+"hi": "Electrophiles के प्रति reactivity:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Pyrrole > furan > thiophene > benzene.",
+"hi": "Pyrrole > furan > thiophene > benzene।"
+}
+],
+"why_not": {
+"en": "A, C and D are in the wrong order.",
+"hi": "A, C और D गलत क्रम में हैं।"
+},
+"options": [
+{
+"en": "benzene > thiophene > furan > pyrrole",
+"hi": "benzene > thiophene > furan > pyrrole"
+},
+{
+"en": "pyrrole > furan > thiophene > benzene",
+"hi": "pyrrole > furan > thiophene > benzene"
+},
+{
+"en": "thiophene > furan > pyrrole > benzene",
+"hi": "thiophene > furan > pyrrole > benzene"
+},
+{
+"en": "furan > pyrrole > benzene > thiophene",
+"hi": "furan > pyrrole > benzene > thiophene"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Furan (O) and thiophene (S) are electron-rich like pyrrole and substitute preferentially at C2, but they are less reactive. Nitrogen is the best π donor of the three, then oxygen, then sulfur. Sulfur donates least because its lone pair is in a 3p orbital that overlaps poorly with carbon 2p orbitals; thiophene is the most aromatic of the three and the closest to benzene in its reactions. Both undergo Friedel–Crafts acylation, but with the milder acetic anhydride and weak Lewis acids (BF₃, SnCl₄, H₃PO₄) rather than RCOCl/AlCl₃, giving 2-acetylfuran and 2-acetylthiophene. The acyl product is deactivated, so the reaction stops after one substitution, and a second electrophile goes to C5.",
+"hi": "Furan (O) और thiophene (S), pyrrole की तरह electron-rich हैं और C2 पर substitution पसंद करते हैं, पर कम reactive हैं। तीनों में nitrogen सबसे अच्छा π donor है, फिर oxygen, फिर sulfur। Sulfur सबसे कम देता है क्योंकि उसका lone pair 3p orbital में है जो carbon 2p orbitals से खराब overlap करता है; thiophene तीनों में सबसे aromatic है और reactions में benzene के सबसे करीब। दोनों Friedel–Crafts acylation करते हैं, पर RCOCl/AlCl₃ की बजाय हल्के acetic anhydride और कमज़ोर Lewis acids (BF₃, SnCl₄, H₃PO₄) के साथ, 2-acetylfuran और 2-acetylthiophene देते हुए। Acyl product deactivated है, इसलिए reaction एक substitution के बाद रुकती है, और दूसरा electrophile C5 पर जाता है।"
+},
+{
+"en": "Furan is the least aromatic of the three and often prefers addition when strong C–O bonds can form. With bromine in methanol, the intermediate cation is captured by methanol instead of losing a proton. The furan oxygen then expels the bromide, and a second methanol adds, giving 2,5-dimethoxy-2,5-dihydrofuran. This is a bis-acetal of cis-butenedial (maleic dialdehyde), an aldehyde too unstable to isolate, and it serves as a stable substitute for it. Mild oxidation of furan (dimethyldioxirane) gives the same dialdehyde, which can be trapped in situ, for example by a Wittig reaction.",
+"hi": "Furan तीनों में सबसे कम aromatic है और मज़बूत C–O bonds बन सकें तो अक्सर addition पसंद करता है। Methanol में bromine के साथ, intermediate cation, proton खोने की बजाय methanol से पकड़ा जाता है। फिर furan oxygen, bromide को निकालता है, और दूसरा methanol जुड़ता है, 2,5-dimethoxy-2,5-dihydrofuran देते हुए। यह cis-butenedial (maleic dialdehyde) का bis-acetal है, एक aldehyde जो isolate करने के लिए बहुत unstable है, और यह उसके stable विकल्प का काम करता है। Furan का हल्का oxidation (dimethyldioxirane) वही dialdehyde देता है, जिसे in situ पकड़ा जा सकता है, जैसे Wittig reaction से।"
+},
+{
+"en": "Furans are also masked 1,4-dicarbonyl compounds. A furan is an enol ether on both sides of the oxygen, and acid hydrolysis of these enol ethers opens the ring: 2,5-dimethylfuran gives hexane-2,5-dione. Furans can be made from 1,4-diketones (Paal–Knorr, ORG-27), so the process is reversible. Cheap furfural (furan-2-carbaldehyde, from agricultural waste such as oat husks and corncobs) is a convenient starting material. Thiophene opens differently: Raney nickel removes the sulfur and also hydrogenates the ring, leaving a saturated four-carbon chain. Diacylation of thiophene at C2 and C5 followed by Raney Ni therefore gives a 1,6-diketone (octane-2,7-dione from 2,5-diacetylthiophene).",
+"hi": "Furans, masked 1,4-dicarbonyl compounds भी हैं। Furan, oxygen की दोनों तरफ़ enol ether है, और इन enol ethers का acid hydrolysis ring खोलता है: 2,5-dimethylfuran, hexane-2,5-dione देता है। Furans, 1,4-diketones से बनाए जा सकते हैं (Paal–Knorr, ORG-27), इसलिए यह process reversible है। सस्ता furfural (furan-2-carbaldehyde, oat husks और corncobs जैसे कृषि कचरे से) सुविधाजनक starting material है। Thiophene अलग तरह से खुलता है: Raney nickel, sulfur हटाता है और ring को hydrogenate भी करता है, एक saturated चार-carbon chain छोड़ते हुए। इसलिए C2 और C5 पर thiophene का diacylation और फिर Raney Ni, 1,6-diketone देता है (2,5-diacetylthiophene से octane-2,7-dione)।"
+},
+{
+"en": "Both rings are easily metallated next to the heteroatom. BuLi removes the C2–H of furan or thiophene, helped by coordination of Li to O or S and by the inductive effect of the heteroatom, as in ortholithiation of anisole (ORG-21). The by-product is butane. 2-Lithiofuran and 2-lithiothiophene react with aldehydes, DMF (giving the 2-carbaldehyde), CO₂ (the 2-carboxylic acid), alkyl halides and other electrophiles. Combining lithiation with ring-opening is powerful. 2-Methylfuran, lithiated at C5 and alkylated with a benzylic halide, gives on aqueous acid hydrolysis a 1,4-diketone, which can then be cyclized by an intramolecular aldol to a cyclopentenone.",
+"hi": "दोनों rings, heteroatom के बगल में आसानी से metallate होती हैं। BuLi, furan या thiophene का C2–H हटाता है, O या S से Li के coordination और heteroatom के inductive effect की मदद से, जैसे anisole के ortholithiation में (ORG-21)। By-product butane है। 2-Lithiofuran और 2-lithiothiophene, aldehydes, DMF (2-carbaldehyde देते हुए), CO₂ (2-carboxylic acid), alkyl halides और दूसरे electrophiles से react करते हैं। Lithiation को ring-opening के साथ जोड़ना शक्तिशाली है। 2-Methylfuran, C5 पर lithiate होकर और benzylic halide से alkylate होकर, aqueous acid hydrolysis पर 1,4-diketone देता है, जिसे फिर intramolecular aldol से cyclopentenone में cyclize किया जा सकता है।"
+}
+],
+"fig": "s09_furan_thiophene",
+"key": {
+"en": "Furan and thiophene: SEAr at C2 (N > O > S in reactivity); acylate with Ac₂O + mild Lewis acid. Furan = masked 1,4-dicarbonyl (H₃O⁺) and adds Br₂/MeOH; thiophene + Raney Ni → saturated C₄ chain. BuLi lithiates C2.",
+"hi": "Furan और thiophene: C2 पर SEAr (reactivity में N > O > S); Ac₂O + हल्के Lewis acid से acylate। Furan = masked 1,4-dicarbonyl (H₃O⁺) और Br₂/MeOH जोड़ता है; thiophene + Raney Ni → saturated C₄ chain। BuLi, C2 को lithiate करता है।"
+},
+"figs": [
+"s09_furan_thiophene",
+"s10_lithiation"
+]
+}
+]
+},
+"ORG-26-07": {
+"examples": [
+{
+"q": {
+"en": "Furan reacts with maleic anhydride at room temperature. Give the product and which isomer is isolated.",
+"hi": "Furan, room temperature पर maleic anhydride से react करता है। Product बताइए और कौन सा isomer मिलता है।"
+},
+"steps": [
+{
+"en": "Furan acts as a diene (Diels–Alder).",
+"hi": "Furan, diene का काम करता है (Diels–Alder)।"
+},
+{
+"en": "The endo adduct forms faster, but the reaction is reversible.",
+"hi": "Endo adduct तेज़ बनता है, पर reaction reversible है।"
+},
+{
+"en": "On standing, the more stable exo adduct accumulates.",
+"hi": "रखने पर, ज़्यादा stable exo adduct जमा होता है।"
+}
+],
+"a": {
+"en": "The exo oxanorbornene anhydride (7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic anhydride).",
+"hi": "Exo oxanorbornene anhydride।"
+},
+"mols": [
+[
+"O=C1OC(=O)C2C1C1C=CC2O1",
+"oxanorbornene adduct"
+]
+]
+},
+{
+"q": {
+"en": "Why is pyrrole a poor diene, and how is that fixed?",
+"hi": "Pyrrole खराब diene क्यों है, और इसे कैसे ठीक करते हैं?"
+},
+"steps": [
+{
+"en": "Pyrrole is strongly aromatic; it prefers SEAr (Michael-type addition) with dienophiles.",
+"hi": "Pyrrole बहुत aromatic है; यह dienophiles के साथ SEAr (Michael-type addition) पसंद करता है।"
+},
+{
+"en": "An N-Boc (or N-acyl) group reduces the N lone pair donation.",
+"hi": "N-Boc (या N-acyl) group, N lone pair donation को कम करता है।"
+},
+{
+"en": "N-Boc pyrrole then reacts as a diene (e.g. with DMAD).",
+"hi": "फिर N-Boc pyrrole, diene के रूप में react करता है (जैसे DMAD के साथ)।"
+}
+],
+"a": {
+"en": "Reduce aromaticity with an N-acyl group.",
+"hi": "N-acyl group से aromaticity कम कीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A 2-pyrone reacts with an alkyne (DMAD) on heating. What forms?",
+"hi": "2-Pyrone, गरम करने पर alkyne (DMAD) से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "Diels–Alder gives a bicyclic lactone bridge.",
+"hi": "Diels–Alder से bicyclic lactone bridge बनता है।"
+},
+{
+"en": "Retro-Diels–Alder expels CO₂.",
+"hi": "Retro-Diels–Alder, CO₂ निकालता है।"
+},
+{
+"en": "A benzene ring results.",
+"hi": "Benzene ring बनती है।"
+}
+],
+"a": {
+"en": "Dimethyl phthalate (from 2-pyrone + DMAD).",
+"hi": "Dimethyl phthalate (2-pyrone + DMAD से)।"
+},
+"mols": [
+[
+"O=c1cccco1",
+"2-pyrone"
+],
+[
+"COC(=O)c1ccccc1C(=O)OC",
+"dimethyl phthalate"
+]
+]
+},
+{
+"q": {
+"en": "2-Chloro-5-nitrothiophene reacts with piperidine. What forms and why does SNAr occur?",
+"hi": "2-Chloro-5-nitrothiophene, piperidine से react करता है। क्या बनता है और SNAr क्यों होता है?"
+},
+"steps": [
+{
+"en": "The nitro group withdraws electrons and stabilizes the anionic intermediate.",
+"hi": "Nitro group, electrons खींचता है और anionic intermediate को stabilize करता है।"
+},
+{
+"en": "Piperidine adds at C2; Cl⁻ leaves.",
+"hi": "Piperidine, C2 पर जुड़ता है; Cl⁻ निकलता है।"
+},
+{
+"en": "Without the EWG, five-membered heterocycles do not do SNAr.",
+"hi": "EWG के बिना, five-membered heterocycles, SNAr नहीं करते।"
+}
+],
+"a": {
+"en": "1-(5-Nitrothiophen-2-yl)piperidine.",
+"hi": "1-(5-Nitrothiophen-2-yl)piperidine।"
+},
+"mols": [
+[
+"O=[N+]([O-])c1ccc(N2CCCCC2)s1",
+"SNAr product"
+]
+]
+},
+{
+"q": {
+"en": "4-Pyrone reacts with ammonia. What forms?",
+"hi": "4-Pyrone, ammonia से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "NH₃ adds 1,4 (conjugate addition) at C2.",
+"hi": "NH₃, C2 पर 1,4 (conjugate addition) जुड़ता है।"
+},
+{
+"en": "The ring opens and recloses with N replacing O.",
+"hi": "Ring खुलती है और O की जगह N के साथ फिर बंद होती है।"
+},
+{
+"en": "The more stable 4-pyridone forms.",
+"hi": "ज़्यादा stable 4-pyridone बनता है।"
+}
+],
+"a": {
+"en": "4-Pyridone.",
+"hi": "4-Pyridone।"
+},
+"mols": [
+[
+"O=c1ccocc1",
+"4-pyrone"
+],
+[
+"O=c1cc[nH]cc1",
+"4-pyridone"
+]
+]
+},
+{
+"q": {
+"en": "Why are pyrylium salts very electrophilic?",
+"hi": "Pyrylium salts बहुत electrophilic क्यों हैं?"
+},
+"steps": [
+{
+"en": "Pyrylium is an aromatic ring with O⁺.",
+"hi": "Pyrylium, O⁺ वाली aromatic ring है।"
+},
+{
+"en": "The positive charge is spread to C2, C4 and C6.",
+"hi": "Positive charge, C2, C4 और C6 पर फैला है।"
+},
+{
+"en": "Nucleophiles (H₂O, amines) attack those carbons and can open the ring.",
+"hi": "Nucleophiles (H₂O, amines) उन carbons पर attack करके ring खोल सकते हैं।"
+}
+],
+"a": {
+"en": "Cationic aromatic ring: attacked at C2/C4/C6.",
+"hi": "Cationic aromatic ring: C2/C4/C6 पर attack।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Furan + maleic anhydride gives mainly the exo adduct because:",
+"hi": "Furan + maleic anhydride मुख्यतः exo adduct क्यों देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The reaction is reversible, so the more stable exo isomer accumulates.",
+"hi": "Reaction reversible है, इसलिए ज़्यादा stable exo isomer जमा होता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "endo approach is impossible",
+"hi": "endo approach is impossible"
+},
+{
+"en": "furan is not a diene",
+"hi": "furan is not a diene"
+},
+{
+"en": "the reaction is reversible (thermodynamic control)",
+"hi": "the reaction is reversible (thermodynamic control)"
+},
+{
+"en": "maleic anhydride is too large",
+"hi": "maleic anhydride is too large"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 2-pyrone reacts with an alkyne on heating to give a benzene derivative and:",
+"hi": "2-Pyrone, गरम करने पर alkyne से react करके benzene derivative और देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CO₂ (retro-Diels–Alder from the bicyclic lactone).",
+"hi": "CO₂ (bicyclic lactone से retro-Diels–Alder)।"
+}
+],
+"why_not": {
+"en": "A is from thiophene dioxides. C, D: no.",
+"hi": "A, thiophene dioxides से। C, D: नहीं।"
+},
+"options": [
+{
+"en": "SO₂",
+"hi": "SO₂"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "CO",
+"hi": "CO"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): N-Boc pyrrole is a better Diels–Alder diene than pyrrole itself.\nReason (R): The electron-withdrawing Boc group reduces the aromaticity and nucleophilicity of the ring.",
+"hi": "Assertion (A): N-Boc pyrrole, खुद pyrrole से बेहतर Diels–Alder diene है।\nReason (R): Electron-withdrawing Boc group, ring की aromaticity और nucleophilicity घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nucleophilic aromatic substitution on a thiophene requires:",
+"hi": "Thiophene पर nucleophilic aromatic substitution के लिए चाहिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An activating EWG (NO₂, C=O, SO₂R) placed to delocalize the anion.",
+"hi": "Anion को delocalize करने वाला activating EWG (NO₂, C=O, SO₂R)।"
+}
+],
+"why_not": {
+"en": "A, B: electrophilic conditions; C: wrong mechanism.",
+"hi": "A, B: electrophilic conditions; C: गलत mechanism।"
+},
+"options": [
+{
+"en": "a Lewis acid",
+"hi": "a Lewis acid"
+},
+{
+"en": "strong acid",
+"hi": "strong acid"
+},
+{
+"en": "radical initiator",
+"hi": "radical initiator"
+},
+{
+"en": "an electron-withdrawing activating group",
+"hi": "an electron-withdrawing activating group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Furan + maleic anhydride, after equilibration, gives mainly:",
+"hi": "Furan + maleic anhydride, equilibration के बाद, मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Exo adduct (thermodynamic).",
+"hi": "Exo adduct (thermodynamic)।"
+}
+],
+"why_not": {
+"en": "A is kinetic only. B is not typical for furan here. D is false.",
+"hi": "A सिर्फ़ kinetic है। B यहाँ furan के लिए सामान्य नहीं। D गलत है।"
+},
+"options": [
+{
+"en": "the endo adduct",
+"hi": "the endo adduct"
+},
+{
+"en": "a SEAr product",
+"hi": "a SEAr product"
+},
+{
+"en": "the exo adduct",
+"hi": "the exo adduct"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2-Pyrone + DMAD, heat gives:",
+"hi": "2-Pyrone + DMAD, गरम देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "DA then −CO₂: dimethyl phthalate.",
+"hi": "DA फिर −CO₂: dimethyl phthalate।"
+}
+],
+"why_not": {
+"en": "B, C and D are not formed.",
+"hi": "B, C और D नहीं बनते।"
+},
+"options": [
+{
+"en": "a cyclobutene",
+"hi": "a cyclobutene"
+},
+{
+"en": "dimethyl furan-3,4-dicarboxylate",
+"hi": "dimethyl furan-3,4-dicarboxylate"
+},
+{
+"en": "dimethyl phthalate",
+"hi": "dimethyl phthalate"
+},
+{
+"en": "coumarin",
+"hi": "coumarin"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "4-Pyrone + NH₃ gives:",
+"hi": "4-Pyrone + NH₃ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4-Pyridone.",
+"hi": "4-Pyridone।"
+}
+],
+"why_not": {
+"en": "A, B and C are not formed.",
+"hi": "A, B और C नहीं बनते।"
+},
+"options": [
+{
+"en": "4-aminopyran",
+"hi": "4-aminopyran"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "2-pyridone",
+"hi": "2-pyridone"
+},
+{
+"en": "4-pyridone",
+"hi": "4-pyridone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 2-Chlorothiophene does not undergo SNAr with amines easily.\nReason (R): Thiophene is electron-rich and has no group to stabilize a negative intermediate.",
+"hi": "Assertion (A): 2-Chlorothiophene, amines के साथ आसानी से SNAr नहीं देता।\nReason (R): Thiophene, electron-rich है और negative intermediate को stabilize करने वाला कोई group नहीं है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Five-membered heterocycles can do reactions that benzene cannot, because their aromatic stabilization is smaller. Most important is the Diels–Alder reaction (ORG-31), in which a diene and an alkene (the dienophile) combine through a cyclic six-electron transition state to form a six-membered ring. Furan is a good diene, reacting with maleic anhydride, maleimides, acrylates and activated alkynes to give 7-oxabicyclo[2.2.1]heptenes. Because the adduct can revert to the aromatic furan, the reaction is reversible, and the more stable exo adduct accumulates (thermodynamic control), unlike the kinetic endo preference of ordinary dienes.",
+"hi": "Five-membered heterocycles ऐसी reactions कर सकते हैं जो benzene नहीं कर सकता, क्योंकि उनका aromatic stabilization कम है। सबसे महत्वपूर्ण Diels–Alder reaction है (ORG-31), जिसमें diene और alkene (dienophile), cyclic six-electron transition state से मिलकर six-membered ring बनाते हैं। Furan अच्छा diene है, maleic anhydride, maleimides, acrylates और activated alkynes से react करके 7-oxabicyclo[2.2.1]heptenes देता है। क्योंकि adduct वापस aromatic furan बन सकता है, reaction reversible है, और ज़्यादा stable exo adduct जमा होता है (thermodynamic control), सामान्य dienes की kinetic endo पसंद के विपरीत।"
+},
+{
+"en": "Pyrrole itself is too nucleophilic and tends to undergo substitution (Michael addition) instead, but an electron-withdrawing group on nitrogen (Boc, Ts, CO₂Me) reduces its aromaticity and nucleophilicity. N-Boc pyrrole adds to electron-poor alkynes such as an alkynyl sulfone to give 7-azabicyclo[2.2.1]heptadienes; such an adduct was a key intermediate in a synthesis of the alkaloid epibatidine. Thiophene is too aromatic for Diels–Alder reactions, but oxidation to the thiophene S,S-dioxide uses both sulfur lone pairs and destroys the aromaticity. The dioxide is a reactive diene, and its adducts with alkynes lose SO₂ to give benzene rings. 2-Pyrones (α-pyrones), barely aromatic, behave similarly: Diels–Alder addition of an alkyne and loss of CO₂ (a retro-Diels–Alder step) give substituted benzenes.",
+"hi": "Pyrrole खुद बहुत nucleophilic है और इसकी बजाय substitution (Michael addition) करता है, पर nitrogen पर electron-withdrawing group (Boc, Ts, CO₂Me) उसकी aromaticity और nucleophilicity घटाता है। N-Boc pyrrole, alkynyl sulfone जैसे electron-poor alkynes से जुड़कर 7-azabicyclo[2.2.1]heptadienes देता है; ऐसा adduct, alkaloid epibatidine के synthesis में मुख्य intermediate था। Thiophene, Diels–Alder के लिए बहुत aromatic है, पर thiophene S,S-dioxide तक oxidation, sulfur के दोनों lone pairs use करता है और aromaticity नष्ट करता है। Dioxide reactive diene है, और alkynes के साथ इसके adducts, SO₂ खोकर benzene rings देते हैं। 2-Pyrones (α-pyrones), मुश्किल से aromatic, इसी तरह व्यवहार करते हैं: alkyne का Diels–Alder addition और CO₂ का निकलना (retro-Diels–Alder step), substituted benzenes देते हैं।"
+},
+{
+"en": "Nucleophilic aromatic substitution on pyrrole, furan or thiophene is rare and, as with benzene (ORG-19), needs an activating electron-withdrawing group (NO₂, C=O, SO₂R) ortho or para to the leaving group. The negative charge of the intermediate must be delocalized onto that group. An intramolecular example forms the bicyclic core of the painkiller ketorolac: a stabilized enolate attacks C2 of a pyrrole carrying a 5-aroyl group and displaces a sulfinate leaving group. Nitrothiophenes and nitrofurans react with amines and thiolates under mild conditions for the same reason.",
+"hi": "Pyrrole, furan या thiophene पर nucleophilic aromatic substitution दुर्लभ है और, benzene की तरह (ORG-19), leaving group के ortho या para पर activating electron-withdrawing group (NO₂, C=O, SO₂R) चाहिए। Intermediate का negative charge उस group पर delocalize होना चाहिए। एक intramolecular उदाहरण, painkiller ketorolac का bicyclic core बनाता है: stabilized enolate, 5-aroyl group वाले pyrrole के C2 पर attack करके sulfinate leaving group हटाता है। Nitrothiophenes और nitrofurans इसी कारण हल्की conditions में amines और thiolates से react करते हैं।"
+},
+{
+"en": "The pyrones also illustrate how oxygen behaves in six-membered rings. 2- and 4-Pyrones are the oxygen analogues of the pyridones: cyclic, conjugated esters or ketones with an O in the ring, weakly aromatic and often reactive as dienes. Pyrylium salts, with O⁺ in a benzene-like ring, are genuinely aromatic cations; substituted benzopyrylium ions (anthocyanidins) give many flowers and berries their red, purple and blue colours, the hue depending on pH and metal complexation.",
+"hi": "Pyrones यह भी दिखाते हैं कि six-membered rings में oxygen कैसा व्यवहार करता है। 2- और 4-Pyrones, pyridones के oxygen analogues हैं: ring में O वाले cyclic, conjugated esters या ketones, कमज़ोर aromatic और अक्सर dienes के रूप में reactive। Pyrylium salts, benzene जैसी ring में O⁺ के साथ, सच में aromatic cations हैं; substituted benzopyrylium ions (anthocyanidins), कई फूलों और berries को लाल, बैंगनी और नीले रंग देते हैं, रंग pH और metal complexation पर निर्भर करता है।"
+}
+],
+"fig": "s11_diels_alder",
+"key": {
+"en": "Low aromaticity lets furan (reversible, exo), N-acyl/N-Boc pyrroles, thiophene S,S-dioxides and 2-pyrones act as Diels–Alder dienes (the last two lose SO₂/CO₂ to give benzenes). SNAr on five-membered rings needs an activating EWG.",
+"hi": "कम aromaticity, furan (reversible, exo), N-acyl/N-Boc pyrroles, thiophene S,S-dioxides और 2-pyrones को Diels–Alder dienes बनने देती है (आखिरी दो, SO₂/CO₂ खोकर benzenes देते हैं)। Five-membered rings पर SNAr को activating EWG चाहिए।"
+},
+"figs": [
+"s11_diels_alder"
+]
+}
+]
+},
+"ORG-26-08": {
+"examples": [
+{
+"q": {
+"en": "Why is imidazole (pKaH 7.0) more basic than pyridine (5.2)?",
+"hi": "Imidazole (pKaH 7.0), pyridine (5.2) से ज़्यादा basic क्यों है?"
+},
+"steps": [
+{
+"en": "Protonation at the pyridine-type N gives an imidazolium ion.",
+"hi": "Pyridine-type N पर protonation, imidazolium ion देता है।"
+},
+{
+"en": "The positive charge is shared equally by both N atoms (amidinium-like).",
+"hi": "Positive charge, दोनों N atoms में बराबर बँटता है (amidinium जैसा)।"
+},
+{
+"en": "A more stable conjugate acid means a stronger base.",
+"hi": "ज़्यादा stable conjugate acid मतलब ज़्यादा strong base।"
+}
+],
+"a": {
+"en": "Symmetrical delocalization in imidazolium.",
+"hi": "Imidazolium में symmetrical delocalization।"
+},
+"mols": [
+[
+"c1c[nH]c[nH+]1",
+"imidazolium"
+]
+]
+},
+{
+"q": {
+"en": "An alcohol is silylated with TBSCl and imidazole in DMF. What does imidazole do?",
+"hi": "DMF में TBSCl और imidazole से alcohol silylate होता है। Imidazole क्या करता है?"
+},
+"steps": [
+{
+"en": "Imidazole attacks Si, forming a reactive N-silylimidazolium ion.",
+"hi": "Imidazole, Si पर attack करके reactive N-silylimidazolium ion बनाता है।"
+},
+{
+"en": "The alcohol attacks this silylating agent.",
+"hi": "Alcohol, इस silylating agent पर attack करता है।"
+},
+{
+"en": "A second imidazole removes the H⁺ (base).",
+"hi": "दूसरा imidazole, H⁺ हटाता है (base)।"
+}
+],
+"a": {
+"en": "Nucleophilic catalyst and base.",
+"hi": "Nucleophilic catalyst और base।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is CDI (carbonyldiimidazole) used for?",
+"hi": "CDI (carbonyldiimidazole) किसलिए इस्तेमाल होता है?"
+},
+"steps": [
+{
+"en": "CDI reacts with RCO₂H to give an acyl imidazole (+ CO₂ + imidazole).",
+"hi": "CDI, RCO₂H से react करके acyl imidazole (+ CO₂ + imidazole) देता है।"
+},
+{
+"en": "Acyl imidazoles are activated acyl donors.",
+"hi": "Acyl imidazoles, activated acyl donors हैं।"
+},
+{
+"en": "An amine then gives an amide, under neutral conditions.",
+"hi": "फिर amine, neutral conditions में amide देती है।"
+}
+],
+"a": {
+"en": "Activating acids for amide/ester formation.",
+"hi": "Amide/ester बनाने के लिए acids को activate करना।"
+},
+"mols": [
+[
+"O=C(n1ccnc1)n1ccnc1",
+"CDI"
+]
+]
+},
+{
+"q": {
+"en": "Why do 4- and 5-methylimidazole interconvert, and what happens when the anion is alkylated?",
+"hi": "4- और 5-methylimidazole आपस में क्यों बदलते हैं, और anion alkylate करने पर क्या होता है?"
+},
+"steps": [
+{
+"en": "The N–H proton moves between the two nitrogens (tautomerism).",
+"hi": "N–H proton, दोनों nitrogens के बीच खिसकता है (tautomerism)।"
+},
+{
+"en": "Deprotonation gives one symmetrical-looking anion with two N nucleophiles.",
+"hi": "Deprotonation से दो N nucleophiles वाला एक anion बनता है।"
+},
+{
+"en": "Alkylation gives a mixture, usually favouring the less hindered N.",
+"hi": "Alkylation, mixture देता है, आमतौर पर कम hindered N को favour करते हुए।"
+}
+],
+"a": {
+"en": "Tautomers interconvert; alkylation gives 1,4- and 1,5-isomers.",
+"hi": "Tautomers बदलते हैं; alkylation, 1,4- और 1,5-isomers देता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are tetrazoles used in drugs in place of carboxylic acids?",
+"hi": "Drugs में carboxylic acids की जगह tetrazoles क्यों इस्तेमाल होते हैं?"
+},
+"steps": [
+{
+"en": "The tetrazole N–H has pKa ≈ 4.5–5, similar to RCO₂H.",
+"hi": "Tetrazole N–H का pKa ≈ 4.5–5 है, RCO₂H जैसा।"
+},
+{
+"en": "The anion is delocalized over four N atoms, similar in shape and charge.",
+"hi": "Anion, चार N atoms पर फैला है, आकार और charge में समान।"
+},
+{
+"en": "It is more lipophilic and metabolically stable (e.g. losartan).",
+"hi": "यह ज़्यादा lipophilic और metabolically stable है (जैसे losartan)।"
+}
+],
+"a": {
+"en": "A carboxylic acid isostere.",
+"hi": "Carboxylic acid isostere।"
+},
+"mols": [
+[
+"c1nn[nH]n1",
+"1H-tetrazole"
+]
+]
+},
+{
+"q": {
+"en": "3,5-Dimethylisoxazole is hydrogenated over Raney Ni (or Pd). What happens?",
+"hi": "3,5-Dimethylisoxazole को Raney Ni (या Pd) पर hydrogenate किया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "The weak N–O bond is cleaved.",
+"hi": "कमज़ोर N–O bond टूटता है।"
+},
+{
+"en": "A β-enaminone (vinylogous amide) forms.",
+"hi": "β-enaminone (vinylogous amide) बनता है।"
+},
+{
+"en": "Hydrolysis can then give a 1,3-diketone: isoxazoles are masked 1,3-dicarbonyls.",
+"hi": "फिर hydrolysis से 1,3-diketone मिल सकता है: isoxazoles, छिपे 1,3-dicarbonyls हैं।"
+}
+],
+"a": {
+"en": "4-Aminopent-3-en-2-one (then pentane-2,4-dione).",
+"hi": "4-Aminopent-3-en-2-one (फिर pentane-2,4-dione)।"
+},
+"mols": [
+[
+"Cc1cc(C)on1",
+"3,5-dimethylisoxazole"
+],
+[
+"CC(=O)/C=C(/C)N",
+"enaminone"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The pKa of the imidazolium ion is about:",
+"hi": "Imidazolium ion का pKa लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "7.0.",
+"hi": "7.0।"
+}
+],
+"why_not": {
+"en": "A pyrrole; B pyridine; D piperidine.",
+"hi": "A pyrrole; B pyridine; D piperidine।"
+},
+"options": [
+{
+"en": "−4",
+"hi": "−4"
+},
+{
+"en": "5.2",
+"hi": "5.2"
+},
+{
+"en": "7.0",
+"hi": "7.0"
+},
+{
+"en": "11",
+"hi": "11"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which heterocycle is used as a carboxylic acid bioisostere?",
+"hi": "कौन-सा heterocycle, carboxylic acid bioisostere के रूप में use होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "5-Substituted 1H-tetrazole (pKa ≈ 4.5–5).",
+"hi": "5-Substituted 1H-tetrazole (pKa ≈ 4.5–5)।"
+}
+],
+"why_not": {
+"en": "B basic; C, A neutral.",
+"hi": "B basic; C, A neutral।"
+},
+"options": [
+{
+"en": "thiophene",
+"hi": "thiophene"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "furan",
+"hi": "furan"
+},
+{
+"en": "1H-tetrazole",
+"hi": "1H-tetrazole"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 4-Nitroimidazole and 5-nitroimidazole (N–H) cannot be separated.\nReason (R): N–H imidazoles tautomerize rapidly in solution.",
+"hi": "Assertion (A): 4-Nitroimidazole और 5-nitroimidazole (N–H) अलग नहीं किए जा सकते।\nReason (R): N–H imidazoles, solution में तेज़ी से tautomerize होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why imidazole is both a stronger base than pyridine and a stronger acid than pyrrole.",
+"hi": "समझाइए कि imidazole, pyridine से ज़्यादा strong base और pyrrole से ज़्यादा strong acid दोनों क्यों है।"
+},
+"answer": "Symmetrical charge sharing over two N in both ions.",
+"steps": [
+{
+"en": "Cation and anion are symmetrical: in imidazolium the positive charge is shared by both N (the pyrrole-type N donates its lone pair, amidinium-like); in imidazolide the negative charge is shared by both N. Delocalizing charge over two electronegative N atoms stabilizes both ions, raising basicity (pKaH 7 vs 5.2) and acidity (pKa 14.5 vs 16.5).",
+"hi": "Cation और anion symmetrical हैं: imidazolium में positive charge दोनों N पर बँटा है (pyrrole-type N अपना lone pair देता है, amidinium जैसा); imidazolide में negative charge दोनों N पर बँटा है। दो electronegative N atoms पर charge का delocalization दोनों ions को stabilize करता है, basicity (pKaH 7 बनाम 5.2) और acidity (pKa 14.5 बनाम 16.5) बढ़ाते हुए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Imidazole is more basic than pyridine because:",
+"hi": "Imidazole, pyridine से ज़्यादा basic है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Imidazolium charge is shared by two N.",
+"hi": "Imidazolium charge, दो N में बँटता है।"
+}
+],
+"why_not": {
+"en": "A and C are false. D alone is not the reason.",
+"hi": "A और C गलत हैं। D अकेले कारण नहीं।"
+},
+"options": [
+{
+"en": "it is not aromatic",
+"hi": "it is not aromatic"
+},
+{
+"en": "the cation's charge is delocalized over two N atoms",
+"hi": "the cation's charge is delocalized over two N atoms"
+},
+{
+"en": "it has an sp³ N",
+"hi": "it has an sp³ N"
+},
+{
+"en": "it is a five-membered ring",
+"hi": "it is a five-membered ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tetrazoles are used as isosteres of:",
+"hi": "Tetrazoles किसके isosteres के रूप में इस्तेमाल होते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Carboxylic acids.",
+"hi": "Carboxylic acids।"
+}
+],
+"why_not": {
+"en": "A, C and D have very different pKa values.",
+"hi": "A, C और D के pKa बहुत अलग हैं।"
+},
+"options": [
+{
+"en": "amines",
+"hi": "amines"
+},
+{
+"en": "carboxylic acids",
+"hi": "carboxylic acids"
+},
+{
+"en": "alcohols",
+"hi": "alcohols"
+},
+{
+"en": "esters",
+"hi": "esters"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CDI converts RCO₂H into:",
+"hi": "CDI, RCO₂H को किसमें बदलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An acyl imidazole.",
+"hi": "Acyl imidazole।"
+}
+],
+"why_not": {
+"en": "A, B and D need other reagents.",
+"hi": "A, B और D के लिए दूसरे reagents चाहिए।"
+},
+"options": [
+{
+"en": "an acid chloride",
+"hi": "an acid chloride"
+},
+{
+"en": "an anhydride",
+"hi": "an anhydride"
+},
+{
+"en": "an acyl imidazole",
+"hi": "an acyl imidazole"
+},
+{
+"en": "an ester",
+"hi": "an ester"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hydrogenolysis of an isoxazole cleaves the:",
+"hi": "Isoxazole का hydrogenolysis किसे तोड़ता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "N–O bond.",
+"hi": "N–O bond।"
+}
+],
+"why_not": {
+"en": "A, B and C stay.",
+"hi": "A, B और C बचे रहते हैं।"
+},
+"options": [
+{
+"en": "C=C bond",
+"hi": "C=C bond"
+},
+{
+"en": "C–C bond",
+"hi": "C–C bond"
+},
+{
+"en": "C=N bond",
+"hi": "C=N bond"
+},
+{
+"en": "N–O bond",
+"hi": "N–O bond"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In the azoles, a five-membered ring contains one pyrrole-type nitrogen and one or more pyridine-type nitrogens, so their properties are intermediate between those of pyrrole and pyridine. Imidazole (1,3-diazole) is unusual: it is both a stronger base than pyridine (pKaH 7.0, so it is half protonated in neutral water) and a stronger acid than pyrrole (pKa 14.5). Both the imidazolium cation and the imidazolide anion are perfectly symmetrical, with the charge shared equally by two nitrogens. In protonation, the pyridine-type N captures the proton while the pyrrole-type N pushes electrons towards it. Nature exploits this in histidine, the general acid–base and nucleophilic catalyst in many enzyme active sites.",
+"hi": "Azoles में five-membered ring में एक pyrrole-type nitrogen और एक या ज़्यादा pyridine-type nitrogens होते हैं, इसलिए उनके गुण pyrrole और pyridine के बीच हैं। Imidazole (1,3-diazole) असामान्य है: यह pyridine से ज़्यादा strong base (pKaH 7.0, इसलिए neutral पानी में आधा protonated) और pyrrole से ज़्यादा strong acid (pKa 14.5) दोनों है। Imidazolium cation और imidazolide anion दोनों पूरी तरह symmetrical हैं, charge दो nitrogens पर बराबर बँटा। Protonation में pyridine-type N, proton पकड़ता है जबकि pyrrole-type N उसकी ओर electrons धकेलता है। प्रकृति इसका फ़ायदा histidine में उठाती है, जो कई enzyme active sites में general acid–base और nucleophilic catalyst है।"
+},
+{
+"en": "Chemists use imidazole in the same way. In silylation with TBSCl in DMF, imidazole first displaces chloride to form an N-silylimidazolium ion. That ion is a more reactive silylating agent, and imidazole then acts as a mild base to remove the proton after the alcohol attacks silicon. It is too weak a base to deprotonate the alcohol itself, which is why the method discriminates well between primary and secondary alcohols. Carbonyl diimidazole (CDI) is a safe, crystalline substitute for phosgene. Imidazole is displaced twice, first by an amine and then by an alcohol or second amine, giving carbamates, ureas, or cyclic carbonates and oxazolidinones from diols and amino alcohols.",
+"hi": "Chemists, imidazole को इसी तरह use करते हैं। DMF में TBSCl के साथ silylation में, imidazole पहले chloride को हटाकर N-silylimidazolium ion बनाता है। वह ion ज़्यादा reactive silylating agent है, और फिर imidazole, alcohol के silicon पर attack के बाद proton हटाने वाले हल्के base का काम करता है। यह alcohol को खुद deprotonate करने के लिए बहुत कमज़ोर base है, इसीलिए यह तरीका primary और secondary alcohols में अच्छा भेद करता है। Carbonyl diimidazole (CDI), phosgene का सुरक्षित, crystalline विकल्प है। Imidazole दो बार हटाया जाता है, पहले amine से और फिर alcohol या दूसरे amine से, diols और amino alcohols से carbamates, ureas, या cyclic carbonates और oxazolidinones देते हुए।"
+},
+{
+"en": "N–H imidazoles tautomerize rapidly, so 4- and 5-substituted imidazoles interconvert and cannot be separated. Nitration of 2-methylimidazole (HNO₃/H₂SO₄) gives 2-methyl-4(5)-nitroimidazole as an equilibrating mixture. Alkylation in base goes through the single delocalized anion and stops the tautomerism. The alkyl group attaches to the nitrogen next to the nitro group, partly because this gives a linearly conjugated push–pull system between the pyrrole-type N and NO₂. With ethylene oxide this gives the antiparasitic and antibacterial drug metronidazole.",
+"hi": "N–H imidazoles तेज़ी से tautomerize होते हैं, इसलिए 4- और 5-substituted imidazoles एक-दूसरे में बदलते हैं और अलग नहीं किए जा सकते। 2-Methylimidazole का nitration (HNO₃/H₂SO₄), 2-methyl-4(5)-nitroimidazole को equilibrating mixture के रूप में देता है। Base में alkylation, एकल delocalized anion से होता है और tautomerism रोकता है। Alkyl group, nitro group के बगल वाले nitrogen पर जुड़ता है, आंशिक रूप से क्योंकि इससे pyrrole-type N और NO₂ के बीच linearly conjugated push–pull system बनता है। Ethylene oxide के साथ यह antiparasitic और antibacterial drug metronidazole देता है।"
+},
+{
+"en": "1,2,4-Triazole, with one more pyridine-type nitrogen, is a weaker base but a stronger acid (pKa about 10). Even NaHCO₃ produces some of its anion, which is alkylated at N1 by α-halo ketones and epoxides. This is how the triazole fungicides and antifungal drugs such as fluconazole are made: one triazole is introduced by SN2 on an α-chloroketone and the second by opening an epoxide made with a sulfur ylid (ORG-24). Tetrazoles (5-substituted 1H-tetrazoles) are acids with pKa about 4.5–5, essentially the same as carboxylic acids, because the anion is delocalized over four nitrogens. They are widely used as metabolically stable replacements (bioisosteres) for CO₂H in drugs, for example in the 'sartan' blood-pressure drugs. Compounds with many N–N bonds can be explosive, and diazotetrazole famously so.",
+"hi": "1,2,4-Triazole, एक और pyridine-type nitrogen के साथ, कमज़ोर base पर ज़्यादा strong acid है (pKa लगभग 10)। NaHCO₃ भी इसका कुछ anion बनाता है, जो α-halo ketones और epoxides से N1 पर alkylate होता है। Triazole fungicides और fluconazole जैसी antifungal drugs ऐसे ही बनती हैं: एक triazole, α-chloroketone पर SN2 से और दूसरा, sulfur ylid (ORG-24) से बने epoxide को खोलकर लाया जाता है। Tetrazoles (5-substituted 1H-tetrazoles), लगभग 4.5–5 pKa वाले acids हैं, carboxylic acids जैसे ही, क्योंकि anion चार nitrogens पर delocalized है। Drugs में ये CO₂H के metabolically stable replacements (bioisosteres) के रूप में ख़ूब use होते हैं, जैसे 'sartan' blood-pressure drugs में। कई N–N bonds वाले compounds explosive हो सकते हैं, और diazotetrazole तो बदनाम रूप से।"
+},
+{
+"en": "Oxazoles and thiazoles (O or S plus a pyridine-type N) are stable aromatic rings; thiazoles occur in thiamine (vitamin B₁) and penicillin-derived structures. Their isomers isoxazole and isothiazole contain a weak N–O or N–S bond. Reduction (H₂/Pd or Raney Ni) cleaves it to give an imino-enol, which tautomerizes to a β-amino enone or, on hydrolysis, a 1,3-dicarbonyl compound. Isoxazoles are therefore masked 1,3-dicarbonyls, just as furans are masked 1,4-dicarbonyls.",
+"hi": "Oxazoles और thiazoles (O या S के साथ pyridine-type N), stable aromatic rings हैं; thiazoles, thiamine (vitamin B₁) और penicillin-derived structures में मिलते हैं। उनके isomers isoxazole और isothiazole में कमज़ोर N–O या N–S bond है। Reduction (H₂/Pd या Raney Ni) इसे तोड़कर imino-enol देता है, जो β-amino enone में tautomerize होता है या, hydrolysis पर, 1,3-dicarbonyl compound देता है। इसलिए isoxazoles, masked 1,3-dicarbonyls हैं, ठीक वैसे जैसे furans, masked 1,4-dicarbonyls।"
+}
+],
+"fig": "s12_imidazole",
+"key": {
+"en": "Imidazole: pKaH 7, pKa 14.5 (symmetrical ions); nucleophilic + basic catalyst (TBSCl, CDI); tautomers equilibrate; alkylation of the anion fixes regiochemistry (metronidazole). Triazole anions → antifungals; tetrazoles ≈ carboxylic acids (bioisosteres). Isoxazoles = masked 1,3-dicarbonyls.",
+"hi": "Imidazole: pKaH 7, pKa 14.5 (symmetrical ions); nucleophilic + basic catalyst (TBSCl, CDI); tautomers equilibrate होते हैं; anion का alkylation regiochemistry तय करता है (metronidazole)। Triazole anions → antifungals; tetrazoles ≈ carboxylic acids (bioisosteres)। Isoxazoles = masked 1,3-dicarbonyls।"
+},
+"figs": [
+"s12_imidazole",
+"m08_imidazole_mech",
+"s13_azole_drugs"
+]
+}
+]
+},
+"ORG-26-09": {
+"examples": [
+{
+"q": {
+"en": "Indole is treated with DMF/POCl₃ (Vilsmeier). Where is the CHO introduced?",
+"hi": "Indole को DMF/POCl₃ (Vilsmeier) से treat किया जाता है। CHO कहाँ लगता है?"
+},
+"steps": [
+{
+"en": "Attack at C3 gives an iminium ion with the benzene ring intact.",
+"hi": "C3 पर attack, benzene ring बरकरार रखते हुए iminium ion देता है।"
+},
+{
+"en": "Attack at C2 would disrupt the benzene ring's aromaticity in the best resonance form.",
+"hi": "C2 पर attack, सबसे अच्छे resonance form में benzene ring की aromaticity तोड़ता।"
+},
+{
+"en": "Hydrolysis gives the aldehyde.",
+"hi": "Hydrolysis से aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "Indole-3-carbaldehyde.",
+"hi": "Indole-3-carbaldehyde।"
+},
+"mols": [
+[
+"O=Cc1c[nH]c2ccccc12",
+"indole-3-carbaldehyde"
+]
+]
+},
+{
+"q": {
+"en": "Why does indole react at C3, unlike pyrrole (C2)?",
+"hi": "Indole, pyrrole (C2) के विपरीत, C3 पर react क्यों करता है?"
+},
+"steps": [
+{
+"en": "In indole, C2 and C3 are the only pyrrole carbons; the benzene ring is fused at C3a/C7a.",
+"hi": "Indole में C2 और C3 ही pyrrole carbons हैं; benzene ring, C3a/C7a पर fused है।"
+},
+{
+"en": "C3 attack: the cation is stabilized by the N lone pair directly (iminium).",
+"hi": "C3 attack: cation, सीधे N lone pair से stabilize होता है (iminium)।"
+},
+{
+"en": "C2 attack: stabilization by N would break the benzene sextet.",
+"hi": "C2 attack: N से stabilization, benzene sextet को तोड़ता।"
+}
+],
+"a": {
+"en": "C3: iminium + intact benzene.",
+"hi": "C3: iminium + बरकरार benzene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "3-Methylindole (skatole) reacts with an electrophile E⁺. Where does substitution often end up?",
+"hi": "3-Methylindole (skatole), electrophile E⁺ से react करता है। Substitution अक्सर कहाँ होता है?"
+},
+"steps": [
+{
+"en": "E⁺ still attacks C3 first (ipso to methyl).",
+"hi": "E⁺ फिर भी पहले C3 पर attack करता है (methyl के ipso)।"
+},
+{
+"en": "The C3 cation cannot lose H⁺ simply; a 1,2-shift moves a group to C2.",
+"hi": "C3 cation, आसानी से H⁺ नहीं खो सकता; 1,2-shift, एक group को C2 पर ले जाता है।"
+},
+{
+"en": "Loss of H⁺ from C2 gives the 2-substituted product.",
+"hi": "C2 से H⁺ निकलने पर 2-substituted product मिलता है।"
+}
+],
+"a": {
+"en": "2-Substitution via C3 attack and migration.",
+"hi": "C3 attack और migration से 2-substitution।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Indole reacts with formaldehyde and dimethylamine in acetic acid. Give the product.",
+"hi": "Indole, acetic acid में formaldehyde और dimethylamine से react करता है। Product बताइए।"
+},
+"steps": [
+{
+"en": "CH₂=NMe₂⁺ forms.",
+"hi": "CH₂=NMe₂⁺ बनता है।"
+},
+{
+"en": "Indole attacks it at C3 (Mannich).",
+"hi": "Indole उस पर C3 पर attack करता है (Mannich)।"
+},
+{
+"en": "Loss of H⁺ restores aromaticity.",
+"hi": "H⁺ निकलने से aromaticity वापस आती है।"
+}
+],
+"a": {
+"en": "Gramine, 3-(dimethylaminomethyl)indole.",
+"hi": "Gramine, 3-(dimethylaminomethyl)indole।"
+},
+"mols": [
+[
+"CN(C)Cc1c[nH]c2ccccc12",
+"gramine"
+]
+]
+},
+{
+"q": {
+"en": "Gramine is heated with NaCN. What forms and how?",
+"hi": "Gramine को NaCN के साथ गरम किया जाता है। क्या बनता है और कैसे?"
+},
+"steps": [
+{
+"en": "The indole N lone pair pushes out Me₂NH, giving an azafulvene (3-methyleneindolenine).",
+"hi": "Indole N lone pair, Me₂NH बाहर धकेलता है, azafulvene (3-methyleneindolenine) बनता है।"
+},
+{
+"en": "CN⁻ adds to the exocyclic CH₂ (conjugate addition).",
+"hi": "CN⁻, exocyclic CH₂ से जुड़ता है (conjugate addition)।"
+},
+{
+"en": "Tautomerization restores the indole.",
+"hi": "Tautomerization से indole वापस बनता है।"
+}
+],
+"a": {
+"en": "Indole-3-acetonitrile (route to tryptamine and auxin).",
+"hi": "Indole-3-acetonitrile (tryptamine और auxin का रास्ता)।"
+},
+"mols": [
+[
+"N#CCc1c[nH]c2ccccc12",
+"indole-3-acetonitrile"
+]
+]
+},
+{
+"q": {
+"en": "Why is HOBt added in peptide coupling with DCC?",
+"hi": "DCC से peptide coupling में HOBt क्यों डाला जाता है?"
+},
+"steps": [
+{
+"en": "DCC gives an O-acylisourea that can racemize (via oxazolone) or rearrange.",
+"hi": "DCC से O-acylisourea बनता है जो racemize (oxazolone से) या rearrange हो सकता है।"
+},
+{
+"en": "HOBt intercepts it, forming an OBt active ester.",
+"hi": "HOBt उसे पकड़कर OBt active ester बनाता है।"
+},
+{
+"en": "This ester reacts cleanly with the amine with little racemization.",
+"hi": "यह ester, amine से साफ़ और बहुत कम racemization के साथ react करता है।"
+}
+],
+"a": {
+"en": "HOBt active esters suppress racemization.",
+"hi": "HOBt active esters, racemization रोकते हैं।"
+},
+"mols": [
+[
+"On1nnc2ccccc21",
+"HOBt"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Indole reacts with electrophiles mainly at:",
+"hi": "Indole, electrophiles से मुख्यतः react करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C3.",
+"hi": "C3।"
+}
+],
+"why_not": {
+"en": "A pyrrole's preference; C under basic conditions only; D: benzene ring is less reactive.",
+"hi": "A, pyrrole की पसंद; C सिर्फ basic conditions में; D: benzene ring कम reactive।"
+},
+"options": [
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "N1",
+"hi": "N1"
+},
+{
+"en": "C5",
+"hi": "C5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Gramine reacts with NaCN to give indole-3-acetonitrile because:",
+"hi": "Gramine, NaCN से indole-3-acetonitrile क्यों देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The indole N pushes out Me₂N to form an azafulvene, to which CN⁻ adds.",
+"hi": "Indole N, Me₂N को बाहर धकेलकर azafulvene बनाता है, जिसमें CN⁻ जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A: NMe₂ is a poor leaving group without help. B, C: no.",
+"hi": "A: बिना मदद NMe₂ खराब leaving group है। B, C: नहीं।"
+},
+"options": [
+{
+"en": "cyanide displaces Me₂N by direct SN2 only",
+"hi": "cyanide displaces Me₂N by direct SN2 only"
+},
+{
+"en": "a radical chain operates",
+"hi": "a radical chain operates"
+},
+{
+"en": "gramine is first oxidized",
+"hi": "gramine is first oxidized"
+},
+{
+"en": "elimination–addition via an azafulvene",
+"hi": "elimination–addition via an azafulvene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Indole prefers electrophilic attack at C3 rather than C2.\nReason (R): Attack at C3 gives a cation stabilized by nitrogen without disturbing the benzene ring.",
+"hi": "Assertion (A): Indole, C2 की बजाय C3 पर electrophilic attack पसंद करता है।\nReason (R): C3 पर attack, benzene ring को बिगाड़े बिना nitrogen से stabilized cation देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked.",
+"hi": "दोनों सही और जुड़े।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HOBt is added to DCC peptide couplings mainly to:",
+"hi": "HOBt को DCC peptide couplings में मुख्यतः किसलिए जोड़ा जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Intercept the O-acylisourea as an HOBt ester, suppressing racemization.",
+"hi": "O-acylisourea को HOBt ester के रूप में पकड़ना, racemization दबाना।"
+}
+],
+"why_not": {
+"en": "A, B, D: not its main role.",
+"hi": "A, B, D: मुख्य भूमिका नहीं।"
+},
+"options": [
+{
+"en": "act as a base",
+"hi": "act as a base"
+},
+{
+"en": "remove water",
+"hi": "remove water"
+},
+{
+"en": "suppress racemization via an active ester",
+"hi": "suppress racemization via an active ester"
+},
+{
+"en": "protect the amine",
+"hi": "protect the amine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Electrophilic substitution of indole occurs mainly at:",
+"hi": "Indole का electrophilic substitution मुख्यतः कहाँ होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C3.",
+"hi": "C3।"
+}
+],
+"why_not": {
+"en": "A: N is non-basic. B: less stable intermediate. D: benzene ring.",
+"hi": "A: N, non-basic है। B: कम stable intermediate। D: benzene ring।"
+},
+"options": [
+{
+"en": "N1",
+"hi": "N1"
+},
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "C5",
+"hi": "C5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Indole + CH₂O + Me₂NH (AcOH) gives:",
+"hi": "Indole + CH₂O + Me₂NH (AcOH) देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Gramine.",
+"hi": "Gramine।"
+}
+],
+"why_not": {
+"en": "A needs more steps. C: N-attack is not favoured. D: Vilsmeier.",
+"hi": "A के लिए ज़्यादा steps चाहिए। C: N-attack favoured नहीं। D: Vilsmeier।"
+},
+"options": [
+{
+"en": "tryptamine",
+"hi": "tryptamine"
+},
+{
+"en": "gramine",
+"hi": "gramine"
+},
+{
+"en": "1-(dimethylaminomethyl)indole",
+"hi": "1-(dimethylaminomethyl)indole"
+},
+{
+"en": "indole-3-carbaldehyde",
+"hi": "indole-3-carbaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Gramine + NaCN gives indole-3-acetonitrile via:",
+"hi": "Gramine + NaCN, indole-3-acetonitrile किसके ज़रिए देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Elimination–addition (azafulvene).",
+"hi": "Elimination–addition (azafulvene)।"
+}
+],
+"why_not": {
+"en": "A: Me₂N is a poor leaving group for SN2. B and C are wrong.",
+"hi": "A: SN2 के लिए Me₂N खराब leaving group है। B और C गलत हैं।"
+},
+"options": [
+{
+"en": "a direct SN2 on CH₂NMe₂",
+"hi": "a direct SN2 on CH₂NMe₂"
+},
+{
+"en": "a radical",
+"hi": "a radical"
+},
+{
+"en": "SNAr",
+"hi": "SNAr"
+},
+{
+"en": "an azafulvene (elimination–addition)",
+"hi": "an azafulvene (elimination–addition)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HOBt reduces racemization in DCC peptide couplings.\nReason (R): HOBt converts the O-acylisourea into an active ester that does not form an oxazolone easily.",
+"hi": "Assertion (A): HOBt, DCC peptide couplings में racemization कम करता है।\nReason (R): HOBt, O-acylisourea को ऐसे active ester में बदलता है जो आसानी से oxazolone नहीं बनाता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Indole is a pyrrole ring fused to a benzene ring along a C–C bond: a 10π aromatic system. It occurs in tryptophan, the neurotransmitter serotonin, the plant hormone indole-3-acetic acid (auxin), the anti-inflammatory indomethacin, the triptan migraine drugs and a large family of indole alkaloids. Its chemistry is that of a reactive pyrrole ring attached to a relatively unreactive benzene ring: electrophiles attack the five-membered ring. There is one important difference from pyrrole. Indole reacts at C3, not C2, in halogenation, nitration (under mild conditions), Friedel–Crafts acylation and alkylation, Vilsmeier formylation and Mannich reactions.",
+"hi": "Indole, C–C bond के साथ benzene ring से जुड़ी pyrrole ring है: 10π aromatic system। यह tryptophan, neurotransmitter serotonin, plant hormone indole-3-acetic acid (auxin), anti-inflammatory indomethacin, triptan migraine drugs और indole alkaloids के बड़े परिवार में मिलता है। इसकी chemistry, अपेक्षाकृत कम reactive benzene ring से जुड़ी reactive pyrrole ring की है: electrophiles, five-membered ring पर attack करते हैं। Pyrrole से एक महत्वपूर्ण अंतर है। Indole, halogenation, nitration (हल्की conditions में), Friedel–Crafts acylation और alkylation, Vilsmeier formylation और Mannich reactions में C2 पर नहीं, C3 पर react करता है।"
+},
+{
+"en": "The reason is that attack at C3 uses only the enamine unit N1–C2=C3 of the five-membered ring. The resulting cation is an iminium ion stabilized directly by the nitrogen lone pair, and the benzene ring remains fully aromatic. Attack at C2 can be stabilized by nitrogen only by disrupting the benzene sextet. When C3 is blocked, substitution at C2 is observed, but labelling experiments show that it often occurs by attack at C3 followed by 1,2-migration of the new group from C3 to C2 (through a spiro intermediate). Indole's 3-position preference is thus very strong.",
+"hi": "कारण यह है कि C3 पर attack, five-membered ring की सिर्फ enamine unit N1–C2=C3 use करता है। बना cation, nitrogen lone pair से सीधे stabilized iminium ion है, और benzene ring पूरी तरह aromatic रहती है। C2 पर attack, nitrogen से सिर्फ benzene sextet को बिगाड़कर ही stabilize हो सकता है। जब C3 block हो, तो C2 पर substitution दिखता है, पर labelling experiments दिखाते हैं कि यह अक्सर C3 पर attack और फिर नए group के C3 से C2 पर 1,2-migration (spiro intermediate से) से होता है। इसलिए indole की 3-position पसंद बहुत मज़बूत है।"
+},
+{
+"en": "The Mannich reaction of indole (CH₂O, Me₂NH, AcOH) gives gramine, 3-(dimethylaminomethyl)indole. Gramine is a useful electrophile in its own right. The indole nitrogen is such a strong donor that it can push out the dimethylamino group, forming a 3-methyleneindoleninium (azafulvene) intermediate. Even cyanide adds to it, giving indole-3-acetonitrile, a precursor of tryptamines (by reduction) and of the plant hormone indole-3-acetic acid (by hydrolysis). Ordinary Mannich bases need quaternization before elimination; gramine does not.",
+"hi": "Indole की Mannich reaction (CH₂O, Me₂NH, AcOH), gramine देती है, 3-(dimethylaminomethyl)indole। Gramine अपने आप में उपयोगी electrophile है। Indole nitrogen इतना strong donor है कि dimethylamino group को बाहर धकेल सकता है, 3-methyleneindoleninium (azafulvene) intermediate बनाते हुए। Cyanide भी उसमें जुड़ता है, indole-3-acetonitrile देते हुए, जो tryptamines (reduction से) और plant hormone indole-3-acetic acid (hydrolysis से) का precursor है। सामान्य Mannich bases को elimination से पहले quaternization चाहिए; gramine को नहीं।"
+},
+{
+"en": "Benzo-fused azoles are important too. 1-Hydroxybenzotriazole (HOBt) is an additive in peptide coupling. When a carboxylic acid is activated with a carbodiimide (DCC or EDC), the O-acylisourea formed can racemize at the α-carbon of the amino acid before the amine attacks. HOBt intercepts it rapidly to give an HOBt active ester, which reacts quickly and cleanly with the amine of the second amino acid without racemization. Indoles, benzimidazoles and benzothiazoles are frequent motifs in drugs for the same reason as the simple heterocycles: they combine rigidity, hydrogen-bonding sites and tunable electronic properties.",
+"hi": "Benzo-fused azoles भी महत्वपूर्ण हैं। 1-Hydroxybenzotriazole (HOBt), peptide coupling में additive है। जब carboxylic acid को carbodiimide (DCC या EDC) से activate किया जाता है, तो बना O-acylisourea, amine के attack से पहले amino acid के α-carbon पर racemize हो सकता है। HOBt उसे तेज़ी से पकड़कर HOBt active ester देता है, जो दूसरे amino acid के amine से तेज़ी और साफ़ी से racemization के बिना react करता है। Indoles, benzimidazoles और benzothiazoles, drugs में बार-बार आने वाले motifs हैं, simple heterocycles वाले कारण से ही: ये rigidity, hydrogen-bonding sites और tunable electronic गुण जोड़ते हैं।"
+},
+{
+"en": "Indole's N–H (pKa about 17 in water, 21 in DMSO) is removed by NaH or KOH, and the anion is alkylated, acylated or sulfonylated at nitrogen, just as pyrrole's is. N-Protected indoles (N-SO₂Ph, N-Boc) are lithiated by BuLi at C2, the position next to nitrogen, so C2-substituted indoles can be made by lithiation even though electrophiles normally attack C3. Indoles are best made by ring synthesis (the Fischer indole synthesis from arylhydrazones and ketones, ORG-27) when particular substitution patterns on the benzene ring are needed.",
+"hi": "Indole का N–H (पानी में pKa लगभग 17, DMSO में 21), NaH या KOH से हटता है, और anion, pyrrole की तरह nitrogen पर alkylate, acylate या sulfonylate होता है। N-Protected indoles (N-SO₂Ph, N-Boc), BuLi से C2 पर lithiate होते हैं, nitrogen के बगल वाली position, इसलिए C2-substituted indoles, lithiation से बनाए जा सकते हैं भले ही electrophiles सामान्यतः C3 पर attack करें। जब benzene ring पर ख़ास substitution patterns चाहिए, तो indoles सबसे अच्छी तरह ring synthesis से बनते हैं (arylhydrazones और ketones से Fischer indole synthesis, ORG-27)।"
+}
+],
+"fig": "s14_indole",
+"key": {
+"en": "Indole: SEAr at C3 (iminium cation, benzene ring intact); C2 products often arise by C3 attack then migration. Mannich → gramine; the indole N expels Me₂N to give an azafulvene that adds nucleophiles (CN⁻ → indole-3-acetonitrile). HOBt suppresses racemization in peptide coupling.",
+"hi": "Indole: C3 पर SEAr (iminium cation, benzene ring intact); C2 products अक्सर C3 attack और फिर migration से आते हैं। Mannich → gramine; indole N, Me₂N को निकालकर azafulvene देता है जो nucleophiles जोड़ता है (CN⁻ → indole-3-acetonitrile)। HOBt, peptide coupling में racemization दबाता है।"
+},
+"figs": [
+"s14_indole",
+"m06_indole_mech",
+"m07_gramine_mech"
+]
+}
+]
+},
+"ORG-26-10": {
+"examples": [
+{
+"q": {
+"en": "2,4-Dichloropyrimidine reacts with one equivalent of an amine at 0 °C. Which Cl is replaced first?",
+"hi": "2,4-Dichloropyrimidine, 0 °C पर amine के एक equivalent से react करता है। कौन सा Cl पहले बदलता है?"
+},
+"steps": [
+{
+"en": "Both C2 and C4 are activated by two ring N atoms.",
+"hi": "C2 और C4, दोनों दो ring N atoms से activated हैं।"
+},
+{
+"en": "Attack at C4 puts negative charge on N3 and (via conjugation) N1 in a para-quinoid form.",
+"hi": "C4 पर attack, negative charge को N3 और (conjugation से) N1 पर para-quinoid रूप में रखता है।"
+},
+{
+"en": "C4 usually reacts first; C2 needs heating.",
+"hi": "C4 आमतौर पर पहले react करता है; C2 को गरमी चाहिए।"
+}
+],
+"a": {
+"en": "4-Amino-2-chloropyrimidine first (stepwise SNAr).",
+"hi": "पहले 4-Amino-2-chloropyrimidine (stepwise SNAr)।"
+},
+"mols": [
+[
+"Clc1ccnc(Cl)n1",
+"2,4-dichloropyrimidine"
+],
+[
+"Nc1ccnc(Cl)n1",
+"4-amino-2-chloro"
+]
+]
+},
+{
+"q": {
+"en": "How is 2,4-dichloropyrimidine made from uracil?",
+"hi": "Uracil से 2,4-dichloropyrimidine कैसे बनता है?"
+},
+"steps": [
+{
+"en": "Uracil is pyrimidine-2,4(1H,3H)-dione (two amide-like C=O).",
+"hi": "Uracil, pyrimidine-2,4(1H,3H)-dione है (दो amide जैसे C=O)।"
+},
+{
+"en": "POCl₃ converts each C=O into C–Cl (like pyridone → chloropyridine).",
+"hi": "POCl₃, हर C=O को C–Cl में बदलता है (pyridone → chloropyridine की तरह)।"
+},
+{
+"en": "The aromatic dichloride results.",
+"hi": "Aromatic dichloride बनता है।"
+}
+],
+"a": {
+"en": "Uracil + POCl₃ → 2,4-dichloropyrimidine.",
+"hi": "Uracil + POCl₃ → 2,4-dichloropyrimidine।"
+},
+"mols": [
+[
+"O=c1cc[nH]c(=O)[nH]1",
+"uracil"
+]
+]
+},
+{
+"q": {
+"en": "Why are diazines (pyrimidine, pyrazine, pyridazine) even less reactive to electrophiles than pyridine?",
+"hi": "Diazines (pyrimidine, pyrazine, pyridazine), electrophiles के प्रति pyridine से भी कम reactive क्यों हैं?"
+},
+"steps": [
+{
+"en": "Each extra ring N withdraws more electron density.",
+"hi": "हर अतिरिक्त ring N, और electron density खींचता है।"
+},
+{
+"en": "Electrophiles also coordinate to the N atoms.",
+"hi": "Electrophiles, N atoms से भी जुड़ते हैं।"
+},
+{
+"en": "They are good at SNAr instead.",
+"hi": "ये इसकी जगह SNAr में अच्छे हैं।"
+}
+],
+"a": {
+"en": "More N, more electron-poor: SNAr, not SEAr.",
+"hi": "ज़्यादा N, ज़्यादा electron-poor: SNAr, SEAr नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Quinoline is nitrated with HNO₃/H₂SO₄. Where does nitration occur?",
+"hi": "Quinoline को HNO₃/H₂SO₄ से nitrate किया जाता है। Nitration कहाँ होता है?"
+},
+"steps": [
+{
+"en": "In acid, the N is protonated, deactivating the pyridine ring.",
+"hi": "Acid में N, protonate होकर pyridine ring को deactivate करता है।"
+},
+{
+"en": "The benzene ring is attacked.",
+"hi": "Benzene ring पर attack होता है।"
+},
+{
+"en": "C5 and C8 (α-positions of the benzo ring) react.",
+"hi": "C5 और C8 (benzo ring की α-positions) react करते हैं।"
+}
+],
+"a": {
+"en": "5- and 8-Nitroquinoline.",
+"hi": "5- और 8-Nitroquinoline।"
+},
+"mols": [
+[
+"O=[N+]([O-])c1cccc2ncccc12",
+"5-nitroquinoline"
+]
+]
+},
+{
+"q": {
+"en": "4-Chloroquinoline reacts with an amine on heating. What forms?",
+"hi": "4-Chloroquinoline, गरम करने पर amine से react करता है। क्या बनता है?"
+},
+"steps": [
+{
+"en": "C4 is activated like the 4-position of pyridine.",
+"hi": "C4, pyridine की 4-position की तरह activated है।"
+},
+{
+"en": "SNAr places charge on N.",
+"hi": "SNAr, charge को N पर रखता है।"
+},
+{
+"en": "4-Aminoquinolines (chloroquine-type antimalarials) are made this way.",
+"hi": "4-Aminoquinolines (chloroquine-type antimalarials) ऐसे बनते हैं।"
+}
+],
+"a": {
+"en": "4-(Alkylamino)quinoline.",
+"hi": "4-(Alkylamino)quinoline।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does allopurinol treat gout?",
+"hi": "Allopurinol, gout का इलाज कैसे करता है?"
+},
+"steps": [
+{
+"en": "Gout is caused by uric acid crystals; xanthine oxidase makes uric acid from hypoxanthine.",
+"hi": "Gout, uric acid crystals से होता है; xanthine oxidase, hypoxanthine से uric acid बनाता है।"
+},
+{
+"en": "Allopurinol is a pyrazolopyrimidine that mimics hypoxanthine.",
+"hi": "Allopurinol, hypoxanthine की नकल करने वाला pyrazolopyrimidine है।"
+},
+{
+"en": "It (and its metabolite) inhibit xanthine oxidase, lowering uric acid.",
+"hi": "यह (और इसका metabolite), xanthine oxidase को रोकते हैं, uric acid घटाते हैं।"
+}
+],
+"a": {
+"en": "A purine mimic that blocks xanthine oxidase.",
+"hi": "Purine की नकल जो xanthine oxidase को रोकता है।"
+},
+"mols": [
+[
+"O=c1[nH]cnc2[nH]ncc12",
+"allopurinol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Nitration of quinoline gives mainly:",
+"hi": "Quinoline का nitration मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5- and 8-nitroquinoline (≈ 1:1).",
+"hi": "5- और 8-nitroquinoline (≈ 1:1)।"
+}
+],
+"why_not": {
+"en": "B, A, D: the pyridine ring is deactivated (protonated).",
+"hi": "B, A, D: pyridine ring deactivated (protonated) है।"
+},
+"options": [
+{
+"en": "2-nitroquinoline",
+"hi": "2-nitroquinoline"
+},
+{
+"en": "3-nitroquinoline",
+"hi": "3-nitroquinoline"
+},
+{
+"en": "5- and 8-nitroquinoline",
+"hi": "5- and 8-nitroquinoline"
+},
+{
+"en": "4-nitroquinoline only",
+"hi": "4-nitroquinoline only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3,6-Dichloropyridazine reacts with 1 equiv NH₃ to give mainly the mono-substitution product because:",
+"hi": "3,6-Dichloropyridazine, 1 equiv NH₃ से मुख्यतः mono-substitution product क्यों देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The NH₂ group deactivates the ring to further SNAr.",
+"hi": "NH₂ group, ring को आगे के SNAr के लिए deactivate करता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "the second Cl is not a leaving group",
+"hi": "the second Cl is not a leaving group"
+},
+{
+"en": "the amino group makes the ring less electrophilic",
+"hi": "the amino group makes the ring less electrophilic"
+},
+{
+"en": "NH₃ is consumed by the solvent",
+"hi": "NH₃ is consumed by the solvent"
+},
+{
+"en": "pyridazines cannot undergo SNAr twice",
+"hi": "pyridazines cannot undergo SNAr twice"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A nitrogen at the junction of two fused aromatic rings must be pyrrole-type.\nReason (R): It has three σ bonds, so its lone pair must be in a p orbital.",
+"hi": "Assertion (A): दो fused aromatic rings के junction पर nitrogen, pyrrole-type होना चाहिए।\nReason (R): इसके तीन σ bonds हैं, इसलिए इसका lone pair p orbital में होना चाहिए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true and linked (indolizine, purine-like systems).",
+"hi": "दोनों सही और जुड़े (indolizine, purine जैसे systems)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Allopurinol, used to treat gout, works by:",
+"hi": "Gout के इलाज में use होने वाला allopurinol काम करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Inhibiting xanthine oxidase, lowering uric acid production.",
+"hi": "Xanthine oxidase को inhibit करके, uric acid का बनना घटाकर।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "dissolving uric acid crystals",
+"hi": "dissolving uric acid crystals"
+},
+{
+"en": "increasing purine synthesis",
+"hi": "increasing purine synthesis"
+},
+{
+"en": "acting as a strong base",
+"hi": "acting as a strong base"
+},
+{
+"en": "inhibiting xanthine oxidase",
+"hi": "inhibiting xanthine oxidase"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nitration of quinoline in strong acid occurs at:",
+"hi": "Strong acid में quinoline का nitration कहाँ होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C5 and C8.",
+"hi": "C5 और C8।"
+}
+],
+"why_not": {
+"en": "A: nucleophilic sites. C: deactivated ring. D: protonated.",
+"hi": "A: nucleophilic sites। C: deactivated ring। D: protonated।"
+},
+"options": [
+{
+"en": "C2 and C4",
+"hi": "C2 and C4"
+},
+{
+"en": "C5 and C8",
+"hi": "C5 and C8"
+},
+{
+"en": "C3",
+"hi": "C3"
+},
+{
+"en": "N",
+"hi": "N"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Uracil + POCl₃ gives:",
+"hi": "Uracil + POCl₃ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2,4-Dichloropyrimidine.",
+"hi": "2,4-Dichloropyrimidine।"
+}
+],
+"why_not": {
+"en": "A needs NH₃. B is C-chlorination. C is different.",
+"hi": "A के लिए NH₃ चाहिए। B, C-chlorination है। C अलग है।"
+},
+"options": [
+{
+"en": "cytosine",
+"hi": "cytosine"
+},
+{
+"en": "5-chlorouracil",
+"hi": "5-chlorouracil"
+},
+{
+"en": "barbituric acid",
+"hi": "barbituric acid"
+},
+{
+"en": "2,4-dichloropyrimidine",
+"hi": "2,4-dichloropyrimidine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2,4-Dichloropyrimidine + 1 equiv amine (0 °C) reacts first at:",
+"hi": "2,4-Dichloropyrimidine + 1 equiv amine (0 °C) पहले कहाँ react करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C4.",
+"hi": "C4।"
+}
+],
+"why_not": {
+"en": "B is slower. C is not activated. D is false.",
+"hi": "B धीमा है। C activated नहीं। D गलत है।"
+},
+"options": [
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "C4",
+"hi": "C4"
+},
+{
+"en": "C5",
+"hi": "C5"
+},
+{
+"en": "both equally",
+"hi": "both equally"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Allopurinol lowers uric acid levels.\nReason (R): It inhibits xanthine oxidase.",
+"hi": "Assertion (A): Allopurinol, uric acid levels घटाता है।\nReason (R): यह xanthine oxidase को रोकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In the diazines (pyridazine, pyrimidine, pyrazine) both nitrogens must be pyridine-type, so the rings are even more electron-poor than pyridine and very weakly basic (pyrimidine pKaH 1.3). Pyridazine is a little more basic than the others because the two adjacent lone pairs repel each other (an α-effect). Their chemistry is dominated by nucleophilic substitution of leaving groups. The dichlorides are made from the corresponding 'diones' with POCl₃. Maleic hydrazide (from maleic anhydride and hydrazine, existing mainly as the hydroxy-pyridazinone tautomer) gives 3,6-dichloropyridazine. The two chlorides can be replaced one at a time. After the first substitution by an amine or alkoxide, the electron-donating group deactivates the ring, so the second substitution is slower and can be done with a different nucleophile.",
+"hi": "Diazines (pyridazine, pyrimidine, pyrazine) में दोनों nitrogens pyridine-type होने चाहिए, इसलिए rings, pyridine से भी ज़्यादा electron-poor और बहुत कमज़ोर basic हैं (pyrimidine pKaH 1.3)। Pyridazine दूसरों से थोड़ा ज़्यादा basic है क्योंकि दो पड़ोसी lone pairs एक-दूसरे को धकेलते हैं (α-effect)। इनकी chemistry में leaving groups का nucleophilic substitution हावी है। Dichlorides, संबंधित 'diones' से POCl₃ के साथ बनते हैं। Maleic hydrazide (maleic anhydride और hydrazine से, मुख्यतः hydroxy-pyridazinone tautomer के रूप में), 3,6-dichloropyridazine देता है। दोनों chlorides एक-एक करके बदले जा सकते हैं। Amine या alkoxide से पहले substitution के बाद, electron-donating group ring को deactivate करता है, इसलिए दूसरा substitution धीमा है और अलग nucleophile से किया जा सकता है।"
+},
+{
+"en": "Fusing a benzene ring to pyridine gives quinoline (N next to the ring junction) and isoquinoline (N one atom away). Their chemistry is a combination: electrophiles attack the benzene ring, nucleophiles the pyridine ring. Nitration of quinoline (which reacts as the quinolinium ion) gives 5- and 8-nitroquinoline in roughly equal amounts, and isoquinoline gives mainly 5-nitroisoquinoline. Other electrophilic substitutions are less selective, so substituents are usually built in during ring synthesis (ORG-27). The N-oxides direct substitution into the pyridine ring, as with pyridine, and with acylating agents quinoline N-oxide undergoes nucleophilic substitution at C2. Vigorous oxidation (KMnO₄) attacks the more electron-rich benzene ring, so quinoline gives pyridine-2,3-dicarboxylic acid.",
+"hi": "Pyridine से benzene ring जोड़ने पर quinoline (N, ring junction के बगल में) और isoquinoline (N, एक atom दूर) मिलते हैं। इनकी chemistry मिली-जुली है: electrophiles, benzene ring पर attack करते हैं, nucleophiles, pyridine ring पर। Quinoline का nitration (जो quinolinium ion के रूप में react करता है), लगभग बराबर मात्रा में 5- और 8-nitroquinoline देता है, और isoquinoline मुख्यतः 5-nitroisoquinoline देता है। दूसरे electrophilic substitutions कम selective हैं, इसलिए substituents आम तौर पर ring synthesis के दौरान लगाए जाते हैं (ORG-27)। N-oxides, pyridine की तरह, substitution को pyridine ring में ले जाते हैं, और acylating agents के साथ quinoline N-oxide, C2 पर nucleophilic substitution करता है। ज़ोरदार oxidation (KMnO₄), ज़्यादा electron-rich benzene ring पर attack करता है, इसलिए quinoline, pyridine-2,3-dicarboxylic acid देता है।"
+},
+{
+"en": "A nitrogen at a ring junction must be pyrrole-type (three σ bonds, lone pair in a p orbital), so one ring must be five-membered. In indolizine, pyrrole and pyridine rings share a C–N bond, and the molecule is best seen as a 10π system that reacts with electrophiles on the five-membered ring. Adding more nitrogens gives purines (imidazole fused to pyrimidine): adenine and guanine in nucleic acids, caffeine and theobromine in coffee, tea and cocoa, and uric acid, the end product of purine breakdown in humans. Gout is caused by uric acid crystals in the joints. Allopurinol, in which the imidazole ring of hypoxanthine is replaced by a pyrazole, inhibits xanthine oxidase and so lowers uric acid production. Fused pyrazines with a ring-junction N contribute to the smell of roasted meat, and 2-methoxy-3-isobutylpyrazine is the potent flavour of green peppers.",
+"hi": "Ring junction पर nitrogen, pyrrole-type होना चाहिए (तीन σ bonds, lone pair p orbital में), इसलिए एक ring five-membered होनी चाहिए। Indolizine में pyrrole और pyridine rings एक C–N bond साझा करती हैं, और molecule को 10π system के रूप में देखना सबसे अच्छा है जो five-membered ring पर electrophiles से react करता है। और nitrogens जोड़ने पर purines मिलते हैं (pyrimidine से जुड़ा imidazole): nucleic acids में adenine और guanine, coffee, tea और cocoa में caffeine और theobromine, और uric acid, मनुष्यों में purine टूटने का अंतिम product। Gout, जोड़ों में uric acid crystals से होता है। Allopurinol, जिसमें hypoxanthine की imidazole ring की जगह pyrazole है, xanthine oxidase को inhibit करता है और इसलिए uric acid का बनना घटाता है। Ring-junction N वाले fused pyrazines, भुने मांस की गंध में योगदान देते हैं, और 2-methoxy-3-isobutylpyrazine, हरी मिर्च (green pepper) का तीखा flavour है।"
+}
+],
+"fig": "s15_diazines_quinolines",
+"key": {
+"en": "Diazines are very electron-poor: SNAr of chlorides (from 'diones' + POCl₃), one at a time. Quinoline: SEAr at C5/C8, nucleophiles at C2/C4 (N-oxides help). Ring-junction N is pyrrole-type (indolizine). Purines (imidazole + pyrimidine) include DNA bases, caffeine and uric acid; allopurinol treats gout.",
+"hi": "Diazines बहुत electron-poor हैं: chlorides ('diones' + POCl₃ से) का SNAr, एक-एक करके। Quinoline: C5/C8 पर SEAr, C2/C4 पर nucleophiles (N-oxides मदद करते हैं)। Ring-junction N, pyrrole-type है (indolizine)। Purines (imidazole + pyrimidine) में DNA bases, caffeine और uric acid; allopurinol, gout का इलाज करता है।"
+},
+"figs": [
+"s15_diazines_quinolines",
+"s16_purines"
+]
+}
+]
+}
+}
+}
