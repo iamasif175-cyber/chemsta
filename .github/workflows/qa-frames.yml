@@ -21,7 +21,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           CH="${{ inputs.chapter }}"; [ -n "$CH" ] || CH="${GITHUB_REF_NAME#qa-req/}"
-          for t in 1 2 3; do sudo timeout 180 apt-get update -qq && sudo timeout 300 apt-get install -y -qq ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
+          for t in 1 2 3; do sudo timeout 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 update -qq && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 install -y -qq --no-install-recommends ffmpeg > /dev/null && break; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
           mkdir -p v "qa/$CH"
           gh release download "v-$CH" -R "$GITHUB_REPOSITORY" -D v -p "*.mp4"
           for f in v/*.mp4; do
