@@ -116,7 +116,7 @@ def t03():
        ("Down a group, size and bond strength decide: HI is far stronger than HF, and thiols are more acidic than alcohols.",
         "Group में नीचे, size और bond strength तय करते हैं: HI, HF से कहीं strong है, और thiols, alcohols से ज़्यादा acidic हैं।",
         [("key", "row: EN; group: size", "row: EN; group: size")]),
-      ], fig=F + "k05_conj_bases.svg"),
+      ], fig=F + "k02_pka_scale.svg"),
      concept(S("Delocalization of the conjugate base", "Conjugate base का delocalization"), [
        ("In acetate the negative charge is shared by two oxygens, so acetic acid is about a hundred billion times more acidic than ethanol.",
         "Acetate में negative charge दो oxygens में बँटता है, इसलिए acetic acid, ethanol से लगभग दस हज़ार करोड़ गुना ज़्यादा acidic है।",
@@ -277,7 +277,7 @@ def t06():
        ("Hard prefers hard and soft prefers soft. This is why silver iodide is insoluble and mercury binds thiols so strongly.",
         "Hard, hard को पसंद करता है और soft, soft को। इसीलिए silver iodide अघुलनशील है और mercury, thiols से इतनी मज़बूती से बंधता है।",
         [("key", "like binds like", "समान, समान से बंधता है")]),
-      ], fig=F + "n04_lewis_arrows.svg"),
+      ]),
      example(S("BF₃ + NH₃: what forms?", "BF₃ + NH₃: क्या बनता है?"),
        S("Example one.", "उदाहरण एक।"),
        [("B: six electrons, empty p", "B: छह electrons, खाली p", "Boron is electron deficient.", "Boron, electron deficient है।"),
