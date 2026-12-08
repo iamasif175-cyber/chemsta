@@ -1,0 +1,3194 @@
+{
+"chapter": "ORG-05",
+"topics": {
+"ORG-05-01": {
+"examples": [
+{
+"q": {
+"en": "What is the pH of 0.010 M HCl in water?",
+"hi": "पानी में 0.010 M HCl का pH क्या है?"
+},
+"steps": [
+{
+"en": "HCl is a strong acid and is fully ionized, so [H₃O⁺] = 0.010 M.",
+"hi": "HCl strong acid है और पूरी तरह ionize होता है, इसलिए [H₃O⁺] = 0.010 M।"
+},
+{
+"en": "pH = −log[H₃O⁺] = −log(1.0 × 10⁻²).",
+"hi": "pH = −log[H₃O⁺] = −log(1.0 × 10⁻²)।"
+},
+{
+"en": "pH = 2.0.",
+"hi": "pH = 2.0।"
+}
+],
+"a": {
+"en": "pH = 2.0",
+"hi": "pH = 2.0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetic acid has Ka = 1.8 × 10⁻⁵. What is its pKa?",
+"hi": "Acetic acid का Ka = 1.8 × 10⁻⁵ है। इसका pKa क्या है?"
+},
+"steps": [
+{
+"en": "pKa = −log Ka.",
+"hi": "pKa = −log Ka।"
+},
+{
+"en": "−log(1.8 × 10⁻⁵) = 5 − log 1.8 = 5 − 0.26.",
+"hi": "−log(1.8 × 10⁻⁵) = 5 − log 1.8 = 5 − 0.26।"
+},
+{
+"en": "pKa = 4.74. A smaller Ka means a larger pKa and a weaker acid.",
+"hi": "pKa = 4.74। छोटा Ka मतलब बड़ा pKa और कमज़ोर acid।"
+}
+],
+"a": {
+"en": "pKa ≈ 4.74",
+"hi": "pKa ≈ 4.74"
+},
+"mols": [
+[
+"CC(=O)O",
+"acetic acid"
+]
+]
+},
+{
+"q": {
+"en": "Estimate the pH of 0.10 M acetic acid (Ka = 1.8 × 10⁻⁵).",
+"hi": "0.10 M acetic acid (Ka = 1.8 × 10⁻⁵) का pH अनुमानित कीजिए।"
+},
+"steps": [
+{
+"en": "A weak acid ionizes only a little, so [H₃O⁺] ≈ √(Ka × c).",
+"hi": "Weak acid बहुत कम ionize होता है, इसलिए [H₃O⁺] ≈ √(Ka × c)।"
+},
+{
+"en": "√(1.8 × 10⁻⁵ × 0.10) = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³ M.",
+"hi": "√(1.8 × 10⁻⁵ × 0.10) = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³ M।"
+},
+{
+"en": "pH = −log(1.34 × 10⁻³) ≈ 2.87. Only about 1.3% of the acid is ionized.",
+"hi": "pH = −log(1.34 × 10⁻³) ≈ 2.87। सिर्फ़ लगभग 1.3% acid ionize है।"
+}
+],
+"a": {
+"en": "pH ≈ 2.9",
+"hi": "pH ≈ 2.9"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Show that pH = pKa when an acid is exactly half-dissociated.",
+"hi": "दिखाइए कि जब acid ठीक आधा dissociate हो, तब pH = pKa।"
+},
+"steps": [
+{
+"en": "Ka = [H₃O⁺][A⁻]/[HA]; take −log of both sides.",
+"hi": "Ka = [H₃O⁺][A⁻]/[HA]; दोनों तरफ़ −log लीजिए।"
+},
+{
+"en": "pH = pKa + log([A⁻]/[HA]) (Henderson–Hasselbalch).",
+"hi": "pH = pKa + log([A⁻]/[HA]) (Henderson–Hasselbalch)।"
+},
+{
+"en": "At half-dissociation [A⁻] = [HA], log 1 = 0, so pH = pKa.",
+"hi": "आधे dissociation पर [A⁻] = [HA], log 1 = 0, इसलिए pH = pKa।"
+}
+],
+"a": {
+"en": "pH = pKa at 50% ionization.",
+"hi": "50% ionization पर pH = pKa।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetic acid (pKa 4.76) is in a solution buffered at pH 7.76. What fraction is ionized?",
+"hi": "Acetic acid (pKa 4.76) pH 7.76 पर buffered solution में है। कितना भाग ionized है?"
+},
+"steps": [
+{
+"en": "log([A⁻]/[HA]) = pH − pKa = 7.76 − 4.76 = 3.",
+"hi": "log([A⁻]/[HA]) = pH − pKa = 7.76 − 4.76 = 3।"
+},
+{
+"en": "[A⁻]/[HA] = 10³ = 1000 : 1.",
+"hi": "[A⁻]/[HA] = 10³ = 1000 : 1।"
+},
+{
+"en": "About 99.9% is present as acetate.",
+"hi": "लगभग 99.9% acetate के रूप में है।"
+}
+],
+"a": {
+"en": "≈ 99.9% ionized",
+"hi": "≈ 99.9% ionized"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Phenol (pKa 10.0) is at pH 7.0. Is it mostly ionized or not?",
+"hi": "Phenol (pKa 10.0) pH 7.0 पर है। क्या यह ज़्यादातर ionized है या नहीं?"
+},
+"steps": [
+{
+"en": "log([A⁻]/[HA]) = 7.0 − 10.0 = −3.",
+"hi": "log([A⁻]/[HA]) = 7.0 − 10.0 = −3।"
+},
+{
+"en": "[A⁻]/[HA] = 1 : 1000.",
+"hi": "[A⁻]/[HA] = 1 : 1000।"
+},
+{
+"en": "Phenol is about 99.9% un-ionized: when pH < pKa the acid form dominates.",
+"hi": "Phenol लगभग 99.9% un-ionized है: जब pH < pKa, तब acid रूप हावी होता है।"
+}
+],
+"a": {
+"en": "Mostly un-ionized (PhOH).",
+"hi": "ज़्यादातर un-ionized (PhOH)।"
+},
+"mols": [
+[
+"Oc1ccccc1",
+"phenol"
+]
+]
+},
+{
+"q": {
+"en": "Acid X has pKa 2 and acid Y has pKa 5. How many times stronger is X?",
+"hi": "Acid X का pKa 2 और acid Y का pKa 5 है। X कितने गुना strong है?"
+},
+"steps": [
+{
+"en": "The pKa scale is logarithmic: one unit = a factor of 10 in Ka.",
+"hi": "pKa scale logarithmic है: एक unit = Ka में 10 का गुणक।"
+},
+{
+"en": "Difference = 5 − 2 = 3 units.",
+"hi": "अंतर = 5 − 2 = 3 units।"
+},
+{
+"en": "Ka(X)/Ka(Y) = 10³.",
+"hi": "Ka(X)/Ka(Y) = 10³।"
+}
+],
+"a": {
+"en": "1000 times stronger.",
+"hi": "1000 गुना strong।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a 1:1 mixture of acetic acid and sodium acetate resist pH change?",
+"hi": "Acetic acid और sodium acetate का 1:1 मिश्रण pH बदलाव का विरोध क्यों करता है?"
+},
+"steps": [
+{
+"en": "pH = pKa + log(1) = 4.76.",
+"hi": "pH = pKa + log(1) = 4.76।"
+},
+{
+"en": "Added H₃O⁺ is taken up by acetate; added HO⁻ is taken up by acetic acid.",
+"hi": "जोड़ा गया H₃O⁺, acetate ले लेता है; जोड़ा गया HO⁻, acetic acid ले लेता है।"
+},
+{
+"en": "The ratio [A⁻]/[HA] changes only a little, and its log changes even less.",
+"hi": "Ratio [A⁻]/[HA] थोड़ा ही बदलता है, और उसका log और भी कम।"
+}
+],
+"a": {
+"en": "It is a buffer at pH 4.76.",
+"hi": "यह pH 4.76 पर buffer है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What ratio [acetate]/[acetic acid] gives a buffer of pH 5.06?",
+"hi": "कौन सा ratio [acetate]/[acetic acid] pH 5.06 का buffer देता है?"
+},
+"steps": [
+{
+"en": "log([A⁻]/[HA]) = 5.06 − 4.76 = 0.30.",
+"hi": "log([A⁻]/[HA]) = 5.06 − 4.76 = 0.30।"
+},
+{
+"en": "10^0.30 = 2.0.",
+"hi": "10^0.30 = 2.0।"
+},
+{
+"en": "Use two moles of acetate for every mole of acetic acid.",
+"hi": "हर mole acetic acid के लिए दो moles acetate लीजिए।"
+}
+],
+"a": {
+"en": "[A⁻]/[HA] = 2 : 1",
+"hi": "[A⁻]/[HA] = 2 : 1"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Acetic acid (pKa 4.76) is in a buffer at pH 6.76. What is the ratio [CH₃CO₂⁻] : [CH₃CO₂H]?",
+"hi": "Acetic acid (pKa 4.76) pH 6.76 के buffer में है। [CH₃CO₂⁻] : [CH₃CO₂H] ratio क्या है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "pH = pKa + log([A⁻]/[HA]), so log([A⁻]/[HA]) = 6.76 − 4.76 = 2.",
+"hi": "pH = pKa + log([A⁻]/[HA]), इसलिए log([A⁻]/[HA]) = 6.76 − 4.76 = 2।"
+},
+{
+"en": "[A⁻]/[HA] = 10² = 100. Above the pKa the anion dominates.",
+"hi": "[A⁻]/[HA] = 10² = 100। pKa से ऊपर anion ज़्यादा होता है।"
+}
+],
+"why_not": {
+"en": "A has the ratio upside down. B treats a 2-unit difference as a factor of 2. D is true only at pH = pKa.",
+"hi": "A में ratio उल्टा है। B, 2-unit difference को factor 2 मानता है। D सिर्फ pH = pKa पर सही है।"
+},
+"options": [
+{
+"en": "1 : 100",
+"hi": "1 : 100"
+},
+{
+"en": "2 : 1",
+"hi": "2 : 1"
+},
+{
+"en": "100 : 1",
+"hi": "100 : 1"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An acid has Ka = 1.0 × 10⁻⁵ mol dm⁻³. What is its pKa?",
+"hi": "एक acid का Ka = 1.0 × 10⁻⁵ mol dm⁻³ है। उसका pKa क्या है?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "pKa = −log(1.0 × 10⁻⁵) = 5.0, a typical carboxylic acid.",
+"hi": "pKa = −log(1.0 × 10⁻⁵) = 5.0, एक typical carboxylic acid।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Glycine has pKa 2.3 (CO₂H) and pKa 9.6 (NH₃⁺). Its main form at pH 7 is:",
+"hi": "Glycine का pKa 2.3 (CO₂H) और pKa 9.6 (NH₃⁺) है। pH 7 पर इसका main form है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "pH 7 is well above 2.3, so the carboxyl group is ionised (CO₂⁻).",
+"hi": "pH 7, 2.3 से काफी ऊपर है, इसलिए carboxyl group ionised है (CO₂⁻)।"
+},
+{
+"en": "pH 7 is well below 9.6, so the ammonium keeps its proton (NH₃⁺). Result: the zwitterion.",
+"hi": "pH 7, 9.6 से काफी नीचे है, इसलिए ammonium अपना proton रखता है (NH₃⁺)। Result: zwitterion।"
+}
+],
+"why_not": {
+"en": "A is never the main form in water. C dominates below pH ≈ 2.3, D above pH ≈ 9.6.",
+"hi": "A water में कभी main form नहीं। C, pH ≈ 2.3 से नीचे और D, pH ≈ 9.6 से ऊपर ज़्यादा होता है।"
+},
+"options": [
+{
+"en": "H₂N–CH₂–CO₂H (neutral)",
+"hi": "H₂N–CH₂–CO₂H (neutral)"
+},
+{
+"en": "⁺H₃N–CH₂–CO₂⁻ (zwitterion)",
+"hi": "⁺H₃N–CH₂–CO₂⁻ (zwitterion)"
+},
+{
+"en": "⁺H₃N–CH₂–CO₂H (cation)",
+"hi": "⁺H₃N–CH₂–CO₂H (cation)"
+},
+{
+"en": "H₂N–CH₂–CO₂⁻ (anion)",
+"hi": "H₂N–CH₂–CO₂⁻ (anion)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acid X has pKa 3 and acid Y pKa 7. X is stronger by a factor of:",
+"hi": "Acid X का pKa 3 और acid Y का pKa 7 है। X कितने गुना मज़बूत है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Δ = 4 units: 10⁴.",
+"hi": "Δ = 4 units: 10⁴।"
+}
+],
+"why_not": {
+"en": "A, B: linear thinking; D: wrong exponent.",
+"hi": "A, B: रैखिक सोच; D: गलत घात।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "40",
+"hi": "40"
+},
+{
+"en": "10⁴",
+"hi": "10⁴"
+},
+{
+"en": "10⁷",
+"hi": "10⁷"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What percentage of an acid with pKa 5.0 is ionized at pH 4.0 (nearest whole number)?",
+"hi": "pH 4.0 पर pKa 5.0 वाले acid का कितना प्रतिशत ionized है (निकटतम पूर्ण संख्या)?"
+},
+"answer": "9",
+"steps": [
+{
+"en": "[A⁻]/[HA] = 10⁻¹ = 0.1; fraction = 0.1/1.1 = 9%.",
+"hi": "[A⁻]/[HA] = 10⁻¹ = 0.1; अंश = 0.1/1.1 = 9%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which buffer is best for pH 7.4?",
+"hi": "pH 7.4 के लिए कौन सा buffer सबसे अच्छा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Choose pKa within ±1: H₂PO₄⁻/HPO₄²⁻ (7.2).",
+"hi": "±1 के अंदर pKa चुनिए: H₂PO₄⁻/HPO₄²⁻ (7.2)।"
+}
+],
+"why_not": {
+"en": "A, C: pKa too far; D: strong acid, no buffering.",
+"hi": "A, C: pKa बहुत दूर; D: मज़बूत acid, buffering नहीं।"
+},
+"options": [
+{
+"en": "acetic acid/acetate (4.8)",
+"hi": "acetic acid/acetate (4.8)"
+},
+{
+"en": "H₂PO₄⁻/HPO₄²⁻ (7.2)",
+"hi": "H₂PO₄⁻/HPO₄²⁻ (7.2)"
+},
+{
+"en": "NH₄⁺/NH₃ (9.2)",
+"hi": "NH₄⁺/NH₃ (9.2)"
+},
+{
+"en": "HCl/Cl⁻",
+"hi": "HCl/Cl⁻"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the isoelectric pH of alanine (pKa values 2.3 and 9.7).",
+"hi": "Alanine (pKa values 2.3 और 9.7) का isoelectric pH निकालिए।"
+},
+"answer": "6.0",
+"steps": [
+{
+"en": "pI = (2.3 + 9.7)/2 = 6.0.",
+"hi": "pI = (2.3 + 9.7)/2 = 6.0।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "What is the pH of 0.0010 M HCl?",
+"hi": "0.0010 M HCl का pH क्या है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "[H₃O⁺] = 10⁻³ M, so pH = 3.",
+"hi": "[H₃O⁺] = 10⁻³ M, इसलिए pH = 3।"
+}
+],
+"why_not": {
+"en": "A: that is for 0.1 M. C: that would be the pH of 0.001 M NaOH. D: that is the concentration, not the pH.",
+"hi": "A: वह 0.1 M के लिए है। C: वह 0.001 M NaOH का pH होगा। D: वह concentration है, pH नहीं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "11",
+"hi": "11"
+},
+{
+"en": "0.001",
+"hi": "0.001"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In water, an acid HA transfers a proton to a water molecule: HA + H₂O ⇌ H₃O⁺ + A⁻. A⁻ is the conjugate base of HA, and H₃O⁺ is the conjugate acid of water. The acidity of a solution is measured by pH, the negative logarithm of the H₃O⁺ concentration. Pure water at 25 °C has [H₃O⁺] = 10⁻⁷ mol dm⁻³, so pH 7.",
+"hi": "Water में acid HA एक proton water molecule को देता है: HA + H₂O ⇌ H₃O⁺ + A⁻। A⁻, HA का conjugate base है, और H₃O⁺ water का conjugate acid। Solution की acidity pH से मापी जाती है, H₃O⁺ concentration का negative logarithm। 25 °C पर pure water में [H₃O⁺] = 10⁻⁷ mol dm⁻³, इसलिए pH 7।"
+},
+{
+"en": "The strength of the acid itself is measured by Ka, the equilibrium constant for that dissociation, or more conveniently by pKa = −log Ka. Because of the minus sign, a lower pKa means a stronger acid, and each unit is a factor of ten. HCl (pKa ≈ −7) is about 10¹² times stronger than acetic acid (4.76): HCl is completely dissociated in water, while in 0.1 M acetic acid only about 1% of the molecules are ionised.",
+"hi": "Acid की अपनी strength Ka से मापी जाती है, उस dissociation का equilibrium constant, या ज़्यादा आसानी से pKa = −log Ka से। Minus sign के कारण कम pKa मतलब strong acid, और हर unit दस का factor है। HCl (pKa ≈ −7), acetic acid (4.76) से लगभग 10¹² गुना strong है: HCl water में पूरी तरह dissociate होता है, जबकि 0.1 M acetic acid में सिर्फ लगभग 1% molecules ionised होते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "pKa as the half-way pH",
+"hi": "pKa: आधे रास्ते वाला pH"
+},
+"paras": [
+{
+"en": "Rearranging the Ka expression gives the Henderson–Hasselbalch equation, pH = pKa + log([A⁻]/[HA]). When pH = pKa, the log term is zero, so [A⁻] = [HA]: the acid is exactly half ionised. One pH unit below the pKa, the acid form outnumbers the anion 10 : 1; two units below, 100 : 1. This is the most useful way to picture pKa.",
+"hi": "Ka expression को rearrange करने से Henderson–Hasselbalch equation मिलता है, pH = pKa + log([A⁻]/[HA])। जब pH = pKa, log term zero है, इसलिए [A⁻] = [HA]: acid ठीक आधा ionised है। pKa से एक pH unit नीचे acid form, anion से 10 : 1 ज़्यादा; दो units नीचे 100 : 1। pKa को समझने का यही सबसे useful तरीका है।"
+},
+{
+"en": "Water itself is an acid: Ka = [H₃O⁺][HO⁻]/[H₂O] = 10⁻¹⁴/55.5, so on this scale pKa(H₂O) = 15.7 and pKa(H₃O⁺) = −1.7. (Some books, treating water as the solvent with activity 1, quote 14 and 0; the trends are the same.)",
+"hi": "Water खुद एक acid है: Ka = [H₃O⁺][HO⁻]/[H₂O] = 10⁻¹⁴/55.5, इसलिए इस scale पर pKa(H₂O) = 15.7 और pKa(H₃O⁺) = −1.7। (कुछ books water को activity 1 वाला solvent मानकर 14 और 0 लिखती हैं; trends same रहते हैं।)"
+}
+],
+"fig": "k01_speciation",
+"key": null,
+"figs": [
+"k01_speciation"
+]
+},
+{
+"heading": {
+"en": "Why it matters: amino acids and drugs",
+"hi": "यह क्यों ज़रूरी है: amino acids और drugs"
+},
+"paras": [
+{
+"en": "Glycine has a CO₂H (pKa 2.3) and an NH₂ whose conjugate acid NH₃⁺ has pKa 9.6. At pH 7 the acid is far above its pKa (ionised to CO₂⁻) and the ammonium is far below its pKa (still NH₃⁺). So amino acids in the body are zwitterions, ⁺H₃N–CH₂–CO₂⁻. Drugs behave the same way: a basic amine drug such as codeine is protonated and water-soluble in the acid of the stomach, while aspirin (pKa 3.5) stays largely un-ionised there.",
+"hi": "Glycine में एक CO₂H (pKa 2.3) और एक NH₂ है जिसके conjugate acid NH₃⁺ का pKa 9.6 है। pH 7 पर acid अपने pKa से बहुत ऊपर है (CO₂⁻ में ionised) और ammonium अपने pKa से बहुत नीचे (अभी भी NH₃⁺)। इसलिए body में amino acids zwitterions हैं, ⁺H₃N–CH₂–CO₂⁻। Drugs भी ऐसे ही behave करते हैं: codeine जैसा basic amine drug stomach के acid में protonated और water-soluble होता है, जबकि aspirin (pKa 3.5) वहाँ ज़्यादातर un-ionised रहता है।"
+},
+{
+"en": "Because pKa is a logarithm, each unit corresponds to a factor of ten in Ka. Acetic acid (pKa 4.8) is about 10¹¹ times more acidic than ethanol (pKa 15.9), and hydrochloric acid (pKa about −7) about 10¹² times more acidic than acetic acid. Small differences in pKa are therefore chemically significant: a change of 2 units means a 100-fold change in the equilibrium constant. When comparing acids, always compare pKa values measured in the same solvent, because the solvent's ability to stabilize ions strongly affects the numbers.",
+"hi": "क्योंकि pKa एक logarithm है, हर unit, Ka में दस के गुणक से मेल खाती है। Acetic acid (pKa 4.8), ethanol (pKa 15.9) से लगभग 10¹¹ गुना ज़्यादा acidic है, और hydrochloric acid (pKa लगभग −7), acetic acid से लगभग 10¹² गुना ज़्यादा। इसलिए pKa में छोटे अंतर रासायनिक रूप से महत्वपूर्ण हैं: 2 units का बदलाव मतलब equilibrium constant में 100 गुना बदलाव। Acids की तुलना करते समय हमेशा एक ही solvent में मापे pKa values की तुलना कीजिए, क्योंकि solvent की ions को stabilize करने की क्षमता, संख्याओं को काफ़ी प्रभावित करती है।"
+},
+{
+"en": "The Henderson–Hasselbalch equation is also the basis of buffers. A mixture of a weak acid and its conjugate base resists changes in pH, because added acid is consumed by A⁻ and added base by HA; the buffer works best within about one pH unit of the pKa. Biological fluids are buffered by H₂CO₃/HCO₃⁻ (pKa 6.4) and H₂PO₄⁻/HPO₄²⁻ (pKa 7.2), keeping blood near pH 7.4. Choosing a buffer with a pKa near the desired pH is a practical skill in the laboratory.",
+"hi": "Henderson–Hasselbalch equation, buffers का भी आधार है। Weak acid और उसके conjugate base का mixture, pH में बदलाव का विरोध करता है, क्योंकि जोड़ा acid, A⁻ से और जोड़ा base, HA से खप जाता है; buffer, pKa के लगभग एक pH unit के अंदर सबसे अच्छा काम करता है। जैविक तरल, H₂CO₃/HCO₃⁻ (pKa 6.4) और H₂PO₄⁻/HPO₄²⁻ (pKa 7.2) से buffered हैं, खून को pH 7.4 के पास रखते हुए। वांछित pH के पास pKa वाला buffer चुनना, laboratory में व्यावहारिक कौशल है।"
+},
+{
+"en": "The pKa scale is logarithmic, which makes it easy to misjudge differences. Two acids that differ by 3 pKa units differ in Ka by a factor of 1000, and by 5 units, a factor of 100 000. Acetic acid (pKa 4.8) is therefore about 10¹¹ times more acidic than ethanol (pKa 16), even though both are O–H acids. The pKa of an acid is also the pH at which it is exactly half ionized; one pH unit above the pKa it is 91% ionized, and two units above, 99%. This rule explains how buffers work and how drugs that are weak acids or bases change their charge, and therefore their solubility and absorption, as they pass from the stomach (pH about 2) to the intestine (pH about 7).",
+"hi": "pKa scale, logarithmic है, जिससे अंतर का गलत अनुमान लगाना आसान है। 3 pKa units से अलग दो acids के Ka में 1000 का गुणक होता है, और 5 units पर 100 000 का। इसलिए acetic acid (pKa 4.8), ethanol (pKa 16) से लगभग 10¹¹ गुना ज़्यादा acidic है, भले ही दोनों O–H acids हैं। Acid का pKa वह pH भी है जिस पर वह ठीक आधा ionized होता है; pKa से एक pH unit ऊपर वह 91% ionized है, और दो units ऊपर 99%। यह नियम समझाता है कि buffers कैसे काम करते हैं और weak acids या bases वाली drugs, पेट (pH लगभग 2) से आँत (pH लगभग 7) तक जाते हुए अपना charge, और इसलिए solubility और absorption, कैसे बदलती हैं।"
+}
+],
+"fig": null,
+"key": {
+"en": "pH describes a solution; pKa describes a molecule. Compare the two: pH below pKa → mostly HA; pH above pKa → mostly A⁻.",
+"hi": "pH solution को describe करता है; pKa molecule को। दोनों compare कीजिए: pH, pKa से नीचे → ज़्यादातर HA; pH, pKa से ऊपर → ज़्यादातर A⁻।"
+}
+}
+]
+},
+"ORG-05-02": {
+"examples": [
+{
+"q": {
+"en": "Will NaOH deprotonate phenol (pKa 10)? Water has pKa 15.7.",
+"hi": "क्या NaOH, phenol (pKa 10) को deprotonate करेगा? पानी का pKa 15.7 है।"
+},
+"steps": [
+{
+"en": "PhOH + HO⁻ ⇌ PhO⁻ + H₂O.",
+"hi": "PhOH + HO⁻ ⇌ PhO⁻ + H₂O।"
+},
+{
+"en": "K = 10^(pKa of product acid − pKa of starting acid) = 10^(15.7 − 10).",
+"hi": "K = 10^(product acid का pKa − शुरुआती acid का pKa) = 10^(15.7 − 10)।"
+},
+{
+"en": "K ≈ 10^5.7: the equilibrium lies far to the right.",
+"hi": "K ≈ 10^5.7: equilibrium बहुत दाईं ओर है।"
+}
+],
+"a": {
+"en": "Yes, almost completely.",
+"hi": "हाँ, लगभग पूरी तरह।"
+},
+"mols": [
+[
+"[O-]c1ccccc1",
+"phenoxide"
+]
+]
+},
+{
+"q": {
+"en": "A mixture of benzoic acid (pKa 4.2) and phenol (pKa 10) is shaken with aqueous NaHCO₃ (H₂CO₃ pKa 6.4). What happens?",
+"hi": "Benzoic acid (pKa 4.2) और phenol (pKa 10) का मिश्रण aqueous NaHCO₃ (H₂CO₃ pKa 6.4) के साथ हिलाया जाता है। क्या होता है?"
+},
+"steps": [
+{
+"en": "Benzoic acid (4.2) is more acidic than H₂CO₃ (6.4): it is deprotonated and dissolves.",
+"hi": "Benzoic acid (4.2), H₂CO₃ (6.4) से ज़्यादा acidic है: deprotonate होकर घुल जाता है।"
+},
+{
+"en": "Phenol (10) is less acidic than H₂CO₃: it stays neutral in the organic layer.",
+"hi": "Phenol (10), H₂CO₃ से कम acidic है: यह organic layer में neutral रहता है।"
+},
+{
+"en": "The two compounds separate between the layers.",
+"hi": "दोनों compounds layers में अलग हो जाते हैं।"
+}
+],
+"a": {
+"en": "Only the carboxylic acid dissolves.",
+"hi": "सिर्फ़ carboxylic acid घुलता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Can NaNH₂ (NH₃ pKa 33) deprotonate a terminal alkyne (pKa 25)?",
+"hi": "क्या NaNH₂ (NH₃ pKa 33), terminal alkyne (pKa 25) को deprotonate कर सकता है?"
+},
+"steps": [
+{
+"en": "RC≡CH + NH₂⁻ ⇌ RC≡C⁻ + NH₃.",
+"hi": "RC≡CH + NH₂⁻ ⇌ RC≡C⁻ + NH₃।"
+},
+{
+"en": "K = 10^(33 − 25) = 10⁸.",
+"hi": "K = 10^(33 − 25) = 10⁸।"
+},
+{
+"en": "The acid with the lower pKa always ends up deprotonated.",
+"hi": "कम pKa वाला acid हमेशा deprotonate होता है।"
+}
+],
+"a": {
+"en": "Yes, K ≈ 10⁸.",
+"hi": "हाँ, K ≈ 10⁸।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HCl (pKa ≈ −7) and HClO₄ (pKa ≈ −10) seem equally strong in water. Why?",
+"hi": "पानी में HCl (pKa ≈ −7) और HClO₄ (pKa ≈ −10) एक जैसे strong लगते हैं। क्यों?"
+},
+"steps": [
+{
+"en": "Both protonate water completely.",
+"hi": "दोनों पानी को पूरी तरह protonate करते हैं।"
+},
+{
+"en": "The strongest acid left in solution is H₃O⁺ (pKa −1.7).",
+"hi": "Solution में बचा सबसे strong acid H₃O⁺ (pKa −1.7) है।"
+},
+{
+"en": "Water levels all acids stronger than H₃O⁺ down to H₃O⁺.",
+"hi": "पानी, H₃O⁺ से strong सभी acids को H₃O⁺ के स्तर पर ले आता है।"
+}
+],
+"a": {
+"en": "The levelling effect of water.",
+"hi": "पानी का levelling effect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens if NaNH₂ is added to water?",
+"hi": "NaNH₂ को पानी में डालने पर क्या होता है?"
+},
+"steps": [
+{
+"en": "NH₂⁻ (pKaH 33) is far more basic than HO⁻ (pKaH 15.7).",
+"hi": "NH₂⁻ (pKaH 33), HO⁻ (pKaH 15.7) से कहीं ज़्यादा basic है।"
+},
+{
+"en": "It takes a proton from water: NH₂⁻ + H₂O → NH₃ + HO⁻.",
+"hi": "यह पानी से proton लेता है: NH₂⁻ + H₂O → NH₃ + HO⁻।"
+},
+{
+"en": "The strongest base that can exist in water is HO⁻.",
+"hi": "पानी में रह सकने वाला सबसे strong base HO⁻ है।"
+}
+],
+"a": {
+"en": "It is destroyed, giving HO⁻ and NH₃.",
+"hi": "यह नष्ट होकर HO⁻ और NH₃ देता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is an alkynyl anion (pKa 25) made in liquid NH₃ or THF, not in ethanol?",
+"hi": "Alkynyl anion (pKa 25) को ethanol में नहीं, liquid NH₃ या THF में क्यों बनाते हैं?"
+},
+"steps": [
+{
+"en": "Ethanol (pKa 16) is more acidic than the alkyne.",
+"hi": "Ethanol (pKa 16), alkyne से ज़्यादा acidic है।"
+},
+{
+"en": "Any alkynyl anion formed would be protonated at once by ethanol.",
+"hi": "बना कोई भी alkynyl anion, ethanol से तुरंत protonate हो जाएगा।"
+},
+{
+"en": "The solvent must be less acidic than the acid you want to deprotonate.",
+"hi": "Solvent, उस acid से कम acidic होना चाहिए जिसे deprotonate करना है।"
+}
+],
+"a": {
+"en": "The solvent sets the usable pKa window.",
+"hi": "Solvent, उपयोगी pKa सीमा तय करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which base will deprotonate ethyne (pKa 25) essentially completely?",
+"hi": "कौन-सा base ethyne (pKa 25) को लगभग पूरी तरह deprotonate करेगा?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The conjugate acid of the base must have a higher pKa than 25. Only NH₃ (33) does: K = 10^(33 − 25) = 10⁸.",
+"hi": "Base के conjugate acid का pKa 25 से ज़्यादा होना चाहिए। सिर्फ NH₃ (33) का है: K = 10^(33 − 25) = 10⁸।"
+}
+],
+"why_not": {
+"en": "A gives K = 10⁻⁹·³; B and C are weaker still.",
+"hi": "A से K = 10⁻⁹·³ मिलता है; B और C और भी weak हैं।"
+},
+"options": [
+{
+"en": "NaOH (pKa of H₂O 15.7)",
+"hi": "NaOH (pKa of H₂O 15.7)"
+},
+{
+"en": "NaHCO₃ (pKa of H₂CO₃ 6.4)",
+"hi": "NaHCO₃ (pKa of H₂CO₃ 6.4)"
+},
+{
+"en": "Et₃N (pKaH 10.7)",
+"hi": "Et₃N (pKaH 10.7)"
+},
+{
+"en": "NaNH₂ (pKa of NH₃ 33)",
+"hi": "NaNH₂ (pKa of NH₃ 33)"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For CH₃CO₂H (pKa 4.8) + PhO⁻ ⇌ CH₃CO₂⁻ + PhOH (pKa 10.0), what is log₁₀ K?",
+"hi": "CH₃CO₂H (pKa 4.8) + PhO⁻ ⇌ CH₃CO₂⁻ + PhOH (pKa 10.0) के लिए log₁₀ K क्या है?"
+},
+"answer": "5.2",
+"steps": [
+{
+"en": "log K = pKa(acid formed) − pKa(acid used) = 10.0 − 4.8 = 5.2. K ≈ 1.6 × 10⁵: acetic acid fully protonates phenoxide.",
+"hi": "log K = pKa(बना acid) − pKa(use हुआ acid) = 10.0 − 4.8 = 5.2। K ≈ 1.6 × 10⁵: acetic acid, phenoxide को पूरी तरह protonate करता है।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In water, 1 M HCl and 1 M HBr give practically the same pH.\nReason (R): Both acids are stronger than H₃O⁺, so both protonate water completely.",
+"hi": "Assertion (A): Water में 1 M HCl और 1 M HBr लगभग same pH देते हैं।\nReason (R): दोनों acids, H₃O⁺ से strong हैं, इसलिए दोनों water को पूरी तरह protonate करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "pKa −7 (HCl) and −9 (HBr) are both far below −1.7 (H₃O⁺). Both convert completely to H₃O⁺, so the solution's acid is H₃O⁺ in each case: the levelling effect.",
+"hi": "pKa −7 (HCl) और −9 (HBr) दोनों −1.7 (H₃O⁺) से बहुत नीचे हैं। दोनों पूरी तरह H₃O⁺ बनते हैं, इसलिए हर case में solution का acid H₃O⁺ है: levelling effect।"
+}
+],
+"why_not": {
+"en": "Both statements are true and R is the reason, so B, C and D are wrong.",
+"hi": "दोनों statements सही हैं और R ही कारण है, इसलिए B, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which base will deprotonate a terminal alkyne (pKa 25) essentially completely?",
+"hi": "कौन सा base, terminal alkyne (pKa 25) को लगभग पूरी तरह deprotonate करेगा?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Conjugate acid must have pKa > 25: NH₃ (33).",
+"hi": "Conjugate acid का pKa > 25 होना चाहिए: NH₃ (33)।"
+}
+],
+"why_not": {
+"en": "A: water 15.7; B: 6.4; C: 10.7.",
+"hi": "A: पानी 15.7; B: 6.4; C: 10.7।"
+},
+"options": [
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "NaHCO₃",
+"hi": "NaHCO₃"
+},
+{
+"en": "Et₃N",
+"hi": "Et₃N"
+},
+{
+"en": "NaNH₂",
+"hi": "NaNH₂"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Give log₁₀K for the reaction PhOH + HO⁻ ⇌ PhO⁻ + H₂O (pKa phenol 10.0, water 15.7).",
+"hi": "PhOH + HO⁻ ⇌ PhO⁻ + H₂O reaction के लिए log₁₀K बताइए (pKa phenol 10.0, पानी 15.7)।"
+},
+"answer": "5.7",
+"steps": [
+{
+"en": "log K = 15.7 − 10.0 = 5.7.",
+"hi": "log K = 15.7 − 10.0 = 5.7।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To form the lithium enolate of cyclohexanone quantitatively, the best base is:",
+"hi": "Cyclohexanone का lithium enolate मात्रात्मक रूप से बनाने के लिए सबसे अच्छा base है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "LDA: conjugate acid pKa ≈ 36 ≫ 20.",
+"hi": "LDA: conjugate acid pKa ≈ 36 ≫ 20।"
+}
+],
+"why_not": {
+"en": "B, C, D: conjugate acids far too acidic.",
+"hi": "B, C, D: conjugate acids बहुत ज़्यादा acidic।"
+},
+"options": [
+{
+"en": "LDA",
+"hi": "LDA"
+},
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "Et₃N",
+"hi": "Et₃N"
+},
+{
+"en": "K₂CO₃",
+"hi": "K₂CO₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which base deprotonates ethyne (pKa 25) essentially completely?",
+"hi": "कौन सा base, ethyne (pKa 25) को लगभग पूरी तरह deprotonate करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The conjugate acid of the base must have pKa > 25. NH₃ has pKa 33.",
+"hi": "Base के conjugate acid का pKa > 25 होना चाहिए। NH₃ का pKa 33 है।"
+}
+],
+"why_not": {
+"en": "A: H₂O pKa 15.7. C: H₂CO₃ pKa 6.4. D: Et₃NH⁺ pKa ≈ 10.7. All are too weak.",
+"hi": "A: H₂O pKa 15.7। C: H₂CO₃ pKa 6.4। D: Et₃NH⁺ pKa ≈ 10.7। सभी बहुत कमज़ोर।"
+},
+"options": [
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "NaNH₂",
+"hi": "NaNH₂"
+},
+{
+"en": "NaHCO₃",
+"hi": "NaHCO₃"
+},
+{
+"en": "Et₃N",
+"hi": "Et₃N"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The strongest acid that can exist in appreciable amount in water is:",
+"hi": "पानी में अच्छी मात्रा में रह सकने वाला सबसे strong acid है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Any stronger acid protonates water, leaving H₃O⁺.",
+"hi": "कोई भी stronger acid पानी को protonate करके H₃O⁺ छोड़ता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: all ionize completely in water, so they are levelled to H₃O⁺.",
+"hi": "A, B, C: सभी पानी में पूरी तरह ionize होते हैं, इसलिए H₃O⁺ तक levelled हैं।"
+},
+"options": [
+{
+"en": "HClO₄",
+"hi": "HClO₄"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "HI",
+"hi": "HI"
+},
+{
+"en": "H₃O⁺",
+"hi": "H₃O⁺"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Known pKa values stretch from about −10 (HI) to about 50 (alkanes): a range of 10⁶⁰ in equilibrium constant. The strength of an acid and the strength of its conjugate base are two sides of one coin: HI is a very strong acid, so I⁻ is no base at all; methane is no acid, so CH₃⁻ (as in methyllithium) is an extremely strong base.",
+"hi": "Known pKa values लगभग −10 (HI) से लगभग 50 (alkanes) तक फैली हैं: equilibrium constant में 10⁶⁰ की range। Acid की strength और उसके conjugate base की strength एक ही सिक्के के दो पहलू हैं: HI बहुत strong acid है, इसलिए I⁻ बिल्कुल base नहीं; methane acid नहीं है, इसलिए CH₃⁻ (जैसे methyllithium में) बहुत strong base है।"
+}
+],
+"fig": "k02_pka_scale",
+"key": null,
+"figs": [
+"k02_pka_scale"
+]
+},
+{
+"heading": {
+"en": "Which way does a proton transfer go?",
+"hi": "Proton transfer किस तरफ जाता है?"
+},
+"paras": [
+{
+"en": "In any proton transfer there are two acids, one on each side. The proton ends up mostly on the stronger base, so the equilibrium lies towards the weaker acid (higher pKa). Quantitatively, K = 10^(pKa of the acid formed − pKa of the acid used). To deprotonate ethyne (pKa 25), hydroxide is hopeless (its conjugate acid, water, is 15.7: K = 10⁻⁹·³), but sodium amide works (conjugate acid NH₃, 33: K = 10⁸).",
+"hi": "हर proton transfer में दो acids होते हैं, हर तरफ एक। Proton ज़्यादातर strong base पर जाता है, इसलिए equilibrium weaker acid (ज़्यादा pKa) की तरफ होता है। Quantitatively, K = 10^(बने acid का pKa − use हुए acid का pKa)। Ethyne (pKa 25) को deprotonate करने के लिए hydroxide बेकार है (उसका conjugate acid water 15.7 है: K = 10⁻⁹·³), पर sodium amide काम करता है (conjugate acid NH₃, 33: K = 10⁸)।"
+}
+],
+"fig": "k03_equilibrium",
+"key": null,
+"figs": [
+"k03_equilibrium"
+]
+},
+{
+"heading": {
+"en": "The solvent sets the limits",
+"hi": "Solvent limits तय करता है"
+},
+"paras": [
+{
+"en": "Any acid stronger than H₃O⁺ simply protonates water completely, so in water HCl, HBr and H₂SO₄ all look equally strong: they are levelled to H₃O⁺. In the same way, no base stronger than HO⁻ survives in water. Their real pKa values are measured in other solvents. This is why strong bases such as NaNH₂ (in liquid ammonia) and BuLi (in hexane or THF) must be used without water.",
+"hi": "H₃O⁺ से strong कोई भी acid water को पूरी तरह protonate कर देता है, इसलिए water में HCl, HBr और H₂SO₄ सब बराबर strong दिखते हैं: वे H₃O⁺ तक level हो जाते हैं। इसी तरह HO⁻ से strong कोई base water में नहीं टिकता। इनकी असली pKa values दूसरे solvents में मापी जाती हैं। इसीलिए NaNH₂ (liquid ammonia में) और BuLi (hexane या THF में) जैसे strong bases बिना water के use होते हैं।"
+},
+{
+"en": "The equilibrium constant for any proton transfer can be estimated directly from pKa values: K = 10^(pKa of the acid on the right − pKa of the acid on the left). For acetic acid + hydroxide the acid on the right is water (pKa 15.7) and on the left acetic acid (pKa 4.8), so K ≈ 10¹¹. For ethanol + hydroxide, K ≈ 10^(15.7 − 15.9) ≈ 0.6: an equilibrium mixture. This simple rule tells you which bases can deprotonate which acids, and it is used in every chapter on enolates, organometallics and catalysis.",
+"hi": "किसी भी proton transfer का equilibrium constant, pKa values से सीधे अनुमानित किया जा सकता है: K = 10^(दाईं ओर के acid का pKa − बाईं ओर के acid का pKa)। Acetic acid + hydroxide के लिए दाईं ओर का acid पानी (pKa 15.7) और बाईं ओर acetic acid (pKa 4.8) है, इसलिए K ≈ 10¹¹। Ethanol + hydroxide के लिए, K ≈ 10^(15.7 − 15.9) ≈ 0.6: एक equilibrium mixture। यह सरल नियम बताता है कि कौन से bases, कौन से acids को deprotonate कर सकते हैं, और enolates, organometallics और catalysis के हर chapter में use होता है।"
+},
+{
+"en": "Choosing a base is therefore a matter of comparing pKa values. To deprotonate a ketone (pKa about 20) completely, the conjugate acid of the base must be much weaker: LDA (conjugate acid diisopropylamine, pKa about 36) does it, hydroxide (water, pKa 15.7) does not. To deprotonate a terminal alkyne (pKa 25), sodium amide (NH₃, pKa 33) works. In non-aqueous solvents such as DMSO or THF, much stronger bases can be used because the solvent itself is not protonated; pKa values in DMSO are often quoted for this reason.",
+"hi": "इसलिए base चुनना, pKa values की तुलना का मामला है। Ketone (pKa लगभग 20) को पूरी तरह deprotonate करने के लिए, base का conjugate acid बहुत कमज़ोर होना चाहिए: LDA (conjugate acid diisopropylamine, pKa लगभग 36) यह करता है, hydroxide (पानी, pKa 15.7) नहीं। Terminal alkyne (pKa 25) को deprotonate करने के लिए sodium amide (NH₃, pKa 33) काम करता है। DMSO या THF जैसे non-aqueous solvents में बहुत मज़बूत bases use किए जा सकते हैं क्योंकि solvent स्वयं protonate नहीं होता; इसी कारण DMSO में pKa values अक्सर बताई जाती हैं।"
+},
+{
+"en": "Every acid–base reaction can be drawn with exactly two arrows, as in the figure. The first starts at a lone pair of the base and points to the proton (not to the oxygen that holds it); the second starts at the O–H bond and points to the oxygen, which keeps the bonding pair as a new lone pair. The equilibrium constant follows directly from the two pKa values: K = 10^(pKa of product acid − pKa of starting acid). For acetic acid (4.8) and water (15.7), K is about 10¹¹, so the reaction goes completely to the right. Drawing proton transfers properly matters, because nearly every mechanism under acidic or basic conditions contains several of them.",
+"hi": "हर acid–base reaction, figure की तरह ठीक दो arrows से बनाई जा सकती है। पहला, base के lone pair से शुरू होकर proton की ओर (उसे पकड़े oxygen की ओर नहीं) जाता है; दूसरा, O–H bond से शुरू होकर oxygen की ओर जाता है, जो bonding pair को नए lone pair के रूप में रखता है। Equilibrium constant सीधे दो pKa मानों से निकलता है: K = 10^(product acid का pKa − starting acid का pKa)। Acetic acid (4.8) और पानी (15.7) के लिए K लगभग 10¹¹ है, इसलिए reaction पूरी तरह दाईं ओर जाती है। Proton transfers ठीक से बनाना ज़रूरी है, क्योंकि acidic या basic परिस्थितियों में लगभग हर mechanism में कई proton transfers होते हैं।"
+}
+],
+"fig": "v03_proton_transfer",
+"key": null,
+"figs": [
+"v03_proton_transfer",
+"n03_proton_transfer_arrows"
+]
+}
+]
+},
+"ORG-05-03": {
+"examples": [
+{
+"q": {
+"en": "Explain the order of acidity CH₄ (48) < NH₃ (33) < H₂O (15.7) < HF (3).",
+"hi": "Acidity का क्रम CH₄ (48) < NH₃ (33) < H₂O (15.7) < HF (3) समझाइए।"
+},
+"steps": [
+{
+"en": "All four atoms are in the same row of the periodic table.",
+"hi": "चारों atoms periodic table की एक ही row में हैं।"
+},
+{
+"en": "Electronegativity rises C < N < O < F.",
+"hi": "Electronegativity बढ़ती है C < N < O < F।"
+},
+{
+"en": "A more electronegative atom holds the negative charge of the conjugate base better.",
+"hi": "ज़्यादा electronegative atom, conjugate base का negative charge बेहतर संभालता है।"
+}
+],
+"a": {
+"en": "Across a row: electronegativity decides.",
+"hi": "Row में: electronegativity तय करती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is HI (pKa ≈ −10) a much stronger acid than HF (pKa 3)?",
+"hi": "HI (pKa ≈ −10), HF (pKa 3) से बहुत strong acid क्यों है?"
+},
+"steps": [
+{
+"en": "Down a group the atom gets larger and the H–X bond gets weaker.",
+"hi": "Group में नीचे जाने पर atom बड़ा और H–X bond कमज़ोर होता है।"
+},
+{
+"en": "The charge on I⁻ is spread over a much larger volume.",
+"hi": "I⁻ पर charge बहुत बड़े आयतन में फैला है।"
+},
+{
+"en": "Size and bond strength outweigh electronegativity down a group.",
+"hi": "Group में नीचे, size और bond strength, electronegativity से ज़्यादा असर डालते हैं।"
+}
+],
+"a": {
+"en": "Down a group: size decides.",
+"hi": "Group में नीचे: size तय करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethanethiol has pKa 10.6, ethanol has pKa 16. Why?",
+"hi": "Ethanethiol का pKa 10.6, ethanol का 16 है। क्यों?"
+},
+"steps": [
+{
+"en": "S is below O in group 16.",
+"hi": "Group 16 में S, O के नीचे है।"
+},
+{
+"en": "The S–H bond is weaker than O–H.",
+"hi": "S–H bond, O–H से कमज़ोर है।"
+},
+{
+"en": "EtS⁻ spreads its charge over a larger, more polarizable atom.",
+"hi": "EtS⁻ अपना charge बड़े, ज़्यादा polarizable atom पर फैलाता है।"
+}
+],
+"a": {
+"en": "Thiols are about 10⁵ times more acidic.",
+"hi": "Thiols लगभग 10⁵ गुना ज़्यादा acidic हैं।"
+},
+"mols": [
+[
+"CCS",
+"ethanethiol"
+],
+[
+"CCO",
+"ethanol"
+]
+]
+},
+{
+"q": {
+"en": "Acetic acid (pKa 4.8) is about 10¹¹ times more acidic than ethanol (pKa 16). Why?",
+"hi": "Acetic acid (pKa 4.8), ethanol (pKa 16) से लगभग 10¹¹ गुना ज़्यादा acidic है। क्यों?"
+},
+"steps": [
+{
+"en": "In ethoxide the charge sits on one oxygen.",
+"hi": "Ethoxide में charge एक oxygen पर है।"
+},
+{
+"en": "In acetate the charge is shared equally by two oxygens.",
+"hi": "Acetate में charge दो oxygens में बराबर बँटा है।"
+},
+{
+"en": "Both C–O bonds in acetate are the same length (about 126 pm).",
+"hi": "Acetate में दोनों C–O bonds की लंबाई एक जैसी है (लगभग 126 pm)।"
+}
+],
+"a": {
+"en": "Delocalization stabilizes acetate.",
+"hi": "Delocalization, acetate को स्थिर करता है।"
+},
+"mols": [
+[
+"CC(=O)[O-]",
+"acetate"
+]
+]
+},
+{
+"q": {
+"en": "Why is phenol (pKa 10) more acidic than cyclohexanol (pKa 16)?",
+"hi": "Phenol (pKa 10), cyclohexanol (pKa 16) से ज़्यादा acidic क्यों है?"
+},
+"steps": [
+{
+"en": "The oxygen lone pair in phenoxide overlaps with the ring π system.",
+"hi": "Phenoxide में oxygen का lone pair, ring के π system से overlap करता है।"
+},
+{
+"en": "The negative charge spreads to the ortho and para carbons.",
+"hi": "Negative charge, ortho और para carbons तक फैलता है।"
+},
+{
+"en": "Cyclohexoxide has no π system, so its charge stays on oxygen.",
+"hi": "Cyclohexoxide में π system नहीं, इसलिए charge oxygen पर रहता है।"
+}
+],
+"a": {
+"en": "Partial delocalization into the ring.",
+"hi": "Ring में आंशिक delocalization।"
+},
+"mols": [
+[
+"[O-]c1ccccc1",
+"phenoxide"
+],
+[
+"OC1CCCCC1",
+"cyclohexanol"
+]
+]
+},
+{
+"q": {
+"en": "Why is 4-nitrophenol (pKa 7.1) more acidic than phenol (pKa 10)?",
+"hi": "4-Nitrophenol (pKa 7.1), phenol (pKa 10) से ज़्यादा acidic क्यों है?"
+},
+"steps": [
+{
+"en": "In the phenoxide the charge reaches the para carbon.",
+"hi": "Phenoxide में charge para carbon तक पहुँचता है।"
+},
+{
+"en": "From there it can move onto the oxygens of the NO₂ group.",
+"hi": "वहाँ से यह NO₂ group के oxygens पर जा सकता है।"
+},
+{
+"en": "More delocalization gives a more stable conjugate base.",
+"hi": "ज़्यादा delocalization से ज़्यादा स्थिर conjugate base।"
+}
+],
+"a": {
+"en": "Charge delocalized onto the nitro group.",
+"hi": "Charge, nitro group पर delocalized।"
+},
+"mols": [
+[
+"[O-]c1ccc(cc1)[N+](=O)[O-]",
+"4-nitrophenoxide"
+]
+]
+},
+{
+"q": {
+"en": "H₂S (pKa 7.0) is much more acidic than H₂O (pKa 15.7), although O is more electronegative. Explain.",
+"hi": "H₂S (pKa 7.0), H₂O (pKa 15.7) से बहुत ज़्यादा acidic है, जबकि O ज़्यादा electronegative है। समझाइए।"
+},
+"steps": [
+{
+"en": "O and S are in the same group, not the same row.",
+"hi": "O और S एक ही group में हैं, एक ही row में नहीं।"
+},
+{
+"en": "S is larger, so HS⁻ has its charge spread out and the S–H bond is weaker.",
+"hi": "S बड़ा है, इसलिए HS⁻ का charge फैला है और S–H bond कमज़ोर है।"
+},
+{
+"en": "Within a group, size wins over electronegativity.",
+"hi": "Group के भीतर, size, electronegativity से जीतता है।"
+}
+],
+"a": {
+"en": "Size beats electronegativity down a group.",
+"hi": "Group में नीचे, size, electronegativity से आगे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In water, methanol (pKa 15.5) is more acidic than tert-butanol (pKa 18). Why?",
+"hi": "पानी में methanol (pKa 15.5), tert-butanol (pKa 18) से ज़्यादा acidic है। क्यों?"
+},
+"steps": [
+{
+"en": "MeO⁻ is small and easily surrounded by water molecules.",
+"hi": "MeO⁻ छोटा है और पानी के molecules से आसानी से घिर जाता है।"
+},
+{
+"en": "Bulky t-BuO⁻ is solvated poorly because the methyl groups block water.",
+"hi": "भारी t-BuO⁻ ठीक से solvate नहीं होता क्योंकि methyl groups पानी को रोकते हैं।"
+},
+{
+"en": "Better solvation stabilizes the anion and lowers the pKa.",
+"hi": "बेहतर solvation, anion को स्थिर करता है और pKa घटाता है।"
+}
+],
+"a": {
+"en": "Solvation of the conjugate base.",
+"hi": "Conjugate base का solvation।"
+},
+"mols": [
+[
+"CC(C)(C)O",
+"tert-butanol"
+]
+]
+},
+{
+"q": {
+"en": "In the gas phase the order is reversed: t-BuOH is more acidic than MeOH. What does this show?",
+"hi": "Gas phase में क्रम उलटा है: t-BuOH, MeOH से ज़्यादा acidic है। इससे क्या पता चलता है?"
+},
+"steps": [
+{
+"en": "With no solvent, solvation cannot stabilize the small anion.",
+"hi": "Solvent न होने पर, solvation छोटे anion को स्थिर नहीं कर सकता।"
+},
+{
+"en": "The larger, more polarizable t-Bu group spreads the charge better.",
+"hi": "बड़ा, ज़्यादा polarizable t-Bu group, charge बेहतर फैलाता है।"
+},
+{
+"en": "pKa values in water include a large solvation effect.",
+"hi": "पानी में pKa मानों में बड़ा solvation प्रभाव शामिल है।"
+}
+],
+"a": {
+"en": "Solvent effects can reverse acidity orders.",
+"hi": "Solvent प्रभाव, acidity क्रम उलट सकते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest acid, and why?",
+"hi": "सबसे strong acid कौन-सा है, और क्यों?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "pKa: HF 3, HCl −7, HBr −9, HI −10. Down the group the bond weakens and the anion's charge is spread over a larger atom; these outweigh the fall in electronegativity.",
+"hi": "pKa: HF 3, HCl −7, HBr −9, HI −10। Group में नीचे bond weak होता है और anion का charge बड़े atom पर फैलता है; ये electronegativity की कमी से ज़्यादा असर डालते हैं।"
+}
+],
+"why_not": {
+"en": "B applies across a period, not down a group; HF is actually a weak acid. C has no basis. D: they are only levelled in water, not intrinsically equal.",
+"hi": "B period में लागू होता है, group में नहीं; HF असल में weak acid है। C का कोई आधार नहीं। D: ये सिर्फ water में level होते हैं, intrinsically बराबर नहीं।"
+},
+"options": [
+{
+"en": "HI: weakest H–X bond and largest anion",
+"hi": "HI: weakest H–X bond and largest anion"
+},
+{
+"en": "HF: fluorine is most electronegative",
+"hi": "HF: fluorine is most electronegative"
+},
+{
+"en": "HCl: best balance of the two effects",
+"hi": "HCl: best balance of the two effects"
+},
+{
+"en": "All four are equal in strength",
+"hi": "All four are equal in strength"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetic acid (pKa 4.8) is far more acidic than ethanol (pKa 15.9) mainly because:",
+"hi": "Acetic acid (pKa 4.8), ethanol (pKa 15.9) से कहीं ज़्यादा acidic है, मुख्य रूप से क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Removing H⁺ from ethanol leaves the charge on one O. In acetate the charge is delocalized equally over two O atoms (both C–O 127 pm), a much more stable anion: about 10¹¹ in K.",
+"hi": "Ethanol से H⁺ हटाने पर charge एक O पर रहता है। Acetate में charge दो O atoms पर बराबर delocalized है (दोनों C–O 127 pm), बहुत ज़्यादा stable anion: K में लगभग 10¹¹।"
+}
+],
+"why_not": {
+"en": "A: O–H bond strengths are similar. B: electron donation would make it less acidic. C is not the main factor.",
+"hi": "A: O–H bond strengths मिलती-जुलती हैं। B: electron donation इसे कम acidic बनाएगा। C मुख्य factor नहीं।"
+},
+"options": [
+{
+"en": "its O–H bond is much weaker",
+"hi": "इसका O–H bond बहुत weak है"
+},
+{
+"en": "the methyl group donates electrons",
+"hi": "methyl group electrons देता है"
+},
+{
+"en": "it hydrogen-bonds more strongly to water",
+"hi": "यह water से ज़्यादा strong hydrogen bond बनाता है"
+},
+{
+"en": "the negative charge of acetate is shared by two oxygens",
+"hi": "acetate का negative charge दो oxygens पर बँटा है"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "HClO (pKa 7.5) and HClO₄ (pKa ≈ −10) both lose a proton from an O–Cl group. Explain the difference of about 17 pKa units.",
+"hi": "HClO (pKa 7.5) और HClO₄ (pKa ≈ −10) दोनों O–Cl group से proton छोड़ते हैं। लगभग 17 pKa units के अंतर को समझाइए।"
+},
+"answer": "In ClO⁻ the negative charge is localized on one oxygen. In ClO₄⁻ it is delocalized equally over four oxygens (all Cl–O bonds 144 pm), so the perchlorate anion is far more stable and HClO₄ is a much stronger acid.",
+"steps": [
+{
+"en": "Same acidic group, so compare conjugate bases.",
+"hi": "Acidic group same है, इसलिए conjugate bases compare कीजिए।"
+},
+{
+"en": "Each extra oxygen gives the charge another atom to share; four equivalent O in perchlorate.",
+"hi": "हर extra oxygen charge को बाँटने के लिए एक और atom देता है; perchlorate में चार equivalent O।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phenol (pKa 10) is more acidic than cyclohexanol (pKa 16) by a factor of about:",
+"hi": "Phenol (pKa 10), cyclohexanol (pKa 16) से लगभग कितने गुना ज़्यादा acidic है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ΔpKa = 6, so the ratio of Ka values is 10⁶. The phenoxide charge is delocalized into the ring (ortho and para C).",
+"hi": "ΔpKa = 6, इसलिए Ka values का ratio 10⁶ है। Phenoxide charge ring में delocalized है (ortho और para C)।"
+}
+],
+"why_not": {
+"en": "B and C treat pKa as a linear scale. D uses one pKa instead of the difference.",
+"hi": "B और C, pKa को linear scale मानते हैं। D अंतर के बजाय एक pKa use करता है।"
+},
+"options": [
+{
+"en": "10⁶",
+"hi": "10⁶"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "60",
+"hi": "60"
+},
+{
+"en": "10¹⁶",
+"hi": "10¹⁶"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest acid?",
+"hi": "सबसे मज़बूत acid कौन है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Down the group: HI strongest (largest anion, weakest bond).",
+"hi": "Group में नीचे: HI सबसे मज़बूत (सबसे बड़ा anion, सबसे कमज़ोर bond)।"
+}
+],
+"why_not": {
+"en": "A, B, C: smaller halogens.",
+"hi": "A, B, C: छोटे halogens।"
+},
+"options": [
+{
+"en": "HF",
+"hi": "HF"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "HBr",
+"hi": "HBr"
+},
+{
+"en": "HI",
+"hi": "HI"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In water, methanol (15.5) is more acidic than tert-butanol (about 18) mainly because:",
+"hi": "पानी में methanol (15.5), tert-butanol (लगभग 18) से ज़्यादा acidic मुख्यतः क्यों है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Methoxide is better solvated than the bulky tert-butoxide.",
+"hi": "Methoxide, bulky tert-butoxide से बेहतर solvated है।"
+}
+],
+"why_not": {
+"en": "A: alkyls are weak donors; B, D: false.",
+"hi": "A: alkyls कमज़ोर donors हैं; B, D: गलत।"
+},
+"options": [
+{
+"en": "methyl is electron-withdrawing",
+"hi": "methyl is electron-withdrawing"
+},
+{
+"en": "tert-butoxide is aromatic",
+"hi": "tert-butoxide is aromatic"
+},
+{
+"en": "the smaller methoxide is better solvated",
+"hi": "the smaller methoxide is better solvated"
+},
+{
+"en": "methanol has more O–H bonds",
+"hi": "methanol has more O–H bonds"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Acetic acid is about 10¹¹ times more acidic than ethanol.\nReason (R): The acetate anion is stabilized by delocalization over two oxygens.",
+"hi": "Assertion (A): Acetic acid, ethanol से लगभग 10¹¹ गुना ज़्यादा acidic है।\nReason (R): Acetate anion, दो oxygens पर delocalization से stabilize होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the most acidic?",
+"hi": "सबसे acidic कौन है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Same row: the most electronegative atom (F) best holds the negative charge.",
+"hi": "एक ही row: सबसे electronegative atom (F) negative charge सबसे अच्छा संभालता है।"
+}
+],
+"why_not": {
+"en": "A (48), B (33), C (15.7) all have higher pKa than HF (3).",
+"hi": "A (48), B (33), C (15.7) सभी का pKa, HF (3) से ज़्यादा है।"
+},
+"options": [
+{
+"en": "CH₄",
+"hi": "CH₄"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "HF",
+"hi": "HF"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An acid is strong when its conjugate base is stable. Almost every pKa trend can be explained by asking: where does the negative charge of A⁻ sit, and how well is it accommodated?",
+"hi": "Acid तब strong है जब उसका conjugate base stable हो। लगभग हर pKa trend यह पूछकर समझाया जा सकता है: A⁻ का negative charge कहाँ है, और उसे कितनी अच्छी तरह संभाला गया है?"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "1. Which element holds the charge",
+"hi": "1. कौन-सा element charge रखता है"
+},
+"paras": [
+{
+"en": "Across the first row, CH₄ (≈ 48), NH₃ (33), H₂O (15.7) and HF (3) become steadily more acidic because the anion's charge sits on a more electronegative atom. Down group 17 the order surprises: HF 3, HCl −7, HBr −9, HI −10, although electronegativity falls. Here the H–X bond becomes much weaker and the larger anion spreads its charge over a bigger volume; these effects win.",
+"hi": "First row में CH₄ (≈ 48), NH₃ (33), H₂O (15.7) और HF (3) लगातार ज़्यादा acidic होते हैं क्योंकि anion का charge ज़्यादा electronegative atom पर है। Group 17 में नीचे क्रम चौंकाता है: HF 3, HCl −7, HBr −9, HI −10, जबकि electronegativity घटती है। यहाँ H–X bond बहुत weak होता जाता है और बड़ा anion अपना charge बड़े volume में फैलाता है; ये effects जीतते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "2. Delocalization of the charge",
+"hi": "2. Charge का delocalization"
+},
+"paras": [
+{
+"en": "The chlorine oxoacids HClO, HClO₂, HClO₃ and HClO₄ all lose a proton from O–Cl, yet their pKa values are 7.5, 2, −1 and about −10. Each extra oxygen gives the negative charge one more atom to spread over; in perchlorate all four Cl–O bonds are equal. The same principle runs through organic acids.",
+"hi": "Chlorine oxoacids HClO, HClO₂, HClO₃ और HClO₄ सब O–Cl से proton छोड़ते हैं, फिर भी उनके pKa 7.5, 2, −1 और लगभग −10 हैं। हर extra oxygen negative charge को फैलने के लिए एक और atom देता है; perchlorate में चारों Cl–O bonds बराबर हैं। यही principle organic acids में भी चलता है।"
+},
+{
+"en": "Ethanol (15.9) and cyclohexanol (16) are about as acidic as water: the alkoxide's charge sits on one oxygen. In acetate the charge is shared equally by two oxygens (both C–O bonds are 127 pm), and acetic acid (4.8) is about 10¹¹ times more acidic than ethanol. Methanesulfonic acid shares it over three oxygens (−1.9) and is a strong acid.",
+"hi": "Ethanol (15.9) और cyclohexanol (16) लगभग water जितने acidic हैं: alkoxide का charge एक oxygen पर है। Acetate में charge दो oxygens पर बराबर बँटा है (दोनों C–O bonds 127 pm), और acetic acid (4.8), ethanol से लगभग 10¹¹ गुना ज़्यादा acidic है। Methanesulfonic acid इसे तीन oxygens पर बाँटता है (−1.9) और strong acid है।"
+},
+{
+"en": "Phenol (10) sits between. Its phenoxide can delocalize the charge into the benzene ring, onto the two ortho carbons and the para carbon, so it is about a million times more acidic than cyclohexanol. But carbon accepts negative charge less well than oxygen, so phenol remains much weaker than a carboxylic acid.",
+"hi": "Phenol (10) बीच में है। इसका phenoxide charge को benzene ring में, दो ortho carbons और para carbon पर, delocalize कर सकता है, इसलिए यह cyclohexanol से लगभग दस लाख गुना ज़्यादा acidic है। पर carbon, oxygen से कम अच्छी तरह negative charge लेता है, इसलिए phenol, carboxylic acid से काफी weak रहता है।"
+},
+{
+"en": "Down a group of the periodic table the trend reverses: HF (pKa 3) is the weakest of the hydrogen halides and HI (about −10) the strongest, and H₂S (7) is more acidic than H₂O (15.7). Here the size of the atom dominates: the H–X bond becomes longer and weaker, and the negative charge of the larger anion is spread over a bigger volume. Across a row, electronegativity decides; down a group, size decides. Both trends describe the stability of the conjugate base.",
+"hi": "Periodic table के group में नीचे जाने पर रुझान उलट जाता है: HF (pKa 3), hydrogen halides में सबसे कमज़ोर और HI (लगभग −10) सबसे मज़बूत है, और H₂S (7), H₂O (15.7) से ज़्यादा acidic है। यहाँ atom का size हावी है: H–X bond लंबा और कमज़ोर होता है, और बड़े anion का negative charge, बड़े आयतन में फैलता है। Row में, electronegativity तय करती है; group में नीचे, size। दोनों रुझान, conjugate base की stability बताते हैं।"
+},
+{
+"en": "Solvation also plays a large role. In water, small anions such as HO⁻ and F⁻ are strongly stabilized by hydrogen bonding, while bulky anions like tert-butoxide are poorly solvated; this is why tert-butanol is less acidic than methanol in water although the difference nearly disappears in the gas phase. Such effects explain apparent anomalies and remind us that pKa values describe an acid in a particular solvent.",
+"hi": "Solvation की भी बड़ी भूमिका है। पानी में, HO⁻ और F⁻ जैसे छोटे anions, hydrogen bonding से मज़बूती से stabilize होते हैं, जबकि tert-butoxide जैसे bulky anions कमज़ोर solvated हैं; इसीलिए पानी में tert-butanol, methanol से कम acidic है हालाँकि gas phase में अंतर लगभग गायब हो जाता है। ऐसे प्रभाव, प्रतीत होने वाली विसंगतियाँ समझाते हैं और याद दिलाते हैं कि pKa values, किसी ख़ास solvent में acid बताती हैं।"
+},
+{
+"en": "Size and electronegativity can pull in opposite directions, and the outcome depends on whether you compare across a row or down a group. Across the second row, acidity of H–X increases with electronegativity: CH₄ (pKa about 48) < NH₃ (about 35) < H₂O (15.7) < HF (3.2). Down a group, bond strength dominates instead: HF (3.2) < HCl (−7) < HBr (−9) < HI (−10), and H₂O (15.7) < H₂S (7). The larger atom spreads the negative charge over a bigger volume and forms a weaker bond to hydrogen, so its conjugate base is more stable. This is also why thiols (pKa about 10) are more acidic than alcohols (about 16).",
+"hi": "Size और electronegativity विपरीत दिशाओं में खींच सकते हैं, और परिणाम इस पर निर्भर करता है कि आप row में तुलना कर रहे हैं या group में नीचे। दूसरी row में, H–X की acidity, electronegativity के साथ बढ़ती है: CH₄ (pKa लगभग 48) < NH₃ (लगभग 35) < H₂O (15.7) < HF (3.2)। Group में नीचे, इसके बजाय bond strength प्रभावी है: HF (3.2) < HCl (−7) < HBr (−9) < HI (−10), और H₂O (15.7) < H₂S (7)। बड़ा atom, negative charge को बड़े आयतन में फैलाता है और hydrogen से कमज़ोर bond बनाता है, इसलिए उसका conjugate base ज़्यादा stable है। इसीलिए thiols (pKa लगभग 10), alcohols (लगभग 16) से ज़्यादा acidic हैं।"
+}
+],
+"fig": "k04_delocalization",
+"key": {
+"en": "Four landmarks to remember: ROH₂⁺ ≈ 0, RCO₂H ≈ 5, PhOH ≈ 10, ROH ≈ 15–16.",
+"hi": "याद रखने के चार landmarks: ROH₂⁺ ≈ 0, RCO₂H ≈ 5, PhOH ≈ 10, ROH ≈ 15–16।"
+},
+"figs": [
+"k04_delocalization",
+"k05_conj_bases",
+"k05b_phenoxide"
+]
+}
+]
+},
+"ORG-05-04": {
+"examples": [
+{
+"q": {
+"en": "Explain the pKa values: CH₃CO₂H 4.76, ClCH₂CO₂H 2.86, Cl₂CHCO₂H 1.29, Cl₃CCO₂H 0.65.",
+"hi": "pKa मान समझाइए: CH₃CO₂H 4.76, ClCH₂CO₂H 2.86, Cl₂CHCO₂H 1.29, Cl₃CCO₂H 0.65।"
+},
+"steps": [
+{
+"en": "Cl is electronegative and pulls electron density through the σ bonds (−I effect).",
+"hi": "Cl electronegative है और σ bonds के ज़रिए electron density खींचता है (−I effect)।"
+},
+{
+"en": "This spreads and stabilizes the carboxylate charge.",
+"hi": "इससे carboxylate का charge फैलता और स्थिर होता है।"
+},
+{
+"en": "Each extra Cl adds to the effect, so pKa falls step by step.",
+"hi": "हर अतिरिक्त Cl प्रभाव बढ़ाता है, इसलिए pKa क्रम से घटता है।"
+}
+],
+"a": {
+"en": "More −I groups, stronger acid.",
+"hi": "ज़्यादा −I groups, ज़्यादा strong acid।"
+},
+"mols": [
+[
+"ClC(Cl)(Cl)C(=O)O",
+"trichloroacetic acid"
+]
+]
+},
+{
+"q": {
+"en": "Why is trifluoroacetic acid (pKa ≈ 0.2) stronger than trichloroacetic acid?",
+"hi": "Trifluoroacetic acid (pKa ≈ 0.2), trichloroacetic acid से strong क्यों है?"
+},
+"steps": [
+{
+"en": "F is more electronegative than Cl.",
+"hi": "F, Cl से ज़्यादा electronegative है।"
+},
+{
+"en": "The CF₃ group withdraws electrons more strongly than CCl₃.",
+"hi": "CF₃ group, CCl₃ से ज़्यादा ज़ोर से electrons खींचता है।"
+},
+{
+"en": "The trifluoroacetate anion is more stabilized.",
+"hi": "Trifluoroacetate anion ज़्यादा स्थिर होता है।"
+}
+],
+"a": {
+"en": "Stronger −I effect of F.",
+"hi": "F का ज़्यादा strong −I effect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare 4-methoxyphenol (pKa ≈ 10.2), phenol (10.0) and 4-nitrophenol (7.1).",
+"hi": "4-Methoxyphenol (pKa ≈ 10.2), phenol (10.0) और 4-nitrophenol (7.1) की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "OMe donates electrons into the ring by conjugation (+M), raising the charge density at the para carbon.",
+"hi": "OMe, conjugation से ring में electrons देता है (+M), para carbon पर charge density बढ़ाते हुए।"
+},
+{
+"en": "This slightly destabilizes the phenoxide, so pKa rises a little.",
+"hi": "इससे phenoxide थोड़ा अस्थिर होता है, इसलिए pKa थोड़ा बढ़ता है।"
+},
+{
+"en": "NO₂ withdraws by conjugation (−M) and accepts the charge, so pKa falls.",
+"hi": "NO₂, conjugation से खींचता है (−M) और charge स्वीकार करता है, इसलिए pKa घटता है।"
+}
+],
+"a": {
+"en": "+M donors raise pKa; −M acceptors lower it.",
+"hi": "+M donors pKa बढ़ाते हैं; −M acceptors घटाते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Explain the pKa values: ethane 50, ethene 44, ethyne 25.",
+"hi": "pKa मान समझाइए: ethane 50, ethene 44, ethyne 25।"
+},
+"steps": [
+{
+"en": "The C–H carbon is sp³ (25% s), sp² (33% s) and sp (50% s).",
+"hi": "C–H carbon sp³ (25% s), sp² (33% s) और sp (50% s) है।"
+},
+{
+"en": "s orbitals are closer to the nucleus and lower in energy.",
+"hi": "s orbitals, nucleus के ज़्यादा पास और कम energy वाले हैं।"
+},
+{
+"en": "A lone pair in an orbital with more s character is held more tightly, so the anion is more stable.",
+"hi": "ज़्यादा s character वाले orbital में lone pair मज़बूती से पकड़ा जाता है, इसलिए anion ज़्यादा स्थिर है।"
+}
+],
+"a": {
+"en": "More s character, more acidic C–H.",
+"hi": "ज़्यादा s character, ज़्यादा acidic C–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is acetone (pKa 20) far more acidic than propane (pKa ≈ 50)?",
+"hi": "Acetone (pKa 20), propane (pKa ≈ 50) से बहुत ज़्यादा acidic क्यों है?"
+},
+"steps": [
+{
+"en": "Removing H⁺ from acetone gives an enolate.",
+"hi": "Acetone से H⁺ हटाने पर enolate बनता है।"
+},
+{
+"en": "The negative charge is delocalized onto the carbonyl oxygen.",
+"hi": "Negative charge, carbonyl oxygen पर delocalized होता है।"
+},
+{
+"en": "Propane's carbanion has no way to delocalize its charge.",
+"hi": "Propane के carbanion के पास charge delocalize करने का कोई रास्ता नहीं।"
+}
+],
+"a": {
+"en": "Enolate stabilization.",
+"hi": "Enolate स्थिरीकरण।"
+},
+"mols": [
+[
+"CC(=O)C",
+"acetone"
+]
+]
+},
+{
+"q": {
+"en": "Diethyl malonate has pKa 13; ethyl acetate has pKa 25. Why the difference?",
+"hi": "Diethyl malonate का pKa 13; ethyl acetate का pKa 25 है। अंतर क्यों?"
+},
+"steps": [
+{
+"en": "In malonate the CH₂ sits between two C=O groups.",
+"hi": "Malonate में CH₂, दो C=O groups के बीच है।"
+},
+{
+"en": "The anion can spread its charge over both carbonyl oxygens.",
+"hi": "Anion अपना charge दोनों carbonyl oxygens पर फैला सकता है।"
+},
+{
+"en": "Ethyl acetate's enolate has only one carbonyl to share the charge.",
+"hi": "Ethyl acetate के enolate के पास charge बाँटने को सिर्फ़ एक carbonyl है।"
+}
+],
+"a": {
+"en": "Two acceptors, much more acidic.",
+"hi": "दो acceptors, बहुत ज़्यादा acidic।"
+},
+"mols": [
+[
+"CCOC(=O)CC(=O)OCC",
+"diethyl malonate"
+]
+]
+},
+{
+"q": {
+"en": "Explain: 2-chlorobutanoic acid 2.86, 3-chloro 4.05, 4-chloro 4.52, butanoic acid 4.82.",
+"hi": "समझाइए: 2-chlorobutanoic acid 2.86, 3-chloro 4.05, 4-chloro 4.52, butanoic acid 4.82।"
+},
+"steps": [
+{
+"en": "The inductive effect is passed along σ bonds.",
+"hi": "Inductive effect, σ bonds के साथ आगे जाता है।"
+},
+{
+"en": "It weakens quickly with each extra bond between Cl and CO₂⁻.",
+"hi": "Cl और CO₂⁻ के बीच हर अतिरिक्त bond के साथ यह तेज़ी से कमज़ोर होता है।"
+},
+{
+"en": "By the 4-position it has almost no effect.",
+"hi": "4-position तक इसका लगभग कोई असर नहीं।"
+}
+],
+"a": {
+"en": "−I falls off rapidly with distance.",
+"hi": "−I, दूरी के साथ तेज़ी से घटता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 3-nitrophenol (pKa 8.4) less acidic than 2- (7.2) and 4-nitrophenol (7.1)?",
+"hi": "3-Nitrophenol (pKa 8.4), 2- (7.2) और 4-nitrophenol (7.1) से कम acidic क्यों है?"
+},
+"steps": [
+{
+"en": "Phenoxide charge goes to the ortho and para carbons only.",
+"hi": "Phenoxide का charge सिर्फ़ ortho और para carbons तक जाता है।"
+},
+{
+"en": "In 2- and 4-nitrophenoxide this carbon carries the NO₂, so the charge reaches its oxygens.",
+"hi": "2- और 4-nitrophenoxide में वही carbon NO₂ रखता है, इसलिए charge उसके oxygens तक पहुँचता है।"
+},
+{
+"en": "In 3-nitrophenoxide only the weaker inductive effect operates.",
+"hi": "3-nitrophenoxide में सिर्फ़ कमज़ोर inductive effect काम करता है।"
+}
+],
+"a": {
+"en": "Meta cannot delocalize; only −I.",
+"hi": "Meta, delocalize नहीं कर सकता; सिर्फ़ −I।"
+},
+"mols": [
+[
+"Oc1cccc(c1)[N+](=O)[O-]",
+"3-nitrophenol"
+]
+]
+},
+{
+"q": {
+"en": "First pKa: oxalic acid 1.25, malonic acid 2.83, succinic acid 4.21. Explain.",
+"hi": "पहला pKa: oxalic acid 1.25, malonic acid 2.83, succinic acid 4.21। समझाइए।"
+},
+"steps": [
+{
+"en": "The second CO₂H group is electron-withdrawing.",
+"hi": "दूसरा CO₂H group, electron-withdrawing है।"
+},
+{
+"en": "In oxalic acid it is directly attached; in malonic and succinic acids one and two CH₂ groups lie between.",
+"hi": "Oxalic acid में यह सीधे जुड़ा है; malonic और succinic acids में बीच में एक और दो CH₂ groups हैं।"
+},
+{
+"en": "The further away, the smaller the effect.",
+"hi": "जितनी दूर, उतना कम प्रभाव।"
+}
+],
+"a": {
+"en": "Distance reduces the −I effect.",
+"hi": "दूरी, −I effect घटाती है।"
+},
+"mols": [
+[
+"OC(=O)C(=O)O",
+"oxalic acid"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which acid is the strongest?",
+"hi": "सबसे strong acid कौन-सा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "pKa: 4.76, 2.87, ≈ 0.2, 1.35. Three fluorines, the most electronegative atoms, withdraw most strongly through the σ bonds and stabilise the carboxylate most.",
+"hi": "pKa: 4.76, 2.87, ≈ 0.2, 1.35। तीन fluorines, सबसे electronegative atoms, σ bonds से सबसे ज़्यादा खींचते हैं और carboxylate को सबसे ज़्यादा stable करते हैं।"
+}
+],
+"why_not": {
+"en": "A has no withdrawing group; B has one Cl; D has two Cl, still weaker than three F.",
+"hi": "A में कोई withdrawing group नहीं; B में एक Cl; D में दो Cl, अभी भी तीन F से weak।"
+},
+"options": [
+{
+"en": "CH₃CO₂H",
+"hi": "CH₃CO₂H"
+},
+{
+"en": "ClCH₂CO₂H",
+"hi": "ClCH₂CO₂H"
+},
+{
+"en": "CF₃CO₂H",
+"hi": "CF₃CO₂H"
+},
+{
+"en": "Cl₂CHCO₂H",
+"hi": "Cl₂CHCO₂H"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): 4-Nitrophenol (pKa 7.14) is much more acidic than 4-chlorophenol (pKa 9.38).\nReason (R): The nitro group delocalizes the phenoxide charge onto its oxygens by conjugation, whereas Cl withdraws only inductively.",
+"hi": "Assertion (A): 4-Nitrophenol (pKa 7.14), 4-chlorophenol (pKa 9.38) से काफी ज़्यादा acidic है।\nReason (R): Nitro group conjugation से phenoxide charge को अपने oxygens पर delocalize करता है, जबकि Cl सिर्फ inductively खींचता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "In 4-nitrophenoxide, a resonance form puts the negative charge on a nitro oxygen, a direct extra delocalization. Para-Cl only polarises σ bonds; its effect at that distance is small.",
+"hi": "4-Nitrophenoxide में एक resonance form negative charge को nitro oxygen पर रखता है, सीधा extra delocalization। Para-Cl सिर्फ σ bonds polarise करता है; उस दूरी पर effect छोटा है।"
+}
+],
+"why_not": {
+"en": "R correctly gives the cause of A, so B, C and D are wrong.",
+"hi": "R सही तरह से A का कारण बताता है, इसलिए B, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C–H is the most acidic?",
+"hi": "कौन-सा C–H सबसे acidic है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "pKa: 20, 9, 25, ≈ 50. The CH₂ between two carbonyl groups gives an anion delocalized onto both oxygens.",
+"hi": "pKa: 20, 9, 25, ≈ 50। दो carbonyl groups के बीच का CH₂ ऐसा anion देता है जो दोनों oxygens पर delocalized है।"
+}
+],
+"why_not": {
+"en": "A has only one C=O; C relies on sp hybridization alone; D has no stabilisation at all.",
+"hi": "A में सिर्फ एक C=O; C सिर्फ sp hybridization पर निर्भर; D में कोई stabilisation नहीं।"
+},
+"options": [
+{
+"en": "the CH₃ of acetone",
+"hi": "acetone का CH₃"
+},
+{
+"en": "the central CH₂ of pentane-2,4-dione",
+"hi": "pentane-2,4-dione का central CH₂"
+},
+{
+"en": "the C–H of ethyne",
+"hi": "ethyne का C–H"
+},
+{
+"en": "a C–H of ethane",
+"hi": "ethane का C–H"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Ethane has pKa ≈ 50 and ethyne pKa 25. By how many powers of ten is ethyne more acidic?",
+"hi": "Ethane का pKa ≈ 50 और ethyne का 25 है। Ethyne कितनी powers of ten ज़्यादा acidic है?"
+},
+"answer": "25",
+"steps": [
+{
+"en": "50 − 25 = 25, so Ka(ethyne)/Ka(ethane) ≈ 10²⁵. The acetylide lone pair sits in an sp orbital (50% s), close to the nucleus.",
+"hi": "50 − 25 = 25, इसलिए Ka(ethyne)/Ka(ethane) ≈ 10²⁵। Acetylide lone pair sp orbital (50% s) में nucleus के पास है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest acid?",
+"hi": "सबसे मज़बूत acid कौन है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cl next to CO₂H: largest inductive effect.",
+"hi": "CO₂H के पास Cl: सबसे बड़ा inductive effect।"
+}
+],
+"why_not": {
+"en": "B, C: Cl further away; A: no Cl.",
+"hi": "B, C: Cl दूर; A: Cl नहीं।"
+},
+"options": [
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "3-chlorobutanoic acid",
+"hi": "3-chlorobutanoic acid"
+},
+{
+"en": "4-chlorobutanoic acid",
+"hi": "4-chlorobutanoic acid"
+},
+{
+"en": "2-chlorobutanoic acid",
+"hi": "2-chlorobutanoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "3-Nitrophenol is less acidic than 4-nitrophenol because:",
+"hi": "3-Nitrophenol, 4-nitrophenol से कम acidic क्यों है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Meta NO₂ cannot accept the charge by resonance; only induction operates.",
+"hi": "Meta NO₂, resonance से charge नहीं ले सकता; सिर्फ induction काम करता है।"
+}
+],
+"why_not": {
+"en": "A, D: false; C: that is 2-nitrophenol.",
+"hi": "A, D: गलत; C: वह 2-nitrophenol है।"
+},
+"options": [
+{
+"en": "meta NO₂ is electron-donating",
+"hi": "meta NO₂ is electron-donating"
+},
+{
+"en": "meta NO₂ cannot delocalize the phenoxide charge by resonance",
+"hi": "meta NO₂ cannot delocalize the phenoxide charge by resonance"
+},
+{
+"en": "3-nitrophenol forms an intramolecular H-bond",
+"hi": "3-nitrophenol forms an intramolecular H-bond"
+},
+{
+"en": "the meta isomer is not aromatic",
+"hi": "the meta isomer is not aromatic"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ethyne is more acidic than ethene.\nReason (R): The more s character in the C–H orbital, the closer the lone pair of the anion is held to the nucleus.",
+"hi": "Assertion (A): Ethyne, ethene से ज़्यादा acidic है।\nReason (R): C–H orbital में जितना ज़्यादा s character, anion का lone pair nucleus के उतना पास रहता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which acid has the lowest pKa?",
+"hi": "किस acid का pKa सबसे कम है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Three F atoms give the strongest −I effect.",
+"hi": "तीन F atoms सबसे strong −I effect देते हैं।"
+}
+],
+"why_not": {
+"en": "B (4.76) and D (4.87) have no −I group. C (2.86) has only one Cl.",
+"hi": "B (4.76) और D (4.87) में −I group नहीं। C (2.86) में सिर्फ़ एक Cl।"
+},
+"options": [
+{
+"en": "CF₃CO₂H",
+"hi": "CF₃CO₂H"
+},
+{
+"en": "CH₃CO₂H",
+"hi": "CH₃CO₂H"
+},
+{
+"en": "ClCH₂CO₂H",
+"hi": "ClCH₂CO₂H"
+},
+{
+"en": "CH₃CH₂CO₂H",
+"hi": "CH₃CH₂CO₂H"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "Inductive effects",
+"hi": "Inductive effects"
+},
+"paras": [
+{
+"en": "An electronegative atom polarises the σ bonds around it and pulls electron density away from the carboxylate, stabilising it. Each chlorine on acetic acid lowers the pKa: 4.76, 2.87, 1.35, 0.66. Three fluorines give trifluoroacetic acid (TFA, pKa ≈ 0.2), a convenient strong acid for the lab. The effect fades quickly with distance: a chlorine two or three carbons away changes the pKa much less.",
+"hi": "Electronegative atom अपने आसपास के σ bonds polarise करके carboxylate से electron density खींचता है और उसे stable करता है। Acetic acid पर हर chlorine pKa कम करता है: 4.76, 2.87, 1.35, 0.66। तीन fluorines से trifluoroacetic acid (TFA, pKa ≈ 0.2) बनता है, lab का एक आसान strong acid। दूरी के साथ effect जल्दी घटता है: दो या तीन carbons दूर chlorine pKa को बहुत कम बदलता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Conjugative effects",
+"hi": "Conjugative effects"
+},
+"paras": [
+{
+"en": "A group that can conjugate with the anion is far more powerful. In 4-nitrophenoxide the negative charge spreads through the ring onto the nitro oxygens, so 4-nitrophenol (7.14) is almost a thousand times more acidic than phenol. 4-Chlorophenol (9.38), with only inductive withdrawal, is barely changed.",
+"hi": "जो group anion से conjugate कर सकता है वह कहीं ज़्यादा powerful है। 4-Nitrophenoxide में negative charge ring से होकर nitro oxygens तक फैलता है, इसलिए 4-nitrophenol (7.14), phenol से लगभग हज़ार गुना ज़्यादा acidic है। 4-Chlorophenol (9.38), जिसमें सिर्फ inductive withdrawal है, मुश्किल से बदलता है।"
+}
+],
+"fig": "k06_substituents",
+"key": null,
+"figs": [
+"k06_substituents"
+]
+},
+{
+"heading": {
+"en": "Hybridization",
+"hi": "Hybridization"
+},
+"paras": [
+{
+"en": "An sp orbital is 50% s, an sp³ orbital 25% s. Electrons in orbitals with more s character are held closer to the nucleus and are lower in energy. So an anion in an sp orbital is more stable: ethyne (25) is about 10²⁵ times more acidic than ethane (≈ 50), with ethene (44) in between. The same reasoning explains why a lone pair in an sp orbital (nitriles) is hardly basic.",
+"hi": "sp orbital 50% s है, sp³ orbital 25% s। ज़्यादा s character वाले orbitals के electrons nucleus के पास रहते हैं और energy में नीचे होते हैं। इसलिए sp orbital में anion ज़्यादा stable है: ethyne (25), ethane (≈ 50) से लगभग 10²⁵ गुना ज़्यादा acidic है, और ethene (44) बीच में। यही reasoning समझाता है कि sp orbital में lone pair (nitriles) मुश्किल से basic क्यों है।"
+}
+],
+"fig": "k07_hybridization",
+"key": null,
+"figs": [
+"k07_hybridization"
+]
+},
+{
+"heading": {
+"en": "Carbon acids",
+"hi": "Carbon acids"
+},
+"paras": [
+{
+"en": "A C–H next to a carbonyl group is far more acidic than methane, because the anion (an enolate) puts most of its charge on oxygen. Acetone has pKa about 20; a CH₂ between two carbonyls is more acidic still (diethyl malonate 13, pentane-2,4-dione 9). The nitro group is even better: nitromethane (10) dissolves in aqueous NaOH. Cyclopentadiene (16) is acidic because its anion is aromatic (ORG-03). These carbon acids are the starting point for most C–C bond-forming reactions in later chapters.",
+"hi": "Carbonyl group के बगल वाला C–H, methane से कहीं ज़्यादा acidic है, क्योंकि anion (एक enolate) अपना ज़्यादातर charge oxygen पर रखता है। Acetone का pKa लगभग 20 है; दो carbonyls के बीच का CH₂ और भी acidic है (diethyl malonate 13, pentane-2,4-dione 9)। Nitro group और भी बेहतर है: nitromethane (10) aqueous NaOH में घुलता है। Cyclopentadiene (16) acidic है क्योंकि उसका anion aromatic है (ORG-03)। ये carbon acids आगे के chapters में ज़्यादातर C–C bond-forming reactions की शुरुआत हैं।"
+},
+{
+"en": "The nitrophenols show how conjugative and inductive effects combine. A nitro group ortho or para to the OH can accept the phenoxide's negative charge directly into its oxygens, lowering the pKa from 10 to about 7.2. In the meta position the charge cannot reach the nitro group by resonance, and only the weaker inductive effect operates (pKa 8.4). Each additional ortho or para nitro group lowers the pKa further: 2,4-dinitrophenol is about as acidic as acetic acid, and picric acid (2,4,6-trinitrophenol, pKa 0.4) is a strong acid.",
+"hi": "Nitrophenols दिखाते हैं कि conjugative और inductive effects कैसे मिलते हैं। OH के ortho या para पर nitro group, phenoxide के negative charge को सीधे अपने oxygens में ले सकता है, pKa को 10 से लगभग 7.2 तक घटाते हुए। Meta स्थिति में charge, resonance से nitro group तक नहीं पहुँच सकता, और सिर्फ कमज़ोर inductive effect काम करता है (pKa 8.4)। हर अतिरिक्त ortho या para nitro group, pKa को और घटाता है: 2,4-dinitrophenol लगभग acetic acid जितना acidic है, और picric acid (2,4,6-trinitrophenol, pKa 0.4) मज़बूत acid है।"
+},
+{
+"en": "Inductive effects fall off quickly with distance. 2-Chlorobutanoic acid (pKa 2.9) is much more acidic than butanoic acid (4.8), but 3-chloro (4.0) and 4-chloro (4.5) derivatives approach the parent value, because σ-bond polarization weakens with each intervening bond. Multiple electronegative atoms add up: chloroacetic (2.9), dichloroacetic (1.3) and trichloroacetic acids (0.7) become steadily stronger, and trifluoroacetic acid (0.2) is used as a strong organic acid.",
+"hi": "Inductive effects, दूरी के साथ जल्दी घटते हैं। 2-Chlorobutanoic acid (pKa 2.9), butanoic acid (4.8) से बहुत ज़्यादा acidic है, पर 3-chloro (4.0) और 4-chloro (4.5) derivatives, parent value के पास आते हैं, क्योंकि हर बीच के bond के साथ σ-bond polarization कमज़ोर होता है। कई electronegative atoms जुड़ते हैं: chloroacetic (2.9), dichloroacetic (1.3) और trichloroacetic acids (0.7) लगातार मज़बूत होते हैं, और trifluoroacetic acid (0.2), मज़बूत organic acid के रूप में use होता है।"
+},
+{
+"en": "Carbon acids matter because their conjugate bases, carbanions and enolates, are the main carbon nucleophiles in synthesis. A C–H next to one carbonyl group has pKa about 20 (ketones) to 25 (esters); between two carbonyl groups, as in a 1,3-diketone or malonate, it falls to about 9 to 13, low enough for alkoxide or even carbonate bases. Nitriles (about 31), sulfones (about 29) and nitroalkanes (about 10) are also useful carbon acids. Choosing a base means choosing one whose conjugate acid has a higher pKa than the C–H you want to remove: LDA (pKaH about 36) deprotonates ketones completely, whereas NaOEt (pKaH 16) gives only a small equilibrium concentration of enolate.",
+"hi": "Carbon acids ज़रूरी हैं क्योंकि उनके conjugate bases, carbanions और enolates, synthesis में मुख्य carbon nucleophiles हैं। एक carbonyl group के पास का C–H, pKa लगभग 20 (ketones) से 25 (esters) रखता है; दो carbonyl groups के बीच, जैसे 1,3-diketone या malonate में, यह लगभग 9 से 13 तक गिरता है, alkoxide या carbonate bases के लिए भी पर्याप्त कम। Nitriles (लगभग 31), sulfones (लगभग 29) और nitroalkanes (लगभग 10) भी उपयोगी carbon acids हैं। Base चुनने का मतलब है ऐसा base चुनना जिसके conjugate acid का pKa, हटाए जाने वाले C–H से ज़्यादा हो: LDA (pKaH लगभग 36) ketones को पूरी तरह deprotonate करता है, जबकि NaOEt (pKaH 16) enolate की सिर्फ छोटी equilibrium मात्रा देता है।"
+}
+],
+"fig": "k08_carbon_acids",
+"key": null,
+"figs": [
+"k08_carbon_acids",
+"v01_nitrophenols"
+]
+}
+]
+},
+"ORG-05-05": {
+"examples": [
+{
+"q": {
+"en": "Methylamine has pKaH 10.6 and ammonia has pKaH 9.2. Which is the stronger base?",
+"hi": "Methylamine का pKaH 10.6 और ammonia का pKaH 9.2 है। कौन ज़्यादा strong base है?"
+},
+"steps": [
+{
+"en": "pKaH is the pKa of the protonated base (the conjugate acid).",
+"hi": "pKaH, protonated base (conjugate acid) का pKa है।"
+},
+{
+"en": "A higher pKaH means the conjugate acid holds its proton more tightly.",
+"hi": "ज़्यादा pKaH मतलब conjugate acid अपना proton ज़्यादा मज़बूती से पकड़ता है।"
+},
+{
+"en": "So the base with the higher pKaH is stronger; the methyl group donates electrons to N.",
+"hi": "इसलिए ज़्यादा pKaH वाला base ज़्यादा strong है; methyl group, N को electrons देता है।"
+}
+],
+"a": {
+"en": "Methylamine (higher pKaH).",
+"hi": "Methylamine (ज़्यादा pKaH)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is pyridine (pKaH 5.2) a much weaker base than piperidine (pKaH 11.1)?",
+"hi": "Pyridine (pKaH 5.2), piperidine (pKaH 11.1) से बहुत कमज़ोर base क्यों है?"
+},
+"steps": [
+{
+"en": "Pyridine's lone pair is in an sp² orbital; piperidine's is in an sp³ orbital.",
+"hi": "Pyridine का lone pair sp² orbital में है; piperidine का sp³ orbital में।"
+},
+{
+"en": "More s character holds the lone pair closer to the nucleus.",
+"hi": "ज़्यादा s character, lone pair को nucleus के ज़्यादा पास रखता है।"
+},
+{
+"en": "A tightly held lone pair is less available for a proton.",
+"hi": "मज़बूती से पकड़ा lone pair, proton के लिए कम उपलब्ध है।"
+}
+],
+"a": {
+"en": "sp² lone pair: weaker base.",
+"hi": "sp² lone pair: कमज़ोर base।"
+},
+"mols": [
+[
+"c1ccncc1",
+"pyridine"
+],
+[
+"C1CCNCC1",
+"piperidine"
+]
+]
+},
+{
+"q": {
+"en": "An amine drug has pKaH 10.6. What fraction is protonated in blood (pH 7.4)?",
+"hi": "एक amine drug का pKaH 10.6 है। Blood (pH 7.4) में कितना भाग protonated है?"
+},
+"steps": [
+{
+"en": "log([BH⁺]/[B]) = pKaH − pH = 10.6 − 7.4 = 3.2.",
+"hi": "log([BH⁺]/[B]) = pKaH − pH = 10.6 − 7.4 = 3.2।"
+},
+{
+"en": "[BH⁺]/[B] = 10^3.2 ≈ 1600 : 1.",
+"hi": "[BH⁺]/[B] = 10^3.2 ≈ 1600 : 1।"
+},
+{
+"en": "More than 99.9% is protonated, which makes it water-soluble.",
+"hi": "99.9% से ज़्यादा protonated है, जिससे यह पानी में घुलनशील है।"
+}
+],
+"a": {
+"en": "> 99.9% protonated.",
+"hi": "> 99.9% protonated।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where is an amide protonated, and why is it such a weak base (pKaH ≈ −0.5)?",
+"hi": "Amide कहाँ protonate होता है, और यह इतना कमज़ोर base (pKaH ≈ −0.5) क्यों है?"
+},
+"steps": [
+{
+"en": "The nitrogen lone pair is delocalized into the C=O π*.",
+"hi": "Nitrogen का lone pair, C=O π* में delocalized है।"
+},
+{
+"en": "Protonation happens on oxygen, which keeps this delocalization.",
+"hi": "Protonation, oxygen पर होता है, जो यह delocalization बनाए रखता है।"
+},
+{
+"en": "Even so, the cation is not much stabilized, so the amide is a very weak base.",
+"hi": "फिर भी cation ज़्यादा स्थिर नहीं होता, इसलिए amide बहुत कमज़ोर base है।"
+}
+],
+"a": {
+"en": "On O; pKaH about −0.5.",
+"hi": "O पर; pKaH लगभग −0.5।"
+},
+"mols": [
+[
+"CC(N)=O",
+"acetamide"
+]
+]
+},
+{
+"q": {
+"en": "Acetamidine, CH₃C(=NH)NH₂, has pKaH 12.4. Why is it so basic?",
+"hi": "Acetamidine, CH₃C(=NH)NH₂, का pKaH 12.4 है। यह इतना basic क्यों है?"
+},
+"steps": [
+{
+"en": "It is protonated on the sp² (C=NH) nitrogen.",
+"hi": "यह sp² (C=NH) nitrogen पर protonate होता है।"
+},
+{
+"en": "The amidinium cation has two identical resonance forms.",
+"hi": "Amidinium cation के दो एक जैसे resonance forms हैं।"
+},
+{
+"en": "The positive charge is shared equally by both nitrogens.",
+"hi": "Positive charge दोनों nitrogens में बराबर बँटता है।"
+}
+],
+"a": {
+"en": "Symmetrical delocalized cation.",
+"hi": "Symmetrical delocalized cation।"
+},
+"mols": [
+[
+"CC(N)=N",
+"acetamidine"
+]
+]
+},
+{
+"q": {
+"en": "Guanidine has pKaH 13.6. Why is it one of the strongest neutral organic bases?",
+"hi": "Guanidine का pKaH 13.6 है। यह सबसे strong neutral organic bases में से एक क्यों है?"
+},
+"steps": [
+{
+"en": "Protonation gives the guanidinium ion, C(NH₂)₃⁺.",
+"hi": "Protonation से guanidinium ion, C(NH₂)₃⁺, बनता है।"
+},
+{
+"en": "The charge is spread equally over three nitrogens.",
+"hi": "Charge तीन nitrogens पर बराबर फैलता है।"
+},
+{
+"en": "This is why the arginine side chain is protonated at pH 7.",
+"hi": "इसीलिए arginine की side chain pH 7 पर protonated रहती है।"
+}
+],
+"a": {
+"en": "Three-nitrogen delocalization.",
+"hi": "तीन-nitrogen delocalization।"
+},
+"mols": [
+[
+"NC(N)=[NH2+]",
+"guanidinium"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest base?",
+"hi": "सबसे strong base कौन-सा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "pKaH: Et₃N 10.7, pyridine 5.2, aniline 4.6, MeCN ≈ −10. Triethylamine has an sp³ lone pair that is not delocalized.",
+"hi": "pKaH: Et₃N 10.7, pyridine 5.2, aniline 4.6, MeCN ≈ −10। Triethylamine का sp³ lone pair delocalized नहीं है।"
+}
+],
+"why_not": {
+"en": "B: sp² lone pair. C: lone pair conjugated with the ring. D: sp lone pair, essentially non-basic.",
+"hi": "B: sp² lone pair। C: lone pair ring से conjugated। D: sp lone pair, लगभग non-basic।"
+},
+"options": [
+{
+"en": "triethylamine",
+"hi": "triethylamine"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+},
+{
+"en": "acetonitrile",
+"hi": "acetonitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Where is acetamide, CH₃CONH₂, protonated by a strong acid?",
+"hi": "Strong acid से acetamide, CH₃CONH₂, कहाँ protonate होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The N lone pair is delocalized into C=O. O-protonation gives a cation in which the + is shared by O and N; N-protonation would destroy the amide conjugation. pKaH ≈ 0.",
+"hi": "N lone pair, C=O में delocalized है। O-protonation ऐसा cation देता है जिसमें + O और N पर बँटा है; N-protonation amide conjugation खत्म कर देगा। pKaH ≈ 0।"
+}
+],
+"why_not": {
+"en": "A ignores the delocalization. B: C–H has no electrons to accept a proton. D: amides are protonated by strong acids.",
+"hi": "A delocalization को ignore करता है। B: C–H के पास proton लेने को electrons नहीं। D: amides strong acids से protonate होते हैं।"
+},
+"options": [
+{
+"en": "On nitrogen, because N carries a lone pair",
+"hi": "Nitrogen पर, क्योंकि N पर lone pair है"
+},
+{
+"en": "On the methyl carbon",
+"hi": "Methyl carbon पर"
+},
+{
+"en": "On oxygen, which keeps the delocalization",
+"hi": "Oxygen पर, जिससे delocalization बना रहता है"
+},
+{
+"en": "It cannot be protonated",
+"hi": "यह protonate नहीं हो सकता"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Aniline (pKaH 4.6) is about 10⁶ times less basic than cyclohexylamine (pKaH 10.6). Explain.",
+"hi": "Aniline (pKaH 4.6), cyclohexylamine (pKaH 10.6) से लगभग 10⁶ गुना कम basic है। समझाइए।"
+},
+"answer": "In aniline the nitrogen lone pair overlaps with the π system of the ring and is delocalized onto the ortho and para carbons. It is lower in energy and less available for a proton. Protonation removes this delocalization, so the anilinium ion gains less than the cyclohexylammonium ion, whose lone pair is localized in an sp³ orbital.",
+"steps": [
+{
+"en": "Compare the neutral bases: aniline is stabilised by conjugation, cyclohexylamine is not.",
+"hi": "Neutral bases compare कीजिए: aniline conjugation से stabilised है, cyclohexylamine नहीं।"
+},
+{
+"en": "Protonation costs aniline that conjugation, so its pKaH is lower: ΔpKaH = 6, a factor of 10⁶.",
+"hi": "Protonation से aniline वह conjugation खो देता है, इसलिए उसका pKaH कम है: ΔpKaH = 6, 10⁶ का factor।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Guanidine (pKaH 13.6) is a much stronger base than a simple amine (pKaH ≈ 10.7) because:",
+"hi": "Guanidine (pKaH 13.6), simple amine (pKaH ≈ 10.7) से बहुत strong base है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Protonation on the C=NH nitrogen gives a symmetrical cation with three equivalent resonance forms; the + is shared by all three N. This large stabilisation of the conjugate acid raises the pKaH.",
+"hi": "C=NH nitrogen पर protonation तीन equivalent resonance forms वाला symmetrical cation देता है; + तीनों N पर बँटा है। Conjugate acid का यह बड़ा stabilisation pKaH बढ़ाता है।"
+}
+],
+"why_not": {
+"en": "A: only one proton is added. B: the nitrogens are effectively sp² in the planar cation. C: delocalization stabilises, and it is the cation that gains most.",
+"hi": "A: सिर्फ एक proton जुड़ता है। B: planar cation में nitrogens effectively sp² हैं। C: delocalization stabilise करता है, और सबसे ज़्यादा फायदा cation को होता है।"
+},
+"options": [
+{
+"en": "it has three lone pairs that can each take a proton at once",
+"hi": "इसके तीन lone pairs एक साथ proton ले सकते हैं"
+},
+{
+"en": "its nitrogens are sp³ hybridized",
+"hi": "इसके nitrogens sp³ hybridized हैं"
+},
+{
+"en": "the neutral guanidine is destabilised by delocalization",
+"hi": "neutral guanidine delocalization से destabilised है"
+},
+{
+"en": "the guanidinium cation is delocalized over three equivalent nitrogens",
+"hi": "guanidinium cation तीन equivalent nitrogens पर delocalized है"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the weakest base?",
+"hi": "सबसे कमज़ोर base कौन है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acetamide: lone pair delocalized into C=O (pKaH ≈ −0.5).",
+"hi": "Acetamide: lone pair, C=O में delocalized (pKaH ≈ −0.5)।"
+}
+],
+"why_not": {
+"en": "A: 10.6; B: 9.2; D: 5.2.",
+"hi": "A: 10.6; B: 9.2; D: 5.2।"
+},
+"options": [
+{
+"en": "methylamine",
+"hi": "methylamine"
+},
+{
+"en": "ammonia",
+"hi": "ammonia"
+},
+{
+"en": "acetamide",
+"hi": "acetamide"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hünig's base (i-Pr₂NEt) is chosen to neutralize HCl in an acylation because it is:",
+"hi": "Acylation में HCl को neutralize करने के लिए Hünig's base (i-Pr₂NEt) इसलिए चुना जाता है क्योंकि यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Basic but too hindered to be acylated itself.",
+"hi": "Basic पर ख़ुद acylate होने के लिए बहुत hindered।"
+}
+],
+"why_not": {
+"en": "A: opposite; B, C: false.",
+"hi": "A: उलटा; B, C: गलत।"
+},
+"options": [
+{
+"en": "a strong nucleophile",
+"hi": "a strong nucleophile"
+},
+{
+"en": "an acid",
+"hi": "an acid"
+},
+{
+"en": "aromatic",
+"hi": "aromatic"
+},
+{
+"en": "a hindered, poorly nucleophilic base",
+"hi": "a hindered, poorly nucleophilic base"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why DBU is a much stronger base than triethylamine although both are tertiary amines.",
+"hi": "समझाइए कि DBU, triethylamine से बहुत मज़बूत base क्यों है हालाँकि दोनों tertiary amines हैं।"
+},
+"answer": "Amidinium delocalization stabilizes DBU-H⁺.",
+"steps": [
+{
+"en": "DBU is an amidine: protonation at the imine N gives a cation delocalized over two N atoms.",
+"hi": "DBU एक amidine है: imine N पर protonation, दो N atoms पर delocalized cation देता है।"
+},
+{
+"en": "Triethylammonium has the charge localized on one N, so its conjugate acid is less stable (pKaH 10.7 vs about 12–13).",
+"hi": "Triethylammonium में charge एक N पर localized है, इसलिए इसका conjugate acid कम stable है (pKaH 10.7 बनाम लगभग 12–13)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is the strongest base?",
+"hi": "सबसे strong base कौन है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Guanidinium shares its charge over three N atoms (pKaH 13.6).",
+"hi": "Guanidinium अपना charge तीन N atoms पर बाँटता है (pKaH 13.6)।"
+}
+],
+"why_not": {
+"en": "B: pKaH 5.2. C: 4.6. D: about −0.5.",
+"hi": "B: pKaH 5.2। C: 4.6। D: लगभग −0.5।"
+},
+"options": [
+{
+"en": "guanidine",
+"hi": "guanidine"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "aniline",
+"hi": "aniline"
+},
+{
+"en": "acetamide",
+"hi": "acetamide"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For a base B, we quote the pKa of its conjugate acid BH⁺, often written pKaH. A high pKaH means BH⁺ holds its proton tightly, so B is a strong base. Chemists often say 'the pKa of triethylamine is 10.7' when they mean the pKaH; be careful with molecules such as aniline that have both an acidic N–H (pKa ≈ 28) and a basic lone pair (pKaH 4.6).",
+"hi": "Base B के लिए हम उसके conjugate acid BH⁺ का pKa बताते हैं, जिसे अक्सर pKaH लिखते हैं। ज़्यादा pKaH मतलब BH⁺ अपना proton मज़बूती से पकड़ता है, इसलिए B strong base है। Chemists अक्सर 'triethylamine का pKa 10.7 है' कहते हैं जबकि मतलब pKaH होता है; aniline जैसे molecules से सावधान रहिए जिनमें acidic N–H (pKa ≈ 28) और basic lone pair (pKaH 4.6) दोनों हैं।"
+}
+],
+"fig": "k09_bases",
+"key": null,
+"figs": [
+"k09_bases"
+]
+},
+{
+"heading": {
+"en": "Amines and their relatives",
+"hi": "Amines और उनके रिश्तेदार"
+},
+"paras": [],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Amides, amidines and guanidines",
+"hi": "Amides, amidines और guanidines"
+},
+"paras": [
+{
+"en": "In an amide the nitrogen lone pair is delocalized into C=O (ORG-03). Protonating nitrogen would remove that stabilisation, so amides are protonated on oxygen instead, and even then only by strong acid (pKaH ≈ 0). The same delocalization makes the amide N–H more acidic (pKa ≈ 15) than an amine N–H (≈ 35).",
+"hi": "Amide में nitrogen lone pair C=O में delocalized है (ORG-03)। Nitrogen protonate करने से वह stabilisation खत्म होगा, इसलिए amides oxygen पर protonate होते हैं, और वह भी सिर्फ strong acid से (pKaH ≈ 0)। यही delocalization amide N–H को amine N–H (≈ 35) से ज़्यादा acidic (pKa ≈ 15) बनाता है।"
+},
+{
+"en": "Replace the carbonyl O by N and you have an amidine. Now protonation on the imine N gives a cation in which the + is shared by two nitrogens, so amidines are stronger bases than amines (DBU, a bicyclic amidine with pKaH ≈ 12, is a favourite non-nucleophilic base). Guanidines go further: the guanidinium ion shares its charge over three nitrogens, pKaH 13.6. This is why arginine is the most basic amino acid.",
+"hi": "Carbonyl O को N से बदलिए तो amidine मिलता है। अब imine N पर protonation ऐसा cation देता है जिसमें + दो nitrogens पर बँटा है, इसलिए amidines, amines से strong bases हैं (DBU, एक bicyclic amidine pKaH ≈ 12 के साथ, पसंदीदा non-nucleophilic base है)। Guanidines और आगे जाते हैं: guanidinium ion अपना charge तीन nitrogens पर बाँटता है, pKaH 13.6। इसीलिए arginine सबसे basic amino acid है।"
+},
+{
+"en": "Basicity of amines depends on the availability of the nitrogen lone pair. Alkyl groups donate electron density and stabilize the ammonium ion, so methylamine (pKaH 10.6) is more basic than ammonia (9.2); in water, solvation makes secondary and tertiary amines similar to primary ones. Delocalization lowers basicity strongly: in aniline (4.6) the lone pair is shared with the ring, and in an amide it is shared with C=O (pKaH about −0.5, protonated on O). Hybridization also matters: sp³ amines > sp² pyridine (5.2) > sp nitriles (about −10).",
+"hi": "Amines की basicity, nitrogen lone pair की उपलब्धता पर निर्भर है। Alkyl groups, electron density देते हैं और ammonium ion को stabilize करते हैं, इसलिए methylamine (pKaH 10.6), ammonia (9.2) से ज़्यादा basic है; पानी में solvation, secondary और tertiary amines को primary जैसा बनाता है। Delocalization, basicity को काफ़ी घटाता है: aniline (4.6) में lone pair, ring के साथ बँटा है, और amide में C=O के साथ (pKaH लगभग −0.5, O पर protonated)। Hybridization भी मायने रखता है: sp³ amines > sp² pyridine (5.2) > sp nitriles (लगभग −10)।"
+},
+{
+"en": "Very strong neutral bases are useful in synthesis because they are soluble in organic solvents and poorly nucleophilic. Amidines such as DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, pKaH about 12 in water) and guanidines owe their strength to delocalization of the positive charge in the protonated form over two or three nitrogens. Hindered amines such as diisopropylethylamine (Hünig's base) are basic but too crowded to attack carbon, so they remove acids without causing substitution.",
+"hi": "बहुत मज़बूत neutral bases, synthesis में उपयोगी हैं क्योंकि ये organic solvents में घुलनशील और कमज़ोर nucleophilic हैं। DBU (1,8-diazabicyclo[5.4.0]undec-7-ene, पानी में pKaH लगभग 12) जैसे amidines और guanidines की ताकत, protonated रूप में positive charge के दो या तीन nitrogens पर delocalization से आती है। Diisopropylethylamine (Hünig's base) जैसे hindered amines, basic हैं पर carbon पर attack करने के लिए बहुत भीड़ भरे, इसलिए ये substitution किए बिना acids हटाते हैं।"
+},
+{
+"en": "When a base can be protonated at more than one site, the site that gives the most stabilized conjugate acid wins. Amides protonate on oxygen, not nitrogen, because the O-protonated cation keeps the N lone pair delocalized and shares the positive charge between O and N; N-protonation would destroy that delocalization. Guanidine (pKaH 13.6) is an exceptionally strong neutral base for the same reason: its conjugate acid, the guanidinium ion, shares the positive charge equally over three nitrogens. Pyridine (pKaH 5.2) is much weaker than a trialkylamine (about 10) because its lone pair is in an sp² orbital, held closer to the nucleus.",
+"hi": "जब base एक से ज़्यादा जगहों पर protonate हो सकता है, तो सबसे stabilized conjugate acid देने वाली जगह जीतती है। Amides, nitrogen पर नहीं, oxygen पर protonate होते हैं, क्योंकि O-protonated cation, N lone pair को delocalized रखता है और positive charge को O और N में बाँटता है; N-protonation वह delocalization नष्ट कर देगा। Guanidine (pKaH 13.6) इसी कारण असाधारण रूप से strong neutral base है: इसका conjugate acid, guanidinium ion, positive charge को तीन nitrogens पर बराबर बाँटता है। Pyridine (pKaH 5.2), trialkylamine (लगभग 10) से बहुत कमज़ोर है क्योंकि इसका lone pair sp² orbital में है, nucleus के ज़्यादा पास।"
+}
+],
+"fig": "k10_guanidinium_amide",
+"key": null,
+"figs": [
+"k10_guanidinium_amide",
+"v02_bases"
+]
+}
+]
+},
+"ORG-05-06": {
+"examples": [
+{
+"q": {
+"en": "BF₃ and NH₃ combine to give a stable solid. Explain the bonding.",
+"hi": "BF₃ और NH₃ मिलकर स्थिर solid देते हैं। Bonding समझाइए।"
+},
+"steps": [
+{
+"en": "Boron in BF₃ has only six valence electrons and an empty p orbital.",
+"hi": "BF₃ में boron के पास सिर्फ़ छह valence electrons और एक खाली p orbital है।"
+},
+{
+"en": "The N lone pair of NH₃ fills this orbital, forming a new N→B bond.",
+"hi": "NH₃ का N lone pair इस orbital को भरता है, नया N→B bond बनाते हुए।"
+},
+{
+"en": "BF₃ is the Lewis acid (electron-pair acceptor); NH₃ is the Lewis base (donor).",
+"hi": "BF₃, Lewis acid (electron-pair acceptor) है; NH₃, Lewis base (donor) है।"
+}
+],
+"a": {
+"en": "Lewis acid–base adduct H₃N–BF₃.",
+"hi": "Lewis acid–base adduct H₃N–BF₃।"
+},
+"mols": [
+[
+"[NH3+][B-](F)(F)F",
+"H₃N–BF₃"
+]
+]
+},
+{
+"q": {
+"en": "What is the role of AlCl₃ in a Friedel–Crafts acylation with CH₃COCl?",
+"hi": "CH₃COCl के साथ Friedel–Crafts acylation में AlCl₃ की भूमिका क्या है?"
+},
+"steps": [
+{
+"en": "Al in AlCl₃ has an empty orbital: it is a Lewis acid.",
+"hi": "AlCl₃ में Al के पास खाली orbital है: यह Lewis acid है।"
+},
+{
+"en": "It accepts a chloride lone pair from the acyl chloride, forming AlCl₄⁻.",
+"hi": "यह acyl chloride से chloride का lone pair लेकर AlCl₄⁻ बनाता है।"
+},
+{
+"en": "This releases the acylium ion CH₃C≡O⁺, a strong electrophile.",
+"hi": "इससे acylium ion CH₃C≡O⁺ निकलता है, जो strong electrophile है।"
+}
+],
+"a": {
+"en": "Generates the acylium electrophile.",
+"hi": "Acylium electrophile बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does BF₃·OEt₂ make a carbonyl group more reactive towards nucleophiles?",
+"hi": "BF₃·OEt₂, carbonyl group को nucleophiles के प्रति ज़्यादा reactive कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "The carbonyl oxygen lone pair coordinates to boron.",
+"hi": "Carbonyl oxygen का lone pair, boron से coordinate करता है।"
+},
+{
+"en": "Electron density is pulled away from the C=O.",
+"hi": "C=O से electron density दूर खिंचती है।"
+},
+{
+"en": "The carbonyl carbon becomes more δ+ and its π* LUMO is lowered.",
+"hi": "Carbonyl carbon ज़्यादा δ+ होता है और उसका π* LUMO नीचे आता है।"
+}
+],
+"a": {
+"en": "Lewis acid activation, like protonation.",
+"hi": "Lewis acid activation, protonation जैसा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify as hard or soft: H⁺, Li⁺, Ag⁺, Hg²⁺, F⁻, I⁻, RS⁻, H₂O.",
+"hi": "Hard या soft में वर्गीकृत कीजिए: H⁺, Li⁺, Ag⁺, Hg²⁺, F⁻, I⁻, RS⁻, H₂O।"
+},
+"steps": [
+{
+"en": "Hard species are small, highly charged and hard to polarize.",
+"hi": "Hard species छोटी, ज़्यादा charged और कठिनाई से polarize होने वाली होती हैं।"
+},
+{
+"en": "Hard acids: H⁺, Li⁺. Soft acids: Ag⁺, Hg²⁺.",
+"hi": "Hard acids: H⁺, Li⁺। Soft acids: Ag⁺, Hg²⁺।"
+},
+{
+"en": "Hard bases: F⁻, H₂O. Soft bases: I⁻, RS⁻.",
+"hi": "Hard bases: F⁻, H₂O। Soft bases: I⁻, RS⁻।"
+}
+],
+"a": {
+"en": "Size and polarizability decide.",
+"hi": "Size और polarizability तय करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "AgF dissolves in water but AgI is extremely insoluble. Use HSAB to explain.",
+"hi": "AgF पानी में घुलता है पर AgI बिलकुल नहीं घुलता। HSAB से समझाइए।"
+},
+"steps": [
+{
+"en": "Ag⁺ is a soft acid.",
+"hi": "Ag⁺, soft acid है।"
+},
+{
+"en": "I⁻ is a soft base and forms a strong, covalent Ag–I bond.",
+"hi": "I⁻, soft base है और मज़बूत, covalent Ag–I bond बनाता है।"
+},
+{
+"en": "F⁻ is hard, matches Ag⁺ poorly and prefers to be solvated by water.",
+"hi": "F⁻, hard है, Ag⁺ से ठीक मेल नहीं खाता और पानी से solvate होना पसंद करता है।"
+}
+],
+"a": {
+"en": "Soft–soft pairs bind strongly.",
+"hi": "Soft–soft जोड़े मज़बूती से बंधते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does Hg²⁺ bind so strongly to thiols (old name: mercaptans)?",
+"hi": "Hg²⁺, thiols (पुराना नाम: mercaptans) से इतनी मज़बूती से क्यों बंधता है?"
+},
+"steps": [
+{
+"en": "Hg²⁺ is a large, polarizable soft acid.",
+"hi": "Hg²⁺, बड़ा, polarizable soft acid है।"
+},
+{
+"en": "RS⁻ is a soft base with a large, diffuse lone pair.",
+"hi": "RS⁻, बड़े, फैले lone pair वाला soft base है।"
+},
+{
+"en": "The name mercaptan comes from 'mercurium captans', capturing mercury.",
+"hi": "Mercaptan नाम 'mercurium captans' से आया, यानी mercury पकड़ने वाला।"
+}
+],
+"a": {
+"en": "Soft acid + soft base.",
+"hi": "Soft acid + soft base।"
+},
+"mols": [
+[
+"CCS",
+"ethanethiol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which species is a Lewis acid but NOT a Brønsted acid?",
+"hi": "कौन-सी species Lewis acid है पर Brønsted acid नहीं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "BF₃ has no proton to donate but has an empty p orbital on boron to accept an electron pair.",
+"hi": "BF₃ के पास देने को proton नहीं, पर boron पर electron pair लेने के लिए खाली p orbital है।"
+}
+],
+"why_not": {
+"en": "A, C and D can all donate a proton, so they are Brønsted acids.",
+"hi": "A, C और D सभी proton दे सकते हैं, इसलिए Brønsted acids हैं।"
+},
+"options": [
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "BF₃",
+"hi": "BF₃"
+},
+{
+"en": "NH₄⁺",
+"hi": "NH₄⁺"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Adding a Lewis acid such as ZnCl₂ to a ketone speeds up nucleophilic attack because the Lewis acid:",
+"hi": "Ketone में ZnCl₂ जैसा Lewis acid डालने से nucleophilic attack तेज़ होता है क्योंकि Lewis acid:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The oxygen lone pair coordinates to Zn²⁺. This pulls electron density from the C=O group, lowering the LUMO (π*) and increasing the positive charge on carbon, so the nucleophile adds faster.",
+"hi": "Oxygen lone pair, Zn²⁺ से coordinate करता है। इससे C=O group से electron density खिंचती है, LUMO (π*) नीचे आता है और carbon पर positive charge बढ़ता है, इसलिए nucleophile तेज़ी से जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A: ZnCl₂ has no proton. B: Lewis acids accept, not donate, electrons. D: the σ bond is untouched.",
+"hi": "A: ZnCl₂ के पास proton नहीं। B: Lewis acids electrons लेते हैं, देते नहीं। D: σ bond को कुछ नहीं होता।"
+},
+"options": [
+{
+"en": "protonates the nucleophile",
+"hi": "nucleophile को protonate करता है"
+},
+{
+"en": "donates electrons to the carbonyl carbon",
+"hi": "carbonyl carbon को electrons देता है"
+},
+{
+"en": "binds the carbonyl oxygen, lowering the C=O π* and making carbon more δ+",
+"hi": "carbonyl oxygen से जुड़कर C=O π* को नीचे लाता है और carbon को ज़्यादा δ+ बनाता है"
+},
+{
+"en": "breaks the C=O σ bond",
+"hi": "C=O σ bond तोड़ता है"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is a soft Lewis acid?",
+"hi": "कौन सा soft Lewis acid है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ag⁺: large and polarizable.",
+"hi": "Ag⁺: बड़ा और polarizable।"
+}
+],
+"why_not": {
+"en": "A, C, D: hard.",
+"hi": "A, C, D: hard।"
+},
+"options": [
+{
+"en": "Li⁺",
+"hi": "Li⁺"
+},
+{
+"en": "Ag⁺",
+"hi": "Ag⁺"
+},
+{
+"en": "BF₃",
+"hi": "BF₃"
+},
+{
+"en": "Al³⁺",
+"hi": "Al³⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Friedel–Crafts acylation, AlCl₃ acts as:",
+"hi": "Friedel–Crafts acylation में AlCl₃ किस रूप में काम करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A Lewis acid accepting a Cl lone pair to form the acylium ion.",
+"hi": "Lewis acid, Cl lone pair लेकर acylium ion बनाता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong roles.",
+"hi": "A, C, D: गलत भूमिकाएँ।"
+},
+"options": [
+{
+"en": "a Brønsted base",
+"hi": "a Brønsted base"
+},
+{
+"en": "a Lewis acid",
+"hi": "a Lewis acid"
+},
+{
+"en": "a nucleophile",
+"hi": "a nucleophile"
+},
+{
+"en": "a reducing agent",
+"hi": "a reducing agent"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Thiols bind strongly to Hg²⁺.\nReason (R): Hg²⁺ is a hard Lewis acid.",
+"hi": "Assertion (A): Thiols, Hg²⁺ से मज़बूती से बंधते हैं।\nReason (R): Hg²⁺ एक hard Lewis acid है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: Hg²⁺ is soft, matching soft sulfur.",
+"hi": "A सही; R गलत: Hg²⁺, soft है, soft sulfur से मेल खाता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many electrons surround boron in the adduct Et₂O·BF₃?",
+"hi": "Adduct Et₂O·BF₃ में boron के चारों ओर कितने electrons हैं?"
+},
+"answer": "8",
+"steps": [
+{
+"en": "Three B–F bonds plus one O→B bond: 8.",
+"hi": "तीन B–F bonds और एक O→B bond: 8।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these is NOT a Lewis acid?",
+"hi": "इनमें से कौन Lewis acid नहीं है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NH₃ has a lone pair to donate and no empty orbital: it is a Lewis base.",
+"hi": "NH₃ के पास देने को lone pair है और कोई खाली orbital नहीं: यह Lewis base है।"
+}
+],
+"why_not": {
+"en": "A, B: empty p orbital on B or Al. D: a cation that accepts lone pairs.",
+"hi": "A, B: B या Al पर खाली p orbital। D: lone pairs स्वीकार करने वाला cation।"
+},
+"options": [
+{
+"en": "BF₃",
+"hi": "BF₃"
+},
+{
+"en": "AlCl₃",
+"hi": "AlCl₃"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "Mg²⁺",
+"hi": "Mg²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair is a soft acid with a soft base?",
+"hi": "कौन सा जोड़ा soft acid के साथ soft base है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ag⁺ and I⁻ are both large and polarizable.",
+"hi": "Ag⁺ और I⁻ दोनों बड़े और polarizable हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: all are hard acid–hard base pairs.",
+"hi": "A, B, D: सभी hard acid–hard base जोड़े हैं।"
+},
+"options": [
+{
+"en": "H⁺ and F⁻",
+"hi": "H⁺ and F⁻"
+},
+{
+"en": "Al³⁺ and HO⁻",
+"hi": "Al³⁺ and HO⁻"
+},
+{
+"en": "Ag⁺ and I⁻",
+"hi": "Ag⁺ and I⁻"
+},
+{
+"en": "Li⁺ and H₂O",
+"hi": "Li⁺ and H₂O"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "So far 'acid' has meant a proton donor (a Brønsted acid). G. N. Lewis gave a wider definition: an acid is any species that accepts a pair of electrons, and a base is any species that donates one. Every Brønsted acid–base reaction is also a Lewis one (the proton is the electron-pair acceptor), but Lewis acids need not contain hydrogen at all.",
+"hi": "अब तक 'acid' का मतलब proton donor (Brønsted acid) था। G. N. Lewis ने बड़ी definition दी: acid कोई भी species है जो electron pair लेती है, और base कोई भी species जो pair देती है। हर Brønsted acid–base reaction एक Lewis reaction भी है (proton electron-pair acceptor है), पर Lewis acids में hydrogen होना ज़रूरी नहीं।"
+},
+{
+"en": "Typical Lewis acids have an empty orbital: boron and aluminium compounds with six valence electrons (BF₃, BCl₃, AlCl₃), metal halides in high oxidation states (ZnCl₂, TiCl₄, SnCl₄, SbF₅), and metal cations (Li⁺, Mg²⁺). BF₃ combines with diethyl ether to give the stable liquid BF₃·OEt₂, exactly the NH₃ + BH₃ type of reaction from ORG-04.",
+"hi": "Typical Lewis acids के पास खाली orbital होता है: छह valence electrons वाले boron और aluminium compounds (BF₃, BCl₃, AlCl₃), high oxidation states के metal halides (ZnCl₂, TiCl₄, SnCl₄, SbF₅), और metal cations (Li⁺, Mg²⁺)। BF₃, diethyl ether से मिलकर stable liquid BF₃·OEt₂ देता है, बिल्कुल ORG-04 की NH₃ + BH₃ जैसी reaction।"
+},
+{
+"en": "Lewis acids are important catalysts. Binding to a carbonyl oxygen withdraws electron density and lowers the C=O π*, so nucleophiles add faster. Binding to a halogen helps it leave: AlCl₃ pulls Cl⁻ from an acyl chloride to make the acylium ion in Friedel–Crafts acylation (ORG-18). Many reactions of organometallic reagents (ORG-08) involve a metal cation acting as a Lewis acid on the carbonyl oxygen.",
+"hi": "Lewis acids important catalysts हैं। Carbonyl oxygen से जुड़कर ये electron density खींचते हैं और C=O π* को नीचे लाते हैं, इसलिए nucleophiles तेज़ी से जुड़ते हैं। Halogen से जुड़कर उसे निकलने में मदद करते हैं: Friedel–Crafts acylation (ORG-18) में AlCl₃, acyl chloride से Cl⁻ खींचकर acylium ion बनाता है। Organometallic reagents (ORG-08) की कई reactions में metal cation, carbonyl oxygen पर Lewis acid का काम करता है।"
+},
+{
+"en": "Lewis acidity is not a single scale like pKa, because it depends on the base. Hard Lewis acids (small, highly charged: H⁺, Li⁺, Mg²⁺, Al³⁺, BF₃, Ti⁴⁺) prefer hard bases (O and N donors, F⁻), while soft Lewis acids (large, polarizable: Ag⁺, Hg²⁺, Pd²⁺, Cu⁺, I₂) prefer soft bases (S and P donors, I⁻, alkenes). This hard–soft acid–base (HSAB) principle explains, for example, why mercury and silver salts help remove halides and why thiols bind strongly to soft metals.",
+"hi": "Lewis acidity, pKa जैसा एक scale नहीं है, क्योंकि यह base पर निर्भर है। Hard Lewis acids (छोटे, ऊँचे charge वाले: H⁺, Li⁺, Mg²⁺, Al³⁺, BF₃, Ti⁴⁺), hard bases (O और N donors, F⁻) पसंद करते हैं, जबकि soft Lewis acids (बड़े, polarizable: Ag⁺, Hg²⁺, Pd²⁺, Cu⁺, I₂), soft bases (S और P donors, I⁻, alkenes) पसंद करते हैं। यह hard–soft acid–base (HSAB) सिद्धांत समझाता है, उदाहरण के लिए, कि mercury और silver salts, halides हटाने में क्यों मदद करते हैं और thiols, soft metals से मज़बूती से क्यों बंधते हैं।"
+},
+{
+"en": "Lewis acids are everywhere in synthesis: AlCl₃ and FeBr₃ in Friedel–Crafts and halogenation reactions (ORG-18), BF₃·OEt₂ and TiCl₄ in aldol and acetal reactions, ZnCl₂ in Fischer indole synthesis, and chiral Lewis acids in asymmetric catalysis. In each case the Lewis acid accepts a lone pair from oxygen, nitrogen or a halogen and makes the attached carbon more electrophilic, in the same way that a proton does in Brønsted acid catalysis.",
+"hi": "Lewis acids, synthesis में हर जगह हैं: Friedel–Crafts और halogenation reactions में AlCl₃ और FeBr₃ (ORG-18), aldol और acetal reactions में BF₃·OEt₂ और TiCl₄, Fischer indole synthesis में ZnCl₂, और asymmetric catalysis में chiral Lewis acids। हर मामले में Lewis acid, oxygen, nitrogen या halogen से lone pair लेता है और जुड़े carbon को ज़्यादा electrophilic बनाता है, उसी तरह जैसे Brønsted acid catalysis में proton करता है।"
+},
+{
+"en": "A Lewis acid–base reaction needs only one arrow, because the acid has an empty orbital and no bond has to break. In BF₃·OEt₂ the oxygen, now with three bonds, carries a formal positive charge and boron, with four, a formal negative charge, although the actual charge distribution is much more even. This liquid adduct is the usual way to handle BF₃, a toxic gas, in the laboratory. Lewis acids such as BF₃, AlCl₃, TiCl₄, ZnCl₂ and lanthanide triflates catalyse reactions by binding to a carbonyl oxygen in exactly this way: the coordination pulls electron density from C=O, lowers π*, and makes the carbonyl carbon more electrophilic, the same effect that H⁺ has under Brønsted acid catalysis.",
+"hi": "Lewis acid–base reaction को सिर्फ एक arrow चाहिए, क्योंकि acid के पास खाली orbital है और कोई bond नहीं टूटना है। BF₃·OEt₂ में oxygen, अब तीन bonds के साथ, formal positive charge रखता है और boron, चार के साथ, formal negative charge, हालाँकि वास्तविक charge वितरण कहीं ज़्यादा समान है। यह liquid adduct, laboratory में BF₃, एक विषैली गैस, को संभालने का सामान्य तरीका है। BF₃, AlCl₃, TiCl₄, ZnCl₂ और lanthanide triflates जैसे Lewis acids, ठीक इसी तरह carbonyl oxygen से जुड़कर reactions को catalyse करते हैं: coordination, C=O से electron density खींचता है, π* को नीचे लाता है, और carbonyl carbon को ज़्यादा electrophilic बनाता है, वही प्रभाव जो Brønsted acid catalysis में H⁺ का होता है।"
+}
+],
+"fig": "k11_lewis",
+"key": {
+"en": "Brønsted acid: proton donor (LUMO = X–H σ*). Lewis acid: electron-pair acceptor (LUMO = empty orbital). Both are electrophiles; their partners, Brønsted and Lewis bases, are nucleophiles.",
+"hi": "Brønsted acid: proton donor (LUMO = X–H σ*)। Lewis acid: electron-pair acceptor (LUMO = खाली orbital)। दोनों electrophiles हैं; उनके partners, Brønsted और Lewis bases, nucleophiles हैं।"
+},
+"figs": [
+"k11_lewis",
+"n04_lewis_arrows"
+]
+}
+]
+}
+}
+}
