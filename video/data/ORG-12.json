@@ -1,0 +1,5074 @@
+{
+"chapter": "ORG-12",
+"topics": {
+"ORG-12-01": {
+"examples": [
+{
+"q": {
+"en": "Is butan-2-ol chiral?",
+"hi": "क्या butan-2-ol chiral है?"
+},
+"steps": [
+{
+"en": "C2 carries H, OH, CH₃ and CH₂CH₃: four different groups.",
+"hi": "C2 पर H, OH, CH₃ और CH₂CH₃ हैं: चार अलग groups।"
+},
+{
+"en": "Its mirror image cannot be superimposed on it.",
+"hi": "इसका दर्पण प्रतिबिंब इस पर superimpose नहीं हो सकता।"
+},
+{
+"en": "So it exists as two enantiomers, (R) and (S).",
+"hi": "इसलिए यह दो enantiomers, (R) और (S), में होता है।"
+}
+],
+"a": {
+"en": "Yes, chiral.",
+"hi": "हाँ, chiral।"
+},
+"mols": [
+[
+"CC[C@@H](C)O",
+"(R)-butan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "In what ways do two enantiomers differ?",
+"hi": "दो enantiomers किन बातों में अलग हैं?"
+},
+"steps": [
+{
+"en": "They have identical melting points, boiling points, NMR and IR spectra.",
+"hi": "उनके melting points, boiling points, NMR और IR spectra एक जैसे हैं।"
+},
+{
+"en": "They rotate plane-polarized light equally but in opposite directions.",
+"hi": "वे plane-polarized light को बराबर पर उलटी दिशाओं में घुमाते हैं।"
+},
+{
+"en": "They interact differently with other chiral things (enzymes, receptors).",
+"hi": "वे दूसरी chiral चीज़ों (enzymes, receptors) से अलग तरह से interact करते हैं।"
+}
+],
+"a": {
+"en": "Only in chiral situations.",
+"hi": "सिर्फ़ chiral स्थितियों में।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is propan-2-ol achiral?",
+"hi": "Propan-2-ol achiral क्यों है?"
+},
+"steps": [
+{
+"en": "C2 carries H, OH and two identical CH₃ groups.",
+"hi": "C2 पर H, OH और दो समान CH₃ groups हैं।"
+},
+{
+"en": "A mirror plane passes through H, C2 and O.",
+"hi": "एक mirror plane, H, C2 और O से होकर गुज़रता है।"
+},
+{
+"en": "Its mirror image is the same molecule.",
+"hi": "इसका दर्पण प्रतिबिंब वही molecule है।"
+}
+],
+"a": {
+"en": "Two identical groups → achiral.",
+"hi": "दो समान groups → achiral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is CH₂Cl₂ chiral?",
+"hi": "क्या CH₂Cl₂ chiral है?"
+},
+"steps": [
+{
+"en": "It has two H and two Cl on carbon.",
+"hi": "Carbon पर दो H और दो Cl हैं।"
+},
+{
+"en": "Planes of symmetry pass through Cl–C–Cl and H–C–H.",
+"hi": "Symmetry planes, Cl–C–Cl और H–C–H से होकर गुज़रते हैं।"
+},
+{
+"en": "A plane of symmetry means achiral.",
+"hi": "Symmetry plane मतलब achiral।"
+}
+],
+"a": {
+"en": "Achiral.",
+"hi": "Achiral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare cis- and trans-1,2-dimethylcyclopropane.",
+"hi": "cis- और trans-1,2-dimethylcyclopropane की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "cis: a mirror plane bisects the C1–C2 bond and passes through C3.",
+"hi": "cis: एक mirror plane, C1–C2 bond को बाँटता है और C3 से गुज़रता है।"
+},
+{
+"en": "So cis is achiral (meso).",
+"hi": "इसलिए cis, achiral (meso) है।"
+},
+{
+"en": "trans has no mirror plane: it is chiral and exists as two enantiomers.",
+"hi": "trans में mirror plane नहीं: यह chiral है और दो enantiomers में होता है।"
+}
+],
+"a": {
+"en": "cis achiral; trans chiral.",
+"hi": "cis achiral; trans chiral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which is chiral: 1-chlorobutane or 2-chlorobutane?",
+"hi": "कौन chiral है: 1-chlorobutane या 2-chlorobutane?"
+},
+"steps": [
+{
+"en": "1-Chlorobutane: no carbon has four different groups.",
+"hi": "1-Chlorobutane: किसी carbon पर चार अलग groups नहीं।"
+},
+{
+"en": "2-Chlorobutane: C2 has H, Cl, CH₃, C₂H₅.",
+"hi": "2-Chlorobutane: C2 पर H, Cl, CH₃, C₂H₅।"
+},
+{
+"en": "Only 2-chlorobutane is chiral.",
+"hi": "सिर्फ़ 2-chlorobutane chiral है।"
+}
+],
+"a": {
+"en": "2-Chlorobutane.",
+"hi": "2-Chlorobutane।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound is chiral?",
+"hi": "कौन-सा compound chiral है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Butan-2-ol has C2 bearing H, OH, CH₃ and C₂H₅: four different groups, no plane of symmetry.",
+"hi": "Butan-2-ol के C2 पर H, OH, CH₃ और C₂H₅ हैं: चार अलग groups, कोई plane of symmetry नहीं।"
+}
+],
+"why_not": {
+"en": "A, B and D each have two identical groups on the carbinol carbon and a plane of symmetry.",
+"hi": "A, B और D में हर एक के carbinol carbon पर दो identical groups और एक plane of symmetry है।"
+},
+"options": [
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "pentan-3-ol",
+"hi": "pentan-3-ol"
+},
+{
+"en": "butan-2-ol",
+"hi": "butan-2-ol"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NaBH₄ reduction of acetophenone (PhCOCH₃) in ethanol gives 1-phenylethanol that is:",
+"hi": "Ethanol में acetophenone (PhCOCH₃) का NaBH₄ reduction, ऐसा 1-phenylethanol देता है जो:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The product is chiral, but hydride attacks both faces of the planar ketone equally with an achiral reagent, so the product is racemic.",
+"hi": "Product chiral है, पर achiral reagent से hydride, planar ketone के दोनों faces पर बराबर attack करता है, इसलिए product racemic है।"
+}
+],
+"why_not": {
+"en": "A: C1 bears four different groups. C, D: nothing distinguishes the faces.",
+"hi": "A: C1 पर चार अलग groups हैं। C, D: कुछ भी faces में अंतर नहीं करता।"
+},
+"options": [
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "racemic",
+"hi": "racemic"
+},
+{
+"en": "pure (R)",
+"hi": "pure (R)"
+},
+{
+"en": "pure (S)",
+"hi": "pure (S)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Every planar molecule is achiral.\nReason (R): The molecular plane is a plane of symmetry.",
+"hi": "Assertion (A): हर planar molecule achiral है।\nReason (R): Molecular plane एक plane of symmetry है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; reflecting a planar molecule in its own plane leaves it unchanged, so it is superimposable on its mirror image.",
+"hi": "दोनों सही; planar molecule को उसके अपने plane में reflect करने पर वह नहीं बदलता, इसलिए वह अपने mirror image पर superimposable है।"
+}
+],
+"why_not": {
+"en": "R is exactly why A is true.",
+"hi": "R ठीक वही कारण है जिससे A सही है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these objects is achiral?",
+"hi": "इनमें से कौन-सी वस्तु achiral है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A plain mug has a plane of symmetry through its handle.",
+"hi": "सादे mug में handle से होकर plane of symmetry है।"
+}
+],
+"why_not": {
+"en": "Screws, golf clubs and shoes have no plane of symmetry.",
+"hi": "Screws, golf clubs और जूतों में कोई plane of symmetry नहीं।"
+},
+"options": [
+{
+"en": "a screw",
+"hi": "a screw"
+},
+{
+"en": "a golf club",
+"hi": "a golf club"
+},
+{
+"en": "a left shoe",
+"hi": "a left shoe"
+},
+{
+"en": "a plain coffee mug",
+"hi": "a plain coffee mug"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alcohol is chiral?",
+"hi": "कौन सा alcohol chiral है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Butan-2-ol has four different groups on C2.",
+"hi": "Butan-2-ol के C2 पर चार अलग groups हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: no carbon with four different groups.",
+"hi": "B, C, D: चार अलग groups वाला कोई carbon नहीं।"
+},
+"options": [
+{
+"en": "butan-2-ol",
+"hi": "butan-2-ol"
+},
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "ethanol",
+"hi": "ethanol"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-1,2-Dimethylcyclopropane is:",
+"hi": "cis-1,2-Dimethylcyclopropane है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "It has a mirror plane: an achiral meso compound.",
+"hi": "इसमें mirror plane है: achiral meso compound।"
+}
+],
+"why_not": {
+"en": "A, D: true of the trans isomer. B: a single compound.",
+"hi": "A, D: trans isomer के लिए सही। B: एक ही compound।"
+},
+"options": [
+{
+"en": "chiral",
+"hi": "chiral"
+},
+{
+"en": "a racemate",
+"hi": "a racemate"
+},
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "optically active",
+"hi": "optically active"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two enantiomers differ in their:",
+"hi": "दो enantiomers किसमें अलग हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "They rotate plane-polarized light in opposite directions.",
+"hi": "वे plane-polarized light को उलटी दिशाओं में घुमाते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, C: identical for enantiomers.",
+"hi": "A, B, C: enantiomers के लिए एक जैसे।"
+},
+"options": [
+{
+"en": "melting points",
+"hi": "melting points"
+},
+{
+"en": "NMR spectra",
+"hi": "NMR spectra"
+},
+{
+"en": "boiling points",
+"hi": "boiling points"
+},
+{
+"en": "direction of optical rotation",
+"hi": "direction of optical rotation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A molecule with a plane of symmetry is:",
+"hi": "Symmetry plane वाला molecule है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A mirror plane makes it identical to its mirror image.",
+"hi": "Mirror plane इसे अपने दर्पण प्रतिबिंब के समान बनाता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: contradict the symmetry.",
+"hi": "A, C, D: symmetry के विपरीत।"
+},
+"options": [
+{
+"en": "always chiral",
+"hi": "always chiral"
+},
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "a racemate",
+"hi": "a racemate"
+},
+{
+"en": "a pair of enantiomers",
+"hi": "a pair of enantiomers"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When cyanide adds to propanal (ORG-07) it attacks the π* orbital of the planar C=O group roughly perpendicular to the plane, from above or from below. The two faces are equally accessible, so both attacks happen equally often. The two products look alike, but try to superimpose them, with models or in your head, and you cannot: they are mirror images of each other, related like a left and a right hand. Two structures that are non-superimposable mirror images are enantiomers, and a structure that is not superimposable on its mirror image is chiral (from Greek cheir, hand).",
+"hi": "जब cyanide, propanal पर add होता है (ORG-07), तो यह planar C=O group के π* orbital पर plane के लगभग perpendicular, ऊपर या नीचे से, attack करता है। दोनों faces बराबर पहुँच में हैं, इसलिए दोनों attacks बराबर बार होते हैं। दोनों products एक जैसे दिखते हैं, पर models से या मन में उन्हें superimpose करने की कोशिश कीजिए और आप नहीं कर पाएँगे: वे एक-दूसरे के mirror images हैं, बाएँ और दाएँ हाथ की तरह संबंधित। दो structures जो non-superimposable mirror images हैं, enantiomers हैं, और जो structure अपने mirror image पर superimpose नहीं होता वह chiral है (Greek cheir, हाथ से)।"
+},
+{
+"en": "Repeat the experiment with acetone and the result is different. Attack from either face gives acetone cyanohydrin, and the two 'products' turn out to be identical: rotate one and it fits exactly over the other. Acetone cyanohydrin is superimposable on its mirror image, so it is achiral and cannot exist as two enantiomers.",
+"hi": "यही experiment acetone के साथ दोहराइए और नतीजा अलग है। किसी भी face से attack, acetone cyanohydrin देता है, और दोनों 'products' identical निकलते हैं: एक को घुमाइए और वह दूसरे पर ठीक बैठ जाता है। Acetone cyanohydrin अपने mirror image पर superimposable है, इसलिए यह achiral है और दो enantiomers के रूप में नहीं हो सकता।"
+}
+],
+"fig": "m01_cyanide_faces",
+"key": null,
+"figs": [
+"m01_cyanide_faces"
+]
+},
+{
+"heading": {
+"en": "Symmetry decides chirality",
+"hi": "Symmetry, chirality तय करती है"
+},
+"paras": [
+{
+"en": "The difference is symmetry. Acetone cyanohydrin has a plane of symmetry that passes through the central carbon, the OH and the CN, with one methyl on each side. Any object with a plane of symmetry is identical to its mirror image. Every planar molecule is achiral (its own plane is a mirror plane). Rings can have planes of symmetry too: 4-methylcyclohexanone has one through C1, C4 and the methyl group. The propanal cyanohydrin has no plane of symmetry, because its central carbon carries four different groups: H, OH, CN and ethyl.",
+"hi": "अंतर symmetry का है। Acetone cyanohydrin में एक plane of symmetry है जो central carbon, OH और CN से होकर गुज़रता है, हर तरफ एक methyl के साथ। Plane of symmetry वाली कोई भी वस्तु अपने mirror image के identical है। हर planar molecule achiral है (उसका अपना plane, mirror plane है)। Rings में भी planes of symmetry हो सकते हैं: 4-methylcyclohexanone में C1, C4 और methyl group से होकर एक plane है। Propanal cyanohydrin में कोई plane of symmetry नहीं, क्योंकि इसके central carbon पर चार अलग groups हैं: H, OH, CN और ethyl।"
+},
+{
+"en": "The same rules apply to everyday objects. Hands, shoes, screws, scissors and golf clubs are chiral: left-handed golfers need left-handed clubs. Socks, plain mugs and tennis racquets have planes of symmetry and are achiral, so they serve either hand or foot. Anything with writing on it is chiral, because writing reads backwards in a mirror.",
+"hi": "यही नियम रोज़ की वस्तुओं पर लागू होते हैं। हाथ, जूते, screws, कैंची और golf clubs chiral हैं: बाएँ हाथ वाले golfers को left-handed clubs चाहिए। मोज़े, सादे mugs और tennis racquets में planes of symmetry हैं और वे achiral हैं, इसलिए वे किसी भी हाथ या पैर के काम आते हैं। जिस भी चीज़ पर लिखा हो वह chiral है, क्योंकि लिखावट mirror में उल्टी पढ़ी जाती है।"
+}
+],
+"fig": "m02_symmetry_planes",
+"key": {
+"en": "A molecule that is not superimposable on its mirror image is chiral and exists as two enantiomers. A plane of symmetry (or a centre of symmetry, topic 8) makes a molecule achiral.",
+"hi": "जो molecule अपने mirror image पर superimposable नहीं है, वह chiral है और दो enantiomers के रूप में होता है। Plane of symmetry (या centre of symmetry, topic 8) molecule को achiral बनाता है।"
+},
+"figs": [
+"m02_symmetry_planes"
+]
+}
+]
+},
+"ORG-12-02": {
+"examples": [
+{
+"q": {
+"en": "Classify butan-1-ol and diethyl ether as isomers.",
+"hi": "Butan-1-ol और diethyl ether को isomers के रूप में वर्गीकृत कीजिए।"
+},
+"steps": [
+{
+"en": "Both are C₄H₁₀O.",
+"hi": "दोनों C₄H₁₀O हैं।"
+},
+{
+"en": "Their atoms are joined differently.",
+"hi": "उनके atoms अलग तरह से जुड़े हैं।"
+},
+{
+"en": "They are constitutional (structural) isomers.",
+"hi": "वे constitutional (structural) isomers हैं।"
+}
+],
+"a": {
+"en": "Constitutional isomers.",
+"hi": "Constitutional isomers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What kind of isomers are cis- and trans-but-2-ene?",
+"hi": "cis- और trans-but-2-ene किस प्रकार के isomers हैं?"
+},
+"steps": [
+{
+"en": "Same connectivity, different spatial arrangement.",
+"hi": "वही connectivity, अलग spatial arrangement।"
+},
+{
+"en": "They interconvert only by breaking the π bond.",
+"hi": "वे सिर्फ़ π bond तोड़कर बदलते हैं।"
+},
+{
+"en": "Configurational stereoisomers that are not mirror images: diastereoisomers.",
+"hi": "Configurational stereoisomers जो दर्पण प्रतिबिंब नहीं: diastereoisomers।"
+}
+],
+"a": {
+"en": "Diastereoisomers.",
+"hi": "Diastereoisomers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Are the gauche and anti forms of butane isomers?",
+"hi": "क्या butane के gauche और anti रूप isomers हैं?"
+},
+"steps": [
+{
+"en": "They interconvert by rotation about a σ bond.",
+"hi": "वे σ bond के चारों ओर rotation से बदलते हैं।"
+},
+{
+"en": "The barrier is small, so they interconvert rapidly at room temperature.",
+"hi": "Barrier छोटा है, इसलिए वे room temperature पर तेज़ी से बदलते हैं।"
+},
+{
+"en": "They are conformers, not isolable isomers.",
+"hi": "वे conformers हैं, अलग किए जा सकने वाले isomers नहीं।"
+}
+],
+"a": {
+"en": "Conformers.",
+"hi": "Conformers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many stereogenic centres does 3-methylhexane have?",
+"hi": "3-Methylhexane में कितने stereogenic centres हैं?"
+},
+"steps": [
+{
+"en": "C3 carries H, CH₃, C₂H₅ and C₃H₇.",
+"hi": "C3 पर H, CH₃, C₂H₅ और C₃H₇ हैं।"
+},
+{
+"en": "All four are different.",
+"hi": "चारों अलग हैं।"
+},
+{
+"en": "No other carbon qualifies: one stereocentre.",
+"hi": "कोई दूसरा carbon योग्य नहीं: एक stereocentre।"
+}
+],
+"a": {
+"en": "One.",
+"hi": "एक।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many stereogenic centres does 2,3-dibromobutane have?",
+"hi": "2,3-Dibromobutane में कितने stereogenic centres हैं?"
+},
+"steps": [
+{
+"en": "C2: H, Br, CH₃, CHBrCH₃ — four different.",
+"hi": "C2: H, Br, CH₃, CHBrCH₃ — चार अलग।"
+},
+{
+"en": "C3: the same by symmetry.",
+"hi": "C3: symmetry से वही।"
+},
+{
+"en": "Two stereocentres.",
+"hi": "दो stereocentres।"
+}
+],
+"a": {
+"en": "Two.",
+"hi": "दो।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Identify the stereocentre in limonene.",
+"hi": "Limonene में stereocentre पहचानिए।"
+},
+"steps": [
+{
+"en": "Ring carbons in C=C are sp² and cannot be stereocentres.",
+"hi": "C=C में ring carbons sp² हैं और stereocentres नहीं हो सकते।"
+},
+{
+"en": "C4 carries H, the isopropenyl group and two different ring paths.",
+"hi": "C4 पर H, isopropenyl group और दो अलग ring रास्ते हैं।"
+},
+{
+"en": "One stereocentre: C4.",
+"hi": "एक stereocentre: C4।"
+}
+],
+"a": {
+"en": "C4.",
+"hi": "C4।"
+},
+"mols": [
+[
+"CC1=CC[C@@H](CC1)C(C)=C",
+"(R)-limonene"
+]
+]
+},
+{
+"q": {
+"en": "Why is a racemate optically inactive?",
+"hi": "Racemate, optically inactive क्यों है?"
+},
+"steps": [
+{
+"en": "It contains equal amounts of the two enantiomers.",
+"hi": "इसमें दोनों enantiomers बराबर मात्रा में हैं।"
+},
+{
+"en": "Their rotations are equal and opposite.",
+"hi": "उनके rotations बराबर और उलटे हैं।"
+},
+{
+"en": "They cancel exactly.",
+"hi": "वे ठीक से रद्द होते हैं।"
+}
+],
+"a": {
+"en": "Rotations cancel.",
+"hi": "Rotations रद्द होते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NaBH₄ reduces butanone. Is the butan-2-ol enantiopure?",
+"hi": "NaBH₄, butanone को reduce करता है। क्या butan-2-ol enantiopure है?"
+},
+"steps": [
+{
+"en": "Achiral reagent, achiral starting material.",
+"hi": "Achiral reagent, achiral starting material।"
+},
+{
+"en": "Both faces of C=O are attacked equally.",
+"hi": "C=O के दोनों faces पर बराबर attack होता है।"
+},
+{
+"en": "The product is racemic.",
+"hi": "Product, racemic है।"
+}
+],
+"a": {
+"en": "No: racemic.",
+"hi": "नहीं: racemic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do enantiopure compounds usually come from?",
+"hi": "Enantiopure compounds आमतौर पर कहाँ से आते हैं?"
+},
+"steps": [
+{
+"en": "Nature: enzymes make single enantiomers (e.g. (S)-alanine).",
+"hi": "प्रकृति: enzymes, single enantiomers बनाते हैं (जैसे (S)-alanine)।"
+},
+{
+"en": "Resolution of racemates.",
+"hi": "Racemates का resolution।"
+},
+{
+"en": "Asymmetric synthesis with chiral catalysts or reagents.",
+"hi": "Chiral catalysts या reagents से asymmetric synthesis।"
+}
+],
+"a": {
+"en": "Nature, resolution, asymmetric synthesis.",
+"hi": "प्रकृति, resolution, asymmetric synthesis।"
+},
+"mols": [
+[
+"C[C@H](N)C(=O)O",
+"(S)-alanine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-1-ol and diethyl ether are:",
+"hi": "Butan-1-ol और diethyl ether हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Same formula C₄H₁₀O, different connectivity: constitutional isomers.",
+"hi": "एक formula C₄H₁₀O, अलग connectivity: constitutional isomers।"
+}
+],
+"why_not": {
+"en": "B–D require the same connectivity.",
+"hi": "B–D के लिए एक जैसी connectivity चाहिए।"
+},
+"options": [
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+},
+{
+"en": "conformations",
+"hi": "conformations"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many stereogenic centres does 2-bromo-3-methylpentane have?",
+"hi": "2-Bromo-3-methylpentane में कितने stereogenic centres हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C2: H, Br, CH₃, C3 side. C3: H, CH₃, C₂H₅, CHBrCH₃. Both have four different groups.",
+"hi": "C2: H, Br, CH₃, C3 तरफ। C3: H, CH₃, C₂H₅, CHBrCH₃। दोनों पर चार अलग groups हैं।"
+}
+],
+"why_not": {
+"en": "C4 and C5 carry two or more H atoms.",
+"hi": "C4 और C5 पर दो या ज़्यादा H atoms हैं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Racemic alanine is not chiral.\nReason (R): A racemic mixture does not rotate plane-polarized light.",
+"hi": "Assertion (A): Racemic alanine chiral नहीं है।\nReason (R): Racemic mixture, plane-polarized light को नहीं घुमाता।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A is false: every alanine molecule is chiral; the sample is racemic. R is true: equal and opposite rotations cancel.",
+"hi": "A गलत है: हर alanine molecule chiral है; sample racemic है। R सही है: बराबर और उल्टे rotations cancel होते हैं।"
+}
+],
+"why_not": {
+"en": "A confuses a property of molecules with a property of the sample.",
+"hi": "A, molecules की property को sample की property से confuse करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethylmethylamine (EtNHMe) has three different groups and a lone pair on nitrogen, yet it cannot be resolved. Why?",
+"hi": "Ethylmethylamine (EtNHMe) के nitrogen पर तीन अलग groups और एक lone pair है, फिर भी इसे resolve नहीं किया जा सकता। क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Pyramidal amines invert rapidly at room temperature through a planar transition state, interconverting the two enantiomers.",
+"hi": "Pyramidal amines, room temperature पर planar transition state से होकर तेज़ी से invert होते हैं, दोनों enantiomers को आपस में बदलते हैं।"
+}
+],
+"why_not": {
+"en": "A: N–H exchange does not invert configuration by itself. B: the lone pair acts as a fourth group. D: priority is irrelevant to resolvability.",
+"hi": "A: N–H exchange अपने आप configuration invert नहीं करता। B: lone pair चौथे group की तरह काम करता है। D: priority, resolvability से अप्रासंगिक है।"
+},
+"options": [
+{
+"en": "N–H exchange with water",
+"hi": "N–H exchange with water"
+},
+{
+"en": "nitrogen has only three substituents, so it cannot be chiral",
+"hi": "nitrogen has only three substituents, so it cannot be chiral"
+},
+{
+"en": "rapid nitrogen inversion interconverts the enantiomers",
+"hi": "rapid nitrogen inversion interconverts the enantiomers"
+},
+{
+"en": "the lone pair has the highest priority",
+"hi": "the lone pair has the highest priority"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The gauche and anti forms of butane are:",
+"hi": "Butane के gauche और anti रूप हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "They interconvert rapidly by σ-bond rotation.",
+"hi": "वे σ-bond rotation से तेज़ी से बदलते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: isolable isomers.",
+"hi": "A, B, D: अलग किए जा सकने वाले isomers।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "conformers",
+"hi": "conformers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many stereogenic centres are there in 2,3-dibromobutane?",
+"hi": "2,3-Dibromobutane में कितने stereogenic centres हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C2 and C3.",
+"hi": "C2 और C3।"
+}
+],
+"why_not": {
+"en": "A, B, C: miscounted.",
+"hi": "A, B, C: गलत गिनती।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A racemate is:",
+"hi": "Racemate है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A 50 : 50 mixture of enantiomers.",
+"hi": "Enantiomers का 50 : 50 मिश्रण।"
+}
+],
+"why_not": {
+"en": "B: one achiral compound. C: enantiopure. D: no.",
+"hi": "B: एक achiral compound। C: enantiopure। D: नहीं।"
+},
+"options": [
+{
+"en": "a 50 : 50 mixture of enantiomers",
+"hi": "a 50 : 50 mixture of enantiomers"
+},
+{
+"en": "a meso compound",
+"hi": "a meso compound"
+},
+{
+"en": "a single enantiomer",
+"hi": "a single enantiomer"
+},
+{
+"en": "a mixture of diastereoisomers",
+"hi": "a mixture of diastereoisomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-1-ol and diethyl ether are:",
+"hi": "Butan-1-ol और diethyl ether हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Same formula, different connectivity.",
+"hi": "एक ही formula, अलग connectivity।"
+}
+],
+"why_not": {
+"en": "A, C, D: need the same connectivity.",
+"hi": "A, C, D: वही connectivity चाहिए।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "conformers",
+"hi": "conformers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Isomers have the same molecular formula. If their atoms are connected differently they are constitutional (structural) isomers, such as propan-1-ol and propan-2-ol. If the connectivity is the same and only the arrangement in space differs, they are stereoisomers. Enantiomers are one kind of stereoisomer; all others, including E/Z alkenes and cis/trans rings, are diastereoisomers (topic 5).",
+"hi": "Isomers का molecular formula एक होता है। अगर उनके atoms अलग तरह से जुड़े हैं तो वे constitutional (structural) isomers हैं, जैसे propan-1-ol और propan-2-ol। अगर connectivity एक है और सिर्फ space में arrangement अलग है, तो वे stereoisomers हैं। Enantiomers एक तरह के stereoisomer हैं; बाकी सभी, E/Z alkenes और cis/trans rings सहित, diastereoisomers हैं (topic 5)।"
+}
+],
+"fig": "m03_isomer_tree",
+"key": null,
+"figs": [
+"m03_isomer_tree"
+]
+},
+{
+"heading": {
+"en": "Configuration and conformation",
+"hi": "Configuration और conformation"
+},
+"paras": [
+{
+"en": "Two stereoisomers have different configurations: they cannot be interconverted without breaking a bond. A molecule can, however, adopt many conformations, which differ only by rotation about single bonds and interconvert rapidly; they are all the same molecule (ORG-13). People share one configuration, two arms attached at the shoulders, but adopt many conformations: arms folded, raised or waving.",
+"hi": "दो stereoisomers के configurations अलग होते हैं: उन्हें bond तोड़े बिना आपस में नहीं बदला जा सकता। पर एक molecule कई conformations अपना सकता है, जो सिर्फ single bonds के चारों ओर rotation से अलग हैं और तेज़ी से आपस में बदलते हैं; वे सब एक ही molecule हैं (ORG-13)। लोगों का एक configuration है, कंधों से जुड़ी दो बाँहें, पर वे कई conformations अपनाते हैं: बाँहें मोड़ी हुई, उठी हुई या हिलती हुई।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Stereogenic centres",
+"hi": "Stereogenic centres"
+},
+"paras": [
+{
+"en": "The commonest cause of chirality is a tetrahedral carbon carrying four different groups, called a stereogenic centre (or chiral centre, stereocentre). Swapping any two of its groups gives the other enantiomer. One stereogenic centre guarantees that a molecule is chiral; with two or more, the molecule may or may not be chiral (topic 7). Nitrogen, phosphorus and sulfur can also be stereogenic centres if their configuration is stable; simple amines invert very rapidly at room temperature (the lone pair flips through the plane) and cannot be resolved, whereas phosphines and sulfoxides invert slowly and can.",
+"hi": "Chirality का सबसे आम कारण चार अलग groups वाला tetrahedral carbon है, जिसे stereogenic centre (या chiral centre, stereocentre) कहते हैं। इसके किसी भी दो groups की अदला-बदली दूसरा enantiomer देती है। एक stereogenic centre, molecule के chiral होने की guarantee है; दो या ज़्यादा होने पर molecule chiral हो भी सकता है और नहीं भी (topic 7)। Nitrogen, phosphorus और sulfur भी stereogenic centres हो सकते हैं अगर उनका configuration stable हो; simple amines, room temperature पर बहुत तेज़ी से invert होते हैं (lone pair, plane से होकर पलटता है) और resolve नहीं हो सकते, जबकि phosphines और sulfoxides धीरे invert होते हैं और हो सकते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Racemic and enantiomerically pure",
+"hi": "Racemic और enantiomerically pure"
+},
+"paras": [
+{
+"en": "A 50 : 50 mixture of two enantiomers is a racemic mixture (racemate), written (±) or rac. Whenever chiral products are formed from achiral starting materials and reagents, they are racemic, because nothing distinguishes the two mirror-image pathways. Alanine made by the Strecker synthesis from acetaldehyde is racemic; alanine obtained by hydrolysing protein is a single enantiomer, (S)-alanine, and is called enantiomerically pure. Living systems make single enantiomers because their enzymes are themselves single enantiomers.",
+"hi": "दो enantiomers का 50 : 50 mixture, racemic mixture (racemate) है, जिसे (±) या rac लिखते हैं। जब भी achiral starting materials और reagents से chiral products बनते हैं, वे racemic होते हैं, क्योंकि कुछ भी दोनों mirror-image रास्तों में अंतर नहीं करता। Acetaldehyde से Strecker synthesis द्वारा बना alanine racemic है; protein के hydrolysis से मिला alanine एक अकेला enantiomer, (S)-alanine, है और enantiomerically pure कहलाता है। Living systems अकेले enantiomers बनाते हैं क्योंकि उनके enzymes खुद अकेले enantiomers हैं।"
+}
+],
+"fig": "m04_alanine",
+"key": {
+"en": "Stereoisomers share connectivity; enantiomers are mirror images. A carbon with four different groups is a stereogenic centre. Achiral reagents and starting materials always give racemic chiral products.",
+"hi": "Stereoisomers की connectivity एक है; enantiomers mirror images हैं। चार अलग groups वाला carbon, stereogenic centre है। Achiral reagents और starting materials हमेशा racemic chiral products देते हैं।"
+},
+"figs": [
+"m04_alanine"
+]
+}
+]
+},
+"ORG-12-03": {
+"examples": [
+{
+"q": {
+"en": "Rank the groups on the stereocentre of lactic acid, CH₃CH(OH)CO₂H.",
+"hi": "Lactic acid, CH₃CH(OH)CO₂H, के stereocentre पर groups का क्रम दीजिए।"
+},
+"steps": [
+{
+"en": "Compare the atoms directly attached: O > C > C > H.",
+"hi": "सीधे जुड़े atoms की तुलना: O > C > C > H।"
+},
+{
+"en": "Break the C/C tie: CO₂H carbon has (O,O,O); CH₃ has (H,H,H).",
+"hi": "C/C बराबरी तोड़िए: CO₂H carbon पर (O,O,O); CH₃ पर (H,H,H)।"
+},
+{
+"en": "OH > CO₂H > CH₃ > H.",
+"hi": "OH > CO₂H > CH₃ > H।"
+}
+],
+"a": {
+"en": "OH > CO₂H > CH₃ > H.",
+"hi": "OH > CO₂H > CH₃ > H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which has higher priority: isopropyl or n-propyl?",
+"hi": "किसकी priority ज़्यादा है: isopropyl या n-propyl?"
+},
+"steps": [
+{
+"en": "Both attach through C.",
+"hi": "दोनों C से जुड़ते हैं।"
+},
+{
+"en": "Isopropyl C carries (C,C,H); n-propyl C carries (C,H,H).",
+"hi": "Isopropyl C पर (C,C,H); n-propyl C पर (C,H,H)।"
+},
+{
+"en": "Isopropyl wins at the first point of difference.",
+"hi": "पहले अंतर पर isopropyl जीतता है।"
+}
+],
+"a": {
+"en": "Isopropyl.",
+"hi": "Isopropyl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which has higher priority: vinyl (–CH=CH₂) or isopropyl?",
+"hi": "किसकी priority ज़्यादा है: vinyl (–CH=CH₂) या isopropyl?"
+},
+"steps": [
+{
+"en": "A double bond is counted twice: the vinyl C carries (C,C,H), as does isopropyl.",
+"hi": "Double bond दो बार गिना जाता है: vinyl C पर (C,C,H), isopropyl पर भी।"
+},
+{
+"en": "Next sphere: vinyl's =CH₂ carries (C,H,H) (duplicate C); isopropyl's CH₃ carries (H,H,H).",
+"hi": "अगला sphere: vinyl के =CH₂ पर (C,H,H) (duplicate C); isopropyl के CH₃ पर (H,H,H)।"
+},
+{
+"en": "So vinyl > isopropyl.",
+"hi": "इसलिए vinyl > isopropyl।"
+}
+],
+"a": {
+"en": "Vinyl.",
+"hi": "Vinyl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign R or S to the lactic acid drawn as C[C@@H](O)C(=O)O.",
+"hi": "C[C@@H](O)C(=O)O के रूप में बनाए lactic acid को R या S दीजिए।"
+},
+"steps": [
+{
+"en": "Priorities: OH > CO₂H > CH₃ > H.",
+"hi": "Priorities: OH > CO₂H > CH₃ > H।"
+},
+{
+"en": "View with H pointing away from you.",
+"hi": "H को अपने से दूर रखकर देखिए।"
+},
+{
+"en": "OH → CO₂H → CH₃ runs clockwise: R.",
+"hi": "OH → CO₂H → CH₃ clockwise चलता है: R।"
+}
+],
+"a": {
+"en": "(R)-Lactic acid.",
+"hi": "(R)-Lactic acid।"
+},
+"mols": [
+[
+"C[C@@H](O)C(=O)O",
+"(R)-lactic acid"
+]
+]
+},
+{
+"q": {
+"en": "What happens to the descriptor if two groups on a stereocentre are swapped?",
+"hi": "Stereocentre पर दो groups बदलने पर descriptor का क्या होता है?"
+},
+"steps": [
+{
+"en": "Swapping any two groups makes the mirror image.",
+"hi": "कोई भी दो groups बदलने से दर्पण प्रतिबिंब बनता है।"
+},
+{
+"en": "R becomes S and S becomes R.",
+"hi": "R, S बनता है और S, R बनता है।"
+},
+{
+"en": "Two swaps restore the original.",
+"hi": "दो बदलाव, मूल को वापस लाते हैं।"
+}
+],
+"a": {
+"en": "One swap inverts.",
+"hi": "एक बदलाव उलटता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The lowest-priority group points toward you and 1 → 2 → 3 is clockwise. R or S?",
+"hi": "सबसे कम priority वाला group आपकी ओर है और 1 → 2 → 3 clockwise है। R या S?"
+},
+"steps": [
+{
+"en": "The rule assumes the lowest group points away.",
+"hi": "नियम मानता है कि सबसे कम group दूर है।"
+},
+{
+"en": "Viewing from the wrong side reverses the sense.",
+"hi": "गलत तरफ़ से देखने पर दिशा उलटती है।"
+},
+{
+"en": "So clockwise here means S.",
+"hi": "इसलिए यहाँ clockwise मतलब S।"
+}
+],
+"a": {
+"en": "S.",
+"hi": "S।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign E or Z to the but-2-ene with both CH₃ groups on the same side.",
+"hi": "दोनों CH₃ groups एक ही तरफ़ वाले but-2-ene को E या Z दीजिए।"
+},
+"steps": [
+{
+"en": "On each carbon, CH₃ > H.",
+"hi": "हर carbon पर CH₃ > H।"
+},
+{
+"en": "The higher-priority groups are on the same side.",
+"hi": "ऊँची priority वाले groups एक ही तरफ़ हैं।"
+},
+{
+"en": "Z (zusammen).",
+"hi": "Z (zusammen)।"
+}
+],
+"a": {
+"en": "(Z)-But-2-ene.",
+"hi": "(Z)-But-2-ene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Tiglic acid is CH₃CH=C(CH₃)CO₂H with the CH₃ (on C3) trans to CO₂H. E or Z?",
+"hi": "Tiglic acid, CH₃CH=C(CH₃)CO₂H है, जिसमें (C3 पर) CH₃, CO₂H के trans है। E या Z?"
+},
+"steps": [
+{
+"en": "C2: CO₂H > CH₃. C3: CH₃ > H.",
+"hi": "C2: CO₂H > CH₃। C3: CH₃ > H।"
+},
+{
+"en": "The two higher-priority groups are on opposite sides.",
+"hi": "दोनों ऊँची priority वाले groups उलटी तरफ़ हैं।"
+},
+{
+"en": "E. (Its Z isomer is angelic acid.)",
+"hi": "E। (इसका Z isomer, angelic acid है।)"
+}
+],
+"a": {
+"en": "(E)-2-Methylbut-2-enoic acid.",
+"hi": "(E)-2-Methylbut-2-enoic acid।"
+},
+"mols": [
+[
+"C/C=C(\\C)C(=O)O",
+"tiglic acid"
+]
+]
+},
+{
+"q": {
+"en": "In ClCH=C(Br)CH₃, Cl is cis to CH₃. Is it E or Z?",
+"hi": "ClCH=C(Br)CH₃ में Cl, CH₃ के cis है। यह E है या Z?"
+},
+"steps": [
+{
+"en": "C1: Cl > H. C2: Br > CH₃.",
+"hi": "C1: Cl > H। C2: Br > CH₃।"
+},
+{
+"en": "Cl cis to CH₃ means Cl is trans to Br.",
+"hi": "Cl, CH₃ के cis मतलब Cl, Br के trans।"
+},
+{
+"en": "The two higher-priority atoms are opposite: E, although Cl and CH₃ are 'cis'.",
+"hi": "दोनों ऊँची priority वाले atoms उलटे हैं: E, हालाँकि Cl और CH₃ 'cis' हैं।"
+}
+],
+"a": {
+"en": "E: cis/trans ≠ Z/E.",
+"hi": "E: cis/trans ≠ Z/E।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange in decreasing CIP priority: –CH₂OH, –CHO, –CO₂H, –CH₃.",
+"hi": "घटती CIP priority में लगाइए: –CH₂OH, –CHO, –CO₂H, –CH₃।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Substituent sets: CO₂H (O,O,O) > CHO (O,O,H) > CH₂OH (O,H,H) > CH₃ (H,H,H).",
+"hi": "Substituent sets: CO₂H (O,O,O) > CHO (O,O,H) > CH₂OH (O,H,H) > CH₃ (H,H,H)।"
+}
+],
+"why_not": {
+"en": "Each alternative misorders the duplicated oxygens.",
+"hi": "हर विकल्प duplicated oxygens का क्रम गलत रखता है।"
+},
+"options": [
+{
+"en": "–CHO > –CO₂H > –CH₂OH > –CH₃",
+"hi": "–CHO > –CO₂H > –CH₂OH > –CH₃"
+},
+{
+"en": "–CO₂H > –CHO > –CH₂OH > –CH₃",
+"hi": "–CO₂H > –CHO > –CH₂OH > –CH₃"
+},
+{
+"en": "–CH₂OH > –CO₂H > –CHO > –CH₃",
+"hi": "–CH₂OH > –CO₂H > –CHO > –CH₃"
+},
+{
+"en": "–CO₂H > –CH₂OH > –CHO > –CH₃",
+"hi": "–CO₂H > –CH₂OH > –CHO > –CH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which group has the highest CIP priority?",
+"hi": "किस group की CIP priority सबसे ऊँची है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "At the first sphere all are C. Sets: –CH₂Br (Br,H,H), –CCl₃ (Cl,Cl,Cl), –CH₂OH (O,H,H), –C(CH₃)₃ (C,C,C). The first point of difference compares the highest atoms: Br wins.",
+"hi": "पहले sphere पर सब C हैं। Sets: –CH₂Br (Br,H,H), –CCl₃ (Cl,Cl,Cl), –CH₂OH (O,H,H), –C(CH₃)₃ (C,C,C)। पहला अंतर सबसे ऊँचे atoms की तुलना करता है: Br जीतता है।"
+}
+],
+"why_not": {
+"en": "B: three Cl lose to one Br at the first point of difference. C and D have lower first atoms.",
+"hi": "B: पहले अंतर पर तीन Cl, एक Br से हारते हैं। C और D के पहले atoms नीचे हैं।"
+},
+"options": [
+{
+"en": "–CH₂Br",
+"hi": "–CH₂Br"
+},
+{
+"en": "–CCl₃",
+"hi": "–CCl₃"
+},
+{
+"en": "–CH₂OH",
+"hi": "–CH₂OH"
+},
+{
+"en": "–C(CH₃)₃",
+"hi": "–C(CH₃)₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a drawing of a stereocentre, the H atom is on a wedge (towards you) and the sense 1 → 2 → 3 appears clockwise. The configuration is:",
+"hi": "एक stereocentre की drawing में H atom, wedge पर है (आपकी ओर) और 1 → 2 → 3 की दिशा clockwise दिखती है। Configuration है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "With the lowest-priority group towards the viewer, the observed sense must be reversed: clockwise as seen means S.",
+"hi": "सबसे कम priority वाला group viewer की ओर होने पर देखी गई दिशा उलटनी होगी: जैसा दिखे clockwise मतलब S।"
+}
+],
+"why_not": {
+"en": "A ignores the reversal. B: it can be decided. C is not a configuration label.",
+"hi": "A उलटाव को अनदेखा करता है। B: इसे तय किया जा सकता है। C configuration label नहीं है।"
+},
+"options": [
+{
+"en": "R",
+"hi": "R"
+},
+{
+"en": "cannot be decided",
+"hi": "cannot be decided"
+},
+{
+"en": "meso",
+"hi": "meso"
+},
+{
+"en": "S",
+"hi": "S"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "What is the configuration of CH₃(Cl)C=C(CH₃)CH₂CH₃ when the Cl and the ethyl group are on the same side of the double bond?",
+"hi": "CH₃(Cl)C=C(CH₃)CH₂CH₃ का configuration क्या है जब Cl और ethyl group, double bond की एक ही तरफ हों?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "On C2: Cl > CH₃. On C3: CH₂CH₃ > CH₃. The two higher-priority groups, Cl and ethyl, are on the same side: Z.",
+"hi": "C2 पर: Cl > CH₃। C3 पर: CH₂CH₃ > CH₃। दोनों ऊँची priority वाले groups, Cl और ethyl, एक ही तरफ हैं: Z।"
+}
+],
+"why_not": {
+"en": "A reverses the rule. B and C are ambiguous for a tetrasubstituted alkene.",
+"hi": "A नियम उलटता है। B और C, tetrasubstituted alkene के लिए अस्पष्ट हैं।"
+},
+"options": [
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "Z",
+"hi": "Z"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In lactic acid, the highest-priority group on the stereocentre is:",
+"hi": "Lactic acid में stereocentre पर सबसे ऊँची priority वाला group है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "O has the highest atomic number.",
+"hi": "O का atomic number सबसे ज़्यादा है।"
+}
+],
+"why_not": {
+"en": "D: second. B: third. A: lowest.",
+"hi": "D: दूसरा। B: तीसरा। A: सबसे नीचे।"
+},
+"options": [
+{
+"en": "H",
+"hi": "H"
+},
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "OH",
+"hi": "OH"
+},
+{
+"en": "CO₂H",
+"hi": "CO₂H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compare –CH=CH₂ and –CH(CH₃)₂ by CIP rules:",
+"hi": "CIP नियमों से –CH=CH₂ और –CH(CH₃)₂ की तुलना:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Tie at the first atom; vinyl wins at the next sphere via its duplicated C.",
+"hi": "पहले atom पर बराबरी; अगले sphere पर duplicated C से vinyl जीतता है।"
+}
+],
+"why_not": {
+"en": "B: ignores the duplicated atom. C, D: no.",
+"hi": "B: duplicated atom को अनदेखा करता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "vinyl > isopropyl",
+"hi": "vinyl > isopropyl"
+},
+{
+"en": "isopropyl > vinyl",
+"hi": "isopropyl > vinyl"
+},
+{
+"en": "they are equal",
+"hi": "they are equal"
+},
+{
+"en": "cannot be compared",
+"hi": "cannot be compared"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tiglic acid, with CO₂H and the C3 methyl on opposite sides, is:",
+"hi": "Tiglic acid, जिसमें CO₂H और C3 methyl उलटी तरफ़ हैं, है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Higher priorities (CO₂H, CH₃) opposite: E.",
+"hi": "ऊँची priorities (CO₂H, CH₃) उलटी: E।"
+}
+],
+"why_not": {
+"en": "A: angelic acid. B, C: different compounds.",
+"hi": "A: angelic acid। B, C: अलग compounds।"
+},
+"options": [
+{
+"en": "(Z)-2-methylbut-2-enoic acid",
+"hi": "(Z)-2-methylbut-2-enoic acid"
+},
+{
+"en": "(R)-2-methylbutanoic acid",
+"hi": "(R)-2-methylbutanoic acid"
+},
+{
+"en": "(Z)-but-2-enoic acid",
+"hi": "(Z)-but-2-enoic acid"
+},
+{
+"en": "(E)-2-methylbut-2-enoic acid",
+"hi": "(E)-2-methylbut-2-enoic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The lowest-priority group points toward the viewer and 1 → 2 → 3 is clockwise. The centre is:",
+"hi": "सबसे कम priority वाला group देखने वाले की ओर है और 1 → 2 → 3 clockwise है। Centre है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Viewing from the wrong side reverses the answer.",
+"hi": "गलत तरफ़ से देखने पर उत्तर उलटता है।"
+}
+],
+"why_not": {
+"en": "A: forgets to reverse. C, D: no.",
+"hi": "A: उलटना भूलता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "R",
+"hi": "R"
+},
+{
+"en": "S",
+"hi": "S"
+},
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "cannot be assigned",
+"hi": "cannot be assigned"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "To say which enantiomer we mean without a drawing, each stereogenic centre is labelled R or S using the Cahn–Ingold–Prelog (CIP) rules. There are three steps.",
+"hi": "Drawing के बिना कौन-सा enantiomer है यह बताने के लिए, हर stereogenic centre को Cahn–Ingold–Prelog (CIP) rules से R या S label किया जाता है। तीन steps हैं।"
+}
+],
+"fig": "m05_cip_steps",
+"key": null,
+"figs": [
+"m05_cip_steps",
+"m06_cip_priorities"
+]
+},
+{
+"heading": {
+"en": "Practical tricks",
+"hi": "व्यावहारिक तरकीबें"
+},
+"paras": [],
+"fig": "m07_lactic_mandelic",
+"key": null,
+"figs": [
+"m07_lactic_mandelic"
+]
+},
+{
+"heading": {
+"en": "E and Z for double bonds",
+"hi": "Double bonds के लिए E और Z"
+},
+"paras": [
+{
+"en": "The same priority rules name alkene geometry. At each end of the double bond, find the higher-priority group. If the two higher-priority groups are on the same side, the alkene is Z (zusammen, together); if on opposite sides, E (entgegen, opposite). E/Z does not always match cis/trans: in the chloroalkene of ORG-11, Cl outranks phenyl, so the isomer with Ph and CH₃ trans to each other is Z.",
+"hi": "यही priority rules alkene geometry का नाम देते हैं। Double bond के हर सिरे पर ऊँची priority वाला group ढूँढिए। अगर दोनों ऊँची priority वाले groups एक ही तरफ हैं, तो alkene Z है (zusammen, साथ); अगर उल्टी तरफ, तो E (entgegen, विपरीत)। E/Z हमेशा cis/trans से मेल नहीं खाता: ORG-11 के chloroalkene में Cl, phenyl से ऊँचा है, इसलिए जिस isomer में Ph और CH₃ एक-दूसरे के trans हैं वह Z है।"
+}
+],
+"fig": null,
+"key": {
+"en": "CIP: rank by atomic number at the first point of difference (duplicate multiple bonds), point group 4 away, read 1 → 2 → 3: clockwise R, anticlockwise S. The same priorities give E/Z for alkenes.",
+"hi": "CIP: पहले अंतर के बिंदु पर atomic number से rank कीजिए (multiple bonds duplicate कीजिए), group 4 को दूर रखिए, 1 → 2 → 3 पढ़िए: clockwise R, anticlockwise S। यही priorities alkenes के लिए E/Z देती हैं।"
+}
+}
+]
+},
+"ORG-12-04": {
+"examples": [
+{
+"q": {
+"en": "A solution (0.100 g mL⁻¹) in a 1 dm tube rotates light by +1.30°. Calculate [α].",
+"hi": "1 dm tube में एक solution (0.100 g mL⁻¹), light को +1.30° घुमाता है। [α] निकालिए।"
+},
+"steps": [
+{
+"en": "[α] = α/(l × c), with l in dm and c in g mL⁻¹.",
+"hi": "[α] = α/(l × c), l dm में और c g mL⁻¹ में।"
+},
+{
+"en": "= 1.30/(1 × 0.100).",
+"hi": "= 1.30/(1 × 0.100)।"
+},
+{
+"en": "[α] = +13.0.",
+"hi": "[α] = +13.0।"
+}
+],
+"a": {
+"en": "[α] = +13.0",
+"hi": "[α] = +13.0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The (+)-enantiomer has [α] = +13.0. What is [α] for the (−)-enantiomer?",
+"hi": "(+)-enantiomer का [α] = +13.0 है। (−)-enantiomer का [α] क्या है?"
+},
+"steps": [
+{
+"en": "Enantiomers rotate light by equal amounts.",
+"hi": "Enantiomers, light को बराबर मात्रा में घुमाते हैं।"
+},
+{
+"en": "The directions are opposite.",
+"hi": "दिशाएँ उलटी हैं।"
+},
+{
+"en": "[α] = −13.0.",
+"hi": "[α] = −13.0।"
+}
+],
+"a": {
+"en": "−13.0",
+"hi": "−13.0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What rotation does a racemate show?",
+"hi": "Racemate कितना rotation दिखाता है?"
+},
+"steps": [
+{
+"en": "Equal amounts of (+) and (−).",
+"hi": "(+) और (−) बराबर मात्रा में।"
+},
+{
+"en": "The rotations cancel.",
+"hi": "Rotations रद्द होते हैं।"
+},
+{
+"en": "α = 0.",
+"hi": "α = 0।"
+}
+],
+"a": {
+"en": "Zero.",
+"hi": "शून्य।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(S)-Alanine is also called L-alanine. Do S and L always go together?",
+"hi": "(S)-Alanine को L-alanine भी कहते हैं। क्या S और L हमेशा साथ चलते हैं?"
+},
+"steps": [
+{
+"en": "D/L compares a molecule with glyceraldehyde.",
+"hi": "D/L, molecule की तुलना glyceraldehyde से करता है।"
+},
+{
+"en": "R/S comes from CIP priorities.",
+"hi": "R/S, CIP priorities से आता है।"
+},
+{
+"en": "They are unrelated: L-cysteine, for example, is (R).",
+"hi": "वे असंबंधित हैं: जैसे L-cysteine, (R) है।"
+}
+],
+"a": {
+"en": "No.",
+"hi": "नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(S)-Lactic acid is dextrorotatory. Is the (R)-enantiomer (+) or (−)?",
+"hi": "(S)-Lactic acid, dextrorotatory है। (R)-enantiomer (+) है या (−)?"
+},
+"steps": [
+{
+"en": "Enantiomers have opposite rotations.",
+"hi": "Enantiomers के rotations उलटे हैं।"
+},
+{
+"en": "(S) is (+).",
+"hi": "(S), (+) है।"
+},
+{
+"en": "So (R) is (−).",
+"hi": "इसलिए (R), (−) है।"
+}
+],
+"a": {
+"en": "(R)-(−)-Lactic acid.",
+"hi": "(R)-(−)-Lactic acid।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Can the sign of rotation be predicted from R or S?",
+"hi": "क्या R या S से rotation का चिह्न बताया जा सकता है?"
+},
+"steps": [
+{
+"en": "R/S is a naming rule based on structure.",
+"hi": "R/S, structure पर आधारित नामकरण नियम है।"
+},
+{
+"en": "The sign of rotation is a measured physical property.",
+"hi": "Rotation का चिह्न, मापा गया भौतिक गुण है।"
+},
+{
+"en": "There is no simple link; it must be measured.",
+"hi": "कोई सरल संबंध नहीं; इसे मापना होगा।"
+}
+],
+"a": {
+"en": "No: it must be measured.",
+"hi": "नहीं: इसे मापना होगा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A sample contains 90% (R) and 10% (S). What is its ee?",
+"hi": "एक sample में 90% (R) और 10% (S) है। इसका ee क्या है?"
+},
+"steps": [
+{
+"en": "ee = (major − minor)/(total) × 100.",
+"hi": "ee = (major − minor)/(total) × 100।"
+},
+{
+"en": "(90 − 10)/100 × 100.",
+"hi": "(90 − 10)/100 × 100।"
+},
+{
+"en": "ee = 80%.",
+"hi": "ee = 80%।"
+}
+],
+"a": {
+"en": "80% ee",
+"hi": "80% ee"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A sample shows 60% of the rotation of the pure enantiomer. What is its composition?",
+"hi": "एक sample, शुद्ध enantiomer के rotation का 60% दिखाता है। इसकी संरचना क्या है?"
+},
+"steps": [
+{
+"en": "Optical purity = 60%, so ee ≈ 60%.",
+"hi": "Optical purity = 60%, इसलिए ee ≈ 60%।"
+},
+{
+"en": "major − minor = 60, major + minor = 100.",
+"hi": "major − minor = 60, major + minor = 100।"
+},
+{
+"en": "80 : 20.",
+"hi": "80 : 20।"
+}
+],
+"a": {
+"en": "80 : 20.",
+"hi": "80 : 20।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What enantiomer ratio corresponds to 98% ee?",
+"hi": "98% ee किस enantiomer ratio के बराबर है?"
+},
+"steps": [
+{
+"en": "major − minor = 98; major + minor = 100.",
+"hi": "major − minor = 98; major + minor = 100।"
+},
+{
+"en": "major = 99, minor = 1.",
+"hi": "major = 99, minor = 1।"
+},
+{
+"en": "99 : 1.",
+"hi": "99 : 1।"
+}
+],
+"a": {
+"en": "99 : 1.",
+"hi": "99 : 1।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A solution of 0.20 g of a compound in 10 cm³ gives α = +1.20° in a 1 dm cell. Calculate [α].",
+"hi": "10 cm³ में 0.20 g compound का solution, 1 dm cell में α = +1.20° देता है। [α] निकालिए।"
+},
+"answer": "60",
+"steps": [
+{
+"en": "c = 0.20/10 = 0.020 g cm⁻³; [α] = 1.20/(1 × 0.020) = +60.",
+"hi": "c = 0.20/10 = 0.020 g cm⁻³; [α] = 1.20/(1 × 0.020) = +60।"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A sample contains 90% (R) and 10% (S) enantiomer. What is its ee (%)?",
+"hi": "एक sample में 90% (R) और 10% (S) enantiomer है। इसका ee (%) क्या है?"
+},
+"answer": "80",
+"steps": [
+{
+"en": "ee = 90 − 10 = 80%.",
+"hi": "ee = 90 − 10 = 80%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A compound has the (R) configuration. What can you say about its sign of optical rotation?",
+"hi": "एक compound का (R) configuration है। इसके optical rotation के sign के बारे में आप क्या कह सकते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Nothing: R/S is assigned by rules, the sign of rotation is measured; they are unrelated.",
+"hi": "कुछ नहीं: R/S, rules से assign होता है, rotation का sign मापा जाता है; वे असंबंधित हैं।"
+}
+],
+"why_not": {
+"en": "B–D assume a link that does not exist.",
+"hi": "B–D ऐसा संबंध मानते हैं जो मौजूद नहीं।"
+},
+"options": [
+{
+"en": "nothing; it must be measured",
+"hi": "nothing; it must be measured"
+},
+{
+"en": "it is (+)",
+"hi": "it is (+)"
+},
+{
+"en": "it is (−)",
+"hi": "it is (−)"
+},
+{
+"en": "it is (+) if it is also D",
+"hi": "it is (+) if it is also D"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Natural amino acids are called L because:",
+"hi": "Natural amino acids को L कहते हैं क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D/L is a configurational relation: in the Fischer projection the NH₂ on Cα is on the left, as the OH is in L-glyceraldehyde.",
+"hi": "D/L एक configurational संबंध है: Fischer projection में Cα पर NH₂ बाईं ओर है, जैसे L-glyceraldehyde में OH।"
+}
+],
+"why_not": {
+"en": "A: many L-amino acids are (+). B: L-cysteine is R. D is meaningless.",
+"hi": "A: कई L-amino acids (+) हैं। B: L-cysteine, R है। D अर्थहीन है।"
+},
+"options": [
+{
+"en": "they all rotate light to the left",
+"hi": "they all rotate light to the left"
+},
+{
+"en": "they all have the S configuration",
+"hi": "they all have the S configuration"
+},
+{
+"en": "their configuration corresponds to L-glyceraldehyde",
+"hi": "their configuration corresponds to L-glyceraldehyde"
+},
+{
+"en": "they are laevo isomers of D-sugars",
+"hi": "they are laevo isomers of D-sugars"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "α = +1.30°, l = 1 dm, c = 0.100 g mL⁻¹. [α] =",
+"hi": "α = +1.30°, l = 1 dm, c = 0.100 g mL⁻¹। [α] ="
+},
+"answer": "C",
+"steps": [
+{
+"en": "[α] = α/(lc) = 13.0.",
+"hi": "[α] = α/(lc) = 13.0।"
+}
+],
+"why_not": {
+"en": "A, B, D: decimal errors.",
+"hi": "A, B, D: decimal की गलतियाँ।"
+},
+"options": [
+{
+"en": "+1.30",
+"hi": "+1.30"
+},
+{
+"en": "+0.130",
+"hi": "+0.130"
+},
+{
+"en": "+13.0",
+"hi": "+13.0"
+},
+{
+"en": "+130",
+"hi": "+130"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 90 : 10 mixture of enantiomers has an ee of:",
+"hi": "Enantiomers के 90 : 10 मिश्रण का ee है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "90 − 10 = 80%.",
+"hi": "90 − 10 = 80%।"
+}
+],
+"why_not": {
+"en": "B: the major fraction, not ee. C, D: no.",
+"hi": "B: major भाग, ee नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "80%",
+"hi": "80%"
+},
+{
+"en": "90%",
+"hi": "90%"
+},
+{
+"en": "10%",
+"hi": "10%"
+},
+{
+"en": "45%",
+"hi": "45%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(S)-Alanine is:",
+"hi": "(S)-Alanine है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Natural (S)-alanine is L-alanine.",
+"hi": "प्राकृतिक (S)-alanine, L-alanine है।"
+}
+],
+"why_not": {
+"en": "A: the other enantiomer. B, C: sign is not fixed by S.",
+"hi": "A: दूसरा enantiomer। B, C: चिह्न, S से तय नहीं।"
+},
+"options": [
+{
+"en": "D-alanine",
+"hi": "D-alanine"
+},
+{
+"en": "always (−)",
+"hi": "always (−)"
+},
+{
+"en": "always (+)",
+"hi": "always (+)"
+},
+{
+"en": "L-alanine",
+"hi": "L-alanine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "98% ee corresponds to an enantiomer ratio of:",
+"hi": "98% ee, किस enantiomer ratio के बराबर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "99 − 1 = 98.",
+"hi": "99 − 1 = 98।"
+}
+],
+"why_not": {
+"en": "A: 96% ee. C: 92% ee. D: 100% ee.",
+"hi": "A: 96% ee। C: 92% ee। D: 100% ee।"
+},
+"options": [
+{
+"en": "98 : 2",
+"hi": "98 : 2"
+},
+{
+"en": "99 : 1",
+"hi": "99 : 1"
+},
+{
+"en": "96 : 4",
+"hi": "96 : 4"
+},
+{
+"en": "100 : 0",
+"hi": "100 : 0"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Enantiomers have identical NMR and IR spectra, melting points, boiling points, solubilities and reactivity towards achiral reagents. They differ in one physical property: they rotate the plane of plane-polarized light by equal amounts in opposite directions. This is optical activity, measured in a polarimeter. A racemate gives no rotation because the two contributions cancel.",
+"hi": "Enantiomers के NMR और IR spectra, melting points, boiling points, solubilities और achiral reagents के प्रति reactivity identical होते हैं। वे एक physical property में अलग हैं: वे plane-polarized light के plane को बराबर मात्रा में उल्टी दिशाओं में घुमाते हैं। यह optical activity है, जो polarimeter में मापी जाती है। Racemate कोई rotation नहीं देता क्योंकि दोनों योगदान cancel हो जाते हैं।"
+}
+],
+"fig": "m08_polarimeter",
+"key": null,
+"figs": [
+"m08_polarimeter"
+]
+},
+{
+"heading": {
+"en": "Specific rotation",
+"hi": "Specific rotation"
+},
+"paras": [
+{
+"en": "The observed rotation α depends on path length, concentration, temperature, solvent and wavelength. Dividing by the path length l (in dm) and the concentration c (in g cm⁻³) gives the specific rotation, a characteristic constant of the compound under stated conditions, usually 20 °C and the sodium D line (589 nm):",
+"hi": "देखा गया rotation α, path length, concentration, temperature, solvent और wavelength पर निर्भर है। Path length l (dm में) और concentration c (g cm⁻³ में) से भाग देने पर specific rotation मिलता है, जो बताई गई conditions में compound का एक विशेष constant है, आमतौर पर 20 °C और sodium D line (589 nm):"
+},
+{
+"en": "For example, 28 mg of mandelic acid from almonds in 1 cm³ of ethanol (c = 0.028 g cm⁻³) in a 10 cm (1 dm) cell rotates the light by −4.35°. So [α]D = −4.35/(1 × 0.028) = −155. Positive rotation (to the right, clockwise as seen by the observer) is dextrorotatory, (+); negative is laevorotatory, (−).",
+"hi": "उदाहरण के लिए, बादाम से मिला 28 mg mandelic acid 1 cm³ ethanol में (c = 0.028 g cm⁻³) 10 cm (1 dm) cell में light को −4.35° घुमाता है। इसलिए [α]D = −4.35/(1 × 0.028) = −155। Positive rotation (दाईं ओर, observer को clockwise दिखता) dextrorotatory, (+), है; negative laevorotatory, (−), है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Three independent labels",
+"hi": "तीन स्वतंत्र labels"
+},
+"paras": [
+{
+"en": "Before X-ray crystallography could reveal absolute configuration, compounds were related to glyceraldehyde. (+)-Glyceraldehyde was called D and (−)-glyceraldehyde L; any compound that could be converted, without touching the stereocentre, into D-glyceraldehyde was labelled D. Today D/L survives only for sugars and amino acids: in a Fischer projection (topic 6), D has the OH (or NH₂) on the lowest stereocentre on the right. Natural sugars are D; natural amino acids are L.",
+"hi": "X-ray crystallography के absolute configuration बताने से पहले, compounds को glyceraldehyde से जोड़ा जाता था। (+)-Glyceraldehyde को D और (−)-glyceraldehyde को L कहा गया; जो भी compound, stereocentre को छुए बिना, D-glyceraldehyde में बदला जा सकता था उसे D label किया गया। आज D/L सिर्फ sugars और amino acids के लिए बचा है: Fischer projection (topic 6) में D में सबसे नीचे वाले stereocentre पर OH (या NH₂) दाईं ओर होता है। Natural sugars D हैं; natural amino acids L हैं।"
+}
+],
+"fig": "m10_dl_glyceraldehyde",
+"key": null,
+"figs": [
+"m10_dl_glyceraldehyde"
+]
+},
+{
+"heading": {
+"en": "Enantiomeric excess",
+"hi": "Enantiomeric excess"
+},
+"paras": [
+{
+"en": "Many samples are neither racemic nor pure. Their composition is expressed as the enantiomeric excess (ee), the percentage of the major enantiomer minus that of the minor one. A 75 : 25 mixture has ee = 50%: it behaves like 50% pure enantiomer plus 50% racemate. The optical purity, the observed specific rotation divided by that of the pure enantiomer, equals the ee when rotation is proportional to concentration (usually true). Today ee is normally measured directly by chiral chromatography (topic 9) or NMR with chiral additives.",
+"hi": "कई samples न racemic होते हैं न pure। उनकी composition, enantiomeric excess (ee) से बताई जाती है, major enantiomer का percentage घटा minor का। 75 : 25 mixture का ee = 50% है: यह 50% pure enantiomer और 50% racemate जैसा behave करता है। Optical purity, देखा गया specific rotation भाग pure enantiomer का, ee के बराबर है जब rotation, concentration के समानुपाती हो (आमतौर पर सच)। आज ee आमतौर पर chiral chromatography (topic 9) या chiral additives के साथ NMR से सीधे मापा जाता है।"
+}
+],
+"fig": "m09_ee",
+"key": {
+"en": "Enantiomers differ only in the sign of optical rotation (and in chiral environments). [α] = α/(l c). R/S, (+)/(−) and D/L are independent. ee = %major − %minor.",
+"hi": "Enantiomers सिर्फ optical rotation के sign में (और chiral environments में) अलग हैं। [α] = α/(l c)। R/S, (+)/(−) और D/L स्वतंत्र हैं। ee = %major − %minor।"
+},
+"figs": [
+"m09_ee"
+]
+}
+]
+},
+"ORG-12-05": {
+"examples": [
+{
+"q": {
+"en": "Why do maleic and fumaric acids have different melting points (about 135 and 287 °C)?",
+"hi": "Maleic और fumaric acids के melting points (लगभग 135 और 287 °C) अलग क्यों हैं?"
+},
+"steps": [
+{
+"en": "They are (Z)- and (E)-but-2-enedioic acid: diastereoisomers.",
+"hi": "वे (Z)- और (E)-but-2-enedioic acid हैं: diastereoisomers।"
+},
+{
+"en": "Diastereoisomers have different shapes and different properties.",
+"hi": "Diastereoisomers की आकृतियाँ और गुण अलग हैं।"
+},
+{
+"en": "Fumaric acid packs better in the crystal.",
+"hi": "Fumaric acid, crystal में बेहतर पैक होता है।"
+}
+],
+"a": {
+"en": "Diastereoisomers differ physically.",
+"hi": "Diastereoisomers भौतिक रूप से अलग हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does only maleic acid form a cyclic anhydride on heating?",
+"hi": "गर्म करने पर सिर्फ़ maleic acid ही cyclic anhydride क्यों बनाता है?"
+},
+"steps": [
+{
+"en": "In maleic acid the two CO₂H groups are cis (Z).",
+"hi": "Maleic acid में दोनों CO₂H groups cis (Z) हैं।"
+},
+{
+"en": "They are close enough to lose water and close a ring.",
+"hi": "वे पानी खोकर ring बंद करने के लिए पर्याप्त पास हैं।"
+},
+{
+"en": "In fumaric acid they are trans and cannot reach.",
+"hi": "Fumaric acid में वे trans हैं और पहुँच नहीं सकते।"
+}
+],
+"a": {
+"en": "Different chemistry too.",
+"hi": "Chemistry भी अलग।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a mixture of diastereoisomers be separated?",
+"hi": "Diastereoisomers के मिश्रण को कैसे अलग करें?"
+},
+"steps": [
+{
+"en": "They have different boiling points, solubilities and polarities.",
+"hi": "उनके boiling points, solubilities और polarities अलग हैं।"
+},
+{
+"en": "Ordinary distillation, crystallization or chromatography works.",
+"hi": "साधारण distillation, crystallization या chromatography काम करती है।"
+},
+{
+"en": "No chiral reagent is needed.",
+"hi": "कोई chiral reagent नहीं चाहिए।"
+}
+],
+"a": {
+"en": "By ordinary methods.",
+"hi": "साधारण तरीकों से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "List the stereoisomers of 2-bromo-3-chlorobutane.",
+"hi": "2-Bromo-3-chlorobutane के stereoisomers सूचीबद्ध कीजिए।"
+},
+"steps": [
+{
+"en": "Two different stereocentres: 2² = 4.",
+"hi": "दो अलग stereocentres: 2² = 4।"
+},
+{
+"en": "(2R,3R) and (2S,3S) are enantiomers.",
+"hi": "(2R,3R) और (2S,3S), enantiomers हैं।"
+},
+{
+"en": "(2R,3S) and (2S,3R) are enantiomers; each is a diastereoisomer of the first pair.",
+"hi": "(2R,3S) और (2S,3R), enantiomers हैं; हर एक, पहली जोड़ी का diastereoisomer है।"
+}
+],
+"a": {
+"en": "Four: two enantiomeric pairs.",
+"hi": "चार: दो enantiomeric जोड़े।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the difference between relative and absolute configuration?",
+"hi": "Relative और absolute configuration में क्या अंतर है?"
+},
+"steps": [
+{
+"en": "Relative: how centres relate to each other (syn/anti, cis/trans).",
+"hi": "Relative: centres आपस में कैसे संबंधित हैं (syn/anti, cis/trans)।"
+},
+{
+"en": "Absolute: the actual R/S at each centre.",
+"hi": "Absolute: हर centre पर वास्तविक R/S।"
+},
+{
+"en": "A racemate has a defined relative but no single absolute configuration.",
+"hi": "Racemate का relative configuration तय है पर कोई एक absolute configuration नहीं।"
+}
+],
+"a": {
+"en": "Relative vs actual handedness.",
+"hi": "Relative बनाम वास्तविक handedness।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ephedrine is (1R,2S) and pseudoephedrine is (1S,2S). How are they related?",
+"hi": "Ephedrine (1R,2S) और pseudoephedrine (1S,2S) है। वे कैसे संबंधित हैं?"
+},
+"steps": [
+{
+"en": "They differ at C1 only.",
+"hi": "वे सिर्फ़ C1 पर अलग हैं।"
+},
+{
+"en": "Not mirror images (that would need both centres inverted).",
+"hi": "दर्पण प्रतिबिंब नहीं (उसके लिए दोनों centres उलटने होंगे)।"
+},
+{
+"en": "So they are diastereoisomers, with different properties.",
+"hi": "इसलिए वे diastereoisomers हैं, अलग गुणों के साथ।"
+}
+],
+"a": {
+"en": "Diastereoisomers.",
+"hi": "Diastereoisomers।"
+},
+"mols": [
+[
+"CN[C@@H](C)[C@H](O)c1ccccc1",
+"(1R,2S)-ephedrine"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Maleic and fumaric acids are:",
+"hi": "Maleic और fumaric acids हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Same connectivity, not mirror images (both planar and achiral): diastereoisomers (Z/E).",
+"hi": "एक जैसी connectivity, mirror images नहीं (दोनों planar और achiral): diastereoisomers (Z/E)।"
+}
+],
+"why_not": {
+"en": "A: both are achiral. C: connectivity is the same. D: rotation about C=C is not possible at room temperature.",
+"hi": "A: दोनों achiral हैं। C: connectivity एक है। D: room temperature पर C=C के चारों ओर rotation संभव नहीं।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "conformations",
+"hi": "conformations"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(2R,3S)-2,3-dihydroxybutanoic acid and (2R,3R)-2,3-dihydroxybutanoic acid are:",
+"hi": "(2R,3S)-2,3-dihydroxybutanoic acid और (2R,3R)-2,3-dihydroxybutanoic acid हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only C3 differs: diastereoisomers. (The ends differ, so neither is meso.)",
+"hi": "सिर्फ C3 अलग है: diastereoisomers। (सिरे अलग हैं, इसलिए कोई meso नहीं।)"
+}
+],
+"why_not": {
+"en": "A would need both centres inverted. B: they differ at C3. D: the ends are different.",
+"hi": "A के लिए दोनों centres inverted चाहिए। B: वे C3 पर अलग हैं। D: सिरे अलग हैं।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "identical",
+"hi": "identical"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+},
+{
+"en": "a meso pair",
+"hi": "a meso pair"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ephedrine and pseudoephedrine can be separated by recrystallization.\nReason (R): Diastereoisomers have different physical properties.",
+"hi": "Assertion (A): Ephedrine और pseudoephedrine को recrystallization से अलग किया जा सकता है।\nReason (R): Diastereoisomers की physical properties अलग होती हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true: they are diastereoisomers (m.p. 40 vs 118 °C), and R explains A.",
+"hi": "दोनों सही: वे diastereoisomers हैं (m.p. 40 बनाम 118 °C), और R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A structure is drawn with wedges and labelled '(±)'. This means the drawing shows:",
+"hi": "एक structure wedges के साथ बना है और '(±)' label है। इसका मतलब drawing दिखाती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(±) or rac indicates a racemate: the wedges show the relative stereochemistry (this diastereoisomer), not one enantiomer.",
+"hi": "(±) या rac, racemate दर्शाता है: wedges, relative stereochemistry (यह diastereoisomer) दिखाते हैं, एक enantiomer नहीं।"
+}
+],
+"why_not": {
+"en": "A is what the drawing shows without (±). B: meso compounds are achiral and need no (±). C: (±) does not mean diastereoisomers are mixed.",
+"hi": "A वह है जो drawing (±) के बिना दिखाती है। B: meso compounds achiral हैं और (±) की ज़रूरत नहीं। C: (±) का मतलब diastereoisomers का mixture नहीं।"
+},
+"options": [
+{
+"en": "the absolute configuration of a single enantiomer",
+"hi": "the absolute configuration of a single enantiomer"
+},
+{
+"en": "a meso compound",
+"hi": "a meso compound"
+},
+{
+"en": "a mixture of diastereoisomers",
+"hi": "a mixture of diastereoisomers"
+},
+{
+"en": "relative stereochemistry of a racemic diastereoisomer",
+"hi": "relative stereochemistry of a racemic diastereoisomer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Maleic and fumaric acids are:",
+"hi": "Maleic और fumaric acids हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Z and E isomers: not mirror images.",
+"hi": "Z और E isomers: दर्पण प्रतिबिंब नहीं।"
+}
+],
+"why_not": {
+"en": "A: they are achiral. B: no rotation about C=C. D: same connectivity.",
+"hi": "A: वे achiral हैं। B: C=C के चारों ओर rotation नहीं। D: वही connectivity।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "conformers",
+"hi": "conformers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many stereoisomers does 2-bromo-3-chlorobutane have?",
+"hi": "2-Bromo-3-chlorobutane के कितने stereoisomers हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two different centres, no meso form: 4.",
+"hi": "दो अलग centres, कोई meso रूप नहीं: 4।"
+}
+],
+"why_not": {
+"en": "B: would need a meso form. C, D: no.",
+"hi": "B: meso रूप चाहिए। C, D: नहीं।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(1R,2S)-Ephedrine and (1S,2S)-pseudoephedrine are:",
+"hi": "(1R,2S)-Ephedrine और (1S,2S)-pseudoephedrine हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only one centre differs.",
+"hi": "सिर्फ़ एक centre अलग है।"
+}
+],
+"why_not": {
+"en": "A: both centres would differ. B, C: no.",
+"hi": "A: दोनों centres अलग होते। B, C: नहीं।"
+},
+"options": [
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "identical",
+"hi": "identical"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "diastereoisomers",
+"hi": "diastereoisomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diastereoisomers differ in:",
+"hi": "Diastereoisomers अलग हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "All physical and chemical properties can differ.",
+"hi": "सभी भौतिक और रासायनिक गुण अलग हो सकते हैं।"
+}
+],
+"why_not": {
+"en": "A, D: that is enantiomers. C: no.",
+"hi": "A, D: वह enantiomers हैं। C: नहीं।"
+},
+"options": [
+{
+"en": "only optical rotation",
+"hi": "only optical rotation"
+},
+{
+"en": "melting point, boiling point and other properties",
+"hi": "melting point, boiling point and other properties"
+},
+{
+"en": "nothing",
+"hi": "nothing"
+},
+{
+"en": "only behaviour with enzymes",
+"hi": "only behaviour with enzymes"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Stereoisomers that are not mirror images are diastereoisomers (diastereomers). Unlike enantiomers, they are genuinely different compounds with different physical and chemical properties. cis- and trans-But-2-enedioic acids are diastereoisomers: maleic acid (Z) readily forms a cyclic anhydride on heating because its carboxyl groups are close together; fumaric acid (E) cannot, and has a much higher melting point. cis- and trans-4-tert-Butylcyclohexanol are diastereoisomers with different melting points and reactivities. All four are achiral.",
+"hi": "जो stereoisomers mirror images नहीं हैं, वे diastereoisomers (diastereomers) हैं। Enantiomers के उलट, ये सचमुच अलग compounds हैं जिनकी physical और chemical properties अलग हैं। cis- और trans-But-2-enedioic acids, diastereoisomers हैं: maleic acid (Z) गरम करने पर आसानी से cyclic anhydride बनाता है क्योंकि इसके carboxyl groups पास हैं; fumaric acid (E) नहीं बना सकता, और उसका melting point बहुत ऊँचा है। cis- और trans-4-tert-Butylcyclohexanol, अलग melting points और reactivities वाले diastereoisomers हैं। चारों achiral हैं।"
+}
+],
+"fig": "m11_simple_diastereomers",
+"key": null,
+"figs": [
+"m11_simple_diastereomers"
+]
+},
+{
+"heading": {
+"en": "Chiral diastereoisomers",
+"hi": "Chiral diastereoisomers"
+},
+"paras": [
+{
+"en": "Diastereoisomers can also be chiral. A cis/trans pair of disubstituted epoxides, made as intermediates for anti-asthma drugs, are two diastereoisomers, and each lacks a plane of symmetry, so each exists as two enantiomers: four stereoisomers in all. The cis and trans compounds could be separated easily by chromatography because diastereoisomers differ in polarity, but each was obtained as a racemate, and separating its enantiomers required quite different methods. The general approach: first identify the diastereoisomers, then ask whether each is chiral.",
+"hi": "Diastereoisomers chiral भी हो सकते हैं। Anti-asthma drugs के intermediates के रूप में बने disubstituted epoxides का एक cis/trans pair, दो diastereoisomers है, और हर एक में plane of symmetry नहीं, इसलिए हर एक दो enantiomers के रूप में होता है: कुल चार stereoisomers। cis और trans compounds को chromatography से आसानी से अलग किया जा सका क्योंकि diastereoisomers की polarity अलग है, पर हर एक racemate के रूप में मिला, और उसके enantiomers अलग करने के लिए बिल्कुल अलग methods चाहिए थे। सामान्य तरीका: पहले diastereoisomers पहचानिए, फिर पूछिए कि हर एक chiral है या नहीं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Two stereogenic centres",
+"hi": "दो stereogenic centres"
+},
+"paras": [
+{
+"en": "With two stereogenic centres there are four combinations: (R,R), (S,S), (R,S) and (S,R). Inverting both centres gives the enantiomer, so (R,R)/(S,S) and (R,S)/(S,R) are pairs of enantiomers. Inverting only one gives a diastereoisomer, so (R,R) and (R,S) are diastereoisomers. A useful analogy is hand-shaking: two right hands shaking and two left hands shaking are mirror images (enantiomers), but a right hand holding a left hand is a different arrangement altogether (a diastereoisomer).",
+"hi": "दो stereogenic centres के साथ चार combinations हैं: (R,R), (S,S), (R,S) और (S,R)। दोनों centres invert करने से enantiomer मिलता है, इसलिए (R,R)/(S,S) और (R,S)/(S,R) enantiomers के pairs हैं। सिर्फ एक invert करने से diastereoisomer मिलता है, इसलिए (R,R) और (R,S) diastereoisomers हैं। एक useful तुलना हाथ मिलाना है: दो दाएँ हाथों का मिलना और दो बाएँ हाथों का मिलना mirror images हैं (enantiomers), पर दाएँ हाथ का बाएँ हाथ को पकड़ना बिल्कुल अलग arrangement है (diastereoisomer)।"
+},
+{
+"en": "Ephedrine and pseudoephedrine illustrate this in open-chain compounds. Natural (1R,2S)-(−)-ephedrine and (1S,2S)-(+)-pseudoephedrine differ at C1 only, so they are diastereoisomers, with different names and different melting points (40 °C and 118 °C). Each has an 'unnatural' enantiomer, (1S,2R)-(+)-ephedrine and (1R,2R)-(−)-pseudoephedrine, with the same melting point as its natural partner and the opposite rotation.",
+"hi": "Ephedrine और pseudoephedrine इसे open-chain compounds में दिखाते हैं। Natural (1R,2S)-(−)-ephedrine और (1S,2S)-(+)-pseudoephedrine सिर्फ C1 पर अलग हैं, इसलिए वे diastereoisomers हैं, अलग नामों और अलग melting points (40 °C और 118 °C) के साथ। हर एक का एक 'unnatural' enantiomer है, (1S,2R)-(+)-ephedrine और (1R,2R)-(−)-pseudoephedrine, जिसका melting point उसके natural partner जैसा और rotation उल्टा है।"
+}
+],
+"fig": "m12_two_centres",
+"key": null,
+"figs": [
+"m12_two_centres",
+"m13_ephedrine"
+]
+},
+{
+"heading": {
+"en": "Relative and absolute stereochemistry",
+"hi": "Relative और absolute stereochemistry"
+},
+"paras": [
+{
+"en": "A drawing of a chiral diastereoisomer necessarily shows one enantiomer. If the compound is racemic, write (±) or rac under the drawing: the drawing then shows only the relative stereochemistry (how the centres relate to one another, for example cis or trans, or (1R*,2S*)). Without that note the drawing shows the absolute stereochemistry of a single enantiomer.",
+"hi": "Chiral diastereoisomer की drawing ज़रूरी रूप से एक enantiomer दिखाती है। अगर compound racemic है, तो drawing के नीचे (±) या rac लिखिए: तब drawing सिर्फ relative stereochemistry दिखाती है (centres आपस में कैसे संबंधित हैं, जैसे cis या trans, या (1R*,2S*))। उस note के बिना drawing एक अकेले enantiomer की absolute stereochemistry दिखाती है।"
+}
+],
+"fig": null,
+"key": {
+"en": "Diastereoisomers are stereoisomers that are not mirror images; they have different properties and can be separated by ordinary methods. Inverting all centres gives the enantiomer; inverting some gives a diastereoisomer.",
+"hi": "Diastereoisomers वे stereoisomers हैं जो mirror images नहीं हैं; उनकी properties अलग हैं और साधारण methods से अलग किए जा सकते हैं। सभी centres invert करने से enantiomer मिलता है; कुछ invert करने से diastereoisomer।"
+}
+}
+]
+},
+"ORG-12-06": {
+"examples": [
+{
+"q": {
+"en": "How many stereoisomers can an open-chain aldohexose have?",
+"hi": "Open-chain aldohexose के कितने stereoisomers हो सकते हैं?"
+},
+"steps": [
+{
+"en": "HOCH₂(CHOH)₄CHO has four stereocentres (C2–C5).",
+"hi": "HOCH₂(CHOH)₄CHO में चार stereocentres (C2–C5) हैं।"
+},
+{
+"en": "Maximum = 2ⁿ = 2⁴.",
+"hi": "अधिकतम = 2ⁿ = 2⁴।"
+},
+{
+"en": "16 (8 D-sugars and 8 L-sugars).",
+"hi": "16 (8 D-sugars और 8 L-sugars)।"
+}
+],
+"a": {
+"en": "16.",
+"hi": "16।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many aldopentoses are there?",
+"hi": "कितने aldopentoses हैं?"
+},
+"steps": [
+{
+"en": "Three stereocentres.",
+"hi": "तीन stereocentres।"
+},
+{
+"en": "2³ = 8.",
+"hi": "2³ = 8।"
+},
+{
+"en": "Four D (ribose, arabinose, xylose, lyxose) and their four L enantiomers.",
+"hi": "चार D (ribose, arabinose, xylose, lyxose) और उनके चार L enantiomers।"
+}
+],
+"a": {
+"en": "8.",
+"hi": "8।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How are D-glucose and D-mannose related?",
+"hi": "D-glucose और D-mannose कैसे संबंधित हैं?"
+},
+"steps": [
+{
+"en": "They differ only at C2.",
+"hi": "वे सिर्फ़ C2 पर अलग हैं।"
+},
+{
+"en": "They are diastereoisomers that differ at one centre.",
+"hi": "वे एक centre पर अलग diastereoisomers हैं।"
+},
+{
+"en": "Such a pair is called epimers.",
+"hi": "ऐसी जोड़ी को epimers कहते हैं।"
+}
+],
+"a": {
+"en": "C2 epimers.",
+"hi": "C2 epimers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What do the lines in a Fischer projection mean?",
+"hi": "Fischer projection में lines का क्या अर्थ है?"
+},
+"steps": [
+{
+"en": "Each crossing point is a stereocentre.",
+"hi": "हर crossing point, stereocentre है।"
+},
+{
+"en": "Horizontal bonds point toward the viewer.",
+"hi": "Horizontal bonds, देखने वाले की ओर हैं।"
+},
+{
+"en": "Vertical bonds point away from the viewer.",
+"hi": "Vertical bonds, देखने वाले से दूर हैं।"
+}
+],
+"a": {
+"en": "Horizontal toward, vertical away.",
+"hi": "Horizontal पास, vertical दूर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is D-glyceraldehyde drawn as a Fischer projection?",
+"hi": "D-glyceraldehyde को Fischer projection में कैसे बनाते हैं?"
+},
+"steps": [
+{
+"en": "CHO at the top, CH₂OH at the bottom.",
+"hi": "CHO ऊपर, CH₂OH नीचे।"
+},
+{
+"en": "OH on the right, H on the left.",
+"hi": "OH दाईं ओर, H बाईं ओर।"
+},
+{
+"en": "This is (R)-glyceraldehyde.",
+"hi": "यह (R)-glyceraldehyde है।"
+}
+],
+"a": {
+"en": "OH on the right = D.",
+"hi": "OH दाईं ओर = D।"
+},
+"mols": [
+[
+"O=C[C@H](O)CO",
+"(R)-glyceraldehyde"
+]
+]
+},
+{
+"q": {
+"en": "Which operations on a Fischer projection keep the same molecule?",
+"hi": "Fischer projection पर कौन से operations वही molecule रखते हैं?"
+},
+"steps": [
+{
+"en": "Rotating 180° in the plane: same molecule.",
+"hi": "Plane में 180° घुमाना: वही molecule।"
+},
+{
+"en": "Rotating 90°: the enantiomer.",
+"hi": "90° घुमाना: enantiomer।"
+},
+{
+"en": "Swapping any two groups: the enantiomer.",
+"hi": "कोई भी दो groups बदलना: enantiomer।"
+}
+],
+"a": {
+"en": "Only 180° rotation is allowed.",
+"hi": "सिर्फ़ 180° rotation की अनुमति।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the maximum number of stereoisomers for a compound with three different stereogenic centres?",
+"hi": "तीन अलग stereogenic centres वाले compound के अधिकतम कितने stereoisomers हैं?"
+},
+"answer": "8",
+"steps": [
+{
+"en": "2³ = 8 (four diastereoisomers, each a pair of enantiomers).",
+"hi": "2³ = 8 (चार diastereoisomers, हर एक enantiomers का pair)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Fischer projection is rotated by 90° in the plane of the paper. The new projection represents:",
+"hi": "एक Fischer projection को paper के plane में 90° घुमाया जाता है। नया projection दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A 90° rotation turns horizontal (towards) bonds into vertical (away) bonds and vice versa, which inverts the centre: the enantiomer.",
+"hi": "90° rotation, horizontal (ओर) bonds को vertical (दूर) bonds में और उल्टा बदलता है, जो centre को invert करता है: enantiomer।"
+}
+],
+"why_not": {
+"en": "A is true for 180°. C needs more than one centre. D is not how projections work.",
+"hi": "A, 180° के लिए सही है। C के लिए एक से ज़्यादा centres चाहिए। D, projections इस तरह काम नहीं करते।"
+},
+"options": [
+{
+"en": "the same molecule",
+"hi": "the same molecule"
+},
+{
+"en": "the enantiomer",
+"hi": "the enantiomer"
+},
+{
+"en": "a diastereoisomer",
+"hi": "a diastereoisomer"
+},
+{
+"en": "a conformer",
+"hi": "a conformer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a Fischer projection of an aldohexose, the OH on C5 is on the right. The sugar is:",
+"hi": "एक aldohexose के Fischer projection में C5 पर OH दाईं ओर है। Sugar है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "D/L is decided by the stereocentre furthest from C1 (C5 in a hexose): OH on the right means D.",
+"hi": "D/L, C1 से सबसे दूर वाले stereocentre से तय होता है (hexose में C5): OH दाईं ओर मतलब D।"
+}
+],
+"why_not": {
+"en": "B is the opposite. C must be measured. D does not follow.",
+"hi": "B उल्टा है। C मापा जाना चाहिए। D इससे नहीं निकलता।"
+},
+"options": [
+{
+"en": "a D-sugar",
+"hi": "a D-sugar"
+},
+{
+"en": "an L-sugar",
+"hi": "an L-sugar"
+},
+{
+"en": "(+)",
+"hi": "(+)"
+},
+{
+"en": "(R) at every centre",
+"hi": "(R) at every centre"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many D-aldohexoses exist?",
+"hi": "कितनी D-aldohexoses हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Four stereocentres (C2–C5) give 16 stereoisomers; half are D (OH right at C5): 8.",
+"hi": "चार stereocentres (C2–C5), 16 stereoisomers देते हैं; आधे D हैं (C5 पर OH दाईं ओर): 8।"
+}
+],
+"why_not": {
+"en": "A is the D-aldopentoses. B counts both D and L. D would need five centres.",
+"hi": "A, D-aldopentoses हैं। B, D और L दोनों गिनता है। D के लिए पाँच centres चाहिए।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "16",
+"hi": "16"
+},
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "32",
+"hi": "32"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The maximum number of stereoisomers of an aldohexose is:",
+"hi": "Aldohexose के stereoisomers की अधिकतम संख्या है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Four centres: 2⁴ = 16.",
+"hi": "चार centres: 2⁴ = 16।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong number of centres.",
+"hi": "A, B, D: centres की गलत संख्या।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "16",
+"hi": "16"
+},
+{
+"en": "32",
+"hi": "32"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a Fischer projection, horizontal bonds point:",
+"hi": "Fischer projection में horizontal bonds कहाँ हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Toward the viewer.",
+"hi": "देखने वाले की ओर।"
+}
+],
+"why_not": {
+"en": "B: vertical bonds. C, D: no.",
+"hi": "B: vertical bonds। C, D: नहीं।"
+},
+"options": [
+{
+"en": "toward the viewer",
+"hi": "toward the viewer"
+},
+{
+"en": "away from the viewer",
+"hi": "away from the viewer"
+},
+{
+"en": "in the plane",
+"hi": "in the plane"
+},
+{
+"en": "randomly",
+"hi": "randomly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "D-Glucose and D-mannose differ in configuration at:",
+"hi": "D-Glucose और D-mannose का configuration कहाँ अलग है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C2: they are epimers.",
+"hi": "C2: वे epimers हैं।"
+}
+],
+"why_not": {
+"en": "A: anomers differ at C1. B: glucose/galactose. C: D/L.",
+"hi": "A: anomers, C1 पर। B: glucose/galactose। C: D/L।"
+},
+"options": [
+{
+"en": "C1",
+"hi": "C1"
+},
+{
+"en": "C4",
+"hi": "C4"
+},
+{
+"en": "C5",
+"hi": "C5"
+},
+{
+"en": "C2",
+"hi": "C2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rotating a Fischer projection by 90° in the plane gives:",
+"hi": "Fischer projection को plane में 90° घुमाने से मिलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The enantiomer.",
+"hi": "Enantiomer।"
+}
+],
+"why_not": {
+"en": "A: only for 180°. C, D: no.",
+"hi": "A: सिर्फ़ 180° पर। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the same molecule",
+"hi": "the same molecule"
+},
+{
+"en": "the enantiomer",
+"hi": "the enantiomer"
+},
+{
+"en": "a diastereoisomer",
+"hi": "a diastereoisomer"
+},
+{
+"en": "a meso compound",
+"hi": "a meso compound"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Each stereogenic centre can be R or S, so a molecule with n centres has at most 2ⁿ stereoisomers. These come as 2ⁿ⁻¹ pairs: 2ⁿ⁻¹ diastereoisomers, each of which (if chiral) has an enantiomer. The better way to think is in diastereoisomers first: there are 2ⁿ⁻¹ of them, and each is then checked for chirality. The rule gives the maximum; symmetry can reduce the number (topic 7).",
+"hi": "हर stereogenic centre R या S हो सकता है, इसलिए n centres वाले molecule के ज़्यादा से ज़्यादा 2ⁿ stereoisomers होते हैं। ये 2ⁿ⁻¹ pairs में आते हैं: 2ⁿ⁻¹ diastereoisomers, जिनमें से हर एक (अगर chiral) का एक enantiomer है। बेहतर सोचने का तरीका पहले diastereoisomers में है: वे 2ⁿ⁻¹ हैं, और फिर हर एक की chirality जाँची जाती है। Rule maximum देता है; symmetry संख्या घटा सकती है (topic 7)।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Sugars",
+"hi": "Sugars"
+},
+"paras": [
+{
+"en": "Sugars have the empirical formula CₙH₂ₙOₙ: a carbon chain with one carbonyl group and OH on every other carbon. Aldoses (the carbonyl is an aldehyde) have n − 2 stereogenic centres; ketoses have n − 3. The aldopentoses have three centres, hence four diastereoisomers, and each is a different sugar with its own name: ribose, arabinose, xylose and lyxose. Each exists as D and L enantiomers. D-Ribose, the sugar of RNA, has all three centres R in its open-chain form. In water most sugars exist mainly as cyclic hemiacetals (ORG-07).",
+"hi": "Sugars का empirical formula CₙH₂ₙOₙ है: एक carbonyl group और हर दूसरे carbon पर OH वाली carbon chain। Aldoses (carbonyl एक aldehyde है) में n − 2 stereogenic centres होते हैं; ketoses में n − 3। Aldopentoses में तीन centres हैं, इसलिए चार diastereoisomers, और हर एक अपने नाम वाली अलग sugar है: ribose, arabinose, xylose और lyxose। हर एक D और L enantiomers के रूप में होती है। D-Ribose, RNA की sugar, के open-chain form में तीनों centres R हैं। Water में ज़्यादातर sugars मुख्य रूप से cyclic hemiacetals के रूप में होती हैं (ORG-07)।"
+}
+],
+"fig": "m14_aldopentoses",
+"key": null,
+"figs": [
+"m14_aldopentoses"
+]
+},
+{
+"heading": {
+"en": "Fischer projections",
+"hi": "Fischer projections"
+},
+"paras": [
+{
+"en": "Sugars and amino acids are often drawn as Fischer projections. The carbon chain is written vertically with C1 (the most oxidized carbon) at the top. At each stereocentre, the vertical bonds point away from the viewer and the horizontal bonds point towards the viewer, so a Fischer projection is a stack of 'bow-ties'. Modern chemists prefer zig-zag drawings with wedges, but you must be able to read Fischer projections in older books and in exams.",
+"hi": "Sugars और amino acids को अक्सर Fischer projections के रूप में बनाया जाता है। Carbon chain को vertically लिखा जाता है, C1 (सबसे oxidized carbon) ऊपर। हर stereocentre पर vertical bonds viewer से दूर और horizontal bonds viewer की ओर होते हैं, इसलिए Fischer projection 'bow-ties' का ढेर है। आधुनिक chemists wedges वाली zig-zag drawings पसंद करते हैं, पर आपको पुरानी books और exams में Fischer projections पढ़ना आना चाहिए।"
+}
+],
+"fig": "m15_fischer_rules",
+"key": {
+"en": "n stereogenic centres give at most 2ⁿ stereoisomers in 2ⁿ⁻¹ diastereoisomeric pairs. In a Fischer projection horizontal bonds come towards you; swapping two groups inverts a centre.",
+"hi": "n stereogenic centres अधिकतम 2ⁿ stereoisomers देते हैं, 2ⁿ⁻¹ diastereoisomeric pairs में। Fischer projection में horizontal bonds आपकी ओर आते हैं; दो groups की अदला-बदली centre को invert करती है।"
+},
+"figs": [
+"m15_fischer_rules"
+]
+}
+]
+},
+"ORG-12-07": {
+"examples": [
+{
+"q": {
+"en": "Why is meso-tartaric acid achiral although it has two stereocentres?",
+"hi": "meso-Tartaric acid में दो stereocentres होते हुए भी यह achiral क्यों है?"
+},
+"steps": [
+{
+"en": "Its centres are (2R,3S).",
+"hi": "इसके centres (2R,3S) हैं।"
+},
+{
+"en": "A mirror plane runs between C2 and C3.",
+"hi": "C2 और C3 के बीच mirror plane है।"
+},
+{
+"en": "It is identical to its mirror image: meso.",
+"hi": "यह अपने दर्पण प्रतिबिंब के समान है: meso।"
+}
+],
+"a": {
+"en": "Internal mirror plane.",
+"hi": "आंतरिक mirror plane।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many stereoisomers does tartaric acid have?",
+"hi": "Tartaric acid के कितने stereoisomers हैं?"
+},
+"steps": [
+{
+"en": "Two centres would allow four.",
+"hi": "दो centres से चार हो सकते हैं।"
+},
+{
+"en": "(2R,3S) and (2S,3R) are the same meso compound.",
+"hi": "(2R,3S) और (2S,3R), एक ही meso compound हैं।"
+},
+{
+"en": "So three: (R,R), (S,S) and meso.",
+"hi": "इसलिए तीन: (R,R), (S,S) और meso।"
+}
+],
+"a": {
+"en": "Three.",
+"hi": "तीन।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(E)-But-2-ene reacts with Br₂ (anti addition). What is the product?",
+"hi": "(E)-But-2-ene, Br₂ से react करता है (anti addition)। Product क्या है?"
+},
+"steps": [
+{
+"en": "Anti addition to the E-alkene places the Br atoms so the molecule has a mirror plane.",
+"hi": "E-alkene में anti addition, Br atoms को ऐसे रखता है कि molecule में mirror plane हो।"
+},
+{
+"en": "The two centres are (2R,3S).",
+"hi": "दोनों centres (2R,3S) हैं।"
+},
+{
+"en": "meso-2,3-Dibromobutane.",
+"hi": "meso-2,3-Dibromobutane।"
+}
+],
+"a": {
+"en": "meso product.",
+"hi": "meso product।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many stereoisomers does pentane-2,3,4-triol have?",
+"hi": "Pentane-2,3,4-triol के कितने stereoisomers हैं?"
+},
+"steps": [
+{
+"en": "C2 and C4 are stereocentres; C3 is pseudoasymmetric when C2 and C4 are opposite.",
+"hi": "C2 और C4, stereocentres हैं; C3, pseudoasymmetric है जब C2 और C4 उलटे हों।"
+},
+{
+"en": "(2R,4R) and (2S,4S): an enantiomeric pair (C3 not stereogenic).",
+"hi": "(2R,4R) और (2S,4S): एक enantiomeric जोड़ी (C3 stereogenic नहीं)।"
+},
+{
+"en": "(2R,4S) gives two meso forms (3r and 3s). Total four.",
+"hi": "(2R,4S) दो meso रूप देता है (3r और 3s)। कुल चार।"
+}
+],
+"a": {
+"en": "Four: two meso + one pair.",
+"hi": "चार: दो meso + एक जोड़ी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many stereoisomers does 2,4-dibromopentane have?",
+"hi": "2,4-Dibromopentane के कितने stereoisomers हैं?"
+},
+"steps": [
+{
+"en": "Two stereocentres with identical substituent sets.",
+"hi": "समान substituent sets वाले दो stereocentres।"
+},
+{
+"en": "(R,R) and (S,S): an enantiomeric pair.",
+"hi": "(R,R) और (S,S): enantiomeric जोड़ी।"
+},
+{
+"en": "(R,S): meso. Total three.",
+"hi": "(R,S): meso। कुल तीन।"
+}
+],
+"a": {
+"en": "Three.",
+"hi": "तीन।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Outline a systematic way to count stereoisomers.",
+"hi": "Stereoisomers गिनने का व्यवस्थित तरीका बताइए।"
+},
+"steps": [
+{
+"en": "Find all stereogenic units (centres, double bonds, axes).",
+"hi": "सभी stereogenic units (centres, double bonds, axes) ढूँढिए।"
+},
+{
+"en": "Write all 2ⁿ combinations of descriptors.",
+"hi": "Descriptors के सभी 2ⁿ संयोजन लिखिए।"
+},
+{
+"en": "Remove duplicates related by the molecule's symmetry (meso forms).",
+"hi": "Molecule की symmetry से संबंधित duplicates (meso रूप) हटाइए।"
+}
+],
+"a": {
+"en": "List, then remove duplicates.",
+"hi": "सूची बनाइए, फिर duplicates हटाइए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many stereoisomers does tartaric acid (2,3-dihydroxybutanedioic acid) have?",
+"hi": "Tartaric acid (2,3-dihydroxybutanedioic acid) के कितने stereoisomers हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "(R,R) and (S,S) enantiomers plus one meso form: 3.",
+"hi": "(R,R) और (S,S) enantiomers और एक meso form: 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is a meso compound?",
+"hi": "कौन-सा meso compound है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "(2R,3S)-2,3-Dibromobutane has identical ends and a mirror plane between C2 and C3.",
+"hi": "(2R,3S)-2,3-Dibromobutane के सिरे identical हैं और C2 और C3 के बीच mirror plane है।"
+}
+],
+"why_not": {
+"en": "A is chiral. C has different ends. D has a C₂ axis but no plane: chiral.",
+"hi": "A chiral है। C के सिरे अलग हैं। D में C₂ axis है पर plane नहीं: chiral।"
+},
+"options": [
+{
+"en": "(2R,3R)-2,3-dibromobutane",
+"hi": "(2R,3R)-2,3-dibromobutane"
+},
+{
+"en": "(2R,3S)-2,3-dibromobutane",
+"hi": "(2R,3S)-2,3-dibromobutane"
+},
+{
+"en": "(2R,3S)-2-bromo-3-chlorobutane",
+"hi": "(2R,3S)-2-bromo-3-chlorobutane"
+},
+{
+"en": "trans-1,2-dimethylcyclohexane",
+"hi": "trans-1,2-dimethylcyclohexane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): meso-Tartaric acid is optically inactive.\nReason (R): meso-Tartaric acid is a racemic mixture.",
+"hi": "Assertion (A): meso-Tartaric acid, optically inactive है।\nReason (R): meso-Tartaric acid एक racemic mixture है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true. R is false: meso-tartaric acid is a single achiral compound; its inactivity is internal (intramolecular) compensation, not a mixture.",
+"hi": "A सही है। R गलत है: meso-tartaric acid एक अकेला achiral compound है; इसकी inactivity internal (intramolecular) compensation है, mixture नहीं।"
+}
+],
+"why_not": {
+"en": "R confuses meso with racemic.",
+"hi": "R, meso को racemic से confuse करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pentane-2,3,4-triol exists as how many stereoisomers, and how many are optically active?",
+"hi": "Pentane-2,3,4-triol के कितने stereoisomers हैं, और कितने optically active हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Three diastereoisomers: two meso (C3 pseudoasymmetric, r or s) and one chiral (a pair of enantiomers). Total 4; 2 are optically active.",
+"hi": "तीन diastereoisomers: दो meso (C3 pseudoasymmetric, r या s) और एक chiral (enantiomers का pair)। कुल 4; 2 optically active हैं।"
+}
+],
+"why_not": {
+"en": "A applies 2³ blindly. B ignores the meso forms. C miscounts the chiral pair as one.",
+"hi": "A, 2³ को आँख मूँदकर लगाता है। B, meso forms को अनदेखा करता है। C, chiral pair को एक गिनता है।"
+},
+"options": [
+{
+"en": "8 total, 8 active",
+"hi": "8 total, 8 active"
+},
+{
+"en": "4 total, 4 active",
+"hi": "4 total, 4 active"
+},
+{
+"en": "3 total, 1 active",
+"hi": "3 total, 1 active"
+},
+{
+"en": "4 total, 2 active",
+"hi": "4 total, 2 active"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A meso compound is:",
+"hi": "Meso compound है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Achiral despite having stereocentres.",
+"hi": "Stereocentres होते हुए भी achiral।"
+}
+],
+"why_not": {
+"en": "A: a mixture. B, D: chiral.",
+"hi": "A: मिश्रण। B, D: chiral।"
+},
+"options": [
+{
+"en": "a racemate",
+"hi": "a racemate"
+},
+{
+"en": "chiral with one stereocentre",
+"hi": "chiral with one stereocentre"
+},
+{
+"en": "achiral despite having stereocentres",
+"hi": "achiral despite having stereocentres"
+},
+{
+"en": "an enantiomer",
+"hi": "an enantiomer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tartaric acid exists as how many stereoisomers?",
+"hi": "Tartaric acid के कितने stereoisomers हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(R,R), (S,S) and meso.",
+"hi": "(R,R), (S,S) और meso।"
+}
+],
+"why_not": {
+"en": "B: ignores the meso duplicate. C, D: no.",
+"hi": "B: meso duplicate को अनदेखा करता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Anti addition of Br₂ to (E)-but-2-ene gives:",
+"hi": "(E)-but-2-ene में Br₂ का anti addition देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "meso-2,3-Dibromobutane.",
+"hi": "meso-2,3-Dibromobutane।"
+}
+],
+"why_not": {
+"en": "B: from the Z-alkene. A, C: no.",
+"hi": "B: Z-alkene से। A, C: नहीं।"
+},
+"options": [
+{
+"en": "(2R,3R)-2,3-dibromobutane only",
+"hi": "(2R,3R)-2,3-dibromobutane only"
+},
+{
+"en": "a racemate of (R,R) and (S,S)",
+"hi": "a racemate of (R,R) and (S,S)"
+},
+{
+"en": "1,2-dibromobutane",
+"hi": "1,2-dibromobutane"
+},
+{
+"en": "meso-2,3-dibromobutane",
+"hi": "meso-2,3-dibromobutane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pentane-2,3,4-triol has how many stereoisomers?",
+"hi": "Pentane-2,3,4-triol के कितने stereoisomers हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two meso forms and one enantiomeric pair.",
+"hi": "दो meso रूप और एक enantiomeric जोड़ी।"
+}
+],
+"why_not": {
+"en": "A: ignores symmetry. C, D: miss the pseudoasymmetric centre.",
+"hi": "A: symmetry को अनदेखा करता है। C, D: pseudoasymmetric centre छूटता है।"
+},
+"options": [
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Tartaric acid, whose potassium salt crystallizes as 'wine diamonds' in bottles of wine, has two stereogenic centres, so we might expect four stereoisomers. But its two ends are identical. The (2R,3R) and (2S,3S) forms are a pair of enantiomers, with identical melting points (168–170 °C) and opposite rotations. The (2R,3S) and (2S,3R) drawings, however, turn out to be the same molecule: rotate one by 180° and it superimposes on the other. This form has a plane of symmetry between C2 and C3, with an R centre reflected into an S centre. It is achiral, optically inactive and a different compound (m.p. 146–148 °C). A compound that contains stereogenic centres but is achiral is called a meso compound.",
+"hi": "Tartaric acid, जिसका potassium salt, wine की bottles में 'wine diamonds' के रूप में crystallize होता है, में दो stereogenic centres हैं, इसलिए हम चार stereoisomers की उम्मीद कर सकते हैं। पर इसके दोनों सिरे identical हैं। (2R,3R) और (2S,3S) forms, enantiomers का एक pair हैं, identical melting points (168–170 °C) और उल्टे rotations के साथ। पर (2R,3S) और (2S,3R) drawings एक ही molecule निकलती हैं: एक को 180° घुमाइए और वह दूसरे पर superimpose हो जाती है। इस form में C2 और C3 के बीच plane of symmetry है, जिसमें एक R centre, S centre में reflect होता है। यह achiral, optically inactive और एक अलग compound है (m.p. 146–148 °C)। जिस compound में stereogenic centres हों पर वह achiral हो, उसे meso compound कहते हैं।"
+},
+{
+"en": "So tartaric acid has two diastereoisomers (2ⁿ⁻¹ = 2 still holds), but only three stereoisomers, because one diastereoisomer is meso. Louis Pasteur's famous separation of tartrate crystals by hand in 1848, using a lens and tweezers, was the first resolution and the origin of the idea that molecules themselves can be chiral. The handshake analogy extends: identical twins holding hands, left in right, give a single arrangement that cannot be told apart from right in left: a meso hand-hold.",
+"hi": "इसलिए tartaric acid के दो diastereoisomers हैं (2ⁿ⁻¹ = 2 अब भी सही है), पर सिर्फ तीन stereoisomers, क्योंकि एक diastereoisomer meso है। 1848 में Louis Pasteur का lens और चिमटी से tartrate crystals को हाथ से अलग करना पहला resolution था और इस विचार की शुरुआत कि molecules खुद chiral हो सकते हैं। हाथ मिलाने की तुलना आगे बढ़ती है: identical twins का हाथ पकड़ना, बायाँ दाएँ में, एक अकेला arrangement देता है जिसे दाएँ-बाएँ से अलग नहीं किया जा सकता: एक meso hand-hold।"
+}
+],
+"fig": "m16_tartaric",
+"key": null,
+"figs": [
+"m16_tartaric"
+]
+},
+{
+"heading": {
+"en": "A systematic procedure",
+"hi": "एक व्यवस्थित तरीका"
+},
+"paras": [
+{
+"en": "Pentane-2,3,4-triol illustrates the procedure. The three OH groups can be all on one side (syn,syn), the middle one opposite (anti,anti), or one end one opposite (syn,anti). The first two each have a mirror plane through C3, so they are meso. The syn,anti isomer has no plane and is chiral, so it exists as two enantiomers. Result: three diastereoisomers, two meso and one chiral, four stereoisomers in all. In the meso forms C3 is a pseudoasymmetric centre: its two chain branches are mirror images (one R, one S), and it is labelled with lower-case r or s. In the chiral form the two branches are identical (both R or both S), so C3 is not stereogenic at all.",
+"hi": "Pentane-2,3,4-triol यह तरीका दिखाता है। तीनों OH groups सब एक तरफ हो सकते हैं (syn,syn), बीच वाला उल्टी तरफ (anti,anti), या एक सिरे वाला उल्टी तरफ (syn,anti)। पहले दोनों में C3 से होकर mirror plane है, इसलिए वे meso हैं। syn,anti isomer में कोई plane नहीं और वह chiral है, इसलिए दो enantiomers के रूप में होता है। नतीजा: तीन diastereoisomers, दो meso और एक chiral, कुल चार stereoisomers। Meso forms में C3 एक pseudoasymmetric centre है: इसकी दोनों chain branches mirror images हैं (एक R, एक S), और इसे छोटे r या s से label किया जाता है। Chiral form में दोनों branches identical हैं (दोनों R या दोनों S), इसलिए C3 बिल्कुल stereogenic नहीं है।"
+}
+],
+"fig": "m17_triol",
+"key": {
+"en": "A meso compound has stereogenic centres but an internal mirror plane (or centre of symmetry), so it is achiral. Symmetrical molecules have fewer than 2ⁿ stereoisomers; count diastereoisomers first, then decide which are chiral.",
+"hi": "Meso compound में stereogenic centres होते हैं पर एक internal mirror plane (या centre of symmetry), इसलिए यह achiral है। Symmetrical molecules के 2ⁿ से कम stereoisomers होते हैं; पहले diastereoisomers गिनिए, फिर तय कीजिए कौन chiral हैं।"
+},
+"figs": [
+"m17_triol"
+]
+}
+]
+},
+"ORG-12-08": {
+"examples": [
+{
+"q": {
+"en": "Which symmetry elements make a molecule achiral?",
+"hi": "कौन से symmetry elements, molecule को achiral बनाते हैं?"
+},
+"steps": [
+{
+"en": "A mirror plane (σ).",
+"hi": "Mirror plane (σ)।"
+},
+{
+"en": "A centre of inversion (i).",
+"hi": "Inversion centre (i)।"
+},
+{
+"en": "In general any improper rotation axis (Sₙ). A simple rotation axis (Cₙ) does not.",
+"hi": "सामान्यतः कोई भी improper rotation axis (Sₙ)। साधारण rotation axis (Cₙ) नहीं।"
+}
+],
+"a": {
+"en": "σ, i or Sₙ.",
+"hi": "σ, i या Sₙ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans-1,2-Dimethylcyclopropane has a C₂ axis. Is it chiral?",
+"hi": "trans-1,2-Dimethylcyclopropane में C₂ axis है। क्या यह chiral है?"
+},
+"steps": [
+{
+"en": "A C₂ axis is a proper rotation; it does not make a molecule achiral.",
+"hi": "C₂ axis, proper rotation है; यह molecule को achiral नहीं बनाता।"
+},
+{
+"en": "It has no mirror plane and no inversion centre.",
+"hi": "इसमें mirror plane और inversion centre नहीं।"
+},
+{
+"en": "So it is chiral.",
+"hi": "इसलिए यह chiral है।"
+}
+],
+"a": {
+"en": "Chiral.",
+"hi": "Chiral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the diketopiperazine cyclo(L-Ala-D-Ala) achiral?",
+"hi": "Diketopiperazine cyclo(L-Ala-D-Ala) achiral क्यों है?"
+},
+"steps": [
+{
+"en": "It has two stereocentres of opposite configuration.",
+"hi": "इसमें उलटे configuration के दो stereocentres हैं।"
+},
+{
+"en": "It has a centre of inversion in the ring but no mirror plane.",
+"hi": "इसकी ring में inversion centre है पर mirror plane नहीं।"
+},
+{
+"en": "An inversion centre alone is enough to make it achiral.",
+"hi": "अकेला inversion centre इसे achiral बनाने के लिए काफ़ी है।"
+}
+],
+"a": {
+"en": "Achiral by an inversion centre.",
+"hi": "Inversion centre से achiral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is BINOL chiral although it has no stereocentre?",
+"hi": "BINOL में stereocentre नहीं, फिर भी यह chiral क्यों है?"
+},
+"steps": [
+{
+"en": "The two naphthol rings are joined by a single bond.",
+"hi": "दो naphthol rings, single bond से जुड़ी हैं।"
+},
+{
+"en": "Bulky ortho groups prevent rotation, so the rings stay twisted.",
+"hi": "भारी ortho groups, rotation रोकते हैं, इसलिए rings मुड़ी रहती हैं।"
+},
+{
+"en": "The twisted forms are non-superimposable mirror images: atropisomers.",
+"hi": "मुड़े रूप, non-superimposable दर्पण प्रतिबिंब हैं: atropisomers।"
+}
+],
+"a": {
+"en": "Axial chirality.",
+"hi": "Axial chirality।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is penta-2,3-diene (CH₃CH=C=CHCH₃) chiral?",
+"hi": "क्या penta-2,3-diene (CH₃CH=C=CHCH₃) chiral है?"
+},
+"steps": [
+{
+"en": "In an allene the two end groups lie in perpendicular planes.",
+"hi": "Allene में दोनों सिरे के groups, लंबवत planes में हैं।"
+},
+{
+"en": "Each end carbon has two different groups (H and CH₃).",
+"hi": "हर सिरे के carbon पर दो अलग groups (H और CH₃) हैं।"
+},
+{
+"en": "So it is chiral (axial chirality).",
+"hi": "इसलिए यह chiral है (axial chirality)।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can 6,6′-dinitrobiphenyl-2,2′-dicarboxylic acid be resolved but biphenyl cannot?",
+"hi": "6,6′-Dinitrobiphenyl-2,2′-dicarboxylic acid का resolution क्यों हो सकता है पर biphenyl का नहीं?"
+},
+"steps": [
+{
+"en": "Four ortho substituents block rotation about the Ar–Ar bond.",
+"hi": "चार ortho substituents, Ar–Ar bond के चारों ओर rotation रोकते हैं।"
+},
+{
+"en": "The twisted enantiomers do not interconvert at room temperature.",
+"hi": "मुड़े enantiomers, room temperature पर नहीं बदलते।"
+},
+{
+"en": "Biphenyl rotates freely, so any twisted forms interconvert rapidly.",
+"hi": "Biphenyl स्वतंत्र रूप से घूमता है, इसलिए मुड़े रूप तेज़ी से बदलते हैं।"
+}
+],
+"a": {
+"en": "Ortho groups lock the axis.",
+"hi": "Ortho groups, axis को lock करते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which symmetry element is compatible with chirality?",
+"hi": "कौन-सा symmetry element, chirality के साथ compatible है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A pure rotation axis (Cₙ) does not convert a molecule into its mirror image, so a molecule with only Cₙ can be chiral.",
+"hi": "शुद्ध rotation axis (Cₙ), molecule को उसके mirror image में नहीं बदलता, इसलिए सिर्फ Cₙ वाला molecule chiral हो सकता है।"
+}
+],
+"why_not": {
+"en": "A, B and C are improper symmetry elements and make a molecule achiral.",
+"hi": "A, B और C improper symmetry elements हैं और molecule को achiral बनाते हैं।"
+},
+"options": [
+{
+"en": "a plane of symmetry",
+"hi": "a plane of symmetry"
+},
+{
+"en": "a centre of symmetry",
+"hi": "a centre of symmetry"
+},
+{
+"en": "an S₄ axis",
+"hi": "an S₄ axis"
+},
+{
+"en": "a C₂ axis",
+"hi": "a C₂ axis"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which allene is chiral?",
+"hi": "कौन-सा allene chiral है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Penta-2,3-diene, CH₃CH=C=CHCH₃, has two different groups (H and CH₃) at each end.",
+"hi": "Penta-2,3-diene, CH₃CH=C=CHCH₃, के हर सिरे पर दो अलग groups (H और CH₃) हैं।"
+}
+],
+"why_not": {
+"en": "B, C and D each have an end with two identical groups, giving a plane of symmetry.",
+"hi": "B, C और D में हर एक का एक सिरा दो identical groups वाला है, जिससे plane of symmetry मिलता है।"
+},
+"options": [
+{
+"en": "CH₃CH=C=CHCH₃",
+"hi": "CH₃CH=C=CHCH₃"
+},
+{
+"en": "CH₂=C=CHCH₃",
+"hi": "CH₂=C=CHCH₃"
+},
+{
+"en": "(CH₃)₂C=C=CHCH₃",
+"hi": "(CH₃)₂C=C=CHCH₃"
+},
+{
+"en": "(CH₃)₂C=C=C(CH₃)₂",
+"hi": "(CH₃)₂C=C=C(CH₃)₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cyclo(L-Ala-D-Ala), the diketopiperazine from one L- and one D-alanine, is achiral because it has:",
+"hi": "cyclo(L-Ala-D-Ala), एक L- और एक D-alanine से बना diketopiperazine, achiral है क्योंकि इसमें है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The two methyls are on opposite faces: there is no plane of symmetry, but there is a centre of symmetry, so the molecule is achiral (meso).",
+"hi": "दोनों methyls उल्टे faces पर हैं: कोई plane of symmetry नहीं, पर centre of symmetry है, इसलिए molecule achiral (meso) है।"
+}
+],
+"why_not": {
+"en": "A: the ring plane is not a mirror plane here. C: the C₂ axis belongs to the L,L isomer and allows chirality. D: it has two stereocentres.",
+"hi": "A: यहाँ ring plane mirror plane नहीं है। C: C₂ axis, L,L isomer का है और chirality की अनुमति देता है। D: इसमें दो stereocentres हैं।"
+},
+"options": [
+{
+"en": "a plane of symmetry",
+"hi": "a plane of symmetry"
+},
+{
+"en": "a centre of symmetry",
+"hi": "a centre of symmetry"
+},
+{
+"en": "a C₂ axis",
+"hi": "a C₂ axis"
+},
+{
+"en": "no stereogenic centres",
+"hi": "no stereogenic centres"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): BINAP can be obtained as separate, stable enantiomers.\nReason (R): BINAP contains two stereogenic carbon atoms.",
+"hi": "Assertion (A): BINAP को अलग, stable enantiomers के रूप में पाया जा सकता है।\nReason (R): BINAP में दो stereogenic carbon atoms हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (atropisomers: rotation about the binaphthyl bond is blocked). R is false: BINAP has no stereogenic carbon; its chirality is axial.",
+"hi": "A सही है (atropisomers: binaphthyl bond के चारों ओर rotation रुका है)। R गलत है: BINAP में कोई stereogenic carbon नहीं; इसकी chirality axial है।"
+}
+],
+"why_not": {
+"en": "R gives a wrong source of chirality.",
+"hi": "R, chirality का गलत स्रोत बताता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A molecule is certainly achiral if it has:",
+"hi": "Molecule निश्चित रूप से achiral है अगर इसमें है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A mirror plane or an inversion centre (improper axis).",
+"hi": "Mirror plane या inversion centre (improper axis)।"
+}
+],
+"why_not": {
+"en": "A: chiral molecules can have C₂. B, D: no.",
+"hi": "A: chiral molecules में C₂ हो सकता है। B, D: नहीं।"
+},
+"options": [
+{
+"en": "a C₂ axis",
+"hi": "a C₂ axis"
+},
+{
+"en": "a stereocentre",
+"hi": "a stereocentre"
+},
+{
+"en": "a plane of symmetry or a centre of inversion",
+"hi": "a plane of symmetry or a centre of inversion"
+},
+{
+"en": "a double bond",
+"hi": "a double bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Penta-2,3-diene is:",
+"hi": "Penta-2,3-diene है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An allene with different end groups: axially chiral.",
+"hi": "अलग सिरे के groups वाला allene: axially chiral।"
+}
+],
+"why_not": {
+"en": "B: no plane of symmetry. C, D: no.",
+"hi": "B: symmetry plane नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "chiral",
+"hi": "chiral"
+},
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "meso",
+"hi": "meso"
+},
+{
+"en": "a racemate",
+"hi": "a racemate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "BINOL enantiomers do not interconvert at room temperature because:",
+"hi": "BINOL enantiomers, room temperature पर क्यों नहीं बदलते?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Rotation about the aryl–aryl bond is blocked.",
+"hi": "Aryl–aryl bond के चारों ओर rotation रुका है।"
+}
+],
+"why_not": {
+"en": "A: no stereocentres. B: chiral. C: irrelevant.",
+"hi": "A: stereocentres नहीं। B: chiral। C: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "they have stereocentres",
+"hi": "they have stereocentres"
+},
+{
+"en": "they are meso",
+"hi": "they are meso"
+},
+{
+"en": "the C–O bonds are strong",
+"hi": "the C–O bonds are strong"
+},
+{
+"en": "rotation about the aryl–aryl bond is restricted",
+"hi": "rotation about the aryl–aryl bond is restricted"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-1,2-Dimethylcyclopropane, which has only a C₂ axis, is:",
+"hi": "trans-1,2-Dimethylcyclopropane, जिसमें सिर्फ़ C₂ axis है, है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A proper axis does not remove chirality.",
+"hi": "Proper axis, chirality नहीं हटाता।"
+}
+],
+"why_not": {
+"en": "A, C: true of cis. D: no.",
+"hi": "A, C: cis के लिए सही। D: नहीं।"
+},
+"options": [
+{
+"en": "achiral",
+"hi": "achiral"
+},
+{
+"en": "chiral",
+"hi": "chiral"
+},
+{
+"en": "meso",
+"hi": "meso"
+},
+{
+"en": "planar",
+"hi": "planar"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "So far we have used the plane of symmetry as the test for achirality. The full rule involves three symmetry elements. A plane of symmetry (σ) or a centre of symmetry (inversion centre, i) makes a molecule achiral. An axis of symmetry (Cₙ), about which rotation by 360°/n gives an identical structure, is compatible with chirality: a molecule with only a C₂ axis is chiral. (Strictly, the criterion is the absence of any improper rotation axis Sₙ; σ is S₁ and i is S₂.)",
+"hi": "अब तक हमने achirality की जाँच के लिए plane of symmetry use किया है। पूरे नियम में तीन symmetry elements हैं। Plane of symmetry (σ) या centre of symmetry (inversion centre, i) molecule को achiral बनाता है। Axis of symmetry (Cₙ), जिसके चारों ओर 360°/n घुमाने पर identical structure मिलता है, chirality के साथ compatible है: सिर्फ C₂ axis वाला molecule chiral है। (सख्ती से, कसौटी किसी भी improper rotation axis Sₙ का न होना है; σ, S₁ है और i, S₂ है।)"
+},
+{
+"en": "Diketopiperazines, the cyclic dimers of amino acids, show all three possibilities. Cyclo(L-Ala-L-Ala), (S,S), has its two methyls on the same face of the flat ring. It has no plane of symmetry but a C₂ axis through the ring centre, so it is chiral (its enantiomer is the (R,R) dimer of D-alanine). Cyclo(L-Ala-D-Ala), (R,S), has its methyls on opposite faces. It has neither plane nor axis but a centre of symmetry, so it is achiral: a meso compound.",
+"hi": "Diketopiperazines, amino acids के cyclic dimers, तीनों संभावनाएँ दिखाते हैं। Cyclo(L-Ala-L-Ala), (S,S), में दोनों methyls flat ring के एक ही face पर हैं। इसमें कोई plane of symmetry नहीं पर ring centre से होकर C₂ axis है, इसलिए यह chiral है (इसका enantiomer D-alanine का (R,R) dimer है)। Cyclo(L-Ala-D-Ala), (R,S), में methyls उल्टे faces पर हैं। इसमें न plane है न axis पर centre of symmetry है, इसलिए यह achiral है: एक meso compound।"
+},
+{
+"en": "Feist's acid, first made in 1893, was argued over for 60 years. Early NMR (1950s) settled its constitution: no methyl signal, two identical alkene protons (5.60 ppm) and two identical ring CH protons (2.67 ppm), so it is 3-methylenecyclopropane-1,2-dicarboxylic acid. Its stereochemistry followed from symmetry: Feist's acid can be resolved into enantiomers, so it must be the trans isomer, which has a C₂ axis; the cis isomer has a mirror plane and would be meso.",
+"hi": "Feist's acid, पहली बार 1893 में बना, 60 साल तक बहस का विषय रहा। शुरुआती NMR (1950s) ने इसकी constitution तय की: कोई methyl signal नहीं, दो identical alkene protons (5.60 ppm) और दो identical ring CH protons (2.67 ppm), इसलिए यह 3-methylenecyclopropane-1,2-dicarboxylic acid है। इसकी stereochemistry symmetry से निकली: Feist's acid को enantiomers में resolve किया जा सकता है, इसलिए यह trans isomer होना चाहिए, जिसमें C₂ axis है; cis isomer में mirror plane है और वह meso होगा।"
+}
+],
+"fig": "m19_symmetry_elements",
+"key": null,
+"figs": [
+"m19_symmetry_elements"
+]
+},
+{
+"heading": {
+"en": "Chirality without stereogenic centres",
+"hi": "Stereogenic centres के बिना chirality"
+},
+"paras": [
+{
+"en": "Some molecules are chiral even though no atom carries four different groups. In an allene R(H)C=C=C(H)R the two π bonds are perpendicular, so the substituents at one end lie in a plane at right angles to those at the other end; when each end carries two different groups, the allene is chiral (axial chirality). Biaryls with bulky ortho substituents, such as the ligand BINAP, cannot rotate about the aryl–aryl bond at room temperature; their two rings are twisted and the molecule is chiral. Stereoisomers that exist because rotation about a single bond is restricted are called atropisomers. Spiro compounds, whose two rings share one tetrahedral carbon and are therefore perpendicular, can also be chiral, for example spiro[3.3]heptane-2,6-dicarboxylic acid. All of these have a C₂ axis but no plane or centre of symmetry.",
+"hi": "कुछ molecules chiral होते हैं भले ही किसी atom पर चार अलग groups न हों। Allene R(H)C=C=C(H)R में दोनों π bonds perpendicular हैं, इसलिए एक सिरे के substituents, दूसरे सिरे वालों से समकोण पर एक plane में होते हैं; जब हर सिरे पर दो अलग groups हों, तो allene chiral है (axial chirality)। Bulky ortho substituents वाले biaryls, जैसे ligand BINAP, room temperature पर aryl–aryl bond के चारों ओर नहीं घूम सकते; इनके दोनों rings मुड़े हुए हैं और molecule chiral है। Single bond के चारों ओर restricted rotation के कारण मौजूद stereoisomers को atropisomers कहते हैं। Spiro compounds, जिनके दोनों rings एक tetrahedral carbon share करते हैं और इसलिए perpendicular हैं, भी chiral हो सकते हैं, जैसे spiro[3.3]heptane-2,6-dicarboxylic acid। इन सब में C₂ axis है पर कोई plane या centre of symmetry नहीं।"
+}
+],
+"fig": "m18_axial",
+"key": {
+"en": "Plane or centre of symmetry: achiral. Axis only: chiral. Allenes, hindered biaryls (atropisomers) and spiro compounds can be chiral without any stereogenic centre.",
+"hi": "Plane या centre of symmetry: achiral। सिर्फ axis: chiral। Allenes, hindered biaryls (atropisomers) और spiro compounds बिना किसी stereogenic centre के chiral हो सकते हैं।"
+},
+"figs": [
+"m18_axial"
+]
+}
+]
+},
+"ORG-12-09": {
+"examples": [
+{
+"q": {
+"en": "How can a racemic carboxylic acid be resolved?",
+"hi": "Racemic carboxylic acid का resolution कैसे हो सकता है?"
+},
+"steps": [
+{
+"en": "Add an enantiopure amine, e.g. (S)-1-phenylethylamine.",
+"hi": "Enantiopure amine डालिए, जैसे (S)-1-phenylethylamine।"
+},
+{
+"en": "Two diastereomeric salts form, (R)-acid·(S)-amine and (S)-acid·(S)-amine.",
+"hi": "दो diastereomeric salts बनते हैं, (R)-acid·(S)-amine और (S)-acid·(S)-amine।"
+},
+{
+"en": "They differ in solubility; crystallize one, then acidify to free the acid.",
+"hi": "उनकी solubility अलग है; एक को crystallize कीजिए, फिर acid मुक्त करने के लिए acidify कीजिए।"
+}
+],
+"a": {
+"en": "Via diastereomeric salts.",
+"hi": "Diastereomeric salts के ज़रिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a racemic amine be resolved?",
+"hi": "Racemic amine का resolution कैसे हो सकता है?"
+},
+"steps": [
+{
+"en": "Use an enantiopure acid such as (R,R)-tartaric acid.",
+"hi": "(R,R)-tartaric acid जैसा enantiopure acid लीजिए।"
+},
+{
+"en": "Crystallize the less soluble diastereomeric salt.",
+"hi": "कम घुलनशील diastereomeric salt को crystallize कीजिए।"
+},
+{
+"en": "Add base to release the single-enantiomer amine.",
+"hi": "Single-enantiomer amine मुक्त करने के लिए base डालिए।"
+}
+],
+"a": {
+"en": "Tartaric acid salts.",
+"hi": "Tartaric acid salts।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the maximum yield of one enantiomer from a classical resolution?",
+"hi": "Classical resolution से एक enantiomer की अधिकतम yield क्या है?"
+},
+"steps": [
+{
+"en": "The racemate contains only 50% of each enantiomer.",
+"hi": "Racemate में हर enantiomer का सिर्फ़ 50% है।"
+},
+{
+"en": "Resolution separates but does not convert.",
+"hi": "Resolution अलग करता है पर बदलता नहीं।"
+},
+{
+"en": "50%, unless the unwanted enantiomer is racemized and recycled.",
+"hi": "50%, जब तक अनचाहे enantiomer को racemize करके फिर इस्तेमाल न करें।"
+}
+],
+"a": {
+"en": "50%.",
+"hi": "50%।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does chiral HPLC separate enantiomers?",
+"hi": "Chiral HPLC, enantiomers को कैसे अलग करता है?"
+},
+"steps": [
+{
+"en": "The column packing is enantiopure.",
+"hi": "Column packing, enantiopure है।"
+},
+{
+"en": "Each enantiomer forms a transient diastereomeric complex with it.",
+"hi": "हर enantiomer इसके साथ अस्थायी diastereomeric complex बनाता है।"
+},
+{
+"en": "The complexes have different stabilities, so retention times differ.",
+"hi": "Complexes की स्थिरता अलग है, इसलिए retention times अलग हैं।"
+}
+],
+"a": {
+"en": "Transient diastereomeric interactions.",
+"hi": "अस्थायी diastereomeric interactions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Chiral HPLC peaks have areas 95 : 5. What is the ee?",
+"hi": "Chiral HPLC peaks के क्षेत्र 95 : 5 हैं। ee क्या है?"
+},
+"steps": [
+{
+"en": "ee = (95 − 5)/(95 + 5).",
+"hi": "ee = (95 − 5)/(95 + 5)।"
+},
+{
+"en": "= 90/100.",
+"hi": "= 90/100।"
+},
+{
+"en": "90% ee.",
+"hi": "90% ee।"
+}
+],
+"a": {
+"en": "90% ee.",
+"hi": "90% ee।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is chiral chromatography preferred to polarimetry for measuring ee?",
+"hi": "ee मापने के लिए polarimetry से chiral chromatography क्यों बेहतर है?"
+},
+"steps": [
+{
+"en": "It measures the amount of each enantiomer directly.",
+"hi": "यह हर enantiomer की मात्रा सीधे मापता है।"
+},
+{
+"en": "It is not affected by small chiral impurities or concentration errors.",
+"hi": "यह छोटी chiral अशुद्धियों या concentration की गलतियों से प्रभावित नहीं।"
+},
+{
+"en": "It does not need a known value of [α] for the pure enantiomer.",
+"hi": "इसे शुद्ध enantiomer के [α] का ज्ञात मान नहीं चाहिए।"
+}
+],
+"a": {
+"en": "Direct and reliable.",
+"hi": "सीधा और विश्वसनीय।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A racemic carboxylic acid is best resolved by:",
+"hi": "Racemic carboxylic acid को सबसे अच्छा resolve किया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Forming salts with an enantiomerically pure amine gives diastereoisomeric salts that differ in solubility; one crystallizes.",
+"hi": "Enantiomerically pure amine से salts बनाने पर अलग solubility वाले diastereoisomeric salts मिलते हैं; एक crystallize होता है।"
+}
+],
+"why_not": {
+"en": "A–C rely on physical properties that enantiomers share.",
+"hi": "A–C उन physical properties पर निर्भर हैं जो enantiomers में एक जैसी हैं।"
+},
+"options": [
+{
+"en": "fractional distillation",
+"hi": "fractional distillation"
+},
+{
+"en": "recrystallization from ethanol",
+"hi": "recrystallization from ethanol"
+},
+{
+"en": "chromatography on ordinary silica",
+"hi": "chromatography on ordinary silica"
+},
+{
+"en": "salt formation with an enantiomerically pure amine, then crystallization",
+"hi": "salt formation with an enantiomerically pure amine, then crystallization"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A racemic alcohol is esterified with (R)-mandelic acid. The products are:",
+"hi": "एक racemic alcohol को (R)-mandelic acid से esterify किया जाता है। Products हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(R)-alcohol·(R)-acid and (S)-alcohol·(R)-acid esters: diastereoisomers, separable.",
+"hi": "(R)-alcohol·(R)-acid और (S)-alcohol·(R)-acid esters: diastereoisomers, अलग किए जा सकने वाले।"
+}
+],
+"why_not": {
+"en": "B: the acid part is the same enantiomer in both. C: not symmetrical. D: they can be separated.",
+"hi": "B: दोनों में acid भाग एक ही enantiomer है। C: symmetrical नहीं। D: उन्हें अलग किया जा सकता है।"
+},
+"options": [
+{
+"en": "two diastereoisomeric esters",
+"hi": "two diastereoisomeric esters"
+},
+{
+"en": "a pair of enantiomeric esters",
+"hi": "a pair of enantiomeric esters"
+},
+{
+"en": "a single meso ester",
+"hi": "a single meso ester"
+},
+{
+"en": "a racemic ester that cannot be separated",
+"hi": "a racemic ester that cannot be separated"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chiral HPLC can separate enantiomers because:",
+"hi": "Chiral HPLC, enantiomers को अलग कर सकती है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The stationary phase is a single enantiomer, so each analyte enantiomer forms a diastereoisomeric (transient) complex with a different strength of binding.",
+"hi": "Stationary phase एक अकेला enantiomer है, इसलिए हर analyte enantiomer अलग binding strength वाला diastereoisomeric (अस्थायी) complex बनाता है।"
+}
+],
+"why_not": {
+"en": "A: enantiomers have identical polarity. B: irrelevant. D: detection does not separate.",
+"hi": "A: enantiomers की polarity identical है। B: अप्रासंगिक। D: detection अलग नहीं करता।"
+},
+"options": [
+{
+"en": "enantiomers have different polarities",
+"hi": "enantiomers have different polarities"
+},
+{
+"en": "the column is heated",
+"hi": "the column is heated"
+},
+{
+"en": "transient diastereoisomeric interactions with the chiral phase differ in strength",
+"hi": "transient diastereoisomeric interactions with the chiral phase differ in strength"
+},
+{
+"en": "polarized light is used for detection",
+"hi": "polarized light is used for detection"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A classical resolution starts from 20 g of a racemate. What is the maximum mass (g) of the desired single enantiomer that can be obtained, assuming the other is discarded?",
+"hi": "एक classical resolution, 20 g racemate से शुरू होता है। मनचाहे अकेले enantiomer का अधिकतम कितना mass (g) मिल सकता है, यह मानते हुए कि दूसरा फेंक दिया जाता है?"
+},
+"answer": "10",
+"steps": [
+{
+"en": "The racemate contains 50% of each enantiomer: at most 10 g.",
+"hi": "Racemate में हर enantiomer 50% है: अधिकतम 10 g।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A racemic carboxylic acid is usually resolved with:",
+"hi": "Racemic carboxylic acid का resolution आमतौर पर किससे होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An enantiopure base forms separable diastereomeric salts.",
+"hi": "Enantiopure base, अलग किए जा सकने वाले diastereomeric salts बनाता है।"
+}
+],
+"why_not": {
+"en": "A, B: give no diastereomers. D: enantiomers have the same bp.",
+"hi": "A, B: diastereomers नहीं देते। D: enantiomers का bp एक जैसा।"
+},
+"options": [
+{
+"en": "NaOH",
+"hi": "NaOH"
+},
+{
+"en": "a racemic amine",
+"hi": "a racemic amine"
+},
+{
+"en": "an enantiopure amine",
+"hi": "an enantiopure amine"
+},
+{
+"en": "distillation alone",
+"hi": "distillation alone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chiral HPLC gives peak areas 95 : 5. The ee is:",
+"hi": "Chiral HPLC, peak क्षेत्र 95 : 5 देता है। ee है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "95 − 5 = 90%.",
+"hi": "95 − 5 = 90%।"
+}
+],
+"why_not": {
+"en": "B: the major fraction. C, D: no.",
+"hi": "B: major भाग। C, D: नहीं।"
+},
+"options": [
+{
+"en": "90%",
+"hi": "90%"
+},
+{
+"en": "95%",
+"hi": "95%"
+},
+{
+"en": "5%",
+"hi": "5%"
+},
+{
+"en": "47.5%",
+"hi": "47.5%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Without racemizing the unwanted enantiomer, a classical resolution gives at most:",
+"hi": "अनचाहे enantiomer को racemize किए बिना, classical resolution अधिकतम देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Half the racemate is each enantiomer.",
+"hi": "Racemate का आधा, हर enantiomer है।"
+}
+],
+"why_not": {
+"en": "A, B: exceed what is present. C: too low.",
+"hi": "A, B: मौजूद मात्रा से ज़्यादा। C: बहुत कम।"
+},
+"options": [
+{
+"en": "100%",
+"hi": "100%"
+},
+{
+"en": "75%",
+"hi": "75%"
+},
+{
+"en": "25%",
+"hi": "25%"
+},
+{
+"en": "50%",
+"hi": "50%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diastereomeric salts from a resolution are usually separated by:",
+"hi": "Resolution के diastereomeric salts आमतौर पर किससे अलग होते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "They differ in solubility: crystallization.",
+"hi": "उनकी solubility अलग है: crystallization।"
+}
+],
+"why_not": {
+"en": "A, C, D: analytical methods, not separations.",
+"hi": "A, C, D: विश्लेषण के तरीके, अलग करने के नहीं।"
+},
+"options": [
+{
+"en": "polarimetry",
+"hi": "polarimetry"
+},
+{
+"en": "crystallization",
+"hi": "crystallization"
+},
+{
+"en": "measuring rotation",
+"hi": "measuring rotation"
+},
+{
+"en": "mass spectrometry",
+"hi": "mass spectrometry"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Laboratory syntheses from achiral materials give racemates, but enantiomers cannot be separated by distillation, crystallization or ordinary chromatography because their physical properties are identical. Separating them, resolution, requires something that is itself a single enantiomer: a chiral environment in which the two enantiomers behave differently. Nature supplies many cheap, enantiomerically pure compounds for the purpose: amino acids, sugars, tartaric acid, mandelic acid, menthol, and alkaloid bases such as brucine and quinine.",
+"hi": "Achiral materials से lab syntheses, racemates देते हैं, पर enantiomers को distillation, crystallization या साधारण chromatography से अलग नहीं किया जा सकता क्योंकि उनकी physical properties identical हैं। उन्हें अलग करने, resolution, के लिए कुछ ऐसा चाहिए जो खुद एक अकेला enantiomer हो: एक chiral environment जिसमें दोनों enantiomers अलग behave करें। Nature इस काम के लिए कई सस्ते, enantiomerically pure compounds देती है: amino acids, sugars, tartaric acid, mandelic acid, menthol, और brucine और quinine जैसे alkaloid bases।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Via covalent diastereoisomers",
+"hi": "Covalent diastereoisomers से"
+},
+"paras": [
+{
+"en": "React a racemic alcohol (±)-A with an enantiomerically pure acid, for example (R)-mandelic acid, and the products are two diastereoisomeric esters, (R,R) and (S,R). Being diastereoisomers, they have different properties and can be separated by chromatography or crystallization. Hydrolysis of each ester separately then gives the two enantiomers of the alcohol, and the mandelic acid is recovered. In one real example, a racemic amino acid made by the Strecker synthesis was acylated and converted into esters of natural (−)-menthol; one diastereoisomer crystallized, the other stayed in the mother liquors, and hydrolysis gave each enantiomer of the amino acid for biological testing.",
+"hi": "Racemic alcohol (±)-A को enantiomerically pure acid, जैसे (R)-mandelic acid, से react कराइए, और products दो diastereoisomeric esters, (R,R) और (S,R), हैं। Diastereoisomers होने से उनकी properties अलग हैं और उन्हें chromatography या crystallization से अलग किया जा सकता है। फिर हर ester का अलग-अलग hydrolysis, alcohol के दोनों enantiomers देता है, और mandelic acid वापस मिलता है। एक असली example में, Strecker synthesis से बने racemic amino acid को acylate करके natural (−)-menthol के esters में बदला गया; एक diastereoisomer crystallize हुआ, दूसरा mother liquors में रहा, और hydrolysis से biological testing के लिए amino acid का हर enantiomer मिला।"
+}
+],
+"fig": "m20_resolution",
+"key": null,
+"figs": [
+"m20_resolution"
+]
+},
+{
+"heading": {
+"en": "Via diastereoisomeric salts",
+"hi": "Diastereoisomeric salts से"
+},
+"paras": [
+{
+"en": "Salts are often better than covalent derivatives, because they form and break by simple acid–base chemistry. A racemic acid is treated with an enantiomerically pure amine (or a racemic amine with a pure acid such as tartaric acid); the two diastereoisomeric salts differ in solubility, and one crystallizes. Naproxen, an anti-inflammatory 2-arylpropionic acid, is active only as its (S) enantiomer (about 28 times as effective as the (R)). Syntex resolved racemic naproxen with an enantiomerically pure amine derived from glucose: the salt with (S)-naproxen crystallized, the (R) salt stayed in solution, and treating the crystals with base released (S)-naproxen and recovered the amine for reuse. Finding the right resolving agent is often a matter of trial and error.",
+"hi": "Salts अक्सर covalent derivatives से बेहतर हैं, क्योंकि वे simple acid–base chemistry से बनते और टूटते हैं। Racemic acid को enantiomerically pure amine से treat किया जाता है (या racemic amine को tartaric acid जैसे pure acid से); दोनों diastereoisomeric salts की solubility अलग होती है, और एक crystallize होता है। Naproxen, एक anti-inflammatory 2-arylpropionic acid, सिर्फ अपने (S) enantiomer के रूप में active है ((R) से लगभग 28 गुना असरदार)। Syntex ने racemic naproxen को glucose से बने enantiomerically pure amine से resolve किया: (S)-naproxen वाला salt crystallize हुआ, (R) salt solution में रहा, और crystals को base से treat करने पर (S)-naproxen निकला और amine दोबारा use के लिए वापस मिला। सही resolving agent खोजना अक्सर trial and error का मामला है।"
+}
+],
+"fig": "m21_profens",
+"key": null,
+"figs": [
+"m21_profens"
+]
+},
+{
+"heading": {
+"en": "Chiral chromatography",
+"hi": "Chiral chromatography"
+},
+"paras": [
+{
+"en": "Even weak interactions such as hydrogen bonds and van der Waals contacts can distinguish enantiomers if the stationary phase is chiral. Silica bonded to an enantiomerically pure amino-acid derivative (or to a cellulose derivative) holds one enantiomer slightly more strongly, so the two elute at different times. This works for compounds without convenient functional groups for salts or esters; it was used, for example, to separate the enantiomers of an analogue of the tranquillizer Valium, whose (R)-(−) enantiomer eluted first. Chiral HPLC and GC are now the standard methods for measuring ee.",
+"hi": "अगर stationary phase chiral हो, तो hydrogen bonds और van der Waals contacts जैसे कमज़ोर interactions भी enantiomers में अंतर कर सकते हैं। Enantiomerically pure amino-acid derivative (या cellulose derivative) से bonded silica, एक enantiomer को थोड़ा ज़्यादा मज़बूती से पकड़ता है, इसलिए दोनों अलग समय पर elute होते हैं। यह उन compounds के लिए काम करता है जिनमें salts या esters के लिए सुविधाजनक functional groups नहीं; उदाहरण के लिए tranquillizer Valium के एक analogue के enantiomers अलग करने में इसका use हुआ, जिसका (R)-(−) enantiomer पहले elute हुआ। Chiral HPLC और GC अब ee मापने के standard methods हैं।"
+}
+],
+"fig": "m22_chiral_hplc",
+"key": {
+"en": "Resolution needs an enantiomerically pure partner: make separable diastereoisomers (covalent esters or ionic salts), separate, then cleave; or use a chiral stationary phase. A classical resolution gives at most 50% of each enantiomer.",
+"hi": "Resolution को एक enantiomerically pure partner चाहिए: अलग किए जा सकने वाले diastereoisomers बनाइए (covalent esters या ionic salts), अलग कीजिए, फिर तोड़िए; या chiral stationary phase use कीजिए। Classical resolution हर enantiomer का अधिकतम 50% देता है।"
+},
+"figs": [
+"m22_chiral_hplc"
+]
+}
+]
+},
+"ORG-12-10": {
+"examples": [
+{
+"q": {
+"en": "Why do (R)- and (S)-carvone smell different?",
+"hi": "(R)- और (S)-carvone की गंध अलग क्यों है?"
+},
+"steps": [
+{
+"en": "Smell receptors are chiral proteins.",
+"hi": "गंध receptors, chiral proteins हैं।"
+},
+{
+"en": "Each enantiomer binds them differently.",
+"hi": "हर enantiomer इनसे अलग तरह से जुड़ता है।"
+},
+{
+"en": "(R)-carvone smells of spearmint; (S)-carvone of caraway.",
+"hi": "(R)-carvone की गंध spearmint जैसी; (S)-carvone की caraway जैसी।"
+}
+],
+"a": {
+"en": "Chiral receptors.",
+"hi": "Chiral receptors।"
+},
+"mols": [
+[
+"CC(=C)[C@@H]1CC=C(C)C(=O)C1",
+"(R)-carvone"
+]
+]
+},
+{
+"q": {
+"en": "Ibuprofen is sold as a racemate. Why does this work?",
+"hi": "Ibuprofen, racemate के रूप में बिकता है। यह क्यों काम करता है?"
+},
+"steps": [
+{
+"en": "(S)-Ibuprofen is the active anti-inflammatory enantiomer.",
+"hi": "(S)-Ibuprofen, सक्रिय anti-inflammatory enantiomer है।"
+},
+{
+"en": "In the body, an enzyme converts much of the (R) into (S).",
+"hi": "शरीर में एक enzyme, (R) के बड़े भाग को (S) में बदलता है।"
+},
+{
+"en": "So the racemate is effective.",
+"hi": "इसलिए racemate प्रभावी है।"
+}
+],
+"a": {
+"en": "In-body inversion of (R) to (S).",
+"hi": "शरीर में (R) से (S) का उलटना।"
+},
+"mols": [
+[
+"C[C@H](C(=O)O)c1ccc(CC(C)C)cc1",
+"(S)-ibuprofen"
+]
+]
+},
+{
+"q": {
+"en": "Why would a single enantiomer of thalidomide not have prevented its harm?",
+"hi": "Thalidomide का single enantiomer, उसके नुकसान को क्यों नहीं रोकता?"
+},
+"steps": [
+{
+"en": "Its stereocentre carries an acidic C–H next to a carbonyl.",
+"hi": "इसके stereocentre पर carbonyl के पास acidic C–H है।"
+},
+{
+"en": "In the body it racemizes quickly via the enol.",
+"hi": "शरीर में यह enol के ज़रिए जल्दी racemize होता है।"
+},
+{
+"en": "Either enantiomer soon gives both.",
+"hi": "कोई भी enantiomer जल्द ही दोनों देता है।"
+}
+],
+"a": {
+"en": "It racemizes in vivo.",
+"hi": "यह शरीर में racemize होता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why can two enantiomers of a drug have different biological effects?",
+"hi": "किसी drug के दो enantiomers के biological effects अलग क्यों हो सकते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Receptors and enzymes are themselves single enantiomers, so the two drug enantiomers form diastereoisomeric complexes of different stability.",
+"hi": "Receptors और enzymes खुद अकेले enantiomers हैं, इसलिए दोनों drug enantiomers अलग stability वाले diastereoisomeric complexes बनाते हैं।"
+}
+],
+"why_not": {
+"en": "A and D: enantiomers are identical in these. C is not a general rule.",
+"hi": "A और D: इनमें enantiomers identical हैं। C सामान्य नियम नहीं है।"
+},
+"options": [
+{
+"en": "they have different molecular masses",
+"hi": "they have different molecular masses"
+},
+{
+"en": "biological receptors are chiral",
+"hi": "biological receptors are chiral"
+},
+{
+"en": "one enantiomer is always toxic",
+"hi": "one enantiomer is always toxic"
+},
+{
+"en": "they have different solubilities in water",
+"hi": "they have different solubilities in water"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ibuprofen is marketed as a racemate although only (S)-ibuprofen is significantly active. The main reason is that:",
+"hi": "Ibuprofen, racemate के रूप में बिकता है जबकि सिर्फ (S)-ibuprofen काफी active है। मुख्य कारण है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "In the body much of the (R) enantiomer is converted into the active (S) enantiomer, so resolution would add cost for little benefit.",
+"hi": "Body में (R) enantiomer का बड़ा हिस्सा active (S) enantiomer में बदल जाता है, इसलिए resolution कम फायदे के लिए खर्च बढ़ाएगा।"
+}
+],
+"why_not": {
+"en": "A: industrial resolution is common (naproxen). B is false. D: ibuprofen has a stereocentre.",
+"hi": "A: industrial resolution आम है (naproxen)। B गलत है। D: ibuprofen में stereocentre है।"
+},
+"options": [
+{
+"en": "enantiomers cannot be separated industrially",
+"hi": "enantiomers cannot be separated industrially"
+},
+{
+"en": "(R)-ibuprofen is more active",
+"hi": "(R)-ibuprofen is more active"
+},
+{
+"en": "(R)-ibuprofen is largely converted into (S) in the body",
+"hi": "(R)-ibuprofen is largely converted into (S) in the body"
+},
+{
+"en": "ibuprofen is achiral",
+"hi": "ibuprofen is achiral"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "L-Cysteine has the (R) configuration whereas most L-amino acids are (S) because:",
+"hi": "L-Cysteine का (R) configuration है जबकि ज़्यादातर L-amino acids (S) हैं क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CH₂SH is C(S,H,H); S (Z = 16) beats the O of CO₂H (Z = 8) at the first point of difference, so the side chain outranks CO₂H and the label flips although the arrangement is the same.",
+"hi": "CH₂SH, C(S,H,H) है; पहले अंतर पर S (Z = 16), CO₂H के O (Z = 8) को हराता है, इसलिए side chain, CO₂H से ऊँचा है और arrangement एक होते हुए भी label पलट जाता है।"
+}
+],
+"why_not": {
+"en": "B: the arrangement is the same as other L-amino acids. C: rotation is unrelated to R/S. D: natural cysteine is L.",
+"hi": "B: arrangement बाकी L-amino acids जैसी है। C: rotation, R/S से असंबंधित है। D: natural cysteine, L है।"
+},
+"options": [
+{
+"en": "CH₂SH outranks CO₂H in the CIP rules",
+"hi": "CH₂SH outranks CO₂H in the CIP rules"
+},
+{
+"en": "cysteine has the opposite spatial arrangement",
+"hi": "cysteine has the opposite spatial arrangement"
+},
+{
+"en": "sulfur makes cysteine rotate light to the right",
+"hi": "sulfur makes cysteine rotate light to the right"
+},
+{
+"en": "cysteine is a D-amino acid",
+"hi": "cysteine is a D-amino acid"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Syntex resolved racemic naproxen using an enantiomerically pure amine. Outline the steps and explain why a racemic amine would not work.",
+"hi": "Syntex ने racemic naproxen को enantiomerically pure amine से resolve किया। Steps बताइए और समझाइए कि racemic amine क्यों काम नहीं करेगा।"
+},
+"answer": "Form diastereoisomeric salts with the pure amine; crystallize the less soluble (S)-naproxen salt; liberate with base and recycle the amine. A racemic amine gives enantiomeric pairs of salts, so each fraction remains racemic.",
+"steps": [
+{
+"en": "Mix (±)-naproxen with the (pure) amine: two diastereoisomeric salts form; the (S)-naproxen salt is less soluble and crystallizes. Filter, treat with base to release (S)-naproxen (as its sodium salt) and recover the amine.",
+"hi": "(±)-naproxen को (pure) amine से मिलाइए: दो diastereoisomeric salts बनते हैं; (S)-naproxen salt कम soluble है और crystallize होता है। Filter कीजिए, base से treat करके (S)-naproxen (उसके sodium salt के रूप में) निकालिए और amine वापस पाइए।"
+},
+{
+"en": "With a racemic amine, four salts form as two enantiomeric pairs; each diastereoisomer fraction is racemic, so no enantiomeric enrichment of naproxen results.",
+"hi": "Racemic amine से चार salts, दो enantiomeric pairs के रूप में बनते हैं; हर diastereoisomer fraction racemic है, इसलिए naproxen का कोई enantiomeric enrichment नहीं होता।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(R)- and (S)-carvone differ in their:",
+"hi": "(R)- और (S)-carvone किसमें अलग हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Smell: chiral receptors distinguish them.",
+"hi": "गंध: chiral receptors इन्हें पहचानते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: identical for enantiomers.",
+"hi": "A, B, D: enantiomers के लिए एक जैसे।"
+},
+"options": [
+{
+"en": "boiling point",
+"hi": "boiling point"
+},
+{
+"en": "IR spectrum",
+"hi": "IR spectrum"
+},
+{
+"en": "smell",
+"hi": "smell"
+},
+{
+"en": "molecular mass",
+"hi": "molecular mass"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The pharmacologically active enantiomer of ibuprofen is:",
+"hi": "Ibuprofen का pharmacologically सक्रिय enantiomer है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(S)-Ibuprofen.",
+"hi": "(S)-Ibuprofen।"
+}
+],
+"why_not": {
+"en": "B: largely inactive, but converted to (S) in vivo. C, D: no.",
+"hi": "B: ज़्यादातर निष्क्रिय, पर शरीर में (S) में बदलता है। C, D: नहीं।"
+},
+"options": [
+{
+"en": "(S)",
+"hi": "(S)"
+},
+{
+"en": "(R)",
+"hi": "(R)"
+},
+{
+"en": "meso",
+"hi": "meso"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Giving a single enantiomer of thalidomide would not help because:",
+"hi": "Thalidomide का single enantiomer देने से मदद नहीं होती क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "It racemizes in the body.",
+"hi": "यह शरीर में racemize होता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "it is achiral",
+"hi": "it is achiral"
+},
+{
+"en": "both enantiomers are inactive",
+"hi": "both enantiomers are inactive"
+},
+{
+"en": "it is a meso compound",
+"hi": "it is a meso compound"
+},
+{
+"en": "it racemizes in the body",
+"hi": "it racemizes in the body"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Enzymes can distinguish enantiomers because:",
+"hi": "Enzymes, enantiomers को पहचान सकते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Enzymes are themselves chiral.",
+"hi": "Enzymes खुद chiral हैं।"
+}
+],
+"why_not": {
+"en": "A, C: identical for enantiomers. D: no.",
+"hi": "A, C: enantiomers के लिए एक जैसे। D: नहीं।"
+},
+"options": [
+{
+"en": "enantiomers have different masses",
+"hi": "enantiomers have different masses"
+},
+{
+"en": "enzymes are chiral",
+"hi": "enzymes are chiral"
+},
+{
+"en": "enantiomers have different bp",
+"hi": "enantiomers have different bp"
+},
+{
+"en": "enzymes measure rotation",
+"hi": "enzymes measure rotation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Enantiomers behave identically except in a chiral environment, and living systems are thoroughly chiral. Proteins are built from L-amino acids (all (S) except cysteine, which is (R) only because of the CIP priority of sulfur), nucleic acids contain D-ribose or D-deoxyribose, and enzymes and receptors are therefore single enantiomers. A chiral drug meets its receptor rather as a hand meets a glove: one enantiomer may fit well, the other poorly or in a different way.",
+"hi": "Enantiomers, chiral environment को छोड़कर, एक जैसे behave करते हैं, और living systems पूरी तरह chiral हैं। Proteins, L-amino acids से बने हैं (सब (S) सिवाय cysteine के, जो सिर्फ sulfur की CIP priority के कारण (R) है), nucleic acids में D-ribose या D-deoxyribose है, और इसलिए enzymes और receptors अकेले enantiomers हैं। Chiral drug अपने receptor से वैसे मिलता है जैसे हाथ दस्ताने से: एक enantiomer अच्छी तरह fit हो सकता है, दूसरा कमज़ोर या अलग तरह से।"
+},
+{
+"en": "Our senses are chiral detectors too. (R)-Carvone smells of spearmint and (S)-carvone of caraway; (R)-limonene smells of oranges. Taste receptors distinguish enantiomers of some amino acids. Because regulators require each enantiomer of a new chiral drug to be tested, most new chiral drugs are developed as single enantiomers, made by resolution or, increasingly, by asymmetric synthesis (ORG-37).",
+"hi": "हमारी इंद्रियाँ भी chiral detectors हैं। (R)-Carvone से spearmint और (S)-carvone से caraway (शाहजीरा) की गंध आती है; (R)-limonene से संतरे की। Taste receptors कुछ amino acids के enantiomers में अंतर करते हैं। क्योंकि regulators हर नए chiral drug के हर enantiomer की जाँच माँगते हैं, ज़्यादातर नए chiral drugs अकेले enantiomers के रूप में develop होते हैं, resolution से या, बढ़ते हुए, asymmetric synthesis (ORG-37) से बनाए जाते हैं।"
+}
+],
+"fig": "m23_drug_enantiomers",
+"key": null,
+"figs": [
+"m23_drug_enantiomers"
+]
+},
+{
+"heading": {
+"en": "Why one hand?",
+"hi": "एक ही हाथ क्यों?"
+},
+"paras": [
+{
+"en": "Why life uses L-amino acids and D-sugars, rather than the mirror-image set, is still debated. A homochiral system is simpler than a racemic one (a protein built from racemic amino acids would be a vast mixture of diastereoisomers), so once one hand gained a small advantage it would have been amplified. Suggested sources of that first imbalance include chiral mineral surfaces, circularly polarized light in star-forming regions, and simple chance followed by amplification.",
+"hi": "Life, mirror-image set के बजाय L-amino acids और D-sugars क्यों use करती है, इस पर अब भी बहस है। Homochiral system, racemic system से सरल है (racemic amino acids से बना protein, diastereoisomers का एक विशाल mixture होगा), इसलिए एक हाथ को छोटा सा फायदा मिलते ही वह बढ़ गया होगा। उस पहले असंतुलन के सुझाए गए स्रोतों में chiral mineral surfaces, star-forming regions में circularly polarized light, और amplification के बाद simple chance शामिल हैं।"
+}
+],
+"fig": null,
+"key": {
+"en": "Biological receptors and enzymes are single enantiomers, so the two enantiomers of a chiral drug can differ in potency, in activity or in toxicity. Single-enantiomer drugs are now the norm unless the enantiomers interconvert in the body.",
+"hi": "Biological receptors और enzymes अकेले enantiomers हैं, इसलिए chiral drug के दोनों enantiomers, potency, activity या toxicity में अलग हो सकते हैं। Single-enantiomer drugs अब सामान्य हैं जब तक enantiomers, body में आपस में न बदलें।"
+}
+}
+]
+}
+}
+}

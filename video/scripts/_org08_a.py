@@ -15,7 +15,7 @@ def _recap(rows):
     return recap(S("Remember", "याद रखिए"), [(a, b, c, COL[i], d, e) for i, (a, b, c, d, e) in enumerate(rows)])
 
 def _ex(n, q, steps, ans, mols=None):
-    names = {1: ("Example one.", "उदाहरण एक।"), 2: ("Example two.", "उदाहरण दो।"), 3: ("Example three.", "उदाहरण तीन।")}
+    names = {1: ("Example one.", "उदाहरण एक।"), 2: ("Example two.", "उदाहरण दो।"), 3: ("Example three.", "उदाहरण तीन।"), 4: ("Example four.", "उदाहरण चार।"), 5: ("Example five.", "उदाहरण पाँच।")}
     return example(S(*q), S(*names[n]), steps, ans, mols=mols)
 
 def _o(*pairs):
