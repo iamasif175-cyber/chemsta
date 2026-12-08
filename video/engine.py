@@ -183,6 +183,8 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .fig{position:absolute;left:40px;top:150px;width:700px;height:440px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:18px}
 .fig svg{width:100%;height:100%}
 .fig.wide{width:1200px;height:345px;padding:10px 24px}
+.fig.tall{left:30px;top:136px;width:780px;height:480px;padding:10px}
+.side.tall{left:830px}
 .side.row .pt,.side.row .eqn{flex:1 1 30%;font-size:22px}
 .side{position:absolute;left:770px;right:40px;top:150px;display:flex;flex-direction:column;gap:14px}
 .pt{background:#fff;border-radius:14px;padding:14px 18px;font-size:23px;line-height:1.3;border-left:6px solid #9C36B5;box-shadow:0 1px 0 #E3E0EA}
@@ -251,12 +253,18 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
             svg = open(sc["fig"]).read()
             fb = sc.get("fig_beats", (0, 1))           # beat that builds the structure, beat that draws arrows
             t0 = starts[fb[0]] + 0.1
-            ta = starts[fb[1]] + 0.4 if fb[1] is not None else 1e6
             span = max(1.2, min(durs[fb[0]] * 0.8, 3.5))
-            wide = " wide" if sc.get("wide") else ""
+            ta = starts[fb[1]] + 0.4 if fb[1] is not None else t0 + span + 0.3   # no arrow beat: draw arrows once the figure is built
+            is_wide = bool(sc.get("wide"))
+            mvb = re.search(r'viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)', svg[:2000])
+            if is_wide and mvb and float(mvb.group(1)) / max(float(mvb.group(2)), 1) < 1.9:
+                is_wide = False                           # squarish figures (cycles, plates) get the big side-by-side panel
+                wide = " tall"
+            else:
+                wide = " wide" if is_wide else ""
             b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
-            side = 'style="left:40px;right:40px;top:512px;flex-direction:row;flex-wrap:wrap"' if sc.get("wide") else ""
-            b.append(f'<div class="side{" row" if sc.get("wide") else ""}" {side}>')
+            side = 'style="left:40px;right:40px;top:512px;flex-direction:row;flex-wrap:wrap"' if is_wide else ""
+            b.append(f'<div class="side{" row" if is_wide else ""}{" tall" if wide == " tall" else ""}" {side}>')
         else:
             b.append('<div class="below">')
         for i, beat in enumerate(sc["beats"]):
