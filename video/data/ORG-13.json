@@ -1,0 +1,4726 @@
+{
+"chapter": "ORG-13",
+"topics": {
+"ORG-13-01": {
+"examples": [
+{
+"q": {
+"en": "Are the staggered and eclipsed forms of ethane different compounds?",
+"hi": "क्या ethane के staggered और eclipsed रूप अलग compounds हैं?"
+},
+"steps": [
+{
+"en": "They differ only by rotation about the C–C σ bond.",
+"hi": "वे सिर्फ़ C–C σ bond के चारों ओर rotation से अलग हैं।"
+},
+{
+"en": "No bond is broken to interconvert them.",
+"hi": "इन्हें बदलने के लिए कोई bond नहीं टूटता।"
+},
+{
+"en": "They are conformations of one compound.",
+"hi": "वे एक ही compound के conformations हैं।"
+}
+],
+"a": {
+"en": "No: conformations.",
+"hi": "नहीं: conformations।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Are cis- and trans-but-2-ene conformations or configurations?",
+"hi": "cis- और trans-but-2-ene, conformations हैं या configurations?"
+},
+"steps": [
+{
+"en": "Interconverting them needs rotation about C=C.",
+"hi": "इन्हें बदलने के लिए C=C के चारों ओर rotation चाहिए।"
+},
+{
+"en": "That means breaking the π bond (about 260 kJ mol⁻¹).",
+"hi": "मतलब π bond तोड़ना (लगभग 260 kJ mol⁻¹)।"
+},
+{
+"en": "So they are configurations: separate, isolable isomers.",
+"hi": "इसलिए वे configurations हैं: अलग, isolate होने वाले isomers।"
+}
+],
+"a": {
+"en": "Configurations.",
+"hi": "Configurations।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Are the two chair forms of methylcyclohexane conformers or isomers?",
+"hi": "Methylcyclohexane के दो chair रूप conformers हैं या isomers?"
+},
+"steps": [
+{
+"en": "Ring inversion interconverts them by bond rotations only.",
+"hi": "Ring inversion इन्हें सिर्फ़ bond rotations से बदलता है।"
+},
+{
+"en": "The barrier is about 43 kJ mol⁻¹, crossed about 10⁵ times a second.",
+"hi": "Barrier लगभग 43 kJ mol⁻¹ है, जो सेकंड में लगभग 10⁵ बार पार होता है।"
+},
+{
+"en": "They are conformers of one compound.",
+"hi": "वे एक compound के conformers हैं।"
+}
+],
+"a": {
+"en": "Conformers.",
+"hi": "Conformers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Estimate the C–C rotation rate in ethane (barrier 12 kJ mol⁻¹) at 25 °C.",
+"hi": "25 °C पर ethane (barrier 12 kJ mol⁻¹) में C–C rotation दर का अनुमान लगाइए।"
+},
+"steps": [
+{
+"en": "Rule: 73 kJ mol⁻¹ ≈ 1 s⁻¹; each 6 kJ mol⁻¹ less is ×10.",
+"hi": "नियम: 73 kJ mol⁻¹ ≈ 1 s⁻¹; हर 6 kJ mol⁻¹ कम होने पर ×10।"
+},
+{
+"en": "73 − 12 = 61 kJ mol⁻¹ ≈ 10 steps of 6.",
+"hi": "73 − 12 = 61 kJ mol⁻¹ ≈ 6 के 10 कदम।"
+},
+{
+"en": "Rate ≈ 10¹⁰ s⁻¹.",
+"hi": "दर ≈ 10¹⁰ s⁻¹।"
+}
+],
+"a": {
+"en": "About 10¹⁰ per second.",
+"hi": "लगभग 10¹⁰ प्रति सेकंड।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does DMF show two N–CH₃ signals in its ¹H NMR spectrum at 25 °C?",
+"hi": "25 °C पर DMF के ¹H NMR में दो N–CH₃ signals क्यों दिखते हैं?"
+},
+"steps": [
+{
+"en": "The C–N bond has partial double-bond character.",
+"hi": "C–N bond में आंशिक double-bond character है।"
+},
+{
+"en": "Its rotation barrier is about 85 kJ mol⁻¹.",
+"hi": "इसका rotation barrier लगभग 85 kJ mol⁻¹ है।"
+},
+{
+"en": "Rotation is slower than the NMR timescale (needs > ~55 kJ mol⁻¹), so the methyls are seen separately.",
+"hi": "Rotation, NMR timescale से धीमा है (> ~55 kJ mol⁻¹ चाहिए), इसलिए methyls अलग दिखते हैं।"
+}
+],
+"a": {
+"en": "Slow rotation on the NMR timescale.",
+"hi": "NMR timescale पर धीमा rotation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What barrier is needed for two conformers to be isolated at 25 °C?",
+"hi": "25 °C पर दो conformers को isolate करने के लिए कितना barrier चाहिए?"
+},
+"steps": [
+{
+"en": "Separation takes hours.",
+"hi": "अलग करने में घंटे लगते हैं।"
+},
+{
+"en": "A half-life of hours needs a rate of about 10⁻⁴–10⁻⁵ s⁻¹.",
+"hi": "घंटों की half-life के लिए दर लगभग 10⁻⁴–10⁻⁵ s⁻¹ चाहिए।"
+},
+{
+"en": "By the rule that is about 100 kJ mol⁻¹.",
+"hi": "नियम से यह लगभग 100 kJ mol⁻¹ है।"
+}
+],
+"a": {
+"en": "About 100 kJ mol⁻¹.",
+"hi": "लगभग 100 kJ mol⁻¹।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair are conformations of one compound rather than different stereoisomers?",
+"hi": "कौन-सा pair अलग stereoisomers नहीं, बल्कि एक compound के conformations हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti and gauche butane differ only by rotation about C2–C3; no bond is broken.",
+"hi": "Anti और gauche butane सिर्फ C2–C3 के चारों ओर rotation से अलग हैं; कोई bond नहीं टूटता।"
+}
+],
+"why_not": {
+"en": "A, B and D all require a bond to be broken to interconvert: they are configurations.",
+"hi": "A, B और D सभी को आपस में बदलने के लिए bond तोड़ना पड़ता है: ये configurations हैं।"
+},
+"options": [
+{
+"en": "cis- and trans-but-2-ene",
+"hi": "cis- and trans-but-2-ene"
+},
+{
+"en": "(R)- and (S)-butan-2-ol",
+"hi": "(R)- and (S)-butan-2-ol"
+},
+{
+"en": "anti and gauche butane",
+"hi": "anti and gauche butane"
+},
+{
+"en": "cis- and trans-1,2-dimethylcyclohexane",
+"hi": "cis- and trans-1,2-dimethylcyclohexane"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using the rule '73 kJ mol⁻¹ ≈ 1 s⁻¹ at 25 °C, ×10 per 6 kJ mol⁻¹', estimate the rotation rate (s⁻¹) for a barrier of 79 kJ mol⁻¹.",
+"hi": "'25 °C पर 73 kJ mol⁻¹ ≈ 1 s⁻¹, हर 6 kJ mol⁻¹ पर ×10' नियम से, 79 kJ mol⁻¹ barrier के लिए rotation rate (s⁻¹) का अनुमान लगाइए।"
+},
+"answer": "0.1",
+"steps": [
+{
+"en": "79 is 6 kJ mol⁻¹ above 73, so the rate is ten times slower: about 0.1 s⁻¹.",
+"hi": "79, 73 से 6 kJ mol⁻¹ ऊपर है, इसलिए rate दस गुना धीमा: लगभग 0.1 s⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): At 25 °C the two N-methyl groups of DMF give separate ¹H NMR signals.\nReason (R): Partial C=N double-bond character makes C–N rotation slow on the NMR timescale.",
+"hi": "Assertion (A): 25 °C पर DMF के दोनों N-methyl groups अलग ¹H NMR signals देते हैं।\nReason (R): Partial C=N double-bond character, C–N rotation को NMR timescale पर धीमा बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The amide barrier (80–85 kJ mol⁻¹) gives k well below 1000 s⁻¹, so the cis and trans methyls are seen separately. R explains A.",
+"hi": "Amide barrier (80–85 kJ mol⁻¹) से k, 1000 s⁻¹ से काफी कम है, इसलिए cis और trans methyls अलग दिखते हैं। R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "Both statements are true and causally linked.",
+"hi": "दोनों statements सही हैं और कारण से जुड़े हैं।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Roughly what minimum barrier is needed for two conformers to be isolable as separate compounds at room temperature?",
+"hi": "Room temperature पर दो conformers को अलग compounds के रूप में isolate करने के लिए लगभग कितना न्यूनतम barrier चाहिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "At about 100 kJ mol⁻¹ the half-life at 25 °C reaches hours, long enough to separate and handle the forms.",
+"hi": "लगभग 100 kJ mol⁻¹ पर 25 °C पर half-life घंटों तक पहुँचती है, जो forms को अलग करने और संभालने के लिए पर्याप्त है।"
+}
+],
+"why_not": {
+"en": "A: interconversion ≈ 10¹⁰ s⁻¹. B: just enough for NMR. C: about 1 s⁻¹, still far too fast to isolate.",
+"hi": "A: interconversion ≈ 10¹⁰ s⁻¹। B: सिर्फ NMR के लिए पर्याप्त। C: लगभग 1 s⁻¹, isolate करने के लिए अब भी बहुत तेज़।"
+},
+"options": [
+{
+"en": "about 20 kJ mol⁻¹",
+"hi": "about 20 kJ mol⁻¹"
+},
+{
+"en": "about 55 kJ mol⁻¹",
+"hi": "about 55 kJ mol⁻¹"
+},
+{
+"en": "about 73 kJ mol⁻¹",
+"hi": "about 73 kJ mol⁻¹"
+},
+{
+"en": "about 100 kJ mol⁻¹",
+"hi": "about 100 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two chair forms of chlorocyclohexane (Cl axial and Cl equatorial) are:",
+"hi": "Chlorocyclohexane के दो chair रूप (Cl axial और Cl equatorial) हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "They interconvert by ring inversion, without breaking bonds.",
+"hi": "वे bonds तोड़े बिना ring inversion से बदलते हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: need different bonding or bond breaking.",
+"hi": "B, C, D: अलग bonding या bond तोड़ना चाहिए।"
+},
+"options": [
+{
+"en": "conformers",
+"hi": "conformers"
+},
+{
+"en": "enantiomers",
+"hi": "enantiomers"
+},
+{
+"en": "constitutional isomers",
+"hi": "constitutional isomers"
+},
+{
+"en": "configurational diastereoisomers",
+"hi": "configurational diastereoisomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A rotation barrier of 43 kJ mol⁻¹ corresponds at 25 °C to a rate of about:",
+"hi": "43 kJ mol⁻¹ का rotation barrier, 25 °C पर लगभग किस दर के बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "73 − 43 = 30 = 5 steps of 6 → 10⁵ s⁻¹.",
+"hi": "73 − 43 = 30 = 6 के 5 कदम → 10⁵ s⁻¹।"
+}
+],
+"why_not": {
+"en": "A: for 73 kJ. B: too slow. D: for about 12 kJ.",
+"hi": "A: 73 kJ के लिए। B: बहुत धीमा। D: लगभग 12 kJ के लिए।"
+},
+"options": [
+{
+"en": "1 s⁻¹",
+"hi": "1 s⁻¹"
+},
+{
+"en": "10² s⁻¹",
+"hi": "10² s⁻¹"
+},
+{
+"en": "10⁵ s⁻¹",
+"hi": "10⁵ s⁻¹"
+},
+{
+"en": "10¹⁰ s⁻¹",
+"hi": "10¹⁰ s⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which rotation is slowest at room temperature?",
+"hi": "Room temperature पर कौन सा rotation सबसे धीमा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C=C rotation needs the π bond broken (≈ 260 kJ mol⁻¹).",
+"hi": "C=C rotation के लिए π bond टूटना चाहिए (≈ 260 kJ mol⁻¹)।"
+}
+],
+"why_not": {
+"en": "A, C, D: much lower barriers.",
+"hi": "A, C, D: बहुत कम barriers।"
+},
+"options": [
+{
+"en": "ethane C–C",
+"hi": "ethane C–C"
+},
+{
+"en": "but-2-ene C=C",
+"hi": "but-2-ene C=C"
+},
+{
+"en": "DMF C–N",
+"hi": "DMF C–N"
+},
+{
+"en": "cyclohexane ring flip",
+"hi": "cyclohexane ring flip"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Configurational isomers differ from conformers because they:",
+"hi": "Configurational isomers, conformers से अलग हैं क्योंकि वे:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Interconvert only when a bond is broken.",
+"hi": "सिर्फ़ bond टूटने पर बदलते हैं।"
+}
+],
+"why_not": {
+"en": "A: constitutional. B, C: not necessarily.",
+"hi": "A: constitutional। B, C: ज़रूरी नहीं।"
+},
+"options": [
+{
+"en": "have different formulas",
+"hi": "have different formulas"
+},
+{
+"en": "always rotate light",
+"hi": "always rotate light"
+},
+{
+"en": "are always enantiomers",
+"hi": "are always enantiomers"
+},
+{
+"en": "interconvert only if a bond is broken",
+"hi": "interconvert only if a bond is broken"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Shapes that interconvert simply by rotation about single bonds are conformations of one compound. Shapes that can only interconvert by breaking a bond are different configurations: stereoisomers (ORG-12). This is why there is no 'rotation' about a C=C double bond at room temperature: rotating it would break the π bond, so E and Z alkenes are configurations, not conformations.",
+"hi": "जो shapes सिर्फ single bonds के चारों ओर rotation से आपस में बदलते हैं, वे एक compound के conformations हैं। जो shapes सिर्फ bond तोड़कर आपस में बदल सकते हैं, वे अलग configurations हैं: stereoisomers (ORG-12)। इसीलिए room temperature पर C=C double bond के चारों ओर कोई 'rotation' नहीं होता: इसे घुमाने से π bond टूटेगा, इसलिए E और Z alkenes, configurations हैं, conformations नहीं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Barriers decide how fast shapes change",
+"hi": "Barriers तय करते हैं कि shapes कितनी तेज़ी से बदलते हैं"
+},
+"paras": [
+{
+"en": "Rotation about a single bond is not completely free: there is an energy barrier, and its size decides the rate (ORG-11). At 25 °C a barrier of about 73 kJ mol⁻¹ allows roughly one rotation per second, and each additional 6 kJ mol⁻¹ slows rotation tenfold. Ethane's barrier is only 12 kJ mol⁻¹, so its CH₃ groups spin some 10¹⁰–10¹¹ times a second. The C2–C3 bond of butadiene has about 30 kJ mol⁻¹, slightly raised by conjugation. The C–N bond of an amide such as DMF has a large barrier (80–85 kJ mol⁻¹) because of its partial double-bond character, so it rotates only about once every few seconds. A true C=C bond has about 260 kJ mol⁻¹: no rotation at all.",
+"hi": "Single bond के चारों ओर rotation पूरी तरह आज़ाद नहीं: एक energy barrier होता है, और उसका आकार rate तय करता है (ORG-11)। 25 °C पर लगभग 73 kJ mol⁻¹ का barrier, लगभग एक rotation प्रति second की अनुमति देता है, और हर अतिरिक्त 6 kJ mol⁻¹, rotation को दस गुना धीमा करता है। Ethane का barrier सिर्फ 12 kJ mol⁻¹ है, इसलिए इसके CH₃ groups लगभग 10¹⁰–10¹¹ बार प्रति second घूमते हैं। Butadiene के C2–C3 bond का लगभग 30 kJ mol⁻¹ है, conjugation से थोड़ा बढ़ा। DMF जैसे amide के C–N bond का barrier बड़ा है (80–85 kJ mol⁻¹) क्योंकि उसमें partial double-bond character है, इसलिए यह कुछ seconds में लगभग एक बार ही घूमता है। सच्चे C=C bond का लगभग 260 kJ mol⁻¹ है: बिल्कुल rotation नहीं।"
+}
+],
+"fig": "n01_barriers",
+"key": {
+"en": "Conformations interconvert by rotation without breaking bonds; configurations do not. The rotation barrier sets the timescale: ≈ 73 kJ mol⁻¹ ↔ 1 s⁻¹ at 25 °C, ×10 per 6 kJ mol⁻¹.",
+"hi": "Conformations, bonds तोड़े बिना rotation से आपस में बदलते हैं; configurations नहीं। Rotation barrier, timescale तय करता है: 25 °C पर ≈ 73 kJ mol⁻¹ ↔ 1 s⁻¹, हर 6 kJ mol⁻¹ पर ×10।"
+},
+"figs": [
+"n01_barriers"
+]
+}
+]
+},
+"ORG-13-02": {
+"examples": [
+{
+"q": {
+"en": "What are the H–C–C–H dihedral angles in staggered ethane?",
+"hi": "Staggered ethane में H–C–C–H dihedral angles क्या हैं?"
+},
+"steps": [
+{
+"en": "In the Newman projection the back C–H bonds sit between the front ones.",
+"hi": "Newman projection में पीछे के C–H bonds, आगे वालों के बीच हैं।"
+},
+{
+"en": "Neighbouring bonds are 60° apart.",
+"hi": "पड़ोसी bonds 60° दूर हैं।"
+},
+{
+"en": "Each front H has dihedrals of 60°, 180° and 300° (−60°) to the back H atoms.",
+"hi": "हर आगे वाले H के पीछे के H से dihedrals 60°, 180° और 300° (−60°) हैं।"
+}
+],
+"a": {
+"en": "60°, 180°, 300°.",
+"hi": "60°, 180°, 300°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many eclipsed and staggered conformations does ethane pass through per full turn?",
+"hi": "एक पूरे चक्कर में ethane कितने eclipsed और staggered conformations से गुज़रता है?"
+},
+"steps": [
+{
+"en": "The energy repeats every 120° because each carbon has three identical H atoms.",
+"hi": "Energy हर 120° पर दोहराती है क्योंकि हर carbon पर तीन समान H हैं।"
+},
+{
+"en": "360/120 = 3.",
+"hi": "360/120 = 3।"
+},
+{
+"en": "Three eclipsed maxima and three staggered minima, all equivalent.",
+"hi": "तीन eclipsed maxima और तीन staggered minima, सभी समान।"
+}
+],
+"a": {
+"en": "Three of each.",
+"hi": "हर एक के तीन।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare Newman and sawhorse projections.",
+"hi": "Newman और sawhorse projections की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "Newman: look straight down the C–C bond; the front carbon is a point, the back one a circle.",
+"hi": "Newman: C–C bond के ठीक साथ देखिए; आगे का carbon बिंदु, पीछे का वृत्त।"
+},
+{
+"en": "Sawhorse: view the bond at an angle, both carbons drawn.",
+"hi": "Sawhorse: bond को कोण से देखिए, दोनों carbons बने।"
+},
+{
+"en": "Both show the same dihedral angles.",
+"hi": "दोनों वही dihedral angles दिखाते हैं।"
+}
+],
+"a": {
+"en": "Two views of the same shape.",
+"hi": "एक ही आकार के दो दृश्य।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Each H/H eclipsing costs about 4 kJ mol⁻¹. Account for ethane's 12 kJ mol⁻¹ barrier.",
+"hi": "हर H/H eclipsing लगभग 4 kJ mol⁻¹ का है। Ethane के 12 kJ mol⁻¹ barrier को समझाइए।"
+},
+"steps": [
+{
+"en": "In eclipsed ethane there are three H/H eclipsings.",
+"hi": "Eclipsed ethane में तीन H/H eclipsings हैं।"
+},
+{
+"en": "3 × 4 = 12 kJ mol⁻¹.",
+"hi": "3 × 4 = 12 kJ mol⁻¹।"
+},
+{
+"en": "This matches the measured barrier.",
+"hi": "यह मापे गए barrier से मेल खाता है।"
+}
+],
+"a": {
+"en": "3 × 4 = 12 kJ mol⁻¹.",
+"hi": "3 × 4 = 12 kJ mol⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is staggered ethane more stable, beyond simple repulsion?",
+"hi": "साधारण repulsion के अलावा, staggered ethane ज़्यादा स्थिर क्यों है?"
+},
+"steps": [
+{
+"en": "In the staggered form each C–H bond is anti-periplanar to a C–H on the other carbon.",
+"hi": "Staggered रूप में हर C–H bond, दूसरे carbon के C–H के anti-periplanar है।"
+},
+{
+"en": "The filled σ(C–H) orbital can donate into the empty σ*(C–H).",
+"hi": "भरा हुआ σ(C–H) orbital, खाली σ*(C–H) में donate कर सकता है।"
+},
+{
+"en": "This hyperconjugation is lost when eclipsed.",
+"hi": "Eclipsed होने पर यह hyperconjugation खो जाता है।"
+}
+],
+"a": {
+"en": "σ → σ* donation.",
+"hi": "σ → σ* donation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Propane's C–C rotation barrier is about 14 kJ mol⁻¹. Why higher than ethane?",
+"hi": "Propane का C–C rotation barrier लगभग 14 kJ mol⁻¹ है। Ethane से ज़्यादा क्यों?"
+},
+"steps": [
+{
+"en": "Eclipsed propane has two H/H and one CH₃/H eclipsing.",
+"hi": "Eclipsed propane में दो H/H और एक CH₃/H eclipsing हैं।"
+},
+{
+"en": "CH₃/H costs about 6 kJ mol⁻¹: 4 + 4 + 6 = 14.",
+"hi": "CH₃/H लगभग 6 kJ mol⁻¹: 4 + 4 + 6 = 14।"
+},
+{
+"en": "The bigger methyl adds strain.",
+"hi": "बड़ा methyl strain बढ़ाता है।"
+}
+],
+"a": {
+"en": "One CH₃/H eclipsing.",
+"hi": "एक CH₃/H eclipsing।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a Newman projection of eclipsed ethane, the dihedral angle between a front C–H and the C–H directly behind it is:",
+"hi": "Eclipsed ethane के Newman projection में सामने के C–H और ठीक पीछे वाले C–H के बीच dihedral angle है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Eclipsed bonds lie one behind the other: θ = 0°.",
+"hi": "Eclipsed bonds एक के पीछे एक होते हैं: θ = 0°।"
+}
+],
+"why_not": {
+"en": "60° and 180° are staggered relationships; 120° is between eclipsed bonds of different pairs.",
+"hi": "60° और 180° staggered संबंध हैं; 120°, अलग pairs के eclipsed bonds के बीच है।"
+},
+"options": [
+{
+"en": "0°",
+"hi": "0°"
+},
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "120°",
+"hi": "120°"
+},
+{
+"en": "180°",
+"hi": "180°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The barrier to rotation about the C–C bond of ethane is about:",
+"hi": "Ethane के C–C bond के चारों ओर rotation का barrier लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three H/H eclipsing interactions of ≈ 4 kJ mol⁻¹ each: 12 kJ mol⁻¹.",
+"hi": "≈ 4 kJ mol⁻¹ वाले तीन H/H eclipsing interactions: 12 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: gauche butane. C: cyclohexane boat. D: cyclohexane ring inversion.",
+"hi": "A: gauche butane। C: cyclohexane boat। D: cyclohexane ring inversion।"
+},
+"options": [
+{
+"en": "3.8 kJ mol⁻¹",
+"hi": "3.8 kJ mol⁻¹"
+},
+{
+"en": "12 kJ mol⁻¹",
+"hi": "12 kJ mol⁻¹"
+},
+{
+"en": "25 kJ mol⁻¹",
+"hi": "25 kJ mol⁻¹"
+},
+{
+"en": "43 kJ mol⁻¹",
+"hi": "43 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Staggered ethane is lower in energy than eclipsed ethane.\nReason (R): In the staggered form each C–H bond is anti-periplanar to a C–H bond on the other carbon, allowing σ(C–H) → σ*(C–H) donation.",
+"hi": "Assertion (A): Staggered ethane की energy, eclipsed ethane से कम है।\nReason (R): Staggered form में हर C–H bond, दूसरे carbon के एक C–H bond से anti-periplanar है, जिससे σ(C–H) → σ*(C–H) donation होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; this hyperconjugation (with reduced repulsion between filled bonds) is a recognized cause of the preference.",
+"hi": "दोनों सही; यह hyperconjugation (filled bonds के बीच कम repulsion के साथ) इस पसंद का मान्य कारण है।"
+}
+],
+"why_not": {
+"en": "R gives a genuine reason for A.",
+"hi": "R, A का असली कारण देता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Draw Newman projections of staggered and eclipsed ethane, sketch the energy against dihedral angle from 0° to 360°, and explain the origin of the energy difference.",
+"hi": "Staggered और eclipsed ethane के Newman projections बनाइए, 0° से 360° तक dihedral angle के against energy sketch कीजिए, और energy अंतर का कारण समझाइए।"
+},
+"answer": "Three equal maxima (eclipsed, 12 kJ mol⁻¹) and three minima (staggered) per turn; torsional strain from bond–bond repulsion and loss of σ(C–H) → σ*(C–H) donation.",
+"steps": [
+{
+"en": "Staggered: back bonds midway between front bonds (θ = 60°); eclipsed: directly behind (θ = 0°, drawn slightly offset).",
+"hi": "Staggered: पीछे के bonds, सामने के bonds के बीच (θ = 60°); eclipsed: ठीक पीछे (θ = 0°, थोड़ा हटाकर बनाया)।"
+},
+{
+"en": "A cosine-like curve: maxima (12 kJ mol⁻¹) at 0°, 120°, 240°; minima at 60°, 180°, 300°. Cause: filled-orbital repulsion in the eclipsed form and σ → σ* stabilization in the staggered form.",
+"hi": "Cosine जैसी curve: 0°, 120°, 240° पर maxima (12 kJ mol⁻¹); 60°, 180°, 300° पर minima। कारण: eclipsed form में filled-orbital repulsion और staggered form में σ → σ* stabilization।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 12 kJ mol⁻¹ barrier in ethane arises mainly from:",
+"hi": "Ethane में 12 kJ mol⁻¹ barrier मुख्यतः किससे है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Torsional strain: three H/H eclipsings.",
+"hi": "Torsional strain: तीन H/H eclipsings।"
+}
+],
+"why_not": {
+"en": "A: angles are normal. B, D: not the cause.",
+"hi": "A: angles सामान्य। B, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "angle strain",
+"hi": "angle strain"
+},
+{
+"en": "van der Waals attraction",
+"hi": "van der Waals attraction"
+},
+{
+"en": "torsional strain",
+"hi": "torsional strain"
+},
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a Newman projection, the front carbon is drawn as:",
+"hi": "Newman projection में आगे का carbon कैसे बनाया जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A point where its three bonds meet.",
+"hi": "एक बिंदु जहाँ इसके तीन bonds मिलते हैं।"
+}
+],
+"why_not": {
+"en": "B: the back carbon. C, D: other conventions.",
+"hi": "B: पीछे का carbon। C, D: दूसरी परंपराएँ।"
+},
+"options": [
+{
+"en": "a point where three bonds meet",
+"hi": "a point where three bonds meet"
+},
+{
+"en": "a large circle",
+"hi": "a large circle"
+},
+{
+"en": "a wedge",
+"hi": "a wedge"
+},
+{
+"en": "a dashed line",
+"hi": "a dashed line"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using H/H = 4 and CH₃/H = 6 kJ mol⁻¹, the barrier for propane is about:",
+"hi": "H/H = 4 और CH₃/H = 6 kJ mol⁻¹ से, propane का barrier लगभग है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4 + 4 + 6 = 14 kJ mol⁻¹.",
+"hi": "4 + 4 + 6 = 14 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: two terms. B: ethane. C: too many methyls.",
+"hi": "A: दो terms। B: ethane। C: बहुत ज़्यादा methyls।"
+},
+"options": [
+{
+"en": "8 kJ mol⁻¹",
+"hi": "8 kJ mol⁻¹"
+},
+{
+"en": "12 kJ mol⁻¹",
+"hi": "12 kJ mol⁻¹"
+},
+{
+"en": "18 kJ mol⁻¹",
+"hi": "18 kJ mol⁻¹"
+},
+{
+"en": "14 kJ mol⁻¹",
+"hi": "14 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The stabilizing σ(C–H) → σ*(C–H) interaction in staggered ethane needs the two bonds to be:",
+"hi": "Staggered ethane में σ(C–H) → σ*(C–H) interaction के लिए दोनों bonds कैसे होने चाहिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Anti-periplanar (180°).",
+"hi": "Anti-periplanar (180°)।"
+}
+],
+"why_not": {
+"en": "A: lost on eclipsing. C, D: no overlap.",
+"hi": "A: eclipsing में खो जाता है। C, D: overlap नहीं।"
+},
+"options": [
+{
+"en": "eclipsed (0°)",
+"hi": "eclipsed (0°)"
+},
+{
+"en": "anti-periplanar (180°)",
+"hi": "anti-periplanar (180°)"
+},
+{
+"en": "at 90°",
+"hi": "at 90°"
+},
+{
+"en": "on the same carbon",
+"hi": "on the same carbon"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Ethane has two extreme conformations. In the staggered conformation, each C–H bond on one carbon lies exactly between two C–H bonds on the other. In the eclipsed conformation, each C–H bond on the front carbon hides the one behind it, as the Moon hides the Sun in an eclipse. The angle between a C–H bond on the near carbon and one on the far carbon, viewed along the C–C bond, is the dihedral (torsion) angle θ: 60° for staggered, 0° for eclipsed.",
+"hi": "Ethane के दो extreme conformations हैं। Staggered conformation में एक carbon का हर C–H bond, दूसरे carbon के दो C–H bonds के ठीक बीच में होता है। Eclipsed conformation में सामने वाले carbon का हर C–H bond पीछे वाले को छिपा देता है, जैसे eclipse में चाँद सूरज को छिपाता है। C–C bond के साथ देखने पर, पास वाले carbon के C–H bond और दूर वाले के C–H bond के बीच का angle, dihedral (torsion) angle θ है: staggered के लिए 60°, eclipsed के लिए 0°।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Drawing conformations",
+"hi": "Conformations बनाना"
+},
+"paras": [],
+"fig": "n02_ethane_projections",
+"key": null,
+"figs": [
+"n02_ethane_projections"
+]
+},
+{
+"heading": {
+"en": "Torsional strain",
+"hi": "Torsional strain"
+},
+"paras": [
+{
+"en": "The eclipsed conformation is 12 kJ mol⁻¹ higher in energy than the staggered one. Plotting energy against θ gives a smooth curve with three minima (staggered) and three maxima (eclipsed) per 360°. The eclipsed form is an energy maximum, a transition state, so ethane spends almost all its time near staggered geometries and passes through eclipsed ones only fleetingly. This extra energy of eclipsed bonds is called torsional strain.",
+"hi": "Eclipsed conformation, staggered से 12 kJ mol⁻¹ ऊँची energy पर है। θ के against energy plot करने पर हर 360° में तीन minima (staggered) और तीन maxima (eclipsed) वाली smooth curve मिलती है। Eclipsed form एक energy maximum, एक transition state, है, इसलिए ethane लगभग पूरा समय staggered geometries के पास बिताता है और eclipsed से बस पल भर गुज़रता है। Eclipsed bonds की इस अतिरिक्त energy को torsional strain कहते हैं।"
+},
+{
+"en": "Two effects contribute. First, the filled C–H bonding orbitals repel each other most strongly when they are aligned, as in the eclipsed form. Second, in the staggered form each C–H σ bond is exactly anti-periplanar to a C–H bond on the other carbon, allowing a small stabilizing donation of electrons from σ(C–H) into the empty σ*(C–H) orbital (hyperconjugation). Both favour staggered. The same two effects, repulsion between filled orbitals and donation into antibonding orbitals, govern conformational preferences everywhere, including the anomeric effect (ORG-28).",
+"hi": "दो प्रभाव योगदान देते हैं। पहला, filled C–H bonding orbitals एक-दूसरे को सबसे ज़्यादा तब धकेलते हैं जब वे aligned हों, जैसे eclipsed form में। दूसरा, staggered form में हर C–H σ bond, दूसरे carbon के एक C–H bond के ठीक anti-periplanar है, जिससे σ(C–H) से खाली σ*(C–H) orbital में electrons का छोटा stabilizing donation होता है (hyperconjugation)। दोनों staggered को favour करते हैं। यही दो प्रभाव, filled orbitals के बीच repulsion और antibonding orbitals में donation, हर जगह conformational preferences को नियंत्रित करते हैं, anomeric effect सहित (ORG-28)।"
+}
+],
+"fig": "n03_ethane_profile",
+"key": {
+"en": "Staggered is the minimum, eclipsed the maximum; ethane's barrier is 12 kJ mol⁻¹ (torsional strain), caused by repulsion of filled bonds and loss of σ → σ* stabilization.",
+"hi": "Staggered minimum है, eclipsed maximum; ethane का barrier 12 kJ mol⁻¹ है (torsional strain), filled bonds के repulsion और σ → σ* stabilization के नुकसान से।"
+},
+"figs": [
+"n03_ethane_profile"
+]
+}
+]
+},
+"ORG-13-03": {
+"examples": [
+{
+"q": {
+"en": "Name the butane conformations at Me–C–C–Me dihedrals of 0°, 60°, 120° and 180°.",
+"hi": "Me–C–C–Me dihedrals 0°, 60°, 120° और 180° पर butane के conformations के नाम दीजिए।"
+},
+"steps": [
+{
+"en": "0°: methyls eclipsed (syn-periplanar), the highest point.",
+"hi": "0°: methyls eclipsed (syn-periplanar), सबसे ऊँचा बिंदु।"
+},
+{
+"en": "60°: gauche (synclinal); 120°: Me/H eclipsed (anticlinal).",
+"hi": "60°: gauche (synclinal); 120°: Me/H eclipsed (anticlinal)।"
+},
+{
+"en": "180°: anti (antiperiplanar), the lowest point.",
+"hi": "180°: anti (antiperiplanar), सबसे नीचा बिंदु।"
+}
+],
+"a": {
+"en": "Syn, gauche, anticlinal, anti.",
+"hi": "Syn, gauche, anticlinal, anti।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is gauche butane 3.8 kJ mol⁻¹ above anti?",
+"hi": "Gauche butane, anti से 3.8 kJ mol⁻¹ ऊपर क्यों है?"
+},
+"steps": [
+{
+"en": "Both are staggered, so torsional strain is the same.",
+"hi": "दोनों staggered हैं, इसलिए torsional strain बराबर है।"
+},
+{
+"en": "In gauche the methyls are only 60° apart and their H atoms bump.",
+"hi": "Gauche में methyls सिर्फ़ 60° दूर हैं और उनके H atoms टकराते हैं।"
+},
+{
+"en": "This is steric (van der Waals) strain.",
+"hi": "यह steric (van der Waals) strain है।"
+}
+],
+"a": {
+"en": "Steric strain.",
+"hi": "Steric strain।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which butane conformation has the highest energy, and why?",
+"hi": "Butane का कौन सा conformation सबसे ऊँची energy वाला है, और क्यों?"
+},
+"steps": [
+{
+"en": "At 0°, Me/Me eclipsed: about 19 kJ mol⁻¹ above anti.",
+"hi": "0° पर, Me/Me eclipsed: anti से लगभग 19 kJ mol⁻¹ ऊपर।"
+},
+{
+"en": "It combines torsional strain with severe Me/Me steric clash.",
+"hi": "इसमें torsional strain के साथ गंभीर Me/Me steric टकराव है।"
+},
+{
+"en": "Me/H eclipsed (120°) is lower, about 16 kJ mol⁻¹.",
+"hi": "Me/H eclipsed (120°) कम है, लगभग 16 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "Syn-periplanar, ≈ 19 kJ mol⁻¹.",
+"hi": "Syn-periplanar, ≈ 19 kJ mol⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Calculate the anti : gauche ratio for butane at 25 °C (ΔG = 3.8 kJ mol⁻¹).",
+"hi": "25 °C पर butane के लिए anti : gauche ratio निकालिए (ΔG = 3.8 kJ mol⁻¹)।"
+},
+"steps": [
+{
+"en": "K = e^(ΔG/RT) = e^(3.8/2.48) = 4.6 for anti vs one gauche.",
+"hi": "K = e^(ΔG/RT) = e^(3.8/2.48) = एक gauche के मुकाबले anti के लिए 4.6।"
+},
+{
+"en": "There are two gauche conformers, so anti fraction = 4.6/(4.6 + 2).",
+"hi": "दो gauche conformers हैं, इसलिए anti भाग = 4.6/(4.6 + 2)।"
+},
+{
+"en": "≈ 70% anti, 30% gauche.",
+"hi": "≈ 70% anti, 30% gauche।"
+}
+],
+"a": {
+"en": "≈ 70 : 30.",
+"hi": "≈ 70 : 30।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are long alkane chains drawn as zig-zags?",
+"hi": "लंबी alkane chains को zig-zag क्यों बनाते हैं?"
+},
+"steps": [
+{
+"en": "Every C–C bond prefers the anti conformation.",
+"hi": "हर C–C bond, anti conformation पसंद करता है।"
+},
+{
+"en": "All-anti gives a flat zig-zag backbone.",
+"hi": "पूरा anti, एक सपाट zig-zag backbone देता है।"
+},
+{
+"en": "The skeletal zig-zag drawing shows this shape.",
+"hi": "Skeletal zig-zag चित्र यही आकार दिखाता है।"
+}
+],
+"a": {
+"en": "All-anti chain.",
+"hi": "पूरी anti chain।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many conformational minima does butane have for C2–C3 rotation?",
+"hi": "C2–C3 rotation के लिए butane के कितने conformational minima हैं?"
+},
+"steps": [
+{
+"en": "Minima are at the staggered positions: 60°, 180°, 300°.",
+"hi": "Minima, staggered स्थानों पर हैं: 60°, 180°, 300°।"
+},
+{
+"en": "180° is anti; 60° and 300° are two gauche forms (mirror images).",
+"hi": "180° anti है; 60° और 300° दो gauche रूप हैं (दर्पण प्रतिबिंब)।"
+},
+{
+"en": "Three minima.",
+"hi": "तीन minima।"
+}
+],
+"a": {
+"en": "Three.",
+"hi": "तीन।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Butane viewed along C2–C3 with the methyl groups at a dihedral angle of 60° is in the:",
+"hi": "C2–C3 के साथ देखा गया butane, जिसमें methyl groups 60° dihedral angle पर हैं, किस conformation में है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "60° and staggered: synclinal, usually called gauche.",
+"hi": "60° और staggered: synclinal, आमतौर पर gauche कहते हैं।"
+}
+],
+"why_not": {
+"en": "A is 0°, C is 120°, D is 180°.",
+"hi": "A 0° है, C 120°, D 180°।"
+},
+"options": [
+{
+"en": "syn-periplanar conformation",
+"hi": "syn-periplanar conformation"
+},
+{
+"en": "synclinal (gauche) conformation",
+"hi": "synclinal (gauche) conformation"
+},
+{
+"en": "anticlinal conformation",
+"hi": "anticlinal conformation"
+},
+{
+"en": "anti-periplanar conformation",
+"hi": "anti-periplanar conformation"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Gauche butane is 3.8 kJ mol⁻¹ above anti. Calculate the percentage of molecules in the anti conformation at 298 K (RT = 2.478 kJ mol⁻¹), remembering there are two gauche forms.",
+"hi": "Gauche butane, anti से 3.8 kJ mol⁻¹ ऊपर है। 298 K पर (RT = 2.478 kJ mol⁻¹) anti conformation में molecules का percentage निकालिए, याद रखते हुए कि दो gauche forms हैं।"
+},
+"answer": "70",
+"steps": [
+{
+"en": "[gauche]/[anti] = e^(−3.8/2.478) = 0.216 for each; anti = 1/(1 + 0.432) = 0.70.",
+"hi": "हर एक के लिए [gauche]/[anti] = e^(−3.8/2.478) = 0.216; anti = 1/(1 + 0.432) = 0.70।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many conformers (energy minima) does butane have for rotation about C2–C3?",
+"hi": "C2–C3 के चारों ओर rotation के लिए butane के कितने conformers (energy minima) हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Anti plus two enantiomeric gauche forms: three minima.",
+"hi": "Anti और दो enantiomeric gauche forms: तीन minima।"
+}
+],
+"why_not": {
+"en": "D counts conformations, not conformers. B and C forget that the two gauche forms are distinct minima.",
+"hi": "D, conformations गिनता है, conformers नहीं। B और C भूल जाते हैं कि दोनों gauche forms अलग minima हैं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "infinitely many",
+"hi": "infinitely many"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The highest-energy conformation of butane (C2–C3 rotation) is the one in which:",
+"hi": "Butane (C2–C3 rotation) का सबसे ऊँची energy वाला conformation वह है जिसमें:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Methyl eclipsing methyl (syn-periplanar) costs about 19 kJ mol⁻¹, more than CH₃/H eclipsing (≈ 16).",
+"hi": "Methyl से methyl eclipsing (syn-periplanar) की कीमत लगभग 19 kJ mol⁻¹ है, CH₃/H eclipsing (≈ 16) से ज़्यादा।"
+}
+],
+"why_not": {
+"en": "A and B are minima; C is a lower maximum.",
+"hi": "A और B minima हैं; C एक निचला maximum है।"
+},
+"options": [
+{
+"en": "the methyls are anti",
+"hi": "the methyls are anti"
+},
+{
+"en": "the methyls are gauche",
+"hi": "the methyls are gauche"
+},
+{
+"en": "a methyl eclipses an H",
+"hi": "a methyl eclipses an H"
+},
+{
+"en": "the two methyls eclipse each other",
+"hi": "the two methyls eclipse each other"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In anti butane the Me–C–C–Me dihedral angle is:",
+"hi": "Anti butane में Me–C–C–Me dihedral angle है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "180°.",
+"hi": "180°।"
+}
+],
+"why_not": {
+"en": "B: gauche. C: syn. D: anticlinal.",
+"hi": "B: gauche। C: syn। D: anticlinal।"
+},
+"options": [
+{
+"en": "180°",
+"hi": "180°"
+},
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "0°",
+"hi": "0°"
+},
+{
+"en": "120°",
+"hi": "120°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Gauche butane is 3.8 kJ mol⁻¹ above anti. At 25 °C the anti percentage is about:",
+"hi": "Gauche butane, anti से 3.8 kJ mol⁻¹ ऊपर है। 25 °C पर anti प्रतिशत लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "4.6/(4.6 + 2) ≈ 70%.",
+"hi": "4.6/(4.6 + 2) ≈ 70%।"
+}
+],
+"why_not": {
+"en": "B: forgets there are two gauche forms. A, D: no.",
+"hi": "B: भूलता है कि दो gauche रूप हैं। A, D: नहीं।"
+},
+"options": [
+{
+"en": "50%",
+"hi": "50%"
+},
+{
+"en": "82%",
+"hi": "82%"
+},
+{
+"en": "70%",
+"hi": "70%"
+},
+{
+"en": "95%",
+"hi": "95%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The strain that makes gauche butane less stable than anti is:",
+"hi": "जो strain gauche butane को anti से कम स्थिर बनाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Steric strain between methyl groups.",
+"hi": "Methyl groups के बीच steric strain।"
+}
+],
+"why_not": {
+"en": "A: both are staggered. C, D: no.",
+"hi": "A: दोनों staggered हैं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "torsional strain",
+"hi": "torsional strain"
+},
+{
+"en": "steric strain",
+"hi": "steric strain"
+},
+{
+"en": "angle strain",
+"hi": "angle strain"
+},
+{
+"en": "ring strain",
+"hi": "ring strain"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Long alkane chains prefer a zig-zag shape because each C–C bond is:",
+"hi": "लंबी alkane chains, zig-zag आकार पसंद करती हैं क्योंकि हर C–C bond है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Anti.",
+"hi": "Anti।"
+}
+],
+"why_not": {
+"en": "B, C: higher energy. D: anti is preferred.",
+"hi": "B, C: ज़्यादा energy। D: anti पसंद है।"
+},
+"options": [
+{
+"en": "anti",
+"hi": "anti"
+},
+{
+"en": "gauche",
+"hi": "gauche"
+},
+{
+"en": "eclipsed",
+"hi": "eclipsed"
+},
+{
+"en": "rotating freely with no preference",
+"hi": "rotating freely with no preference"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In propane the C–C–C angle opens to 112.4° and the H–C–H angle at C2 closes to 106.1°, because C–C bonds repel each other more than C–H bonds do. Its rotation barrier is 14 kJ mol⁻¹, a little higher than ethane's because one eclipsing interaction now involves a C–C bond.",
+"hi": "Propane में C–C–C angle 112.4° तक खुलता है और C2 पर H–C–H angle 106.1° तक सिकुड़ता है, क्योंकि C–C bonds एक-दूसरे को C–H bonds से ज़्यादा धकेलते हैं। इसका rotation barrier 14 kJ mol⁻¹ है, ethane से थोड़ा ऊँचा क्योंकि अब एक eclipsing interaction में C–C bond शामिल है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Butane",
+"hi": "Butane"
+},
+"paras": [
+{
+"en": "Rotating about the C2–C3 bond of butane, the two methyl groups pass each other and the staggered and eclipsed forms are no longer all equal. With the front methyl fixed and the back one rotating in 60° steps we meet: θ = 0°, methyls eclipsed (syn-periplanar); 60°, staggered with methyls close (synclinal, usually called gauche); 120°, methyl eclipsing H (anticlinal); 180°, methyls opposite (anti-periplanar, 'anti'); then 240° and 300°, mirror images of 120° and 60°. Periplanar means the two bonds are in one plane; clinal means they slope; syn and anti mean on the same or opposite sides.",
+"hi": "Butane के C2–C3 bond के चारों ओर घुमाने पर दोनों methyl groups एक-दूसरे के पास से गुज़रते हैं और staggered और eclipsed forms अब सब बराबर नहीं रहते। सामने वाला methyl स्थिर रखकर और पीछे वाले को 60° कदमों में घुमाकर हमें मिलते हैं: θ = 0°, methyls eclipsed (syn-periplanar); 60°, staggered, methyls पास (synclinal, आमतौर पर gauche कहते हैं); 120°, methyl, H को eclipse करता (anticlinal); 180°, methyls उल्टी तरफ (anti-periplanar, 'anti'); फिर 240° और 300°, 120° और 60° के mirror images। Periplanar मतलब दोनों bonds एक plane में; clinal मतलब झुके हुए; syn और anti मतलब एक ही या उल्टी तरफ।"
+},
+{
+"en": "The anti conformation is the global minimum. The two gauche conformations are about 3.8 kJ mol⁻¹ higher because the methyl groups, only 60° apart, touch (a gauche interaction). The eclipsed forms are maxima: about 16 kJ mol⁻¹ for CH₃ eclipsing H and about 19 kJ mol⁻¹ for CH₃ eclipsing CH₃. Butane therefore has an infinite number of conformations but only three conformers (energy minima): anti and the two enantiomeric gauche forms. At 25 °C about 70% of molecules are anti at any moment.",
+"hi": "Anti conformation global minimum है। दोनों gauche conformations लगभग 3.8 kJ mol⁻¹ ऊपर हैं क्योंकि methyl groups, सिर्फ 60° दूर, छूते हैं (gauche interaction)। Eclipsed forms maxima हैं: CH₃ द्वारा H को eclipse करने पर लगभग 16 kJ mol⁻¹ और CH₃ द्वारा CH₃ को eclipse करने पर लगभग 19 kJ mol⁻¹। इसलिए butane के अनगिनत conformations हैं पर सिर्फ तीन conformers (energy minima): anti और दो enantiomeric gauche forms। 25 °C पर किसी भी पल लगभग 70% molecules anti होते हैं।"
+},
+{
+"en": "Letting every C–C bond of a long chain adopt the anti conformation gives the familiar zig-zag. This is why alkane chains are drawn as zig-zags (ORG-01), why fatty-acid chains pack well in solid fats, and why the extended zig-zag is the lowest-energy shape of any unbranched alkane.",
+"hi": "Long chain के हर C–C bond को anti conformation अपनाने देने पर जाना-पहचाना zig-zag मिलता है। इसीलिए alkane chains को zig-zag के रूप में बनाया जाता है (ORG-01), इसीलिए solid fats में fatty-acid chains अच्छी तरह pack होती हैं, और इसीलिए फैला हुआ zig-zag किसी भी unbranched alkane का सबसे कम energy वाला shape है।"
+}
+],
+"fig": "n04_butane_newman",
+"key": {
+"en": "Butane: anti (0) < gauche (3.8) < eclipsed CH₃/H (≈ 16) < eclipsed CH₃/CH₃ (≈ 19 kJ mol⁻¹). Conformers are minima; eclipsed forms are transition states. Chains prefer the all-anti zig-zag.",
+"hi": "Butane: anti (0) < gauche (3.8) < eclipsed CH₃/H (≈ 16) < eclipsed CH₃/CH₃ (≈ 19 kJ mol⁻¹)। Conformers, minima हैं; eclipsed forms, transition states हैं। Chains, all-anti zig-zag पसंद करती हैं।"
+},
+"figs": [
+"n04_butane_newman",
+"n05_butane_profile"
+]
+}
+]
+},
+"ORG-13-04": {
+"examples": [
+{
+"q": {
+"en": "Cyclopropane releases 2091 kJ mol⁻¹ on combustion. Calculate its strain (658.7 per CH₂).",
+"hi": "Cyclopropane, combustion पर 2091 kJ mol⁻¹ देता है। इसका strain निकालिए (658.7 प्रति CH₂)।"
+},
+"steps": [
+{
+"en": "Strain-free value: 3 × 658.7 = 1976 kJ mol⁻¹.",
+"hi": "Strain-free मान: 3 × 658.7 = 1976 kJ mol⁻¹।"
+},
+{
+"en": "2091 − 1976 = 115.",
+"hi": "2091 − 1976 = 115।"
+},
+{
+"en": "Strain ≈ 115 kJ mol⁻¹.",
+"hi": "Strain ≈ 115 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "≈ 115 kJ mol⁻¹",
+"hi": "≈ 115 kJ mol⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclopentane releases 3320 kJ mol⁻¹. Calculate its strain.",
+"hi": "Cyclopentane, 3320 kJ mol⁻¹ देता है। इसका strain निकालिए।"
+},
+"steps": [
+{
+"en": "5 × 658.7 = 3293.5.",
+"hi": "5 × 658.7 = 3293.5।"
+},
+{
+"en": "3320 − 3293.5 = 26.5.",
+"hi": "3320 − 3293.5 = 26.5।"
+},
+{
+"en": "Strain ≈ 26 kJ mol⁻¹, mostly eclipsing.",
+"hi": "Strain ≈ 26 kJ mol⁻¹, ज़्यादातर eclipsing।"
+}
+],
+"a": {
+"en": "≈ 26 kJ mol⁻¹",
+"hi": "≈ 26 kJ mol⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why compare heats of combustion per CH₂ group?",
+"hi": "Combustion heats की तुलना प्रति CH₂ group क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "Rings of different size have different numbers of CH₂ groups.",
+"hi": "अलग size की rings में CH₂ groups की संख्या अलग है।"
+},
+{
+"en": "Dividing by n puts them on the same scale.",
+"hi": "n से भाग देने पर वे एक scale पर आते हैं।"
+},
+{
+"en": "Any excess above 658.7 per CH₂ is strain.",
+"hi": "प्रति CH₂ 658.7 से ज़्यादा कुछ भी strain है।"
+}
+],
+"a": {
+"en": "Per CH₂ makes rings comparable.",
+"hi": "प्रति CH₂ rings को तुलनीय बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name the kinds of strain in cyclopropane.",
+"hi": "Cyclopropane में strain के प्रकार बताइए।"
+},
+"steps": [
+{
+"en": "Angle strain: 60° C–C–C instead of 109.5°.",
+"hi": "Angle strain: 109.5° की जगह 60° C–C–C।"
+},
+{
+"en": "Torsional strain: all C–H bonds are eclipsed in the flat ring.",
+"hi": "Torsional strain: सपाट ring में सभी C–H bonds eclipsed हैं।"
+},
+{
+"en": "Both add up to about 115 kJ mol⁻¹.",
+"hi": "दोनों मिलकर लगभग 115 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "Angle + torsional.",
+"hi": "Angle + torsional।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are medium rings (8–11 atoms) strained though their angles can be normal?",
+"hi": "Medium rings (8–11 atoms) में angles सामान्य हो सकते हैं, फिर भी strain क्यों है?"
+},
+"steps": [
+{
+"en": "Some C–H bonds are forced to eclipse.",
+"hi": "कुछ C–H bonds को eclipse होना पड़ता है।"
+},
+{
+"en": "H atoms across the ring point into the middle and bump.",
+"hi": "Ring के पार H atoms बीच में आते हैं और टकराते हैं।"
+},
+{
+"en": "This transannular strain is special to medium rings.",
+"hi": "यह transannular strain, medium rings की ख़ासियत है।"
+}
+],
+"a": {
+"en": "Eclipsing + transannular.",
+"hi": "Eclipsing + transannular।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why was Baeyer wrong that large rings are increasingly strained?",
+"hi": "Baeyer का यह मानना गलत क्यों था कि बड़ी rings ज़्यादा strained हैं?"
+},
+"steps": [
+{
+"en": "He assumed rings are flat.",
+"hi": "उन्होंने rings को सपाट माना।"
+},
+{
+"en": "Real rings pucker, so angles stay near 109.5°.",
+"hi": "वास्तविक rings मुड़ती हैं, इसलिए angles 109.5° के पास रहते हैं।"
+},
+{
+"en": "Cyclohexane and large rings are nearly strain-free.",
+"hi": "Cyclohexane और बड़ी rings लगभग strain-free हैं।"
+}
+],
+"a": {
+"en": "Rings are not flat.",
+"hi": "Rings सपाट नहीं हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Cyclobutane releases 2744 kJ mol⁻¹ on combustion. Taking 658.7 kJ mol⁻¹ per strain-free CH₂, calculate its strain energy (kJ mol⁻¹).",
+"hi": "Cyclobutane combustion पर 2744 kJ mol⁻¹ छोड़ता है। प्रति strain-free CH₂ 658.7 kJ mol⁻¹ लेकर इसकी strain energy (kJ mol⁻¹) निकालिए।"
+},
+"answer": "110",
+"steps": [
+{
+"en": "4 × 658.7 = 2635; 2744 − 2635 = 109 ≈ 110 kJ mol⁻¹.",
+"hi": "4 × 658.7 = 2635; 2744 − 2635 = 109 ≈ 110 kJ mol⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which cycloalkane has the lowest strain energy?",
+"hi": "किस cycloalkane की strain energy सबसे कम है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cyclohexane in its chair has zero strain by the heat-of-combustion criterion.",
+"hi": "Heat-of-combustion के मापदंड से chair में cyclohexane का strain शून्य है।"
+}
+],
+"why_not": {
+"en": "115, 110 and 26 kJ mol⁻¹ respectively.",
+"hi": "क्रमशः 115, 110 और 26 kJ mol⁻¹।"
+},
+"options": [
+{
+"en": "cyclopropane",
+"hi": "cyclopropane"
+},
+{
+"en": "cyclobutane",
+"hi": "cyclobutane"
+},
+{
+"en": "cyclopentane",
+"hi": "cyclopentane"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Baeyer predicted that rings larger than six members would be increasingly strained.\nReason (R): Large cycloalkane rings are planar.",
+"hi": "Assertion (A): Baeyer ने predict किया कि छह से बड़े rings ज़्यादा-ज़्यादा strained होंगे।\nReason (R): बड़े cycloalkane rings planar होते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is a true historical statement (he assumed planar rings). R is false: large rings pucker and are essentially strain-free.",
+"hi": "A एक सही ऐतिहासिक statement है (उन्होंने planar rings माने)। R गलत है: बड़े rings pucker होते हैं और लगभग strain-free हैं।"
+}
+],
+"why_not": {
+"en": "R is false, so A, B and D are excluded.",
+"hi": "R गलत है, इसलिए A, B और D बाहर।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Transannular strain (atoms bumping across the ring) contributes most to the strain of:",
+"hi": "Transannular strain (ring के पार atoms का टकराना) सबसे ज़्यादा किसके strain में योगदान देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Medium rings (8–11) are puckered so that inward-pointing H atoms on opposite sides collide; cyclodecane is a classic case.",
+"hi": "Medium rings (8–11) इस तरह puckered हैं कि उल्टी तरफ के अंदर point करते H atoms टकराते हैं; cyclodecane क्लासिक उदाहरण है।"
+}
+],
+"why_not": {
+"en": "A: angle and torsional strain. B: strain-free. D: large rings are flexible and nearly strain-free.",
+"hi": "A: angle और torsional strain। B: strain-free। D: बड़े rings लचीले और लगभग strain-free।"
+},
+"options": [
+{
+"en": "cyclopropane",
+"hi": "cyclopropane"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+},
+{
+"en": "cyclodecane",
+"hi": "cyclodecane"
+},
+{
+"en": "cyclohexadecane",
+"hi": "cyclohexadecane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopentane (ΔH_c = 3320 kJ mol⁻¹; 658.7 per strain-free CH₂) has a strain of about:",
+"hi": "Cyclopentane (ΔH_c = 3320 kJ mol⁻¹; प्रति strain-free CH₂ 658.7) का strain लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3320 − 5 × 658.7 ≈ 26 kJ mol⁻¹.",
+"hi": "3320 − 5 × 658.7 ≈ 26 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: cyclohexane. C: cyclopropane. D: one CH₂.",
+"hi": "A: cyclohexane। C: cyclopropane। D: एक CH₂।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "26 kJ mol⁻¹",
+"hi": "26 kJ mol⁻¹"
+},
+{
+"en": "115 kJ mol⁻¹",
+"hi": "115 kJ mol⁻¹"
+},
+{
+"en": "664 kJ mol⁻¹",
+"hi": "664 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The main strain in cyclopropane is:",
+"hi": "Cyclopropane में मुख्य strain है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "60° bond angles: angle strain (plus eclipsing).",
+"hi": "60° bond angles: angle strain (साथ में eclipsing)।"
+}
+],
+"why_not": {
+"en": "B: medium rings. C: cyclohexanes. D: no.",
+"hi": "B: medium rings। C: cyclohexanes। D: नहीं।"
+},
+"options": [
+{
+"en": "angle strain",
+"hi": "angle strain"
+},
+{
+"en": "transannular strain",
+"hi": "transannular strain"
+},
+{
+"en": "1,3-diaxial strain",
+"hi": "1,3-diaxial strain"
+},
+{
+"en": "no strain",
+"hi": "no strain"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Transannular strain is most important in:",
+"hi": "Transannular strain सबसे ज़्यादा महत्वपूर्ण है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Medium rings, 8–11 atoms.",
+"hi": "Medium rings, 8–11 atoms।"
+}
+],
+"why_not": {
+"en": "A: angle strain. B: strain-free. C: large rings are nearly strain-free.",
+"hi": "A: angle strain। B: strain-free। C: बड़ी rings लगभग strain-free।"
+},
+"options": [
+{
+"en": "cyclopropane",
+"hi": "cyclopropane"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+},
+{
+"en": "cyclopentadecane",
+"hi": "cyclopentadecane"
+},
+{
+"en": "cyclodecane",
+"hi": "cyclodecane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Heats of combustion of cycloalkanes are compared per CH₂ group because:",
+"hi": "Cycloalkanes के combustion heats की तुलना प्रति CH₂ group क्यों होती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Rings contain different numbers of CH₂ groups.",
+"hi": "Rings में CH₂ groups की संख्या अलग है।"
+}
+],
+"why_not": {
+"en": "A, B, D: irrelevant.",
+"hi": "A, B, D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "CH₂ groups burn fastest",
+"hi": "CH₂ groups burn fastest"
+},
+{
+"en": "rings contain no CH₃",
+"hi": "rings contain no CH₃"
+},
+{
+"en": "rings have different numbers of CH₂ groups",
+"hi": "rings have different numbers of CH₂ groups"
+},
+{
+"en": "it removes angle strain",
+"hi": "it removes angle strain"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "If cycloalkanes were flat, the C–C–C angles would be fixed by geometry: 60° in cyclopropane, 90° in cyclobutane, 108° in cyclopentane, 120° in cyclohexane and larger still beyond. Baeyer, in 1885, assumed this and predicted that five-membered rings would be the least strained and that rings larger than six would become increasingly strained. Experiment proves the second prediction wrong, and explains why.",
+"hi": "अगर cycloalkanes सपाट होते, तो C–C–C angles geometry से तय होते: cyclopropane में 60°, cyclobutane में 90°, cyclopentane में 108°, cyclohexane में 120° और उससे आगे और बड़े। Baeyer ने 1885 में यही माना और predict किया कि five-membered rings सबसे कम strained होंगे और छह से बड़े rings ज़्यादा-ज़्यादा strained होते जाएँगे। Experiment दूसरी prediction को गलत साबित करता है, और कारण भी बताता है।"
+}
+],
+"fig": "n06_planar_angles",
+"key": null,
+"figs": [
+"n06_planar_angles"
+]
+},
+{
+"heading": {
+"en": "Measuring strain: heats of combustion",
+"hi": "Strain मापना: heats of combustion"
+},
+"paras": [
+{
+"en": "In straight-chain alkanes each additional CH₂ group adds a nearly constant 658.7 kJ mol⁻¹ to the heat of combustion. A strain-free cycloalkane (CH₂)ₙ should therefore release n × 658.7 kJ mol⁻¹ on burning. Any extra heat released measures how much higher in energy the ring is: its strain energy.",
+"hi": "Straight-chain alkanes में हर अतिरिक्त CH₂ group, heat of combustion में लगभग स्थिर 658.7 kJ mol⁻¹ जोड़ता है। इसलिए strain-free cycloalkane (CH₂)ₙ को जलने पर n × 658.7 kJ mol⁻¹ छोड़ना चाहिए। छोड़ी गई कोई भी अतिरिक्त heat बताती है कि ring की energy कितनी ऊँची है: उसकी strain energy।"
+},
+{
+"en": "Three kinds of strain combine. Angle strain (Baeyer strain) comes from bond angles forced away from about 109.5°. Torsional strain (Pitzer strain) comes from eclipsed bonds on adjacent atoms. Transannular strain comes from atoms on opposite sides of a medium-sized ring bumping into each other across the ring. Real rings pucker to minimize the total, trading a little of one kind for less of another.",
+"hi": "तीन तरह का strain मिलता है। Angle strain (Baeyer strain), लगभग 109.5° से हटने पर मजबूर bond angles से आता है। Torsional strain (Pitzer strain), पड़ोसी atoms पर eclipsed bonds से आता है। Transannular strain, medium-sized ring के उल्टी तरफ के atoms के ring के पार एक-दूसरे से टकराने से आता है। असली rings, कुल को कम करने के लिए puckered होते हैं, एक तरह का थोड़ा strain देकर दूसरे का कम करते हुए।"
+}
+],
+"fig": "n07_ring_strain",
+"key": {
+"en": "Strain energy = extra heat of combustion over 658.7 kJ mol⁻¹ per CH₂. Cyclohexane and large rings are strain-free; 3- and 4-rings are highly strained; 5- and 7- to 11-membered rings are moderately strained.",
+"hi": "Strain energy = प्रति CH₂ 658.7 kJ mol⁻¹ से ऊपर की अतिरिक्त heat of combustion। Cyclohexane और बड़े rings strain-free हैं; 3- और 4-rings बहुत strained हैं; 5- और 7- से 11-membered rings मध्यम strained हैं।"
+},
+"figs": [
+"n07_ring_strain"
+]
+}
+]
+},
+"ORG-13-05": {
+"examples": [
+{
+"q": {
+"en": "Why is cyclobutane puckered rather than flat?",
+"hi": "Cyclobutane सपाट के बजाय मुड़ा हुआ क्यों है?"
+},
+"steps": [
+{
+"en": "A flat square has all eight C–H bonds eclipsed.",
+"hi": "सपाट वर्ग में सभी आठ C–H bonds eclipsed हैं।"
+},
+{
+"en": "Folding by about 25° relieves eclipsing.",
+"hi": "लगभग 25° मोड़ने से eclipsing कम होता है।"
+},
+{
+"en": "It slightly narrows the angles (≈ 88°), a cost worth paying.",
+"hi": "इससे angles थोड़े घटते हैं (≈ 88°), यह कीमत ठीक है।"
+}
+],
+"a": {
+"en": "Puckering relieves eclipsing.",
+"hi": "मुड़ना eclipsing कम करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the shape of cyclopentane.",
+"hi": "Cyclopentane का आकार बताइए।"
+},
+"steps": [
+{
+"en": "A flat pentagon would have angles of 108°, close to ideal.",
+"hi": "सपाट pentagon के angles 108° होंगे, आदर्श के पास।"
+},
+{
+"en": "But all ten C–H bonds would be eclipsed.",
+"hi": "पर सभी दस C–H bonds eclipsed होंगे।"
+},
+{
+"en": "It adopts an envelope, with one carbon out of plane.",
+"hi": "यह envelope अपनाता है, एक carbon plane से बाहर।"
+}
+],
+"a": {
+"en": "Envelope.",
+"hi": "Envelope।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can cyclopropane not relieve strain by puckering?",
+"hi": "Cyclopropane, मुड़कर strain कम क्यों नहीं कर सकता?"
+},
+"steps": [
+{
+"en": "Three points always lie in one plane.",
+"hi": "तीन बिंदु हमेशा एक plane में होते हैं।"
+},
+{
+"en": "So the ring must be flat and fully eclipsed.",
+"hi": "इसलिए ring सपाट और पूरी eclipsed होनी चाहिए।"
+},
+{
+"en": "Its strain cannot be relieved by conformational change.",
+"hi": "इसका strain, conformational बदलाव से कम नहीं हो सकता।"
+}
+],
+"a": {
+"en": "Three atoms define a plane.",
+"hi": "तीन atoms एक plane तय करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Explain the 'bent bonds' of cyclopropane.",
+"hi": "Cyclopropane के 'bent bonds' समझाइए।"
+},
+"steps": [
+{
+"en": "The orbitals cannot point directly along the 60° C–C lines.",
+"hi": "Orbitals, 60° C–C रेखाओं के साथ सीधे नहीं जा सकते।"
+},
+{
+"en": "They overlap outside the line joining the nuclei.",
+"hi": "वे nuclei को जोड़ने वाली रेखा के बाहर overlap करते हैं।"
+},
+{
+"en": "Overlap is poorer, so the C–C bonds are weaker (banana bonds).",
+"hi": "Overlap कमज़ोर है, इसलिए C–C bonds कमज़ोर हैं (banana bonds)।"
+}
+],
+"a": {
+"en": "Bent, weaker bonds.",
+"hi": "मुड़े, कमज़ोर bonds।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do epoxides open with nucleophiles much faster than ordinary ethers?",
+"hi": "Epoxides, nucleophiles से सामान्य ethers की तुलना में बहुत तेज़ क्यों खुलते हैं?"
+},
+"steps": [
+{
+"en": "Epoxides carry about 110 kJ mol⁻¹ of ring strain.",
+"hi": "Epoxides में लगभग 110 kJ mol⁻¹ ring strain है।"
+},
+{
+"en": "Opening the ring releases it.",
+"hi": "Ring खुलने पर यह मुक्त होता है।"
+},
+{
+"en": "This makes the reaction faster and more exothermic.",
+"hi": "इससे reaction तेज़ और ज़्यादा exothermic होता है।"
+}
+],
+"a": {
+"en": "Strain release.",
+"hi": "Strain मुक्त होना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclopropane reacts with H₂/Ni to give propane; cyclohexane does not. Why?",
+"hi": "Cyclopropane, H₂/Ni से propane देता है; cyclohexane नहीं। क्यों?"
+},
+"steps": [
+{
+"en": "Breaking a C–C bond in cyclopropane releases 115 kJ mol⁻¹ of strain.",
+"hi": "Cyclopropane में C–C bond तोड़ने से 115 kJ mol⁻¹ strain मुक्त होता है।"
+},
+{
+"en": "Its weak bent bonds behave a little like a C=C π bond.",
+"hi": "इसके कमज़ोर bent bonds, थोड़े C=C π bond जैसे व्यवहार करते हैं।"
+},
+{
+"en": "Cyclohexane has no strain to release.",
+"hi": "Cyclohexane में मुक्त करने को strain नहीं।"
+}
+],
+"a": {
+"en": "Strain-driven ring opening.",
+"hi": "Strain से ring खुलना।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The preferred conformation of cyclopentane is best described as:",
+"hi": "Cyclopentane के पसंदीदा conformation को सबसे अच्छा कैसे बताया जाए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One carbon lifts out of the plane of the other four (envelope), staggering several C–H bonds; it pseudorotates rapidly.",
+"hi": "एक carbon बाकी चार के plane से ऊपर उठता है (envelope), कई C–H bonds को stagger करते हुए; यह तेज़ी से pseudorotate करता है।"
+}
+],
+"why_not": {
+"en": "A: ten eclipsed C–H bonds. B and C are six-membered-ring shapes.",
+"hi": "A: दस eclipsed C–H bonds। B और C, six-membered-ring के shapes हैं।"
+},
+"options": [
+{
+"en": "planar",
+"hi": "planar"
+},
+{
+"en": "a chair",
+"hi": "a chair"
+},
+{
+"en": "a boat",
+"hi": "a boat"
+},
+{
+"en": "an envelope",
+"hi": "an envelope"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cyclobutane is not planar.\nReason (R): Puckering reduces eclipsing of C–H bonds even though the C–C–C angles become slightly smaller.",
+"hi": "Assertion (A): Cyclobutane planar नहीं है।\nReason (R): Puckering, C–H bonds के eclipsing को घटाता है, भले ही C–C–C angles थोड़े छोटे हो जाएँ।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; the gain in torsional strain outweighs the small increase in angle strain, so R explains A.",
+"hi": "दोनों सही; torsional strain में फायदा, angle strain में छोटी बढ़त से ज़्यादा है, इसलिए R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R is the reason for A.",
+"hi": "R, A का कारण है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C–C bonds of cyclopropane are weaker than those of propane mainly because:",
+"hi": "Cyclopropane के C–C bonds, propane वालों से कमज़ोर मुख्य रूप से इसलिए हैं क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Hybrid orbitals cannot point along 60° internuclear lines, so they overlap outside the line (bent bonds) with poor overlap.",
+"hi": "Hybrid orbitals, 60° internuclear lines के साथ point नहीं कर सकते, इसलिए वे line के बाहर overlap करते हैं (bent bonds), कमज़ोर overlap के साथ।"
+}
+],
+"why_not": {
+"en": "A: they are actually slightly short. B: cyclopropane is planar. D: carbon is not sp.",
+"hi": "A: वे असल में थोड़े छोटे हैं। B: cyclopropane planar है। D: carbon sp नहीं है।"
+},
+"options": [
+{
+"en": "they are unusually long",
+"hi": "they are unusually long"
+},
+{
+"en": "the ring is puckered",
+"hi": "the ring is puckered"
+},
+{
+"en": "the orbitals overlap poorly in bent ('banana') bonds",
+"hi": "the orbitals overlap poorly in bent ('banana') bonds"
+},
+{
+"en": "the carbons are sp-hybridized",
+"hi": "the carbons are sp-hybridized"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Epoxides are opened by nucleophiles such as hydroxide or amines under mild conditions, whereas diethyl ether and THF are not. Explain.",
+"hi": "Epoxides, hydroxide या amines जैसे nucleophiles से हल्की conditions में खुल जाते हैं, जबकि diethyl ether और THF नहीं। समझाइए।"
+},
+"answer": "Ring strain (> 100 kJ mol⁻¹) in the three-membered ring is released on opening, making reaction exothermic and fast; unstrained ethers lack this driving force.",
+"steps": [
+{
+"en": "The three-membered epoxide ring carries strain comparable to cyclopropane (> 100 kJ mol⁻¹); C–O cleavage releases it.",
+"hi": "तीन-membered epoxide ring में cyclopropane जैसा strain (> 100 kJ mol⁻¹) है; C–O टूटने से यह निकलता है।"
+},
+{
+"en": "Release of strain makes ring opening strongly exothermic and lowers the activation barrier, so even an alkoxide leaving group is acceptable. Diethyl ether and THF (five-membered, little strain) have no such driving force.",
+"hi": "Strain निकलने से ring opening बहुत exothermic होती है और activation barrier घटता है, इसलिए alkoxide leaving group भी स्वीकार्य है। Diethyl ether और THF (five-membered, कम strain) में ऐसी कोई driving force नहीं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopentane adopts an envelope conformation mainly to reduce:",
+"hi": "Cyclopentane, envelope conformation मुख्यतः किसे कम करने के लिए अपनाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Eclipsing (torsional strain).",
+"hi": "Eclipsing (torsional strain)।"
+}
+],
+"why_not": {
+"en": "A: flat angles (108°) are already good. C, D: no.",
+"hi": "A: सपाट angles (108°) पहले से अच्छे। C, D: नहीं।"
+},
+"options": [
+{
+"en": "angle strain",
+"hi": "angle strain"
+},
+{
+"en": "torsional strain",
+"hi": "torsional strain"
+},
+{
+"en": "transannular strain",
+"hi": "transannular strain"
+},
+{
+"en": "dipole repulsion",
+"hi": "dipole repulsion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C–C bonds of cyclopropane are weaker than normal because:",
+"hi": "Cyclopropane के C–C bonds सामान्य से कमज़ोर क्यों हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Orbital overlap is outside the internuclear line (bent bonds).",
+"hi": "Orbital overlap, internuclear रेखा के बाहर है (bent bonds)।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "carbon is sp hybridized",
+"hi": "carbon is sp hybridized"
+},
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "orbitals overlap poorly in bent bonds",
+"hi": "orbitals overlap poorly in bent bonds"
+},
+{
+"en": "the ring is aromatic",
+"hi": "the ring is aromatic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ring must be planar?",
+"hi": "कौन सी ring सपाट होनी चाहिए?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Three atoms always lie in a plane.",
+"hi": "तीन atoms हमेशा एक plane में होते हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: all pucker.",
+"hi": "B, C, D: सभी मुड़ते हैं।"
+},
+"options": [
+{
+"en": "cyclopropane",
+"hi": "cyclopropane"
+},
+{
+"en": "cyclobutane",
+"hi": "cyclobutane"
+},
+{
+"en": "cyclopentane",
+"hi": "cyclopentane"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Epoxides react with hydroxide under mild conditions mainly because:",
+"hi": "Epoxides, hydroxide से हल्की स्थितियों में मुख्यतः क्यों react करते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Opening releases about 110 kJ mol⁻¹ of ring strain.",
+"hi": "खुलने पर लगभग 110 kJ mol⁻¹ ring strain मुक्त होता है।"
+}
+],
+"why_not": {
+"en": "A: O is the leaving group. B, C: false.",
+"hi": "A: O, leaving group है। B, C: गलत।"
+},
+"options": [
+{
+"en": "oxygen is a good nucleophile",
+"hi": "oxygen is a good nucleophile"
+},
+{
+"en": "they are aromatic",
+"hi": "they are aromatic"
+},
+{
+"en": "the C–O bond is very strong",
+"hi": "the C–O bond is very strong"
+},
+{
+"en": "ring opening releases strain",
+"hi": "ring opening releases strain"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Three points always lie in a plane, so cyclopropane is necessarily flat: an equilateral triangle with C–C–C angles of 60°. The carbon orbitals cannot point along the internuclear lines, so the C–C bonds are bent ('banana' bonds) with poor overlap, which makes them weaker and more reactive than normal. In addition, viewing along any C–C bond shows that all six C–H bonds are eclipsed with their neighbours, and no rotation is possible to relieve this. Angle strain and torsional strain together give 115 kJ mol⁻¹.",
+"hi": "तीन बिंदु हमेशा एक plane में होते हैं, इसलिए cyclopropane ज़रूरी रूप से सपाट है: 60° C–C–C angles वाला एक equilateral triangle। Carbon orbitals, internuclear lines के साथ point नहीं कर सकते, इसलिए C–C bonds मुड़े हुए हैं ('banana' bonds), कमज़ोर overlap के साथ, जो उन्हें सामान्य से कमज़ोर और ज़्यादा reactive बनाता है। इसके अलावा, किसी भी C–C bond के साथ देखने पर दिखता है कि सभी छह C–H bonds अपने पड़ोसियों से eclipsed हैं, और इसे राहत देने के लिए कोई rotation संभव नहीं। Angle strain और torsional strain मिलकर 115 kJ mol⁻¹ देते हैं।"
+},
+{
+"en": "A flat cyclobutane would have 90° angles and eight eclipsed C–H pairs. The real molecule folds by about 25–30° into a puckered 'wing' (butterfly) shape. This squeezes the angles slightly further (to about 88°), increasing angle strain a little, but it staggers the C–H bonds partly and lowers the torsional strain by more. The two puckered forms flip rapidly.",
+"hi": "सपाट cyclobutane में 90° angles और आठ eclipsed C–H pairs होंगे। असली molecule लगभग 25–30° मुड़कर puckered 'wing' (butterfly) shape बनाता है। यह angles को थोड़ा और (लगभग 88° तक) दबाता है, angle strain थोड़ा बढ़ाते हुए, पर C–H bonds को आंशिक रूप से stagger करता है और torsional strain को ज़्यादा घटाता है। दोनों puckered forms तेज़ी से पलटते हैं।"
+},
+{
+"en": "Flat cyclopentane would have nearly ideal angles (108°), yet it is strained by 26 kJ mol⁻¹, because all ten C–H bonds would be eclipsed. It relieves this by puckering into an 'envelope' (four carbons in a plane, the fifth out of it like the flap of an opened envelope) or a 'half-chair'. The out-of-plane position moves around the ring almost without barrier (pseudorotation), so cyclopentane conformations are far less well defined than those of cyclohexane.",
+"hi": "सपाट cyclopentane के angles लगभग ideal (108°) होंगे, फिर भी यह 26 kJ mol⁻¹ strained है, क्योंकि सभी दस C–H bonds eclipsed होंगे। यह 'envelope' (चार carbons एक plane में, पाँचवाँ खुले लिफ़ाफ़े के flap की तरह बाहर) या 'half-chair' में puckered होकर राहत पाता है। Plane से बाहर वाली position लगभग बिना barrier के ring में घूमती है (pseudorotation), इसलिए cyclopentane के conformations, cyclohexane के मुकाबले बहुत कम निश्चित हैं।"
+}
+],
+"fig": "n08_small_rings",
+"key": {
+"en": "Small rings balance angle strain against eclipsing: cyclopropane must be flat; cyclobutane puckers (wing); cyclopentane adopts a rapidly pseudorotating envelope.",
+"hi": "Small rings, angle strain और eclipsing के बीच संतुलन बनाते हैं: cyclopropane को सपाट होना ही है; cyclobutane puckered होता है (wing); cyclopentane तेज़ी से pseudorotate करता envelope अपनाता है।"
+},
+"figs": [
+"n08_small_rings"
+]
+}
+]
+},
+"ORG-13-06": {
+"examples": [
+{
+"q": {
+"en": "Why is chair cyclohexane free of angle strain?",
+"hi": "Chair cyclohexane में angle strain क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "A flat hexagon would have 120° angles.",
+"hi": "सपाट hexagon के angles 120° होंगे।"
+},
+{
+"en": "Puckering into a chair brings the C–C–C angles to about 111°.",
+"hi": "Chair में मुड़ने से C–C–C angles लगभग 111° हो जाते हैं।"
+},
+{
+"en": "That is very close to the tetrahedral 109.5°.",
+"hi": "यह tetrahedral 109.5° के बहुत पास है।"
+}
+],
+"a": {
+"en": "Angles ≈ 111°.",
+"hi": "Angles ≈ 111°।"
+},
+"mols": [
+[
+"C1CCCCC1",
+"cyclohexane"
+]
+]
+},
+{
+"q": {
+"en": "Why does the chair have no torsional strain?",
+"hi": "Chair में torsional strain क्यों नहीं है?"
+},
+"steps": [
+{
+"en": "Look along any C–C bond in a Newman projection.",
+"hi": "किसी भी C–C bond के साथ Newman projection में देखिए।"
+},
+{
+"en": "Every pair of neighbouring bonds is staggered.",
+"hi": "पड़ोसी bonds का हर जोड़ा staggered है।"
+},
+{
+"en": "So there is no eclipsing anywhere in the ring.",
+"hi": "इसलिए ring में कहीं eclipsing नहीं।"
+}
+],
+"a": {
+"en": "All bonds staggered.",
+"hi": "सभी bonds staggered।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexane's heat of combustion is 3952 kJ mol⁻¹. Is it strained?",
+"hi": "Cyclohexane की combustion heat 3952 kJ mol⁻¹ है। क्या यह strained है?"
+},
+"steps": [
+{
+"en": "6 × 658.7 = 3952.",
+"hi": "6 × 658.7 = 3952।"
+},
+{
+"en": "The difference is about zero.",
+"hi": "अंतर लगभग शून्य है।"
+},
+{
+"en": "Cyclohexane is strain-free.",
+"hi": "Cyclohexane, strain-free है।"
+}
+],
+"a": {
+"en": "Strain ≈ 0.",
+"hi": "Strain ≈ 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many axial and equatorial positions does a cyclohexane chair have?",
+"hi": "Cyclohexane chair में कितनी axial और equatorial स्थितियाँ हैं?"
+},
+"steps": [
+{
+"en": "Each carbon has one axial and one equatorial bond.",
+"hi": "हर carbon पर एक axial और एक equatorial bond है।"
+},
+{
+"en": "Six carbons: six axial, six equatorial.",
+"hi": "छह carbons: छह axial, छह equatorial।"
+},
+{
+"en": "Axial bonds alternate up and down around the ring.",
+"hi": "Axial bonds, ring के चारों ओर ऊपर-नीचे बारी-बारी से हैं।"
+}
+],
+"a": {
+"en": "6 axial + 6 equatorial.",
+"hi": "6 axial + 6 equatorial।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "On C1 the axial bond points up. Which way does the axial bond on C2 point?",
+"hi": "C1 पर axial bond ऊपर है। C2 पर axial bond किधर है?"
+},
+"steps": [
+{
+"en": "Axial bonds alternate on neighbouring carbons.",
+"hi": "पड़ोसी carbons पर axial bonds बारी-बारी से बदलते हैं।"
+},
+{
+"en": "C1 up, so C2 down.",
+"hi": "C1 ऊपर, इसलिए C2 नीचे।"
+},
+{
+"en": "C3 is up again.",
+"hi": "C3 फिर से ऊपर।"
+}
+],
+"a": {
+"en": "Down.",
+"hi": "नीचे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How should equatorial bonds be drawn on a chair?",
+"hi": "Chair पर equatorial bonds कैसे बनाएँ?"
+},
+"steps": [
+{
+"en": "Each equatorial bond is parallel to the ring bonds one removed from it.",
+"hi": "हर equatorial bond, उससे एक दूर वाले ring bonds के समानांतर है।"
+},
+{
+"en": "It points slightly up if the axial bond on that carbon points down.",
+"hi": "अगर उस carbon पर axial bond नीचे है तो यह थोड़ा ऊपर जाता है।"
+},
+{
+"en": "This gives a 'W' and 'M' pattern of parallel lines.",
+"hi": "इससे समानांतर रेखाओं का 'W' और 'M' pattern बनता है।"
+}
+],
+"a": {
+"en": "Parallel to ring bonds once removed.",
+"hi": "एक दूर वाले ring bonds के समानांतर।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many hydrogen atoms are on the top face of chair cyclohexane?",
+"hi": "Chair cyclohexane के ऊपरी face पर कितने hydrogen atoms हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three axial-up H (alternate carbons) and three equatorial-up H (the other carbons): six.",
+"hi": "तीन axial-ऊपर H (बारी-बारी वाले carbons) और तीन equatorial-ऊपर H (बाकी carbons): छह।"
+}
+],
+"why_not": {
+"en": "A counts only axial-up H. D counts all hydrogens.",
+"hi": "A सिर्फ axial-ऊपर H गिनता है। D सभी hydrogens गिनता है।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "12",
+"hi": "12"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a chair, the axial bond on C1 points up. The axial bond on C4 points:",
+"hi": "Chair में C1 पर axial bond ऊपर point करता है। C4 पर axial bond point करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Axial bonds alternate: C1 up, C2 down, C3 up, C4 down.",
+"hi": "Axial bonds बारी-बारी से: C1 ऊपर, C2 नीचे, C3 ऊपर, C4 नीचे।"
+}
+],
+"why_not": {
+"en": "C describes equatorial bonds roughly. D: the pattern is fixed.",
+"hi": "C मोटे तौर पर equatorial bonds बताता है। D: pattern तय है।"
+},
+"options": [
+{
+"en": "up",
+"hi": "up"
+},
+{
+"en": "down",
+"hi": "down"
+},
+{
+"en": "outwards, in the ring plane",
+"hi": "outwards, in the ring plane"
+},
+{
+"en": "the direction cannot be predicted",
+"hi": "the direction cannot be predicted"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Chair cyclohexane has no torsional strain.\nReason (R): All C–C–C angles in chair cyclohexane are exactly 109.5°.",
+"hi": "Assertion (A): Chair cyclohexane में कोई torsional strain नहीं।\nReason (R): Chair cyclohexane में सभी C–C–C angles बिल्कुल 109.5° हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true: every C–C bond is perfectly staggered. R is false: the angles are about 111°; and angles concern angle strain, not torsional strain.",
+"hi": "A सही: हर C–C bond पूरी तरह staggered है। R गलत: angles लगभग 111° हैं; और angles, angle strain से जुड़े हैं, torsional strain से नहीं।"
+}
+],
+"why_not": {
+"en": "R is factually wrong.",
+"hi": "R तथ्य से गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When drawing a chair correctly, each equatorial bond should be drawn parallel to:",
+"hi": "Chair सही बनाते समय, हर equatorial bond किसके parallel बनाना चाहिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The equatorial bond on C1 is parallel to the C2–C3 and C5–C6 ring bonds (the 'W'/'M' pattern).",
+"hi": "C1 पर equatorial bond, C2–C3 और C5–C6 ring bonds के parallel है ('W'/'M' pattern)।"
+}
+],
+"why_not": {
+"en": "A and B describe axial bonds; C gives a distorted drawing.",
+"hi": "A और B, axial bonds बताते हैं; C से बिगड़ी drawing बनती है।"
+},
+"options": [
+{
+"en": "the axial bond on the same carbon",
+"hi": "the axial bond on the same carbon"
+},
+{
+"en": "the vertical axis of the ring",
+"hi": "the vertical axis of the ring"
+},
+{
+"en": "the ring bond to the adjacent carbon",
+"hi": "the ring bond to the adjacent carbon"
+},
+{
+"en": "the two ring bonds one carbon away",
+"hi": "the two ring bonds one carbon away"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C–C–C bond angles in chair cyclohexane are about:",
+"hi": "Chair cyclohexane में C–C–C bond angles लगभग हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "About 111°, close to tetrahedral.",
+"hi": "लगभग 111°, tetrahedral के पास।"
+}
+],
+"why_not": {
+"en": "B: flat hexagon. C: cyclobutane-like. D: cyclopropane.",
+"hi": "B: सपाट hexagon। C: cyclobutane जैसा। D: cyclopropane।"
+},
+"options": [
+{
+"en": "111°",
+"hi": "111°"
+},
+{
+"en": "120°",
+"hi": "120°"
+},
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "60°",
+"hi": "60°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many axial hydrogens does chair cyclohexane have?",
+"hi": "Chair cyclohexane में कितने axial hydrogens हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One per carbon: six.",
+"hi": "हर carbon पर एक: छह।"
+}
+],
+"why_not": {
+"en": "A: only those pointing up. B: all H. D: no.",
+"hi": "A: सिर्फ़ ऊपर वाले। B: सभी H। D: नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "12",
+"hi": "12"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If the axial bond at C1 points up, the axial bond at C3 points:",
+"hi": "अगर C1 पर axial bond ऊपर है, तो C3 पर axial bond किधर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Alternating: C1 up, C2 down, C3 up.",
+"hi": "बारी-बारी: C1 ऊपर, C2 नीचे, C3 ऊपर।"
+}
+],
+"why_not": {
+"en": "A: that is C2. C, D: equatorial-like.",
+"hi": "A: वह C2 है। C, D: equatorial जैसा।"
+},
+"options": [
+{
+"en": "down",
+"hi": "down"
+},
+{
+"en": "up",
+"hi": "up"
+},
+{
+"en": "in the ring plane",
+"hi": "in the ring plane"
+},
+{
+"en": "outwards",
+"hi": "outwards"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chair cyclohexane is strain-free because:",
+"hi": "Chair cyclohexane strain-free क्यों है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Near-tetrahedral angles and all bonds staggered.",
+"hi": "लगभग tetrahedral angles और सभी bonds staggered।"
+}
+],
+"why_not": {
+"en": "A: a flat ring is strained. B, D: false.",
+"hi": "A: सपाट ring strained है। B, D: गलत।"
+},
+"options": [
+{
+"en": "it is planar",
+"hi": "it is planar"
+},
+{
+"en": "it is aromatic",
+"hi": "it is aromatic"
+},
+{
+"en": "angles are ≈ tetrahedral and all bonds are staggered",
+"hi": "angles are ≈ tetrahedral and all bonds are staggered"
+},
+{
+"en": "it has no hydrogens",
+"hi": "it has no hydrogens"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Build a model of six tetrahedral carbons joined in a ring and it falls naturally into the chair conformation: four carbons in a plane, one above it and one below, like a reclining chair. Every C–C–C angle is close to the tetrahedral value (about 111°), so there is no angle strain, and sighting along any C–C bond shows every C–H bond perfectly staggered, so there is no torsional strain either. This is why the heat of combustion shows cyclohexane to be strain-free and why six-membered rings are so common in nature.",
+"hi": "छह tetrahedral carbons को एक ring में जोड़कर model बनाइए और यह अपने आप chair conformation में आ जाता है: चार carbons एक plane में, एक ऊपर और एक नीचे, आराम कुर्सी की तरह। हर C–C–C angle, tetrahedral मान (लगभग 111°) के करीब है, इसलिए कोई angle strain नहीं, और किसी भी C–C bond के साथ देखने पर हर C–H bond पूरी तरह staggered दिखता है, इसलिए कोई torsional strain भी नहीं। इसीलिए heat of combustion, cyclohexane को strain-free दिखाती है और इसीलिए six-membered rings nature में इतने आम हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Axial and equatorial positions",
+"hi": "Axial और equatorial positions"
+},
+"paras": [
+{
+"en": "All six carbons of the chair are equivalent, but each carries two different kinds of hydrogen. Axial hydrogens point straight up or down, parallel to the ring's axis, alternating up, down, up around the ring. Equatorial hydrogens point outwards around the 'equator' of the ring, each one slightly up or down. On each carbon, one hydrogen is axial and one equatorial; if the axial one points up, the equatorial one points slightly down. Going round the ring, the 'up' positions therefore alternate between axial and equatorial.",
+"hi": "Chair के सभी छह carbons equivalent हैं, पर हर एक पर दो अलग तरह के hydrogen हैं। Axial hydrogens सीधे ऊपर या नीचे point करते हैं, ring की axis के parallel, ring में ऊपर, नीचे, ऊपर बारी-बारी से। Equatorial hydrogens, ring के 'equator' के चारों ओर बाहर की ओर point करते हैं, हर एक थोड़ा ऊपर या नीचे। हर carbon पर एक hydrogen axial और एक equatorial है; अगर axial ऊपर point करता है, तो equatorial थोड़ा नीचे। Ring में घूमते हुए, 'ऊपर' वाली positions इसलिए axial और equatorial के बीच बदलती हैं।"
+}
+],
+"fig": "n09_chair",
+"key": null,
+"figs": [
+"n09_chair"
+]
+},
+{
+"heading": {
+"en": "Drawing a good chair",
+"hi": "अच्छी chair बनाना"
+},
+"paras": [],
+"fig": "n10_draw_chair",
+"key": {
+"en": "The chair is free of angle and torsional strain. Each carbon has one axial (vertical) and one equatorial (outward) position; 'up' alternates axial, equatorial around the ring.",
+"hi": "Chair, angle और torsional strain से मुक्त है। हर carbon पर एक axial (vertical) और एक equatorial (बाहर की ओर) position है; ring में 'ऊपर' बारी-बारी से axial, equatorial है।"
+},
+"figs": [
+"n10_draw_chair"
+]
+}
+]
+},
+"ORG-13-07": {
+"examples": [
+{
+"q": {
+"en": "Place the chair, half-chair, twist-boat and boat on an energy scale.",
+"hi": "Chair, half-chair, twist-boat और boat को energy scale पर रखिए।"
+},
+"steps": [
+{
+"en": "Chair: 0 (most stable).",
+"hi": "Chair: 0 (सबसे स्थिर)।"
+},
+{
+"en": "Twist-boat: 21 kJ mol⁻¹ (a minimum); boat: 25 kJ mol⁻¹ (a maximum).",
+"hi": "Twist-boat: 21 kJ mol⁻¹ (minimum); boat: 25 kJ mol⁻¹ (maximum)।"
+},
+{
+"en": "Half-chair: 43 kJ mol⁻¹, the highest point, the barrier to inversion.",
+"hi": "Half-chair: 43 kJ mol⁻¹, सबसे ऊँचा बिंदु, inversion का barrier।"
+}
+],
+"a": {
+"en": "0, 21, 25, 43 kJ mol⁻¹.",
+"hi": "0, 21, 25, 43 kJ mol⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the boat less stable than the chair?",
+"hi": "Boat, chair से कम स्थिर क्यों है?"
+},
+"steps": [
+{
+"en": "Four C–C bonds in the boat are eclipsed.",
+"hi": "Boat में चार C–C bonds eclipsed हैं।"
+},
+{
+"en": "The two 'flagpole' H atoms point at each other across the ring.",
+"hi": "दो 'flagpole' H atoms, ring के पार एक-दूसरे की ओर हैं।"
+},
+{
+"en": "Twisting slightly relieves some strain: the twist-boat.",
+"hi": "थोड़ा मुड़ने से कुछ strain कम होता है: twist-boat।"
+}
+],
+"a": {
+"en": "Eclipsing + flagpole clash.",
+"hi": "Eclipsing + flagpole टकराव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens to an axial substituent when the ring flips?",
+"hi": "Ring flip होने पर axial substituent का क्या होता है?"
+},
+"steps": [
+{
+"en": "All axial bonds become equatorial and vice versa.",
+"hi": "सभी axial bonds equatorial बनते हैं और उलटा।"
+},
+{
+"en": "Up stays up and down stays down.",
+"hi": "ऊपर वाला ऊपर और नीचे वाला नीचे रहता है।"
+},
+{
+"en": "So cis/trans relationships never change.",
+"hi": "इसलिए cis/trans संबंध कभी नहीं बदलते।"
+}
+],
+"a": {
+"en": "Axial ↔ equatorial; up stays up.",
+"hi": "Axial ↔ equatorial; ऊपर, ऊपर रहता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two exchanging signals are 100 Hz apart. Find the rate at coalescence.",
+"hi": "दो बदलते signals 100 Hz दूर हैं। Coalescence पर दर निकालिए।"
+},
+"steps": [
+{
+"en": "k = πΔν/√2 = 2.22 × Δν.",
+"hi": "k = πΔν/√2 = 2.22 × Δν।"
+},
+{
+"en": "2.22 × 100.",
+"hi": "2.22 × 100।"
+},
+{
+"en": "k ≈ 222 s⁻¹.",
+"hi": "k ≈ 222 s⁻¹।"
+}
+],
+"a": {
+"en": "222 s⁻¹",
+"hi": "222 s⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does cyclohexane-d₁₁ show one ¹H signal at 25 °C but two at −90 °C?",
+"hi": "Cyclohexane-d₁₁, 25 °C पर एक ¹H signal पर −90 °C पर दो क्यों दिखाता है?"
+},
+"steps": [
+{
+"en": "At 25 °C the ring flips about 10⁵ times a second.",
+"hi": "25 °C पर ring सेकंड में लगभग 10⁵ बार flip होती है।"
+},
+{
+"en": "The axial and equatorial H swap too fast to be distinguished: one averaged signal.",
+"hi": "Axial और equatorial H बहुत तेज़ बदलते हैं: एक औसत signal।"
+},
+{
+"en": "At −90 °C flipping is slow, so axial and equatorial H appear separately.",
+"hi": "−90 °C पर flipping धीमी है, इसलिए axial और equatorial H अलग दिखते हैं।"
+}
+],
+"a": {
+"en": "Slow exchange at low T.",
+"hi": "कम T पर धीमा exchange।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does 'the NMR timescale' mean?",
+"hi": "'NMR timescale' का क्या अर्थ है?"
+},
+"steps": [
+{
+"en": "NMR distinguishes two sites only if they exchange slower than about their frequency difference.",
+"hi": "NMR दो sites को तभी अलग करता है जब वे लगभग उनके frequency अंतर से धीमे बदलें।"
+},
+{
+"en": "Typical differences are 10–1000 Hz.",
+"hi": "आम अंतर 10–1000 Hz हैं।"
+},
+{
+"en": "So rates above ~10³ s⁻¹ (barriers below ~55 kJ mol⁻¹) give averaged signals at 25 °C.",
+"hi": "इसलिए ~10³ s⁻¹ से ज़्यादा दरें (barriers ~55 kJ mol⁻¹ से कम) 25 °C पर औसत signals देती हैं।"
+}
+],
+"a": {
+"en": "Exchange vs frequency difference.",
+"hi": "Exchange बनाम frequency अंतर।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The highest-energy point (transition state) on the pathway for cyclohexane ring inversion is the:",
+"hi": "Cyclohexane ring inversion के रास्ते पर सबसे ऊँची energy वाला बिंदु (transition state) है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The half-chair, at about 43 kJ mol⁻¹ above the chair, with several carbons nearly coplanar and severe eclipsing.",
+"hi": "Half-chair, chair से लगभग 43 kJ mol⁻¹ ऊपर, कई carbons लगभग coplanar और गंभीर eclipsing के साथ।"
+}
+],
+"why_not": {
+"en": "A (25) and B (21) lie lower; D is the ground state.",
+"hi": "A (25) और B (21) नीचे हैं; D ground state है।"
+},
+"options": [
+{
+"en": "boat",
+"hi": "boat"
+},
+{
+"en": "twist-boat",
+"hi": "twist-boat"
+},
+{
+"en": "half-chair",
+"hi": "half-chair"
+},
+{
+"en": "chair",
+"hi": "chair"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Two exchanging ¹H signals are 100 Hz apart. Using k = πΔν/√2, calculate the exchange rate constant (s⁻¹) at the coalescence temperature.",
+"hi": "दो exchange होते ¹H signals, 100 Hz दूर हैं। k = πΔν/√2 से coalescence temperature पर exchange rate constant (s⁻¹) निकालिए।"
+},
+"answer": "222",
+"steps": [
+{
+"en": "k = 3.1416 × 100/1.4142 = 222 s⁻¹.",
+"hi": "k = 3.1416 × 100/1.4142 = 222 s⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ring inversion of a substituted cyclohexane converts:",
+"hi": "Substituted cyclohexane का ring inversion बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Axial becomes equatorial, but the substituent stays on the same face (up stays up).",
+"hi": "Axial, equatorial बन जाता है, पर substituent उसी face पर रहता है (ऊपर, ऊपर ही रहता है)।"
+}
+],
+"why_not": {
+"en": "A and C would need bonds to break. D wrongly changes the face.",
+"hi": "A और C के लिए bonds टूटने होंगे। D गलती से face बदलता है।"
+},
+"options": [
+{
+"en": "a cis isomer into a trans isomer",
+"hi": "a cis isomer into a trans isomer"
+},
+{
+"en": "an axial-up substituent into an equatorial-up substituent",
+"hi": "an axial-up substituent into an equatorial-up substituent"
+},
+{
+"en": "an (R) centre into an (S) centre",
+"hi": "an (R) centre into an (S) centre"
+},
+{
+"en": "an axial-up substituent into an equatorial-down substituent",
+"hi": "an axial-up substituent into an equatorial-down substituent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about the boat and twist-boat forms of cyclohexane is correct?",
+"hi": "Cyclohexane के boat और twist-boat forms के बारे में कौन-सा statement सही है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Twisting the boat separates the flagpole H atoms and relieves some eclipsing: the twist-boat is a local minimum about 4 kJ mol⁻¹ below the boat.",
+"hi": "Boat को मरोड़ने से flagpole H atoms अलग होते हैं और कुछ eclipsing कम होती है: twist-boat, boat से लगभग 4 kJ mol⁻¹ नीचे एक local minimum है।"
+}
+],
+"why_not": {
+"en": "B reverses the roles; C and D contradict the energy profile.",
+"hi": "B भूमिकाएँ उलट देता है; C और D, energy profile के विपरीत हैं।"
+},
+"options": [
+{
+"en": "The twist-boat is a local minimum, about 4 kJ mol⁻¹ below the boat",
+"hi": "The twist-boat is a local minimum, about 4 kJ mol⁻¹ below the boat"
+},
+{
+"en": "The boat is a minimum and the twist-boat a transition state",
+"hi": "The boat is a minimum and the twist-boat a transition state"
+},
+{
+"en": "The boat and twist-boat have identical energies",
+"hi": "The boat and twist-boat have identical energies"
+},
+{
+"en": "Both are lower in energy than the chair",
+"hi": "Both are lower in energy than the chair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The highest-energy point on the ring-inversion pathway of cyclohexane is the:",
+"hi": "Cyclohexane के ring-inversion रास्ते का सबसे ऊँचा बिंदु है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Half-chair, about 43 kJ mol⁻¹.",
+"hi": "Half-chair, लगभग 43 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: 25. B: 21 (a minimum). D: 0.",
+"hi": "A: 25। B: 21 (minimum)। D: 0।"
+},
+"options": [
+{
+"en": "boat",
+"hi": "boat"
+},
+{
+"en": "twist-boat",
+"hi": "twist-boat"
+},
+{
+"en": "half-chair",
+"hi": "half-chair"
+},
+{
+"en": "chair",
+"hi": "chair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On ring inversion, a group that was axial and pointing up becomes:",
+"hi": "Ring inversion पर, जो group axial और ऊपर था, वह बनता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Equatorial, still on the upper face.",
+"hi": "Equatorial, अब भी ऊपरी face पर।"
+}
+],
+"why_not": {
+"en": "B, C: faces never change. D: axial becomes equatorial.",
+"hi": "B, C: faces कभी नहीं बदलते। D: axial, equatorial बनता है।"
+},
+"options": [
+{
+"en": "equatorial, still up",
+"hi": "equatorial, still up"
+},
+{
+"en": "equatorial, now down",
+"hi": "equatorial, now down"
+},
+{
+"en": "axial, now down",
+"hi": "axial, now down"
+},
+{
+"en": "axial, still up",
+"hi": "axial, still up"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two signals 50 Hz apart coalesce. The exchange rate at coalescence is about:",
+"hi": "50 Hz दूर दो signals coalesce होते हैं। Coalescence पर exchange दर लगभग है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2.22 × 50 ≈ 111 s⁻¹.",
+"hi": "2.22 × 50 ≈ 111 s⁻¹।"
+}
+],
+"why_not": {
+"en": "A: forgets the factor. B: divides. C: for 100 Hz.",
+"hi": "A: factor भूलता है। B: भाग देता है। C: 100 Hz के लिए।"
+},
+"options": [
+{
+"en": "50 s⁻¹",
+"hi": "50 s⁻¹"
+},
+{
+"en": "22 s⁻¹",
+"hi": "22 s⁻¹"
+},
+{
+"en": "222 s⁻¹",
+"hi": "222 s⁻¹"
+},
+{
+"en": "111 s⁻¹",
+"hi": "111 s⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At 25 °C, cyclohexane shows one ¹H NMR signal because:",
+"hi": "25 °C पर cyclohexane एक ¹H NMR signal क्यों दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Fast ring flipping averages axial and equatorial H.",
+"hi": "तेज़ ring flipping, axial और equatorial H का औसत करती है।"
+}
+],
+"why_not": {
+"en": "B, C: false. D: irrelevant.",
+"hi": "B, C: गलत। D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "ring flipping averages axial and equatorial H",
+"hi": "ring flipping averages axial and equatorial H"
+},
+{
+"en": "it is planar",
+"hi": "it is planar"
+},
+{
+"en": "all H are axial",
+"hi": "all H are axial"
+},
+{
+"en": "it has no coupling",
+"hi": "it has no coupling"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A second strain-free shape is possible: the boat, with C1 and C4 both above the plane of the other four. It has no angle strain, but it is about 25 kJ mol⁻¹ higher than the chair, because the C2–C3 and C5–C6 bonds are fully eclipsed and the two inward-pointing 'flagpole' hydrogens on C1 and C4 bump into each other. Twisting the boat slightly moves the flagpoles apart and partly staggers the eclipsed bonds, giving the twist-boat, a true local minimum about 21 kJ mol⁻¹ above the chair. The boat itself is a transition state between two twist-boats.",
+"hi": "एक दूसरा strain-free shape संभव है: boat, जिसमें C1 और C4 दोनों बाकी चार के plane से ऊपर हैं। इसमें कोई angle strain नहीं, पर यह chair से लगभग 25 kJ mol⁻¹ ऊपर है, क्योंकि C2–C3 और C5–C6 bonds पूरी तरह eclipsed हैं और C1 और C4 पर अंदर की ओर point करते दो 'flagpole' hydrogens एक-दूसरे से टकराते हैं। Boat को थोड़ा मरोड़ने से flagpoles अलग होते हैं और eclipsed bonds आंशिक रूप से staggered होते हैं, जिससे twist-boat मिलता है, chair से लगभग 21 kJ mol⁻¹ ऊपर एक सच्चा local minimum। Boat खुद दो twist-boats के बीच एक transition state है।"
+}
+],
+"fig": "n11_boat_twist",
+"key": null,
+"figs": [
+"n11_boat_twist"
+]
+},
+{
+"heading": {
+"en": "Ring inversion",
+"hi": "Ring inversion"
+},
+"paras": [
+{
+"en": "Cyclohexane can turn one chair into the other, by bond rotations alone, in a process called ring inversion or ring flipping. One end of the chair moves up through a half-chair (the highest point, with four or five carbons nearly coplanar and severe eclipsing) to a twist-boat, passes through a boat to another twist-boat, and then down through a second half-chair to the inverted chair. The barrier is about 43 kJ mol⁻¹, so at 25 °C each molecule flips roughly 2 × 10⁵ times a second.",
+"hi": "Cyclohexane सिर्फ bond rotations से एक chair को दूसरी में बदल सकता है, एक process जिसे ring inversion या ring flipping कहते हैं। Chair का एक सिरा half-chair से होकर ऊपर जाता है (सबसे ऊँचा बिंदु, चार या पाँच carbons लगभग coplanar और गंभीर eclipsing के साथ) twist-boat तक, boat से होकर दूसरे twist-boat तक, फिर दूसरे half-chair से होकर नीचे उल्टी chair तक। Barrier लगभग 43 kJ mol⁻¹ है, इसलिए 25 °C पर हर molecule लगभग 2 × 10⁵ बार प्रति second पलटता है।"
+}
+],
+"fig": "n12_inversion_profile",
+"key": {
+"en": "Ring inversion converts every axial position into an equatorial one and vice versa, but it never changes which face (top or bottom) a substituent is on.",
+"hi": "Ring inversion हर axial position को equatorial में और उल्टा बदलता है, पर यह कभी नहीं बदलता कि substituent किस face (ऊपर या नीचे) पर है।"
+},
+"figs": [
+"n12_inversion_profile"
+]
+},
+{
+"heading": {
+"en": "Seeing ring inversion by NMR",
+"hi": "NMR से ring inversion देखना"
+},
+"paras": [
+{
+"en": "At room temperature cyclohexane shows a single ¹H NMR signal (δ 1.40), not separate axial and equatorial signals, because the flip interchanges them far faster than NMR can resolve. NMR behaves like a camera with a shutter speed of very roughly 1/1000 s. Two signals separated by Δν hertz remain separate only if the exchange rate k is below about πΔν/√2 ≈ 2.2Δν. On cooling, the flip slows: the single line broadens, coalesces and finally splits into separate axial and equatorial signals (below about −60 °C for cyclohexane).",
+"hi": "Room temperature पर cyclohexane एक अकेला ¹H NMR signal (δ 1.40) दिखाता है, अलग axial और equatorial signals नहीं, क्योंकि flip उन्हें NMR के resolve करने से कहीं तेज़ी से आपस में बदलता है। NMR, लगभग 1/1000 s की shutter speed वाले camera की तरह behave करता है। Δν hertz से अलग दो signals तभी अलग रहते हैं जब exchange rate k लगभग πΔν/√2 ≈ 2.2Δν से कम हो। ठंडा करने पर flip धीमा होता है: अकेली line चौड़ी होती है, coalesce होती है और अंत में अलग axial और equatorial signals में बँट जाती है (cyclohexane के लिए लगभग −60 °C से नीचे)।"
+}
+],
+"fig": "n21_nmr_timescale",
+"key": null,
+"figs": [
+"n21_nmr_timescale"
+]
+}
+]
+},
+"ORG-13-08": {
+"examples": [
+{
+"q": {
+"en": "Why is axial methylcyclohexane less stable than equatorial?",
+"hi": "Axial methylcyclohexane, equatorial से कम स्थिर क्यों है?"
+},
+"steps": [
+{
+"en": "An axial methyl is close to the two axial H atoms on C3 and C5.",
+"hi": "Axial methyl, C3 और C5 पर दो axial H atoms के पास है।"
+},
+{
+"en": "These 1,3-diaxial interactions are steric clashes.",
+"hi": "ये 1,3-diaxial interactions, steric टकराव हैं।"
+},
+{
+"en": "Equatorial methyl points away and avoids them.",
+"hi": "Equatorial methyl दूर जाता है और इनसे बचता है।"
+}
+],
+"a": {
+"en": "1,3-diaxial interactions.",
+"hi": "1,3-diaxial interactions।"
+},
+"mols": [
+[
+"CC1CCCCC1",
+"methylcyclohexane"
+]
+]
+},
+{
+"q": {
+"en": "Relate the 1,3-diaxial interactions of axial methyl to butane.",
+"hi": "Axial methyl के 1,3-diaxial interactions को butane से जोड़िए।"
+},
+"steps": [
+{
+"en": "Axial methyl is gauche to two ring C–C bonds.",
+"hi": "Axial methyl, दो ring C–C bonds के gauche है।"
+},
+{
+"en": "Each gauche interaction costs about 3.8 kJ mol⁻¹.",
+"hi": "हर gauche interaction लगभग 3.8 kJ mol⁻¹ है।"
+},
+{
+"en": "2 × 3.8 = 7.6 ≈ the measured 7.3 kJ mol⁻¹.",
+"hi": "2 × 3.8 = 7.6 ≈ मापा गया 7.3 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "Two gauche butane interactions.",
+"hi": "दो gauche butane interactions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Equatorial methyl is anti to which ring bonds?",
+"hi": "Equatorial methyl किन ring bonds के anti है?"
+},
+"steps": [
+{
+"en": "Look along C1–C2 in a Newman projection.",
+"hi": "C1–C2 के साथ Newman projection में देखिए।"
+},
+{
+"en": "Equatorial methyl is anti to C2–C3.",
+"hi": "Equatorial methyl, C2–C3 के anti है।"
+},
+{
+"en": "Likewise anti to C6–C5: no gauche strain.",
+"hi": "इसी तरह C6–C5 के anti: कोई gauche strain नहीं।"
+}
+],
+"a": {
+"en": "Anti to C2–C3 and C6–C5.",
+"hi": "C2–C3 और C6–C5 के anti।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Methyl has A = 7.3 kJ mol⁻¹. What fraction of methylcyclohexane is equatorial at 25 °C?",
+"hi": "Methyl का A = 7.3 kJ mol⁻¹ है। 25 °C पर methylcyclohexane का कितना भाग equatorial है?"
+},
+"steps": [
+{
+"en": "K = e^(7.3/2.48) = 19.",
+"hi": "K = e^(7.3/2.48) = 19।"
+},
+{
+"en": "Fraction equatorial = 19/20.",
+"hi": "Equatorial भाग = 19/20।"
+},
+{
+"en": "95% equatorial.",
+"hi": "95% equatorial।"
+}
+],
+"a": {
+"en": "95%.",
+"hi": "95%।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are the A-values of Me, Et and i-Pr so similar (7.3, 7.5, 9.3)?",
+"hi": "Me, Et और i-Pr के A-values (7.3, 7.5, 9.3) इतने समान क्यों हैं?"
+},
+"steps": [
+{
+"en": "Ethyl and isopropyl can rotate a C–H toward the ring.",
+"hi": "Ethyl और isopropyl, एक C–H को ring की ओर घुमा सकते हैं।"
+},
+{
+"en": "Their extra methyls point outwards, away from the axial H atoms.",
+"hi": "उनके अतिरिक्त methyls बाहर, axial H atoms से दूर जाते हैं।"
+},
+{
+"en": "t-Butyl cannot do this: a methyl must point in, so A ≈ 20 kJ mol⁻¹.",
+"hi": "t-Butyl ऐसा नहीं कर सकता: एक methyl को अंदर आना पड़ता है, इसलिए A ≈ 20 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "Rotation hides the bulk; not for t-Bu.",
+"hi": "Rotation आकार छिपाता है; t-Bu के लिए नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the A-value of OMe (2.5) smaller than that of Me (7.3)?",
+"hi": "OMe का A-value (2.5), Me (7.3) से छोटा क्यों है?"
+},
+"steps": [
+{
+"en": "The O atom has lone pairs instead of H atoms.",
+"hi": "O atom पर H atoms की जगह lone pairs हैं।"
+},
+{
+"en": "The C–O bond is shorter, but the methyl is held further out by the bent C–O–C.",
+"hi": "C–O bond छोटा है, पर मुड़ा C–O–C, methyl को और बाहर रखता है।"
+},
+{
+"en": "Fewer close contacts with the axial H atoms.",
+"hi": "Axial H atoms से कम नज़दीकी संपर्क।"
+}
+],
+"a": {
+"en": "Lone pairs, methyl pointed away.",
+"hi": "Lone pairs, methyl दूर।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "The A-value of phenyl is 11.7 kJ mol⁻¹. Calculate the percentage of phenylcyclohexane with phenyl equatorial at 298 K (nearest whole number).",
+"hi": "Phenyl का A-value 11.7 kJ mol⁻¹ है। 298 K पर phenyl equatorial वाले phenylcyclohexane का percentage निकालिए (निकटतम पूर्ण संख्या)।"
+},
+"answer": "99",
+"steps": [
+{
+"en": "K = e^(11.7/2.478) = e^4.72 ≈ 112; equatorial = 112/113 ≈ 99%.",
+"hi": "K = e^(11.7/2.478) = e^4.72 ≈ 112; equatorial = 112/113 ≈ 99%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The A-values of methyl (7.3), ethyl (7.5) and isopropyl (9.3 kJ mol⁻¹) are similar mainly because:",
+"hi": "Methyl (7.3), ethyl (7.5) और isopropyl (9.3 kJ mol⁻¹) के A-values समान मुख्य रूप से इसलिए हैं क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Each axial group can rotate so that a C–H, not a methyl, points towards the axial H on C3 and C5.",
+"hi": "हर axial group इस तरह घूम सकता है कि methyl नहीं, C–H, C3 और C5 के axial H की ओर point करे।"
+}
+],
+"why_not": {
+"en": "A–C are true facts that do not determine the steric interaction with the ring.",
+"hi": "A–C सही तथ्य हैं जो ring के साथ steric interaction तय नहीं करते।"
+},
+"options": [
+{
+"en": "they have similar molecular masses",
+"hi": "they have similar molecular masses"
+},
+{
+"en": "they are all electron-donating",
+"hi": "they are all electron-donating"
+},
+{
+"en": "they all contain a CH₃ group",
+"hi": "they all contain a CH₃ group"
+},
+{
+"en": "each can rotate to point a C–H towards the axial hydrogens",
+"hi": "each can rotate to point a C–H towards the axial hydrogens"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methoxy has a smaller A-value than methyl.\nReason (R): An oxygen atom is larger than a carbon atom.",
+"hi": "Assertion (A): Methoxy का A-value, methyl से छोटा है।\nReason (R): Oxygen atom, carbon atom से बड़ा है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A is true (2.5 vs 7.3). R is false: O is smaller than C; the real reason is that the C–O–C link holds the methyl away from the ring and O carries no H pointing inwards.",
+"hi": "A सही (2.5 बनाम 7.3)। R गलत: O, C से छोटा है; असली कारण यह है कि C–O–C link, methyl को ring से दूर रखता है और O पर अंदर point करता कोई H नहीं।"
+}
+],
+"why_not": {
+"en": "R is false, and would in any case predict the opposite trend.",
+"hi": "R गलत है, और वैसे भी उल्टा trend predict करता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 1,3-diaxial interactions of an axial methyl group in methylcyclohexane are equivalent to:",
+"hi": "Methylcyclohexane में axial methyl group के 1,3-diaxial interactions किसके बराबर हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Along C1–C2 and C1–C6 the axial methyl is gauche to C3 and C5: two gauche-butane interactions (2 × 3.8 ≈ 7.6 kJ mol⁻¹).",
+"hi": "C1–C2 और C1–C6 के साथ axial methyl, C3 और C5 से gauche है: दो gauche-butane interactions (2 × 3.8 ≈ 7.6 kJ mol⁻¹)।"
+}
+],
+"why_not": {
+"en": "A halves and C overstates the effect; D ignores it.",
+"hi": "A आधा करता है और C प्रभाव को बढ़ा-चढ़ाकर बताता है; D इसे नज़रअंदाज़ करता है।"
+},
+"options": [
+{
+"en": "one gauche-butane interaction",
+"hi": "one gauche-butane interaction"
+},
+{
+"en": "two gauche-butane interactions",
+"hi": "two gauche-butane interactions"
+},
+{
+"en": "one eclipsed CH₃/CH₃ interaction",
+"hi": "one eclipsed CH₃/CH₃ interaction"
+},
+{
+"en": "no interaction at all",
+"hi": "no interaction at all"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With A(Me) = 7.3 kJ mol⁻¹, methylcyclohexane at 25 °C is about:",
+"hi": "A(Me) = 7.3 kJ mol⁻¹ के साथ, 25 °C पर methylcyclohexane लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "K = 19: 95% equatorial.",
+"hi": "K = 19: 95% equatorial।"
+}
+],
+"why_not": {
+"en": "A: ΔG = 0. C: t-Bu. D: reversed.",
+"hi": "A: ΔG = 0। C: t-Bu। D: उलटा।"
+},
+"options": [
+{
+"en": "50% equatorial",
+"hi": "50% equatorial"
+},
+{
+"en": "95% equatorial",
+"hi": "95% equatorial"
+},
+{
+"en": "99.9% equatorial",
+"hi": "99.9% equatorial"
+},
+{
+"en": "95% axial",
+"hi": "95% axial"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The A-value of t-butyl is far larger than that of isopropyl because:",
+"hi": "t-Butyl का A-value, isopropyl से बहुत बड़ा क्यों है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "t-Bu cannot rotate an H toward the ring; one methyl must point in.",
+"hi": "t-Bu, H को ring की ओर नहीं घुमा सकता; एक methyl को अंदर आना पड़ता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "t-Bu is more electronegative",
+"hi": "t-Bu is more electronegative"
+},
+{
+"en": "t-Bu forms hydrogen bonds",
+"hi": "t-Bu forms hydrogen bonds"
+},
+{
+"en": "t-Bu must point a methyl at the axial H atoms",
+"hi": "t-Bu must point a methyl at the axial H atoms"
+},
+{
+"en": "isopropyl is planar",
+"hi": "isopropyl is planar"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 1,3-diaxial strain of an axial methyl group is roughly equal to:",
+"hi": "Axial methyl group का 1,3-diaxial strain लगभग किसके बराबर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two gauche butane interactions (2 × 3.8).",
+"hi": "दो gauche butane interactions (2 × 3.8)।"
+}
+],
+"why_not": {
+"en": "B, C: wrong magnitude. D: no.",
+"hi": "B, C: गलत मात्रा। D: नहीं।"
+},
+"options": [
+{
+"en": "two gauche butane interactions",
+"hi": "two gauche butane interactions"
+},
+{
+"en": "one eclipsed ethane",
+"hi": "one eclipsed ethane"
+},
+{
+"en": "cyclopropane ring strain",
+"hi": "cyclopropane ring strain"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which substituent has the largest A-value?",
+"hi": "किस substituent का A-value सबसे बड़ा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "t-Butyl, about 20 kJ mol⁻¹.",
+"hi": "t-Butyl, लगभग 20 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: 2.5. B: 7.3. D: 9.3.",
+"hi": "A: 2.5। B: 7.3। D: 9.3।"
+},
+"options": [
+{
+"en": "OMe",
+"hi": "OMe"
+},
+{
+"en": "Me",
+"hi": "Me"
+},
+{
+"en": "t-Bu",
+"hi": "t-Bu"
+},
+{
+"en": "i-Pr",
+"hi": "i-Pr"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a monosubstituted cyclohexane the two chair conformers are no longer equal: in one the substituent is axial, in the other equatorial. They interconvert rapidly by ring inversion and settle into an equilibrium that almost always favours the equatorial conformer. For methylcyclohexane the axial conformer is 7.3 kJ mol⁻¹ higher, giving K = 19, a 95 : 5 ratio at 25 °C.",
+"hi": "Monosubstituted cyclohexane में दोनों chair conformers अब बराबर नहीं: एक में substituent axial है, दूसरे में equatorial। ये ring inversion से तेज़ी से आपस में बदलते हैं और एक equilibrium में आते हैं जो लगभग हमेशा equatorial conformer को favour करता है। Methylcyclohexane के लिए axial conformer 7.3 kJ mol⁻¹ ऊपर है, जिससे K = 19, 25 °C पर 95 : 5 ratio मिलता है।"
+}
+],
+"fig": "n13_ring_flip",
+"key": null,
+"figs": [
+"n13_ring_flip"
+]
+},
+{
+"heading": {
+"en": "Why axial is worse",
+"hi": "Axial क्यों बदतर है"
+},
+"paras": [
+{
+"en": "An axial substituent on C1 lies close to the axial hydrogens on C3 and C5 on the same face of the ring: these are 1,3-diaxial interactions. Looked at another way, sighting along C1–C2, an axial methyl is gauche to C3 of the ring, and the same is true along C1–C6 with C5. An axial methyl therefore suffers two gauche-butane interactions (2 × 3.8 ≈ 7.6 kJ mol⁻¹), close to the measured 7.3. An equatorial methyl is anti to C3 and C5 and has no such interactions.",
+"hi": "C1 पर axial substituent, ring के उसी face पर C3 और C5 के axial hydrogens के पास है: ये 1,3-diaxial interactions हैं। दूसरे तरीके से देखें, C1–C2 के साथ देखने पर axial methyl, ring के C3 से gauche है, और C1–C6 के साथ C5 से भी यही। इसलिए axial methyl दो gauche-butane interactions झेलता है (2 × 3.8 ≈ 7.6 kJ mol⁻¹), मापे गए 7.3 के करीब। Equatorial methyl, C3 और C5 से anti है और ऐसे कोई interactions नहीं।"
+}
+],
+"fig": "n14_diaxial",
+"key": null,
+"figs": [
+"n14_diaxial"
+]
+},
+{
+"heading": {
+"en": "A-values",
+"hi": "A-values"
+},
+"paras": [
+{
+"en": "The free-energy difference between axial and equatorial conformers is called the A-value of a substituent. Bigger A-values mean a stronger preference for the equatorial position. Note that A-values depend on how the substituent presents itself to the axial hydrogens, not simply on its size. Methyl, ethyl and isopropyl have similar values because each can rotate so that an H, not a CH₃, points towards the ring. A tert-butyl group has no such option: one methyl must point straight at the axial hydrogens, so its A-value is over 20 kJ mol⁻¹ and an axial t-Bu is essentially never seen. Methoxy has a small A-value because the oxygen holds the methyl away from the ring.",
+"hi": "Axial और equatorial conformers के बीच free-energy अंतर को substituent का A-value कहते हैं। बड़े A-values का मतलब equatorial position के लिए ज़्यादा पसंद। ध्यान दीजिए कि A-values इस पर निर्भर हैं कि substituent खुद को axial hydrogens के सामने कैसे रखता है, सिर्फ उसके आकार पर नहीं। Methyl, ethyl और isopropyl के मान समान हैं क्योंकि हर एक इस तरह घूम सकता है कि CH₃ नहीं, H, ring की ओर point करे। tert-Butyl group के पास यह विकल्प नहीं: एक methyl को सीधे axial hydrogens की ओर point करना ही होगा, इसलिए इसका A-value 20 kJ mol⁻¹ से ज़्यादा है और axial t-Bu लगभग कभी नहीं दिखता। Methoxy का A-value छोटा है क्योंकि oxygen, methyl को ring से दूर रखता है।"
+}
+],
+"fig": "n15_a_values",
+"key": {
+"en": "Substituents prefer equatorial positions to avoid 1,3-diaxial (gauche) interactions. A-values: Me 7.3, i-Pr 9.3, Ph 11.7, t-Bu > 20 kJ mol⁻¹; OMe only 2.5.",
+"hi": "Substituents, 1,3-diaxial (gauche) interactions से बचने के लिए equatorial positions पसंद करते हैं। A-values: Me 7.3, i-Pr 9.3, Ph 11.7, t-Bu > 20 kJ mol⁻¹; OMe सिर्फ 2.5।"
+},
+"figs": [
+"n15_a_values"
+]
+}
+]
+},
+"ORG-13-09": {
+"examples": [
+{
+"q": {
+"en": "Which dimethylcyclohexanes can be diequatorial?",
+"hi": "कौन से dimethylcyclohexanes diequatorial हो सकते हैं?"
+},
+"steps": [
+{
+"en": "1,2: trans can be ee; cis is always ae.",
+"hi": "1,2: trans, ee हो सकता है; cis हमेशा ae।"
+},
+{
+"en": "1,3: cis can be ee; trans is always ae.",
+"hi": "1,3: cis, ee हो सकता है; trans हमेशा ae।"
+},
+{
+"en": "1,4: trans can be ee; cis is always ae.",
+"hi": "1,4: trans, ee हो सकता है; cis हमेशा ae।"
+}
+],
+"a": {
+"en": "trans-1,2, cis-1,3, trans-1,4.",
+"hi": "trans-1,2, cis-1,3, trans-1,4।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the cis/trans pattern alternate with position?",
+"hi": "cis/trans pattern, स्थिति के साथ क्यों बदलता है?"
+},
+"steps": [
+{
+"en": "Up axial and up equatorial bonds alternate around the ring.",
+"hi": "ऊपर वाले axial और ऊपर वाले equatorial bonds, ring के चारों ओर बारी-बारी से हैं।"
+},
+{
+"en": "On neighbouring carbons, 'both equatorial' means one up and one down: trans.",
+"hi": "पड़ोसी carbons पर, 'दोनों equatorial' मतलब एक ऊपर एक नीचे: trans।"
+},
+{
+"en": "On 1,3-carbons both equatorial are on the same face: cis.",
+"hi": "1,3-carbons पर दोनों equatorial एक ही face पर: cis।"
+}
+],
+"a": {
+"en": "Faces alternate.",
+"hi": "Faces बारी-बारी से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is cis-1,3-dimethylcyclohexane more or less stable than trans?",
+"hi": "cis-1,3-dimethylcyclohexane, trans से ज़्यादा स्थिर है या कम?"
+},
+"steps": [
+{
+"en": "cis can be diequatorial: no axial methyl.",
+"hi": "cis, diequatorial हो सकता है: कोई axial methyl नहीं।"
+},
+{
+"en": "trans always has one axial methyl (≈ 7.3 kJ mol⁻¹).",
+"hi": "trans में हमेशा एक axial methyl (≈ 7.3 kJ mol⁻¹)।"
+},
+{
+"en": "cis is more stable by about 7 kJ mol⁻¹.",
+"hi": "cis लगभग 7 kJ mol⁻¹ ज़्यादा स्थिर।"
+}
+],
+"a": {
+"en": "cis more stable.",
+"hi": "cis ज़्यादा स्थिर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis-1-Methyl-4-phenylcyclohexane: which chair is preferred, and by how much?",
+"hi": "cis-1-Methyl-4-phenylcyclohexane: कौन सा chair पसंद है, और कितना?"
+},
+"steps": [
+{
+"en": "cis-1,4: one group axial, one equatorial.",
+"hi": "cis-1,4: एक group axial, एक equatorial।"
+},
+{
+"en": "Put the larger group (Ph, A = 11.7) equatorial and Me (7.3) axial.",
+"hi": "बड़े group (Ph, A = 11.7) को equatorial और Me (7.3) को axial रखिए।"
+},
+{
+"en": "ΔG ≈ 11.7 − 7.3 = 4.4 kJ mol⁻¹ (about 85 : 15).",
+"hi": "ΔG ≈ 11.7 − 7.3 = 4.4 kJ mol⁻¹ (लगभग 85 : 15)।"
+}
+],
+"a": {
+"en": "Ph equatorial, 4.4 kJ mol⁻¹.",
+"hi": "Ph equatorial, 4.4 kJ mol⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Estimate the preference of trans-1,4-dimethylcyclohexane for the diequatorial chair.",
+"hi": "trans-1,4-dimethylcyclohexane की diequatorial chair के लिए पसंद का अनुमान लगाइए।"
+},
+"steps": [
+{
+"en": "Diaxial has two axial methyls: 2 × 7.3 = 14.6 kJ mol⁻¹.",
+"hi": "Diaxial में दो axial methyls: 2 × 7.3 = 14.6 kJ mol⁻¹।"
+},
+{
+"en": "K = e^(14.6/2.48) ≈ 360.",
+"hi": "K = e^(14.6/2.48) ≈ 360।"
+},
+{
+"en": "Over 99.7% diequatorial.",
+"hi": "99.7% से ज़्यादा diequatorial।"
+}
+],
+"a": {
+"en": "≈ 14.6 kJ mol⁻¹; > 99.7%.",
+"hi": "≈ 14.6 kJ mol⁻¹; > 99.7%।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is diaxial cis-1,3-dimethylcyclohexane especially bad?",
+"hi": "Diaxial cis-1,3-dimethylcyclohexane ख़ास तौर पर बुरा क्यों है?"
+},
+"steps": [
+{
+"en": "The two axial methyls are on the same face, 1,3 to each other.",
+"hi": "दोनों axial methyls एक ही face पर, एक-दूसरे के 1,3 हैं।"
+},
+{
+"en": "They clash directly, adding a large Me/Me interaction (≈ 15 kJ mol⁻¹).",
+"hi": "वे सीधे टकराते हैं, बड़ा Me/Me interaction (≈ 15 kJ mol⁻¹) जोड़ते हैं।"
+},
+{
+"en": "So the diequatorial chair is overwhelmingly preferred.",
+"hi": "इसलिए diequatorial chair बहुत ज़्यादा पसंद है।"
+}
+],
+"a": {
+"en": "Me/Me 1,3-diaxial clash.",
+"hi": "Me/Me 1,3-diaxial टकराव।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which isomer can place both substituents equatorial?",
+"hi": "कौन-सा isomer दोनों substituents को equatorial रख सकता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "cis-1,3 is e,e ⇌ a,a; the others are always a,e.",
+"hi": "cis-1,3, e,e ⇌ a,a है; बाकी हमेशा a,e हैं।"
+}
+],
+"why_not": {
+"en": "A, B and C always have one axial methyl.",
+"hi": "A, B और C में हमेशा एक axial methyl है।"
+},
+"options": [
+{
+"en": "cis-1,2-dimethylcyclohexane",
+"hi": "cis-1,2-dimethylcyclohexane"
+},
+{
+"en": "trans-1,3-dimethylcyclohexane",
+"hi": "trans-1,3-dimethylcyclohexane"
+},
+{
+"en": "cis-1,4-dimethylcyclohexane",
+"hi": "cis-1,4-dimethylcyclohexane"
+},
+{
+"en": "cis-1,3-dimethylcyclohexane",
+"hi": "cis-1,3-dimethylcyclohexane"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using A-values Me 7.3 and Ph 11.7 kJ mol⁻¹, estimate ΔG (kJ mol⁻¹) between the two chair conformers of trans-1-methyl-3-phenylcyclohexane.",
+"hi": "A-values Me 7.3 और Ph 11.7 kJ mol⁻¹ से trans-1-methyl-3-phenylcyclohexane के दोनों chair conformers के बीच ΔG (kJ mol⁻¹) का अनुमान लगाइए।"
+},
+"answer": "4.4",
+"steps": [
+{
+"en": "trans-1,3 is a,e in both chairs: either Me or Ph is axial.",
+"hi": "trans-1,3 दोनों chairs में a,e है: या Me या Ph axial है।"
+},
+{
+"en": "ΔG ≈ 11.7 − 7.3 = 4.4 kJ mol⁻¹, favouring Ph equatorial.",
+"hi": "ΔG ≈ 11.7 − 7.3 = 4.4 kJ mol⁻¹, Ph equatorial के पक्ष में।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-1,4-Di-tert-butylcyclohexane mainly adopts:",
+"hi": "cis-1,4-Di-tert-butylcyclohexane मुख्य रूप से अपनाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Any chair would need one axial t-Bu (> 20 kJ mol⁻¹); a twist-boat (≈ 21 kJ mol⁻¹ above a chair) lets both groups be pseudo-equatorial and is lower overall.",
+"hi": "किसी भी chair में एक axial t-Bu चाहिए (> 20 kJ mol⁻¹); twist-boat (chair से ≈ 21 kJ mol⁻¹ ऊपर) दोनों groups को pseudo-equatorial होने देता है और कुल मिलाकर नीचे है।"
+}
+],
+"why_not": {
+"en": "B costs more than the twist-boat; C is highly strained; D is worse still.",
+"hi": "B की कीमत twist-boat से ज़्यादा है; C बहुत strained है; D और भी बदतर।"
+},
+"options": [
+{
+"en": "a twist-boat with both t-Bu groups pseudo-equatorial",
+"hi": "a twist-boat with both t-Bu groups pseudo-equatorial"
+},
+{
+"en": "a chair with one t-Bu axial",
+"hi": "a chair with one t-Bu axial"
+},
+{
+"en": "a planar ring",
+"hi": "a planar ring"
+},
+{
+"en": "a boat with a t-Bu flagpole",
+"hi": "a boat with a t-Bu flagpole"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Which is more stable, cis- or trans-1,3-dimethylcyclohexane? Draw the preferred chair of each and estimate the energy difference.",
+"hi": "कौन ज़्यादा stable है, cis- या trans-1,3-dimethylcyclohexane? हर एक की पसंदीदा chair बनाइए और energy अंतर का अनुमान लगाइए।"
+},
+"answer": "cis-1,3 (diequatorial chair) is more stable than trans-1,3 (always one axial Me) by about 7 kJ mol⁻¹.",
+"steps": [
+{
+"en": "cis-1,3 can be e,e (its a,a chair, with a Me/Me 1,3-diaxial clash, is negligible). trans-1,3 is always a,e.",
+"hi": "cis-1,3, e,e हो सकता है (इसकी a,a chair, Me/Me 1,3-diaxial टकराव के साथ, नगण्य है)। trans-1,3 हमेशा a,e है।"
+},
+{
+"en": "trans carries one axial methyl (≈ 7.3 kJ mol⁻¹), so cis is more stable by about 7 kJ mol⁻¹.",
+"hi": "trans में एक axial methyl है (≈ 7.3 kJ mol⁻¹), इसलिए cis लगभग 7 kJ mol⁻¹ ज़्यादा stable है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which isomer can have both methyl groups equatorial?",
+"hi": "किस isomer में दोनों methyl groups equatorial हो सकते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "cis-1,3 can be ee.",
+"hi": "cis-1,3, ee हो सकता है।"
+}
+],
+"why_not": {
+"en": "B, C, A: always one axial.",
+"hi": "B, C, A: हमेशा एक axial।"
+},
+"options": [
+{
+"en": "cis-1,4-dimethylcyclohexane",
+"hi": "cis-1,4-dimethylcyclohexane"
+},
+{
+"en": "trans-1,3-dimethylcyclohexane",
+"hi": "trans-1,3-dimethylcyclohexane"
+},
+{
+"en": "cis-1,2-dimethylcyclohexane",
+"hi": "cis-1,2-dimethylcyclohexane"
+},
+{
+"en": "cis-1,3-dimethylcyclohexane",
+"hi": "cis-1,3-dimethylcyclohexane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For cis-1-methyl-4-phenylcyclohexane (A: Me 7.3, Ph 11.7), the preferred chair has:",
+"hi": "cis-1-methyl-4-phenylcyclohexane (A: Me 7.3, Ph 11.7) की पसंदीदा chair में है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The larger group equatorial.",
+"hi": "बड़ा group equatorial।"
+}
+],
+"why_not": {
+"en": "A, B: impossible for cis-1,4. C: the larger group axial.",
+"hi": "A, B: cis-1,4 के लिए असंभव। C: बड़ा group axial।"
+},
+"options": [
+{
+"en": "both groups equatorial",
+"hi": "both groups equatorial"
+},
+{
+"en": "both groups axial",
+"hi": "both groups axial"
+},
+{
+"en": "Ph axial, Me equatorial",
+"hi": "Ph axial, Me equatorial"
+},
+{
+"en": "Ph equatorial, Me axial",
+"hi": "Ph equatorial, Me axial"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-1,4-Dimethylcyclohexane prefers the diequatorial chair by about:",
+"hi": "trans-1,4-Dimethylcyclohexane, diequatorial chair को लगभग कितना पसंद करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2 × 7.3 = 14.6 kJ mol⁻¹.",
+"hi": "2 × 7.3 = 14.6 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A: one gauche. B: one methyl. D: no.",
+"hi": "A: एक gauche। B: एक methyl। D: नहीं।"
+},
+"options": [
+{
+"en": "3.8 kJ mol⁻¹",
+"hi": "3.8 kJ mol⁻¹"
+},
+{
+"en": "7.3 kJ mol⁻¹",
+"hi": "7.3 kJ mol⁻¹"
+},
+{
+"en": "14.6 kJ mol⁻¹",
+"hi": "14.6 kJ mol⁻¹"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In trans-1,2-dimethylcyclohexane, the two chairs are:",
+"hi": "trans-1,2-dimethylcyclohexane में दो chairs हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Diequatorial and diaxial.",
+"hi": "Diequatorial और diaxial।"
+}
+],
+"why_not": {
+"en": "A: cis-1,2. C, D: a flip swaps them.",
+"hi": "A: cis-1,2। C, D: flip इन्हें बदलता है।"
+},
+"options": [
+{
+"en": "both axial–equatorial",
+"hi": "both axial–equatorial"
+},
+{
+"en": "diequatorial and diaxial",
+"hi": "diequatorial and diaxial"
+},
+{
+"en": "both diequatorial",
+"hi": "both diequatorial"
+},
+{
+"en": "both diaxial",
+"hi": "both diaxial"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With two substituents on the ring, cis and trans diastereoisomers exist (configurations), and each can adopt two chair conformations. Whether the substituents are axial or equatorial in a given isomer depends on their positions. Ring flipping changes axial into equatorial, but cis stays cis and trans stays trans, because the substituents never change face.",
+"hi": "Ring पर दो substituents होने पर cis और trans diastereoisomers होते हैं (configurations), और हर एक दो chair conformations अपना सकता है। किसी दिए isomer में substituents axial हैं या equatorial, यह उनकी positions पर निर्भर है। Ring flip, axial को equatorial में बदलता है, पर cis, cis रहता है और trans, trans, क्योंकि substituents कभी face नहीं बदलते।"
+},
+{
+"en": "So trans-1,2, cis-1,3 and trans-1,4 isomers can place both groups equatorial and strongly prefer that conformer; cis-1,2, trans-1,3 and cis-1,4 isomers must always have one group axial. For trans-cyclohexane-1,4-diol the diequatorial conformer dominates; for the cis isomer the two conformers (a,e and e,a) are identical in energy. The two isomers are different compounds (m.p. cis 113 °C, trans 143 °C).",
+"hi": "इसलिए trans-1,2, cis-1,3 और trans-1,4 isomers दोनों groups को equatorial रख सकते हैं और उस conformer को बहुत पसंद करते हैं; cis-1,2, trans-1,3 और cis-1,4 isomers में हमेशा एक group axial होना ही है। trans-Cyclohexane-1,4-diol के लिए diequatorial conformer हावी है; cis isomer के लिए दोनों conformers (a,e और e,a) energy में identical हैं। दोनों isomers अलग compounds हैं (m.p. cis 113 °C, trans 143 °C)।"
+}
+],
+"fig": "n16_diols",
+"key": null,
+"figs": [
+"n16_diols"
+]
+},
+{
+"heading": {
+"en": "Choosing the preferred conformer",
+"hi": "पसंदीदा conformer चुनना"
+},
+"paras": [
+{
+"en": "A t-butyl group is so reluctant to be axial that cis-1,4-di-t-butylcyclohexane, which would need one axial t-Bu in a chair, prefers to adopt a twist-boat in which both groups are pseudo-equatorial.",
+"hi": "t-Butyl group, axial होने के लिए इतना अनिच्छुक है कि cis-1,4-di-t-butylcyclohexane, जिसे chair में एक axial t-Bu चाहिए होगा, twist-boat अपनाना पसंद करता है जिसमें दोनों groups pseudo-equatorial हों।"
+}
+],
+"fig": null,
+"key": {
+"en": "trans-1,2, cis-1,3 and trans-1,4: can be e,e. cis-1,2, trans-1,3 and cis-1,4: always a,e. Prefer more groups equatorial, and the larger group equatorial.",
+"hi": "trans-1,2, cis-1,3 और trans-1,4: e,e हो सकते हैं। cis-1,2, trans-1,3 और cis-1,4: हमेशा a,e। ज़्यादा groups equatorial, और बड़ा group equatorial पसंद कीजिए।"
+}
+}
+]
+},
+"ORG-13-10": {
+"examples": [
+{
+"q": {
+"en": "Why does a 4-t-butyl group 'lock' a cyclohexane ring?",
+"hi": "4-t-butyl group, cyclohexane ring को 'lock' क्यों करता है?"
+},
+"steps": [
+{
+"en": "t-Bu has an A-value of about 20 kJ mol⁻¹.",
+"hi": "t-Bu का A-value लगभग 20 kJ mol⁻¹ है।"
+},
+{
+"en": "K ≈ 3000: more than 99.9% has t-Bu equatorial.",
+"hi": "K ≈ 3000: 99.9% से ज़्यादा में t-Bu equatorial है।"
+},
+{
+"en": "Other groups are then fixed axial or equatorial by their cis/trans relation to t-Bu.",
+"hi": "दूसरे groups, t-Bu से cis/trans संबंध से axial या equatorial तय होते हैं।"
+}
+],
+"a": {
+"en": "t-Bu stays equatorial.",
+"hi": "t-Bu equatorial रहता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can trans-decalin not undergo ring inversion while cis-decalin can?",
+"hi": "trans-decalin, ring inversion क्यों नहीं कर सकता जबकि cis-decalin कर सकता है?"
+},
+"steps": [
+{
+"en": "In trans-decalin each ring is fused through two equatorial bonds of the other.",
+"hi": "trans-decalin में हर ring, दूसरी के दो equatorial bonds से जुड़ी है।"
+},
+{
+"en": "Flipping would make them both axial, which cannot span a ring.",
+"hi": "Flip होने पर वे दोनों axial बनेंगे, जो ring को नहीं जोड़ सकते।"
+},
+{
+"en": "In cis-decalin the fusion is axial–equatorial, which survives a flip.",
+"hi": "cis-decalin में जोड़ axial–equatorial है, जो flip के बाद भी रहता है।"
+}
+],
+"a": {
+"en": "trans locked; cis flexible.",
+"hi": "trans locked; cis लचीला।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are steroids rigid?",
+"hi": "Steroids कठोर क्यों हैं?"
+},
+"steps": [
+{
+"en": "Their A/B, B/C and C/D rings are trans-fused (in 5α-steroids).",
+"hi": "इनकी A/B, B/C और C/D rings, trans-fused हैं (5α-steroids में)।"
+},
+{
+"en": "Like trans-decalin, none of the rings can flip.",
+"hi": "trans-decalin की तरह, कोई ring flip नहीं कर सकती।"
+},
+{
+"en": "Each substituent is fixed axial or equatorial.",
+"hi": "हर substituent, axial या equatorial तय है।"
+}
+],
+"a": {
+"en": "Trans ring fusions.",
+"hi": "Trans ring fusions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis- or trans-4-t-butylcyclohexyl tosylate: which reacts faster with PhS⁻ (SN2)?",
+"hi": "cis- या trans-4-t-butylcyclohexyl tosylate: कौन PhS⁻ से (SN2) तेज़ react करता है?"
+},
+"steps": [
+{
+"en": "In the cis isomer OTs is axial; in trans it is equatorial.",
+"hi": "cis isomer में OTs axial है; trans में equatorial।"
+},
+{
+"en": "Backside attack on an axial C–O is unhindered from the equatorial direction.",
+"hi": "Axial C–O पर backside attack, equatorial दिशा से बिना बाधा।"
+},
+{
+"en": "The equatorial OTs is shielded by axial H atoms, so cis reacts faster.",
+"hi": "Equatorial OTs, axial H atoms से ढका है, इसलिए cis तेज़।"
+}
+],
+"a": {
+"en": "cis (axial OTs).",
+"hi": "cis (axial OTs)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does E2 in cyclohexanes need an axial leaving group?",
+"hi": "Cyclohexanes में E2 के लिए axial leaving group क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "E2 needs the C–H and C–LG bonds anti-periplanar.",
+"hi": "E2 के लिए C–H और C–LG bonds anti-periplanar चाहिए।"
+},
+{
+"en": "In a chair only trans-diaxial bonds are anti-periplanar.",
+"hi": "Chair में सिर्फ़ trans-diaxial bonds anti-periplanar हैं।"
+},
+{
+"en": "So the leaving group and the H must both be axial.",
+"hi": "इसलिए leaving group और H दोनों axial होने चाहिए।"
+}
+],
+"a": {
+"en": "Trans-diaxial geometry.",
+"hi": "Trans-diaxial geometry।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which oxidizes faster with Cr(VI): cis- or trans-4-t-butylcyclohexanol?",
+"hi": "Cr(VI) से कौन तेज़ oxidize होता है: cis- या trans-4-t-butylcyclohexanol?"
+},
+"steps": [
+{
+"en": "In cis the OH is axial; in trans it is equatorial.",
+"hi": "cis में OH axial है; trans में equatorial।"
+},
+{
+"en": "Oxidation to the ketone removes the axial group and its 1,3-diaxial strain.",
+"hi": "Ketone में oxidation, axial group और उसका 1,3-diaxial strain हटाता है।"
+},
+{
+"en": "Strain is released on the way to the TS, so the axial (cis) alcohol is faster.",
+"hi": "TS तक जाते हुए strain मुक्त होता है, इसलिए axial (cis) alcohol तेज़।"
+}
+],
+"a": {
+"en": "cis (axial OH).",
+"hi": "cis (axial OH)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about trans-decalin is correct?",
+"hi": "trans-Decalin के बारे में कौन-सा statement सही है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A flip would make both ring-fusion bonds axial and anti, which a two-carbon bridge cannot span: trans-decalin is locked.",
+"hi": "Flip से दोनों ring-fusion bonds axial और anti होंगे, जिन्हें दो-carbon bridge नहीं जोड़ सकता: trans-decalin locked है।"
+}
+],
+"why_not": {
+"en": "A describes cis-decalin. C: trans is ≈ 11 kJ mol⁻¹ more stable. D: cis/trans are configurations.",
+"hi": "A, cis-decalin का वर्णन है। C: trans ≈ 11 kJ mol⁻¹ ज़्यादा stable है। D: cis/trans, configurations हैं।"
+},
+"options": [
+{
+"en": "it ring-flips as fast as cyclohexane",
+"hi": "it ring-flips as fast as cyclohexane"
+},
+{
+"en": "it cannot undergo ring inversion",
+"hi": "it cannot undergo ring inversion"
+},
+{
+"en": "it is less stable than cis-decalin",
+"hi": "it is less stable than cis-decalin"
+},
+{
+"en": "ring flipping converts it into cis-decalin",
+"hi": "ring flipping converts it into cis-decalin"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which tosylate reacts faster with PhS⁻ by SN2?",
+"hi": "कौन-सा tosylate, PhS⁻ के साथ SN2 से तेज़ react करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "In the cis isomer t-Bu is equatorial, so OTs is axial; its backside is open to the nucleophile.",
+"hi": "cis isomer में t-Bu equatorial है, इसलिए OTs axial है; इसका पिछला हिस्सा nucleophile के लिए खुला है।"
+}
+],
+"why_not": {
+"en": "B has OTs equatorial, shielded by axial H. A and C ignore the axial/equatorial difference.",
+"hi": "B में OTs equatorial है, axial H से ढका। A और C, axial/equatorial अंतर को नज़रअंदाज़ करते हैं।"
+},
+"options": [
+{
+"en": "both react at the same rate",
+"hi": "both react at the same rate"
+},
+{
+"en": "trans-4-t-butylcyclohexyl tosylate",
+"hi": "trans-4-t-butylcyclohexyl tosylate"
+},
+{
+"en": "neither reacts at all",
+"hi": "neither reacts at all"
+},
+{
+"en": "cis-4-t-butylcyclohexyl tosylate",
+"hi": "cis-4-t-butylcyclohexyl tosylate"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In coprostanol (a 5β-steroid) the 3β-OH group is axial, whereas in cholestanol (5α) it is equatorial.\nReason (R): The A/B ring junction is cis in 5β-steroids and trans in 5α-steroids, which fixes ring A in different chairs.",
+"hi": "Assertion (A): Coprostanol (5β-steroid) में 3β-OH group axial है, जबकि cholestanol (5α) में यह equatorial है।\nReason (R): A/B ring junction, 5β-steroids में cis और 5α-steroids में trans है, जो ring A को अलग chairs में स्थिर करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; the change in A/B fusion alters which chair ring A must adopt, so the same β-OH becomes axial. R explains A.",
+"hi": "दोनों सही; A/B fusion में बदलाव से ring A की chair बदलती है, इसलिए वही β-OH axial बन जाता है। R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R is the structural cause of A.",
+"hi": "R, A का structural कारण है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Predict the product and its stereochemistry when cis-4-t-butylcyclohexyl tosylate reacts with sodium thiophenolate. Explain why the trans isomer reacts much more slowly, and why substitution of an equatorial leaving group in a trans-decalin fails completely.",
+"hi": "cis-4-t-butylcyclohexyl tosylate के sodium thiophenolate से react करने पर product और उसकी stereochemistry predict कीजिए। समझाइए कि trans isomer बहुत धीमा क्यों react करता है, और trans-decalin में equatorial leaving group का substitution पूरी तरह क्यों fail होता है।"
+},
+"answer": "trans-4-t-Butylcyclohexyl phenyl sulfide (SPh equatorial) by SN2 with inversion; the equatorial OTs of the trans isomer is shielded on its backside; a trans-decalin cannot flip to expose an axial leaving group.",
+"steps": [
+{
+"en": "cis isomer: t-Bu equatorial, OTs axial. PhS⁻ attacks from the opposite face along the axis (inversion), giving trans-4-t-butylcyclohexyl phenyl sulfide with SPh equatorial.",
+"hi": "cis isomer: t-Bu equatorial, OTs axial। PhS⁻ उल्टे face से axis के साथ attack करता है (inversion), SPh equatorial वाला trans-4-t-butylcyclohexyl phenyl sulfide देते हुए।"
+},
+{
+"en": "trans isomer: OTs is locked equatorial by t-Bu; the backside lies across the ring, blocked by axial H, so SN2 is slow. In a trans-decalin the ring cannot flip at all to make the leaving group axial, so SN2 does not occur and other pathways take over.",
+"hi": "trans isomer: t-Bu से OTs equatorial locked है; पिछला हिस्सा ring के पार है, axial H से बंद, इसलिए SN2 धीमा है। trans-decalin में leaving group को axial करने के लिए ring बिल्कुल पलट नहीं सकती, इसलिए SN2 नहीं होता और दूसरे रास्ते हावी होते हैं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A t-butyl group on cyclohexane:",
+"hi": "Cyclohexane पर t-butyl group:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Is almost always equatorial and locks the ring.",
+"hi": "लगभग हमेशा equatorial है और ring को lock करता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "is mainly axial",
+"hi": "is mainly axial"
+},
+{
+"en": "flips freely 50 : 50",
+"hi": "flips freely 50 : 50"
+},
+{
+"en": "makes the ring planar",
+"hi": "makes the ring planar"
+},
+{
+"en": "is almost always equatorial and locks the ring",
+"hi": "is almost always equatorial and locks the ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-Decalin cannot ring-flip because:",
+"hi": "trans-Decalin, ring-flip क्यों नहीं कर सकता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The fusion bonds would have to become diaxial.",
+"hi": "Fusion bonds को diaxial बनना पड़ेगा।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "it is aromatic",
+"hi": "it is aromatic"
+},
+{
+"en": "the ring-fusion bonds would have to become diaxial",
+"hi": "the ring-fusion bonds would have to become diaxial"
+},
+{
+"en": "it has no hydrogens at the fusion",
+"hi": "it has no hydrogens at the fusion"
+},
+{
+"en": "it is planar",
+"hi": "it is planar"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which 4-t-butylcyclohexanol is oxidized faster by Cr(VI)?",
+"hi": "कौन सा 4-t-butylcyclohexanol, Cr(VI) से तेज़ oxidize होता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "cis: axial OH, strain released.",
+"hi": "cis: axial OH, strain मुक्त।"
+}
+],
+"why_not": {
+"en": "A: no strain to release. C, D: no.",
+"hi": "A: मुक्त करने को strain नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "trans (equatorial OH)",
+"hi": "trans (equatorial OH)"
+},
+{
+"en": "cis (axial OH)",
+"hi": "cis (axial OH)"
+},
+{
+"en": "both at the same rate",
+"hi": "both at the same rate"
+},
+{
+"en": "neither reacts",
+"hi": "neither reacts"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "E2 elimination in a cyclohexane needs the H and the leaving group to be:",
+"hi": "Cyclohexane में E2 elimination के लिए H और leaving group कैसे होने चाहिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Trans-diaxial (anti-periplanar).",
+"hi": "Trans-diaxial (anti-periplanar)।"
+}
+],
+"why_not": {
+"en": "A, C: not anti-periplanar. B: not possible.",
+"hi": "A, C: anti-periplanar नहीं। B: संभव नहीं।"
+},
+"options": [
+{
+"en": "both equatorial",
+"hi": "both equatorial"
+},
+{
+"en": "cis on the same carbon",
+"hi": "cis on the same carbon"
+},
+{
+"en": "one axial, one equatorial",
+"hi": "one axial, one equatorial"
+},
+{
+"en": "trans-diaxial",
+"hi": "trans-diaxial"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Because a t-butyl group is effectively always equatorial, it 'locks' a cyclohexane into one chair. In cis-4-t-butylcyclohexyl derivatives the other substituent is held axial; in the trans isomers it is held equatorial. These locked compounds let chemists compare the reactivity of axial and equatorial groups directly.",
+"hi": "क्योंकि t-butyl group प्रभावी रूप से हमेशा equatorial है, यह cyclohexane को एक chair में 'lock' कर देता है। cis-4-t-Butylcyclohexyl derivatives में दूसरा substituent axial रखा जाता है; trans isomers में equatorial। ये locked compounds, chemists को axial और equatorial groups की reactivity की सीधे तुलना करने देते हैं।"
+}
+],
+"fig": "n17_tbu_lock",
+"key": null,
+"figs": [
+"n17_tbu_lock"
+]
+},
+{
+"heading": {
+"en": "Decalins and steroids",
+"hi": "Decalins और steroids"
+},
+"paras": [
+{
+"en": "Fusing a second ring also restricts flipping. Decalin (bicyclo[4.4.0]decane) is two cyclohexane rings sharing a C–C bond and exists as cis and trans diastereoisomers. In trans-decalin the second ring is attached by two equatorial bonds. A ring flip would make both junction bonds axial, pointing in opposite directions, and no two-carbon bridge can join them, so trans-decalin cannot flip: it is conformationally locked. cis-Decalin has one axial and one equatorial junction bond; flipping simply exchanges them, so cis-decalin flips easily. trans-Decalin is more stable, by about 11 kJ mol⁻¹, because cis-decalin has extra gauche interactions.",
+"hi": "दूसरी ring जोड़ने से भी flip रुकता है। Decalin (bicyclo[4.4.0]decane), एक C–C bond share करती दो cyclohexane rings है और cis और trans diastereoisomers के रूप में होता है। trans-Decalin में दूसरी ring दो equatorial bonds से जुड़ी है। Ring flip से दोनों junction bonds axial होंगे, उल्टी दिशाओं में point करते, और कोई दो-carbon bridge उन्हें नहीं जोड़ सकता, इसलिए trans-decalin पलट नहीं सकता: यह conformationally locked है। cis-Decalin में एक axial और एक equatorial junction bond है; flip उन्हें बस आपस में बदलता है, इसलिए cis-decalin आसानी से पलटता है। trans-Decalin लगभग 11 kJ mol⁻¹ ज़्यादा stable है, क्योंकि cis-decalin में अतिरिक्त gauche interactions हैं।"
+},
+{
+"en": "Steroids contain three six-membered rings and one five-membered ring fused together (rings A, B, C and D). The B/C and C/D junctions are always trans, and the A/B junction is trans in most steroids (5α) but cis in some (5β). Because they are built from trans-fused rings, steroids are rigid: their substituents are permanently axial or equatorial. In cholestanol (5α) the 3β-OH is held equatorial; in coprostanol (5β) the same 3β-OH is held axial. Steroid skeletons are so robust that they survive in ancient sediments with their ring-junction stereochemistry intact.",
+"hi": "Steroids में तीन six-membered rings और एक five-membered ring जुड़ी होती हैं (rings A, B, C और D)। B/C और C/D junctions हमेशा trans हैं, और A/B junction ज़्यादातर steroids में trans (5α) पर कुछ में cis (5β) है। क्योंकि ये trans-fused rings से बने हैं, steroids कठोर हैं: इनके substituents स्थायी रूप से axial या equatorial हैं। Cholestanol (5α) में 3β-OH equatorial रखा जाता है; coprostanol (5β) में वही 3β-OH axial। Steroid skeletons इतने मज़बूत हैं कि वे प्राचीन sediments में अपनी ring-junction stereochemistry के साथ बचे रहते हैं।"
+}
+],
+"fig": "n18_decalins",
+"key": null,
+"figs": [
+"n18_decalins",
+"n19_steroids"
+]
+},
+{
+"heading": {
+"en": "Axial and equatorial groups react differently",
+"hi": "Axial और equatorial groups अलग तरह react करते हैं"
+},
+"paras": [
+{
+"en": "In an SN2 reaction the nucleophile must attack the σ* orbital of the C–X bond, from directly behind the leaving group (ORG-14). For an axial leaving group on a locked cyclohexane, that line of approach runs parallel to the other axial bonds on the opposite face and is unhindered. For an equatorial leaving group, the backside lies across the ring and passes through the space occupied by axial hydrogens, so attack is much slower. Thus cis-4-t-butylcyclohexyl tosylate (axial OTs) reacts with PhS⁻ much faster than the trans isomer (equatorial OTs), and each gives the product with the nucleophile on the opposite face (inversion): axial → equatorial.",
+"hi": "SN2 reaction में nucleophile को C–X bond के σ* orbital पर, leaving group के ठीक पीछे से, attack करना होता है (ORG-14)। Locked cyclohexane पर axial leaving group के लिए, पहुँच की वह line उल्टे face पर दूसरे axial bonds के parallel चलती है और बाधा-रहित है। Equatorial leaving group के लिए पीछे का रास्ता ring के पार है और axial hydrogens के कब्ज़े वाली जगह से होकर जाता है, इसलिए attack बहुत धीमा है। इस तरह cis-4-t-butylcyclohexyl tosylate (axial OTs), PhS⁻ से trans isomer (equatorial OTs) की तुलना में कहीं तेज़ react करता है, और हर एक nucleophile को उल्टे face पर रखकर product देता है (inversion): axial → equatorial।"
+},
+{
+"en": "Even unlocked cyclohexyl halides probably react mainly through their minor axial conformer, which is one reason substitution at cyclohexyl carbons is slow. In a trans-decalin with an equatorial leaving group, flipping to put it axial is impossible, and SN2 does not occur at all; other reactions (such as rearrangement or elimination) take over. Elimination from cyclohexanes has similar stereoelectronic demands: the E2 reaction needs an axial leaving group anti-periplanar to an axial hydrogen (ORG-15).",
+"hi": "Unlocked cyclohexyl halides भी शायद मुख्य रूप से अपने minor axial conformer से react करते हैं, जो एक कारण है कि cyclohexyl carbons पर substitution धीमा है। Equatorial leaving group वाले trans-decalin में उसे axial करने के लिए पलटना असंभव है, और SN2 बिल्कुल नहीं होता; दूसरी reactions (जैसे rearrangement या elimination) हावी हो जाती हैं। Cyclohexanes से elimination की stereoelectronic माँगें समान हैं: E2 reaction को axial hydrogen के anti-periplanar एक axial leaving group चाहिए (ORG-15)।"
+}
+],
+"fig": "n20_sn2_axial",
+"key": {
+"en": "t-Butyl groups and trans ring fusions lock cyclohexanes. Axial leaving groups undergo SN2 (and E2) far more readily than equatorial ones because the required backside or anti-periplanar geometry is available.",
+"hi": "t-Butyl groups और trans ring fusions, cyclohexanes को lock करते हैं। Axial leaving groups, equatorial वालों से कहीं आसानी से SN2 (और E2) करते हैं क्योंकि ज़रूरी backside या anti-periplanar geometry उपलब्ध है।"
+},
+"figs": [
+"n20_sn2_axial"
+]
+}
+]
+}
+}
+}
