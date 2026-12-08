@@ -1,0 +1,3931 @@
+{
+"chapter": "ORG-07",
+"topics": {
+"ORG-07-01": {
+"examples": [
+{
+"q": {
+"en": "Why is the carbonyl carbon, not the oxygen, attacked by nucleophiles?",
+"hi": "Nucleophiles, carbonyl के oxygen पर नहीं, carbon पर attack क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "O is more electronegative, so the C=O bond is polarized: C is δ+.",
+"hi": "O ज़्यादा electronegative है, इसलिए C=O bond polarized है: C, δ+ है।"
+},
+{
+"en": "The empty π* orbital (the LUMO) has its larger lobe on carbon.",
+"hi": "खाली π* orbital (LUMO) का बड़ा lobe carbon पर है।"
+},
+{
+"en": "Charge and orbitals both point the nucleophile to carbon.",
+"hi": "Charge और orbitals दोनों nucleophile को carbon की ओर भेजते हैं।"
+}
+],
+"a": {
+"en": "δ+ carbon with a large π* lobe.",
+"hi": "बड़े π* lobe वाला δ+ carbon।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a nucleophile add easily to C=O but not to the C=C of ethene?",
+"hi": "Nucleophile, C=O में आसानी से जुड़ता है पर ethene के C=C में नहीं। क्यों?"
+},
+"steps": [
+{
+"en": "C=C is not polarized, so there is no δ+ carbon.",
+"hi": "C=C polarized नहीं है, इसलिए कोई δ+ carbon नहीं।"
+},
+{
+"en": "The π* of C=C is higher in energy than the π* of C=O.",
+"hi": "C=C का π*, C=O के π* से ऊँची energy का है।"
+},
+{
+"en": "The negative charge in the product would sit on carbon, not on oxygen.",
+"hi": "Product में negative charge, oxygen पर नहीं, carbon पर होता।"
+}
+],
+"a": {
+"en": "C=O has a low π* and puts the charge on O.",
+"hi": "C=O का π* नीचा है और charge, O पर जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens to the C=O π bond when a nucleophile adds?",
+"hi": "Nucleophile जुड़ने पर C=O π bond का क्या होता है?"
+},
+"steps": [
+{
+"en": "Electrons from the nucleophile's HOMO flow into π*.",
+"hi": "Nucleophile के HOMO के electrons, π* में बहते हैं।"
+},
+{
+"en": "Filling π* breaks the π bond.",
+"hi": "π* भरने से π bond टूटता है।"
+},
+{
+"en": "The π electrons move onto oxygen, giving an alkoxide.",
+"hi": "π electrons, oxygen पर चले जाते हैं, alkoxide देते हुए।"
+}
+],
+"a": {
+"en": "π bond breaks; O becomes O⁻.",
+"hi": "π bond टूटता है; O, O⁻ बनता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Show the two steps when NaBH₄ in ethanol reduces acetone.",
+"hi": "NaBH₄, ethanol में acetone को reduce करे तो दो steps दिखाइए।"
+},
+"steps": [
+{
+"en": "Step 1: hydride adds to the carbonyl carbon, giving an alkoxide.",
+"hi": "Step 1: hydride, carbonyl carbon में जुड़ता है, alkoxide देते हुए।"
+},
+{
+"en": "Step 2: the alkoxide takes a proton from ethanol.",
+"hi": "Step 2: alkoxide, ethanol से proton लेता है।"
+},
+{
+"en": "Product: propan-2-ol.",
+"hi": "Product: propan-2-ol।"
+}
+],
+"a": {
+"en": "Addition, then protonation.",
+"hi": "Addition, फिर protonation।"
+},
+"mols": [
+[
+"CC(C)O",
+"propan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "How does the shape of the carbonyl carbon change on addition?",
+"hi": "Addition पर carbonyl carbon की आकृति कैसे बदलती है?"
+},
+"steps": [
+{
+"en": "Before: sp², trigonal planar, angles about 120°.",
+"hi": "पहले: sp², trigonal planar, कोण लगभग 120°।"
+},
+{
+"en": "After: sp³, tetrahedral, angles about 109.5°.",
+"hi": "बाद में: sp³, tetrahedral, कोण लगभग 109.5°।"
+},
+{
+"en": "The groups are pushed closer together.",
+"hi": "Groups एक-दूसरे के ज़्यादा पास आते हैं।"
+}
+],
+"a": {
+"en": "Planar → tetrahedral.",
+"hi": "Planar → tetrahedral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "EtMgBr is added to acetaldehyde, then dilute acid. What forms and why is acid needed?",
+"hi": "Acetaldehyde में EtMgBr, फिर dilute acid डाला गया। क्या बनता है और acid क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "Ethyl adds to the carbonyl carbon, giving a magnesium alkoxide.",
+"hi": "Ethyl, carbonyl carbon में जुड़ता है, magnesium alkoxide देते हुए।"
+},
+{
+"en": "No proton source is present during the addition (dry ether).",
+"hi": "Addition के समय कोई proton source नहीं (dry ether)।"
+},
+{
+"en": "Acid work-up protonates the alkoxide: butan-2-ol.",
+"hi": "Acid work-up, alkoxide को protonate करता है: butan-2-ol।"
+}
+],
+"a": {
+"en": "Butan-2-ol after work-up.",
+"hi": "Work-up के बाद butan-2-ol।"
+},
+"mols": [
+[
+"CCC(C)O",
+"butan-2-ol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which orbital of a ketone accepts the electrons of an attacking nucleophile, and where is it largest?",
+"hi": "Ketone का कौन-सा orbital attack करने वाले nucleophile के electrons लेता है, और वह कहाँ सबसे बड़ा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The nucleophile's HOMO gives electrons to the lowest empty orbital of C=O, the π*.",
+"hi": "Nucleophile का HOMO, C=O के सबसे नीचे के empty orbital, π*, को electrons देता है।"
+},
+{
+"en": "Because O is more electronegative, π is bigger on O and π* is bigger on C, so attack is at carbon.",
+"hi": "O ज़्यादा electronegative है, इसलिए π, O पर बड़ा और π*, C पर बड़ा है, इसलिए attack carbon पर होता है।"
+}
+],
+"why_not": {
+"en": "A and B use a filled orbital, which cannot accept electrons. D puts the big π* lobe on the wrong atom.",
+"hi": "A और B filled orbital use करते हैं, जो electrons नहीं ले सकता। D, π* का बड़ा lobe गलत atom पर रखता है।"
+},
+"options": [
+{
+"en": "the π orbital, largest on oxygen",
+"hi": "the π orbital, largest on oxygen"
+},
+{
+"en": "the π orbital, largest on carbon",
+"hi": "the π orbital, largest on carbon"
+},
+{
+"en": "the π* orbital, largest on carbon",
+"hi": "the π* orbital, largest on carbon"
+},
+{
+"en": "the π* orbital, largest on oxygen",
+"hi": "the π* orbital, largest on oxygen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "During nucleophilic addition to propanone, how does the hybridization and bond angle at the carbonyl carbon change?",
+"hi": "Propanone पर nucleophilic addition के दौरान carbonyl carbon का hybridization और bond angle कैसे बदलता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The trigonal carbonyl carbon (sp², about 120°) gains a fourth σ bond and becomes tetrahedral (sp³, about 109.5°).",
+"hi": "Trigonal carbonyl carbon (sp², लगभग 120°) चौथा σ bond पाकर tetrahedral (sp³, लगभग 109.5°) बनता है।"
+}
+],
+"why_not": {
+"en": "B is the reverse (elimination). C would start from a linear carbon. D ignores the new σ bond.",
+"hi": "B उल्टा है (elimination)। C linear carbon से शुरू होगा। D नए σ bond को ignore करता है।"
+},
+"options": [
+{
+"en": "sp² to sp³; about 120° to 109.5°",
+"hi": "sp² to sp³; about 120° to 109.5°"
+},
+{
+"en": "sp³ to sp²; about 109.5° to 120°",
+"hi": "sp³ to sp²; about 109.5° to 120°"
+},
+{
+"en": "sp to sp²; 180° to 120°",
+"hi": "sp to sp²; 180° to 120°"
+},
+{
+"en": "sp² stays sp²; angle unchanged",
+"hi": "sp² stays sp²; angle unchanged"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "The C=O bond (about 720 kJ mol⁻¹) is more than twice as strong as a C–O bond, yet aldehydes are very reactive. Explain, using orbitals.",
+"hi": "C=O bond (लगभग 720 kJ mol⁻¹), C–O bond से दोगुने से ज़्यादा strong है, फिर भी aldehydes बहुत reactive हैं। Orbitals की मदद से समझाइए।"
+},
+"answer": "Polarization towards O leaves carbon δ+ and puts the big lobe of the low-lying empty π* on carbon, so a nucleophile's HOMO overlaps well with it. Addition breaks only the weaker π component while forming a new σ bond.",
+"steps": [
+{
+"en": "Reactivity depends on the electrophile's LUMO, not on total bond strength. C=O has a low-energy empty π* with a large coefficient on carbon, plus a δ+ carbon.",
+"hi": "Reactivity electrophile के LUMO पर निर्भर है, total bond strength पर नहीं। C=O में low-energy empty π* है जिसका carbon पर बड़ा coefficient है, साथ में δ+ carbon।"
+},
+{
+"en": "Only the π bond breaks on addition; the σ bond stays, and a new σ bond to Nu (and later O–H) is formed, so the overall reaction is still favourable.",
+"hi": "Addition में सिर्फ π bond टूटता है; σ bond रहता है, और Nu से नया σ bond (और बाद में O–H) बनता है, इसलिए overall reaction फिर भी favourable है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In which region does the ¹³C signal of a ketone carbonyl carbon appear?",
+"hi": "Ketone carbonyl carbon का ¹³C signal किस क्षेत्र में दिखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "About 200–210 ppm.",
+"hi": "लगभग 200–210 ppm।"
+}
+],
+"why_not": {
+"en": "A: alkyl; B: C–O; C: aromatic/alkene.",
+"hi": "A: alkyl; B: C–O; C: aromatic/alkene।"
+},
+"options": [
+{
+"en": "20–40 ppm",
+"hi": "20–40 ppm"
+},
+{
+"en": "60–80 ppm",
+"hi": "60–80 ppm"
+},
+{
+"en": "120–140 ppm",
+"hi": "120–140 ppm"
+},
+{
+"en": "195–215 ppm",
+"hi": "195–215 ppm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the first step of nucleophilic addition to C=O, the electrons of the π bond move:",
+"hi": "C=O पर nucleophilic addition के पहले step में π bond के electrons जाते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Onto oxygen, giving an alkoxide.",
+"hi": "Oxygen पर, alkoxide देते हुए।"
+}
+],
+"why_not": {
+"en": "B: carbon receives the nucleophile; C, D: wrong.",
+"hi": "B: carbon, nucleophile लेता है; C, D: गलत।"
+},
+"options": [
+{
+"en": "onto oxygen",
+"hi": "onto oxygen"
+},
+{
+"en": "onto carbon",
+"hi": "onto carbon"
+},
+{
+"en": "onto the nucleophile",
+"hi": "onto the nucleophile"
+},
+{
+"en": "into a σ* orbital",
+"hi": "into a σ* orbital"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In acetaldehyde, a nucleophile attacks:",
+"hi": "Acetaldehyde में nucleophile attack करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The carbonyl carbon is δ+ and carries the large π* lobe.",
+"hi": "Carbonyl carbon, δ+ है और बड़ा π* lobe रखता है।"
+}
+],
+"why_not": {
+"en": "B: O is δ−. C: not electrophilic. D: that would be acting as a base.",
+"hi": "B: O, δ− है। C: electrophilic नहीं। D: वह base की तरह काम होगा।"
+},
+"options": [
+{
+"en": "the carbonyl carbon",
+"hi": "the carbonyl carbon"
+},
+{
+"en": "the carbonyl oxygen",
+"hi": "the carbonyl oxygen"
+},
+{
+"en": "the methyl carbon",
+"hi": "the methyl carbon"
+},
+{
+"en": "a C–H hydrogen",
+"hi": "a C–H hydrogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The LUMO of a carbonyl group is:",
+"hi": "Carbonyl group का LUMO है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The empty π* orbital of C=O is the lowest empty orbital.",
+"hi": "C=O का खाली π* orbital, सबसे नीचा खाली orbital है।"
+}
+],
+"why_not": {
+"en": "A: higher in energy. B, D: filled orbitals.",
+"hi": "A: ऊँची energy। B, D: भरे orbitals।"
+},
+"options": [
+{
+"en": "σ* of C–H",
+"hi": "σ* of C–H"
+},
+{
+"en": "π of C=O",
+"hi": "π of C=O"
+},
+{
+"en": "π* of C=O",
+"hi": "π* of C=O"
+},
+{
+"en": "an oxygen lone pair",
+"hi": "an oxygen lone pair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "After a nucleophile adds to a ketone, the first intermediate is:",
+"hi": "Ketone में nucleophile जुड़ने के बाद पहला intermediate है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The π electrons move to O, giving a tetrahedral alkoxide.",
+"hi": "π electrons, O पर जाते हैं, tetrahedral alkoxide देते हुए।"
+}
+],
+"why_not": {
+"en": "A, B: no. C: not formed by addition.",
+"hi": "A, B: नहीं। C: addition से नहीं बनता।"
+},
+"options": [
+{
+"en": "a carbocation",
+"hi": "a carbocation"
+},
+{
+"en": "a radical",
+"hi": "a radical"
+},
+{
+"en": "an enol",
+"hi": "an enol"
+},
+{
+"en": "an alkoxide",
+"hi": "an alkoxide"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The C=O double bond is made of a σ bond and a π bond, just like C=C. Carbon and oxygen are both sp² hybridized, so the carbonyl carbon and the three atoms bonded to it lie in one plane with angles of about 120°. Two of the oxygen sp² orbitals hold its lone pairs. The remaining p orbitals on C and O overlap side by side to make the π bond.",
+"hi": "C=O double bond, C=C की तरह, एक σ bond और एक π bond से बना है। Carbon और oxygen दोनों sp² hybridized हैं, इसलिए carbonyl carbon और उससे जुड़े तीन atoms एक plane में हैं, लगभग 120° के angles के साथ। Oxygen के दो sp² orbitals में उसके lone pairs हैं। C और O के बचे हुए p orbitals side by side overlap करके π bond बनाते हैं।"
+},
+{
+"en": "The C=O bond is short (1.21 Å against 1.43 Å for C–O) and strong (about 720 kJ mol⁻¹, more than twice a C–O single bond), yet it is very reactive. The reason is polarization. Oxygen (electronegativity 3.5) pulls the bonding electrons towards itself, away from carbon (2.5). The filled π orbital is therefore larger on oxygen, and the empty π* orbital, by the opposite logic, is larger on carbon. The carbon carries a partial positive charge (δ+) and it also carries the biggest lobe of the LUMO.",
+"hi": "C=O bond छोटा (C–O के 1.43 Å के मुकाबले 1.21 Å) और strong (लगभग 720 kJ mol⁻¹, C–O single bond के दोगुने से ज़्यादा) है, फिर भी बहुत reactive है। कारण है polarization। Oxygen (electronegativity 3.5) bonding electrons को carbon (2.5) से दूर अपनी ओर खींचता है। इसलिए filled π orbital oxygen पर बड़ा है, और empty π* orbital, उल्टे logic से, carbon पर बड़ा है। Carbon पर partial positive charge (δ+) है और LUMO का सबसे बड़ा lobe भी उसी पर है।"
+}
+],
+"fig": "c01_orbitals",
+"key": null,
+"figs": [
+"c01_orbitals"
+]
+},
+{
+"heading": {
+"en": "The two steps of every addition",
+"hi": "हर addition के दो steps"
+},
+"paras": [
+{
+"en": "When a nucleophile (Nu⁻) approaches, the electron pair in its HOMO flows into the π* orbital of C=O. A new σ bond forms between Nu and C. Putting electrons into an antibonding orbital breaks the matching bond, so the π bond breaks and its two electrons move onto oxygen, which now carries the negative charge. The carbon changes from trigonal planar sp² to tetrahedral sp³. This tetrahedral alkoxide is then protonated, by acid in the flask or by water added at the end, to give an alcohol.",
+"hi": "जब nucleophile (Nu⁻) पास आता है, उसके HOMO का electron pair C=O के π* orbital में जाता है। Nu और C के बीच नया σ bond बनता है। Antibonding orbital में electrons डालने से उसका matching bond टूटता है, इसलिए π bond टूटता है और उसके दो electrons oxygen पर चले जाते हैं, जिस पर अब negative charge है। Carbon trigonal planar sp² से tetrahedral sp³ बन जाता है। फिर यह tetrahedral alkoxide protonate होता है, flask के acid से या अंत में डाले गए water से, और alcohol बनता है।"
+},
+{
+"en": "Spectroscopy reflects this structure. The C=O stretch gives one of the strongest IR bands, near 1715 cm⁻¹ for a saturated ketone and 1730 cm⁻¹ for an aldehyde, because the very polar bond changes its dipole strongly as it vibrates. In ¹³C NMR the carbonyl carbon appears far downfield (about 200 ppm for aldehydes and ketones) because the electronegative oxygen and the π system deshield it, and in ¹H NMR an aldehyde CHO proton appears at 9–10 ppm. These signals let you follow carbonyl additions: as the C=O disappears, so do these signals.",
+"hi": "Spectroscopy इस structure को दर्शाती है। C=O stretch, सबसे मज़बूत IR bands में से एक देता है, saturated ketone के लिए लगभग 1715 cm⁻¹ और aldehyde के लिए 1730 cm⁻¹ पर, क्योंकि बहुत polar bond कंपन करते समय अपना dipole तेज़ी से बदलता है। ¹³C NMR में carbonyl carbon बहुत downfield दिखता है (aldehydes और ketones के लिए लगभग 200 ppm) क्योंकि electronegative oxygen और π system इसे deshield करते हैं, और ¹H NMR में aldehyde CHO proton, 9–10 ppm पर दिखता है। ये signals आपको carbonyl additions follow करने देते हैं: जैसे C=O गायब होता है, ये signals भी।"
+},
+{
+"en": "Aldehydes are more reactive than ketones for two reasons that reinforce each other. Electronically, an alkyl group donates electron density to the carbonyl carbon and stabilizes the planar C=O slightly, so each extra alkyl group makes the carbon less electrophilic. Sterically, the carbonyl carbon changes from trigonal (120° angles) to tetrahedral (109°) on addition, so the substituents are pushed closer together in the product; two alkyl groups suffer more from this crowding than one alkyl group and a hydrogen. Formaldehyde, with two hydrogens, is the most reactive of all, and hindered ketones such as di-tert-butyl ketone barely react with most nucleophiles.",
+"hi": "Aldehydes, ketones से दो कारणों से ज़्यादा reactive हैं जो एक-दूसरे को मज़बूत करते हैं। Electronically, alkyl group, carbonyl carbon को electron density देता है और planar C=O को थोड़ा stabilize करता है, इसलिए हर अतिरिक्त alkyl group, carbon को कम electrophilic बनाता है। Sterically, addition पर carbonyl carbon, trigonal (120° angles) से tetrahedral (109°) में बदलता है, इसलिए product में substituents पास-पास धकेले जाते हैं; दो alkyl groups इस भीड़ से एक alkyl group और एक hydrogen की तुलना में ज़्यादा प्रभावित होते हैं। Formaldehyde, दो hydrogens के साथ, सबसे reactive है, और di-tert-butyl ketone जैसे hindered ketones ज़्यादातर nucleophiles से मुश्किल से react करते हैं।"
+},
+{
+"en": "The nucleophile's HOMO can be a lone pair (cyanide, water, alcohols, bisulfite), a B–H or Al–H σ bond (borohydride, aluminium hydride) or a C–metal σ bond (organolithiums, Grignard reagents). In each case the LUMO it meets is the same: the C=O π*.",
+"hi": "Nucleophile का HOMO lone pair (cyanide, water, alcohols, bisulfite), B–H या Al–H σ bond (borohydride, aluminium hydride) या C–metal σ bond (organolithiums, Grignard reagents) हो सकता है। हर case में जिस LUMO से वह मिलता है वह same है: C=O π*।"
+}
+],
+"fig": "c02_two_steps",
+"key": {
+"en": "Addition to C=O = (1) nucleophilic attack at carbon, π electrons onto oxygen; (2) protonation of the alkoxide. Step 1 is the important one: it makes the new bond.",
+"hi": "C=O पर addition = (1) carbon पर nucleophilic attack, π electrons oxygen पर; (2) alkoxide का protonation। Step 1 important है: नया bond वही बनाता है।"
+},
+"figs": [
+"c02_two_steps"
+]
+}
+]
+},
+"ORG-07-02": {
+"examples": [
+{
+"q": {
+"en": "Write the mechanism for acetone + HCN with a little NaCN.",
+"hi": "थोड़े NaCN के साथ acetone + HCN का mechanism लिखिए।"
+},
+"steps": [
+{
+"en": "CN⁻ attacks the carbonyl carbon; the π electrons go to O.",
+"hi": "CN⁻, carbonyl carbon पर attack करता है; π electrons, O पर जाते हैं।"
+},
+{
+"en": "The alkoxide takes H⁺ from HCN.",
+"hi": "Alkoxide, HCN से H⁺ लेता है।"
+},
+{
+"en": "This regenerates CN⁻, so only a catalytic amount is needed.",
+"hi": "इससे CN⁻ फिर बनता है, इसलिए सिर्फ़ catalytic मात्रा चाहिए।"
+}
+],
+"a": {
+"en": "2-Hydroxy-2-methylpropanenitrile.",
+"hi": "2-Hydroxy-2-methylpropanenitrile।"
+},
+"mols": [
+[
+"CC(C)(O)C#N",
+"acetone cyanohydrin"
+]
+]
+},
+{
+"q": {
+"en": "Why does pure HCN react only slowly with ketones?",
+"hi": "शुद्ध HCN, ketones से धीरे क्यों react करता है?"
+},
+"steps": [
+{
+"en": "HCN is a weak acid (pKa 9.2): very little CN⁻ is present.",
+"hi": "HCN, weak acid है (pKa 9.2): बहुत कम CN⁻ होता है।"
+},
+{
+"en": "Neutral HCN is a poor nucleophile.",
+"hi": "Neutral HCN, कमज़ोर nucleophile है।"
+},
+{
+"en": "Adding a little base or NaCN supplies CN⁻.",
+"hi": "थोड़ा base या NaCN डालने से CN⁻ मिलता है।"
+}
+],
+"a": {
+"en": "CN⁻ is the real nucleophile.",
+"hi": "असली nucleophile CN⁻ है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzaldehyde cyanohydrin is hydrolysed with aqueous acid. What forms?",
+"hi": "Benzaldehyde cyanohydrin को aqueous acid से hydrolyse किया। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The cyanohydrin is PhCH(OH)CN.",
+"hi": "Cyanohydrin, PhCH(OH)CN है।"
+},
+{
+"en": "Acid hydrolysis turns C≡N into CO₂H.",
+"hi": "Acid hydrolysis, C≡N को CO₂H में बदलता है।"
+},
+{
+"en": "Product: PhCH(OH)CO₂H, mandelic acid.",
+"hi": "Product: PhCH(OH)CO₂H, mandelic acid।"
+}
+],
+"a": {
+"en": "Mandelic acid.",
+"hi": "Mandelic acid।"
+},
+"mols": [
+[
+"OC(C(=O)O)c1ccccc1",
+"mandelic acid"
+]
+]
+},
+{
+"q": {
+"en": "Order the cyanohydrin equilibria: acetaldehyde, acetone, di-tert-butyl ketone.",
+"hi": "Cyanohydrin equilibria का क्रम: acetaldehyde, acetone, di-tert-butyl ketone।"
+},
+"steps": [
+{
+"en": "Addition crowds the carbon (120° → 109.5°).",
+"hi": "Addition, carbon को भीड़ में लाता है (120° → 109.5°)।"
+},
+{
+"en": "Bigger groups make the crowded product less stable.",
+"hi": "बड़े groups, भीड़ वाले product को कम स्थिर बनाते हैं।"
+},
+{
+"en": "Acetaldehyde > acetone ≫ di-tert-butyl ketone (almost none).",
+"hi": "Acetaldehyde > acetone ≫ di-tert-butyl ketone (लगभग नहीं)।"
+}
+],
+"a": {
+"en": "Bulk pushes the equilibrium back.",
+"hi": "Bulk, equilibrium को पीछे धकेलता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does cassava release HCN when crushed?",
+"hi": "Cassava कुचलने पर HCN क्यों छोड़ता है?"
+},
+"steps": [
+{
+"en": "Cassava stores linamarin, a glycoside of acetone cyanohydrin.",
+"hi": "Cassava, linamarin रखता है, जो acetone cyanohydrin का glycoside है।"
+},
+{
+"en": "An enzyme removes the sugar, freeing the cyanohydrin.",
+"hi": "एक enzyme, sugar हटाकर cyanohydrin को मुक्त करता है।"
+},
+{
+"en": "Cyanohydrin formation is reversible: it falls apart to acetone + HCN.",
+"hi": "Cyanohydrin बनना reversible है: यह acetone + HCN में टूट जाता है।"
+}
+],
+"a": {
+"en": "Reverse cyanohydrin reaction.",
+"hi": "उल्टी cyanohydrin reaction।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is cyanide addition reversible but Grignard addition is not?",
+"hi": "Cyanide addition reversible है पर Grignard addition नहीं। क्यों?"
+},
+"steps": [
+{
+"en": "To reverse, the nucleophile must leave as an anion.",
+"hi": "उलटने के लिए nucleophile को anion के रूप में निकलना होगा।"
+},
+{
+"en": "CN⁻ is a stable anion (HCN pKa 9.2): a good leaving group.",
+"hi": "CN⁻ स्थिर anion है (HCN pKa 9.2): अच्छा leaving group।"
+},
+{
+"en": "A carbanion R⁻ (pKa about 50) is far too unstable to leave.",
+"hi": "Carbanion R⁻ (pKa लगभग 50) निकलने के लिए बहुत अस्थिर है।"
+}
+],
+"a": {
+"en": "Leaving-group ability decides.",
+"hi": "Leaving-group क्षमता तय करती है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Butanal is treated with NaCN and dilute H₂SO₄. What is the product?",
+"hi": "Butanal को NaCN और dilute H₂SO₄ से treat किया जाता है। Product क्या है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CN⁻ adds to the carbonyl carbon and the alkoxide is protonated: CH₃CH₂CH₂CH(OH)CN.",
+"hi": "CN⁻, carbonyl carbon पर add होता है और alkoxide protonate होता है: CH₃CH₂CH₂CH(OH)CN।"
+},
+{
+"en": "Its name is 2-hydroxypentanenitrile: the nitrile carbon becomes C1 of a five-carbon chain.",
+"hi": "इसका नाम 2-hydroxypentanenitrile है: nitrile carbon पाँच carbon वाली chain का C1 बनता है।"
+}
+],
+"why_not": {
+"en": "A loses the oxygen. B puts the OH at the wrong end. C would need hydrolysis of the nitrile and loss of the OH.",
+"hi": "A में oxygen गायब है। B में OH गलत end पर है। C के लिए nitrile का hydrolysis और OH का हटना चाहिए।"
+},
+"options": [
+{
+"en": "butanenitrile",
+"hi": "butanenitrile"
+},
+{
+"en": "4-hydroxybutanenitrile",
+"hi": "4-hydroxybutanenitrile"
+},
+{
+"en": "pentanoic acid",
+"hi": "pentanoic acid"
+},
+{
+"en": "2-hydroxypentanenitrile",
+"hi": "2-hydroxypentanenitrile"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Shaking a cyanohydrin with aqueous NaOH regenerates the carbonyl compound.\nReason (R): Base deprotonates the OH, and the alkoxide expels cyanide, which is a good leaving group.",
+"hi": "Assertion (A): Cyanohydrin को aqueous NaOH के साथ हिलाने से carbonyl compound वापस बनता है।\nReason (R): Base, OH को deprotonate करता है, और alkoxide cyanide को बाहर निकालता है, जो अच्छा leaving group है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Every step of cyanohydrin formation is reversible. Removing the O–H proton gives the alkoxide, which reforms C=O and pushes out CN⁻.",
+"hi": "Cyanohydrin formation का हर step reversible है। O–H proton हटाने से alkoxide बनता है, जो C=O दोबारा बनाकर CN⁻ बाहर धकेलता है।"
+}
+],
+"why_not": {
+"en": "Both statements are true and R is the mechanism of A, so B, C and D are wrong.",
+"hi": "दोनों statements सही हैं और R ही A का mechanism है, इसलिए B, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound gives the smallest equilibrium constant for cyanohydrin formation?",
+"hi": "Cyanohydrin formation के लिए सबसे छोटा equilibrium constant कौन देगा?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Adduct stability falls as the groups on the carbonyl carbon get bigger, because the sp³ adduct is more crowded.",
+"hi": "Carbonyl carbon पर groups जितने बड़े, adduct उतना कम stable, क्योंकि sp³ adduct ज़्यादा crowded है।"
+},
+{
+"en": "2,2,4,4-Tetramethylpentan-3-one carries two t-butyl groups: the most hindered.",
+"hi": "2,2,4,4-Tetramethylpentan-3-one पर दो t-butyl groups हैं: सबसे hindered।"
+}
+],
+"why_not": {
+"en": "A is an unhindered aldehyde with the largest K. C and D are ketones with small, tied-back groups and form cyanohydrins reasonably well.",
+"hi": "A unhindered aldehyde है जिसका K सबसे बड़ा है। C और D छोटे, बँधे groups वाले ketones हैं और ठीक-ठाक cyanohydrins बनाते हैं।"
+},
+"options": [
+{
+"en": "ethanal",
+"hi": "ethanal"
+},
+{
+"en": "2,2,4,4-tetramethylpentan-3-one",
+"hi": "2,2,4,4-tetramethylpentan-3-one"
+},
+{
+"en": "propanone",
+"hi": "propanone"
+},
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetone cyanohydrin on acid hydrolysis gives:",
+"hi": "Acid hydrolysis पर acetone cyanohydrin देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CN → CO₂H: 2-hydroxy-2-methylpropanoic acid.",
+"hi": "CN → CO₂H: 2-hydroxy-2-methylpropanoic acid।"
+}
+],
+"why_not": {
+"en": "A: retro-reaction, not hydrolysis; C: no; D: needs dehydration too.",
+"hi": "A: retro-reaction, hydrolysis नहीं; C: नहीं; D: dehydration भी चाहिए।"
+},
+"options": [
+{
+"en": "acetone + HCN only",
+"hi": "acetone + HCN only"
+},
+{
+"en": "2-hydroxy-2-methylpropanoic acid",
+"hi": "2-hydroxy-2-methylpropanoic acid"
+},
+{
+"en": "propan-2-ol",
+"hi": "propan-2-ol"
+},
+{
+"en": "methacrylic acid only",
+"hi": "methacrylic acid only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cyanohydrin formation is reversible in aqueous base.\nReason (R): The alkoxide can expel cyanide to regenerate the C=O group.",
+"hi": "Assertion (A): Aqueous base में cyanohydrin बनना reversible है।\nReason (R): Alkoxide, cyanide को बाहर करके C=O group फिर बना सकता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The cyanohydrin of acetaldehyde is:",
+"hi": "Acetaldehyde का cyanohydrin है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CH₃CH(OH)CN: OH and CN on the same carbon.",
+"hi": "CH₃CH(OH)CN: OH और CN एक ही carbon पर।"
+}
+],
+"why_not": {
+"en": "B: OH on the wrong carbon. C: no OH. D: one carbon too few.",
+"hi": "B: OH गलत carbon पर। C: OH नहीं। D: एक carbon कम।"
+},
+"options": [
+{
+"en": "2-hydroxypropanenitrile",
+"hi": "2-hydroxypropanenitrile"
+},
+{
+"en": "3-hydroxypropanenitrile",
+"hi": "3-hydroxypropanenitrile"
+},
+{
+"en": "propanenitrile",
+"hi": "propanenitrile"
+},
+{
+"en": "2-hydroxyethanenitrile",
+"hi": "2-hydroxyethanenitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is a little NaCN added to HCN when making a cyanohydrin?",
+"hi": "Cyanohydrin बनाते समय HCN में थोड़ा NaCN क्यों डालते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It supplies CN⁻, the actual nucleophile.",
+"hi": "यह CN⁻ देता है, जो असली nucleophile है।"
+}
+],
+"why_not": {
+"en": "A: NaCN is basic, not acidic. C, D: not its role.",
+"hi": "A: NaCN basic है, acidic नहीं। C, D: इसकी भूमिका नहीं।"
+},
+"options": [
+{
+"en": "to protonate the ketone",
+"hi": "to protonate the ketone"
+},
+{
+"en": "to supply the CN⁻ nucleophile",
+"hi": "to supply the CN⁻ nucleophile"
+},
+{
+"en": "to remove water",
+"hi": "to remove water"
+},
+{
+"en": "to oxidize the product",
+"hi": "to oxidize the product"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbonyl compound forms the least cyanohydrin at equilibrium?",
+"hi": "Equilibrium पर सबसे कम cyanohydrin कौन बनाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two tert-butyl groups make the tetrahedral product very crowded.",
+"hi": "दो tert-butyl groups, tetrahedral product को बहुत भीड़ वाला बनाते हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: smaller groups; the equilibrium favours the cyanohydrin more.",
+"hi": "A, B, D: छोटे groups; equilibrium cyanohydrin के पक्ष में ज़्यादा।"
+},
+"options": [
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "di-tert-butyl ketone",
+"hi": "di-tert-butyl ketone"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sodium cyanide adds to aldehydes and ketones to give cyanohydrins (2-hydroxynitriles): a carbon carrying both OH and CN. The HOMO of cyanide is an sp lone pair on carbon, so the new bond is C–C. The reaction is run with NaCN and some acid (H₂SO₄ or HCl): the acid protonates the alkoxide as soon as it forms, while enough free CN⁻ remains to act as the nucleophile (HCN itself, pKa about 9, is a poor nucleophile).",
+"hi": "Sodium cyanide, aldehydes और ketones पर add होकर cyanohydrins (2-hydroxynitriles) देता है: ऐसा carbon जिस पर OH और CN दोनों हों। Cyanide का HOMO carbon पर sp lone pair है, इसलिए नया bond C–C है। Reaction NaCN और थोड़े acid (H₂SO₄ या HCl) के साथ होती है: acid alkoxide को बनते ही protonate करता है, जबकि nucleophile बनने के लिए काफी free CN⁻ बचा रहता है (HCN खुद, pKa लगभग 9, poor nucleophile है)।"
+}
+],
+"fig": "c03_cyanohydrin",
+"key": null,
+"figs": [
+"c03_cyanohydrin"
+]
+},
+{
+"heading": {
+"en": "A reversible reaction",
+"hi": "एक reversible reaction"
+},
+"paras": [
+{
+"en": "Cyanohydrin formation is an equilibrium. In aqueous base the OH group is deprotonated, the alkoxide reforms the C=O π bond and pushes out cyanide, which is a good leaving group. So the yield depends on where the equilibrium lies, and that depends on the carbonyl compound.",
+"hi": "Cyanohydrin formation एक equilibrium है। Aqueous base में OH group deprotonate होता है, alkoxide दोबारा C=O π bond बनाता है और cyanide को बाहर धकेलता है, जो एक अच्छा leaving group है। इसलिए yield इस पर निर्भर है कि equilibrium कहाँ है, और वह carbonyl compound पर निर्भर है।"
+},
+{
+"en": "Going from sp² to sp³ squeezes the bond angles from 120° to 109.5°, pushing the groups on carbon closer together. For an aldehyde one of those groups is a tiny H atom and this costs little. For a ketone two alkyl groups are pushed together, and the bigger they are the worse it gets. This repulsion between filled orbitals of bulky groups is steric hindrance. So aldehydes form cyanohydrins well, simple ketones less well, and very hindered ketones hardly at all.",
+"hi": "sp² से sp³ होने पर bond angles 120° से 109.5° तक सिकुड़ते हैं, और carbon पर groups पास आ जाते हैं। Aldehyde में उनमें से एक छोटा-सा H atom है, इसलिए नुकसान कम है। Ketone में दो alkyl groups पास धकेले जाते हैं, और वे जितने बड़े, उतना बुरा। Bulky groups के filled orbitals के बीच यह repulsion steric hindrance है। इसलिए aldehydes अच्छे से cyanohydrins बनाते हैं, simple ketones कम, और बहुत hindered ketones लगभग नहीं।"
+},
+{
+"en": "Enantiomerically pure cyanohydrins are made in nature and in industry with enzymes. Hydroxynitrile lyases (oxynitrilases) from almonds and other plants catalyse the addition of HCN to aldehydes with high enantioselectivity, and this is used to make (R)-mandelonitrile and other building blocks. In the plant, the same enzymes work in reverse: when tissue is damaged, glycosides of cyanohydrins (such as amygdalin in bitter almonds) are hydrolysed and the cyanohydrin decomposes to HCN, a chemical defence against herbivores.",
+"hi": "Enantiomerically शुद्ध cyanohydrins, प्रकृति और industry में enzymes से बनते हैं। बादाम और दूसरे पौधों से hydroxynitrile lyases (oxynitrilases), ऊँची enantioselectivity के साथ aldehydes पर HCN के addition को catalyse करते हैं, और इसका use (R)-mandelonitrile और दूसरे building blocks बनाने में होता है। पौधे में यही enzymes उलटा काम करते हैं: tissue क्षतिग्रस्त होने पर cyanohydrins के glycosides (जैसे कड़वे बादाम में amygdalin) hydrolyse होते हैं और cyanohydrin टूटकर HCN देता है, शाकाहारियों के विरुद्ध रासायनिक बचाव।"
+},
+{
+"en": "The mechanism shows why the reaction needs a catalytic amount of base. HCN itself is a poor nucleophile because its carbon has no lone pair; only the cyanide ion attacks the carbonyl group. Once cyanide has added, the alkoxide intermediate is basic enough (pKaH about 16) to take a proton from HCN (pKa 9.2), and this step forms the product and regenerates cyanide, so a small amount of NaCN or base keeps the cycle going. In practice HCN is too dangerous to handle, so cyanohydrins are made from NaCN or KCN with a controlled amount of acid, or with trimethylsilyl cyanide, which gives the O-silylated cyanohydrin directly.",
+"hi": "Mechanism दिखाता है कि reaction को catalytic मात्रा में base क्यों चाहिए। HCN खुद कमज़ोर nucleophile है क्योंकि इसके carbon पर lone pair नहीं है; सिर्फ cyanide ion, carbonyl group पर attack करता है। Cyanide के add होने के बाद, alkoxide intermediate इतना basic है (pKaH लगभग 16) कि HCN (pKa 9.2) से proton ले सके, और यह step product बनाता है और cyanide फिर बनाता है, इसलिए NaCN या base की छोटी मात्रा चक्र चलाती रहती है। व्यवहार में HCN संभालना बहुत ख़तरनाक है, इसलिए cyanohydrins, NaCN या KCN से नियंत्रित मात्रा में acid के साथ, या trimethylsilyl cyanide से बनाए जाते हैं, जो सीधे O-silylated cyanohydrin देता है।"
+}
+],
+"fig": "n05_cyanohydrin_arrows",
+"key": {
+"en": "Steric hindrance: large groups make the crowded sp³ adduct less stable and block the nucleophile's path. Aldehydes > ketones for every nucleophilic addition.",
+"hi": "Steric hindrance: बड़े groups crowded sp³ adduct को कम stable बनाते हैं और nucleophile का रास्ता रोकते हैं। हर nucleophilic addition में aldehydes > ketones।"
+},
+"figs": [
+"n05_cyanohydrin_arrows"
+]
+},
+{
+"heading": {
+"en": "Cyanohydrins in nature and industry",
+"hi": "Nature और industry में cyanohydrins"
+},
+"paras": [
+{
+"en": "Cyanohydrins are useful intermediates: the CN group can be hydrolysed to a carboxylic acid (giving 2-hydroxy acids) or reduced to CH₂NH₂ (giving 2-amino alcohols). The reverse reaction matters too. Cassava, a staple food in many tropical countries, stores acetone cyanohydrin as its glucoside, linamarin. Enzymes free the cyanohydrin, which falls apart into acetone and HCN. Soaking and fermenting the crushed root lets this happen before cooking, so the HCN is washed away.",
+"hi": "Cyanohydrins useful intermediates हैं: CN group को hydrolyse करके carboxylic acid (2-hydroxy acids) या reduce करके CH₂NH₂ (2-amino alcohols) बनाया जा सकता है। Reverse reaction भी मायने रखती है। Cassava, कई tropical देशों का staple food, acetone cyanohydrin को उसके glucoside, linamarin, के रूप में store करता है। Enzymes cyanohydrin को छोड़ते हैं, जो acetone और HCN में टूट जाता है। कुचली हुई जड़ को भिगोने और ferment करने से यह cooking से पहले हो जाता है, और HCN धुल जाता है।"
+}
+],
+"fig": "c04_cassava",
+"key": null,
+"figs": [
+"c04_cassava"
+]
+}
+]
+},
+"ORG-07-03": {
+"examples": [
+{
+"q": {
+"en": "At what angle does a nucleophile approach a C=O, and why?",
+"hi": "Nucleophile, C=O के पास किस कोण से आता है, और क्यों?"
+},
+"steps": [
+{
+"en": "About 107° to the C=O bond (the Bürgi–Dunitz angle).",
+"hi": "C=O bond से लगभग 107° (Bürgi–Dunitz angle)।"
+},
+{
+"en": "This gives good overlap with the π* lobe on carbon.",
+"hi": "इससे carbon पर π* lobe से अच्छा overlap मिलता है।"
+},
+{
+"en": "It also keeps the nucleophile away from the filled π electrons.",
+"hi": "यह nucleophile को भरे π electrons से भी दूर रखता है।"
+}
+],
+"a": {
+"en": "≈ 107°, from above or below the plane.",
+"hi": "≈ 107°, plane के ऊपर या नीचे से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a nucleophile not attack along the C=O axis from behind carbon?",
+"hi": "Nucleophile, carbon के पीछे से C=O axis के साथ attack क्यों नहीं करता?"
+},
+"steps": [
+{
+"en": "Along the axis there is no π* lobe to overlap with.",
+"hi": "Axis के साथ overlap के लिए कोई π* lobe नहीं।"
+},
+{
+"en": "π* lobes lie above and below the plane of the carbonyl.",
+"hi": "π* lobes, carbonyl के plane के ऊपर और नीचे हैं।"
+},
+{
+"en": "So attack must come from out of the plane.",
+"hi": "इसलिए attack, plane के बाहर से होना चाहिए।"
+}
+],
+"a": {
+"en": "π* is perpendicular to the plane.",
+"hi": "π*, plane के लंबवत है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NaBH₄ reduces butanone. Is the butan-2-ol formed optically active?",
+"hi": "NaBH₄, butanone को reduce करता है। बना butan-2-ol क्या optically active है?"
+},
+"steps": [
+{
+"en": "Butanone is planar at C=O; the two faces are mirror images.",
+"hi": "Butanone, C=O पर planar है; दोनों faces दर्पण प्रतिबिंब हैं।"
+},
+{
+"en": "Hydride attacks each face equally often.",
+"hi": "Hydride, हर face पर बराबर बार attack करता है।"
+},
+{
+"en": "Equal amounts of (R) and (S): a racemate, optically inactive.",
+"hi": "(R) और (S) बराबर मात्रा में: racemate, optically inactive।"
+}
+],
+"a": {
+"en": "Racemic butan-2-ol.",
+"hi": "Racemic butan-2-ol।"
+},
+"mols": [
+[
+"CCC(C)O",
+"butan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "Why are aldehydes more reactive than ketones?",
+"hi": "Aldehydes, ketones से ज़्यादा reactive क्यों हैं?"
+},
+"steps": [
+{
+"en": "An aldehyde has an H on one side: less hindrance on the 107° path.",
+"hi": "Aldehyde में एक तरफ़ H है: 107° रास्ते पर कम रुकावट।"
+},
+{
+"en": "Alkyl groups also donate electrons, making a ketone carbon less δ+.",
+"hi": "Alkyl groups electrons भी देते हैं, जिससे ketone carbon कम δ+ होता है।"
+},
+{
+"en": "Steric and electronic effects both favour aldehydes.",
+"hi": "Steric और electronic दोनों प्रभाव aldehydes के पक्ष में।"
+}
+],
+"a": {
+"en": "Less hindered and more δ+.",
+"hi": "कम रुकावट और ज़्यादा δ+।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is di-tert-butyl ketone almost unreactive to nucleophiles?",
+"hi": "Di-tert-butyl ketone, nucleophiles से लगभग react क्यों नहीं करता?"
+},
+"steps": [
+{
+"en": "Both faces of the C=O are covered by bulky t-Bu groups.",
+"hi": "C=O के दोनों faces, भारी t-Bu groups से ढके हैं।"
+},
+{
+"en": "The nucleophile cannot reach carbon along the 107° path.",
+"hi": "Nucleophile, 107° रास्ते से carbon तक नहीं पहुँच सकता।"
+},
+{
+"en": "Even if it adds, the product would be very crowded.",
+"hi": "जुड़ भी जाए, तो product बहुत भीड़ वाला होगा।"
+}
+],
+"a": {
+"en": "Steric blocking of the trajectory.",
+"hi": "Trajectory का steric अवरोध।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "LiAlH₄ reduces 4-tert-butylcyclohexanone mainly to the trans alcohol. Explain.",
+"hi": "LiAlH₄, 4-tert-butylcyclohexanone को मुख्यतः trans alcohol में reduce करता है। समझाइए।"
+},
+"steps": [
+{
+"en": "The t-Bu group locks the ring with itself equatorial.",
+"hi": "t-Bu group, ring को खुद equatorial रखकर lock करता है।"
+},
+{
+"en": "Small hydride attacks from the axial direction.",
+"hi": "छोटा hydride, axial दिशा से attack करता है।"
+},
+{
+"en": "H becomes axial, so OH is equatorial: the trans isomer (about 90%).",
+"hi": "H axial होता है, इसलिए OH equatorial: trans isomer (लगभग 90%)।"
+}
+],
+"a": {
+"en": "Axial attack → equatorial OH (trans).",
+"hi": "Axial attack → equatorial OH (trans)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "According to the Bürgi–Dunitz trajectory, at what angle (in degrees, to the nearest whole number) to the C=O bond does a nucleophile approach the carbonyl carbon?",
+"hi": "Bürgi–Dunitz trajectory के अनुसार nucleophile, C=O bond से किस angle (degrees में, निकटतम पूर्णांक) पर carbonyl carbon की ओर आता है?"
+},
+"answer": "107",
+"steps": [
+{
+"en": "Crystal-structure data and calculations agree on about 107°: slightly obtuse, close to the tetrahedral angle of the product.",
+"hi": "Crystal-structure data और calculations लगभग 107° पर सहमत हैं: थोड़ा obtuse, product के tetrahedral angle के करीब।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement best explains why the nucleophile approaches at an obtuse angle rather than at 90°?",
+"hi": "कौन-सा statement सबसे अच्छी तरह बताता है कि nucleophile 90° की बजाय obtuse angle पर क्यों आता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The π* lobes lean away from the node in the middle of the C=O bond, so the big C lobe points slightly backwards; the filled π over O also repels the nucleophile.",
+"hi": "π* के lobes, C=O bond के बीच के node से दूर झुके हैं, इसलिए C का बड़ा lobe थोड़ा पीछे point करता है; O के ऊपर का filled π भी nucleophile को repel करता है।"
+}
+],
+"why_not": {
+"en": "A is wrong: the nucleophile is repelled by the electron-rich oxygen. B is wrong: the σ bond does not break. D is the opposite of the truth.",
+"hi": "A गलत: nucleophile electron-rich oxygen से repel होता है। B गलत: σ bond नहीं टूटता। D सच का उल्टा है।"
+},
+"options": [
+{
+"en": "Oxygen attracts the nucleophile towards itself",
+"hi": "Oxygen attracts the nucleophile towards itself"
+},
+{
+"en": "The σ bond must break before the π bond",
+"hi": "The σ bond must break before the π bond"
+},
+{
+"en": "The big π* lobe on C leans away from O, and the filled π repels the nucleophile",
+"hi": "The big π* lobe on C leans away from O, and the filled π repels the nucleophile"
+},
+{
+"en": "Steric hindrance is greatest at 107°",
+"hi": "Steric hindrance is greatest at 107°"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Benzaldehyde is reduced by NaBH₄ much faster than acetophenone.\nReason (R): The methyl group of acetophenone lies close to the Bürgi–Dunitz path and crowds the tetrahedral product.",
+"hi": "Assertion (A): NaBH₄ से benzaldehyde, acetophenone से बहुत तेज़ reduce होता है।\nReason (R): Acetophenone का methyl group, Bürgi–Dunitz path के पास है और tetrahedral product को crowded बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Benzaldehyde has H where acetophenone has CH₃. The methyl hinders the 107° approach and the sp³ product (the rate ratio is about 400 in propan-2-ol).",
+"hi": "जहाँ acetophenone पर CH₃ है, वहाँ benzaldehyde पर H है। Methyl, 107° approach और sp³ product को hinder करता है (propan-2-ol में rate ratio लगभग 400)।"
+}
+],
+"why_not": {
+"en": "Both true and R is the steric explanation of A. (Methyl donating electrons adds a small electronic contribution too.)",
+"hi": "दोनों सही और R, A का steric explanation है। (Methyl का electron देना भी थोड़ा electronic योगदान देता है।)"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which reacts slowest with NaBH₄?",
+"hi": "NaBH₄ के साथ सबसे धीमा कौन react करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Di-tert-butyl ketone: both faces hindered on the 107° path.",
+"hi": "Di-tert-butyl ketone: 107° रास्ते पर दोनों faces hindered।"
+}
+],
+"why_not": {
+"en": "A, B, D: less hindered.",
+"hi": "A, B, D: कम hindered।"
+},
+"options": [
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "di-tert-butyl ketone",
+"hi": "di-tert-butyl ketone"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain why nucleophiles approach a carbonyl group at about 107° rather than at 90°.",
+"hi": "समझाइए कि nucleophiles, carbonyl group की ओर 90° के बजाय लगभग 107° पर क्यों आते हैं।"
+},
+"answer": "Maximize π* overlap, minimize repulsion.",
+"steps": [
+{
+"en": "Best overlap with π*, whose carbon lobe leans away from O.",
+"hi": "π* से सबसे अच्छा overlap, जिसका carbon lobe, O से दूर झुका है।"
+},
+{
+"en": "Less repulsion from the filled π orbital and O lone pairs.",
+"hi": "भरे π orbital और O lone pairs से कम repulsion।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Bürgi–Dunitz angle of nucleophilic attack on C=O is about:",
+"hi": "C=O पर nucleophilic attack का Bürgi–Dunitz angle लगभग है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "About 107° to the C=O bond.",
+"hi": "C=O bond से लगभग 107°।"
+}
+],
+"why_not": {
+"en": "B: no allowance for repulsion. C: along the axis, no π* overlap. D: too acute.",
+"hi": "B: प्रतिकर्षण को नहीं गिनता। C: axis के साथ, π* overlap नहीं। D: बहुत तीव्र।"
+},
+"options": [
+{
+"en": "107°",
+"hi": "107°"
+},
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "180°",
+"hi": "180°"
+},
+{
+"en": "60°",
+"hi": "60°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NaBH₄ reduction of butanone gives butan-2-ol that is:",
+"hi": "NaBH₄ से butanone का reduction जो butan-2-ol देता है, वह है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Attack on both faces of the planar C=O is equally likely.",
+"hi": "Planar C=O के दोनों faces पर attack बराबर संभावित है।"
+}
+],
+"why_not": {
+"en": "A, D: no chiral influence is present. C: only one stereocentre.",
+"hi": "A, D: कोई chiral प्रभाव नहीं। C: सिर्फ़ एक stereocentre।"
+},
+"options": [
+{
+"en": "only (R)",
+"hi": "only (R)"
+},
+{
+"en": "racemic",
+"hi": "racemic"
+},
+{
+"en": "meso",
+"hi": "meso"
+},
+{
+"en": "only (S)",
+"hi": "only (S)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aldehydes react with nucleophiles faster than ketones mainly because:",
+"hi": "Aldehydes, nucleophiles से ketones से तेज़ react करते हैं मुख्यतः क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "H is small and donates no electrons.",
+"hi": "H छोटा है और electrons नहीं देता।"
+}
+],
+"why_not": {
+"en": "A: not the reason. B: irrelevant. C: false.",
+"hi": "A: कारण नहीं। B: अप्रासंगिक। C: गलत।"
+},
+"options": [
+{
+"en": "aldehydes have a lower molecular mass",
+"hi": "aldehydes have a lower molecular mass"
+},
+{
+"en": "the aldehyde O is more basic",
+"hi": "the aldehyde O is more basic"
+},
+{
+"en": "aldehydes are always conjugated",
+"hi": "aldehydes are always conjugated"
+},
+{
+"en": "they are less hindered and their carbonyl C is more δ+",
+"hi": "they are less hindered and their carbonyl C is more δ+"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A nucleophile does not attack C=O from directly above the carbon (90° to the C=O bond). Crystal structures of molecules in which an amine nitrogen sits close to a carbonyl group, but cannot react, show the nitrogen lying at about 107° to the C=O bond. Calculations give the same angle. This approach path is called the Bürgi–Dunitz trajectory.",
+"hi": "Nucleophile, C=O पर carbon के ठीक ऊपर से (C=O bond से 90° पर) attack नहीं करता। ऐसे molecules के crystal structures, जिनमें amine nitrogen carbonyl group के पास बैठा है पर react नहीं कर सकता, दिखाते हैं कि nitrogen C=O bond से लगभग 107° पर है। Calculations भी यही angle देती हैं। इस approach path को Bürgi–Dunitz trajectory कहते हैं।"
+},
+{
+"en": "Why an obtuse angle? The π* orbital has a node halfway along the C=O bond, and its lobes lean away from that node, so the biggest lobe on carbon already points slightly backwards, away from oxygen. Attacking along that lobe gives the best overlap. At the same time the nucleophile's electrons are repelled by the filled π bond, which lies mostly over oxygen. Both effects favour the same obtuse angle, close to the 109.5° of the final tetrahedral product.",
+"hi": "Obtuse angle क्यों? π* orbital का C=O bond के बीच में एक node है, और उसके lobes उस node से दूर झुके हैं, इसलिए carbon का सबसे बड़ा lobe पहले से थोड़ा पीछे, oxygen से दूर, point करता है। उस lobe के साथ attack करने से सबसे अच्छा overlap मिलता है। साथ ही nucleophile के electrons filled π bond से repel होते हैं, जो ज़्यादातर oxygen पर है। दोनों effects एक ही obtuse angle को favour करते हैं, जो final tetrahedral product के 109.5° के करीब है।"
+},
+{
+"en": "The Bürgi–Dunitz angle has practical consequences in rings and hindered molecules. In cyclohexanones, small nucleophiles such as hydride approach along the axial direction, while bulky ones are pushed towards the equatorial direction (ORG-29). In chiral aldehydes and ketones, the substituent on the neighbouring carbon that lies nearest the 107° path decides which face is attacked (the Felkin–Anh model, ORG-30). The same trajectory applies to all trigonal electrophiles, including esters, amides and imines.",
+"hi": "Bürgi–Dunitz कोण के rings और hindered molecules में व्यावहारिक परिणाम हैं। Cyclohexanones में hydride जैसे छोटे nucleophiles, axial दिशा से आते हैं, जबकि bulky वाले equatorial दिशा की ओर धकेले जाते हैं (ORG-29)। Chiral aldehydes और ketones में, पास के carbon पर वह substituent जो 107° रास्ते के सबसे पास है, तय करता है कि किस face पर attack होगा (Felkin–Anh model, ORG-30)। यही trajectory सभी trigonal electrophiles पर लागू होता है, esters, amides और imines सहित।"
+},
+{
+"en": "The angle also explains why the reactivity of carbonyl compounds falls as the groups around them grow. Di-tert-butyl ketone reacts very slowly with nucleophiles because the tert-butyl groups block both faces along the 107° path. Aldehydes, with only one carbon substituent, react faster than ketones on steric grounds as well as electronic ones (alkyl groups also donate electrons and raise π*).",
+"hi": "यह कोण यह भी समझाता है कि carbonyl compounds के चारों ओर groups बढ़ने पर उनकी reactivity क्यों घटती है। Di-tert-butyl ketone, nucleophiles से बहुत धीरे react करता है क्योंकि tert-butyl groups, 107° रास्ते पर दोनों faces रोकते हैं। सिर्फ एक carbon substituent वाले aldehydes, electronic के साथ steric कारणों से भी ketones से तेज़ react करते हैं (alkyl groups भी electrons देते हैं और π* ऊँचा करते हैं)।"
+},
+{
+"en": "The trajectory also explains why the faces of a carbonyl group matter. A planar C=O has two faces, one above and one below the plane. If the two groups on the carbonyl carbon are different, attack from the two faces gives the two enantiomers of the product, and with an achiral nucleophile and no chiral influence they form in equal amounts (a racemic mixture). If the molecule already contains a stereocentre, the two faces are no longer equivalent, and the nucleophile prefers the less hindered face along its Bürgi–Dunitz path. This is the basis of diastereoselective addition and of models such as the Felkin–Anh model (ORG-29).",
+"hi": "Trajectory यह भी समझाती है कि carbonyl group के faces क्यों मायने रखते हैं। Planar C=O के दो faces हैं, एक plane के ऊपर और एक नीचे। अगर carbonyl carbon के दो groups अलग हैं, तो दोनों faces से attack, product के दो enantiomers देता है, और achiral nucleophile और बिना chiral प्रभाव के वे बराबर मात्रा में बनते हैं (racemic mixture)। अगर molecule में पहले से stereocentre है, तो दोनों faces अब समतुल्य नहीं, और nucleophile अपने Bürgi–Dunitz रास्ते पर कम hindered face पसंद करता है। यह diastereoselective addition और Felkin–Anh model जैसे models का आधार है (ORG-29)।"
+},
+{
+"en": "This is a second reason why ketones react more slowly than aldehydes: an alkyl group on the carbonyl carbon sits close to the 107° path, while an H atom barely obstructs it. Later, in stereoselective reactions, the same trajectory explains which face of a C=O the nucleophile prefers.",
+"hi": "यह दूसरा कारण है कि ketones, aldehydes से धीरे react करते हैं: carbonyl carbon पर alkyl group 107° path के पास बैठता है, जबकि H atom मुश्किल से रुकावट डालता है। आगे stereoselective reactions में यही trajectory बताती है कि nucleophile C=O के किस face को prefer करता है।"
+}
+],
+"fig": "c05_burgi_dunitz",
+"key": {
+"en": "Bürgi–Dunitz: nucleophiles approach C=O at about 107°. Groups that sit in that path, on the carbonyl carbon or nearby, slow the addition.",
+"hi": "Bürgi–Dunitz: nucleophiles C=O पर लगभग 107° से आते हैं। जो groups इस path में बैठे हैं, carbonyl carbon पर या पास, वे addition को धीमा करते हैं।"
+},
+"figs": [
+"c05_burgi_dunitz"
+]
+}
+]
+},
+"ORG-07-04": {
+"examples": [
+{
+"q": {
+"en": "Write the mechanism for NaBH₄ reduction of cyclohexanone in ethanol.",
+"hi": "Ethanol में NaBH₄ से cyclohexanone के reduction का mechanism लिखिए।"
+},
+"steps": [
+{
+"en": "A B–H bond delivers H⁻ to the carbonyl carbon.",
+"hi": "एक B–H bond, carbonyl carbon को H⁻ देता है।"
+},
+{
+"en": "The alkoxide is protonated by ethanol.",
+"hi": "Alkoxide, ethanol से protonate होता है।"
+},
+{
+"en": "Product: cyclohexanol.",
+"hi": "Product: cyclohexanol।"
+}
+],
+"a": {
+"en": "Cyclohexanol.",
+"hi": "Cyclohexanol।"
+},
+"mols": [
+[
+"OC1CCCCC1",
+"cyclohexanol"
+]
+]
+},
+{
+"q": {
+"en": "How many ketone molecules can one NaBH₄ reduce in principle?",
+"hi": "सिद्धांत रूप में एक NaBH₄ कितने ketone molecules reduce कर सकता है?"
+},
+"steps": [
+{
+"en": "BH₄⁻ has four B–H bonds.",
+"hi": "BH₄⁻ के चार B–H bonds हैं।"
+},
+{
+"en": "Each can transfer one hydride.",
+"hi": "हर एक, एक hydride दे सकता है।"
+},
+{
+"en": "So up to four, though an excess is normally used.",
+"hi": "इसलिए चार तक, हालाँकि आमतौर पर अधिक मात्रा ली जाती है।"
+}
+],
+"a": {
+"en": "Up to four.",
+"hi": "चार तक।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does NaBH₄ give with benzaldehyde?",
+"hi": "NaBH₄, benzaldehyde के साथ क्या देता है?"
+},
+"steps": [
+{
+"en": "Aldehydes are reduced to primary alcohols.",
+"hi": "Aldehydes, primary alcohols में reduce होते हैं।"
+},
+{
+"en": "H adds to the CHO carbon.",
+"hi": "H, CHO carbon में जुड़ता है।"
+},
+{
+"en": "Product: PhCH₂OH, benzyl alcohol.",
+"hi": "Product: PhCH₂OH, benzyl alcohol।"
+}
+],
+"a": {
+"en": "Benzyl alcohol.",
+"hi": "Benzyl alcohol।"
+},
+"mols": [
+[
+"OCc1ccccc1",
+"benzyl alcohol"
+]
+]
+},
+{
+"q": {
+"en": "Ethyl 4-oxocyclohexanecarboxylate is treated with NaBH₄ in ethanol. What is reduced?",
+"hi": "Ethyl 4-oxocyclohexanecarboxylate को ethanol में NaBH₄ से treat किया। क्या reduce होता है?"
+},
+"steps": [
+{
+"en": "NaBH₄ is a mild reagent.",
+"hi": "NaBH₄ हल्का reagent है।"
+},
+{
+"en": "It reduces ketones and aldehydes quickly but esters only very slowly.",
+"hi": "यह ketones और aldehydes को जल्दी पर esters को बहुत धीरे reduce करता है।"
+},
+{
+"en": "Only the ketone becomes an alcohol; the ester survives.",
+"hi": "सिर्फ़ ketone, alcohol बनता है; ester बचा रहता है।"
+}
+],
+"a": {
+"en": "Ethyl 4-hydroxycyclohexanecarboxylate.",
+"hi": "Ethyl 4-hydroxycyclohexanecarboxylate।"
+},
+"mols": [
+[
+"CCOC(=O)C1CCC(O)CC1",
+"hydroxy ester"
+]
+]
+},
+{
+"q": {
+"en": "LiAlH₄ in dry ether reduces ethyl benzoate. Products?",
+"hi": "LiAlH₄, dry ether में ethyl benzoate को reduce करता है। Products?"
+},
+"steps": [
+{
+"en": "LiAlH₄ is much more reactive than NaBH₄ and reduces esters.",
+"hi": "LiAlH₄, NaBH₄ से बहुत ज़्यादा reactive है और esters reduce करता है।"
+},
+{
+"en": "The ester is reduced to the aldehyde, then at once to the alcohol.",
+"hi": "Ester, aldehyde तक, फिर तुरंत alcohol तक reduce होता है।"
+},
+{
+"en": "After work-up: PhCH₂OH and EtOH.",
+"hi": "Work-up के बाद: PhCH₂OH और EtOH।"
+}
+],
+"a": {
+"en": "Benzyl alcohol + ethanol.",
+"hi": "Benzyl alcohol + ethanol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NaH also contains 'hydride'. Why does it not reduce ketones?",
+"hi": "NaH में भी 'hydride' है। यह ketones को reduce क्यों नहीं करता?"
+},
+"steps": [
+{
+"en": "H⁻ in NaH is small and hard, with no bond to deliver it.",
+"hi": "NaH में H⁻ छोटा और hard है, उसे देने वाला कोई bond नहीं।"
+},
+{
+"en": "Its 1s orbital overlaps poorly with π*.",
+"hi": "इसका 1s orbital, π* से ठीक overlap नहीं करता।"
+},
+{
+"en": "It acts as a base instead, removing protons (e.g. ROH → RO⁻ + H₂).",
+"hi": "यह base की तरह काम करता है, protons हटाता है (जैसे ROH → RO⁻ + H₂)।"
+}
+],
+"a": {
+"en": "NaH is a base, not a reducing agent.",
+"hi": "NaH, base है, reducing agent नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a curly-arrow mechanism for the reduction of propanal by NaBH₄, where should the first arrow start?",
+"hi": "NaBH₄ से propanal के reduction के curly-arrow mechanism में पहला arrow कहाँ से शुरू होना चाहिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Boron in BH₄⁻ has no lone pair; all eight valence electrons are in B–H bonds. So the arrow starts at a B–H bond and ends at the carbonyl carbon.",
+"hi": "BH₄⁻ में boron पर lone pair नहीं है; सारे आठ valence electrons B–H bonds में हैं। इसलिए arrow एक B–H bond से शुरू होकर carbonyl carbon पर खत्म होता है।"
+}
+],
+"why_not": {
+"en": "A implies a lone pair on B and a five-bonded boron. C and D describe the reaction the wrong way round: the carbonyl is the electrophile here.",
+"hi": "A, B पर lone pair और five-bonded boron मान लेता है। C और D reaction को उल्टा दिखाते हैं: यहाँ carbonyl electrophile है।"
+},
+"options": [
+{
+"en": "at the negative charge on boron",
+"hi": "at the negative charge on boron"
+},
+{
+"en": "at a B–H bond",
+"hi": "at a B–H bond"
+},
+{
+"en": "at the C=O π bond, pointing to boron",
+"hi": "at the C=O π bond, pointing to boron"
+},
+{
+"en": "at the oxygen lone pair, pointing to boron",
+"hi": "at the oxygen lone pair, pointing to boron"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ethyl 4-oxobutanoate (OHC–CH₂CH₂–CO₂Et) is treated with NaBH₄ in ethanol. What is the main product?",
+"hi": "Ethyl 4-oxobutanoate (OHC–CH₂CH₂–CO₂Et) को ethanol में NaBH₄ से treat किया जाता है। Main product क्या है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "NaBH₄ reduces the aldehyde but is too weak to reduce the ester.",
+"hi": "NaBH₄ aldehyde को reduce करता है पर ester को reduce करने के लिए बहुत weak है।"
+},
+{
+"en": "Product: ethyl 4-hydroxybutanoate, HOCH₂CH₂CH₂CO₂Et.",
+"hi": "Product: ethyl 4-hydroxybutanoate, HOCH₂CH₂CH₂CO₂Et।"
+}
+],
+"why_not": {
+"en": "A needs LiAlH₄ to reduce the ester too. B is ester hydrolysis, not reduction. C would need removal of oxygen.",
+"hi": "A के लिए ester भी reduce करने को LiAlH₄ चाहिए। B ester hydrolysis है, reduction नहीं। C के लिए oxygen हटाना होगा।"
+},
+"options": [
+{
+"en": "butane-1,4-diol",
+"hi": "butane-1,4-diol"
+},
+{
+"en": "4-oxobutanoic acid",
+"hi": "4-oxobutanoic acid"
+},
+{
+"en": "ethyl butanoate",
+"hi": "ethyl butanoate"
+},
+{
+"en": "ethyl 4-hydroxybutanoate",
+"hi": "ethyl 4-hydroxybutanoate"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In the ideal case each BH₄⁻ transfers all its hydrogens. What is the minimum mass of NaBH₄ (M = 37.8 g mol⁻¹), in grams to one decimal place, needed to reduce 0.40 mol of cyclohexanone?",
+"hi": "Ideal case में हर BH₄⁻ अपने सारे hydrogens transfer करता है। 0.40 mol cyclohexanone reduce करने के लिए NaBH₄ (M = 37.8 g mol⁻¹) का minimum mass, grams में एक decimal तक, कितना है?"
+},
+"answer": "3.8",
+"steps": [
+{
+"en": "One BH₄⁻ can deliver four H, so it reduces four C=O. Moles of NaBH₄ = 0.40/4 = 0.10 mol.",
+"hi": "एक BH₄⁻ चार H दे सकता है, इसलिए चार C=O reduce करता है। NaBH₄ के moles = 0.40/4 = 0.10 mol।"
+},
+{
+"en": "Mass = 0.10 × 37.8 = 3.8 g. In practice an excess is used because the transfer is not fully efficient and the solvent slowly consumes the reagent.",
+"hi": "Mass = 0.10 × 37.8 = 3.8 g। Practice में excess use होता है क्योंकि transfer पूरी तरह efficient नहीं और solvent reagent को धीरे-धीरे खाता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NaBH₄ in methanol reduces which group in methyl 4-oxobutanoate?",
+"hi": "Methanol में NaBH₄, methyl 4-oxobutanoate में कौन सा group reduce करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Only the aldehyde; esters are not reduced by NaBH₄.",
+"hi": "सिर्फ aldehyde; NaBH₄ से esters reduce नहीं होते।"
+}
+],
+"why_not": {
+"en": "A: reversed; C: LiAlH₄; D: aldehydes react readily.",
+"hi": "A: उलटा; C: LiAlH₄; D: aldehydes आसानी से react करते हैं।"
+},
+"options": [
+{
+"en": "the ester only",
+"hi": "the ester only"
+},
+{
+"en": "the aldehyde only",
+"hi": "the aldehyde only"
+},
+{
+"en": "both",
+"hi": "both"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In principle, how many moles of acetone can one mole of NaBH₄ reduce?",
+"hi": "सिद्धांत रूप में, NaBH₄ का एक mole, acetone के कितने moles reduce कर सकता है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Four B–H hydrides: 4.",
+"hi": "चार B–H hydrides: 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NaBH₄ in ethanol with ethyl 4-oxocyclohexanecarboxylate reduces:",
+"hi": "Ethanol में NaBH₄, ethyl 4-oxocyclohexanecarboxylate के साथ reduce करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "NaBH₄ is chemoselective for ketones over esters.",
+"hi": "NaBH₄, esters की तुलना में ketones के लिए chemoselective है।"
+}
+],
+"why_not": {
+"en": "B, C: esters need LiAlH₄. D: ketones are reduced easily.",
+"hi": "B, C: esters के लिए LiAlH₄ चाहिए। D: ketones आसानी से reduce होते हैं।"
+},
+"options": [
+{
+"en": "only the ketone",
+"hi": "only the ketone"
+},
+{
+"en": "only the ester",
+"hi": "only the ester"
+},
+{
+"en": "both groups",
+"hi": "both groups"
+},
+{
+"en": "neither group",
+"hi": "neither group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "LiAlH₄ followed by aqueous work-up converts ethyl benzoate into:",
+"hi": "LiAlH₄ और फिर aqueous work-up, ethyl benzoate को बदलता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two hydrides: ester → aldehyde → primary alcohol.",
+"hi": "दो hydrides: ester → aldehyde → primary alcohol।"
+}
+],
+"why_not": {
+"en": "A: reduced further at once. B: not a reduction. D: C–O is not removed.",
+"hi": "A: तुरंत और reduce होता है। B: reduction नहीं। D: C–O नहीं हटता।"
+},
+"options": [
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "benzoic acid",
+"hi": "benzoic acid"
+},
+{
+"en": "benzyl alcohol",
+"hi": "benzyl alcohol"
+},
+{
+"en": "toluene",
+"hi": "toluene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With a ketone that has α-H atoms, NaH mainly acts as:",
+"hi": "α-H वाले ketone के साथ NaH मुख्यतः काम करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "NaH removes a proton; it is not a hydride donor to C=O.",
+"hi": "NaH, proton हटाता है; यह C=O को hydride नहीं देता।"
+}
+],
+"why_not": {
+"en": "B: poor orbital overlap. C, D: not its role.",
+"hi": "B: खराब orbital overlap। C, D: इसकी भूमिका नहीं।"
+},
+"options": [
+{
+"en": "a base",
+"hi": "a base"
+},
+{
+"en": "a hydride nucleophile",
+"hi": "a hydride nucleophile"
+},
+{
+"en": "an oxidant",
+"hi": "an oxidant"
+},
+{
+"en": "a Lewis acid",
+"hi": "a Lewis acid"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Adding H⁻ to the carbon of C=O would turn an aldehyde or ketone into an alcohol: a reduction. The hydride ion itself, as in sodium hydride (NaH), cannot do it. H⁻ has a small, dense 1s orbital that overlaps well with the small H end of an H–X σ* orbital but badly with the large 2p contribution of carbon to π*. So NaH behaves only as a strong base: it takes protons and gives H₂.",
+"hi": "C=O के carbon पर H⁻ add करने से aldehyde या ketone alcohol बन जाएगा: एक reduction। Hydride ion खुद, जैसे sodium hydride (NaH) में, यह नहीं कर सकता। H⁻ का 1s orbital छोटा और dense है, जो H–X σ* orbital के छोटे H end से अच्छा overlap करता है पर π* में carbon के बड़े 2p हिस्से से बुरा। इसलिए NaH सिर्फ strong base की तरह behave करता है: protons लेता है और H₂ देता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Sodium borohydride",
+"hi": "Sodium borohydride"
+},
+"paras": [
+{
+"en": "Sodium borohydride, NaBH₄, does the job. BH₄⁻ is isoelectronic with methane: four B–H bonds and a negative charge, but no lone pair on boron. Its HOMO is a B–H σ bond, so the curly arrow must start from a B–H bond. One hydrogen moves, with the bonding pair, to the carbonyl carbon ('hydride transfer') and BH₃ is left behind. The alkoxide can bond to the empty p orbital of BH₃, making a new borohydride that can transfer another H. In principle one BH₄⁻ reduces four carbonyl groups. The protic solvent (water, methanol, ethanol or propan-2-ol) supplies the proton that turns the alkoxide into the alcohol.",
+"hi": "Sodium borohydride, NaBH₄, यह काम करता है। BH₄⁻, methane के isoelectronic है: चार B–H bonds और एक negative charge, पर boron पर lone pair नहीं। इसका HOMO B–H σ bond है, इसलिए curly arrow B–H bond से ही शुरू होना चाहिए। एक hydrogen bonding pair के साथ carbonyl carbon पर जाता है ('hydride transfer') और BH₃ पीछे रह जाता है। Alkoxide, BH₃ के empty p orbital से bond बना सकता है, जिससे नया borohydride बनता है जो एक और H transfer कर सकता है। सिद्धांत में एक BH₄⁻ चार carbonyl groups reduce करता है। Protic solvent (water, methanol, ethanol या propan-2-ol) वह proton देता है जो alkoxide को alcohol बनाता है।"
+}
+],
+"fig": "c06_borohydride",
+"key": null,
+"figs": [
+"c06_borohydride"
+]
+},
+{
+"heading": {
+"en": "Mild and selective",
+"hi": "Mild और selective"
+},
+"paras": [
+{
+"en": "NaBH₄ is a weak hydride donor: it survives in water and alcohols. It reduces aldehydes faster than ketones (benzaldehyde is reduced about 400 times faster than acetophenone in propan-2-ol, a steric effect) and it does not touch the much less electrophilic C=O of esters and amides, or nitro groups and alkyl halides. This chemoselectivity is why it is so widely used.",
+"hi": "NaBH₄ एक weak hydride donor है: यह water और alcohols में बचा रहता है। यह aldehydes को ketones से तेज़ reduce करता है (propan-2-ol में benzaldehyde, acetophenone से लगभग 400 गुना तेज़ reduce होता है, एक steric effect) और esters और amides के बहुत कम electrophilic C=O, या nitro groups और alkyl halides को नहीं छूता। यही chemoselectivity इसे इतना popular बनाती है।"
+},
+{
+"en": "Lithium aluminium hydride, LiAlH₄, is a far stronger donor because aluminium is more electropositive than boron and gives up H more readily. It reduces aldehydes and ketones too, but also esters, acids and amides (ORG-09). It reacts violently with water and alcohols, releasing flammable hydrogen, so it is used in dry ether or THF with a separate aqueous work-up.",
+"hi": "Lithium aluminium hydride, LiAlH₄, बहुत strong donor है क्योंकि aluminium, boron से ज़्यादा electropositive है और H ज़्यादा आसानी से देता है। यह aldehydes और ketones को भी reduce करता है, पर esters, acids और amides को भी (ORG-09)। यह water और alcohols से violently react करके flammable hydrogen छोड़ता है, इसलिए dry ether या THF में, अलग aqueous work-up के साथ use होता है।"
+},
+{
+"en": "Hydride reductions are usually done in two stages. NaBH₄ is used in methanol, ethanol or water, which also protonates the alkoxide. LiAlH₄ reacts violently with water and alcohols (releasing H₂), so it is used in dry ether or THF, and the aluminium alkoxide is hydrolysed in a separate aqueous work-up. Each hydride reagent can in principle deliver all four hydrides, although the later ones are less reactive. Chemoselectivity follows reactivity: NaBH₄ leaves esters, amides, acids and nitriles untouched, while LiAlH₄ reduces almost all carbonyl groups (ORG-20).",
+"hi": "Hydride reductions आम तौर पर दो चरणों में होते हैं। NaBH₄, methanol, ethanol या पानी में use होता है, जो alkoxide को protonate भी करता है। LiAlH₄, पानी और alcohols से हिंसक रूप से react करता है (H₂ छोड़ते हुए), इसलिए यह dry ether या THF में use होता है, और aluminium alkoxide को अलग aqueous work-up में hydrolyse किया जाता है। हर hydride reagent सिद्धांत रूप में चारों hydrides दे सकता है, हालाँकि बाद वाले कम reactive हैं। Chemoselectivity, reactivity का पालन करती है: NaBH₄, esters, amides, acids और nitriles को अछूता छोड़ता है, जबकि LiAlH₄ लगभग सभी carbonyl groups को reduce करता है (ORG-20)।"
+},
+{
+"en": "The choice between NaBH₄ and LiAlH₄ is a choice of reactivity and conditions. NaBH₄ is mild and can be used in water or alcohols; it reduces aldehydes and ketones but leaves esters, acids, amides and nitriles essentially untouched, so it can reduce a ketone selectively in the presence of an ester. LiAlH₄ is much more reactive because the Al–H bond is more polar than B–H: it reduces all of these groups, reacts violently with water and alcohols, and must be used in dry ether or THF, followed by a careful aqueous work-up. Milder or more selective relatives, such as DIBAL-H (esters to aldehydes at −78 °C) and NaBH₃CN (reductive amination), are met in later chapters.",
+"hi": "NaBH₄ और LiAlH₄ के बीच चुनाव, reactivity और परिस्थितियों का चुनाव है। NaBH₄ हल्का है और पानी या alcohols में use हो सकता है; यह aldehydes और ketones को reduce करता है पर esters, acids, amides और nitriles को लगभग अछूता छोड़ता है, इसलिए यह ester की उपस्थिति में ketone को selectively reduce कर सकता है। LiAlH₄ बहुत ज़्यादा reactive है क्योंकि Al–H bond, B–H से ज़्यादा polar है: यह इन सभी groups को reduce करता है, पानी और alcohols से तेज़ी से react करता है, और सूखे ether या THF में use होना चाहिए, फिर सावधान aqueous work-up के साथ। DIBAL-H (−78 °C पर esters से aldehydes) और NaBH₃CN (reductive amination) जैसे हल्के या ज़्यादा selective संबंधी, आगे के chapters में मिलते हैं।"
+}
+],
+"fig": "c07_chemoselective",
+"key": null,
+"figs": [
+"c07_chemoselective"
+]
+}
+]
+},
+"ORG-07-05": {
+"examples": [
+{
+"q": {
+"en": "MeLi is added to benzaldehyde, then water. Product?",
+"hi": "Benzaldehyde में MeLi, फिर पानी डाला। Product?"
+},
+"steps": [
+{
+"en": "The methyl carbanion attacks the CHO carbon.",
+"hi": "Methyl carbanion, CHO carbon पर attack करता है।"
+},
+{
+"en": "A lithium alkoxide forms.",
+"hi": "Lithium alkoxide बनता है।"
+},
+{
+"en": "Water protonates it: PhCH(OH)CH₃.",
+"hi": "पानी इसे protonate करता है: PhCH(OH)CH₃।"
+}
+],
+"a": {
+"en": "1-Phenylethanol.",
+"hi": "1-Phenylethanol।"
+},
+"mols": [
+[
+"CC(O)c1ccccc1",
+"1-phenylethanol"
+]
+]
+},
+{
+"q": {
+"en": "PhMgBr is added to acetone, then dilute acid. Product?",
+"hi": "Acetone में PhMgBr, फिर dilute acid डाला। Product?"
+},
+"steps": [
+{
+"en": "Phenyl adds to the carbonyl carbon.",
+"hi": "Phenyl, carbonyl carbon में जुड़ता है।"
+},
+{
+"en": "Work-up protonates the alkoxide.",
+"hi": "Work-up, alkoxide को protonate करता है।"
+},
+{
+"en": "A tertiary alcohol: PhC(OH)(CH₃)₂.",
+"hi": "Tertiary alcohol: PhC(OH)(CH₃)₂।"
+}
+],
+"a": {
+"en": "2-Phenylpropan-2-ol.",
+"hi": "2-Phenylpropan-2-ol।"
+},
+"mols": [
+[
+"CC(C)(O)c1ccccc1",
+"2-phenylpropan-2-ol"
+]
+]
+},
+{
+"q": {
+"en": "Why is the carbon of an organolithium nucleophilic?",
+"hi": "Organolithium का carbon nucleophilic क्यों है?"
+},
+"steps": [
+{
+"en": "Li (and Mg) are much less electronegative than C.",
+"hi": "Li (और Mg), C से बहुत कम electronegative हैं।"
+},
+{
+"en": "The C–metal bond is polarized with carbon δ−.",
+"hi": "C–metal bond, carbon को δ− रखकर polarized है।"
+},
+{
+"en": "The C–Li σ bond is a high-energy HOMO that attacks π*.",
+"hi": "C–Li σ bond, ऊँची energy का HOMO है जो π* पर attack करता है।"
+}
+],
+"a": {
+"en": "Carbon behaves as a carbanion.",
+"hi": "Carbon, carbanion जैसा व्यवहार करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must Grignard reactions be kept dry?",
+"hi": "Grignard reactions को सूखा क्यों रखना चाहिए?"
+},
+"steps": [
+{
+"en": "RMgBr is a very strong base (alkane pKa about 50).",
+"hi": "RMgBr बहुत strong base है (alkane pKa लगभग 50)।"
+},
+{
+"en": "Water protonates it at once: EtMgBr + H₂O → C₂H₆.",
+"hi": "पानी इसे तुरंत protonate करता है: EtMgBr + H₂O → C₂H₆।"
+},
+{
+"en": "The reagent is destroyed before it meets the carbonyl.",
+"hi": "Reagent, carbonyl से मिलने से पहले नष्ट हो जाता है।"
+}
+],
+"a": {
+"en": "Water kills the reagent.",
+"hi": "पानी, reagent को नष्ट करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which alcohol class forms from RMgBr with formaldehyde, an aldehyde and a ketone?",
+"hi": "RMgBr से formaldehyde, aldehyde और ketone के साथ कौन सा alcohol class बनता है?"
+},
+"steps": [
+{
+"en": "Formaldehyde → RCH₂OH: primary.",
+"hi": "Formaldehyde → RCH₂OH: primary।"
+},
+{
+"en": "Aldehyde R′CHO → RR′CHOH: secondary.",
+"hi": "Aldehyde R′CHO → RR′CHOH: secondary।"
+},
+{
+"en": "Ketone R′₂CO → RR′₂COH: tertiary.",
+"hi": "Ketone R′₂CO → RR′₂COH: tertiary।"
+}
+],
+"a": {
+"en": "1°, 2°, 3°.",
+"hi": "1°, 2°, 3°।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give two Grignard routes to 2-methylbutan-2-ol, (CH₃)₂C(OH)CH₂CH₃.",
+"hi": "2-Methylbutan-2-ol, (CH₃)₂C(OH)CH₂CH₃, के लिए दो Grignard रास्ते दीजिए।"
+},
+"steps": [
+{
+"en": "Disconnect one C–C bond at the carbinol carbon.",
+"hi": "Carbinol carbon पर एक C–C bond तोड़िए।"
+},
+{
+"en": "Route 1: EtMgBr + acetone.",
+"hi": "रास्ता 1: EtMgBr + acetone।"
+},
+{
+"en": "Route 2: MeMgBr + butanone.",
+"hi": "रास्ता 2: MeMgBr + butanone।"
+}
+],
+"a": {
+"en": "EtMgBr + acetone, or MeMgBr + butanone.",
+"hi": "EtMgBr + acetone, या MeMgBr + butanone।"
+},
+"mols": [
+[
+"CCC(C)(C)O",
+"2-methylbutan-2-ol"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination gives butan-2-ol after aqueous work-up?",
+"hi": "Aqueous work-up के बाद कौन-सा combination butan-2-ol देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Butan-2-ol is CH₃CH(OH)CH₂CH₃, a secondary alcohol, so start from an aldehyde.",
+"hi": "Butan-2-ol, CH₃CH(OH)CH₂CH₃, एक secondary alcohol है, इसलिए aldehyde से शुरू कीजिए।"
+},
+{
+"en": "Ethanal + EtMgBr joins CH₃CH(O⁻) to an ethyl group; work-up gives CH₃CH(OH)CH₂CH₃.",
+"hi": "Ethanal + EtMgBr, CH₃CH(O⁻) को ethyl group से जोड़ता है; work-up से CH₃CH(OH)CH₂CH₃ मिलता है।"
+}
+],
+"why_not": {
+"en": "A gives butan-1-ol (primary). B gives 2-methylpropan-2-ol (tertiary). D gives pentan-2-ol.",
+"hi": "A से butan-1-ol (primary) मिलता है। B से 2-methylpropan-2-ol (tertiary)। D से pentan-2-ol।"
+},
+"options": [
+{
+"en": "methanal + PrMgBr",
+"hi": "methanal + PrMgBr"
+},
+{
+"en": "propanone + MeMgBr",
+"hi": "propanone + MeMgBr"
+},
+{
+"en": "ethanal + EtMgBr",
+"hi": "ethanal + EtMgBr"
+},
+{
+"en": "butanal + MeMgBr",
+"hi": "butanal + MeMgBr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A student adds methylmagnesium bromide to a solution of cyclohexanone in wet ether. Bubbles appear and cyclohexanone is recovered unchanged. What happened?",
+"hi": "एक student, गीले ether में cyclohexanone के solution में methylmagnesium bromide डालता है। Bubbles आते हैं और cyclohexanone बिना बदले वापस मिलता है। क्या हुआ?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The Grignard reagent is a very strong base. Water protonates its carbon faster than the ketone can react: CH₃MgBr + H₂O → CH₄↑ + Mg(OH)Br. The gas is methane.",
+"hi": "Grignard reagent बहुत strong base है। Ketone के react करने से पहले water उसके carbon को protonate कर देता है: CH₃MgBr + H₂O → CH₄↑ + Mg(OH)Br। Gas methane है।"
+}
+],
+"why_not": {
+"en": "B: cyclohexanone is barely hydrated, and the hydrate would not stop the Grignard reagent. C: a methyl Grignard is not a hydride donor. D: ether is stable to Grignard reagents; that is why it is the solvent.",
+"hi": "B: cyclohexanone मुश्किल से hydrated होता है, और hydrate Grignard reagent को नहीं रोकेगा। C: methyl Grignard hydride donor नहीं है। D: ether, Grignard reagents से stable है; इसीलिए वह solvent है।"
+},
+"options": [
+{
+"en": "Water destroyed the reagent, giving methane",
+"hi": "Water destroyed the reagent, giving methane"
+},
+{
+"en": "Water added to the ketone, giving a stable hydrate",
+"hi": "Water added to the ketone, giving a stable hydrate"
+},
+{
+"en": "The ketone was reduced to cyclohexanol, releasing hydrogen",
+"hi": "The ketone was reduced to cyclohexanol, releasing hydrogen"
+},
+{
+"en": "The ether was cleaved, releasing ethene",
+"hi": "The ether was cleaved, releasing ethene"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Give two different organometallic + carbonyl combinations that make 3-methylpentan-3-ol, (CH₃CH₂)₂C(OH)CH₃, and say which class of alcohol it is.",
+"hi": "3-methylpentan-3-ol, (CH₃CH₂)₂C(OH)CH₃, बनाने के लिए दो अलग organometallic + carbonyl combinations दीजिए और बताइए कि यह किस class का alcohol है।"
+},
+"answer": "Tertiary alcohol. Either pentan-3-one + MeMgBr (or MeLi), or butan-2-one + EtMgBr (or EtLi), in dry ether, followed by aqueous NH₄Cl or dilute acid work-up.",
+"steps": [
+{
+"en": "The carbinol carbon carries Et, Et and Me: a tertiary alcohol, so the carbonyl partner must be a ketone.",
+"hi": "Carbinol carbon पर Et, Et और Me हैं: tertiary alcohol, इसलिए carbonyl partner ketone होना चाहिए।"
+},
+{
+"en": "Disconnect any one C–C bond to the carbinol carbon: pentan-3-one + MeMgBr (or MeLi), or butan-2-one + EtMgBr. Then aqueous work-up.",
+"hi": "Carbinol carbon से कोई एक C–C bond तोड़िए: pentan-3-one + MeMgBr (या MeLi), या butan-2-one + EtMgBr। फिर aqueous work-up।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination gives 2-methylbutan-2-ol, (CH₃)₂C(OH)CH₂CH₃?",
+"hi": "कौन सा संयोजन 2-methylbutan-2-ol, (CH₃)₂C(OH)CH₂CH₃, देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Acetone + EtMgBr (or butan-2-one + MeMgBr).",
+"hi": "Acetone + EtMgBr (या butan-2-one + MeMgBr)।"
+}
+],
+"why_not": {
+"en": "B, A: give secondary alcohols; C: primary alcohol.",
+"hi": "B, A: secondary alcohols देते हैं; C: primary alcohol।"
+},
+"options": [
+{
+"en": "propanal + MeMgBr",
+"hi": "propanal + MeMgBr"
+},
+{
+"en": "acetaldehyde + EtMgBr",
+"hi": "acetaldehyde + EtMgBr"
+},
+{
+"en": "formaldehyde + s-BuMgBr",
+"hi": "formaldehyde + s-BuMgBr"
+},
+{
+"en": "acetone + EtMgBr",
+"hi": "acetone + EtMgBr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Grignard reagent is added to 4-hydroxybutan-2-one. The main problem is that:",
+"hi": "4-hydroxybutan-2-one में Grignard reagent डाला जाता है। मुख्य समस्या है कि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The OH proton destroys one equivalent of the Grignard (acid–base).",
+"hi": "OH proton, Grignard का एक equivalent नष्ट करता है (acid–base)।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the main issue.",
+"hi": "A, B, C: मुख्य समस्या नहीं।"
+},
+"options": [
+{
+"en": "the ketone is unreactive",
+"hi": "the ketone is unreactive"
+},
+{
+"en": "the Grignard reduces the ketone",
+"hi": "the Grignard reduces the ketone"
+},
+{
+"en": "the product is an aldehyde",
+"hi": "the product is an aldehyde"
+},
+{
+"en": "the OH proton quenches the Grignard reagent",
+"hi": "the OH proton quenches the Grignard reagent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhMgBr + acetone, then H₃O⁺, gives:",
+"hi": "PhMgBr + acetone, फिर H₃O⁺, देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Phenyl adds to the ketone carbon: a tertiary alcohol.",
+"hi": "Phenyl, ketone carbon में जुड़ता है: tertiary alcohol।"
+}
+],
+"why_not": {
+"en": "A: from MeMgBr + PhCHO. C: from water quench only. D: from EtMgBr + PhCHO.",
+"hi": "A: MeMgBr + PhCHO से। C: सिर्फ़ पानी से quench पर। D: EtMgBr + PhCHO से।"
+},
+"options": [
+{
+"en": "1-phenylethanol",
+"hi": "1-phenylethanol"
+},
+{
+"en": "2-phenylpropan-2-ol",
+"hi": "2-phenylpropan-2-ol"
+},
+{
+"en": "benzene",
+"hi": "benzene"
+},
+{
+"en": "1-phenylpropan-1-ol",
+"hi": "1-phenylpropan-1-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "EtMgBr reacts with water to give:",
+"hi": "EtMgBr, पानी के साथ देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The ethyl carbanion is protonated.",
+"hi": "Ethyl carbanion protonate होता है।"
+}
+],
+"why_not": {
+"en": "A: not an oxygenation. B: no elimination. C: no coupling.",
+"hi": "A: oxygenation नहीं। B: elimination नहीं। C: coupling नहीं।"
+},
+"options": [
+{
+"en": "ethanol",
+"hi": "ethanol"
+},
+{
+"en": "ethene",
+"hi": "ethene"
+},
+{
+"en": "butane",
+"hi": "butane"
+},
+{
+"en": "ethane",
+"hi": "ethane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To make a primary alcohol RCH₂OH from RMgBr, the carbonyl partner is:",
+"hi": "RMgBr से primary alcohol RCH₂OH बनाने के लिए carbonyl साथी है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Formaldehyde adds one CH₂OH carbon.",
+"hi": "Formaldehyde एक CH₂OH carbon जोड़ता है।"
+}
+],
+"why_not": {
+"en": "A: tertiary. B: secondary. D: gives a carboxylic acid.",
+"hi": "A: tertiary। B: secondary। D: carboxylic acid देता है।"
+},
+"options": [
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Organometallic compounds contain a carbon–metal bond. Lithium (electronegativity 1.0) and magnesium (1.2) are far more electropositive than carbon (2.5), so in organolithiums (RLi) and Grignard reagents (RMgX) the C–metal bond is strongly polarized towards carbon. Its σ orbital is the HOMO, and the carbon end attacks the C=O carbon. The result is a new C–C bond: one of the most useful ways of building carbon skeletons.",
+"hi": "Organometallic compounds में carbon–metal bond होता है। Lithium (electronegativity 1.0) और magnesium (1.2), carbon (2.5) से बहुत ज़्यादा electropositive हैं, इसलिए organolithiums (RLi) और Grignard reagents (RMgX) में C–metal bond carbon की ओर strongly polarized है। इसका σ orbital HOMO है, और carbon end, C=O carbon पर attack करता है। नतीजा है एक नया C–C bond: carbon skeleton बनाने के सबसे useful तरीकों में से एक।"
+}
+],
+"fig": "c08_organolithium",
+"key": null,
+"figs": [
+"c08_organolithium"
+]
+},
+{
+"heading": {
+"en": "Reading '1. MeLi, THF; 2. H₂O'",
+"hi": "'1. MeLi, THF; 2. H₂O' पढ़ना"
+},
+"paras": [
+{
+"en": "The numbers mean two separate operations. First the organometallic is added to the carbonyl compound in a dry, aprotic solvent (diethyl ether or THF), under nitrogen or argon, often at −78 °C (a dry-ice bath) for organolithiums. Only when the addition is complete is water, dilute acid or aqueous NH₄Cl added. This second step, the work-up, protonates the metal alkoxide. Water must not be present earlier: organolithiums and Grignard reagents are very strong bases and are destroyed at once by any O–H, giving the alkane (MeLi + H₂O → CH₄ + LiOH). They also react with oxygen, which is why an inert atmosphere is used.",
+"hi": "Numbers का मतलब दो अलग operations हैं। पहले organometallic को dry, aprotic solvent (diethyl ether या THF) में, nitrogen या argon के नीचे, organolithiums के लिए अक्सर −78 °C (dry-ice bath) पर, carbonyl compound में डाला जाता है। Addition पूरा होने के बाद ही water, dilute acid या aqueous NH₄Cl डाला जाता है। यह दूसरा step, work-up, metal alkoxide को protonate करता है। Water पहले मौजूद नहीं होना चाहिए: organolithiums और Grignard reagents बहुत strong bases हैं और किसी भी O–H से तुरंत नष्ट होकर alkane देते हैं (MeLi + H₂O → CH₄ + LiOH)। वे oxygen से भी react करते हैं, इसीलिए inert atmosphere use होता है।"
+},
+{
+"en": "Organometallic additions are irreversible because the product alkoxide is far more stable than the starting carbanion; the equilibrium position that limits cyanide and water additions does not apply. They are also very powerful C–C bond-forming reactions: any aldehyde or ketone combined with any available Grignard or organolithium reagent gives an alcohol with a new carbon skeleton. Because these reagents are strong bases, they are destroyed by acidic protons (water, alcohols, carboxylic acids, terminal alkynes), so substrates with such groups must be protected or used with an extra equivalent of reagent (ORG-08).",
+"hi": "Organometallic additions, irreversible हैं क्योंकि product alkoxide, शुरुआती carbanion से कहीं ज़्यादा stable है; cyanide और पानी के additions को सीमित करने वाली equilibrium स्थिति लागू नहीं होती। ये बहुत शक्तिशाली C–C bond बनाने वाली reactions भी हैं: कोई भी aldehyde या ketone, किसी उपलब्ध Grignard या organolithium reagent के साथ, नए carbon skeleton वाला alcohol देता है। क्योंकि ये reagents मज़बूत bases हैं, ये acidic protons (पानी, alcohols, carboxylic acids, terminal alkynes) से नष्ट होते हैं, इसलिए ऐसे groups वाले substrates को protect करना पड़ता है या reagent का अतिरिक्त equivalent use करना पड़ता है (ORG-08)।"
+},
+{
+"en": "Organometallic additions build carbon skeletons, and the class of alcohol formed depends on the carbonyl compound used. Formaldehyde gives primary alcohols (RCH₂OH), other aldehydes give secondary alcohols, and ketones give tertiary alcohols. Planning a synthesis therefore starts from the target alcohol: disconnect one C–C bond to the carbinol carbon, and the two pieces are the organometallic reagent and the carbonyl compound. A tertiary alcohol with three different groups offers three possible disconnections, and the best is usually the one that uses the most readily available starting materials.",
+"hi": "Organometallic additions, carbon skeletons बनाते हैं, और बनने वाले alcohol का वर्ग, use किए गए carbonyl compound पर निर्भर है। Formaldehyde, primary alcohols (RCH₂OH) देता है, दूसरे aldehydes, secondary alcohols देते हैं, और ketones, tertiary alcohols देते हैं। इसलिए synthesis की योजना लक्ष्य alcohol से शुरू होती है: carbinol carbon तक एक C–C bond काटिए, और दो टुकड़े organometallic reagent और carbonyl compound हैं। तीन अलग groups वाले tertiary alcohol में तीन संभावित disconnections हैं, और सबसे अच्छा आम तौर पर वह है जो सबसे आसानी से उपलब्ध starting materials use करे।"
+},
+{
+"en": "Grignard reagents are made by stirring an alkyl or aryl halide with magnesium turnings in dry ether (PhBr + Mg → PhMgBr). Victor Grignard discovered them in Lyon and received the 1912 Nobel Prize. Some, such as MeMgCl and PhMgBr, and organolithiums such as n-BuLi, MeLi and PhLi, are sold as solutions. ORG-08 covers how they are made and used in more detail.",
+"hi": "Grignard reagents, alkyl या aryl halide को dry ether में magnesium turnings के साथ हिलाकर बनाए जाते हैं (PhBr + Mg → PhMgBr)। Victor Grignard ने इन्हें Lyon में खोजा और 1912 का Nobel Prize पाया। कुछ, जैसे MeMgCl और PhMgBr, और organolithiums जैसे n-BuLi, MeLi और PhLi, solutions के रूप में बिकते हैं। ORG-08 इन्हें बनाने और use करने को ज़्यादा detail में cover करता है।"
+}
+],
+"fig": "c08b_alcohol_classes",
+"key": {
+"en": "Organometallic + C=O: new C–C bond. Formaldehyde → primary alcohol, other aldehydes → secondary, ketones → tertiary. Dry conditions; water only in the work-up.",
+"hi": "Organometallic + C=O: नया C–C bond। Formaldehyde → primary alcohol, बाकी aldehydes → secondary, ketones → tertiary। Dry conditions; water सिर्फ work-up में।"
+},
+"figs": [
+"c08b_alcohol_classes"
+]
+}
+]
+},
+"ORG-07-06": {
+"examples": [
+{
+"q": {
+"en": "Compare the hydration constants: formaldehyde 2280, acetaldehyde 1.06, acetone 0.0014.",
+"hi": "Hydration constants की तुलना: formaldehyde 2280, acetaldehyde 1.06, acetone 0.0014।"
+},
+"steps": [
+{
+"en": "Formaldehyde is almost all hydrate in water (99.96%).",
+"hi": "Formaldehyde, पानी में लगभग पूरा hydrate है (99.96%)।"
+},
+{
+"en": "Acetaldehyde is about half hydrated.",
+"hi": "Acetaldehyde लगभग आधा hydrated है।"
+},
+{
+"en": "Acetone is only about 0.1% hydrate: each alkyl group lowers K.",
+"hi": "Acetone सिर्फ़ लगभग 0.1% hydrate है: हर alkyl group, K घटाता है।"
+}
+],
+"a": {
+"en": "HCHO ≫ MeCHO ≫ Me₂CO.",
+"hi": "HCHO ≫ MeCHO ≫ Me₂CO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetone is barely hydrated. How do we know hydration happens at all?",
+"hi": "Acetone बहुत कम hydrated है। कैसे पता कि hydration होता ही है?"
+},
+"steps": [
+{
+"en": "Dissolve acetone in H₂¹⁸O.",
+"hi": "Acetone को H₂¹⁸O में घोलिए।"
+},
+{
+"en": "The ¹⁸O label soon appears in the acetone C=O.",
+"hi": "¹⁸O label जल्द ही acetone C=O में दिखता है।"
+},
+{
+"en": "Only a hydrate intermediate can swap the oxygen.",
+"hi": "सिर्फ़ hydrate intermediate ही oxygen बदल सकता है।"
+}
+],
+"a": {
+"en": "¹⁸O exchange shows fast, reversible hydration.",
+"hi": "¹⁸O exchange, तेज़ reversible hydration दिखाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can most hydrates not be isolated?",
+"hi": "ज़्यादातर hydrates अलग क्यों नहीं किए जा सकते?"
+},
+"steps": [
+{
+"en": "Hydration is an equilibrium.",
+"hi": "Hydration एक equilibrium है।"
+},
+{
+"en": "Removing water shifts it back to the carbonyl compound.",
+"hi": "पानी हटाने से यह वापस carbonyl compound की ओर जाता है।"
+},
+{
+"en": "Only very favourable cases (e.g. chloral hydrate) give stable solids.",
+"hi": "सिर्फ़ बहुत अनुकूल मामले (जैसे chloral hydrate) स्थिर solids देते हैं।"
+}
+],
+"a": {
+"en": "They revert on drying.",
+"hi": "सूखने पर वापस बदल जाते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Chloral, Cl₃CCHO, forms a stable crystalline hydrate. Why?",
+"hi": "Chloral, Cl₃CCHO, स्थिर crystalline hydrate बनाता है। क्यों?"
+},
+"steps": [
+{
+"en": "Three Cl atoms withdraw electrons strongly.",
+"hi": "तीन Cl atoms ज़ोर से electrons खींचते हैं।"
+},
+{
+"en": "This destabilizes the C=O and makes the carbon very δ+.",
+"hi": "इससे C=O अस्थिर और carbon बहुत δ+ होता है।"
+},
+{
+"en": "The sp³ hydrate is favoured: K ≈ 2000.",
+"hi": "sp³ hydrate पसंद किया जाता है: K ≈ 2000।"
+}
+],
+"a": {
+"en": "Electron withdrawal favours the hydrate.",
+"hi": "Electron खिंचाव, hydrate के पक्ष में।"
+},
+"mols": [
+[
+"OC(O)C(Cl)(Cl)Cl",
+"chloral hydrate"
+]
+]
+},
+{
+"q": {
+"en": "Why is cyclopropanone largely hydrated in water?",
+"hi": "Cyclopropanone, पानी में ज़्यादातर hydrated क्यों है?"
+},
+"steps": [
+{
+"en": "The ring forces bond angles of about 60°.",
+"hi": "Ring, bond angles को लगभग 60° पर मजबूर करती है।"
+},
+{
+"en": "An sp² carbon prefers 120°; an sp³ carbon prefers 109.5°.",
+"hi": "sp² carbon 120° पसंद करता है; sp³ carbon 109.5°।"
+},
+{
+"en": "Going sp² → sp³ relieves some angle strain.",
+"hi": "sp² → sp³ जाने से कुछ angle strain कम होता है।"
+}
+],
+"a": {
+"en": "Strain relief favours the hydrate.",
+"hi": "Strain कम होना, hydrate के पक्ष में।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hexafluoroacetone has a hydration constant of about 10⁶. Compare it with acetone.",
+"hi": "Hexafluoroacetone का hydration constant लगभग 10⁶ है। Acetone से तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "CF₃ groups are strongly electron-withdrawing.",
+"hi": "CF₃ groups, ज़ोर से electron-withdrawing हैं।"
+},
+{
+"en": "CH₃ groups donate electrons and stabilize C=O.",
+"hi": "CH₃ groups electrons देते हैं और C=O को स्थिर करते हैं।"
+},
+{
+"en": "K differs by about 10⁹.",
+"hi": "K में लगभग 10⁹ का अंतर।"
+}
+],
+"a": {
+"en": "Electronic effects change K enormously.",
+"hi": "Electronic प्रभाव, K को बहुत बदलते हैं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹³C NMR spectrum of formaldehyde in water shows one signal at 83 ppm and nothing near 195 ppm. What does this show?",
+"hi": "Water में formaldehyde के ¹³C NMR spectrum में 83 ppm पर एक signal है और 195 ppm के पास कुछ नहीं। इससे क्या पता चलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "83 ppm is typical of an sp³ carbon bearing two oxygens. Formaldehyde is fully hydrated to CH₂(OH)₂.",
+"hi": "83 ppm, दो oxygens वाले sp³ carbon का typical है। Formaldehyde पूरी तरह CH₂(OH)₂ में hydrated है।"
+}
+],
+"why_not": {
+"en": "A: polyethylene has no oxygen. C: formaldehyde's carbon does carry H, and the signal at 83 ppm must be explained. D: formic acid would appear near 165 ppm.",
+"hi": "A: polyethylene में oxygen नहीं है। C: formaldehyde के carbon पर H है, और 83 ppm signal को explain करना होगा। D: formic acid लगभग 165 ppm पर दिखता।"
+},
+"options": [
+{
+"en": "Formaldehyde has polymerized to polyethylene",
+"hi": "Formaldehyde has polymerized to polyethylene"
+},
+{
+"en": "Formaldehyde exists almost entirely as its hydrate, methanediol",
+"hi": "Formaldehyde exists almost entirely as its hydrate, methanediol"
+},
+{
+"en": "The C=O signal is too weak to see because carbonyl carbons have no H",
+"hi": "The C=O signal is too weak to see because carbonyl carbons have no H"
+},
+{
+"en": "Formaldehyde has been oxidized to formic acid",
+"hi": "Formaldehyde has been oxidized to formic acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange in order of increasing extent of hydration in water: (I) propanone, (II) ethanal, (III) trichloroethanal, (IV) hexafluoropropanone.",
+"hi": "Water में hydration की बढ़ती मात्रा के क्रम में लगाइए: (I) propanone, (II) ethanal, (III) trichloroethanal, (IV) hexafluoropropanone।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two methyls (I, K ≈ 10⁻³) < one methyl and H (II, K ≈ 1) < three Cl withdrawing electrons (III, K ≈ 2 × 10³) < two CF₃ groups (IV, K ≈ 10⁶).",
+"hi": "दो methyls (I, K ≈ 10⁻³) < एक methyl और H (II, K ≈ 1) < electrons खींचते तीन Cl (III, K ≈ 2 × 10³) < दो CF₃ groups (IV, K ≈ 10⁶)।"
+}
+],
+"why_not": {
+"en": "A is the order of decreasing hydration. B puts the aldehyde below the ketone. C ignores the strong inductive effect of CCl₃.",
+"hi": "A, घटते hydration का order है। B, aldehyde को ketone से नीचे रखता है। C, CCl₃ के strong inductive effect को ignore करता है।"
+},
+"options": [
+{
+"en": "IV < III < II < I",
+"hi": "IV < III < II < I"
+},
+{
+"en": "II < I < III < IV",
+"hi": "II < I < III < IV"
+},
+{
+"en": "I < III < II < IV",
+"hi": "I < III < II < IV"
+},
+{
+"en": "I < II < III < IV",
+"hi": "I < II < III < IV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopropanone is extensively hydrated in water, unlike propanone. The main reason is:",
+"hi": "Propanone के उलट, cyclopropanone water में काफी hydrated है। मुख्य कारण है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The ring forces 60° angles. The sp² carbonyl carbon wants 120° (60° of strain), the sp³ hydrate carbon wants 109.5° (about 49°). Addition relieves strain.",
+"hi": "Ring 60° angles पर मजबूर करता है। sp² carbonyl carbon 120° चाहता है (60° strain), sp³ hydrate carbon 109.5° (लगभग 49°)। Addition strain कम करता है।"
+}
+],
+"why_not": {
+"en": "B: hydrogen count is irrelevant. C: electron donation would disfavour hydration. D: cyclopropanone is not aromatic.",
+"hi": "B: hydrogens की संख्या irrelevant है। C: electron donation hydration को disfavour करेगा। D: cyclopropanone aromatic नहीं है।"
+},
+"options": [
+{
+"en": "the sp³ hydrate carbon suffers less angle strain in a three-membered ring than the sp² ketone carbon",
+"hi": "the sp³ hydrate carbon suffers less angle strain in a three-membered ring than the sp² ketone carbon"
+},
+{
+"en": "cyclopropanone has fewer hydrogen atoms",
+"hi": "cyclopropanone has fewer hydrogen atoms"
+},
+{
+"en": "the ring donates electrons into C=O",
+"hi": "the ring donates electrons into C=O"
+},
+{
+"en": "cyclopropanone is aromatic",
+"hi": "cyclopropanone is aromatic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbonyl compound is most hydrated in water?",
+"hi": "पानी में कौन सा carbonyl compound सबसे ज़्यादा hydrated है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "CF₃ groups strongly favour the hydrate.",
+"hi": "CF₃ groups, hydrate के बहुत अनुकूल हैं।"
+}
+],
+"why_not": {
+"en": "A, D: mostly ketone; B: about 50%.",
+"hi": "A, D: मुख्यतः ketone; B: लगभग 50%।"
+},
+"options": [
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "hexafluoroacetone",
+"hi": "hexafluoroacetone"
+},
+{
+"en": "benzophenone",
+"hi": "benzophenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acetone in H₂¹⁸O with a trace of acid incorporates ¹⁸O into its carbonyl group. This shows that:",
+"hi": "थोड़े acid के साथ H₂¹⁸O में acetone, अपने carbonyl group में ¹⁸O शामिल करता है। यह दिखाता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hydrate formation is fast and reversible even though K is small.",
+"hi": "K छोटा होने पर भी hydrate बनना तेज़ और reversible है।"
+}
+],
+"why_not": {
+"en": "A: K ≈ 10⁻³; C, D: wrong.",
+"hi": "A: K ≈ 10⁻³; C, D: गलत।"
+},
+"options": [
+{
+"en": "acetone is fully hydrated",
+"hi": "acetone is fully hydrated"
+},
+{
+"en": "hydration is reversible even though little hydrate is present",
+"hi": "hydration is reversible even though little hydrate is present"
+},
+{
+"en": "acid oxidizes acetone",
+"hi": "acid oxidizes acetone"
+},
+{
+"en": "the label enters by radical exchange",
+"hi": "the label enters by radical exchange"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which has the largest hydration equilibrium constant in water?",
+"hi": "पानी में किसका hydration equilibrium constant सबसे बड़ा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No alkyl groups: formaldehyde, K ≈ 2000.",
+"hi": "कोई alkyl group नहीं: formaldehyde, K ≈ 2000।"
+}
+],
+"why_not": {
+"en": "B: K ≈ 1. C: K ≈ 10⁻³. D: even smaller (conjugation).",
+"hi": "B: K ≈ 1। C: K ≈ 10⁻³। D: और भी छोटा (conjugation)।"
+},
+"options": [
+{
+"en": "formaldehyde",
+"hi": "formaldehyde"
+},
+{
+"en": "acetaldehyde",
+"hi": "acetaldehyde"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chloral forms a stable hydrate mainly because:",
+"hi": "Chloral मुख्यतः स्थिर hydrate बनाता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CCl₃ withdraws electrons and destabilizes C=O.",
+"hi": "CCl₃, electrons खींचता है और C=O को अस्थिर करता है।"
+}
+],
+"why_not": {
+"en": "A: CCl₃ is bulky. C: no conjugation. D: minor.",
+"hi": "A: CCl₃ भारी है। C: conjugation नहीं। D: मामूली।"
+},
+"options": [
+{
+"en": "CCl₃ is very small",
+"hi": "CCl₃ is very small"
+},
+{
+"en": "CCl₃ withdraws electrons",
+"hi": "CCl₃ withdraws electrons"
+},
+{
+"en": "it is conjugated",
+"hi": "it is conjugated"
+},
+{
+"en": "Cl hydrogen-bonds to water",
+"hi": "Cl hydrogen-bonds to water"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclopropanone is extensively hydrated because:",
+"hi": "Cyclopropanone बहुत ज़्यादा hydrated है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "sp³ (109.5°) fits a 60° ring better than sp² (120°).",
+"hi": "sp³ (109.5°), 60° ring में sp² (120°) से बेहतर फिट होता है।"
+}
+],
+"why_not": {
+"en": "A: no C=C. B: small ring. C: not the reason.",
+"hi": "A: C=C नहीं। B: छोटी ring। C: कारण नहीं।"
+},
+"options": [
+{
+"en": "it is conjugated",
+"hi": "it is conjugated"
+},
+{
+"en": "it is very bulky",
+"hi": "it is very bulky"
+},
+{
+"en": "it has no α-H",
+"hi": "it has no α-H"
+},
+{
+"en": "hydration relieves angle strain",
+"hi": "hydration relieves angle strain"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbonyl compound reacts fastest with NaBH₄ under the same conditions?",
+"hi": "Same conditions में NaBH₄ से कौन-सा carbonyl compound सबसे तेज़ react करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Rate follows electrophilicity and lack of hindrance. 3,3,3-Trifluoropropanal is an aldehyde (little hindrance) with a strongly electron-withdrawing CF₃ group.",
+"hi": "Rate, electrophilicity और hindrance की कमी के साथ चलता है। 3,3,3-Trifluoropropanal एक aldehyde है (कम hindrance) जिस पर strongly electron-withdrawing CF₃ group है।"
+}
+],
+"why_not": {
+"en": "B lacks the activating CF₃. C is a ketone, more hindered. D is an ester, which NaBH₄ hardly reduces.",
+"hi": "B में activating CF₃ नहीं है। C ketone है, ज़्यादा hindered। D ester है, जिसे NaBH₄ मुश्किल से reduce करता है।"
+},
+"options": [
+{
+"en": "3,3,3-trifluoropropanal",
+"hi": "3,3,3-trifluoropropanal"
+},
+{
+"en": "propanal",
+"hi": "propanal"
+},
+{
+"en": "butan-2-one",
+"hi": "butan-2-one"
+},
+{
+"en": "methyl propanoate",
+"hi": "methyl propanoate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Nucleophiles need not be charged. Dissolve formaldehyde in water and the ¹³C NMR spectrum shows no carbonyl signal near 190–200 ppm. Instead there is a peak at 83 ppm, typical of an sp³ carbon bonded to two oxygens. Water has added to the C=O to give the hydrate, methanediol, CH₂(OH)₂: a 1,1-diol. The nucleophile is an oxygen lone pair of water, and proton transfers through other water molecules move the extra H from the attacking oxygen to the alkoxide.",
+"hi": "Nucleophiles का charged होना ज़रूरी नहीं। Formaldehyde को water में घोलिए तो ¹³C NMR spectrum में 190–200 ppm के पास कोई carbonyl signal नहीं दिखता। उसकी जगह 83 ppm पर peak है, जो दो oxygens से जुड़े sp³ carbon का typical है। Water, C=O पर add होकर hydrate, methanediol, CH₂(OH)₂ बना चुका है: एक 1,1-diol। Nucleophile water का oxygen lone pair है, और दूसरे water molecules से proton transfers extra H को attacking oxygen से alkoxide तक ले जाते हैं।"
+},
+{
+"en": "Hydration is an equilibrium, and the equilibrium constant tells you how much hydrate is present. For acetone K is about 10⁻³: almost no hydrate. For acetaldehyde K ≈ 1: half hydrated. Formaldehyde and chloral are almost completely hydrated, and hexafluoroacetone (K ≈ 10⁶) is about the most hydrated carbonyl compound possible.",
+"hi": "Hydration एक equilibrium है, और equilibrium constant बताता है कि कितना hydrate है। Acetone के लिए K लगभग 10⁻³ है: लगभग कोई hydrate नहीं। Acetaldehyde के लिए K ≈ 1: आधा hydrated। Formaldehyde और chloral लगभग पूरी तरह hydrated हैं, और hexafluoroacetone (K ≈ 10⁶) शायद सबसे ज़्यादा hydrated carbonyl compound है।"
+}
+],
+"fig": "c09_hydration_K",
+"key": null,
+"figs": [
+"c09_hydration_K"
+]
+},
+{
+"heading": {
+"en": "Three factors control the equilibrium",
+"hi": "तीन factors equilibrium control करते हैं"
+},
+"paras": [
+{
+"en": "Chloral hydrate is stable enough to be isolated as crystals (it was once a sedative). Its IR spectrum shows a broad O–H band near 3400 cm⁻¹ and no C=O band. Heat it and water is driven off: the C=O stretch of dry chloral appears at 1770 cm⁻¹ and the O–H band disappears. Formaldehyde has the opposite practical problem: it is always hydrated or polymerized (paraformaldehyde), so dry monomeric CH₂O for Grignard reactions is made by heating ('cracking') the polymer.",
+"hi": "Chloral hydrate इतना stable है कि crystals के रूप में isolate हो सकता है (यह कभी sedative था)। इसके IR spectrum में 3400 cm⁻¹ के पास broad O–H band है और कोई C=O band नहीं। गरम करने पर water निकल जाता है: dry chloral का C=O stretch 1770 cm⁻¹ पर दिखता है और O–H band गायब हो जाता है। Formaldehyde की practical problem उल्टी है: यह हमेशा hydrated या polymerized (paraformaldehyde) रहता है, इसलिए Grignard reactions के लिए dry monomeric CH₂O polymer को गरम करके ('cracking') बनाया जाता है।"
+},
+{
+"en": "Hydration and other carbonyl additions are reversible, and isotope labelling shows this directly. When acetone is dissolved in water enriched in ¹⁸O, the label is incorporated into the carbonyl oxygen within minutes in the presence of acid or base, even though almost no hydrate is present at equilibrium. The small amount of hydrate that forms loses either of its two OH groups with equal probability, so the label is gradually exchanged. Such experiments prove that the hydrate is an intermediate even when it cannot be observed.",
+"hi": "Hydration और दूसरे carbonyl additions reversible हैं, और isotope labelling यह सीधे दिखाती है। जब acetone को ¹⁸O से समृद्ध पानी में घोला जाता है, तो acid या base की उपस्थिति में label कुछ minutes में carbonyl oxygen में शामिल हो जाता है, भले ही equilibrium पर लगभग कोई hydrate न हो। बनने वाला थोड़ा hydrate, अपने दो OH groups में से किसी को भी बराबर संभावना से खोता है, इसलिए label धीरे-धीरे बदल जाता है। ऐसे experiments साबित करते हैं कि hydrate एक intermediate है भले ही उसे देखा न जा सके।"
+},
+{
+"en": "Under acidic conditions the order of events is reversed compared with base catalysis. Water is a weak nucleophile, so the carbonyl group is first made more electrophilic: the oxygen lone pair takes a proton from H₃O⁺, giving an oxonium ion whose positive charge is shared with carbon. Water then attacks that carbon, and finally loses a proton to regenerate H₃O⁺. In base, by contrast, the nucleophile is first made stronger (HO⁻ instead of H₂O) and the carbonyl is unchanged. Both catalysts speed up the reaction but do not change the position of equilibrium, which depends only on the stability of the hydrate relative to the carbonyl compound.",
+"hi": "Acidic परिस्थितियों में घटनाओं का क्रम, base catalysis की तुलना में उल्टा है। पानी कमज़ोर nucleophile है, इसलिए पहले carbonyl group को ज़्यादा electrophilic बनाया जाता है: oxygen lone pair, H₃O⁺ से proton लेता है, oxonium ion देते हुए जिसका positive charge carbon से साझा है। फिर पानी उस carbon पर attack करता है, और अंत में proton खोकर H₃O⁺ फिर बनाता है। इसके विपरीत base में, पहले nucleophile को मज़बूत बनाया जाता है (H₂O के बजाय HO⁻) और carbonyl अपरिवर्तित रहता है। दोनों catalysts, reaction को तेज़ करते हैं पर equilibrium की स्थिति नहीं बदलते, जो सिर्फ carbonyl compound की तुलना में hydrate की stability पर निर्भर है।"
+}
+],
+"fig": "c10_hydrates",
+"key": {
+"en": "Whatever favours the hydrate (small groups, electron-withdrawing groups, small rings) makes the C=O more reactive towards every nucleophile, reversible or not.",
+"hi": "जो भी hydrate को favour करता है (छोटे groups, electron-withdrawing groups, छोटे rings), वह C=O को हर nucleophile के प्रति ज़्यादा reactive बनाता है, reaction reversible हो या नहीं।"
+},
+"figs": [
+"c10_hydrates",
+"n06_hydration_arrows"
+]
+}
+]
+},
+"ORG-07-07": {
+"examples": [
+{
+"q": {
+"en": "What forms when acetaldehyde is dissolved in ethanol?",
+"hi": "Acetaldehyde को ethanol में घोलने पर क्या बनता है?"
+},
+"steps": [
+{
+"en": "Ethanol O adds to the carbonyl carbon.",
+"hi": "Ethanol का O, carbonyl carbon में जुड़ता है।"
+},
+{
+"en": "A proton moves from the new O–H⁺ to the alkoxide.",
+"hi": "नए O–H⁺ से proton, alkoxide पर जाता है।"
+},
+{
+"en": "CH₃CH(OH)OEt, a hemiacetal; the equilibrium lies on the aldehyde side.",
+"hi": "CH₃CH(OH)OEt, hemiacetal; equilibrium, aldehyde की ओर है।"
+}
+],
+"a": {
+"en": "1-Ethoxyethanol (hemiacetal).",
+"hi": "1-Ethoxyethanol (hemiacetal)।"
+},
+"mols": [
+[
+"CCOC(C)O",
+"hemiacetal"
+]
+]
+},
+{
+"q": {
+"en": "How does acid speed up hemiacetal formation?",
+"hi": "Acid, hemiacetal बनने को कैसे तेज़ करता है?"
+},
+"steps": [
+{
+"en": "Acid protonates the carbonyl oxygen.",
+"hi": "Acid, carbonyl oxygen को protonate करता है।"
+},
+{
+"en": "The protonated C=O⁺H is a much better electrophile.",
+"hi": "Protonated C=O⁺H, बहुत बेहतर electrophile है।"
+},
+{
+"en": "Even a weak nucleophile like ROH can now add.",
+"hi": "अब ROH जैसा कमज़ोर nucleophile भी जुड़ सकता है।"
+}
+],
+"a": {
+"en": "Makes the electrophile better.",
+"hi": "Electrophile को बेहतर बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does base speed up hemiacetal formation?",
+"hi": "Base, hemiacetal बनने को कैसे तेज़ करता है?"
+},
+"steps": [
+{
+"en": "Base removes H⁺ from the alcohol.",
+"hi": "Base, alcohol से H⁺ हटाता है।"
+},
+{
+"en": "RO⁻ is a much better nucleophile than ROH.",
+"hi": "RO⁻, ROH से बहुत बेहतर nucleophile है।"
+},
+{
+"en": "Catalysts change the rate, not the position of equilibrium.",
+"hi": "Catalysts, rate बदलते हैं, equilibrium की स्थिति नहीं।"
+}
+],
+"a": {
+"en": "Makes the nucleophile better.",
+"hi": "Nucleophile को बेहतर बनाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does 5-hydroxypentanal exist mainly as a cyclic hemiacetal?",
+"hi": "5-Hydroxypentanal मुख्यतः cyclic hemiacetal के रूप में क्यों है?"
+},
+"steps": [
+{
+"en": "The OH and CHO are in the same molecule.",
+"hi": "OH और CHO एक ही molecule में हैं।"
+},
+{
+"en": "Ring closure gives a strain-free six-membered ring.",
+"hi": "Ring बंद होने से strain-free छह-सदस्यीय ring बनती है।"
+},
+{
+"en": "No molecules are lost by joining two into one, so entropy favours it.",
+"hi": "दो को एक में जोड़ने जैसा नुकसान नहीं, इसलिए entropy इसके पक्ष में।"
+}
+],
+"a": {
+"en": "Tetrahydropyran-2-ol.",
+"hi": "Tetrahydropyran-2-ol।"
+},
+"mols": [
+[
+"OC1CCCCO1",
+"cyclic hemiacetal"
+]
+]
+},
+{
+"q": {
+"en": "How does glucose form its ring?",
+"hi": "Glucose अपनी ring कैसे बनाता है?"
+},
+"steps": [
+{
+"en": "The C5 OH attacks the C1 aldehyde carbon.",
+"hi": "C5 का OH, C1 aldehyde carbon पर attack करता है।"
+},
+{
+"en": "A six-membered cyclic hemiacetal (pyranose) forms.",
+"hi": "छह-सदस्यीय cyclic hemiacetal (pyranose) बनता है।"
+},
+{
+"en": "In water more than 99% of glucose is cyclic.",
+"hi": "पानी में 99% से ज़्यादा glucose cyclic है।"
+}
+],
+"a": {
+"en": "Glucopyranose.",
+"hi": "Glucopyranose।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are the α and β forms of glucose, and why do they interconvert?",
+"hi": "Glucose के α और β रूप क्या हैं, और वे आपस में क्यों बदलते हैं?"
+},
+"steps": [
+{
+"en": "Ring closure creates a new stereocentre at C1 (the anomeric carbon).",
+"hi": "Ring बंद होने से C1 (anomeric carbon) पर नया stereocentre बनता है।"
+},
+{
+"en": "α and β differ only in the C1 OH orientation.",
+"hi": "α और β सिर्फ़ C1 OH की दिशा में अलग हैं।"
+},
+{
+"en": "The ring opens and closes in water, so they equilibrate (mutarotation).",
+"hi": "पानी में ring खुलती-बंद होती है, इसलिए वे equilibrate होते हैं (mutarotation)।"
+}
+],
+"a": {
+"en": "Anomers; mutarotation.",
+"hi": "Anomers; mutarotation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How does a trace of HCl speed up hemiacetal formation from ethanal and ethanol?",
+"hi": "थोड़ा HCl, ethanal और ethanol से hemiacetal formation को कैसे तेज़ करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "H⁺ protonates the carbonyl oxygen. The positively charged C=O⁺H is a much stronger electrophile, so neutral ethanol adds faster; H⁺ is released at the end.",
+"hi": "H⁺, carbonyl oxygen को protonate करता है। Positively charged C=O⁺H बहुत strong electrophile है, इसलिए neutral ethanol तेज़ी से add होता है; H⁺ अंत में निकल जाता है।"
+}
+],
+"why_not": {
+"en": "A is how base catalysis works. B: a catalyst changes the rate, not the position of equilibrium. D: enols are not involved in this addition.",
+"hi": "A, base catalysis का तरीका है। B: catalyst rate बदलता है, equilibrium position नहीं। D: इस addition में enols involved नहीं हैं।"
+},
+"options": [
+{
+"en": "It deprotonates ethanol to ethoxide",
+"hi": "It deprotonates ethanol to ethoxide"
+},
+{
+"en": "It shifts the equilibrium completely to the hemiacetal",
+"hi": "It shifts the equilibrium completely to the hemiacetal"
+},
+{
+"en": "It protonates the carbonyl oxygen, making the carbon more electrophilic",
+"hi": "It protonates the carbonyl oxygen, making the carbon more electrophilic"
+},
+{
+"en": "It converts ethanal into its enol",
+"hi": "It converts ethanal into its enol"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "5-Hydroxyhexanal cyclizes to a cyclic hemiacetal. How many atoms are in the ring (count carbon and oxygen)?",
+"hi": "5-Hydroxyhexanal cyclize होकर cyclic hemiacetal बनाता है। Ring में कितने atoms हैं (carbon और oxygen गिनिए)?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "The O on C5 attacks C1. The ring contains C1, C2, C3, C4, C5 and that O: six atoms. C6 stays outside as a methyl group.",
+"hi": "C5 पर का O, C1 पर attack करता है। Ring में C1, C2, C3, C4, C5 और वह O हैं: छह atoms। C6 बाहर methyl group के रूप में रहता है।"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "D-Glucose exists more than 99% as a cyclic hemiacetal, while ethanal and ethanol form only a little hemiacetal. Explain the difference, and say why glucose still gives a positive test for an aldehyde.",
+"hi": "D-Glucose 99% से ज़्यादा cyclic hemiacetal के रूप में रहता है, जबकि ethanal और ethanol बहुत कम hemiacetal बनाते हैं। अंतर समझाइए, और बताइए कि glucose फिर भी aldehyde का positive test क्यों देता है।"
+},
+"answer": "Cyclization is intramolecular and gives an unstrained six-membered ring, so it is favoured entropically compared with joining two separate molecules. Because the addition is reversible, the open-chain aldehyde is always present in small amounts and is replenished as it reacts, so aldehyde tests are positive.",
+"steps": [
+{
+"en": "In glucose the C5 OH and C1 CHO are in the same molecule. Intramolecular addition gives a strain-free six-membered ring and does not cost the entropy of bringing two molecules together.",
+"hi": "Glucose में C5 OH और C1 CHO एक ही molecule में हैं। Intramolecular addition strain-free six-membered ring देता है और दो molecules को साथ लाने की entropy cost नहीं लगती।"
+},
+{
+"en": "Hemiacetal formation is reversible, so a small amount of open-chain aldehyde is always in equilibrium; as a reagent consumes it, more ring opens.",
+"hi": "Hemiacetal formation reversible है, इसलिए थोड़ा open-chain aldehyde हमेशा equilibrium में रहता है; जैसे reagent उसे खर्च करता है, और ring खुलती है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An acid catalyst speeds up hemiacetal formation by:",
+"hi": "Acid catalyst, hemiacetal बनने को किससे तेज़ करता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Protonating C=O, lowering π*.",
+"hi": "C=O को protonate करके, π* को नीचे करके।"
+}
+],
+"why_not": {
+"en": "A: base catalysis; C: catalysts do not shift equilibria; D: no.",
+"hi": "A: base catalysis; C: catalysts, equilibria नहीं बदलते; D: नहीं।"
+},
+"options": [
+{
+"en": "deprotonating the alcohol",
+"hi": "deprotonating the alcohol"
+},
+{
+"en": "protonating the carbonyl oxygen",
+"hi": "protonating the carbonyl oxygen"
+},
+{
+"en": "shifting the equilibrium completely",
+"hi": "shifting the equilibrium completely"
+},
+{
+"en": "forming a carbanion",
+"hi": "forming a carbanion"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What ring size (number of atoms in the ring) is formed when 4-hydroxybutanal cyclizes to a hemiacetal?",
+"hi": "4-hydroxybutanal के hemiacetal में cyclize होने पर कितने-सदस्यीय ring (ring में atoms की संख्या) बनती है?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "C1–C4 plus the ring O: 5.",
+"hi": "C1–C4 और ring O: 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Acid catalyses hemiacetal formation by:",
+"hi": "Acid, hemiacetal बनने को catalyse करता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Protonating the carbonyl O makes the carbon more electrophilic.",
+"hi": "Carbonyl O का protonation, carbon को ज़्यादा electrophilic बनाता है।"
+}
+],
+"why_not": {
+"en": "A: that is base catalysis. B: no water is formed. D: catalysts do not shift K.",
+"hi": "A: वह base catalysis है। B: पानी नहीं बनता। D: catalysts, K नहीं बदलते।"
+},
+"options": [
+{
+"en": "deprotonating the alcohol",
+"hi": "deprotonating the alcohol"
+},
+{
+"en": "removing water",
+"hi": "removing water"
+},
+{
+"en": "protonating the carbonyl oxygen",
+"hi": "protonating the carbonyl oxygen"
+},
+{
+"en": "shifting the equilibrium",
+"hi": "shifting the equilibrium"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In aqueous solution, glucose exists mainly as:",
+"hi": "Aqueous solution में glucose मुख्यतः किस रूप में है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "More than 99% is the six-membered cyclic hemiacetal.",
+"hi": "99% से ज़्यादा, छह-सदस्यीय cyclic hemiacetal है।"
+}
+],
+"why_not": {
+"en": "B: under 0.1%. C: not the main form. A: needs a second alcohol and acid.",
+"hi": "B: 0.1% से कम। C: मुख्य रूप नहीं। A: दूसरा alcohol और acid चाहिए।"
+},
+"options": [
+{
+"en": "an acetal",
+"hi": "an acetal"
+},
+{
+"en": "the open-chain aldehyde",
+"hi": "the open-chain aldehyde"
+},
+{
+"en": "a hydrate",
+"hi": "a hydrate"
+},
+{
+"en": "a cyclic hemiacetal (pyranose)",
+"hi": "a cyclic hemiacetal (pyranose)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "α- and β-glucopyranose differ in configuration at:",
+"hi": "α- और β-glucopyranose का configuration किस पर अलग है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C1 is the new stereocentre made on ring closure.",
+"hi": "C1, ring बंद होने पर बना नया stereocentre है।"
+}
+],
+"why_not": {
+"en": "A, C, D: same in both anomers.",
+"hi": "A, C, D: दोनों anomers में एक जैसे।"
+},
+"options": [
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "C1, the anomeric carbon",
+"hi": "C1, the anomeric carbon"
+},
+{
+"en": "C5",
+"hi": "C5"
+},
+{
+"en": "C6",
+"hi": "C6"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Alcohols add to aldehydes and ketones exactly as water does. The product, with one OH and one OR on the same carbon, is a hemiacetal ('half an acetal'). From a ketone it is sometimes called a hemiketal. Like hydrates, most simple hemiacetals exist only in equilibrium with the carbonyl compound and cannot be isolated.",
+"hi": "Alcohols, aldehydes और ketones पर ठीक वैसे add होते हैं जैसे water। Product, जिसमें एक ही carbon पर एक OH और एक OR हो, hemiacetal ('आधा acetal') है। Ketone से बने को कभी-कभी hemiketal कहते हैं। Hydrates की तरह, ज़्यादातर simple hemiacetals सिर्फ carbonyl compound के साथ equilibrium में रहते हैं और isolate नहीं हो सकते।"
+},
+{
+"en": "The mechanism needs a proton to move from the attacking oxygen to the alkoxide oxygen. Whether you draw it via another alcohol molecule or as a direct hop does not matter: proton transfers between oxygens are very fast and reversible, so the proton is always where the next step needs it. The addition step is what counts.",
+"hi": "Mechanism में एक proton को attacking oxygen से alkoxide oxygen तक जाना है। आप इसे दूसरे alcohol molecule से बनाएँ या सीधी छलाँग से, फर्क नहीं पड़ता: oxygens के बीच proton transfers बहुत तेज़ और reversible हैं, इसलिए proton हमेशा वहाँ होता है जहाँ अगले step को चाहिए। Addition step ही मायने रखता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Acid and base catalysis",
+"hi": "Acid और base catalysis"
+},
+"paras": [
+{
+"en": "Hemiacetal and hydrate formation are slow in pure water or alcohol but fast with a trace of acid or base, and the catalyst is recovered at the end. They work in different ways. Acid protonates the carbonyl oxygen: the positively charged C=O⁺H is a much better electrophile, so even a weak nucleophile such as ethanol adds quickly. Base deprotonates the alcohol: ethoxide is a much better nucleophile than ethanol. In acid the hemiacetal can go on to form an acetal (ORG-10); in base the reaction always stops at the hemiacetal.",
+"hi": "Hemiacetal और hydrate formation pure water या alcohol में धीमी हैं पर थोड़े acid या base से तेज़, और catalyst अंत में वापस मिल जाता है। दोनों अलग तरीके से काम करते हैं। Acid, carbonyl oxygen को protonate करता है: positively charged C=O⁺H बहुत बेहतर electrophile है, इसलिए ethanol जैसा weak nucleophile भी जल्दी add होता है। Base, alcohol को deprotonate करता है: ethoxide, ethanol से बहुत बेहतर nucleophile है। Acid में hemiacetal आगे acetal बना सकता है (ORG-09); base में reaction हमेशा hemiacetal पर रुकती है।"
+},
+{
+"en": "Cyclic hemiacetals are especially important in sugars. Glucose in water exists more than 99% as six-membered cyclic hemiacetals (pyranoses), with only a trace of the open-chain aldehyde, and the new stereocentre at the former carbonyl carbon (the anomeric carbon) gives two isomers, α and β, which interconvert through the open chain (mutarotation). Further reaction of a hemiacetal with an alcohol under acid catalysis gives an acetal, the subject of ORG-10.",
+"hi": "Cyclic hemiacetals, sugars में ख़ास तौर पर ज़रूरी हैं। पानी में glucose, 99% से ज़्यादा छह-सदस्यीय cyclic hemiacetals (pyranoses) के रूप में है, open-chain aldehyde की सिर्फ थोड़ी मात्रा के साथ, और पुराने carbonyl carbon (anomeric carbon) पर नया stereocentre, दो isomers, α और β, देता है, जो open chain से आपस में बदलते हैं (mutarotation)। Acid catalysis में hemiacetal की alcohol के साथ आगे reaction, acetal देती है, जो ORG-10 का विषय है।"
+},
+{
+"en": "Hemiacetal formation follows exactly the same mechanisms as hydration, with an alcohol in place of water. Under basic catalysis, an alkoxide adds to C=O and the product alkoxide is protonated by the alcohol; under acidic catalysis, the carbonyl is protonated first and the neutral alcohol attacks. Like hydrates, open-chain hemiacetals are usually unstable and revert to the carbonyl compound, but five- and six-membered cyclic hemiacetals are favoured because the intramolecular reaction does not cost translational entropy. In glucose, more than 99% of the molecules exist as the six-membered cyclic hemiacetal (the pyranose), and the new stereocentre at C1, the anomeric carbon, gives the α and β anomers that interconvert in solution (mutarotation).",
+"hi": "Hemiacetal बनना, पानी की जगह alcohol के साथ, ठीक hydration जैसे mechanisms मानता है। Basic catalysis में, alkoxide, C=O पर add होता है और product alkoxide, alcohol से protonate होता है; acidic catalysis में, carbonyl पहले protonate होता है और neutral alcohol attack करता है। Hydrates की तरह, open-chain hemiacetals आम तौर पर unstable हैं और carbonyl compound में लौट जाते हैं, पर पाँच- और छह-सदस्यीय cyclic hemiacetals favoured हैं क्योंकि intramolecular reaction में translational entropy नहीं खोती। Glucose में 99% से ज़्यादा molecules, छह-सदस्यीय cyclic hemiacetal (pyranose) के रूप में होते हैं, और C1 पर नया stereocentre, anomeric carbon, α और β anomers देता है जो solution में आपस में बदलते हैं (mutarotation)।"
+}
+],
+"fig": "c11_catalysis",
+"key": {
+"en": "Acid catalysts make the carbonyl more electrophilic; base catalysts make the nucleophile more nucleophilic; both are regenerated.",
+"hi": "Acid catalysts carbonyl को ज़्यादा electrophilic बनाते हैं; base catalysts nucleophile को ज़्यादा nucleophilic; दोनों वापस बनते हैं।"
+},
+"figs": [
+"c11_catalysis",
+"q01_catalysis_paths"
+]
+},
+{
+"heading": {
+"en": "Cyclic hemiacetals: sugars",
+"hi": "Cyclic hemiacetals: sugars"
+},
+"paras": [
+{
+"en": "When the OH and the C=O are in the same molecule, the addition is intramolecular and the product is a cyclic hemiacetal, also called a lactol. Five- and six-membered rings are almost strain-free, so these cyclic hemiacetals are much more stable than open-chain ones. Glucose is a pentahydroxy aldehyde, but in water more than 99% of it is the six-membered cyclic hemiacetal (a pyranose) formed when the C5 OH adds to the C1 aldehyde. Ribose closes the same way to a five-membered ring (a furanose) using its C4 OH. The open-chain aldehyde is always present in small amounts, which is why glucose still shows some aldehyde reactions.",
+"hi": "जब OH और C=O एक ही molecule में हों, addition intramolecular होता है और product एक cyclic hemiacetal होता है, जिसे lactol भी कहते हैं। Five- और six-membered rings लगभग strain-free हैं, इसलिए ये cyclic hemiacetals open-chain वालों से बहुत ज़्यादा stable हैं। Glucose एक pentahydroxy aldehyde है, पर water में इसका 99% से ज़्यादा six-membered cyclic hemiacetal (pyranose) है, जो C5 OH के C1 aldehyde पर add होने से बनता है। Ribose इसी तरह अपने C4 OH से five-membered ring (furanose) बनाता है। Open-chain aldehyde हमेशा थोड़ी मात्रा में मौजूद रहता है, इसीलिए glucose अब भी कुछ aldehyde reactions दिखाता है।"
+}
+],
+"fig": "c12_sugars",
+"key": null,
+"figs": [
+"c12_sugars"
+]
+}
+]
+},
+"ORG-07-08": {
+"examples": [
+{
+"q": {
+"en": "Benzaldehyde is shaken with aqueous NaHSO₃. What forms?",
+"hi": "Benzaldehyde को aqueous NaHSO₃ के साथ हिलाया। क्या बनता है?"
+},
+"steps": [
+{
+"en": "The sulfur lone pair of HSO₃⁻ attacks the carbonyl carbon.",
+"hi": "HSO₃⁻ का sulfur lone pair, carbonyl carbon पर attack करता है।"
+},
+{
+"en": "A proton transfer gives PhCH(OH)SO₃⁻ Na⁺.",
+"hi": "Proton transfer से PhCH(OH)SO₃⁻ Na⁺ बनता है।"
+},
+{
+"en": "This salt is a crystalline solid.",
+"hi": "यह salt crystalline solid है।"
+}
+],
+"a": {
+"en": "A crystalline bisulfite adduct.",
+"hi": "Crystalline bisulfite adduct।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can a bisulfite adduct be used to purify an aldehyde?",
+"hi": "Bisulfite adduct से aldehyde को शुद्ध कैसे करें?"
+},
+"steps": [
+{
+"en": "Shake the impure aldehyde with NaHSO₃; filter off the crystalline adduct.",
+"hi": "अशुद्ध aldehyde को NaHSO₃ के साथ हिलाइए; crystalline adduct छान लीजिए।"
+},
+{
+"en": "Wash away the impurities.",
+"hi": "अशुद्धियाँ धो दीजिए।"
+},
+{
+"en": "Add acid or base to reverse the addition and release pure aldehyde.",
+"hi": "Addition उलटने के लिए acid या base डालिए, शुद्ध aldehyde मिलता है।"
+}
+],
+"a": {
+"en": "Form, filter, regenerate.",
+"hi": "बनाइए, छानिए, वापस पाइए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which carbonyl compounds form bisulfite adducts well?",
+"hi": "कौन से carbonyl compounds अच्छे bisulfite adducts बनाते हैं?"
+},
+"steps": [
+{
+"en": "Aldehydes react well.",
+"hi": "Aldehydes अच्छी तरह react करते हैं।"
+},
+{
+"en": "Methyl ketones and small cyclic ketones also react.",
+"hi": "Methyl ketones और छोटे cyclic ketones भी react करते हैं।"
+},
+{
+"en": "Bulky ketones, and most aryl ketones, react poorly.",
+"hi": "भारी ketones, और ज़्यादातर aryl ketones, खराब react करते हैं।"
+}
+],
+"a": {
+"en": "Unhindered carbonyls only.",
+"hi": "सिर्फ़ बिना रुकावट वाले carbonyls।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Put these in order of reactivity to nucleophiles: acetone, formaldehyde, acetaldehyde.",
+"hi": "Nucleophiles के प्रति reactivity का क्रम दीजिए: acetone, formaldehyde, acetaldehyde।"
+},
+"steps": [
+{
+"en": "Formaldehyde: no alkyl groups, least hindered.",
+"hi": "Formaldehyde: कोई alkyl group नहीं, सबसे कम रुकावट।"
+},
+{
+"en": "Acetaldehyde: one alkyl group.",
+"hi": "Acetaldehyde: एक alkyl group।"
+},
+{
+"en": "Acetone: two alkyl groups (more donation, more hindrance).",
+"hi": "Acetone: दो alkyl groups (ज़्यादा donation, ज़्यादा रुकावट)।"
+}
+],
+"a": {
+"en": "HCHO > CH₃CHO > (CH₃)₂CO",
+"hi": "HCHO > CH₃CHO > (CH₃)₂CO"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A mixture of benzaldehyde and acetophenone is shaken with NaHSO₃. What happens?",
+"hi": "Benzaldehyde और acetophenone का मिश्रण NaHSO₃ के साथ हिलाया। क्या होता है?"
+},
+"steps": [
+{
+"en": "Benzaldehyde forms the solid adduct.",
+"hi": "Benzaldehyde, solid adduct बनाता है।"
+},
+{
+"en": "Acetophenone (aryl ketone) reacts very poorly and stays in solution.",
+"hi": "Acetophenone (aryl ketone) बहुत खराब react करता है और solution में रहता है।"
+},
+{
+"en": "Filtering separates the two.",
+"hi": "छानने से दोनों अलग होते हैं।"
+}
+],
+"a": {
+"en": "Benzaldehyde is removed.",
+"hi": "Benzaldehyde हटाया जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acetone cyanohydrin formation is reversible. How is it used on an industrial scale?",
+"hi": "Acetone cyanohydrin बनना reversible है। Industrial स्तर पर इसका उपयोग कैसे होता है?"
+},
+"steps": [
+{
+"en": "Acetone + HCN gives acetone cyanohydrin.",
+"hi": "Acetone + HCN, acetone cyanohydrin देता है।"
+},
+{
+"en": "Further irreversible steps with H₂SO₄ and methanol follow.",
+"hi": "इसके बाद H₂SO₄ और methanol के साथ irreversible steps होते हैं।"
+},
+{
+"en": "They give methyl methacrylate, the monomer for Perspex (PMMA).",
+"hi": "ये methyl methacrylate देते हैं, जो Perspex (PMMA) का monomer है।"
+}
+],
+"a": {
+"en": "Later irreversible steps pull the reaction through.",
+"hi": "बाद के irreversible steps, reaction को आगे खींचते हैं।"
+},
+"mols": [
+[
+"C=C(C)C(=O)OC",
+"methyl methacrylate"
+]
+]
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which atom of the bisulfite ion forms the new bond to the carbonyl carbon in a bisulfite addition compound?",
+"hi": "Bisulfite addition compound में bisulfite ion का कौन-सा atom carbonyl carbon से नया bond बनाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The HOMO of HSO₃⁻ is the lone pair on sulfur, so a C–S bond forms; the product is R₂C(OH)SO₃⁻.",
+"hi": "HSO₃⁻ का HOMO sulfur पर का lone pair है, इसलिए C–S bond बनता है; product R₂C(OH)SO₃⁻ है।"
+}
+],
+"why_not": {
+"en": "A and D: the product contains a C–S bond, not C–O–S. C: hydrogen has no lone pair.",
+"hi": "A और D: product में C–S bond है, C–O–S नहीं। C: hydrogen पर lone pair नहीं है।"
+},
+"options": [
+{
+"en": "the negatively charged oxygen",
+"hi": "the negatively charged oxygen"
+},
+{
+"en": "sulfur",
+"hi": "sulfur"
+},
+{
+"en": "the hydrogen",
+"hi": "the hydrogen"
+},
+{
+"en": "the oxygen of the S=O bond",
+"hi": "the oxygen of the S=O bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A liquid aldehyde is contaminated with an alcohol. Which procedure purifies it?",
+"hi": "एक liquid aldehyde में alcohol की मिलावट है। कौन-सी procedure इसे purify करती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only the aldehyde forms a crystalline bisulfite adduct. Filter and wash the solid to remove the alcohol, then regenerate the aldehyde with dilute acid or base, which reverses the addition.",
+"hi": "सिर्फ aldehyde crystalline bisulfite adduct बनाता है। Alcohol हटाने के लिए solid को filter और wash कीजिए, फिर dilute acid या base से aldehyde वापस बनाइए, जो addition को reverse करता है।"
+}
+],
+"why_not": {
+"en": "A and B destroy the aldehyde. C converts it into a cyanohydrin and generates HCN.",
+"hi": "A और B, aldehyde को नष्ट करते हैं। C उसे cyanohydrin में बदलता है और HCN बनाता है।"
+},
+"options": [
+{
+"en": "Reduce the mixture with NaBH₄ and distil",
+"hi": "Reduce the mixture with NaBH₄ and distil"
+},
+{
+"en": "Add MeMgBr, then water",
+"hi": "Add MeMgBr, then water"
+},
+{
+"en": "Add NaCN and acid, then distil",
+"hi": "Add NaCN and acid, then distil"
+},
+{
+"en": "Shake with saturated NaHSO₃, filter the solid, then treat it with dilute acid or base",
+"hi": "Shake with saturated NaHSO₃, filter the solid, then treat it with dilute acid or base"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzaldehyde can be separated from acetophenone by shaking with:",
+"hi": "Benzaldehyde को acetophenone से किसके साथ हिलाकर अलग किया जा सकता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Saturated NaHSO₃: only the aldehyde forms a solid adduct.",
+"hi": "Saturated NaHSO₃: सिर्फ aldehyde ठोस adduct बनाता है।"
+}
+],
+"why_not": {
+"en": "A, B, D: neither compound reacts usefully.",
+"hi": "A, B, D: कोई compound उपयोगी रूप से react नहीं करता।"
+},
+"options": [
+{
+"en": "dilute HCl",
+"hi": "dilute HCl"
+},
+{
+"en": "aqueous NaOH",
+"hi": "aqueous NaOH"
+},
+{
+"en": "saturated aqueous NaHSO₃",
+"hi": "saturated aqueous NaHSO₃"
+},
+{
+"en": "water",
+"hi": "water"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Organometallic additions to ketones give alcohols in high yield regardless of steric hindrance at equilibrium.\nReason (R): Organometallic additions are reversible.",
+"hi": "Assertion (A): Ketones पर organometallic additions, equilibrium पर steric hindrance के बावजूद ऊँची yield में alcohols देते हैं।\nReason (R): Organometallic additions reversible हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (irreversible, product does not revert); R false.",
+"hi": "A सही (irreversible, product वापस नहीं जाता); R गलत।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bisulfite ion adds to an aldehyde through its:",
+"hi": "Bisulfite ion, aldehyde में किसके ज़रिए जुड़ता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The sulfur lone pair is the nucleophile, giving a C–S bond.",
+"hi": "Sulfur lone pair, nucleophile है, C–S bond देते हुए।"
+}
+],
+"why_not": {
+"en": "A: would give a C–O bond, not observed. C, D: not nucleophilic sites.",
+"hi": "A: C–O bond देता, जो नहीं दिखता। C, D: nucleophilic स्थान नहीं।"
+},
+"options": [
+{
+"en": "oxygen lone pair",
+"hi": "oxygen lone pair"
+},
+{
+"en": "sulfur lone pair",
+"hi": "sulfur lone pair"
+},
+{
+"en": "S–O π bond",
+"hi": "S–O π bond"
+},
+{
+"en": "O–H bond",
+"hi": "O–H bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Shaking a benzaldehyde–acetophenone mixture with aqueous NaHSO₃ removes mainly:",
+"hi": "Benzaldehyde–acetophenone मिश्रण को aqueous NaHSO₃ के साथ हिलाने से मुख्यतः हटता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only the aldehyde forms the crystalline adduct readily.",
+"hi": "सिर्फ़ aldehyde, crystalline adduct आसानी से बनाता है।"
+}
+],
+"why_not": {
+"en": "A: aryl ketones react poorly. B, C: they behave differently.",
+"hi": "A: aryl ketones खराब react करते हैं। B, C: दोनों अलग व्यवहार करते हैं।"
+},
+"options": [
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "both",
+"hi": "both"
+},
+{
+"en": "neither",
+"hi": "neither"
+},
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The order of reactivity towards nucleophilic addition is:",
+"hi": "Nucleophilic addition के प्रति reactivity का क्रम है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Each alkyl group adds hindrance and electron donation.",
+"hi": "हर alkyl group, रुकावट और electron donation जोड़ता है।"
+}
+],
+"why_not": {
+"en": "A: reversed. B: HCHO is the most reactive. D: no.",
+"hi": "A: उलटा। B: HCHO सबसे reactive है। D: नहीं।"
+},
+"options": [
+{
+"en": "R₂CO > RCHO > HCHO",
+"hi": "R₂CO > RCHO > HCHO"
+},
+{
+"en": "RCHO > HCHO > R₂CO",
+"hi": "RCHO > HCHO > R₂CO"
+},
+{
+"en": "HCHO > RCHO > R₂CO",
+"hi": "HCHO > RCHO > R₂CO"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Sodium bisulfite (NaHSO₃, sodium hydrogen sulfite) adds to aldehydes and to unhindered ketones such as acetone. The nucleophile is the lone pair on sulfur: S(IV) has a lone pair even though the formal negative charge sits on oxygen. Sulfur attacks the carbonyl carbon, and a proton transfer from the S–OH to the alkoxide gives the bisulfite addition compound, R₂C(OH)SO₃⁻ Na⁺. Sulfur, a second-row element, can comfortably form more than four bonds, unlike boron or oxygen.",
+"hi": "Sodium bisulfite (NaHSO₃, sodium hydrogen sulfite), aldehydes और acetone जैसे unhindered ketones पर add होता है। Nucleophile sulfur का lone pair है: S(IV) पर lone pair है, भले formal negative charge oxygen पर हो। Sulfur, carbonyl carbon पर attack करता है, और S–OH से alkoxide पर proton transfer bisulfite addition compound, R₂C(OH)SO₃⁻ Na⁺, देता है। Sulfur, second-row element होने से, boron या oxygen के उलट, आराम से चार से ज़्यादा bonds बना सकता है।"
+}
+],
+"fig": "c13_bisulfite",
+"key": null,
+"figs": [
+"c13_bisulfite"
+]
+},
+{
+"heading": {
+"en": "Why chemists use it",
+"hi": "Chemists इसे क्यों use करते हैं"
+},
+"paras": [
+{
+"en": "Dapsone, a key drug against leprosy, is insoluble in water. Reacting one of its NH₂ groups with the formaldehyde bisulfite adduct gives an N–CH₂–SO₃⁻ Na⁺ derivative that dissolves in water, can be taken as a drink, and releases dapsone in the body. (The exchange goes through an imine, ORG-10.)",
+"hi": "Dapsone, leprosy के खिलाफ एक key drug, water में insoluble है। इसके एक NH₂ group को formaldehyde bisulfite adduct से react कराने पर N–CH₂–SO₃⁻ Na⁺ derivative मिलता है जो water में घुलता है, पीने के रूप में लिया जा सकता है, और body में dapsone छोड़ता है। (यह exchange एक imine से होकर जाता है, ORG-09।)"
+}
+],
+"fig": "c14_dapsone",
+"key": null,
+"figs": [
+"c14_dapsone"
+]
+},
+{
+"heading": {
+"en": "The whole chapter on one line",
+"hi": "पूरा chapter एक line पर"
+},
+"paras": [
+{
+"en": "All the reactions in this chapter respond to the same structural features. Anything that makes the carbonyl carbon less crowded or more positive makes it more reactive, and the order holds for hydration, hemiacetals, cyanohydrins, bisulfite adducts and reduction rates alike.",
+"hi": "इस chapter की सारी reactions same structural features पर respond करती हैं। जो भी carbonyl carbon को कम crowded या ज़्यादा positive बनाता है, वह उसे ज़्यादा reactive बनाता है, और यह order hydration, hemiacetals, cyanohydrins, bisulfite adducts और reduction rates सबमें लागू है।"
+},
+{
+"en": "Bisulfite adducts are crystalline salts that can be filtered off, so they provide a classical method of purifying aldehydes and separating them from ketones and other neutral impurities. The aldehyde is regenerated by treating the adduct with aqueous acid or base, which reverses the addition. Bisulfite addition is also used to remove unwanted aldehydes from mixtures, and sulfite and bisulfite are added to wine and foods as preservatives partly because they bind aldehydes such as acetaldehyde.",
+"hi": "Bisulfite adducts, crystalline salts हैं जिन्हें छानकर अलग किया जा सकता है, इसलिए ये aldehydes को शुद्ध करने और उन्हें ketones और दूसरी neutral अशुद्धियों से अलग करने का classical तरीका देते हैं। Adduct को aqueous acid या base से treat करके aldehyde फिर बनाया जाता है, जो addition को उलट देता है। Bisulfite addition, mixtures से अवांछित aldehydes हटाने में भी use होता है, और sulfite और bisulfite, wine और खाद्य पदार्थों में preservatives के रूप में आंशिक रूप से इसलिए डाले जाते हैं क्योंकि ये acetaldehyde जैसे aldehydes को बाँधते हैं।"
+},
+{
+"en": "Putting the chapter together gives a single reactivity order that predicts how far additions go: formaldehyde > other aldehydes > ketones, with electron-withdrawing groups (as in chloral, CCl₃CHO) raising reactivity and conjugation with C=C or an aromatic ring (as in benzaldehyde or acetophenone) lowering it. Strain also matters: cyclopropanone and cyclobutanone add nucleophiles readily because the tetrahedral product relieves angle strain. Small, strong nucleophiles (hydride, organolithiums, Grignard reagents) add irreversibly to almost any aldehyde or ketone, whereas weak or reversible nucleophiles (water, alcohols, cyanide, bisulfite) give useful amounts of product only with the more reactive carbonyl compounds.",
+"hi": "Chapter को एक साथ रखने से एक reactivity क्रम मिलता है जो बताता है कि additions कितनी दूर जाते हैं: formaldehyde > दूसरे aldehydes > ketones, electron-withdrawing groups (जैसे chloral, CCl₃CHO में) reactivity बढ़ाते हैं और C=C या aromatic ring से conjugation (जैसे benzaldehyde या acetophenone में) घटाता है। Strain भी मायने रखता है: cyclopropanone और cyclobutanone आसानी से nucleophiles add करते हैं क्योंकि tetrahedral product, angle strain से राहत देता है। छोटे, मज़बूत nucleophiles (hydride, organolithiums, Grignard reagents) लगभग किसी भी aldehyde या ketone पर अपरिवर्तनीय रूप से add होते हैं, जबकि कमज़ोर या reversible nucleophiles (पानी, alcohols, cyanide, bisulfite) सिर्फ ज़्यादा reactive carbonyl compounds के साथ उपयोगी मात्रा में product देते हैं।"
+}
+],
+"fig": "c15_reactivity",
+"key": null,
+"figs": [
+"c15_reactivity"
+]
+}
+]
+}
+}
+}
