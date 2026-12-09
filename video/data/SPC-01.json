@@ -1,0 +1,5110 @@
+{
+"chapter": "SPC-01",
+"topics": {
+"SPC-01-01": {
+"examples": [
+{
+"q": {
+"en": "Name the three stages of every mass spectrometer.",
+"hi": "हर mass spectrometer के तीन चरण बताइए।"
+},
+"steps": [
+{
+"en": "Ionise: turn molecules into gas-phase ions.",
+"hi": "Ionise: molecules को gas-phase ions में बदलना।"
+},
+{
+"en": "Separate: sort ions by m/z in an analyser.",
+"hi": "Separate: analyser में ions को m/z से छाँटना।"
+},
+{
+"en": "Detect: count ions at each m/z.",
+"hi": "Detect: हर m/z पर ions गिनना।"
+}
+],
+"a": {
+"en": "Ionise, separate, detect.",
+"hi": "Ionise, separate, detect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must a mass spectrometer run under high vacuum?",
+"hi": "Mass spectrometer को high vacuum में क्यों चलना चाहिए?"
+},
+"steps": [
+{
+"en": "Ions must travel from source to detector without hitting gas molecules.",
+"hi": "Ions को gas molecules से टकराए बिना source से detector तक जाना चाहिए।"
+},
+{
+"en": "Collisions would scatter or neutralise them.",
+"hi": "टकराव उन्हें बिखेर या neutral कर देंगे।"
+},
+{
+"en": "Low pressure gives a long mean free path.",
+"hi": "कम दबाव, लंबा mean free path देता है।"
+}
+],
+"a": {
+"en": "Long mean free path.",
+"hi": "लंबा mean free path।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a mass spectrometer actually measure, m or m/z?",
+"hi": "Mass spectrometer असल में क्या मापता है, m या m/z?"
+},
+"steps": [
+{
+"en": "Electric and magnetic fields act on charge as well as mass.",
+"hi": "Electric और magnetic fields, mass के साथ charge पर भी काम करते हैं।"
+},
+{
+"en": "So ions are separated by mass-to-charge ratio.",
+"hi": "इसलिए ions, mass-to-charge ratio से अलग होते हैं।"
+},
+{
+"en": "For singly charged ions (z = 1), m/z equals the mass.",
+"hi": "Singly charged ions (z = 1) के लिए m/z, mass के बराबर है।"
+}
+],
+"a": {
+"en": "m/z.",
+"hi": "m/z।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a mass spectrum, the base peak is:",
+"hi": "Mass spectrum में base peak है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Abundances are scaled relative to the tallest peak. It is often a stable fragment, e.g. m/z 43 in butanone.",
+"hi": "Abundances सबसे ऊँचे peak के relative scale होते हैं। यह अक्सर stable fragment होता है, जैसे butanone में m/z 43।"
+}
+],
+"why_not": {
+"en": "A: M⁺• is often small. B and D have no special meaning.",
+"hi": "A: M⁺• अक्सर छोटा होता है। B और D का कोई खास मतलब नहीं।"
+},
+"options": [
+{
+"en": "always the molecular ion",
+"hi": "हमेशा molecular ion"
+},
+{
+"en": "the peak at the lowest m/z",
+"hi": "सबसे कम m/z वाला peak"
+},
+{
+"en": "the most abundant ion, set to 100%",
+"hi": "सबसे abundant ion, 100% माना गया"
+},
+{
+"en": "the peak due to the solvent",
+"hi": "solvent का peak"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why must the analyser of a mass spectrometer operate under high vacuum?",
+"hi": "Mass spectrometer का analyser high vacuum में क्यों चलना चाहिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Collisions would scatter, neutralise or fragment ions uncontrollably, ruining the separation by m/z.",
+"hi": "Collisions ions को बिखेर, neutralise या बेकाबू तरीके से तोड़ देंगे, जिससे m/z से separation खराब होगा।"
+}
+],
+"why_not": {
+"en": "A, B and C are not roles of the vacuum; MS does not measure light absorption.",
+"hi": "B, C और A vacuum के roles नहीं; MS light absorption नहीं मापता।"
+},
+"options": [
+{
+"en": "To make the sample absorb light",
+"hi": "Sample को light absorb कराने के लिए"
+},
+{
+"en": "To cool the sample",
+"hi": "Sample को ठंडा करने के लिए"
+},
+{
+"en": "To increase the mass of the ions",
+"hi": "Ions का mass बढ़ाने के लिए"
+},
+{
+"en": "So that ions travel to the detector without colliding with gas molecules",
+"hi": "ताकि ions बिना gas molecules से टकराए detector तक पहुँचें"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An ion of mass 300 Da carries a charge of +2. At what m/z does it appear?",
+"hi": "300 Da mass के ion पर +2 charge है। यह किस m/z पर दिखेगा?"
+},
+"answer": "150",
+"steps": [
+{
+"en": "m/z = 300/2 = 150. The analyser separates by mass-to-charge ratio, not by mass alone.",
+"hi": "m/z = 300/2 = 150। Analyser mass-to-charge ratio से अलग करता है, सिर्फ mass से नहीं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A mass spectrometer separates ions according to their:",
+"hi": "Mass spectrometer, ions को किसके अनुसार अलग करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Mass-to-charge ratio.",
+"hi": "Mass-to-charge ratio।"
+}
+],
+"why_not": {
+"en": "B, C, D: not what fields sort by.",
+"hi": "B, C, D: fields इनसे नहीं छाँटते।"
+},
+"options": [
+{
+"en": "mass-to-charge ratio",
+"hi": "mass-to-charge ratio"
+},
+{
+"en": "charge only",
+"hi": "charge only"
+},
+{
+"en": "colour",
+"hi": "colour"
+},
+{
+"en": "boiling point",
+"hi": "boiling point"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "High vacuum in a mass spectrometer is needed to:",
+"hi": "Mass spectrometer में high vacuum किसलिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stop ion–molecule collisions.",
+"hi": "Ion–molecule टकराव रोकना।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "cool the sample",
+"hi": "cool the sample"
+},
+{
+"en": "prevent collisions of ions with gas molecules",
+"hi": "prevent collisions of ions with gas molecules"
+},
+{
+"en": "increase the charge",
+"hi": "increase the charge"
+},
+{
+"en": "dissolve the sample",
+"hi": "dissolve the sample"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The correct order of stages in a mass spectrometer is:",
+"hi": "Mass spectrometer में चरणों का सही क्रम है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ionise → separate → detect.",
+"hi": "Ionise → separate → detect।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong order.",
+"hi": "A, B, D: गलत क्रम।"
+},
+"options": [
+{
+"en": "detect → ionise → separate",
+"hi": "detect → ionise → separate"
+},
+{
+"en": "separate → ionise → detect",
+"hi": "separate → ionise → detect"
+},
+{
+"en": "ionise → separate → detect",
+"hi": "ionise → separate → detect"
+},
+{
+"en": "ionise → detect → separate",
+"hi": "ionise → detect → separate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A doubly charged ion of mass 200 appears at m/z:",
+"hi": "Mass 200 का doubly charged ion किस m/z पर दिखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "200/2 = 100.",
+"hi": "200/2 = 100।"
+}
+],
+"why_not": {
+"en": "A: z = 1. B: multiplies. C: no.",
+"hi": "A: z = 1। B: गुणा। C: नहीं।"
+},
+"options": [
+{
+"en": "200",
+"hi": "200"
+},
+{
+"en": "400",
+"hi": "400"
+},
+{
+"en": "202",
+"hi": "202"
+},
+{
+"en": "100",
+"hi": "100"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In normal positive-ion EI MS, neutral fragments are:",
+"hi": "सामान्य positive-ion EI MS में neutral fragments:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Not detected; only ions are.",
+"hi": "Detect नहीं होते; सिर्फ़ ions होते हैं।"
+}
+],
+"why_not": {
+"en": "A, C, D: neutrals are invisible.",
+"hi": "A, C, D: neutrals अदृश्य हैं।"
+},
+"options": [
+{
+"en": "detected as small peaks",
+"hi": "detected as small peaks"
+},
+{
+"en": "not detected",
+"hi": "not detected"
+},
+{
+"en": "detected at m/z 0",
+"hi": "detected at m/z 0"
+},
+{
+"en": "converted to anions and detected",
+"hi": "converted to anions and detected"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Neutral molecules cannot be steered by electric or magnetic fields, but ions can. So every mass spectrometer does three things: it converts the sample into gas-phase ions (the ion source), separates those ions according to their mass-to-charge ratio, m/z (the mass analyser), and records how many ions arrive at each m/z (the detector). The analyser and detector work under high vacuum so that ions do not collide with air molecules on the way.",
+"hi": "Neutral molecules को electric या magnetic fields से मोड़ा नहीं जा सकता, पर ions को मोड़ा जा सकता है। इसलिए हर mass spectrometer तीन काम करता है: sample को gas-phase ions में बदलता है (ion source), उन ions को mass-to-charge ratio, m/z, के अनुसार अलग करता है (mass analyser), और हर m/z पर कितने ions पहुँचे यह record करता है (detector)। Analyser और detector high vacuum में काम करते हैं ताकि ions रास्ते में air molecules से न टकराएँ।"
+}
+],
+"fig": "m01_instrument",
+"key": null,
+"figs": [
+"m01_instrument"
+]
+},
+{
+"heading": {
+"en": "Reading the spectrum",
+"hi": "Spectrum पढ़ना"
+},
+"paras": [
+{
+"en": "A mass spectrum is a bar chart. The horizontal axis is m/z; because almost all small-molecule ions carry a single charge (z = 1), m/z is simply the mass of the ion in daltons (Da, 1 Da = 1/12 of the mass of a ¹²C atom). The vertical axis is relative abundance: the tallest peak, called the base peak, is set to 100% and all others are scaled to it. The base peak is often not the molecular ion; it is the most stable or most easily formed ion.",
+"hi": "Mass spectrum एक bar chart है। Horizontal axis m/z है; लगभग सभी small-molecule ions पर एक ही charge (z = 1) होता है, इसलिए m/z बस ion का mass है, daltons में (Da, 1 Da = ¹²C atom के mass का 1/12)। Vertical axis relative abundance है: सबसे ऊँचा peak, base peak, 100% माना जाता है और बाकी सब उसी के हिसाब से scale होते हैं। Base peak अक्सर molecular ion नहीं होता; वह सबसे stable या सबसे आसानी से बनने वाला ion होता है।"
+},
+{
+"en": "Before ionisation the sample must reach the source as a vapour at very low pressure (about 10⁻⁶ torr), so that ions do not collide with neutral molecules on their way to the analyser. Volatile liquids are leaked in from a heated reservoir; solids are placed on a direct-insertion probe that is pushed through a vacuum lock and warmed until the sample evaporates; and mixtures are separated first by gas or liquid chromatography, whose outflow is fed straight into the source. After the analyser, ions strike an electron multiplier, a cascade of dynodes that turns each ion arrival into a burst of electrons, so even a few thousand ions give a measurable current. The computer then reports the abundance of every m/z as a percentage of the most intense peak, the base peak.",
+"hi": "Ionisation से पहले sample को बहुत कम दबाव (लगभग 10⁻⁶ torr) पर vapour के रूप में source तक पहुँचना चाहिए, ताकि ions, analyser तक जाते हुए neutral molecules से न टकराएँ। वाष्पशील liquids, गर्म reservoir से अंदर रिसाए जाते हैं; solids को direct-insertion probe पर रखा जाता है जिसे vacuum lock से धकेलकर sample के उड़ने तक गर्म किया जाता है; और mixtures को पहले gas या liquid chromatography से अलग किया जाता है, जिसका बहाव सीधे source में जाता है। Analyser के बाद ions, electron multiplier से टकराते हैं, dynodes की एक श्रृंखला जो हर ion के आगमन को electrons के झोंके में बदलती है, इसलिए कुछ हज़ार ions भी मापने योग्य current देते हैं। फिर computer हर m/z की abundance को सबसे तीव्र peak, base peak, के प्रतिशत के रूप में बताता है।"
+}
+],
+"fig": "m03_butanone",
+"key": null,
+"figs": [
+"m03_butanone"
+]
+}
+]
+},
+"SPC-01-02": {
+"examples": [
+{
+"q": {
+"en": "What happens to a molecule in a 70 eV electron beam?",
+"hi": "70 eV electron beam में molecule का क्या होता है?"
+},
+"steps": [
+{
+"en": "An electron is knocked out: M + e⁻ → M⁺• + 2e⁻.",
+"hi": "एक electron निकलता है: M + e⁻ → M⁺• + 2e⁻।"
+},
+{
+"en": "Ionisation needs only about 8–11 eV.",
+"hi": "Ionisation को सिर्फ़ लगभग 8–11 eV चाहिए।"
+},
+{
+"en": "The excess energy makes M⁺• fragment.",
+"hi": "अतिरिक्त energy, M⁺• को तोड़ती है।"
+}
+],
+"a": {
+"en": "Radical cation, then fragments.",
+"hi": "Radical cation, फिर fragments।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which electron is lost first on EI of butanone?",
+"hi": "Butanone के EI पर पहले कौन सा electron जाता है?"
+},
+"steps": [
+{
+"en": "The highest-energy (least tightly held) electrons go first.",
+"hi": "सबसे ऊँची energy (कम कसे) electrons पहले जाते हैं।"
+},
+{
+"en": "Order: n (lone pair) > π > σ.",
+"hi": "क्रम: n (lone pair) > π > σ।"
+},
+{
+"en": "An oxygen lone-pair electron.",
+"hi": "Oxygen lone-pair electron।"
+}
+],
+"a": {
+"en": "O lone pair.",
+"hi": "O lone pair।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why might EI show no molecular ion for a tertiary alcohol?",
+"hi": "EI में tertiary alcohol का molecular ion क्यों नहीं दिख सकता?"
+},
+"steps": [
+{
+"en": "M⁺• fragments very quickly.",
+"hi": "M⁺• बहुत जल्दी टूटता है।"
+},
+{
+"en": "Loss of water or an alkyl radical gives stable ions.",
+"hi": "पानी या alkyl radical के जाने से स्थिर ions बनते हैं।"
+},
+{
+"en": "Little M⁺• survives to the detector.",
+"hi": "बहुत कम M⁺• detector तक बचता है।"
+}
+],
+"a": {
+"en": "Fast fragmentation.",
+"hi": "तेज़ fragmentation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use ESI for a peptide?",
+"hi": "Peptide के लिए ESI क्यों?"
+},
+"steps": [
+{
+"en": "Peptides are polar, non-volatile and fragile.",
+"hi": "Peptides, polar, non-volatile और नाज़ुक हैं।"
+},
+{
+"en": "ESI forms ions gently from solution.",
+"hi": "ESI, solution से धीरे ions बनाता है।"
+},
+{
+"en": "It gives [M+H]⁺ and multiply charged ions with little fragmentation.",
+"hi": "यह [M+H]⁺ और multiply charged ions, कम fragmentation के साथ देता है।"
+}
+],
+"a": {
+"en": "Soft, from solution.",
+"hi": "Soft, solution से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Myoglobin (M = 16951) gives ESI peaks. Where is the [M+10H]¹⁰⁺ peak?",
+"hi": "Myoglobin (M = 16951) ESI peaks देता है। [M+10H]¹⁰⁺ peak कहाँ है?"
+},
+"steps": [
+{
+"en": "m/z = (M + 10 × 1.007)/10.",
+"hi": "m/z = (M + 10 × 1.007)/10।"
+},
+{
+"en": "= (16951 + 10.07)/10.",
+"hi": "= (16951 + 10.07)/10।"
+},
+{
+"en": "≈ 1696.1.",
+"hi": "≈ 1696.1।"
+}
+],
+"a": {
+"en": "m/z ≈ 1696",
+"hi": "m/z ≈ 1696"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When is MALDI preferred?",
+"hi": "MALDI कब पसंद है?"
+},
+"steps": [
+{
+"en": "For large biomolecules and polymers.",
+"hi": "बड़े biomolecules और polymers के लिए।"
+},
+{
+"en": "A laser hits a matrix that transfers energy and protons gently.",
+"hi": "Laser, एक matrix पर पड़ता है जो energy और protons धीरे देता है।"
+},
+{
+"en": "Mostly singly charged ions, often with a TOF analyser.",
+"hi": "ज़्यादातर singly charged ions, अक्सर TOF analyser के साथ।"
+}
+],
+"a": {
+"en": "Big molecules, singly charged.",
+"hi": "बड़े molecules, singly charged।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What ions does methane CI give with a sample M?",
+"hi": "Methane CI, sample M के साथ कौन से ions देता है?"
+},
+"steps": [
+{
+"en": "Methane forms CH₅⁺ and C₂H₅⁺.",
+"hi": "Methane, CH₅⁺ और C₂H₅⁺ बनाता है।"
+},
+{
+"en": "CH₅⁺ protonates M: [M+H]⁺.",
+"hi": "CH₅⁺, M को protonate करता है: [M+H]⁺।"
+},
+{
+"en": "C₂H₅⁺ adds: [M+29]⁺ adduct.",
+"hi": "C₂H₅⁺ जुड़ता है: [M+29]⁺ adduct।"
+}
+],
+"a": {
+"en": "[M+1]⁺ and [M+29]⁺.",
+"hi": "[M+1]⁺ और [M+29]⁺।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does ammonia CI often give [M+18]⁺?",
+"hi": "Ammonia CI अक्सर [M+18]⁺ क्यों देता है?"
+},
+"steps": [
+{
+"en": "NH₃ forms NH₄⁺.",
+"hi": "NH₃, NH₄⁺ बनाता है।"
+},
+{
+"en": "NH₄⁺ is a weak acid and cannot protonate weak bases.",
+"hi": "NH₄⁺ कमज़ोर acid है और कमज़ोर bases को protonate नहीं कर सकता।"
+},
+{
+"en": "It forms the adduct [M+NH₄]⁺ instead.",
+"hi": "यह इसकी जगह adduct [M+NH₄]⁺ बनाता है।"
+}
+],
+"a": {
+"en": "[M+NH₄]⁺.",
+"hi": "[M+NH₄]⁺।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An ESI spectrum shows peaks at 301 and 323. What is M?",
+"hi": "ESI spectrum में 301 और 323 पर peaks हैं। M क्या है?"
+},
+"steps": [
+{
+"en": "Differ by 22: [M+H]⁺ and [M+Na]⁺.",
+"hi": "22 का अंतर: [M+H]⁺ और [M+Na]⁺।"
+},
+{
+"en": "M + 1 = 301.",
+"hi": "M + 1 = 301।"
+},
+{
+"en": "M = 300.",
+"hi": "M = 300।"
+}
+],
+"a": {
+"en": "M = 300.",
+"hi": "M = 300।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the EI spectrum of triethylamine, from which orbital is the electron most likely removed?",
+"hi": "Triethylamine के EI spectrum में electron सबसे likely किस orbital से निकलता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The non-bonding lone pair is the HOMO, the highest-energy and most easily ionised electrons, so the radical cation is centred on N.",
+"hi": "Non-bonding lone pair HOMO है, सबसे high-energy और सबसे आसानी से ionise होने वाले electrons, इसलिए radical cation N पर केंद्रित है।"
+}
+],
+"why_not": {
+"en": "σ electrons (A, B, C) are lower in energy and harder to remove.",
+"hi": "σ electrons (A, B, C) energy में नीचे और निकालने में मुश्किल हैं।"
+},
+"options": [
+{
+"en": "a C–H σ bond",
+"hi": "C–H σ bond"
+},
+{
+"en": "a C–N σ bond",
+"hi": "C–N σ bond"
+},
+{
+"en": "a C–C σ bond",
+"hi": "C–C σ bond"
+},
+{
+"en": "the nitrogen lone pair",
+"hi": "nitrogen lone pair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A positive-mode ESI spectrum shows peaks at m/z 223 and 245. What is the molecular mass?",
+"hi": "Positive-mode ESI spectrum में m/z 223 और 245 पर peaks हैं। Molecular mass क्या है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The two peaks are 22 apart: [M+H]⁺ = 223 and [M+Na]⁺ = 245. So M = 222.",
+"hi": "दोनों peaks 22 के अंतर पर हैं: [M+H]⁺ = 223 और [M+Na]⁺ = 245। तो M = 222।"
+}
+],
+"why_not": {
+"en": "B and C are the ions themselves; D fits neither adduct.",
+"hi": "B और C खुद ions हैं; D किसी adduct से fit नहीं होता।"
+},
+"options": [
+{
+"en": "222",
+"hi": "222"
+},
+{
+"en": "223",
+"hi": "223"
+},
+{
+"en": "245",
+"hi": "245"
+},
+{
+"en": "244",
+"hi": "244"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An alcohol that shows no molecular ion in its EI spectrum usually shows a clear [M+H]⁺ in CI.\nReason (R): CI transfers a proton with little excess energy, so the ion formed does not fragment much.",
+"hi": "Assertion (A): जो alcohol EI spectrum में molecular ion नहीं दिखाता, वह CI में आमतौर पर साफ [M+H]⁺ दिखाता है।\nReason (R): CI कम extra energy के साथ proton transfer करता है, इसलिए बना ion ज़्यादा नहीं टूटता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CI is soft: CH₅⁺ or NH₄⁺ protonates M with only a small energy excess, giving an even-electron [M+H]⁺ that survives to the detector.",
+"hi": "CI soft है: CH₅⁺ या NH₄⁺, M को थोड़ी extra energy के साथ protonate करता है, जिससे even-electron [M+H]⁺ बनता है जो detector तक बचा रहता है।"
+}
+],
+"why_not": {
+"en": "R is the correct reason for A.",
+"hi": "R, A का सही कारण है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In ammonia CI, a compound gives peaks at m/z 151 and 168. Its molecular mass is:",
+"hi": "Ammonia CI में एक compound, m/z 151 और 168 पर peaks देता है। उसका molecular mass है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "[M+H]⁺ = 151 and [M+NH₄]⁺ = 168 → M = 150.",
+"hi": "[M+H]⁺ = 151 और [M+NH₄]⁺ = 168 → M = 150।"
+}
+],
+"why_not": {
+"en": "A: that is M+1; B: M+18 adduct; D: wrong subtraction.",
+"hi": "A: वह M+1 है; B: M+18 adduct; D: गलत घटाव।"
+},
+"options": [
+{
+"en": "151",
+"hi": "151"
+},
+{
+"en": "168",
+"hi": "168"
+},
+{
+"en": "150",
+"hi": "150"
+},
+{
+"en": "133",
+"hi": "133"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ammonia CI usually gives less fragmentation than methane CI.\nReason (R): NH₄⁺ is a weaker acid than CH₅⁺, so less excess energy is transferred to the protonated sample.",
+"hi": "Assertion (A): Ammonia CI आम तौर पर methane CI से कम fragmentation देता है।\nReason (R): NH₄⁺, CH₅⁺ से कमज़ोर acid है, इसलिए protonated sample को कम अतिरिक्त energy मिलती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In EI, the species first formed from M is:",
+"hi": "EI में M से पहले कौन सी species बनती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The radical cation M⁺•.",
+"hi": "Radical cation M⁺•।"
+}
+],
+"why_not": {
+"en": "A, C: soft methods. B: anion.",
+"hi": "A, C: soft methods। B: anion।"
+},
+"options": [
+{
+"en": "[M+H]⁺",
+"hi": "[M+H]⁺"
+},
+{
+"en": "M⁻•",
+"hi": "M⁻•"
+},
+{
+"en": "[M+Na]⁺",
+"hi": "[M+Na]⁺"
+},
+{
+"en": "M⁺•",
+"hi": "M⁺•"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "ESI peaks at m/z 301 and 323 indicate M =",
+"hi": "m/z 301 और 323 पर ESI peaks बताते हैं M ="
+},
+"answer": "A",
+"steps": [
+{
+"en": "[M+H]⁺ and [M+Na]⁺: M = 300.",
+"hi": "[M+H]⁺ और [M+Na]⁺: M = 300।"
+}
+],
+"why_not": {
+"en": "B, C, D: confuse adducts with M.",
+"hi": "B, C, D: adducts को M समझते हैं।"
+},
+"options": [
+{
+"en": "300",
+"hi": "300"
+},
+{
+"en": "301",
+"hi": "301"
+},
+{
+"en": "323",
+"hi": "323"
+},
+{
+"en": "322",
+"hi": "322"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Myoglobin (16951 Da) in ESI gives the 10+ ion at about m/z:",
+"hi": "ESI में myoglobin (16951 Da) का 10+ ion लगभग किस m/z पर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(16951 + 10)/10 ≈ 1696.",
+"hi": "(16951 + 10)/10 ≈ 1696।"
+}
+],
+"why_not": {
+"en": "A: z = 1. B: forgets the protons. D: multiplies.",
+"hi": "A: z = 1। B: protons भूलता है। D: गुणा।"
+},
+"options": [
+{
+"en": "16951",
+"hi": "16951"
+},
+{
+"en": "1695",
+"hi": "1695"
+},
+{
+"en": "1696",
+"hi": "1696"
+},
+{
+"en": "169510",
+"hi": "169510"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "Electron impact (EI)",
+"hi": "Electron impact (EI)"
+},
+"paras": [
+{
+"en": "In EI the vaporised sample passes through a beam of electrons accelerated to 70 eV. A collision removes one electron from the molecule, producing a radical cation, M⁺•: it has a positive charge and one unpaired electron, so it is an odd-electron ion. The electron removed is the one that is easiest to lose, which is the highest-energy one: a lone-pair electron on N or O if there is one, otherwise a π electron, and only in alkanes a σ electron.",
+"hi": "EI में vaporised sample, 70 eV तक accelerated electrons की beam से गुजरता है। Collision molecule से एक electron निकाल देता है, जिससे radical cation, M⁺•, बनता है: इस पर positive charge और एक unpaired electron है, इसलिए यह odd-electron ion है। निकलने वाला electron वह है जो सबसे आसानी से निकलता है, यानी सबसे high-energy वाला: अगर हो तो N या O पर lone-pair electron, वरना π electron, और सिर्फ alkanes में σ electron।"
+},
+{
+"en": "Because 70 eV is standard, EI spectra are highly reproducible, and libraries of hundreds of thousands of EI spectra (such as the NIST library) allow unknowns to be identified by computer matching. The price is that fragile molecules such as alcohols, branched alkanes and many natural products may show a weak M⁺• or none at all.",
+"hi": "70 eV standard है, इसलिए EI spectra बहुत reproducible होते हैं, और लाखों EI spectra की libraries (जैसे NIST library) से unknowns को computer matching से पहचाना जा सकता है। कीमत यह है कि alcohols, branched alkanes और कई natural products जैसे नाज़ुक molecules में M⁺• weak या बिल्कुल नहीं दिखता।"
+}
+],
+"fig": "m02_ei",
+"key": null,
+"figs": [
+"m02_ei"
+]
+},
+{
+"heading": {
+"en": "Soft ionisation",
+"hi": "Soft ionisation"
+},
+"paras": [
+{
+"en": "Soft methods ionise by adding or removing a whole proton or metal ion, which transfers little energy. The ions are even-electron species and fragment much less, so the molecular mass is usually obvious. Remember to subtract the added particle: [M+H]⁺ appears at M + 1, [M+NH₄]⁺ at M + 18, [M+Na]⁺ at M + 23, [M+K]⁺ at M + 39, and in negative mode [M−H]⁻ at M − 1.",
+"hi": "Soft methods पूरा proton या metal ion जोड़कर या हटाकर ionise करते हैं, जिससे कम energy transfer होती है। Ions even-electron species होते हैं और बहुत कम टूटते हैं, इसलिए molecular mass आमतौर पर साफ दिखता है। जोड़ा गया particle घटाना याद रखिए: [M+H]⁺, M + 1 पर, [M+NH₄]⁺, M + 18 पर, [M+Na]⁺, M + 23 पर, [M+K]⁺, M + 39 पर, और negative mode में [M−H]⁻, M − 1 पर।"
+},
+{
+"en": "ESI deserves special mention because it can attach many protons to a large molecule. A protein of mass 20,000 Da carrying 20 protons appears at m/z ≈ 1001, well within the range of an ordinary analyser. A series of peaks for different charge states can be deconvoluted to give the exact mass of the protein; this idea earned John Fenn a share of the 2002 Nobel Prize in Chemistry, together with Koichi Tanaka for laser desorption.",
+"hi": "ESI खास है क्योंकि यह बड़े molecule पर कई protons जोड़ सकता है। 20,000 Da mass का protein 20 protons के साथ m/z ≈ 1001 पर दिखता है, आम analyser की range में। अलग charge states के peaks की series को deconvolute करके protein का exact mass मिलता है; इस idea के लिए John Fenn को 2002 का Chemistry Nobel Prize मिला, laser desorption के लिए Koichi Tanaka के साथ।"
+},
+{
+"en": "Chemical ionisation (CI) is the most common way to confirm a molecular mass when the EI molecular ion is weak. The sample is mixed with a large excess of a reagent gas inside the source; electrons ionise the gas, and gas-phase ion–molecule reactions produce strong acids such as CH₅⁺ (from methane), t-C₄H₉⁺ (from isobutane) or NH₄⁺ (from ammonia). These transfer a proton to the sample, giving the even-electron quasi-molecular ion [M+H]⁺ one unit above M. The energy deposited depends on the difference in proton affinity between the reagent gas and the sample: methane transfers the most energy and still gives some fragments, whereas ammonia is gentle, often making [M+H]⁺ the base peak and also giving an [M+NH₄]⁺ adduct at M+18. Methane also forms adducts with C₂H₅⁺ (M+29).",
+"hi": "Chemical ionisation (CI), molecular mass की पुष्टि का सबसे आम तरीका है जब EI molecular ion कमज़ोर हो। Source के अंदर sample को reagent gas के बड़े excess के साथ मिलाया जाता है; electrons, gas को ionise करते हैं, और gas-phase ion–molecule reactions, CH₅⁺ (methane से), t-C₄H₉⁺ (isobutane से) या NH₄⁺ (ammonia से) जैसे strong acids बनाती हैं। ये sample को proton देते हैं, M से एक unit ऊपर even-electron quasi-molecular ion [M+H]⁺ देते हुए। जमा हुई energy, reagent gas और sample के proton affinity के अंतर पर निर्भर है: methane सबसे ज़्यादा energy देता है और फिर भी कुछ fragments देता है, जबकि ammonia नरम है, अक्सर [M+H]⁺ को base peak बनाता है और M+18 पर [M+NH₄]⁺ adduct भी देता है। Methane, C₂H₅⁺ के साथ adducts (M+29) भी बनाता है।"
+},
+{
+"en": "Desorption methods ionise samples that cannot be vaporised. In fast atom bombardment (FAB) and liquid secondary-ion MS, the sample is dissolved in a non-volatile liquid matrix such as glycerol or 3-nitrobenzyl alcohol and bombarded with fast Xe atoms or Cs⁺ ions, which sputter [M+H]⁺ and [M+Na]⁺ ions from the surface; matrix ions appear in the spectrum too. MALDI uses a solid, UV-absorbing organic acid matrix (sinapinic acid, α-cyano-4-hydroxycinnamic acid) co-crystallised with the sample; a laser pulse vaporises the matrix, which protonates the analyte, and singly charged ions up to several hundred thousand daltons are detected, usually by time-of-flight. ESI and APCI work at atmospheric pressure on solutions and are the standard interfaces for LC-MS; ESI's multiply charged ions let ordinary analysers weigh proteins.",
+"hi": "Desorption तरीके उन samples को ionise करते हैं जिन्हें vaporise नहीं किया जा सकता। Fast atom bombardment (FAB) और liquid secondary-ion MS में, sample को glycerol या 3-nitrobenzyl alcohol जैसे non-volatile liquid matrix में घोलकर तेज़ Xe atoms या Cs⁺ ions से टकराया जाता है, जो सतह से [M+H]⁺ और [M+Na]⁺ ions उछालते हैं; matrix ions भी spectrum में दिखते हैं। MALDI, sample के साथ co-crystallised ठोस, UV-अवशोषक organic acid matrix (sinapinic acid, α-cyano-4-hydroxycinnamic acid) use करता है; laser pulse, matrix को उड़ाता है, जो analyte को protonate करता है, और कई लाख daltons तक के singly charged ions, आम तौर पर time-of-flight से, पकड़े जाते हैं। ESI और APCI, solutions पर वायुमंडलीय दबाव पर काम करते हैं और LC-MS के मानक interfaces हैं; ESI के multiply charged ions, साधारण analysers को proteins तौलने देते हैं।"
+}
+],
+"fig": "k01_ci",
+"key": null,
+"figs": [
+"k01_ci"
+]
+}
+]
+},
+"SPC-01-03": {
+"examples": [
+{
+"q": {
+"en": "What resolution is needed to separate CO⁺ (27.9949) and N₂⁺ (28.0061)?",
+"hi": "CO⁺ (27.9949) और N₂⁺ (28.0061) को अलग करने के लिए कितना resolution चाहिए?"
+},
+"steps": [
+{
+"en": "R = m/Δm.",
+"hi": "R = m/Δm।"
+},
+{
+"en": "Δm = 0.0112; m = 28.",
+"hi": "Δm = 0.0112; m = 28।"
+},
+{
+"en": "R ≈ 2500.",
+"hi": "R ≈ 2500।"
+}
+],
+"a": {
+"en": "≈ 2500",
+"hi": "≈ 2500"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A spectrometer has R = 1000. Can it separate m/z 500 and 501?",
+"hi": "Spectrometer का R = 1000 है। क्या यह m/z 500 और 501 अलग कर सकता है?"
+},
+"steps": [
+{
+"en": "Needed: 500/1 = 500.",
+"hi": "ज़रूरी: 500/1 = 500।"
+},
+{
+"en": "1000 > 500.",
+"hi": "1000 > 500।"
+},
+{
+"en": "Yes.",
+"hi": "हाँ।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a quadrupole select ions?",
+"hi": "Quadrupole ions को कैसे चुनता है?"
+},
+"steps": [
+{
+"en": "Four rods carry DC and oscillating RF voltages.",
+"hi": "चार rods पर DC और oscillating RF voltages हैं।"
+},
+{
+"en": "Only ions of one m/z have stable paths at given settings.",
+"hi": "दी गई settings पर सिर्फ़ एक m/z के ions के रास्ते स्थिर हैं।"
+},
+{
+"en": "Scanning the voltages scans m/z.",
+"hi": "Voltages बदलने से m/z scan होता है।"
+}
+],
+"a": {
+"en": "Stable trajectories filter m/z.",
+"hi": "स्थिर रास्ते m/z छाँटते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens in MS/MS?",
+"hi": "MS/MS में क्या होता है?"
+},
+"steps": [
+{
+"en": "MS1 selects one precursor ion.",
+"hi": "MS1 एक precursor ion चुनता है।"
+},
+{
+"en": "Collisions with gas (CID) break it.",
+"hi": "Gas से टकराव (CID) इसे तोड़ता है।"
+},
+{
+"en": "MS2 records the product ions.",
+"hi": "MS2, product ions दर्ज करता है।"
+}
+],
+"a": {
+"en": "Select, fragment, analyse.",
+"hi": "चुनो, तोड़ो, विश्लेषण करो।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is MS/MS used to sequence peptides?",
+"hi": "Peptides sequence करने के लिए MS/MS क्यों?"
+},
+"steps": [
+{
+"en": "Peptides break mainly at amide bonds.",
+"hi": "Peptides मुख्यतः amide bonds पर टूटते हैं।"
+},
+{
+"en": "A ladder of fragments differs by one amino-acid residue mass each.",
+"hi": "Fragments की सीढ़ी, हर एक amino-acid residue mass से अलग।"
+},
+{
+"en": "Mass differences read off the sequence.",
+"hi": "Mass अंतर, sequence बताते हैं।"
+}
+],
+"a": {
+"en": "Fragment ladders.",
+"hi": "Fragment सीढ़ियाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is triple-quadrupole MS/MS so selective for drug analysis?",
+"hi": "Drug analysis के लिए triple-quadrupole MS/MS इतना selective क्यों है?"
+},
+"steps": [
+{
+"en": "Q1 passes only the drug's precursor m/z.",
+"hi": "Q1 सिर्फ़ drug का precursor m/z गुज़ारता है।"
+},
+{
+"en": "Q3 passes only one characteristic product ion.",
+"hi": "Q3 सिर्फ़ एक विशेष product ion गुज़ारता है।"
+},
+{
+"en": "Two filters remove background (selected reaction monitoring).",
+"hi": "दो filters, background हटाते हैं (selected reaction monitoring)।"
+}
+],
+"a": {
+"en": "Two mass filters.",
+"hi": "दो mass filters।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In a TOF analyser, which ion arrives first?",
+"hi": "TOF analyser में कौन सा ion पहले पहुँचता है?"
+},
+"steps": [
+{
+"en": "All ions get the same kinetic energy zeV = ½mv².",
+"hi": "सभी ions को एक ही kinetic energy zeV = ½mv² मिलती है।"
+},
+{
+"en": "Lighter ions move faster: t ∝ √(m/z).",
+"hi": "हल्के ions तेज़ चलते हैं: t ∝ √(m/z)।"
+},
+{
+"en": "The lowest m/z arrives first.",
+"hi": "सबसे कम m/z पहले पहुँचता है।"
+}
+],
+"a": {
+"en": "Lowest m/z first.",
+"hi": "सबसे कम m/z पहले।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "If an ion of m/z 100 takes 20 μs in a TOF, how long does m/z 400 take?",
+"hi": "TOF में m/z 100 का ion 20 μs लेता है, तो m/z 400 कितना?"
+},
+"steps": [
+{
+"en": "t ∝ √(m/z).",
+"hi": "t ∝ √(m/z)।"
+},
+{
+"en": "√(400/100) = 2.",
+"hi": "√(400/100) = 2।"
+},
+{
+"en": "40 μs.",
+"hi": "40 μs।"
+}
+],
+"a": {
+"en": "40 μs",
+"hi": "40 μs"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which analysers give the highest resolution?",
+"hi": "कौन से analysers सबसे ऊँचा resolution देते हैं?"
+},
+"steps": [
+{
+"en": "Orbitrap and FT-ICR measure ion frequencies.",
+"hi": "Orbitrap और FT-ICR, ion frequencies मापते हैं।"
+},
+{
+"en": "Frequencies can be measured very precisely.",
+"hi": "Frequencies बहुत सटीक मापी जा सकती हैं।"
+},
+{
+"en": "Resolutions above 100 000 are routine.",
+"hi": "100 000 से ऊपर resolutions आम हैं।"
+}
+],
+"a": {
+"en": "Orbitrap, FT-ICR.",
+"hi": "Orbitrap, FT-ICR।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What resolution R = m/Δm is needed (approximately, nearest 100) to separate CO⁺• (27.9949) from N₂⁺• (28.0061)?",
+"hi": "CO⁺• (27.9949) को N₂⁺• (28.0061) से अलग करने के लिए लगभग कितना resolution R = m/Δm चाहिए (nearest 100)?"
+},
+"answer": "2500",
+"steps": [
+{
+"en": "Δm = 28.0061 − 27.9949 = 0.0112; R = 28/0.0112 ≈ 2500.",
+"hi": "Δm = 28.0061 − 27.9949 = 0.0112; R = 28/0.0112 ≈ 2500।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a time-of-flight (TOF) analyser, ions are separated because:",
+"hi": "Time-of-flight (TOF) analyser में ions इसलिए अलग होते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "½mv² = zV, so v ∝ √(z/m): lighter ions arrive first. The flight time gives m/z.",
+"hi": "½mv² = zV, इसलिए v ∝ √(z/m): हल्के ions पहले पहुँचते हैं। Flight time से m/z मिलता है।"
+}
+],
+"why_not": {
+"en": "A describes a magnetic sector, C a quadrupole, D an Orbitrap or FT-ICR.",
+"hi": "A magnetic sector, C quadrupole, D Orbitrap या FT-ICR बताता है।"
+},
+"options": [
+{
+"en": "heavier ions are deflected more by a magnet",
+"hi": "भारी ions magnet से ज़्यादा मुड़ते हैं"
+},
+{
+"en": "ions given the same kinetic energy travel at speeds that depend on m/z",
+"hi": "same kinetic energy वाले ions की speed m/z पर निर्भर है"
+},
+{
+"en": "only one m/z can pass an oscillating field at a time",
+"hi": "oscillating field से एक समय में सिर्फ एक m/z गुजरता है"
+},
+{
+"en": "ions orbit at a frequency that depends on m/z",
+"hi": "ions m/z पर निर्भर frequency से orbit करते हैं"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Explain how LC-ESI-MS/MS can identify a drug metabolite in plasma even though ESI gives almost no fragments.",
+"hi": "समझाइए कि LC-ESI-MS/MS plasma में drug metabolite कैसे पहचान सकता है, जबकि ESI लगभग कोई fragments नहीं देता।"
+},
+"answer": "LC separates the metabolite from other components; ESI gives its [M+H]⁺, revealing the mass (e.g. M + 16 for hydroxylation). In MS/MS this precursor is selected and fragmented by collision-induced dissociation; the product ions are compared with those of the parent drug, showing which part of the molecule was modified. Monitoring a specific precursor → product transition also gives selective, sensitive quantification.",
+"steps": [
+{
+"en": "ESI: soft, gives [M+H]⁺ → molecular mass; a change of +16 suggests added O.",
+"hi": "ESI: soft, [M+H]⁺ देता है → molecular mass; +16 का बदलाव added O बताता है।"
+},
+{
+"en": "MS/MS: select precursor, CID, analyse products; compare with parent drug fragments.",
+"hi": "MS/MS: precursor चुनिए, CID, products analyse कीजिए; parent drug fragments से compare कीजिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a time-of-flight analyser, the flight time of an ion is proportional to:",
+"hi": "Time-of-flight analyser में ion का उड़ान समय किसके समानुपाती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "½mv² = zV → v ∝ √(z/m) → t ∝ √(m/z).",
+"hi": "½mv² = zV → v ∝ √(z/m) → t ∝ √(m/z)।"
+}
+],
+"why_not": {
+"en": "A, C, D: do not follow from equal kinetic energy.",
+"hi": "A, C, D: समान kinetic energy से नहीं निकलते।"
+},
+"options": [
+{
+"en": "m/z",
+"hi": "m/z"
+},
+{
+"en": "√(m/z)",
+"hi": "√(m/z)"
+},
+{
+"en": "(m/z)²",
+"hi": "(m/z)²"
+},
+{
+"en": "1/(m/z)",
+"hi": "1/(m/z)"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What resolution (to the nearest 100) is needed to separate C₃H₈O⁺• (60.0575) from C₂H₄O₂⁺• (60.0211)?",
+"hi": "C₃H₈O⁺• (60.0575) को C₂H₄O₂⁺• (60.0211) से अलग करने के लिए कितना resolution (निकटतम 100 तक) चाहिए?"
+},
+"answer": "1600",
+"steps": [
+{
+"en": "R = 60/0.0364 ≈ 1650 → 1600–1700; nearest 100 = 1600.",
+"hi": "R = 60/0.0364 ≈ 1650 → निकटतम 100 = 1600।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To separate CO⁺ (27.9949) from N₂⁺ (28.0061), the resolution needed is about:",
+"hi": "CO⁺ (27.9949) को N₂⁺ (28.0061) से अलग करने के लिए resolution लगभग चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "28/0.0112 ≈ 2500.",
+"hi": "28/0.0112 ≈ 2500।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic errors.",
+"hi": "A, C, D: गणना की गलतियाँ।"
+},
+"options": [
+{
+"en": "28",
+"hi": "28"
+},
+{
+"en": "2500",
+"hi": "2500"
+},
+{
+"en": "250",
+"hi": "250"
+},
+{
+"en": "25 000",
+"hi": "25 000"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a time-of-flight analyser, flight time is proportional to:",
+"hi": "Time-of-flight analyser में flight time किसके समानुपाती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "√(m/z).",
+"hi": "√(m/z)।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong power.",
+"hi": "A, B, C: गलत घात।"
+},
+"options": [
+{
+"en": "m/z",
+"hi": "m/z"
+},
+{
+"en": "(m/z)²",
+"hi": "(m/z)²"
+},
+{
+"en": "1/(m/z)",
+"hi": "1/(m/z)"
+},
+{
+"en": "√(m/z)",
+"hi": "√(m/z)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In MS/MS, the precursor ion is fragmented by:",
+"hi": "MS/MS में precursor ion किससे तोड़ा जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Collision-induced dissociation.",
+"hi": "Collision-induced dissociation।"
+}
+],
+"why_not": {
+"en": "B, C: ionisation methods. D: chemistry before MS.",
+"hi": "B, C: ionisation methods। D: MS से पहले की chemistry।"
+},
+"options": [
+{
+"en": "collision-induced dissociation",
+"hi": "collision-induced dissociation"
+},
+{
+"en": "chemical ionisation",
+"hi": "chemical ionisation"
+},
+{
+"en": "electrospray",
+"hi": "electrospray"
+},
+{
+"en": "derivatisation",
+"hi": "derivatisation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The mass analyser separates ions by m/z. Several designs are common, and they differ mainly in resolution (how close two masses can be and still be separated), mass accuracy, speed and cost.",
+"hi": "Mass analyser ions को m/z से अलग करता है। कई designs आम हैं, और ये मुख्य रूप से resolution (दो masses कितने पास होकर भी अलग दिखें), mass accuracy, speed और cost में अलग हैं।"
+},
+{
+"en": "At unit resolution a quadrupole separates m/z 100 from 101, enough for nominal masses and isotope patterns. To separate CO (27.9949) from N₂ (28.0061), Δm = 0.0112 at m = 28, R must be at least 28/0.0112 ≈ 2,500. To fix a formula of mass ≈ 500 to a few ppm, R ≥ 10,000–20,000 is needed: TOF, Orbitrap or FT-ICR instruments.",
+"hi": "Unit resolution पर quadrupole m/z 100 को 101 से अलग करता है, nominal masses और isotope patterns के लिए काफी। CO (27.9949) को N₂ (28.0061) से अलग करने के लिए, m = 28 पर Δm = 0.0112, R कम से कम 28/0.0112 ≈ 2,500 होना चाहिए। ≈ 500 mass के formula को कुछ ppm तक तय करने के लिए R ≥ 10,000–20,000 चाहिए: TOF, Orbitrap या FT-ICR instruments।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Tandem MS (MS/MS)",
+"hi": "Tandem MS (MS/MS)"
+},
+"paras": [
+{
+"en": "Two analysers can be used in series. The first selects one ion (the precursor, for example [M+H]⁺ from ESI); this ion passes through a collision cell filled with argon or nitrogen, where collisions break it (collision-induced dissociation, CID); the second analyser records the product ions. MS/MS restores the structural information that soft ionisation lacks, and by watching one specific precursor → product transition it can quantify a drug in blood at picogram levels. Peptides break mainly at their amide bonds, so the product-ion ladder spells out the amino-acid sequence.",
+"hi": "दो analysers series में use हो सकते हैं। पहला एक ion चुनता है (precursor, जैसे ESI से [M+H]⁺); यह ion argon या nitrogen से भरे collision cell से गुजरता है, जहाँ टकराने से टूटता है (collision-induced dissociation, CID); दूसरा analyser product ions record करता है। MS/MS वह structural information वापस देता है जो soft ionisation में नहीं होती, और एक specific precursor → product transition देखकर blood में drug को picogram levels पर quantify कर सकता है। Peptides मुख्य रूप से amide bonds पर टूटते हैं, इसलिए product-ion ladder amino-acid sequence बताती है।"
+},
+{
+"en": "In a magnetic-sector instrument, ions accelerated through a potential V acquire kinetic energy zV = ½mv² and then follow a circular path of radius r in a magnetic field B, so that m/z = B²r²e/2V; scanning B brings ions of each m/z in turn onto the fixed detector slit. Because ions leave the source with slightly different energies, a single sector gives only modest resolution; a double-focusing instrument first passes them through an electrostatic analyser that selects one kinetic energy, then through the magnet, and reaches resolutions above 10 000. Time-of-flight analysers give every ion the same kinetic energy and time its flight down a field-free tube: lighter ions arrive first, t ∝ √(m/z), and reflectrons that turn the ions round correct for energy spread. Ion traps and quadrupoles filter ions with oscillating electric fields; Fourier-transform ion cyclotron resonance and Orbitrap instruments measure the frequency at which ions circulate or oscillate, and achieve the highest resolution and mass accuracy.",
+"hi": "Magnetic-sector instrument में, potential V से accelerate हुए ions, kinetic energy zV = ½mv² पाते हैं और फिर magnetic field B में r त्रिज्या के वृत्ताकार रास्ते पर चलते हैं, जिससे m/z = B²r²e/2V; B को बदलना, हर m/z के ions को बारी-बारी से स्थिर detector slit पर लाता है। क्योंकि ions, source से थोड़ी अलग energies के साथ निकलते हैं, single sector सिर्फ साधारण resolution देता है; double-focusing instrument उन्हें पहले electrostatic analyser से गुज़ारता है जो एक kinetic energy चुनता है, फिर magnet से, और 10 000 से ऊपर resolution पाता है। Time-of-flight analysers, हर ion को समान kinetic energy देकर field-free नली में उसकी उड़ान का समय नापते हैं: हल्के ions पहले पहुँचते हैं, t ∝ √(m/z), और ions को मोड़ने वाले reflectrons, energy फैलाव ठीक करते हैं। Ion traps और quadrupoles, दोलित electric fields से ions छाँटते हैं; Fourier-transform ion cyclotron resonance और Orbitrap instruments, ions के घूमने या दोलन की आवृत्ति नापते हैं, और सबसे ऊँचा resolution और mass accuracy पाते हैं।"
+}
+],
+"fig": "k02_analysers",
+"key": null,
+"figs": [
+"k02_analysers"
+]
+}
+]
+},
+"SPC-01-04": {
+"examples": [
+{
+"q": {
+"en": "How do you recognise the molecular ion?",
+"hi": "Molecular ion कैसे पहचानें?"
+},
+"steps": [
+{
+"en": "It is usually the highest m/z peak (apart from isotope peaks).",
+"hi": "यह आमतौर पर सबसे ऊँचे m/z का peak है (isotope peaks के अलावा)।"
+},
+{
+"en": "It must lose sensible neutrals to give the next peaks.",
+"hi": "अगले peaks देने के लिए इसे समझदार neutrals खोने चाहिए।"
+},
+{
+"en": "Its isotope pattern must match a sensible formula.",
+"hi": "इसका isotope pattern, समझदार formula से मेल खाना चाहिए।"
+}
+],
+"a": {
+"en": "Highest m/z, logical losses.",
+"hi": "सबसे ऊँचा m/z, तार्किक losses।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A spectrum has peaks at 120 and 116 only. Can 120 be M⁺•?",
+"hi": "Spectrum में सिर्फ़ 120 और 116 पर peaks हैं। क्या 120, M⁺• हो सकता है?"
+},
+"steps": [
+{
+"en": "A loss of 4 would be needed.",
+"hi": "4 का loss चाहिए होगा।"
+},
+{
+"en": "No common neutral has mass 4 (losses of 4–13 are impossible).",
+"hi": "किसी आम neutral का mass 4 नहीं (4–13 के losses असंभव)।"
+},
+{
+"en": "120 is probably not M⁺•; M may be absent.",
+"hi": "120 शायद M⁺• नहीं; M गायब हो सकता है।"
+}
+],
+"a": {
+"en": "No.",
+"hi": "नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which compounds give the most intense M⁺•?",
+"hi": "कौन से compounds सबसे तीव्र M⁺• देते हैं?"
+},
+"steps": [
+{
+"en": "Aromatics and conjugated systems.",
+"hi": "Aromatics और conjugated systems।"
+},
+{
+"en": "The radical cation is delocalised and stable.",
+"hi": "Radical cation, delocalised और स्थिर है।"
+},
+{
+"en": "Branched alcohols and alkanes give weak M⁺•.",
+"hi": "Branched alcohols और alkanes, कमज़ोर M⁺• देते हैं।"
+}
+],
+"a": {
+"en": "Aromatics.",
+"hi": "Aromatics।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A compound has M⁺• at m/z 79. What does the nitrogen rule say?",
+"hi": "Compound का M⁺•, m/z 79 पर है। Nitrogen rule क्या कहता है?"
+},
+"steps": [
+{
+"en": "An odd molecular mass means an odd number of N atoms.",
+"hi": "Odd molecular mass मतलब N atoms की odd संख्या।"
+},
+{
+"en": "So one (or three) N.",
+"hi": "इसलिए एक (या तीन) N।"
+},
+{
+"en": "Pyridine, C₅H₅N, fits.",
+"hi": "Pyridine, C₅H₅N, फ़िट है।"
+}
+],
+"a": {
+"en": "Odd N: e.g. pyridine.",
+"hi": "Odd N: जैसे pyridine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the nitrogen rule work?",
+"hi": "Nitrogen rule क्यों काम करता है?"
+},
+"steps": [
+{
+"en": "N has an even mass (14) but an odd valence (3).",
+"hi": "N का mass even (14) पर valence odd (3) है।"
+},
+{
+"en": "Each N brings one extra H, making the total mass odd.",
+"hi": "हर N एक अतिरिक्त H लाता है, कुल mass odd बनाता है।"
+},
+{
+"en": "C, H, O and halogens keep the mass even.",
+"hi": "C, H, O और halogens, mass को even रखते हैं।"
+}
+],
+"a": {
+"en": "Even mass, odd valence.",
+"hi": "Even mass, odd valence।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A fragment from an N-free compound appears at odd m/z. Is it a radical cation?",
+"hi": "N-रहित compound का fragment odd m/z पर है। क्या यह radical cation है?"
+},
+"steps": [
+{
+"en": "For N-free ions: even-electron ions have odd m/z.",
+"hi": "N-रहित ions के लिए: even-electron ions का m/z odd होता है।"
+},
+{
+"en": "Odd-electron ions (radical cations) have even m/z.",
+"hi": "Odd-electron ions (radical cations) का m/z even होता है।"
+},
+{
+"en": "So it is an even-electron cation.",
+"hi": "इसलिए यह even-electron cation है।"
+}
+],
+"a": {
+"en": "Even-electron cation.",
+"hi": "Even-electron cation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name losses that are impossible from M⁺•.",
+"hi": "M⁺• से असंभव losses बताइए।"
+},
+"steps": [
+{
+"en": "Losses of 3–14 (except 14 rarely) and 21–25 have no common neutral.",
+"hi": "3–14 (14 कभी-कभी छोड़कर) और 21–25 के losses का कोई आम neutral नहीं।"
+},
+{
+"en": "Common losses: 15 (CH₃), 18 (H₂O), 28 (CO, C₂H₄), 29, 31, 43.",
+"hi": "आम losses: 15 (CH₃), 18 (H₂O), 28 (CO, C₂H₄), 29, 31, 43।"
+},
+{
+"en": "An impossible loss shows the top peak is not M⁺•.",
+"hi": "असंभव loss दिखाता है कि ऊपरी peak, M⁺• नहीं।"
+}
+],
+"a": {
+"en": "No losses of 4–13 or 21–25.",
+"hi": "4–13 या 21–25 का loss नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can you confirm a weak or missing M⁺•?",
+"hi": "कमज़ोर या गायब M⁺• को कैसे पुष्ट करें?"
+},
+"steps": [
+{
+"en": "Run a soft ionisation spectrum (CI or ESI).",
+"hi": "Soft ionisation spectrum (CI या ESI) चलाइए।"
+},
+{
+"en": "Look for [M+H]⁺ and adducts.",
+"hi": "[M+H]⁺ और adducts देखिए।"
+},
+{
+"en": "Lower the electron energy in EI.",
+"hi": "EI में electron energy कम कीजिए।"
+}
+],
+"a": {
+"en": "Use soft ionisation.",
+"hi": "Soft ionisation लीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do some ions appear as broad 'metastable' peaks?",
+"hi": "कुछ ions चौड़े 'metastable' peaks के रूप में क्यों दिखते हैं?"
+},
+"steps": [
+{
+"en": "Ions that fragment in flight, after leaving the source, are detected at odd positions.",
+"hi": "जो ions source छोड़ने के बाद उड़ते हुए टूटते हैं, अजीब जगहों पर detect होते हैं।"
+},
+{
+"en": "They show which precursor gives which product.",
+"hi": "वे दिखाते हैं कि कौन सा precursor कौन सा product देता है।"
+},
+{
+"en": "Their lifetime is about microseconds.",
+"hi": "इनकी lifetime लगभग microseconds है।"
+}
+],
+"a": {
+"en": "Fragmentation in flight.",
+"hi": "उड़ते हुए fragmentation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound has an odd molecular mass?",
+"hi": "किस compound का molecular mass odd है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "One N → odd mass: C₅H₅N = 79. Benzene 78, urea (2 N) 60, chlorobenzene 112.",
+"hi": "एक N → odd mass: C₅H₅N = 79। Benzene 78, urea (2 N) 60, chlorobenzene 112।"
+}
+],
+"why_not": {
+"en": "B and D contain no N; A contains two N, so its mass is even.",
+"hi": "B और D में N नहीं; A में दो N, इसलिए mass even।"
+},
+"options": [
+{
+"en": "urea, CH₄N₂O",
+"hi": "urea, CH₄N₂O"
+},
+{
+"en": "benzene, C₆H₆",
+"hi": "benzene, C₆H₆"
+},
+{
+"en": "pyridine, C₅H₅N",
+"hi": "pyridine, C₅H₅N"
+},
+{
+"en": "chlorobenzene, C₆H₅Cl",
+"hi": "chlorobenzene, C₆H₅Cl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two heaviest peaks of an EI spectrum are at m/z 134 and 124. Why is 134 probably NOT the molecular ion?",
+"hi": "EI spectrum के दो सबसे भारी peaks m/z 134 और 124 पर हैं। 134 शायद molecular ion क्यों नहीं है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "No common neutral has mass 3–14 (except H, 1). If 124 really came from 134, the loss of 10 is not chemically sensible, so 134 is probably an impurity or the two ions are unrelated.",
+"hi": "कोई आम neutral 3–14 mass का नहीं (H, 1 के अलावा)। अगर 124 सच में 134 से आया, तो 10 का loss chemically sensible नहीं, इसलिए 134 शायद impurity है या दोनों ions unrelated हैं।"
+}
+],
+"why_not": {
+"en": "A: even masses are normal. C: M⁺• is often small. D: EI routinely measures much larger masses.",
+"hi": "A: even masses normal हैं। C: M⁺• अक्सर छोटा होता है। D: EI routinely इससे बहुत बड़े masses मापता है।"
+},
+"options": [
+{
+"en": "134 is even",
+"hi": "134 even है"
+},
+{
+"en": "a loss of 10 mass units is essentially impossible",
+"hi": "10 mass units का loss लगभग असंभव है"
+},
+{
+"en": "molecular ions are always the base peak",
+"hi": "molecular ions हमेशा base peak होते हैं"
+},
+{
+"en": "134 is too heavy for EI",
+"hi": "134, EI के लिए बहुत भारी है"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An alcohol shows no M⁺• but strong peaks at m/z 70 and 55 in its EI spectrum; its CI spectrum shows [M+H]⁺ at 89. What is M?",
+"hi": "एक alcohol के EI spectrum में M⁺• नहीं पर m/z 70 और 55 पर strong peaks हैं; CI spectrum में [M+H]⁺ 89 पर है। M क्या है?"
+},
+"answer": "88",
+"steps": [
+{
+"en": "[M+H]⁺ = 89, so M = 88 (e.g. a pentanol, C₅H₁₂O). In EI, 70 = M − 18 (loss of H₂O) and 55 = 70 − 15.",
+"hi": "[M+H]⁺ = 89, तो M = 88 (जैसे एक pentanol, C₅H₁₂O)। EI में 70 = M − 18 (H₂O का loss) और 55 = 70 − 15।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound is LEAST likely to show a molecular ion in its 70 eV EI spectrum?",
+"hi": "किस compound का 70 eV EI spectrum में molecular ion दिखने की सबसे कम संभावना है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tertiary alcohols lose water/alkyl rapidly.",
+"hi": "Tertiary alcohols, पानी/alkyl तेज़ी से खोते हैं।"
+}
+],
+"why_not": {
+"en": "A, B: aromatic, strong M; C: unbranched alkane, weak but visible.",
+"hi": "A, B: aromatic, मज़बूत M; C: unbranched alkane, कमज़ोर पर दिखता है।"
+},
+"options": [
+{
+"en": "naphthalene",
+"hi": "naphthalene"
+},
+{
+"en": "benzophenone",
+"hi": "benzophenone"
+},
+{
+"en": "octane",
+"hi": "octane"
+},
+{
+"en": "2-methylbutan-2-ol",
+"hi": "2-methylbutan-2-ol"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A peak 3 mass units below the highest peak argues against that highest peak being M⁺•.\nReason (R): No common neutral fragment has a mass between 3 and 14.",
+"hi": "Assertion (A): सबसे ऊँचे peak से 3 mass units नीचे का peak, उस peak के M⁺• होने के विरुद्ध है।\nReason (R): 3 और 14 के बीच mass वाला कोई आम neutral fragment नहीं है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A compound with M⁺• at m/z 101 must contain:",
+"hi": "m/z 101 पर M⁺• वाले compound में होना चाहिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An odd number of N atoms.",
+"hi": "N atoms की odd संख्या।"
+}
+],
+"why_not": {
+"en": "A, B: would give even M. D: irrelevant.",
+"hi": "A, B: even M देंगे। D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "no nitrogen",
+"hi": "no nitrogen"
+},
+{
+"en": "two nitrogens",
+"hi": "two nitrogens"
+},
+{
+"en": "an odd number of nitrogens",
+"hi": "an odd number of nitrogens"
+},
+{
+"en": "a halogen",
+"hi": "a halogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which mass loss from M⁺• is NOT plausible?",
+"hi": "M⁺• से कौन सा mass loss संभव नहीं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "No neutral of mass 8.",
+"hi": "Mass 8 का कोई neutral नहीं।"
+}
+],
+"why_not": {
+"en": "A CH₃, C H₂O, D CO/C₂H₄.",
+"hi": "A CH₃, C H₂O, D CO/C₂H₄।"
+},
+"options": [
+{
+"en": "15",
+"hi": "15"
+},
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "18",
+"hi": "18"
+},
+{
+"en": "28",
+"hi": "28"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound class usually gives the strongest M⁺• in EI?",
+"hi": "EI में कौन सी compound class आमतौर पर सबसे मज़बूत M⁺• देती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Aromatics: delocalised radical cation.",
+"hi": "Aromatics: delocalised radical cation।"
+}
+],
+"why_not": {
+"en": "A, B, C: fragment readily.",
+"hi": "A, B, C: आसानी से टूटते हैं।"
+},
+"options": [
+{
+"en": "tertiary alcohols",
+"hi": "tertiary alcohols"
+},
+{
+"en": "branched alkanes",
+"hi": "branched alkanes"
+},
+{
+"en": "aliphatic ethers",
+"hi": "aliphatic ethers"
+},
+{
+"en": "aromatic hydrocarbons",
+"hi": "aromatic hydrocarbons"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The molecular ion gives the molecular mass, the single most useful number in MS. In an EI spectrum it is the heaviest significant peak, apart from its own isotope peaks at M+1 and M+2. But a heaviest peak is not automatically M: the true M⁺• may be absent, and the heaviest peak may be a fragment. Three tests help.",
+"hi": "Molecular ion molecular mass देता है, MS में सबसे useful number। EI spectrum में यह सबसे भारी significant peak है, अपने isotope peaks M+1 और M+2 के अलावा। पर सबसे भारी peak अपने आप M नहीं होता: असली M⁺• गायब हो सकता है, और सबसे भारी peak एक fragment हो सकता है। तीन tests मदद करते हैं।"
+},
+{
+"en": "How strong M⁺• is depends on how well the molecule can hold the charge: aromatic compounds, conjugated systems and cyclic compounds give strong molecular ions; ketones, amines and esters moderate ones; alcohols, ethers and highly branched alkanes weak or absent ones, because they fragment so easily.",
+"hi": "M⁺• कितना strong है यह इस पर निर्भर है कि molecule charge को कितनी अच्छी तरह रख सकता है: aromatic compounds, conjugated systems और cyclic compounds strong molecular ions देते हैं; ketones, amines और esters moderate; alcohols, ethers और highly branched alkanes weak या गायब, क्योंकि ये बहुत आसानी से टूटते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "The nitrogen rule",
+"hi": "Nitrogen rule"
+},
+"paras": [
+{
+"en": "Carbon, oxygen and sulfur have even nominal masses and even valencies; hydrogen and the halogens have odd masses and odd valencies, and they always occur in pairs that make the total even. Nitrogen is the exception: even mass (14) but odd valency (3). So a stable molecule containing C, H, O, S, halogens and no nitrogen always has an even mass; each N added makes it odd, two make it even again.",
+"hi": "Carbon, oxygen और sulfur के nominal masses और valencies even हैं; hydrogen और halogens के masses और valencies odd हैं, और ये हमेशा ऐसे pairs में आते हैं कि total even बने। Nitrogen exception है: mass even (14) पर valency odd (3)। इसलिए C, H, O, S, halogens वाला और बिना nitrogen का stable molecule हमेशा even mass का होता है; हर N जोड़ने से odd, दो से फिर even।"
+},
+{
+"en": "Three tests decide whether the heaviest peak really is M⁺•. It must be an odd-electron ion consistent with the nitrogen rule; it must be able to give the important lower-mass ions by losses of chemically reasonable neutrals (losses of 3–14 or 21–25 are almost impossible); and its isotope cluster must fit a sensible formula. Molecular ions with lifetimes shorter than about 10⁻⁵ s fragment before they leave the source, so tertiary alcohols, highly branched alkanes and many acetals show no M⁺• at all. Some classes lose a neutral immediately: alcohols lose water (M−18) and acetates lose acetic acid (M−60), so the heaviest peak must then be corrected upward. Conversely, at high sample pressure oxygen and nitrogen compounds can pick up a proton in the source, producing an M+1 peak larger than isotopes alone predict.",
+"hi": "तीन परीक्षण तय करते हैं कि सबसे भारी peak वास्तव में M⁺• है या नहीं। यह nitrogen rule के अनुरूप odd-electron ion होना चाहिए; यह रासायनिक रूप से उचित neutrals खोकर महत्वपूर्ण कम-mass ions दे सकना चाहिए (3–14 या 21–25 का नुकसान लगभग असंभव है); और इसका isotope cluster, समझदार formula से मेल खाना चाहिए। लगभग 10⁻⁵ s से कम जीवनकाल वाले molecular ions, source छोड़ने से पहले टूट जाते हैं, इसलिए tertiary alcohols, बहुत branched alkanes और कई acetals कोई M⁺• नहीं दिखाते। कुछ classes तुरंत एक neutral खोते हैं: alcohols पानी (M−18) और acetates, acetic acid (M−60) खोते हैं, इसलिए तब सबसे भारी peak को ऊपर सुधारना पड़ता है। उल्टे, ऊँचे sample दबाव पर oxygen और nitrogen compounds, source में proton उठा सकते हैं, isotopes अकेले जितना बताएँ उससे बड़ा M+1 peak बनाते हुए।"
+},
+{
+"en": "The intensity of M⁺• follows the ability of the molecule to delocalise the charge: aromatic compounds > conjugated alkenes > alicyclic compounds > sulfides > unbranched alkanes > ketones > amines > esters > ethers > carboxylic acids > branched alkanes > alcohols. A strong M⁺• therefore already suggests an aromatic ring, and its absence suggests a tertiary alcohol, a branched hydrocarbon or an easily fragmented acetal.",
+"hi": "M⁺• की तीव्रता, molecule की charge फैलाने की क्षमता के अनुसार है: aromatic compounds > conjugated alkenes > alicyclic compounds > sulfides > unbranched alkanes > ketones > amines > esters > ethers > carboxylic acids > branched alkanes > alcohols। इसलिए मज़बूत M⁺• पहले ही aromatic ring का संकेत देता है, और उसकी अनुपस्थिति, tertiary alcohol, branched hydrocarbon या आसानी से टूटने वाले acetal का।"
+}
+],
+"fig": null,
+"key": {
+"en": "Odd M → odd number of N (1, 3, …). Even M → zero or even number of N. For fragments: an even-electron fragment ion of a nitrogen-free compound has an odd mass (43, 57, 91, 105), while an odd-electron fragment (from rearrangement, e.g. McLafferty) has an even mass.",
+"hi": "Odd M → N की odd संख्या (1, 3, …)। Even M → zero या even संख्या में N। Fragments के लिए: nitrogen-free compound का even-electron fragment ion odd mass का होता है (43, 57, 91, 105), जबकि odd-electron fragment (rearrangement से, जैसे McLafferty) even mass का।"
+}
+}
+]
+},
+"SPC-01-05": {
+"examples": [
+{
+"q": {
+"en": "The M+1 peak is 7.7% of M. How many carbons?",
+"hi": "M+1 peak, M का 7.7% है। कितने carbons?"
+},
+"steps": [
+{
+"en": "Each C contributes about 1.1% (¹³C).",
+"hi": "हर C लगभग 1.1% (¹³C) देता है।"
+},
+{
+"en": "7.7 / 1.1 = 7.",
+"hi": "7.7 / 1.1 = 7।"
+},
+{
+"en": "About 7 carbons (e.g. toluene, C₇H₈).",
+"hi": "लगभग 7 carbons (जैसे toluene, C₇H₈)।"
+}
+],
+"a": {
+"en": "7 C.",
+"hi": "7 C।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict the M+1 intensity for C₁₀H₈ (naphthalene).",
+"hi": "C₁₀H₈ (naphthalene) के लिए M+1 तीव्रता बताइए।"
+},
+"steps": [
+{
+"en": "10 × 1.1% = 11%.",
+"hi": "10 × 1.1% = 11%।"
+},
+{
+"en": "H contributes very little (0.015% each).",
+"hi": "H बहुत कम देता है (हर एक 0.015%)।"
+},
+{
+"en": "About 11% of M.",
+"hi": "M का लगभग 11%।"
+}
+],
+"a": {
+"en": "≈ 11%",
+"hi": "≈ 11%"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do large molecules (C₁₀₀) show an M+1 peak larger than M?",
+"hi": "बड़े molecules (C₁₀₀) में M+1 peak, M से बड़ा क्यों?"
+},
+"steps": [
+{
+"en": "100 × 1.1% = 110%.",
+"hi": "100 × 1.1% = 110%।"
+},
+{
+"en": "Most molecules contain at least one ¹³C.",
+"hi": "ज़्यादातर molecules में कम से कम एक ¹³C।"
+},
+{
+"en": "So the all-¹²C peak is not the tallest.",
+"hi": "इसलिए सारा-¹²C peak सबसे ऊँचा नहीं।"
+}
+],
+"a": {
+"en": "Most contain ¹³C.",
+"hi": "ज़्यादातर में ¹³C।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Chlorobenzene shows m/z 112 and 114. Ratio?",
+"hi": "Chlorobenzene, m/z 112 और 114 दिखाता है। Ratio?"
+},
+"steps": [
+{
+"en": "³⁵Cl : ³⁷Cl ≈ 3 : 1.",
+"hi": "³⁵Cl : ³⁷Cl ≈ 3 : 1।"
+},
+{
+"en": "M (³⁵Cl) at 112, M+2 (³⁷Cl) at 114.",
+"hi": "M (³⁵Cl) 112 पर, M+2 (³⁷Cl) 114 पर।"
+},
+{
+"en": "3 : 1.",
+"hi": "3 : 1।"
+}
+],
+"a": {
+"en": "3 : 1.",
+"hi": "3 : 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bromobenzene shows m/z 156 and 158. Ratio?",
+"hi": "Bromobenzene, m/z 156 और 158 दिखाता है। Ratio?"
+},
+"steps": [
+{
+"en": "⁷⁹Br : ⁸¹Br ≈ 1 : 1.",
+"hi": "⁷⁹Br : ⁸¹Br ≈ 1 : 1।"
+},
+{
+"en": "M and M+2 are almost equal.",
+"hi": "M और M+2 लगभग बराबर।"
+},
+{
+"en": "1 : 1.",
+"hi": "1 : 1।"
+}
+],
+"a": {
+"en": "1 : 1.",
+"hi": "1 : 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An M+2 peak of 4.5% with no Cl or Br pattern suggests what?",
+"hi": "Cl या Br pattern के बिना 4.5% का M+2 peak क्या बताता है?"
+},
+"steps": [
+{
+"en": "³⁴S is about 4.4% of ³²S.",
+"hi": "³⁴S, ³²S का लगभग 4.4% है।"
+},
+{
+"en": "One sulfur atom fits.",
+"hi": "एक sulfur atom फ़िट है।"
+},
+{
+"en": "A thiol, sulfide or thiophene.",
+"hi": "Thiol, sulfide या thiophene।"
+}
+],
+"a": {
+"en": "One S.",
+"hi": "एक S।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict the M : M+2 : M+4 pattern for CH₂Cl₂.",
+"hi": "CH₂Cl₂ के लिए M : M+2 : M+4 pattern बताइए।"
+},
+"steps": [
+{
+"en": "Expand (3 + 1)² = 9 + 6 + 1.",
+"hi": "(3 + 1)² फैलाइए = 9 + 6 + 1।"
+},
+{
+"en": "m/z 84, 86, 88.",
+"hi": "m/z 84, 86, 88।"
+},
+{
+"en": "9 : 6 : 1.",
+"hi": "9 : 6 : 1।"
+}
+],
+"a": {
+"en": "9 : 6 : 1.",
+"hi": "9 : 6 : 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict the pattern for CH₂Br₂.",
+"hi": "CH₂Br₂ के लिए pattern बताइए।"
+},
+"steps": [
+{
+"en": "Expand (1 + 1)² = 1 + 2 + 1.",
+"hi": "(1 + 1)² = 1 + 2 + 1 फैलाइए।"
+},
+{
+"en": "m/z 172, 174, 176.",
+"hi": "m/z 172, 174, 176।"
+},
+{
+"en": "1 : 2 : 1.",
+"hi": "1 : 2 : 1।"
+}
+],
+"a": {
+"en": "1 : 2 : 1.",
+"hi": "1 : 2 : 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict the pattern for a compound with one Cl and one Br.",
+"hi": "एक Cl और एक Br वाले compound के लिए pattern बताइए।"
+},
+"steps": [
+{
+"en": "(3 + 1)(1 + 1) = 3 + 4 + 1.",
+"hi": "(3 + 1)(1 + 1) = 3 + 4 + 1।"
+},
+{
+"en": "M : M+2 : M+4.",
+"hi": "M : M+2 : M+4।"
+},
+{
+"en": "3 : 4 : 1.",
+"hi": "3 : 4 : 1।"
+}
+],
+"a": {
+"en": "3 : 4 : 1.",
+"hi": "3 : 4 : 1।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A molecular-ion cluster appears at m/z 146, 148 and 150 in the ratio 9 : 6 : 1. The compound contains:",
+"hi": "Molecular-ion cluster m/z 146, 148 और 150 पर 9 : 6 : 1 ratio में है। Compound में है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(3 + 1)² = 9 + 6 + 1: two chlorines. (146 = C₆H₄³⁵Cl₂, dichlorobenzene.)",
+"hi": "(3 + 1)² = 9 + 6 + 1: दो chlorines। (146 = C₆H₄³⁵Cl₂, dichlorobenzene।)"
+}
+],
+"why_not": {
+"en": "A gives 1 : 1 (two peaks). B gives ≈ 3 : 4 : 1. D gives 1 : 2 : 1.",
+"hi": "A से 1 : 1 (दो peaks)। B से ≈ 3 : 4 : 1। D से 1 : 2 : 1।"
+},
+"options": [
+{
+"en": "one Br",
+"hi": "एक Br"
+},
+{
+"en": "one Cl and one Br",
+"hi": "एक Cl और एक Br"
+},
+{
+"en": "two Cl",
+"hi": "दो Cl"
+},
+{
+"en": "two Br",
+"hi": "दो Br"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A compound with no N shows M (100%) and M+1 (11.0%). Estimate the number of carbon atoms.",
+"hi": "बिना N वाले compound में M (100%) और M+1 (11.0%) है। Carbon atoms की संख्या का अंदाज़ा लगाइए।"
+},
+"answer": "10",
+"steps": [
+{
+"en": "n ≈ 11.0/1.1 = 10 carbons.",
+"hi": "n ≈ 11.0/1.1 = 10 carbons।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A neutral compound shows M = 90 (100%), M+1 ≈ 5% and M+2 = 4.5%. Which element is most likely present?",
+"hi": "एक neutral compound में M = 90 (100%), M+1 ≈ 5% और M+2 = 4.5% है। कौन-सा element सबसे likely है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³⁴S gives an M+2 of about 4.4% per S, far too small for Cl (≈ 32%) or Br (≈ 98%). M = 90 fits diethyl sulfide, (C₂H₅)₂S; M+1 ≈ 4 × 1.1% + 0.8% (³³S) ≈ 5%.",
+"hi": "³⁴S हर S पर लगभग 4.4% का M+2 देता है, Cl (≈ 32%) या Br (≈ 98%) के लिए बहुत छोटा। M = 90, diethyl sulfide, (C₂H₅)₂S से fit होता है; M+1 ≈ 4 × 1.1% + 0.8% (³³S) ≈ 5%।"
+}
+],
+"why_not": {
+"en": "A and B give much larger M+2 peaks; C (¹⁹F) is monoisotopic.",
+"hi": "A और B बहुत बड़े M+2 peaks देते हैं; C (¹⁹F) monoisotopic है।"
+},
+"options": [
+{
+"en": "chlorine",
+"hi": "chlorine"
+},
+{
+"en": "bromine",
+"hi": "bromine"
+},
+{
+"en": "fluorine",
+"hi": "fluorine"
+},
+{
+"en": "sulfur",
+"hi": "sulfur"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate the M+1 intensity (% of M, nearest whole number) for C₁₀H₁₄ (ignore H).",
+"hi": "C₁₀H₁₄ के लिए M+1 तीव्रता (M का %, निकटतम पूर्णांक) का अनुमान लगाइए (H अनदेखा)।"
+},
+"answer": "11",
+"steps": [
+{
+"en": "10 × 1.1 = 11%.",
+"hi": "10 × 1.1 = 11%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An M:M+2:M+4 ratio of about 51:100:49 indicates:",
+"hi": "लगभग 51:100:49 का M:M+2:M+4 अनुपात दर्शाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two Br (1:2:1).",
+"hi": "दो Br (1:2:1)।"
+}
+],
+"why_not": {
+"en": "B: 9:6:1; C: 3:4:1; A: M+2 ≈ 4%.",
+"hi": "B: 9:6:1; C: 3:4:1; A: M+2 ≈ 4%।"
+},
+"options": [
+{
+"en": "one sulfur atom",
+"hi": "one sulfur atom"
+},
+{
+"en": "two chlorine atoms",
+"hi": "two chlorine atoms"
+},
+{
+"en": "one Br and one Cl",
+"hi": "one Br and one Cl"
+},
+{
+"en": "two bromine atoms",
+"hi": "two bromine atoms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An M : M+2 ratio of 1 : 1 indicates one:",
+"hi": "1 : 1 का M : M+2 ratio किसकी उपस्थिति बताता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Bromine atom.",
+"hi": "Bromine atom।"
+}
+],
+"why_not": {
+"en": "B: 3 : 1. C: 4%. D: no M+2.",
+"hi": "B: 3 : 1। C: 4%। D: कोई M+2 नहीं।"
+},
+"options": [
+{
+"en": "bromine",
+"hi": "bromine"
+},
+{
+"en": "chlorine",
+"hi": "chlorine"
+},
+{
+"en": "sulfur",
+"hi": "sulfur"
+},
+{
+"en": "nitrogen",
+"hi": "nitrogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The M : M+2 : M+4 pattern of CH₂Cl₂ is:",
+"hi": "CH₂Cl₂ का M : M+2 : M+4 pattern है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(3 + 1)² = 9 : 6 : 1.",
+"hi": "(3 + 1)² = 9 : 6 : 1।"
+}
+],
+"why_not": {
+"en": "A: Br₂. B: BrCl. D: no.",
+"hi": "A: Br₂। B: BrCl। D: नहीं।"
+},
+"options": [
+{
+"en": "1 : 2 : 1",
+"hi": "1 : 2 : 1"
+},
+{
+"en": "3 : 4 : 1",
+"hi": "3 : 4 : 1"
+},
+{
+"en": "9 : 6 : 1",
+"hi": "9 : 6 : 1"
+},
+{
+"en": "1 : 1 : 1",
+"hi": "1 : 1 : 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An M+1 peak of 5.5% of M suggests how many carbons?",
+"hi": "M का 5.5% M+1 peak कितने carbons बताता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "5.5/1.1 = 5.",
+"hi": "5.5/1.1 = 5।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic errors.",
+"hi": "A, C, D: गणना की गलतियाँ।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "11",
+"hi": "11"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Most elements have more than one stable isotope, and a mass spectrometer separates them. The peaks at M+1, M+2 and so on beside the molecular ion are therefore not impurities: they are molecules containing a heavier isotope, and their heights follow directly from natural abundances.",
+"hi": "ज़्यादातर elements के एक से ज़्यादा stable isotopes होते हैं, और mass spectrometer उन्हें अलग करता है। इसलिए molecular ion के बगल M+1, M+2 वगैरह के peaks impurities नहीं हैं: ये heavier isotope वाले molecules हैं, और इनकी heights सीधे natural abundances से तय होती हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Counting carbons from M+1",
+"hi": "M+1 से carbons गिनना"
+},
+"paras": [
+{
+"en": "Each carbon atom independently has a 1.1% chance of being ¹³C. A molecule with n carbons therefore has (to a good approximation) an M+1 peak of 1.1n% of M. Benzene (C₆) shows M+1 ≈ 6.6%; a C₂₀ steroid ≈ 22%. This is only an estimate (nitrogen adds 0.37% each, and weak peaks are hard to measure), but it can rule out formulas that differ by several carbons.",
+"hi": "हर carbon atom के ¹³C होने की independent 1.1% chance है। इसलिए n carbons वाले molecule का M+1 peak (अच्छे approximation में) M का 1.1n% होता है। Benzene (C₆) में M+1 ≈ 6.6%; C₂₀ steroid में ≈ 22%। यह सिर्फ estimate है (हर nitrogen 0.37% जोड़ता है, और weak peaks मापना मुश्किल है), पर कई carbons से अलग formulas को rule out कर सकता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Chlorine, bromine and sulfur",
+"hi": "Chlorine, bromine और sulfur"
+},
+"paras": [
+{
+"en": "Chlorine and bromine are easy to spot because their heavy isotope is two units heavier and abundant. One Cl gives M and M+2 in about 3 : 1; one Br about 1 : 1. With more than one halogen the pattern follows the binomial expansion, (a + b)ⁿ. Two Cl: (3 + 1)² = 9 : 6 : 1 at M, M+2, M+4. Two Br: 1 : 2 : 1. One Cl and one Br: about 3 : 4 : 1. Sulfur gives a small but characteristic M+2 of about 4.4% per S, larger than the ¹⁸O contribution.",
+"hi": "Chlorine और bromine आसानी से पहचाने जाते हैं क्योंकि उनका heavy isotope दो units भारी और abundant है। एक Cl से M और M+2 लगभग 3 : 1; एक Br से लगभग 1 : 1। एक से ज़्यादा halogen होने पर pattern binomial expansion, (a + b)ⁿ, follow करता है। दो Cl: (3 + 1)² = 9 : 6 : 1, M, M+2, M+4 पर। दो Br: 1 : 2 : 1। एक Cl और एक Br: लगभग 3 : 4 : 1। Sulfur हर S पर लगभग 4.4% का छोटा पर characteristic M+2 देता है, ¹⁸O के contribution से बड़ा।"
+},
+{
+"en": "The M+1 and M+2 intensities can be estimated quickly for a formula CₓHᵧNᵤOᵥ: M+1 (% of M) ≈ 1.1x + 0.016y + 0.38u, and M+2 ≈ (1.1x)²/200 + 0.20v. Ethane, for example, has M+1 = 2 × 1.1 + 6 × 0.016 ≈ 2.3%. These numbers distinguish formulas of the same nominal mass: propene, C₃H₆ (M = 42), has M+1 ≈ 3.4%, whereas diazomethane, CH₂N₂, has M+1 ≈ 1.9%. The method works only when M⁺• is reasonably strong and free of [M+H]⁺ from self-protonation. Sulfur (³⁴S, 4.4%) and silicon (²⁹Si 5.1%, ³⁰Si 3.4%) add characteristic M+2 contributions, while F, P and I are monoisotopic and give no isotope peaks.",
+"hi": "Formula CₓHᵧNᵤOᵥ के लिए M+1 और M+2 तीव्रताओं का जल्दी अनुमान लगाया जा सकता है: M+1 (M का %) ≈ 1.1x + 0.016y + 0.38u, और M+2 ≈ (1.1x)²/200 + 0.20v। उदाहरण के लिए ethane का M+1 = 2 × 1.1 + 6 × 0.016 ≈ 2.3% है। ये संख्याएँ समान nominal mass वाले formulas में भेद करती हैं: propene, C₃H₆ (M = 42), का M+1 ≈ 3.4% है, जबकि diazomethane, CH₂N₂, का M+1 ≈ 1.9%। तरीका तभी काम करता है जब M⁺• उचित रूप से मज़बूत हो और self-protonation से [M+H]⁺ से मुक्त हो। Sulfur (³⁴S, 4.4%) और silicon (²⁹Si 5.1%, ³⁰Si 3.4%), विशिष्ट M+2 योगदान जोड़ते हैं, जबकि F, P और I, monoisotopic हैं और कोई isotope peaks नहीं देते।"
+}
+],
+"fig": "m04_isotopes",
+"key": null,
+"figs": [
+"m04_isotopes",
+"k04_halogen_clusters"
+]
+}
+]
+},
+"SPC-01-06": {
+"examples": [
+{
+"q": {
+"en": "HRMS gives m/z 58.0419. Is it C₃H₆O or C₄H₁₀?",
+"hi": "HRMS, m/z 58.0419 देता है। यह C₃H₆O है या C₄H₁₀?"
+},
+"steps": [
+{
+"en": "C₃H₆O = 3(12.0000) + 6(1.0078) + 15.9949 = 58.0419.",
+"hi": "C₃H₆O = 3(12.0000) + 6(1.0078) + 15.9949 = 58.0419।"
+},
+{
+"en": "C₄H₁₀ = 58.0783.",
+"hi": "C₄H₁₀ = 58.0783।"
+},
+{
+"en": "C₃H₆O (e.g. acetone).",
+"hi": "C₃H₆O (जैसे acetone)।"
+}
+],
+"a": {
+"en": "C₃H₆O.",
+"hi": "C₃H₆O।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does exact mass distinguish CO, N₂ and C₂H₄ (all nominal 28)?",
+"hi": "Exact mass, CO, N₂ और C₂H₄ (सभी nominal 28) को क्यों अलग करता है?"
+},
+"steps": [
+{
+"en": "Each isotope has a slightly non-integer mass (except ¹²C = 12.0000).",
+"hi": "हर isotope का mass थोड़ा non-integer है (¹²C = 12.0000 को छोड़कर)।"
+},
+{
+"en": "CO 27.9949, N₂ 28.0061, C₂H₄ 28.0313.",
+"hi": "CO 27.9949, N₂ 28.0061, C₂H₄ 28.0313।"
+},
+{
+"en": "Four decimals separate them.",
+"hi": "चार decimals इन्हें अलग करते हैं।"
+}
+],
+"a": {
+"en": "Mass defects differ.",
+"hi": "Mass defects अलग हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How close must a measured exact mass be to accept a formula?",
+"hi": "Formula स्वीकार करने के लिए मापा exact mass कितना पास होना चाहिए?"
+},
+"steps": [
+{
+"en": "Usually within 5 ppm.",
+"hi": "आमतौर पर 5 ppm के अंदर।"
+},
+{
+"en": "At m/z 300, 5 ppm = 0.0015.",
+"hi": "m/z 300 पर, 5 ppm = 0.0015।"
+},
+{
+"en": "Also check the isotope pattern and the nitrogen rule.",
+"hi": "Isotope pattern और nitrogen rule भी जाँचिए।"
+}
+],
+"a": {
+"en": "≈ 5 ppm.",
+"hi": "≈ 5 ppm।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Use the Rule of Thirteen for M = 94.",
+"hi": "M = 94 के लिए Rule of Thirteen लगाइए।"
+},
+"steps": [
+{
+"en": "94 / 13 = 7, remainder 3: base formula C₇H₁₀.",
+"hi": "94 / 13 = 7, शेष 3: base formula C₇H₁₀।"
+},
+{
+"en": "U = (n − r + 2)/2 = (7 − 3 + 2)/2 = 3.",
+"hi": "U = (n − r + 2)/2 = (7 − 3 + 2)/2 = 3।"
+},
+{
+"en": "Add O (replace CH₄): C₆H₆O, U = 4 = phenol.",
+"hi": "O जोड़िए (CH₄ हटाइए): C₆H₆O, U = 4 = phenol।"
+}
+],
+"a": {
+"en": "C₆H₆O (phenol).",
+"hi": "C₆H₆O (phenol)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Use the Rule of Thirteen for M = 128.",
+"hi": "M = 128 के लिए Rule of Thirteen लगाइए।"
+},
+"steps": [
+{
+"en": "128 / 13 = 9 r 11: C₉H₂₀, U = 0.",
+"hi": "128 / 13 = 9 r 11: C₉H₂₀, U = 0।"
+},
+{
+"en": "Replace CH₁₂ by C: C₁₀H₈, U = 7.",
+"hi": "CH₁₂ को C से बदलिए: C₁₀H₈, U = 7।"
+},
+{
+"en": "Nonane or naphthalene: the spectrum decides.",
+"hi": "Nonane या naphthalene: spectrum तय करता है।"
+}
+],
+"a": {
+"en": "C₉H₂₀ or C₁₀H₈.",
+"hi": "C₉H₂₀ या C₁₀H₈।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is a nitrogen added in the Rule of Thirteen?",
+"hi": "Rule of Thirteen में nitrogen कैसे जोड़ते हैं?"
+},
+"steps": [
+{
+"en": "N (14) replaces CH₂.",
+"hi": "N (14), CH₂ की जगह लेता है।"
+},
+{
+"en": "U increases by 0.5 for each N.",
+"hi": "हर N के लिए U, 0.5 बढ़ता है।"
+},
+{
+"en": "M = 79: C₆H₇ → C₅H₅N, U = 4 (pyridine).",
+"hi": "M = 79: C₆H₇ → C₅H₅N, U = 4 (pyridine)।"
+}
+],
+"a": {
+"en": "N for CH₂.",
+"hi": "CH₂ की जगह N।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "HRMS gives M⁺• = 98.0732. Which formula fits within 5 ppm? (C₆H₁₀O 98.0732; C₅H₆O₂ 98.0368; C₅H₁₀N₂ 98.0844; C₇H₁₄ 98.1096)",
+"hi": "HRMS से M⁺• = 98.0732। कौन-सा formula 5 ppm के अंदर fit होता है? (C₆H₁₀O 98.0732; C₅H₆O₂ 98.0368; C₅H₁₀N₂ 98.0844; C₇H₁₄ 98.1096)"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C₆H₁₀O: 6 × 12 + 10 × 1.007825 + 15.994915 = 98.0732, error ≈ 0 ppm. The others are 100–400 ppm away.",
+"hi": "C₆H₁₀O: 6 × 12 + 10 × 1.007825 + 15.994915 = 98.0732, error ≈ 0 ppm। बाकी 100–400 ppm दूर हैं।"
+}
+],
+"why_not": {
+"en": "A is −371 ppm, B +114 ppm, C +371 ppm.",
+"hi": "A −371 ppm, B +114 ppm, C +371 ppm।"
+},
+"options": [
+{
+"en": "C₅H₆O₂",
+"hi": "C₅H₆O₂"
+},
+{
+"en": "C₅H₁₀N₂",
+"hi": "C₅H₁₀N₂"
+},
+{
+"en": "C₇H₁₄",
+"hi": "C₇H₁₄"
+},
+{
+"en": "C₆H₁₀O",
+"hi": "C₆H₁₀O"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Calculated m/z 250.1000, measured 250.1010. What is the error in ppm?",
+"hi": "Calculated m/z 250.1000, measured 250.1010। Error ppm में क्या है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "(250.1010 − 250.1000)/250.1000 × 10⁶ = 0.0010/250.1 × 10⁶ ≈ 4.0 ppm: acceptable.",
+"hi": "(250.1010 − 250.1000)/250.1000 × 10⁶ = 0.0010/250.1 × 10⁶ ≈ 4.0 ppm: acceptable।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HRMS can distinguish C₂H₄ from CO even though both have nominal mass 28.\nReason (R): Hydrogen has a positive mass defect (1.00783) while oxygen has a negative one (15.99491).",
+"hi": "Assertion (A): HRMS, C₂H₄ को CO से अलग कर सकता है, जबकि दोनों का nominal mass 28 है।\nReason (R): Hydrogen का mass defect positive (1.00783) और oxygen का negative (15.99491) है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C₂H₄ = 28.0313; CO = 27.9949. The 0.036 Da difference comes from the mass defects of H and O.",
+"hi": "C₂H₄ = 28.0313; CO = 27.9949। 0.036 Da का अंतर H और O के mass defects से आता है।"
+}
+],
+"why_not": {
+"en": "Both are true and R is the cause.",
+"hi": "दोनों सही हैं और R कारण है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "By the Rule of Thirteen, the hydrocarbon base formula for M = 106 is:",
+"hi": "Rule of Thirteen से M = 106 के लिए hydrocarbon base formula है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "106/13 = 8 r 2 → C₈H₁₀ (U = 4).",
+"hi": "106/13 = 8 शेष 2 → C₈H₁₀ (U = 4)।"
+}
+],
+"why_not": {
+"en": "A: impossible; C: mass 104; D: contains O (also 106 but not the base formula).",
+"hi": "A: असंभव; C: mass 104; D: O वाला (106 भी, पर base formula नहीं)।"
+},
+"options": [
+{
+"en": "C₇H₂₂",
+"hi": "C₇H₂₂"
+},
+{
+"en": "C₈H₁₀",
+"hi": "C₈H₁₀"
+},
+{
+"en": "C₈H₈",
+"hi": "C₈H₈"
+},
+{
+"en": "C₇H₆O",
+"hi": "C₇H₆O"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the degree of unsaturation of the base formula for M = 120 from the Rule of Thirteen?",
+"hi": "Rule of Thirteen से M = 120 के base formula का degree of unsaturation क्या है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "120/13 = 9 r 3 → C₉H₁₂, U = (9 − 3 + 2)/2 = 4.",
+"hi": "120/13 = 9 शेष 3 → C₉H₁₂, U = (9 − 3 + 2)/2 = 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An ion with exact mass 58.0419 is:",
+"hi": "58.0419 exact mass वाला ion है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C₃H₆O.",
+"hi": "C₃H₆O।"
+}
+],
+"why_not": {
+"en": "A 58.078, B 58.005, C 58.053.",
+"hi": "A 58.078, B 58.005, C 58.053।"
+},
+"options": [
+{
+"en": "C₄H₁₀",
+"hi": "C₄H₁₀"
+},
+{
+"en": "C₂H₂O₂",
+"hi": "C₂H₂O₂"
+},
+{
+"en": "C₂H₆N₂",
+"hi": "C₂H₆N₂"
+},
+{
+"en": "C₃H₆O",
+"hi": "C₃H₆O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "By the Rule of Thirteen, the base formula for M = 78 is:",
+"hi": "Rule of Thirteen से M = 78 का base formula है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "78/13 = 6 r 0: C₆H₆.",
+"hi": "78/13 = 6 r 0: C₆H₆।"
+}
+],
+"why_not": {
+"en": "B, C, D: miscalculated.",
+"hi": "B, C, D: गलत गणना।"
+},
+"options": [
+{
+"en": "C₆H₆",
+"hi": "C₆H₆"
+},
+{
+"en": "C₆H₁₂",
+"hi": "C₆H₁₂"
+},
+{
+"en": "C₅H₁₈",
+"hi": "C₅H₁₈"
+},
+{
+"en": "C₇H₈",
+"hi": "C₇H₈"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A formula is usually accepted if the measured exact mass agrees within about:",
+"hi": "Formula आमतौर पर स्वीकार होता है अगर मापा exact mass लगभग कितने के अंदर मेल खाए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5 ppm.",
+"hi": "5 ppm।"
+}
+],
+"why_not": {
+"en": "A, B, D: far too loose.",
+"hi": "A, B, D: बहुत ढीला।"
+},
+"options": [
+{
+"en": "0.5 mass units",
+"hi": "0.5 mass units"
+},
+{
+"en": "1%",
+"hi": "1%"
+},
+{
+"en": "5 ppm",
+"hi": "5 ppm"
+},
+{
+"en": "0.1 Da",
+"hi": "0.1 Da"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "By definition ¹²C weighs exactly 12.00000 Da, but no other isotope has an integer mass. ¹H is 1.00783, ¹⁴N 14.00307, ¹⁶O 15.99491, ³⁵Cl 34.96885. The difference between exact and nominal mass is called the mass defect. Hydrogen-rich formulas sit slightly above the integer; oxygen-rich ones slightly below. High-resolution MS (HRMS) measures m/z to four or five decimal places, so formulas with the same nominal mass can be told apart.",
+"hi": "Definition से ¹²C ठीक 12.00000 Da का है, पर किसी और isotope का integer mass नहीं। ¹H 1.00783, ¹⁴N 14.00307, ¹⁶O 15.99491, ³⁵Cl 34.96885। Exact और nominal mass के अंतर को mass defect कहते हैं। Hydrogen-rich formulas integer से थोड़ा ऊपर होते हैं; oxygen-rich थोड़ा नीचे। High-resolution MS (HRMS) m/z को चार या पाँच decimal places तक मापता है, इसलिए same nominal mass वाले formulas अलग पहचाने जा सकते हैं।"
+},
+{
+"en": "Journals accept an HRMS formula when the error is below about 5 ppm (some require 3 ppm). For m/z 300, 5 ppm is only 0.0015 Da. The software lists all formulas within the error window; chemical sense (DBE, nitrogen rule, isotope pattern, what was in the flask) then selects the right one. For ESI ions remember to calculate the mass of the ion actually observed, for example [M+Na]⁺, and to subtract the mass of an electron (0.00055 Da) for cations if high accuracy is needed.",
+"hi": "Journals HRMS formula तब मानते हैं जब error लगभग 5 ppm से कम हो (कुछ 3 ppm माँगते हैं)। m/z 300 के लिए 5 ppm सिर्फ 0.0015 Da है। Software error window के अंदर सभी formulas list करता है; फिर chemical sense (DBE, nitrogen rule, isotope pattern, flask में क्या था) सही वाला चुनता है। ESI ions के लिए असल में observed ion का mass calculate करना याद रखिए, जैसे [M+Na]⁺, और ज़्यादा accuracy चाहिए तो cations के लिए एक electron का mass (0.00055 Da) घटाइए।"
+},
+{
+"en": "Exact masses differ from whole numbers because nuclear binding energy changes the mass of each nucleus (the mass defect). Hydrogen (1.00783) and nitrogen (14.00307) are slightly heavy, oxygen (15.99491) and the halogens slightly light, so ions of the same nominal mass separate in the third or fourth decimal place: at nominal mass 60, C₃H₈O is 60.0575, C₂H₈N₂ 60.0687, C₂H₄O₂ 60.0211 and CH₄N₂O 60.0324. Mass spectrometry determines a molecular mass to about ±0.005%, far better than the classical chemical methods (vapour density, freezing-point depression), which are good only to 0.1–1%.",
+"hi": "Exact masses, पूर्ण संख्याओं से अलग हैं क्योंकि nuclear binding energy, हर nucleus का mass बदलती है (mass defect)। Hydrogen (1.00783) और nitrogen (14.00307) थोड़े भारी हैं, oxygen (15.99491) और halogens थोड़े हल्के, इसलिए समान nominal mass वाले ions तीसरे या चौथे decimal स्थान पर अलग होते हैं: nominal mass 60 पर, C₃H₈O 60.0575, C₂H₈N₂ 60.0687, C₂H₄O₂ 60.0211 और CH₄N₂O 60.0324 हैं। Mass spectrometry, molecular mass को लगभग ±0.005% तक तय करती है, classical chemical तरीकों (vapour density, freezing-point depression) से कहीं बेहतर, जो सिर्फ 0.1–1% तक सही हैं।"
+},
+{
+"en": "When only a nominal mass is available, the Rule of Thirteen generates the candidate formulas systematically. Divide M by 13 (the mass of CH): M/13 = n + r/13, which gives a base hydrocarbon formula CₙHₙ₊ᵣ with U = (n − r + 2)/2 degrees of unsaturation. Heteroatoms are then introduced by exchanging equal masses: O for CH₄ (U increases by 1), N for CH₂ (U increases by ½, and needs an odd number of N for odd M), S for C₂H₈, Cl for C₂H₁₁ and Br for C₆H₇. A negative U means the formula is impossible, and the other spectra (IR, NMR) then choose among the survivors.",
+"hi": "जब सिर्फ nominal mass उपलब्ध हो, Rule of Thirteen व्यवस्थित रूप से संभावित formulas बनाता है। M को 13 (CH का mass) से भाग दीजिए: M/13 = n + r/13, जो U = (n − r + 2)/2 degrees of unsaturation वाला base hydrocarbon formula CₙHₙ₊ᵣ देता है। फिर heteroatoms, समान masses बदलकर डाले जाते हैं: CH₄ के बदले O (U में 1 की वृद्धि), CH₂ के बदले N (U में ½ की वृद्धि, और odd M के लिए odd संख्या में N चाहिए), C₂H₈ के बदले S, C₂H₁₁ के बदले Cl और C₆H₇ के बदले Br। ऋणात्मक U का अर्थ है formula असंभव है, और फिर दूसरे spectra (IR, NMR) बचे हुओं में से चुनते हैं।"
+}
+],
+"fig": "m05_exact_mass",
+"key": null,
+"figs": [
+"m05_exact_mass",
+"k03_rule13"
+]
+}
+]
+},
+"SPC-01-07": {
+"examples": [
+{
+"q": {
+"en": "What drives fragmentation?",
+"hi": "Fragmentation को क्या चलाता है?"
+},
+"steps": [
+{
+"en": "Formation of stable cations (tertiary, benzylic, acylium, oxonium).",
+"hi": "स्थिर cations का बनना (tertiary, benzylic, acylium, oxonium)।"
+},
+{
+"en": "Loss of stable neutrals (H₂O, CO, C₂H₄) or stable radicals.",
+"hi": "स्थिर neutrals (H₂O, CO, C₂H₄) या स्थिर radicals का जाना।"
+},
+{
+"en": "Weak bonds break first.",
+"hi": "कमज़ोर bonds पहले टूटते हैं।"
+}
+],
+"a": {
+"en": "Stable products, weak bonds.",
+"hi": "स्थिर products, कमज़ोर bonds।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "State the even-electron rule.",
+"hi": "Even-electron rule बताइए।"
+},
+"steps": [
+{
+"en": "Even-electron cations usually lose neutral molecules.",
+"hi": "Even-electron cations आमतौर पर neutral molecules खोते हैं।"
+},
+{
+"en": "They rarely lose radicals (that would make a radical cation).",
+"hi": "वे शायद ही radicals खोते हैं (इससे radical cation बनेगा)।"
+},
+{
+"en": "Radical cations can lose either.",
+"hi": "Radical cations, दोनों में से कोई भी खो सकते हैं।"
+}
+],
+"a": {
+"en": "EE⁺ → EE⁺ + neutral.",
+"hi": "EE⁺ → EE⁺ + neutral।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A peak at M − 18 appears. What does it suggest?",
+"hi": "M − 18 पर peak दिखता है। यह क्या बताता है?"
+},
+"steps": [
+{
+"en": "Loss of 18 = H₂O.",
+"hi": "18 का loss = H₂O।"
+},
+{
+"en": "Typical of alcohols.",
+"hi": "Alcohols के लिए आम।"
+},
+{
+"en": "Sometimes of acids and aldehydes.",
+"hi": "कभी-कभी acids और aldehydes के लिए।"
+}
+],
+"a": {
+"en": "Loss of water: alcohol.",
+"hi": "पानी का जाना: alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butanone (M 72): explain m/z 43 and 57.",
+"hi": "Butanone (M 72): m/z 43 और 57 समझाइए।"
+},
+"steps": [
+{
+"en": "α-Cleavage next to C=O gives acylium ions.",
+"hi": "C=O के पास α-cleavage, acylium ions देता है।"
+},
+{
+"en": "Loss of C₂H₅• gives CH₃CO⁺ (43); loss of CH₃• gives C₂H₅CO⁺ (57).",
+"hi": "C₂H₅• के जाने से CH₃CO⁺ (43); CH₃• के जाने से C₂H₅CO⁺ (57)।"
+},
+{
+"en": "43 is the base peak.",
+"hi": "43, base peak है।"
+}
+],
+"a": {
+"en": "Acylium ions 43, 57.",
+"hi": "Acylium ions 43, 57।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is m/z 91 the base peak of toluene?",
+"hi": "Toluene का base peak m/z 91 क्यों है?"
+},
+"steps": [
+{
+"en": "Loss of H• gives the benzyl cation.",
+"hi": "H• के जाने से benzyl cation बनता है।"
+},
+{
+"en": "It rearranges to the aromatic tropylium ion, C₇H₇⁺.",
+"hi": "यह aromatic tropylium ion, C₇H₇⁺ में rearrange होता है।"
+},
+{
+"en": "Very stable, so very abundant.",
+"hi": "बहुत स्थिर, इसलिए बहुत प्रचुर।"
+}
+],
+"a": {
+"en": "Tropylium.",
+"hi": "Tropylium।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does α-cleavage of an amine occur?",
+"hi": "Amine का α-cleavage कहाँ होता है?"
+},
+"steps": [
+{
+"en": "At the C–C bond next to the C–N carbon.",
+"hi": "C–N carbon के पास C–C bond पर।"
+},
+{
+"en": "An iminium ion R₂N⁺=CH₂ forms.",
+"hi": "Iminium ion R₂N⁺=CH₂ बनता है।"
+},
+{
+"en": "The largest alkyl radical is lost preferentially.",
+"hi": "सबसे बड़ा alkyl radical पहले जाता है।"
+}
+],
+"a": {
+"en": "Iminium ion.",
+"hi": "Iminium ion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hexan-2-one gives m/z 58. Explain.",
+"hi": "Hexan-2-one, m/z 58 देता है। समझाइए।"
+},
+"steps": [
+{
+"en": "A γ-H is transferred to the C=O oxygen through a six-membered TS.",
+"hi": "छह-सदस्यीय TS से γ-H, C=O oxygen पर जाता है।"
+},
+{
+"en": "The α,β bond breaks; propene (42) is lost.",
+"hi": "α,β bond टूटता है; propene (42) निकलता है।"
+},
+{
+"en": "Enol radical cation CH₂=C(OH)CH₃⁺•, m/z 58 (100 − 42).",
+"hi": "Enol radical cation CH₂=C(OH)CH₃⁺•, m/z 58 (100 − 42)।"
+}
+],
+"a": {
+"en": "McLafferty: m/z 58.",
+"hi": "McLafferty: m/z 58।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a McLafferty rearrangement need?",
+"hi": "McLafferty rearrangement को क्या चाहिए?"
+},
+"steps": [
+{
+"en": "A C=X group (C=O, C=N, aromatic ring).",
+"hi": "एक C=X group (C=O, C=N, aromatic ring)।"
+},
+{
+"en": "A hydrogen on the γ carbon.",
+"hi": "γ carbon पर hydrogen।"
+},
+{
+"en": "It gives an even-mass radical cation (no N).",
+"hi": "यह even-mass radical cation देता है (N नहीं)।"
+}
+],
+"a": {
+"en": "C=X + γ-H.",
+"hi": "C=X + γ-H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butylbenzene shows m/z 91 and 92. Why 92?",
+"hi": "Butylbenzene, m/z 91 और 92 दिखाता है। 92 क्यों?"
+},
+"steps": [
+{
+"en": "91: benzylic cleavage → tropylium.",
+"hi": "91: benzylic cleavage → tropylium।"
+},
+{
+"en": "92: McLafferty with the ring as the acceptor; propene lost.",
+"hi": "92: ring को acceptor मानकर McLafferty; propene निकलता है।"
+},
+{
+"en": "Even mass: a radical cation.",
+"hi": "Even mass: radical cation।"
+}
+],
+"a": {
+"en": "McLafferty ion 92.",
+"hi": "McLafferty ion 92।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "State Stevenson's rule.",
+"hi": "Stevenson's rule बताइए।"
+},
+"steps": [
+{
+"en": "When a radical cation splits into a cation and a radical,",
+"hi": "जब radical cation, cation और radical में टूटता है,"
+},
+{
+"en": "the charge stays on the fragment with the lower ionisation energy.",
+"hi": "charge, कम ionisation energy वाले fragment पर रहता है।"
+},
+{
+"en": "Usually the more substituted or conjugated piece.",
+"hi": "आमतौर पर ज़्यादा substituted या conjugated टुकड़ा।"
+}
+],
+"a": {
+"en": "Charge on lower-IE fragment.",
+"hi": "कम-IE fragment पर charge।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butan-2-ol shows m/z 45 > 59. Why?",
+"hi": "Butan-2-ol में m/z 45 > 59 क्यों?"
+},
+"steps": [
+{
+"en": "α-Cleavage can lose CH₃• (→ 59) or C₂H₅• (→ 45).",
+"hi": "α-Cleavage, CH₃• (→ 59) या C₂H₅• (→ 45) खो सकता है।"
+},
+{
+"en": "Loss of the larger radical is preferred.",
+"hi": "बड़े radical का जाना पसंद है।"
+},
+{
+"en": "CH₃CH=OH⁺ (45) is the base peak.",
+"hi": "CH₃CH=OH⁺ (45), base peak है।"
+}
+],
+"a": {
+"en": "Larger radical lost.",
+"hi": "बड़ा radical जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare homolytic and heterolytic cleavage in MS.",
+"hi": "MS में homolytic और heterolytic cleavage की तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "Homolytic: one electron moves (fish-hook arrows), e.g. α-cleavage.",
+"hi": "Homolytic: एक electron चलता है (fish-hook arrows), जैसे α-cleavage।"
+},
+{
+"en": "Heterolytic: a pair moves; e.g. R–Br⁺• gives R⁺ and Br• (inductive cleavage).",
+"hi": "Heterolytic: एक pair चलता है; जैसे R–Br⁺• से R⁺ और Br• (inductive cleavage)।"
+},
+{
+"en": "Both can give the same masses; arrows show the electron flow.",
+"hi": "दोनों एक ही masses दे सकते हैं; arrows electron flow दिखाते हैं।"
+}
+],
+"a": {
+"en": "One electron vs a pair.",
+"hi": "एक electron बनाम एक pair।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Ethylbenzene (M = 106) shows its base peak at:",
+"hi": "Ethylbenzene (M = 106) का base peak कहाँ है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Benzylic cleavage loses •CH₃ (106 − 15 = 91), giving C₇H₇⁺, which rearranges to the aromatic tropylium ion.",
+"hi": "Benzylic cleavage •CH₃ खोता है (106 − 15 = 91), C₇H₇⁺ देता है, जो aromatic tropylium ion में rearrange होता है।"
+}
+],
+"why_not": {
+"en": "A (C₆H₅⁺) is minor; C would need loss of H• with no special stability; D (C₂H₅⁺) is a much less stable cation.",
+"hi": "A (C₆H₅⁺) minor है; C के लिए बिना खास stability H• का loss चाहिए; D (C₂H₅⁺) बहुत कम stable cation है।"
+},
+"options": [
+{
+"en": "m/z 77",
+"hi": "m/z 77"
+},
+{
+"en": "m/z 91",
+"hi": "m/z 91"
+},
+{
+"en": "m/z 105",
+"hi": "m/z 105"
+},
+{
+"en": "m/z 29",
+"hi": "m/z 29"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ketone shows a McLafferty rearrangement ion at m/z 58?",
+"hi": "कौन-सा ketone m/z 58 पर McLafferty rearrangement ion दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Hexan-2-one, CH₃CO(CH₂)₃CH₃, has γ-H; transfer to O and Cα–Cβ cleavage lose propene (42) to give CH₂=C(OH)CH₃⁺•, m/z 58 (100 − 42).",
+"hi": "Hexan-2-one, CH₃CO(CH₂)₃CH₃, में γ-H है; O पर transfer और Cα–Cβ cleavage propene (42) खोकर CH₂=C(OH)CH₃⁺•, m/z 58 (100 − 42) देते हैं।"
+}
+],
+"why_not": {
+"en": "Butanone (CH₃COCH₂CH₃) has only α and β carbons; acetophenone has an aromatic ring instead of a chain; pinacolone (CH₃COC(CH₃)₃) has a quaternary α-carbon and β-methyls but no γ-carbon. None has a γ-H.",
+"hi": "Butanone (CH₃COCH₂CH₃) में सिर्फ α और β carbons हैं; acetophenone में chain की जगह aromatic ring है; pinacolone (CH₃COC(CH₃)₃) में quaternary α-carbon और β-methyls हैं पर γ-carbon नहीं। किसी में γ-H नहीं।"
+},
+"options": [
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+},
+{
+"en": "butanone",
+"hi": "butanone"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "3,3-dimethylbutan-2-one",
+"hi": "3,3-dimethylbutan-2-one"
+}
+]
+},
+{
+"type": "mechanism",
+"stem": {
+"en": "Diethylamine (M = 73) shows its base peak at m/z 58. Draw the fragmentation with fish-hook arrows and explain why it dominates.",
+"hi": "Diethylamine (M = 73) का base peak m/z 58 पर है। Fragmentation fish-hook arrows से बनाइए और समझाइए कि यह क्यों dominate करता है।"
+},
+"answer": "EI removes an electron from the N lone pair: CH₃CH₂–N⁺•H–CH₂CH₃. α-Cleavage: the C–C bond next to the carbon attached to N breaks homolytically; one electron pairs with the unpaired electron on N to make a C=N π bond, the other leaves with •CH₃. Product: CH₃CH₂NH⁺=CH₂, m/z 73 − 15 = 58. It dominates because the iminium ion is strongly stabilised (the + is shared by C and N, and every atom has an octet in the C=N⁺ form).",
+"steps": [
+{
+"en": "Radical cation on N (lone pair is the HOMO).",
+"hi": "Radical cation N पर (lone pair HOMO है)।"
+},
+{
+"en": "Three fish-hooks: N• → C–N region (new π); C–C bond → toward N–C (new π); C–C bond → CH₃ (radical leaves).",
+"hi": "तीन fish-hooks: N• → C–N region (नया π); C–C bond → N–C की ओर (नया π); C–C bond → CH₃ (radical निकलता है)।"
+},
+{
+"en": "Iminium ions are very stable even-electron cations, so this path wins (Stevenson's rule).",
+"hi": "Iminium ions बहुत stable even-electron cations हैं, इसलिए यही रास्ता जीतता है (Stevenson's rule)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "According to Stevenson's rule, when a molecular ion breaks into two pieces the positive charge stays on the piece that:",
+"hi": "Stevenson's rule के अनुसार, जब molecular ion दो टुकड़ों में टूटता है तो धनात्मक charge उस टुकड़े पर रहता है जिसकी:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Has the lower ionisation energy.",
+"hi": "Ionisation energy कम हो।"
+}
+],
+"why_not": {
+"en": "A, D: irrelevant; B: opposite.",
+"hi": "A, D: अप्रासंगिक; B: उल्टा।"
+},
+"options": [
+{
+"en": "is heavier",
+"hi": "is heavier"
+},
+{
+"en": "has the higher ionisation energy",
+"hi": "has the higher ionisation energy"
+},
+{
+"en": "has the lower ionisation energy",
+"hi": "has the lower ionisation energy"
+},
+{
+"en": "contains more hydrogen",
+"hi": "contains more hydrogen"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Even-electron fragment ions usually lose neutral molecules rather than radicals.\nReason (R): Losing a radical from an even-electron ion would create a high-energy odd-electron ion.",
+"hi": "Assertion (A): Even-electron fragment ions आम तौर पर radicals के बजाय neutral molecules खोते हैं।\nReason (R): Even-electron ion से radical खोना, ऊँची-energy का odd-electron ion बनाएगा।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (the even-electron rule).",
+"hi": "दोनों सही; R, A को समझाता है (even-electron नियम)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The base peak of butanone is at m/z:",
+"hi": "Butanone का base peak किस m/z पर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CH₃CO⁺, 43.",
+"hi": "CH₃CO⁺, 43।"
+}
+],
+"why_not": {
+"en": "A: M. C: smaller acylium. D: C₂H₅⁺.",
+"hi": "A: M। C: छोटा acylium। D: C₂H₅⁺।"
+},
+"options": [
+{
+"en": "72",
+"hi": "72"
+},
+{
+"en": "43",
+"hi": "43"
+},
+{
+"en": "57",
+"hi": "57"
+},
+{
+"en": "29",
+"hi": "29"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The McLafferty ion of hexan-2-one appears at m/z:",
+"hi": "Hexan-2-one का McLafferty ion किस m/z पर है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "100 − 42 (propene) = 58.",
+"hi": "100 − 42 (propene) = 58।"
+}
+],
+"why_not": {
+"en": "A, B: α-cleavages. C: no.",
+"hi": "A, B: α-cleavages। C: नहीं।"
+},
+"options": [
+{
+"en": "43",
+"hi": "43"
+},
+{
+"en": "85",
+"hi": "85"
+},
+{
+"en": "71",
+"hi": "71"
+},
+{
+"en": "58",
+"hi": "58"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-2-ol gives m/z 45 more strongly than 59 because:",
+"hi": "Butan-2-ol, m/z 45 को 59 से ज़्यादा क्यों देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The larger ethyl radical is lost preferentially.",
+"hi": "बड़ा ethyl radical पहले जाता है।"
+}
+],
+"why_not": {
+"en": "B: opposite. C, D: no.",
+"hi": "B: उलटा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "loss of the larger radical is favoured",
+"hi": "loss of the larger radical is favoured"
+},
+{
+"en": "methyl is lost faster",
+"hi": "methyl is lost faster"
+},
+{
+"en": "45 is the molecular ion",
+"hi": "45 is the molecular ion"
+},
+{
+"en": "water loss",
+"hi": "water loss"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An EI molecular ion has much more energy than it needs, so it breaks. Each fragmentation splits it into an ion and a neutral (a radical or a molecule). The pattern of fragments is not random: like any reaction, fragmentation follows the formation of the most stable products. A few rules explain most of what you see.",
+"hi": "EI molecular ion के पास ज़रूरत से बहुत ज़्यादा energy होती है, इसलिए वह टूटता है। हर fragmentation उसे एक ion और एक neutral (radical या molecule) में बाँटता है। Fragments का pattern random नहीं: किसी भी reaction की तरह fragmentation सबसे stable products बनने की ओर चलता है। कुछ rules ज़्यादातर चीज़ें explain करते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "α-Cleavage at heteroatoms",
+"hi": "Heteroatoms पर α-cleavage"
+},
+"paras": [
+{
+"en": "When the electron was removed from a lone pair on O or N, the radical cation is centred on that atom. The bond to the next carbon (the α-bond) then breaks homolytically: one electron pairs with the unpaired electron on the heteroatom to form a new π bond, the other leaves with the departing alkyl radical. Fish-hook (single-headed) arrows show these one-electron movements. Ketones give acylium ions R–C≡O⁺, amines give iminium ions R₂N⁺=CH₂, and alcohols and ethers give oxonium ions R–O⁺=CH₂.",
+"hi": "जब electron O या N के lone pair से निकला हो, तो radical cation उसी atom पर केंद्रित होता है। फिर अगले carbon से bond (α-bond) homolytically टूटता है: एक electron heteroatom के unpaired electron से जुड़कर नया π bond बनाता है, दूसरा जाने वाले alkyl radical के साथ चला जाता है। Fish-hook (single-headed) arrows ये one-electron movements दिखाते हैं। Ketones से acylium ions R–C≡O⁺, amines से iminium ions R₂N⁺=CH₂, और alcohols व ethers से oxonium ions R–O⁺=CH₂ बनते हैं।"
+},
+{
+"en": "Amines show this most strongly: the iminium ion is often the base peak. Primary amines RCH₂NH₂ give m/z 30 (CH₂=NH₂⁺); primary alcohols RCH₂OH give m/z 31 (CH₂=OH⁺), and alcohols also readily lose water (M − 18), so their M⁺• is often missing.",
+"hi": "Amines में यह सबसे strong है: iminium ion अक्सर base peak होता है। Primary amines RCH₂NH₂, m/z 30 (CH₂=NH₂⁺) देते हैं; primary alcohols RCH₂OH, m/z 31 (CH₂=OH⁺) देते हैं, और alcohols आसानी से water भी खोते हैं (M − 18), इसलिए उनका M⁺• अक्सर गायब होता है।"
+}
+],
+"fig": "m06_alpha_cleavage",
+"key": null,
+"figs": [
+"m06_alpha_cleavage"
+]
+},
+{
+"heading": {
+"en": "Benzylic and allylic cleavage",
+"hi": "Benzylic और allylic cleavage"
+},
+"paras": [
+{
+"en": "Bonds that release a benzylic or allylic cation break easily. Alkylbenzenes almost always show m/z 91. The benzyl cation C₆H₅CH₂⁺ rearranges to the seven-membered tropylium ion, C₇H₇⁺, which is aromatic (6 π electrons over 7 carbons, as in ORG-03) and very stable. It loses acetylene to give m/z 65. Benzoyl compounds give PhC≡O⁺ at 105, which loses CO to give C₆H₅⁺ at 77.",
+"hi": "Benzylic या allylic cation छोड़ने वाले bonds आसानी से टूटते हैं। Alkylbenzenes लगभग हमेशा m/z 91 दिखाते हैं। Benzyl cation C₆H₅CH₂⁺ सात-membered tropylium ion, C₇H₇⁺, में rearrange होता है, जो aromatic (7 carbons पर 6 π electrons, ORG-03 जैसा) और बहुत stable है। यह acetylene खोकर m/z 65 देता है। Benzoyl compounds 105 पर PhC≡O⁺ देते हैं, जो CO खोकर 77 पर C₆H₅⁺ देता है।"
+}
+],
+"fig": "m07_tropylium",
+"key": null,
+"figs": [
+"m07_tropylium"
+]
+},
+{
+"heading": {
+"en": "The McLafferty rearrangement",
+"hi": "McLafferty rearrangement"
+},
+"paras": [
+{
+"en": "Carbonyl compounds with a hydrogen on the γ-carbon (three carbons along from C=O) can transfer that hydrogen to the oxygen through a six-membered cyclic transition state. At the same time the Cα–Cβ bond breaks, releasing a neutral alkene. The ion left behind is an enol radical cation: odd-electron and, for a nitrogen-free compound, of even mass. That even mass is a clue that a rearrangement, not a simple cleavage, has happened.",
+"hi": "जिन carbonyl compounds के γ-carbon (C=O से तीन carbons आगे) पर hydrogen हो, वे उस hydrogen को six-membered cyclic transition state से oxygen पर transfer कर सकते हैं। साथ ही Cα–Cβ bond टूटता है, और एक neutral alkene निकलता है। बचा हुआ ion enol radical cation है: odd-electron और, nitrogen-free compound के लिए, even mass का। वह even mass संकेत है कि simple cleavage नहीं, rearrangement हुआ है।"
+},
+{
+"en": "Straight-chain alkanes give clusters 14 units apart (29, 43, 57, 71…, CₙH₂ₙ₊₁⁺), smoothly decreasing in height. Branching makes cleavage at the branch point dominant because it gives a more substituted cation. Alkyl halides lose X• (or HX); the ions that keep the halogen show its isotope pattern.",
+"hi": "Straight-chain alkanes 14 units के अंतर पर clusters देते हैं (29, 43, 57, 71…, CₙH₂ₙ₊₁⁺), height में धीरे-धीरे घटते हुए। Branching से branch point पर cleavage dominant होता है क्योंकि ज़्यादा substituted cation बनता है। Alkyl halides X• (या HX) खोते हैं; जो ions halogen रखते हैं वे उसका isotope pattern दिखाते हैं।"
+},
+{
+"en": "Fragmentation in the source is unimolecular, because the pressure is too low for collisions, and the most favourable unimolecular paths dominate. Stevenson's rule states that when a bond breaks, the positive charge stays on the fragment with the lower ionisation energy, which in practice means the more stable cation; a corollary is that at a branch point the largest alkyl radical is lost preferentially. Where the electron was lost matters too: electrons in non-bonding orbitals (lone pairs on O, N, S, halogen) are removed most easily, then π electrons, then σ electrons, so the radical-cation site is usually on a heteroatom or a π system, and it directs the cleavage.",
+"hi": "Source में fragmentation, unimolecular है, क्योंकि दबाव टकरावों के लिए बहुत कम है, और सबसे अनुकूल unimolecular रास्ते हावी हैं। Stevenson's rule कहता है कि bond टूटने पर धनात्मक charge, कम ionisation energy वाले fragment पर रहता है, जिसका व्यवहार में अर्थ ज़्यादा stable cation है; उपनियम यह है कि branch बिंदु पर सबसे बड़ा alkyl radical प्राथमिकता से खोया जाता है। Electron कहाँ से खोया गया, यह भी मायने रखता है: non-bonding orbitals (O, N, S, halogen पर lone pairs) के electrons सबसे आसानी से हटते हैं, फिर π electrons, फिर σ electrons, इसलिए radical-cation स्थल आम तौर पर heteroatom या π system पर होता है, और वही cleavage को निर्देशित करता है।"
+},
+{
+"en": "Three bond-breaking modes cover most spectra. In radical-site (α) cleavage, the unpaired electron on a heteroatom pairs with one electron of an adjacent C–C bond, giving an even-electron oxonium, iminium or acylium ion and a radical. In charge-site (inductive) cleavage, an electronegative atom pulls both electrons of its bond, giving a carbocation and a radical (alkyl bromides and iodides lose X•). In rearrangements, two bonds change: hydrogen transfer through a six-membered ring (McLafferty; 1,4-loss of water from alcohols) or a retro-Diels–Alder split of a cyclohexene radical cation into diene⁺• and alkene. Odd-electron ions can lose either a radical or a neutral molecule; even-electron ions normally lose only neutral molecules (H₂O, CO, C₂H₄, HCN), the even-electron rule.",
+"hi": "तीन bond-तोड़ने के ढंग ज़्यादातर spectra को समझाते हैं। Radical-site (α) cleavage में, heteroatom पर unpaired electron, पास के C–C bond के एक electron से जोड़ी बनाता है, even-electron oxonium, iminium या acylium ion और एक radical देते हुए। Charge-site (inductive) cleavage में, electronegative atom अपने bond के दोनों electrons खींचता है, carbocation और radical देते हुए (alkyl bromides और iodides, X• खोते हैं)। Rearrangements में, दो bonds बदलते हैं: छह-सदस्यीय ring से hydrogen transfer (McLafferty; alcohols से पानी का 1,4-नुकसान) या cyclohexene radical cation का diene⁺• और alkene में retro-Diels–Alder विभाजन। Odd-electron ions, radical या neutral molecule दोनों खो सकते हैं; even-electron ions सामान्यतः सिर्फ neutral molecules (H₂O, CO, C₂H₄, HCN) खोते हैं, even-electron नियम।"
+}
+],
+"fig": "m08_mclafferty",
+"key": null,
+"figs": [
+"m08_mclafferty",
+"k05_rules",
+"k06_rda_dehydration"
+]
+}
+]
+},
+"SPC-01-08": {
+"examples": [
+{
+"q": {
+"en": "Outline a strategy for reading an EI spectrum.",
+"hi": "EI spectrum पढ़ने की रणनीति बताइए।"
+},
+"steps": [
+{
+"en": "Find M⁺•; check isotopes (Cl, Br, S, number of C).",
+"hi": "M⁺• ढूँढिए; isotopes जाँचिए (Cl, Br, S, C की संख्या)।"
+},
+{
+"en": "Apply the nitrogen rule; get a formula and DBE.",
+"hi": "Nitrogen rule लगाइए; formula और DBE निकालिए।"
+},
+{
+"en": "Explain losses from M and the key low-mass ions.",
+"hi": "M से losses और मुख्य low-mass ions समझाइए।"
+}
+],
+"a": {
+"en": "M, isotopes, formula, losses.",
+"hi": "M, isotopes, formula, losses।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "M⁺• 120, base peak 105, then 77. Identify.",
+"hi": "M⁺• 120, base peak 105, फिर 77। पहचानिए।"
+},
+"steps": [
+{
+"en": "120 − 105 = 15: loss of CH₃.",
+"hi": "120 − 105 = 15: CH₃ का जाना।"
+},
+{
+"en": "105 = PhCO⁺; 105 − 28 (CO) = 77, Ph⁺.",
+"hi": "105 = PhCO⁺; 105 − 28 (CO) = 77, Ph⁺।"
+},
+{
+"en": "Acetophenone, PhCOCH₃.",
+"hi": "Acetophenone, PhCOCH₃।"
+}
+],
+"a": {
+"en": "Acetophenone.",
+"hi": "Acetophenone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Peaks at m/z 15, 29, 43, 57, 71 in a series. What does it suggest?",
+"hi": "m/z 15, 29, 43, 57, 71 की श्रृंखला। यह क्या बताती है?"
+},
+"steps": [
+{
+"en": "They differ by 14 (CH₂).",
+"hi": "वे 14 (CH₂) से अलग हैं।"
+},
+{
+"en": "CₙH₂ₙ₊₁⁺ alkyl cations.",
+"hi": "CₙH₂ₙ₊₁⁺ alkyl cations।"
+},
+{
+"en": "An alkyl chain (alkane).",
+"hi": "एक alkyl chain (alkane)।"
+}
+],
+"a": {
+"en": "Alkyl series.",
+"hi": "Alkyl श्रृंखला।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When is GC-MS the right choice?",
+"hi": "GC-MS कब सही विकल्प है?"
+},
+"steps": [
+{
+"en": "For volatile, thermally stable compounds.",
+"hi": "Volatile, thermally stable compounds के लिए।"
+},
+{
+"en": "GC separates; EI gives library-searchable spectra.",
+"hi": "GC अलग करता है; EI, library-searchable spectra देता है।"
+},
+{
+"en": "Each peak gets a retention time and a spectrum.",
+"hi": "हर peak को retention time और spectrum मिलता है।"
+}
+],
+"a": {
+"en": "Volatile samples.",
+"hi": "Volatile samples।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When is LC-MS preferred?",
+"hi": "LC-MS कब पसंद है?"
+},
+"steps": [
+{
+"en": "For polar, non-volatile or fragile compounds (drugs, peptides).",
+"hi": "Polar, non-volatile या नाज़ुक compounds (दवाएँ, peptides) के लिए।"
+},
+{
+"en": "HPLC separates; ESI ionises from solution.",
+"hi": "HPLC अलग करता है; ESI, solution से ionise करता है।"
+},
+{
+"en": "Mostly [M+H]⁺, so MS/MS gives structure.",
+"hi": "ज़्यादातर [M+H]⁺, इसलिए MS/MS structure देता है।"
+}
+],
+"a": {
+"en": "Polar, non-volatile samples.",
+"hi": "Polar, non-volatile samples।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can't sugars be run directly by GC-MS?",
+"hi": "Sugars को सीधे GC-MS से क्यों नहीं चलाया जा सकता?"
+},
+"steps": [
+{
+"en": "They are polar and not volatile; they decompose on heating.",
+"hi": "वे polar हैं और volatile नहीं; गर्म करने पर टूटते हैं।"
+},
+{
+"en": "Derivatise first (e.g. silylate the OH groups).",
+"hi": "पहले derivatise कीजिए (जैसे OH groups को silylate)।"
+},
+{
+"en": "Or use LC-MS.",
+"hi": "या LC-MS लीजिए।"
+}
+],
+"a": {
+"en": "Derivatise or use LC-MS.",
+"hi": "Derivatise कीजिए या LC-MS।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a library search work?",
+"hi": "Library search कैसे काम करता है?"
+},
+"steps": [
+{
+"en": "The EI spectrum is compared with hundreds of thousands of reference spectra (e.g. NIST).",
+"hi": "EI spectrum की तुलना लाखों reference spectra (जैसे NIST) से होती है।"
+},
+{
+"en": "A match factor scores the similarity.",
+"hi": "Match factor, समानता का अंक देता है।"
+},
+{
+"en": "High scores suggest an identity.",
+"hi": "ऊँचे अंक, पहचान सुझाते हैं।"
+}
+],
+"a": {
+"en": "Spectrum matching.",
+"hi": "Spectrum matching।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can't a library search distinguish o-, m- and p-xylene reliably?",
+"hi": "Library search, o-, m- और p-xylene को भरोसे से अलग क्यों नहीं कर सकता?"
+},
+"steps": [
+{
+"en": "Isomers often give nearly identical EI spectra.",
+"hi": "Isomers अक्सर लगभग समान EI spectra देते हैं।"
+},
+{
+"en": "All three show 106 and 91.",
+"hi": "तीनों 106 और 91 दिखाते हैं।"
+},
+{
+"en": "Use GC retention times against standards.",
+"hi": "Standards के साथ GC retention times लीजिए।"
+}
+],
+"a": {
+"en": "Isomers look alike.",
+"hi": "Isomers एक जैसे दिखते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A library match fails for a new compound. Why?",
+"hi": "नए compound के लिए library match असफल। क्यों?"
+},
+"steps": [
+{
+"en": "Only compounds already in the library can be matched.",
+"hi": "सिर्फ़ library में मौजूद compounds का match हो सकता है।"
+},
+{
+"en": "A new compound gives only similar structures.",
+"hi": "नया compound सिर्फ़ मिलते-जुलते structures देता है।"
+},
+{
+"en": "Interpret it from first principles with HRMS and NMR.",
+"hi": "HRMS और NMR से मूल सिद्धांतों से समझिए।"
+}
+],
+"a": {
+"en": "Not in the library.",
+"hi": "Library में नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "EI peaks: 156/158 (1 : 1, M⁺•), 77 (100%), 51. The compound is most likely:",
+"hi": "EI peaks: 156/158 (1 : 1, M⁺•), 77 (100%), 51। Compound सबसे likely है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1 : 1 at M/M+2 → one Br. 156 − 79 = 77 (C₆H₅⁺). C₆H₅⁷⁹Br = 156. 51 = 77 − C₂H₂.",
+"hi": "M/M+2 पर 1 : 1 → एक Br। 156 − 79 = 77 (C₆H₅⁺)। C₆H₅⁷⁹Br = 156। 51 = 77 − C₂H₂।"
+}
+],
+"why_not": {
+"en": "A: M 112/114, 3 : 1. C: M 170/172, base peak 91. D: M 204, no M+2.",
+"hi": "A: M 112/114, 3 : 1। C: M 170/172, base peak 91। D: M 204, कोई M+2 नहीं।"
+},
+"options": [
+{
+"en": "chlorobenzene",
+"hi": "chlorobenzene"
+},
+{
+"en": "bromobenzene",
+"hi": "bromobenzene"
+},
+{
+"en": "benzyl bromide",
+"hi": "benzyl bromide"
+},
+{
+"en": "iodobenzene",
+"hi": "iodobenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which technique is best for analysing a polar, non-volatile drug metabolite in urine?",
+"hi": "Urine में polar, non-volatile drug metabolite analyse करने के लिए कौन-सी technique सबसे अच्छी है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "LC separates polar, non-volatile compounds in solution and ESI ionises them gently.",
+"hi": "LC polar, non-volatile compounds को solution में अलग करता है और ESI उन्हें धीरे से ionise करता है।"
+}
+],
+"why_not": {
+"en": "A and B need volatile, thermally stable samples (or derivatisation). D cannot separate a mixture or measure trace levels.",
+"hi": "A और B को volatile, thermally stable samples (या derivatisation) चाहिए। D mixture अलग नहीं कर सकता या trace levels नहीं माप सकता।"
+},
+"options": [
+{
+"en": "GC-MS with EI",
+"hi": "EI के साथ GC-MS"
+},
+{
+"en": "direct-probe EI",
+"hi": "direct-probe EI"
+},
+{
+"en": "LC-MS with ESI",
+"hi": "ESI के साथ LC-MS"
+},
+{
+"en": "IR spectroscopy alone",
+"hi": "सिर्फ IR spectroscopy"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "A neutral C,H,O compound gives EI peaks at m/z 102 (M⁺•, weak), 74 (100%), 59, 43. Identify it.",
+"hi": "एक neutral C,H,O compound EI peaks m/z 102 (M⁺•, weak), 74 (100%), 59, 43 देता है। इसे पहचानिए।"
+},
+"answer": "Methyl butanoate, CH₃CH₂CH₂CO₂CH₃ (C₅H₁₀O₂ = 102). The base peak at 74 is an even-mass ion: the McLafferty product CH₂=C(OH)OCH₃⁺• after transfer of a γ-H and loss of ethene (102 − 28). 59 is ⁺C(=O)OCH₃ (loss of •C₃H₇, α-cleavage); 43 is C₃H₇⁺ (or the propyl part).",
+"steps": [
+{
+"en": "Even-mass fragment 74 from even M 102 → loss of a neutral molecule (28, ethene) → McLafferty; 74 is diagnostic of methyl esters with a γ-H.",
+"hi": "Even M 102 से even-mass fragment 74 → neutral molecule (28, ethene) का loss → McLafferty; 74, γ-H वाले methyl esters की पहचान है।"
+},
+{
+"en": "59 = CO₂CH₃⁺ confirms a methyl ester; the rest of the mass (43) is a propyl chain.",
+"hi": "59 = CO₂CH₃⁺ methyl ester confirm करता है; बाकी mass (43) propyl chain है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A library search gives a 95% match for 1,3-dimethylbenzene. Why might this still need confirmation?",
+"hi": "Library search, 1,3-dimethylbenzene के लिए 95% मेल देता है। इसकी पुष्टि अब भी क्यों चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Positional isomers (1,2- and 1,4-) give nearly identical EI spectra.",
+"hi": "Positional isomers (1,2- और 1,4-) लगभग समान EI spectra देते हैं।"
+}
+],
+"why_not": {
+"en": "A: libraries are 70 eV EI; B: false; D: 70 eV spectra are reproducible.",
+"hi": "A: libraries 70 eV EI हैं; B: गलत; D: 70 eV spectra पुनरुत्पादनीय हैं।"
+},
+"options": [
+{
+"en": "libraries use CI spectra",
+"hi": "libraries use CI spectra"
+},
+{
+"en": "the match index is always 100% for the right compound",
+"hi": "the match index is always 100% for the right compound"
+},
+{
+"en": "isomeric xylenes give nearly identical spectra",
+"hi": "isomeric xylenes give nearly identical spectra"
+},
+{
+"en": "EI spectra depend on the instrument brand",
+"hi": "EI spectra depend on the instrument brand"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "M⁺• 120, base peak 105, and 77: the compound is:",
+"hi": "M⁺• 120, base peak 105, और 77: compound है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Loss of CH₃ then CO: acetophenone.",
+"hi": "CH₃ फिर CO का जाना: acetophenone।"
+}
+],
+"why_not": {
+"en": "A: base 91. B: M 106. D: M 136.",
+"hi": "A: base 91। B: M 106। D: M 136।"
+},
+"options": [
+{
+"en": "propylbenzene",
+"hi": "propylbenzene"
+},
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "methyl benzoate",
+"hi": "methyl benzoate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which technique best suits a polar, non-volatile drug metabolite?",
+"hi": "Polar, non-volatile drug metabolite के लिए कौन सी तकनीक सबसे अच्छी?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "LC-MS with ESI.",
+"hi": "ESI के साथ LC-MS।"
+}
+],
+"why_not": {
+"en": "A: not volatile. C, D: no.",
+"hi": "A: volatile नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "GC-MS with EI",
+"hi": "GC-MS with EI"
+},
+{
+"en": "LC-MS with ESI",
+"hi": "LC-MS with ESI"
+},
+{
+"en": "IR only",
+"hi": "IR only"
+},
+{
+"en": "melting point",
+"hi": "melting point"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A library search alone cannot reliably distinguish:",
+"hi": "सिर्फ़ library search भरोसे से अलग नहीं कर सकता:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Positional isomers like the xylenes.",
+"hi": "Xylenes जैसे positional isomers।"
+}
+],
+"why_not": {
+"en": "A, B, C: different spectra.",
+"hi": "A, B, C: अलग spectra।"
+},
+"options": [
+{
+"en": "benzene from toluene",
+"hi": "benzene from toluene"
+},
+{
+"en": "ethanol from acetone",
+"hi": "ethanol from acetone"
+},
+{
+"en": "chloro- from bromobenzene",
+"hi": "chloro- from bromobenzene"
+},
+{
+"en": "o-, m- and p-xylene",
+"hi": "o-, m- and p-xylene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A series of peaks at m/z 29, 43, 57, 71 indicates:",
+"hi": "m/z 29, 43, 57, 71 पर peaks की श्रृंखला बताती है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Alkyl cations CₙH₂ₙ₊₁⁺.",
+"hi": "Alkyl cations CₙH₂ₙ₊₁⁺।"
+}
+],
+"why_not": {
+"en": "B: 77, 91. C: M+2. D: M−46.",
+"hi": "B: 77, 91। C: M+2। D: M−46।"
+},
+"options": [
+{
+"en": "an alkyl chain",
+"hi": "an alkyl chain"
+},
+{
+"en": "an aromatic ring",
+"hi": "an aromatic ring"
+},
+{
+"en": "a bromine atom",
+"hi": "a bromine atom"
+},
+{
+"en": "a nitro group",
+"hi": "a nitro group"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Interpreting a spectrum is detective work. Use a fixed order so that no clue is missed.",
+"hi": "Spectrum interpret करना detective का काम है। एक fixed order use कीजिए ताकि कोई clue छूटे नहीं।"
+}
+],
+"fig": "m09_spectra",
+"key": null,
+"figs": [
+"m09_spectra"
+]
+},
+{
+"heading": {
+"en": "GC-MS and LC-MS",
+"hi": "GC-MS और LC-MS"
+},
+"paras": [
+{
+"en": "Real samples are usually mixtures. In GC-MS a gas chromatograph separates the volatile components, which enter the EI source one after another; each gives a spectrum that can be matched against a library. GC-MS is the workhorse for flavours, pollutants, drugs of abuse and reaction monitoring. In LC-MS a liquid chromatograph separates polar, large or heat-sensitive molecules and feeds them into an ESI or APCI source; with MS/MS it is the standard method for drug metabolism, clinical testing and proteomics.",
+"hi": "असली samples आमतौर पर mixtures होते हैं। GC-MS में gas chromatograph volatile components को अलग करता है, जो एक के बाद एक EI source में जाते हैं; हर एक spectrum देता है जिसे library से match किया जा सकता है। GC-MS flavours, pollutants, drugs of abuse और reaction monitoring के लिए workhorse है। LC-MS में liquid chromatograph polar, बड़े या heat-sensitive molecules को अलग करके ESI या APCI source में भेजता है; MS/MS के साथ यह drug metabolism, clinical testing और proteomics का standard method है।"
+},
+{
+"en": "Computer libraries now hold standardised 70 eV EI spectra of several hundred thousand compounds. Search algorithms compare the unknown peak by peak and report the best matches with a similarity index; a high score with a sensible retention time is strong evidence, but isomers (especially positional isomers of aromatics and stereoisomers) often give nearly identical spectra, and a compound absent from the library will still return a 'best match'. Library hits should therefore be confirmed against an authentic sample or with other spectra.",
+"hi": "Computer libraries अब कई लाख compounds के मानकीकृत 70 eV EI spectra रखती हैं। Search algorithms, अज्ञात की peak दर peak तुलना करके similarity index के साथ सबसे अच्छे मेल बताते हैं; उचित retention time के साथ ऊँचा score मज़बूत प्रमाण है, पर isomers (विशेषकर aromatics के positional isomers और stereoisomers) अक्सर लगभग समान spectra देते हैं, और library में अनुपस्थित compound भी 'best match' लौटाएगा। इसलिए library मेलों की पुष्टि, प्रामाणिक sample से या दूसरे spectra से करनी चाहिए।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-01-09": {
+"examples": [
+{
+"q": {
+"en": "2-Methylpentane (M 86) has base peak 43. Why?",
+"hi": "2-Methylpentane (M 86) का base peak 43 क्यों है?"
+},
+"steps": [
+{
+"en": "Cleavage occurs at the branch point.",
+"hi": "Cleavage, branch point पर होता है।"
+},
+{
+"en": "Breaking C2–C3 gives (CH₃)₂CH⁺, a secondary cation, m/z 43.",
+"hi": "C2–C3 टूटने से (CH₃)₂CH⁺, secondary cation, m/z 43।"
+},
+{
+"en": "Loss of CH₃ gives 71, also secondary.",
+"hi": "CH₃ के जाने से 71, यह भी secondary।"
+}
+],
+"a": {
+"en": "Branch-point cleavage.",
+"hi": "Branch-point cleavage।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cyclohexene (M 82) gives m/z 54. How?",
+"hi": "Cyclohexene (M 82), m/z 54 देता है। कैसे?"
+},
+"steps": [
+{
+"en": "A retro-Diels–Alder fragmentation.",
+"hi": "Retro-Diels–Alder fragmentation।"
+},
+{
+"en": "Ethene (28) is lost.",
+"hi": "Ethene (28) निकलता है।"
+},
+{
+"en": "Butadiene radical cation, m/z 54.",
+"hi": "Butadiene radical cation, m/z 54।"
+}
+],
+"a": {
+"en": "RDA: −C₂H₄.",
+"hi": "RDA: −C₂H₄।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do alkenes show strong m/z 41?",
+"hi": "Alkenes में तेज़ m/z 41 क्यों?"
+},
+"steps": [
+{
+"en": "Allylic cleavage is favoured.",
+"hi": "Allylic cleavage पसंदीदा है।"
+},
+{
+"en": "It gives the resonance-stabilised allyl cation, C₃H₅⁺.",
+"hi": "यह resonance-stabilised allyl cation, C₃H₅⁺ देता है।"
+},
+{
+"en": "m/z 41.",
+"hi": "m/z 41।"
+}
+],
+"a": {
+"en": "Allyl cation.",
+"hi": "Allyl cation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butan-1-ol (M 74): explain m/z 56 and 31.",
+"hi": "Butan-1-ol (M 74): m/z 56 और 31 समझाइए।"
+},
+"steps": [
+{
+"en": "74 − 18 = 56: loss of water.",
+"hi": "74 − 18 = 56: पानी का जाना।"
+},
+{
+"en": "α-Cleavage gives CH₂=OH⁺, m/z 31 (typical of primary alcohols).",
+"hi": "α-Cleavage, CH₂=OH⁺, m/z 31 देता है (primary alcohols के लिए आम)।"
+},
+{
+"en": "M⁺• is weak.",
+"hi": "M⁺• कमज़ोर है।"
+}
+],
+"a": {
+"en": "M−18 and 31.",
+"hi": "M−18 और 31।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diethyl ether (M 74): explain m/z 59.",
+"hi": "Diethyl ether (M 74): m/z 59 समझाइए।"
+},
+"steps": [
+{
+"en": "α-Cleavage beside oxygen.",
+"hi": "Oxygen के पास α-cleavage।"
+},
+{
+"en": "Loss of CH₃•: CH₃CH₂O⁺=CH₂.",
+"hi": "CH₃• का जाना: CH₃CH₂O⁺=CH₂।"
+},
+{
+"en": "m/z 59 (74 − 15).",
+"hi": "m/z 59 (74 − 15)।"
+}
+],
+"a": {
+"en": "Oxonium ion 59.",
+"hi": "Oxonium ion 59।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Bromobutane: which peaks?",
+"hi": "1-Bromobutane: कौन से peaks?"
+},
+"steps": [
+{
+"en": "M⁺• at 136 and 138, 1 : 1.",
+"hi": "M⁺• 136 और 138 पर, 1 : 1।"
+},
+{
+"en": "Loss of Br•: C₄H₉⁺ at 57.",
+"hi": "Br• का जाना: C₄H₉⁺, 57 पर।"
+},
+{
+"en": "57 has no 1 : 1 partner: Br has left.",
+"hi": "57 का कोई 1 : 1 साथी नहीं: Br जा चुका है।"
+}
+],
+"a": {
+"en": "136/138, 57.",
+"hi": "136/138, 57।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Butan-1-ol gives a prominent peak at m/z 31. It arises from:",
+"hi": "Butan-1-ol, m/z 31 पर प्रमुख peak देता है। यह किससे आता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "α-Cleavage: loss of •C₃H₇ gives CH₂=OH⁺.",
+"hi": "α-Cleavage: •C₃H₇ खोकर CH₂=OH⁺।"
+}
+],
+"why_not": {
+"en": "A: M−18 = 56; C: needs C=O; D: M−17 = 57.",
+"hi": "A: M−18 = 56; C: C=O चाहिए; D: M−17 = 57।"
+},
+"options": [
+{
+"en": "loss of water",
+"hi": "loss of water"
+},
+{
+"en": "α-cleavage giving CH₂=OH⁺",
+"hi": "α-cleavage giving CH₂=OH⁺"
+},
+{
+"en": "McLafferty rearrangement",
+"hi": "McLafferty rearrangement"
+},
+{
+"en": "loss of OH•",
+"hi": "loss of OH•"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A base peak at m/z 91 together with a peak at m/z 65 suggests:",
+"hi": "m/z 91 पर base peak और m/z 65 पर peak, किसका संकेत देते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tropylium C₇H₇⁺ losing C₂H₂.",
+"hi": "Tropylium C₇H₇⁺, C₂H₂ खोते हुए।"
+}
+],
+"why_not": {
+"en": "A: 30; B: 43, 58; C: M/M+2 3:1.",
+"hi": "A: 30; B: 43, 58; C: M/M+2 3:1।"
+},
+"options": [
+{
+"en": "a primary amine",
+"hi": "a primary amine"
+},
+{
+"en": "a methyl ketone",
+"hi": "a methyl ketone"
+},
+{
+"en": "an alkyl chloride",
+"hi": "an alkyl chloride"
+},
+{
+"en": "an alkylbenzene with a benzylic CH₂",
+"hi": "an alkylbenzene with a benzylic CH₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Primary alcohols typically show a strong peak at m/z:",
+"hi": "Primary alcohols में आमतौर पर तेज़ peak किस m/z पर?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CH₂=OH⁺, 31.",
+"hi": "CH₂=OH⁺, 31।"
+}
+],
+"why_not": {
+"en": "A: CHO⁺/C₂H₅⁺. C, D: secondary/tertiary alcohols.",
+"hi": "A: CHO⁺/C₂H₅⁺। C, D: secondary/tertiary alcohols।"
+},
+"options": [
+{
+"en": "29",
+"hi": "29"
+},
+{
+"en": "31",
+"hi": "31"
+},
+{
+"en": "45",
+"hi": "45"
+},
+{
+"en": "59",
+"hi": "59"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene gives a strong m/z 54 by:",
+"hi": "Cyclohexene, तेज़ m/z 54 किससे देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Retro-Diels–Alder loss of ethene.",
+"hi": "Retro-Diels–Alder से ethene का जाना।"
+}
+],
+"why_not": {
+"en": "A: needs C=O. B: no O. D: no heteroatom.",
+"hi": "A: C=O चाहिए। B: O नहीं। D: heteroatom नहीं।"
+},
+"options": [
+{
+"en": "McLafferty rearrangement",
+"hi": "McLafferty rearrangement"
+},
+{
+"en": "loss of water",
+"hi": "loss of water"
+},
+{
+"en": "retro-Diels–Alder",
+"hi": "retro-Diels–Alder"
+},
+{
+"en": "α-cleavage",
+"hi": "α-cleavage"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The base peak of 2-methylpentane is at m/z:",
+"hi": "2-methylpentane का base peak किस m/z पर?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(CH₃)₂CH⁺, 43.",
+"hi": "(CH₃)₂CH⁺, 43।"
+}
+],
+"why_not": {
+"en": "A: M, weak. B, C: smaller.",
+"hi": "A: M, कमज़ोर। B, C: छोटे।"
+},
+"options": [
+{
+"en": "86",
+"hi": "86"
+},
+{
+"en": "71",
+"hi": "71"
+},
+{
+"en": "57",
+"hi": "57"
+},
+{
+"en": "43",
+"hi": "43"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diethyl ether shows a strong peak at m/z 59 due to:",
+"hi": "Diethyl ether, m/z 59 पर तेज़ peak किस कारण दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "α-Cleavage losing CH₃•.",
+"hi": "CH₃• खोने वाला α-cleavage।"
+}
+],
+"why_not": {
+"en": "B: no OH. C: no C=O. D: gives 46.",
+"hi": "B: OH नहीं। C: C=O नहीं। D: 46 देता है।"
+},
+"options": [
+{
+"en": "α-cleavage with loss of CH₃•",
+"hi": "α-cleavage with loss of CH₃•"
+},
+{
+"en": "loss of water",
+"hi": "loss of water"
+},
+{
+"en": "McLafferty rearrangement",
+"hi": "McLafferty rearrangement"
+},
+{
+"en": "loss of ethene",
+"hi": "loss of ethene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1-Bromobutane gives C₄H₉⁺ at m/z:",
+"hi": "1-Bromobutane, C₄H₉⁺ किस m/z पर देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "57.",
+"hi": "57।"
+}
+],
+"why_not": {
+"en": "A: M. B: Br⁺. C: C₃H₅⁺.",
+"hi": "A: M। B: Br⁺। C: C₃H₅⁺।"
+},
+"options": [
+{
+"en": "136",
+"hi": "136"
+},
+{
+"en": "79",
+"hi": "79"
+},
+{
+"en": "41",
+"hi": "41"
+},
+{
+"en": "57",
+"hi": "57"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Strong m/z 41 in an alkene spectrum is due to:",
+"hi": "Alkene spectrum में तेज़ m/z 41 किस कारण?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The allyl cation from allylic cleavage.",
+"hi": "Allylic cleavage से allyl cation।"
+}
+],
+"why_not": {
+"en": "A: 43. C: 91. D: 44, neutral.",
+"hi": "A: 43। C: 91। D: 44, neutral।"
+},
+"options": [
+{
+"en": "the acetyl cation",
+"hi": "the acetyl cation"
+},
+{
+"en": "the allyl cation",
+"hi": "the allyl cation"
+},
+{
+"en": "the tropylium ion",
+"hi": "the tropylium ion"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Alkanes give a weak molecular ion and clusters of peaks 14 units apart (CₙH₂ₙ₊₁⁺ at 29, 43, 57, 71…), with the C₃ and C₄ ions largest and a smooth decrease thereafter for unbranched chains. Branching changes the pattern sharply: cleavage occurs at the branch point, the most substituted cation and the largest radical being favoured, and M⁺• may disappear. Cycloalkanes give relatively strong M⁺• and lose ethene (M−28). Alkenes give a clearer M⁺• and allylic cations CₙH₂ₙ₋₁⁺ (41, 55, 69…), but the double bond migrates easily in the ion, so its position is hard to locate; cyclohexenes undergo the retro-Diels–Alder reaction. Alkylbenzenes give strong M⁺• and the tropylium ion C₇H₇⁺ (m/z 91) by benzylic cleavage, which loses acetylene to give m/z 65; the phenyl cation appears at 77 (and 51), and alkylbenzenes with a γ-hydrogen give a McLafferty-type ion at m/z 92.",
+"hi": "Alkanes, कमज़ोर molecular ion और 14 units के अंतर पर peaks के समूह देते हैं (29, 43, 57, 71… पर CₙH₂ₙ₊₁⁺), C₃ और C₄ ions सबसे बड़े और unbranched chains के लिए उसके बाद सहज घटते हुए। Branching, pattern तेज़ी से बदलता है: cleavage, branch बिंदु पर होता है, सबसे substituted cation और सबसे बड़ा radical पसंद होते हैं, और M⁺• गायब हो सकता है। Cycloalkanes अपेक्षाकृत मज़बूत M⁺• देते हैं और ethene (M−28) खोते हैं। Alkenes स्पष्ट M⁺• और allylic cations CₙH₂ₙ₋₁⁺ (41, 55, 69…) देते हैं, पर ion में double bond आसानी से खिसकता है, इसलिए उसकी स्थिति खोजना कठिन है; cyclohexenes, retro-Diels–Alder reaction करते हैं। Alkylbenzenes, मज़बूत M⁺• और benzylic cleavage से tropylium ion C₇H₇⁺ (m/z 91) देते हैं, जो acetylene खोकर m/z 65 देता है; phenyl cation 77 (और 51) पर दिखता है, और γ-hydrogen वाले alkylbenzenes, m/z 92 पर McLafferty-प्रकार ion देते हैं।"
+},
+{
+"en": "Alcohols show weak molecular ions (absent for tertiary alcohols). Their main fragmentation is α-cleavage, losing the largest alkyl group from the carbinol carbon to give resonance-stabilised oxonium ions: CH₂=OH⁺ (m/z 31) for primary alcohols, RCH=OH⁺ (45, 59…) for secondary and R₂C=OH⁺ for tertiary. Loss of water (M−18), by thermal dehydration or a 1,4-elimination in the ion, grows in importance with chain length, and primary alcohols may then lose ethene as well (M−46). Cyclic alcohols lose H• (M−1), water and give m/z 57 by ring cleavage. Phenols show strong M⁺• and lose CO and HCO• (M−28, M−29). Ethers resemble alcohols: α-cleavage gives oxonium ions (45, 59, 73) and cleavage of the C–O bond gives alkyl cations; aromatic ethers lose the alkyl group and then CO.",
+"hi": "Alcohols कमज़ोर molecular ions दिखाते हैं (tertiary alcohols के लिए अनुपस्थित)। उनका मुख्य fragmentation, α-cleavage है, carbinol carbon से सबसे बड़ा alkyl group खोकर resonance-stabilised oxonium ions देना: primary alcohols के लिए CH₂=OH⁺ (m/z 31), secondary के लिए RCH=OH⁺ (45, 59…) और tertiary के लिए R₂C=OH⁺। पानी का नुकसान (M−18), thermal dehydration या ion में 1,4-elimination से, chain लंबाई के साथ महत्व में बढ़ता है, और primary alcohols फिर ethene भी खो सकते हैं (M−46)। Cyclic alcohols, H• (M−1), पानी खोते हैं और ring cleavage से m/z 57 देते हैं। Phenols मज़बूत M⁺• दिखाते हैं और CO और HCO• खोते हैं (M−28, M−29)। Ethers, alcohols जैसे हैं: α-cleavage, oxonium ions (45, 59, 73) देता है और C–O bond का cleavage, alkyl cations देता है; aromatic ethers, alkyl group फिर CO खोते हैं।"
+},
+{
+"en": "Alkyl halides are recognised first by their isotope patterns (Cl 3:1, Br 1:1 at M and M+2; I gives a lone peak at m/z 127 for I⁺ and a gap of 127 from M). The molecular ion is strongest for iodides and weakest for fluorides and falls with branching. Simple loss of the halogen atom, giving the carbocation, is most important for iodides and bromides (1-bromohexane gives C₆H₁₃⁺ at m/z 85, which loses propene to give 43); loss of HX is most important for fluorides and chlorides (2-chloroheptane shows a strong M−36 peak); and α-cleavage gives halonium-type ions CH₂=X⁺. Long-chain chlorides and bromides also form five-membered cyclic halonium ions (m/z 91/93 for Cl, 135/137 for Br).",
+"hi": "Alkyl halides पहले उनके isotope patterns से पहचाने जाते हैं (M और M+2 पर Cl 3:1, Br 1:1; I, I⁺ के लिए m/z 127 पर अकेला peak और M से 127 का अंतर देता है)। Molecular ion, iodides के लिए सबसे मज़बूत और fluorides के लिए सबसे कमज़ोर है और branching के साथ घटता है। Halogen atom का साधारण नुकसान, carbocation देते हुए, iodides और bromides के लिए सबसे महत्वपूर्ण है (1-bromohexane, m/z 85 पर C₆H₁₃⁺ देता है, जो propene खोकर 43 देता है); HX का नुकसान, fluorides और chlorides के लिए सबसे महत्वपूर्ण है (2-chloroheptane, मज़बूत M−36 peak दिखाता है); और α-cleavage, halonium-प्रकार ions CH₂=X⁺ देता है। लंबी-chain chlorides और bromides, पाँच-सदस्यीय cyclic halonium ions भी बनाते हैं (Cl के लिए m/z 91/93, Br के लिए 135/137)।"
+}
+],
+"fig": "k07_butan2ol",
+"key": {
+"en": "Alkanes: CₙH₂ₙ₊₁⁺ 14 apart, cleave at branches. Alkenes: 41, 55, 69; RDA. Arenes: 91, 65, 77. Alcohols: weak M, M−18, α-cleavage 31/45/59. Ethers: α-cleavage. Halides: isotope pattern, loss of X (Br, I) or HX (F, Cl).",
+"hi": "Alkanes: CₙH₂ₙ₊₁⁺ 14 के अंतर पर, branches पर टूटते हैं। Alkenes: 41, 55, 69; RDA। Arenes: 91, 65, 77। Alcohols: कमज़ोर M, M−18, α-cleavage 31/45/59। Ethers: α-cleavage। Halides: isotope pattern, X (Br, I) या HX (F, Cl) का नुकसान।"
+},
+"figs": [
+"k07_butan2ol"
+]
+}
+]
+},
+"SPC-01-10": {
+"examples": [
+{
+"q": {
+"en": "Methyl butanoate (M 102): explain m/z 74, 71 and 59.",
+"hi": "Methyl butanoate (M 102): m/z 74, 71 और 59 समझाइए।"
+},
+"steps": [
+{
+"en": "74: McLafferty, loss of ethene (102 − 28).",
+"hi": "74: McLafferty, ethene का जाना (102 − 28)।"
+},
+{
+"en": "71: acylium C₃H₇CO⁺ (loss of OCH₃).",
+"hi": "71: acylium C₃H₇CO⁺ (OCH₃ का जाना)।"
+},
+{
+"en": "59: ⁺CO₂CH₃ (loss of propyl).",
+"hi": "59: ⁺CO₂CH₃ (propyl का जाना)।"
+}
+],
+"a": {
+"en": "74, 71, 59.",
+"hi": "74, 71, 59।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Butanoic acid (M 88) gives m/z 60. Why?",
+"hi": "Butanoic acid (M 88), m/z 60 देता है। क्यों?"
+},
+"steps": [
+{
+"en": "γ-H is present.",
+"hi": "γ-H मौजूद है।"
+},
+{
+"en": "McLafferty loses ethene (28).",
+"hi": "McLafferty, ethene (28) खोता है।"
+},
+{
+"en": "CH₂=C(OH)₂⁺•, m/z 60, typical of carboxylic acids.",
+"hi": "CH₂=C(OH)₂⁺•, m/z 60, carboxylic acids के लिए आम।"
+}
+],
+"a": {
+"en": "McLafferty 60.",
+"hi": "McLafferty 60।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do aldehydes often show M − 1 and m/z 29?",
+"hi": "Aldehydes में अक्सर M − 1 और m/z 29 क्यों?"
+},
+"steps": [
+{
+"en": "α-Cleavage loses the aldehyde H•: acylium M − 1.",
+"hi": "α-Cleavage, aldehyde H• खोता है: acylium M − 1।"
+},
+{
+"en": "Cleavage the other way gives HCO⁺, m/z 29.",
+"hi": "दूसरी तरफ़ cleavage, HCO⁺, m/z 29 देता है।"
+},
+{
+"en": "Butanal also shows McLafferty m/z 44.",
+"hi": "Butanal, McLafferty m/z 44 भी दिखाता है।"
+}
+],
+"a": {
+"en": "M−1, 29.",
+"hi": "M−1, 29।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Triethylamine (M 101) has base peak 86. Why?",
+"hi": "Triethylamine (M 101) का base peak 86 क्यों है?"
+},
+"steps": [
+{
+"en": "M is odd: one N.",
+"hi": "M odd: एक N।"
+},
+{
+"en": "α-Cleavage loses CH₃•.",
+"hi": "α-Cleavage, CH₃• खोता है।"
+},
+{
+"en": "Et₂N⁺=CH₂, m/z 86.",
+"hi": "Et₂N⁺=CH₂, m/z 86।"
+}
+],
+"a": {
+"en": "Iminium 86.",
+"hi": "Iminium 86।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nitrobenzene (M 123): explain m/z 77 and 93.",
+"hi": "Nitrobenzene (M 123): m/z 77 और 93 समझाइए।"
+},
+"steps": [
+{
+"en": "Loss of NO₂ (46): Ph⁺, 77.",
+"hi": "NO₂ (46) का जाना: Ph⁺, 77।"
+},
+{
+"en": "Loss of NO (30) after rearrangement: PhO⁺, 93.",
+"hi": "Rearrangement के बाद NO (30) का जाना: PhO⁺, 93।"
+},
+{
+"en": "M − 46 and M − 30 flag a nitro group.",
+"hi": "M − 46 और M − 30, nitro group दिखाते हैं।"
+}
+],
+"a": {
+"en": "M−46, M−30.",
+"hi": "M−46, M−30।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethanethiol (M 62): which features show sulfur?",
+"hi": "Ethanethiol (M 62): कौन से लक्षण sulfur दिखाते हैं?"
+},
+"steps": [
+{
+"en": "M+2 about 4.4% of M (³⁴S).",
+"hi": "M+2, M का लगभग 4.4% (³⁴S)।"
+},
+{
+"en": "α-Cleavage gives CH₂=SH⁺, m/z 47.",
+"hi": "α-Cleavage, CH₂=SH⁺, m/z 47 देता है।"
+},
+{
+"en": "Loss of SH (33) is also seen.",
+"hi": "SH (33) का जाना भी दिखता है।"
+}
+],
+"a": {
+"en": "M+2 4.4%, m/z 47.",
+"hi": "M+2 4.4%, m/z 47।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound gives a McLafferty ion at m/z 74?",
+"hi": "कौन-सा compound, m/z 74 पर McLafferty ion देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Methyl esters with γ-H: CH₂=C(OH)OCH₃⁺•.",
+"hi": "γ-H वाले methyl esters: CH₂=C(OH)OCH₃⁺•।"
+}
+],
+"why_not": {
+"en": "B: 44; A: 58; D: 60.",
+"hi": "B: 44; A: 58; D: 60।"
+},
+"options": [
+{
+"en": "hexan-2-one",
+"hi": "hexan-2-one"
+},
+{
+"en": "butanal",
+"hi": "butanal"
+},
+{
+"en": "methyl butanoate",
+"hi": "methyl butanoate"
+},
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The base peak of most aliphatic amines comes from α-cleavage.\nReason (R): The resulting iminium ion is stabilised by the nitrogen lone pair.",
+"hi": "Assertion (A): ज़्यादातर aliphatic amines का base peak, α-cleavage से आता है।\nReason (R): बना iminium ion, nitrogen lone pair से stabilised है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The McLafferty ion of methyl butanoate appears at m/z:",
+"hi": "Methyl butanoate का McLafferty ion किस m/z पर?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "102 − 28 = 74.",
+"hi": "102 − 28 = 74।"
+}
+],
+"why_not": {
+"en": "A: acylium. B: CO₂Me⁺. D: C₃H₇⁺.",
+"hi": "A: acylium। B: CO₂Me⁺। D: C₃H₇⁺।"
+},
+"options": [
+{
+"en": "71",
+"hi": "71"
+},
+{
+"en": "59",
+"hi": "59"
+},
+{
+"en": "74",
+"hi": "74"
+},
+{
+"en": "43",
+"hi": "43"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The base peak of triethylamine is at m/z:",
+"hi": "Triethylamine का base peak किस m/z पर?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "α-Cleavage: 86.",
+"hi": "α-Cleavage: 86।"
+}
+],
+"why_not": {
+"en": "A: M. B, C: other cleavages.",
+"hi": "A: M। B, C: दूसरे cleavages।"
+},
+"options": [
+{
+"en": "101",
+"hi": "101"
+},
+{
+"en": "72",
+"hi": "72"
+},
+{
+"en": "58",
+"hi": "58"
+},
+{
+"en": "86",
+"hi": "86"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong m/z 60 in a compound with M 88 suggests:",
+"hi": "M 88 वाले compound में तेज़ m/z 60 बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "McLafferty of a carboxylic acid: butanoic acid.",
+"hi": "Carboxylic acid का McLafferty: butanoic acid।"
+}
+],
+"why_not": {
+"en": "B: gives 61/43. C: M 86. D: M 88 but no 60.",
+"hi": "B: 61/43 देता है। C: M 86। D: M 88 पर 60 नहीं।"
+},
+"options": [
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "ethyl acetate",
+"hi": "ethyl acetate"
+},
+{
+"en": "pentan-2-one",
+"hi": "pentan-2-one"
+},
+{
+"en": "2-methylbutan-2-ol",
+"hi": "2-methylbutan-2-ol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Losses of 46 and 30 from M⁺• indicate a:",
+"hi": "M⁺• से 46 और 30 के losses बताते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nitro group (NO₂, NO).",
+"hi": "Nitro group (NO₂, NO)।"
+}
+],
+"why_not": {
+"en": "A: 17, 45. C: 33. D: 27.",
+"hi": "A: 17, 45। C: 33। D: 27।"
+},
+"options": [
+{
+"en": "carboxylic acid",
+"hi": "carboxylic acid"
+},
+{
+"en": "nitro group",
+"hi": "nitro group"
+},
+{
+"en": "thiol",
+"hi": "thiol"
+},
+{
+"en": "nitrile",
+"hi": "nitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An M+2 peak of about 4.4% points to:",
+"hi": "लगभग 4.4% का M+2 peak बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One sulfur atom.",
+"hi": "एक sulfur atom।"
+}
+],
+"why_not": {
+"en": "D: 33%. B: ~100%. C: no M+2.",
+"hi": "D: 33%। B: ~100%। C: कोई M+2 नहीं।"
+},
+"options": [
+{
+"en": "one S",
+"hi": "one S"
+},
+{
+"en": "one Br",
+"hi": "one Br"
+},
+{
+"en": "one N",
+"hi": "one N"
+},
+{
+"en": "one Cl",
+"hi": "one Cl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Aldehydes commonly show a peak at m/z 29 due to:",
+"hi": "Aldehydes में आमतौर पर m/z 29 peak किस कारण?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "HCO⁺.",
+"hi": "HCO⁺।"
+}
+],
+"why_not": {
+"en": "A: possible but not diagnostic. B: 28. D: 31.",
+"hi": "A: संभव पर निर्णायक नहीं। B: 28। D: 31।"
+},
+"options": [
+{
+"en": "C₂H₅⁺ only",
+"hi": "C₂H₅⁺ only"
+},
+{
+"en": "CO⁺•",
+"hi": "CO⁺•"
+},
+{
+"en": "HCO⁺",
+"hi": "HCO⁺"
+},
+{
+"en": "CH₂=OH⁺",
+"hi": "CH₂=OH⁺"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Carbonyl compounds fragment by α-cleavage on either side of the C=O, giving acylium ions R–C≡O⁺, and, when a γ-hydrogen is present, by the McLafferty rearrangement, which gives an odd-electron enol ion of even mass. Aldehydes show M−1 (loss of H•), m/z 29 (HCO⁺) and the McLafferty ion at 44; methyl ketones give CH₃CO⁺ at 43 and the McLafferty ion at 58, and the larger alkyl group is lost preferentially. Carboxylic acids give ⁺COOH (45), M−17 (OH) and McLafferty 60; methyl esters give M−31 (OCH₃), ⁺COOCH₃ (59) and McLafferty 74, and ethyl esters 88. Aromatic acids, esters and ketones give strong M⁺• and ArCO⁺ (benzoyl, m/z 105), which loses CO to Ar⁺ (77) and then acetylene (51). Primary amides give ⁺CONH₂ (44) and the McLafferty ion at 59.",
+"hi": "Carbonyl compounds, C=O के दोनों ओर α-cleavage से टूटते हैं, acylium ions R–C≡O⁺ देते हुए, और γ-hydrogen होने पर McLafferty rearrangement से, जो सम mass का odd-electron enol ion देता है। Aldehydes, M−1 (H• का नुकसान), m/z 29 (HCO⁺) और 44 पर McLafferty ion दिखाते हैं; methyl ketones, 43 पर CH₃CO⁺ और 58 पर McLafferty ion देते हैं, और बड़ा alkyl group प्राथमिकता से खोया जाता है। Carboxylic acids, ⁺COOH (45), M−17 (OH) और McLafferty 60 देते हैं; methyl esters, M−31 (OCH₃), ⁺COOCH₃ (59) और McLafferty 74 देते हैं, और ethyl esters 88। Aromatic acids, esters और ketones, मज़बूत M⁺• और ArCO⁺ (benzoyl, m/z 105) देते हैं, जो CO खोकर Ar⁺ (77) और फिर acetylene (51) देता है। Primary amides, ⁺CONH₂ (44) और 59 पर McLafferty ion देते हैं।"
+},
+{
+"en": "Nitrogen compounds obey the nitrogen rule: one (or an odd number of) N gives an odd molecular mass, and the simple-cleavage fragments that keep the N then have even mass. Aliphatic amines have weak M⁺• but very clean α-cleavage, losing the largest group from the carbon next to N to give an iminium ion that is usually the base peak: CH₂=NH₂⁺ (m/z 30) is characteristic of primary amines with an unbranched α-carbon, and 44, 58, 72 indicate substitution on N or the α-carbon. Nitriles show weak M⁺• but a useful M−1 (RCH=C=N⁺) and a McLafferty ion at 41; aromatic nitriles have strong M⁺• and lose HCN (M−27). Nitroalkanes rarely show M⁺• but give NO⁺ (30) and NO₂⁺ (46); nitroarenes lose NO₂ (M−46) and NO (M−30). Thiols and sulfides behave like alcohols and ethers, but give stronger molecular ions and an M+2 of about 4.4% per sulfur.",
+"hi": "Nitrogen compounds, nitrogen rule मानते हैं: एक (या odd संख्या में) N, odd molecular mass देता है, और N रखने वाले simple-cleavage fragments तब सम mass के होते हैं। Aliphatic amines का M⁺• कमज़ोर पर α-cleavage बहुत साफ़ है, N के बगल वाले carbon से सबसे बड़ा group खोकर iminium ion देते हुए जो आम तौर पर base peak होता है: CH₂=NH₂⁺ (m/z 30), unbranched α-carbon वाले primary amines की विशेषता है, और 44, 58, 72, N या α-carbon पर substitution दर्शाते हैं। Nitriles, कमज़ोर M⁺• पर उपयोगी M−1 (RCH=C=N⁺) और 41 पर McLafferty ion दिखाते हैं; aromatic nitriles का M⁺• मज़बूत है और वे HCN (M−27) खोते हैं। Nitroalkanes शायद ही M⁺• दिखाते हैं पर NO⁺ (30) और NO₂⁺ (46) देते हैं; nitroarenes, NO₂ (M−46) और NO (M−30) खोते हैं। Thiols और sulfides, alcohols और ethers जैसा व्यवहार करते हैं, पर मज़बूत molecular ions और प्रति sulfur लगभग 4.4% का M+2 देते हैं।"
+}
+],
+"fig": "k08_carbonyl_ions",
+"key": {
+"en": "Aldehyde 44, methyl ketone 58, acid 60, methyl ester 74 (McLafferty); acylium 43, 105→77. Amines: odd M, iminium 30/44/58 base. Nitriles M−1, 41. Nitro 30, 46. S: M+2 ≈ 4.4%.",
+"hi": "Aldehyde 44, methyl ketone 58, acid 60, methyl ester 74 (McLafferty); acylium 43, 105→77। Amines: odd M, iminium 30/44/58 base। Nitriles M−1, 41। Nitro 30, 46। S: M+2 ≈ 4.4%।"
+},
+"figs": [
+"k08_carbonyl_ions",
+"k09_classes"
+]
+}
+]
+}
+}
+}
