@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="Processing: from FID to a referenced spectrum" style="font-family:inherit">
+<rect x="30" y="70" width="250" height="80" rx="10" class="fk-band"/>
+<text x="155.0" y="104.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">FID</text>
+<text x="155.0" y="124.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">raw time-domain data</text>
+<line x1="282" y1="110" x2="314" y2="110" class="fk-ink" stroke-width="1.7"/>
+<polygon points="318,110 308,105.5 308,114.5" class="fk-fill"/>
+<rect x="320" y="70" width="250" height="80" rx="10" class="fk-band"/>
+<text x="445.0" y="104.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">window function</text>
+<text x="445.0" y="124.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">exp: S/N ↑; Gauss: resolution ↑</text>
+<line x1="572" y1="110" x2="604" y2="110" class="fk-ink" stroke-width="1.7"/>
+<polygon points="608,110 598,105.5 598,114.5" class="fk-fill"/>
+<rect x="610" y="70" width="250" height="80" rx="10" class="fk-band"/>
+<text x="735.0" y="104.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">zero-filling</text>
+<text x="735.0" y="124.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">more points, smoother lines</text>
+<rect x="30" y="210" width="250" height="80" rx="10" class="fk-band"/>
+<text x="155.0" y="244.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">Fourier transform</text>
+<text x="155.0" y="264.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">time → frequency</text>
+<line x1="282" y1="250" x2="314" y2="250" class="fk-ink" stroke-width="1.7"/>
+<polygon points="318,250 308,245.5 308,254.5" class="fk-fill"/>
+<rect x="320" y="210" width="250" height="80" rx="10" class="fk-band"/>
+<text x="445.0" y="244.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">phase correction</text>
+<text x="445.0" y="264.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">pure absorption lines</text>
+<line x1="572" y1="250" x2="604" y2="250" class="fk-ink" stroke-width="1.7"/>
+<polygon points="608,250 598,245.5 598,254.5" class="fk-fill"/>
+<rect x="610" y="210" width="250" height="80" rx="10" class="fk-band"/>
+<text x="735.0" y="244.0" font-size="13" text-anchor="middle" font-weight="600" class="fk-acc fk-t">baseline + reference</text>
+<text x="735.0" y="264.0" font-size="10.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">flat baseline; TMS = 0 ppm</text>
+<polyline points="780.0,152.0 780.0,180.0 155.0,180.0 155.0,208.0" class="fk-ink" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="155.0,208.0 150.8,200.1 155.0,203.9 159.2,200.1" class="fk-ink-fill"/>
+<rect x="40" y="360" width="820" height="95" rx="10" class="fk-band"/>
+<text x="450.0" y="388.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">exponential multiplication (line broadening, LB ≈ 1 Hz for ¹³C) trades resolution for signal-to-noise</text>
+<text x="450.0" y="412.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">zero-filling once (doubling the points) improves the digital resolution without adding noise</text>
+<text x="450.0" y="436.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">phase errors mix absorption and dispersion: lines look lopsided until zero- and first-order phase are adjusted</text>
+</svg>

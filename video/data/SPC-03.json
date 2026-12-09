@@ -1,0 +1,4980 @@
+{
+"chapter": "SPC-03",
+"topics": {
+"SPC-03-01": {
+"examples": [
+{
+"q": {
+"en": "At 9.4 T ¹H resonates at 400 MHz. Where does ¹³C resonate?",
+"hi": "9.4 T पर ¹H, 400 MHz पर resonate करता है। ¹³C कहाँ?"
+},
+"steps": [
+{
+"en": "ν = γB₀/2π, so ν ∝ γ.",
+"hi": "ν = γB₀/2π, इसलिए ν ∝ γ।"
+},
+{
+"en": "γ(¹³C)/γ(¹H) ≈ 1/3.98.",
+"hi": "γ(¹³C)/γ(¹H) ≈ 1/3.98।"
+},
+{
+"en": "400/3.98 ≈ 100.6 MHz.",
+"hi": "400/3.98 ≈ 100.6 MHz।"
+}
+],
+"a": {
+"en": "≈ 100 MHz",
+"hi": "≈ 100 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which of ¹²C, ¹³C, ¹⁶O, ¹⁹F give NMR signals?",
+"hi": "¹²C, ¹³C, ¹⁶O, ¹⁹F में से कौन NMR signal देते हैं?"
+},
+"steps": [
+{
+"en": "A nucleus needs I ≠ 0.",
+"hi": "Nucleus के लिए I ≠ 0 चाहिए।"
+},
+{
+"en": "Even mass and even atomic number give I = 0: ¹²C, ¹⁶O.",
+"hi": "Even mass और even atomic number, I = 0 देते हैं: ¹²C, ¹⁶O।"
+},
+{
+"en": "¹³C and ¹⁹F have I = ½.",
+"hi": "¹³C और ¹⁹F का I = ½ है।"
+}
+],
+"a": {
+"en": "¹³C and ¹⁹F.",
+"hi": "¹³C और ¹⁹F।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What happens at resonance?",
+"hi": "Resonance पर क्या होता है?"
+},
+"steps": [
+{
+"en": "In B₀ the spin-½ nucleus has two levels, α (lower) and β.",
+"hi": "B₀ में spin-½ nucleus के दो levels हैं, α (नीचे) और β।"
+},
+{
+"en": "ΔE = hγB₀/2π.",
+"hi": "ΔE = hγB₀/2π।"
+},
+{
+"en": "Radiofrequency of exactly this energy flips spins α → β.",
+"hi": "ठीक इसी energy की radiofrequency, spins को α → β पलटती है।"
+}
+],
+"a": {
+"en": "RF matches ΔE.",
+"hi": "RF, ΔE से मेल खाती है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is NMR far less sensitive than IR?",
+"hi": "NMR, IR से बहुत कम sensitive क्यों है?"
+},
+"steps": [
+{
+"en": "ΔE in NMR is tiny (radio waves).",
+"hi": "NMR में ΔE बहुत छोटा है (radio waves)।"
+},
+{
+"en": "α and β are almost equally populated.",
+"hi": "α और β लगभग बराबर भरे हैं।"
+},
+{
+"en": "Only the tiny excess (~1 in 10⁵) gives net signal.",
+"hi": "सिर्फ़ छोटा अतिरिक्त (~10⁵ में 1) net signal देता है।"
+}
+],
+"a": {
+"en": "Tiny population difference.",
+"hi": "बहुत छोटा population अंतर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹³C about 6000 times less sensitive than ¹H?",
+"hi": "¹³C, ¹H से लगभग 6000 गुना कम sensitive क्यों है?"
+},
+"steps": [
+{
+"en": "Natural abundance 1.1%.",
+"hi": "Natural abundance 1.1%।"
+},
+{
+"en": "Lower γ: sensitivity ∝ γ³, (1/4)³ ≈ 1/64.",
+"hi": "कम γ: sensitivity ∝ γ³, (1/4)³ ≈ 1/64।"
+},
+{
+"en": "0.011 × 1/64 ≈ 1/5700.",
+"hi": "0.011 × 1/64 ≈ 1/5700।"
+}
+],
+"a": {
+"en": "Low abundance and low γ.",
+"hi": "कम abundance और कम γ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does a stronger magnet help?",
+"hi": "मज़बूत magnet कैसे मदद करता है?"
+},
+"steps": [
+{
+"en": "ΔE ∝ B₀.",
+"hi": "ΔE ∝ B₀।"
+},
+{
+"en": "Larger population excess and larger signal.",
+"hi": "बड़ा population अतिरिक्त और बड़ा signal।"
+},
+{
+"en": "Shifts in Hz spread out, so overlap falls.",
+"hi": "Hz में shifts फैलते हैं, इसलिए overlap घटता है।"
+}
+],
+"a": {
+"en": "Sensitivity and dispersion.",
+"hi": "Sensitivity और dispersion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many spin states does ²H (I = 1) have?",
+"hi": "²H (I = 1) के कितने spin states हैं?"
+},
+"steps": [
+{
+"en": "Number = 2I + 1.",
+"hi": "संख्या = 2I + 1।"
+},
+{
+"en": "2(1) + 1 = 3.",
+"hi": "2(1) + 1 = 3।"
+},
+{
+"en": "m = +1, 0, −1.",
+"hi": "m = +1, 0, −1।"
+}
+],
+"a": {
+"en": "3",
+"hi": "3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are ¹⁴N signals broad but ¹⁵N sharp?",
+"hi": "¹⁴N signals चौड़े पर ¹⁵N तीखे क्यों?"
+},
+"steps": [
+{
+"en": "¹⁴N has I = 1: a quadrupolar nucleus.",
+"hi": "¹⁴N का I = 1: quadrupolar nucleus।"
+},
+{
+"en": "Its quadrupole relaxes it fast, broadening lines.",
+"hi": "इसका quadrupole इसे तेज़ी से relax करता है, lines चौड़ी करता है।"
+},
+{
+"en": "¹⁵N (I = ½) has no quadrupole.",
+"hi": "¹⁵N (I = ½) में quadrupole नहीं।"
+}
+],
+"a": {
+"en": "Quadrupolar relaxation.",
+"hi": "Quadrupolar relaxation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are spin-½ nuclei preferred?",
+"hi": "Spin-½ nuclei क्यों पसंद हैं?"
+},
+"steps": [
+{
+"en": "Spherical charge: no quadrupole moment.",
+"hi": "गोलाकार charge: quadrupole moment नहीं।"
+},
+{
+"en": "Slow relaxation gives sharp lines.",
+"hi": "धीमा relaxation, तीखी lines देता है।"
+},
+{
+"en": "¹H, ¹³C, ¹⁹F, ³¹P are all spin-½.",
+"hi": "¹H, ¹³C, ¹⁹F, ³¹P सभी spin-½ हैं।"
+}
+],
+"a": {
+"en": "Sharp lines.",
+"hi": "तीखी lines।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus gives no NMR signal?",
+"hi": "कौन-सा nucleus NMR signal नहीं देता?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹⁶O has 8 protons and 8 neutrons (both even), so I = 0: no spin states to flip.",
+"hi": "¹⁶O में 8 protons और 8 neutrons (दोनों even) हैं, इसलिए I = 0: flip करने के लिए spin states नहीं।"
+}
+],
+"why_not": {
+"en": "A, B and D are spin-½ nuclei.",
+"hi": "A, B और D spin-½ nuclei हैं।"
+},
+"options": [
+{
+"en": "¹H",
+"hi": "¹H"
+},
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "¹⁶O",
+"hi": "¹⁶O"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "On a spectrometer where ¹H resonates at 600 MHz, at approximately what frequency (MHz, nearest whole number) does ¹³C resonate? (γ(¹³C)/γ(¹H) = 0.2515)",
+"hi": "जिस spectrometer पर ¹H 600 MHz पर resonate करता है, वहाँ ¹³C लगभग किस frequency (MHz, nearest whole number) पर resonate करता है? (γ(¹³C)/γ(¹H) = 0.2515)"
+},
+"answer": "151",
+"steps": [
+{
+"en": "ν ∝ γ in the same field: 600 × 0.2515 = 150.9 ≈ 151 MHz.",
+"hi": "Same field में ν ∝ γ: 600 × 0.2515 = 150.9 ≈ 151 MHz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Stronger magnets give more sensitive NMR spectra.\nReason (R): The energy gap, and hence the population difference between α and β states, increases with B₀.",
+"hi": "Assertion (A): Strong magnets ज़्यादा sensitive NMR spectra देते हैं।\nReason (R): Energy gap, और इसलिए α और β states के बीच population difference, B₀ के साथ बढ़ता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Signal depends on the excess population in the lower state, which is proportional to ΔE/kT and hence to B₀ (higher frequency also induces more signal).",
+"hi": "Signal, lower state में excess population पर निर्भर है, जो ΔE/kT के और इसलिए B₀ के proportional है (higher frequency भी ज़्यादा signal induce करती है)।"
+}
+],
+"why_not": {
+"en": "R is a correct explanation of A.",
+"hi": "R, A का सही explanation है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many spin states does a ¹⁴N nucleus (I = 1) have in a magnetic field?",
+"hi": "Magnetic field में ¹⁴N nucleus (I = 1) के कितने spin states हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2I + 1 = 3.",
+"hi": "2I + 1 = 3।"
+}
+],
+"why_not": {
+"en": "A: I = 0; B: I = ½; D: I = 3/2.",
+"hi": "A: I = 0; B: I = ½; D: I = 3/2।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹⁴N NMR signals are usually much broader than ¹⁵N signals.\nReason (R): ¹⁴N (I = 1) has an electric quadrupole moment that causes fast relaxation.",
+"hi": "Assertion (A): ¹⁴N NMR signals आम तौर पर ¹⁵N signals से बहुत चौड़े होते हैं।\nReason (R): ¹⁴N (I = 1) में electric quadrupole moment है जो तेज़ relaxation कराता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; fast quadrupolar relaxation broadens the lines.",
+"hi": "दोनों सही; तेज़ quadrupolar relaxation lines चौड़ी करता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using ΔN ≈ N·hν/(2kT), estimate the excess number of ¹H nuclei in the lower state per 10⁶ nuclei at 400 MHz and 298 K (nearest integer).",
+"hi": "ΔN ≈ N·hν/(2kT) से, 400 MHz और 298 K पर प्रति 10⁶ nuclei निचले state में ¹H nuclei की अधिकता अनुमानित कीजिए (निकटतम पूर्णांक)।"
+},
+"answer": "32",
+"steps": [
+{
+"en": "hν/kT = 6.44 × 10⁻⁵; ΔN = 10⁶ × 3.22 × 10⁻⁵ ≈ 32.",
+"hi": "hν/kT = 6.44 × 10⁻⁵; ΔN = 10⁶ × 3.22 × 10⁻⁵ ≈ 32।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The number of spin states of a nucleus with I = 3/2 is:",
+"hi": "I = 3/2 वाले nucleus के spin states की संख्या है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2I + 1 = 4.",
+"hi": "2I + 1 = 4।"
+}
+],
+"why_not": {
+"en": "B: I = 1. C: I = ½. D: no.",
+"hi": "B: I = 1। C: I = ½। D: नहीं।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹³C NMR is much less sensitive than ¹H NMR mainly because of:",
+"hi": "¹³C NMR, ¹H NMR से बहुत कम sensitive मुख्यतः किससे है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1.1% abundance and lower γ.",
+"hi": "1.1% abundance और कम γ।"
+}
+],
+"why_not": {
+"en": "A: same I = ½. B: not quadrupolar. C: helps resolution.",
+"hi": "A: एक जैसा I = ½। B: quadrupolar नहीं। C: resolution में मदद।"
+},
+"options": [
+{
+"en": "its larger spin",
+"hi": "its larger spin"
+},
+{
+"en": "quadrupolar broadening",
+"hi": "quadrupolar broadening"
+},
+{
+"en": "a larger chemical shift range",
+"hi": "a larger chemical shift range"
+},
+{
+"en": "low natural abundance and low γ",
+"hi": "low natural abundance and low γ"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Many nuclei have a property called spin, described by the spin quantum number I. A spinning charged nucleus behaves like a tiny bar magnet with a magnetic moment. Nuclei with I = ½, the most useful for NMR, include ¹H, ¹³C, ¹⁵N, ¹⁹F and ³¹P. Nuclei with an even number of both protons and neutrons, such as ¹²C and ¹⁶O, have I = 0 and are invisible to NMR, which is lucky: otherwise every spectrum would be crowded with signals from the most common isotopes.",
+"hi": "कई nuclei में spin नाम का गुण होता है, जिसे spin quantum number I बताता है। घूमता हुआ charged nucleus magnetic moment वाले छोटे bar magnet की तरह behave करता है। I = ½ वाले nuclei, NMR के लिए सबसे useful, में ¹H, ¹³C, ¹⁵N, ¹⁹F और ³¹P शामिल हैं। जिन nuclei में protons और neutrons दोनों की संख्या even है, जैसे ¹²C और ¹⁶O, उनका I = 0 है और वे NMR के लिए invisible हैं, जो अच्छा है: वरना हर spectrum सबसे आम isotopes के signals से भर जाता।"
+},
+{
+"en": "Outside a magnetic field, the two spin orientations of an I = ½ nucleus have the same energy. In a strong field B₀ they split: the α state (moment aligned with the field) is lower in energy than the β state (opposed). The gap is proportional to the field and to a constant of each nucleus, the gyromagnetic ratio γ. Radiation of exactly the right frequency, in the radio range, flips nuclei from α to β; this absorption is nuclear magnetic resonance.",
+"hi": "Magnetic field के बाहर I = ½ nucleus की दोनों spin orientations की energy same है। Strong field B₀ में ये अलग होती हैं: α state (moment field के साथ aligned) की energy β state (opposed) से कम है। Gap field और हर nucleus के एक constant, gyromagnetic ratio γ, के proportional है। बिल्कुल सही frequency की radiation, radio range में, nuclei को α से β में flip करती है; यही absorption nuclear magnetic resonance है।"
+},
+{
+"en": "Spectrometers are named by their ¹H frequency: a 9.4 T magnet is a '400 MHz' instrument, 14.1 T is '600 MHz'. In the same magnet, ¹³C resonates at about one quarter of the ¹H frequency (100.6 MHz) because its γ is about one quarter as large.",
+"hi": "Spectrometers का नाम उनकी ¹H frequency से होता है: 9.4 T magnet '400 MHz' instrument है, 14.1 T '600 MHz'। Same magnet में ¹³C, ¹H frequency के लगभग एक चौथाई (100.6 MHz) पर resonate करता है क्योंकि उसका γ लगभग एक चौथाई है।"
+}
+],
+"fig": "n01_levels",
+"key": null,
+"figs": [
+"n01_levels"
+]
+},
+{
+"heading": {
+"en": "Why NMR needs strong magnets",
+"hi": "NMR को strong magnets क्यों चाहिए"
+},
+"paras": [
+{
+"en": "The energy gap is tiny, about 0.16 J mol⁻¹ for ¹H at 400 MHz, far smaller than thermal energy (RT ≈ 2.5 kJ mol⁻¹). By the Boltzmann distribution, the α state is only slightly more populated: about 32 extra nuclei per million. Only this small excess gives a net signal. Stronger magnets increase ΔE, the population difference and the signal, which is why research instruments use superconducting magnets of 9–23 T. ¹³C suffers twice over: its γ is four times smaller (sensitivity scales roughly as γ³) and only 1.1% of carbon is ¹³C, so it is about 6000 times less sensitive than ¹H.",
+"hi": "Energy gap बहुत छोटा है, 400 MHz पर ¹H के लिए लगभग 0.16 J mol⁻¹, thermal energy (RT ≈ 2.5 kJ mol⁻¹) से बहुत कम। Boltzmann distribution से α state थोड़ा ही ज़्यादा populated है: लगभग हर million में 32 extra nuclei। सिर्फ यही छोटा excess net signal देता है। Strong magnets ΔE, population difference और signal बढ़ाते हैं, इसीलिए research instruments 9–23 T के superconducting magnets use करते हैं। ¹³C को दो तरफ से नुकसान है: उसका γ चार गुना छोटा है (sensitivity लगभग γ³ के साथ scale होती है) और सिर्फ 1.1% carbon ¹³C है, इसलिए यह ¹H से लगभग 6000 गुना कम sensitive है।"
+},
+{
+"en": "The spin quantum number I fixes how many orientations a nucleus can take in a field: there are 2I + 1 spin states, with magnetic quantum numbers m = +I, I − 1, … , −I. A spin-½ nucleus therefore has two states (+½ and −½), deuterium and ¹⁴N (I = 1) have three, and ³⁵Cl (I = 3/2) has four. A simple rule predicts I: nuclei with even mass number and even atomic number have I = 0; an odd mass number gives a half-integer spin; an even mass number with an odd atomic number gives an integer spin. Nuclei with I > ½ carry an electric quadrupole moment (their charge is not spherically distributed); they relax quickly, so their own signals are broad and they often broaden the signals of neighbouring nuclei, which is why N–H protons frequently appear as broad humps.",
+"hi": "Spin quantum number I तय करता है कि field में nucleus कितनी orientations ले सकता है: 2I + 1 spin states होते हैं, जिनके magnetic quantum numbers m = +I, I − 1, … , −I हैं। इसलिए spin-½ nucleus के दो states (+½ और −½) हैं, deuterium और ¹⁴N (I = 1) के तीन, और ³⁵Cl (I = 3/2) के चार। एक सरल नियम I बताता है: even mass number और even atomic number वाले nuclei का I = 0; odd mass number, half-integer spin देता है; even mass number के साथ odd atomic number, integer spin देता है। I > ½ वाले nuclei में electric quadrupole moment होता है (उनका charge गोलाकार रूप से बँटा नहीं है); वे जल्दी relax होते हैं, इसलिए उनके अपने signals चौड़े होते हैं और वे अक्सर पड़ोसी nuclei के signals भी चौड़े कर देते हैं, इसीलिए N–H protons अक्सर चौड़े उभार के रूप में दिखते हैं।"
+}
+],
+"fig": "k01_spin_states",
+"key": null,
+"figs": [
+"k01_spin_states"
+]
+}
+]
+},
+"SPC-03-02": {
+"examples": [
+{
+"q": {
+"en": "What is an FID?",
+"hi": "FID क्या है?"
+},
+"steps": [
+{
+"en": "A 90° pulse tips the magnetisation into the xy-plane.",
+"hi": "90° pulse, magnetisation को xy-plane में झुकाता है।"
+},
+{
+"en": "It precesses and induces a decaying signal in the coil.",
+"hi": "यह precess होकर coil में घटता signal पैदा करता है।"
+},
+{
+"en": "This free induction decay contains all frequencies at once.",
+"hi": "यह free induction decay, सभी frequencies एक साथ रखता है।"
+}
+],
+"a": {
+"en": "Time-domain signal.",
+"hi": "Time-domain signal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is the spectrum obtained from the FID?",
+"hi": "FID से spectrum कैसे मिलता है?"
+},
+"steps": [
+{
+"en": "The FID is a sum of decaying cosines.",
+"hi": "FID, घटते cosines का जोड़ है।"
+},
+{
+"en": "Fourier transformation separates the frequencies.",
+"hi": "Fourier transformation, frequencies अलग करता है।"
+},
+{
+"en": "Time domain → frequency domain.",
+"hi": "Time domain → frequency domain।"
+}
+],
+"a": {
+"en": "Fourier transform.",
+"hi": "Fourier transform।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "S/N is 10 after 256 scans. How many scans for S/N 30?",
+"hi": "256 scans के बाद S/N 10 है। S/N 30 के लिए कितने scans?"
+},
+"steps": [
+{
+"en": "S/N ∝ √n.",
+"hi": "S/N ∝ √n।"
+},
+{
+"en": "Tripling S/N needs 9× the scans.",
+"hi": "S/N तिगुना करने के लिए 9× scans।"
+},
+{
+"en": "256 × 9 = 2304.",
+"hi": "256 × 9 = 2304।"
+}
+],
+"a": {
+"en": "2304 scans",
+"hi": "2304 scans"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does CDCl₃ give a 1:1:1 triplet at 77.2 ppm in ¹³C?",
+"hi": "¹³C में CDCl₃, 77.2 ppm पर 1:1:1 triplet क्यों देता है?"
+},
+"steps": [
+{
+"en": "The carbon is bonded to one D (I = 1).",
+"hi": "Carbon एक D (I = 1) से जुड़ा है।"
+},
+{
+"en": "2nI + 1 = 3 lines of equal height.",
+"hi": "2nI + 1 = 3 बराबर ऊँचाई की lines।"
+},
+{
+"en": "¹H decoupling does not remove C–D coupling.",
+"hi": "¹H decoupling, C–D coupling नहीं हटाता।"
+}
+],
+"a": {
+"en": "C–D coupling.",
+"hi": "C–D coupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is TMS used as the reference?",
+"hi": "Reference के रूप में TMS क्यों?"
+},
+"steps": [
+{
+"en": "Twelve equivalent H and four equivalent C: one sharp line.",
+"hi": "बारह equivalent H और चार equivalent C: एक तीखी line।"
+},
+{
+"en": "Highly shielded: almost all signals appear downfield.",
+"hi": "बहुत shielded: लगभग सभी signals downfield आते हैं।"
+},
+{
+"en": "Inert and volatile: δ = 0 by definition.",
+"hi": "Inert और volatile: परिभाषा से δ = 0।"
+}
+],
+"a": {
+"en": "One sharp, shielded line.",
+"hi": "एक तीखी, shielded line।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do quaternary carbons need longer delays?",
+"hi": "Quaternary carbons को लंबे delays क्यों चाहिए?"
+},
+"steps": [
+{
+"en": "¹³C relaxes mainly by dipolar interaction with attached H.",
+"hi": "¹³C मुख्यतः जुड़े H के साथ dipolar interaction से relax करता है।"
+},
+{
+"en": "Quaternary C has no attached H: long T₁.",
+"hi": "Quaternary C पर H नहीं: लंबा T₁।"
+},
+{
+"en": "Short delays saturate them and weaken the peaks.",
+"hi": "छोटे delays उन्हें saturate करते हैं, peaks कमज़ोर होते हैं।"
+}
+],
+"a": {
+"en": "Long T₁.",
+"hi": "लंबा T₁।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A ¹³C spectrum after 256 scans has signal-to-noise 10. How many scans are needed (same conditions) to reach 20?",
+"hi": "256 scans के बाद ¹³C spectrum का signal-to-noise 10 है। 20 तक पहुँचने के लिए (same conditions) कितने scans चाहिए?"
+},
+"answer": "1024",
+"steps": [
+{
+"en": "S/N ∝ √n. Doubling S/N needs 4 × the scans: 4 × 256 = 1024.",
+"hi": "S/N ∝ √n। S/N दोगुना करने के लिए 4 × scans: 4 × 256 = 1024।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a ¹³C spectrum recorded in CDCl₃, a 1 : 1 : 1 triplet at 77 ppm is due to:",
+"hi": "CDCl₃ में record किए ¹³C spectrum में 77 ppm पर 1 : 1 : 1 triplet किसका है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One D with I = 1 has three spin states (+1, 0, −1), splitting the CDCl₃ carbon into three equal lines.",
+"hi": "I = 1 वाले एक D की तीन spin states (+1, 0, −1) हैं, जो CDCl₃ carbon को तीन बराबर lines में split करती हैं।"
+}
+],
+"why_not": {
+"en": "A: decoupled ¹³C lines are singlets. B: TMS is at 0. C: water has no carbon.",
+"hi": "A: decoupled ¹³C lines singlets होती हैं। B: TMS 0 पर है। C: water में carbon नहीं।"
+},
+"options": [
+{
+"en": "a CH₂ group of the sample",
+"hi": "sample का CH₂ group"
+},
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "an impurity of water",
+"hi": "water impurity"
+},
+{
+"en": "the solvent carbon coupled to deuterium (I = 1)",
+"hi": "deuterium (I = 1) से coupled solvent carbon"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why do quaternary carbons often need a longer delay between scans?",
+"hi": "Quaternary carbons को अक्सर scans के बीच लंबा delay क्यों चाहिए?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Dipolar relaxation of ¹³C is driven mainly by directly attached ¹H; without H, T₁ can be tens of seconds.",
+"hi": "¹³C का dipolar relaxation मुख्य रूप से सीधे जुड़े ¹H से होता है; H के बिना T₁ दसियों seconds हो सकता है।"
+}
+],
+"why_not": {
+"en": "B, C and D are false.",
+"hi": "B, C और D गलत हैं।"
+},
+"options": [
+{
+"en": "Their T₁ relaxation is slow because they have no attached hydrogens",
+"hi": "इनका T₁ relaxation धीमा है क्योंकि इन पर hydrogens नहीं"
+},
+{
+"en": "They resonate outside the spectral window",
+"hi": "ये spectral window के बाहर resonate करते हैं"
+},
+{
+"en": "They are split by deuterium",
+"hi": "ये deuterium से split होते हैं"
+},
+{
+"en": "They have I = 0",
+"hi": "इनका I = 0 है"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The FID is converted into a spectrum by:",
+"hi": "FID को spectrum में किससे बदलते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fourier transformation.",
+"hi": "Fourier transformation।"
+}
+],
+"why_not": {
+"en": "A, C, D: other steps.",
+"hi": "A, C, D: दूसरे steps।"
+},
+"options": [
+{
+"en": "integration",
+"hi": "integration"
+},
+{
+"en": "Fourier transformation",
+"hi": "Fourier transformation"
+},
+{
+"en": "decoupling",
+"hi": "decoupling"
+},
+{
+"en": "shimming",
+"hi": "shimming"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To double the signal-to-noise ratio, the number of scans must be multiplied by:",
+"hi": "Signal-to-noise दोगुना करने के लिए scans की संख्या किससे गुणा करनी होगी?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "S/N ∝ √n: 2² = 4.",
+"hi": "S/N ∝ √n: 2² = 4।"
+}
+],
+"why_not": {
+"en": "A: gives √2. B: too few. D: too many.",
+"hi": "A: √2 देता है। B: बहुत कम। D: बहुत ज़्यादा।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "√2",
+"hi": "√2"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TMS is used as the NMR reference because it:",
+"hi": "TMS, NMR reference क्यों है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One sharp, highly shielded signal; inert.",
+"hi": "एक तीखा, बहुत shielded signal; inert।"
+}
+],
+"why_not": {
+"en": "B, C, D: irrelevant.",
+"hi": "B, C, D: असंबद्ध।"
+},
+"options": [
+{
+"en": "gives one sharp, highly shielded signal",
+"hi": "gives one sharp, highly shielded signal"
+},
+{
+"en": "is deuterated",
+"hi": "is deuterated"
+},
+{
+"en": "has a large dipole",
+"hi": "has a large dipole"
+},
+{
+"en": "absorbs in the IR",
+"hi": "absorbs in the IR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The CDCl₃ carbon appears in a ¹³C spectrum as a:",
+"hi": "¹³C spectrum में CDCl₃ carbon कैसे दिखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1:1:1 triplet (one D, I = 1).",
+"hi": "1:1:1 triplet (एक D, I = 1)।"
+}
+],
+"why_not": {
+"en": "A: ignores D. B: two spin-½. C: one spin-½.",
+"hi": "A: D अनदेखा। B: दो spin-½। C: एक spin-½।"
+},
+"options": [
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "1:2:1 triplet",
+"hi": "1:2:1 triplet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "1:1:1 triplet",
+"hi": "1:1:1 triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quaternary carbons often give weak ¹³C peaks because they:",
+"hi": "Quaternary carbons अक्सर कमज़ोर ¹³C peaks क्यों देते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Long T₁ and no NOE (no attached H).",
+"hi": "लंबा T₁ और NOE नहीं (जुड़ा H नहीं)।"
+}
+],
+"why_not": {
+"en": "A: ¹³C is spin-½. B: same 1.1%. D: no D.",
+"hi": "A: ¹³C spin-½ है। B: वही 1.1%। D: D नहीं।"
+},
+"options": [
+{
+"en": "are quadrupolar",
+"hi": "are quadrupolar"
+},
+{
+"en": "have low abundance",
+"hi": "have low abundance"
+},
+{
+"en": "relax slowly and lack NOE",
+"hi": "relax slowly and lack NOE"
+},
+{
+"en": "couple to ²H",
+"hi": "couple to ²H"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a magnetic field, nuclear magnetic moments precess around B₀ like spinning tops, at the Larmor frequency. Their sum is a small net magnetisation along B₀. A modern spectrometer applies a short, intense pulse of radio-frequency energy (a few microseconds) that tips this magnetisation away from B₀. Afterwards it precesses in the plane of a detection coil and induces an oscillating voltage that slowly decays as the nuclei return to equilibrium: the free induction decay (FID).",
+"hi": "Magnetic field में nuclear magnetic moments, B₀ के चारों ओर spinning tops की तरह Larmor frequency पर precess करते हैं। इनका जोड़ B₀ के साथ एक छोटा net magnetisation है। Modern spectrometer radio-frequency energy का छोटा, intense pulse (कुछ microseconds) देता है जो इस magnetisation को B₀ से झुका देता है। फिर यह detection coil के plane में precess करता है और एक oscillating voltage बनाता है जो nuclei के equilibrium पर लौटने के साथ धीरे-धीरे घटता है: free induction decay (FID)।"
+},
+{
+"en": "The FID contains every frequency present in the sample at once. A Fourier transform (FT) converts this time-domain signal into a frequency-domain spectrum. Because a whole spectrum is recorded every few seconds, many FIDs can be added; noise adds randomly while signal adds coherently, so signal-to-noise improves as the square root of the number of scans. Four times as many scans doubles the signal-to-noise. This is how weak ¹³C spectra are obtained: typically hundreds to thousands of scans.",
+"hi": "FID में sample की हर frequency एक साथ होती है। Fourier transform (FT) इस time-domain signal को frequency-domain spectrum में बदलता है। हर कुछ seconds में पूरा spectrum record होता है, इसलिए कई FIDs जोड़े जा सकते हैं; noise randomly जुड़ता है जबकि signal coherently, इसलिए signal-to-noise scans की संख्या के square root के साथ सुधरता है। चार गुना scans से signal-to-noise दोगुना। इसी तरह weak ¹³C spectra मिलते हैं: आमतौर पर सैकड़ों से हज़ारों scans।"
+}
+],
+"fig": "n02_ft",
+"key": null,
+"figs": [
+"n02_ft"
+]
+},
+{
+"heading": {
+"en": "Relaxation",
+"hi": "Relaxation"
+},
+"paras": [
+{
+"en": "After the pulse, the spins return to equilibrium. Spin–lattice relaxation (time constant T₁) restores the population difference along B₀; spin–spin relaxation (T₂) destroys the magnetisation in the plane and sets the natural line width (narrow lines need long T₂). For protons T₁ is typically 1–5 s; for quaternary ¹³C nuclei it can be 30 s or more, because relaxation is mostly caused by nearby hydrogens. The time between scans must allow for this.",
+"hi": "Pulse के बाद spins equilibrium पर लौटते हैं। Spin–lattice relaxation (time constant T₁) B₀ के साथ population difference वापस लाता है; spin–spin relaxation (T₂) plane में magnetisation खत्म करता है और natural line width तय करता है (narrow lines के लिए लंबा T₂ चाहिए)। Protons के लिए T₁ आमतौर पर 1–5 s है; quaternary ¹³C nuclei के लिए 30 s या ज़्यादा हो सकता है, क्योंकि relaxation ज़्यादातर पास के hydrogens से होता है। Scans के बीच का समय इसके लिए रखना होता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Solvents and reference",
+"hi": "Solvents और reference"
+},
+"paras": [
+{
+"en": "Older continuous-wave (CW) instruments swept the field or the frequency slowly through the spectrum and recorded one resonance at a time, taking several minutes per scan. A pulsed instrument excites every nucleus of the chosen isotope at once and records the whole FID in a second or two, so hundreds or thousands of scans can be added in the time of a few CW scans. Because signal adds in proportion to the number of scans while random noise grows only as its square root, FT-NMR is what makes ¹³C spectra of milligram samples routine. The practical steps of running and processing a spectrum are collected in topic 09.",
+"hi": "पुराने continuous-wave (CW) instruments, field या frequency को धीरे-धीरे spectrum में sweep करते थे और एक बार में एक resonance दर्ज करते थे, प्रति scan कई मिनट लेते हुए। Pulsed instrument, चुने गए isotope के हर nucleus को एक साथ excite करता है और पूरा FID एक-दो second में दर्ज करता है, इसलिए कुछ CW scans के समय में सैकड़ों या हज़ारों scans जोड़े जा सकते हैं। क्योंकि signal, scans की संख्या के अनुपात में जुड़ता है जबकि random noise सिर्फ उसके square root के अनुसार बढ़ता है, FT-NMR ही milligram samples के ¹³C spectra को सामान्य बनाता है। Spectrum चलाने और process करने के व्यावहारिक चरण topic 09 में हैं।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-03-03": {
+"examples": [
+{
+"q": {
+"en": "What does 'deshielded' mean?",
+"hi": "'Deshielded' का क्या मतलब है?"
+},
+"steps": [
+{
+"en": "Electrons around the nucleus oppose B₀ (shielding).",
+"hi": "Nucleus के चारों ओर के electrons, B₀ का विरोध करते हैं (shielding)।"
+},
+{
+"en": "Electron withdrawal reduces this shielding.",
+"hi": "Electron withdrawal यह shielding घटाता है।"
+},
+{
+"en": "The nucleus feels more field: higher δ (downfield).",
+"hi": "Nucleus ज़्यादा field महसूस करता है: ऊँचा δ (downfield)।"
+}
+],
+"a": {
+"en": "Less electron density, higher δ.",
+"hi": "कम electron density, ऊँचा δ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order δC: CH₃F, CH₃Cl, CH₃Br.",
+"hi": "δC का क्रम: CH₃F, CH₃Cl, CH₃Br।"
+},
+"steps": [
+{
+"en": "Electronegativity F > Cl > Br.",
+"hi": "Electronegativity F > Cl > Br।"
+},
+{
+"en": "CH₃F ≈ 75, CH₃Cl ≈ 25, CH₃Br ≈ 10.",
+"hi": "CH₃F ≈ 75, CH₃Cl ≈ 25, CH₃Br ≈ 10।"
+},
+{
+"en": "Deshielding follows electronegativity here.",
+"hi": "यहाँ deshielding, electronegativity के साथ चलता है।"
+}
+],
+"a": {
+"en": "CH₃F > CH₃Cl > CH₃Br.",
+"hi": "CH₃F > CH₃Cl > CH₃Br।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is δ field-independent?",
+"hi": "δ, field से स्वतंत्र क्यों है?"
+},
+"steps": [
+{
+"en": "Shift in Hz ∝ spectrometer frequency.",
+"hi": "Hz में shift ∝ spectrometer frequency।"
+},
+{
+"en": "δ = shift (Hz)/frequency (MHz).",
+"hi": "δ = shift (Hz)/frequency (MHz)।"
+},
+{
+"en": "The ratio cancels the field.",
+"hi": "Ratio, field को रद्द करता है।"
+}
+],
+"a": {
+"en": "Ratio to spectrometer frequency.",
+"hi": "Spectrometer frequency से ratio।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is CH₃I (δC −21) more shielded than CH₄ (−2)?",
+"hi": "CH₃I (δC −21), CH₄ (−2) से ज़्यादा shielded क्यों?"
+},
+"steps": [
+{
+"en": "Iodine has many electrons.",
+"hi": "Iodine के कई electrons हैं।"
+},
+{
+"en": "Spin–orbit coupling shields the attached carbon.",
+"hi": "Spin–orbit coupling, जुड़े carbon को shield करता है।"
+},
+{
+"en": "The heavy-atom effect outweighs electronegativity.",
+"hi": "Heavy-atom effect, electronegativity से भारी पड़ता है।"
+}
+],
+"a": {
+"en": "Heavy-atom effect.",
+"hi": "Heavy-atom effect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are benzene carbons at 128 ppm?",
+"hi": "Benzene carbons 128 ppm पर क्यों?"
+},
+"steps": [
+{
+"en": "sp² carbons are deshielded.",
+"hi": "sp² carbons deshielded हैं।"
+},
+{
+"en": "The π system creates an anisotropic field.",
+"hi": "π system, anisotropic field बनाता है।"
+},
+{
+"en": "Aromatic carbons lie at 110–160 ppm.",
+"hi": "Aromatic carbons 110–160 ppm पर हैं।"
+}
+],
+"a": {
+"en": "sp² and anisotropy.",
+"hi": "sp² और anisotropy।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do alkyne carbons (≈ 70–90) lie upfield of alkenes (≈ 120–140)?",
+"hi": "Alkyne carbons (≈ 70–90), alkenes (≈ 120–140) से upfield क्यों?"
+},
+"steps": [
+{
+"en": "The cylindrical π cloud circulates about the axis.",
+"hi": "बेलनाकार π cloud, axis के चारों ओर घूमता है।"
+},
+{
+"en": "The induced field shields along the axis.",
+"hi": "Induced field, axis के साथ shield करता है।"
+},
+{
+"en": "Anisotropy offsets the sp hybridisation.",
+"hi": "Anisotropy, sp hybridisation को संतुलित करती है।"
+}
+],
+"a": {
+"en": "Shielding cone.",
+"hi": "Shielding cone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A ¹³C signal is 7000 Hz from TMS at 100 MHz. δ?",
+"hi": "100 MHz पर ¹³C signal, TMS से 7000 Hz। δ?"
+},
+"steps": [
+{
+"en": "δ = Hz/MHz.",
+"hi": "δ = Hz/MHz।"
+},
+{
+"en": "7000/100.",
+"hi": "7000/100।"
+},
+{
+"en": "70 ppm.",
+"hi": "70 ppm।"
+}
+],
+"a": {
+"en": "70 ppm",
+"hi": "70 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A ¹H signal at δ 2.0 on 400 MHz: how many Hz from TMS?",
+"hi": "400 MHz पर δ 2.0 पर ¹H signal: TMS से कितने Hz?"
+},
+"steps": [
+{
+"en": "Hz = δ × MHz.",
+"hi": "Hz = δ × MHz।"
+},
+{
+"en": "2.0 × 400.",
+"hi": "2.0 × 400।"
+},
+{
+"en": "800 Hz.",
+"hi": "800 Hz।"
+}
+],
+"a": {
+"en": "800 Hz",
+"hi": "800 Hz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Moving from 400 to 600 MHz, what changes?",
+"hi": "400 से 600 MHz पर जाने से क्या बदलता है?"
+},
+"steps": [
+{
+"en": "δ stays the same.",
+"hi": "δ वही रहता है।"
+},
+{
+"en": "Separation in Hz increases by 1.5×.",
+"hi": "Hz में अंतर 1.5× बढ़ता है।"
+},
+{
+"en": "J in Hz stays the same, so multiplets overlap less.",
+"hi": "Hz में J वही, इसलिए multiplets कम overlap करते हैं।"
+}
+],
+"a": {
+"en": "Hz spread out; δ and J fixed.",
+"hi": "Hz फैलते; δ और J स्थिर।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A 'deshielded' nucleus:",
+"hi": "'Deshielded' nucleus:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Less electron density → weaker opposing field → nucleus feels more of B₀ → higher frequency → higher δ (downfield).",
+"hi": "कम electron density → कमज़ोर opposing field → nucleus को B₀ ज़्यादा महसूस होता है → ज़्यादा frequency → ज़्यादा δ (downfield)।"
+}
+],
+"why_not": {
+"en": "A describes shielding. C and D are false.",
+"hi": "A shielding बताता है। C और D गलत हैं।"
+},
+"options": [
+{
+"en": "has more electron density and appears at lower δ",
+"hi": "में ज़्यादा electron density है और कम δ पर आता है"
+},
+{
+"en": "has less electron density and appears at higher δ",
+"hi": "में कम electron density है और ज़्यादा δ पर आता है"
+},
+{
+"en": "does not give a signal",
+"hi": "signal नहीं देता"
+},
+{
+"en": "always belongs to an aromatic ring",
+"hi": "हमेशा aromatic ring का होता है"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CH₃I has δC ≈ −21, lower than CH₄ (−2.3), even though I is more electronegative than H. This is because:",
+"hi": "CH₃I का δC ≈ −21 है, CH₄ (−2.3) से कम, जबकि I, H से ज़्यादा electronegative है। ऐसा इसलिए क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Spin–orbit coupling in heavy atoms (Br, I) shields the attached carbon, overriding the inductive deshielding.",
+"hi": "Heavy atoms (Br, I) में spin–orbit coupling जुड़े carbon को shield करता है, inductive deshielding से ज़्यादा।"
+}
+],
+"why_not": {
+"en": "A, B and D are not correct explanations.",
+"hi": "A, B और D सही explanations नहीं।"
+},
+"options": [
+{
+"en": "iodine donates π electrons to carbon",
+"hi": "iodine, carbon को π electrons देता है"
+},
+{
+"en": "of a printing convention",
+"hi": "printing convention के कारण"
+},
+{
+"en": "of a 'heavy-atom' effect of iodine's many electrons on the attached carbon",
+"hi": "जुड़े carbon पर iodine के कई electrons का 'heavy-atom' effect"
+},
+{
+"en": "CH₃I is aromatic",
+"hi": "CH₃I aromatic है"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A ¹³C signal appears 7000 Hz from TMS on a spectrometer where ¹³C resonates at 100 MHz. What is δC?",
+"hi": "जिस spectrometer पर ¹³C 100 MHz पर resonate करता है, वहाँ ¹³C signal TMS से 7000 Hz दूर है। δC क्या है?"
+},
+"answer": "70",
+"steps": [
+{
+"en": "δ = 7000/(100 × 10⁶) × 10⁶ = 70 ppm (a C–O carbon).",
+"hi": "δ = 7000/(100 × 10⁶) × 10⁶ = 70 ppm (एक C–O carbon)।"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A signal lies 1092 Hz downfield of TMS on a 300 MHz instrument. Give δ in ppm (two decimals).",
+"hi": "300 MHz instrument पर एक signal, TMS से 1092 Hz downfield है। δ ppm में बताइए (दो दशमलव)।"
+},
+"answer": "3.64",
+"steps": [
+{
+"en": "1092/300 = 3.64.",
+"hi": "1092/300 = 3.64।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moving a sample from a 400 MHz to a 600 MHz spectrometer:",
+"hi": "Sample को 400 MHz से 600 MHz spectrometer पर ले जाने पर:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "δ unchanged; Hz separations ×1.5; J unchanged.",
+"hi": "δ अपरिवर्तित; Hz अंतर ×1.5; J अपरिवर्तित।"
+}
+],
+"why_not": {
+"en": "A: δ is field independent; C: J does not change; D: Hz values increase.",
+"hi": "A: δ field से स्वतंत्र; C: J नहीं बदलता; D: Hz मान बढ़ते हैं।"
+},
+"options": [
+{
+"en": "changes δ by a factor of 1.5",
+"hi": "changes δ by a factor of 1.5"
+},
+{
+"en": "leaves δ and J unchanged but increases shift differences in Hz",
+"hi": "leaves δ and J unchanged but increases shift differences in Hz"
+},
+{
+"en": "increases J by a factor of 1.5",
+"hi": "increases J by a factor of 1.5"
+},
+{
+"en": "decreases all shifts in Hz",
+"hi": "decreases all shifts in Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H signal 1500 Hz downfield of TMS on a 500 MHz instrument has δ:",
+"hi": "500 MHz instrument पर TMS से 1500 Hz downfield ¹H signal का δ:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1500/500 = 3.0.",
+"hi": "1500/500 = 3.0।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic errors.",
+"hi": "A, C, D: गणित की गलतियाँ।"
+},
+"options": [
+{
+"en": "0.3",
+"hi": "0.3"
+},
+{
+"en": "3.0",
+"hi": "3.0"
+},
+{
+"en": "30",
+"hi": "30"
+},
+{
+"en": "1.5",
+"hi": "1.5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The unusually low δC of CH₃I is due to:",
+"hi": "CH₃I का असामान्य रूप से कम δC किससे है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The heavy-atom effect of iodine.",
+"hi": "Iodine का heavy-atom effect।"
+}
+],
+"why_not": {
+"en": "B: would deshield. C, D: absent.",
+"hi": "B: deshield करेगा। C, D: अनुपस्थित।"
+},
+"options": [
+{
+"en": "the heavy-atom effect",
+"hi": "the heavy-atom effect"
+},
+{
+"en": "iodine's high electronegativity",
+"hi": "iodine's high electronegativity"
+},
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "ring current",
+"hi": "ring current"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which methyl carbon is most deshielded?",
+"hi": "कौन सा methyl carbon सबसे deshielded है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Most electronegative neighbour: CH₃F.",
+"hi": "सबसे electronegative पड़ोसी: CH₃F।"
+}
+],
+"why_not": {
+"en": "A ≈ 10, B ≈ 25, D ≈ −21.",
+"hi": "A ≈ 10, B ≈ 25, D ≈ −21।"
+},
+"options": [
+{
+"en": "CH₃Br",
+"hi": "CH₃Br"
+},
+{
+"en": "CH₃Cl",
+"hi": "CH₃Cl"
+},
+{
+"en": "CH₃F",
+"hi": "CH₃F"
+},
+{
+"en": "CH₃I",
+"hi": "CH₃I"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "If every carbon nucleus felt exactly B₀, all carbons would resonate at one frequency and NMR would be useless. In fact the electrons around a nucleus circulate in the field and set up a small induced field that opposes B₀. The nucleus feels a slightly smaller effective field: it is shielded. The more electron density around a nucleus, the more it is shielded and the lower its resonance frequency.",
+"hi": "अगर हर carbon nucleus ठीक B₀ महसूस करता, तो सभी carbons एक ही frequency पर resonate करते और NMR बेकार होता। असल में nucleus के आसपास के electrons field में घूमते हैं और B₀ के विपरीत एक छोटा induced field बनाते हैं। Nucleus को थोड़ा कम effective field मिलता है: वह shielded है। Nucleus के आसपास जितनी ज़्यादा electron density, उतना ज़्यादा shielded और उतनी कम resonance frequency।"
+},
+{
+"en": "The chemical shift δ measures the resonance frequency relative to TMS, divided by the spectrometer frequency so that it is the same on every instrument. A deshielded nucleus has a higher δ ('downfield', left of the spectrum); a shielded one a lower δ ('upfield', right).",
+"hi": "Chemical shift δ, resonance frequency को TMS के relative मापता है, spectrometer frequency से divide करके ताकि हर instrument पर same हो। Deshielded nucleus का δ ज़्यादा होता है ('downfield', spectrum का बायाँ हिस्सा); shielded का कम ('upfield', दायाँ)।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Factors that control δ",
+"hi": "δ को control करने वाले factors"
+},
+"paras": [
+{
+"en": "Chemical shifts are quoted in ppm precisely because they are then independent of the instrument. The frequency difference from TMS, in Hz, grows in proportion to the field, but dividing by the spectrometer frequency in MHz cancels the field: δ = (ν − ν_TMS)/ν₀ × 10⁶. A ¹H signal at δ 2.00 lies 800 Hz from TMS on a 400 MHz instrument and 1200 Hz from TMS on a 600 MHz instrument. Coupling constants, by contrast, are field independent and are always given in Hz, so on a higher-field instrument multiplets occupy fewer ppm and overlap less. Signals at larger δ are described as downfield (deshielded), those at smaller δ as upfield (shielded).",
+"hi": "Chemical shifts, ppm में ठीक इसीलिए दिए जाते हैं कि तब वे instrument से स्वतंत्र होते हैं। TMS से frequency अंतर, Hz में, field के अनुपात में बढ़ता है, पर spectrometer frequency (MHz में) से भाग देने पर field कट जाता है: δ = (ν − ν_TMS)/ν₀ × 10⁶। δ 2.00 का ¹H signal, 400 MHz instrument पर TMS से 800 Hz और 600 MHz instrument पर 1200 Hz दूर है। इसके विपरीत coupling constants, field से स्वतंत्र हैं और हमेशा Hz में दिए जाते हैं, इसलिए ऊँचे field वाले instrument पर multiplets कम ppm घेरते हैं और कम overlap करते हैं। बड़े δ वाले signals को downfield (deshielded), छोटे δ वाले को upfield (shielded) कहते हैं।"
+}
+],
+"fig": "n03_methyl_x",
+"key": null,
+"figs": [
+"n03_methyl_x"
+]
+}
+]
+},
+"SPC-03-04": {
+"examples": [
+{
+"q": {
+"en": "Why is a routine ¹³C spectrum all singlets?",
+"hi": "Routine ¹³C spectrum में सब singlets क्यों?"
+},
+"steps": [
+{
+"en": "Broadband ¹H decoupling removes C–H splitting.",
+"hi": "Broadband ¹H decoupling, C–H splitting हटाता है।"
+},
+{
+"en": "¹³C–¹³C pairs are rare (0.011² ≈ 0.01%).",
+"hi": "¹³C–¹³C जोड़े दुर्लभ हैं (0.011² ≈ 0.01%)।"
+},
+{
+"en": "Each carbon environment gives one line.",
+"hi": "हर carbon environment एक line देता है।"
+}
+],
+"a": {
+"en": "Decoupled, no C–C coupling.",
+"hi": "Decoupled, C–C coupling नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many signals does butan-2-one give?",
+"hi": "Butan-2-one कितने signals देता है?"
+},
+"steps": [
+{
+"en": "CH₃–CO–CH₂–CH₃: four different carbons.",
+"hi": "CH₃–CO–CH₂–CH₃: चार अलग carbons।"
+},
+{
+"en": "C=O ≈ 209, CH₂ ≈ 37, CH₃CO ≈ 29, CH₃ ≈ 8.",
+"hi": "C=O ≈ 209, CH₂ ≈ 37, CH₃CO ≈ 29, CH₃ ≈ 8।"
+},
+{
+"en": "Four singlets.",
+"hi": "चार singlets।"
+}
+],
+"a": {
+"en": "4",
+"hi": "4"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What range do ¹³C shifts cover?",
+"hi": "¹³C shifts कितनी range में हैं?"
+},
+"steps": [
+{
+"en": "0 to about 220 ppm.",
+"hi": "0 से लगभग 220 ppm।"
+},
+{
+"en": "Twenty times wider than ¹H (0–12).",
+"hi": "¹H (0–12) से बीस गुना चौड़ी।"
+},
+{
+"en": "Overlap of carbon signals is rare.",
+"hi": "Carbon signals का overlap दुर्लभ है।"
+}
+],
+"a": {
+"en": "0–220 ppm.",
+"hi": "0–220 ppm।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can't ¹³C peaks be integrated routinely?",
+"hi": "¹³C peaks को routine रूप से integrate क्यों नहीं कर सकते?"
+},
+"steps": [
+{
+"en": "Different carbons have different T₁.",
+"hi": "अलग carbons के अलग T₁ हैं।"
+},
+{
+"en": "NOE enhancement differs (up to ~3×).",
+"hi": "NOE enhancement अलग (~3× तक)।"
+},
+{
+"en": "Peak areas are not proportional to carbon number.",
+"hi": "Peak areas, carbons की संख्या के समानुपाती नहीं।"
+}
+],
+"a": {
+"en": "T₁ and NOE differ.",
+"hi": "T₁ और NOE अलग।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In an ester spectrum the C=O peak is small. Why?",
+"hi": "Ester spectrum में C=O peak छोटा है। क्यों?"
+},
+"steps": [
+{
+"en": "C=O has no attached H.",
+"hi": "C=O पर H नहीं।"
+},
+{
+"en": "No NOE and long T₁.",
+"hi": "NOE नहीं और लंबा T₁।"
+},
+{
+"en": "Small peak, but one carbon like the others.",
+"hi": "छोटा peak, पर दूसरों जैसा एक carbon।"
+}
+],
+"a": {
+"en": "Quaternary: weak.",
+"hi": "Quaternary: कमज़ोर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two CH₃ carbons give one peak twice as tall as a CH₂. Can you trust the ratio?",
+"hi": "दो CH₃ carbons, CH₂ से दोगुना ऊँचा एक peak देते हैं। क्या ratio पर भरोसा?"
+},
+"steps": [
+{
+"en": "Both carbons protonated: similar NOE.",
+"hi": "दोनों carbons protonated: समान NOE।"
+},
+{
+"en": "Roughly yes for similar carbons.",
+"hi": "समान carbons के लिए लगभग हाँ।"
+},
+{
+"en": "Never compare protonated with quaternary.",
+"hi": "Protonated की quaternary से तुलना कभी नहीं।"
+}
+],
+"a": {
+"en": "Only for similar carbons.",
+"hi": "सिर्फ़ समान carbons के लिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In a proton-coupled ¹³C spectrum, what does CH₃ look like?",
+"hi": "Proton-coupled ¹³C spectrum में CH₃ कैसा दिखता है?"
+},
+"steps": [
+{
+"en": "Three attached H: n + 1 = 4.",
+"hi": "तीन जुड़े H: n + 1 = 4।"
+},
+{
+"en": "A quartet, ¹J ≈ 125 Hz.",
+"hi": "एक quartet, ¹J ≈ 125 Hz।"
+},
+{
+"en": "CH₂ triplet, CH doublet, C singlet.",
+"hi": "CH₂ triplet, CH doublet, C singlet।"
+}
+],
+"a": {
+"en": "Quartet.",
+"hi": "Quartet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order ¹J(C–H) for ethane, ethene, ethyne.",
+"hi": "Ethane, ethene, ethyne के लिए ¹J(C–H) का क्रम।"
+},
+"steps": [
+{
+"en": "¹J ≈ 500 × fraction of s character.",
+"hi": "¹J ≈ 500 × s character का अंश।"
+},
+{
+"en": "sp³ 125, sp² 156, sp 249 Hz.",
+"hi": "sp³ 125, sp² 156, sp 249 Hz।"
+},
+{
+"en": "Ethyne > ethene > ethane.",
+"hi": "Ethyne > ethene > ethane।"
+}
+],
+"a": {
+"en": "sp > sp² > sp³.",
+"hi": "sp > sp² > sp³।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(CH₃)₃COH coupled ¹³C: what patterns?",
+"hi": "(CH₃)₃COH coupled ¹³C: कौन से patterns?"
+},
+"steps": [
+{
+"en": "CH₃ carbons: quartet.",
+"hi": "CH₃ carbons: quartet।"
+},
+{
+"en": "Central C: no H attached, singlet (small long-range splitting).",
+"hi": "केंद्रीय C: H नहीं जुड़ा, singlet (छोटा long-range splitting)।"
+},
+{
+"en": "Two signals.",
+"hi": "दो signals।"
+}
+],
+"a": {
+"en": "Quartet + singlet.",
+"hi": "Quartet + singlet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do you get a quantitative ¹³C spectrum?",
+"hi": "Quantitative ¹³C spectrum कैसे पाते हैं?"
+},
+"steps": [
+{
+"en": "Use inverse-gated decoupling: decoupler on only during acquisition.",
+"hi": "Inverse-gated decoupling: decoupler सिर्फ़ acquisition में चालू।"
+},
+{
+"en": "No NOE builds up.",
+"hi": "NOE नहीं बनता।"
+},
+{
+"en": "Use delays ≥ 5T₁ (or a relaxation agent).",
+"hi": "Delays ≥ 5T₁ (या relaxation agent)।"
+}
+],
+"a": {
+"en": "Inverse-gated, long delay.",
+"hi": "Inverse-gated, लंबा delay।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Maximum NOE for ¹³C{¹H}?",
+"hi": "¹³C{¹H} के लिए अधिकतम NOE?"
+},
+"steps": [
+{
+"en": "η = γH/(2γC).",
+"hi": "η = γH/(2γC)।"
+},
+{
+"en": "3.98/2 ≈ 1.99.",
+"hi": "3.98/2 ≈ 1.99।"
+},
+{
+"en": "Signal up to 1 + η ≈ 3×.",
+"hi": "Signal, 1 + η ≈ 3× तक।"
+}
+],
+"a": {
+"en": "≈ 3× enhancement.",
+"hi": "≈ 3× बढ़त।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does gated decoupling give?",
+"hi": "Gated decoupling क्या देता है?"
+},
+"steps": [
+{
+"en": "Decoupler on during the delay, off during acquisition.",
+"hi": "Delay में decoupler चालू, acquisition में बंद।"
+},
+{
+"en": "NOE builds, but coupling is seen.",
+"hi": "NOE बनता है, पर coupling दिखता है।"
+},
+{
+"en": "A coupled spectrum with enhanced intensity.",
+"hi": "बढ़ी intensity वाला coupled spectrum।"
+}
+],
+"a": {
+"en": "Coupled + NOE.",
+"hi": "Coupled + NOE।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why are ¹³C–¹³C couplings not seen in routine ¹³C spectra?",
+"hi": "Routine ¹³C spectra में ¹³C–¹³C couplings क्यों नहीं दिखते?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Probability ≈ 0.011² ≈ 1 in 8000 for a given pair, so the satellite lines are tiny.",
+"hi": "किसी pair के लिए probability ≈ 0.011² ≈ 8000 में 1, इसलिए satellite lines बहुत छोटी हैं।"
+}
+],
+"why_not": {
+"en": "A removes C–H couplings only. C and D are false (¹J(C–C) ≈ 35 Hz in enriched samples).",
+"hi": "A सिर्फ C–H couplings हटाता है। C और D गलत हैं (enriched samples में ¹J(C–C) ≈ 35 Hz)।"
+},
+"options": [
+{
+"en": "They are removed by proton decoupling",
+"hi": "Proton decoupling से हटते हैं"
+},
+{
+"en": "Two adjacent ¹³C atoms are very rare at 1.1% abundance",
+"hi": "1.1% abundance पर दो adjacent ¹³C atoms बहुत दुर्लभ हैं"
+},
+{
+"en": "Carbon cannot couple to carbon",
+"hi": "Carbon, carbon से couple नहीं कर सकता"
+},
+{
+"en": "The coupling constant is zero",
+"hi": "Coupling constant zero है"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In a routine ¹³C spectrum the C=O peak of an ester is usually smaller than its CH₃ peaks.\nReason (R): Carbons without attached hydrogens receive little NOE enhancement and relax slowly.",
+"hi": "Assertion (A): Routine ¹³C spectrum में ester का C=O peak आमतौर पर उसके CH₃ peaks से छोटा होता है।\nReason (R): बिना जुड़े hydrogens वाले carbons को कम NOE enhancement मिलता है और वे धीरे relax होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "NOE and relaxation both depend on attached protons; C=O has none.",
+"hi": "NOE और relaxation दोनों जुड़े protons पर निर्भर हैं; C=O पर कोई नहीं।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को explain करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a proton-coupled (non-decoupled) ¹³C spectrum, a CH₂ carbon appears as:",
+"hi": "Proton-coupled (non-decoupled) ¹³C spectrum में CH₂ carbon दिखता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two attached H → 2 + 1 = 3 lines, 1 : 2 : 1, spaced by ¹J(C–H) ≈ 125 Hz for sp³.",
+"hi": "दो जुड़े H → 2 + 1 = 3 lines, 1 : 2 : 1, sp³ के लिए ¹J(C–H) ≈ 125 Hz की दूरी पर।"
+}
+],
+"why_not": {
+"en": "A is a quaternary C (or a decoupled spectrum), B is CH, C is CH₃.",
+"hi": "A quaternary C है (या decoupled spectrum), B, CH है, C, CH₃ है।"
+},
+"options": [
+{
+"en": "a singlet",
+"hi": "singlet"
+},
+{
+"en": "a doublet",
+"hi": "doublet"
+},
+{
+"en": "a quartet",
+"hi": "quartet"
+},
+{
+"en": "a triplet with J ≈ 125 Hz",
+"hi": "J ≈ 125 Hz वाला triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C–H bond has the largest ¹J(C–H)?",
+"hi": "किस C–H bond का ¹J(C–H) सबसे बड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "sp C–H (ethyne) ≈ 250 Hz.",
+"hi": "sp C–H (ethyne) ≈ 250 Hz।"
+}
+],
+"why_not": {
+"en": "A ≈ 125; B ≈ 156; C ≈ 158 Hz.",
+"hi": "A ≈ 125; B ≈ 156; C ≈ 158 Hz।"
+},
+"options": [
+{
+"en": "ethane",
+"hi": "ethane"
+},
+{
+"en": "ethene",
+"hi": "ethene"
+},
+{
+"en": "benzene",
+"hi": "benzene"
+},
+{
+"en": "ethyne",
+"hi": "ethyne"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the proton-coupled ¹³C spectrum of 2-methylpropan-2-ol, (CH₃)₃COH, the carbon bearing OH appears as:",
+"hi": "2-methylpropan-2-ol, (CH₃)₃COH, के proton-coupled ¹³C spectrum में OH वाला carbon दिखता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No directly attached H: singlet (small long-range couplings only).",
+"hi": "सीधे जुड़ा H नहीं: singlet (सिर्फ छोटे long-range couplings)।"
+}
+],
+"why_not": {
+"en": "B: needs one H; C: that is the CH₃ carbons; D: counts the nine distant H.",
+"hi": "B: एक H चाहिए; C: वह CH₃ carbons हैं; D: नौ दूर के H गिनना।"
+},
+"options": [
+{
+"en": "a singlet",
+"hi": "a singlet"
+},
+{
+"en": "a doublet",
+"hi": "a doublet"
+},
+{
+"en": "a quartet",
+"hi": "a quartet"
+},
+{
+"en": "a decet",
+"hi": "a decet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Peak areas in a ¹³C spectrum are proportional to the number of carbons when the spectrum is recorded with:",
+"hi": "¹³C spectrum में peak areas, carbons की संख्या के अनुपात में तब होते हैं जब spectrum दर्ज किया जाए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Inverse-gated decoupling plus d1 ≥ 5T₁ (or Cr(acac)₃).",
+"hi": "Inverse-gated decoupling और d1 ≥ 5T₁ (या Cr(acac)₃)।"
+}
+],
+"why_not": {
+"en": "A: NOE and T₁ differ; B: NOE retained; D: polarisation transfer, quaternary C absent.",
+"hi": "A: NOE और T₁ अलग; B: NOE बना रहता है; D: polarisation transfer, quaternary C अनुपस्थित।"
+},
+"options": [
+{
+"en": "broadband decoupling and a short delay",
+"hi": "broadband decoupling and a short delay"
+},
+{
+"en": "gated decoupling",
+"hi": "gated decoupling"
+},
+{
+"en": "inverse-gated decoupling and a long relaxation delay",
+"hi": "inverse-gated decoupling and a long relaxation delay"
+},
+{
+"en": "DEPT-135",
+"hi": "DEPT-135"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Quaternary carbons usually give the weakest lines in a routine ¹³C spectrum.\nReason (R): They have no attached protons, so they gain little NOE and have long T₁ values.",
+"hi": "Assertion (A): सामान्य ¹³C spectrum में quaternary carbons आम तौर पर सबसे कमज़ोर lines देते हैं।\nReason (R): उन पर protons नहीं हैं, इसलिए उन्हें कम NOE मिलता है और उनके T₁ लंबे होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The maximum ¹H→¹³C NOE is η = γH/(2γC) with γH/γC ≈ 3.98. By what factor (1 + η, nearest integer) can a protonated carbon signal grow?",
+"hi": "अधिकतम ¹H→¹³C NOE, η = γH/(2γC) है, γH/γC ≈ 3.98। Protonated carbon का signal किस गुणक (1 + η, निकटतम पूर्णांक) तक बढ़ सकता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "η = 1.99; 1 + η ≈ 3.",
+"hi": "η = 1.99; 1 + η ≈ 3।"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A routine ¹³C spectrum is a set of sharp single lines spread over 0–220 ppm. Three features make it simple.",
+"hi": "Routine ¹³C spectrum 0–220 ppm पर फैली sharp single lines का set है। तीन features इसे simple बनाते हैं।"
+}
+],
+"fig": "n07_ch_coupling",
+"key": null,
+"figs": [
+"n07_ch_coupling"
+]
+},
+{
+"heading": {
+"en": "Peak heights",
+"hi": "Peak heights"
+},
+"paras": [
+{
+"en": "Decoupling has a side effect: the nuclear Overhauser effect (NOE) transfers polarisation from the irradiated protons to nearby carbons, enhancing their signals by up to about three times. Carbons with attached H gain most; carbonyl carbons, quaternary carbons and carbons bearing substituents on aromatic rings gain little and also relax slowly. So in ¹³C spectra peak height does not measure the number of carbons, and small peaks often point to carbons with no hydrogens.",
+"hi": "Decoupling का एक side effect है: nuclear Overhauser effect (NOE) irradiated protons से पास के carbons तक polarisation transfer करता है, उनके signals को लगभग तीन गुना तक बढ़ाता है। जुड़े H वाले carbons को सबसे ज़्यादा फायदा होता है; carbonyl carbons, quaternary carbons और aromatic rings पर substituents वाले carbons को कम फायदा होता है और ये धीरे relax भी होते हैं। इसलिए ¹³C spectra में peak height carbons की संख्या नहीं मापती, और छोटे peaks अक्सर बिना hydrogen वाले carbons बताते हैं।"
+},
+{
+"en": "If the ¹H decoupler is switched off, each carbon is split by the hydrogens directly attached to it according to the n + 1 rule: CH₃ gives a quartet, CH₂ a triplet, CH a doublet and a quaternary carbon a singlet. The one-bond coupling ¹J(C–H) is large (about 125 Hz for sp³, 160 Hz for sp², 250 Hz for sp carbon) and grows with the s character of the bond, roughly ¹J ≈ 500 × (fraction of s); electronegative substituents increase it further (CHCl₃ about 209 Hz). Smaller two- and three-bond couplings (1–10 Hz) broaden the lines further. Such coupled spectra take far longer to record and their multiplets overlap, which is why decoupled spectra are normal and multiplicities are now found by DEPT. Older instruments used off-resonance decoupling, which shrank the couplings so that multiplicities could be read without full overlap.",
+"hi": "अगर ¹H decoupler बंद हो, तो हर carbon, उससे सीधे जुड़े hydrogens द्वारा n + 1 नियम के अनुसार बँटता है: CH₃ quartet, CH₂ triplet, CH doublet और quaternary carbon singlet देता है। One-bond coupling ¹J(C–H) बड़ा है (sp³ के लिए लगभग 125 Hz, sp² के लिए 160 Hz, sp carbon के लिए 250 Hz) और bond के s character के साथ बढ़ता है, मोटे तौर पर ¹J ≈ 500 × (s का अंश); electronegative substituents इसे और बढ़ाते हैं (CHCl₃ लगभग 209 Hz)। छोटे two- और three-bond couplings (1–10 Hz) lines को और चौड़ा करते हैं। ऐसे coupled spectra दर्ज करने में कहीं ज़्यादा समय लगता है और उनके multiplets overlap करते हैं, इसीलिए decoupled spectra सामान्य हैं और multiplicities अब DEPT से पता की जाती हैं। पुराने instruments, off-resonance decoupling इस्तेमाल करते थे, जो couplings को छोटा कर देता था ताकि पूरे overlap के बिना multiplicities पढ़ी जा सकें।"
+},
+{
+"en": "The decoupler can be switched on and off at different points of each scan, and the two effects it produces behave differently. Decoupling (loss of C–H splitting) happens only while the decoupler is on during acquisition; the NOE builds up slowly (over about T₁) only while it is on before the pulse. Broadband decoupling (on throughout) gives singlets with NOE, the routine spectrum. Gated decoupling (on during the delay, off during acquisition) gives coupled multiplets that still carry the NOE gain. Inverse-gated decoupling (off during the delay, on during acquisition) gives singlets without NOE; with a relaxation delay of at least five times the longest T₁, or with a paramagnetic relaxation agent such as Cr(acac)₃, the peak areas then become proportional to the number of carbons, which is how quantitative ¹³C spectra are measured. The maximum ¹H→¹³C NOE is η = γH/2γC ≈ 1.99, so a carbon carrying hydrogens can be enhanced up to about threefold; quaternary carbons gain little and relax slowly, so they are the weakest lines.",
+"hi": "Decoupler को हर scan के अलग-अलग बिंदुओं पर चालू और बंद किया जा सकता है, और इसके दो प्रभाव अलग व्यवहार करते हैं। Decoupling (C–H splitting का खोना) सिर्फ तब होता है जब acquisition के दौरान decoupler चालू हो; NOE धीरे-धीरे (लगभग T₁ में) सिर्फ तब बनता है जब pulse से पहले वह चालू हो। Broadband decoupling (पूरे समय चालू) NOE के साथ singlets देता है, सामान्य spectrum। Gated decoupling (delay के दौरान चालू, acquisition के दौरान बंद) coupled multiplets देता है जिनमें NOE का लाभ अब भी है। Inverse-gated decoupling (delay के दौरान बंद, acquisition के दौरान चालू) NOE के बिना singlets देता है; सबसे लंबे T₁ के कम से कम पाँच गुना relaxation delay के साथ, या Cr(acac)₃ जैसे paramagnetic relaxation agent के साथ, peak areas तब carbons की संख्या के अनुपात में होते हैं, इसी तरह quantitative ¹³C spectra मापे जाते हैं। अधिकतम ¹H→¹³C NOE, η = γH/2γC ≈ 1.99 है, इसलिए hydrogens वाला carbon लगभग तीन गुना तक बढ़ सकता है; quaternary carbons को कम लाभ मिलता है और वे धीरे relax होते हैं, इसलिए वे सबसे कमज़ोर lines हैं।"
+}
+],
+"fig": "k05_coupled_c13",
+"key": null,
+"figs": [
+"k05_coupled_c13",
+"k06_decoupler"
+]
+}
+]
+},
+"SPC-03-05": {
+"examples": [
+{
+"q": {
+"en": "Estimate δC for C2 of butane by additivity.",
+"hi": "Additivity से butane के C2 का δC अनुमान।"
+},
+"steps": [
+{
+"en": "δ = −2.3 + 9.1 nα + 9.4 nβ − 2.5 nγ.",
+"hi": "δ = −2.3 + 9.1 nα + 9.4 nβ − 2.5 nγ।"
+},
+{
+"en": "C2: two α (C1, C3), one β (C4), no γ.",
+"hi": "C2: दो α (C1, C3), एक β (C4), γ नहीं।"
+},
+{
+"en": "−2.3 + 18.2 + 9.4 = 25.3 (obs. 25.0).",
+"hi": "−2.3 + 18.2 + 9.4 = 25.3 (देखा 25.0)।"
+}
+],
+"a": {
+"en": "≈ 25 ppm",
+"hi": "≈ 25 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does a CH₂ bonded to O appear?",
+"hi": "O से जुड़ा CH₂ कहाँ दिखता है?"
+},
+"steps": [
+{
+"en": "Oxygen deshields the α carbon by ~50 ppm.",
+"hi": "Oxygen, α carbon को ~50 ppm deshield करता है।"
+},
+{
+"en": "CH₂–O in alcohols and ethers: 50–75 ppm.",
+"hi": "Alcohols और ethers में CH₂–O: 50–75 ppm।"
+},
+{
+"en": "Ethanol CH₂: 58 ppm.",
+"hi": "Ethanol CH₂: 58 ppm।"
+}
+],
+"a": {
+"en": "50–75 ppm.",
+"hi": "50–75 ppm।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the γ-gauche effect?",
+"hi": "γ-gauche effect क्या है?"
+},
+"steps": [
+{
+"en": "A substituent γ to a carbon shields it by 2–5 ppm.",
+"hi": "किसी carbon से γ स्थिति का substituent, उसे 2–5 ppm shield करता है।"
+},
+{
+"en": "Steric compression in gauche arrangements.",
+"hi": "Gauche व्यवस्था में steric दबाव।"
+},
+{
+"en": "Axial methyl on cyclohexane: ring C3, C5 move upfield.",
+"hi": "Cyclohexane पर axial methyl: ring के C3, C5 upfield जाते हैं।"
+}
+],
+"a": {
+"en": "γ substituent shields.",
+"hi": "γ substituent shield करता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using δC ≈ −2.3 + 9.1 n(α) + 9.4 n(β) − 2.5 n(γ), estimate δC for C2 of butane (to one decimal place).",
+"hi": "δC ≈ −2.3 + 9.1 n(α) + 9.4 n(β) − 2.5 n(γ) use करके butane के C2 का δC estimate कीजिए (एक decimal तक)।"
+},
+"answer": "25.3",
+"steps": [
+{
+"en": "C2 of CH₃CH₂CH₂CH₃: α = 2 (C1, C3), β = 1 (C4), γ = 0. δ = −2.3 + 18.2 + 9.4 = 25.3 (observed 24.9).",
+"hi": "CH₃CH₂CH₂CH₃ का C2: α = 2 (C1, C3), β = 1 (C4), γ = 0। δ = −2.3 + 18.2 + 9.4 = 25.3 (observed 24.9)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A CH₂ signal at δC 62 most likely belongs to a carbon bonded to:",
+"hi": "δC 62 पर CH₂ signal सबसे likely किस atom से जुड़े carbon का है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "50–90 ppm is the C–O region; a CH₂O of an alcohol or ester typically appears at 58–65.",
+"hi": "50–90 ppm C–O region है; alcohol या ester का CH₂O आमतौर पर 58–65 पर आता है।"
+}
+],
+"why_not": {
+"en": "B ≈ 20–35; C ≈ 30–45; D < 20.",
+"hi": "B ≈ 20–35; C ≈ 30–45; D < 20।"
+},
+"options": [
+{
+"en": "oxygen",
+"hi": "oxygen"
+},
+{
+"en": "another CH₂ only",
+"hi": "सिर्फ दूसरे CH₂ से"
+},
+{
+"en": "a C=O group",
+"hi": "C=O group से"
+},
+{
+"en": "silicon",
+"hi": "silicon से"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbon is most deshielded?",
+"hi": "कौन-सा carbon सबसे ज़्यादा deshielded है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two oxygens add up: acetal carbons appear at 90–110 ppm (CH₂(OMe)₂ 97.6), compared with ≈ 58 for CH₂OH and ≈ 18 for CH₃.",
+"hi": "दो oxygens जुड़ते हैं: acetal carbons 90–110 ppm पर आते हैं (CH₂(OMe)₂ 97.6), CH₂OH के ≈ 58 और CH₃ के ≈ 18 के मुकाबले।"
+}
+],
+"why_not": {
+"en": "A 18, B 58, D 7.",
+"hi": "A 18, B 58, D 7।"
+},
+"options": [
+{
+"en": "CH₃ of ethanol",
+"hi": "ethanol का CH₃"
+},
+{
+"en": "CH₂ of ethanol",
+"hi": "ethanol का CH₂"
+},
+{
+"en": "the O–CH₂–O carbon of an acetal",
+"hi": "acetal का O–CH₂–O carbon"
+},
+{
+"en": "CH₃ of ethane",
+"hi": "ethane का CH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A CH₂ carbon at δ 65 is most likely bonded to:",
+"hi": "δ 65 पर CH₂ carbon सबसे संभवतः किससे जुड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Oxygen (50–75 ppm).",
+"hi": "Oxygen (50–75 ppm)।"
+}
+],
+"why_not": {
+"en": "A, B: 10–40. C: ~30–40.",
+"hi": "A, B: 10–40। C: ~30–40।"
+},
+"options": [
+{
+"en": "another CH₂ only",
+"hi": "another CH₂ only"
+},
+{
+"en": "a methyl",
+"hi": "a methyl"
+},
+{
+"en": "a C=C",
+"hi": "a C=C"
+},
+{
+"en": "an oxygen",
+"hi": "an oxygen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using δ = −2.3 + 9.1nα + 9.4nβ − 2.5nγ, C1 of butane is estimated at:",
+"hi": "δ = −2.3 + 9.1nα + 9.4nβ − 2.5nγ से butane के C1 का अनुमान:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One α, one β, one γ: −2.3 + 9.1 + 9.4 − 2.5 = 13.7.",
+"hi": "एक α, एक β, एक γ: −2.3 + 9.1 + 9.4 − 2.5 = 13.7।"
+}
+],
+"why_not": {
+"en": "A: C2. C: ethane. D: missed γ.",
+"hi": "A: C2। C: ethane। D: γ छूटा।"
+},
+"options": [
+{
+"en": "25.3",
+"hi": "25.3"
+},
+{
+"en": "13.7",
+"hi": "13.7"
+},
+{
+"en": "6.8",
+"hi": "6.8"
+},
+{
+"en": "22.9",
+"hi": "22.9"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The γ-gauche effect causes a carbon to be:",
+"hi": "γ-gauche effect से carbon हो जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Shielded by steric compression.",
+"hi": "Steric दबाव से shielded।"
+}
+],
+"why_not": {
+"en": "A: wrong sign. B: not coupling. D: no.",
+"hi": "A: गलत चिह्न। B: coupling नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "deshielded by 10 ppm",
+"hi": "deshielded by 10 ppm"
+},
+{
+"en": "split into a doublet",
+"hi": "split into a doublet"
+},
+{
+"en": "shielded by a few ppm",
+"hi": "shielded by a few ppm"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbon has the highest δC?",
+"hi": "किस carbon का δC सबसे ऊँचा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CH₂ of CH₃CH₂OH ≈ 58.",
+"hi": "CH₃CH₂OH का CH₂ ≈ 58।"
+}
+],
+"why_not": {
+"en": "B ≈ 18. C ≈ 7. D ≈ 16.",
+"hi": "B ≈ 18। C ≈ 7। D ≈ 16।"
+},
+"options": [
+{
+"en": "CH₂ of ethanol",
+"hi": "CH₂ of ethanol"
+},
+{
+"en": "CH₃ of ethanol",
+"hi": "CH₃ of ethanol"
+},
+{
+"en": "CH₃ of ethane",
+"hi": "CH₃ of ethane"
+},
+{
+"en": "CH₂ of propane",
+"hi": "CH₂ of propane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Saturated sp³ carbons not bonded to heteroatoms usually appear at:",
+"hi": "Heteroatoms से न जुड़े saturated sp³ carbons आमतौर पर कहाँ आते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "0–50 ppm.",
+"hi": "0–50 ppm।"
+}
+],
+"why_not": {
+"en": "A: sp². C: C=O. D: C–O.",
+"hi": "A: sp²। C: C=O। D: C–O।"
+},
+"options": [
+{
+"en": "100–150 ppm",
+"hi": "100–150 ppm"
+},
+{
+"en": "0–50 ppm",
+"hi": "0–50 ppm"
+},
+{
+"en": "160–220 ppm",
+"hi": "160–220 ppm"
+},
+{
+"en": "50–80 ppm",
+"hi": "50–80 ppm"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Saturated carbons with only C and H neighbours appear between about 0 and 50 ppm. Their positions follow a surprisingly simple additive rule (the Grant–Paul rule), which shows that the number of carbon neighbours matters more than anything else.",
+"hi": "सिर्फ C और H पड़ोसियों वाले saturated carbons लगभग 0 और 50 ppm के बीच आते हैं। इनकी positions एक आश्चर्यजनक रूप से simple additive rule (Grant–Paul rule) follow करती हैं, जो दिखाता है कि carbon पड़ोसियों की संख्या सबसे ज़्यादा मायने रखती है।"
+},
+{
+"en": "The negative γ-effect is a steric effect: a carbon three bonds away, when gauche, compresses the C–H bonds and shields the carbon. It explains why axial substituents on cyclohexane rings shield the ring carbons more than equatorial ones.",
+"hi": "Negative γ-effect एक steric effect है: तीन bonds दूर का carbon, gauche होने पर, C–H bonds को दबाता है और carbon को shield करता है। यह समझाता है कि cyclohexane rings पर axial substituents ring carbons को equatorial से ज़्यादा shield क्यों करते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Heteroatom substituents",
+"hi": "Heteroatom substituents"
+},
+"paras": [
+{
+"en": "A heteroatom attached to the carbon shifts it strongly downfield (α-effect), roughly in order of electronegativity: C–N carbons appear at 25–60 ppm, C–O carbons at 50–90 ppm (ethers and alcohols 50–75, acetal carbons O–C–O 90–110), and C–Cl at 25–60. The effect on the next carbon (β) is much smaller, about +10. This is why ¹³C so clearly separates 'carbon next to O' (around 60–70) from ordinary alkyl carbons.",
+"hi": "Carbon से जुड़ा heteroatom उसे strongly downfield shift करता है (α-effect), लगभग electronegativity के क्रम में: C–N carbons 25–60 ppm पर, C–O carbons 50–90 ppm पर (ethers और alcohols 50–75, acetal carbons O–C–O 90–110), और C–Cl 25–60 पर। अगले carbon (β) पर effect काफी छोटा है, लगभग +10। इसीलिए ¹³C 'O के बगल वाला carbon' (60–70 के आसपास) को ordinary alkyl carbons से इतनी साफ तरह अलग करता है।"
+}
+],
+"fig": "n04_c13_chart",
+"key": null,
+"figs": [
+"n04_c13_chart"
+]
+}
+]
+},
+"SPC-03-06": {
+"examples": [
+{
+"q": {
+"en": "Which alkene carbon of cyclohex-2-enone is more deshielded?",
+"hi": "Cyclohex-2-enone का कौन सा alkene carbon ज़्यादा deshielded है?"
+},
+"steps": [
+{
+"en": "Resonance puts δ+ on the β carbon (C3).",
+"hi": "Resonance, β carbon (C3) पर δ+ रखता है।"
+},
+{
+"en": "C3 ≈ 151, C2 ≈ 130.",
+"hi": "C3 ≈ 151, C2 ≈ 130।"
+},
+{
+"en": "β carbon of an enone is downfield.",
+"hi": "Enone का β carbon downfield है।"
+}
+],
+"a": {
+"en": "C3 (β).",
+"hi": "C3 (β)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are anisole's ortho and para carbons shielded (114, 121)?",
+"hi": "Anisole के ortho और para carbons shielded (114, 121) क्यों?"
+},
+"steps": [
+{
+"en": "OMe donates its lone pair (+M).",
+"hi": "OMe अपना lone pair देता है (+M)।"
+},
+{
+"en": "π density rises at ortho and para.",
+"hi": "Ortho और para पर π density बढ़ती है।"
+},
+{
+"en": "Upfield of benzene (128.5).",
+"hi": "Benzene (128.5) से upfield।"
+}
+],
+"a": {
+"en": "+M shields o/p.",
+"hi": "+M, o/p को shield करता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the ipso carbon of anisole at 160?",
+"hi": "Anisole का ipso carbon 160 पर क्यों?"
+},
+"steps": [
+{
+"en": "It is bonded directly to electronegative O.",
+"hi": "यह सीधे electronegative O से जुड़ा है।"
+},
+{
+"en": "Inductive deshielding dominates there.",
+"hi": "वहाँ inductive deshielding हावी है।"
+},
+{
+"en": "About +31 ppm from benzene.",
+"hi": "Benzene से लगभग +31 ppm।"
+}
+],
+"a": {
+"en": "Directly on O.",
+"hi": "सीधे O पर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Distinguish ketone, aldehyde and ester carbonyl carbons.",
+"hi": "Ketone, aldehyde और ester carbonyl carbons में अंतर।"
+},
+"steps": [
+{
+"en": "Ketone ≈ 205–220 (C).",
+"hi": "Ketone ≈ 205–220 (C)।"
+},
+{
+"en": "Aldehyde ≈ 190–205 (CH in DEPT).",
+"hi": "Aldehyde ≈ 190–205 (DEPT में CH)।"
+},
+{
+"en": "Ester, acid, amide ≈ 165–180.",
+"hi": "Ester, acid, amide ≈ 165–180।"
+}
+],
+"a": {
+"en": "Ketone > aldehyde > acid derivatives.",
+"hi": "Ketone > aldehyde > acid derivatives।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are ester carbonyls (≈ 170) upfield of ketones (≈ 208)?",
+"hi": "Ester carbonyls (≈ 170), ketones (≈ 208) से upfield क्यों?"
+},
+"steps": [
+{
+"en": "The OR lone pair donates into C=O.",
+"hi": "OR का lone pair, C=O में देता है।"
+},
+{
+"en": "Less positive character on carbon.",
+"hi": "Carbon पर कम positive character।"
+},
+{
+"en": "Shielded by ~40 ppm.",
+"hi": "~40 ppm shielded।"
+}
+],
+"a": {
+"en": "Resonance donation.",
+"hi": "Resonance donation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do nitrile and alkyne carbons appear?",
+"hi": "Nitrile और alkyne carbons कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Nitrile C≡N: 115–125.",
+"hi": "Nitrile C≡N: 115–125।"
+},
+{
+"en": "Alkyne C≡C: 65–90.",
+"hi": "Alkyne C≡C: 65–90।"
+},
+{
+"en": "Both upfield of C=O.",
+"hi": "दोनों C=O से upfield।"
+}
+],
+"a": {
+"en": "115–125; 65–90.",
+"hi": "115–125; 65–90।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹³C signal at 172 ppm (no H) together with IR 1740 cm⁻¹ indicates:",
+"hi": "172 ppm (बिना H) पर ¹³C signal और IR 1740 cm⁻¹ बताते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Below 190 → carboxylic acid derivative; 1740 cm⁻¹ → ester.",
+"hi": "190 से नीचे → carboxylic acid derivative; 1740 cm⁻¹ → ester।"
+}
+],
+"why_not": {
+"en": "A > 205; B 190–205 and has H; C 100–150.",
+"hi": "A > 205; B 190–205 और H वाला; C 100–150।"
+},
+"options": [
+{
+"en": "a ketone",
+"hi": "ketone"
+},
+{
+"en": "an aldehyde",
+"hi": "aldehyde"
+},
+{
+"en": "an alkene",
+"hi": "alkene"
+},
+{
+"en": "an ester",
+"hi": "ester"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In cyclohex-2-enone, which alkene carbon is more deshielded, and why?",
+"hi": "Cyclohex-2-enone में कौन-सा alkene carbon ज़्यादा deshielded है, और क्यों?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "O=C–C=C ↔ ⁻O–C=C–C⁺: the β-carbon bears partial positive charge. C3 ≈ 151, C2 ≈ 130 ppm.",
+"hi": "O=C–C=C ↔ ⁻O–C=C–C⁺: β-carbon पर partial positive charge। C3 ≈ 151, C2 ≈ 130 ppm।"
+}
+],
+"why_not": {
+"en": "A: C2 is less deshielded. C: the carbons are not equivalent. D: both are CH.",
+"hi": "A: C2 कम deshielded है। C: carbons equivalent नहीं। D: दोनों CH हैं।"
+},
+"options": [
+{
+"en": "C2, because it is next to C=O",
+"hi": "C2, क्योंकि यह C=O के बगल है"
+},
+{
+"en": "C3 (β), because conjugation with C=O places δ+ on it",
+"hi": "C3 (β), क्योंकि C=O से conjugation इस पर δ+ रखता है"
+},
+{
+"en": "Both are equal by symmetry",
+"hi": "Symmetry से दोनों बराबर हैं"
+},
+{
+"en": "C3, because it carries more hydrogens",
+"hi": "C3, क्योंकि इस पर ज़्यादा hydrogens हैं"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "The ortho carbons of anisole appear at 114.0 ppm and those of nitrobenzene at 123.5 ppm (benzene 128.5). Explain both values.",
+"hi": "Anisole के ortho carbons 114.0 ppm पर और nitrobenzene के 123.5 ppm पर हैं (benzene 128.5)। दोनों values समझाइए।"
+},
+"answer": "In anisole the oxygen lone pair is conjugated with the ring (+M), increasing π electron density at ortho and para carbons, which are therefore shielded (114.0, 120.7). The NO₂ group withdraws π density by conjugation (−M), deshielding the para carbon (134.7); its ortho carbons (123.5) are also affected by local anisotropy and field effects of the nitro group, so the simple trend is clearest at the para position.",
+"steps": [
+{
+"en": "Donor → ortho/para shielded; acceptor → ortho/para deshielded (clearest at para).",
+"hi": "Donor → ortho/para shielded; acceptor → ortho/para deshielded (para पर सबसे साफ)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹³C signal at 207 ppm with no attached H indicates:",
+"hi": "बिना जुड़े H के 207 ppm पर ¹³C signal बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A ketone carbonyl.",
+"hi": "Ketone carbonyl।"
+}
+],
+"why_not": {
+"en": "A: ~170. B: CH. D: ~118.",
+"hi": "A: ~170। B: CH। D: ~118।"
+},
+"options": [
+{
+"en": "an ester",
+"hi": "an ester"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In cyclohex-2-enone, the β carbon is downfield of the α carbon because:",
+"hi": "Cyclohex-2-enone में β carbon, α carbon से downfield क्यों है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Resonance places δ+ on Cβ.",
+"hi": "Resonance, Cβ पर δ+ रखता है।"
+}
+],
+"why_not": {
+"en": "A, B: false. C: not the main reason.",
+"hi": "A, B: गलत। C: मुख्य कारण नहीं।"
+},
+"options": [
+{
+"en": "Cβ is sp³",
+"hi": "Cβ is sp³"
+},
+{
+"en": "Cα is bonded to O",
+"hi": "Cα is bonded to O"
+},
+{
+"en": "anisotropy of the ring",
+"hi": "anisotropy of the ring"
+},
+{
+"en": "conjugation puts positive charge on Cβ",
+"hi": "conjugation puts positive charge on Cβ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Alkyne sp carbons usually appear at:",
+"hi": "Alkyne sp carbons आमतौर पर कहाँ आते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "65–90 ppm.",
+"hi": "65–90 ppm।"
+}
+],
+"why_not": {
+"en": "B: alkenes. C: esters. D: alkyl.",
+"hi": "B: alkenes। C: esters। D: alkyl।"
+},
+"options": [
+{
+"en": "65–90 ppm",
+"hi": "65–90 ppm"
+},
+{
+"en": "120–140 ppm",
+"hi": "120–140 ppm"
+},
+{
+"en": "170–180 ppm",
+"hi": "170–180 ppm"
+},
+{
+"en": "0–20 ppm",
+"hi": "0–20 ppm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ortho carbons of anisole (114) are upfield of benzene (128.5) because OMe is:",
+"hi": "Anisole के ortho carbons (114), benzene (128.5) से upfield क्यों हैं? OMe है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A π donor (+M).",
+"hi": "π donor (+M)।"
+}
+],
+"why_not": {
+"en": "A: would deshield. C: would deshield. D: no.",
+"hi": "A: deshield करेगा। C: deshield करेगा। D: नहीं।"
+},
+"options": [
+{
+"en": "a σ acceptor only",
+"hi": "a σ acceptor only"
+},
+{
+"en": "a π donor",
+"hi": "a π donor"
+},
+{
+"en": "a π acceptor",
+"hi": "a π acceptor"
+},
+{
+"en": "a heavy atom",
+"hi": "a heavy atom"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹³C signal at 195 ppm appearing as CH in DEPT is:",
+"hi": "DEPT में CH के रूप में दिखने वाला 195 ppm का ¹³C signal है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An aldehyde CHO.",
+"hi": "Aldehyde CHO।"
+}
+],
+"why_not": {
+"en": "A, B: no H. D: 100–150.",
+"hi": "A, B: H नहीं। D: 100–150।"
+},
+"options": [
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "an acid",
+"hi": "an acid"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "an alkene",
+"hi": "an alkene"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "Alkenes and arenes",
+"hi": "Alkenes और arenes"
+},
+"paras": [
+{
+"en": "sp² carbons appear between 100 and 160 ppm: ethene at 123, benzene at 128.5. Substituents act through conjugation. An electron-donating group such as OCH₃ or NH₂ pushes π electron density onto the ortho and para positions of a benzene ring and shields them; an electron-withdrawing group such as NO₂ or C=O pulls density away and deshields them. The ipso carbon, bonded directly to the substituent, is affected mainly by electronegativity: C–O ipso carbons appear near 155–160.",
+"hi": "sp² carbons 100 और 160 ppm के बीच आते हैं: ethene 123 पर, benzene 128.5 पर। Substituents conjugation से काम करते हैं। OCH₃ या NH₂ जैसा electron-donating group π electron density को benzene ring की ortho और para positions पर धकेलता है और उन्हें shield करता है; NO₂ या C=O जैसा electron-withdrawing group density खींचता है और deshield करता है। Ipso carbon, जो substituent से सीधे जुड़ा है, मुख्य रूप से electronegativity से प्रभावित होता है: C–O ipso carbons 155–160 के पास आते हैं।"
+},
+{
+"en": "The same logic applies to alkenes. In an α,β-unsaturated carbonyl compound the C=O withdraws electrons from the β-carbon by conjugation (O=C–C=C ↔ ⁻O–C=C–C⁺), so the β-carbon is strongly deshielded: in cyclohex-2-enone C3 is at ≈ 151 and C2 at ≈ 130. In an enol ether the oxygen donates into the C=C, so the β-carbon is shielded (≈ 85 ppm) while the α-carbon is deshielded (≈ 150).",
+"hi": "यही logic alkenes पर लागू होता है। α,β-unsaturated carbonyl compound में C=O conjugation से β-carbon से electrons खींचता है (O=C–C=C ↔ ⁻O–C=C–C⁺), इसलिए β-carbon strongly deshielded होता है: cyclohex-2-enone में C3 ≈ 151 पर और C2 ≈ 130 पर। Enol ether में oxygen, C=C में donate करता है, इसलिए β-carbon shielded (≈ 85 ppm) और α-carbon deshielded (≈ 150) होता है।"
+}
+],
+"fig": "n05_benzene_subst",
+"key": null,
+"figs": [
+"n05_benzene_subst"
+]
+},
+{
+"heading": {
+"en": "Alkynes and nitriles",
+"hi": "Alkynes और nitriles"
+},
+"paras": [
+{
+"en": "sp carbons are less deshielded than sp² ones: alkyne carbons appear at 65–90 ppm (ethyne 72), between alkyl and alkene carbons. The nitrile carbon (C≡N) is at 115–125, in the aromatic range, so a 'missing' aromatic-looking signal may be a nitrile; IR (≈ 2250 cm⁻¹) confirms it.",
+"hi": "sp carbons, sp² से कम deshielded होते हैं: alkyne carbons 65–90 ppm पर आते हैं (ethyne 72), alkyl और alkene carbons के बीच। Nitrile carbon (C≡N) 115–125 पर है, aromatic range में, इसलिए aromatic जैसा 'extra' signal nitrile हो सकता है; IR (≈ 2250 cm⁻¹) confirm करता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Carbonyl carbons",
+"hi": "Carbonyl carbons"
+},
+"paras": [
+{
+"en": "Carbonyl carbons are the most deshielded of all and divide into two clear groups. Aldehydes (190–205) and ketones (205–220) have only carbon or hydrogen on the C=O. Carboxylic acids and their derivatives (165–185) have a heteroatom with a lone pair that donates into the C=O and shields the carbon by 30–40 ppm. This 'above or below 190' test is the most reliable way to tell a ketone or aldehyde from an ester, acid or amide.",
+"hi": "Carbonyl carbons सबसे ज़्यादा deshielded होते हैं और दो साफ groups में बँटते हैं। Aldehydes (190–205) और ketones (205–220) में C=O पर सिर्फ carbon या hydrogen है। Carboxylic acids और उनके derivatives (165–185) में lone pair वाला heteroatom है जो C=O में donate करके carbon को 30–40 ppm shield करता है। यह '190 से ऊपर या नीचे' test ketone या aldehyde को ester, acid या amide से अलग करने का सबसे भरोसेमंद तरीका है।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-03-07": {
+"examples": [
+{
+"q": {
+"en": "How many ¹³C signals does pentan-3-one give?",
+"hi": "Pentan-3-one कितने ¹³C signals देता है?"
+},
+"steps": [
+{
+"en": "CH₃CH₂–CO–CH₂CH₃: mirror symmetry.",
+"hi": "CH₃CH₂–CO–CH₂CH₃: mirror symmetry।"
+},
+{
+"en": "C=O, two equivalent CH₂, two equivalent CH₃.",
+"hi": "C=O, दो समान CH₂, दो समान CH₃।"
+},
+{
+"en": "Three signals.",
+"hi": "तीन signals।"
+}
+],
+"a": {
+"en": "3",
+"hi": "3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many signals for 2,2-dimethylpropane (neopentane)?",
+"hi": "2,2-Dimethylpropane (neopentane) के कितने signals?"
+},
+"steps": [
+{
+"en": "Four equivalent CH₃.",
+"hi": "चार समान CH₃।"
+},
+{
+"en": "One central C.",
+"hi": "एक केंद्रीय C।"
+},
+{
+"en": "Two signals.",
+"hi": "दो signals।"
+}
+],
+"a": {
+"en": "2",
+"hi": "2"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many signals for cyclohexanol?",
+"hi": "Cyclohexanol के कितने signals?"
+},
+"steps": [
+{
+"en": "Mirror plane through C1 and C4.",
+"hi": "C1 और C4 से होकर mirror plane।"
+},
+{
+"en": "C1, C2=C6, C3=C5, C4.",
+"hi": "C1, C2=C6, C3=C5, C4।"
+},
+{
+"en": "Four signals.",
+"hi": "चार signals।"
+}
+],
+"a": {
+"en": "4",
+"hi": "4"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do DEPT-90 and DEPT-135 sort carbons?",
+"hi": "DEPT-90 और DEPT-135, carbons को कैसे छाँटते हैं?"
+},
+"steps": [
+{
+"en": "DEPT-90: only CH.",
+"hi": "DEPT-90: सिर्फ़ CH।"
+},
+{
+"en": "DEPT-135: CH and CH₃ up, CH₂ down.",
+"hi": "DEPT-135: CH और CH₃ ऊपर, CH₂ नीचे।"
+},
+{
+"en": "Quaternary C absent from both.",
+"hi": "Quaternary C दोनों से गायब।"
+}
+],
+"a": {
+"en": "CH, CH₂, CH₃, C sorted.",
+"hi": "CH, CH₂, CH₃, C छँटे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "DEPT-135 of propan-1-ol?",
+"hi": "Propan-1-ol का DEPT-135?"
+},
+"steps": [
+{
+"en": "CH₃ (10): up.",
+"hi": "CH₃ (10): ऊपर।"
+},
+{
+"en": "CH₂ (26) and CH₂O (64): down.",
+"hi": "CH₂ (26) और CH₂O (64): नीचे।"
+},
+{
+"en": "One up, two down.",
+"hi": "एक ऊपर, दो नीचे।"
+}
+],
+"a": {
+"en": "1 up, 2 down.",
+"hi": "1 ऊपर, 2 नीचे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A peak in the broadband spectrum is missing from all DEPT spectra. What is it?",
+"hi": "Broadband spectrum का एक peak, सभी DEPT spectra से गायब है। यह क्या है?"
+},
+"steps": [
+{
+"en": "DEPT transfers polarisation from attached H.",
+"hi": "DEPT, जुड़े H से polarisation देता है।"
+},
+{
+"en": "No H, no DEPT signal.",
+"hi": "H नहीं, DEPT signal नहीं।"
+},
+{
+"en": "A quaternary carbon (C=O, ipso C, CR₄).",
+"hi": "Quaternary carbon (C=O, ipso C, CR₄)।"
+}
+],
+"a": {
+"en": "Quaternary carbon.",
+"hi": "Quaternary carbon।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many ¹³C signals for o-, m- and p-xylene?",
+"hi": "o-, m- और p-xylene के कितने ¹³C signals?"
+},
+"steps": [
+{
+"en": "o-xylene: 4 (CH₃ + 3 ring).",
+"hi": "o-xylene: 4 (CH₃ + 3 ring)।"
+},
+{
+"en": "m-xylene: 5 (CH₃ + 4 ring).",
+"hi": "m-xylene: 5 (CH₃ + 4 ring)।"
+},
+{
+"en": "p-xylene: 3 (CH₃ + 2 ring).",
+"hi": "p-xylene: 3 (CH₃ + 2 ring)।"
+}
+],
+"a": {
+"en": "4, 5, 3.",
+"hi": "4, 5, 3।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many ring signals for a monosubstituted benzene?",
+"hi": "Monosubstituted benzene के कितने ring signals?"
+},
+"steps": [
+{
+"en": "Mirror plane through ipso and para.",
+"hi": "Ipso और para से होकर mirror plane।"
+},
+{
+"en": "Ipso, ortho (2), meta (2), para.",
+"hi": "Ipso, ortho (2), meta (2), para।"
+},
+{
+"en": "Four ring signals.",
+"hi": "चार ring signals।"
+}
+],
+"a": {
+"en": "4",
+"hi": "4"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does an APT spectrum show?",
+"hi": "APT spectrum क्या दिखाता है?"
+},
+"steps": [
+{
+"en": "Carbons with odd numbers of H (CH, CH₃) point one way.",
+"hi": "Odd H वाले carbons (CH, CH₃) एक तरफ़।"
+},
+{
+"en": "Even numbers (C, CH₂) point the other way.",
+"hi": "Even (C, CH₂) दूसरी तरफ़।"
+},
+{
+"en": "Quaternary carbons are seen, unlike DEPT.",
+"hi": "DEPT के उलट, quaternary carbons दिखते हैं।"
+}
+],
+"a": {
+"en": "Odd vs even H.",
+"hi": "Odd बनाम even H।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many ¹³C signals does 1,3,5-trimethylbenzene (mesitylene) give?",
+"hi": "1,3,5-trimethylbenzene (mesitylene) कितने ¹³C signals देता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Threefold symmetry: three equivalent CH₃, three equivalent C–CH₃, three equivalent C–H = 3 signals.",
+"hi": "Threefold symmetry: तीन equivalent CH₃, तीन equivalent C–CH₃, तीन equivalent C–H = 3 signals।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A signal present in the broadband ¹³C spectrum is absent in both DEPT-135 and DEPT-90. It is a:",
+"hi": "Broadband ¹³C spectrum में मौजूद एक signal DEPT-135 और DEPT-90 दोनों में गायब है। यह है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "DEPT transfers polarisation from attached protons; a carbon with no H cannot respond.",
+"hi": "DEPT जुड़े protons से polarisation transfer करता है; बिना H वाला carbon respond नहीं कर सकता।"
+}
+],
+"why_not": {
+"en": "A: up in DEPT-135. B: down in DEPT-135. D: up in both.",
+"hi": "A: DEPT-135 में ऊपर। B: DEPT-135 में नीचे। D: दोनों में ऊपर।"
+},
+"options": [
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "CH₂",
+"hi": "CH₂"
+},
+{
+"en": "carbon with no attached H",
+"hi": "बिना जुड़े H वाला carbon"
+},
+{
+"en": "CH",
+"hi": "CH"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the DEPT-135 spectrum of propan-1-ol (CH₃CH₂CH₂OH), how many signals point down?",
+"hi": "Propan-1-ol (CH₃CH₂CH₂OH) के DEPT-135 spectrum में कितने signals नीचे की ओर हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two CH₂ groups (C1 at ≈ 64, C2 at ≈ 26) point down; the CH₃ (≈ 10) points up.",
+"hi": "दो CH₂ groups (C1 ≈ 64, C2 ≈ 26) नीचे; CH₃ (≈ 10) ऊपर।"
+}
+],
+"why_not": {
+"en": "Only CH₂ groups are inverted in DEPT-135.",
+"hi": "DEPT-135 में सिर्फ CH₂ groups उलटे होते हैं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many signals appear in the broadband-decoupled ¹³C spectrum of m-xylene?",
+"hi": "m-xylene के broadband-decoupled ¹³C spectrum में कितने signals दिखते हैं?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "Ring: C-1/3, C-2, C-4/6, C-5 = 4; CH₃ = 1; total 5.",
+"hi": "Ring: C-1/3, C-2, C-4/6, C-5 = 4; CH₃ = 1; कुल 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which dichlorobenzene shows only two ¹³C signals?",
+"hi": "कौन-सा dichlorobenzene सिर्फ दो ¹³C signals दिखाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "para: C–Cl and CH only.",
+"hi": "para: सिर्फ C–Cl और CH।"
+}
+],
+"why_not": {
+"en": "A: 3; C: 4; D: they differ.",
+"hi": "A: 3; C: 4; D: वे अलग हैं।"
+},
+"options": [
+{
+"en": "1,2-",
+"hi": "1,2-"
+},
+{
+"en": "1,4-",
+"hi": "1,4-"
+},
+{
+"en": "1,3-",
+"hi": "1,3-"
+},
+{
+"en": "all three",
+"hi": "all three"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many ¹³C signals does pentan-3-one give?",
+"hi": "Pentan-3-one कितने ¹³C signals देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C=O, CH₂, CH₃: 3.",
+"hi": "C=O, CH₂, CH₃: 3।"
+}
+],
+"why_not": {
+"en": "A: ignores symmetry. B, C: miscounts.",
+"hi": "A: symmetry अनदेखी। B, C: गलत गिनती।"
+},
+"options": [
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In DEPT-135, CH₂ carbons appear:",
+"hi": "DEPT-135 में CH₂ carbons कैसे दिखते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "As negative (inverted) peaks.",
+"hi": "Negative (उल्टे) peaks के रूप में।"
+}
+],
+"why_not": {
+"en": "A: CH and CH₃. C: quaternary. D: decoupled.",
+"hi": "A: CH और CH₃। C: quaternary। D: decoupled।"
+},
+"options": [
+{
+"en": "positive",
+"hi": "positive"
+},
+{
+"en": "negative",
+"hi": "negative"
+},
+{
+"en": "absent",
+"hi": "absent"
+},
+{
+"en": "as triplets",
+"hi": "as triplets"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "p-Xylene gives how many ¹³C signals?",
+"hi": "p-Xylene कितने ¹³C signals देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "CH₃, C-ipso, CH: 3.",
+"hi": "CH₃, C-ipso, CH: 3।"
+}
+],
+"why_not": {
+"en": "B: ortho. C: meta. D: no symmetry.",
+"hi": "B: ortho। C: meta। D: symmetry नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The number of signals is the number of chemically distinct carbon environments. Carbons are equivalent if a symmetry operation of the molecule (a mirror plane or a rotation axis) interchanges them, or if fast rotation does (the three methyls of a tert-butyl group, or of a CH₃ group's hydrogens). Counting signals and comparing with the formula immediately tells you how symmetrical the molecule is.",
+"hi": "Signals की संख्या chemically अलग carbon environments की संख्या है। Carbons equivalent हैं अगर molecule का symmetry operation (mirror plane या rotation axis) उन्हें आपस में बदल दे, या तेज़ rotation बदल दे (tert-butyl group के तीन methyls)। Signals गिनकर formula से compare करने से तुरंत पता चलता है कि molecule कितना symmetrical है।"
+}
+],
+"fig": "n08_symmetry",
+"key": null,
+"figs": [
+"n08_symmetry"
+]
+},
+{
+"heading": {
+"en": "DEPT: how many H on each carbon?",
+"hi": "DEPT: हर carbon पर कितने H?"
+},
+"paras": [
+{
+"en": "A broadband ¹³C spectrum does not show how many hydrogens each carbon carries. DEPT (Distortionless Enhancement by Polarisation Transfer) solves this. It transfers magnetisation from protons to their attached carbons with a final pulse angle θ chosen so that CH, CH₂ and CH₃ respond differently. With θ = 135°, CH and CH₃ signals point up and CH₂ signals point down; with θ = 90°, only CH carbons appear. Carbons without hydrogens (C=O, quaternary C, ipso C) do not appear in any DEPT spectrum, so comparing with the broadband spectrum identifies them too. DEPT is also more sensitive than a normal ¹³C spectrum because it starts from proton magnetisation.",
+"hi": "Broadband ¹³C spectrum नहीं दिखाता कि हर carbon पर कितने hydrogens हैं। DEPT (Distortionless Enhancement by Polarisation Transfer) इसे हल करता है। यह protons से उनके जुड़े carbons तक magnetisation transfer करता है, final pulse angle θ ऐसे चुनकर कि CH, CH₂ और CH₃ अलग respond करें। θ = 135° पर CH और CH₃ signals ऊपर और CH₂ नीचे; θ = 90° पर सिर्फ CH carbons दिखते हैं। बिना hydrogen वाले carbons (C=O, quaternary C, ipso C) किसी DEPT spectrum में नहीं दिखते, इसलिए broadband spectrum से compare करके वे भी पहचाने जाते हैं। DEPT normal ¹³C spectrum से ज़्यादा sensitive भी है क्योंकि यह proton magnetisation से शुरू होता है।"
+},
+{
+"en": "Modern labs often use a 2D experiment, HSQC, which correlates each carbon with the protons attached to it, giving the same information plus the ¹H shifts. Without decoupling, the multiplicity can also be seen directly: each carbon is split into n + 1 lines by its own n hydrogens, and the size of ¹J(C–H) reflects s character (≈ 125 Hz sp³, 160 Hz sp², 250 Hz sp).",
+"hi": "Modern labs अक्सर 2D experiment, HSQC, use करती हैं, जो हर carbon को उससे जुड़े protons से correlate करता है, जिससे यही information plus ¹H shifts मिलते हैं। Decoupling के बिना multiplicity सीधे भी दिखती है: हर carbon अपने n hydrogens से n + 1 lines में split होता है, और ¹J(C–H) का size s character बताता है (≈ 125 Hz sp³, 160 Hz sp², 250 Hz sp)।"
+},
+{
+"en": "Substituted benzenes show how symmetry sets the signal count. A monosubstituted ring has a mirror plane through C-1 and C-4, so it gives four ring signals (ipso, ortho, meta, para). A para-disubstituted ring with two different groups also gives four, and with identical groups only two. Ortho and meta rings with two different groups have no symmetry and give six ring signals; with identical groups the ortho ring gives three and the meta ring four. Ipso carbons carry no hydrogen and so appear as the weakest lines, a useful assignment clue. The attached proton test (APT), a spin-echo experiment, is an older alternative to DEPT: it shows all carbons in one spectrum, with quaternary carbons and CH₂ in one phase and CH and CH₃ in the opposite phase, so it distinguishes even from odd numbers of attached hydrogens.",
+"hi": "Substituted benzenes दिखाते हैं कि symmetry कैसे signals की गिनती तय करती है। Monosubstituted ring में C-1 और C-4 से होकर mirror plane है, इसलिए यह चार ring signals देता है (ipso, ortho, meta, para)। दो अलग groups वाला para-disubstituted ring भी चार देता है, और समान groups के साथ सिर्फ दो। दो अलग groups वाले ortho और meta rings में symmetry नहीं है और वे छह ring signals देते हैं; समान groups के साथ ortho ring तीन और meta ring चार देता है। Ipso carbons पर hydrogen नहीं होता, इसलिए वे सबसे कमज़ोर lines के रूप में दिखते हैं, assignment का उपयोगी सुराग। Attached proton test (APT), एक spin-echo experiment, DEPT का पुराना विकल्प है: यह सभी carbons एक spectrum में दिखाता है, quaternary carbons और CH₂ एक phase में और CH तथा CH₃ विपरीत phase में, इसलिए यह जुड़े hydrogens की सम और विषम संख्या में भेद करता है।"
+}
+],
+"fig": "n06_dept",
+"key": null,
+"figs": [
+"n06_dept",
+"k07_aromatic_count"
+]
+}
+]
+},
+"SPC-03-08": {
+"examples": [
+{
+"q": {
+"en": "C₄H₁₀O: two signals, 69 (C) and 31 (CH₃). Structure?",
+"hi": "C₄H₁₀O: दो signals, 69 (C) और 31 (CH₃)। Structure?"
+},
+"steps": [
+{
+"en": "DBE 0: alcohol or ether.",
+"hi": "DBE 0: alcohol या ether।"
+},
+{
+"en": "Quaternary C at 69 bonded to O.",
+"hi": "69 पर O से जुड़ा quaternary C।"
+},
+{
+"en": "Three equivalent CH₃: (CH₃)₃COH.",
+"hi": "तीन समान CH₃: (CH₃)₃COH।"
+}
+],
+"a": {
+"en": "tert-Butanol.",
+"hi": "tert-Butanol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₃H₆O: 207 (C), 31 (CH₃). Structure?",
+"hi": "C₃H₆O: 207 (C), 31 (CH₃)। Structure?"
+},
+"steps": [
+{
+"en": "207: ketone C=O.",
+"hi": "207: ketone C=O।"
+},
+{
+"en": "Only one CH₃ signal: two equivalent CH₃.",
+"hi": "सिर्फ़ एक CH₃ signal: दो समान CH₃।"
+},
+{
+"en": "CH₃COCH₃.",
+"hi": "CH₃COCH₃।"
+}
+],
+"a": {
+"en": "Acetone.",
+"hi": "Acetone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₄H₈O₂: 171 (C), 60 (CH₂), 21 (CH₃), 14 (CH₃). Structure?",
+"hi": "C₄H₈O₂: 171 (C), 60 (CH₂), 21 (CH₃), 14 (CH₃)। Structure?"
+},
+"steps": [
+{
+"en": "171: ester C=O.",
+"hi": "171: ester C=O।"
+},
+{
+"en": "60 CH₂: O–CH₂.",
+"hi": "60 CH₂: O–CH₂।"
+},
+{
+"en": "21 CH₃CO; 14 CH₃ of ethyl.",
+"hi": "21 CH₃CO; 14 ethyl का CH₃।"
+}
+],
+"a": {
+"en": "Ethyl acetate.",
+"hi": "Ethyl acetate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ³¹P easy to observe?",
+"hi": "³¹P देखना आसान क्यों है?"
+},
+"steps": [
+{
+"en": "Spin ½.",
+"hi": "Spin ½।"
+},
+{
+"en": "100% natural abundance.",
+"hi": "100% natural abundance।"
+},
+{
+"en": "Moderate γ: receptivity ~400× ¹³C.",
+"hi": "मध्यम γ: receptivity ~400× ¹³C।"
+}
+],
+"a": {
+"en": "100%, spin ½.",
+"hi": "100%, spin ½।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the Ξ scale?",
+"hi": "Ξ scale क्या है?"
+},
+"steps": [
+{
+"en": "Ξ = frequency of a reference as a percentage of TMS ¹H.",
+"hi": "Ξ = TMS ¹H की frequency के प्रतिशत में reference की frequency।"
+},
+{
+"en": "It sets δ = 0 for any nucleus without a separate standard.",
+"hi": "यह अलग standard के बिना किसी भी nucleus के लिए δ = 0 तय करता है।"
+},
+{
+"en": "Ξ(¹³C) = 25.145020%.",
+"hi": "Ξ(¹³C) = 25.145020%।"
+}
+],
+"a": {
+"en": "Unified referencing.",
+"hi": "Unified referencing।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹H TMS at 400.000 MHz. Where is ¹³C δ 0?",
+"hi": "¹H TMS 400.000 MHz पर। ¹³C δ 0 कहाँ?"
+},
+"steps": [
+{
+"en": "Ξ(¹³C) = 25.145020%.",
+"hi": "Ξ(¹³C) = 25.145020%।"
+},
+{
+"en": "400.000 × 0.25145020.",
+"hi": "400.000 × 0.25145020।"
+},
+{
+"en": "100.580 MHz.",
+"hi": "100.580 MHz।"
+}
+],
+"a": {
+"en": "100.580 MHz",
+"hi": "100.580 MHz"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "C₄H₁₀O shows two ¹³C signals: 69 (C, no H in DEPT) and 31 (CH₃). It is:",
+"hi": "C₄H₁₀O दो ¹³C signals दिखाता है: 69 (C, DEPT में कोई H नहीं) और 31 (CH₃)। यह है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two signals for four C → high symmetry; a quaternary C–O at 69 and three equivalent CH₃: (CH₃)₃COH.",
+"hi": "चार C के लिए दो signals → high symmetry; 69 पर quaternary C–O और तीन equivalent CH₃: (CH₃)₃COH।"
+}
+],
+"why_not": {
+"en": "A and D give four signals; C gives two, but they are CH₂ (≈ 66) and CH₃ (≈ 15).",
+"hi": "A और D चार signals देते हैं; C दो देता है, पर वे CH₂ (≈ 66) और CH₃ (≈ 15) हैं।"
+},
+"options": [
+{
+"en": "butan-1-ol",
+"hi": "butan-1-ol"
+},
+{
+"en": "2-methylpropan-2-ol",
+"hi": "2-methylpropan-2-ol"
+},
+{
+"en": "diethyl ether",
+"hi": "diethyl ether"
+},
+{
+"en": "butan-2-ol",
+"hi": "butan-2-ol"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "C₄H₆O shows ¹³C signals at 193.9 (CH), 153.7 (CH), 134.8 (CH), 18.5 (CH₃). Propose a structure and assign each carbon.",
+"hi": "C₄H₆O में ¹³C signals 193.9 (CH), 153.7 (CH), 134.8 (CH), 18.5 (CH₃) पर हैं। Structure propose कीजिए और हर carbon assign कीजिए।"
+},
+"answer": "DBE = 4 − 3 + 1 = 2. 193.9 CH = aldehyde CHO; two alkene CH at 153.7 and 134.8 = a C=C conjugated with CHO (β-C deshielded at 153.7); CH₃ at 18.5 on the β-carbon. Structure: but-2-enal (crotonaldehyde), CH₃CH=CHCHO. Assignments: C1 (CHO) 193.9, C2 (α) 134.8, C3 (β) 153.7, C4 (CH₃) 18.5.",
+"steps": [
+{
+"en": "DBE 2 = C=O + C=C. DEPT: three CH and one CH₃ → H count 6 ✓.",
+"hi": "DBE 2 = C=O + C=C। DEPT: तीन CH और एक CH₃ → H count 6 ✓।"
+},
+{
+"en": "Conjugation deshields the β-carbon (153.7) more than the α (134.8).",
+"hi": "Conjugation, β-carbon (153.7) को α (134.8) से ज़्यादा deshield करता है।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the proton-decoupled ¹³C spectrum of CF₃CO₂H, the CF₃ carbon appears as:",
+"hi": "CF₃CO₂H के proton-decoupled ¹³C spectrum में CF₃ carbon दिखता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Only ¹H is decoupled. Three equivalent ¹⁹F (spin ½, 100%) split the carbon into 3 + 1 = 4 lines.",
+"hi": "सिर्फ ¹H decouple होता है। तीन equivalent ¹⁹F (spin ½, 100%) carbon को 3 + 1 = 4 lines में split करते हैं।"
+}
+],
+"why_not": {
+"en": "A assumes F is decoupled; B and C give the wrong number of F.",
+"hi": "A मानता है कि F decouple हुआ; B और C गलत संख्या में F देते हैं।"
+},
+"options": [
+{
+"en": "a singlet",
+"hi": "singlet"
+},
+{
+"en": "a doublet",
+"hi": "doublet"
+},
+{
+"en": "a 1 : 2 : 1 triplet",
+"hi": "1 : 2 : 1 triplet"
+},
+{
+"en": "a 1 : 3 : 3 : 1 quartet (¹J(C–F) ≈ 285 Hz)",
+"hi": "1 : 3 : 3 : 1 quartet (¹J(C–F) ≈ 285 Hz)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these nuclei is easiest to observe at natural abundance?",
+"hi": "इनमें से कौन-सा nucleus natural abundance पर देखना सबसे आसान है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³¹P: receptivity ≈ 390 × ¹³C.",
+"hi": "³¹P: receptivity ≈ 390 × ¹³C।"
+}
+],
+"why_not": {
+"en": "A: 0.023; C: 1; B: 2.2.",
+"hi": "A: 0.023; C: 1; B: 2.2।"
+},
+"options": [
+{
+"en": "¹⁵N",
+"hi": "¹⁵N"
+},
+{
+"en": "²⁹Si",
+"hi": "²⁹Si"
+},
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The TMS ¹H signal is at 500.130 MHz and Ξ(³¹P) = 40.480742%. At what frequency (MHz, two decimals) does δP = 0 lie?",
+"hi": "TMS का ¹H signal 500.130 MHz पर है और Ξ(³¹P) = 40.480742%। δP = 0 किस frequency (MHz, दो दशमलव) पर है?"
+},
+"answer": "202.46",
+"steps": [
+{
+"en": "0.40480742 × 500.130 = 202.46 MHz.",
+"hi": "0.40480742 × 500.130 = 202.46 MHz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₃H₆O with ¹³C signals at 207 (C) and 31 (CH₃) only is:",
+"hi": "सिर्फ़ 207 (C) और 31 (CH₃) ¹³C signals वाला C₃H₆O है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acetone.",
+"hi": "Acetone।"
+}
+],
+"why_not": {
+"en": "A: CHO is CH. B: alkene C. D: no C=O.",
+"hi": "A: CHO, CH है। B: alkene C। D: C=O नहीं।"
+},
+"options": [
+{
+"en": "propanal",
+"hi": "propanal"
+},
+{
+"en": "allyl alcohol",
+"hi": "allyl alcohol"
+},
+{
+"en": "acetone",
+"hi": "acetone"
+},
+{
+"en": "oxetane",
+"hi": "oxetane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus has 100% natural abundance and spin ½?",
+"hi": "किस nucleus की 100% natural abundance और spin ½ है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³¹P (also ¹⁹F).",
+"hi": "³¹P (और ¹⁹F)।"
+}
+],
+"why_not": {
+"en": "A: 1.1%. B: 0.37%. C: I = 1.",
+"hi": "A: 1.1%। B: 0.37%। C: I = 1।"
+},
+"options": [
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "¹⁵N",
+"hi": "¹⁵N"
+},
+{
+"en": "²H",
+"hi": "²H"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₄H₈O₂ with ¹³C at 171 (C), 60 (CH₂), 21 (CH₃), 14 (CH₃) is:",
+"hi": "171 (C), 60 (CH₂), 21 (CH₃), 14 (CH₃) ¹³C वाला C₄H₈O₂ है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ethyl acetate.",
+"hi": "Ethyl acetate।"
+}
+],
+"why_not": {
+"en": "A: three CH₂/CH₃ pattern differs. C: OCH₃ ~52. D: one signal.",
+"hi": "A: अलग pattern। C: OCH₃ ~52। D: एक signal।"
+},
+"options": [
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "ethyl acetate",
+"hi": "ethyl acetate"
+},
+{
+"en": "methyl propanoate",
+"hi": "methyl propanoate"
+},
+{
+"en": "1,4-dioxane",
+"hi": "1,4-dioxane"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With ¹³C data you can often narrow a formula to one structure. Work in this order: count signals and compare with the number of carbons (symmetry); assign each signal to a region; use DEPT to count CH₃, CH₂, CH and C; check that the hydrogens add up to the formula; then fit the pieces together using DBE and IR.",
+"hi": "¹³C data से अक्सर formula को एक structure तक पहुँचाया जा सकता है। इस क्रम में काम कीजिए: signals गिनिए और carbons की संख्या से compare कीजिए (symmetry); हर signal को region में रखिए; CH₃, CH₂, CH और C गिनने के लिए DEPT use कीजिए; check कीजिए कि hydrogens formula तक जुड़ते हैं; फिर DBE और IR से pieces जोड़िए।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Other spin-½ nuclei",
+"hi": "दूसरे spin-½ nuclei"
+},
+"paras": [
+{
+"en": "¹⁹F and ³¹P are 100% abundant spin-½ nuclei with high sensitivity and very wide shift ranges, so ¹⁹F NMR is routine for fluorinated drugs and ³¹P NMR for phosphines, phosphates and organometallic ligands (important in SPC and OMC chapters). They also couple to ¹H and ¹³C, producing splittings you will see in those spectra: for example a CF₃ carbon appears as a 1 : 3 : 3 : 1 quartet with ¹J(C–F) ≈ 270 Hz even in a decoupled ¹³C spectrum, because only protons are decoupled.",
+"hi": "¹⁹F और ³¹P, 100% abundant spin-½ nuclei हैं जिनकी sensitivity ज़्यादा और shift ranges बहुत चौड़ी हैं, इसलिए ¹⁹F NMR fluorinated drugs के लिए और ³¹P NMR phosphines, phosphates और organometallic ligands के लिए routine है (SPC और OMC chapters में important)। ये ¹H और ¹³C से couple भी करते हैं, जिससे उन spectra में splittings दिखती हैं: जैसे decoupled ¹³C spectrum में भी CF₃ carbon ¹J(C–F) ≈ 270 Hz के साथ 1 : 3 : 3 : 1 quartet दिखता है, क्योंकि सिर्फ protons decouple होते हैं।"
+},
+{
+"en": "Two numbers decide how practical any other nucleus is. Its receptivity, proportional to |γ|³ × I(I + 1) × natural abundance, compares the signal it gives with that of ¹³C: ¹⁹F (about 4900) and ³¹P (about 390) are far easier than ¹³C, ²⁹Si (2.2) is comparable, and ¹⁵N (0.023) is much harder. And because each nucleus needs its own zero, modern spectrometers use the unified Ξ scale: the reference frequency of each nucleus is a fixed percentage of the ¹H frequency of TMS (40.480742% for ³¹P, 94.094011% for ¹⁹F), so no reference compound for that nucleus has to be added to the tube. SPC-09 develops both ideas for the whole periodic table.",
+"hi": "दो संख्याएँ तय करती हैं कि कोई दूसरा nucleus कितना व्यावहारिक है। उसकी receptivity, जो |γ|³ × I(I + 1) × natural abundance के अनुपात में है, उसके signal की तुलना ¹³C से करती है: ¹⁹F (लगभग 4900) और ³¹P (लगभग 390), ¹³C से बहुत आसान हैं, ²⁹Si (2.2) तुलनीय है, और ¹⁵N (0.023) बहुत कठिन है। और क्योंकि हर nucleus को अपना शून्य चाहिए, आधुनिक spectrometers unified Ξ scale इस्तेमाल करते हैं: हर nucleus की reference frequency, TMS की ¹H frequency का एक निश्चित प्रतिशत है (³¹P के लिए 40.480742%, ¹⁹F के लिए 94.094011%), इसलिए उस nucleus का कोई reference compound tube में नहीं मिलाना पड़ता। SPC-09 इन दोनों विचारों को पूरी periodic table के लिए विकसित करता है।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-03-09": {
+"examples": [
+{
+"q": {
+"en": "What does the lock do?",
+"hi": "Lock क्या करता है?"
+},
+"steps": [
+{
+"en": "It monitors the ²H signal of the solvent.",
+"hi": "यह solvent के ²H signal पर नज़र रखता है।"
+},
+{
+"en": "It corrects drift in B₀.",
+"hi": "यह B₀ में drift सुधारता है।"
+},
+{
+"en": "Frequencies stay constant over long runs.",
+"hi": "लंबे runs में frequencies स्थिर रहती हैं।"
+}
+],
+"a": {
+"en": "Field stabilisation.",
+"hi": "Field स्थिरता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does shimming fix?",
+"hi": "Shimming क्या ठीक करता है?"
+},
+"steps": [
+{
+"en": "Inhomogeneity of B₀ across the sample.",
+"hi": "Sample में B₀ की असमानता।"
+},
+{
+"en": "Shim coils add small correcting fields.",
+"hi": "Shim coils, छोटे सुधार fields जोड़ते हैं।"
+},
+{
+"en": "Narrow, symmetric lines.",
+"hi": "पतली, symmetric lines।"
+}
+],
+"a": {
+"en": "Homogeneous field.",
+"hi": "समान field।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why tune and match the probe?",
+"hi": "Probe को tune और match क्यों करते हैं?"
+},
+"steps": [
+{
+"en": "The probe circuit must resonate at the nucleus frequency.",
+"hi": "Probe circuit को nucleus frequency पर resonate करना चाहिए।"
+},
+{
+"en": "Matching to 50 Ω transfers power efficiently.",
+"hi": "50 Ω पर matching, power कुशलता से देता है।"
+},
+{
+"en": "Better pulses and sensitivity.",
+"hi": "बेहतर pulses और sensitivity।"
+}
+],
+"a": {
+"en": "Efficient RF transfer.",
+"hi": "कुशल RF transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Acquisition time 1.6 s: digital resolution?",
+"hi": "Acquisition time 1.6 s: digital resolution?"
+},
+"steps": [
+{
+"en": "Resolution ≈ 1/AQ.",
+"hi": "Resolution ≈ 1/AQ।"
+},
+{
+"en": "1/1.6.",
+"hi": "1/1.6।"
+},
+{
+"en": "≈ 0.63 Hz per point.",
+"hi": "≈ 0.63 Hz प्रति point।"
+}
+],
+"a": {
+"en": "≈ 0.6 Hz",
+"hi": "≈ 0.6 Hz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A peak lies outside the spectral width. What happens?",
+"hi": "Peak, spectral width से बाहर है। क्या होता है?"
+},
+"steps": [
+{
+"en": "It is sampled too slowly.",
+"hi": "यह बहुत धीरे sample होता है।"
+},
+{
+"en": "It folds (aliases) into the spectrum at a wrong position.",
+"hi": "यह spectrum में गलत स्थिति पर fold (alias) होता है।"
+},
+{
+"en": "Widen the spectral width to check.",
+"hi": "जाँचने के लिए spectral width बढ़ाइए।"
+}
+],
+"a": {
+"en": "Folding.",
+"hi": "Folding।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a 30° pulse used in routine ¹³C?",
+"hi": "Routine ¹³C में 30° pulse क्यों?"
+},
+"steps": [
+{
+"en": "Less magnetisation is tipped.",
+"hi": "कम magnetisation झुकता है।"
+},
+{
+"en": "Recovery between scans is faster.",
+"hi": "Scans के बीच recovery तेज़।"
+},
+{
+"en": "More scans per hour, better S/N overall.",
+"hi": "प्रति घंटे ज़्यादा scans, कुल बेहतर S/N।"
+}
+],
+"a": {
+"en": "Faster repetition.",
+"hi": "तेज़ दोहराव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "S/N 15 after 64 scans. Scans for S/N 60?",
+"hi": "64 scans के बाद S/N 15। S/N 60 के लिए scans?"
+},
+"steps": [
+{
+"en": "4× S/N needs 16× scans.",
+"hi": "4× S/N के लिए 16× scans।"
+},
+{
+"en": "64 × 16.",
+"hi": "64 × 16।"
+},
+{
+"en": "1024 scans.",
+"hi": "1024 scans।"
+}
+],
+"a": {
+"en": "1024",
+"hi": "1024"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does exponential line broadening do?",
+"hi": "Exponential line broadening क्या करता है?"
+},
+"steps": [
+{
+"en": "Multiplies the FID by a decaying exponential.",
+"hi": "FID को घटते exponential से गुणा करता है।"
+},
+{
+"en": "Suppresses late, noisy data.",
+"hi": "देर के noisy data दबाता है।"
+},
+{
+"en": "Better S/N, slightly broader lines.",
+"hi": "बेहतर S/N, थोड़ी चौड़ी lines।"
+}
+],
+"a": {
+"en": "S/N up, resolution down.",
+"hi": "S/N ऊपर, resolution नीचे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is zero-filling?",
+"hi": "Zero-filling क्या है?"
+},
+"steps": [
+{
+"en": "Zeros are appended to the FID before FT.",
+"hi": "FT से पहले FID में zeros जोड़े जाते हैं।"
+},
+{
+"en": "More points in the spectrum.",
+"hi": "Spectrum में ज़्यादा points।"
+},
+{
+"en": "Smoother peaks; no new information.",
+"hi": "चिकने peaks; नई जानकारी नहीं।"
+}
+],
+"a": {
+"en": "More points.",
+"hi": "ज़्यादा points।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Besides avoiding a large solvent signal in ¹H spectra, deuterated solvents are used because:",
+"hi": "¹H spectra में बड़े solvent signal से बचने के अलावा, deuterated solvents इसलिए इस्तेमाल होते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The ²H signal provides the field-frequency lock.",
+"hi": "²H signal, field-frequency lock देता है।"
+}
+],
+"why_not": {
+"en": "A: shimming uses coils; C, D: no.",
+"hi": "A: shimming coils से; C, D: नहीं।"
+},
+"options": [
+{
+"en": "they shim the magnet",
+"hi": "they shim the magnet"
+},
+{
+"en": "the ²H signal is used to lock the field",
+"hi": "the ²H signal is used to lock the field"
+},
+{
+"en": "they increase the NOE",
+"hi": "they increase the NOE"
+},
+{
+"en": "they decouple the protons",
+"hi": "they decouple the protons"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Poor shimming broadens all the lines in a spectrum.\nReason (R): Poor shimming leaves B₀ non-uniform, so identical nuclei in different parts of the tube resonate at slightly different frequencies.",
+"hi": "Assertion (A): खराब shimming, spectrum की सभी lines चौड़ी करती है।\nReason (R): खराब shimming, B₀ को असमान छोड़ती है, इसलिए tube के अलग भागों में समान nuclei थोड़ी अलग frequencies पर resonate करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate the digital resolution (Hz per point) for an acquisition time of 4.0 s.",
+"hi": "4.0 s acquisition time के लिए digital resolution (Hz प्रति point) अनुमानित कीजिए।"
+},
+"answer": "0.25",
+"steps": [
+{
+"en": "≈ 1/AQ = 0.25 Hz.",
+"hi": "≈ 1/AQ = 0.25 Hz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A signal whose frequency lies outside the chosen spectral width:",
+"hi": "जिस signal की frequency चुनी गई spectral width के बाहर है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "It folds back into the spectrum at a false position.",
+"hi": "वह spectrum में गलत स्थान पर fold back होता है।"
+}
+],
+"why_not": {
+"en": "A–C: sampling too slowly aliases the frequency.",
+"hi": "A–C: बहुत धीमी sampling frequency को alias करती है।"
+},
+"options": [
+{
+"en": "is lost completely",
+"hi": "is lost completely"
+},
+{
+"en": "appears twice",
+"hi": "appears twice"
+},
+{
+"en": "appears at its true position but inverted",
+"hi": "appears at its true position but inverted"
+},
+{
+"en": "appears folded at a wrong position inside the window",
+"hi": "appears folded at a wrong position inside the window"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A spectrum has S/N = 15 after 64 scans. How many scans give S/N = 60?",
+"hi": "64 scans के बाद spectrum का S/N = 15 है। कितने scans S/N = 60 देंगे?"
+},
+"answer": "1024",
+"steps": [
+{
+"en": "S/N × 4 → scans × 16 = 1024.",
+"hi": "S/N × 4 → scans × 16 = 1024।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The deuterium lock is used to:",
+"hi": "Deuterium lock किसके लिए है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Stabilise the field against drift.",
+"hi": "Field को drift से स्थिर करना।"
+}
+],
+"why_not": {
+"en": "A, B, C: other tasks.",
+"hi": "A, B, C: दूसरे काम।"
+},
+"options": [
+{
+"en": "decouple protons",
+"hi": "decouple protons"
+},
+{
+"en": "remove water",
+"hi": "remove water"
+},
+{
+"en": "calibrate pulses",
+"hi": "calibrate pulses"
+},
+{
+"en": "stabilise the magnetic field",
+"hi": "stabilise the magnetic field"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An acquisition time of 2 s gives a digital resolution of about:",
+"hi": "2 s का acquisition time लगभग कितना digital resolution देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1/AQ = 0.5 Hz.",
+"hi": "1/AQ = 0.5 Hz।"
+}
+],
+"why_not": {
+"en": "B, C, D: arithmetic errors.",
+"hi": "B, C, D: गणित की गलतियाँ।"
+},
+"options": [
+{
+"en": "0.5 Hz",
+"hi": "0.5 Hz"
+},
+{
+"en": "2 Hz",
+"hi": "2 Hz"
+},
+{
+"en": "0.05 Hz",
+"hi": "0.05 Hz"
+},
+{
+"en": "5 Hz",
+"hi": "5 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Exponential line broadening before FT:",
+"hi": "FT से पहले exponential line broadening:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Improves S/N at the cost of resolution.",
+"hi": "Resolution की कीमत पर S/N सुधारता है।"
+}
+],
+"why_not": {
+"en": "A: opposite. B: no. D: no.",
+"hi": "A: उल्टा। B: नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "improves resolution",
+"hi": "improves resolution"
+},
+{
+"en": "removes folding",
+"hi": "removes folding"
+},
+{
+"en": "improves S/N, broadens lines",
+"hi": "improves S/N, broadens lines"
+},
+{
+"en": "adds information",
+"hi": "adds information"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A modern spectrometer has a superconducting magnet cooled by liquid helium, a probe that holds the sample in a coil at the centre of the field, and a console that generates the radio-frequency pulses, decouples, and digitises the returning signal. The sample (typically 1–20 mg for ¹H, 10–50 mg for ¹³C) is dissolved in about 0.6 mL of deuterated solvent in a 5 mm tube, filtered to remove solid particles, and filled to the height that covers the coil. Before acquisition three adjustments are made. Locking: the spectrometer continuously monitors the ²H resonance of the solvent and corrects the field so that it does not drift during long experiments; this is the second reason for using deuterated solvents. Shimming: currents in a set of shim coils are adjusted to make B₀ as uniform as possible across the sample, which gives narrow, symmetric lines; poor shimming produces broad or distorted peaks. Tuning and matching: the probe circuit is adjusted to the resonance frequency and to the electrical properties of the sample so that pulses are delivered efficiently.",
+"hi": "आधुनिक spectrometer में liquid helium से ठंडा superconducting magnet, field के केंद्र में coil में sample रखने वाला probe, और radio-frequency pulses बनाने, decouple करने और लौटते signal को digitise करने वाला console होता है। Sample (आम तौर पर ¹H के लिए 1–20 mg, ¹³C के लिए 10–50 mg), 5 mm tube में लगभग 0.6 mL deuterated solvent में घोला जाता है, ठोस कण हटाने के लिए filter किया जाता है, और coil को ढकने वाली ऊँचाई तक भरा जाता है। Acquisition से पहले तीन समायोजन किए जाते हैं। Locking: spectrometer लगातार solvent के ²H resonance पर नज़र रखता है और field को ठीक करता है ताकि लंबे experiments में वह drift न करे; deuterated solvents इस्तेमाल करने का यह दूसरा कारण है। Shimming: shim coils के समूह में currents को इस तरह समायोजित किया जाता है कि B₀ पूरे sample में यथासंभव समान हो, जो पतली, symmetric lines देता है; खराब shimming चौड़े या विकृत peaks देती है। Tuning और matching: probe circuit को resonance frequency और sample के electrical गुणों के अनुसार समायोजित किया जाता है ताकि pulses कुशलता से पहुँचें।"
+},
+{
+"en": "Each scan consists of a relaxation delay (d1), a pulse and the acquisition of the FID. The FID is sampled at regular intervals (the dwell time, DW); the sampling rate sets the spectral width SW, and any signal whose frequency lies outside SW is not lost but folds back into the spectrum at a wrong position. The acquisition time AQ (number of points × DW) sets the digital resolution, about 1/AQ Hz per point, so an AQ of 2 s gives 0.5 Hz per point, enough to resolve ¹H couplings, while ¹³C spectra are usually acquired with shorter AQ. A 90° pulse gives the largest signal from one scan, but full recovery then needs d1 + AQ of about 5T₁; a smaller flip angle (30–45°) allows faster repetition and gives more signal per unit time when many scans are added. Signal-to-noise grows only as the square root of the number of scans: four times as many scans doubles S/N, so going from 1 hour to 4 hours of acquisition only doubles the quality of a ¹³C spectrum.",
+"hi": "हर scan में relaxation delay (d1), एक pulse और FID का acquisition होता है। FID को नियमित अंतरालों (dwell time, DW) पर sample किया जाता है; sampling rate, spectral width SW तय करता है, और जिस signal की frequency SW के बाहर है वह खोता नहीं बल्कि spectrum में गलत स्थान पर fold back हो जाता है। Acquisition time AQ (points की संख्या × DW), digital resolution तय करता है, लगभग 1/AQ Hz प्रति point, इसलिए 2 s का AQ, 0.5 Hz प्रति point देता है, ¹H couplings अलग करने के लिए पर्याप्त, जबकि ¹³C spectra आम तौर पर छोटे AQ से लिए जाते हैं। 90° pulse एक scan से सबसे बड़ा signal देता है, पर पूरी recovery के लिए तब d1 + AQ लगभग 5T₁ चाहिए; छोटा flip angle (30–45°) तेज़ पुनरावृत्ति देता है और कई scans जोड़ने पर प्रति इकाई समय अधिक signal देता है। Signal-to-noise, scans की संख्या के सिर्फ square root के साथ बढ़ता है: चार गुना scans, S/N दोगुना करते हैं, इसलिए 1 घंटे से 4 घंटे acquisition पर जाना ¹³C spectrum की गुणवत्ता सिर्फ दोगुनी करता है।"
+},
+{
+"en": "Processing turns the FID into a usable spectrum. The FID is first multiplied by a window function: an exponential decay (line broadening of about 1 Hz for ¹³C) suppresses the noisy tail and improves S/N at the cost of slightly broader lines, while a Gaussian-type function sharpens lines at the cost of S/N. Zero-filling adds zeros to the end of the FID; doubling the number of points once improves the digital resolution and the appearance of lines without adding noise. After the Fourier transform the spectrum must be phased, because the receiver phase and the delay before acquisition mix absorption-mode and dispersion-mode line shapes; zero-order phase correction is the same at every frequency, first-order correction varies across the spectrum. Finally the baseline is flattened and the scale is referenced to TMS or to the known solvent signal (CDCl₃: δH 7.26, δC 77.16).",
+"hi": "Processing, FID को उपयोगी spectrum में बदलता है। FID को पहले window function से गुणा किया जाता है: exponential decay (¹³C के लिए लगभग 1 Hz line broadening), शोर वाली पूँछ दबाता है और थोड़ी चौड़ी lines की कीमत पर S/N सुधारता है, जबकि Gaussian प्रकार का function, S/N की कीमत पर lines को तेज़ करता है। Zero-filling, FID के अंत में शून्य जोड़ता है; points की संख्या एक बार दोगुनी करना बिना शोर जोड़े digital resolution और lines का रूप सुधारता है। Fourier transform के बाद spectrum को phase करना पड़ता है, क्योंकि receiver phase और acquisition से पहले की देरी, absorption-mode और dispersion-mode line shapes को मिला देते हैं; zero-order phase correction हर frequency पर समान है, first-order correction पूरे spectrum में बदलता है। अंत में baseline को समतल किया जाता है और scale को TMS या ज्ञात solvent signal (CDCl₃: δH 7.26, δC 77.16) से reference किया जाता है।"
+}
+],
+"fig": "k02_spectrometer",
+"key": {
+"en": "Lock on ²H, shim for a uniform field, tune the probe. SW set by the sampling rate (signals outside it fold); digital resolution ≈ 1/AQ; full recovery needs d1 + AQ ≈ 5T₁; S/N ∝ √NS. Process: window function → zero-fill → FT → phase → baseline → reference.",
+"hi": "²H पर lock, समान field के लिए shim, probe tune करें। SW, sampling rate से तय (बाहर के signals fold होते हैं); digital resolution ≈ 1/AQ; पूरी recovery के लिए d1 + AQ ≈ 5T₁; S/N ∝ √NS। Process: window function → zero-fill → FT → phase → baseline → reference।"
+},
+"figs": [
+"k02_spectrometer",
+"k03_acquisition",
+"k04_processing"
+]
+}
+]
+},
+"SPC-03-10": {
+"examples": [
+{
+"q": {
+"en": "Why is DMSO-d₆ a septet at 39.5 in ¹³C?",
+"hi": "¹³C में DMSO-d₆, 39.5 पर septet क्यों?"
+},
+"steps": [
+{
+"en": "Each CD₃ carbon couples to three D (I = 1).",
+"hi": "हर CD₃ carbon, तीन D (I = 1) से couple करता है।"
+},
+{
+"en": "2nI + 1 = 2·3·1 + 1 = 7.",
+"hi": "2nI + 1 = 2·3·1 + 1 = 7।"
+},
+{
+"en": "Septet, J(C–D) ≈ 21 Hz.",
+"hi": "Septet, J(C–D) ≈ 21 Hz।"
+}
+],
+"a": {
+"en": "Septet.",
+"hi": "Septet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is J(C–D) about 1/6.5 of J(C–H)?",
+"hi": "J(C–D), J(C–H) का लगभग 1/6.5 क्यों?"
+},
+"steps": [
+{
+"en": "J ∝ γ of the coupling nuclei.",
+"hi": "J ∝ coupling nuclei का γ।"
+},
+{
+"en": "γ(H)/γ(D) ≈ 6.5.",
+"hi": "γ(H)/γ(D) ≈ 6.5।"
+},
+{
+"en": "CDCl₃: 209/6.5 ≈ 32 Hz.",
+"hi": "CDCl₃: 209/6.5 ≈ 32 Hz।"
+}
+],
+"a": {
+"en": "Ratio of γ.",
+"hi": "γ का ratio।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pattern of acetone-d₆ methyl carbon?",
+"hi": "Acetone-d₆ methyl carbon का pattern?"
+},
+"steps": [
+{
+"en": "CD₃: three D.",
+"hi": "CD₃: तीन D।"
+},
+{
+"en": "Seven lines, intensities 1:3:6:7:6:3:1.",
+"hi": "सात lines, intensities 1:3:6:7:6:3:1।"
+},
+{
+"en": "At 29.8 ppm (C=O singlet at 206).",
+"hi": "29.8 ppm पर (C=O singlet 206 पर)।"
+}
+],
+"a": {
+"en": "Septet at 29.8.",
+"hi": "29.8 पर septet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CF₃ carbon of CF₃CO₂H in ¹³C{¹H}?",
+"hi": "¹³C{¹H} में CF₃CO₂H का CF₃ carbon?"
+},
+"steps": [
+{
+"en": "¹⁹F not decoupled; three F, I = ½.",
+"hi": "¹⁹F decoupled नहीं; तीन F, I = ½।"
+},
+{
+"en": "n + 1 = 4: quartet.",
+"hi": "n + 1 = 4: quartet।"
+},
+{
+"en": "¹J(C–F) ≈ 285 Hz.",
+"hi": "¹J(C–F) ≈ 285 Hz।"
+}
+],
+"a": {
+"en": "Quartet, ~285 Hz.",
+"hi": "Quartet, ~285 Hz।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many lines for CH₂F₂ carbon in ¹³C{¹H}?",
+"hi": "¹³C{¹H} में CH₂F₂ carbon की कितनी lines?"
+},
+"steps": [
+{
+"en": "H removed by decoupling.",
+"hi": "Decoupling से H हटे।"
+},
+{
+"en": "Two F: triplet.",
+"hi": "दो F: triplet।"
+},
+{
+"en": "1:2:1.",
+"hi": "1:2:1।"
+}
+],
+"a": {
+"en": "Triplet.",
+"hi": "Triplet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do fluorobenzene carbons show doublets?",
+"hi": "Fluorobenzene carbons doublets क्यों दिखाते हैं?"
+},
+"steps": [
+{
+"en": "Each carbon couples to the one F.",
+"hi": "हर carbon एक F से couple करता है।"
+},
+{
+"en": "¹J ≈ 245, ²J ≈ 21, ³J ≈ 8, ⁴J ≈ 3 Hz.",
+"hi": "¹J ≈ 245, ²J ≈ 21, ³J ≈ 8, ⁴J ≈ 3 Hz।"
+},
+{
+"en": "J size identifies ipso, ortho, meta, para.",
+"hi": "J का आकार, ipso, ortho, meta, para पहचानता है।"
+}
+],
+"a": {
+"en": "C–F doublets.",
+"hi": "C–F doublets।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹J(PC) small in PPh₃ (−12 Hz) but large in Ph₃P=O (+104 Hz)?",
+"hi": "PPh₃ में ¹J(PC) छोटा (−12 Hz) पर Ph₃P=O में बड़ा (+104 Hz) क्यों?"
+},
+"steps": [
+{
+"en": "In P(III) the lone pair holds much of the P s character.",
+"hi": "P(III) में lone pair, P का ज़्यादा s character रखता है।"
+},
+{
+"en": "Oxidation uses the lone pair; P–C bonds gain s character.",
+"hi": "Oxidation, lone pair इस्तेमाल करता है; P–C bonds को s character मिलता है।"
+},
+{
+"en": "¹J rises sharply.",
+"hi": "¹J तेज़ी से बढ़ता है।"
+}
+],
+"a": {
+"en": "Lone pair vs P(V).",
+"hi": "Lone pair बनाम P(V)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can J(PC) show a phosphine was oxidised?",
+"hi": "J(PC) कैसे दिखाए कि phosphine oxidise हुई?"
+},
+"steps": [
+{
+"en": "Ipso carbon of PPh₃: small doublet (~12 Hz).",
+"hi": "PPh₃ का ipso carbon: छोटा doublet (~12 Hz)।"
+},
+{
+"en": "Ph₃P=O ipso: large doublet (~104 Hz).",
+"hi": "Ph₃P=O ipso: बड़ा doublet (~104 Hz)।"
+},
+{
+"en": "The jump signals oxidation.",
+"hi": "यह उछाल, oxidation बताता है।"
+}
+],
+"a": {
+"en": "Larger ¹J(PC).",
+"hi": "बड़ा ¹J(PC)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do ³¹P–¹³C doublets survive ¹H decoupling?",
+"hi": "³¹P–¹³C doublets, ¹H decoupling में क्यों बचते हैं?"
+},
+"steps": [
+{
+"en": "Only the ¹H channel is irradiated.",
+"hi": "सिर्फ़ ¹H channel irradiate होता है।"
+},
+{
+"en": "³¹P is a different nucleus.",
+"hi": "³¹P अलग nucleus है।"
+},
+{
+"en": "C–P coupling remains.",
+"hi": "C–P coupling बची रहती है।"
+}
+],
+"a": {
+"en": "³¹P not decoupled.",
+"hi": "³¹P decoupled नहीं।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a ¹³C spectrum, DMSO-d₆ appears at 39.5 ppm as:",
+"hi": "¹³C spectrum में DMSO-d₆, 39.5 ppm पर दिखता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Each CD₃: 2 × 3 × 1 + 1 = 7 lines.",
+"hi": "हर CD₃: 2 × 3 × 1 + 1 = 7 lines।"
+}
+],
+"why_not": {
+"en": "A: ignores D coupling; B: three I = ½ nuclei; D: one D (CDCl₃).",
+"hi": "A: D coupling अनदेखा; B: तीन I = ½ nuclei; D: एक D (CDCl₃)।"
+},
+"options": [
+{
+"en": "a singlet",
+"hi": "a singlet"
+},
+{
+"en": "a 1:3:3:1 quartet",
+"hi": "a 1:3:3:1 quartet"
+},
+{
+"en": "a 1:3:6:7:6:3:1 septet",
+"hi": "a 1:3:6:7:6:3:1 septet"
+},
+{
+"en": "a 1:1:1 triplet",
+"hi": "a 1:1:1 triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹H-decoupled ¹³C spectrum of CF₃COOH, the CF₃ carbon appears as:",
+"hi": "CF₃COOH के ¹H-decoupled ¹³C spectrum में CF₃ carbon दिखता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three equivalent ¹⁹F: quartet, ¹J ≈ 285 Hz.",
+"hi": "तीन समान ¹⁹F: quartet, ¹J ≈ 285 Hz।"
+}
+],
+"why_not": {
+"en": "A: only ¹H is decoupled; C: too small for one bond; D: wrong count.",
+"hi": "A: सिर्फ ¹H decouple होता है; C: one bond के लिए बहुत छोटा; D: गलत गिनती।"
+},
+"options": [
+{
+"en": "a singlet, because decoupling removes all coupling",
+"hi": "a singlet, because decoupling removes all coupling"
+},
+{
+"en": "a quartet with J ≈ 285 Hz",
+"hi": "a quartet with J ≈ 285 Hz"
+},
+{
+"en": "a quartet with J ≈ 7 Hz",
+"hi": "a quartet with J ≈ 7 Hz"
+},
+{
+"en": "a septet",
+"hi": "a septet"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does the carbon of CH₂F₂ show in its ¹H-decoupled ¹³C spectrum?",
+"hi": "CH₂F₂ का carbon अपने ¹H-decoupled ¹³C spectrum में कितनी lines दिखाता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Two equivalent ¹⁹F: n + 1 = 3 (triplet).",
+"hi": "दो समान ¹⁹F: n + 1 = 3 (triplet)।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(C–P) for the P–CH₃ carbon of a phosphonate is much larger than for the methyl carbon of trimethylphosphine.\nReason (R): ¹J(C–P) does not depend on the oxidation state or coordination of phosphorus.",
+"hi": "Assertion (A): Phosphonate के P–CH₃ carbon का ¹J(C–P), trimethylphosphine के methyl carbon से बहुत बड़ा है।\nReason (R): ¹J(C–P), phosphorus की oxidation state या coordination पर निर्भर नहीं करता।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (≈ 144 vs small); R false: it depends strongly on the P environment.",
+"hi": "A सही (≈ 144 बनाम छोटा); R गलत: यह P के वातावरण पर बहुत निर्भर है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ipso carbon of a Ph₃P-containing compound appears as a doublet with J = 89 Hz. The compound is most likely:",
+"hi": "Ph₃P युक्त compound का ipso carbon, J = 89 Hz के साथ doublet दिखता है। Compound सबसे संभवतः है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Large ¹J(PC): phosphorus without lone pair, e.g. [Ph₃PMe]⁺ or Ph₄P⁺.",
+"hi": "बड़ा ¹J(PC): lone pair रहित phosphorus, जैसे [Ph₃PMe]⁺ या Ph₄P⁺।"
+}
+],
+"why_not": {
+"en": "D: ≈ 12 Hz; B: no P–C bond to the ring; C: lone pair present, much smaller ¹J(PC).",
+"hi": "D: ≈ 12 Hz; B: ring से P–C bond नहीं; C: lone pair उपस्थित, बहुत छोटा ¹J(PC)।"
+},
+"options": [
+{
+"en": "a phosphonium salt [Ph₃PMe]⁺",
+"hi": "a phosphonium salt [Ph₃PMe]⁺"
+},
+{
+"en": "P(OPh)₃",
+"hi": "P(OPh)₃"
+},
+{
+"en": "Ph₂PCl",
+"hi": "Ph₂PCl"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The methyl carbons of acetone-d₆ appear as a:",
+"hi": "Acetone-d₆ के methyl carbons कैसे दिखते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Septet (three D, I = 1).",
+"hi": "Septet (तीन D, I = 1)।"
+}
+],
+"why_not": {
+"en": "A: three spin-½. C: ignores D. D: one D.",
+"hi": "A: तीन spin-½। C: D अनदेखा। D: एक D।"
+},
+"options": [
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "septet",
+"hi": "septet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In ¹³C{¹H} spectra, ¹J(C–F) for a CF₃ group is about:",
+"hi": "¹³C{¹H} spectra में CF₃ group का ¹J(C–F) लगभग है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ 270–290 Hz.",
+"hi": "≈ 270–290 Hz।"
+}
+],
+"why_not": {
+"en": "C, B: long-range scale. D: too large.",
+"hi": "C, B: long-range पैमाना। D: बहुत बड़ा।"
+},
+"options": [
+{
+"en": "280 Hz",
+"hi": "280 Hz"
+},
+{
+"en": "35 Hz",
+"hi": "35 Hz"
+},
+{
+"en": "7 Hz",
+"hi": "7 Hz"
+},
+{
+"en": "1200 Hz",
+"hi": "1200 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On oxidising PPh₃ to Ph₃P=O, ¹J(PC) for the ipso carbon:",
+"hi": "PPh₃ को Ph₃P=O में oxidise करने पर ipso carbon का ¹J(PC):"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Rises from ~12 to ~104 Hz.",
+"hi": "~12 से ~104 Hz तक बढ़ता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "falls to zero",
+"hi": "falls to zero"
+},
+{
+"en": "is unchanged",
+"hi": "is unchanged"
+},
+{
+"en": "changes sign only",
+"hi": "changes sign only"
+},
+{
+"en": "increases greatly",
+"hi": "increases greatly"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "¹H decoupling removes only couplings to protons. Couplings of carbon to other magnetic nuclei remain in an ordinary ¹³C spectrum, and they are both a nuisance and a source of information. The general multiplicity rule is that n equivalent nuclei of spin I split a signal into 2nI + 1 lines; for I = ½ this is the familiar n + 1 rule. Deuterium has I = 1, so one D gives three lines of equal intensity (1:1:1), two D give five (1:2:3:2:1) and three D give seven (1:3:6:7:6:3:1). This is why the solvent signals look as they do: CDCl₃ is a 1:1:1 triplet at 77.16 ppm, CD₂Cl₂ a quintet at 53.84 ppm and DMSO-d₆ a septet at 39.52 ppm. ¹J(C–D) is about 1/6.5 of the corresponding ¹J(C–H) because γD ≈ γH/6.5 (about 32 Hz in CDCl₃). Deuterated carbons are also weak, because they gain no NOE and relax slowly.",
+"hi": "¹H decoupling सिर्फ protons से couplings हटाता है। Carbon के दूसरे magnetic nuclei से couplings सामान्य ¹³C spectrum में बने रहते हैं, और वे परेशानी भी हैं और जानकारी का स्रोत भी। सामान्य multiplicity नियम यह है कि spin I के n समान nuclei, signal को 2nI + 1 lines में बाँटते हैं; I = ½ के लिए यह जाना-पहचाना n + 1 नियम है। Deuterium का I = 1 है, इसलिए एक D समान तीव्रता की तीन lines (1:1:1), दो D पाँच (1:2:3:2:1) और तीन D सात (1:3:6:7:6:3:1) देते हैं। इसीलिए solvent signals ऐसे दिखते हैं: CDCl₃, 77.16 ppm पर 1:1:1 triplet, CD₂Cl₂, 53.84 ppm पर quintet और DMSO-d₆, 39.52 ppm पर septet है। ¹J(C–D), संबंधित ¹J(C–H) का लगभग 1/6.5 है क्योंकि γD ≈ γH/6.5 (CDCl₃ में लगभग 32 Hz)। Deuterated carbons कमज़ोर भी होते हैं, क्योंकि उन्हें NOE नहीं मिलता और वे धीरे relax होते हैं।"
+},
+{
+"en": "¹⁹F (I = ½, 100%) couples strongly to carbon. One-bond couplings are very large, about 160–370 Hz (about 245 Hz in fluorobenzene and 270–285 Hz for CF₃ groups); two-bond couplings are about 20–50 Hz and three-bond couplings about 5–10 Hz, and the coupling falls off with distance. In CF₃CH₂OH the CF₃ carbon is a 1:3:3:1 quartet with J ≈ 278 Hz and the CH₂ carbon is a quartet with J ≈ 35 Hz. In fluorobenzene every ring carbon is a doublet, with J falling from about 245 Hz (C-1) to 21 (C-2), 8 (C-3) and 3 Hz (C-4), which makes assignment easy. ³¹P (I = ½, 100%) also couples to carbon; the one-bond coupling depends strongly on the phosphorus environment: small for P(III) (Ph₃P, 0–15 Hz), about 50–90 Hz in phosphonium salts ((CH₃)₄P⁺, 56 Hz) and 100–150 Hz in P(V)=O compounds (P–CH₃ of dimethyl methylphosphonate, 144 Hz), with two-bond P–O–C couplings of about 6 Hz.",
+"hi": "¹⁹F (I = ½, 100%), carbon से मज़बूती से couple करता है। One-bond couplings बहुत बड़े हैं, लगभग 160–370 Hz (fluorobenzene में लगभग 245 Hz और CF₃ groups के लिए 270–285 Hz); two-bond couplings लगभग 20–50 Hz और three-bond couplings लगभग 5–10 Hz हैं, और coupling दूरी के साथ घटता है। CF₃CH₂OH में CF₃ carbon, J ≈ 278 Hz के साथ 1:3:3:1 quartet है और CH₂ carbon, J ≈ 35 Hz के साथ quartet है। Fluorobenzene में हर ring carbon doublet है, J लगभग 245 Hz (C-1) से घटकर 21 (C-2), 8 (C-3) और 3 Hz (C-4) होता है, जो assignment आसान बनाता है। ³¹P (I = ½, 100%) भी carbon से couple करता है; one-bond coupling, phosphorus के वातावरण पर बहुत निर्भर है: P(III) के लिए छोटा (Ph₃P, 0–15 Hz), phosphonium salts में लगभग 50–90 Hz ((CH₃)₄P⁺, 56 Hz) और P(V)=O compounds में 100–150 Hz (dimethyl methylphosphonate का P–CH₃, 144 Hz), लगभग 6 Hz के two-bond P–O–C couplings के साथ।"
+},
+{
+"en": "Whether phosphorus keeps its lone pair is visible in the ¹³C spectrum. In triphenylphosphine the ipso carbon shows only ¹J(PC) ≈ 12 Hz and the ortho carbons a larger ²J ≈ 20 Hz, but in triphenylphosphine oxide and in tetraphenylphosphonium salts ¹J(PC) is about 90–105 Hz, and the meta coupling (³J ≈ 12 Hz) exceeds the ortho one (²J ≈ 10 Hz). A single glance at the ipso doublet therefore tells a phosphine from its oxide. Chapter SPC-10 develops ³¹P NMR in full.",
+"hi": "Phosphorus अपना lone pair रखता है या नहीं, यह ¹³C spectrum में दिखता है। Triphenylphosphine में ipso carbon सिर्फ ¹J(PC) ≈ 12 Hz और ortho carbons बड़ा ²J ≈ 20 Hz दिखाते हैं, पर triphenylphosphine oxide और tetraphenylphosphonium salts में ¹J(PC) लगभग 90–105 Hz है, और meta coupling (³J ≈ 12 Hz), ortho वाले (²J ≈ 10 Hz) से अधिक है। इसलिए ipso doublet पर एक नज़र, phosphine को उसके oxide से अलग करती है। Chapter SPC-10, ³¹P NMR को पूरी तरह विकसित करता है।"
+}
+],
+"fig": "k08_solvents",
+"key": {
+"en": "Multiplicity = 2nI + 1. D (I = 1): 1:1:1, 1:2:3:2:1, 1:3:6:7:6:3:1. CDCl₃ t 77.16; DMSO-d₆ sept 39.52. ¹J(C–F) 160–370, ²J 20–50, ³J 5–10 Hz. ¹J(C–P): P(III) small, P⁺ 50–90, P=O 100–150 Hz.",
+"hi": "Multiplicity = 2nI + 1। D (I = 1): 1:1:1, 1:2:3:2:1, 1:3:6:7:6:3:1। CDCl₃ t 77.16; DMSO-d₆ sept 39.52। ¹J(C–F) 160–370, ²J 20–50, ³J 5–10 Hz। ¹J(C–P): P(III) छोटा, P⁺ 50–90, P=O 100–150 Hz।"
+},
+"figs": [
+"k08_solvents",
+"k09_cf_cp"
+]
+}
+]
+}
+}
+}
