@@ -1,0 +1,5047 @@
+{
+"chapter": "SPC-02",
+"topics": {
+"SPC-02-01": {
+"examples": [
+{
+"q": {
+"en": "Convert 1700 cm⁻¹ to a wavelength in μm.",
+"hi": "1700 cm⁻¹ को μm में wavelength में बदलिए।"
+},
+"steps": [
+{
+"en": "λ (μm) = 10 000 / ν̃ (cm⁻¹).",
+"hi": "λ (μm) = 10 000 / ν̃ (cm⁻¹)।"
+},
+{
+"en": "10 000 / 1700.",
+"hi": "10 000 / 1700।"
+},
+{
+"en": "≈ 5.9 μm.",
+"hi": "≈ 5.9 μm।"
+}
+],
+"a": {
+"en": "5.9 μm",
+"hi": "5.9 μm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is wavenumber used instead of wavelength?",
+"hi": "Wavelength के बजाय wavenumber क्यों?"
+},
+"steps": [
+{
+"en": "ν̃ = 1/λ is proportional to frequency and energy.",
+"hi": "ν̃ = 1/λ, frequency और energy के समानुपाती है।"
+},
+{
+"en": "Higher ν̃ means a stiffer, higher-energy vibration.",
+"hi": "ऊँचा ν̃ मतलब कड़ा, ऊँची energy का vibration।"
+},
+{
+"en": "The usual range is 4000–400 cm⁻¹.",
+"hi": "आम range 4000–400 cm⁻¹ है।"
+}
+],
+"a": {
+"en": "ν̃ ∝ energy.",
+"hi": "ν̃ ∝ energy।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which absorbs at higher energy: 3300 or 1700 cm⁻¹?",
+"hi": "कौन ऊँची energy पर absorb करता है: 3300 या 1700 cm⁻¹?"
+},
+"steps": [
+{
+"en": "Energy E = hcν̃.",
+"hi": "Energy E = hcν̃।"
+},
+{
+"en": "Larger ν̃ means larger E.",
+"hi": "बड़ा ν̃ मतलब बड़ा E।"
+},
+{
+"en": "3300 cm⁻¹ (about twice the energy).",
+"hi": "3300 cm⁻¹ (लगभग दोगुनी energy)।"
+}
+],
+"a": {
+"en": "3300 cm⁻¹.",
+"hi": "3300 cm⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is a liquid sample usually run in FTIR today?",
+"hi": "आज FTIR में liquid sample आमतौर पर कैसे चलाया जाता है?"
+},
+"steps": [
+{
+"en": "Place a drop on an ATR crystal (diamond or ZnSe).",
+"hi": "ATR crystal (diamond या ZnSe) पर एक बूँद रखिए।"
+},
+{
+"en": "The IR beam reflects inside the crystal and probes the sample surface.",
+"hi": "IR beam, crystal के अंदर reflect होकर sample surface को जाँचती है।"
+},
+{
+"en": "No cells or KBr needed.",
+"hi": "Cells या KBr की ज़रूरत नहीं।"
+}
+],
+"a": {
+"en": "ATR.",
+"hi": "ATR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must KBr discs be dry?",
+"hi": "KBr discs सूखी क्यों होनी चाहिए?"
+},
+"steps": [
+{
+"en": "KBr absorbs water from the air.",
+"hi": "KBr, हवा से पानी सोखता है।"
+},
+{
+"en": "Water gives a broad band near 3450 and a band near 1640.",
+"hi": "पानी, 3450 के पास चौड़ा band और 1640 के पास band देता है।"
+},
+{
+"en": "These can be mistaken for O–H or C=C/C=O.",
+"hi": "इन्हें O–H या C=C/C=O समझा जा सकता है।"
+}
+],
+"a": {
+"en": "Water bands mislead.",
+"hi": "पानी के bands गुमराह करते हैं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a Nujol mull hide some C–H information?",
+"hi": "Nujol mull कुछ C–H जानकारी क्यों छिपाता है?"
+},
+"steps": [
+{
+"en": "Nujol is a hydrocarbon (mineral oil).",
+"hi": "Nujol एक hydrocarbon (mineral oil) है।"
+},
+{
+"en": "It absorbs at 2950–2850, 1460 and 1375 cm⁻¹.",
+"hi": "यह 2950–2850, 1460 और 1375 cm⁻¹ पर absorb करता है।"
+},
+{
+"en": "The sample's own C–H bands are masked.",
+"hi": "Sample के अपने C–H bands ढक जाते हैं।"
+}
+],
+"a": {
+"en": "Its own C–H bands.",
+"hi": "इसके अपने C–H bands।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the interferometer in FTIR do?",
+"hi": "FTIR में interferometer क्या करता है?"
+},
+"steps": [
+{
+"en": "A moving mirror makes all IR wavelengths interfere.",
+"hi": "चलता mirror, सभी IR wavelengths को interfere कराता है।"
+},
+{
+"en": "The detector records an interferogram.",
+"hi": "Detector, interferogram दर्ज करता है।"
+},
+{
+"en": "A Fourier transform converts it into a spectrum.",
+"hi": "Fourier transform इसे spectrum में बदलता है।"
+}
+],
+"a": {
+"en": "Interferogram → FT → spectrum.",
+"hi": "Interferogram → FT → spectrum।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A sharp band at 2350 cm⁻¹ appears in a sample spectrum. What is it?",
+"hi": "Sample spectrum में 2350 cm⁻¹ पर तीखा band दिखता है। यह क्या है?"
+},
+"steps": [
+{
+"en": "Atmospheric CO₂ absorbs at about 2350.",
+"hi": "Atmospheric CO₂ लगभग 2350 पर absorb करता है।"
+},
+{
+"en": "It changed between background and sample scans.",
+"hi": "Background और sample scans के बीच यह बदला।"
+},
+{
+"en": "An artefact: re-run the background.",
+"hi": "एक artefact: background फिर चलाइए।"
+}
+],
+"a": {
+"en": "CO₂ artefact.",
+"hi": "CO₂ artefact।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a background spectrum recorded first?",
+"hi": "पहले background spectrum क्यों दर्ज करते हैं?"
+},
+"steps": [
+{
+"en": "Air, the cell and the instrument absorb some IR.",
+"hi": "हवा, cell और instrument कुछ IR absorb करते हैं।"
+},
+{
+"en": "The background is divided out of the sample spectrum.",
+"hi": "Background को sample spectrum से भाग देकर हटाया जाता है।"
+},
+{
+"en": "Only the sample's absorptions remain.",
+"hi": "सिर्फ़ sample के absorptions बचते हैं।"
+}
+],
+"a": {
+"en": "To subtract air and optics.",
+"hi": "हवा और optics हटाने के लिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Wavenumber (cm⁻¹) used in IR spectroscopy is:",
+"hi": "IR spectroscopy में use होने वाला wavenumber (cm⁻¹) है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ν̃ = 1/λ and E = hcν̃, so wavenumber is proportional to energy and frequency.",
+"hi": "ν̃ = 1/λ और E = hcν̃, इसलिए wavenumber, energy और frequency के proportional है।"
+}
+],
+"why_not": {
+"en": "A and C are inverted. D: transmittance is the vertical axis.",
+"hi": "A और C उल्टे हैं। D: transmittance vertical axis है।"
+},
+"options": [
+{
+"en": "proportional to wavelength",
+"hi": "wavelength के proportional"
+},
+{
+"en": "proportional to energy",
+"hi": "energy के proportional"
+},
+{
+"en": "inversely proportional to frequency",
+"hi": "frequency के inversely proportional"
+},
+{
+"en": "the same as transmittance",
+"hi": "transmittance के बराबर"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What wavelength in μm corresponds to 2000 cm⁻¹?",
+"hi": "2000 cm⁻¹ किस wavelength (μm में) के बराबर है?"
+},
+"answer": "5",
+"steps": [
+{
+"en": "λ = 1/2000 cm = 5 × 10⁻⁴ cm = 5 μm.",
+"hi": "λ = 1/2000 cm = 5 × 10⁻⁴ cm = 5 μm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A solid recorded as a KBr disc shows a broad band at 3450 and a weak band at 1640 cm⁻¹, but its structure has no OH or C=C. The most likely cause is:",
+"hi": "KBr disc में record किए solid में 3450 पर broad band और 1640 cm⁻¹ पर weak band है, पर उसके structure में OH या C=C नहीं। सबसे likely कारण है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Water gives a broad O–H stretch near 3450 and an H–O–H bend near 1640. KBr is hygroscopic.",
+"hi": "Water 3450 के पास broad O–H stretch और 1640 के पास H–O–H bend देता है। KBr hygroscopic है।"
+}
+],
+"why_not": {
+"en": "A would be weak and sharp near 3430 only; B needs a specific pair of vibrations; C appears at 2350.",
+"hi": "A सिर्फ 3430 के पास weak और sharp होगा; B के लिए specific vibrations का pair चाहिए; C 2350 पर आता है।"
+},
+"options": [
+{
+"en": "an overtone of C=O",
+"hi": "C=O का overtone"
+},
+{
+"en": "Fermi resonance",
+"hi": "Fermi resonance"
+},
+{
+"en": "atmospheric CO₂",
+"hi": "atmospheric CO₂"
+},
+{
+"en": "moisture in the KBr",
+"hi": "KBr में नमी"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A sharp band at 2350 cm⁻¹ in an FTIR spectrum that is absent from the sample is most likely due to:",
+"hi": "FTIR spectrum में 2350 cm⁻¹ पर तेज़ band जो sample में नहीं है, सबसे संभवतः किसके कारण है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Atmospheric CO₂ not fully cancelled by the background.",
+"hi": "Background से पूरी तरह न हटा वायुमंडलीय CO₂।"
+}
+],
+"why_not": {
+"en": "A: 2250; C: 3400/1640; D: no.",
+"hi": "A: 2250; C: 3400/1640; D: नहीं।"
+},
+"options": [
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+},
+{
+"en": "atmospheric CO₂",
+"hi": "atmospheric CO₂"
+},
+{
+"en": "water in KBr",
+"hi": "water in KBr"
+},
+{
+"en": "a C–D bond",
+"hi": "a C–D bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "2500 cm⁻¹ corresponds to a wavelength of:",
+"hi": "2500 cm⁻¹ किस wavelength के बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "10 000/2500 = 4 μm.",
+"hi": "10 000/2500 = 4 μm।"
+}
+],
+"why_not": {
+"en": "A, B, D: unit errors.",
+"hi": "A, B, D: unit की गलतियाँ।"
+},
+"options": [
+{
+"en": "2.5 μm",
+"hi": "2.5 μm"
+},
+{
+"en": "40 μm",
+"hi": "40 μm"
+},
+{
+"en": "4 μm",
+"hi": "4 μm"
+},
+{
+"en": "0.4 μm",
+"hi": "0.4 μm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a KBr disc spectrum, a broad band at 3450 cm⁻¹ for a compound with no OH is probably due to:",
+"hi": "KBr disc spectrum में, बिना OH वाले compound के लिए 3450 cm⁻¹ पर चौड़ा band शायद किससे है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Moisture absorbed by KBr.",
+"hi": "KBr द्वारा सोखी नमी।"
+}
+],
+"why_not": {
+"en": "A: usually sharper. B, C: wrong region.",
+"hi": "A: आमतौर पर तीखा। B, C: गलत क्षेत्र।"
+},
+"options": [
+{
+"en": "an N–H bond",
+"hi": "an N–H bond"
+},
+{
+"en": "C–H stretching",
+"hi": "C–H stretching"
+},
+{
+"en": "a C≡N group",
+"hi": "a C≡N group"
+},
+{
+"en": "water in the KBr",
+"hi": "water in the KBr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In FTIR, the spectrum is obtained from the interferogram by:",
+"hi": "FTIR में spectrum, interferogram से किससे मिलता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Fourier transformation.",
+"hi": "Fourier transformation।"
+}
+],
+"why_not": {
+"en": "B, C: dispersive instruments. D: different technique.",
+"hi": "B, C: dispersive instruments। D: अलग तकनीक।"
+},
+"options": [
+{
+"en": "Fourier transformation",
+"hi": "Fourier transformation"
+},
+{
+"en": "a prism",
+"hi": "a prism"
+},
+{
+"en": "a diffraction grating scan",
+"hi": "a diffraction grating scan"
+},
+{
+"en": "Raman scattering",
+"hi": "Raman scattering"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which absorption corresponds to the highest energy?",
+"hi": "कौन सा absorption सबसे ऊँची energy का है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Largest wavenumber.",
+"hi": "सबसे बड़ा wavenumber।"
+}
+],
+"why_not": {
+"en": "A, C, D: lower ν̃.",
+"hi": "A, C, D: कम ν̃।"
+},
+"options": [
+{
+"en": "1000 cm⁻¹",
+"hi": "1000 cm⁻¹"
+},
+{
+"en": "3300 cm⁻¹",
+"hi": "3300 cm⁻¹"
+},
+{
+"en": "1700 cm⁻¹",
+"hi": "1700 cm⁻¹"
+},
+{
+"en": "700 cm⁻¹",
+"hi": "700 cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Infrared radiation lies just beyond the red end of visible light. Its photons carry 5–50 kJ mol⁻¹, too little to excite electrons but just the right amount to make chemical bonds vibrate more strongly. A bond absorbs IR light only when the light's frequency matches the natural frequency of one of its vibrations.",
+"hi": "Infrared radiation visible light के लाल सिरे के ठीक आगे है। इसके photons 5–50 kJ mol⁻¹ ले जाते हैं, electrons excite करने के लिए बहुत कम पर chemical bonds को ज़्यादा ज़ोर से vibrate कराने के लिए बिल्कुल सही। Bond IR light तभी absorb करता है जब light की frequency उसके किसी vibration की natural frequency से match करे।"
+}
+],
+"fig": "i01_em_spectrum",
+"key": null,
+"figs": [
+"i01_em_spectrum"
+]
+},
+{
+"heading": {
+"en": "Wavenumber",
+"hi": "Wavenumber"
+},
+"paras": [
+{
+"en": "Chemists describe IR positions by wavenumber, ν̃ = 1/λ, in reciprocal centimetres (cm⁻¹). Wavenumber is directly proportional to frequency (ν = cν̃) and to energy (E = hcν̃), so a larger wavenumber means a stiffer, higher-energy vibration. The useful range runs from 4000 cm⁻¹ (λ = 2.5 μm) to about 500 cm⁻¹ (20 μm). By convention 4000 is on the left, and the vertical axis shows % transmittance, so absorption bands point downwards.",
+"hi": "Chemists IR positions को wavenumber, ν̃ = 1/λ, reciprocal centimetres (cm⁻¹) में बताते हैं। Wavenumber, frequency (ν = cν̃) और energy (E = hcν̃) के सीधे proportional है, इसलिए बड़ा wavenumber मतलब stiff, high-energy vibration। Useful range 4000 cm⁻¹ (λ = 2.5 μm) से लगभग 500 cm⁻¹ (20 μm) तक है। Convention से 4000 बाईं ओर होता है, और vertical axis % transmittance दिखाता है, इसलिए absorption bands नीचे की ओर होते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "The instrument and the sample",
+"hi": "Instrument और sample"
+},
+"paras": [
+{
+"en": "Almost all modern spectrometers are Fourier-transform (FTIR) instruments. Instead of scanning one wavelength at a time, a Michelson interferometer sends all wavelengths through the sample together; the detector records an interferogram, and a Fourier transform turns it into the spectrum. Many scans can be averaged in seconds, giving excellent signal-to-noise.",
+"hi": "लगभग सभी modern spectrometers Fourier-transform (FTIR) instruments हैं। एक-एक wavelength scan करने के बजाय Michelson interferometer सभी wavelengths को sample से एक साथ भेजता है; detector interferogram record करता है, और Fourier transform उसे spectrum में बदलता है। Seconds में कई scans average हो सकते हैं, जिससे बेहतरीन signal-to-noise मिलता है।"
+},
+{
+"en": "Vibrational energy is quantised: a bond can absorb an IR photon only if the photon's energy matches the gap to the next vibrational level, and at room temperature almost all molecules sit in the lowest level, so each IR-active vibration gives one fundamental band. The band positions (4000–400 cm⁻¹, energies of about 8–40 kJ mol⁻¹) are characteristic of bond types, which makes IR a quick functional-group test; the band pattern as a whole is characteristic of the molecule, so two samples with superimposable spectra are almost certainly identical. IR is also used to follow reactions (the disappearance of a C=O band, the appearance of an O–H band) and to check purity.",
+"hi": "Vibrational energy quantised है: bond, IR photon तभी absorb कर सकता है जब photon की energy, अगले vibrational level तक के अंतर से मेल खाए, और कमरे के तापमान पर लगभग सभी molecules सबसे निचले level में होते हैं, इसलिए हर IR-active vibration एक fundamental band देता है। Band स्थितियाँ (4000–400 cm⁻¹, लगभग 8–40 kJ mol⁻¹ की energies), bond प्रकारों की विशेषता हैं, जो IR को तेज़ functional-group परीक्षण बनाती हैं; band pattern समग्र रूप से molecule की विशेषता है, इसलिए एक-दूसरे पर बैठने वाले spectra वाले दो samples लगभग निश्चित रूप से समान हैं। IR, reactions का पीछा करने (C=O band का गायब होना, O–H band का दिखना) और शुद्धता जाँचने में भी use होता है।"
+},
+{
+"en": "An FTIR spectrometer sends the whole IR range through a Michelson interferometer: a beam splitter divides the beam, one half reflects off a fixed mirror and the other off a moving mirror, and the recombined beam passes through the sample. The detector records intensity against mirror position (an interferogram), and a computer converts it into a spectrum by Fourier transformation. Because all wavelengths are measured simultaneously, a scan takes about a second and many scans can be averaged; a helium–neon laser calibrates the mirror position, so wavenumbers are very accurate. A background spectrum of the empty beam is recorded first and divided out; if the atmosphere changes between the two measurements, CO₂ (2350 and 667 cm⁻¹) and water vapour (sharp lines near 3700 and 1600 cm⁻¹) appear as artefacts.",
+"hi": "FTIR spectrometer पूरी IR range को Michelson interferometer से भेजता है: beam splitter, beam को बाँटता है, आधा स्थिर mirror से और आधा चलते mirror से परावर्तित होता है, और फिर से जुड़ा beam, sample से गुज़रता है। Detector, mirror स्थिति के विरुद्ध तीव्रता (interferogram) दर्ज करता है, और computer उसे Fourier transformation से spectrum में बदलता है। क्योंकि सभी wavelengths एक साथ मापी जाती हैं, एक scan लगभग एक second लेता है और कई scans का औसत लिया जा सकता है; helium–neon laser, mirror स्थिति को calibrate करता है, इसलिए wavenumbers बहुत सटीक हैं। पहले खाली beam का background spectrum दर्ज करके हटा दिया जाता है; अगर दोनों मापों के बीच वातावरण बदले, तो CO₂ (2350 और 667 cm⁻¹) और जलवाष्प (3700 और 1600 cm⁻¹ के पास तेज़ lines) artefacts के रूप में दिखते हैं।"
+}
+],
+"fig": "k01_ftir",
+"key": null,
+"figs": [
+"k01_ftir"
+]
+}
+]
+},
+"SPC-02-02": {
+"examples": [
+{
+"q": {
+"en": "Use Hooke's law to order C–C, C=C and C≡C stretches.",
+"hi": "Hooke's law से C–C, C=C और C≡C stretches का क्रम दीजिए।"
+},
+"steps": [
+{
+"en": "ν̃ ∝ √(k/μ); μ is the same for all three.",
+"hi": "ν̃ ∝ √(k/μ); तीनों के लिए μ एक जैसा।"
+},
+{
+"en": "k increases with bond order.",
+"hi": "k, bond order के साथ बढ़ता है।"
+},
+{
+"en": "C≡C (≈ 2150) > C=C (≈ 1650) > C–C (≈ 1000–1200).",
+"hi": "C≡C (≈ 2150) > C=C (≈ 1650) > C–C (≈ 1000–1200)।"
+}
+],
+"a": {
+"en": "Triple > double > single.",
+"hi": "Triple > double > single।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do X–H stretches appear at high wavenumber?",
+"hi": "X–H stretches ऊँचे wavenumber पर क्यों आते हैं?"
+},
+"steps": [
+{
+"en": "H is very light, so μ is small (≈ 1).",
+"hi": "H बहुत हल्का है, इसलिए μ छोटा (≈ 1)।"
+},
+{
+"en": "Small μ gives large ν̃.",
+"hi": "छोटा μ, बड़ा ν̃ देता है।"
+},
+{
+"en": "C–H, N–H, O–H all lie above 2500 cm⁻¹.",
+"hi": "C–H, N–H, O–H सभी 2500 cm⁻¹ से ऊपर।"
+}
+],
+"a": {
+"en": "Light H.",
+"hi": "हल्का H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does C–Cl absorb at low wavenumber (600–800 cm⁻¹)?",
+"hi": "C–Cl कम wavenumber (600–800 cm⁻¹) पर क्यों absorb करता है?"
+},
+"steps": [
+{
+"en": "Cl is heavy, so μ is large.",
+"hi": "Cl भारी है, इसलिए μ बड़ा।"
+},
+{
+"en": "The C–Cl bond is also weaker than C–C.",
+"hi": "C–Cl bond भी C–C से कमज़ोर है।"
+},
+{
+"en": "Both lower ν̃.",
+"hi": "दोनों ν̃ घटाते हैं।"
+}
+],
+"a": {
+"en": "Heavy atom, weak bond.",
+"hi": "भारी atom, कमज़ोर bond।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order sp, sp² and sp³ C–H stretches.",
+"hi": "sp, sp² और sp³ C–H stretches का क्रम दीजिए।"
+},
+"steps": [
+{
+"en": "More s character gives a shorter, stiffer bond.",
+"hi": "ज़्यादा s character, छोटा, कड़ा bond देता है।"
+},
+{
+"en": "sp ≈ 3300 > sp² ≈ 3010–3100 > sp³ ≈ 2850–2960 cm⁻¹.",
+"hi": "sp ≈ 3300 > sp² ≈ 3010–3100 > sp³ ≈ 2850–2960 cm⁻¹।"
+},
+{
+"en": "3000 cm⁻¹ separates unsaturated from saturated C–H.",
+"hi": "3000 cm⁻¹, unsaturated को saturated C–H से अलग करता है।"
+}
+],
+"a": {
+"en": "sp > sp² > sp³.",
+"hi": "sp > sp² > sp³।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A C–H stretch at 3080 cm⁻¹ tells you what?",
+"hi": "3080 cm⁻¹ पर C–H stretch क्या बताता है?"
+},
+"steps": [
+{
+"en": "It is above 3000 cm⁻¹.",
+"hi": "यह 3000 cm⁻¹ से ऊपर है।"
+},
+{
+"en": "So the carbon is sp².",
+"hi": "इसलिए carbon, sp² है।"
+},
+{
+"en": "An alkene or aromatic C–H.",
+"hi": "Alkene या aromatic C–H।"
+}
+],
+"a": {
+"en": "sp² C–H.",
+"hi": "sp² C–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the C–D stretch near 2200 cm⁻¹ when C–H is near 3000?",
+"hi": "C–H 3000 के पास है तो C–D stretch 2200 के पास क्यों?"
+},
+"steps": [
+{
+"en": "D doubles the mass of H; k is unchanged.",
+"hi": "D, H का mass दोगुना करता है; k नहीं बदलता।"
+},
+{
+"en": "μ rises from 0.92 to 1.71.",
+"hi": "μ, 0.92 से 1.71 तक बढ़ता है।"
+},
+{
+"en": "ν̃ falls by √(1.71/0.92) ≈ 1.36: 3000/1.36 ≈ 2200.",
+"hi": "ν̃, √(1.71/0.92) ≈ 1.36 से घटता है: 3000/1.36 ≈ 2200।"
+}
+],
+"a": {
+"en": "≈ 2200 cm⁻¹.",
+"hi": "≈ 2200 cm⁻¹।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "An O–H at 3600 cm⁻¹ is deuterated. Estimate ν̃(O–D).",
+"hi": "3600 cm⁻¹ पर O–H को deuterate किया गया। ν̃(O–D) का अनुमान लगाइए।"
+},
+"steps": [
+{
+"en": "μ(O–H) ≈ 0.94; μ(O–D) ≈ 1.78.",
+"hi": "μ(O–H) ≈ 0.94; μ(O–D) ≈ 1.78।"
+},
+{
+"en": "Ratio √(1.78/0.94) ≈ 1.38.",
+"hi": "Ratio √(1.78/0.94) ≈ 1.38।"
+},
+{
+"en": "3600/1.38 ≈ 2620 cm⁻¹.",
+"hi": "3600/1.38 ≈ 2620 cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 2620 cm⁻¹",
+"hi": "≈ 2620 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the first overtone of C=O (1715) a little below 3430?",
+"hi": "C=O (1715) का पहला overtone, 3430 से थोड़ा कम क्यों?"
+},
+"steps": [
+{
+"en": "Real bonds are anharmonic.",
+"hi": "वास्तविक bonds anharmonic हैं।"
+},
+{
+"en": "Vibrational levels get closer together higher up.",
+"hi": "ऊपर जाते हुए vibrational levels पास आते हैं।"
+},
+{
+"en": "The overtone appears near 3420, weakly.",
+"hi": "Overtone लगभग 3420 पर, कमज़ोर दिखता है।"
+}
+],
+"a": {
+"en": "Anharmonicity.",
+"hi": "Anharmonicity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can deuteration confirm an O–H assignment?",
+"hi": "Deuteration से O–H assignment कैसे पुष्ट करें?"
+},
+"steps": [
+{
+"en": "Shake the sample with D₂O.",
+"hi": "Sample को D₂O के साथ हिलाइए।"
+},
+{
+"en": "Exchangeable O–H becomes O–D.",
+"hi": "Exchangeable O–H, O–D बनता है।"
+},
+{
+"en": "The band moves from ~3400 to ~2500; C–H bands do not move.",
+"hi": "Band ~3400 से ~2500 पर जाता है; C–H bands नहीं हिलते।"
+}
+],
+"a": {
+"en": "D₂O exchange shifts it.",
+"hi": "D₂O exchange इसे खिसकाता है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange the stretching frequencies in decreasing order: C–C, C=C, C≡C.",
+"hi": "Stretching frequencies को घटते क्रम में लगाइए: C–C, C=C, C≡C।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Same atoms, so μ is constant; k increases with bond order, so ν̃ ≈ 2200 > 1650 > 1000 cm⁻¹.",
+"hi": "Same atoms, इसलिए μ constant; bond order के साथ k बढ़ता है, इसलिए ν̃ ≈ 2200 > 1650 > 1000 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A is reversed; B has no basis; D ignores k.",
+"hi": "A उल्टा है; B का आधार नहीं; D, k को ignore करता है।"
+},
+"options": [
+{
+"en": "C–C > C=C > C≡C",
+"hi": "C–C > C=C > C≡C"
+},
+{
+"en": "C=C > C≡C > C–C",
+"hi": "C=C > C≡C > C–C"
+},
+{
+"en": "C≡C > C=C > C–C",
+"hi": "C≡C > C=C > C–C"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An O–H stretch appears at 3600 cm⁻¹. Estimate (to the nearest 10) the O–D stretch. (μ(O–H) = 0.941, μ(O–D) = 1.778)",
+"hi": "O–H stretch 3600 cm⁻¹ पर है। O–D stretch का अंदाज़ा (nearest 10) लगाइए। (μ(O–H) = 0.941, μ(O–D) = 1.778)"
+},
+"answer": "2620",
+"steps": [
+{
+"en": "ν̃(O–D) = 3600 × √(0.941/1.778) = 3600 × 0.7275 = 2619 ≈ 2620 cm⁻¹.",
+"hi": "ν̃(O–D) = 3600 × √(0.941/1.778) = 3600 × 0.7275 = 2619 ≈ 2620 cm⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): All X–H stretching bands appear above 2500 cm⁻¹.\nReason (R): Hydrogen is so light that the reduced mass of an X–H bond is close to 1, giving a high frequency.",
+"hi": "Assertion (A): सभी X–H stretching bands 2500 cm⁻¹ से ऊपर आते हैं।\nReason (R): Hydrogen इतना हल्का है कि X–H bond का reduced mass लगभग 1 है, जिससे high frequency मिलती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "μ = m_X m_H/(m_X + m_H) ≈ m_H for heavy X. A small μ gives a large ν̃ even for moderate k. (S–H at ≈ 2550 is the lowest common one.)",
+"hi": "भारी X के लिए μ = m_X m_H/(m_X + m_H) ≈ m_H। छोटा μ, moderate k होने पर भी बड़ा ν̃ देता है। (≈ 2550 पर S–H सबसे नीचा आम वाला है।)"
+}
+],
+"why_not": {
+"en": "R is the correct explanation.",
+"hi": "R सही explanation है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C–H stretch occurs at the highest wavenumber?",
+"hi": "कौन-सा C–H stretch सबसे ऊँचे wavenumber पर होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "sp C–H ≈ 3300.",
+"hi": "sp C–H ≈ 3300।"
+}
+],
+"why_not": {
+"en": "A ≈ 2900; B ≈ 3080; C ≈ 2820/2720.",
+"hi": "A ≈ 2900; B ≈ 3080; C ≈ 2820/2720।"
+},
+"options": [
+{
+"en": "CH₃ of ethane",
+"hi": "CH₃ of ethane"
+},
+{
+"en": "=C–H of ethene",
+"hi": "=C–H of ethene"
+},
+{
+"en": "aldehyde C–H",
+"hi": "aldehyde C–H"
+},
+{
+"en": "≡C–H of ethyne",
+"hi": "≡C–H of ethyne"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An O–H stretch at 3600 cm⁻¹ is deuterated to O–D. Estimate ν̃(O–D) to the nearest 100 cm⁻¹ (use ratio √2).",
+"hi": "3600 cm⁻¹ पर O–H stretch को O–D में deuterate किया जाता है। ν̃(O–D) का निकटतम 100 cm⁻¹ तक अनुमान लगाइए (√2 अनुपात)।"
+},
+"answer": "2500",
+"steps": [
+{
+"en": "3600/1.414 ≈ 2546 → 2500.",
+"hi": "3600/1.414 ≈ 2546 → 2500।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On deuteration, an O–H stretch at 3600 cm⁻¹ moves to about:",
+"hi": "Deuteration पर 3600 cm⁻¹ का O–H stretch लगभग कहाँ जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "÷ √2: about 2600 cm⁻¹.",
+"hi": "÷ √2: लगभग 2600 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: k unchanged but μ changes; C: ÷ 2; D: wrong direction.",
+"hi": "A: k अपरिवर्तित पर μ बदलता है; C: ÷ 2; D: गलत दिशा।"
+},
+"options": [
+{
+"en": "3600 cm⁻¹",
+"hi": "3600 cm⁻¹"
+},
+{
+"en": "2600 cm⁻¹",
+"hi": "2600 cm⁻¹"
+},
+{
+"en": "1800 cm⁻¹",
+"hi": "1800 cm⁻¹"
+},
+{
+"en": "5100 cm⁻¹",
+"hi": "5100 cm⁻¹"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The first overtone of a C=O stretch at 1715 cm⁻¹ appears slightly below 3430 cm⁻¹.\nReason (R): Anharmonicity makes the spacing between vibrational levels decrease with v.",
+"hi": "Assertion (A): 1715 cm⁻¹ के C=O stretch का पहला overtone, 3430 cm⁻¹ से थोड़ा नीचे दिखता है।\nReason (R): Anharmonicity, vibrational levels के बीच अंतर को v के साथ घटाती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A C–H stretch at 3300 cm⁻¹ (sharp) indicates a C–H on a carbon that is:",
+"hi": "3300 cm⁻¹ (तीखा) पर C–H stretch, किस carbon पर C–H बताता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "sp (terminal alkyne).",
+"hi": "sp (terminal alkyne)।"
+}
+],
+"why_not": {
+"en": "A: <3000. B, D: 3010–3100.",
+"hi": "A: <3000। B, D: 3010–3100।"
+},
+"options": [
+{
+"en": "sp³",
+"hi": "sp³"
+},
+{
+"en": "sp²",
+"hi": "sp²"
+},
+{
+"en": "sp",
+"hi": "sp"
+},
+{
+"en": "aromatic",
+"hi": "aromatic"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A useful model treats a bond as a spring joining two balls. Classical mechanics gives the vibration frequency of such a harmonic oscillator; in wavenumbers:",
+"hi": "एक useful model bond को दो balls जोड़ने वाले spring की तरह मानता है। Classical mechanics ऐसे harmonic oscillator की vibration frequency देती है; wavenumbers में:"
+},
+{
+"en": "k is the force constant (how stiff the bond is, in N m⁻¹) and μ is the reduced mass of the two atoms. Two simple trends follow. First, for the same atoms, stronger bonds vibrate faster: C≡C (k ≈ 1600 N m⁻¹) ≈ 2200 cm⁻¹, C=C (≈ 1000) ≈ 1650, C–C (≈ 500) ≈ 1000. Second, for similar bonds, lighter atoms vibrate faster: every X–H stretch lies above 2500 cm⁻¹, because μ is close to the mass of H alone.",
+"hi": "k force constant है (bond कितना stiff है, N m⁻¹ में) और μ दोनों atoms का reduced mass। दो simple trends निकलते हैं। पहला, same atoms के लिए strong bonds तेज़ vibrate करते हैं: C≡C (k ≈ 1600 N m⁻¹) ≈ 2200 cm⁻¹, C=C (≈ 1000) ≈ 1650, C–C (≈ 500) ≈ 1000। दूसरा, मिलते-जुलते bonds के लिए हल्के atoms तेज़ vibrate करते हैं: हर X–H stretch 2500 cm⁻¹ से ऊपर है, क्योंकि μ लगभग अकेले H के mass के बराबर है।"
+},
+{
+"en": "The same model explains the four regions of every IR spectrum: X–H stretches (light H) 4000–2500; triple bonds (very stiff) 2500–2000; double bonds 2000–1500; and single bonds between heavier atoms, plus bending vibrations, below 1500 cm⁻¹. Real bonds are not perfect springs (they are anharmonic), so weak overtone bands appear near twice the fundamental frequency, for example a weak C=O overtone near 3430 cm⁻¹.",
+"hi": "यही model हर IR spectrum के चार regions explain करता है: X–H stretches (हल्का H) 4000–2500; triple bonds (बहुत stiff) 2500–2000; double bonds 2000–1500; और भारी atoms के बीच single bonds, plus bending vibrations, 1500 cm⁻¹ से नीचे। असली bonds perfect springs नहीं हैं (anharmonic हैं), इसलिए fundamental frequency के लगभग दोगुने पर weak overtone bands आते हैं, जैसे 3430 cm⁻¹ के पास weak C=O overtone।"
+},
+{
+"en": "Hooke's law explains the main trends. Stretching frequency rises with the force constant, so C≡C (about 2150 cm⁻¹) > C=C (1650) > C–C (about 1200), roughly in the ratio of bond orders. It also rises with s character, because more s character gives a shorter, stiffer C–H bond: sp C–H absorbs near 3300 cm⁻¹, sp² C–H just above 3000 and sp³ C–H just below 3000. Increasing the reduced mass lowers the frequency: replacing H by D almost doubles μ, so C–D stretches near 2100–2200 cm⁻¹ instead of 2900–3000, a factor close to √2. Bending vibrations need less energy than stretches and appear at lower wavenumbers (C–H bends near 1450 and 1375 cm⁻¹).",
+"hi": "Hooke's law मुख्य प्रवृत्तियाँ समझाता है। Stretching frequency, force constant के साथ बढ़ती है, इसलिए C≡C (लगभग 2150 cm⁻¹) > C=C (1650) > C–C (लगभग 1200), मोटे तौर पर bond orders के अनुपात में। यह s character के साथ भी बढ़ती है, क्योंकि ज़्यादा s character छोटा, कठोर C–H bond देता है: sp C–H लगभग 3300 cm⁻¹ पर, sp² C–H 3000 से ठीक ऊपर और sp³ C–H 3000 से ठीक नीचे absorb करते हैं। Reduced mass बढ़ाना frequency घटाता है: H को D से बदलना μ लगभग दोगुना करता है, इसलिए C–D, 2900–3000 के बजाय 2100–2200 cm⁻¹ के पास stretch होता है, √2 के करीब का गुणक। Bending vibrations को stretches से कम energy चाहिए और वे कम wavenumbers पर दिखते हैं (C–H bends 1450 और 1375 cm⁻¹ के पास)।"
+}
+],
+"fig": "i02_hooke",
+"key": null,
+"figs": [
+"i02_hooke",
+"k03_trends"
+]
+}
+]
+},
+"SPC-02-03": {
+"examples": [
+{
+"q": {
+"en": "How many vibrational modes does H₂O have?",
+"hi": "H₂O के कितने vibrational modes हैं?"
+},
+"steps": [
+{
+"en": "Non-linear: 3N − 6.",
+"hi": "Non-linear: 3N − 6।"
+},
+{
+"en": "3 × 3 − 6 = 3.",
+"hi": "3 × 3 − 6 = 3।"
+},
+{
+"en": "Symmetric stretch, asymmetric stretch, bend: all IR active.",
+"hi": "Symmetric stretch, asymmetric stretch, bend: सभी IR active।"
+}
+],
+"a": {
+"en": "3.",
+"hi": "3।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many vibrational modes does benzene have?",
+"hi": "Benzene के कितने vibrational modes हैं?"
+},
+"steps": [
+{
+"en": "N = 12, non-linear.",
+"hi": "N = 12, non-linear।"
+},
+{
+"en": "3 × 12 − 6 = 30.",
+"hi": "3 × 12 − 6 = 30।"
+},
+{
+"en": "High symmetry makes many inactive or degenerate.",
+"hi": "ऊँची symmetry कई को inactive या degenerate बनाती है।"
+}
+],
+"a": {
+"en": "30.",
+"hi": "30।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name the bending modes of a CH₂ group.",
+"hi": "CH₂ group के bending modes बताइए।"
+},
+"steps": [
+{
+"en": "In-plane: scissoring and rocking.",
+"hi": "In-plane: scissoring और rocking।"
+},
+{
+"en": "Out-of-plane: wagging and twisting.",
+"hi": "Out-of-plane: wagging और twisting।"
+},
+{
+"en": "Scissoring near 1465 cm⁻¹.",
+"hi": "Scissoring लगभग 1465 cm⁻¹ पर।"
+}
+],
+"a": {
+"en": "Scissor, rock, wag, twist.",
+"hi": "Scissor, rock, wag, twist।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the C=O stretch very strong but C=C weak?",
+"hi": "C=O stretch बहुत मज़बूत पर C=C कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "Intensity depends on the change in dipole moment during the vibration.",
+"hi": "Intensity, vibration के दौरान dipole moment में बदलाव पर निर्भर है।"
+},
+{
+"en": "C=O is very polar: a large dipole change.",
+"hi": "C=O बहुत polar है: बड़ा dipole बदलाव।"
+},
+{
+"en": "C=C is nearly non-polar: a small change.",
+"hi": "C=C लगभग non-polar है: छोटा बदलाव।"
+}
+],
+"a": {
+"en": "Dipole change.",
+"hi": "Dipole बदलाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does hex-3-yne show no C≡C band?",
+"hi": "Hex-3-yne में C≡C band क्यों नहीं?"
+},
+"steps": [
+{
+"en": "The molecule is symmetric about the triple bond.",
+"hi": "Molecule, triple bond के चारों ओर symmetric है।"
+},
+{
+"en": "Stretching C≡C does not change the dipole moment.",
+"hi": "C≡C stretch करने से dipole moment नहीं बदलता।"
+},
+{
+"en": "IR inactive (visible in Raman).",
+"hi": "IR inactive (Raman में दिखता है)।"
+}
+],
+"a": {
+"en": "No dipole change.",
+"hi": "Dipole बदलाव नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which CO₂ vibration is IR inactive?",
+"hi": "CO₂ का कौन सा vibration IR inactive है?"
+},
+"steps": [
+{
+"en": "Symmetric stretch: both O move out together.",
+"hi": "Symmetric stretch: दोनों O साथ बाहर चलते हैं।"
+},
+{
+"en": "The dipole stays zero.",
+"hi": "Dipole शून्य रहता है।"
+},
+{
+"en": "Inactive; the asymmetric stretch (2349) and bend (667) are active.",
+"hi": "Inactive; asymmetric stretch (2349) और bend (667) active हैं।"
+}
+],
+"a": {
+"en": "Symmetric stretch.",
+"hi": "Symmetric stretch।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Count the modes of CO₂ and its IR bands.",
+"hi": "CO₂ के modes और इसके IR bands गिनिए।"
+},
+"steps": [
+{
+"en": "Linear: 3N − 5 = 4 modes.",
+"hi": "Linear: 3N − 5 = 4 modes।"
+},
+{
+"en": "Two bends are degenerate (one band at 667).",
+"hi": "दो bends degenerate हैं (667 पर एक band)।"
+},
+{
+"en": "Symmetric stretch inactive: two IR bands (2349, 667).",
+"hi": "Symmetric stretch inactive: दो IR bands (2349, 667)।"
+}
+],
+"a": {
+"en": "4 modes, 2 bands.",
+"hi": "4 modes, 2 bands।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does an aldehyde show two C–H bands (2820 and 2720)?",
+"hi": "Aldehyde दो C–H bands (2820 और 2720) क्यों दिखाता है?"
+},
+"steps": [
+{
+"en": "The C–H stretch is close in energy to the overtone of the C–H bend (~1390 × 2).",
+"hi": "C–H stretch, C–H bend के overtone (~1390 × 2) के energy में पास है।"
+},
+{
+"en": "They mix: Fermi resonance.",
+"hi": "वे मिलते हैं: Fermi resonance।"
+},
+{
+"en": "Two bands share the intensity.",
+"hi": "दो bands, intensity बाँटते हैं।"
+}
+],
+"a": {
+"en": "Fermi resonance.",
+"hi": "Fermi resonance।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are the weak bands at 2000–1667 cm⁻¹ in aromatics?",
+"hi": "Aromatics में 2000–1667 cm⁻¹ पर कमज़ोर bands क्या हैं?"
+},
+"steps": [
+{
+"en": "Overtones and combinations of C–H out-of-plane bends.",
+"hi": "C–H out-of-plane bends के overtones और combinations।"
+},
+{
+"en": "Their pattern depends on ring substitution.",
+"hi": "इनका pattern, ring substitution पर निर्भर है।"
+},
+{
+"en": "They help assign mono-, o-, m-, p-substitution.",
+"hi": "ये mono-, o-, m-, p-substitution बताने में मदद करते हैं।"
+}
+],
+"a": {
+"en": "Overtone 'fingers'.",
+"hi": "Overtone 'उंगलियाँ'।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many fundamental vibrational modes does CO₂ have?",
+"hi": "CO₂ के कितने fundamental vibrational modes हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Linear: 3N − 5 = 9 − 5 = 4 (symmetric stretch, antisymmetric stretch, two degenerate bends).",
+"hi": "Linear: 3N − 5 = 9 − 5 = 4 (symmetric stretch, antisymmetric stretch, दो degenerate bends)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which vibration is IR-inactive?",
+"hi": "कौन-सा vibration IR-inactive है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "In the symmetric stretch of O=C=O both bonds lengthen together; the dipole stays zero, so no IR absorption (it is Raman-active, ≈ 1340).",
+"hi": "O=C=O के symmetric stretch में दोनों bonds साथ लंबे होते हैं; dipole zero रहता है, इसलिए IR absorption नहीं (यह Raman-active है, ≈ 1340)।"
+}
+],
+"why_not": {
+"en": "B (2350) changes the dipole; C and D are strongly polar.",
+"hi": "B (2350) dipole बदलता है; C और D strongly polar हैं।"
+},
+"options": [
+{
+"en": "the symmetric C=O stretch of CO₂",
+"hi": "CO₂ का symmetric C=O stretch"
+},
+{
+"en": "the antisymmetric stretch of CO₂",
+"hi": "CO₂ का antisymmetric stretch"
+},
+{
+"en": "the C=O stretch of acetone",
+"hi": "acetone का C=O stretch"
+},
+{
+"en": "the O–H stretch of water",
+"hi": "water का O–H stretch"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hex-3-yne (CH₃CH₂C≡CCH₂CH₃) shows no band between 2300 and 2100 cm⁻¹. Why?",
+"hi": "Hex-3-yne (CH₃CH₂C≡CCH₂CH₃) में 2300 और 2100 cm⁻¹ के बीच कोई band नहीं। क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The molecule is symmetrical about the C≡C bond, so stretching it does not change the dipole: IR-inactive.",
+"hi": "Molecule, C≡C bond के बारे में symmetrical है, इसलिए stretching से dipole नहीं बदलता: IR-inactive।"
+}
+],
+"why_not": {
+"en": "A: C≡C is the strongest C–C bond. B: it vibrates near 2200. D: 3300 is ≡C–H, absent in an internal alkyne.",
+"hi": "A: C≡C सबसे strong C–C bond है। B: यह 2200 के पास vibrate करता है। D: 3300, ≡C–H है, internal alkyne में नहीं।"
+},
+"options": [
+{
+"en": "The C≡C bond is too weak to absorb IR",
+"hi": "C≡C bond IR absorb करने के लिए बहुत weak है"
+},
+{
+"en": "The C≡C stretch occurs below 1500 cm⁻¹",
+"hi": "C≡C stretch 1500 cm⁻¹ से नीचे होता है"
+},
+{
+"en": "The symmetrical C≡C stretch causes no change in dipole moment",
+"hi": "Symmetrical C≡C stretch से dipole moment नहीं बदलता"
+},
+{
+"en": "Alkynes absorb only at 3300 cm⁻¹",
+"hi": "Alkynes सिर्फ 3300 cm⁻¹ पर absorb करते हैं"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The aldehyde C–H appears as two bands near 2820 and 2720 cm⁻¹ because of:",
+"hi": "Aldehyde C–H, 2820 और 2720 cm⁻¹ के पास दो bands के रूप में क्यों दिखता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Fermi resonance with the overtone of the C–H bend.",
+"hi": "C–H bend के overtone के साथ Fermi resonance।"
+}
+],
+"why_not": {
+"en": "B, A, D: not the cause.",
+"hi": "B, A, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "two different conformers",
+"hi": "two different conformers"
+},
+{
+"en": "Fermi resonance with an overtone",
+"hi": "Fermi resonance with an overtone"
+},
+{
+"en": "C–D impurity",
+"hi": "C–D impurity"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many vibrational modes does CO₂ have?",
+"hi": "CO₂ के कितने vibrational modes हैं?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Linear: 3N − 5 = 4.",
+"hi": "Linear: 3N − 5 = 4।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The symmetric stretch of CO₂ does not appear in its IR spectrum.\nReason (R): The symmetric stretch does not change the dipole moment of CO₂.",
+"hi": "Assertion (A): CO₂ का symmetric stretch उसके IR spectrum में नहीं दिखता।\nReason (R): Symmetric stretch, CO₂ का dipole moment नहीं बदलता।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The number of vibrational modes of H₂O is:",
+"hi": "H₂O के vibrational modes की संख्या है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "3N − 6 = 3.",
+"hi": "3N − 6 = 3।"
+}
+],
+"why_not": {
+"en": "A: linear formula. B, C: no.",
+"hi": "A: linear formula। B, C: नहीं।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C=O stretch is much more intense than the C=C stretch because:",
+"hi": "C=O stretch, C=C stretch से बहुत तीव्र क्यों है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Larger change in dipole moment.",
+"hi": "Dipole moment में बड़ा बदलाव।"
+}
+],
+"why_not": {
+"en": "A, C, D: affect position, not intensity.",
+"hi": "A, C, D: स्थिति बदलते हैं, intensity नहीं।"
+},
+"options": [
+{
+"en": "C=O is stronger",
+"hi": "C=O is stronger"
+},
+{
+"en": "C=O vibration changes the dipole more",
+"hi": "C=O vibration changes the dipole more"
+},
+{
+"en": "O is heavier",
+"hi": "O is heavier"
+},
+{
+"en": "C=O is shorter",
+"hi": "C=O is shorter"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A molecule of N atoms has 3N degrees of freedom. Three are translations and three are rotations (two for a linear molecule), leaving 3N − 6 vibrations (3N − 5 if linear). Water (N = 3) has 3; CO₂ (linear) has 4; benzene (N = 12) has 30. Each normal mode is a collective motion of the whole molecule, but many are dominated by one bond or group, which is why group frequencies work.",
+"hi": "N atoms वाले molecule के 3N degrees of freedom हैं। तीन translations और तीन rotations (linear molecule में दो) हैं, बचते हैं 3N − 6 vibrations (linear में 3N − 5)। Water (N = 3) में 3; CO₂ (linear) में 4; benzene (N = 12) में 30। हर normal mode पूरे molecule की collective motion है, पर कई एक bond या group से dominated होते हैं, इसीलिए group frequencies काम करती हैं।"
+},
+{
+"en": "Whenever two identical bonds share an atom, their stretches couple into a symmetric and an antisymmetric combination, and the antisymmetric one usually lies higher. That is why CH₂ shows two C–H stretches, a primary amine NH₂ shows two N–H bands, a nitro group shows two N–O bands (≈ 1550 antisymmetric, ≈ 1350 symmetric), a carboxylate two C–O bands, and an anhydride two C=O bands.",
+"hi": "जब भी दो identical bonds एक atom share करते हैं, उनके stretches symmetric और antisymmetric combination में couple होते हैं, और antisymmetric आमतौर पर ऊपर होता है। इसीलिए CH₂ दो C–H stretches, primary amine NH₂ दो N–H bands, nitro group दो N–O bands (≈ 1550 antisymmetric, ≈ 1350 symmetric), carboxylate दो C–O bands, और anhydride दो C=O bands दिखाते हैं।"
+}
+],
+"fig": "i03_modes",
+"key": null,
+"figs": [
+"i03_modes"
+]
+},
+{
+"heading": {
+"en": "Why some bands are strong and others missing",
+"hi": "कुछ bands strong और कुछ गायब क्यों"
+},
+"paras": [
+{
+"en": "IR light is absorbed only if the vibration changes the molecule's dipole moment: the oscillating electric field of the light must have something to push on. The intensity of a band is proportional to the square of that change. Polar bonds such as C=O, O–H, C–O and C–F give strong bands; the C=O stretch is usually the strongest peak in the spectrum. Non-polar or symmetrically substituted bonds give weak bands: the C=C of an alkene is often weak, and the C≡C of a symmetrical alkyne such as but-2-yne does not appear at all. Homonuclear diatomics (N₂, O₂) are completely IR-inactive, which is why air does not swamp the spectrum; CO₂ and H₂O are active and must be subtracted as background.",
+"hi": "IR light तभी absorb होती है जब vibration molecule का dipole moment बदले: light के oscillating electric field को धक्का देने के लिए कुछ चाहिए। Band की intensity उस बदलाव के square के proportional है। C=O, O–H, C–O और C–F जैसे polar bonds strong bands देते हैं; C=O stretch आमतौर पर spectrum का सबसे strong peak होता है। Non-polar या symmetrically substituted bonds weak bands देते हैं: alkene का C=C अक्सर weak होता है, और but-2-yne जैसे symmetrical alkyne का C≡C बिल्कुल नहीं दिखता। Homonuclear diatomics (N₂, O₂) पूरी तरह IR-inactive हैं, इसीलिए air spectrum को नहीं ढकती; CO₂ और H₂O active हैं और background के रूप में घटाए जाते हैं।"
+},
+{
+"en": "Real spectra contain more than fundamentals. Overtones (2ν, 3ν) appear weakly at slightly less than twice or three times the fundamental, combination bands at about the sum of two fundamentals; the weak pattern of aromatic overtones between 2000 and 1667 cm⁻¹ is an example. When an overtone happens to lie close to a fundamental of the same symmetry, the two mix and push each other apart (Fermi resonance), giving two bands of similar intensity where one is expected: the aldehyde C–H stretch near 2820 and 2720 cm⁻¹ and the doubled C=O band of some cyclic ketones and acid chlorides arise this way. Groups of identical bonds sharing an atom couple to give symmetric and asymmetric stretches (CH₂, NH₂, NO₂, CO₂⁻, the two C=O of anhydrides), which is why a primary amine has two N–H bands and a secondary amine only one.",
+"hi": "वास्तविक spectra में fundamentals से अधिक होता है। Overtones (2ν, 3ν), fundamental के दोगुने या तिगुने से थोड़ा कम पर कमज़ोर दिखते हैं, combination bands, दो fundamentals के योग के आसपास; 2000 और 1667 cm⁻¹ के बीच aromatic overtones का कमज़ोर pattern इसका उदाहरण है। जब एक overtone, समान symmetry के fundamental के पास पड़ता है, तो दोनों मिलकर एक-दूसरे को दूर धकेलते हैं (Fermi resonance), जहाँ एक अपेक्षित है वहाँ समान तीव्रता के दो bands देते हुए: aldehyde C–H stretch का 2820 और 2720 cm⁻¹ के पास होना और कुछ cyclic ketones और acid chlorides का दोहरा C=O band इसी तरह उत्पन्न होते हैं। एक atom साझा करने वाले समान bonds के समूह, जुड़कर symmetric और asymmetric stretches देते हैं (CH₂, NH₂, NO₂, CO₂⁻, anhydrides के दो C=O), इसीलिए primary amine के दो N–H bands और secondary amine का सिर्फ एक होता है।"
+}
+],
+"fig": "k02_co2_modes",
+"key": null,
+"figs": [
+"k02_co2_modes"
+]
+}
+]
+},
+"SPC-02-04": {
+"examples": [
+{
+"q": {
+"en": "Distinguish free and H-bonded O–H.",
+"hi": "Free और H-bonded O–H में अंतर बताइए।"
+},
+"steps": [
+{
+"en": "Free O–H (dilute, gas): sharp, about 3600–3650 cm⁻¹.",
+"hi": "Free O–H (dilute, gas): तीखा, लगभग 3600–3650 cm⁻¹।"
+},
+{
+"en": "H-bonded O–H (neat alcohol): broad, 3200–3500 cm⁻¹.",
+"hi": "H-bonded O–H (शुद्ध alcohol): चौड़ा, 3200–3500 cm⁻¹।"
+},
+{
+"en": "H-bonding weakens O–H and spreads the frequencies.",
+"hi": "H-bonding, O–H को कमज़ोर करती है और frequencies फैलाती है।"
+}
+],
+"a": {
+"en": "Sharp vs broad.",
+"hi": "तीखा बनाम चौड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a carboxylic acid O–H so broad (3300–2500)?",
+"hi": "Carboxylic acid O–H इतना चौड़ा (3300–2500) क्यों?"
+},
+"steps": [
+{
+"en": "Acids form strongly H-bonded dimers.",
+"hi": "Acids, मज़बूत H-bonded dimers बनाते हैं।"
+},
+{
+"en": "The O–H is greatly weakened.",
+"hi": "O–H बहुत कमज़ोर होता है।"
+},
+{
+"en": "A very broad band overlapping the C–H stretches.",
+"hi": "बहुत चौड़ा band, C–H stretches पर चढ़ा।"
+}
+],
+"a": {
+"en": "H-bonded dimers.",
+"hi": "H-bonded dimers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many N–H bands do primary, secondary and tertiary amines show?",
+"hi": "Primary, secondary और tertiary amines कितने N–H bands दिखाते हैं?"
+},
+"steps": [
+{
+"en": "Primary NH₂: two (asymmetric and symmetric), ~3400 and ~3300.",
+"hi": "Primary NH₂: दो (asymmetric और symmetric), ~3400 और ~3300।"
+},
+{
+"en": "Secondary NH: one.",
+"hi": "Secondary NH: एक।"
+},
+{
+"en": "Tertiary: none.",
+"hi": "Tertiary: कोई नहीं।"
+}
+],
+"a": {
+"en": "2, 1, 0.",
+"hi": "2, 1, 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do alkane, alkene, aromatic and alkyne C–H stretches appear?",
+"hi": "Alkane, alkene, aromatic और alkyne C–H stretches कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Alkane: 2850–2960.",
+"hi": "Alkane: 2850–2960।"
+},
+{
+"en": "Alkene and aromatic: 3010–3100.",
+"hi": "Alkene और aromatic: 3010–3100।"
+},
+{
+"en": "Terminal alkyne: ~3300, sharp.",
+"hi": "Terminal alkyne: ~3300, तीखा।"
+}
+],
+"a": {
+"en": "Below vs above 3000.",
+"hi": "3000 के नीचे बनाम ऊपर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A compound shows C–H at 2960 and 2870 only. What can you conclude?",
+"hi": "Compound सिर्फ़ 2960 और 2870 पर C–H दिखाता है। क्या निष्कर्ष?"
+},
+"steps": [
+{
+"en": "No band above 3000.",
+"hi": "3000 से ऊपर कोई band नहीं।"
+},
+{
+"en": "Only sp³ C–H.",
+"hi": "सिर्फ़ sp³ C–H।"
+},
+{
+"en": "No alkene, aromatic or terminal alkyne C–H.",
+"hi": "कोई alkene, aromatic या terminal alkyne C–H नहीं।"
+}
+],
+"a": {
+"en": "Saturated C–H only.",
+"hi": "सिर्फ़ saturated C–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is an aldehyde C–H recognised?",
+"hi": "Aldehyde C–H कैसे पहचानें?"
+},
+"steps": [
+{
+"en": "Two weak bands near 2820 and 2720 cm⁻¹.",
+"hi": "2820 और 2720 cm⁻¹ के पास दो कमज़ोर bands।"
+},
+{
+"en": "The 2720 band is clear of alkyl C–H.",
+"hi": "2720 band, alkyl C–H से अलग है।"
+},
+{
+"en": "Together with C=O near 1725.",
+"hi": "साथ में 1725 के पास C=O।"
+}
+],
+"a": {
+"en": "2820/2720 + C=O.",
+"hi": "2820/2720 + C=O।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A compound shows two sharp N–H bands at 3420 and 3340 cm⁻¹. It is most likely a:",
+"hi": "एक compound 3420 और 3340 cm⁻¹ पर दो sharp N–H bands दिखाता है। यह सबसे likely है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "NH₂ has symmetric and antisymmetric stretches: two bands. Secondary NH: one band; tertiary: none.",
+"hi": "NH₂ के symmetric और antisymmetric stretches: दो bands। Secondary NH: एक band; tertiary: कोई नहीं।"
+}
+],
+"why_not": {
+"en": "A has no N–H; C has one; D has no N–H and absorbs at 2250.",
+"hi": "A में N–H नहीं; C में एक; D में N–H नहीं और 2250 पर absorb करता है।"
+},
+"options": [
+{
+"en": "tertiary amine",
+"hi": "tertiary amine"
+},
+{
+"en": "primary amine",
+"hi": "primary amine"
+},
+{
+"en": "secondary amine",
+"hi": "secondary amine"
+},
+{
+"en": "nitrile",
+"hi": "nitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hydrocarbon shows C–H bands at 3080 and 2960 cm⁻¹, a weak band at 1645 and strong bands at 990 and 910 cm⁻¹. It contains:",
+"hi": "एक hydrocarbon में 3080 और 2960 cm⁻¹ पर C–H bands, 1645 पर weak band और 990 व 910 cm⁻¹ पर strong bands हैं। इसमें है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C–H above 3000 = sp² C–H; 1645 = C=C; 990 + 910 = out-of-plane bends of a vinyl group.",
+"hi": "3000 से ऊपर C–H = sp² C–H; 1645 = C=C; 990 + 910 = vinyl group के out-of-plane bends।"
+}
+],
+"why_not": {
+"en": "B would show ≡C–H at 3300 and C≡C near 2120. C would show 1600/1500 ring bands. D would have no C–H above 3000.",
+"hi": "B में 3300 पर ≡C–H और 2120 के पास C≡C होता। C में 1600/1500 ring bands होते। D में 3000 से ऊपर C–H नहीं होता।"
+},
+"options": [
+{
+"en": "a terminal alkene CH=CH₂",
+"hi": "terminal alkene CH=CH₂"
+},
+{
+"en": "a terminal alkyne",
+"hi": "terminal alkyne"
+},
+{
+"en": "a benzene ring only",
+"hi": "सिर्फ benzene ring"
+},
+{
+"en": "only sp³ carbons",
+"hi": "सिर्फ sp³ carbons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair of bands is characteristic of an aldehyde C–H?",
+"hi": "Aldehyde C–H के लिए कौन-सा pair of bands characteristic है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fermi resonance of the CHO C–H stretch with the overtone of its bend gives two weak bands near 2820 and 2720 cm⁻¹.",
+"hi": "CHO C–H stretch का उसके bend के overtone से Fermi resonance, 2820 और 2720 cm⁻¹ के पास दो weak bands देता है।"
+}
+],
+"why_not": {
+"en": "A is a terminal alkyne; B aromatic/alkene C–H; C alkyl C–H.",
+"hi": "A terminal alkyne है; B aromatic/alkene C–H; C alkyl C–H।"
+},
+"options": [
+{
+"en": "3300 and 2100",
+"hi": "3300 और 2100"
+},
+{
+"en": "3080 and 3030",
+"hi": "3080 और 3030"
+},
+{
+"en": "2960 and 2870",
+"hi": "2960 और 2870"
+},
+{
+"en": "2820 and 2720",
+"hi": "2820 और 2720"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A very broad band from 3300 to 2500 cm⁻¹ indicates:",
+"hi": "3300 से 2500 cm⁻¹ तक बहुत चौड़ा band बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Carboxylic acid O–H dimer.",
+"hi": "Carboxylic acid O–H dimer।"
+}
+],
+"why_not": {
+"en": "A: 3200–3500. B: two sharp bands. D: 2820/2720.",
+"hi": "A: 3200–3500। B: दो तीखे bands। D: 2820/2720।"
+},
+"options": [
+{
+"en": "an alcohol",
+"hi": "an alcohol"
+},
+{
+"en": "a primary amine",
+"hi": "a primary amine"
+},
+{
+"en": "a carboxylic acid",
+"hi": "a carboxylic acid"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A tertiary amine shows how many N–H stretching bands?",
+"hi": "Tertiary amine कितने N–H stretching bands दिखाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "None: no N–H.",
+"hi": "कोई नहीं: N–H नहीं।"
+}
+],
+"why_not": {
+"en": "A: primary. B: secondary. C: no.",
+"hi": "A: primary। B: secondary। C: नहीं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C–H bands only at 2960 and 2870 cm⁻¹ show that the compound has:",
+"hi": "सिर्फ़ 2960 और 2870 cm⁻¹ पर C–H bands दिखाते हैं कि compound में है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Only sp³ C–H.",
+"hi": "सिर्फ़ sp³ C–H।"
+}
+],
+"why_not": {
+"en": "B, C, D: need bands above 3000 or at 2720.",
+"hi": "B, C, D: 3000 से ऊपर या 2720 पर bands चाहिए।"
+},
+"options": [
+{
+"en": "only sp³ C–H bonds",
+"hi": "only sp³ C–H bonds"
+},
+{
+"en": "an aromatic ring",
+"hi": "an aromatic ring"
+},
+{
+"en": "a terminal alkyne",
+"hi": "a terminal alkyne"
+},
+{
+"en": "an aldehyde group",
+"hi": "an aldehyde group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On dilution in CCl₄, an alcohol's broad 3350 band is replaced by a sharp band near:",
+"hi": "CCl₄ में dilute करने पर, alcohol का चौड़ा 3350 band किसके पास तीखे band से बदलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Free O–H, about 3620 cm⁻¹.",
+"hi": "Free O–H, लगभग 3620 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: still H-bonded. C, D: other bonds.",
+"hi": "A: अब भी H-bonded। C, D: दूसरे bonds।"
+},
+"options": [
+{
+"en": "3300",
+"hi": "3300"
+},
+{
+"en": "3620",
+"hi": "3620"
+},
+{
+"en": "2950",
+"hi": "2950"
+},
+{
+"en": "1700",
+"hi": "1700"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two weak bands at 2820 and 2720 cm⁻¹ with C=O at 1725 cm⁻¹ indicate:",
+"hi": "1725 cm⁻¹ पर C=O के साथ 2820 और 2720 cm⁻¹ पर दो कमज़ोर bands बताते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An aldehyde.",
+"hi": "एक aldehyde।"
+}
+],
+"why_not": {
+"en": "A, B, C: no aldehyde C–H.",
+"hi": "A, B, C: aldehyde C–H नहीं।"
+},
+"options": [
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "an ester",
+"hi": "an ester"
+},
+{
+"en": "an acid",
+"hi": "an acid"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Above 2500 cm⁻¹ the only bands are stretches of bonds to hydrogen. Their exact position and especially their shape identify the group.",
+"hi": "2500 cm⁻¹ से ऊपर सिर्फ hydrogen से bonds के stretches होते हैं। इनकी exact position और ख़ासकर shape group पहचानते हैं।"
+}
+],
+"fig": "i04_xh_region",
+"key": null,
+"figs": [
+"i04_xh_region"
+]
+},
+{
+"heading": {
+"en": "O–H",
+"hi": "O–H"
+},
+"paras": [
+{
+"en": "A free O–H (gas phase or very dilute solution) gives a sharp band near 3600 cm⁻¹. In a neat liquid or solid, alcohols and phenols are hydrogen bonded: some O–H bonds are weakened more than others, so a broad, rounded band appears at 3500–3200 cm⁻¹. Carboxylic acids form strongly hydrogen-bonded dimers, and their O–H band is extremely broad, stretching from about 3300 down to 2500 cm⁻¹ and overlapping the C–H stretches; together with C=O at ≈ 1710 it is unmistakable.",
+"hi": "Free O–H (gas phase या बहुत dilute solution) 3600 cm⁻¹ के पास sharp band देता है। Neat liquid या solid में alcohols और phenols hydrogen bonded होते हैं: कुछ O–H bonds बाकी से ज़्यादा weak होते हैं, इसलिए 3500–3200 cm⁻¹ पर broad, rounded band दिखता है। Carboxylic acids strongly hydrogen-bonded dimers बनाते हैं, और उनका O–H band बहुत broad होता है, लगभग 3300 से 2500 cm⁻¹ तक फैला और C–H stretches से overlap करता; ≈ 1710 पर C=O के साथ यह पक्का पहचाना जाता है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "N–H",
+"hi": "N–H"
+},
+"paras": [
+{
+"en": "N–H stretches appear at 3500–3300 cm⁻¹, usually sharper and weaker than O–H because N–H hydrogen bonds are weaker. A primary amine (RNH₂) or primary amide (RCONH₂) gives two bands (symmetric and antisymmetric NH₂ stretches), a secondary amine or amide gives one, and a tertiary amine gives none. Ammonium salts (R₃NH⁺) give very broad bands around 3000–2500.",
+"hi": "N–H stretches 3500–3300 cm⁻¹ पर आते हैं, आमतौर पर O–H से sharp और weak क्योंकि N–H hydrogen bonds weak हैं। Primary amine (RNH₂) या primary amide (RCONH₂) दो bands देता है (symmetric और antisymmetric NH₂ stretches), secondary amine या amide एक, और tertiary amine कोई नहीं। Ammonium salts (R₃NH⁺) 3000–2500 के आसपास बहुत broad bands देते हैं।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "C–H",
+"hi": "C–H"
+},
+"paras": [
+{
+"en": "Almost every organic molecule has C–H stretches near 3000 cm⁻¹, so their presence says little, but their exact position is informative. The C–H bond gets stronger as the carbon's s character increases, so sp³ C–H lies below 3000 (2960–2850), sp² C–H (alkene, aromatic) just above 3000 (3100–3010), and the sp C–H of a terminal alkyne is a strong, sharp band near 3300. Aldehydes show two weaker C–H bands near 2820 and 2720: the C–H stretch is split by Fermi resonance with the overtone of the C–H bend. The 2720 band, standing alone below the alkyl C–H region, is a reliable sign of CHO.",
+"hi": "लगभग हर organic molecule में 3000 cm⁻¹ के पास C–H stretches होते हैं, इसलिए इनका होना कम बताता है, पर exact position informative है। Carbon का s character बढ़ने पर C–H bond strong होता है, इसलिए sp³ C–H 3000 से नीचे (2960–2850), sp² C–H (alkene, aromatic) 3000 से ठीक ऊपर (3100–3010), और terminal alkyne का sp C–H 3300 के पास strong, sharp band है। Aldehydes 2820 और 2720 के पास दो weak C–H bands दिखाते हैं: C–H stretch, C–H bend के overtone से Fermi resonance से split होता है। 2720 band, alkyl C–H region के नीचे अकेला, CHO का भरोसेमंद संकेत है।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-02-05": {
+"examples": [
+{
+"q": {
+"en": "Distinguish a nitrile from a terminal alkyne by IR.",
+"hi": "IR से nitrile को terminal alkyne से अलग कीजिए।"
+},
+"steps": [
+{
+"en": "Nitrile: sharp, medium C≡N near 2250; no ≡C–H.",
+"hi": "Nitrile: 2250 के पास तीखा, मध्यम C≡N; ≡C–H नहीं।"
+},
+{
+"en": "Terminal alkyne: weak C≡C near 2120 plus sharp ≡C–H at 3300.",
+"hi": "Terminal alkyne: 2120 के पास कमज़ोर C≡C और 3300 पर तीखा ≡C–H।"
+},
+{
+"en": "The 3300 band decides.",
+"hi": "3300 band तय करता है।"
+}
+],
+"a": {
+"en": "3300 band.",
+"hi": "3300 band।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the C≡C band of oct-4-yne invisible?",
+"hi": "Oct-4-yne का C≡C band अदृश्य क्यों?"
+},
+"steps": [
+{
+"en": "The alkyne is symmetrical.",
+"hi": "Alkyne symmetrical है।"
+},
+{
+"en": "No dipole change on stretching.",
+"hi": "Stretch करने पर dipole बदलाव नहीं।"
+},
+{
+"en": "IR inactive.",
+"hi": "IR inactive।"
+}
+],
+"a": {
+"en": "Symmetric: inactive.",
+"hi": "Symmetric: inactive।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does benzonitrile absorb lower (≈ 2230) than acetonitrile (≈ 2250)?",
+"hi": "Benzonitrile, acetonitrile (≈ 2250) से कम (≈ 2230) पर क्यों absorb करता है?"
+},
+"steps": [
+{
+"en": "Conjugation with the ring delocalises the π electrons.",
+"hi": "Ring के साथ conjugation, π electrons को फैलाता है।"
+},
+{
+"en": "The C≡N bond order falls slightly.",
+"hi": "C≡N bond order थोड़ा घटता है।"
+},
+{
+"en": "Lower ν̃.",
+"hi": "कम ν̃।"
+}
+],
+"a": {
+"en": "Conjugation lowers ν̃.",
+"hi": "Conjugation, ν̃ घटाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A very strong, broad band at 2270 cm⁻¹ appears. What group?",
+"hi": "2270 cm⁻¹ पर बहुत मज़बूत, चौड़ा band। कौन सा group?"
+},
+"steps": [
+{
+"en": "Cumulated double bonds absorb strongly near 2000–2300.",
+"hi": "Cumulated double bonds, 2000–2300 के पास मज़बूती से absorb करते हैं।"
+},
+{
+"en": "An isocyanate N=C=O absorbs near 2270, very strongly.",
+"hi": "Isocyanate N=C=O लगभग 2270 पर बहुत मज़बूती से absorb करता है।"
+},
+{
+"en": "Isocyanate.",
+"hi": "Isocyanate।"
+}
+],
+"a": {
+"en": "R–N=C=O.",
+"hi": "R–N=C=O।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do allenes, ketenes and azides absorb?",
+"hi": "Allenes, ketenes और azides कहाँ absorb करते हैं?"
+},
+"steps": [
+{
+"en": "Allene C=C=C: about 1950 cm⁻¹.",
+"hi": "Allene C=C=C: लगभग 1950 cm⁻¹।"
+},
+{
+"en": "Ketene C=C=O: about 2150 cm⁻¹.",
+"hi": "Ketene C=C=O: लगभग 2150 cm⁻¹।"
+},
+{
+"en": "Azide N₃: about 2100 cm⁻¹, strong.",
+"hi": "Azide N₃: लगभग 2100 cm⁻¹, मज़बूत।"
+}
+],
+"a": {
+"en": "1950, 2150, 2100.",
+"hi": "1950, 2150, 2100।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How can IR follow a CuAAC click reaction?",
+"hi": "IR से CuAAC click reaction कैसे देखें?"
+},
+"steps": [
+{
+"en": "The azide band near 2100 is strong.",
+"hi": "2100 के पास azide band मज़बूत है।"
+},
+{
+"en": "The terminal alkyne C–H at 3300 is sharp.",
+"hi": "3300 पर terminal alkyne C–H तीखा है।"
+},
+{
+"en": "Both vanish as the triazole forms.",
+"hi": "Triazole बनने पर दोनों गायब होते हैं।"
+}
+],
+"a": {
+"en": "Loss of 2100 and 3300.",
+"hi": "2100 और 3300 का गायब होना।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A sharp, medium band at 2250 cm⁻¹ with no band at 3300 indicates:",
+"hi": "2250 cm⁻¹ पर sharp, medium band और 3300 पर कोई band नहीं, बताता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C≡N absorbs at 2260–2210 with medium intensity because it is polar.",
+"hi": "C≡N, 2260–2210 पर medium intensity से absorb करता है क्योंकि polar है।"
+}
+],
+"why_not": {
+"en": "A would show ≡C–H at 3300. C and D absorb elsewhere.",
+"hi": "A में 3300 पर ≡C–H होता। C और D कहीं और absorb करते हैं।"
+},
+"options": [
+{
+"en": "a terminal alkyne",
+"hi": "terminal alkyne"
+},
+{
+"en": "a nitrile",
+"hi": "nitrile"
+},
+{
+"en": "an alcohol",
+"hi": "alcohol"
+},
+{
+"en": "a ketone",
+"hi": "ketone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A reaction intermediate shows a very strong, broad band at 2270 cm⁻¹ and nothing at 1650–1800. A likely functional group is:",
+"hi": "एक reaction intermediate 2270 cm⁻¹ पर बहुत strong, broad band दिखाता है और 1650–1800 पर कुछ नहीं। Likely functional group है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Cumulated N=C=O has a very intense antisymmetric stretch near 2270 cm⁻¹ (e.g. in the Curtius rearrangement).",
+"hi": "Cumulated N=C=O का 2270 cm⁻¹ के पास बहुत intense antisymmetric stretch है (जैसे Curtius rearrangement में)।"
+}
+],
+"why_not": {
+"en": "B and C would absorb at 1715/1680; D near 1650.",
+"hi": "B और C 1715/1680 पर absorb करते; D 1650 के पास।"
+},
+"options": [
+{
+"en": "isocyanate, R–N=C=O",
+"hi": "isocyanate, R–N=C=O"
+},
+{
+"en": "ketone",
+"hi": "ketone"
+},
+{
+"en": "amide",
+"hi": "amide"
+},
+{
+"en": "alkene",
+"hi": "alkene"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hex-1-yne gives a clear band at 3310 cm⁻¹ but only a weak band at 2120 cm⁻¹.\nReason (R): The ≡C–H bond is very polar and the terminal C≡C bond is only slightly polar.",
+"hi": "Assertion (A): Hex-1-yne 3310 cm⁻¹ पर साफ band देता है पर 2120 cm⁻¹ पर सिर्फ weak band।\nReason (R): ≡C–H bond बहुत polar है और terminal C≡C bond सिर्फ थोड़ा polar।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Intensity depends on the change in dipole. The sp C–H is relatively polar (sp carbon is quite electronegative); the C≡C is nearly non-polar.",
+"hi": "Intensity dipole के बदलाव पर निर्भर है। sp C–H relatively polar है (sp carbon काफी electronegative है); C≡C लगभग non-polar है।"
+}
+],
+"why_not": {
+"en": "Both are true and R explains A.",
+"hi": "दोनों सही हैं और R, A को explain करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A very strong, broad band at 2270 cm⁻¹ suggests:",
+"hi": "2270 cm⁻¹ पर बहुत मज़बूत, चौड़ा band किसका संकेत देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Isocyanate N=C=O.",
+"hi": "Isocyanate N=C=O।"
+}
+],
+"why_not": {
+"en": "A: weak ~2200 or absent; B: ~1950; D: 1725.",
+"hi": "A: कमज़ोर ~2200 या अनुपस्थित; B: ~1950; D: 1725।"
+},
+"options": [
+{
+"en": "an internal alkyne",
+"hi": "an internal alkyne"
+},
+{
+"en": "an allene",
+"hi": "an allene"
+},
+{
+"en": "an isocyanate",
+"hi": "an isocyanate"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A sharp band at 3300 and a weak band at 2120 cm⁻¹ indicate:",
+"hi": "3300 पर तीखा और 2120 cm⁻¹ पर कमज़ोर band बताते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A terminal alkyne.",
+"hi": "Terminal alkyne।"
+}
+],
+"why_not": {
+"en": "A: 2250, no 3300. C: broad. D: 2270 strong.",
+"hi": "A: 2250, 3300 नहीं। C: चौड़ा। D: 2270 मज़बूत।"
+},
+"options": [
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+},
+{
+"en": "a terminal alkyne",
+"hi": "a terminal alkyne"
+},
+{
+"en": "an alcohol",
+"hi": "an alcohol"
+},
+{
+"en": "an isocyanate",
+"hi": "an isocyanate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An organic azide shows a strong band near:",
+"hi": "Organic azide के पास मज़बूत band कहाँ है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "About 2100 cm⁻¹.",
+"hi": "लगभग 2100 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: C=O. B: ≡C–H/N–H. D: C–O.",
+"hi": "A: C=O। B: ≡C–H/N–H। D: C–O।"
+},
+"options": [
+{
+"en": "1700 cm⁻¹",
+"hi": "1700 cm⁻¹"
+},
+{
+"en": "3300 cm⁻¹",
+"hi": "3300 cm⁻¹"
+},
+{
+"en": "2100 cm⁻¹",
+"hi": "2100 cm⁻¹"
+},
+{
+"en": "1100 cm⁻¹",
+"hi": "1100 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzonitrile's C≡N band is lower than acetonitrile's because of:",
+"hi": "Benzonitrile का C≡N band, acetonitrile से कम क्यों है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Conjugation with the ring.",
+"hi": "Ring के साथ conjugation।"
+}
+],
+"why_not": {
+"en": "A, B: absent. C: minor.",
+"hi": "A, B: अनुपस्थित। C: छोटा।"
+},
+"options": [
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "ring strain",
+"hi": "ring strain"
+},
+{
+"en": "a heavier substituent only",
+"hi": "a heavier substituent only"
+},
+{
+"en": "conjugation with the ring",
+"hi": "conjugation with the ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Allenes (C=C=C) show an asymmetric stretch near:",
+"hi": "Allenes (C=C=C) का asymmetric stretch किसके पास है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "About 1950 cm⁻¹.",
+"hi": "लगभग 1950 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B: nitrile. C: C=C. D: =C–H.",
+"hi": "B: nitrile। C: C=C। D: =C–H।"
+},
+"options": [
+{
+"en": "1950 cm⁻¹",
+"hi": "1950 cm⁻¹"
+},
+{
+"en": "2250 cm⁻¹",
+"hi": "2250 cm⁻¹"
+},
+{
+"en": "1650 cm⁻¹",
+"hi": "1650 cm⁻¹"
+},
+{
+"en": "3100 cm⁻¹",
+"hi": "3100 cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Between 2500 and 2000 cm⁻¹ most spectra are empty, so any band here stands out. Only triple bonds and cumulated double bonds (X=Y=Z, where the central atom has two π bonds) are stiff enough to absorb here.",
+"hi": "2500 और 2000 cm⁻¹ के बीच ज़्यादातर spectra खाली होते हैं, इसलिए यहाँ कोई भी band साफ दिखता है। सिर्फ triple bonds और cumulated double bonds (X=Y=Z, जहाँ central atom के दो π bonds हों) यहाँ absorb करने लायक stiff होते हैं।"
+},
+{
+"en": "The nitrile band is a classic example of how intensity reflects polarity: C≡N is polar and gives a clear band, while the C≡C of a terminal alkyne is weak and that of a symmetrical internal alkyne is invisible. For alkynes, the sharp ≡C–H band at 3300 cm⁻¹ is the better test.",
+"hi": "Nitrile band इसका classic example है कि intensity polarity बताती है: C≡N polar है और साफ band देता है, जबकि terminal alkyne का C≡C weak है और symmetrical internal alkyne का invisible। Alkynes के लिए 3300 cm⁻¹ पर sharp ≡C–H band बेहतर test है।"
+},
+{
+"en": "Cumulated double bonds absorb in the same window, usually very strongly because of the large dipole change: isocyanates R–N=C=O near 2270 cm⁻¹, isothiocyanates R–N=C=S near 2125 (broad), carbodiimides near 2130, ketenes near 2150, allenes near 1950 (weaker) and azides near 2100. Terminal alkynes give a medium C≡C band near 2120 cm⁻¹ and a strong, sharp ≡C–H stretch at 3300 with its bend near 630; symmetrical internal alkynes may show no C≡C band at all. Nitriles absorb at 2260–2240 cm⁻¹ when saturated and near 2230 when conjugated.",
+"hi": "Cumulated double bonds भी इसी खिड़की में absorb करते हैं, आम तौर पर बड़े dipole परिवर्तन के कारण बहुत ज़ोर से: isocyanates R–N=C=O लगभग 2270 cm⁻¹ पर, isothiocyanates R–N=C=S लगभग 2125 पर (चौड़ा), carbodiimides लगभग 2130, ketenes लगभग 2150, allenes लगभग 1950 (कमज़ोर) और azides लगभग 2100 पर। Terminal alkynes, लगभग 2120 cm⁻¹ पर मध्यम C≡C band और 3300 पर मज़बूत, तेज़ ≡C–H stretch, और लगभग 630 पर उसका bend देते हैं; symmetrical internal alkynes कोई C≡C band नहीं भी दिखा सकते। Nitriles, saturated होने पर 2260–2240 cm⁻¹ पर और conjugated होने पर लगभग 2230 पर absorb करते हैं।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-02-06": {
+"examples": [
+{
+"q": {
+"en": "Order the C=O stretches: ketone, ester, amide, acid chloride.",
+"hi": "C=O stretches का क्रम दीजिए: ketone, ester, amide, acid chloride।"
+},
+"steps": [
+{
+"en": "Acid chloride ≈ 1800.",
+"hi": "Acid chloride ≈ 1800।"
+},
+{
+"en": "Ester ≈ 1740, ketone ≈ 1715.",
+"hi": "Ester ≈ 1740, ketone ≈ 1715।"
+},
+{
+"en": "Amide ≈ 1650–1690.",
+"hi": "Amide ≈ 1650–1690।"
+}
+],
+"a": {
+"en": "RCOCl > ester > ketone > amide.",
+"hi": "RCOCl > ester > ketone > amide।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do aldehydes and carboxylic acids absorb?",
+"hi": "Aldehydes और carboxylic acids कहाँ absorb करते हैं?"
+},
+"steps": [
+{
+"en": "Aliphatic aldehyde: about 1725 cm⁻¹.",
+"hi": "Aliphatic aldehyde: लगभग 1725 cm⁻¹।"
+},
+{
+"en": "Carboxylic acid (dimer): about 1710 cm⁻¹.",
+"hi": "Carboxylic acid (dimer): लगभग 1710 cm⁻¹।"
+},
+{
+"en": "Use the C–H pair or the broad O–H to tell them from ketones.",
+"hi": "Ketones से अलग करने के लिए C–H जोड़ी या चौड़ा O–H लीजिए।"
+}
+],
+"a": {
+"en": "1725, 1710.",
+"hi": "1725, 1710।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two strong carbonyl bands at 1820 and 1760 cm⁻¹ indicate what?",
+"hi": "1820 और 1760 cm⁻¹ पर दो मज़बूत carbonyl bands क्या बताते हैं?"
+},
+"steps": [
+{
+"en": "Two coupled C=O groups.",
+"hi": "दो जुड़े C=O groups।"
+},
+{
+"en": "Symmetric and asymmetric stretches.",
+"hi": "Symmetric और asymmetric stretches।"
+},
+{
+"en": "An acid anhydride.",
+"hi": "एक acid anhydride।"
+}
+],
+"a": {
+"en": "Anhydride.",
+"hi": "Anhydride।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does conjugation lower ν(C=O): 2-cyclohexenone 1680 vs cyclohexanone 1715?",
+"hi": "Conjugation, ν(C=O) क्यों घटाता है: 2-cyclohexenone 1680 बनाम cyclohexanone 1715?"
+},
+"steps": [
+{
+"en": "Conjugation delocalises the C=O π electrons.",
+"hi": "Conjugation, C=O π electrons को फैलाता है।"
+},
+{
+"en": "The C=O gains single-bond character.",
+"hi": "C=O को single-bond character मिलता है।"
+},
+{
+"en": "About 25–35 cm⁻¹ lower.",
+"hi": "लगभग 25–35 cm⁻¹ कम।"
+}
+],
+"a": {
+"en": "Conjugation lowers.",
+"hi": "Conjugation घटाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order cyclohexanone, cyclopentanone, cyclobutanone by ν(C=O).",
+"hi": "Cyclohexanone, cyclopentanone, cyclobutanone को ν(C=O) से क्रम दीजिए।"
+},
+"steps": [
+{
+"en": "Smaller rings compress the C–C(O)–C angle.",
+"hi": "छोटी rings, C–C(O)–C angle को दबाती हैं।"
+},
+{
+"en": "More s character goes into the C=O σ bond: stiffer.",
+"hi": "C=O σ bond में ज़्यादा s character: ज़्यादा कड़ा।"
+},
+{
+"en": "1715 < 1745 < 1780.",
+"hi": "1715 < 1745 < 1780।"
+}
+],
+"a": {
+"en": "Smaller ring, higher ν̃.",
+"hi": "छोटी ring, ऊँचा ν̃।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ester C=O higher but amide C=O lower than ketone C=O?",
+"hi": "Ester C=O ऊँचा पर amide C=O, ketone C=O से कम क्यों?"
+},
+"steps": [
+{
+"en": "O and N both withdraw inductively (raise) and donate by resonance (lower).",
+"hi": "O और N दोनों inductively खींचते हैं (ऊपर) और resonance से देते हैं (नीचे)।"
+},
+{
+"en": "In esters induction wins slightly: ~1740.",
+"hi": "Esters में induction थोड़ा जीतता है: ~1740।"
+},
+{
+"en": "Nitrogen donates strongly: amide ~1680.",
+"hi": "Nitrogen मज़बूती से देता है: amide ~1680।"
+}
+],
+"a": {
+"en": "−I vs +M.",
+"hi": "−I बनाम +M।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does an alkene C=C absorb, and why is it weak?",
+"hi": "Alkene C=C कहाँ absorb करता है, और यह कमज़ोर क्यों है?"
+},
+"steps": [
+{
+"en": "About 1640–1680 cm⁻¹.",
+"hi": "लगभग 1640–1680 cm⁻¹।"
+},
+{
+"en": "C=C is nearly non-polar.",
+"hi": "C=C लगभग non-polar है।"
+},
+{
+"en": "Weak, and absent for symmetric trans alkenes.",
+"hi": "कमज़ोर, और symmetric trans alkenes में अनुपस्थित।"
+}
+],
+"a": {
+"en": "1650, weak.",
+"hi": "1650, कमज़ोर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are the aromatic ring bands near 1600 and 1500?",
+"hi": "1600 और 1500 के पास aromatic ring bands क्या हैं?"
+},
+"steps": [
+{
+"en": "C=C stretching of the ring.",
+"hi": "Ring का C=C stretching।"
+},
+{
+"en": "Usually a pair, sometimes 1580 and 1450 too.",
+"hi": "आमतौर पर एक जोड़ी, कभी-कभी 1580 और 1450 भी।"
+},
+{
+"en": "With C–H above 3000, they indicate an aromatic ring.",
+"hi": "3000 से ऊपर C–H के साथ, ये aromatic ring बताते हैं।"
+}
+],
+"a": {
+"en": "Ring stretches.",
+"hi": "Ring stretches।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does an aromatic nitro group absorb?",
+"hi": "Aromatic nitro group कहाँ absorb करता है?"
+},
+"steps": [
+{
+"en": "Two strong N=O stretches.",
+"hi": "दो मज़बूत N=O stretches।"
+},
+{
+"en": "Asymmetric ~1530, symmetric ~1350 cm⁻¹.",
+"hi": "Asymmetric ~1530, symmetric ~1350 cm⁻¹।"
+},
+{
+"en": "A distinctive strong pair.",
+"hi": "विशिष्ट मज़बूत जोड़ी।"
+}
+],
+"a": {
+"en": "1530 + 1350.",
+"hi": "1530 + 1350।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do you confirm an ester rather than a ketone?",
+"hi": "Ketone के बजाय ester की पुष्टि कैसे करें?"
+},
+"steps": [
+{
+"en": "C=O at 1735–1750 (higher than 1715).",
+"hi": "C=O 1735–1750 पर (1715 से ऊँचा)।"
+},
+{
+"en": "Two strong C–O bands between 1300 and 1000.",
+"hi": "1300 और 1000 के बीच दो मज़बूत C–O bands।"
+},
+{
+"en": "Ketones lack the strong C–O bands.",
+"hi": "Ketones में मज़बूत C–O bands नहीं।"
+}
+],
+"a": {
+"en": "Strong C–O bands.",
+"hi": "मज़बूत C–O bands।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do you confirm a primary amide?",
+"hi": "Primary amide की पुष्टि कैसे करें?"
+},
+"steps": [
+{
+"en": "C=O (amide I) near 1650–1690.",
+"hi": "C=O (amide I) 1650–1690 के पास।"
+},
+{
+"en": "Two N–H stretches near 3350 and 3180.",
+"hi": "3350 और 3180 के पास दो N–H stretches।"
+},
+{
+"en": "N–H bend (amide II) near 1600–1640.",
+"hi": "N–H bend (amide II) 1600–1640 के पास।"
+}
+],
+"a": {
+"en": "Amide I, II and N–H.",
+"hi": "Amide I, II और N–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do you confirm a carboxylic acid?",
+"hi": "Carboxylic acid की पुष्टि कैसे करें?"
+},
+"steps": [
+{
+"en": "C=O near 1710.",
+"hi": "C=O 1710 के पास।"
+},
+{
+"en": "Very broad O–H from 3300 to 2500.",
+"hi": "3300 से 2500 तक बहुत चौड़ा O–H।"
+},
+{
+"en": "C–O near 1250 and O–H bend near 930 (broad).",
+"hi": "C–O 1250 के पास और O–H bend 930 के पास (चौड़ा)।"
+}
+],
+"a": {
+"en": "C=O + very broad O–H.",
+"hi": "C=O + बहुत चौड़ा O–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does sodium benzoate show no band near 1700 cm⁻¹?",
+"hi": "Sodium benzoate में 1700 cm⁻¹ के पास band क्यों नहीं?"
+},
+"steps": [
+{
+"en": "The carboxylate has two equivalent C–O bonds (bond order 1.5).",
+"hi": "Carboxylate के दो समान C–O bonds हैं (bond order 1.5)।"
+},
+{
+"en": "No true C=O remains.",
+"hi": "कोई असली C=O नहीं बचता।"
+},
+{
+"en": "Asymmetric ~1580 and symmetric ~1400 cm⁻¹ instead.",
+"hi": "इसकी जगह asymmetric ~1580 और symmetric ~1400 cm⁻¹।"
+}
+],
+"a": {
+"en": "Carboxylate: 1580/1400.",
+"hi": "Carboxylate: 1580/1400।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does acetylacetone show a broad band near 1610 instead of 1715?",
+"hi": "Acetylacetone, 1715 के बजाय 1610 के पास चौड़ा band क्यों दिखाता है?"
+},
+"steps": [
+{
+"en": "It exists mainly as the enol.",
+"hi": "यह मुख्यतः enol के रूप में है।"
+},
+{
+"en": "Conjugation and an internal H-bond weaken the C=O.",
+"hi": "Conjugation और आंतरिक H-bond, C=O को कमज़ोर करते हैं।"
+},
+{
+"en": "A broad chelated O–H also appears (3200–2500).",
+"hi": "चौड़ा chelated O–H भी दिखता है (3200–2500)।"
+}
+],
+"a": {
+"en": "Chelated enol.",
+"hi": "Chelated enol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do imines (C=N) absorb?",
+"hi": "Imines (C=N) कहाँ absorb करते हैं?"
+},
+"steps": [
+{
+"en": "About 1640–1690 cm⁻¹.",
+"hi": "लगभग 1640–1690 cm⁻¹।"
+},
+{
+"en": "Weaker than C=O, close to C=C.",
+"hi": "C=O से कमज़ोर, C=C के पास।"
+},
+{
+"en": "Loss of C=O and N–H after condensation confirms imine formation.",
+"hi": "Condensation के बाद C=O और N–H का गायब होना, imine बनना पुष्ट करता है।"
+}
+],
+"a": {
+"en": "1640–1690.",
+"hi": "1640–1690।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A compound shows two strong carbonyl bands at 1820 and 1760 cm⁻¹. It is most likely:",
+"hi": "एक compound 1820 और 1760 cm⁻¹ पर दो strong carbonyl bands दिखाता है। यह सबसे likely है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The two C=O groups of an anhydride couple through the central O, giving symmetric (≈ 1820) and antisymmetric (≈ 1760) stretches.",
+"hi": "Anhydride के दो C=O groups central O से couple होते हैं, जिससे symmetric (≈ 1820) और antisymmetric (≈ 1760) stretches मिलते हैं।"
+}
+],
+"why_not": {
+"en": "A: one band ≈ 1800. B: two bands but near 1745 and 1715. D: ≈ 1680.",
+"hi": "A: एक band ≈ 1800। B: दो bands पर 1745 और 1715 के पास। D: ≈ 1680।"
+},
+"options": [
+{
+"en": "an acid chloride",
+"hi": "acid chloride"
+},
+{
+"en": "a ketoester",
+"hi": "ketoester"
+},
+{
+"en": "an anhydride",
+"hi": "anhydride"
+},
+{
+"en": "an amide",
+"hi": "amide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which has the highest C=O stretching frequency?",
+"hi": "किसकी C=O stretching frequency सबसे ज़्यादा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ring strain raises ν(C=O): 6-ring 1715, 5-ring 1745, 4-ring ≈ 1780. Conjugation lowers it (enone ≈ 1685).",
+"hi": "Ring strain ν(C=O) बढ़ाता है: 6-ring 1715, 5-ring 1745, 4-ring ≈ 1780। Conjugation घटाता है (enone ≈ 1685)।"
+}
+],
+"why_not": {
+"en": "A and B are less strained; C is lowered by conjugation.",
+"hi": "A और B कम strained हैं; C conjugation से नीचे है।"
+},
+"options": [
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "cyclopentanone",
+"hi": "cyclopentanone"
+},
+{
+"en": "cyclohex-2-enone",
+"hi": "cyclohex-2-enone"
+},
+{
+"en": "cyclobutanone",
+"hi": "cyclobutanone"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "Esters (1745 cm⁻¹) absorb at higher frequency than ketones (1715), yet amides (1680) absorb lower. Explain, using the two competing electronic effects of the heteroatom.",
+"hi": "Esters (1745 cm⁻¹) ketones (1715) से ज़्यादा frequency पर absorb करते हैं, फिर भी amides (1680) कम पर। Heteroatom के दो competing electronic effects से समझाइए।"
+},
+"answer": "A heteroatom X on the carbonyl withdraws electrons inductively (−I), which stiffens C=O and raises ν̃, and donates its lone pair into the C=O π* (+M), which gives single-bond character and lowers ν̃. Oxygen is more electronegative and a weaker donor than nitrogen, so in esters −I slightly outweighs +M (net +30). Nitrogen is less electronegative and a much better donor, so in amides +M dominates (net about −35).",
+"steps": [
+{
+"en": "Identify −I (raises) vs +M (lowers).",
+"hi": "−I (बढ़ाता) vs +M (घटाता) पहचानिए।"
+},
+{
+"en": "Compare O and N: electronegativity O > N, donor ability N > O.",
+"hi": "O और N compare कीजिए: electronegativity O > N, donor ability N > O।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C=O stretch is highest?",
+"hi": "कौन-सा C=O stretch सबसे ऊँचा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "β-Lactone ≈ 1840 (ring strain).",
+"hi": "β-Lactone ≈ 1840 (ring strain)।"
+}
+],
+"why_not": {
+"en": "A 1715; C 1735; D ≈ 1690.",
+"hi": "A 1715; C 1735; D ≈ 1690।"
+},
+"options": [
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "β-propiolactone (β-lactone)",
+"hi": "β-propiolactone (β-lactone)"
+},
+{
+"en": "δ-valerolactone",
+"hi": "δ-valerolactone"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Sodium benzoate shows no band near 1700 cm⁻¹.\nReason (R): In the carboxylate ion both C–O bonds are equivalent and of bond order about 1.5.",
+"hi": "Assertion (A): Sodium benzoate, 1700 cm⁻¹ के पास कोई band नहीं दिखाता।\nReason (R): Carboxylate ion में दोनों C–O bonds समान हैं और bond order लगभग 1.5 है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A: bands at 1600 and 1400 instead.",
+"hi": "दोनों सही; R, A को समझाता है: इसके बजाय 1600 और 1400 पर bands।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An ester is distinguished from a ketone by:",
+"hi": "Ester को ketone से किससे अलग किया जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two strong C–O bands 1300–1000 and C=O ≈ 1735.",
+"hi": "1300–1000 पर दो मज़बूत C–O bands और C=O ≈ 1735।"
+}
+],
+"why_not": {
+"en": "A: OH; B: aldehyde; C: nitro.",
+"hi": "A: OH; B: aldehyde; C: nitro।"
+},
+"options": [
+{
+"en": "a broad band at 3300",
+"hi": "a broad band at 3300"
+},
+{
+"en": "a doublet at 2820/2720",
+"hi": "a doublet at 2820/2720"
+},
+{
+"en": "bands at 1550 and 1350",
+"hi": "bands at 1550 and 1350"
+},
+{
+"en": "strong C–O bands between 1300 and 1000 cm⁻¹",
+"hi": "strong C–O bands between 1300 and 1000 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ketone has the highest C=O frequency?",
+"hi": "किस ketone की C=O frequency सबसे ऊँची है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Smallest ring: cyclobutanone, ~1780.",
+"hi": "सबसे छोटी ring: cyclobutanone, ~1780।"
+}
+],
+"why_not": {
+"en": "A 1715. B 1745. D 1680.",
+"hi": "A 1715। B 1745। D 1680।"
+},
+"options": [
+{
+"en": "cyclohexanone",
+"hi": "cyclohexanone"
+},
+{
+"en": "cyclopentanone",
+"hi": "cyclopentanone"
+},
+{
+"en": "cyclobutanone",
+"hi": "cyclobutanone"
+},
+{
+"en": "2-cyclohexenone",
+"hi": "2-cyclohexenone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A carboxylate salt shows strong bands near:",
+"hi": "Carboxylate salt के मज़बूत bands कहाँ हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "~1580 and ~1400 cm⁻¹.",
+"hi": "~1580 और ~1400 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: acid. C: anhydride. D: no.",
+"hi": "A: acid। C: anhydride। D: नहीं।"
+},
+"options": [
+{
+"en": "1710 and 3000",
+"hi": "1710 and 3000"
+},
+{
+"en": "1580 and 1400",
+"hi": "1580 and 1400"
+},
+{
+"en": "1800 and 1750",
+"hi": "1800 and 1750"
+},
+{
+"en": "2250 and 1100",
+"hi": "2250 and 1100"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The double-bond region is the most important part of most spectra, because it contains the carbonyl stretch. The C=O band is strong (C=O is very polar), sharp, and lies between about 1850 and 1600 cm⁻¹, where little else absorbs strongly. Its exact position distinguishes the different kinds of carbonyl compound.",
+"hi": "Double-bond region ज़्यादातर spectra का सबसे important हिस्सा है, क्योंकि इसमें carbonyl stretch है। C=O band strong (C=O बहुत polar है), sharp, और लगभग 1850 और 1600 cm⁻¹ के बीच होता है, जहाँ और कुछ strongly absorb नहीं करता। इसकी exact position अलग-अलग carbonyl compounds को अलग करती है।"
+}
+],
+"fig": "i05_carbonyl_ladder",
+"key": null,
+"figs": [
+"i05_carbonyl_ladder"
+]
+},
+{
+"heading": {
+"en": "Why the C=O frequency changes",
+"hi": "C=O frequency क्यों बदलती है"
+},
+"paras": [
+{
+"en": "Think of the C=O as a bond whose strength depends on how much it resembles a true double bond. Two opposing effects of the group X attached to the carbonyl decide this. Inductive withdrawal (−I) by an electronegative X pulls electron density along the σ bond, shortens and stiffens the C=O, and raises ν̃. Lone-pair donation (+M, conjugation) from X into the C=O π* gives the C=O some single-bond character and lowers ν̃.",
+"hi": "C=O को ऐसा bond मानिए जिसकी strength इस पर निर्भर है कि वह कितना सच्चे double bond जैसा है। Carbonyl से जुड़े group X के दो उल्टे effects यह तय करते हैं। Electronegative X का inductive withdrawal (−I), σ bond से electron density खींचता है, C=O को छोटा और stiff करता है, और ν̃ बढ़ाता है। X से C=O π* में lone-pair donation (+M, conjugation) C=O को कुछ single-bond character देता है और ν̃ घटाता है।"
+}
+],
+"fig": "i06_induction_resonance",
+"key": null,
+"figs": [
+"i06_induction_resonance"
+]
+},
+{
+"heading": {
+"en": "Conjugation, ring strain and hydrogen bonding",
+"hi": "Conjugation, ring strain और hydrogen bonding"
+},
+"paras": [
+{
+"en": "Conjugation with a C=C or an aromatic ring delocalises the C=O π electrons (ORG-03) and lowers ν̃ by about 30 cm⁻¹: cyclohexanone 1715, cyclohex-2-enone ≈ 1685, acetophenone ≈ 1685. Ring strain does the opposite. In a small ring the C–C(O)–C angle is squeezed, the ring bonds use more p character, and the exocyclic C=O gets more s character and becomes stiffer (it also couples with the ring C–C stretch): cyclohexanone 1715, cyclopentanone 1745, cyclobutanone 1780, cyclopropanone ≈ 1815. Lactones and lactams follow the same trend (γ-butyrolactone ≈ 1770). Hydrogen bonding to the carbonyl oxygen weakens C=O and lowers ν̃ by 10–50 cm⁻¹.",
+"hi": "C=C या aromatic ring से conjugation, C=O π electrons को delocalise करता है (ORG-03) और ν̃ को लगभग 30 cm⁻¹ घटाता है: cyclohexanone 1715, cyclohex-2-enone ≈ 1685, acetophenone ≈ 1685। Ring strain उल्टा करता है। छोटी ring में C–C(O)–C angle दबता है, ring bonds ज़्यादा p character use करते हैं, और exocyclic C=O को ज़्यादा s character मिलता है और वह stiff होता है (यह ring C–C stretch से couple भी होता है): cyclohexanone 1715, cyclopentanone 1745, cyclobutanone 1780, cyclopropanone ≈ 1815। Lactones और lactams भी यही trend follow करते हैं (γ-butyrolactone ≈ 1770)। Carbonyl oxygen से hydrogen bonding C=O को weak करती है और ν̃ को 10–50 cm⁻¹ घटाती है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Other double bonds",
+"hi": "दूसरे double bonds"
+},
+"paras": [
+{
+"en": "An isolated C=C absorbs at 1680–1640 cm⁻¹, usually weakly because the bond is nearly non-polar; conjugation with C=O makes it stronger and lowers it to ≈ 1620. Aromatic rings show two or three ring-stretching bands near 1600, 1580 and 1500 cm⁻¹. Imines (C=N) absorb near 1650. The nitro group gives two very strong bands, ≈ 1550 (antisymmetric) and ≈ 1350 (symmetric), which are easily recognised.",
+"hi": "Isolated C=C, 1680–1640 cm⁻¹ पर absorb करता है, आमतौर पर weakly क्योंकि bond लगभग non-polar है; C=O से conjugation इसे strong बनाता है और ≈ 1620 तक घटाता है। Aromatic rings 1600, 1580 और 1500 cm⁻¹ के पास दो या तीन ring-stretching bands दिखाते हैं। Imines (C=N) 1650 के पास absorb करते हैं। Nitro group दो बहुत strong bands देता है, ≈ 1550 (antisymmetric) और ≈ 1350 (symmetric), जो आसानी से पहचाने जाते हैं।"
+},
+{
+"en": "The C=O band rarely identifies a class on its own; the supporting bands do. Aldehydes show the Fermi-resonance C–H doublet near 2820 and 2720 cm⁻¹ (the lower one is clear of other C–H bands). Esters show two strong C–O stretches between 1300 and 1000 cm⁻¹ (the 'rule of three': about 1735, 1200 and 1100 for a saturated ester). Carboxylic acids show the extremely broad hydrogen-bonded O–H from 3300 to 2500 cm⁻¹, on which the C–H bands sit, plus C–O near 1300 and a broad O–H out-of-plane band near 920. Amides show amide I (mostly C=O) near 1690–1630 and amide II (N–H bend) near 1640–1550 for primary and secondary amides, with two N–H stretches for NH₂ and one for NHR. Anhydrides give two C=O bands about 60 cm⁻¹ apart (symmetric and asymmetric coupling); in open-chain anhydrides the higher band is stronger, in cyclic ones the lower. Ring strain raises the C=O frequency (cyclohexanone 1715, cyclopentanone 1745, cyclobutanone 1780; δ-, γ-, β-lactones 1735, 1770, 1840), and an α-halogen raises it by 10–25 cm⁻¹.",
+"hi": "C=O band शायद ही अकेले class पहचानता है; सहायक bands पहचानते हैं। Aldehydes, लगभग 2820 और 2720 cm⁻¹ पर Fermi-resonance C–H doublet दिखाते हैं (निचला वाला दूसरे C–H bands से अलग है)। Esters, 1300 और 1000 cm⁻¹ के बीच दो मज़बूत C–O stretches दिखाते हैं ('rule of three': saturated ester के लिए लगभग 1735, 1200 और 1100)। Carboxylic acids, 3300 से 2500 cm⁻¹ तक अत्यंत चौड़ा hydrogen-bonded O–H दिखाते हैं, जिस पर C–H bands बैठे होते हैं, साथ में लगभग 1300 पर C–O और लगभग 920 पर चौड़ा O–H out-of-plane band। Amides, primary और secondary amides के लिए लगभग 1690–1630 पर amide I (मुख्यतः C=O) और लगभग 1640–1550 पर amide II (N–H bend) दिखाते हैं, NH₂ के लिए दो और NHR के लिए एक N–H stretch के साथ। Anhydrides, लगभग 60 cm⁻¹ के अंतर पर दो C=O bands देते हैं (symmetric और asymmetric coupling); खुली-chain anhydrides में ऊपर वाला band मज़बूत है, cyclic में नीचे वाला। Ring strain, C=O frequency बढ़ाता है (cyclohexanone 1715, cyclopentanone 1745, cyclobutanone 1780; δ-, γ-, β-lactones 1735, 1770, 1840), और α-halogen इसे 10–25 cm⁻¹ बढ़ाता है।"
+},
+{
+"en": "β-Dicarbonyl compounds are a special case: in the enol form the C=O is conjugated and hydrogen-bonded, so pentane-2,4-dione shows a very broad, strong band near 1600 cm⁻¹ (enol) alongside weaker keto bands at 1725 and 1705. Carboxylate salts have no C=O band at all; the delocalised CO₂⁻ gives an asymmetric stretch near 1600 and a symmetric one near 1400 cm⁻¹, which is how a salt is distinguished from its acid. Imines and oximes absorb at 1690–1640 cm⁻¹ (C=N), weaker than C=O.",
+"hi": "β-Dicarbonyl compounds एक विशेष case हैं: enol रूप में C=O, conjugated और hydrogen-bonded है, इसलिए pentane-2,4-dione, 1725 और 1705 पर कमज़ोर keto bands के साथ लगभग 1600 cm⁻¹ पर बहुत चौड़ा, मज़बूत band (enol) दिखाता है। Carboxylate salts में C=O band बिल्कुल नहीं है; delocalised CO₂⁻, लगभग 1600 पर asymmetric और लगभग 1400 cm⁻¹ पर symmetric stretch देता है, जिससे salt को उसके acid से अलग किया जाता है। Imines और oximes, 1690–1640 cm⁻¹ (C=N) पर absorb करते हैं, C=O से कमज़ोर।"
+}
+],
+"fig": "k06_carbonyl_classes",
+"key": null,
+"figs": [
+"k06_carbonyl_classes",
+"k07_acid_amide"
+]
+}
+]
+},
+"SPC-02-07": {
+"examples": [
+{
+"q": {
+"en": "Where do C–O stretches of primary, secondary and tertiary alcohols appear?",
+"hi": "Primary, secondary और tertiary alcohols के C–O stretches कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Primary: ~1050 cm⁻¹.",
+"hi": "Primary: ~1050 cm⁻¹।"
+},
+{
+"en": "Secondary: ~1100.",
+"hi": "Secondary: ~1100।"
+},
+{
+"en": "Tertiary: ~1150; all strong.",
+"hi": "Tertiary: ~1150; सभी मज़बूत।"
+}
+],
+"a": {
+"en": "1050, 1100, 1150.",
+"hi": "1050, 1100, 1150।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the fingerprint region (<1500 cm⁻¹) hard to assign but useful?",
+"hi": "Fingerprint region (<1500 cm⁻¹) assign करना कठिन पर उपयोगी क्यों?"
+},
+"steps": [
+{
+"en": "Many single-bond stretches and bends overlap and couple.",
+"hi": "कई single-bond stretches और bends मिलते और जुड़ते हैं।"
+},
+{
+"en": "The pattern is unique to each molecule.",
+"hi": "Pattern हर molecule के लिए अनोखा है।"
+},
+{
+"en": "Ideal for matching with a reference spectrum.",
+"hi": "Reference spectrum से मिलाने के लिए आदर्श।"
+}
+],
+"a": {
+"en": "Unique pattern.",
+"hi": "अनोखा pattern।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A para-disubstituted benzene: which out-of-plane band?",
+"hi": "Para-disubstituted benzene: कौन सा out-of-plane band?"
+},
+"steps": [
+{
+"en": "Two adjacent ring H atoms on each side.",
+"hi": "हर तरफ़ दो पास के ring H atoms।"
+},
+{
+"en": "One strong band at 800–850 cm⁻¹.",
+"hi": "800–850 cm⁻¹ पर एक मज़बूत band।"
+},
+{
+"en": "No band near 690.",
+"hi": "690 के पास band नहीं।"
+}
+],
+"a": {
+"en": "800–850 only.",
+"hi": "सिर्फ़ 800–850।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A dimethylbenzene shows one strong out-of-plane C–H band at ≈ 800 cm⁻¹ and nothing near 690. It is most likely:",
+"hi": "एक dimethylbenzene ≈ 800 cm⁻¹ पर एक strong out-of-plane C–H band दिखाता है और 690 के पास कुछ नहीं। यह सबसे likely है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "para-Disubstituted rings have two adjacent H on each side and give one strong band near 800–840 cm⁻¹.",
+"hi": "para-Disubstituted rings में हर तरफ दो adjacent H होते हैं और 800–840 cm⁻¹ के पास एक strong band देते हैं।"
+}
+],
+"why_not": {
+"en": "A ≈ 750; B ≈ 780 + 690; D (mono) ≈ 750 + 700.",
+"hi": "A ≈ 750; B ≈ 780 + 690; D (mono) ≈ 750 + 700।"
+},
+"options": [
+{
+"en": "1,2-dimethylbenzene",
+"hi": "1,2-dimethylbenzene"
+},
+{
+"en": "1,3-dimethylbenzene",
+"hi": "1,3-dimethylbenzene"
+},
+{
+"en": "1,4-dimethylbenzene",
+"hi": "1,4-dimethylbenzene"
+},
+{
+"en": "ethylbenzene",
+"hi": "ethylbenzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is the region below 1500 cm⁻¹ called the fingerprint region?",
+"hi": "1500 cm⁻¹ से नीचे के region को fingerprint region क्यों कहते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Couplings make the pattern specific to the whole molecule, ideal for comparison with a reference spectrum.",
+"hi": "Couplings pattern को पूरे molecule के लिए specific बनाते हैं, reference spectrum से comparison के लिए आदर्श।"
+}
+],
+"why_not": {
+"en": "A: C–H stretches are near 3000. C: C=O is 1650–1850. D is false.",
+"hi": "A: C–H stretches 3000 के पास हैं। C: C=O 1650–1850 है। D गलत है।"
+},
+"options": [
+{
+"en": "It contains only C–H stretches",
+"hi": "इसमें सिर्फ C–H stretches हैं"
+},
+{
+"en": "Many coupled single-bond and bending vibrations give a pattern unique to each compound",
+"hi": "कई coupled single-bond और bending vibrations हर compound का unique pattern देते हैं"
+},
+{
+"en": "It is where the C=O band appears",
+"hi": "यहाँ C=O band आता है"
+},
+{
+"en": "No compound absorbs there",
+"hi": "कोई compound वहाँ absorb नहीं करता"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which observation best distinguishes an ester from a ketone by IR alone?",
+"hi": "सिर्फ IR से ester को ketone से अलग करने के लिए सबसे अच्छा observation कौन-सा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Esters absorb ≈ 30 cm⁻¹ higher than ketones and also show two strong C–O stretches (≈ 1240 and 1050); ketones have no strong C–O.",
+"hi": "Esters, ketones से ≈ 30 cm⁻¹ ऊपर absorb करते हैं और दो strong C–O stretches (≈ 1240 और 1050) भी दिखाते हैं; ketones में strong C–O नहीं।"
+}
+],
+"why_not": {
+"en": "B, C and D are true of both.",
+"hi": "B, C और D दोनों के लिए सही हैं।"
+},
+"options": [
+{
+"en": "C=O near 1745 together with strong C–O bands at 1300–1000",
+"hi": "1745 के पास C=O और 1300–1000 पर strong C–O bands"
+},
+{
+"en": "C–H bands below 3000",
+"hi": "3000 से नीचे C–H bands"
+},
+{
+"en": "a band near 1460",
+"hi": "1460 के पास band"
+},
+{
+"en": "the absence of O–H",
+"hi": "O–H का न होना"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong C–O band near 1050 cm⁻¹ suggests:",
+"hi": "1050 cm⁻¹ के पास मज़बूत C–O band बताता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A primary alcohol.",
+"hi": "Primary alcohol।"
+}
+],
+"why_not": {
+"en": "A: ~1150. B: 1300–1000 with C=O. C: 1580/1400.",
+"hi": "A: ~1150। B: C=O के साथ 1300–1000। C: 1580/1400।"
+},
+"options": [
+{
+"en": "a tertiary alcohol",
+"hi": "a tertiary alcohol"
+},
+{
+"en": "an ester",
+"hi": "an ester"
+},
+{
+"en": "a carboxylate",
+"hi": "a carboxylate"
+},
+{
+"en": "a primary alcohol",
+"hi": "a primary alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A single strong out-of-plane band at 820 cm⁻¹ in a disubstituted benzene indicates:",
+"hi": "Disubstituted benzene में 820 cm⁻¹ पर एक मज़बूत out-of-plane band बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Para substitution.",
+"hi": "Para substitution।"
+}
+],
+"why_not": {
+"en": "B: ~750. C: ~780 + 690. D: 750 + 690.",
+"hi": "B: ~750। C: ~780 + 690। D: 750 + 690।"
+},
+"options": [
+{
+"en": "para",
+"hi": "para"
+},
+{
+"en": "ortho",
+"hi": "ortho"
+},
+{
+"en": "meta",
+"hi": "meta"
+},
+{
+"en": "monosubstituted",
+"hi": "monosubstituted"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The fingerprint region is most useful for:",
+"hi": "Fingerprint region सबसे ज़्यादा किसके लिए उपयोगी है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Matching an unknown to a reference spectrum.",
+"hi": "Unknown को reference spectrum से मिलाना।"
+}
+],
+"why_not": {
+"en": "A: high region. B, D: MS/NMR.",
+"hi": "A: ऊँचा क्षेत्र। B, D: MS/NMR।"
+},
+"options": [
+{
+"en": "finding O–H groups",
+"hi": "finding O–H groups"
+},
+{
+"en": "measuring molecular mass",
+"hi": "measuring molecular mass"
+},
+{
+"en": "matching with a reference spectrum",
+"hi": "matching with a reference spectrum"
+},
+{
+"en": "counting carbons",
+"hi": "counting carbons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A C–Cl stretch usually appears near:",
+"hi": "C–Cl stretch आमतौर पर कहाँ आता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "600–800 cm⁻¹.",
+"hi": "600–800 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B, C, D: other groups.",
+"hi": "B, C, D: दूसरे groups।"
+},
+"options": [
+{
+"en": "600–800 cm⁻¹",
+"hi": "600–800 cm⁻¹"
+},
+{
+"en": "1700 cm⁻¹",
+"hi": "1700 cm⁻¹"
+},
+{
+"en": "3000 cm⁻¹",
+"hi": "3000 cm⁻¹"
+},
+{
+"en": "2250 cm⁻¹",
+"hi": "2250 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A tertiary alcohol's C–O stretch appears near:",
+"hi": "Tertiary alcohol का C–O stretch कहाँ आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "About 1150 cm⁻¹.",
+"hi": "लगभग 1150 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: primary. C: C=O. D: O–H.",
+"hi": "A: primary। C: C=O। D: O–H।"
+},
+"options": [
+{
+"en": "1050",
+"hi": "1050"
+},
+{
+"en": "1150",
+"hi": "1150"
+},
+{
+"en": "1715",
+"hi": "1715"
+},
+{
+"en": "3400",
+"hi": "3400"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Below about 1500 cm⁻¹ lie the stretches of single bonds between heavier atoms (C–C, C–O, C–N, C–X) and most bending vibrations. They couple strongly with one another, so the pattern is complex and different for every compound, like a fingerprint. Two compounds with identical spectra here are almost certainly the same compound, which is how IR is used to confirm identity against a reference sample.",
+"hi": "लगभग 1500 cm⁻¹ से नीचे भारी atoms के बीच single bonds (C–C, C–O, C–N, C–X) के stretches और ज़्यादातर bending vibrations होते हैं। ये आपस में strongly couple होते हैं, इसलिए pattern complex और हर compound के लिए अलग होता है, fingerprint की तरह। यहाँ identical spectra वाले दो compounds लगभग पक्का same compound हैं, इसीलिए IR को reference sample से identity confirm करने में use किया जाता है।"
+}
+],
+"fig": "i07_aromatic_oop",
+"key": null,
+"figs": [
+"i07_aromatic_oop"
+]
+}
+]
+},
+"SPC-02-08": {
+"examples": [
+{
+"q": {
+"en": "C₄H₈O: C=O 1715, no bands at 2720 or above 3000. Identify.",
+"hi": "C₄H₈O: C=O 1715, 2720 या 3000 से ऊपर bands नहीं। पहचानिए।"
+},
+"steps": [
+{
+"en": "DBE = 1: the C=O.",
+"hi": "DBE = 1: C=O।"
+},
+{
+"en": "No aldehyde C–H, no O–H.",
+"hi": "Aldehyde C–H नहीं, O–H नहीं।"
+},
+{
+"en": "A ketone: butanone.",
+"hi": "एक ketone: butanone।"
+}
+],
+"a": {
+"en": "Butanone.",
+"hi": "Butanone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₃H₆O₂: broad 3300–2500, C=O 1710. Identify.",
+"hi": "C₃H₆O₂: चौड़ा 3300–2500, C=O 1710। पहचानिए।"
+},
+"steps": [
+{
+"en": "Very broad O–H + C=O: carboxylic acid.",
+"hi": "बहुत चौड़ा O–H + C=O: carboxylic acid।"
+},
+{
+"en": "C₂H₅CO₂H fits C₃H₆O₂.",
+"hi": "C₂H₅CO₂H, C₃H₆O₂ में फ़िट।"
+},
+{
+"en": "Propanoic acid.",
+"hi": "Propanoic acid।"
+}
+],
+"a": {
+"en": "Propanoic acid.",
+"hi": "Propanoic acid।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₇H₈O: broad 3350, aromatic C–H, C–O 1020, no C=O. Identify.",
+"hi": "C₇H₈O: चौड़ा 3350, aromatic C–H, C–O 1020, C=O नहीं। पहचानिए।"
+},
+"steps": [
+{
+"en": "O–H + C–O near 1020: primary alcohol.",
+"hi": "O–H + 1020 के पास C–O: primary alcohol।"
+},
+{
+"en": "Aromatic ring present (DBE 4).",
+"hi": "Aromatic ring मौजूद (DBE 4)।"
+},
+{
+"en": "Benzyl alcohol, PhCH₂OH.",
+"hi": "Benzyl alcohol, PhCH₂OH।"
+}
+],
+"a": {
+"en": "Benzyl alcohol.",
+"hi": "Benzyl alcohol।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Give a systematic order for reading an IR spectrum.",
+"hi": "IR spectrum पढ़ने का व्यवस्थित क्रम बताइए।"
+},
+"steps": [
+{
+"en": "1. C=O (1820–1630)? 2. O–H/N–H (3600–3200)?",
+"hi": "1. C=O (1820–1630)? 2. O–H/N–H (3600–3200)?"
+},
+{
+"en": "3. C–H above or below 3000? 4. Triple bonds (2250–2100)?",
+"hi": "3. C–H, 3000 के ऊपर या नीचे? 4. Triple bonds (2250–2100)?"
+},
+{
+"en": "5. C–O, NO₂, aromatic patterns in the fingerprint.",
+"hi": "5. Fingerprint में C–O, NO₂, aromatic patterns।"
+}
+],
+"a": {
+"en": "C=O first, then X–H.",
+"hi": "पहले C=O, फिर X–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "No C=O, no O–H, strong 1100 band. What class?",
+"hi": "C=O नहीं, O–H नहीं, मज़बूत 1100 band। कौन सी class?"
+},
+"steps": [
+{
+"en": "Strong C–O without O–H.",
+"hi": "O–H के बिना मज़बूत C–O।"
+},
+{
+"en": "Not an alcohol, acid or ester.",
+"hi": "Alcohol, acid या ester नहीं।"
+},
+{
+"en": "An ether.",
+"hi": "एक ether।"
+}
+],
+"a": {
+"en": "Ether.",
+"hi": "Ether।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why should you note the absence of bands?",
+"hi": "Bands की अनुपस्थिति क्यों नोट करनी चाहिए?"
+},
+"steps": [
+{
+"en": "No band at 1700 rules out carbonyls.",
+"hi": "1700 पर band न होना, carbonyls को बाहर करता है।"
+},
+{
+"en": "No band at 3300–3600 rules out O–H and N–H.",
+"hi": "3300–3600 पर band न होना, O–H और N–H को बाहर करता है।"
+},
+{
+"en": "Absences narrow the options quickly.",
+"hi": "अनुपस्थिति, विकल्पों को जल्दी घटाती है।"
+}
+],
+"a": {
+"en": "Absences exclude groups.",
+"hi": "अनुपस्थिति, groups को बाहर करती है।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "C₄H₈O shows strong C=O at 1730 cm⁻¹ and weak bands at 2820 and 2720 cm⁻¹. It is:",
+"hi": "C₄H₈O में 1730 cm⁻¹ पर strong C=O और 2820 व 2720 cm⁻¹ पर weak bands हैं। यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C=O at 1730 plus the aldehyde C–H pair (2820/2720) → CH₃CH₂CH₂CHO.",
+"hi": "1730 पर C=O plus aldehyde C–H pair (2820/2720) → CH₃CH₂CH₂CHO।"
+}
+],
+"why_not": {
+"en": "A: 1715 and no CHO pair. B: O–H, no C=O (and C₄H₁₀O). C: no C=O.",
+"hi": "A: 1715 और कोई CHO pair नहीं। B: O–H, कोई C=O नहीं (और C₄H₁₀O)। C: कोई C=O नहीं।"
+},
+"options": [
+{
+"en": "butanone",
+"hi": "butanone"
+},
+{
+"en": "butan-2-ol",
+"hi": "butan-2-ol"
+},
+{
+"en": "tetrahydrofuran",
+"hi": "tetrahydrofuran"
+},
+{
+"en": "butanal",
+"hi": "butanal"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "How would IR show that ethanol has been oxidised (a) to ethanal and (b) further to ethanoic acid?",
+"hi": "IR कैसे दिखाएगा कि ethanol (a) ethanal तक और (b) आगे ethanoic acid तक oxidise हुआ?"
+},
+"answer": "(a) The broad alcohol O–H (3500–3200) and C–O (≈ 1050) disappear; a strong C=O appears at ≈ 1730 with the aldehyde C–H pair at 2820/2720. (b) The C=O moves to ≈ 1710, the aldehyde pair disappears, and a very broad O–H from 3300 to 2500 appears (acid dimer), with C–O near 1250.",
+"steps": [
+{
+"en": "Track O–H shape: alcohol (rounded, 3300) vs acid (very broad to 2500).",
+"hi": "O–H shape track कीजिए: alcohol (rounded, 3300) vs acid (2500 तक बहुत broad)।"
+},
+{
+"en": "Track C=O appearance and the 2720 band.",
+"hi": "C=O का आना और 2720 band track कीजिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₇H₇NO₂ shows no O–H or N–H, aromatic C–H above 3000, strong bands at 1525 and 1345 cm⁻¹, and no C=O. Which functional group is present?",
+"hi": "C₇H₇NO₂ में कोई O–H या N–H नहीं, 3000 से ऊपर aromatic C–H, 1525 और 1345 cm⁻¹ पर strong bands, और कोई C=O नहीं। कौन-सा functional group है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two very strong bands at ≈ 1530 (antisymmetric) and ≈ 1350 (symmetric) are the N–O stretches of NO₂; formula C₇H₇NO₂ fits CH₃C₆H₄NO₂.",
+"hi": "≈ 1530 (antisymmetric) और ≈ 1350 (symmetric) पर दो बहुत strong bands, NO₂ के N–O stretches हैं; formula C₇H₇NO₂, CH₃C₆H₄NO₂ से fit होता है।"
+}
+],
+"why_not": {
+"en": "A, B and C all need a C=O band; B also an O–H.",
+"hi": "A, B और C सभी को C=O band चाहिए; B को O–H भी।"
+},
+"options": [
+{
+"en": "amide",
+"hi": "amide"
+},
+{
+"en": "carboxylic acid",
+"hi": "carboxylic acid"
+},
+{
+"en": "ester",
+"hi": "ester"
+},
+{
+"en": "nitro group (e.g. nitrotoluene)",
+"hi": "nitro group (जैसे nitrotoluene)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A spectrum shows no band between 1820 and 1630 cm⁻¹, a broad strong band at 3350 cm⁻¹ and a strong band at 1050 cm⁻¹. The compound is most likely:",
+"hi": "एक spectrum में 1820 और 1630 cm⁻¹ के बीच कोई band नहीं, 3350 cm⁻¹ पर चौड़ा मज़बूत band और 1050 cm⁻¹ पर मज़बूत band है। Compound सबसे संभवतः है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "No C=O; H-bonded O–H plus C–O ≈ 1050: primary alcohol.",
+"hi": "C=O नहीं; H-bonded O–H और C–O ≈ 1050: primary alcohol।"
+}
+],
+"why_not": {
+"en": "A: needs C=O 1710; B: needs C=O; D: no O–H/N–H band.",
+"hi": "A: C=O 1710 चाहिए; B: C=O चाहिए; D: O–H/N–H band नहीं।"
+},
+"options": [
+{
+"en": "a carboxylic acid",
+"hi": "a carboxylic acid"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "a primary alcohol",
+"hi": "a primary alcohol"
+},
+{
+"en": "a tertiary amine",
+"hi": "a tertiary amine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₃H₆O₂ with a very broad band 3300–2500 and C=O 1710 is:",
+"hi": "बहुत चौड़े band 3300–2500 और C=O 1710 वाला C₃H₆O₂ है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Propanoic acid.",
+"hi": "Propanoic acid।"
+}
+],
+"why_not": {
+"en": "A, B: esters, no broad O–H. D: no acid O–H.",
+"hi": "A, B: esters, चौड़ा O–H नहीं। D: acid O–H नहीं।"
+},
+"options": [
+{
+"en": "methyl acetate",
+"hi": "methyl acetate"
+},
+{
+"en": "ethyl formate",
+"hi": "ethyl formate"
+},
+{
+"en": "propanoic acid",
+"hi": "propanoic acid"
+},
+{
+"en": "hydroxyacetone",
+"hi": "hydroxyacetone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A spectrum with no C=O, no O–H and a strong band at 1100 cm⁻¹ suggests:",
+"hi": "C=O नहीं, O–H नहीं और 1100 cm⁻¹ पर मज़बूत band वाला spectrum बताता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An ether.",
+"hi": "एक ether।"
+}
+],
+"why_not": {
+"en": "A: needs O–H. B, C: need C=O.",
+"hi": "A: O–H चाहिए। B, C: C=O चाहिए।"
+},
+"options": [
+{
+"en": "an alcohol",
+"hi": "an alcohol"
+},
+{
+"en": "a ketone",
+"hi": "a ketone"
+},
+{
+"en": "an amide",
+"hi": "an amide"
+},
+{
+"en": "an ether",
+"hi": "an ether"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When reading an IR spectrum, the first region to check is usually:",
+"hi": "IR spectrum पढ़ते समय आमतौर पर पहले कौन सा क्षेत्र जाँचते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The carbonyl region, 1820–1630.",
+"hi": "Carbonyl region, 1820–1630।"
+}
+],
+"why_not": {
+"en": "B, C, D: later or less diagnostic.",
+"hi": "B, C, D: बाद में या कम निर्णायक।"
+},
+"options": [
+{
+"en": "1820–1630 cm⁻¹",
+"hi": "1820–1630 cm⁻¹"
+},
+{
+"en": "below 600 cm⁻¹",
+"hi": "below 600 cm⁻¹"
+},
+{
+"en": "2000–1667 cm⁻¹",
+"hi": "2000–1667 cm⁻¹"
+},
+{
+"en": "only the fingerprint",
+"hi": "only the fingerprint"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₇H₈O with broad 3350, aromatic C–H, C–O at 1020 and no C=O is:",
+"hi": "चौड़ा 3350, aromatic C–H, 1020 पर C–O और C=O नहीं वाला C₇H₈O है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Benzyl alcohol.",
+"hi": "Benzyl alcohol।"
+}
+],
+"why_not": {
+"en": "A: no O–H. C: has C=O. D: phenol C–O near 1230.",
+"hi": "A: O–H नहीं। C: C=O है। D: phenol C–O 1230 के पास।"
+},
+"options": [
+{
+"en": "anisole",
+"hi": "anisole"
+},
+{
+"en": "benzyl alcohol",
+"hi": "benzyl alcohol"
+},
+{
+"en": "benzaldehyde",
+"hi": "benzaldehyde"
+},
+{
+"en": "cresol only",
+"hi": "cresol only"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Read an IR spectrum by asking a short series of questions, from the most informative region to the least.",
+"hi": "IR spectrum को कुछ सवालों की series से पढ़िए, सबसे informative region से सबसे कम तक।"
+},
+{
+"en": "A practical order for any spectrum: first check for C=O (1820–1630 cm⁻¹, strong); if present, decide the class from the supporting bands (O–H for acids, N–H for amides, two C–O for esters, the 2820/2720 doublet for aldehydes, a doublet for anhydrides; otherwise a ketone). If there is no C=O, look for O–H (alcohols, phenols), N–H (amines), C–O alone (ethers), C≡N or C≡C (2260–2100), and NO₂ (1550 + 1350). Then decide whether the compound is aromatic (C–H above 3000, ring bands near 1600 and 1500, strong out-of-plane bands below 900) or contains C=C (1660–1600 plus =C–H). Finally, if only C–H bands remain, the compound is a hydrocarbon or an alkyl halide.",
+"hi": "किसी भी spectrum के लिए व्यावहारिक क्रम: पहले C=O जाँचिए (1820–1630 cm⁻¹, मज़बूत); मौजूद हो तो सहायक bands से class तय कीजिए (acids के लिए O–H, amides के लिए N–H, esters के लिए दो C–O, aldehydes के लिए 2820/2720 doublet, anhydrides के लिए doublet; नहीं तो ketone)। अगर C=O नहीं है, तो O–H (alcohols, phenols), N–H (amines), अकेला C–O (ethers), C≡N या C≡C (2260–2100), और NO₂ (1550 + 1350) खोजिए। फिर तय कीजिए कि compound aromatic है (3000 से ऊपर C–H, लगभग 1600 और 1500 पर ring bands, 900 से नीचे मज़बूत out-of-plane bands) या उसमें C=C है (1660–1600 और =C–H)। अंत में, अगर सिर्फ C–H bands बचें, तो compound hydrocarbon या alkyl halide है।"
+}
+],
+"fig": "i08_spectra",
+"key": null,
+"figs": [
+"i08_spectra"
+]
+}
+]
+},
+"SPC-02-09": {
+"examples": [
+{
+"q": {
+"en": "What does a 1385/1370 doublet of equal height mean?",
+"hi": "बराबर ऊँचाई का 1385/1370 doublet क्या बताता है?"
+},
+"steps": [
+{
+"en": "The CH₃ symmetric bend splits when two methyls share a carbon.",
+"hi": "दो methyls एक carbon पर हों तो CH₃ symmetric bend बँटता है।"
+},
+{
+"en": "Equal doublet: isopropyl or gem-dimethyl.",
+"hi": "बराबर doublet: isopropyl या gem-dimethyl।"
+},
+{
+"en": "A t-butyl group gives 1395/1365 with the lower band stronger.",
+"hi": "t-Butyl group, 1395/1365 देता है, नीचे वाला band मज़बूत।"
+}
+],
+"a": {
+"en": "Isopropyl / gem-dimethyl.",
+"hi": "Isopropyl / gem-dimethyl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a band at 720 cm⁻¹ indicate?",
+"hi": "720 cm⁻¹ पर band क्या बताता है?"
+},
+"steps": [
+{
+"en": "CH₂ rocking in a chain.",
+"hi": "Chain में CH₂ rocking।"
+},
+{
+"en": "Seen when four or more CH₂ groups are in a row.",
+"hi": "जब चार या ज़्यादा CH₂ groups लगातार हों।"
+},
+{
+"en": "A long unbranched chain.",
+"hi": "एक लंबी unbranched chain।"
+}
+],
+"a": {
+"en": "(CH₂)ₙ, n ≥ 4.",
+"hi": "(CH₂)ₙ, n ≥ 4।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where are the CH₃ and CH₂ bending bands?",
+"hi": "CH₃ और CH₂ bending bands कहाँ हैं?"
+},
+"steps": [
+{
+"en": "CH₂ scissoring (and CH₃ asymmetric bend): ~1465.",
+"hi": "CH₂ scissoring (और CH₃ asymmetric bend): ~1465।"
+},
+{
+"en": "CH₃ symmetric bend: ~1375.",
+"hi": "CH₃ symmetric bend: ~1375।"
+},
+{
+"en": "Both in almost every organic compound.",
+"hi": "दोनों लगभग हर organic compound में।"
+}
+],
+"a": {
+"en": "1465, 1375.",
+"hi": "1465, 1375।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Distinguish trans- and cis-disubstituted alkenes.",
+"hi": "Trans- और cis-disubstituted alkenes में अंतर बताइए।"
+},
+"steps": [
+{
+"en": "trans: strong out-of-plane band at ~970.",
+"hi": "trans: ~970 पर मज़बूत out-of-plane band।"
+},
+{
+"en": "cis: broader band near 690–730.",
+"hi": "cis: 690–730 के पास चौड़ा band।"
+},
+{
+"en": "trans C=C stretch is often very weak.",
+"hi": "trans C=C stretch अक्सर बहुत कमज़ोर।"
+}
+],
+"a": {
+"en": "970 vs ~700.",
+"hi": "970 बनाम ~700।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which bands show a monosubstituted alkene RCH=CH₂?",
+"hi": "Monosubstituted alkene RCH=CH₂ कौन से bands दिखाता है?"
+},
+"steps": [
+{
+"en": "Two strong bands at ~990 and ~910.",
+"hi": "~990 और ~910 पर दो मज़बूत bands।"
+},
+{
+"en": "Plus =C–H above 3000 and C=C ~1640.",
+"hi": "साथ में 3000 से ऊपर =C–H और ~1640 पर C=C।"
+},
+{
+"en": "A 1,1-disubstituted alkene shows ~890 instead.",
+"hi": "1,1-disubstituted alkene इसकी जगह ~890 दिखाता है।"
+}
+],
+"a": {
+"en": "990 + 910.",
+"hi": "990 + 910।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Distinguish mono-, ortho- and meta-substituted benzenes.",
+"hi": "Mono-, ortho- और meta-substituted benzenes में अंतर बताइए।"
+},
+"steps": [
+{
+"en": "Mono: 750 and 690.",
+"hi": "Mono: 750 और 690।"
+},
+{
+"en": "Ortho: one band near 750.",
+"hi": "Ortho: 750 के पास एक band।"
+},
+{
+"en": "Meta: ~780 and 690 (plus ~880).",
+"hi": "Meta: ~780 और 690 (साथ में ~880)।"
+}
+],
+"a": {
+"en": "Out-of-plane patterns.",
+"hi": "Out-of-plane patterns।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A doublet of nearly equal intensity at 1385 and 1370 cm⁻¹ indicates:",
+"hi": "1385 और 1370 cm⁻¹ पर लगभग समान तीव्रता का doublet दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Isopropyl or gem-dimethyl group.",
+"hi": "Isopropyl या gem-dimethyl group।"
+}
+],
+"why_not": {
+"en": "A: 720; C: 990/910; D: 1550/1380 (strong, unequal).",
+"hi": "A: 720; C: 990/910; D: 1550/1380 (मज़बूत, असमान)।"
+},
+"options": [
+{
+"en": "a long (CH₂)ₙ chain",
+"hi": "a long (CH₂)ₙ chain"
+},
+{
+"en": "an isopropyl or gem-dimethyl group",
+"hi": "an isopropyl or gem-dimethyl group"
+},
+{
+"en": "a vinyl group",
+"hi": "a vinyl group"
+},
+{
+"en": "a nitro group",
+"hi": "a nitro group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong band at 970 cm⁻¹ and no band near 690 cm⁻¹ in an alkene indicates:",
+"hi": "एक alkene में 970 cm⁻¹ पर मज़बूत band और 690 cm⁻¹ के पास कोई band नहीं, दर्शाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans-1,2-disubstituted.",
+"hi": "trans-1,2-disubstituted।"
+}
+],
+"why_not": {
+"en": "A: 990 + 910; B: 690; D: 815.",
+"hi": "A: 990 + 910; B: 690; D: 815।"
+},
+"options": [
+{
+"en": "a vinyl group",
+"hi": "a vinyl group"
+},
+{
+"en": "a cis-disubstituted alkene",
+"hi": "a cis-disubstituted alkene"
+},
+{
+"en": "a trans-disubstituted alkene",
+"hi": "a trans-disubstituted alkene"
+},
+{
+"en": "a trisubstituted alkene",
+"hi": "a trisubstituted alkene"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many strong out-of-plane C–H bands (650–900 cm⁻¹) are expected for monosubstituted benzene?",
+"hi": "Monosubstituted benzene के लिए कितने मज़बूत out-of-plane C–H bands (650–900 cm⁻¹) अपेक्षित हैं?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Two: ≈ 750 and 690.",
+"hi": "दो: ≈ 750 और 690।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong band at 970 cm⁻¹ in an alkene indicates:",
+"hi": "Alkene में 970 cm⁻¹ पर मज़बूत band बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A trans-disubstituted C=C.",
+"hi": "trans-disubstituted C=C।"
+}
+],
+"why_not": {
+"en": "A: ~700. B: 990 + 910. D: ~820.",
+"hi": "A: ~700। B: 990 + 910। D: ~820।"
+},
+"options": [
+{
+"en": "a cis alkene",
+"hi": "a cis alkene"
+},
+{
+"en": "a vinyl group",
+"hi": "a vinyl group"
+},
+{
+"en": "a trans alkene",
+"hi": "a trans alkene"
+},
+{
+"en": "a trisubstituted alkene",
+"hi": "a trisubstituted alkene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bands at 990 and 910 cm⁻¹ indicate:",
+"hi": "990 और 910 cm⁻¹ पर bands बताते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A monosubstituted (vinyl) alkene.",
+"hi": "Monosubstituted (vinyl) alkene।"
+}
+],
+"why_not": {
+"en": "A: 970. B: 690–900 patterns. C: 1395/1365.",
+"hi": "A: 970। B: 690–900 patterns। C: 1395/1365।"
+},
+"options": [
+{
+"en": "a trans alkene",
+"hi": "a trans alkene"
+},
+{
+"en": "an aromatic ring",
+"hi": "an aromatic ring"
+},
+{
+"en": "a t-butyl group",
+"hi": "a t-butyl group"
+},
+{
+"en": "a vinyl group RCH=CH₂",
+"hi": "a vinyl group RCH=CH₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A band at 720 cm⁻¹ indicates:",
+"hi": "720 cm⁻¹ पर band बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Four or more consecutive CH₂ groups.",
+"hi": "चार या ज़्यादा लगातार CH₂ groups।"
+}
+],
+"why_not": {
+"en": "B: 1375. C: 2720. D: 1530/1350.",
+"hi": "B: 1375। C: 2720। D: 1530/1350।"
+},
+"options": [
+{
+"en": "(CH₂)ₙ with n ≥ 4",
+"hi": "(CH₂)ₙ with n ≥ 4"
+},
+{
+"en": "a methyl group",
+"hi": "a methyl group"
+},
+{
+"en": "an aldehyde",
+"hi": "an aldehyde"
+},
+{
+"en": "a nitro group",
+"hi": "a nitro group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A t-butyl group shows CH₃ bends at:",
+"hi": "t-Butyl group के CH₃ bends कहाँ हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1395 and 1365, unequal.",
+"hi": "1395 और 1365, असमान।"
+}
+],
+"why_not": {
+"en": "A: isopropyl. C: CH₂. D: chain.",
+"hi": "A: isopropyl। C: CH₂। D: chain।"
+},
+"options": [
+{
+"en": "1385/1370, equal",
+"hi": "1385/1370, equal"
+},
+{
+"en": "1395/1365, the lower stronger",
+"hi": "1395/1365, the lower stronger"
+},
+{
+"en": "1465 only",
+"hi": "1465 only"
+},
+{
+"en": "720",
+"hi": "720"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A monosubstituted benzene shows strong bands near:",
+"hi": "Monosubstituted benzene के मज़बूत bands कहाँ हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "750 and 690 cm⁻¹.",
+"hi": "750 और 690 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: para. B: trans alkene. D: vinyl.",
+"hi": "A: para। B: trans alkene। D: vinyl।"
+},
+"options": [
+{
+"en": "820 only",
+"hi": "820 only"
+},
+{
+"en": "970",
+"hi": "970"
+},
+{
+"en": "750 and 690",
+"hi": "750 and 690"
+},
+{
+"en": "990 and 910",
+"hi": "990 and 910"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Alkanes show only C–H stretches (2960–2850 cm⁻¹, CH₃ asymmetric near 2960 and CH₂ near 2925, symmetric partners near 2870 and 2855) and bends. The CH₂ scissor is near 1465 and the CH₃ asymmetric bend near 1450, while the CH₃ symmetric ('umbrella') bend near 1375 is diagnostic of a methyl group. When two methyls sit on one carbon (isopropyl or gem-dimethyl), the 1375 band splits into a doublet of near-equal intensity at about 1385 and 1370 cm⁻¹; a t-butyl group gives an unequal doublet near 1395 and 1365. A chain of four or more CH₂ groups gives a rocking band near 720 cm⁻¹. These bands are why Nujol, a long-chain alkane, contributes bands at 2920, 1460 and 1375 to mull spectra.",
+"hi": "Alkanes सिर्फ C–H stretches (2960–2850 cm⁻¹, CH₃ asymmetric लगभग 2960 और CH₂ लगभग 2925, symmetric साथी लगभग 2870 और 2855) और bends दिखाते हैं। CH₂ scissor लगभग 1465 और CH₃ asymmetric bend लगभग 1450 पर है, जबकि लगभग 1375 पर CH₃ symmetric ('umbrella') bend, methyl group का निदानात्मक है। जब दो methyls एक carbon पर हों (isopropyl या gem-dimethyl), तो 1375 band लगभग 1385 और 1370 cm⁻¹ पर लगभग समान तीव्रता के doublet में बँटता है; t-butyl group, लगभग 1395 और 1365 पर असमान doublet देता है। चार या अधिक CH₂ groups की chain, लगभग 720 cm⁻¹ पर rocking band देती है। इन्हीं bands के कारण Nujol, एक लंबी-chain alkane, mull spectra में 2920, 1460 और 1375 पर bands जोड़ता है।"
+},
+{
+"en": "Alkenes show =C–H stretches at 3100–3010 cm⁻¹ and a C=C stretch at 1680–1600 cm⁻¹, weak or absent when the double bond is symmetrically substituted and strengthened by conjugation (dienes and enones near 1650 and 1600). The most informative bands are the strong out-of-plane =C–H bends between 1000 and 650 cm⁻¹, which reveal the substitution pattern: monosubstituted (vinyl) 990 and 910, 1,1-disubstituted 890, trans-1,2-disubstituted 970, cis-1,2-disubstituted near 690 (broad), and trisubstituted near 815. Aromatic rings show C–H stretches just above 3000, ring C=C stretches near 1600 and 1500 (often with 1580 and 1450), weak overtone and combination bands between 2000 and 1667 whose pattern also depends on substitution, and strong out-of-plane bends: monosubstituted 750 and 690, ortho 750, meta 780 and 690 (with 880), para 820.",
+"hi": "Alkenes, 3100–3010 cm⁻¹ पर =C–H stretches और 1680–1600 cm⁻¹ पर C=C stretch दिखाते हैं, जब double bond symmetrically substituted हो तो कमज़ोर या अनुपस्थित, और conjugation से मज़बूत (dienes और enones लगभग 1650 और 1600)। सबसे सूचनाप्रद bands, 1000 और 650 cm⁻¹ के बीच मज़बूत out-of-plane =C–H bends हैं, जो substitution pattern बताते हैं: monosubstituted (vinyl) 990 और 910, 1,1-disubstituted 890, trans-1,2-disubstituted 970, cis-1,2-disubstituted लगभग 690 (चौड़ा), और trisubstituted लगभग 815। Aromatic rings, 3000 से ठीक ऊपर C–H stretches, लगभग 1600 और 1500 पर ring C=C stretches (अक्सर 1580 और 1450 के साथ), 2000 और 1667 के बीच कमज़ोर overtone और combination bands जिनका pattern भी substitution पर निर्भर है, और मज़बूत out-of-plane bends दिखाते हैं: monosubstituted 750 और 690, ortho 750, meta 780 और 690 (880 के साथ), para 820।"
+}
+],
+"fig": "k04_hydrocarbons",
+"key": {
+"en": "sp³ C–H  3000, sp 3300. 1375 = CH₃; 1385/1370 doublet = isopropyl/gem-dimethyl; 720 = (CH₂)≥4. Alkene oop: vinyl 990+910, 1,1- 890, trans 970, cis 690. Benzene oop: mono 750+690, o 750, m 780+690, p 820.",
+"hi": "sp³ C–H  3000, sp 3300। 1375 = CH₃; 1385/1370 doublet = isopropyl/gem-dimethyl; 720 = (CH₂)≥4। Alkene oop: vinyl 990+910, 1,1- 890, trans 970, cis 690। Benzene oop: mono 750+690, o 750, m 780+690, p 820।"
+},
+"figs": [
+"k04_hydrocarbons",
+"k05_bends"
+]
+}
+]
+},
+"SPC-02-10": {
+"examples": [
+{
+"q": {
+"en": "How does an aryl alkyl ether like anisole show C–O?",
+"hi": "Anisole जैसा aryl alkyl ether, C–O कैसे दिखाता है?"
+},
+"steps": [
+{
+"en": "Two strong C–O–C bands.",
+"hi": "दो मज़बूत C–O–C bands।"
+},
+{
+"en": "Asymmetric ~1250, symmetric ~1040 cm⁻¹.",
+"hi": "Asymmetric ~1250, symmetric ~1040 cm⁻¹।"
+},
+{
+"en": "Dialkyl ethers show one strong band near 1100.",
+"hi": "Dialkyl ethers, 1100 के पास एक मज़बूत band दिखाते हैं।"
+}
+],
+"a": {
+"en": "1250 + 1040.",
+"hi": "1250 + 1040।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which bands confirm a primary amine besides the N–H stretches?",
+"hi": "N–H stretches के अलावा कौन से bands, primary amine पुष्ट करते हैं?"
+},
+"steps": [
+{
+"en": "N–H bend (scissoring) near 1600.",
+"hi": "1600 के पास N–H bend (scissoring)।"
+},
+{
+"en": "Broad N–H wag near 650–900.",
+"hi": "650–900 के पास चौड़ा N–H wag।"
+},
+{
+"en": "C–N stretch near 1000–1250.",
+"hi": "1000–1250 के पास C–N stretch।"
+}
+],
+"a": {
+"en": "1600 bend + C–N.",
+"hi": "1600 bend + C–N।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does salicylaldehyde's O–H band not change on dilution?",
+"hi": "Salicylaldehyde का O–H band dilution पर क्यों नहीं बदलता?"
+},
+"steps": [
+{
+"en": "The O–H is H-bonded to the C=O in the same molecule.",
+"hi": "O–H, उसी molecule में C=O से H-bonded है।"
+},
+{
+"en": "Intramolecular H-bonds survive dilution.",
+"hi": "Intramolecular H-bonds, dilution में बने रहते हैं।"
+},
+{
+"en": "Intermolecular H-bonds would break, giving free O–H.",
+"hi": "Intermolecular H-bonds टूटेंगे, free O–H देंगे।"
+}
+],
+"a": {
+"en": "Intramolecular H-bond.",
+"hi": "Intramolecular H-bond।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do sulfonyl groups absorb?",
+"hi": "Sulfonyl groups कहाँ absorb करते हैं?"
+},
+"steps": [
+{
+"en": "Two strong S=O stretches.",
+"hi": "दो मज़बूत S=O stretches।"
+},
+{
+"en": "Asymmetric ~1350, symmetric ~1150 cm⁻¹.",
+"hi": "Asymmetric ~1350, symmetric ~1150 cm⁻¹।"
+},
+{
+"en": "A sulfoxide S=O is a single band near 1050.",
+"hi": "Sulfoxide S=O, 1050 के पास एक band।"
+}
+],
+"a": {
+"en": "1350 + 1150.",
+"hi": "1350 + 1150।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is a thiol S–H recognised?",
+"hi": "Thiol S–H कैसे पहचानें?"
+},
+"steps": [
+{
+"en": "A weak, sharp band near 2550 cm⁻¹.",
+"hi": "2550 cm⁻¹ के पास कमज़ोर, तीखा band।"
+},
+{
+"en": "Few other groups absorb there.",
+"hi": "वहाँ कुछ ही दूसरे groups absorb करते हैं।"
+},
+{
+"en": "Weak because S–H is not very polar.",
+"hi": "कमज़ोर क्योंकि S–H बहुत polar नहीं।"
+}
+],
+"a": {
+"en": "2550, weak.",
+"hi": "2550, कमज़ोर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a broad band from 3000 to 2500 in an amine hydrochloride mean?",
+"hi": "Amine hydrochloride में 3000 से 2500 तक चौड़ा band क्या बताता है?"
+},
+"steps": [
+{
+"en": "Protonation gives R₃N⁺–H.",
+"hi": "Protonation, R₃N⁺–H देता है।"
+},
+{
+"en": "Its N–H stretch is broad and lowered.",
+"hi": "इसका N–H stretch चौड़ा और नीचे।"
+},
+{
+"en": "Typical of ammonium salts.",
+"hi": "Ammonium salts के लिए आम।"
+}
+],
+"a": {
+"en": "Ammonium N⁺–H.",
+"hi": "Ammonium N⁺–H।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many N–H stretching bands does a secondary amine show?",
+"hi": "Secondary amine कितने N–H stretching bands दिखाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One.",
+"hi": "एक।"
+}
+],
+"why_not": {
+"en": "A: primary; C: not typical; D: tertiary.",
+"hi": "A: primary; C: सामान्य नहीं; D: tertiary।"
+},
+"options": [
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "none",
+"hi": "none"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The intramolecularly hydrogen-bonded O–H band of salicylaldehyde does not sharpen on dilution.\nReason (R): Intramolecular hydrogen bonds do not depend on collisions between molecules.",
+"hi": "Assertion (A): Salicylaldehyde का intramolecularly hydrogen-bonded O–H band, dilution पर तेज़ नहीं होता।\nReason (R): Intramolecular hydrogen bonds, molecules के बीच टकराव पर निर्भर नहीं हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two strong bands at 1530 and 1350 cm⁻¹ in an aromatic compound with no C=O suggest:",
+"hi": "C=O रहित aromatic compound में 1530 और 1350 cm⁻¹ पर दो मज़बूत bands किसका संकेत देते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Aromatic nitro group.",
+"hi": "Aromatic nitro group।"
+}
+],
+"why_not": {
+"en": "A: 1300 + 1150; B: has C=O; C: 1600 + 1400.",
+"hi": "A: 1300 + 1150; B: C=O है; C: 1600 + 1400।"
+},
+"options": [
+{
+"en": "a sulfone",
+"hi": "a sulfone"
+},
+{
+"en": "an amide",
+"hi": "an amide"
+},
+{
+"en": "a carboxylate",
+"hi": "a carboxylate"
+},
+{
+"en": "a nitro group",
+"hi": "a nitro group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Strong bands at 1350 and 1150 cm⁻¹ indicate a:",
+"hi": "1350 और 1150 cm⁻¹ पर मज़बूत bands बताते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Sulfonyl group (SO₂).",
+"hi": "Sulfonyl group (SO₂)।"
+}
+],
+"why_not": {
+"en": "A: 2250. B: 1715. C: 2550.",
+"hi": "A: 2250। B: 1715। C: 2550।"
+},
+"options": [
+{
+"en": "nitrile",
+"hi": "nitrile"
+},
+{
+"en": "ketone",
+"hi": "ketone"
+},
+{
+"en": "thiol",
+"hi": "thiol"
+},
+{
+"en": "sulfonyl group",
+"hi": "sulfonyl group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A weak, sharp band near 2550 cm⁻¹ suggests:",
+"hi": "2550 cm⁻¹ के पास कमज़ोर, तीखा band बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "S–H.",
+"hi": "S–H।"
+}
+],
+"why_not": {
+"en": "B: 3300 broad. C: 2250. D: 2120/3300.",
+"hi": "B: 3300 चौड़ा। C: 2250। D: 2120/3300।"
+},
+"options": [
+{
+"en": "a thiol",
+"hi": "a thiol"
+},
+{
+"en": "an alcohol",
+"hi": "an alcohol"
+},
+{
+"en": "a nitrile",
+"hi": "a nitrile"
+},
+{
+"en": "an alkyne",
+"hi": "an alkyne"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Anisole shows two strong C–O bands near:",
+"hi": "Anisole के दो मज़बूत C–O bands कहाँ हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1250 and 1040 cm⁻¹.",
+"hi": "1250 और 1040 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: ester-like. C: nitro. D: alcohol.",
+"hi": "A: ester जैसा। C: nitro। D: alcohol।"
+},
+"options": [
+{
+"en": "1700 and 1100",
+"hi": "1700 and 1100"
+},
+{
+"en": "1250 and 1040",
+"hi": "1250 and 1040"
+},
+{
+"en": "1530 and 1350",
+"hi": "1530 and 1350"
+},
+{
+"en": "3300 and 1050",
+"hi": "3300 and 1050"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An O–H band that does not shift on dilution shows:",
+"hi": "Dilution पर न खिसकने वाला O–H band दिखाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Intramolecular hydrogen bonding.",
+"hi": "Intramolecular hydrogen bonding।"
+}
+],
+"why_not": {
+"en": "A: would be sharp ~3600. B: would shift. D: no O–H.",
+"hi": "A: ~3600 पर तीखा होगा। B: खिसकेगा। D: O–H नहीं।"
+},
+"options": [
+{
+"en": "no hydrogen bonding",
+"hi": "no hydrogen bonding"
+},
+{
+"en": "intermolecular hydrogen bonding",
+"hi": "intermolecular hydrogen bonding"
+},
+{
+"en": "intramolecular hydrogen bonding",
+"hi": "intramolecular hydrogen bonding"
+},
+{
+"en": "a carboxylate",
+"hi": "a carboxylate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Besides two N–H stretches, a primary amine shows an N–H bend near:",
+"hi": "दो N–H stretches के अलावा, primary amine का N–H bend कहाँ है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "About 1600 cm⁻¹.",
+"hi": "लगभग 1600 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A, B, C: other groups.",
+"hi": "A, B, C: दूसरे groups।"
+},
+"options": [
+{
+"en": "2250",
+"hi": "2250"
+},
+{
+"en": "1715",
+"hi": "1715"
+},
+{
+"en": "970",
+"hi": "970"
+},
+{
+"en": "1600",
+"hi": "1600"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The O–H band of an alcohol depends on hydrogen bonding. A neat liquid or concentrated solution gives a broad, strong band centred near 3350 cm⁻¹; in very dilute solution in CCl₄ a sharp 'free' O–H appears near 3620, and its share grows on dilution, whereas an intramolecularly hydrogen-bonded O–H (as in salicylaldehyde or a 1,2-diol) does not change with concentration. The C–O stretch (1260–1000 cm⁻¹, strong) shifts with substitution: about 1050 for primary, 1100 for secondary, 1150 for tertiary alcohols and 1220 for phenols. Ethers have no O–H and no C=O but a strong C–O–C asymmetric stretch at 1150–1085 (dialkyl) or two bands near 1250 and 1040 (aryl alkyl); epoxides show ring bands near 1250, 950–810 and 840–750.",
+"hi": "Alcohol का O–H band, hydrogen bonding पर निर्भर है। शुद्ध liquid या सांद्र solution, लगभग 3350 cm⁻¹ पर केंद्रित चौड़ा, मज़बूत band देता है; CCl₄ में बहुत dilute solution में लगभग 3620 पर तेज़ 'free' O–H दिखता है, और dilution पर उसका हिस्सा बढ़ता है, जबकि intramolecularly hydrogen-bonded O–H (जैसे salicylaldehyde या 1,2-diol में) सांद्रता के साथ नहीं बदलता। C–O stretch (1260–1000 cm⁻¹, मज़बूत) substitution के साथ खिसकता है: primary के लिए लगभग 1050, secondary 1100, tertiary alcohols 1150 और phenols 1220। Ethers में O–H और C=O नहीं होता पर 1150–1085 पर मज़बूत C–O–C asymmetric stretch (dialkyl) या लगभग 1250 और 1040 पर दो bands (aryl alkyl); epoxides, लगभग 1250, 950–810 और 840–750 पर ring bands दिखाते हैं।"
+},
+{
+"en": "Amines are classified by their N–H stretches between 3500 and 3300 cm⁻¹: primary amines show two bands (asymmetric and symmetric NH₂ stretches), secondary amines one weak band, tertiary amines none. Primary amines also show an NH₂ scissoring band at 1640–1560 and a broad wag near 800 cm⁻¹; C–N stretches lie at 1350–1000. Protonation changes the picture completely: ammonium salts show a very broad N⁺–H envelope from 3000 to 2500 cm⁻¹ with weak combination bands near 2000, so an amine hydrochloride can be mistaken for an acid unless the C=O region is checked. Amino acids exist as zwitterions in the solid, showing NH₃⁺ (broad, 3100–2600) and carboxylate (1600 and 1400) bands but no 1710 C=O.",
+"hi": "Amines, 3500 और 3300 cm⁻¹ के बीच उनके N–H stretches से वर्गीकृत होते हैं: primary amines दो bands (asymmetric और symmetric NH₂ stretches), secondary amines एक कमज़ोर band, tertiary amines कोई नहीं दिखाते। Primary amines, 1640–1560 पर NH₂ scissoring band और लगभग 800 cm⁻¹ पर चौड़ा wag भी दिखाते हैं; C–N stretches 1350–1000 पर हैं। Protonation तस्वीर पूरी तरह बदल देता है: ammonium salts, 3000 से 2500 cm⁻¹ तक बहुत चौड़ा N⁺–H आवरण और लगभग 2000 पर कमज़ोर combination bands दिखाते हैं, इसलिए C=O क्षेत्र जाँचे बिना amine hydrochloride को acid समझा जा सकता है। Amino acids, ठोस में zwitterions के रूप में हैं, NH₃⁺ (चौड़ा, 3100–2600) और carboxylate (1600 और 1400) bands दिखाते हुए पर 1710 C=O नहीं।"
+},
+{
+"en": "Several other groups give strong, easily recognised bands. Nitro groups show two strong N–O stretches, asymmetric near 1550 and symmetric near 1380 cm⁻¹ (aromatic: 1530 and 1350). Sulfur: S–H gives a weak band near 2550; sulfoxides S=O near 1050; sulfones and sulfonamides two strong bands near 1300 and 1150; sulfonyl chlorides near 1375 and 1185; sulfonate esters near 1350 and 1175. Phosphorus: P–H near 2400, P=O at 1300–1250, P–O–C at 1050–990. Halogens: C–F absorbs strongly at 1400–1000 cm⁻¹, C–Cl at 785–540, C–Br at 650–510 and C–I at 600–485, so the heavier halides lie at the edge of, or below, a normal spectrum; their presence is better shown by MS isotope patterns.",
+"hi": "कई दूसरे groups मज़बूत, आसानी से पहचाने जाने वाले bands देते हैं। Nitro groups दो मज़बूत N–O stretches दिखाते हैं, asymmetric लगभग 1550 और symmetric लगभग 1380 cm⁻¹ (aromatic: 1530 और 1350)। Sulfur: S–H लगभग 2550 पर कमज़ोर band देता है; sulfoxides S=O लगभग 1050; sulfones और sulfonamides लगभग 1300 और 1150 पर दो मज़बूत bands; sulfonyl chlorides लगभग 1375 और 1185; sulfonate esters लगभग 1350 और 1175। Phosphorus: P–H लगभग 2400, P=O 1300–1250, P–O–C 1050–990। Halogens: C–F, 1400–1000 cm⁻¹ पर मज़बूती से, C–Cl 785–540, C–Br 650–510 और C–I 600–485 पर absorb करते हैं, इसलिए भारी halides सामान्य spectrum के किनारे या नीचे पड़ते हैं; उनकी उपस्थिति, MS isotope patterns से बेहतर दिखती है।"
+}
+],
+"fig": "k08_oh_nh",
+"key": {
+"en": "Alcohol O–H 3350 broad (free 3620); C–O 1050/1100/1150/1220 (1°/2°/3°/ArOH). Amines: 2/1/0 N–H for 1°/2°/3°; salts 3000–2500. NO₂ 1550 + 1380. SO₂ 1300 + 1150; S=O 1050; P=O 1250. CO₂⁻ 1600 + 1400.",
+"hi": "Alcohol O–H 3350 चौड़ा (free 3620); C–O 1050/1100/1150/1220 (1°/2°/3°/ArOH)। Amines: 1°/2°/3° के लिए 2/1/0 N–H; salts 3000–2500। NO₂ 1550 + 1380। SO₂ 1300 + 1150; S=O 1050; P=O 1250। CO₂⁻ 1600 + 1400।"
+},
+"figs": [
+"k08_oh_nh",
+"k09_hetero"
+]
+}
+]
+}
+}
+}
