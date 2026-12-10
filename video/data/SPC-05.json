@@ -1,0 +1,4155 @@
+{
+"chapter": "SPC-05",
+"topics": {
+"SPC-05-01": {
+"examples": [
+{
+"q": {
+"en": "List the six steps for solving an unknown.",
+"hi": "Unknown हल करने के छह कदम बताइए।"
+},
+"steps": [
+{
+"en": "1 Formula (MS, analysis); 2 DBE.",
+"hi": "1 Formula (MS, analysis); 2 DBE।"
+},
+{
+"en": "3 IR and ¹³C for functional groups; 4 ¹H fragments.",
+"hi": "3 Functional groups के लिए IR और ¹³C; 4 ¹H fragments।"
+},
+{
+"en": "5 Assemble fragments; 6 check against every datum.",
+"hi": "5 Fragments जोड़िए; 6 हर datum से जाँचिए।"
+}
+],
+"a": {
+"en": "Formula → DBE → groups → fragments → assemble → check.",
+"hi": "Formula → DBE → groups → fragments → जोड़ना → जाँच।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why find the formula first?",
+"hi": "पहले formula क्यों?"
+},
+"steps": [
+{
+"en": "It fixes the atoms available.",
+"hi": "यह उपलब्ध atoms तय करता है।"
+},
+{
+"en": "It gives the DBE.",
+"hi": "यह DBE देता है।"
+},
+{
+"en": "It turns integral ratios into proton counts.",
+"hi": "यह integral ratios को proton गिनती में बदलता है।"
+}
+],
+"a": {
+"en": "Everything depends on it.",
+"hi": "सब इस पर निर्भर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₄H₈O₂: IR 1740, ¹H 4.1 (q, 2H), 2.0 (s, 3H), 1.2 (t, 3H). Apply the strategy.",
+"hi": "C₄H₈O₂: IR 1740, ¹H 4.1 (q, 2H), 2.0 (s, 3H), 1.2 (t, 3H)। Strategy लगाइए।"
+},
+"steps": [
+{
+"en": "DBE 1: the ester C=O (1740).",
+"hi": "DBE 1: ester C=O (1740)।"
+},
+{
+"en": "Fragments: OCH₂CH₃ and CH₃CO.",
+"hi": "Fragments: OCH₂CH₃ और CH₃CO।"
+},
+{
+"en": "CH₃CO₂CH₂CH₃; all data fit.",
+"hi": "CH₃CO₂CH₂CH₃; सारा data फ़िट।"
+}
+],
+"a": {
+"en": "Ethyl acetate.",
+"hi": "Ethyl acetate।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which step should normally come first when solving an unknown?",
+"hi": "Unknown हल करते समय आमतौर पर पहला step कौन-सा होना चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The formula and DBE are firm facts that limit every later deduction.",
+"hi": "Formula और DBE पक्के तथ्य हैं जो हर बाद के deduction को सीमित करते हैं।"
+}
+],
+"why_not": {
+"en": "A and B start from clues, not facts; D is for stereochemistry at the end.",
+"hi": "A और B clues से शुरू करते हैं, तथ्यों से नहीं; D आखिर में stereochemistry के लिए है।"
+},
+"options": [
+{
+"en": "Assign the largest ¹H peak",
+"hi": "सबसे बड़ा ¹H peak assign करना"
+},
+{
+"en": "Guess a structure from the IR",
+"hi": "IR से structure guess करना"
+},
+{
+"en": "Establish the molecular formula and DBE",
+"hi": "Molecular formula और DBE तय करना"
+},
+{
+"en": "Run a NOESY",
+"hi": "NOESY चलाना"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two fragments, CH₃CH₂– (t + q at 4.1) and CH₃– (s at 2.0), show no coupling to each other. What most likely joins them?",
+"hi": "दो fragments, CH₃CH₂– (4.1 पर t + q) और CH₃– (2.0 पर s), आपस में coupling नहीं दिखाते। इन्हें सबसे likely क्या जोड़ता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "No coupling means atoms without H separate them. The quartet at 4.1 is on O; the singlet at 2.0 is on C=O: CH₃CO–O–CH₂CH₃.",
+"hi": "Coupling न होना मतलब बिना H वाले atoms उन्हें अलग करते हैं। 4.1 पर quartet O पर है; 2.0 पर singlet C=O पर: CH₃CO–O–CH₂CH₃।"
+}
+],
+"why_not": {
+"en": "A, C and D would put H-bearing carbons adjacent, giving coupling.",
+"hi": "A, C और D H वाले carbons को पास रखते, जिससे coupling होता।"
+},
+"options": [
+{
+"en": "A direct C–C bond",
+"hi": "सीधा C–C bond"
+},
+{
+"en": "An ester group –CO–O–",
+"hi": "Ester group –CO–O–"
+},
+{
+"en": "A CH₂ group",
+"hi": "एक CH₂ group"
+},
+{
+"en": "A C=C bond",
+"hi": "C=C bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "After obtaining the molecular formula, the next step is usually to:",
+"hi": "Molecular formula मिलने के बाद अगला कदम आमतौर पर है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Calculate the DBE.",
+"hi": "DBE निकालना।"
+}
+],
+"why_not": {
+"en": "B, C, D: later steps.",
+"hi": "B, C, D: बाद के कदम।"
+},
+"options": [
+{
+"en": "calculate the DBE",
+"hi": "calculate the DBE"
+},
+{
+"en": "assign every ¹H coupling",
+"hi": "assign every ¹H coupling"
+},
+{
+"en": "run a 2D spectrum",
+"hi": "run a 2D spectrum"
+},
+{
+"en": "draw the final structure",
+"hi": "draw the final structure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The final step of the strategy is to:",
+"hi": "Strategy का आखिरी कदम है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Check the structure against all the data.",
+"hi": "Structure को सारे data से जाँचना।"
+}
+],
+"why_not": {
+"en": "A, B: not the strategy. D: early step.",
+"hi": "A, B: strategy नहीं। D: शुरुआती कदम।"
+},
+"options": [
+{
+"en": "measure the melting point",
+"hi": "measure the melting point"
+},
+{
+"en": "record the IR again",
+"hi": "record the IR again"
+},
+{
+"en": "check the structure against all the data",
+"hi": "check the structure against all the data"
+},
+{
+"en": "calculate the DBE",
+"hi": "calculate the DBE"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which technique best gives the molecular mass of an unknown?",
+"hi": "Unknown का molecular mass सबसे अच्छा कौन सी तकनीक देती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Mass spectrometry (M⁺• or [M+H]⁺).",
+"hi": "Mass spectrometry (M⁺• या [M+H]⁺)।"
+}
+],
+"why_not": {
+"en": "A, C, D: no mass.",
+"hi": "A, C, D: mass नहीं।"
+},
+"options": [
+{
+"en": "IR",
+"hi": "IR"
+},
+{
+"en": "mass spectrometry",
+"hi": "mass spectrometry"
+},
+{
+"en": "UV-visible",
+"hi": "UV-visible"
+},
+{
+"en": "¹H NMR integration",
+"hi": "¹H NMR integration"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IR and ¹³C NMR are used at the 'functional group' stage mainly to detect:",
+"hi": "IR और ¹³C NMR, 'functional group' चरण में मुख्यतः क्या पकड़ने के लिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C=O, OH, NH, C≡N and similar groups.",
+"hi": "C=O, OH, NH, C≡N जैसे groups।"
+}
+],
+"why_not": {
+"en": "A: MS. B: formula/integrals. C: J, NOE.",
+"hi": "A: MS। B: formula/integrals। C: J, NOE।"
+},
+"options": [
+{
+"en": "the molecular mass",
+"hi": "the molecular mass"
+},
+{
+"en": "the H count",
+"hi": "the H count"
+},
+{
+"en": "stereochemistry",
+"hi": "stereochemistry"
+},
+{
+"en": "groups such as C=O, OH and C≡N",
+"hi": "groups such as C=O, OH and C≡N"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹H NMR is used in the strategy mainly to:",
+"hi": "Strategy में ¹H NMR मुख्यतः किसलिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Build fragments from δ, integrals and splitting.",
+"hi": "δ, integrals और splitting से fragments बनाना।"
+}
+],
+"why_not": {
+"en": "A, B: MS. D: UV.",
+"hi": "A, B: MS। D: UV।"
+},
+"options": [
+{
+"en": "find M",
+"hi": "find M"
+},
+{
+"en": "detect isotopes",
+"hi": "detect isotopes"
+},
+{
+"en": "build fragments from δ, integrals and splitting",
+"hi": "build fragments from δ, integrals and splitting"
+},
+{
+"en": "measure λmax",
+"hi": "measure λmax"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₄H₈O₂ with IR 1740, δH 4.1 (q, 2H), 2.0 (s, 3H), 1.2 (t, 3H) is:",
+"hi": "IR 1740, δH 4.1 (q, 2H), 2.0 (s, 3H), 1.2 (t, 3H) वाला C₄H₈O₂ है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ethyl acetate.",
+"hi": "Ethyl acetate।"
+}
+],
+"why_not": {
+"en": "A: OCH₃ singlet 3.7. C: broad OH. D: CHO at 8.0.",
+"hi": "A: 3.7 पर OCH₃ singlet। C: चौड़ा OH। D: 8.0 पर CHO।"
+},
+"options": [
+{
+"en": "methyl propanoate",
+"hi": "methyl propanoate"
+},
+{
+"en": "ethyl acetate",
+"hi": "ethyl acetate"
+},
+{
+"en": "butanoic acid",
+"hi": "butanoic acid"
+},
+{
+"en": "propyl formate",
+"hi": "propyl formate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [],
+"fig": "f01_strategy",
+"key": null,
+"figs": [
+"f01_strategy"
+]
+}
+]
+},
+"SPC-05-02": {
+"examples": [
+{
+"q": {
+"en": "DBE of C₇H₆O?",
+"hi": "C₇H₆O का DBE?"
+},
+"steps": [
+{
+"en": "DBE = C − H/2 + N/2 + 1.",
+"hi": "DBE = C − H/2 + N/2 + 1।"
+},
+{
+"en": "7 − 3 + 1 = 5.",
+"hi": "7 − 3 + 1 = 5।"
+},
+{
+"en": "Ring (4) + C=O (1): benzaldehyde fits.",
+"hi": "Ring (4) + C=O (1): benzaldehyde फ़िट।"
+}
+],
+"a": {
+"en": "5",
+"hi": "5"
+},
+"mols": []
+},
+{
+"q": {
+"en": "DBE of C₄H₉Br?",
+"hi": "C₄H₉Br का DBE?"
+},
+"steps": [
+{
+"en": "Halogens count as H.",
+"hi": "Halogens को H की तरह गिनिए।"
+},
+{
+"en": "C₄H₁₀ equivalent: 4 − 5 + 1 = 0.",
+"hi": "C₄H₁₀ समतुल्य: 4 − 5 + 1 = 0।"
+},
+{
+"en": "Saturated, acyclic.",
+"hi": "Saturated, acyclic।"
+}
+],
+"a": {
+"en": "0",
+"hi": "0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "DBE of C₅H₅N?",
+"hi": "C₅H₅N का DBE?"
+},
+"steps": [
+{
+"en": "5 − 2.5 + 0.5 + 1.",
+"hi": "5 − 2.5 + 0.5 + 1।"
+},
+{
+"en": "= 4.",
+"hi": "= 4।"
+},
+{
+"en": "Pyridine: one ring + three π bonds.",
+"hi": "Pyridine: एक ring + तीन π bonds।"
+}
+],
+"a": {
+"en": "4",
+"hi": "4"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C 85.6%, H 14.4%. Empirical formula?",
+"hi": "C 85.6%, H 14.4%। Empirical formula?"
+},
+"steps": [
+{
+"en": "85.6/12.01 = 7.13; 14.4/1.008 = 14.3.",
+"hi": "85.6/12.01 = 7.13; 14.4/1.008 = 14.3।"
+},
+{
+"en": "Ratio 1 : 2.",
+"hi": "Ratio 1 : 2।"
+},
+{
+"en": "CH₂.",
+"hi": "CH₂।"
+}
+],
+"a": {
+"en": "CH₂",
+"hi": "CH₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C 40.0%, H 6.7%, O 53.3%. Empirical formula?",
+"hi": "C 40.0%, H 6.7%, O 53.3%। Empirical formula?"
+},
+"steps": [
+{
+"en": "C 3.33, H 6.65, O 3.33 mol.",
+"hi": "C 3.33, H 6.65, O 3.33 mol।"
+},
+{
+"en": "Divide by 3.33: 1 : 2 : 1.",
+"hi": "3.33 से भाग: 1 : 2 : 1।"
+},
+{
+"en": "CH₂O.",
+"hi": "CH₂O।"
+}
+],
+"a": {
+"en": "CH₂O",
+"hi": "CH₂O"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mole ratio C 1.00 : H 1.25. Empirical formula?",
+"hi": "Mole ratio C 1.00 : H 1.25। Empirical formula?"
+},
+"steps": [
+{
+"en": "1.25 = 5/4.",
+"hi": "1.25 = 5/4।"
+},
+{
+"en": "Multiply by 4.",
+"hi": "4 से गुणा।"
+},
+{
+"en": "C₄H₅.",
+"hi": "C₄H₅।"
+}
+],
+"a": {
+"en": "C₄H₅",
+"hi": "C₄H₅"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Empirical CH₂O, M = 180. Molecular formula?",
+"hi": "Empirical CH₂O, M = 180। Molecular formula?"
+},
+"steps": [
+{
+"en": "CH₂O = 30.",
+"hi": "CH₂O = 30।"
+},
+{
+"en": "180/30 = 6.",
+"hi": "180/30 = 6।"
+},
+{
+"en": "C₆H₁₂O₆.",
+"hi": "C₆H₁₂O₆।"
+}
+],
+"a": {
+"en": "C₆H₁₂O₆",
+"hi": "C₆H₁₂O₆"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Empirical C₄H₅, M = 106. Molecular formula?",
+"hi": "Empirical C₄H₅, M = 106। Molecular formula?"
+},
+"steps": [
+{
+"en": "C₄H₅ = 53.",
+"hi": "C₄H₅ = 53।"
+},
+{
+"en": "106/53 = 2.",
+"hi": "106/53 = 2।"
+},
+{
+"en": "C₈H₁₀ (DBE 4).",
+"hi": "C₈H₁₀ (DBE 4)।"
+}
+],
+"a": {
+"en": "C₈H₁₀",
+"hi": "C₈H₁₀"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can't analysis distinguish ethanol from dimethyl ether?",
+"hi": "Analysis, ethanol को dimethyl ether से अलग क्यों नहीं कर सकता?"
+},
+"steps": [
+{
+"en": "Both are C₂H₆O.",
+"hi": "दोनों C₂H₆O हैं।"
+},
+{
+"en": "Same percentages.",
+"hi": "एक जैसे प्रतिशत।"
+},
+{
+"en": "Need IR (OH) or NMR (signals).",
+"hi": "IR (OH) या NMR (signals) चाहिए।"
+}
+],
+"a": {
+"en": "Isomers.",
+"hi": "Isomers।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the DBE of C₉H₁₀O₂.",
+"hi": "C₉H₁₀O₂ का DBE calculate कीजिए।"
+},
+"answer": "5",
+"steps": [
+{
+"en": "9 − 10/2 + 1 = 5.",
+"hi": "9 − 10/2 + 1 = 5।"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the DBE of C₈H₇Cl₂N.",
+"hi": "C₈H₇Cl₂N का DBE calculate कीजिए।"
+},
+"answer": "5",
+"steps": [
+{
+"en": "8 − 7/2 − 2/2 + 1/2 + 1 = 8 − 3.5 − 1 + 0.5 + 1 = 5.",
+"hi": "8 − 7/2 − 2/2 + 1/2 + 1 = 8 − 3.5 − 1 + 0.5 + 1 = 5।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₆H₁₂ shows only one ¹H signal (singlet) and one ¹³C signal (δ 27, CH₂). It is:",
+"hi": "C₆H₁₂ सिर्फ एक ¹H signal (singlet) और एक ¹³C signal (δ 27, CH₂) दिखाता है। यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "DBE 1 with no sp² carbon → a ring. One CH₂ signal → all six carbons equivalent: cyclohexane.",
+"hi": "DBE 1 और कोई sp² carbon नहीं → ring। एक CH₂ signal → सभी छह carbons equivalent: cyclohexane।"
+}
+],
+"why_not": {
+"en": "A has sp² carbons and many signals; B has sp² C (δ 123) and CH₃; C has several signals.",
+"hi": "A में sp² carbons और कई signals; B में sp² C (δ 123) और CH₃; C में कई signals।"
+},
+"options": [
+{
+"en": "hex-1-ene",
+"hi": "hex-1-ene"
+},
+{
+"en": "2,3-dimethylbut-2-ene",
+"hi": "2,3-dimethylbut-2-ene"
+},
+{
+"en": "methylcyclopentane",
+"hi": "methylcyclopentane"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A hydrocarbon has 92.26% C and 7.74% H, and M = 78. How many carbon atoms does the molecule contain?",
+"hi": "एक hydrocarbon में 92.26% C और 7.74% H है, और M = 78। Molecule में कितने carbon atoms हैं?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "7.682 : 7.679 = 1 : 1 → CH (13).",
+"hi": "7.682 : 7.679 = 1 : 1 → CH (13)।"
+},
+{
+"en": "78/13 = 6 → C₆H₆.",
+"hi": "78/13 = 6 → C₆H₆।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Mole ratios from an analysis are C 1.00 : H 1.33. The empirical formula is:",
+"hi": "Analysis से mole अनुपात C 1.00 : H 1.33 हैं। Empirical formula है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Multiply by 3: C₃H₄.",
+"hi": "3 से गुणा: C₃H₄।"
+}
+],
+"why_not": {
+"en": "A, B: rounding 1.33 is not allowed; D: that is 1 : 1.5.",
+"hi": "A, B: 1.33 को round करना मान्य नहीं; D: वह 1 : 1.5 है।"
+},
+"options": [
+{
+"en": "CH",
+"hi": "CH"
+},
+{
+"en": "CH₂",
+"hi": "CH₂"
+},
+{
+"en": "C₃H₄",
+"hi": "C₃H₄"
+},
+{
+"en": "C₂H₃",
+"hi": "C₂H₃"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The empirical formula is C₂H₄O and MS gives M = 88. How many H atoms are in the molecular formula?",
+"hi": "Empirical formula C₂H₄O है और MS, M = 88 देता है। Molecular formula में कितने H atoms हैं?"
+},
+"answer": "8",
+"steps": [
+{
+"en": "88/44 = 2 → C₄H₈O₂ → 8 H.",
+"hi": "88/44 = 2 → C₄H₈O₂ → 8 H।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Elemental analysis alone cannot distinguish ethanol from dimethyl ether because:",
+"hi": "सिर्फ elemental analysis, ethanol को dimethyl ether से अलग नहीं कर सकता क्योंकि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Same formula C₂H₆O: analysis gives composition, not connectivity.",
+"hi": "समान formula C₂H₆O: analysis संघटन देता है, connectivity नहीं।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "isomers have the same percentage composition",
+"hi": "isomers have the same percentage composition"
+},
+{
+"en": "ether contains no oxygen",
+"hi": "ether contains no oxygen"
+},
+{
+"en": "ethanol cannot be burned",
+"hi": "ethanol cannot be burned"
+},
+{
+"en": "the analysis gives only nitrogen",
+"hi": "the analysis gives only nitrogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Empirical formula CH₂O and M = 90. The molecular formula is:",
+"hi": "Empirical formula CH₂O और M = 90। Molecular formula है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "90/30 = 3: C₃H₆O₃.",
+"hi": "90/30 = 3: C₃H₆O₃।"
+}
+],
+"why_not": {
+"en": "A: M 60. B: M 120. C: M 30.",
+"hi": "A: M 60। B: M 120। C: M 30।"
+},
+"options": [
+{
+"en": "C₂H₄O₂",
+"hi": "C₂H₄O₂"
+},
+{
+"en": "C₄H₈O₄",
+"hi": "C₄H₈O₄"
+},
+{
+"en": "CH₂O",
+"hi": "CH₂O"
+},
+{
+"en": "C₃H₆O₃",
+"hi": "C₃H₆O₃"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A saturated acyclic hydrocarbon has the formula CₙH₂ₙ₊₂. Every ring or π bond removes two hydrogens. The double bond equivalent (DBE, also called degree of unsaturation or 'rings plus double bonds') counts how many pairs are missing.",
+"hi": "Saturated acyclic hydrocarbon का formula CₙH₂ₙ₊₂ है। हर ring या π bond दो hydrogens हटाता है। Double bond equivalent (DBE, जिसे degree of unsaturation या 'rings plus double bonds' भी कहते हैं) गिनता है कि कितने pairs गायब हैं।"
+},
+{
+"en": "DBE does not distinguish rings from π bonds; the spectra do. If ¹³C shows no sp² carbons, all the DBE must be rings. If DBE = 4 or more and there are four or more carbons at 120–150 ppm, a benzene ring is almost certain. A C=O uses one DBE, a C≡N two.",
+"hi": "DBE, rings और π bonds में फर्क नहीं करता; spectra करते हैं। अगर ¹³C में कोई sp² carbon नहीं, तो पूरा DBE rings होना चाहिए। अगर DBE = 4 या ज़्यादा है और 120–150 ppm पर चार या ज़्यादा carbons हैं, तो benzene ring लगभग पक्का है। C=O एक DBE use करता है, C≡N दो।"
+},
+{
+"en": "Before mass spectrometry was routine, the formula of an unknown started with combustion analysis, and it is still used to show that a new compound is pure. A weighed sample is burned in oxygen; the CO₂, H₂O and N₂ formed are measured and converted into the percentages of C, H and N, and oxygen is usually obtained by difference. Dividing each percentage by the atomic mass gives the relative number of moles of each element; dividing by the smallest of these gives the simplest whole-number ratio, the empirical formula. Ratios close to 1.5, 1.33 or 1.25 are not rounded but multiplied by 2, 3 or 4 first. The empirical formula gives only the ratio of atoms; the molecular mass from MS (or high-resolution MS) shows how many empirical units are present: CH₂O with M = 180 is C₆H₁₂O₆. A published analysis is normally accepted if each value lies within ±0.4% of the calculated one.",
+"hi": "Mass spectrometry के सामान्य होने से पहले, अज्ञात का formula, combustion analysis से शुरू होता था, और नए compound की शुद्धता दिखाने के लिए यह अब भी इस्तेमाल होता है। तौले गए sample को oxygen में जलाया जाता है; बने CO₂, H₂O और N₂ मापे जाते हैं और C, H और N के प्रतिशत में बदले जाते हैं, और oxygen आम तौर पर अंतर से निकाला जाता है। हर प्रतिशत को atomic mass से भाग देने पर हर element के moles की सापेक्ष संख्या मिलती है; इनमें सबसे छोटे से भाग देने पर सबसे सरल पूर्ण-संख्या अनुपात, empirical formula, मिलता है। 1.5, 1.33 या 1.25 के पास के अनुपात round नहीं किए जाते बल्कि पहले 2, 3 या 4 से गुणा किए जाते हैं। Empirical formula सिर्फ atoms का अनुपात देता है; MS (या high-resolution MS) से molecular mass बताता है कि कितनी empirical इकाइयाँ हैं: M = 180 के साथ CH₂O, C₆H₁₂O₆ है। प्रकाशित analysis सामान्यतः तब स्वीकार होता है जब हर मान, गणना किए गए मान के ±0.4% के भीतर हो।"
+}
+],
+"fig": "f02_dbe",
+"key": null,
+"figs": [
+"f02_dbe",
+"k01_elemental"
+]
+}
+]
+},
+"SPC-05-03": {
+"examples": [
+{
+"q": {
+"en": "IR 1715, δC 208, no ¹H above 3. What is confirmed?",
+"hi": "IR 1715, δC 208, 3 से ऊपर ¹H नहीं। क्या पुष्ट?"
+},
+"steps": [
+{
+"en": "IR: C=O.",
+"hi": "IR: C=O।"
+},
+{
+"en": "δC 208: ketone (not ester, not aldehyde).",
+"hi": "δC 208: ketone (ester नहीं, aldehyde नहीं)।"
+},
+{
+"en": "No CHO proton near 9.8.",
+"hi": "9.8 के पास CHO proton नहीं।"
+}
+],
+"a": {
+"en": "A ketone.",
+"hi": "एक ketone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which data together prove a carboxylic acid?",
+"hi": "कौन सा data मिलकर carboxylic acid साबित करता है?"
+},
+"steps": [
+{
+"en": "IR: very broad 3300–2500 + C=O 1710.",
+"hi": "IR: बहुत चौड़ा 3300–2500 + C=O 1710।"
+},
+{
+"en": "¹H: broad 10–13, lost with D₂O.",
+"hi": "¹H: चौड़ा 10–13, D₂O से गायब।"
+},
+{
+"en": "¹³C: 175–185.",
+"hi": "¹³C: 175–185।"
+}
+],
+"a": {
+"en": "Three-way agreement.",
+"hi": "तीन तरफ़ सहमति।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "IR 2250 and δC 118. Group?",
+"hi": "IR 2250 और δC 118। Group?"
+},
+"steps": [
+{
+"en": "2250: C≡N or C≡C.",
+"hi": "2250: C≡N या C≡C।"
+},
+{
+"en": "118: nitrile carbon.",
+"hi": "118: nitrile carbon।"
+},
+{
+"en": "Nitrile.",
+"hi": "Nitrile।"
+}
+],
+"a": {
+"en": "Nitrile.",
+"hi": "Nitrile।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fragment from 3.38 (s, 3H)?",
+"hi": "3.38 (s, 3H) से fragment?"
+},
+"steps": [
+{
+"en": "3H singlet: isolated CH₃.",
+"hi": "3H singlet: अलग CH₃।"
+},
+{
+"en": "δ 3.3–3.4: on O.",
+"hi": "δ 3.3–3.4: O पर।"
+},
+{
+"en": "CH₃O– (ether).",
+"hi": "CH₃O– (ether)।"
+}
+],
+"a": {
+"en": "OCH₃ (ether).",
+"hi": "OCH₃ (ether)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fragment from 4.55 (s, 2H) + 7.3 (m, 5H)?",
+"hi": "4.55 (s, 2H) + 7.3 (m, 5H) से fragment?"
+},
+"steps": [
+{
+"en": "5H aromatic: C₆H₅.",
+"hi": "5H aromatic: C₆H₅।"
+},
+{
+"en": "2H singlet at 4.55: CH₂ between Ph and O.",
+"hi": "4.55 पर 2H singlet: Ph और O के बीच CH₂।"
+},
+{
+"en": "PhCH₂O–.",
+"hi": "PhCH₂O–।"
+}
+],
+"a": {
+"en": "Benzyl ether/alcohol fragment.",
+"hi": "Benzyl ether/alcohol fragment।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fragment from 1.45 (s, 9H)?",
+"hi": "1.45 (s, 9H) से fragment?"
+},
+"steps": [
+{
+"en": "9 equivalent H, no neighbours.",
+"hi": "9 समान H, पड़ोसी नहीं।"
+},
+{
+"en": "tert-Butyl.",
+"hi": "tert-Butyl।"
+},
+{
+"en": "At 1.45 with an ester: O–C(CH₃)₃.",
+"hi": "Ester के साथ 1.45 पर: O–C(CH₃)₃।"
+}
+],
+"a": {
+"en": "tert-Butyl ester.",
+"hi": "tert-Butyl ester।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₈H₁₀: integrals 30 and 45 mm. Proton counts?",
+"hi": "C₈H₁₀: integrals 30 और 45 mm। Proton गिनती?"
+},
+"steps": [
+{
+"en": "Total 75 mm = 10 H.",
+"hi": "कुल 75 mm = 10 H।"
+},
+{
+"en": "7.5 mm per H.",
+"hi": "प्रति H 7.5 mm।"
+},
+{
+"en": "4H and 6H: p-xylene.",
+"hi": "4H और 6H: p-xylene।"
+}
+],
+"a": {
+"en": "4H, 6H",
+"hi": "4H, 6H"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₉H₁₂O: integrals 10 : 4 : 6 : 4 (units). Proton counts?",
+"hi": "C₉H₁₂O: integrals 10 : 4 : 6 : 4 (units)। Proton गिनती?"
+},
+"steps": [
+{
+"en": "Total 24 units = 12 H.",
+"hi": "कुल 24 units = 12 H।"
+},
+{
+"en": "2 units per H.",
+"hi": "प्रति H 2 units।"
+},
+{
+"en": "5 : 2 : 3 : 2 H.",
+"hi": "5 : 2 : 3 : 2 H।"
+}
+],
+"a": {
+"en": "5, 2, 3, 2",
+"hi": "5, 2, 3, 2"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Integrals don't add to the formula H. Why?",
+"hi": "Integrals, formula के H के बराबर नहीं जुड़ते। क्यों?"
+},
+"steps": [
+{
+"en": "An OH or NH may be missing (broad).",
+"hi": "OH या NH गायब हो सकता है (चौड़ा)।"
+},
+{
+"en": "Or symmetry doubles a set.",
+"hi": "या symmetry एक set दोगुना करती है।"
+},
+{
+"en": "Re-check with D₂O and the formula.",
+"hi": "D₂O और formula से फिर जाँचिए।"
+}
+],
+"a": {
+"en": "Missing or symmetric H.",
+"hi": "गायब या symmetric H।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which combination indicates a carboxylic acid?",
+"hi": "कौन-सा combination carboxylic acid बताता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Acid: C=O ≈ 1710 with dimer O–H, δC 175–185 and CO₂H 10–13 ppm.",
+"hi": "Acid: dimer O–H के साथ C=O ≈ 1710, δC 175–185 और CO₂H 10–13 ppm।"
+}
+],
+"why_not": {
+"en": "B ketone; C ester; D nitrile.",
+"hi": "B ketone; C ester; D nitrile।"
+},
+"options": [
+{
+"en": "IR 1710 + very broad 3300–2500; δC ≈ 178; δH ≈ 11.5 (br)",
+"hi": "IR 1710 + बहुत broad 3300–2500; δC ≈ 178; δH ≈ 11.5 (br)"
+},
+{
+"en": "IR 1715; δC ≈ 208; δH 2.1 (s)",
+"hi": "IR 1715; δC ≈ 208; δH 2.1 (s)"
+},
+{
+"en": "IR 1740; δC ≈ 171; δH 4.1 (q)",
+"hi": "IR 1740; δC ≈ 171; δH 4.1 (q)"
+},
+{
+"en": "IR 2250; δC ≈ 118",
+"hi": "IR 2250; δC ≈ 118"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 9H singlet at δ 1.45 in a compound with an ester C=O most likely belongs to:",
+"hi": "Ester C=O वाले compound में δ 1.45 पर 9H singlet सबसे likely किसका है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Nine equivalent H with no neighbours = C(CH₃)₃; at 1.45 it is attached to O (tert-butyl ester), with the quaternary C near δC 80.",
+"hi": "बिना पड़ोसी के नौ equivalent H = C(CH₃)₃; 1.45 पर यह O से जुड़ा है (tert-butyl ester), quaternary C δC 80 के पास।"
+}
+],
+"why_not": {
+"en": "A would usually be distinct; B gives 6H d + 1H septet; D would be at 3.3–3.9.",
+"hi": "A आमतौर पर अलग होते; B, 6H d + 1H septet देता है; D, 3.3–3.9 पर होता।"
+},
+"options": [
+{
+"en": "three separate CH₃ groups on different carbons",
+"hi": "अलग carbons पर तीन अलग CH₃ groups"
+},
+{
+"en": "an isopropyl group",
+"hi": "isopropyl group"
+},
+{
+"en": "a tert-butyl ester, –CO₂C(CH₃)₃",
+"hi": "tert-butyl ester, –CO₂C(CH₃)₃"
+},
+{
+"en": "three OCH₃ groups",
+"hi": "तीन OCH₃ groups"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 2H singlet at δ 4.55 and a 5H aromatic multiplet in C₈H₁₀O (with a 3H singlet at 3.38) indicate:",
+"hi": "C₈H₁₀O में δ 4.55 पर 2H singlet और 5H aromatic multiplet (3.38 पर 3H singlet के साथ) बताते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "5H = C₆H₅; PhCH₂O singlet ≈ 4.5; OCH₃ singlet ≈ 3.4. No coupling between them: joined through O.",
+"hi": "5H = C₆H₅; PhCH₂O singlet ≈ 4.5; OCH₃ singlet ≈ 3.4। इनके बीच coupling नहीं: O से जुड़े।"
+}
+],
+"why_not": {
+"en": "A: para-C₆H₄ (2 × 2H) and Ar–CH₃ 2.3. C: two coupled CH₂ triplets + OH. D: OCH₂ quartet + CH₃ triplet.",
+"hi": "A: para-C₆H₄ (2 × 2H) और Ar–CH₃ 2.3। C: दो coupled CH₂ triplets + OH। D: OCH₂ quartet + CH₃ triplet।"
+},
+"options": [
+{
+"en": "4-methoxytoluene",
+"hi": "4-methoxytoluene"
+},
+{
+"en": "benzyl methyl ether, PhCH₂OCH₃",
+"hi": "benzyl methyl ether, PhCH₂OCH₃"
+},
+{
+"en": "2-phenylethanol",
+"hi": "2-phenylethanol"
+},
+{
+"en": "ethoxybenzene",
+"hi": "ethoxybenzene"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A compound C₈H₁₀ shows two ¹H signals with integral heights 30 and 45 mm. How many H does the larger signal represent?",
+"hi": "एक compound C₈H₁₀, 30 और 45 mm integral ऊँचाई वाले दो ¹H signals दिखाता है। बड़ा signal कितने H दर्शाता है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "30 : 45 = 2 : 3 → scale to 10: 4 : 6.",
+"hi": "30 : 45 = 2 : 3 → 10 तक scale: 4 : 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IR 1715 with δC 208 and no ¹H signal near 9.8 indicates a:",
+"hi": "IR 1715, δC 208 और 9.8 के पास ¹H signal नहीं, बताते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ketone.",
+"hi": "Ketone।"
+}
+],
+"why_not": {
+"en": "B: CHO proton. C: δC ~170. D: broad OH.",
+"hi": "B: CHO proton। C: δC ~170। D: चौड़ा OH।"
+},
+"options": [
+{
+"en": "ketone",
+"hi": "ketone"
+},
+{
+"en": "aldehyde",
+"hi": "aldehyde"
+},
+{
+"en": "ester",
+"hi": "ester"
+},
+{
+"en": "acid",
+"hi": "acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₉H₁₂O shows integrals 10 : 4 : 6 : 4 units. The proton counts are:",
+"hi": "C₉H₁₂O के integrals 10 : 4 : 6 : 4 units हैं। Proton गिनती:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "24 units = 12 H: 5, 2, 3, 2.",
+"hi": "24 units = 12 H: 5, 2, 3, 2।"
+}
+],
+"why_not": {
+"en": "A: raw units. B, D: wrong scaling.",
+"hi": "A: कच्चे units। B, D: गलत scaling।"
+},
+"options": [
+{
+"en": "10, 4, 6, 4",
+"hi": "10, 4, 6, 4"
+},
+{
+"en": "4, 2, 4, 2",
+"hi": "4, 2, 4, 2"
+},
+{
+"en": "5, 2, 3, 2",
+"hi": "5, 2, 3, 2"
+},
+{
+"en": "6, 2, 2, 2",
+"hi": "6, 2, 2, 2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 3H singlet at δ 3.38 most likely belongs to:",
+"hi": "δ 3.38 पर 3H singlet सबसे संभवतः किसका है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An ether OCH₃.",
+"hi": "Ether OCH₃।"
+}
+],
+"why_not": {
+"en": "A ≈ 2.1. B ≈ 2.3. C: triplet.",
+"hi": "A ≈ 2.1। B ≈ 2.3। C: triplet।"
+},
+"options": [
+{
+"en": "CH₃CO",
+"hi": "CH₃CO"
+},
+{
+"en": "ArCH₃",
+"hi": "ArCH₃"
+},
+{
+"en": "CH₃CH₂",
+"hi": "CH₃CH₂"
+},
+{
+"en": "an ether OCH₃",
+"hi": "an ether OCH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IR 2250 cm⁻¹ with δC 118 points to a:",
+"hi": "IR 2250 cm⁻¹ और δC 118 बताते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nitrile.",
+"hi": "Nitrile।"
+}
+],
+"why_not": {
+"en": "A: δC 65–90 and 3300. C: no. D: δC ~125, very strong 2270.",
+"hi": "A: δC 65–90 और 3300। C: नहीं। D: δC ~125, बहुत मज़बूत 2270।"
+},
+"options": [
+{
+"en": "terminal alkyne",
+"hi": "terminal alkyne"
+},
+{
+"en": "nitrile",
+"hi": "nitrile"
+},
+{
+"en": "ketone",
+"hi": "ketone"
+},
+{
+"en": "isocyanate",
+"hi": "isocyanate"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Each functional group leaves evidence in several spectra. Using all of it is far more reliable than using any one alone. The table collects the most useful combinations.",
+"hi": "हर functional group कई spectra में सबूत छोड़ता है। सबका use करना किसी एक से कहीं ज़्यादा भरोसेमंद है। Table सबसे useful combinations इकट्ठा करती है।"
+}
+],
+"fig": null,
+"key": null
+},
+{
+"heading": {
+"en": "Recognising fragments in ¹H spectra",
+"hi": "¹H spectra में fragments पहचानना"
+},
+"paras": [
+{
+"en": "Integrals give only ratios, so they must be scaled to the formula. Add the relative integrals, compare the total with the number of H in the formula, and multiply by the factor that makes every signal a whole number of protons. If the numbers will not fit, either a signal is hidden (under the solvent or water peak), an OH or NH has exchanged and is missing, or the molecule is symmetric and the formula is a multiple of what the integrals suggest.",
+"hi": "Integrals सिर्फ अनुपात देते हैं, इसलिए उन्हें formula के अनुसार scale करना होता है। Relative integrals जोड़िए, कुल को formula में H की संख्या से मिलाइए, और उस गुणक से गुणा कीजिए जो हर signal को protons की पूर्ण संख्या बना दे। अगर संख्याएँ फिट न हों, तो या तो कोई signal छिपा है (solvent या water peak के नीचे), कोई OH या NH exchange होकर गायब है, या molecule symmetric है और formula, integrals के सुझाव का गुणज है।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-05-04": {
+"examples": [
+{
+"q": {
+"en": "C₈H₈O: IR 1685; δH 7.95 (2H), 7.5 (3H), 2.6 (s, 3H). Structure?",
+"hi": "C₈H₈O: IR 1685; δH 7.95 (2H), 7.5 (3H), 2.6 (s, 3H)। Structure?"
+},
+"steps": [
+{
+"en": "DBE 5: ring + C=O (1685, conjugated).",
+"hi": "DBE 5: ring + C=O (1685, conjugated)।"
+},
+{
+"en": "5H aromatic: monosubstituted; 3H s at 2.6: CH₃CO.",
+"hi": "5H aromatic: monosubstituted; 2.6 पर 3H s: CH₃CO।"
+},
+{
+"en": "PhCOCH₃.",
+"hi": "PhCOCH₃।"
+}
+],
+"a": {
+"en": "Acetophenone.",
+"hi": "Acetophenone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₈H₈O: δH 9.9 (s, 1H), 7.75 (d, 2H), 7.3 (d, 2H), 2.4 (s, 3H). Structure?",
+"hi": "C₈H₈O: δH 9.9 (s, 1H), 7.75 (d, 2H), 7.3 (d, 2H), 2.4 (s, 3H)। Structure?"
+},
+"steps": [
+{
+"en": "9.9: CHO.",
+"hi": "9.9: CHO।"
+},
+{
+"en": "Two 2H doublets: para-disubstituted.",
+"hi": "दो 2H doublets: para-disubstituted।"
+},
+{
+"en": "2.4: ArCH₃: 4-methylbenzaldehyde.",
+"hi": "2.4: ArCH₃: 4-methylbenzaldehyde।"
+}
+],
+"a": {
+"en": "p-Tolualdehyde.",
+"hi": "p-Tolualdehyde।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the C=O of acetophenone at 1685, not 1715?",
+"hi": "Acetophenone का C=O 1715 के बजाय 1685 पर क्यों?"
+},
+"steps": [
+{
+"en": "Conjugation with the ring.",
+"hi": "Ring के साथ conjugation।"
+},
+{
+"en": "Lower bond order.",
+"hi": "कम bond order।"
+},
+{
+"en": "About 30 cm⁻¹ lower.",
+"hi": "लगभग 30 cm⁻¹ कम।"
+}
+],
+"a": {
+"en": "Aryl conjugation.",
+"hi": "Aryl conjugation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In problem 1 (C₈H₈O), what shows that the ring is para-disubstituted?",
+"hi": "Problem 1 (C₈H₈O) में क्या दिखाता है कि ring para-disubstituted है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Symmetry of the para ring makes H-2/H-6 and H-3/H-5 equivalent (two 2H doublets) and reduces six ring carbons to four signals.",
+"hi": "Para ring की symmetry H-2/H-6 और H-3/H-5 को equivalent बनाती है (दो 2H doublets) और छह ring carbons को चार signals तक घटाती है।"
+}
+],
+"why_not": {
+"en": "A, B and C identify the aldehyde but not the substitution pattern.",
+"hi": "A, B और C aldehyde पहचानते हैं पर substitution pattern नहीं।"
+},
+"options": [
+{
+"en": "The CHO singlet at 9.96",
+"hi": "9.96 पर CHO singlet"
+},
+{
+"en": "The IR band at 1700",
+"hi": "1700 पर IR band"
+},
+{
+"en": "The M − 1 peak",
+"hi": "M − 1 peak"
+},
+{
+"en": "Two 2H doublets and only four aromatic ¹³C signals",
+"hi": "दो 2H doublets और सिर्फ चार aromatic ¹³C signals"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "C₉H₁₀O: IR 1685; δC 199.9 (C), 137.0 (C), 132.9 (CH), 128.6 (CH ×2), 128.0 (CH ×2), 31.8 (CH₂), 8.3 (CH₃); δH 7.96 (2H, d), 7.55 (1H, t), 7.45 (2H, t), 2.99 (2H, q), 1.23 (3H, t). Identify.",
+"hi": "C₉H₁₀O: IR 1685; δC 199.9 (C), 137.0 (C), 132.9 (CH), 128.6 (CH ×2), 128.0 (CH ×2), 31.8 (CH₂), 8.3 (CH₃); δH 7.96 (2H, d), 7.55 (1H, t), 7.45 (2H, t), 2.99 (2H, q), 1.23 (3H, t)। पहचानिए।"
+},
+"answer": "Propiophenone (1-phenylpropan-1-one), PhCOCH₂CH₃. DBE 5 = C₆H₅ (4) + C=O (1). 199.9 (no H) and IR 1685 = aryl ketone. 5H aromatic (2 : 1 : 2) = monosubstituted ring with an acceptor. Ethyl group whose quartet at 2.99 is next to C=O.",
+"steps": [
+{
+"en": "DBE 5.",
+"hi": "DBE 5।"
+},
+{
+"en": "Ketone above 190; conjugation lowers IR to 1685; ortho H at 7.96 deshielded by C=O.",
+"hi": "Ketone 190 से ऊपर; conjugation IR को 1685 तक घटाता है; C=O से ortho H 7.96 पर deshielded।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C₈H₈O isomer shows four aromatic ¹H signals of 1H each and a CHO singlet near 10.2?",
+"hi": "कौन-सा C₈H₈O isomer 1H-1H के चार aromatic ¹H signals और 10.2 के पास CHO singlet दिखाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An ortho-disubstituted ring has no symmetry: four different ring H. The CHO and a CH₃ singlet (≈ 2.6) are both present.",
+"hi": "Ortho-disubstituted ring में symmetry नहीं: चार अलग ring H। CHO और CH₃ singlet (≈ 2.6) दोनों मौजूद।"
+}
+],
+"why_not": {
+"en": "A gives 2 × 2H; C has no CHO; D has a CH₂ doublet and a CHO triplet, with 5 aromatic H.",
+"hi": "A, 2 × 2H देता है; C में CHO नहीं; D में CH₂ doublet और CHO triplet है, 5 aromatic H के साथ।"
+},
+"options": [
+{
+"en": "4-methylbenzaldehyde",
+"hi": "4-methylbenzaldehyde"
+},
+{
+"en": "2-methylbenzaldehyde",
+"hi": "2-methylbenzaldehyde"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "phenylacetaldehyde",
+"hi": "phenylacetaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₈H₈O with IR 1685, 5 aromatic H and a 3H singlet at 2.6 is:",
+"hi": "IR 1685, 5 aromatic H और 2.6 पर 3H singlet वाला C₈H₈O है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Acetophenone.",
+"hi": "Acetophenone।"
+}
+],
+"why_not": {
+"en": "A: CHO and CH₂. B: 4 ArH + CHO. D: no C=O.",
+"hi": "A: CHO और CH₂। B: 4 ArH + CHO। D: C=O नहीं।"
+},
+"options": [
+{
+"en": "phenylacetaldehyde",
+"hi": "phenylacetaldehyde"
+},
+{
+"en": "4-methylbenzaldehyde",
+"hi": "4-methylbenzaldehyde"
+},
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "styrene oxide",
+"hi": "styrene oxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two aromatic 2H doublets (J ≈ 8 Hz) indicate:",
+"hi": "दो aromatic 2H doublets (J ≈ 8 Hz) बताते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Para-disubstitution with two different groups.",
+"hi": "दो अलग groups के साथ para-disubstitution।"
+}
+],
+"why_not": {
+"en": "B: 5H. C: AA′BB′ multiplet or one signal. D: singlets.",
+"hi": "B: 5H। C: AA′BB′ multiplet या एक signal। D: singlets।"
+},
+"options": [
+{
+"en": "para-disubstitution",
+"hi": "para-disubstitution"
+},
+{
+"en": "monosubstitution",
+"hi": "monosubstitution"
+},
+{
+"en": "ortho, identical groups",
+"hi": "ortho, identical groups"
+},
+{
+"en": "1,3,5-trisubstitution",
+"hi": "1,3,5-trisubstitution"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C=O of acetophenone absorbs at 1685 rather than 1715 cm⁻¹ because of:",
+"hi": "Acetophenone का C=O, 1715 के बजाय 1685 cm⁻¹ पर क्यों?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Conjugation with the aromatic ring.",
+"hi": "Aromatic ring के साथ conjugation।"
+}
+],
+"why_not": {
+"en": "A: raises ν. C, D: absent.",
+"hi": "A: ν बढ़ाता। C, D: अनुपस्थित।"
+},
+"options": [
+{
+"en": "ring strain",
+"hi": "ring strain"
+},
+{
+"en": "conjugation with the ring",
+"hi": "conjugation with the ring"
+},
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "a heavy atom",
+"hi": "a heavy atom"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The DBE of C₈H₈O is:",
+"hi": "C₈H₈O का DBE है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "8 − 4 + 1 = 5.",
+"hi": "8 − 4 + 1 = 5।"
+}
+],
+"why_not": {
+"en": "A, B, C: arithmetic errors.",
+"hi": "A, B, C: गणित की गलतियाँ।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "5",
+"hi": "5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 1H singlet at 9.9, two 2H doublets and a 3H singlet at 2.4 (C₈H₈O) fit:",
+"hi": "9.9 पर 1H singlet, दो 2H doublets और 2.4 पर 3H singlet (C₈H₈O) फ़िट हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "4-Methylbenzaldehyde.",
+"hi": "4-Methylbenzaldehyde।"
+}
+],
+"why_not": {
+"en": "A: no CHO. B: four ArH signals. D: CH₂ doublet.",
+"hi": "A: CHO नहीं। B: चार ArH signals। D: CH₂ doublet।"
+},
+"options": [
+{
+"en": "acetophenone",
+"hi": "acetophenone"
+},
+{
+"en": "2-methylbenzaldehyde",
+"hi": "2-methylbenzaldehyde"
+},
+{
+"en": "4-methylbenzaldehyde",
+"hi": "4-methylbenzaldehyde"
+},
+{
+"en": "phenylacetaldehyde",
+"hi": "phenylacetaldehyde"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Problem 1. A compound C₈H₈O gives the data below. Identify it.",
+"hi": "Problem 1। Compound C₈H₈O नीचे का data देता है। इसे पहचानिए।"
+}
+],
+"fig": "f03_problem1",
+"key": null,
+"figs": [
+"f03_problem1"
+]
+}
+]
+},
+"SPC-05-05": {
+"examples": [
+{
+"q": {
+"en": "C₂H₅NO: IR 3350, 3180, 1665; δH 2.0 (s, 3H), 5.8 and 6.4 (br, 1H each). Structure?",
+"hi": "C₂H₅NO: IR 3350, 3180, 1665; δH 2.0 (s, 3H), 5.8 और 6.4 (br, 1H each)। Structure?"
+},
+"steps": [
+{
+"en": "Two N–H + amide I at 1665: primary amide.",
+"hi": "दो N–H + 1665 पर amide I: primary amide।"
+},
+{
+"en": "CH₃ singlet at 2.0: CH₃CO.",
+"hi": "2.0 पर CH₃ singlet: CH₃CO।"
+},
+{
+"en": "CH₃CONH₂; the two NH differ (slow rotation).",
+"hi": "CH₃CONH₂; दोनों NH अलग (धीमा rotation)।"
+}
+],
+"a": {
+"en": "Acetamide.",
+"hi": "Acetamide।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₄H₁₁N: δH 2.6 (q, 4H), 1.05 (t, 6H), 0.9 (br, 1H). Structure?",
+"hi": "C₄H₁₁N: δH 2.6 (q, 4H), 1.05 (t, 6H), 0.9 (br, 1H)। Structure?"
+},
+"steps": [
+{
+"en": "DBE 0; odd M (73): one N.",
+"hi": "DBE 0; odd M (73): एक N।"
+},
+{
+"en": "Two equivalent ethyls on N (CH₂ at 2.6).",
+"hi": "N पर दो समान ethyls (2.6 पर CH₂)।"
+},
+{
+"en": "1H broad: NH. (CH₃CH₂)₂NH.",
+"hi": "1H चौड़ा: NH। (CH₃CH₂)₂NH।"
+}
+],
+"a": {
+"en": "Diethylamine.",
+"hi": "Diethylamine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do the two NH₂ protons of an amide give separate signals?",
+"hi": "Amide के दो NH₂ protons अलग signals क्यों देते हैं?"
+},
+"steps": [
+{
+"en": "The C–N bond has partial double-bond character.",
+"hi": "C–N bond में आंशिक double-bond character है।"
+},
+{
+"en": "One H is cis to O, the other trans.",
+"hi": "एक H, O के cis, दूसरा trans।"
+},
+{
+"en": "Rotation is slow, so they differ.",
+"hi": "Rotation धीमा है, इसलिए अलग।"
+}
+],
+"a": {
+"en": "Restricted rotation.",
+"hi": "रुका rotation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why does N,N-dimethylformamide (DMF) show two N–CH₃ singlets (2.88 and 2.96) at room temperature?",
+"hi": "N,N-dimethylformamide (DMF) room temperature पर दो N–CH₃ singlets (2.88 और 2.96) क्यों दिखाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Amide resonance gives the C–N bond ≈ 80 kJ mol⁻¹ rotation barrier; exchange is slow on the NMR timescale at 25 °C.",
+"hi": "Amide resonance C–N bond को ≈ 80 kJ mol⁻¹ rotation barrier देता है; 25 °C पर exchange NMR timescale पर धीमा है।"
+}
+],
+"why_not": {
+"en": "A, B and D are not the cause (both are singlets).",
+"hi": "A, B और D कारण नहीं (दोनों singlets हैं)।"
+},
+"options": [
+{
+"en": "One methyl is protonated",
+"hi": "एक methyl protonated है"
+},
+{
+"en": "The sample is a mixture of isomers",
+"hi": "Sample isomers का mixture है"
+},
+{
+"en": "Slow rotation about the partial double C–N bond makes the methyls cis and trans to O",
+"hi": "Partial double C–N bond के चारों ओर धीमा rotation methyls को O के cis और trans बनाता है"
+},
+{
+"en": "The methyls couple to each other",
+"hi": "Methyls एक-दूसरे से couple करते हैं"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): On heating N,N-dimethylacetamide to about 80 °C, its two N–CH₃ singlets merge into one.\nReason (R): At higher temperature, rotation about the C–N bond becomes fast compared with the frequency difference between the two signals.",
+"hi": "Assertion (A): N,N-dimethylacetamide को लगभग 80 °C तक गर्म करने पर उसके दो N–CH₃ singlets एक में मिल जाते हैं।\nReason (R): ज़्यादा temperature पर C–N bond के चारों ओर rotation दोनों signals के frequency difference के मुकाबले तेज़ हो जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "When the exchange rate exceeds ≈ Δν, the spectrometer sees an average environment: coalescence. This is dynamic NMR.",
+"hi": "जब exchange rate ≈ Δν से ज़्यादा हो, spectrometer average environment देखता है: coalescence। यह dynamic NMR है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को explain करता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A और R सही; R, A को explain करता है"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A और R सही; R, A को explain नहीं करता"
+},
+{
+"en": "A true, R false",
+"hi": "A सही, R गलत"
+},
+{
+"en": "A false, R true",
+"hi": "A गलत, R सही"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₂H₅NO (M = 59) shows IR 3350, 3180 (two N–H), 1665 cm⁻¹, δC 173 and δH 2.0 (3H, s), 5.8 and 6.5 (each 1H, br). It is:",
+"hi": "C₂H₅NO (M = 59) में IR 3350, 3180 (दो N–H), 1665 cm⁻¹, δC 173 और δH 2.0 (3H, s), 5.8 और 6.5 (हर एक 1H, br) है। यह है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Odd M → N. Two N–H bands = NH₂; 1665 + δC 173 = amide; CH₃ singlet at 2.0 = CH₃CO. The two NH appear separately because of slow C–N rotation.",
+"hi": "Odd M → N। दो N–H bands = NH₂; 1665 + δC 173 = amide; 2.0 पर CH₃ singlet = CH₃CO। धीमे C–N rotation के कारण दो NH अलग दिखते हैं।"
+}
+],
+"why_not": {
+"en": "B: CHO singlet ≈ 8.0 and NCH₃ doublet ≈ 2.8. C: no C=O. D: CHO ≈ 9.5.",
+"hi": "B: ≈ 8.0 पर CHO singlet और ≈ 2.8 पर NCH₃ doublet। C: कोई C=O नहीं। D: CHO ≈ 9.5।"
+},
+"options": [
+{
+"en": "acetamide, CH₃CONH₂",
+"hi": "acetamide, CH₃CONH₂"
+},
+{
+"en": "N-methylformamide",
+"hi": "N-methylformamide"
+},
+{
+"en": "acetaldoxime",
+"hi": "acetaldoxime"
+},
+{
+"en": "aminoacetaldehyde",
+"hi": "aminoacetaldehyde"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An odd molecular mass (M = 73) for a C, H, N compound indicates:",
+"hi": "C, H, N compound के लिए odd molecular mass (M = 73) बताता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An odd number of N (nitrogen rule).",
+"hi": "N की odd संख्या (nitrogen rule)।"
+}
+],
+"why_not": {
+"en": "A: even M. C: M+2. D: no.",
+"hi": "A: even M। C: M+2। D: नहीं।"
+},
+"options": [
+{
+"en": "two nitrogens",
+"hi": "two nitrogens"
+},
+{
+"en": "an odd number of nitrogens",
+"hi": "an odd number of nitrogens"
+},
+{
+"en": "a chlorine",
+"hi": "a chlorine"
+},
+{
+"en": "an error",
+"hi": "an error"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₄H₁₁N with δH 2.6 (q, 4H), 1.05 (t, 6H), 0.9 (br, 1H) is:",
+"hi": "δH 2.6 (q, 4H), 1.05 (t, 6H), 0.9 (br, 1H) वाला C₄H₁₁N है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diethylamine.",
+"hi": "Diethylamine।"
+}
+],
+"why_not": {
+"en": "A: four different CH₂/CH₃. B: 9H s. C: NCH₃ singlet.",
+"hi": "A: चार अलग CH₂/CH₃। B: 9H s। C: NCH₃ singlet।"
+},
+"options": [
+{
+"en": "butylamine",
+"hi": "butylamine"
+},
+{
+"en": "tert-butylamine",
+"hi": "tert-butylamine"
+},
+{
+"en": "N-methylpropylamine",
+"hi": "N-methylpropylamine"
+},
+{
+"en": "diethylamine",
+"hi": "diethylamine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two N–H stretches near 3350 and 3180 with C=O at 1665 cm⁻¹ indicate a:",
+"hi": "3350 और 3180 के पास दो N–H stretches और 1665 cm⁻¹ पर C=O बताते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Primary amide.",
+"hi": "Primary amide।"
+}
+],
+"why_not": {
+"en": "B: no N–H. C: one N–H, no C=O. D: 2250.",
+"hi": "B: N–H नहीं। C: एक N–H, C=O नहीं। D: 2250।"
+},
+"options": [
+{
+"en": "primary amide",
+"hi": "primary amide"
+},
+{
+"en": "tertiary amide",
+"hi": "tertiary amide"
+},
+{
+"en": "secondary amine",
+"hi": "secondary amine"
+},
+{
+"en": "nitrile",
+"hi": "nitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two NH₂ protons of acetamide appear as separate signals because:",
+"hi": "Acetamide के दो NH₂ protons अलग signals क्यों दिखाते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Restricted C–N rotation makes them non-equivalent.",
+"hi": "रुका C–N rotation उन्हें असमान बनाता है।"
+}
+],
+"why_not": {
+"en": "A: not the cause. B, D: no.",
+"hi": "A: कारण नहीं। B, D: नहीं।"
+},
+"options": [
+{
+"en": "they couple to each other strongly",
+"hi": "they couple to each other strongly"
+},
+{
+"en": "of keto–enol tautomerism",
+"hi": "of keto–enol tautomerism"
+},
+{
+"en": "rotation about C–N is restricted",
+"hi": "rotation about C–N is restricted"
+},
+{
+"en": "one is deuterated",
+"hi": "one is deuterated"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A tertiary amine compared with a secondary amine lacks:",
+"hi": "Secondary amine की तुलना में tertiary amine में नहीं होता:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Any N–H signal (IR and ¹H).",
+"hi": "कोई N–H signal (IR और ¹H)।"
+}
+],
+"why_not": {
+"en": "B, C, D: both have them.",
+"hi": "B, C, D: दोनों में हैं।"
+},
+"options": [
+{
+"en": "an N–H signal",
+"hi": "an N–H signal"
+},
+{
+"en": "C–N bonds",
+"hi": "C–N bonds"
+},
+{
+"en": "an odd mass",
+"hi": "an odd mass"
+},
+{
+"en": "alkyl protons",
+"hi": "alkyl protons"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Problem 2. A liquid, C₄H₉NO, widely used as a solvent, gives the data below.",
+"hi": "Problem 2। एक liquid, C₄H₉NO, जो solvent के रूप में बहुत use होता है, नीचे का data देता है।"
+},
+{
+"en": "The answer is N,N-dimethylacetamide, CH₃CON(CH₃)₂. Why are the two N-methyl groups different? The N lone pair is delocalised into the C=O, giving the C–N bond partial double-bond character (ORG-03). Rotation about this bond has a barrier of about 75–80 kJ mol⁻¹, so at room temperature it is slow on the NMR timescale. One methyl is cis to the oxygen and the other trans: they are in different environments and give separate signals. On heating to above ≈ 70 °C, rotation becomes fast and the two singlets coalesce into one. NMR can therefore measure rotation barriers.",
+"hi": "Answer N,N-dimethylacetamide, CH₃CON(CH₃)₂ है। दो N-methyl groups अलग क्यों हैं? N lone pair, C=O में delocalised है, जिससे C–N bond को partial double-bond character मिलता है (ORG-03)। इस bond के चारों ओर rotation का barrier लगभग 75–80 kJ mol⁻¹ है, इसलिए room temperature पर यह NMR timescale पर धीमा है। एक methyl oxygen के cis है और दूसरा trans: ये अलग environments में हैं और अलग signals देते हैं। ≈ 70 °C से ऊपर गर्म करने पर rotation तेज़ हो जाता है और दोनों singlets एक में मिल जाते हैं। इसलिए NMR rotation barriers माप सकता है।"
+}
+],
+"fig": "f04_problem2",
+"key": null,
+"figs": [
+"f04_problem2"
+]
+}
+]
+},
+"SPC-05-06": {
+"examples": [
+{
+"q": {
+"en": "M⁺• at 122/124 (1 : 1). What halogen?",
+"hi": "M⁺• 122/124 (1 : 1) पर। कौन सा halogen?"
+},
+"steps": [
+{
+"en": "M and M+2 of equal height.",
+"hi": "बराबर ऊँचाई के M और M+2।"
+},
+{
+"en": "⁷⁹Br : ⁸¹Br ≈ 1 : 1.",
+"hi": "⁷⁹Br : ⁸¹Br ≈ 1 : 1।"
+},
+{
+"en": "One bromine.",
+"hi": "एक bromine।"
+}
+],
+"a": {
+"en": "One Br.",
+"hi": "एक Br।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₃H₇Br: δH 3.40 (t, 2H), 1.89 (sextet, 2H), 1.03 (t, 3H). Structure?",
+"hi": "C₃H₇Br: δH 3.40 (t, 2H), 1.89 (sextet, 2H), 1.03 (t, 3H)। Structure?"
+},
+"steps": [
+{
+"en": "CH₂Br at 3.40, triplet: next to CH₂.",
+"hi": "3.40 पर CH₂Br, triplet: CH₂ के पास।"
+},
+{
+"en": "Middle CH₂ sextet: 5 neighbours.",
+"hi": "बीच का CH₂ sextet: 5 पड़ोसी।"
+},
+{
+"en": "CH₃CH₂CH₂Br.",
+"hi": "CH₃CH₂CH₂Br।"
+}
+],
+"a": {
+"en": "1-Bromopropane.",
+"hi": "1-Bromopropane।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₇H₇Cl: 126/128 (3 : 1), base 91; δH 7.3 (5H), 4.58 (s, 2H). Structure?",
+"hi": "C₇H₇Cl: 126/128 (3 : 1), base 91; δH 7.3 (5H), 4.58 (s, 2H)। Structure?"
+},
+"steps": [
+{
+"en": "3 : 1 M/M+2: one Cl.",
+"hi": "3 : 1 M/M+2: एक Cl।"
+},
+{
+"en": "m/z 91: tropylium, loss of Cl from PhCH₂Cl.",
+"hi": "m/z 91: tropylium, PhCH₂Cl से Cl का निकलना।"
+},
+{
+"en": "CH₂ singlet at 4.58: PhCH₂Cl.",
+"hi": "4.58 पर CH₂ singlet: PhCH₂Cl।"
+}
+],
+"a": {
+"en": "Benzyl chloride.",
+"hi": "Benzyl chloride।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In problem 3, the peak at m/z 87 shows no M+2 partner. This tells you that:",
+"hi": "Problem 3 में m/z 87 के peak का कोई M+2 partner नहीं। इससे पता चलता है कि:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "166 − 79 = 87: loss of •Br. Ions that keep Br show the 1 : 1 pair (121/123, 93/95); ions that lose it do not.",
+"hi": "166 − 79 = 87: •Br का loss। Br रखने वाले ions 1 : 1 pair दिखाते हैं (121/123, 93/95); खोने वाले नहीं।"
+}
+],
+"why_not": {
+"en": "B: M is 166/168. C: no 3 : 1 pattern. D: Br has two isotopes.",
+"hi": "B: M, 166/168 है। C: कोई 3 : 1 pattern नहीं। D: Br के दो isotopes हैं।"
+},
+"options": [
+{
+"en": "the 87 ion has lost the bromine atom",
+"hi": "87 ion ने bromine atom खो दिया है"
+},
+{
+"en": "87 is the molecular ion",
+"hi": "87 molecular ion है"
+},
+{
+"en": "the compound contains chlorine",
+"hi": "compound में chlorine है"
+},
+{
+"en": "bromine has only one isotope",
+"hi": "bromine का सिर्फ एक isotope है"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₃H₇Br shows δH 4.21 (1H, septet) and 1.71 (6H, d). It is:",
+"hi": "C₃H₇Br में δH 4.21 (1H, septet) और 1.71 (6H, d) है। यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Isopropyl pattern (6H d + 1H septet) with the CH on Br at 4.21.",
+"hi": "Isopropyl pattern (6H d + 1H septet), Br पर CH 4.21 पर।"
+}
+],
+"why_not": {
+"en": "A: t, sextet, t; B and C are C₃H₅Br.",
+"hi": "A: t, sextet, t; B और C, C₃H₅Br हैं।"
+},
+"options": [
+{
+"en": "1-bromopropane",
+"hi": "1-bromopropane"
+},
+{
+"en": "3-bromopropene",
+"hi": "3-bromopropene"
+},
+{
+"en": "bromocyclopropane",
+"hi": "bromocyclopropane"
+},
+{
+"en": "2-bromopropane",
+"hi": "2-bromopropane"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "C₇H₇Cl: M⁺• 126/128 (3 : 1), base peak 91; δH 7.3 (5H, m), 4.58 (2H, s); δC 137.5 (C), 128.7, 128.6, 128.4 (CH), 46.3 (CH₂). Identify and explain the base peak.",
+"hi": "C₇H₇Cl: M⁺• 126/128 (3 : 1), base peak 91; δH 7.3 (5H, m), 4.58 (2H, s); δC 137.5 (C), 128.7, 128.6, 128.4 (CH), 46.3 (CH₂)। पहचानिए और base peak समझाइए।"
+},
+"answer": "Benzyl chloride, PhCH₂Cl. DBE 4 (benzene). 5H aromatic = monosubstituted ring; 2H singlet at 4.58 = CH₂ between Ph and Cl (Shoolery 4.61); δC 46.3 = C–Cl. Base peak 91: loss of •Cl gives the benzyl cation, which rearranges to the aromatic tropylium ion C₇H₇⁺ (no chlorine pattern).",
+"steps": [
+{
+"en": "3 : 1 → one Cl; CH₂Cl at δC 46.",
+"hi": "3 : 1 → एक Cl; CH₂Cl, δC 46 पर।"
+},
+{
+"en": "5H + quaternary ipso C = C₆H₅–.",
+"hi": "5H + quaternary ipso C = C₆H₅–।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "M⁺• peaks at 122 and 124 of equal height indicate:",
+"hi": "बराबर ऊँचाई के 122 और 124 पर M⁺• peaks बताते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One bromine.",
+"hi": "एक bromine।"
+}
+],
+"why_not": {
+"en": "A: 3 : 1. B: 9 : 6 : 1. C: small M+2.",
+"hi": "A: 3 : 1। B: 9 : 6 : 1। C: छोटा M+2।"
+},
+"options": [
+{
+"en": "one chlorine",
+"hi": "one chlorine"
+},
+{
+"en": "two chlorines",
+"hi": "two chlorines"
+},
+{
+"en": "one sulfur",
+"hi": "one sulfur"
+},
+{
+"en": "one bromine",
+"hi": "one bromine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₃H₇Br with δH 3.40 (t, 2H), 1.89 (sextet, 2H), 1.03 (t, 3H) is:",
+"hi": "δH 3.40 (t, 2H), 1.89 (sextet, 2H), 1.03 (t, 3H) वाला C₃H₇Br है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1-Bromopropane.",
+"hi": "1-Bromopropane।"
+}
+],
+"why_not": {
+"en": "A: septet + 6H d. C: C₃H₅Br. D: C₃H₅Br.",
+"hi": "A: septet + 6H d। C: C₃H₅Br। D: C₃H₅Br।"
+},
+"options": [
+{
+"en": "2-bromopropane",
+"hi": "2-bromopropane"
+},
+{
+"en": "1-bromopropane",
+"hi": "1-bromopropane"
+},
+{
+"en": "bromocyclopropane",
+"hi": "bromocyclopropane"
+},
+{
+"en": "allyl bromide",
+"hi": "allyl bromide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzyl chloride gives a base peak at m/z 91 because it forms:",
+"hi": "Benzyl chloride, m/z 91 पर base peak क्यों देता है? यह बनाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The tropylium ion C₇H₇⁺.",
+"hi": "Tropylium ion C₇H₇⁺।"
+}
+],
+"why_not": {
+"en": "A: needs γ-H and C=O. B: m/z 35. D: needs C=O.",
+"hi": "A: γ-H और C=O चाहिए। B: m/z 35। D: C=O चाहिए।"
+},
+"options": [
+{
+"en": "a McLafferty ion",
+"hi": "a McLafferty ion"
+},
+{
+"en": "Cl⁺",
+"hi": "Cl⁺"
+},
+{
+"en": "the tropylium ion",
+"hi": "the tropylium ion"
+},
+{
+"en": "an acylium ion",
+"hi": "an acylium ion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An M/M+2 ratio of 3 : 1 indicates:",
+"hi": "M/M+2 ratio 3 : 1 बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One chlorine.",
+"hi": "एक chlorine।"
+}
+],
+"why_not": {
+"en": "B: 1 : 1. C: 1 : 2 : 1. D: no M+2.",
+"hi": "B: 1 : 1। C: 1 : 2 : 1। D: M+2 नहीं।"
+},
+"options": [
+{
+"en": "one chlorine",
+"hi": "one chlorine"
+},
+{
+"en": "one bromine",
+"hi": "one bromine"
+},
+{
+"en": "two bromines",
+"hi": "two bromines"
+},
+{
+"en": "one iodine",
+"hi": "one iodine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The CH₂ of benzyl chloride appears near:",
+"hi": "Benzyl chloride का CH₂ कहाँ आता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "δ 4.6 (Ph and Cl both deshield).",
+"hi": "δ 4.6 (Ph और Cl दोनों deshield)।"
+}
+],
+"why_not": {
+"en": "A: ArCH₃. B: alkyl CH₂Cl. C: aromatic.",
+"hi": "A: ArCH₃। B: alkyl CH₂Cl। C: aromatic।"
+},
+"options": [
+{
+"en": "2.3",
+"hi": "2.3"
+},
+{
+"en": "3.4",
+"hi": "3.4"
+},
+{
+"en": "7.3",
+"hi": "7.3"
+},
+{
+"en": "4.6",
+"hi": "4.6"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Problem 3. A lachrymatory liquid, C₄H₇BrO₂, gives the data below.",
+"hi": "Problem 3। एक lachrymatory (आँसू लाने वाला) liquid, C₄H₇BrO₂, नीचे का data देता है।"
+},
+{
+"en": "The compound is ethyl bromoacetate, BrCH₂CO₂CH₂CH₃. The isomer ethyl 2-bromopropanoate is excluded by the formula (C₅); methyl 3-bromopropanoate (BrCH₂CH₂CO₂CH₃) would show two coupled CH₂ triplets and a 3H OCH₃ singlet near 3.7.",
+"hi": "Compound ethyl bromoacetate, BrCH₂CO₂CH₂CH₃ है। Isomer ethyl 2-bromopropanoate formula (C₅) से बाहर है; methyl 3-bromopropanoate (BrCH₂CH₂CO₂CH₃) दो coupled CH₂ triplets और 3.7 के पास 3H OCH₃ singlet दिखाता।"
+}
+],
+"fig": "f05_problem3",
+"key": null,
+"figs": [
+"f05_problem3"
+]
+}
+]
+},
+"SPC-05-07": {
+"examples": [
+{
+"q": {
+"en": "What does COSY show?",
+"hi": "COSY क्या दिखाता है?"
+},
+"steps": [
+{
+"en": "¹H–¹H correlations through 2–3 bonds.",
+"hi": "2–3 bonds से ¹H–¹H correlations।"
+},
+{
+"en": "Cross peaks join coupled protons.",
+"hi": "Cross peaks, coupled protons को जोड़ते हैं।"
+},
+{
+"en": "Traces spin systems such as CH₃–CH₂–CH₂.",
+"hi": "CH₃–CH₂–CH₂ जैसे spin systems खोजता है।"
+}
+],
+"a": {
+"en": "H–H coupling map.",
+"hi": "H–H coupling map।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HSQC vs HMBC?",
+"hi": "HSQC बनाम HMBC?"
+},
+"steps": [
+{
+"en": "HSQC: one-bond C–H (which H is on which C).",
+"hi": "HSQC: one-bond C–H (कौन सा H किस C पर)।"
+},
+{
+"en": "HMBC: two- and three-bond C–H.",
+"hi": "HMBC: two- और three-bond C–H।"
+},
+{
+"en": "HMBC links fragments across quaternary C and heteroatoms.",
+"hi": "HMBC, quaternary C और heteroatoms के पार fragments जोड़ता है।"
+}
+],
+"a": {
+"en": "Direct vs long-range.",
+"hi": "सीधा बनाम long-range।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does NOESY show cis substituents?",
+"hi": "NOESY, cis substituents कैसे दिखाता है?"
+},
+"steps": [
+{
+"en": "NOE depends on distance (< 5 Å), not bonds.",
+"hi": "NOE, दूरी (< 5 Å) पर निर्भर है, bonds पर नहीं।"
+},
+{
+"en": "Cross peaks join protons close in space.",
+"hi": "Cross peaks, space में पास के protons जोड़ते हैं।"
+},
+{
+"en": "Same-face groups show NOE.",
+"hi": "एक ही तरफ़ के groups, NOE दिखाते हैं।"
+}
+],
+"a": {
+"en": "Through space.",
+"hi": "Space से।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which 2D experiment shows which proton is attached directly to which carbon?",
+"hi": "कौन-सा 2D experiment दिखाता है कि कौन-सा proton सीधे किस carbon से जुड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "HSQC correlates ¹H with its one-bond ¹³C partner.",
+"hi": "HSQC, ¹H को उसके one-bond ¹³C partner से correlate करता है।"
+}
+],
+"why_not": {
+"en": "A: H–H; B: through space; C: 2–3 bonds.",
+"hi": "A: H–H; B: through space; C: 2–3 bonds।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "NOESY",
+"hi": "NOESY"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an ester R–CO–O–CH₃, which experiment proves that the OCH₃ is attached to this particular C=O?",
+"hi": "Ester R–CO–O–CH₃ में कौन-सा experiment prove करता है कि OCH₃ इसी खास C=O से जुड़ा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The OCH₃ protons are three bonds from the C=O carbon (H–C–O–C), so HMBC shows a cross-peak; no H–H coupling exists across the ester O.",
+"hi": "OCH₃ protons, C=O carbon से तीन bonds दूर हैं (H–C–O–C), इसलिए HMBC cross-peak दिखाता है; ester O के पार कोई H–H coupling नहीं।"
+}
+],
+"why_not": {
+"en": "A needs H on both sides; C only one bond; D shows CH only.",
+"hi": "A को दोनों तरफ H चाहिए; C सिर्फ one bond; D सिर्फ CH दिखाता है।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "HMBC (³J from OCH₃ protons to the C=O carbon)",
+"hi": "HMBC (OCH₃ protons से C=O carbon तक ³J)"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "DEPT-90",
+"hi": "DEPT-90"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To decide whether two substituents on a ring are cis (same face), the most direct NMR experiment is:",
+"hi": "Ring पर दो substituents cis (same face) हैं या नहीं, यह तय करने के लिए सबसे direct NMR experiment है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "NOESY shows protons close in space (< 5 Å), regardless of bonds: cis groups show NOE cross-peaks.",
+"hi": "NOESY, bonds के बावजूद space में पास protons (< 5 Å) दिखाता है: cis groups NOE cross-peaks दिखाते हैं।"
+}
+],
+"why_not": {
+"en": "B, C and D give connectivity, not spatial information. (Coupling constants can also help in rigid rings.)",
+"hi": "B, C और D connectivity देते हैं, spatial information नहीं। (Rigid rings में coupling constants भी मदद कर सकते हैं।)"
+},
+"options": [
+{
+"en": "NOESY",
+"hi": "NOESY"
+},
+{
+"en": "DEPT-135",
+"hi": "DEPT-135"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "broadband ¹³C",
+"hi": "broadband ¹³C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which experiment shows which protons are coupled to each other?",
+"hi": "कौन सा experiment दिखाता है कि कौन से protons आपस में coupled हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "COSY.",
+"hi": "COSY।"
+}
+],
+"why_not": {
+"en": "A: C–H. B: C type. D: through space.",
+"hi": "A: C–H। B: C type। D: space से।"
+},
+"options": [
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "DEPT",
+"hi": "DEPT"
+},
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "NOESY",
+"hi": "NOESY"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HMBC is particularly useful because it shows:",
+"hi": "HMBC खास तौर पर उपयोगी क्यों है? यह दिखाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2–3 bond C–H links, across quaternary carbons.",
+"hi": "2–3 bond C–H links, quaternary carbons के पार।"
+}
+],
+"why_not": {
+"en": "B: no. C: NOESY. D: INADEQUATE.",
+"hi": "B: नहीं। C: NOESY। D: INADEQUATE।"
+},
+"options": [
+{
+"en": "long-range C–H correlations",
+"hi": "long-range C–H correlations"
+},
+{
+"en": "only CH₃ groups",
+"hi": "only CH₃ groups"
+},
+{
+"en": "H–H distances",
+"hi": "H–H distances"
+},
+{
+"en": "¹³C–¹³C couplings",
+"hi": "¹³C–¹³C couplings"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NOESY cross peaks arise between protons that are:",
+"hi": "NOESY cross peaks किन protons के बीच आते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Close in space (< 5 Å).",
+"hi": "Space में पास (< 5 Å)।"
+}
+],
+"why_not": {
+"en": "A: COSY. C: no. D: no.",
+"hi": "A: COSY। C: नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "three bonds apart only",
+"hi": "three bonds apart only"
+},
+{
+"en": "close in space",
+"hi": "close in space"
+},
+{
+"en": "on the same carbon only",
+"hi": "on the same carbon only"
+},
+{
+"en": "exchanging with D₂O",
+"hi": "exchanging with D₂O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A quaternary carbon gives no peak in:",
+"hi": "Quaternary carbon किसमें peak नहीं देता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "HSQC (no attached H).",
+"hi": "HSQC (जुड़ा H नहीं)।"
+}
+],
+"why_not": {
+"en": "A, B, C: show quaternary C.",
+"hi": "A, B, C: quaternary C दिखाते हैं।"
+},
+"options": [
+{
+"en": "the broadband ¹³C",
+"hi": "the broadband ¹³C"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "the ¹³C APT",
+"hi": "the ¹³C APT"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To link an OCH₃ singlet to a particular ester C=O, use:",
+"hi": "OCH₃ singlet को किसी खास ester C=O से जोड़ने के लिए लीजिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "HMBC (³J from OCH₃ H to C=O).",
+"hi": "HMBC (OCH₃ H से C=O तक ³J)।"
+}
+],
+"why_not": {
+"en": "A: no H–H coupling. B: no links. D: one bond only.",
+"hi": "A: H–H coupling नहीं। B: links नहीं। D: सिर्फ़ one bond।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "DEPT-135",
+"hi": "DEPT-135"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For larger molecules one-dimensional spectra overlap and coupling patterns become too complex to read. Two-dimensional (2D) NMR spreads the information over two frequency axes; each off-diagonal spot (cross-peak) directly shows a relationship between two nuclei.",
+"hi": "बड़े molecules के लिए one-dimensional spectra overlap करते हैं और coupling patterns पढ़ने के लिए बहुत complex हो जाते हैं। Two-dimensional (2D) NMR information को दो frequency axes पर फैलाता है; हर off-diagonal spot (cross-peak) सीधे दो nuclei के बीच संबंध दिखाता है।"
+},
+{
+"en": "A typical sequence for a new natural product is: HSQC to pair every H with its C; COSY to build spin systems; HMBC to connect them through atoms that carry no H; NOESY to fix the 3D arrangement. With these, structures of molecules with 30–50 carbons can be solved from a few milligrams.",
+"hi": "नए natural product के लिए typical sequence है: हर H को उसके C से जोड़ने के लिए HSQC; spin systems बनाने के लिए COSY; बिना H वाले atoms से उन्हें जोड़ने के लिए HMBC; 3D arrangement तय करने के लिए NOESY। इनसे 30–50 carbons वाले molecules के structures कुछ milligrams से हल हो सकते हैं।"
+}
+],
+"fig": "f06_2d_nmr",
+"key": null,
+"figs": [
+"f06_2d_nmr"
+]
+}
+]
+},
+"SPC-05-08": {
+"examples": [
+{
+"q": {
+"en": "Small singlets at 7.26 and 1.56 in CDCl₃. What are they?",
+"hi": "CDCl₃ में 7.26 और 1.56 पर छोटे singlets। ये क्या हैं?"
+},
+"steps": [
+{
+"en": "7.26: residual CHCl₃.",
+"hi": "7.26: बचा CHCl₃।"
+},
+{
+"en": "1.56: water in CDCl₃.",
+"hi": "1.56: CDCl₃ में पानी।"
+},
+{
+"en": "Not sample peaks.",
+"hi": "Sample के peaks नहीं।"
+}
+],
+"a": {
+"en": "Solvent and water.",
+"hi": "Solvent और पानी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "DBE comes out as 2.5. What went wrong?",
+"hi": "DBE 2.5 आता है। क्या गलत हुआ?"
+},
+"steps": [
+{
+"en": "DBE must be a whole number.",
+"hi": "DBE पूरी संख्या होनी चाहिए।"
+},
+{
+"en": "An odd H count with no N, or a missed N/halogen.",
+"hi": "बिना N के odd H गिनती, या छूटा N/halogen।"
+},
+{
+"en": "Re-check the formula.",
+"hi": "Formula फिर जाँचिए।"
+}
+],
+"a": {
+"en": "Wrong formula.",
+"hi": "गलत formula।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A proposed structure predicts 5 ¹³C signals; 4 are seen. What next?",
+"hi": "प्रस्तावित structure 5 ¹³C signals बताता है; 4 दिखते हैं। आगे क्या?"
+},
+"steps": [
+{
+"en": "Look for symmetry you missed.",
+"hi": "छूटी symmetry देखिए।"
+},
+{
+"en": "Or overlapping or weak quaternary peaks.",
+"hi": "या overlapping या कमज़ोर quaternary peaks।"
+},
+{
+"en": "If neither explains it, revise the structure.",
+"hi": "अगर कोई न समझाए, structure बदलिए।"
+}
+],
+"a": {
+"en": "Re-check, then revise.",
+"hi": "फिर जाँचिए, फिर बदलिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H spectrum in CDCl₃ shows a small singlet at 7.26 and another at 1.56. These are most likely:",
+"hi": "CDCl₃ में ¹H spectrum 7.26 पर छोटा singlet और 1.56 पर दूसरा दिखाता है। ये सबसे likely हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Standard solvent impurities in CDCl₃: CHCl₃ 7.26, H₂O ≈ 1.56.",
+"hi": "CDCl₃ में standard solvent impurities: CHCl₃ 7.26, H₂O ≈ 1.56।"
+}
+],
+"why_not": {
+"en": "Assigning them to the compound would give wrong H counts.",
+"hi": "इन्हें compound का मानने से गलत H counts मिलेंगे।"
+},
+"options": [
+{
+"en": "an aromatic H and a CH₃ of the compound",
+"hi": "Compound का aromatic H और CH₃"
+},
+{
+"en": "residual CHCl₃ and water",
+"hi": "Residual CHCl₃ और water"
+},
+{
+"en": "TMS and an alkyne",
+"hi": "TMS और alkyne"
+},
+{
+"en": "an aldehyde and an alcohol",
+"hi": "Aldehyde और alcohol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An alcohol C₅H₁₂O gives no M⁺• in EI but a strong peak at m/z 70. The best way to confirm M is:",
+"hi": "Alcohol C₅H₁₂O, EI में M⁺• नहीं पर m/z 70 पर strong peak देता है। M confirm करने का सबसे अच्छा तरीका है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "70 = M − 18 (loss of water, typical of alcohols). Soft ionisation gives [M+H]⁺ = 89, confirming M = 88.",
+"hi": "70 = M − 18 (water का loss, alcohols में typical)। Soft ionisation [M+H]⁺ = 89 देता है, M = 88 confirm करता है।"
+}
+],
+"why_not": {
+"en": "A is wrong; B gives no mass; D increases fragmentation.",
+"hi": "A गलत; B mass नहीं देता; D fragmentation बढ़ाता है।"
+},
+"options": [
+{
+"en": "assume M = 70",
+"hi": "M = 70 मान लेना"
+},
+{
+"en": "run the IR",
+"hi": "IR चलाना"
+},
+{
+"en": "record a CI or ESI spectrum to see [M+H]⁺ at 89",
+"hi": "89 पर [M+H]⁺ देखने के लिए CI या ESI spectrum record करना"
+},
+{
+"en": "use a stronger EI energy",
+"hi": "ज़्यादा EI energy use करना"
+}
+]
+},
+{
+"type": "descriptive",
+"stem": {
+"en": "C₅H₁₀O₂ (an ester) shows δH 4.99 (1H, septet), 2.02 (3H, s), 1.22 (6H, d). Give the structure and explain how you would exclude ethyl propanoate and methyl butanoate.",
+"hi": "C₅H₁₀O₂ (एक ester) में δH 4.99 (1H, septet), 2.02 (3H, s), 1.22 (6H, d) है। Structure दीजिए और समझाइए कि ethyl propanoate और methyl butanoate को कैसे बाहर करेंगे।"
+},
+"answer": "Isopropyl acetate, CH₃CO₂CH(CH₃)₂: isopropyl (6H d + 1H septet) with the CH on O at 4.99; CH₃CO singlet at 2.02. Ethyl propanoate would show OCH₂ quartet (4.1), CH₂CO quartet (2.3) and two triplets; methyl butanoate an OCH₃ singlet at 3.67 and a propyl chain (t, sextet, t).",
+"steps": [
+{
+"en": "Recognise the isopropyl pattern and the acetyl singlet.",
+"hi": "Isopropyl pattern और acetyl singlet पहचानिए।"
+},
+{
+"en": "Predict and compare the spectra of each isomer.",
+"hi": "हर isomer के spectra predict करके compare कीजिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A student calculates DBE = 2.5 for an unknown. What is the most likely explanation?",
+"hi": "एक student किसी unknown का DBE = 2.5 calculate करता है। सबसे likely explanation क्या है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "For a neutral, closed-shell molecule DBE must be an integer; a half-integer signals an error in H, X or N, or a fragment ion formula.",
+"hi": "Neutral, closed-shell molecule के लिए DBE integer होना चाहिए; half-integer H, X या N में error, या fragment ion formula बताता है।"
+}
+],
+"why_not": {
+"en": "A and C are meaningless; B: stable unknowns are almost never radicals.",
+"hi": "A और C का कोई मतलब नहीं; B: stable unknowns लगभग कभी radicals नहीं होते।"
+},
+"options": [
+{
+"en": "The molecule has a half double bond",
+"hi": "Molecule में आधा double bond है"
+},
+{
+"en": "The molecule is a radical",
+"hi": "Molecule radical है"
+},
+{
+"en": "It is a resonance hybrid",
+"hi": "यह resonance hybrid है"
+},
+{
+"en": "The proposed formula is wrong (e.g. the N or H count) or an ion's formula was used",
+"hi": "Proposed formula गलत है (जैसे N या H count) या ion का formula use हुआ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A small singlet at 7.26 in a CDCl₃ spectrum is usually due to:",
+"hi": "CDCl₃ spectrum में 7.26 पर छोटा singlet आमतौर पर किससे है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Residual CHCl₃.",
+"hi": "बचा CHCl₃।"
+}
+],
+"why_not": {
+"en": "A: possible but check. C: 0. D: 1.56.",
+"hi": "A: संभव पर जाँचिए। C: 0। D: 1.56।"
+},
+"options": [
+{
+"en": "an aromatic proton of the sample",
+"hi": "an aromatic proton of the sample"
+},
+{
+"en": "residual CHCl₃",
+"hi": "residual CHCl₃"
+},
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "water",
+"hi": "water"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A calculated DBE of 1.5 shows that:",
+"hi": "निकाला गया DBE 1.5 दिखाता है कि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The molecular formula is wrong.",
+"hi": "Molecular formula गलत है।"
+}
+],
+"why_not": {
+"en": "A, B, C: DBE must be an integer for a neutral molecule.",
+"hi": "A, B, C: neutral molecule के लिए DBE पूर्णांक होना चाहिए।"
+},
+"options": [
+{
+"en": "there is one ring and half a double bond",
+"hi": "there is one ring and half a double bond"
+},
+{
+"en": "the compound is a radical",
+"hi": "the compound is a radical"
+},
+{
+"en": "there is a triple bond",
+"hi": "there is a triple bond"
+},
+{
+"en": "the formula is wrong",
+"hi": "the formula is wrong"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An alcohol shows no M⁺• in EI. The best way to find M is:",
+"hi": "Alcohol, EI में M⁺• नहीं दिखाता। M पाने का सबसे अच्छा तरीका:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Soft ionisation (CI or ESI).",
+"hi": "Soft ionisation (CI या ESI)।"
+}
+],
+"why_not": {
+"en": "B: still fragments. C, D: no mass.",
+"hi": "B: फिर भी fragments। C, D: mass नहीं।"
+},
+"options": [
+{
+"en": "CI or ESI",
+"hi": "CI or ESI"
+},
+{
+"en": "a longer EI scan",
+"hi": "a longer EI scan"
+},
+{
+"en": "IR",
+"hi": "IR"
+},
+{
+"en": "DEPT",
+"hi": "DEPT"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A proposed structure should be accepted only when it:",
+"hi": "प्रस्तावित structure तभी स्वीकारें जब यह:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Explains every peak in every spectrum.",
+"hi": "हर spectrum का हर peak समझाए।"
+}
+],
+"why_not": {
+"en": "A, B, D: partial checks.",
+"hi": "A, B, D: आंशिक जाँच।"
+},
+"options": [
+{
+"en": "fits the IR only",
+"hi": "fits the IR only"
+},
+{
+"en": "has the right DBE only",
+"hi": "has the right DBE only"
+},
+{
+"en": "explains all the data",
+"hi": "explains all the data"
+},
+{
+"en": "matches the ¹H integrals only",
+"hi": "matches the ¹H integrals only"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Most wrong answers come from a few repeated mistakes. Check for each of these before you commit to a structure.",
+"hi": "ज़्यादातर गलत answers कुछ बार-बार होने वाली गलतियों से आते हैं। Structure तय करने से पहले इनमें से हर एक check कीजिए।"
+}
+],
+"fig": null,
+"key": null
+}
+]
+},
+"SPC-05-09": {
+"examples": [
+{
+"q": {
+"en": "Vinyl H with J = 15.6 Hz: E or Z?",
+"hi": "J = 15.6 Hz वाले vinyl H: E या Z?"
+},
+"steps": [
+{
+"en": "trans ³J: 12–18 Hz.",
+"hi": "trans ³J: 12–18 Hz।"
+},
+{
+"en": "cis: 6–12 Hz.",
+"hi": "cis: 6–12 Hz।"
+},
+{
+"en": "15.6: trans, so E for a 1,2-disubstituted alkene.",
+"hi": "15.6: trans, इसलिए 1,2-disubstituted alkene के लिए E।"
+}
+],
+"a": {
+"en": "E.",
+"hi": "E।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does IR 965 cm⁻¹ add?",
+"hi": "IR 965 cm⁻¹ क्या जोड़ता है?"
+},
+"steps": [
+{
+"en": "Strong out-of-plane C–H bend.",
+"hi": "मज़बूत out-of-plane C–H bend।"
+},
+{
+"en": "Characteristic of trans-CH=CH.",
+"hi": "trans-CH=CH का विशिष्ट।"
+},
+{
+"en": "Confirms the J result.",
+"hi": "J के परिणाम की पुष्टि।"
+}
+],
+"a": {
+"en": "trans confirmed.",
+"hi": "trans पुष्ट।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethyl but-2-enoate shows CH₃ at 1.88 (dd). Why dd?",
+"hi": "Ethyl but-2-enoate में CH₃, 1.88 (dd) पर। dd क्यों?"
+},
+"steps": [
+{
+"en": "³J to Hβ (≈ 6.9 Hz).",
+"hi": "Hβ से ³J (≈ 6.9 Hz)।"
+},
+{
+"en": "⁴J allylic to Hα (≈ 1.7 Hz).",
+"hi": "Hα से ⁴J allylic (≈ 1.7 Hz)।"
+},
+{
+"en": "Doublet of doublets.",
+"hi": "Doublet of doublets।"
+}
+],
+"a": {
+"en": "³J + allylic ⁴J.",
+"hi": "³J + allylic ⁴J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the ester C=O of ethyl but-2-enoate at 1722 rather than 1740?",
+"hi": "Ethyl but-2-enoate का ester C=O, 1740 के बजाय 1722 पर क्यों?"
+},
+"steps": [
+{
+"en": "C=C conjugated with C=O.",
+"hi": "C=C, C=O के साथ conjugated।"
+},
+{
+"en": "Lower C=O bond order.",
+"hi": "कम C=O bond order।"
+},
+{
+"en": "~20 cm⁻¹ lower.",
+"hi": "~20 cm⁻¹ कम।"
+}
+],
+"a": {
+"en": "Conjugation.",
+"hi": "Conjugation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Predict λmax for ethyl (E)-but-2-enoate (Nielsen).",
+"hi": "Ethyl (E)-but-2-enoate का λmax अनुमान (Nielsen)।"
+},
+"steps": [
+{
+"en": "Base for an α,β-unsaturated ester with β-alkyl: 208.",
+"hi": "β-alkyl वाले α,β-unsaturated ester का base: 208।"
+},
+{
+"en": "No further substituents.",
+"hi": "और substituents नहीं।"
+},
+{
+"en": "≈ 208 nm (obs. ≈ 207).",
+"hi": "≈ 208 nm (देखा ≈ 207)।"
+}
+],
+"a": {
+"en": "≈ 208 nm",
+"hi": "≈ 208 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Cβ (δC 145) downfield of Cα (δC 123)?",
+"hi": "Cβ (δC 145), Cα (δC 123) से downfield क्यों?"
+},
+"steps": [
+{
+"en": "Resonance with C=O puts δ+ on Cβ.",
+"hi": "C=O के साथ resonance, Cβ पर δ+ रखता है।"
+},
+{
+"en": "Cα gains relative density.",
+"hi": "Cα को सापेक्ष density मिलती है।"
+},
+{
+"en": "Typical of enones and enoates.",
+"hi": "Enones और enoates में आम।"
+}
+],
+"a": {
+"en": "δ+ at Cβ.",
+"hi": "Cβ पर δ+।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Two vinyl protons couple with J = 15.6 Hz. The double bond is:",
+"hi": "दो vinyl protons, J = 15.6 Hz से couple करते हैं। Double bond है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "12–18 Hz → trans.",
+"hi": "12–18 Hz → trans।"
+}
+],
+"why_not": {
+"en": "A: 6–12; C: geminal 0–3; D: ortho 7–9.",
+"hi": "A: 6–12; C: geminal 0–3; D: ortho 7–9।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "terminal (=CH₂)",
+"hi": "terminal (=CH₂)"
+},
+{
+"en": "part of an aromatic ring",
+"hi": "part of an aromatic ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong IR band near 965 cm⁻¹ in an alkene indicates:",
+"hi": "Alkene में लगभग 965 cm⁻¹ पर मज़बूत IR band दर्शाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "trans-CH=CH out-of-plane bend.",
+"hi": "trans-CH=CH out-of-plane bend।"
+}
+],
+"why_not": {
+"en": "A: ≈ 1650; B: ≈ 690; C: 990 + 910.",
+"hi": "A: ≈ 1650; B: ≈ 690; C: 990 + 910।"
+},
+"options": [
+{
+"en": "a C=C stretch",
+"hi": "a C=C stretch"
+},
+{
+"en": "a cis-disubstituted C=C",
+"hi": "a cis-disubstituted C=C"
+},
+{
+"en": "a terminal vinyl group only",
+"hi": "a terminal vinyl group only"
+},
+{
+"en": "a trans-disubstituted C=C",
+"hi": "a trans-disubstituted C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ester C=O of ethyl but-2-enoate absorbs at 1722 cm⁻¹, lower than ethyl butanoate (≈ 1740), because:",
+"hi": "Ethyl but-2-enoate का ester C=O, 1722 cm⁻¹ पर absorb करता है, ethyl butanoate (≈ 1740) से नीचे, क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Conjugation lowers the C=O bond order.",
+"hi": "Conjugation, C=O bond order घटाता है।"
+}
+],
+"why_not": {
+"en": "A: no OH; B: it is conjugated; D: mass is not the cause.",
+"hi": "A: OH नहीं; B: यह conjugated है; D: mass कारण नहीं।"
+},
+"options": [
+{
+"en": "the ester is hydrogen-bonded",
+"hi": "the ester is hydrogen-bonded"
+},
+{
+"en": "the C=C is not conjugated",
+"hi": "the C=C is not conjugated"
+},
+{
+"en": "conjugation with C=C lowers the C=O bond order",
+"hi": "conjugation with C=C lowers the C=O bond order"
+},
+{
+"en": "the molecule is lighter",
+"hi": "the molecule is lighter"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Use Nielsen's rules to predict λmax (nm) for ethyl (E)-but-2-enoate.",
+"hi": "Nielsen's rules से ethyl (E)-but-2-enoate का λmax (nm) बताइए।"
+},
+"answer": "208",
+"steps": [
+{
+"en": "β-monosubstituted: 208.",
+"hi": "β-monosubstituted: 208।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In ethyl but-2-enoate the β-carbon (δ 145) is more deshielded than the α-carbon (δ 123).\nReason (R): Resonance with the C=O group places partial positive charge on the β-carbon.",
+"hi": "Assertion (A): Ethyl but-2-enoate में β-carbon (δ 145), α-carbon (δ 123) से अधिक deshielded है।\nReason (R): C=O group के साथ resonance, β-carbon पर आंशिक positive charge रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Vinyl protons coupling with J = 7 Hz in a 1,2-disubstituted alkene are:",
+"hi": "1,2-disubstituted alkene में J = 7 Hz से coupling वाले vinyl protons हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "cis (6–12 Hz).",
+"hi": "cis (6–12 Hz)।"
+}
+],
+"why_not": {
+"en": "A: 12–18. C: 0–3. D: 0–3.",
+"hi": "A: 12–18। C: 0–3। D: 0–3।"
+},
+"options": [
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "geminal",
+"hi": "geminal"
+},
+{
+"en": "allylic",
+"hi": "allylic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In ethyl but-2-enoate, Cβ is downfield of Cα because:",
+"hi": "Ethyl but-2-enoate में Cβ, Cα से downfield क्यों है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Conjugation puts δ+ on Cβ.",
+"hi": "Conjugation, Cβ पर δ+ रखता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "Cβ carries the ester",
+"hi": "Cβ carries the ester"
+},
+{
+"en": "Cα is sp³",
+"hi": "Cα is sp³"
+},
+{
+"en": "of the heavy-atom effect",
+"hi": "of the heavy-atom effect"
+},
+{
+"en": "conjugation places δ+ on Cβ",
+"hi": "conjugation places δ+ on Cβ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The CH₃ of ethyl (E)-but-2-enoate appears as a dd because it couples to:",
+"hi": "Ethyl (E)-but-2-enoate का CH₃, dd क्यों दिखता है? यह couple करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Hβ (³J) and Hα (allylic ⁴J).",
+"hi": "Hβ (³J) और Hα (allylic ⁴J)।"
+}
+],
+"why_not": {
+"en": "B: too far. C, D: no.",
+"hi": "B: बहुत दूर। C, D: नहीं।"
+},
+"options": [
+{
+"en": "Hβ and Hα",
+"hi": "Hβ and Hα"
+},
+{
+"en": "the OCH₂ only",
+"hi": "the OCH₂ only"
+},
+{
+"en": "two CH₃ groups",
+"hi": "two CH₃ groups"
+},
+{
+"en": "deuterium",
+"hi": "deuterium"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Problem 4. A fragrant liquid, C₆H₁₀O₂, gives the data below; its UV spectrum in ethanol shows λmax ≈ 210 nm (ε ≈ 14 000). Identify it.",
+"hi": "समस्या 4. एक सुगंधित द्रव, C₆H₁₀O₂, नीचे का data देता है; ethanol में इसका UV spectrum λmax ≈ 210 nm (ε ≈ 14 000) दिखाता है। पहचानिए।"
+},
+{
+"en": "DBE = 6 − 5 + 1 = 2. The ¹³C spectrum shows a carbonyl at 167 (an ester or acid; no broad OH in IR or ¹H, so an ester) and two sp² CH carbons at 145 and 123, accounting for both DBE: one C=O and one C=C, and no ring. The C=O stretch at 1722 cm⁻¹ is lower than for a saturated ester (about 1740), and the strong UV band shows conjugation, so the C=C is attached to the C=O. The quartet at 4.18 (2H) and triplet at 1.28 (3H), with ¹³C 60, form an ethyl group on oxygen. The two vinyl protons couple to each other with J = 15.6 Hz, so the double bond is trans, confirmed by the strong out-of-plane bend at 968 cm⁻¹. The remaining CH₃ (1.88, dd) couples to the vinyl H at 6.97 (J = 6.9 Hz) and weakly, through four bonds, to the one at 5.84 (J = 1.7 Hz), so it sits on the β-carbon. The β-carbon is the more deshielded alkene carbon (145) because resonance with C=O places positive charge there.",
+"hi": "DBE = 6 − 5 + 1 = 2। ¹³C spectrum, 167 पर carbonyl (ester या acid; IR या ¹H में चौड़ा OH नहीं, इसलिए ester) और 145 और 123 पर दो sp² CH carbons दिखाता है, जो दोनों DBE बताते हैं: एक C=O और एक C=C, और कोई ring नहीं। 1722 cm⁻¹ पर C=O stretch, saturated ester (लगभग 1740) से नीचा है, और मज़बूत UV band, conjugation दिखाता है, इसलिए C=C, C=O से जुड़ा है। 4.18 पर quartet (2H) और 1.28 पर triplet (3H), ¹³C 60 के साथ, oxygen पर ethyl group बनाते हैं। दो vinyl protons आपस में J = 15.6 Hz से couple करते हैं, इसलिए double bond trans है, जिसकी पुष्टि 968 cm⁻¹ पर मज़बूत out-of-plane bend से होती है। बचा CH₃ (1.88, dd), 6.97 पर vinyl H से (J = 6.9 Hz) और कमज़ोर रूप से, चार bonds से, 5.84 वाले से (J = 1.7 Hz) couple करता है, इसलिए यह β-carbon पर है। β-carbon अधिक deshielded alkene carbon (145) है क्योंकि C=O के साथ resonance वहाँ positive charge रखता है।"
+},
+{
+"en": "The mass spectrum agrees: loss of the ethoxy radical (45) gives the conjugated acylium ion CH₃CH=CHC≡O⁺ at m/z 69 (base peak), loss of ethene from the ethyl ester gives m/z 86, and m/z 41 is the C₃H₅⁺ ion formed when the acylium ion loses CO. Nielsen's rules predict 208 nm for a β-monosubstituted unsaturated ester, close to the observed 210 nm. The compound is ethyl (E)-but-2-enoate (ethyl crotonate).",
+"hi": "Mass spectrum भी सहमत है: ethoxy radical (45) के खोने से m/z 69 (base peak) पर conjugated acylium ion CH₃CH=CHC≡O⁺ मिलता है, ethyl ester से ethene खोने पर m/z 86 मिलता है, और m/z 41, acylium ion के CO खोने पर बना C₃H₅⁺ ion है। Nielsen's rules, β-monosubstituted unsaturated ester के लिए 208 nm बताते हैं, देखे गए 210 nm के पास। Compound, ethyl (E)-but-2-enoate (ethyl crotonate) है।"
+}
+],
+"fig": "k02_problem4",
+"key": {
+"en": "Conjugation shows in every technique: lower C=O wavenumber (≈ 1720), a strong UV band, a deshielded β-carbon (≈ 145) and an acylium ion that keeps the C=C. Alkene geometry: ³J(trans) 12–18 Hz plus IR ≈ 965 cm⁻¹.",
+"hi": "Conjugation हर technique में दिखता है: कम C=O wavenumber (≈ 1720), मज़बूत UV band, deshielded β-carbon (≈ 145) और C=C रखने वाला acylium ion। Alkene geometry: ³J(trans) 12–18 Hz और IR ≈ 965 cm⁻¹।"
+},
+"figs": [
+"k02_problem4",
+"k03_answer4"
+]
+}
+]
+},
+"SPC-05-10": {
+"examples": [
+{
+"q": {
+"en": "C₈H₇ClO: 154/156 (3 : 1); IR 1685; δH 7.9 (d, 2H), 7.4 (d, 2H), 2.6 (s, 3H). Structure?",
+"hi": "C₈H₇ClO: 154/156 (3 : 1); IR 1685; δH 7.9 (d, 2H), 7.4 (d, 2H), 2.6 (s, 3H)। Structure?"
+},
+"steps": [
+{
+"en": "One Cl; aryl ketone C=O (1685).",
+"hi": "एक Cl; aryl ketone C=O (1685)।"
+},
+{
+"en": "Two 2H doublets: para ring; CH₃CO at 2.6.",
+"hi": "दो 2H doublets: para ring; 2.6 पर CH₃CO।"
+},
+{
+"en": "4-ClC₆H₄COCH₃.",
+"hi": "4-ClC₆H₄COCH₃।"
+}
+],
+"a": {
+"en": "4′-Chloroacetophenone.",
+"hi": "4′-Chloroacetophenone।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a para-disubstituted ring give only four aromatic ¹³C signals?",
+"hi": "Para-disubstituted ring सिर्फ़ चार aromatic ¹³C signals क्यों देती है?"
+},
+"steps": [
+{
+"en": "A mirror plane through C1 and C4.",
+"hi": "C1 और C4 से होकर mirror plane।"
+},
+{
+"en": "C2 = C6, C3 = C5.",
+"hi": "C2 = C6, C3 = C5।"
+},
+{
+"en": "C1, C2/6, C3/5, C4.",
+"hi": "C1, C2/6, C3/5, C4।"
+}
+],
+"a": {
+"en": "Symmetry.",
+"hi": "Symmetry।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Scott's rules: λmax for 4′-chloroacetophenone?",
+"hi": "Scott's rules: 4′-chloroacetophenone का λmax?"
+},
+"steps": [
+{
+"en": "ArCOR base: 246 nm.",
+"hi": "ArCOR base: 246 nm।"
+},
+{
+"en": "p-Cl: +10.",
+"hi": "p-Cl: +10।"
+},
+{
+"en": "≈ 256 nm.",
+"hi": "≈ 256 nm।"
+}
+],
+"a": {
+"en": "≈ 256 nm",
+"hi": "≈ 256 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Tell pentan-2-one from pentan-3-one by ¹³C.",
+"hi": "¹³C से pentan-2-one को pentan-3-one से अलग कीजिए।"
+},
+"steps": [
+{
+"en": "Pentan-3-one is symmetric: 3 signals.",
+"hi": "Pentan-3-one symmetric: 3 signals।"
+},
+{
+"en": "Pentan-2-one: 5 signals.",
+"hi": "Pentan-2-one: 5 signals।"
+},
+{
+"en": "Counting signals decides.",
+"hi": "Signals गिनना तय करता है।"
+}
+],
+"a": {
+"en": "3 vs 5.",
+"hi": "3 बनाम 5।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which C₅H₁₀O ketone gives a 6H doublet and 1H septet?",
+"hi": "कौन सा C₅H₁₀O ketone, 6H doublet और 1H septet देता है?"
+},
+"steps": [
+{
+"en": "Isopropyl group.",
+"hi": "Isopropyl group।"
+},
+{
+"en": "Plus CH₃CO singlet (3H).",
+"hi": "साथ में CH₃CO singlet (3H)।"
+},
+{
+"en": "3-Methylbutan-2-one.",
+"hi": "3-Methylbutan-2-one।"
+}
+],
+"a": {
+"en": "3-Methylbutan-2-one.",
+"hi": "3-Methylbutan-2-one।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which C₅H₁₀O ketone gives a McLafferty ion at m/z 58?",
+"hi": "कौन सा C₅H₁₀O ketone, m/z 58 पर McLafferty ion देता है?"
+},
+"steps": [
+{
+"en": "Needs a γ-H on a chain.",
+"hi": "Chain पर γ-H चाहिए।"
+},
+{
+"en": "Pentan-2-one: CH₃CO–CH₂CH₂CH₃ loses C₂H₄.",
+"hi": "Pentan-2-one: CH₃CO–CH₂CH₂CH₃, C₂H₄ खोता है।"
+},
+{
+"en": "86 − 28 = 58.",
+"hi": "86 − 28 = 58।"
+}
+],
+"a": {
+"en": "Pentan-2-one.",
+"hi": "Pentan-2-one।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "An aryl ketone shows two 2H aromatic 'doublets' and four aromatic ¹³C signals. The ring is:",
+"hi": "एक aryl ketone, दो 2H aromatic 'doublets' और चार aromatic ¹³C signals दिखाता है। Ring है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Mirror symmetry: para-disubstituted.",
+"hi": "Mirror symmetry: para-disubstituted।"
+}
+],
+"why_not": {
+"en": "A: 5H, 3 signals; C, D: four separate 1H signals, 6 ring C.",
+"hi": "A: 5H, 3 signals; C, D: चार अलग 1H signals, 6 ring C।"
+},
+"options": [
+{
+"en": "monosubstituted",
+"hi": "monosubstituted"
+},
+{
+"en": "para-disubstituted",
+"hi": "para-disubstituted"
+},
+{
+"en": "ortho-disubstituted",
+"hi": "ortho-disubstituted"
+},
+{
+"en": "meta-disubstituted",
+"hi": "meta-disubstituted"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Predict λmax (nm) for 4′-chloroacetophenone by Scott's rules.",
+"hi": "Scott's rules से 4′-chloroacetophenone का λmax (nm) बताइए।"
+},
+"answer": "256",
+"steps": [
+{
+"en": "246 + 10 = 256.",
+"hi": "246 + 10 = 256।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Molecular ions at m/z 154 and 156 in a 3 : 1 ratio indicate:",
+"hi": "3 : 1 अनुपात में m/z 154 और 156 पर molecular ions दर्शाते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "³⁵Cl : ³⁷Cl ≈ 3 : 1 → one Cl.",
+"hi": "³⁵Cl : ³⁷Cl ≈ 3 : 1 → एक Cl।"
+}
+],
+"why_not": {
+"en": "B: 1 : 1; C: 9 : 6 : 1 with M + 4; D: M + 2 ≈ 4%.",
+"hi": "B: 1 : 1; C: M + 4 के साथ 9 : 6 : 1; D: M + 2 ≈ 4%।"
+},
+"options": [
+{
+"en": "one chlorine",
+"hi": "one chlorine"
+},
+{
+"en": "one bromine",
+"hi": "one bromine"
+},
+{
+"en": "two chlorines",
+"hi": "two chlorines"
+},
+{
+"en": "one sulfur",
+"hi": "one sulfur"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many signals does the ¹³C spectrum of pentan-3-one show?",
+"hi": "Pentan-3-one का ¹³C spectrum कितने signals दिखाता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Symmetric: C=O, CH₂ (×2), CH₃ (×2) = 3.",
+"hi": "Symmetric: C=O, CH₂ (×2), CH₃ (×2) = 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A C₅H₁₀O ketone shows ¹H δ 2.58 (sept, 1H), 2.13 (s, 3H), 1.10 (d, 6H). It is:",
+"hi": "एक C₅H₁₀O ketone, ¹H δ 2.58 (sept, 1H), 2.13 (s, 3H), 1.10 (d, 6H) दिखाता है। यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Septet + 6H doublet = isopropyl; CH₃CO singlet.",
+"hi": "Septet + 6H doublet = isopropyl; CH₃CO singlet।"
+}
+],
+"why_not": {
+"en": "A: t, s, sext, t; B: q + t; C: CHO near 9.8.",
+"hi": "A: t, s, sext, t; B: q + t; C: CHO लगभग 9.8।"
+},
+"options": [
+{
+"en": "pentan-2-one",
+"hi": "pentan-2-one"
+},
+{
+"en": "pentan-3-one",
+"hi": "pentan-3-one"
+},
+{
+"en": "pentanal",
+"hi": "pentanal"
+},
+{
+"en": "3-methylbutan-2-one",
+"hi": "3-methylbutan-2-one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which C₅H₁₀O ketone shows a McLafferty rearrangement ion at m/z 58?",
+"hi": "कौन-सा C₅H₁₀O ketone, m/z 58 पर McLafferty rearrangement ion दिखाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only pentan-2-one has a γ-H (on C-5).",
+"hi": "सिर्फ pentan-2-one में γ-H है (C-5 पर)।"
+}
+],
+"why_not": {
+"en": "A, B: no γ-hydrogen; D: only one qualifies.",
+"hi": "A, B: γ-hydrogen नहीं; D: सिर्फ एक योग्य।"
+},
+"options": [
+{
+"en": "pentan-3-one",
+"hi": "pentan-3-one"
+},
+{
+"en": "3-methylbutan-2-one",
+"hi": "3-methylbutan-2-one"
+},
+{
+"en": "pentan-2-one",
+"hi": "pentan-2-one"
+},
+{
+"en": "all three",
+"hi": "all three"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pentan-2-one shows how many ¹³C signals?",
+"hi": "Pentan-2-one कितने ¹³C signals दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No symmetry: 5.",
+"hi": "Symmetry नहीं: 5।"
+}
+],
+"why_not": {
+"en": "C: pentan-3-one. B, D: no.",
+"hi": "C: pentan-3-one। B, D: नहीं।"
+},
+"options": [
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Scott's rules predict λmax for 4′-chloroacetophenone (base 246, p-Cl +10) as:",
+"hi": "Scott's rules से 4′-chloroacetophenone (base 246, p-Cl +10) का λmax:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "246 + 10 = 256 nm.",
+"hi": "246 + 10 = 256 nm।"
+}
+],
+"why_not": {
+"en": "A: base only. C: subtracted. D: doubled.",
+"hi": "A: सिर्फ़ base। C: घटाया। D: दोगुना।"
+},
+"options": [
+{
+"en": "246 nm",
+"hi": "246 nm"
+},
+{
+"en": "256 nm",
+"hi": "256 nm"
+},
+{
+"en": "236 nm",
+"hi": "236 nm"
+},
+{
+"en": "266 nm",
+"hi": "266 nm"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Problem 5. A white solid, C₈H₇ClO, gives the data below; λmax (ethanol) is 254 nm (log ε 4.2). Identify it.",
+"hi": "समस्या 5. एक सफ़ेद ठोस, C₈H₇ClO, नीचे का data देता है; λmax (ethanol) 254 nm (log ε 4.2) है। पहचानिए।"
+},
+{
+"en": "DBE = 8 − 4 + 1 = 5: a benzene ring (4) plus one C=O. The molecular ion pair 154/156 in a 3 : 1 ratio shows one chlorine, and the base peak pair 139/141 (M − 15) keeps it, so a methyl group is lost and the chlorine stays on the ring. IR 1685 cm⁻¹ is a ketone conjugated with the ring, and ¹³C 197 confirms a ketone. The 3H singlet at 2.59 with ¹³C 27 is CH₃CO. The aromatic region has two 2H signals that look like doublets (an AA′XX′ pattern) and the ¹³C spectrum has only four aromatic signals, two of them CH: the ring is para-disubstituted, as the strong IR band at 830 cm⁻¹ also suggests. The Scott rules give 246 + 10 (p-Cl) = 256 nm, matching 254 nm. The compound is 4′-chloroacetophenone; m/z 111/113 is ClC₆H₄⁺, formed when ClC₆H₄C≡O⁺ loses CO.",
+"hi": "DBE = 8 − 4 + 1 = 5: benzene ring (4) और एक C=O। 3 : 1 अनुपात में molecular ion जोड़ा 154/156, एक chlorine दिखाता है, और base peak जोड़ा 139/141 (M − 15) उसे रखता है, इसलिए methyl group खोता है और chlorine, ring पर रहता है। IR 1685 cm⁻¹, ring से conjugated ketone है, और ¹³C 197, ketone की पुष्टि करता है। ¹³C 27 के साथ 2.59 पर 3H singlet, CH₃CO है। Aromatic region में doublets जैसे दिखने वाले दो 2H signals हैं (AA′XX′ pattern) और ¹³C spectrum में सिर्फ चार aromatic signals हैं, उनमें दो CH: ring para-disubstituted है, जैसा 830 cm⁻¹ पर मज़बूत IR band भी सुझाता है। Scott rules, 246 + 10 (p-Cl) = 256 nm देते हैं, 254 nm से मेल खाते हुए। Compound, 4′-chloroacetophenone है; m/z 111/113, ClC₆H₄⁺ है, जो ClC₆H₄C≡O⁺ के CO खोने से बनता है।"
+},
+{
+"en": "Many exam problems ask you to choose among isomers, and symmetry is usually the fastest route. The three C₅H₁₀O methyl and ethyl ketones show this well: pentan-3-one is symmetric and gives only three ¹³C signals and a simple quartet–triplet ¹H pattern; 3-methylbutan-2-one has an isopropyl group (a 1H septet and a 6H doublet) and four ¹³C signals; pentan-2-one has five ¹³C signals and a CH₃CO singlet. Mass spectra separate them too: only pentan-2-one has a γ-hydrogen and shows the McLafferty ion at m/z 58, and pentan-3-one gives C₂H₅CO⁺ (m/z 57) rather than CH₃CO⁺ (43) as its base peak.",
+"hi": "कई परीक्षा समस्याएँ isomers में से चुनने को कहती हैं, और symmetry आम तौर पर सबसे तेज़ रास्ता है। तीन C₅H₁₀O methyl और ethyl ketones यह अच्छी तरह दिखाते हैं: pentan-3-one symmetric है और सिर्फ तीन ¹³C signals और सरल quartet–triplet ¹H pattern देता है; 3-methylbutan-2-one में isopropyl group है (1H septet और 6H doublet) और चार ¹³C signals; pentan-2-one में पाँच ¹³C signals और CH₃CO singlet है। Mass spectra भी उन्हें अलग करते हैं: सिर्फ pentan-2-one में γ-hydrogen है और वह m/z 58 पर McLafferty ion दिखाता है, और pentan-3-one, base peak के रूप में CH₃CO⁺ (43) के बजाय C₂H₅CO⁺ (m/z 57) देता है।"
+}
+],
+"fig": "k04_problem5",
+"key": null,
+"figs": [
+"k04_problem5",
+"k05_answer5",
+"k06_ketones"
+]
+}
+]
+}
+}
+}
