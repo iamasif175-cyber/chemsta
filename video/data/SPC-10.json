@@ -1,0 +1,4501 @@
+{
+"chapter": "SPC-10",
+"topics": {
+"SPC-10-01": {
+"examples": [
+{
+"q": {
+"en": "Why is ³¹P an easy nucleus?",
+"hi": "³¹P आसान nucleus क्यों है?"
+},
+"steps": [
+{
+"en": "100% abundant, spin ½.",
+"hi": "100% abundant, spin ½।"
+},
+{
+"en": "Receptivity ≈ 390 × ¹³C.",
+"hi": "Receptivity ≈ 390 × ¹³C।"
+},
+{
+"en": "Sharp lines, wide shift range.",
+"hi": "तीखी lines, चौड़ी shift range।"
+}
+],
+"a": {
+"en": "Abundant, spin-½.",
+"hi": "Abundant, spin-½।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "³¹P frequency on a 400 MHz spectrometer?",
+"hi": "400 MHz spectrometer पर ³¹P frequency?"
+},
+"steps": [
+{
+"en": "Ξ(³¹P) = 40.48%.",
+"hi": "Ξ(³¹P) = 40.48%।"
+},
+{
+"en": "400 × 0.4048.",
+"hi": "400 × 0.4048।"
+},
+{
+"en": "≈ 161.9 MHz.",
+"hi": "≈ 161.9 MHz।"
+}
+],
+"a": {
+"en": "161.9 MHz",
+"hi": "161.9 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why run ³¹P{¹H} routinely?",
+"hi": "³¹P{¹H} routine रूप से क्यों?"
+},
+"steps": [
+{
+"en": "Removes P–H couplings.",
+"hi": "P–H couplings हटाता।"
+},
+{
+"en": "One line per P environment (unless P–P or P–X coupling).",
+"hi": "हर P environment की एक line (P–P या P–X coupling न हो तो)।"
+},
+{
+"en": "Counts phosphorus sites quickly.",
+"hi": "Phosphorus sites जल्दी गिनता।"
+}
+],
+"a": {
+"en": "Simple spectra.",
+"hi": "सरल spectra।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do PPh₃, Ph₃P=O and PCl₃ appear?",
+"hi": "PPh₃, Ph₃P=O और PCl₃ कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "PPh₃ ≈ −6.",
+"hi": "PPh₃ ≈ −6।"
+},
+{
+"en": "Ph₃P=O ≈ +29.",
+"hi": "Ph₃P=O ≈ +29।"
+},
+{
+"en": "PCl₃ ≈ +219.",
+"hi": "PCl₃ ≈ +219।"
+}
+],
+"a": {
+"en": "−6, +29, +219.",
+"hi": "−6, +29, +219।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What lies at the extremes of the ³¹P scale?",
+"hi": "³¹P scale के छोर पर क्या है?"
+},
+"steps": [
+{
+"en": "P₄ ≈ −490 (very shielded).",
+"hi": "P₄ ≈ −490 (बहुत shielded)।"
+},
+{
+"en": "Low-coordinate P (P=C, P=P) up to +600.",
+"hi": "Low-coordinate P (P=C, P=P) +600 तक।"
+},
+{
+"en": "Phosphinidene complexes beyond +1000.",
+"hi": "Phosphinidene complexes +1000 से आगे।"
+}
+],
+"a": {
+"en": "−490 to > +1000.",
+"hi": "−490 से > +1000।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 85% H₃PO₄ the reference?",
+"hi": "85% H₃PO₄ reference क्यों?"
+},
+"steps": [
+{
+"en": "Sharp, cheap, stable.",
+"hi": "तीखा, सस्ता, स्थिर।"
+},
+{
+"en": "Defined as δ 0.",
+"hi": "δ 0 के रूप में परिभाषित।"
+},
+{
+"en": "Used externally (capillary).",
+"hi": "External (capillary) इस्तेमाल।"
+}
+],
+"a": {
+"en": "δ 0, external.",
+"hi": "δ 0, external।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The primary chemical-shift reference for ³¹P NMR is:",
+"hi": "³¹P NMR का primary chemical-shift reference है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "External 85% H₃PO₄.",
+"hi": "External 85% H₃PO₄।"
+}
+],
+"why_not": {
+"en": "A: ¹H/¹³C; B, D: not references.",
+"hi": "A: ¹H/¹³C; B, D: references नहीं।"
+},
+"options": [
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "85% H₃PO₄ (external)",
+"hi": "85% H₃PO₄ (external)"
+},
+{
+"en": "P(OMe)₃",
+"hi": "P(OMe)₃"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "At what frequency (MHz, one decimal) does ³¹P resonate on a 600 MHz spectrometer? (ν(³¹P)/ν(¹H) = 0.4048)",
+"hi": "600 MHz spectrometer पर ³¹P किस frequency (MHz, एक दशमलव) पर resonate करता है? (ν(³¹P)/ν(¹H) = 0.4048)"
+},
+"answer": "242.9",
+"steps": [
+{
+"en": "0.4048 × 600 = 242.9 MHz.",
+"hi": "0.4048 × 600 = 242.9 MHz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ³¹P{¹H} singlet at δ ≈ −490 in CS₂ most likely belongs to:",
+"hi": "CS₂ में δ ≈ −490 पर ³¹P{¹H} singlet सबसे संभवतः है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "White phosphorus P₄, the most shielded phosphorus.",
+"hi": "White phosphorus P₄, सबसे shielded phosphorus।"
+}
+],
+"why_not": {
+"en": "B: +218; C: +29; D: −144, septet.",
+"hi": "B: +218; C: +29; D: −144, septet।"
+},
+"options": [
+{
+"en": "P₄",
+"hi": "P₄"
+},
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+},
+{
+"en": "Ph₃P=O",
+"hi": "Ph₃P=O"
+},
+{
+"en": "[PF₆]⁻",
+"hi": "[PF₆]⁻"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Routine ³¹P{¹H} spectra usually show one line for each chemically distinct phosphorus atom.\nReason (R): Phosphorus has two stable isotopes that give satellites.",
+"hi": "Assertion (A): सामान्य ³¹P{¹H} spectra आम तौर पर हर रासायनिक रूप से अलग phosphorus atom की एक line दिखाते हैं।\nReason (R): Phosphorus के दो स्थिर isotopes हैं जो satellites देते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (proton couplings removed; P–P, P–F or P–M couplings can still split); R false: ³¹P is the only isotope.",
+"hi": "A सही (proton couplings हटे; P–P, P–F या P–M couplings अब भी बाँट सकते हैं); R गलत: ³¹P एकमात्र isotope है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Triphenylphosphine oxide appears near:",
+"hi": "Triphenylphosphine oxide कहाँ आता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "δ ≈ +29.",
+"hi": "δ ≈ +29।"
+}
+],
+"why_not": {
+"en": "B: PPh₃. C: PCl₃. D: P₄.",
+"hi": "B: PPh₃। C: PCl₃। D: P₄।"
+},
+"options": [
+{
+"en": "+29",
+"hi": "+29"
+},
+{
+"en": "−6",
+"hi": "−6"
+},
+{
+"en": "+219",
+"hi": "+219"
+},
+{
+"en": "−490",
+"hi": "−490"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a 400 MHz spectrometer, ³¹P resonates near:",
+"hi": "400 MHz spectrometer पर ³¹P कहाँ resonate करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "400 × 0.4048 ≈ 162 MHz.",
+"hi": "400 × 0.4048 ≈ 162 MHz।"
+}
+],
+"why_not": {
+"en": "A: ¹³C. C: ¹⁹F. D: no.",
+"hi": "A: ¹³C। C: ¹⁹F। D: नहीं।"
+},
+"options": [
+{
+"en": "100 MHz",
+"hi": "100 MHz"
+},
+{
+"en": "162 MHz",
+"hi": "162 MHz"
+},
+{
+"en": "376 MHz",
+"hi": "376 MHz"
+},
+{
+"en": "40 MHz",
+"hi": "40 MHz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "³¹P is convenient for NMR because it is:",
+"hi": "³¹P, NMR के लिए सुविधाजनक क्यों है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "100% abundant and spin-½.",
+"hi": "100% abundant और spin-½।"
+}
+],
+"why_not": {
+"en": "A, D: no. B: no.",
+"hi": "A, D: नहीं। B: नहीं।"
+},
+"options": [
+{
+"en": "quadrupolar",
+"hi": "quadrupolar"
+},
+{
+"en": "1% abundant",
+"hi": "1% abundant"
+},
+{
+"en": "100% abundant and spin-½",
+"hi": "100% abundant and spin-½"
+},
+{
+"en": "spin 3/2",
+"hi": "spin 3/2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ³¹P{¹H} singlet at δ ≈ +219 is most likely:",
+"hi": "δ ≈ +219 पर ³¹P{¹H} singlet शायद है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCl₃.",
+"hi": "PCl₃।"
+}
+],
+"why_not": {
+"en": "A −6. B −490. C 0.",
+"hi": "A −6। B −490। C 0।"
+},
+"options": [
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "P₄",
+"hi": "P₄"
+},
+{
+"en": "H₃PO₄",
+"hi": "H₃PO₄"
+},
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "³¹P resonates at 40.48% of the ¹H frequency (162 MHz on a 400 MHz instrument). Its only isotope is magnetic, so no satellites from phosphorus isotopes complicate spectra and every phosphorus atom contributes to the signal. Spectra are normally recorded with broadband ¹H decoupling, written ³¹P{¹H}, which collapses the often large P–H couplings and gives one line per chemically distinct phosphorus atom (split only by couplings to other phosphorus atoms, fluorine, metals or other non-decoupled nuclei). The NOE from proton decoupling enhances ³¹P signals by up to a factor of 2.24, but unevenly, so routine integrals are only approximate (topic 10).",
+"hi": "³¹P, ¹H frequency के 40.48% पर resonate करता है (400 MHz instrument पर 162 MHz)। इसका एकमात्र isotope magnetic है, इसलिए phosphorus isotopes से कोई satellites spectra को जटिल नहीं करते और हर phosphorus atom signal में योगदान देता है। Spectra सामान्यतः broadband ¹H decoupling के साथ दर्ज होते हैं, जिसे ³¹P{¹H} लिखते हैं, जो अक्सर बड़े P–H couplings को समेटता है और हर रासायनिक रूप से अलग phosphorus atom की एक line देता है (सिर्फ दूसरे phosphorus atoms, fluorine, metals या दूसरे non-decoupled nuclei से couplings से बँटी)। Proton decoupling से NOE, ³¹P signals को 2.24 गुना तक बढ़ाता है, पर असमान रूप से, इसलिए सामान्य integrals सिर्फ लगभग होते हैं (topic 10)।"
+},
+{
+"en": "The reference is 85% aqueous H₃PO₄, δP = 0. It cannot be added to most samples, so it is used externally (a sealed capillary or a separate tube measured once) or replaced by the Ξ value 40.480742%. Shifts are positive to higher frequency (downfield). Note that some very old literature used the opposite sign convention, so values in papers from before the mid-1970s may need their sign reversed. A deuterated solvent is not needed for phosphorus itself, but a few drops are added for the lock. The shift range is enormous: from white phosphorus P₄ near δ −490 to −527 (depending on solvent) to complexes with metal–phosphorus multiple bonds beyond δ +1300. Most everyday compounds, however, lie between about −200 and +250 ppm.",
+"hi": "Reference 85% aqueous H₃PO₄ है, δP = 0। इसे अधिकांश samples में नहीं मिलाया जा सकता, इसलिए यह बाहरी रूप से (sealed capillary या एक बार मापी गई अलग tube) इस्तेमाल होता है या Ξ मान 40.480742% से बदला जाता है। Shifts ऊँची frequency (downfield) की ओर positive हैं। ध्यान दीजिए कि कुछ बहुत पुराने साहित्य में उलटा चिह्न था, इसलिए 1970 के दशक के मध्य से पहले के papers के मानों का चिह्न उलटना पड़ सकता है। Phosphorus के लिए deuterated solvent ज़रूरी नहीं, पर lock के लिए कुछ बूँदें मिलाई जाती हैं। Shift range विशाल है: white phosphorus P₄ के δ −490 से −527 (solvent पर निर्भर) से लेकर metal–phosphorus multiple bonds वाले complexes के δ +1300 से आगे तक। फिर भी अधिकांश रोज़मर्रा के compounds लगभग −200 और +250 ppm के बीच हैं।"
+},
+{
+"en": "The map is the first tool for interpreting an unknown ³¹P signal. Signals far upfield (below about −100) point to P–H compounds, phosphides or strained clusters; the region from −70 to +70 holds tertiary phosphines, phosphine oxides, phosphonium salts and many metal–phosphine complexes; phosphate esters cluster around 0; phosphites and phosphoramidites appear at +125 to +150; P–Cl compounds further downfield; and anything beyond +230 suggests low-coordinate phosphorus with P=C, P=P or M=P multiple bonds. Because the regions overlap, the shift should always be combined with coupling information.",
+"hi": "अज्ञात ³¹P signal की व्याख्या का पहला साधन यह map है। बहुत upfield (लगभग −100 से नीचे) के signals, P–H compounds, phosphides या strained clusters की ओर इशारा करते हैं; −70 से +70 का क्षेत्र tertiary phosphines, phosphine oxides, phosphonium salts और कई metal–phosphine complexes रखता है; phosphate esters, 0 के आसपास इकट्ठा हैं; phosphites और phosphoramidites, +125 से +150 पर; P–Cl compounds और downfield; और +230 से आगे कुछ भी P=C, P=P या M=P multiple bonds वाले low-coordinate phosphorus का संकेत है। क्योंकि क्षेत्र overlap करते हैं, shift को हमेशा coupling जानकारी के साथ मिलाना चाहिए।"
+}
+],
+"fig": "v01_scale",
+"key": {
+"en": "³¹P: 100%, I = ½, Dᶜ = 391, ν = 0.405 ν(¹H). Reference 85% H₃PO₄ (external) δ 0, Ξ = 40.480742%. Range ≈ 2000 ppm (P₄ ≈ −490 to M=P > +1300). Routine spectra ³¹P{¹H}: one line per P unless coupled to P, F or metals.",
+"hi": "³¹P: 100%, I = ½, Dᶜ = 391, ν = 0.405 ν(¹H)। Reference 85% H₃PO₄ (external) δ 0, Ξ = 40.480742%। Range ≈ 2000 ppm (P₄ ≈ −490 से M=P > +1300)। सामान्य spectra ³¹P{¹H}: हर P की एक line जब तक P, F या metals से coupled न हो।"
+},
+"figs": [
+"v01_scale"
+]
+}
+]
+},
+"SPC-10-02": {
+"examples": [
+{
+"q": {
+"en": "Order δP: PMe₃, PMe₂Cl, PMeCl₂, PCl₃.",
+"hi": "δP का क्रम: PMe₃, PMe₂Cl, PMeCl₂, PCl₃।"
+},
+"steps": [
+{
+"en": "PMe₃ −62.",
+"hi": "PMe₃ −62।"
+},
+{
+"en": "Each Cl moves the signal far downfield.",
+"hi": "हर Cl, signal को बहुत downfield ले जाता।"
+},
+{
+"en": "PMeCl₂ +191, PCl₃ +219.",
+"hi": "PMeCl₂ +191, PCl₃ +219।"
+}
+],
+"a": {
+"en": "PMe₃ < … < PCl₃.",
+"hi": "PMe₃ < … < PCl₃।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Average shift per Cl from PMe₃ (−62) to PMeCl₂ (+191)?",
+"hi": "PMe₃ (−62) से PMeCl₂ (+191) तक हर Cl का औसत shift?"
+},
+"steps": [
+{
+"en": "Δδ = 191 − (−62) = 253.",
+"hi": "Δδ = 191 − (−62) = 253।"
+},
+{
+"en": "Two Cl replace two Me.",
+"hi": "दो Cl, दो Me बदलते।"
+},
+{
+"en": "≈ 126.5 ppm each.",
+"hi": "हर एक ≈ 126.5 ppm।"
+}
+],
+"a": {
+"en": "≈ 127 ppm",
+"hi": "≈ 127 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does electronegativity deshield P(III)?",
+"hi": "Electronegativity, P(III) को deshield क्यों करती?"
+},
+"steps": [
+{
+"en": "It changes P's electron distribution and orbital gaps.",
+"hi": "यह P का electron वितरण और orbital gaps बदलती।"
+},
+{
+"en": "The paramagnetic term grows.",
+"hi": "Paramagnetic पद बढ़ता।"
+},
+{
+"en": "Trends are not linear: use tables.",
+"hi": "रुझान रैखिक नहीं: tables लीजिए।"
+}
+],
+"a": {
+"en": "σp dominates.",
+"hi": "σp हावी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "PEt₃ −20 but PnPr₃ −33. Why?",
+"hi": "PEt₃ −20 पर PnPr₃ −33। क्यों?"
+},
+"steps": [
+{
+"en": "Extra carbon is γ to P.",
+"hi": "अतिरिक्त carbon, P से γ है।"
+},
+{
+"en": "γ-gauche shielding.",
+"hi": "γ-gauche shielding।"
+},
+{
+"en": "Upfield by ~13 ppm.",
+"hi": "~13 ppm upfield।"
+}
+],
+"a": {
+"en": "γ-effect.",
+"hi": "γ-effect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is P₄ so shielded (−490)?",
+"hi": "P₄ इतना shielded (−490) क्यों?"
+},
+"steps": [
+{
+"en": "60° P–P–P angles.",
+"hi": "60° P–P–P angles।"
+},
+{
+"en": "Strained bonding changes σp drastically.",
+"hi": "Strained bonding, σp बहुत बदलती।"
+},
+{
+"en": "One of the most upfield P signals.",
+"hi": "सबसे upfield P signals में से एक।"
+}
+],
+"a": {
+"en": "Small angles.",
+"hi": "छोटे angles।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare P(III) and P(V) of the same ligand set.",
+"hi": "एक ही ligand set के P(III) और P(V) तुलना।"
+},
+"steps": [
+{
+"en": "PPh₃ −6; Ph₃P=O +29.",
+"hi": "PPh₃ −6; Ph₃P=O +29।"
+},
+{
+"en": "P(OMe)₃ +140; OP(OMe)₃ +2.",
+"hi": "P(OMe)₃ +140; OP(OMe)₃ +2।"
+},
+{
+"en": "No simple rule: oxidation can shift either way.",
+"hi": "सरल नियम नहीं: oxidation दोनों तरफ़ खिसका सकता।"
+}
+],
+"a": {
+"en": "Direction varies.",
+"hi": "दिशा बदलती।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which phosphine has the most downfield ³¹P signal?",
+"hi": "किस phosphine का ³¹P signal सबसे downfield है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCl₃ +218.",
+"hi": "PCl₃ +218।"
+}
+],
+"why_not": {
+"en": "A: −239; B: −62; C: −6.",
+"hi": "A: −239; B: −62; C: −6।"
+},
+"options": [
+{
+"en": "PH₃",
+"hi": "PH₃"
+},
+{
+"en": "PMe₃",
+"hi": "PMe₃"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PEt₃ appears at δ −20 but PnPr₃ at δ −33. The upfield shift for PnPr₃ is due to:",
+"hi": "PEt₃, δ −20 पर पर PnPr₃, δ −33 पर दिखता है। PnPr₃ का upfield shift इस कारण है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "γ-carbon shielding, as in ¹³C NMR.",
+"hi": "¹³C NMR की तरह γ-carbon shielding।"
+}
+],
+"why_not": {
+"en": "A: same oxidation state; C, D: not present.",
+"hi": "A: समान oxidation state; C, D: उपस्थित नहीं।"
+},
+"options": [
+{
+"en": "a lower oxidation state",
+"hi": "a lower oxidation state"
+},
+{
+"en": "the γ-effect of the third carbon",
+"hi": "the γ-effect of the third carbon"
+},
+{
+"en": "P–P bonding",
+"hi": "P–P bonding"
+},
+{
+"en": "π back-donation",
+"hi": "π back-donation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): P₄ is among the most shielded phosphorus compounds (δ ≈ −490).\nReason (R): Its P–P–P bond angles are only 60°, which changes the hybridization at phosphorus.",
+"hi": "Assertion (A): P₄ सबसे shielded phosphorus compounds में से है (δ ≈ −490)।\nReason (R): इसके P–P–P bond angles सिर्फ 60° हैं, जो phosphorus पर hybridization बदलते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using δ(PMe₃) = −62 and δ(PMeCl₂) = +191, what is the average shift change (ppm) per Cl when two methyl groups of PMe₃ are replaced by Cl?",
+"hi": "δ(PMe₃) = −62 और δ(PMeCl₂) = +191 लेकर, PMe₃ के दो methyl groups को Cl से बदलने पर प्रति Cl औसत shift बदलाव (ppm) क्या है?"
+},
+"answer": "126.5",
+"steps": [
+{
+"en": "(191 − (−62))/2 = 253/2 = 126.5 ppm.",
+"hi": "(191 − (−62))/2 = 253/2 = 126.5 ppm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which phosphine appears furthest upfield?",
+"hi": "कौन सा phosphine सबसे upfield आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PMe₃, δ −62 (no electronegative substituent).",
+"hi": "PMe₃, δ −62 (कोई electronegative substituent नहीं)।"
+}
+],
+"why_not": {
+"en": "A +219. C −20. D −6.",
+"hi": "A +219। C −20। D −6।"
+},
+"options": [
+{
+"en": "PCl₃",
+"hi": "PCl₃"
+},
+{
+"en": "PMe₃",
+"hi": "PMe₃"
+},
+{
+"en": "PEt₃",
+"hi": "PEt₃"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PnPr₃ appears upfield of PEt₃ mainly because of:",
+"hi": "PnPr₃, PEt₃ से upfield मुख्यतः किससे है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A γ-gauche shielding effect.",
+"hi": "γ-gauche shielding प्रभाव।"
+}
+],
+"why_not": {
+"en": "A, B, D: not relevant.",
+"hi": "A, B, D: संबंधित नहीं।"
+},
+"options": [
+{
+"en": "a heavier atom",
+"hi": "a heavier atom"
+},
+{
+"en": "π-backbonding",
+"hi": "π-backbonding"
+},
+{
+"en": "a γ-effect",
+"hi": "a γ-effect"
+},
+{
+"en": "oxidation",
+"hi": "oxidation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Oxidising P(OMe)₃ (δ +140) to OP(OMe)₃ moves the signal:",
+"hi": "P(OMe)₃ (δ +140) को OP(OMe)₃ में oxidise करने पर signal:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "To about δ +2: upfield.",
+"hi": "लगभग δ +2 तक: upfield।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "to +219",
+"hi": "to +219"
+},
+{
+"en": "downfield to +300",
+"hi": "downfield to +300"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "upfield to about +2",
+"hi": "upfield to about +2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The extremely upfield shift of P₄ (δ ≈ −490) is linked to its:",
+"hi": "P₄ का बेहद upfield shift (δ ≈ −490) किससे जुड़ा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "60° bond angles.",
+"hi": "60° bond angles।"
+}
+],
+"why_not": {
+"en": "B, C, D: absent.",
+"hi": "B, C, D: अनुपस्थित।"
+},
+"options": [
+{
+"en": "60° bond angles",
+"hi": "60° bond angles"
+},
+{
+"en": "high oxidation state",
+"hi": "high oxidation state"
+},
+{
+"en": "P=O bonds",
+"hi": "P=O bonds"
+},
+{
+"en": "metal coordination",
+"hi": "metal coordination"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Three factors dominate the ³¹P shift: the electron density at phosphorus (set by the electronegativity of its substituents and by donation into or out of its lone pair), the bond angles at phosphorus (which control the s character of the lone pair and bonds), and π effects (multiple bonds and the anisotropy of neighbouring π systems). Because these act through the paramagnetic shielding term (SPC-09), their effects are large and not always intuitive. The table below shows the main trends for three-coordinate phosphorus.",
+"hi": "तीन कारक ³¹P shift पर हावी हैं: phosphorus पर electron घनत्व (उसके substituents की electronegativity और उसके lone pair में या उससे donation से तय), phosphorus पर bond angles (जो lone pair और bonds के s character को नियंत्रित करते हैं), और π प्रभाव (multiple bonds और पड़ोसी π systems की anisotropy)। क्योंकि ये paramagnetic shielding पद (SPC-09) के माध्यम से काम करते हैं, उनके प्रभाव बड़े और हमेशा सहज नहीं होते। नीचे की सारणी three-coordinate phosphorus की मुख्य प्रवृत्तियाँ दिखाती है।"
+},
+{
+"en": "Replacing H by carbon moves δP downfield, because carbon (electronegativity 2.55) withdraws more than hydrogen: PH₃ −239, MePH₂ −164, Me₂PH −99, PMe₃ −62. This is opposite to ¹³C, where alkyl substitution on an arene shields the remaining carbons. Primary, secondary and tertiary phosphines therefore occupy successive, overlapping regions. Within trialkylphosphines a β-carbon deshields (PMe₃ −62 → PEt₃ −20) while a γ-carbon shields, exactly as in ¹³C NMR (PnPr₃ −33, PnBu₃ −33). In PtBu₃ (+63) the bulky groups open the C–P–C angles towards tetrahedral, which changes the hybridization and moves δ strongly downfield. Phenyl groups shield relative to alkyl (PPh₃ −6 versus PCy₃ about +9). Halogens and alkoxy groups cause large downfield shifts: PCl₃ +218, P(OMe)₃ +140.",
+"hi": "H को carbon से बदलने पर δP downfield जाता है, क्योंकि carbon (electronegativity 2.55), hydrogen से अधिक खींचता है: PH₃ −239, MePH₂ −164, Me₂PH −99, PMe₃ −62। यह ¹³C के विपरीत है, जहाँ arene पर alkyl substitution बचे carbons को shield करता है। इसलिए primary, secondary और tertiary phosphines क्रमिक, overlapping क्षेत्रों में हैं। Trialkylphosphines में β-carbon deshield करता है (PMe₃ −62 → PEt₃ −20) जबकि γ-carbon shield करता है, ठीक ¹³C NMR की तरह (PnPr₃ −33, PnBu₃ −33)। PtBu₃ (+63) में भारी groups, C–P–C angles को tetrahedral की ओर खोलते हैं, जो hybridization बदलता है और δ को तीव्रता से downfield ले जाता है। Phenyl groups, alkyl की तुलना में shield करते हैं (PPh₃ −6 बनाम PCy₃ लगभग +9)। Halogens और alkoxy groups बड़े downfield shifts देते हैं: PCl₃ +218, P(OMe)₃ +140।"
+},
+{
+"en": "Bond angles matter most in the extreme cases. White phosphorus P₄, with P–P–P angles of only 60°, is the most shielded phosphorus compound known (about −490 to −527). Small rings such as phosphiranes are also strongly shielded, while widening angles deshields. A striking consequence is that the formal oxidation state does not predict δP: phosphorus(+III) compounds alone range from about −62 (PMe₃) to +220 (PCl₃), and compounds with phosphorus in oxidation state −I or +I cover overlapping ranges of hundreds of ppm. The shift reports actual electron density and geometry, not bookkeeping charges.",
+"hi": "Bond angles चरम मामलों में सबसे अधिक मायने रखते हैं। White phosphorus P₄, जिसके P–P–P angles सिर्फ 60° हैं, सबसे अधिक shielded ज्ञात phosphorus compound है (लगभग −490 से −527)। Phosphiranes जैसी छोटी rings भी तीव्रता से shielded हैं, जबकि angles चौड़े होने पर deshielding होती है। एक उल्लेखनीय परिणाम यह है कि formal oxidation state, δP का अनुमान नहीं लगाता: phosphorus(+III) compounds लगभग −62 (PMe₃) से +220 (PCl₃) तक हैं, और oxidation state −I या +I वाले compounds सैकड़ों ppm की overlapping ranges घेरते हैं। Shift वास्तविक electron घनत्व और geometry बताता है, हिसाब-किताब वाले charges नहीं।"
+}
+],
+"fig": "v02_lambda3",
+"key": {
+"en": "δP depends on electron density (substituent electronegativity), bond angles (s character) and π effects, not on formal oxidation state. C for H: downfield (PH₃ −239 → PMe₃ −62). β-C deshields, γ-C shields; bulk (PtBu₃ +63) deshields. Ph shields vs alkyl (PPh₃ −6). Cl, OR: strongly downfield (PCl₃ +218, P(OMe)₃ +140). Small angles shield (P₄ ≈ −490).",
+"hi": "δP, electron घनत्व (substituent electronegativity), bond angles (s character) और π प्रभावों पर निर्भर है, formal oxidation state पर नहीं। H की जगह C: downfield (PH₃ −239 → PMe₃ −62)। β-C deshield, γ-C shield; भारीपन (PtBu₃ +63) deshield करता है। Ph, alkyl की तुलना में shield (PPh₃ −6)। Cl, OR: तीव्र downfield (PCl₃ +218, P(OMe)₃ +140)। छोटे angles shield (P₄ ≈ −490)।"
+},
+"figs": [
+"v02_lambda3"
+]
+}
+]
+},
+"SPC-10-03": {
+"examples": [
+{
+"q": {
+"en": "Where do phosphates, phosphonium salts and oxides appear?",
+"hi": "Phosphates, phosphonium salts और oxides कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Phosphate esters: −20 to +5.",
+"hi": "Phosphate esters: −20 से +5।"
+},
+{
+"en": "R₄P⁺: +20 to +40.",
+"hi": "R₄P⁺: +20 से +40।"
+},
+{
+"en": "R₃P=O: +25 to +50.",
+"hi": "R₃P=O: +25 से +50।"
+}
+],
+"a": {
+"en": "Narrow P(V) window.",
+"hi": "पतली P(V) window।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A reaction with PPh₃ develops a peak at +29. Meaning?",
+"hi": "PPh₃ वाली reaction में +29 पर peak। मतलब?"
+},
+"steps": [
+{
+"en": "Ph₃P=O at +29.",
+"hi": "Ph₃P=O, +29 पर।"
+},
+{
+"en": "Formed by air oxidation or Wittig/Mitsunobu.",
+"hi": "Air oxidation या Wittig/Mitsunobu से बना।"
+},
+{
+"en": "Integrate vs PPh₃ for conversion.",
+"hi": "Conversion के लिए PPh₃ से integrate।"
+}
+],
+"a": {
+"en": "Phosphine oxide.",
+"hi": "Phosphine oxide।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "δP of Ph₃P⁺CH₃ Br⁻?",
+"hi": "Ph₃P⁺CH₃ Br⁻ का δP?"
+},
+"steps": [
+{
+"en": "Four-coordinate phosphonium.",
+"hi": "Four-coordinate phosphonium।"
+},
+{
+"en": "≈ +21.",
+"hi": "≈ +21।"
+},
+{
+"en": "Close to Ph₃P=O: use couplings to tell apart.",
+"hi": "Ph₃P=O के पास: couplings से अलग कीजिए।"
+}
+],
+"a": {
+"en": "≈ +21",
+"hi": "≈ +21"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does PF₅ show one ¹J(PF) at room temperature?",
+"hi": "PF₅ कमरे के तापमान पर एक ¹J(PF) क्यों दिखाता?"
+},
+"steps": [
+{
+"en": "Axial and equatorial F swap fast (Berry pseudorotation).",
+"hi": "Axial और equatorial F तेज़ी से बदलते (Berry pseudorotation)।"
+},
+{
+"en": "Averaged environment.",
+"hi": "औसत environment।"
+},
+{
+"en": "³¹P: 1:5:10:10:5:1 sextet.",
+"hi": "³¹P: 1:5:10:10:5:1 sextet।"
+}
+],
+"a": {
+"en": "Pseudorotation.",
+"hi": "Pseudorotation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do five- and six-coordinate P appear?",
+"hi": "Five- और six-coordinate P कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "PF₅, PCl₅: about −80.",
+"hi": "PF₅, PCl₅: लगभग −80।"
+},
+{
+"en": "PF₆⁻ −144; PCl₆⁻ −295.",
+"hi": "PF₆⁻ −144; PCl₆⁻ −295।"
+},
+{
+"en": "Higher coordination: further upfield.",
+"hi": "ऊँचा coordination: और upfield।"
+}
+],
+"a": {
+"en": "Upfield.",
+"hi": "Upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Solid PCl₅ shows two ³¹P signals (+91, −281). Why?",
+"hi": "Solid PCl₅ दो ³¹P signals (+91, −281) दिखाता है। क्यों?"
+},
+"steps": [
+{
+"en": "In the solid it is [PCl₄]⁺[PCl₆]⁻.",
+"hi": "Solid में यह [PCl₄]⁺[PCl₆]⁻ है।"
+},
+{
+"en": "PCl₄⁺ four-coordinate: downfield.",
+"hi": "PCl₄⁺ four-coordinate: downfield।"
+},
+{
+"en": "PCl₆⁻ six-coordinate: upfield.",
+"hi": "PCl₆⁻ six-coordinate: upfield।"
+}
+],
+"a": {
+"en": "Ionic solid.",
+"hi": "Ionic solid।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Air oxidation of PPh₃ (δ −6) gives a new ³¹P signal near:",
+"hi": "PPh₃ (δ −6) का हवा से oxidation, कहाँ के पास नया ³¹P signal देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ph₃P=O ≈ +29.",
+"hi": "Ph₃P=O ≈ +29।"
+}
+],
+"why_not": {
+"en": "A: PF₆⁻; C: phosphites; D: diphosphenes.",
+"hi": "A: PF₆⁻; C: phosphites; D: diphosphenes।"
+},
+"options": [
+{
+"en": "−144",
+"hi": "−144"
+},
+{
+"en": "+29",
+"hi": "+29"
+},
+{
+"en": "+140",
+"hi": "+140"
+},
+{
+"en": "+490",
+"hi": "+490"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound has the most upfield ³¹P signal?",
+"hi": "किस compound का ³¹P signal सबसे upfield है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Aryl phosphate (PhO)₃P=O ≈ −17.",
+"hi": "Aryl phosphate (PhO)₃P=O ≈ −17।"
+}
+],
+"why_not": {
+"en": "A: +36; B: +48; D: +67.",
+"hi": "A: +36; B: +48; D: +67।"
+},
+"options": [
+{
+"en": "Me₃P=O",
+"hi": "Me₃P=O"
+},
+{
+"en": "Et₃P=O",
+"hi": "Et₃P=O"
+},
+{
+"en": "(PhO)₃P=O",
+"hi": "(PhO)₃P=O"
+},
+{
+"en": "tBu₃P=O",
+"hi": "tBu₃P=O"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): PF₅ shows two different ¹J(PF) couplings (axial and equatorial) in its room-temperature ³¹P spectrum.\nReason (R): Five-coordinate phosphoranes exchange axial and equatorial groups by Berry pseudorotation.",
+"hi": "Assertion (A): PF₅ अपने कमरे के तापमान के ³¹P spectrum में दो अलग ¹J(PF) couplings (axial और equatorial) दिखाता है।\nReason (R): Five-coordinate phosphoranes, Berry pseudorotation से axial और equatorial groups बदलते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: rapid pseudorotation averages them into one coupling (a sextet); R true.",
+"hi": "A गलत: तेज़ pseudorotation उन्हें एक coupling (sextet) में औसत करता है; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines (from P–F coupling) does the ³¹P signal of PF₅ show at room temperature?",
+"hi": "कमरे के तापमान पर PF₅ का ³¹P signal (P–F coupling से) कितनी lines दिखाता है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "Five equivalent F (averaged): n + 1 = 6.",
+"hi": "पाँच समान F (औसत): n + 1 = 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methyltriphenylphosphonium bromide, Ph₃P⁺CH₃ Br⁻, appears near:",
+"hi": "Methyltriphenylphosphonium bromide, Ph₃P⁺CH₃ Br⁻, कहाँ आता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Four-coordinate phosphonium: about +21.",
+"hi": "Four-coordinate phosphonium: लगभग +21।"
+}
+],
+"why_not": {
+"en": "A PCl₃. B PPh₃. D PF₆⁻.",
+"hi": "A PCl₃। B PPh₃। D PF₆⁻।"
+},
+"options": [
+{
+"en": "+219",
+"hi": "+219"
+},
+{
+"en": "−6",
+"hi": "−6"
+},
+{
+"en": "+21",
+"hi": "+21"
+},
+{
+"en": "−144",
+"hi": "−144"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Solid PCl₅ gives two ³¹P signals because it is:",
+"hi": "Solid PCl₅ दो ³¹P signals क्यों देता है? यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "[PCl₄]⁺[PCl₆]⁻.",
+"hi": "[PCl₄]⁺[PCl₆]⁻।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "a dimer P₂Cl₁₀",
+"hi": "a dimer P₂Cl₁₀"
+},
+{
+"en": "contaminated with PCl₃",
+"hi": "contaminated with PCl₃"
+},
+{
+"en": "partly oxidised",
+"hi": "partly oxidised"
+},
+{
+"en": "ionic [PCl₄]⁺[PCl₆]⁻",
+"hi": "ionic [PCl₄]⁺[PCl₆]⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PF₅ shows one averaged ¹J(PF) at room temperature because of:",
+"hi": "कमरे के तापमान पर PF₅ एक औसत ¹J(PF) क्यों दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Fast Berry pseudorotation swaps axial and equatorial F.",
+"hi": "तेज़ Berry pseudorotation, axial और equatorial F बदलता है।"
+}
+],
+"why_not": {
+"en": "B: one P. C: ¹⁹F is spin-½. D: solid PCl₅ only.",
+"hi": "B: एक P। C: ¹⁹F spin-½ है। D: केवल solid PCl₅।"
+},
+"options": [
+{
+"en": "Berry pseudorotation",
+"hi": "Berry pseudorotation"
+},
+{
+"en": "P–P coupling",
+"hi": "P–P coupling"
+},
+{
+"en": "quadrupolar relaxation",
+"hi": "quadrupolar relaxation"
+},
+{
+"en": "ionisation to [PF₄]⁺[PF₆]⁻",
+"hi": "ionisation to [PF₄]⁺[PF₆]⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Increasing the coordination number of P(V) from 4 to 6 generally moves δP:",
+"hi": "P(V) का coordination number 4 से 6 करने पर δP सामान्यतः:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Upfield (to negative δ).",
+"hi": "Upfield (negative δ की ओर)।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: no.",
+"hi": "A: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "downfield",
+"hi": "downfield"
+},
+{
+"en": "upfield",
+"hi": "upfield"
+},
+{
+"en": "not at all",
+"hi": "not at all"
+},
+{
+"en": "to exactly 0",
+"hi": "to exactly 0"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Four-coordinate phosphorus(V) compounds (phosphine oxides, sulfides and selenides, phosphonium salts, phosphates, phosphonates) cluster in a narrower band around δ −30 to +80, close to the reference H₃PO₄ itself. Here the substituent effects can surprise. Replacing the OH groups of phosphoric acid by carbon groups on phosphorus gives phosphine oxides that are downfield (Me₃P=O +36, Et₃P=O +48, tBu₃P=O +67), because carbon is more electronegative than phosphorus. But alkyl groups on the oxygen atoms of a phosphate move δ slightly the other way: (MeO)₃P=O +2, (EtO)₃P=O −1, and aryl esters further upfield, (PhO)₃P=O −17. The carbon on oxygen donates to oxygen, which then withdraws less from phosphorus. Thus the same group acts in opposite directions depending on whether it sits on P or on O.",
+"hi": "Four-coordinate phosphorus(V) compounds (phosphine oxides, sulfides और selenides, phosphonium salts, phosphates, phosphonates), δ −30 से +80 के संकरे band में इकट्ठा हैं, स्वयं reference H₃PO₄ के पास। यहाँ substituent प्रभाव चौंका सकते हैं। Phosphoric acid के OH groups को phosphorus पर carbon groups से बदलने पर phosphine oxides downfield मिलते हैं (Me₃P=O +36, Et₃P=O +48, tBu₃P=O +67), क्योंकि carbon, phosphorus से अधिक electronegative है। पर phosphate के oxygen atoms पर alkyl groups, δ को थोड़ा दूसरी दिशा में ले जाते हैं: (MeO)₃P=O +2, (EtO)₃P=O −1, और aryl esters और upfield, (PhO)₃P=O −17। Oxygen पर carbon, oxygen को electrons देता है, जो फिर phosphorus से कम खींचता है। इस तरह एक ही group, P पर या O पर होने के अनुसार विपरीत दिशाओं में काम करता है।"
+},
+{
+"en": "Oxidation of a phosphine is easy to see: PPh₃ (−6) becomes Ph₃P=O (+29), Ph₃P=S (about +43) or Ph₃P=Se (about +36, with ⁷⁷Se satellites, ¹J(PSe) ≈ 730 Hz). Quaternization also deshields: PPh₃ gives [Ph₄P]⁺ at about +23 and alkyltriphenylphosphonium salts (Wittig reagents' precursors) at about +20 to +30. Deprotonation of such a salt to the ylide Ph₃P=CH₂ moves δ only modestly, but the coupled spectrum changes. Higher coordination numbers shield strongly: five-coordinate PCl₅ in solution appears near −80, PF₅ near −35, and six-coordinate [PF₆]⁻ near −144, so negative shifts at large magnitude often indicate hypervalent phosphorus. Five-coordinate phosphoranes are trigonal bipyramids whose axial and equatorial groups exchange rapidly by Berry pseudorotation; at room temperature their substituents usually appear averaged, and separate axial and equatorial couplings appear only on cooling.",
+"hi": "Phosphine का oxidation देखना आसान है: PPh₃ (−6), Ph₃P=O (+29), Ph₃P=S (लगभग +43) या Ph₃P=Se (लगभग +36, ⁷⁷Se satellites के साथ, ¹J(PSe) ≈ 730 Hz) बन जाता है। Quaternization भी deshield करता है: PPh₃ से [Ph₄P]⁺ लगभग +23 पर और alkyltriphenylphosphonium salts (Wittig reagents के पूर्ववर्ती) लगभग +20 से +30 पर। ऐसे salt का ylide Ph₃P=CH₂ में deprotonation, δ को सिर्फ थोड़ा खिसकाता है, पर coupled spectrum बदल जाता है। ऊँचे coordination numbers तीव्रता से shield करते हैं: five-coordinate PCl₅ solution में −80 के पास, PF₅ −35 के पास, और six-coordinate [PF₆]⁻ −144 के पास दिखता है, इसलिए बड़े परिमाण के negative shifts अक्सर hypervalent phosphorus दर्शाते हैं। Five-coordinate phosphoranes, trigonal bipyramids हैं जिनके axial और equatorial groups, Berry pseudorotation से तेज़ी से बदलते हैं; कमरे के तापमान पर उनके substituents आम तौर पर औसत दिखते हैं, और अलग axial और equatorial couplings सिर्फ ठंडा करने पर दिखते हैं।"
+}
+],
+"fig": "v03_lambda5",
+"key": {
+"en": "P(V), four-coordinate: δ ≈ −30 to +80. C on P → downfield (R₃P=O: Me +36, Et +48, Ph +29, tBu +67); C on O → upfield ((MeO)₃PO +2, (PhO)₃PO −17). PPh₃ −6 → Ph₃PO +29, Ph₃PS ≈ +43, Ph₃PSe ≈ +36, [Ph₄P]⁺ ≈ +23. Five/six-coordinate shield: PCl₅ ≈ −80, [PF₆]⁻ ≈ −144. Berry pseudorotation averages tbp sites.",
+"hi": "P(V), four-coordinate: δ ≈ −30 से +80। P पर C → downfield (R₃P=O: Me +36, Et +48, Ph +29, tBu +67); O पर C → upfield ((MeO)₃PO +2, (PhO)₃PO −17)। PPh₃ −6 → Ph₃PO +29, Ph₃PS ≈ +43, Ph₃PSe ≈ +36, [Ph₄P]⁺ ≈ +23। Five/six-coordinate shield: PCl₅ ≈ −80, [PF₆]⁻ ≈ −144। Berry pseudorotation, tbp sites को औसत करता है।"
+},
+"figs": [
+"v03_lambda5"
+]
+}
+]
+},
+"SPC-10-04": {
+"examples": [
+{
+"q": {
+"en": "Where do phosphaalkenes and diphosphenes appear?",
+"hi": "Phosphaalkenes और diphosphenes कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "P=C: about +230 to +420.",
+"hi": "P=C: लगभग +230 से +420।"
+},
+{
+"en": "P=P: about +490 to +600.",
+"hi": "P=P: लगभग +490 से +600।"
+},
+{
+"en": "Low-lying π* → large σp.",
+"hi": "नीचे π* → बड़ा σp।"
+}
+],
+"a": {
+"en": "Far downfield.",
+"hi": "बहुत downfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are phosphaalkynes (C≡P) upfield of P=C?",
+"hi": "Phosphaalkynes (C≡P), P=C से upfield क्यों?"
+},
+"steps": [
+{
+"en": "Linear C≡P has a larger π–π* gap.",
+"hi": "Linear C≡P का π–π* gap बड़ा।"
+},
+{
+"en": "Smaller paramagnetic term.",
+"hi": "छोटा paramagnetic पद।"
+},
+{
+"en": "δ ≈ −60 to +50.",
+"hi": "δ ≈ −60 से +50।"
+}
+],
+"a": {
+"en": "Larger gap.",
+"hi": "बड़ा gap।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A signal at δ +500: what to suspect?",
+"hi": "δ +500 पर signal: क्या संदेह?"
+},
+"steps": [
+{
+"en": "Too far downfield for P(III)/P(V) σ compounds.",
+"hi": "P(III)/P(V) σ compounds के लिए बहुत downfield।"
+},
+{
+"en": "Typical of P=P.",
+"hi": "P=P के लिए आम।"
+},
+{
+"en": "A diphosphene RP=PR.",
+"hi": "Diphosphene RP=PR।"
+}
+],
+"a": {
+"en": "Diphosphene.",
+"hi": "Diphosphene।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ph₂P–PPh₂: ³¹P{¹H}?",
+"hi": "Ph₂P–PPh₂: ³¹P{¹H}?"
+},
+"steps": [
+{
+"en": "Both P equivalent.",
+"hi": "दोनों P समान।"
+},
+{
+"en": "¹J(PP) not seen between equivalent nuclei.",
+"hi": "समान nuclei के बीच ¹J(PP) नहीं दिखता।"
+},
+{
+"en": "One singlet.",
+"hi": "एक singlet।"
+}
+],
+"a": {
+"en": "Singlet.",
+"hi": "Singlet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ph₂P–PMe₂: ³¹P{¹H}?",
+"hi": "Ph₂P–PMe₂: ³¹P{¹H}?"
+},
+"steps": [
+{
+"en": "Two different P.",
+"hi": "दो अलग P।"
+},
+{
+"en": "Each split by ¹J(PP) (≈ 200 Hz).",
+"hi": "हर एक ¹J(PP) (≈ 200 Hz) से बँटा।"
+},
+{
+"en": "Two doublets (AX or AB).",
+"hi": "दो doublets (AX या AB)।"
+}
+],
+"a": {
+"en": "Two doublets.",
+"hi": "दो doublets।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does ³¹P show the P₅ ring of cyclo-(PPh)₅?",
+"hi": "³¹P, cyclo-(PPh)₅ की P₅ ring कैसे दिखाता है?"
+},
+"steps": [
+{
+"en": "All P equivalent by symmetry.",
+"hi": "Symmetry से सभी P समान।"
+},
+{
+"en": "Single line in ³¹P{¹H}.",
+"hi": "³¹P{¹H} में एक line।"
+},
+{
+"en": "Ring size from mass spec or X-ray.",
+"hi": "Ring size, mass spec या X-ray से।"
+}
+],
+"a": {
+"en": "One line.",
+"hi": "एक line।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A ³¹P signal near δ +500 most likely indicates:",
+"hi": "δ +500 के पास ³¹P signal सबसे संभवतः दर्शाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A P=P double bond (diphosphene).",
+"hi": "P=P double bond (diphosphene)।"
+}
+],
+"why_not": {
+"en": "B: ≈ 0; C: −70 to +70; D: −144.",
+"hi": "B: ≈ 0; C: −70 से +70; D: −144।"
+},
+"options": [
+{
+"en": "a diphosphene R–P=P–R",
+"hi": "a diphosphene R–P=P–R"
+},
+{
+"en": "a phosphate ester",
+"hi": "a phosphate ester"
+},
+{
+"en": "a trialkylphosphine",
+"hi": "a trialkylphosphine"
+},
+{
+"en": "a hexafluorophosphate",
+"hi": "a hexafluorophosphate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with phosphaalkenes (P=C), phosphaalkynes (C≡P) resonate:",
+"hi": "Phosphaalkenes (P=C) की तुलना में phosphaalkynes (C≡P) resonate करते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Much further upfield, like alkyne vs alkene carbons.",
+"hi": "बहुत अधिक upfield, alkyne बनाम alkene carbons की तरह।"
+}
+],
+"why_not": {
+"en": "A: wrong direction; B: no; C: that is P₄.",
+"hi": "A: गलत दिशा; B: नहीं; C: वह P₄ है।"
+},
+"options": [
+{
+"en": "much further downfield",
+"hi": "much further downfield"
+},
+{
+"en": "at exactly the same shift",
+"hi": "at exactly the same shift"
+},
+{
+"en": "near δ −500",
+"hi": "near δ −500"
+},
+{
+"en": "much further upfield",
+"hi": "much further upfield"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An unsymmetrical diphosphane R₂P–PR′₂ shows two doublets with J of a few hundred Hz.\nReason (R): Diphosphanes are slowly oxidized by air.",
+"hi": "Assertion (A): असममित diphosphane R₂P–PR′₂, कुछ सौ Hz के J के साथ दो doublets दिखाता है।\nReason (R): Diphosphanes हवा से धीरे-धीरे oxidize होते हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; the doublets come from ¹J(PP) between inequivalent P atoms, not from air sensitivity: R does not explain A.",
+"hi": "दोनों सही; doublets असमान P atoms के बीच ¹J(PP) से आते हैं, हवा-संवेदनशीलता से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which feature gives the most downfield ³¹P signals known (beyond +1300)?",
+"hi": "कौन-सी विशेषता सबसे downfield ज्ञात ³¹P signals (+1300 से आगे) देती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Bridging phosphinidene M=P(R)=M.",
+"hi": "Bridging phosphinidene M=P(R)=M।"
+}
+],
+"why_not": {
+"en": "A: ≈ +128; C: ≈ +20; D: strongly upfield.",
+"hi": "A: ≈ +128; C: ≈ +20; D: तीव्रता से upfield।"
+},
+"options": [
+{
+"en": "a P(OPh)₃ ligand",
+"hi": "a P(OPh)₃ ligand"
+},
+{
+"en": "a bridging phosphinidene between two metals",
+"hi": "a bridging phosphinidene between two metals"
+},
+{
+"en": "a phosphonium cation",
+"hi": "a phosphonium cation"
+},
+{
+"en": "a three-membered P ring",
+"hi": "a three-membered P ring"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ³¹P signal near δ +500 suggests a:",
+"hi": "δ +500 के पास ³¹P signal बताता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diphosphene (P=P).",
+"hi": "Diphosphene (P=P)।"
+}
+],
+"why_not": {
+"en": "A, B, C: +50 to −20.",
+"hi": "A, B, C: +50 से −20।"
+},
+"options": [
+{
+"en": "phosphine oxide",
+"hi": "phosphine oxide"
+},
+{
+"en": "phosphate ester",
+"hi": "phosphate ester"
+},
+{
+"en": "phosphonium salt",
+"hi": "phosphonium salt"
+},
+{
+"en": "diphosphene",
+"hi": "diphosphene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The unsymmetrical diphosphane Ph₂P–PMe₂ gives in ³¹P{¹H}:",
+"hi": "Unsymmetrical diphosphane Ph₂P–PMe₂, ³¹P{¹H} में देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two doublets.",
+"hi": "दो doublets।"
+}
+],
+"why_not": {
+"en": "B: symmetric. C: ignores J. D: no.",
+"hi": "B: symmetric। C: J अनदेखा। D: नहीं।"
+},
+"options": [
+{
+"en": "two doublets",
+"hi": "two doublets"
+},
+{
+"en": "one singlet",
+"hi": "one singlet"
+},
+{
+"en": "two singlets",
+"hi": "two singlets"
+},
+{
+"en": "a triplet",
+"hi": "a triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phosphaalkenes (P=C) resonate:",
+"hi": "Phosphaalkenes (P=C) कहाँ resonate करते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Far downfield, ~+230 to +420.",
+"hi": "बहुत downfield, ~+230 से +420।"
+}
+],
+"why_not": {
+"en": "A: H₃PO₄. C: P₄. D: PF₆⁻.",
+"hi": "A: H₃PO₄। C: P₄। D: PF₆⁻।"
+},
+"options": [
+{
+"en": "near 0",
+"hi": "near 0"
+},
+{
+"en": "far downfield",
+"hi": "far downfield"
+},
+{
+"en": "near −490",
+"hi": "near −490"
+},
+{
+"en": "near −144",
+"hi": "near −144"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ph₂P–PPh₂ gives in ³¹P{¹H} a:",
+"hi": "Ph₂P–PPh₂, ³¹P{¹H} में देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Singlet (equivalent P).",
+"hi": "Singlet (समान P)।"
+}
+],
+"why_not": {
+"en": "A, B, D: equivalent nuclei show no splitting.",
+"hi": "A, B, D: समान nuclei, splitting नहीं दिखाते।"
+},
+"options": [
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "AB quartet",
+"hi": "AB quartet"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Phosphorus forms multiple bonds and P–P bonds that have no counterpart in common organic chemistry, and ³¹P NMR is the key tool for identifying them. Low-coordinate phosphorus with a P=C or P=P double bond is stabilized kinetically by very bulky groups such as Mes* (2,4,6-tri-tert-butylphenyl). Its signals lie far downfield: phosphaalkenes R–P=CR₂ typically at +230 to +340, and diphosphenes R–P=P–R near +490 to +600. This is the phosphorus analogue of the downfield shift of alkenes in ¹³C NMR, but greatly amplified by the small π–π* gap, which makes the paramagnetic term large. Phosphaalkynes R–C≡P are much less deshielded and appear in the region of tertiary phosphines, just as alkyne carbons lie upfield of alkene carbons. Aromatic phosphorus heterocycles follow electron count: six-membered rings such as phosphinines and triphosphabenzenes (electron-poor) appear far downfield (about +200 to +240), whereas five-membered, electron-rich rings such as phospholes appear much further upfield.",
+"hi": "Phosphorus ऐसे multiple bonds और P–P bonds बनाता है जिनका सामान्य organic chemistry में कोई समकक्ष नहीं, और ³¹P NMR उन्हें पहचानने का मुख्य साधन है। P=C या P=P double bond वाला low-coordinate phosphorus, Mes* (2,4,6-tri-tert-butylphenyl) जैसे बहुत भारी groups से kinetically स्थिर होता है। इसके signals बहुत downfield हैं: phosphaalkenes R–P=CR₂ आम तौर पर +230 से +340 पर, और diphosphenes R–P=P–R, +490 से +600 के पास। यह ¹³C NMR में alkenes के downfield shift का phosphorus समकक्ष है, पर छोटे π–π* अंतराल से बहुत बढ़ा हुआ, जो paramagnetic पद को बड़ा बनाता है। Phosphaalkynes R–C≡P बहुत कम deshielded हैं और tertiary phosphines के क्षेत्र में दिखते हैं, ठीक जैसे alkyne carbons, alkene carbons से upfield हैं। Aromatic phosphorus heterocycles, electron गिनती का पालन करते हैं: phosphinines और triphosphabenzenes जैसी six-membered rings (electron-poor) बहुत downfield (लगभग +200 से +240) दिखती हैं, जबकि phospholes जैसी five-membered, electron-rich rings बहुत अधिक upfield दिखती हैं।"
+},
+{
+"en": "Compounds with P–P single bonds (diphosphanes R₂P–PR₂, cyclophosphanes (RP)ₙ, polyphosphides) show signals that depend strongly on ring size and substitution. Cyclophosphanes are a good example of the angle effect: three-membered rings (RP)₃ are strongly shielded (often below −100), while four- and five-membered rings lie at much higher δ. In unsymmetrical P–P compounds the two phosphorus atoms couple to each other with large ¹J(PP) values (topic 07), which is the most reliable proof of a direct P–P bond. Coordination of P₄ or of a cyclophosphane to a metal moves the coordinated phosphorus downfield because its lone pair is used for bonding. Bridging phosphinidene complexes M=P(R)=M, in which phosphorus carries no lone pair and forms π bonds to two metals, give the most downfield signals known (beyond +1300).",
+"hi": "P–P single bonds वाले compounds (diphosphanes R₂P–PR₂, cyclophosphanes (RP)ₙ, polyphosphides) ऐसे signals दिखाते हैं जो ring आकार और substitution पर तीव्रता से निर्भर हैं। Cyclophosphanes, angle प्रभाव का अच्छा उदाहरण हैं: three-membered rings (RP)₃ तीव्रता से shielded हैं (अक्सर −100 से नीचे), जबकि four- और five-membered rings बहुत ऊँचे δ पर हैं। असममित P–P compounds में दोनों phosphorus atoms, बड़े ¹J(PP) मानों (topic 07) से एक-दूसरे से couple करते हैं, जो सीधे P–P bond का सबसे विश्वसनीय प्रमाण है। P₄ या cyclophosphane का metal से coordination, coordinated phosphorus को downfield ले जाता है क्योंकि उसका lone pair bonding में इस्तेमाल होता है। Bridging phosphinidene complexes M=P(R)=M, जिनमें phosphorus पर lone pair नहीं और जो दो metals से π bonds बनाता है, सबसे downfield ज्ञात signals देते हैं (+1300 से आगे)।"
+}
+],
+"fig": null,
+"key": {
+"en": "Low-coordinate P: phosphaalkenes P=C ≈ +230 to +340; diphosphenes P=P ≈ +490 to +600 (bulky Mes* groups); phosphaalkynes C≡P much less deshielded. Six-membered P-aromatics downfield, five-membered upfield. Three-membered P rings strongly shielded. ¹J(PP) proves a P–P bond. μ-phosphinidene complexes: up to ≈ +1360.",
+"hi": "Low-coordinate P: phosphaalkenes P=C ≈ +230 से +340; diphosphenes P=P ≈ +490 से +600 (भारी Mes* groups); phosphaalkynes C≡P बहुत कम deshielded। Six-membered P-aromatics downfield, five-membered upfield। Three-membered P rings तीव्रता से shielded। ¹J(PP), P–P bond सिद्ध करता है। μ-phosphinidene complexes: ≈ +1360 तक।"
+}
+}
+]
+},
+"SPC-10-05": {
+"examples": [
+{
+"q": {
+"en": "Compare ¹J(PH) of PH₃ and HP(O)(OEt)₂.",
+"hi": "PH₃ और HP(O)(OEt)₂ के ¹J(PH) तुलना।"
+},
+"steps": [
+{
+"en": "PH₃: ≈ 189 Hz (P(III), lone pair holds s).",
+"hi": "PH₃: ≈ 189 Hz (P(III), lone pair s रखता)।"
+},
+{
+"en": "H-phosphonate: ≈ 690 Hz (P(V)).",
+"hi": "H-phosphonate: ≈ 690 Hz (P(V))।"
+},
+{
+"en": "P(V)–H couplings are much larger.",
+"hi": "P(V)–H couplings बहुत बड़ी।"
+}
+],
+"a": {
+"en": "189 vs 690 Hz.",
+"hi": "189 बनाम 690 Hz।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does ¹J(PH) rise when PH₃ binds BMe₃?",
+"hi": "PH₃ के BMe₃ से जुड़ने पर ¹J(PH) क्यों बढ़ता?"
+},
+"steps": [
+{
+"en": "Lone pair used for bonding to B.",
+"hi": "Lone pair, B से bonding में।"
+},
+{
+"en": "P–H bonds gain s character.",
+"hi": "P–H bonds को s character मिलता।"
+},
+{
+"en": "Larger ¹J.",
+"hi": "बड़ा ¹J।"
+}
+],
+"a": {
+"en": "More s in P–H.",
+"hi": "P–H में ज़्यादा s।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "P–H doublet J = 540 Hz on a 90 MHz ¹H spectrometer: spacing in ppm?",
+"hi": "90 MHz ¹H spectrometer पर P–H doublet J = 540 Hz: ppm में दूरी?"
+},
+"steps": [
+{
+"en": "ppm = Hz/MHz.",
+"hi": "ppm = Hz/MHz।"
+},
+{
+"en": "540/90.",
+"hi": "540/90।"
+},
+{
+"en": "6.0 ppm: easily mistaken for two signals.",
+"hi": "6.0 ppm: आसानी से दो signals समझे जाते।"
+}
+],
+"a": {
+"en": "6.0 ppm",
+"hi": "6.0 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Count H on P from the coupled ³¹P spectrum of PhPH₂.",
+"hi": "PhPH₂ के coupled ³¹P spectrum से P पर H गिनिए।"
+},
+"steps": [
+{
+"en": "Two equivalent P–H.",
+"hi": "दो समान P–H।"
+},
+{
+"en": "¹J gives a triplet.",
+"hi": "¹J, triplet देता।"
+},
+{
+"en": "Two H on P.",
+"hi": "P पर दो H।"
+}
+],
+"a": {
+"en": "Triplet → PH₂.",
+"hi": "Triplet → PH₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Typical ²J(PH) and ³J(PH)?",
+"hi": "सामान्य ²J(PH) और ³J(PH)?"
+},
+"steps": [
+{
+"en": "²J(P–C–H): 0–20 Hz.",
+"hi": "²J(P–C–H): 0–20 Hz।"
+},
+{
+"en": "³J(P–O–C–H): 5–15 Hz.",
+"hi": "³J(P–O–C–H): 5–15 Hz।"
+},
+{
+"en": "Much smaller than ¹J.",
+"hi": "¹J से बहुत छोटे।"
+}
+],
+"a": {
+"en": "Small long-range.",
+"hi": "छोटे long-range।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹H-coupled ³¹P of P(OMe)₃?",
+"hi": "P(OMe)₃ का ¹H-coupled ³¹P?"
+},
+"steps": [
+{
+"en": "Nine equivalent H, ³J ≈ 11 Hz.",
+"hi": "नौ समान H, ³J ≈ 11 Hz।"
+},
+{
+"en": "n + 1 = 10.",
+"hi": "n + 1 = 10।"
+},
+{
+"en": "Decet.",
+"hi": "Decet।"
+}
+],
+"a": {
+"en": "10 lines.",
+"hi": "10 lines।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which species has the largest ¹J(PH)?",
+"hi": "किस species का ¹J(PH) सबसे बड़ा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "PH₄⁺ 547 Hz: no lone pair.",
+"hi": "PH₄⁺ 547 Hz: lone pair नहीं।"
+}
+],
+"why_not": {
+"en": "A: 139; B: 189; D: 366.",
+"hi": "A: 139; B: 189; D: 366।"
+},
+"options": [
+{
+"en": "PH₂⁻",
+"hi": "PH₂⁻"
+},
+{
+"en": "PH₃",
+"hi": "PH₃"
+},
+{
+"en": "PH₄⁺",
+"hi": "PH₄⁺"
+},
+{
+"en": "Me₃B·PH₃",
+"hi": "Me₃B·PH₃"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does the ¹H-coupled ³¹P signal of PhPH₂ show from ¹J(PH) alone?",
+"hi": "PhPH₂ का ¹H-coupled ³¹P signal, सिर्फ ¹J(PH) से कितनी lines दिखाता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Two equivalent H: triplet, 3 lines.",
+"hi": "दो समान H: triplet, 3 lines।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(PH) of PH₃ increases on coordination to BMe₃.\nReason (R): Using the lone pair for bonding increases the s character of the P–H bonds.",
+"hi": "Assertion (A): BMe₃ से coordination पर PH₃ का ¹J(PH) बढ़ता है।\nReason (R): Lone pair को bonding में इस्तेमाल करना, P–H bonds का s character बढ़ाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (189 → 366 Hz).",
+"hi": "दोनों सही; R, A को समझाता है (189 → 366 Hz)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A P–H doublet with J = 540 Hz is recorded on a 90 MHz ¹H spectrometer. How many ppm apart are the two lines?",
+"hi": "J = 540 Hz वाला P–H doublet, 90 MHz ¹H spectrometer पर दर्ज है। दोनों lines कितने ppm दूर हैं?"
+},
+"answer": "6.0",
+"steps": [
+{
+"en": "540/90 = 6.0 ppm.",
+"hi": "540/90 = 6.0 ppm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The largest ¹J(PH) is expected for:",
+"hi": "सबसे बड़ा ¹J(PH) किसके लिए अपेक्षित है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A P(V)–H, e.g. HP(O)(OEt)₂ (~690 Hz).",
+"hi": "P(V)–H, जैसे HP(O)(OEt)₂ (~690 Hz)।"
+}
+],
+"why_not": {
+"en": "B, C, D: P(III), ~190–220 Hz.",
+"hi": "B, C, D: P(III), ~190–220 Hz।"
+},
+"options": [
+{
+"en": "HP(O)(OEt)₂",
+"hi": "HP(O)(OEt)₂"
+},
+{
+"en": "PH₃",
+"hi": "PH₃"
+},
+{
+"en": "Ph₂PH",
+"hi": "Ph₂PH"
+},
+{
+"en": "PhPH₂",
+"hi": "PhPH₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹H-coupled ³¹P signal of P(OMe)₃ shows how many lines?",
+"hi": "P(OMe)₃ का ¹H-coupled ³¹P signal कितनी lines दिखाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Nine H: 10 lines.",
+"hi": "नौ H: 10 lines।"
+}
+],
+"why_not": {
+"en": "A: one OMe. C: n. D: no.",
+"hi": "A: एक OMe। C: n। D: नहीं।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a 400 MHz ¹H instrument, a P–H doublet with J = 690 Hz spans:",
+"hi": "400 MHz ¹H instrument पर J = 690 Hz वाला P–H doublet कितना फैला है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "690/400 = 1.73 ppm.",
+"hi": "690/400 = 1.73 ppm।"
+}
+],
+"why_not": {
+"en": "A, B, D: arithmetic.",
+"hi": "A, B, D: गणित।"
+},
+"options": [
+{
+"en": "0.58 ppm",
+"hi": "0.58 ppm"
+},
+{
+"en": "17.3 ppm",
+"hi": "17.3 ppm"
+},
+{
+"en": "1.73 ppm",
+"hi": "1.73 ppm"
+},
+{
+"en": "6.9 ppm",
+"hi": "6.9 ppm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A triplet from ¹J(PH) in the coupled ³¹P spectrum shows:",
+"hi": "Coupled ³¹P spectrum में ¹J(PH) से triplet दिखाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two H on P.",
+"hi": "P पर दो H।"
+}
+],
+"why_not": {
+"en": "A: doublet. B: quartet. C: no.",
+"hi": "A: doublet। B: quartet। C: नहीं।"
+},
+"options": [
+{
+"en": "one H on P",
+"hi": "one H on P"
+},
+{
+"en": "three H on P",
+"hi": "three H on P"
+},
+{
+"en": "a P–P bond",
+"hi": "a P–P bond"
+},
+{
+"en": "two H on P",
+"hi": "two H on P"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Couplings from phosphorus to hydrogen are large and very informative. One-bond couplings ¹J(PH) range from about 140 Hz to over 700 Hz, and their size follows the electron density at phosphorus, or more precisely the s character of the P–H bond. In the series PH₂⁻, PH₃, PH₄⁺ they are 139, 189 and 547 Hz: each lone pair removed increases the s character in the P–H bonds. Coordinating the lone pair to a Lewis acid has a similar effect: PH₃ itself has 189 Hz, but Me₃B·PH₃ 366 Hz and PH₃ in a chromium carbonyl complex about 307 Hz. Electronegative substituents on phosphorus also raise ¹J(PH) (H < alkyl < aryl < OR), and phosphorus(V) compounds with a P–H bond, such as secondary phosphine oxides R₂P(O)H and H-phosphonates (RO)₂P(O)H, show very large couplings of about 450–700 Hz.",
+"hi": "Phosphorus से hydrogen तक couplings बड़े और बहुत जानकारीपूर्ण हैं। One-bond couplings ¹J(PH) लगभग 140 Hz से 700 Hz से अधिक तक हैं, और उनका आकार phosphorus पर electron घनत्व का, या ठीक कहें तो P–H bond के s character का पालन करता है। PH₂⁻, PH₃, PH₄⁺ श्रृंखला में वे 139, 189 और 547 Hz हैं: हटाया गया हर lone pair, P–H bonds में s character बढ़ाता है। Lone pair को Lewis acid से coordinate करने का समान प्रभाव है: PH₃ स्वयं 189 Hz, पर Me₃B·PH₃ 366 Hz और chromium carbonyl complex में PH₃ लगभग 307 Hz। Phosphorus पर electronegative substituents भी ¹J(PH) बढ़ाते हैं (H < alkyl < aryl < OR), और P–H bond वाले phosphorus(V) compounds, जैसे secondary phosphine oxides R₂P(O)H और H-phosphonates (RO)₂P(O)H, लगभग 450–700 Hz के बहुत बड़े couplings दिखाते हैं।"
+},
+{
+"en": "A ¹H-coupled ³¹P spectrum is therefore a quick way to count hydrogens on phosphorus: a primary phosphine RPH₂ gives a triplet with ¹J ≈ 190–210 Hz, a secondary phosphine R₂PH a doublet, and a tertiary phosphine no large splitting. In the ¹H spectrum the P–H proton appears as a widely spaced doublet, often several ppm wide on low-field instruments, which is easily mistaken for two separate signals. Longer-range couplings are smaller: ²J(PH) up to about 25 Hz (P–C–H) and ³J(PH) about 10–30 Hz for an antiperiplanar arrangement. Like ³J(HH), the vicinal coupling follows a Karplus-type dependence on the dihedral angle, with a minimum near 90° and the larger maximum at 180°, so it is used to determine conformations of phosphorus heterocycles and nucleotides (H–C–O–P couplings in DNA and RNA backbones).",
+"hi": "इसलिए ¹H-coupled ³¹P spectrum, phosphorus पर hydrogens गिनने का तेज़ तरीका है: primary phosphine RPH₂, ¹J ≈ 190–210 Hz के साथ triplet देता है, secondary phosphine R₂PH एक doublet, और tertiary phosphine कोई बड़ा splitting नहीं। ¹H spectrum में P–H proton एक चौड़े अंतर वाले doublet के रूप में दिखता है, कम-field instruments पर अक्सर कई ppm चौड़ा, जिसे आसानी से दो अलग signals समझ लिया जाता है। लंबी-दूरी के couplings छोटे हैं: ²J(PH) लगभग 25 Hz तक (P–C–H) और antiperiplanar व्यवस्था के लिए ³J(PH) लगभग 10–30 Hz। ³J(HH) की तरह, vicinal coupling, dihedral angle पर Karplus-प्रकार की निर्भरता दिखाता है, 90° के पास न्यूनतम और 180° पर बड़ा अधिकतम, इसलिए इसका उपयोग phosphorus heterocycles और nucleotides की conformations तय करने में होता है (DNA और RNA backbones में H–C–O–P couplings)।"
+}
+],
+"fig": "v05_jph",
+"key": {
+"en": "¹J(PH) 140–700+ Hz, rises with s character / falling electron density at P: PH₂⁻ 139, PH₃ 189, PH₄⁺ 547, Me₃B·PH₃ 366, R₂P(O)H ≈ 450–700. Coupled ³¹P counts H on P (RPH₂ triplet, R₂PH doublet). ²J(PH) ≤ 25 Hz; ³J(PH) 10–30 Hz, Karplus-like.",
+"hi": "¹J(PH) 140–700+ Hz, s character / P पर घटते electron घनत्व के साथ बढ़ता है: PH₂⁻ 139, PH₃ 189, PH₄⁺ 547, Me₃B·PH₃ 366, R₂P(O)H ≈ 450–700। Coupled ³¹P, P पर H गिनता है (RPH₂ triplet, R₂PH doublet)। ²J(PH) ≤ 25 Hz; ³J(PH) 10–30 Hz, Karplus-जैसा।"
+},
+"figs": [
+"v05_jph"
+]
+}
+]
+},
+"SPC-10-06": {
+"examples": [
+{
+"q": {
+"en": "Why are the aromatic carbons of PPh₃ doublets in ¹³C{¹H}?",
+"hi": "¹³C{¹H} में PPh₃ के aromatic carbons doublets क्यों?"
+},
+"steps": [
+{
+"en": "Only ¹H is decoupled, not ³¹P.",
+"hi": "केवल ¹H decouple होता, ³¹P नहीं।"
+},
+{
+"en": "³¹P is 100% abundant.",
+"hi": "³¹P 100% abundant है।"
+},
+{
+"en": "Every C near P shows J(PC).",
+"hi": "P के पास हर C, J(PC) दिखाता।"
+}
+],
+"a": {
+"en": "P not decoupled.",
+"hi": "P decouple नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign PPh₃ carbons from J(PC).",
+"hi": "J(PC) से PPh₃ carbons assign कीजिए।"
+},
+"steps": [
+{
+"en": "ipso: ¹J ≈ 12 Hz (small in P(III)).",
+"hi": "ipso: ¹J ≈ 12 Hz (P(III) में छोटा)।"
+},
+{
+"en": "ortho: ²J ≈ 20 Hz; meta: ³J ≈ 7 Hz.",
+"hi": "ortho: ²J ≈ 20 Hz; meta: ³J ≈ 7 Hz।"
+},
+{
+"en": "para: ⁴J ≈ 0, a singlet.",
+"hi": "para: ⁴J ≈ 0, singlet।"
+}
+],
+"a": {
+"en": "ipso, o, m, p by J.",
+"hi": "J से ipso, o, m, p।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ph₃P=O ipso ¹J(PC) ≈ 104 Hz vs PPh₃ ≈ 12 Hz. Why?",
+"hi": "Ph₃P=O ipso ¹J(PC) ≈ 104 Hz बनाम PPh₃ ≈ 12 Hz। क्यों?"
+},
+"steps": [
+{
+"en": "Oxidation uses the lone pair.",
+"hi": "Oxidation, lone pair इस्तेमाल करता।"
+},
+{
+"en": "More s character in P–C bonds.",
+"hi": "P–C bonds में ज़्यादा s character।"
+},
+{
+"en": "Much larger ¹J(PC).",
+"hi": "बहुत बड़ा ¹J(PC)।"
+}
+],
+"a": {
+"en": "s character.",
+"hi": "s character।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "³¹P spectrum of PF₃?",
+"hi": "PF₃ का ³¹P spectrum?"
+},
+"steps": [
+{
+"en": "Three equivalent F.",
+"hi": "तीन समान F।"
+},
+{
+"en": "¹J(PF) ≈ 1400 Hz.",
+"hi": "¹J(PF) ≈ 1400 Hz।"
+},
+{
+"en": "1:3:3:1 quartet, very wide.",
+"hi": "1:3:3:1 quartet, बहुत चौड़ा।"
+}
+],
+"a": {
+"en": "Quartet.",
+"hi": "Quartet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹F spectrum of PF₃?",
+"hi": "PF₃ का ¹⁹F spectrum?"
+},
+"steps": [
+{
+"en": "Each F sees one P.",
+"hi": "हर F एक P देखता।"
+},
+{
+"en": "Split by ¹J(PF).",
+"hi": "¹J(PF) से बँटा।"
+},
+{
+"en": "Doublet, same 1400 Hz spacing.",
+"hi": "Doublet, वही 1400 Hz दूरी।"
+}
+],
+"a": {
+"en": "Doublet.",
+"hi": "Doublet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why check both ³¹P and ¹⁹F for a P–F compound?",
+"hi": "P–F compound के लिए ³¹P और ¹⁹F दोनों क्यों देखें?"
+},
+"steps": [
+{
+"en": "³¹P multiplicity counts F.",
+"hi": "³¹P multiplicity, F गिनती।"
+},
+{
+"en": "¹⁹F multiplicity counts P.",
+"hi": "¹⁹F multiplicity, P गिनती।"
+},
+{
+"en": "Same J in both confirms the bond.",
+"hi": "दोनों में वही J, bond पक्का करता।"
+}
+],
+"a": {
+"en": "Matching J.",
+"hi": "मेल खाते J।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹³C{¹H} spectrum of PPh₃, the ipso carbon shows ¹J(PC) of about:",
+"hi": "PPh₃ के ¹³C{¹H} spectrum में ipso carbon का ¹J(PC) लगभग है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "≈ 12 Hz (smaller than ²J ≈ 20 Hz).",
+"hi": "≈ 12 Hz (²J ≈ 20 Hz से छोटा)।"
+}
+],
+"why_not": {
+"en": "B: Ph₃P=O; C: no; A: ¹J(PF) in PF₆⁻.",
+"hi": "B: Ph₃P=O; C: नहीं; A: PF₆⁻ में ¹J(PF)।"
+},
+"options": [
+{
+"en": "710 Hz",
+"hi": "710 Hz"
+},
+{
+"en": "104 Hz",
+"hi": "104 Hz"
+},
+{
+"en": "250 Hz",
+"hi": "250 Hz"
+},
+{
+"en": "12 Hz",
+"hi": "12 Hz"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does the ³¹P signal of [PF₆]⁻ show?",
+"hi": "[PF₆]⁻ का ³¹P signal कितनी lines दिखाता है?"
+},
+"answer": "7",
+"steps": [
+{
+"en": "n + 1 = 7 (septet).",
+"hi": "n + 1 = 7 (septet)।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(PC) is much larger in Ph₃P=O than in PPh₃.\nReason (R): Oxidation adds a lone pair to phosphorus.",
+"hi": "Assertion (A): Ph₃P=O में ¹J(PC), PPh₃ से बहुत बड़ा है।\nReason (R): Oxidation, phosphorus पर एक lone pair जोड़ता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (104 vs 12.5 Hz); R false: oxidation uses the lone pair.",
+"hi": "A सही (104 बनाम 12.5 Hz); R गलत: oxidation, lone pair इस्तेमाल करता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹⁹F spectrum of [PF₆]⁻, the fluorine signal appears as:",
+"hi": "[PF₆]⁻ के ¹⁹F spectrum में fluorine signal दिखता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Coupled to one ³¹P: doublet, J ≈ 710 Hz.",
+"hi": "एक ³¹P से coupled: doublet, J ≈ 710 Hz।"
+}
+],
+"why_not": {
+"en": "A: that is the ³¹P signal; C: ignores P; D: no.",
+"hi": "A: वह ³¹P signal है; C: P की अनदेखी; D: नहीं।"
+},
+"options": [
+{
+"en": "a septet",
+"hi": "a septet"
+},
+{
+"en": "a doublet",
+"hi": "a doublet"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+},
+{
+"en": "a sextet",
+"hi": "a sextet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ³¹P signal of PF₃ is a:",
+"hi": "PF₃ का ³¹P signal है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three F: quartet.",
+"hi": "तीन F: quartet।"
+}
+],
+"why_not": {
+"en": "A: ¹⁹F view. C, D: wrong count.",
+"hi": "A: ¹⁹F दृश्य। C, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+},
+{
+"en": "septet",
+"hi": "septet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹³C{¹H} spectrum of PPh₃, the para carbon appears as:",
+"hi": "PPh₃ के ¹³C{¹H} spectrum में para carbon कैसे आता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "⁴J(PC) ≈ 0: a singlet.",
+"hi": "⁴J(PC) ≈ 0: singlet।"
+}
+],
+"why_not": {
+"en": "A: ortho. B: Ph₃P=O ipso. D: one P only.",
+"hi": "A: ortho। B: Ph₃P=O ipso। D: केवल एक P।"
+},
+"options": [
+{
+"en": "a doublet, 20 Hz",
+"hi": "a doublet, 20 Hz"
+},
+{
+"en": "a doublet, 104 Hz",
+"hi": "a doublet, 104 Hz"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+},
+{
+"en": "a triplet",
+"hi": "a triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Carbons of organophosphorus compounds appear split in ¹³C{¹H} spectra because:",
+"hi": "Organophosphorus compounds के carbons ¹³C{¹H} में बँटे क्यों दिखते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³¹P is not decoupled.",
+"hi": "³¹P decouple नहीं होता।"
+}
+],
+"why_not": {
+"en": "A: rare. B: removed. C: intensity only.",
+"hi": "A: दुर्लभ। B: हटा दिया। C: केवल तीव्रता।"
+},
+"options": [
+{
+"en": "of ¹³C–¹³C coupling",
+"hi": "of ¹³C–¹³C coupling"
+},
+{
+"en": "of residual ¹H coupling",
+"hi": "of residual ¹H coupling"
+},
+{
+"en": "of NOE",
+"hi": "of NOE"
+},
+{
+"en": "³¹P is not decoupled",
+"hi": "³¹P is not decoupled"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a P–F compound, the same coupling constant appearing in the ³¹P and ¹⁹F spectra confirms:",
+"hi": "P–F compound में ³¹P और ¹⁹F spectra में वही coupling constant क्या पक्का करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "That P and F are coupled to each other.",
+"hi": "कि P और F एक दूसरे से coupled हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: not shown.",
+"hi": "B, C, D: नहीं दिखता।"
+},
+"options": [
+{
+"en": "P and F are coupled",
+"hi": "P and F are coupled"
+},
+{
+"en": "two P atoms",
+"hi": "two P atoms"
+},
+{
+"en": "a P=O bond",
+"hi": "a P=O bond"
+},
+{
+"en": "fast exchange",
+"hi": "fast exchange"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Phosphorus–carbon couplings appear in ¹³C spectra (every carbon near phosphorus becomes a doublet in a ¹³C{¹H} spectrum) and as ¹³C satellites in ³¹P spectra. Their pattern depends on whether phosphorus still has its lone pair. In tertiary phosphines ¹J(PC) is small, often only 10–15 Hz and negative in sign, and ²J(PC) is frequently larger than ¹J: in PPh₃ the ipso carbon shows 12.5 Hz and the ortho carbons 19.6 Hz. When the lone pair is used, as in phosphonium salts and phosphine oxides, ¹J(PC) jumps to about 90–110 Hz ([Ph₄P]⁺ 88 Hz, Ph₃P=O 104 Hz) and ³J becomes larger than ²J. Coordination to a metal has a similar but smaller effect. Thus the size of ¹J(PC) alone distinguishes a phosphine from its oxide or salt, and ³J(PC) to a carbon three bonds away follows a Karplus relation useful for conformational analysis.",
+"hi": "Phosphorus–carbon couplings, ¹³C spectra में दिखते हैं (phosphorus के पास हर carbon, ¹³C{¹H} spectrum में doublet बन जाता है) और ³¹P spectra में ¹³C satellites के रूप में। उनका pattern इस पर निर्भर है कि phosphorus के पास अब भी lone pair है या नहीं। Tertiary phosphines में ¹J(PC) छोटा है, अक्सर सिर्फ 10–15 Hz और चिह्न में negative, और ²J(PC) अक्सर ¹J से बड़ा होता है: PPh₃ में ipso carbon 12.5 Hz और ortho carbons 19.6 Hz दिखाते हैं। जब lone pair इस्तेमाल होता है, जैसे phosphonium salts और phosphine oxides में, ¹J(PC) लगभग 90–110 Hz तक उछलता है ([Ph₄P]⁺ 88 Hz, Ph₃P=O 104 Hz) और ³J, ²J से बड़ा हो जाता है। Metal से coordination का समान पर छोटा प्रभाव है। इस तरह अकेले ¹J(PC) का आकार, phosphine को उसके oxide या salt से अलग करता है, और तीन bonds दूर carbon तक ³J(PC), conformational analysis के लिए उपयोगी Karplus संबंध का पालन करता है।"
+},
+{
+"en": "Couplings to fluorine are the largest of all common ³¹P couplings. One-bond ¹J(PF) values lie between about 700 and 1400 Hz: about 710 Hz in [PF₆]⁻, about 1400 Hz in PF₃, and about 1000 Hz in fluorophosphates. Because ¹⁹F is 100% abundant with I = ½, fluorine cannot be removed from ³¹P spectra by ordinary ¹H decoupling, and each phosphorus signal splits into n + 1 lines for n equivalent fluorines. The septet of [PF₆]⁻ (1:6:15:20:15:6:1) is the classic example, and it is often seen as an impurity or counter-ion in spectra of cationic complexes, where it is easy to recognise and should not be mistaken for a product. In the ¹⁹F spectrum the same coupling appears as a doublet. Five-coordinate fluorophosphoranes such as PF₅ show a single averaged ¹J(PF) at room temperature because of Berry pseudorotation.",
+"hi": "Fluorine से couplings, सभी सामान्य ³¹P couplings में सबसे बड़े हैं। One-bond ¹J(PF) मान लगभग 700 और 1400 Hz के बीच हैं: [PF₆]⁻ में लगभग 710 Hz, PF₃ में लगभग 1400 Hz, और fluorophosphates में लगभग 1000 Hz। क्योंकि ¹⁹F, I = ½ के साथ 100% प्रचुर है, fluorine को सामान्य ¹H decoupling से ³¹P spectra से हटाया नहीं जा सकता, और हर phosphorus signal, n समान fluorines के लिए n + 1 lines में बँटता है। [PF₆]⁻ का septet (1:6:15:20:15:6:1) प्रसिद्ध उदाहरण है, और यह अक्सर cationic complexes के spectra में impurity या counter-ion के रूप में दिखता है, जहाँ इसे पहचानना आसान है और इसे product नहीं समझना चाहिए। ¹⁹F spectrum में वही coupling doublet के रूप में दिखता है। PF₅ जैसे five-coordinate fluorophosphoranes, Berry pseudorotation के कारण कमरे के तापमान पर एक औसत ¹J(PF) दिखाते हैं।"
+}
+],
+"fig": "v06_jpc",
+"key": {
+"en": "¹J(PC): phosphines small (≈ 10–15 Hz, negative), ²J > ¹J; P⁺ and P=O large (≈ 90–110 Hz), ³J > ²J. Every carbon near P is a doublet in ¹³C{¹H}. ¹J(PF) ≈ 700–1400 Hz ([PF₆]⁻ ≈ 710, septet at δ ≈ −144); F splittings survive ¹H decoupling.",
+"hi": "¹J(PC): phosphines छोटा (≈ 10–15 Hz, negative), ²J > ¹J; P⁺ और P=O बड़ा (≈ 90–110 Hz), ³J > ²J। P के पास हर carbon, ¹³C{¹H} में doublet। ¹J(PF) ≈ 700–1400 Hz ([PF₆]⁻ ≈ 710, δ ≈ −144 पर septet); F splittings, ¹H decoupling में बचे रहते हैं।"
+},
+"figs": [
+"v06_jpc"
+]
+}
+]
+},
+"SPC-10-07": {
+"examples": [
+{
+"q": {
+"en": "cis vs trans [PtCl₂(PR₃)(PR′₃)]: use ²J(PP).",
+"hi": "cis बनाम trans [PtCl₂(PR₃)(PR′₃)]: ²J(PP) लीजिए।"
+},
+"steps": [
+{
+"en": "cis P–M–P: ²J ≈ 10–40 Hz.",
+"hi": "cis P–M–P: ²J ≈ 10–40 Hz।"
+},
+{
+"en": "trans P–M–P: ²J ≈ 300–600 Hz.",
+"hi": "trans P–M–P: ²J ≈ 300–600 Hz।"
+},
+{
+"en": "Large J → trans.",
+"hi": "बड़ा J → trans।"
+}
+],
+"a": {
+"en": "Size of ²J(PP).",
+"hi": "²J(PP) का आकार।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Typical ¹J(PP) in diphosphanes?",
+"hi": "Diphosphanes में सामान्य ¹J(PP)?"
+},
+"steps": [
+{
+"en": "Usually 100–300 Hz (negative sign).",
+"hi": "आमतौर पर 100–300 Hz (negative sign)।"
+},
+{
+"en": "Depends on lone-pair orientation.",
+"hi": "Lone-pair orientation पर निर्भर।"
+},
+{
+"en": "Electronegative groups increase |¹J|.",
+"hi": "Electronegative groups |¹J| बढ़ाते।"
+}
+],
+"a": {
+"en": "100–300 Hz.",
+"hi": "100–300 Hz।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ²J(PP) through a metal useful?",
+"hi": "Metal के पार ²J(PP) उपयोगी क्यों?"
+},
+"steps": [
+{
+"en": "Equivalent P show nothing.",
+"hi": "समान P कुछ नहीं दिखाते।"
+},
+{
+"en": "Inequivalent P give doublets.",
+"hi": "असमान P doublets देते।"
+},
+{
+"en": "J size gives geometry.",
+"hi": "J का आकार geometry देता।"
+}
+],
+"a": {
+"en": "Geometry probe.",
+"hi": "Geometry probe।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "AX or AB? Δν = 4000 Hz, J = 40 Hz.",
+"hi": "AX या AB? Δν = 4000 Hz, J = 40 Hz।"
+},
+"steps": [
+{
+"en": "Δν/J = 100.",
+"hi": "Δν/J = 100।"
+},
+{
+"en": "Much greater than 10.",
+"hi": "10 से बहुत ज़्यादा।"
+},
+{
+"en": "AX: two clean doublets.",
+"hi": "AX: दो साफ़ doublets।"
+}
+],
+"a": {
+"en": "AX.",
+"hi": "AX।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "AB with Δν = 300 Hz, J = 400 Hz: appearance?",
+"hi": "AB, Δν = 300 Hz, J = 400 Hz: रूप?"
+},
+"steps": [
+{
+"en": "Δν/J < 1.",
+"hi": "Δν/J < 1।"
+},
+{
+"en": "Strong roofing.",
+"hi": "तेज़ roofing।"
+},
+{
+"en": "Inner lines tall, outer lines weak.",
+"hi": "भीतरी lines ऊँची, बाहरी कमज़ोर।"
+}
+],
+"a": {
+"en": "Strong roof.",
+"hi": "तेज़ roof।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "AB lines 2300, 1900, 1700, 1300 Hz. Find J.",
+"hi": "AB lines 2300, 1900, 1700, 1300 Hz। J निकालिए।"
+},
+"steps": [
+{
+"en": "J = line 1 − line 2.",
+"hi": "J = line 1 − line 2।"
+},
+{
+"en": "2300 − 1900 = 400.",
+"hi": "2300 − 1900 = 400।"
+},
+{
+"en": "Check: 1700 − 1300 = 400.",
+"hi": "जाँच: 1700 − 1300 = 400।"
+}
+],
+"a": {
+"en": "J = 400 Hz",
+"hi": "J = 400 Hz"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In square-planar Pt(II), two inequivalent phosphines show ²J(PP) = 450 Hz. They are:",
+"hi": "Square-planar Pt(II) में दो असमान phosphines, ²J(PP) = 450 Hz दिखाते हैं। वे हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Large ²J(PP): mutually trans.",
+"hi": "बड़ा ²J(PP): आपस में trans।"
+}
+],
+"why_not": {
+"en": "A: 0–40 Hz; B, C: inconsistent with one metal.",
+"hi": "A: 0–40 Hz; B, C: एक metal से असंगत।"
+},
+"options": [
+{
+"en": "mutually cis",
+"hi": "mutually cis"
+},
+{
+"en": "not bonded to Pt",
+"hi": "not bonded to Pt"
+},
+{
+"en": "bridging two Pt atoms",
+"hi": "bridging two Pt atoms"
+},
+{
+"en": "mutually trans",
+"hi": "mutually trans"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An AB pattern has lines at 2500, 2200, 1900 and 1600 Hz. Calculate Δν (Hz, nearest integer).",
+"hi": "एक AB pattern, 2500, 2200, 1900 और 1600 Hz पर lines रखता है। Δν (Hz, निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "520",
+"steps": [
+{
+"en": "J = 300; Δν = √[(2500 − 1600)(2200 − 1900)] = √(900 × 300) = √270000 ≈ 520 Hz.",
+"hi": "J = 300; Δν = √[(2500 − 1600)(2200 − 1900)] = √(900 × 300) = √270000 ≈ 520 Hz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Recording an AB spin system at higher field makes it look more like AX.\nReason (R): Δν in Hz grows with the field while J stays constant.",
+"hi": "Assertion (A): AB spin system को ऊँचे field पर दर्ज करने से यह AX जैसा दिखता है।\nReason (R): Hz में Δν, field के साथ बढ़ता है जबकि J स्थिर रहता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which change increases |¹J(PP)| in diphosphanes R₂P–PR₂?",
+"hi": "कौन-सा बदलाव diphosphanes R₂P–PR₂ में |¹J(PP)| बढ़ाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Bulky groups: P₂Me₄ ≈ 180 → P₂tBu₄ ≈ 450 Hz.",
+"hi": "भारी groups: P₂Me₄ ≈ 180 → P₂tBu₄ ≈ 450 Hz।"
+}
+],
+"why_not": {
+"en": "A, B, D: J is essentially unaffected.",
+"hi": "A, B, D: J पर लगभग कोई प्रभाव नहीं।"
+},
+"options": [
+{
+"en": "lowering the temperature",
+"hi": "lowering the temperature"
+},
+{
+"en": "using a deuterated solvent",
+"hi": "using a deuterated solvent"
+},
+{
+"en": "replacing methyl by tert-butyl groups",
+"hi": "replacing methyl by tert-butyl groups"
+},
+{
+"en": "recording at higher field",
+"hi": "recording at higher field"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pt(II) bis(phosphine) complex shows ²J(PP) = 18 Hz. The phosphines are:",
+"hi": "Pt(II) bis(phosphine) complex में ²J(PP) = 18 Hz है। Phosphines हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Small ²J: cis.",
+"hi": "छोटा ²J: cis।"
+}
+],
+"why_not": {
+"en": "A: 300–600 Hz. B, D: no.",
+"hi": "A: 300–600 Hz। B, D: नहीं।"
+},
+"options": [
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "bridging",
+"hi": "bridging"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "uncoordinated",
+"hi": "uncoordinated"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two coupled ³¹P nuclei with Δν = 4000 Hz and J = 40 Hz form:",
+"hi": "Δν = 4000 Hz और J = 40 Hz वाले दो coupled ³¹P nuclei बनाते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Δν/J = 100: AX.",
+"hi": "Δν/J = 100: AX।"
+}
+],
+"why_not": {
+"en": "A: Δν/J small. B: equivalent. C: three spins.",
+"hi": "A: Δν/J छोटा। B: समान। C: तीन spins।"
+},
+"options": [
+{
+"en": "an AB quartet",
+"hi": "an AB quartet"
+},
+{
+"en": "an A₂ singlet",
+"hi": "an A₂ singlet"
+},
+{
+"en": "an ABX system",
+"hi": "an ABX system"
+},
+{
+"en": "an AX system",
+"hi": "an AX system"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "AB lines at 2300, 1900, 1700 and 1300 Hz give J =",
+"hi": "2300, 1900, 1700 और 1300 Hz पर AB lines से J ="
+},
+"answer": "A",
+"steps": [
+{
+"en": "2300 − 1900 = 400 Hz.",
+"hi": "2300 − 1900 = 400 Hz।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong pair.",
+"hi": "B, C, D: गलत जोड़ा।"
+},
+"options": [
+{
+"en": "400 Hz",
+"hi": "400 Hz"
+},
+{
+"en": "200 Hz",
+"hi": "200 Hz"
+},
+{
+"en": "600 Hz",
+"hi": "600 Hz"
+},
+{
+"en": "1000 Hz",
+"hi": "1000 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two equivalent phosphines in trans-[PtCl₂(PEt₃)₂] show in ³¹P{¹H} (ignoring Pt):",
+"hi": "trans-[PtCl₂(PEt₃)₂] में दो समान phosphines ³¹P{¹H} में (Pt छोड़कर) दिखाते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One singlet: equivalent nuclei.",
+"hi": "एक singlet: समान nuclei।"
+}
+],
+"why_not": {
+"en": "A, D: inequivalent. C: no.",
+"hi": "A, D: असमान। C: नहीं।"
+},
+"options": [
+{
+"en": "two doublets",
+"hi": "two doublets"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+},
+{
+"en": "a triplet",
+"hi": "a triplet"
+},
+{
+"en": "an AB quartet",
+"hi": "an AB quartet"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When a molecule contains two or more inequivalent phosphorus atoms, they couple to each other and the ³¹P{¹H} spectrum shows the coupling directly. One-bond couplings in diphosphanes R₂P–PR₂ are large and negative, from about −180 Hz in P₂Me₄ to −450 Hz in P₂tBu₄; steric crowding increases their magnitude, and oxidation of one or both phosphorus atoms changes them strongly. Couplings through an intervening atom depend on what that atom is. Through carbon or oxygen (P–C–P, P–O–P) ²J(PP) is often 10–100 Hz. Through a transition metal, the geometry is decisive: two phosphines mutually cis show small couplings (usually 0–40 Hz), whereas two phosphines mutually trans show large couplings, typically 300–600 Hz for 4d and 5d metals. This difference is one of the most useful structural tools in coordination chemistry.",
+"hi": "जब molecule में दो या अधिक असमान phosphorus atoms हों, तो वे एक-दूसरे से couple करते हैं और ³¹P{¹H} spectrum, coupling सीधे दिखाता है। Diphosphanes R₂P–PR₂ में one-bond couplings बड़े और negative हैं, P₂Me₄ में लगभग −180 Hz से P₂tBu₄ में −450 Hz तक; steric भीड़ उनका परिमाण बढ़ाती है, और एक या दोनों phosphorus atoms का oxidation उन्हें तीव्रता से बदलता है। बीच के atom से couplings इस पर निर्भर हैं कि वह atom क्या है। Carbon या oxygen के माध्यम से (P–C–P, P–O–P) ²J(PP) अक्सर 10–100 Hz है। Transition metal के माध्यम से geometry निर्णायक है: आपस में cis दो phosphines छोटे couplings दिखाते हैं (आम तौर पर 0–40 Hz), जबकि आपस में trans दो phosphines बड़े couplings दिखाते हैं, 4d और 5d metals के लिए आम तौर पर 300–600 Hz। यह अंतर coordination chemistry के सबसे उपयोगी structural साधनों में से एक है।"
+},
+{
+"en": "Because ³¹P shifts are large, many P–P systems are first order (AX: two doublets of equal intensity). When the shift difference becomes comparable to J, the pattern becomes second order (AB): the inner lines grow, the outer lines shrink (the roof effect), and the line positions no longer give δ and J directly. This is common for the two inequivalent phosphines of a chelate or for large trans couplings, where J may exceed Δν. For an AB quartet with lines at frequencies f₁ > f₂ > f₃ > f₄, J = f₁ − f₂ = f₃ − f₄, and the true shift difference is Δν = √[(f₁ − f₄)(f₂ − f₃)]. Recording the spectrum at higher field increases Δν (in Hz) but not J, and so simplifies second-order patterns. Chelating diphosphines add a further subtlety: phosphorus atoms couple both through the metal and through the backbone, and the two contributions may add or cancel.",
+"hi": "क्योंकि ³¹P shifts बड़े हैं, कई P–P systems first order हैं (AX: समान तीव्रता के दो doublets)। जब shift अंतर, J के तुलनीय हो जाता है, तो pattern second order बनता है (AB): अंदर की lines बढ़ती हैं, बाहर की lines घटती हैं (roof effect), और line स्थितियाँ सीधे δ और J नहीं देतीं। यह chelate के दो असमान phosphines या बड़े trans couplings के लिए आम है, जहाँ J, Δν से अधिक हो सकता है। f₁ > f₂ > f₃ > f₄ frequencies पर lines वाले AB quartet के लिए J = f₁ − f₂ = f₃ − f₄, और वास्तविक shift अंतर Δν = √[(f₁ − f₄)(f₂ − f₃)] है। ऊँचे field पर spectrum दर्ज करना Δν (Hz में) बढ़ाता है पर J नहीं, और इस तरह second-order patterns को सरल बनाता है। Chelating diphosphines एक और बारीकी जोड़ते हैं: phosphorus atoms, metal और backbone दोनों के माध्यम से couple करते हैं, और दोनों योगदान जुड़ या रद्द हो सकते हैं।"
+}
+],
+"fig": "v07_jpp",
+"key": {
+"en": "¹J(PP) in R₂P–PR₂ ≈ −180 to −450 Hz (bulk increases |J|). Through a metal: cis ²J(PP) ≈ 0–40 Hz, trans ≈ 300–600 Hz (4d/5d). AX = two doublets; AB = roof effect, J = f₁ − f₂, Δν = √[(f₁ − f₄)(f₂ − f₃)]. Higher field simplifies; chelates couple through M and backbone.",
+"hi": "R₂P–PR₂ में ¹J(PP) ≈ −180 से −450 Hz (भारीपन |J| बढ़ाता है)। Metal के माध्यम से: cis ²J(PP) ≈ 0–40 Hz, trans ≈ 300–600 Hz (4d/5d)। AX = दो doublets; AB = roof effect, J = f₁ − f₂, Δν = √[(f₁ − f₄)(f₂ − f₃)]। ऊँचा field सरल करता है; chelates, M और backbone से couple करते हैं।"
+},
+"figs": [
+"v07_jpp"
+]
+}
+]
+},
+"SPC-10-08": {
+"examples": [
+{
+"q": {
+"en": "Define the coordination chemical shift.",
+"hi": "Coordination chemical shift परिभाषित कीजिए।"
+},
+"steps": [
+{
+"en": "Δδ = δ(complex) − δ(free ligand).",
+"hi": "Δδ = δ(complex) − δ(free ligand)।"
+},
+{
+"en": "Usually positive (downfield).",
+"hi": "आमतौर पर positive (downfield)।"
+},
+{
+"en": "Typical +20 to +50 ppm for PR₃.",
+"hi": "PR₃ के लिए आम +20 से +50 ppm।"
+}
+],
+"a": {
+"en": "Δδ = δc − δf",
+"hi": "Δδ = δc − δf"
+},
+"mols": []
+},
+{
+"q": {
+"en": "PPh₃ (−6) gives a complex at +29. Δδ?",
+"hi": "PPh₃ (−6) से complex +29 पर। Δδ?"
+},
+"steps": [
+{
+"en": "Δδ = 29 − (−6).",
+"hi": "Δδ = 29 − (−6)।"
+},
+{
+"en": "= +35 ppm.",
+"hi": "= +35 ppm।"
+},
+{
+"en": "Note: same δ as Ph₃P=O: check couplings.",
+"hi": "ध्यान: Ph₃P=O जैसा δ: couplings जाँचिए।"
+}
+],
+"a": {
+"en": "+35 ppm",
+"hi": "+35 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does the metal down a group change Δδ?",
+"hi": "Group में नीचे metal, Δδ कैसे बदलता?"
+},
+"steps": [
+{
+"en": "For [M(CO)₅(PR₃)], Δδ falls Cr > Mo > W.",
+"hi": "[M(CO)₅(PR₃)] के लिए Δδ घटता Cr > Mo > W।"
+},
+{
+"en": "Heavier metal: smaller (or negative) Δδ.",
+"hi": "भारी metal: छोटा (या negative) Δδ।"
+},
+{
+"en": "Compare within one metal series.",
+"hi": "एक ही metal series में तुलना।"
+}
+],
+"a": {
+"en": "Cr > Mo > W.",
+"hi": "Cr > Mo > W।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is cis-[Mo(CO)₄(dppe)] far downfield (≈ +55)?",
+"hi": "cis-[Mo(CO)₄(dppe)] बहुत downfield (≈ +55) क्यों?"
+},
+"steps": [
+{
+"en": "dppe forms a five-membered chelate.",
+"hi": "dppe पाँच-सदस्यीय chelate बनाता।"
+},
+{
+"en": "Five-membered ring adds a large positive ring term ΔR.",
+"hi": "पाँच-सदस्यीय ring बड़ा positive ring पद ΔR जोड़ती।"
+},
+{
+"en": "Extra +25 to +35 ppm.",
+"hi": "अतिरिक्त +25 से +35 ppm।"
+}
+],
+"a": {
+"en": "Five-ring ΔR.",
+"hi": "पाँच-ring ΔR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order δP: dppm, dppe, dppp chelates.",
+"hi": "δP क्रम: dppm, dppe, dppp chelates।"
+},
+"steps": [
+{
+"en": "Four-ring (dppm): upfield.",
+"hi": "चार-ring (dppm): upfield।"
+},
+{
+"en": "Six-ring (dppp): small effect.",
+"hi": "छह-ring (dppp): छोटा प्रभाव।"
+},
+{
+"en": "Five-ring (dppe): downfield.",
+"hi": "पाँच-ring (dppe): downfield।"
+}
+],
+"a": {
+"en": "dppm < dppp < dppe.",
+"hi": "dppm < dppp < dppe।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A dppe complex shows δ −12. Chelate or not?",
+"hi": "एक dppe complex δ −12 दिखाता है। Chelate या नहीं?"
+},
+"steps": [
+{
+"en": "Free dppe ≈ −13.",
+"hi": "Free dppe ≈ −13।"
+},
+{
+"en": "Chelate would be ~+40 to +60.",
+"hi": "Chelate ~+40 से +60 होता।"
+},
+{
+"en": "Uncoordinated P (dangling arm).",
+"hi": "Uncoordinated P (dangling arm)।"
+}
+],
+"a": {
+"en": "Free arm.",
+"hi": "Free arm।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using Δδ = −0.153 δP(L) + 60.58 for [Cr(CO)₅L], estimate δP of [Cr(CO)₅(PMe₃)] (δ PMe₃ = −62), nearest integer.",
+"hi": "[Cr(CO)₅L] के लिए Δδ = −0.153 δP(L) + 60.58 लेकर, [Cr(CO)₅(PMe₃)] का δP अनुमानित कीजिए (δ PMe₃ = −62), निकटतम पूर्णांक।"
+},
+"answer": "8",
+"steps": [
+{
+"en": "Δδ = 9.49 + 60.58 = 70.07; δ = −62 + 70.1 ≈ 8.",
+"hi": "Δδ = 9.49 + 60.58 = 70.07; δ = −62 + 70.1 ≈ 8।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For the same phosphine in [M(CO)₅L], the coordination shift is largest for:",
+"hi": "[M(CO)₅L] में एक ही phosphine के लिए coordination shift सबसे बड़ा है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "B: Cr 61 > Mo 40 > W 19.",
+"hi": "B: Cr 61 > Mo 40 > W 19।"
+}
+],
+"why_not": {
+"en": "B, C: smaller; D: decreases down the group.",
+"hi": "B, C: छोटा; D: group में नीचे घटता है।"
+},
+"options": [
+{
+"en": "Cr",
+"hi": "Cr"
+},
+{
+"en": "Mo",
+"hi": "Mo"
+},
+{
+"en": "W",
+"hi": "W"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): cis-[Mo(CO)₄(dppm)] (four-membered ring) appears downfield of cis-[Mo(CO)₄(dppe)] (five-membered ring).\nReason (R): Five-membered chelate rings give an extra downfield ring shift.",
+"hi": "Assertion (A): cis-[Mo(CO)₄(dppm)] (four-membered ring), cis-[Mo(CO)₄(dppe)] (five-membered ring) से downfield दिखता है।\nReason (R): Five-membered chelate rings अतिरिक्त downfield ring shift देती हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: dppm complex δ 0.0, dppe complex +54.7; R true.",
+"hi": "A गलत: dppm complex δ 0.0, dppe complex +54.7; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A dinuclear complex with a μ-PPh₂ bridge shows δP = +180. This most strongly suggests:",
+"hi": "μ-PPh₂ bridge वाला dinuclear complex, δP = +180 दिखाता है। यह सबसे प्रबलता से सुझाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Far downfield μ-PR₂: three-membered M₂P ring with M–M bond.",
+"hi": "बहुत downfield μ-PR₂: M–M bond के साथ three-membered M₂P ring।"
+}
+],
+"why_not": {
+"en": "A: ≈ −6 to −40 for PPh₂R; C: ≈ +30; D: upfield.",
+"hi": "A: PPh₂R के लिए ≈ −6 से −40; C: ≈ +30; D: upfield।"
+},
+"options": [
+{
+"en": "a free phosphine",
+"hi": "a free phosphine"
+},
+{
+"en": "a metal–metal bond spanned by the phosphido bridge",
+"hi": "a metal–metal bond spanned by the phosphido bridge"
+},
+{
+"en": "a phosphine oxide",
+"hi": "a phosphine oxide"
+},
+{
+"en": "a four-membered M₂P₂ ring without M–M bond",
+"hi": "a four-membered M₂P₂ ring without M–M bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PPh₃ (δ −6) gives a complex at δ +29. The coordination shift is:",
+"hi": "PPh₃ (δ −6) से complex δ +29 पर। Coordination shift है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "29 − (−6) = +35 ppm.",
+"hi": "29 − (−6) = +35 ppm।"
+}
+],
+"why_not": {
+"en": "A: subtracted wrongly. B: sign. C: δ only.",
+"hi": "A: गलत घटाया। B: sign। C: केवल δ।"
+},
+"options": [
+{
+"en": "+23",
+"hi": "+23"
+},
+{
+"en": "−35",
+"hi": "−35"
+},
+{
+"en": "+29",
+"hi": "+29"
+},
+{
+"en": "+35",
+"hi": "+35"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which chelate ring size moves δP furthest downfield?",
+"hi": "कौन सा chelate ring size δP को सबसे downfield ले जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Five-membered (dppe).",
+"hi": "पाँच-सदस्यीय (dppe)।"
+}
+],
+"why_not": {
+"en": "B: upfield. C, D: small.",
+"hi": "B: upfield। C, D: छोटा।"
+},
+"options": [
+{
+"en": "five-membered",
+"hi": "five-membered"
+},
+{
+"en": "four-membered",
+"hi": "four-membered"
+},
+{
+"en": "six-membered",
+"hi": "six-membered"
+},
+{
+"en": "seven-membered",
+"hi": "seven-membered"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A dppe complex shows two ³¹P signals, δ +48 and δ −12. The best description is:",
+"hi": "एक dppe complex दो ³¹P signals, δ +48 और δ −12, दिखाता है। सबसे अच्छा वर्णन:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One P bound (no chelate), one free arm.",
+"hi": "एक P जुड़ा (chelate नहीं), एक free arm।"
+}
+],
+"why_not": {
+"en": "A: one signal ~+50. C: one signal. D: ~+30.",
+"hi": "A: एक signal ~+50। C: एक signal। D: ~+30।"
+},
+"options": [
+{
+"en": "a chelate",
+"hi": "a chelate"
+},
+{
+"en": "monodentate dppe with a free arm",
+"hi": "monodentate dppe with a free arm"
+},
+{
+"en": "bridging dppe",
+"hi": "bridging dppe"
+},
+{
+"en": "oxidised dppe",
+"hi": "oxidised dppe"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For [M(CO)₅(PPh₃)] the coordination shift Δδ decreases in the order:",
+"hi": "[M(CO)₅(PPh₃)] के लिए coordination shift Δδ किस क्रम में घटता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Cr > Mo > W.",
+"hi": "Cr > Mo > W।"
+}
+],
+"why_not": {
+"en": "A: reversed. B, D: no.",
+"hi": "A: उल्टा। B, D: नहीं।"
+},
+"options": [
+{
+"en": "W > Mo > Cr",
+"hi": "W > Mo > Cr"
+},
+{
+"en": "Mo > Cr > W",
+"hi": "Mo > Cr > W"
+},
+{
+"en": "Cr > Mo > W",
+"hi": "Cr > Mo > W"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When a phosphine binds a metal, its signal moves. The coordination chemical shift is defined as Δδ = δP(complex) − δP(free ligand). Two opposing effects contribute. σ donation of the lone pair to the metal removes electron density from phosphorus and moves δ downfield; for ordinary phosphines this dominates and Δδ is typically +20 to +70 ppm. π back-donation from the metal into P–C or P–X σ* orbitals returns some electron density and moves δ upfield; it matters most for good π-acceptors such as phosphites, PF₃ and PCl₃, which can show small or even negative coordination shifts. Within a family of similar ligands bound to one metal fragment, the coordination shift is well described by a linear equation Δδ = A·δP(L) + B, in which B (positive) carries the σ contribution and A (negative) the π contribution, which grows as the free-ligand shift moves downfield.",
+"hi": "जब phosphine किसी metal से बंधता है, तो उसका signal खिसकता है। Coordination chemical shift को Δδ = δP(complex) − δP(free ligand) से परिभाषित किया जाता है। दो विपरीत प्रभाव योगदान देते हैं। Lone pair का metal को σ donation, phosphorus से electron घनत्व हटाता है और δ को downfield ले जाता है; सामान्य phosphines के लिए यह हावी है और Δδ आम तौर पर +20 से +70 ppm है। Metal से P–C या P–X σ* orbitals में π back-donation, कुछ electron घनत्व लौटाता है और δ को upfield ले जाता है; यह phosphites, PF₃ और PCl₃ जैसे अच्छे π-acceptors के लिए सबसे अधिक मायने रखता है, जो छोटे या negative coordination shifts भी दिखा सकते हैं। एक metal fragment से बंधे समान ligands के परिवार में, coordination shift को रैखिक समीकरण Δδ = A·δP(L) + B से अच्छी तरह वर्णित किया जाता है, जिसमें B (positive), σ योगदान और A (negative), π योगदान रखता है, जो free-ligand shift के downfield जाने पर बढ़ता है।"
+},
+{
+"en": "Two trends are useful. Down a group the coordination shift decreases: for [M(CO)₅L], B falls from about 61 (Cr) to 40 (Mo) to 19 ppm (W), so the same phosphine appears about 20 ppm further upfield for each step from Cr to Mo to W. And the trans ligand matters: in square-planar Pd(II) complexes a phosphine trans to another phosphine is shifted less than one trans to chloride. A second, separate effect appears with chelating diphosphines Ph₂P(CH₂)ₙPPh₂. Compared with two similar monodentate ligands, phosphorus in a five-membered chelate ring (dppe, n = 2) is shifted strongly downfield by an extra 25–30 ppm (the ring contribution ΔR), whereas four-membered (dppm) and six-membered (dppp) rings are shifted upfield. In cis-[Mo(CO)₄(L–L)], for example, dppm appears at δ 0.0, dppe at +54.7 and dppp at +21.0.",
+"hi": "दो प्रवृत्तियाँ उपयोगी हैं। Group में नीचे coordination shift घटता है: [M(CO)₅L] के लिए B, लगभग 61 (Cr) से 40 (Mo) से 19 ppm (W) तक गिरता है, इसलिए वही phosphine, Cr से Mo से W तक हर कदम पर लगभग 20 ppm अधिक upfield दिखता है। और trans ligand मायने रखता है: square-planar Pd(II) complexes में दूसरे phosphine के trans phosphine, chloride के trans वाले से कम खिसकता है। एक दूसरा, अलग प्रभाव chelating diphosphines Ph₂P(CH₂)ₙPPh₂ के साथ दिखता है। दो समान monodentate ligands की तुलना में, five-membered chelate ring (dppe, n = 2) में phosphorus अतिरिक्त 25–30 ppm से तीव्रता से downfield खिसकता है (ring योगदान ΔR), जबकि four-membered (dppm) और six-membered (dppp) rings upfield खिसकते हैं। उदाहरण के लिए cis-[Mo(CO)₄(L–L)] में dppm, δ 0.0 पर, dppe +54.7 पर और dppp +21.0 पर दिखता है।"
+},
+{
+"en": "The ring effect is a powerful diagnostic. It distinguishes a chelating diphosphine (one ring) from a bridging one (connecting two metals) or a dangling one (one phosphorus free, near the free-ligand shift). For bridging phosphido groups μ-PR₂ it even reveals metal–metal bonding: a three-membered M₂P ring (with an M–M bond) is shifted several hundred ppm downfield of a four-membered M₂P₂ ring without a metal–metal bond, so a ³¹P shift above about +100 for a μ-PPh₂ group strongly suggests an M–M bond.",
+"hi": "Ring प्रभाव एक शक्तिशाली diagnostic है। यह chelating diphosphine (एक ring) को bridging (दो metals को जोड़ने वाले) या dangling (एक phosphorus मुक्त, free-ligand shift के पास) से अलग करता है। Bridging phosphido groups μ-PR₂ के लिए यह metal–metal bonding भी प्रकट करता है: three-membered M₂P ring (M–M bond के साथ), metal–metal bond रहित four-membered M₂P₂ ring से कई सौ ppm downfield खिसका है, इसलिए μ-PPh₂ group के लिए लगभग +100 से ऊपर का ³¹P shift, M–M bond का प्रबल संकेत है।"
+}
+],
+"fig": "v08_coordination",
+"key": {
+"en": "Δδ = δ(complex) − δ(ligand): σ donation downfield (+20 to +70 for phosphines), π back-donation upfield (phosphites, PF₃). Δδ = A·δP(L) + B (A  0); B falls Cr 61 → Mo 40 → W 19. Ring effect ΔR: 5-ring (dppe) ≈ +25 to +30 downfield; 4- and 6-rings upfield. μ-PR₂: M₂P ring (M–M bond) far downfield of M₂P₂ ring.",
+"hi": "Δδ = δ(complex) − δ(ligand): σ donation downfield (phosphines के लिए +20 से +70), π back-donation upfield (phosphites, PF₃)। Δδ = A·δP(L) + B (A  0); B गिरता है Cr 61 → Mo 40 → W 19। Ring प्रभाव ΔR: 5-ring (dppe) ≈ +25 से +30 downfield; 4- और 6-rings upfield। μ-PR₂: M₂P ring (M–M bond), M₂P₂ ring से बहुत downfield।"
+},
+"figs": [
+"v08_coordination",
+"v09_ringsize"
+]
+}
+]
+},
+"SPC-10-09": {
+"examples": [
+{
+"q": {
+"en": "Pt phosphine complexes show satellites. Why?",
+"hi": "Pt phosphine complexes satellites क्यों दिखाते?"
+},
+"steps": [
+{
+"en": "¹⁹⁵Pt (spin ½) is 33.8% abundant.",
+"hi": "¹⁹⁵Pt (spin ½) 33.8% abundant।"
+},
+{
+"en": "66% of molecules: central singlet.",
+"hi": "66% molecules: केंद्रीय singlet।"
+},
+{
+"en": "34%: doublet with ¹J(PtP) → 1:4:1 look.",
+"hi": "34%: ¹J(PtP) doublet → 1:4:1 रूप।"
+}
+],
+"a": {
+"en": "Pt satellites.",
+"hi": "Pt satellites।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis vs trans [PtCl₂(PEt₃)₂] from ¹J(PtP).",
+"hi": "¹J(PtP) से cis बनाम trans [PtCl₂(PEt₃)₂]।"
+},
+"steps": [
+{
+"en": "cis: ≈ 3500 Hz (P trans to Cl).",
+"hi": "cis: ≈ 3500 Hz (P, Cl के trans)।"
+},
+{
+"en": "trans: ≈ 2400 Hz (P trans to P).",
+"hi": "trans: ≈ 2400 Hz (P, P के trans)।"
+},
+{
+"en": "Weak trans-influence partner → bigger J.",
+"hi": "कमज़ोर trans-influence साथी → बड़ा J।"
+}
+],
+"a": {
+"en": "cis larger.",
+"hi": "cis बड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rh complexes: what splits every ³¹P signal?",
+"hi": "Rh complexes: हर ³¹P signal को क्या बाँटता?"
+},
+"steps": [
+{
+"en": "¹⁰³Rh is 100% spin ½.",
+"hi": "¹⁰³Rh 100% spin ½।"
+},
+{
+"en": "¹J(RhP) ≈ 100–200 Hz.",
+"hi": "¹J(RhP) ≈ 100–200 Hz।"
+},
+{
+"en": "Each P becomes a doublet (no satellites).",
+"hi": "हर P doublet बनता (satellites नहीं)।"
+}
+],
+"a": {
+"en": "Rh doublet.",
+"hi": "Rh doublet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Read [RhCl(PPh₃)₃]: two signals.",
+"hi": "[RhCl(PPh₃)₃] पढ़िए: दो signals।"
+},
+"steps": [
+{
+"en": "PA (trans to Cl, 1 P): dt.",
+"hi": "PA (Cl के trans, 1 P): dt।"
+},
+{
+"en": "PB (2 P, mutually trans): dd.",
+"hi": "PB (2 P, परस्पर trans): dd।"
+},
+{
+"en": "Integral 1:2.",
+"hi": "Integral 1:2।"
+}
+],
+"a": {
+"en": "dt + dd.",
+"hi": "dt + dd।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(RhP) of PA ≈ 189, PB ≈ 142 Hz. Why different?",
+"hi": "PA का ¹J(RhP) ≈ 189, PB ≈ 142 Hz। अलग क्यों?"
+},
+"steps": [
+{
+"en": "PA is trans to Cl (weak trans influence).",
+"hi": "PA, Cl के trans (कमज़ोर trans influence)।"
+},
+{
+"en": "PB are trans to P (strong).",
+"hi": "PB, P के trans (मज़बूत)।"
+},
+{
+"en": "Weaker trans partner → larger ¹J.",
+"hi": "कमज़ोर trans साथी → बड़ा ¹J।"
+}
+],
+"a": {
+"en": "Trans influence.",
+"hi": "Trans influence।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ratio of Pt satellites: central line?",
+"hi": "Pt satellites : केंद्रीय line का अनुपात?"
+},
+"steps": [
+{
+"en": "Each satellite 33.8/2 ≈ 17%.",
+"hi": "हर satellite 33.8/2 ≈ 17%।"
+},
+{
+"en": "Centre 66%.",
+"hi": "केंद्र 66%।"
+},
+{
+"en": "≈ 1 : 4 : 1.",
+"hi": "≈ 1 : 4 : 1।"
+}
+],
+"a": {
+"en": "1:4:1",
+"hi": "1:4:1"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Every ³¹P signal of a mononuclear rhodium phosphine complex is split into a doublet because:",
+"hi": "Mononuclear rhodium phosphine complex का हर ³¹P signal doublet में बँटता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹⁰³Rh is 100% abundant, I = ½.",
+"hi": "¹⁰³Rh 100% प्रचुर, I = ½।"
+}
+],
+"why_not": {
+"en": "A: removed by decoupling; B: false; D: affects intensity only.",
+"hi": "A: decoupling से हटा; B: गलत; D: सिर्फ तीव्रता प्रभावित।"
+},
+"options": [
+{
+"en": "of P–H coupling",
+"hi": "of P–H coupling"
+},
+{
+"en": "rhodium is quadrupolar",
+"hi": "rhodium is quadrupolar"
+},
+{
+"en": "¹⁰³Rh is 100% abundant with I = ½",
+"hi": "¹⁰³Rh is 100% abundant with I = ½"
+},
+{
+"en": "of the NOE",
+"hi": "of the NOE"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does PA (trans to Cl) in [RhCl(PPh₃)₃] show in the ³¹P{¹H} spectrum?",
+"hi": "[RhCl(PPh₃)₃] में PA (Cl के trans), ³¹P{¹H} spectrum में कितनी lines दिखाता है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "Doublet (Rh) of triplets (2 PB): 2 × 3 = 6.",
+"hi": "Doublet (Rh) of triplets (2 PB): 2 × 3 = 6।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In [RhCl(PPh₃)₃], ¹J(RhP) is larger for the phosphine trans to Cl than for the mutually trans phosphines.\nReason (R): Rhodium has a single naturally occurring isotope.",
+"hi": "Assertion (A): [RhCl(PPh₃)₃] में ¹J(RhP), Cl के trans phosphine के लिए आपस में trans phosphines से बड़ा है।\nReason (R): Rhodium का एक प्राकृतिक isotope है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; the size difference comes from trans influence, not isotopes: R does not explain A.",
+"hi": "दोनों सही; आकार अंतर trans influence से है, isotopes से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At room temperature a Pd phosphine complex shows one broad ³¹P signal; at −60 °C sharp coupled multiplets appear. The best explanation is:",
+"hi": "कमरे के तापमान पर Pd phosphine complex एक चौड़ा ³¹P signal दिखाता है; −60 °C पर पतले coupled multiplets दिखते हैं। सबसे अच्छी व्याख्या है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ligand exchange on the NMR timescale, slowed by cooling.",
+"hi": "NMR timescale पर ligand exchange, ठंडा करने से धीमा।"
+}
+],
+"why_not": {
+"en": "B: would broaden, not sharpen; C: ³¹P is spin ½; D: not reversible.",
+"hi": "B: चौड़ा करता, पतला नहीं; C: ³¹P spin ½ है; D: उलटने योग्य नहीं।"
+},
+"options": [
+{
+"en": "dynamic ligand exchange",
+"hi": "dynamic ligand exchange"
+},
+{
+"en": "paramagnetism at low temperature",
+"hi": "paramagnetism at low temperature"
+},
+{
+"en": "quadrupolar relaxation of ³¹P",
+"hi": "quadrupolar relaxation of ³¹P"
+},
+{
+"en": "oxidation during cooling",
+"hi": "oxidation during cooling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ³¹P{¹H} signal of a mononuclear Pt(II) phosphine complex typically appears as:",
+"hi": "Mononuclear Pt(II) phosphine complex का ³¹P{¹H} signal आमतौर पर दिखता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A singlet with ¹⁹⁵Pt satellites (≈ 1:4:1).",
+"hi": "¹⁹⁵Pt satellites वाला singlet (≈ 1:4:1)।"
+}
+],
+"why_not": {
+"en": "B: Rh. C, D: no.",
+"hi": "B: Rh। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a singlet with satellites",
+"hi": "a singlet with satellites"
+},
+{
+"en": "a 1:1 doublet",
+"hi": "a 1:1 doublet"
+},
+{
+"en": "a 1:2:1 triplet",
+"hi": "a 1:2:1 triplet"
+},
+{
+"en": "a broad hump",
+"hi": "a broad hump"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹J(PtP) is larger in cis-[PtCl₂(PEt₃)₂] than in the trans isomer because in the cis isomer P is trans to:",
+"hi": "cis-[PtCl₂(PEt₃)₂] में ¹J(PtP), trans isomer से बड़ा है क्योंकि cis isomer में P किसके trans है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Cl, a weak trans-influence ligand.",
+"hi": "Cl, कमज़ोर trans-influence ligand।"
+}
+],
+"why_not": {
+"en": "A: trans isomer. C, D: no.",
+"hi": "A: trans isomer। C, D: नहीं।"
+},
+"options": [
+{
+"en": "another P",
+"hi": "another P"
+},
+{
+"en": "Cl",
+"hi": "Cl"
+},
+{
+"en": "Pt",
+"hi": "Pt"
+},
+{
+"en": "nothing",
+"hi": "nothing"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In [RhCl(PPh₃)₃], the two mutually trans phosphines appear as a:",
+"hi": "[RhCl(PPh₃)₃] में दो परस्पर trans phosphines दिखते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Doublet of doublets (Rh and PA).",
+"hi": "Doublet of doublets (Rh और PA)।"
+}
+],
+"why_not": {
+"en": "A: ignores J. B: PA. D: no.",
+"hi": "A: J अनदेखा। B: PA। D: नहीं।"
+},
+"options": [
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "doublet of triplets",
+"hi": "doublet of triplets"
+},
+{
+"en": "doublet of doublets",
+"hi": "doublet of doublets"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹⁹⁵Pt satellites each carry about what fraction of the total ³¹P intensity?",
+"hi": "हर ¹⁹⁵Pt satellite कुल ³¹P तीव्रता का लगभग कितना हिस्सा रखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "33.8/2 ≈ 17%.",
+"hi": "33.8/2 ≈ 17%।"
+}
+],
+"why_not": {
+"en": "A: both together. B: no. C: centre.",
+"hi": "A: दोनों मिलकर। B: नहीं। C: केंद्र।"
+},
+"options": [
+{
+"en": "34%",
+"hi": "34%"
+},
+{
+"en": "50%",
+"hi": "50%"
+},
+{
+"en": "66%",
+"hi": "66%"
+},
+{
+"en": "17%",
+"hi": "17%"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Coupling to the metal adds further information when the metal has a spin-½ isotope. ¹⁰³Rh (100%) splits every phosphorus signal of a rhodium complex into a doublet; ¹⁹⁵Pt (33.8%) gives 1:4:1 satellite patterns; ¹⁸³W (14.3%) and ¹⁰⁷/¹⁰⁹Ag give satellites or doublets; ⁵⁷Fe and ¹⁸⁷Os couplings are rarely seen because these isotopes are so insensitive. For quadrupolar metals (⁵⁹Co, ⁵⁵Mn, ⁵¹V, ⁶³/⁶⁵Cu) the ³¹P signal is usually broadened rather than split. One-bond metal–phosphorus couplings increase with the s character of the M–P bond: they are larger for phosphites than for phosphines (by 50–100%), larger for equatorial than axial ligands in trigonal bipyramidal complexes, smaller for higher oxidation states of platinum, and smaller when a strong trans-influence ligand lies opposite the phosphorus.",
+"hi": "जब metal का spin-½ isotope हो, तो metal से coupling और जानकारी जोड़ता है। ¹⁰³Rh (100%), rhodium complex के हर phosphorus signal को doublet में बाँटता है; ¹⁹⁵Pt (33.8%), 1:4:1 satellite patterns देता है; ¹⁸³W (14.3%) और ¹⁰⁷/¹⁰⁹Ag, satellites या doublets देते हैं; ⁵⁷Fe और ¹⁸⁷Os couplings शायद ही दिखते हैं क्योंकि ये isotopes बहुत insensitive हैं। Quadrupolar metals (⁵⁹Co, ⁵⁵Mn, ⁵¹V, ⁶³/⁶⁵Cu) के लिए ³¹P signal आम तौर पर बँटने के बजाय चौड़ा होता है। One-bond metal–phosphorus couplings, M–P bond के s character के साथ बढ़ते हैं: वे phosphines की तुलना में phosphites के लिए बड़े हैं (50–100% से), trigonal bipyramidal complexes में axial की तुलना में equatorial ligands के लिए बड़े, platinum की ऊँची oxidation states के लिए छोटे, और जब phosphorus के सामने मज़बूत trans-influence ligand हो तो छोटे।"
+},
+{
+"en": "Wilkinson's catalyst [RhCl(PPh₃)₃] shows how all these couplings combine. The square-planar complex has two kinds of phosphorus: one (PA) trans to chloride and two equivalent ones (PB) trans to each other. PA appears near δ 48 as a doublet (¹J(RhP) ≈ 189 Hz) of triplets (coupling to two cis PB, ²J(PP) ≈ 38 Hz). PB appears near δ 31.5 with twice the intensity as a doublet (¹J(RhP) ≈ 142 Hz) of doublets (coupling to PA). The larger ¹J(RhP) for PA reflects the weak trans influence of chloride compared with phosphine. When the catalyst loses one phosphine in solution, or reacts with H₂, O₂ or an alkene, new signals with different couplings appear, which is why ³¹P NMR is the standard tool for studying such catalytic systems.",
+"hi": "Wilkinson का catalyst [RhCl(PPh₃)₃] दिखाता है कि ये सभी couplings कैसे मिलते हैं। Square-planar complex में दो प्रकार के phosphorus हैं: एक (PA), chloride के trans और दो समान (PB), एक-दूसरे के trans। PA, δ 48 के पास doublet (¹J(RhP) ≈ 189 Hz) of triplets (दो cis PB से coupling, ²J(PP) ≈ 38 Hz) के रूप में दिखता है। PB, δ 31.5 के पास दोगुनी तीव्रता के साथ doublet (¹J(RhP) ≈ 142 Hz) of doublets (PA से coupling) के रूप में दिखता है। PA के लिए बड़ा ¹J(RhP), phosphine की तुलना में chloride का कमज़ोर trans influence दर्शाता है। जब catalyst solution में एक phosphine खोता है, या H₂, O₂ या alkene से react करता है, तो अलग couplings वाले नए signals दिखते हैं, इसीलिए ³¹P NMR ऐसे catalytic systems के अध्ययन का मानक साधन है।"
+}
+],
+"fig": "v10_wilkinson",
+"key": {
+"en": "Spin-½ metals: ¹⁰³Rh doublets, ¹⁹⁵Pt 1:4:1 satellites, ¹⁸³W satellites; quadrupolar metals broaden. ¹J(MP) grows with s character: phosphite > phosphine, equatorial > axial, weak trans ligand > strong. [RhCl(PPh₃)₃]: PA δ ≈ 48 dt (¹J(RhP) 189, ²J(PP) 38), PB δ ≈ 31.5 dd (¹J(RhP) 142), 1:2. Exchange broadens; cool to resolve.",
+"hi": "Spin-½ metals: ¹⁰³Rh doublets, ¹⁹⁵Pt 1:4:1 satellites, ¹⁸³W satellites; quadrupolar metals चौड़ा करते हैं। ¹J(MP), s character के साथ बढ़ता है: phosphite > phosphine, equatorial > axial, कमज़ोर trans ligand > मज़बूत। [RhCl(PPh₃)₃]: PA δ ≈ 48 dt (¹J(RhP) 189, ²J(PP) 38), PB δ ≈ 31.5 dd (¹J(RhP) 142), 1:2। Exchange चौड़ा करता है; resolve करने के लिए ठंडा कीजिए।"
+},
+"figs": [
+"v10_wilkinson"
+]
+}
+]
+},
+"SPC-10-10": {
+"examples": [
+{
+"q": {
+"en": "Set up a quantitative ³¹P spectrum.",
+"hi": "Quantitative ³¹P spectrum सेट कीजिए।"
+},
+"steps": [
+{
+"en": "Inverse-gated ¹H decoupling (no NOE).",
+"hi": "Inverse-gated ¹H decoupling (NOE नहीं)।"
+},
+{
+"en": "Delay ≥ 5 × longest T₁.",
+"hi": "Delay ≥ 5 × सबसे लंबा T₁।"
+},
+{
+"en": "Uniform excitation over the shift range.",
+"hi": "Shift range पर समान excitation।"
+}
+],
+"a": {
+"en": "No NOE, full relaxation.",
+"hi": "NOE नहीं, पूरा relaxation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Integrals: product 70, Ph₃P=O 30. % oxide?",
+"hi": "Integrals: product 70, Ph₃P=O 30। % oxide?"
+},
+"steps": [
+{
+"en": "One P each.",
+"hi": "हर एक में एक P।"
+},
+{
+"en": "30/(70 + 30).",
+"hi": "30/(70 + 30)।"
+},
+{
+"en": "30% oxide.",
+"hi": "30% oxide।"
+}
+],
+"a": {
+"en": "30%",
+"hi": "30%"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Purity by ³¹P qNMR with an internal standard.",
+"hi": "Internal standard से ³¹P qNMR द्वारा purity।"
+},
+"steps": [
+{
+"en": "Weigh sample and standard (e.g. triphenyl phosphate).",
+"hi": "Sample और standard (जैसे triphenyl phosphate) तौलिए।"
+},
+{
+"en": "Ratio of integrals per P.",
+"hi": "प्रति P integrals का अनुपात।"
+},
+{
+"en": "Convert with masses and molar masses.",
+"hi": "Masses और molar masses से बदलिए।"
+}
+],
+"a": {
+"en": "Integral ratio × masses.",
+"hi": "Integral अनुपात × masses।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Read the ³¹P spectrum of ATP.",
+"hi": "ATP का ³¹P spectrum पढ़िए।"
+},
+"steps": [
+{
+"en": "Pγ (end): doublet, about −6.",
+"hi": "Pγ (सिरा): doublet, लगभग −6।"
+},
+{
+"en": "Pα: doublet, about −11.",
+"hi": "Pα: doublet, लगभग −11।"
+},
+{
+"en": "Pβ (middle): triplet, about −21.",
+"hi": "Pβ (बीच): triplet, लगभग −21।"
+}
+],
+"a": {
+"en": "γ d, α d, β t.",
+"hi": "γ d, α d, β t।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does in-vivo ³¹P NMR of muscle show?",
+"hi": "Muscle का in-vivo ³¹P NMR क्या दिखाता?"
+},
+"steps": [
+{
+"en": "Phosphocreatine (PCr), ATP, inorganic phosphate (Pi).",
+"hi": "Phosphocreatine (PCr), ATP, inorganic phosphate (Pi)।"
+},
+{
+"en": "PCr falls and Pi rises during exercise.",
+"hi": "Exercise में PCr घटता, Pi बढ़ता।"
+},
+{
+"en": "Non-invasive energy status.",
+"hi": "Non-invasive energy status।"
+}
+],
+"a": {
+"en": "PCr, ATP, Pi.",
+"hi": "PCr, ATP, Pi।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does ³¹P measure intracellular pH?",
+"hi": "³¹P, intracellular pH कैसे मापता?"
+},
+"steps": [
+{
+"en": "Pi shift depends on H₂PO₄⁻/HPO₄²⁻ ratio.",
+"hi": "Pi shift, H₂PO₄⁻/HPO₄²⁻ अनुपात पर निर्भर।"
+},
+{
+"en": "Measure δ(Pi) relative to PCr.",
+"hi": "PCr के सापेक्ष δ(Pi) मापिए।"
+},
+{
+"en": "Calibration curve gives pH.",
+"hi": "Calibration curve से pH।"
+}
+],
+"a": {
+"en": "δ(Pi) vs pH.",
+"hi": "δ(Pi) बनाम pH।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For quantitative ³¹P integrals, the decoupling scheme to use is:",
+"hi": "Quantitative ³¹P integrals के लिए इस्तेमाल होने वाली decoupling योजना है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Inverse-gated (no NOE build-up).",
+"hi": "Inverse-gated (NOE नहीं बनता)।"
+}
+],
+"why_not": {
+"en": "A: uneven NOE; C: keeps NOE, loses decoupling; D: irrelevant.",
+"hi": "A: असमान NOE; C: NOE रखता, decoupling खोता; D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "continuous decoupling",
+"hi": "continuous decoupling"
+},
+{
+"en": "inverse-gated decoupling",
+"hi": "inverse-gated decoupling"
+},
+{
+"en": "gated decoupling (decoupler off in acquisition)",
+"hi": "gated decoupling (decoupler off in acquisition)"
+},
+{
+"en": "no lock",
+"hi": "no lock"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A sample shows ³¹P integrals of 80 (PPh₃) and 20 (Ph₃P=O) under quantitative conditions. What mole percent of the phosphorus is oxidized?",
+"hi": "Quantitative परिस्थितियों में एक sample, 80 (PPh₃) और 20 (Ph₃P=O) के ³¹P integrals दिखाता है। Phosphorus का कितना mole percent oxidized है?"
+},
+"answer": "20",
+"steps": [
+{
+"en": "20/(80 + 20) × 100 = 20%.",
+"hi": "20/(80 + 20) × 100 = 20%।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Pβ signal of ATP is a triplet.\nReason (R): Pβ is coupled to two phosphorus neighbours (Pα and Pγ) with similar ²J(POP).",
+"hi": "Assertion (A): ATP का Pβ signal triplet है।\nReason (R): Pβ, समान ²J(POP) से दो phosphorus पड़ोसियों (Pα और Pγ) से coupled है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moist LiPF₆ electrolyte shows a new ³¹P triplet (1:2:1) near δ −20 with J ≈ 950 Hz. The species contains:",
+"hi": "नम LiPF₆ electrolyte, δ −20 के पास J ≈ 950 Hz के साथ नया ³¹P triplet (1:2:1) दिखाता है। Species में है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two F on P: [PO₂F₂]⁻.",
+"hi": "P पर दो F: [PO₂F₂]⁻।"
+}
+],
+"why_not": {
+"en": "A: septet; B: doublet; C: singlet.",
+"hi": "A: septet; B: doublet; C: singlet।"
+},
+"options": [
+{
+"en": "six F on P",
+"hi": "six F on P"
+},
+{
+"en": "one F on P",
+"hi": "one F on P"
+},
+{
+"en": "no F on P",
+"hi": "no F on P"
+},
+{
+"en": "two F on P",
+"hi": "two F on P"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quantitative ³¹P integrals need a relaxation delay of at least:",
+"hi": "Quantitative ³¹P integrals के लिए कम से कम कितना relaxation delay चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5 × longest T₁.",
+"hi": "5 × सबसे लंबा T₁।"
+}
+],
+"why_not": {
+"en": "A, B, D: incomplete relaxation.",
+"hi": "A, B, D: अधूरा relaxation।"
+},
+"options": [
+{
+"en": "0.1 × T₁",
+"hi": "0.1 × T₁"
+},
+{
+"en": "1 s always",
+"hi": "1 s always"
+},
+{
+"en": "5 × longest T₁",
+"hi": "5 × longest T₁"
+},
+{
+"en": "no delay",
+"hi": "no delay"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Integrals of 70 (product) and 30 (Ph₃P=O), one P each, mean the phosphine oxide makes up:",
+"hi": "70 (product) और 30 (Ph₃P=O) integrals, हर एक में एक P: phosphine oxide कितना है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "30/100 = 30%.",
+"hi": "30/100 = 30%।"
+}
+],
+"why_not": {
+"en": "A: 30/70. B: product. D: no.",
+"hi": "A: 30/70। B: product। D: नहीं।"
+},
+"options": [
+{
+"en": "43%",
+"hi": "43%"
+},
+{
+"en": "70%",
+"hi": "70%"
+},
+{
+"en": "30%",
+"hi": "30%"
+},
+{
+"en": "23%",
+"hi": "23%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "During muscle exercise, the in-vivo ³¹P spectrum shows:",
+"hi": "Muscle exercise के दौरान in-vivo ³¹P spectrum दिखाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "PCr falls and Pi rises.",
+"hi": "PCr घटता और Pi बढ़ता।"
+}
+],
+"why_not": {
+"en": "A: opposite. B: ATP buffered. C: no.",
+"hi": "A: उल्टा। B: ATP buffered। C: नहीं।"
+},
+"options": [
+{
+"en": "PCr rises",
+"hi": "PCr rises"
+},
+{
+"en": "ATP disappears",
+"hi": "ATP disappears"
+},
+{
+"en": "no change",
+"hi": "no change"
+},
+{
+"en": "PCr falls and Pi rises",
+"hi": "PCr falls and Pi rises"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Intracellular pH is measured by ³¹P NMR from the chemical shift of:",
+"hi": "³¹P NMR से intracellular pH किसके chemical shift से मापा जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Inorganic phosphate (Pi).",
+"hi": "Inorganic phosphate (Pi)।"
+}
+],
+"why_not": {
+"en": "B: not pH-sensitive enough. C, D: not in cells.",
+"hi": "B: पर्याप्त pH-sensitive नहीं। C, D: cells में नहीं।"
+},
+"options": [
+{
+"en": "inorganic phosphate",
+"hi": "inorganic phosphate"
+},
+{
+"en": "Pβ of ATP",
+"hi": "Pβ of ATP"
+},
+{
+"en": "PF₆⁻",
+"hi": "PF₆⁻"
+},
+{
+"en": "85% H₃PO₄",
+"hi": "85% H₃PO₄"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Because ³¹P spectra are simple and sensitive, they are widely used for quantitative analysis and process control. Phosphines and phosphites oxidize in air to phosphine oxides and phosphates, and these four classes of compound lie far apart. For PPh₃ (−6), Ph₃P=O (+29), P(OPh)₃ (+128) and (PhO)₃P=O (−17), the ¹H and ¹³C spectra are nearly identical, but the ³¹P{¹H} spectrum separates all four at once, so the purity of a ligand or reagent can be checked in minutes, even on a benchtop instrument. In the same way phosphoramidites, the building blocks of synthetic oligonucleotide drugs, are identified by their signals near δ +150 (often two signals from the two diastereomers at phosphorus), and their hydrolysis or oxidation products near δ 0 to +10 reveal degradation.",
+"hi": "क्योंकि ³¹P spectra सरल और sensitive हैं, वे quantitative analysis और process control में व्यापक रूप से इस्तेमाल होते हैं। Phosphines और phosphites हवा में phosphine oxides और phosphates में oxidize होते हैं, और ये चार वर्ग बहुत दूर हैं। PPh₃ (−6), Ph₃P=O (+29), P(OPh)₃ (+128) और (PhO)₃P=O (−17) के लिए ¹H और ¹³C spectra लगभग समान हैं, पर ³¹P{¹H} spectrum चारों को एक साथ अलग करता है, इसलिए ligand या reagent की शुद्धता मिनटों में जाँची जा सकती है, benchtop instrument पर भी। इसी तरह phosphoramidites, synthetic oligonucleotide drugs के building blocks, δ +150 के पास उनके signals से पहचाने जाते हैं (अक्सर phosphorus पर दो diastereomers से दो signals), और δ 0 से +10 के पास उनके hydrolysis या oxidation products, degradation प्रकट करते हैं।"
+},
+{
+"en": "Quantitative ³¹P NMR needs care. With continuous ¹H decoupling the NOE differs between phosphorus atoms (a P–H or P–CH₃ group gains more than a quaternary phosphorus), and ³¹P T₁ values range from about 1 s to over 30 s. For reliable integrals use inverse-gated decoupling, a relaxation delay of at least five times the longest T₁ (or add a relaxation agent such as Cr(acac)₃), and an internal standard of known concentration such as triphenyl phosphate. Lithium-ion battery electrolytes are a good industrial example: LiPF₆ gives a septet at δ −144, and on exposure to moisture it hydrolyses, among other products, to difluorophosphate [PO₂F₂]⁻, which appears as a triplet near δ −20. The number of lines counts the fluorines on each phosphorus, and the integrals give the extent of decomposition.",
+"hi": "Quantitative ³¹P NMR को सावधानी चाहिए। लगातार ¹H decoupling के साथ NOE, phosphorus atoms के बीच अलग होता है (P–H या P–CH₃ group, quaternary phosphorus से अधिक पाता है), और ³¹P T₁ मान लगभग 1 s से 30 s से अधिक तक हैं। विश्वसनीय integrals के लिए inverse-gated decoupling, सबसे लंबे T₁ के कम से कम पाँच गुना relaxation delay (या Cr(acac)₃ जैसा relaxation agent मिलाइए), और triphenyl phosphate जैसा ज्ञात concentration का internal standard इस्तेमाल कीजिए। Lithium-ion battery electrolytes अच्छा औद्योगिक उदाहरण हैं: LiPF₆, δ −144 पर septet देता है, और नमी के संपर्क में अन्य products के साथ difluorophosphate [PO₂F₂]⁻ में hydrolyse होता है, जो δ −20 के पास triplet के रूप में दिखता है। Lines की संख्या हर phosphorus पर fluorines गिनती है, और integrals, विघटन की सीमा देते हैं।"
+},
+{
+"en": "Phosphorus NMR is also central to biochemistry and medicine. The three phosphate groups of ATP give three signals near pH 7 (Pγ about −5.5, Pα about −10.5, Pβ about −21), split by ²J(POP) ≈ 19 Hz into two doublets and a triplet. In living tissue, in vivo ³¹P magnetic resonance spectroscopy measures ATP, phosphocreatine and inorganic phosphate; the ratio of phosphocreatine to inorganic phosphate reports the energy state of muscle, and the shift of the inorganic phosphate signal, which depends on its protonation (H₂PO₄⁻/HPO₄²⁻, pKa ≈ 6.8), measures intracellular pH without any probe. Phospholipids in membranes, phosphorylated proteins and nucleic acids are also studied by ³¹P NMR.",
+"hi": "Phosphorus NMR, biochemistry और medicine में भी केंद्रीय है। ATP के तीन phosphate groups, pH 7 के पास तीन signals देते हैं (Pγ लगभग −5.5, Pα लगभग −10.5, Pβ लगभग −21), ²J(POP) ≈ 19 Hz से दो doublets और एक triplet में बँटे। जीवित tissue में in vivo ³¹P magnetic resonance spectroscopy, ATP, phosphocreatine और inorganic phosphate मापती है; phosphocreatine से inorganic phosphate का अनुपात, muscle की energy अवस्था बताता है, और inorganic phosphate signal का shift, जो उसके protonation (H₂PO₄⁻/HPO₄²⁻, pKa ≈ 6.8) पर निर्भर है, बिना किसी probe के intracellular pH मापता है। Membranes में phospholipids, phosphorylated proteins और nucleic acids का भी ³¹P NMR से अध्ययन होता है।"
+}
+],
+"fig": "v04_qc",
+"key": {
+"en": "QC: P(III)/P(V) pairs separate by tens of ppm (PPh₃ −6/Ph₃PO +29; P(OPh)₃ +128/(PhO)₃PO −17); phosphoramidites ≈ +150. Quantitative: inverse-gated decoupling, delay ≥ 5T₁ or Cr(acac)₃, internal standard. LiPF₆ septet δ −144 → [PO₂F₂]⁻ triplet ≈ −20. ATP: Pγ ≈ −5.5 d, Pα ≈ −10.5 d, Pβ ≈ −21 t; in vivo PCr/Pi and pH from Pi shift.",
+"hi": "QC: P(III)/P(V) जोड़े दसियों ppm से अलग (PPh₃ −6/Ph₃PO +29; P(OPh)₃ +128/(PhO)₃PO −17); phosphoramidites ≈ +150। Quantitative: inverse-gated decoupling, delay ≥ 5T₁ या Cr(acac)₃, internal standard। LiPF₆ septet δ −144 → [PO₂F₂]⁻ triplet ≈ −20। ATP: Pγ ≈ −5.5 d, Pα ≈ −10.5 d, Pβ ≈ −21 t; in vivo PCr/Pi और Pi shift से pH।"
+},
+"figs": [
+"v04_qc",
+"v11_pf6",
+"v12_atp"
+]
+}
+]
+}
+}
+}
