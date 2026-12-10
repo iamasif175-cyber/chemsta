@@ -1,0 +1,4485 @@
+{
+"chapter": "SPC-11",
+"topics": {
+"SPC-11-01": {
+"examples": [
+{
+"q": {
+"en": "Compare ¹¹B and ¹⁰B.",
+"hi": "¹¹B और ¹⁰B तुलना कीजिए।"
+},
+"steps": [
+{
+"en": "¹¹B: 80.1%, I = 3/2.",
+"hi": "¹¹B: 80.1%, I = 3/2।"
+},
+{
+"en": "¹⁰B: 19.9%, I = 3.",
+"hi": "¹⁰B: 19.9%, I = 3।"
+},
+{
+"en": "¹¹B: higher γ, abundance and smaller quadrupole moment.",
+"hi": "¹¹B: ज़्यादा γ, abundance और छोटा quadrupole moment।"
+}
+],
+"a": {
+"en": "¹¹B is observed.",
+"hi": "¹¹B देखा जाता है।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹¹B frequency on a 400 MHz spectrometer?",
+"hi": "400 MHz spectrometer पर ¹¹B frequency?"
+},
+"steps": [
+{
+"en": "Ξ = 32.084%.",
+"hi": "Ξ = 32.084%।"
+},
+{
+"en": "400 × 0.32084.",
+"hi": "400 × 0.32084।"
+},
+{
+"en": "≈ 128.3 MHz.",
+"hi": "≈ 128.3 MHz।"
+}
+],
+"a": {
+"en": "128.3 MHz",
+"hi": "128.3 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is the ¹¹B reference?",
+"hi": "¹¹B reference क्या है?"
+},
+"steps": [
+{
+"en": "BF₃·OEt₂.",
+"hi": "BF₃·OEt₂।"
+},
+{
+"en": "Set to δ 0.",
+"hi": "δ 0 पर रखा।"
+},
+{
+"en": "Used externally.",
+"hi": "External इस्तेमाल।"
+}
+],
+"a": {
+"en": "BF₃·OEt₂ = 0",
+"hi": "BF₃·OEt₂ = 0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A broad hump near δ 0 appears in every spectrum. Source?",
+"hi": "हर spectrum में δ 0 के पास चौड़ा उभार। स्रोत?"
+},
+"steps": [
+{
+"en": "Borosilicate glass of tube and probe.",
+"hi": "Tube और probe का borosilicate glass।"
+},
+{
+"en": "Glass contains boron.",
+"hi": "Glass में boron है।"
+},
+{
+"en": "Use quartz tubes or background subtraction.",
+"hi": "Quartz tubes या background subtraction।"
+}
+],
+"a": {
+"en": "Glass background.",
+"hi": "Glass background।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the acquisition time short for ¹¹B?",
+"hi": "¹¹B के लिए acquisition time छोटा क्यों?"
+},
+"steps": [
+{
+"en": "Quadrupolar relaxation is fast.",
+"hi": "Quadrupolar relaxation तेज़।"
+},
+{
+"en": "FID decays in milliseconds.",
+"hi": "FID milliseconds में ख़त्म।"
+},
+{
+"en": "Short delays: many scans quickly.",
+"hi": "छोटे delays: जल्दी कई scans।"
+}
+],
+"a": {
+"en": "Fast relaxation.",
+"hi": "तेज़ relaxation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How to handle rolling baselines?",
+"hi": "लहराती baselines कैसे सँभालें?"
+},
+"steps": [
+{
+"en": "Broad lines + acoustic ringing.",
+"hi": "चौड़ी lines + acoustic ringing।"
+},
+{
+"en": "Use backward linear prediction or echo sequences.",
+"hi": "Backward linear prediction या echo sequences।"
+},
+{
+"en": "Then baseline-correct.",
+"hi": "फिर baseline correct।"
+}
+],
+"a": {
+"en": "Processing fixes.",
+"hi": "Processing सुधार।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The usual chemical-shift reference for ¹¹B NMR is:",
+"hi": "¹¹B NMR का सामान्य chemical-shift reference है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "BF₃·OEt₂ (external).",
+"hi": "BF₃·OEt₂ (external)।"
+}
+],
+"why_not": {
+"en": "A: ¹H/¹³C; C: −42; D: +19.",
+"hi": "A: ¹H/¹³C; C: −42; D: +19।"
+},
+"options": [
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "BF₃·OEt₂",
+"hi": "BF₃·OEt₂"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "B(OH)₃",
+"hi": "B(OH)₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹¹B is preferred to ¹⁰B because ¹¹B has:",
+"hi": "¹¹B को ¹⁰B से अधिक पसंद किया जाता है क्योंकि ¹¹B में है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Higher abundance, larger γ, smaller Q.",
+"hi": "अधिक abundance, बड़ा γ, छोटा Q।"
+}
+],
+"why_not": {
+"en": "A, B: ¹¹B is I = 3/2 and quadrupolar; C: higher frequency.",
+"hi": "A, B: ¹¹B का I = 3/2 और quadrupolar; C: ऊँची frequency।"
+},
+"options": [
+{
+"en": "spin ½",
+"hi": "spin ½"
+},
+{
+"en": "no quadrupole moment",
+"hi": "no quadrupole moment"
+},
+{
+"en": "a lower frequency",
+"hi": "a lower frequency"
+},
+{
+"en": "higher abundance, larger γ and smaller Q",
+"hi": "higher abundance, larger γ and smaller Q"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Ξ(¹¹B) = 32.084%. At what frequency (MHz, one decimal) is δB = 0 on a spectrometer whose TMS ¹H signal is at 500.00 MHz?",
+"hi": "Ξ(¹¹B) = 32.084%। जिस spectrometer का TMS ¹H signal 500.00 MHz पर है, उस पर δB = 0 किस frequency (MHz, एक दशमलव) पर है?"
+},
+"answer": "160.4",
+"steps": [
+{
+"en": "0.32084 × 500.00 = 160.4 MHz.",
+"hi": "0.32084 × 500.00 = 160.4 MHz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Dilute ¹¹B spectra recorded in ordinary NMR tubes often show a broad hump near δ 0.\nReason (R): Borosilicate glass of the tube and probe contains boron.",
+"hi": "Assertion (A): साधारण NMR tubes में दर्ज dilute ¹¹B spectra अक्सर δ 0 के पास चौड़ा उभार दिखाते हैं।\nReason (R): Tube और probe के borosilicate glass में boron होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The spin of ¹¹B is:",
+"hi": "¹¹B का spin है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "I = 3/2 (quadrupolar).",
+"hi": "I = 3/2 (quadrupolar)।"
+}
+],
+"why_not": {
+"en": "B: no. C: ¹⁰B. D: ¹⁴N.",
+"hi": "B: नहीं। C: ¹⁰B। D: ¹⁴N।"
+},
+"options": [
+{
+"en": "3/2",
+"hi": "3/2"
+},
+{
+"en": "1/2",
+"hi": "1/2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a 400 MHz spectrometer, ¹¹B resonates near:",
+"hi": "400 MHz spectrometer पर ¹¹B कहाँ resonate करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "400 × 0.3208 ≈ 128 MHz.",
+"hi": "400 × 0.3208 ≈ 128 MHz।"
+}
+],
+"why_not": {
+"en": "A: ¹³C. C: ³¹P. D: ¹⁰B.",
+"hi": "A: ¹³C। C: ³¹P। D: ¹⁰B।"
+},
+"options": [
+{
+"en": "100 MHz",
+"hi": "100 MHz"
+},
+{
+"en": "128 MHz",
+"hi": "128 MHz"
+},
+{
+"en": "162 MHz",
+"hi": "162 MHz"
+},
+{
+"en": "43 MHz",
+"hi": "43 MHz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quartz NMR tubes are used for dilute ¹¹B samples to:",
+"hi": "Dilute ¹¹B samples के लिए quartz tubes क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Remove the boron background from borosilicate glass.",
+"hi": "Borosilicate glass का boron background हटाने।"
+}
+],
+"why_not": {
+"en": "A, B, D: unrelated.",
+"hi": "A, B, D: असंबंधित।"
+},
+"options": [
+{
+"en": "increase field",
+"hi": "increase field"
+},
+{
+"en": "reduce viscosity",
+"hi": "reduce viscosity"
+},
+{
+"en": "remove the glass boron background",
+"hi": "remove the glass boron background"
+},
+{
+"en": "decouple ¹H",
+"hi": "decouple ¹H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹¹B spectra can use short relaxation delays because:",
+"hi": "¹¹B spectra छोटे relaxation delays क्यों ले सकते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Quadrupolar relaxation is fast.",
+"hi": "Quadrupolar relaxation तेज़ है।"
+}
+],
+"why_not": {
+"en": "A: wrong. B, C: no.",
+"hi": "A: गलत। B, C: नहीं।"
+},
+"options": [
+{
+"en": "¹¹B is spin-½",
+"hi": "¹¹B is spin-½"
+},
+{
+"en": "NOE is large",
+"hi": "NOE is large"
+},
+{
+"en": "boron is dilute",
+"hi": "boron is dilute"
+},
+{
+"en": "quadrupolar relaxation is fast",
+"hi": "quadrupolar relaxation is fast"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Boron has two magnetic isotopes and both can be observed. ¹¹B (80.1%, I = 3/2) is almost always chosen: it is more abundant, has a larger magnetogyric ratio and a smaller quadrupole moment, and its receptivity is about 777 times that of ¹³C. ¹⁰B (19.9%, I = 3) is used mainly in labelling studies and is important outside NMR because it captures thermal neutrons (the basis of boron neutron capture therapy). On a 400 MHz spectrometer ¹¹B resonates at 128.4 MHz. The reference is BF₃·OEt₂ (δ = 0), used externally or through the Ξ value 32.083974%. Both isotopes are quadrupolar, so their relaxation is dominated by the electric field gradient at boron (SPC-09-06). T₁ values are typically milliseconds, which means pulses can be repeated very rapidly: a ¹¹B spectrum with good signal-to-noise often needs only a minute or two, even though the lines are broad.",
+"hi": "Boron के दो magnetic isotopes हैं और दोनों देखे जा सकते हैं। ¹¹B (80.1%, I = 3/2) लगभग हमेशा चुना जाता है: यह अधिक प्रचुर है, इसका magnetogyric ratio बड़ा और quadrupole moment छोटा है, और इसकी receptivity, ¹³C की लगभग 777 गुना है। ¹⁰B (19.9%, I = 3) मुख्यतः labelling अध्ययनों में इस्तेमाल होता है और NMR के बाहर महत्वपूर्ण है क्योंकि यह thermal neutrons पकड़ता है (boron neutron capture therapy का आधार)। 400 MHz spectrometer पर ¹¹B, 128.4 MHz पर resonate करता है। Reference BF₃·OEt₂ (δ = 0) है, बाहरी रूप से या Ξ मान 32.083974% के माध्यम से इस्तेमाल। दोनों isotopes quadrupolar हैं, इसलिए उनका relaxation, boron पर electric field gradient से हावी है (SPC-09-06)। T₁ मान आम तौर पर milliseconds हैं, जिसका अर्थ है कि pulses बहुत तेज़ी से दोहराए जा सकते हैं: अच्छे signal-to-noise वाले ¹¹B spectrum को अक्सर सिर्फ एक-दो मिनट चाहिए, भले ही lines चौड़ी हों।"
+},
+{
+"en": "One practical problem is unique to boron: ordinary NMR tubes and many probe parts are made of borosilicate glass, which contains a large amount of boron. In the solid glass the boron signal is extremely broad and appears as a rolling hump in the baseline, roughly around δ 0, which can hide or distort the signals of dilute samples, especially those of four-coordinate boron. Remedies include quartz NMR tubes, probes with boron-free inserts, subtracting a background spectrum recorded with a blank tube, and pulse sequences or a short delay before acquisition that suppress the very rapidly decaying glass signal. Another practical point is that many boron compounds are air- and moisture-sensitive; boranes hydrolyse to boric acid (δ ≈ +19) and boronic acids dehydrate to boroxines, so an unexpected signal near +19 or +33 often reveals sample decomposition rather than a new product.",
+"hi": "एक व्यावहारिक समस्या boron के लिए अनोखी है: साधारण NMR tubes और कई probe भाग borosilicate glass से बने हैं, जिसमें बड़ी मात्रा में boron है। ठोस glass में boron signal बहुत चौड़ा है और baseline में लगभग δ 0 के आसपास एक लहरदार उभार के रूप में दिखता है, जो dilute samples के signals, खासकर four-coordinate boron वालों को छिपा या विकृत कर सकता है। उपायों में quartz NMR tubes, boron-रहित inserts वाले probes, खाली tube से दर्ज background spectrum घटाना, और ऐसे pulse sequences या acquisition से पहले छोटा delay शामिल हैं जो बहुत तेज़ी से घटने वाले glass signal को दबाते हैं। एक और व्यावहारिक बिंदु यह है कि कई boron compounds हवा और नमी के प्रति संवेदनशील हैं; boranes, boric acid (δ ≈ +19) में hydrolyse होते हैं और boronic acids, boroxines में dehydrate होते हैं, इसलिए +19 या +33 के पास अप्रत्याशित signal अक्सर नए product के बजाय sample के विघटन को प्रकट करता है।"
+}
+],
+"fig": "w01_isotopes",
+"key": {
+"en": "¹¹B: 80.1%, I = 3/2, Dᶜ 777, 128.4 MHz at 9.4 T; ¹⁰B: 19.9%, I = 3. Reference BF₃·OEt₂ (Ξ 32.084%). Quadrupolar: T₁ ms, fast acquisition, broad lines. Borosilicate glass gives a broad hump near δ 0: quartz tubes or background subtraction. Boric acid ≈ +19 and boroxines ≈ +33 flag decomposition.",
+"hi": "¹¹B: 80.1%, I = 3/2, Dᶜ 777, 9.4 T पर 128.4 MHz; ¹⁰B: 19.9%, I = 3। Reference BF₃·OEt₂ (Ξ 32.084%)। Quadrupolar: T₁ ms, तेज़ acquisition, चौड़ी lines। Borosilicate glass, δ 0 के पास चौड़ा उभार देता है: quartz tubes या background घटाना। Boric acid ≈ +19 और boroxines ≈ +33 विघटन दर्शाते हैं।"
+},
+"figs": [
+"w01_isotopes"
+]
+}
+]
+},
+"SPC-11-02": {
+"examples": [
+{
+"q": {
+"en": "Place BMe₃, B(OMe)₃ and [BH₄]⁻.",
+"hi": "BMe₃, B(OMe)₃ और [BH₄]⁻ रखिए।"
+},
+"steps": [
+{
+"en": "BMe₃ (3-coord, no π donor): +86.",
+"hi": "BMe₃ (3-coord, π donor नहीं): +86।"
+},
+{
+"en": "B(OMe)₃ (3-coord, O donors): +18.",
+"hi": "B(OMe)₃ (3-coord, O donors): +18।"
+},
+{
+"en": "[BH₄]⁻ (4-coord): −40.",
+"hi": "[BH₄]⁻ (4-coord): −40।"
+}
+],
+"a": {
+"en": "+86, +18, −40.",
+"hi": "+86, +18, −40।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rule of thumb: 3- vs 4-coordinate?",
+"hi": "सामान्य नियम: 3- बनाम 4-coordinate?"
+},
+"steps": [
+{
+"en": "Empty p orbital → large σp.",
+"hi": "खाली p orbital → बड़ा σp।"
+},
+{
+"en": "Trigonal: +20 to +90.",
+"hi": "Trigonal: +20 से +90।"
+},
+{
+"en": "Tetrahedral: about +10 to −45.",
+"hi": "Tetrahedral: लगभग +10 से −45।"
+}
+],
+"a": {
+"en": "4-coordinate upfield.",
+"hi": "4-coordinate upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Complexation shift BEt₃ (+86) → BEt₃·py (+0)?",
+"hi": "Complexation shift BEt₃ (+86) → BEt₃·py (+0)?"
+},
+"steps": [
+{
+"en": "Δδ = 0 − 86.",
+"hi": "Δδ = 0 − 86।"
+},
+{
+"en": "= −86 ppm.",
+"hi": "= −86 ppm।"
+},
+{
+"en": "Large upfield shift = adduct formed.",
+"hi": "बड़ा upfield shift = adduct बना।"
+}
+],
+"a": {
+"en": "−86 ppm",
+"hi": "−86 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Follow HBpin borylation by ¹¹B.",
+"hi": "¹¹B से HBpin borylation देखिए।"
+},
+"steps": [
+{
+"en": "HBpin: +28, doublet (B–H).",
+"hi": "HBpin: +28, doublet (B–H)।"
+},
+{
+"en": "Product RBpin: ~+33, singlet.",
+"hi": "Product RBpin: ~+33, singlet।"
+},
+{
+"en": "Doublet disappears as B–H is consumed.",
+"hi": "B–H ख़त्म होने पर doublet गायब।"
+}
+],
+"a": {
+"en": "Doublet → singlet.",
+"hi": "Doublet → singlet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Suzuki base added to ArB(OH)₂: what changes?",
+"hi": "ArB(OH)₂ में Suzuki base: क्या बदलता?"
+},
+"steps": [
+{
+"en": "+29 trigonal acid.",
+"hi": "+29 trigonal acid।"
+},
+{
+"en": "Hydroxide adds: ArB(OH)₃⁻.",
+"hi": "Hydroxide जुड़ता: ArB(OH)₃⁻।"
+},
+{
+"en": "Signal moves to ~+3.",
+"hi": "Signal ~+3 पर।"
+}
+],
+"a": {
+"en": "Upfield shift.",
+"hi": "Upfield shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹¹B ideal for reaction monitoring?",
+"hi": "Reaction monitoring के लिए ¹¹B आदर्श क्यों?"
+},
+"steps": [
+{
+"en": "No solvent signals.",
+"hi": "कोई solvent signals नहीं।"
+},
+{
+"en": "Big shift changes on reaction.",
+"hi": "Reaction पर बड़े shift बदलाव।"
+},
+{
+"en": "Fast acquisition.",
+"hi": "तेज़ acquisition।"
+}
+],
+"a": {
+"en": "Clean, fast.",
+"hi": "साफ़, तेज़।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which species has the most downfield ¹¹B signal?",
+"hi": "किस species का ¹¹B signal सबसे downfield है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Trialkylborane ≈ +86.",
+"hi": "Trialkylborane ≈ +86।"
+}
+],
+"why_not": {
+"en": "B: ≈ −8 to −14; C: −1; D: −42.",
+"hi": "B: ≈ −8 से −14; C: −1; D: −42।"
+},
+"options": [
+{
+"en": "BEt₃",
+"hi": "BEt₃"
+},
+{
+"en": "Et₃N·BH₃",
+"hi": "Et₃N·BH₃"
+},
+{
+"en": "[BF₄]⁻",
+"hi": "[BF₄]⁻"
+},
+{
+"en": "[BH₄]⁻",
+"hi": "[BH₄]⁻"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A borane at δ +60 forms an adduct at δ −12. What is the complexation shift Δδ = δ(adduct) − δ(free) in ppm?",
+"hi": "δ +60 का borane, δ −12 पर adduct बनाता है। Complexation shift Δδ = δ(adduct) − δ(free) ppm में क्या है?"
+},
+"answer": "-72",
+"steps": [
+{
+"en": "−12 − 60 = −72 ppm.",
+"hi": "−12 − 60 = −72 ppm।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Four-coordinate boron is shielded relative to three-coordinate boron.\nReason (R): Four-coordinate boron has an empty p orbital.",
+"hi": "Assertion (A): Four-coordinate boron, three-coordinate boron की तुलना में shielded है।\nReason (R): Four-coordinate boron में खाली p orbital है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the fourth bond uses the formerly empty p orbital.",
+"hi": "A सही; R गलत: चौथा bond पहले से खाली p orbital इस्तेमाल करता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "During hydroboration of an alkene with THF·BH₃, the ¹¹B signal moves from about:",
+"hi": "THF·BH₃ से alkene के hydroboration के दौरान ¹¹B signal कहाँ से कहाँ जाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0 (quartet) → +86 (R₃B).",
+"hi": "0 (quartet) → +86 (R₃B)।"
+}
+],
+"why_not": {
+"en": "A: reverse; B, D: wrong species.",
+"hi": "A: उलटा; B, D: गलत species।"
+},
+"options": [
+{
+"en": "+86 to 0",
+"hi": "+86 to 0"
+},
+{
+"en": "−42 to +19",
+"hi": "−42 to +19"
+},
+{
+"en": "0 to +86",
+"hi": "0 to +86"
+},
+{
+"en": "+19 to −42",
+"hi": "+19 to −42"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which species appears furthest upfield?",
+"hi": "कौन सा species सबसे upfield आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "[BH₄]⁻, δ −40.",
+"hi": "[BH₄]⁻, δ −40।"
+}
+],
+"why_not": {
+"en": "A +86. C +18. D +47.",
+"hi": "A +86। C +18। D +47।"
+},
+"options": [
+{
+"en": "BMe₃",
+"hi": "BMe₃"
+},
+{
+"en": "[BH₄]⁻",
+"hi": "[BH₄]⁻"
+},
+{
+"en": "B(OMe)₃",
+"hi": "B(OMe)₃"
+},
+{
+"en": "BCl₃",
+"hi": "BCl₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "BEt₃ (δ +86) gives a pyridine adduct at δ ≈ 0. The complexation shift is:",
+"hi": "BEt₃ (δ +86) का pyridine adduct δ ≈ 0 पर। Complexation shift है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0 − 86 = −86 ppm.",
+"hi": "0 − 86 = −86 ppm।"
+}
+],
+"why_not": {
+"en": "A: sign. B: halved. D: no.",
+"hi": "A: sign। B: आधा। D: नहीं।"
+},
+"options": [
+{
+"en": "+86",
+"hi": "+86"
+},
+{
+"en": "−43",
+"hi": "−43"
+},
+{
+"en": "−86",
+"hi": "−86"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "During borylation with HBpin, the reagent signal is recognised as:",
+"hi": "HBpin borylation में reagent signal कैसे पहचाना जाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A doublet near +28 (B–H).",
+"hi": "+28 के पास doublet (B–H)।"
+}
+],
+"why_not": {
+"en": "A, B: BH₄⁻. C: BEt₃.",
+"hi": "A, B: BH₄⁻। C: BEt₃।"
+},
+"options": [
+{
+"en": "a singlet at −40",
+"hi": "a singlet at −40"
+},
+{
+"en": "a quintet at −40",
+"hi": "a quintet at −40"
+},
+{
+"en": "a broad line at +86",
+"hi": "a broad line at +86"
+},
+{
+"en": "a doublet near +28",
+"hi": "a doublet near +28"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Three-coordinate boranes are usually deshielded relative to four-coordinate ones because of their:",
+"hi": "Three-coordinate boranes, four-coordinate से आमतौर पर deshielded क्यों हैं? उनके:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Empty p orbital (low-lying excited states).",
+"hi": "खाली p orbital (नीचे excited states)।"
+}
+],
+"why_not": {
+"en": "B, C: four-coordinate features. D: no.",
+"hi": "B, C: four-coordinate गुण। D: नहीं।"
+},
+"options": [
+{
+"en": "empty p orbital",
+"hi": "empty p orbital"
+},
+{
+"en": "negative charge",
+"hi": "negative charge"
+},
+{
+"en": "higher symmetry",
+"hi": "higher symmetry"
+},
+{
+"en": "heavier substituents",
+"hi": "heavier substituents"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The single most important factor in a boron shift is the coordination number. Three-coordinate boron is trigonal planar with an empty 2p orbital perpendicular to the plane. Low-lying excitations into this empty orbital make the paramagnetic shielding term large, so three-coordinate boron is deshielded: trialkylboranes appear near δ +86, triarylboranes near +60 to +70, and boranes with π-donor substituents (O, N, halogens) between about +18 and +50. When a fourth ligand binds, the empty p orbital is used for the new bond, the low-energy excitation disappears and the signal moves upfield by roughly 30–90 ppm: four-coordinate borates and Lewis adducts lie between about +10 and −45. The boundary near +15 to +20 is not sharp, because strong π donors such as oxygen also partly fill the p orbital of three-coordinate boron, but in practice the coordination number can almost always be read straight from the shift.",
+"hi": "Boron shift का सबसे महत्वपूर्ण एकल कारक coordination number है। Three-coordinate boron, trigonal planar है जिसका खाली 2p orbital तल के लंबवत है। इस खाली orbital में कम ऊर्जा वाले excitations, paramagnetic shielding पद को बड़ा बनाते हैं, इसलिए three-coordinate boron deshielded है: trialkylboranes, δ +86 के पास, triarylboranes, +60 से +70 के पास, और π-donor substituents (O, N, halogens) वाले boranes लगभग +18 और +50 के बीच दिखते हैं। जब चौथा ligand बंधता है, तो खाली p orbital नए bond के लिए इस्तेमाल होता है, कम ऊर्जा वाला excitation गायब होता है और signal लगभग 30–90 ppm upfield जाता है: four-coordinate borates और Lewis adducts लगभग +10 और −45 के बीच हैं। +15 से +20 के पास की सीमा तीक्ष्ण नहीं है, क्योंकि oxygen जैसे मज़बूत π donors भी three-coordinate boron के p orbital को आंशिक रूप से भरते हैं, पर व्यवहार में coordination number लगभग हमेशा सीधे shift से पढ़ा जा सकता है।"
+},
+{
+"en": "This makes ¹¹B NMR the method of choice for following any reaction in which boron changes coordination. Hydroboration with THF·BH₃ (δ ≈ 0, quartet) gives trialkylboranes near +86; a Lewis acid such as B(C₆F₅)₃ (+60, broad) moves to about −5 to −20 when it binds a Lewis base; a boronic acid (+29) is converted at high pH or by a diol into a tetrahedral boronate (+3 to +10); and a borane–amine adduct releases free borane on heating. Boron in unusual bonding situations also stands out: two-coordinate borinium cations [R₂B]⁺ and boryl ligands bonded to transition metals appear even further downfield than trialkylboranes, while boron in polyhedral clusters (topic 08) appears upfield, often between 0 and −60.",
+"hi": "यह ¹¹B NMR को किसी भी ऐसी reaction के पीछा करने की पसंदीदा विधि बनाता है जिसमें boron का coordination बदलता है। THF·BH₃ (δ ≈ 0, quartet) से hydroboration, +86 के पास trialkylboranes देता है; B(C₆F₅)₃ (+60, चौड़ा) जैसा Lewis acid, Lewis base बाँधने पर लगभग −5 से −20 तक जाता है; boronic acid (+29), ऊँचे pH पर या diol से tetrahedral boronate (+3 से +10) में बदलता है; और borane–amine adduct गर्म करने पर मुक्त borane छोड़ता है। असामान्य bonding स्थितियों में boron भी अलग दिखता है: two-coordinate borinium cations [R₂B]⁺ और transition metals से जुड़े boryl ligands, trialkylboranes से भी अधिक downfield दिखते हैं, जबकि polyhedral clusters (topic 08) में boron upfield, अक्सर 0 और −60 के बीच दिखता है।"
+}
+],
+"fig": "w02_map",
+"key": {
+"en": "Coordination number first: three-coordinate (empty p) ≈ +20 to +90 (R₃B +86, Ar₃B +60–70, B(OR)₃ +18); four-coordinate ≈ +10 to −45 (borates, L·BR₃, BH₄⁻ −42). Adding a fourth ligand: 30–90 ppm upfield. Borinium and boryl-metal species further downfield; clusters upfield.",
+"hi": "पहले coordination number: three-coordinate (खाली p) ≈ +20 से +90 (R₃B +86, Ar₃B +60–70, B(OR)₃ +18); four-coordinate ≈ +10 से −45 (borates, L·BR₃, BH₄⁻ −42)। चौथा ligand जोड़ना: 30–90 ppm upfield। Borinium और boryl-metal species और downfield; clusters upfield।"
+},
+"figs": [
+"w02_map"
+]
+}
+]
+},
+"SPC-11-03": {
+"examples": [
+{
+"q": {
+"en": "Why is B(NMe₂)₃ (+27) upfield of BMe₃ (+86)?",
+"hi": "B(NMe₂)₃ (+27), BMe₃ (+86) से upfield क्यों?"
+},
+"steps": [
+{
+"en": "N lone pair donates into boron p orbital.",
+"hi": "N lone pair, boron p orbital में देता।"
+},
+{
+"en": "Empty p partly filled.",
+"hi": "खाली p आंशिक भरा।"
+},
+{
+"en": "Shielding rises.",
+"hi": "Shielding बढ़ती।"
+}
+],
+"a": {
+"en": "π donation.",
+"hi": "π donation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order δB: BMe₃, B(OMe)₃, BF₃.",
+"hi": "δB क्रम: BMe₃, B(OMe)₃, BF₃।"
+},
+"steps": [
+{
+"en": "BMe₃ +86 (no π donor).",
+"hi": "BMe₃ +86 (π donor नहीं)।"
+},
+{
+"en": "B(OMe)₃ +18.",
+"hi": "B(OMe)₃ +18।"
+},
+{
+"en": "BF₃ +10.",
+"hi": "BF₃ +10।"
+}
+],
+"a": {
+"en": "BMe₃ > B(OMe)₃ > BF₃.",
+"hi": "BMe₃ > B(OMe)₃ > BF₃।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Borazine B₃N₃H₆ shows δB ≈ +30. Why not +80?",
+"hi": "Borazine B₃N₃H₆ δB ≈ +30 दिखाता है। +80 क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Each B bonded to N.",
+"hi": "हर B, N से जुड़ा।"
+},
+{
+"en": "N→B π donation in the ring.",
+"hi": "Ring में N→B π donation।"
+},
+{
+"en": "Shielded like aminoboranes.",
+"hi": "Aminoboranes जैसा shielded।"
+}
+],
+"a": {
+"en": "π donation.",
+"hi": "π donation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "BCl₃ +47, BBr₃ +40, BI₃ −6. Trend?",
+"hi": "BCl₃ +47, BBr₃ +40, BI₃ −6। रुझान?"
+},
+"steps": [
+{
+"en": "Heavier halogen → more shielded.",
+"hi": "भारी halogen → ज़्यादा shielded।"
+},
+{
+"en": "Heavy-atom (spin–orbit) effect.",
+"hi": "Heavy-atom (spin–orbit) प्रभाव।"
+},
+{
+"en": "BI₃ the most upfield.",
+"hi": "BI₃ सबसे upfield।"
+}
+],
+"a": {
+"en": "Heavy-atom shielding.",
+"hi": "Heavy-atom shielding।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do PhB(OH)₂ and PhBpin appear?",
+"hi": "PhB(OH)₂ और PhBpin कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Two O donors each.",
+"hi": "हर एक में दो O donors।"
+},
+{
+"en": "PhB(OH)₂ ≈ +29.",
+"hi": "PhB(OH)₂ ≈ +29।"
+},
+{
+"en": "PhBpin ≈ +31.",
+"hi": "PhBpin ≈ +31।"
+}
+],
+"a": {
+"en": "Around +30.",
+"hi": "लगभग +30।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "BPh₃ (+68) vs BMe₃ (+86)?",
+"hi": "BPh₃ (+68) बनाम BMe₃ (+86)?"
+},
+"steps": [
+{
+"en": "Aryl π system donates weakly into B p.",
+"hi": "Aryl π system, B p में कमज़ोर देता।"
+},
+{
+"en": "Partial shielding.",
+"hi": "आंशिक shielding।"
+},
+{
+"en": "Upfield of trialkyl boranes.",
+"hi": "Trialkyl boranes से upfield।"
+}
+],
+"a": {
+"en": "Weak aryl donation.",
+"hi": "कमज़ोर aryl donation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "BF₃ (δ ≈ +10) is far upfield of BMe₃ (δ ≈ +86) mainly because:",
+"hi": "BF₃ (δ ≈ +10), BMe₃ (δ ≈ +86) से बहुत upfield मुख्यतः इसलिए है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "F→B π donation into the empty p orbital.",
+"hi": "खाली p orbital में F→B π donation।"
+}
+],
+"why_not": {
+"en": "A: false; C: BF₃ is trigonal; D: none.",
+"hi": "A: गलत; C: BF₃ trigonal है; D: नहीं।"
+},
+"options": [
+{
+"en": "fluorine is less electronegative than carbon",
+"hi": "fluorine is less electronegative than carbon"
+},
+{
+"en": "fluorine lone pairs donate into boron's empty p orbital",
+"hi": "fluorine lone pairs donate into boron's empty p orbital"
+},
+{
+"en": "BF₃ is four-coordinate",
+"hi": "BF₃ is four-coordinate"
+},
+{
+"en": "of hydrogen bonding",
+"hi": "of hydrogen bonding"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Suzuki reagent PhBpin is expected near δB:",
+"hi": "Suzuki reagent PhBpin लगभग किस δB पर अपेक्षित है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ +31.",
+"hi": "≈ +31।"
+}
+],
+"why_not": {
+"en": "B: trialkylborane; C: BH₄⁻; D: BF₄⁻.",
+"hi": "B: trialkylborane; C: BH₄⁻; D: BF₄⁻।"
+},
+"options": [
+{
+"en": "+31",
+"hi": "+31"
+},
+{
+"en": "+86",
+"hi": "+86"
+},
+{
+"en": "−42",
+"hi": "−42"
+},
+{
+"en": "−1",
+"hi": "−1"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): BI₃ is more deshielded than BBr₃.\nReason (R): Heavy, polarizable iodine atoms shield the boron nucleus.",
+"hi": "Assertion (A): BI₃, BBr₃ से अधिक deshielded है।\nReason (R): भारी, polarizable iodine atoms, boron nucleus को shield करते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: BI₃ ≈ −5, BBr₃ ≈ +39; R true (heavy-atom effect).",
+"hi": "A गलत: BI₃ ≈ −5, BBr₃ ≈ +39; R सही (heavy-atom प्रभाव)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using δ(BEt₃) = +86 and δ(B(OMe)₃) = +18, what is the average upfield shift (ppm) per OMe group?",
+"hi": "δ(BEt₃) = +86 और δ(B(OMe)₃) = +18 लेकर, प्रति OMe group औसत upfield shift (ppm) क्या है?"
+},
+"answer": "22.7",
+"steps": [
+{
+"en": "(86 − 18)/3 = 22.7 ppm.",
+"hi": "(86 − 18)/3 = 22.7 ppm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which trigonal borane is most shielded?",
+"hi": "कौन सा trigonal borane सबसे shielded है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "BF₃ (+10): strongest π donation.",
+"hi": "BF₃ (+10): सबसे मज़बूत π donation।"
+}
+],
+"why_not": {
+"en": "A, B +86. D +68.",
+"hi": "A, B +86। D +68।"
+},
+"options": [
+{
+"en": "BMe₃",
+"hi": "BMe₃"
+},
+{
+"en": "BEt₃",
+"hi": "BEt₃"
+},
+{
+"en": "BF₃",
+"hi": "BF₃"
+},
+{
+"en": "BPh₃",
+"hi": "BPh₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "BI₃ appears near δ −6, far upfield of BCl₃ (+47), because of:",
+"hi": "BI₃, δ −6 के पास, BCl₃ (+47) से बहुत upfield क्यों? कारण:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The heavy-atom (spin–orbit) effect of iodine.",
+"hi": "Iodine का heavy-atom (spin–orbit) प्रभाव।"
+}
+],
+"why_not": {
+"en": "A: weakest. B, C: no.",
+"hi": "A: सबसे कमज़ोर। B, C: नहीं।"
+},
+"options": [
+{
+"en": "π donation is strongest for I",
+"hi": "π donation is strongest for I"
+},
+{
+"en": "BI₃ is four-coordinate",
+"hi": "BI₃ is four-coordinate"
+},
+{
+"en": "BI₃ is a dimer",
+"hi": "BI₃ is a dimer"
+},
+{
+"en": "the heavy-atom effect",
+"hi": "the heavy-atom effect"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹¹B signal of borazine (≈ +30) is upfield of trialkylboranes because of:",
+"hi": "Borazine का ¹¹B signal (≈ +30), trialkylboranes से upfield क्यों? कारण:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "N→B π donation.",
+"hi": "N→B π donation।"
+}
+],
+"why_not": {
+"en": "B, C, D: absent.",
+"hi": "B, C, D: अनुपस्थित।"
+},
+"options": [
+{
+"en": "N→B π donation",
+"hi": "N→B π donation"
+},
+{
+"en": "a negative charge",
+"hi": "a negative charge"
+},
+{
+"en": "fast exchange",
+"hi": "fast exchange"
+},
+{
+"en": "B–B bonds",
+"hi": "B–B bonds"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Triphenylborane appears near:",
+"hi": "Triphenylborane कहाँ आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "δ ≈ +68.",
+"hi": "δ ≈ +68।"
+}
+],
+"why_not": {
+"en": "A BF₃. C BH₄⁻. D B(OMe)₃.",
+"hi": "A BF₃। C BH₄⁻। D B(OMe)₃।"
+},
+"options": [
+{
+"en": "+10",
+"hi": "+10"
+},
+{
+"en": "+68",
+"hi": "+68"
+},
+{
+"en": "−40",
+"hi": "−40"
+},
+{
+"en": "+18",
+"hi": "+18"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Within three-coordinate boron, the shift is controlled less by electronegativity than by π donation into the empty p orbital. On electronegativity grounds BF₃ should be the most deshielded boron halide; in fact it appears near +10, far upfield of BMe₃ (+86), because the fluorine lone pairs donate into boron's p orbital. The same effect places B(OMe)₃ near +18, boric acid near +19 and tris(dimethylamino)borane near +27. When one alkyl group is exchanged for a π donor X, the upfield shift relative to the trialkylborane is a rough measure of X→B π bonding. Nöth and Wrackmeyer estimated contributions of roughly 25–40 ppm per π-donor group (F, OMe, NMe₂) in this way. Steric crowding that twists an amino group out of conjugation weakens the π bond and moves boron downfield again.",
+"hi": "Three-coordinate boron में shift, electronegativity से कम और खाली p orbital में π donation से अधिक नियंत्रित है। Electronegativity के आधार पर BF₃ सबसे deshielded boron halide होना चाहिए; वास्तव में यह +10 के पास दिखता है, BMe₃ (+86) से बहुत upfield, क्योंकि fluorine के lone pairs, boron के p orbital में donate करते हैं। यही प्रभाव B(OMe)₃ को +18 के पास, boric acid को +19 के पास और tris(dimethylamino)borane को +27 के पास रखता है। जब एक alkyl group को π donor X से बदला जाता है, तो trialkylborane के सापेक्ष upfield shift, X→B π bonding का मोटा माप है। Nöth और Wrackmeyer ने इस तरह प्रति π-donor group (F, OMe, NMe₂) लगभग 25–40 ppm के योगदान का अनुमान लगाया। Steric भीड़ जो amino group को conjugation से बाहर मोड़ती है, π bond कमज़ोर करती है और boron को फिर downfield ले जाती है।"
+},
+{
+"en": "Heavier halogens add a second effect. BCl₃ (+47) and BBr₃ (+39) are less shielded than BF₃ because Cl and Br are weaker π donors, but BI₃ appears upfield of zero (about −5): the large, polarizable iodine atoms shield boron (a heavy-atom effect similar to that seen for carbon in CI₄). Aryl groups are moderate π donors: BPh₃ is near +68 and the strong Lewis acid B(C₆F₅)₃ near +60. Common reagents for organic synthesis fall in a narrow window that is easy to remember: arylboronic acids ArB(OH)₂ about +28 to +30, pinacol boronate esters ArBpin about +30 to +31, boroxines (ArBO)₃ about +33, and alkyl boronic esters slightly further downfield (about +33 to +35). Borazine B₃N₃H₆, the 'inorganic benzene', shows boron at about +30 as a doublet from its B–H bond.",
+"hi": "भारी halogens एक दूसरा प्रभाव जोड़ते हैं। BCl₃ (+47) और BBr₃ (+39), BF₃ से कम shielded हैं क्योंकि Cl और Br कमज़ोर π donors हैं, पर BI₃ शून्य से upfield (लगभग −5) दिखता है: बड़े, polarizable iodine atoms, boron को shield करते हैं (CI₄ में carbon के लिए दिखे heavy-atom प्रभाव जैसा)। Aryl groups मध्यम π donors हैं: BPh₃, +68 के पास और मज़बूत Lewis acid B(C₆F₅)₃, +60 के पास। Organic synthesis के आम reagents एक संकरी window में आते हैं जिसे याद रखना आसान है: arylboronic acids ArB(OH)₂ लगभग +28 से +30, pinacol boronate esters ArBpin लगभग +30 से +31, boroxines (ArBO)₃ लगभग +33, और alkyl boronic esters थोड़े अधिक downfield (लगभग +33 से +35)। Borazine B₃N₃H₆, 'inorganic benzene', boron को लगभग +30 पर अपने B–H bond से doublet के रूप में दिखाता है।"
+}
+],
+"fig": "w03_trigonal",
+"key": {
+"en": "Three-coordinate: π donation into the empty p orbital shields. BMe₃ +86 > BPh₃ +68 > B(C₆F₅)₃ +60 > BCl₃ +47 > BBr₃ +39 > ArBpin +31 > ArB(OH)₂ +29 > B(NMe₂)₃ +27 > B(OMe)₃ +18 > BF₃ +10 > BI₃ −5 (heavy atom). ≈ 25–40 ppm upfield per π-donor group; twisting a donor out of conjugation deshields.",
+"hi": "Three-coordinate: खाली p orbital में π donation shield करता है। BMe₃ +86 > BPh₃ +68 > B(C₆F₅)₃ +60 > BCl₃ +47 > BBr₃ +39 > ArBpin +31 > ArB(OH)₂ +29 > B(NMe₂)₃ +27 > B(OMe)₃ +18 > BF₃ +10 > BI₃ −5 (heavy atom)। प्रति π-donor group ≈ 25–40 ppm upfield; donor को conjugation से बाहर मोड़ना deshield करता है।"
+},
+"figs": [
+"w03_trigonal"
+]
+}
+]
+},
+"SPC-11-04": {
+"examples": [
+{
+"q": {
+"en": "Place [BF₄]⁻, [BPh₄]⁻, [B(OH)₄]⁻.",
+"hi": "[BF₄]⁻, [BPh₄]⁻, [B(OH)₄]⁻ रखिए।"
+},
+"steps": [
+{
+"en": "[BF₄]⁻ ≈ −1.",
+"hi": "[BF₄]⁻ ≈ −1।"
+},
+{
+"en": "[BPh₄]⁻ ≈ −7.",
+"hi": "[BPh₄]⁻ ≈ −7।"
+},
+{
+"en": "[B(OH)₄]⁻ ≈ +1.",
+"hi": "[B(OH)₄]⁻ ≈ +1।"
+}
+],
+"a": {
+"en": "All near 0.",
+"hi": "सब 0 के पास।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are borate anion lines sharp?",
+"hi": "Borate anion lines तीखी क्यों?"
+},
+"steps": [
+{
+"en": "Tetrahedral, four equal groups.",
+"hi": "Tetrahedral, चार बराबर groups।"
+},
+{
+"en": "Electric field gradient ≈ 0.",
+"hi": "Electric field gradient ≈ 0।"
+},
+{
+"en": "Slow quadrupolar relaxation.",
+"hi": "धीमा quadrupolar relaxation।"
+}
+],
+"a": {
+"en": "High symmetry.",
+"hi": "ऊँची symmetry।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[BH₄]⁻ shows a 1:4:6:4:1 quintet. Explain.",
+"hi": "[BH₄]⁻ 1:4:6:4:1 quintet दिखाता है। समझाइए।"
+},
+"steps": [
+{
+"en": "Four equivalent H.",
+"hi": "चार समान H।"
+},
+{
+"en": "n + 1 = 5.",
+"hi": "n + 1 = 5।"
+},
+{
+"en": "¹J(BH) ≈ 81 Hz, δ −40.",
+"hi": "¹J(BH) ≈ 81 Hz, δ −40।"
+}
+],
+"a": {
+"en": "Quintet.",
+"hi": "Quintet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Place THF·BH₃, Me₂S·BH₃, H₃N·BH₃.",
+"hi": "THF·BH₃, Me₂S·BH₃, H₃N·BH₃ रखिए।"
+},
+"steps": [
+{
+"en": "THF·BH₃ ≈ −1.",
+"hi": "THF·BH₃ ≈ −1।"
+},
+{
+"en": "Me₂S·BH₃ ≈ −20.",
+"hi": "Me₂S·BH₃ ≈ −20।"
+},
+{
+"en": "H₃N·BH₃ ≈ −22.",
+"hi": "H₃N·BH₃ ≈ −22।"
+}
+],
+"a": {
+"en": "Each a quartet.",
+"hi": "हर एक quartet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Ph₃P·BH₃ broad in ¹¹B?",
+"hi": "Ph₃P·BH₃, ¹¹B में चौड़ा क्यों?"
+},
+"steps": [
+{
+"en": "¹J(BP) ≈ 50–60 Hz.",
+"hi": "¹J(BP) ≈ 50–60 Hz।"
+},
+{
+"en": "Plus three H couplings.",
+"hi": "साथ में तीन H couplings।"
+},
+{
+"en": "Overlapping multiplet looks broad (δ ≈ −38).",
+"hi": "Overlapping multiplet चौड़ा दिखता (δ ≈ −38)।"
+}
+],
+"a": {
+"en": "Unresolved couplings.",
+"hi": "Unresolved couplings।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Does a large upfield shift prove adduct strength?",
+"hi": "क्या बड़ा upfield shift adduct ताकत साबित करता?"
+},
+"steps": [
+{
+"en": "It shows pyramidalisation at B.",
+"hi": "यह B पर pyramidalisation दिखाता।"
+},
+{
+"en": "Not a direct energy measure.",
+"hi": "सीधा energy माप नहीं।"
+},
+{
+"en": "Compare within one series only.",
+"hi": "केवल एक series में तुलना।"
+}
+],
+"a": {
+"en": "Indicator only.",
+"hi": "केवल संकेत।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The most shielded of these boron species is:",
+"hi": "इन boron species में सबसे अधिक shielded है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "[BH₄]⁻ ≈ −42.",
+"hi": "[BH₄]⁻ ≈ −42।"
+}
+],
+"why_not": {
+"en": "A: +2; B: −1; C: −7.",
+"hi": "A: +2; B: −1; C: −7।"
+},
+"options": [
+{
+"en": "[B(OH)₄]⁻",
+"hi": "[B(OH)₄]⁻"
+},
+{
+"en": "[BF₄]⁻",
+"hi": "[BF₄]⁻"
+},
+{
+"en": "[BPh₄]⁻",
+"hi": "[BPh₄]⁻"
+},
+{
+"en": "[BH₄]⁻",
+"hi": "[BH₄]⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which borane adduct has the most upfield ¹¹B signal?",
+"hi": "किस borane adduct का ¹¹B signal सबसे upfield है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Phosphine borane ≈ −35 to −45.",
+"hi": "Phosphine borane ≈ −35 से −45।"
+}
+],
+"why_not": {
+"en": "A: ≈ 0; B: ≈ −8; D: ≈ −20.",
+"hi": "A: ≈ 0; B: ≈ −8; D: ≈ −20।"
+},
+"options": [
+{
+"en": "THF·BH₃",
+"hi": "THF·BH₃"
+},
+{
+"en": "Me₃N·BH₃",
+"hi": "Me₃N·BH₃"
+},
+{
+"en": "Ph₃P·BH₃",
+"hi": "Ph₃P·BH₃"
+},
+{
+"en": "Me₂S·BH₃",
+"hi": "Me₂S·BH₃"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [BF₄]⁻ gives a very sharp ¹¹B signal.\nReason (R): [BF₄]⁻ is a weakly coordinating anion.",
+"hi": "Assertion (A): [BF₄]⁻ बहुत पतला ¹¹B signal देता है।\nReason (R): [BF₄]⁻ एक कमज़ोर coordinating anion है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; sharpness comes from Td symmetry (zero EFG), not weak coordination: R does not explain A.",
+"hi": "दोनों सही; पतलापन Td symmetry (शून्य EFG) से है, कमज़ोर coordination से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does the ¹H-coupled ¹¹B signal of Me₃N·BH₃ show?",
+"hi": "Me₃N·BH₃ का ¹H-coupled ¹¹B signal कितनी lines दिखाता है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Three equivalent H: quartet, 4.",
+"hi": "तीन समान H: quartet, 4।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹H-coupled ¹¹B signal of [BH₄]⁻ is a:",
+"hi": "[BH₄]⁻ का ¹H-coupled ¹¹B signal है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Four H: quintet.",
+"hi": "चार H: quintet।"
+}
+],
+"why_not": {
+"en": "A: BH₃ adducts. B: BH₂. C: decoupled.",
+"hi": "A: BH₃ adducts। B: BH₂। C: decoupled।"
+},
+"options": [
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "quintet",
+"hi": "quintet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tetrahedral borate anions give sharp ¹¹B lines because:",
+"hi": "Tetrahedral borate anions तीखी ¹¹B lines क्यों देते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Their electric field gradient is nearly zero.",
+"hi": "उनका electric field gradient लगभग शून्य है।"
+}
+],
+"why_not": {
+"en": "B: no. C: not needed. D: no.",
+"hi": "B: नहीं। C: ज़रूरी नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "the field gradient is near zero",
+"hi": "the field gradient is near zero"
+},
+{
+"en": "they are spin-½",
+"hi": "they are spin-½"
+},
+{
+"en": "they exchange fast",
+"hi": "they exchange fast"
+},
+{
+"en": "they are paramagnetic",
+"hi": "they are paramagnetic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹¹B signal of Ph₃P·BH₃ is broad mainly because of:",
+"hi": "Ph₃P·BH₃ का ¹¹B signal मुख्यतः किससे चौड़ा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Unresolved B–P and B–H couplings.",
+"hi": "Unresolved B–P और B–H couplings।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "paramagnetism",
+"hi": "paramagnetism"
+},
+{
+"en": "unresolved B–P and B–H couplings",
+"hi": "unresolved B–P and B–H couplings"
+},
+{
+"en": "glass background",
+"hi": "glass background"
+},
+{
+"en": "dimerisation",
+"hi": "dimerisation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "THF·BH₃ appears near:",
+"hi": "THF·BH₃ कहाँ आता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "δ ≈ −1, a quartet.",
+"hi": "δ ≈ −1, quartet।"
+}
+],
+"why_not": {
+"en": "A BMe₃. B BH₄⁻. D HBpin.",
+"hi": "A BMe₃। B BH₄⁻। D HBpin।"
+},
+"options": [
+{
+"en": "+86",
+"hi": "+86"
+},
+{
+"en": "−40",
+"hi": "−40"
+},
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "+28",
+"hi": "+28"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Four-coordinate boron has no empty p orbital, so its shift range is smaller and lies upfield. Tetrahedral borate anions are the reference points: [B(OH)₄]⁻ about +2, [BF₄]⁻ about −1, [BPh₄]⁻ about −7, and [BH₄]⁻ about −42, the last being the most shielded common boron species because hydrogen offers no lone pairs and no deshielding excitations. Tetrahedral symmetry also gives a near-zero electric field gradient, so these anions give unusually sharp lines (a few Hz), sharp enough that couplings to ¹H, ¹⁹F and even ¹³C can be resolved. [BF₄]⁻ and [BPh₄]⁻ are common counter-ions, and their sharp ¹¹B signals near 0 and −7 should not be mistaken for the boron-containing product.",
+"hi": "Four-coordinate boron में खाली p orbital नहीं है, इसलिए उसकी shift range छोटी है और upfield है। Tetrahedral borate anions reference बिंदु हैं: [B(OH)₄]⁻ लगभग +2, [BF₄]⁻ लगभग −1, [BPh₄]⁻ लगभग −7, और [BH₄]⁻ लगभग −42, अंतिम सबसे अधिक shielded आम boron species है क्योंकि hydrogen कोई lone pairs और कोई deshielding excitations नहीं देता। Tetrahedral symmetry लगभग शून्य electric field gradient भी देती है, इसलिए ये anions असामान्य रूप से पतली lines (कुछ Hz) देते हैं, इतनी पतली कि ¹H, ¹⁹F और ¹³C से भी couplings resolve हो सकते हैं। [BF₄]⁻ और [BPh₄]⁻ आम counter-ions हैं, और 0 और −7 के पास उनके पतले ¹¹B signals को boron युक्त product नहीं समझना चाहिए।"
+},
+{
+"en": "Lewis acid–base adducts L·BX₃ are the second large class. Borane adducts L·BH₃ appear as 1:3:3:1 quartets (¹J(BH) ≈ 95–105 Hz) whose shift depends on the donor: THF·BH₃ near 0, Me₃N·BH₃ near −8, Me₂S·BH₃ near −20 and phosphine boranes R₃P·BH₃ near −35 to −45. The softer, more polarizable donors (S, P) shield boron more. The difference between the shift of the free acid and of its adduct, the complexation shift, increases with the strength of the B–L bond and is used to compare Lewis acids and bases. Weak adducts are often in rapid equilibrium with the free components, so a single averaged signal appears between the two limiting shifts and moves with concentration and temperature. Boronium cations [L₂BH₂]⁺ and chelate complexes (for example BF₂ complexes of β-diketonates and dipyrromethenes, the BODIPY dyes, near δ 0 as a 1:2:1 triplet from two fluorines) are further four-coordinate types.",
+"hi": "Lewis acid–base adducts L·BX₃ दूसरा बड़ा वर्ग हैं। Borane adducts L·BH₃, 1:3:3:1 quartets (¹J(BH) ≈ 95–105 Hz) के रूप में दिखते हैं जिनका shift donor पर निर्भर है: THF·BH₃, 0 के पास, Me₃N·BH₃, −8 के पास, Me₂S·BH₃, −20 के पास और phosphine boranes R₃P·BH₃, −35 से −45 के पास। नरम, अधिक polarizable donors (S, P) boron को अधिक shield करते हैं। मुक्त acid और उसके adduct के shift का अंतर, complexation shift, B–L bond की शक्ति के साथ बढ़ता है और Lewis acids और bases की तुलना में इस्तेमाल होता है। कमज़ोर adducts अक्सर मुक्त घटकों के साथ तेज़ साम्य में होते हैं, इसलिए दो सीमांत shifts के बीच एक औसत signal दिखता है और concentration और तापमान के साथ खिसकता है। Boronium cations [L₂BH₂]⁺ और chelate complexes (जैसे β-diketonates और dipyrromethenes के BF₂ complexes, BODIPY dyes, दो fluorines से 1:2:1 triplet के रूप में δ 0 के पास) और four-coordinate प्रकार हैं।"
+}
+],
+"fig": "w04_tetra",
+"key": {
+"en": "Four-coordinate: [B(OH)₄]⁻ +2, [BF₄]⁻ −1, [BPh₄]⁻ −7, [BH₄]⁻ −42 (sharp, Td). L·BH₃ quartets (¹J ≈ 100 Hz): THF ≈ 0, Me₃N ≈ −8, Me₂S ≈ −20, R₃P ≈ −35 to −45 (soft donors shield more). Complexation shift measures B–L strength; weak adducts give averaged signals. BODIPY BF₂ ≈ 0, triplet.",
+"hi": "Four-coordinate: [B(OH)₄]⁻ +2, [BF₄]⁻ −1, [BPh₄]⁻ −7, [BH₄]⁻ −42 (पतला, Td)। L·BH₃ quartets (¹J ≈ 100 Hz): THF ≈ 0, Me₃N ≈ −8, Me₂S ≈ −20, R₃P ≈ −35 से −45 (नरम donors अधिक shield)। Complexation shift, B–L शक्ति मापता है; कमज़ोर adducts औसत signals देते हैं। BODIPY BF₂ ≈ 0, triplet।"
+},
+"figs": [
+"w04_tetra"
+]
+}
+]
+},
+"SPC-11-05": {
+"examples": [
+{
+"q": {
+"en": "Typical ¹J(BH), terminal vs bridging?",
+"hi": "सामान्य ¹J(BH), terminal बनाम bridging?"
+},
+"steps": [
+{
+"en": "Terminal B–H: 100–170 Hz.",
+"hi": "Terminal B–H: 100–170 Hz।"
+},
+{
+"en": "Bridging B–H–B: 30–50 Hz.",
+"hi": "Bridging B–H–B: 30–50 Hz।"
+},
+{
+"en": "Size tells bond type.",
+"hi": "आकार bond प्रकार बताता।"
+}
+],
+"a": {
+"en": "Terminal ≫ bridge.",
+"hi": "Terminal ≫ bridge।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Coupled ¹¹B of B₂H₆?",
+"hi": "B₂H₆ का coupled ¹¹B?"
+},
+"steps": [
+{
+"en": "Two terminal H: triplet, 135 Hz.",
+"hi": "दो terminal H: triplet, 135 Hz।"
+},
+{
+"en": "Two bridging H: triplet, 46 Hz.",
+"hi": "दो bridging H: triplet, 46 Hz।"
+},
+{
+"en": "Triplet of triplets near +17.",
+"hi": "+17 के पास triplet of triplets।"
+}
+],
+"a": {
+"en": "tt",
+"hi": "tt"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Coupled ¹¹B of 9-BBN dimer?",
+"hi": "9-BBN dimer का coupled ¹¹B?"
+},
+"steps": [
+{
+"en": "Only bridging H on each B.",
+"hi": "हर B पर केवल bridging H।"
+},
+{
+"en": "Two bridges → triplet.",
+"hi": "दो bridges → triplet।"
+},
+{
+"en": "Small J (~40 Hz), often broad.",
+"hi": "छोटा J (~40 Hz), अक्सर चौड़ा।"
+}
+],
+"a": {
+"en": "Broad triplet.",
+"hi": "चौड़ा triplet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are B–H protons hard to see in ¹H?",
+"hi": "¹H में B–H protons देखना कठिन क्यों?"
+},
+"steps": [
+{
+"en": "Coupled to ¹¹B (I = 3/2): 1:1:1:1 quartet.",
+"hi": "¹¹B (I = 3/2) से coupled: 1:1:1:1 quartet।"
+},
+{
+"en": "Plus a ¹⁰B septet (20%).",
+"hi": "साथ में ¹⁰B septet (20%)।"
+},
+{
+"en": "Broad, spread over ~400 Hz.",
+"hi": "चौड़ा, ~400 Hz में फैला।"
+}
+],
+"a": {
+"en": "Quadrupolar coupling.",
+"hi": "Quadrupolar coupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does ¹H{¹¹B} do?",
+"hi": "¹H{¹¹B} क्या करता?"
+},
+"steps": [
+{
+"en": "Decouples boron.",
+"hi": "Boron decouple करता।"
+},
+{
+"en": "B–H quartets collapse.",
+"hi": "B–H quartets सिमटते।"
+},
+{
+"en": "Sharp singlets; integrate H on B.",
+"hi": "तीखे singlets; B पर H integrate।"
+}
+],
+"a": {
+"en": "Sharp B–H.",
+"hi": "तीखे B–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹H of [BH₄]⁻: line spacing?",
+"hi": "[BH₄]⁻ का ¹H: line दूरी?"
+},
+"steps": [
+{
+"en": "1:1:1:1 quartet from ¹¹B.",
+"hi": "¹¹B से 1:1:1:1 quartet।"
+},
+{
+"en": "Spacing = ¹J(BH) = 81 Hz.",
+"hi": "दूरी = ¹J(BH) = 81 Hz।"
+},
+{
+"en": "Small ¹⁰B septet, J 27 Hz.",
+"hi": "छोटा ¹⁰B septet, J 27 Hz।"
+}
+],
+"a": {
+"en": "81 Hz quartet.",
+"hi": "81 Hz quartet।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹H-coupled ¹¹B spectrum of B₂H₆, each boron gives:",
+"hi": "B₂H₆ के ¹H-coupled ¹¹B spectrum में हर boron देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "t (2 terminal H, ≈ 135 Hz) of t (2 bridge H, ≈ 46 Hz).",
+"hi": "t (2 terminal H, ≈ 135 Hz) of t (2 bridge H, ≈ 46 Hz)।"
+}
+],
+"why_not": {
+"en": "A: would need 3 equivalent H; C: 6 equivalent H; D: decoupled.",
+"hi": "A: 3 समान H चाहिए; C: 6 समान H; D: decoupled।"
+},
+"options": [
+{
+"en": "a quartet",
+"hi": "a quartet"
+},
+{
+"en": "a triplet of triplets",
+"hi": "a triplet of triplets"
+},
+{
+"en": "a septet",
+"hi": "a septet"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "¹J(¹¹B¹H) in [BH₄]⁻ is 81 Hz. Calculate ¹J(¹⁰B¹H) (Hz, nearest integer) using γ(¹¹B)/γ(¹⁰B) = 2.99.",
+"hi": "[BH₄]⁻ में ¹J(¹¹B¹H) 81 Hz है। γ(¹¹B)/γ(¹⁰B) = 2.99 लेकर ¹J(¹⁰B¹H) (Hz, निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "27",
+"steps": [
+{
+"en": "81/2.99 = 27 Hz.",
+"hi": "81/2.99 = 27 Hz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹H{¹¹B} decoupling turns broad B–H proton signals into sharp singlets.\nReason (R): Irradiating ¹¹B removes the B–H coupling that splits and broadens the proton signal.",
+"hi": "Assertion (A): ¹H{¹¹B} decoupling, चौड़े B–H proton signals को पतले singlets में बदलता है।\nReason (R): ¹¹B को irradiate करना, B–H coupling हटाता है जो proton signal को बाँटता और चौड़ा करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹¹B doublet with ¹J(BH) = 40 Hz is most consistent with:",
+"hi": "¹J(BH) = 40 Hz वाला ¹¹B doublet सबसे अधिक संगत है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Bridging B–H–B coupling (30–60 Hz).",
+"hi": "Bridging B–H–B coupling (30–60 Hz)।"
+}
+],
+"why_not": {
+"en": "A: 140–190 Hz; C: quintet, 81 Hz; D: not a B–H coupling.",
+"hi": "A: 140–190 Hz; C: quintet, 81 Hz; D: B–H coupling नहीं।"
+},
+"options": [
+{
+"en": "a terminal B–H in a carborane",
+"hi": "a terminal B–H in a carborane"
+},
+{
+"en": "coupling to a bridging hydrogen",
+"hi": "coupling to a bridging hydrogen"
+},
+{
+"en": "[BH₄]⁻",
+"hi": "[BH₄]⁻"
+},
+{
+"en": "coupling to ¹⁹F",
+"hi": "coupling to ¹⁹F"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A proton on ¹¹B appears in the ¹H spectrum as a:",
+"hi": "¹¹B पर proton, ¹H spectrum में कैसे दिखता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1:1:1:1 quartet (I = 3/2).",
+"hi": "1:1:1:1 quartet (I = 3/2)।"
+}
+],
+"why_not": {
+"en": "B: three spin-½. C, D: no.",
+"hi": "B: तीन spin-½। C, D: नहीं।"
+},
+"options": [
+{
+"en": "1:1:1:1 quartet",
+"hi": "1:1:1:1 quartet"
+},
+{
+"en": "1:3:3:1 quartet",
+"hi": "1:3:3:1 quartet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "1:2:1 triplet",
+"hi": "1:2:1 triplet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The coupled ¹¹B signal of diborane, B₂H₆, is a:",
+"hi": "Diborane, B₂H₆, का coupled ¹¹B signal है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Triplet (terminal) of triplets (bridge).",
+"hi": "Triplet (terminal) of triplets (bridge)।"
+}
+],
+"why_not": {
+"en": "A: BH₄⁻. C: BH₃ adduct. D: decoupled.",
+"hi": "A: BH₄⁻। C: BH₃ adduct। D: decoupled।"
+},
+"options": [
+{
+"en": "quintet",
+"hi": "quintet"
+},
+{
+"en": "triplet of triplets",
+"hi": "triplet of triplets"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹J(BH) of 140 Hz indicates:",
+"hi": "140 Hz का ¹J(BH) बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A terminal B–H bond.",
+"hi": "Terminal B–H bond।"
+}
+],
+"why_not": {
+"en": "A: 30–50 Hz. B, D: no.",
+"hi": "A: 30–50 Hz। B, D: नहीं।"
+},
+"options": [
+{
+"en": "a bridging hydride",
+"hi": "a bridging hydride"
+},
+{
+"en": "a B–B bond",
+"hi": "a B–B bond"
+},
+{
+"en": "a terminal B–H",
+"hi": "a terminal B–H"
+},
+{
+"en": "no B–H",
+"hi": "no B–H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To integrate B–H protons accurately, record:",
+"hi": "B–H protons ठीक से integrate करने के लिए लीजिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹H{¹¹B}.",
+"hi": "¹H{¹¹B}।"
+}
+],
+"why_not": {
+"en": "A, C: other nuclei. B: B spectrum.",
+"hi": "A, C: दूसरे nuclei। B: B spectrum।"
+},
+"options": [
+{
+"en": "¹³C{¹H}",
+"hi": "¹³C{¹H}"
+},
+{
+"en": "¹¹B{¹H}",
+"hi": "¹¹B{¹H}"
+},
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+},
+{
+"en": "¹H{¹¹B}",
+"hi": "¹H{¹¹B}"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Coupling between boron and directly bonded hydrogen is the most useful coupling in boron chemistry because it counts the hydrogens on each boron. In a ¹H-coupled ¹¹B spectrum a boron carrying n equivalent hydrogens shows n + 1 lines with binomial intensities: a doublet for BH, a triplet for BH₂, a quartet for BH₃ and a quintet for BH₄⁻. One-bond couplings ¹J(¹¹B¹H) range from about 80 Hz ([BH₄]⁻) through 95–105 Hz (L·BH₃ adducts) to 125–190 Hz for terminal B–H bonds in neutral boranes and carboranes, increasing with the s character of the bond. Three-centre B–H–B bridges have much smaller couplings, about 30–60 Hz. Diborane B₂H₆ shows both kinds at once: its ¹¹B signal (about +17) is a triplet from two terminal hydrogens (¹J ≈ 135 Hz), each line further split into a triplet by the two bridging hydrogens (¹J ≈ 46 Hz).",
+"hi": "Boron और सीधे जुड़े hydrogen के बीच coupling, boron chemistry का सबसे उपयोगी coupling है क्योंकि यह हर boron पर hydrogens गिनता है। ¹H-coupled ¹¹B spectrum में n समान hydrogens वाला boron, binomial तीव्रताओं वाली n + 1 lines दिखाता है: BH के लिए doublet, BH₂ के लिए triplet, BH₃ के लिए quartet और BH₄⁻ के लिए quintet। One-bond couplings ¹J(¹¹B¹H) लगभग 80 Hz ([BH₄]⁻) से 95–105 Hz (L·BH₃ adducts) से neutral boranes और carboranes में terminal B–H bonds के लिए 125–190 Hz तक हैं, bond के s character के साथ बढ़ते हुए। Three-centre B–H–B bridges के couplings बहुत छोटे हैं, लगभग 30–60 Hz। Diborane B₂H₆ दोनों प्रकार एक साथ दिखाता है: इसका ¹¹B signal (लगभग +17), दो terminal hydrogens (¹J ≈ 135 Hz) से triplet है, जिसकी हर line दो bridging hydrogens (¹J ≈ 46 Hz) से आगे triplet में बँटी है।"
+},
+{
+"en": "The proton side of the same coupling looks different. A hydrogen attached to boron couples to ¹¹B (I = 3/2) and gives a 1:1:1:1 quartet, with a weaker seven-line pattern underneath from the 20% of molecules containing ¹⁰B (I = 3, ¹J smaller by the factor γ(¹¹B)/γ(¹⁰B) ≈ 2.99). Because the boron relaxes quickly, the four lines are usually broadened and may merge into a featureless hump spread over 1–2 ppm, easily overlooked under other signals. The standard remedy is boron decoupling: in a ¹H{¹¹B} spectrum each B–H proton collapses to a sharp singlet whose integral can be measured. Conversely, ¹¹B{¹H} spectra remove the proton couplings and give one line per boron environment, which is the form used to count boron environments and to measure shifts; comparing ¹¹B and ¹¹B{¹H} spectra then gives the number of hydrogens on each boron.",
+"hi": "उसी coupling का proton पक्ष अलग दिखता है। Boron से जुड़ा hydrogen, ¹¹B (I = 3/2) से couple करता है और 1:1:1:1 quartet देता है, जिसके नीचे ¹⁰B (I = 3, ¹J, γ(¹¹B)/γ(¹⁰B) ≈ 2.99 गुना छोटा) युक्त 20% molecules से कमज़ोर सात-line pattern है। क्योंकि boron जल्दी relax होता है, चारों lines आम तौर पर चौड़ी होती हैं और 1–2 ppm में फैले आकारहीन उभार में मिल सकती हैं, जो दूसरे signals के नीचे आसानी से नज़रअंदाज़ हो जाता है। मानक उपाय boron decoupling है: ¹H{¹¹B} spectrum में हर B–H proton पतले singlet में ढह जाता है जिसका integral मापा जा सकता है। इसके विपरीत, ¹¹B{¹H} spectra proton couplings हटाते हैं और हर boron वातावरण की एक line देते हैं, जो boron वातावरण गिनने और shifts मापने का रूप है; ¹¹B और ¹¹B{¹H} spectra की तुलना फिर हर boron पर hydrogens की संख्या देती है।"
+}
+],
+"fig": "w05_bh",
+"key": {
+"en": "¹¹B multiplicity (¹H-coupled): BH d, BH₂ t, BH₃ q, BH₄⁻ quintet. ¹J(¹¹BH): BH₄⁻ ≈ 81, L·BH₃ ≈ 95–105, terminal in boranes/carboranes ≈ 125–190, B–H–B bridge ≈ 30–60 Hz. B₂H₆ (+17): t (135 Hz) of t (46 Hz). ¹H of B–H: broad 1:1:1:1 q (+ ¹⁰B septet); ¹H{¹¹B} gives sharp singlets. Compare ¹¹B and ¹¹B{¹H} to count H.",
+"hi": "¹¹B multiplicity (¹H-coupled): BH d, BH₂ t, BH₃ q, BH₄⁻ quintet। ¹J(¹¹BH): BH₄⁻ ≈ 81, L·BH₃ ≈ 95–105, boranes/carboranes में terminal ≈ 125–190, B–H–B bridge ≈ 30–60 Hz। B₂H₆ (+17): t (135 Hz) of t (46 Hz)। B–H का ¹H: चौड़ा 1:1:1:1 q (+ ¹⁰B septet); ¹H{¹¹B} पतले singlets देता है। H गिनने के लिए ¹¹B और ¹¹B{¹H} की तुलना कीजिए।"
+},
+"figs": [
+"w05_bh"
+]
+}
+]
+},
+"SPC-11-06": {
+"examples": [
+{
+"q": {
+"en": "Why is the ipso carbon of PhBpin often missing in ¹³C?",
+"hi": "PhBpin का ipso carbon, ¹³C में अक्सर गायब क्यों?"
+},
+"steps": [
+{
+"en": "Coupled to quadrupolar ¹¹B.",
+"hi": "Quadrupolar ¹¹B से coupled।"
+},
+{
+"en": "Fast B relaxation broadens it.",
+"hi": "तेज़ B relaxation उसे चौड़ा करता।"
+},
+{
+"en": "Line lost in the baseline.",
+"hi": "Line baseline में खो जाती।"
+}
+],
+"a": {
+"en": "Scalar relaxation.",
+"hi": "Scalar relaxation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do couplings to boron often vanish?",
+"hi": "Boron से couplings अक्सर गायब क्यों?"
+},
+"steps": [
+{
+"en": "¹¹B flips spin states quickly (short T₁).",
+"hi": "¹¹B spin states जल्दी बदलता (छोटा T₁)।"
+},
+{
+"en": "Partner sees an average.",
+"hi": "साथी औसत देखता।"
+},
+{
+"en": "Splitting collapses to a broad line.",
+"hi": "Splitting चौड़ी line में सिमटती।"
+}
+],
+"a": {
+"en": "Self-decoupling.",
+"hi": "Self-decoupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How to recover the missing C–B carbon?",
+"hi": "गायब C–B carbon कैसे वापस लाएँ?"
+},
+"steps": [
+{
+"en": "Run ¹³C{¹H,¹¹B} triple resonance.",
+"hi": "¹³C{¹H,¹¹B} triple resonance।"
+},
+{
+"en": "Or more scans + line broadening.",
+"hi": "या ज़्यादा scans + line broadening।"
+},
+{
+"en": "Report as \"not observed\" otherwise.",
+"hi": "वरना \"not observed\" लिखिए।"
+}
+],
+"a": {
+"en": "Decouple ¹¹B.",
+"hi": "¹¹B decouple।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹F of NaBF₄: two signals?",
+"hi": "NaBF₄ का ¹⁹F: दो signals?"
+},
+"steps": [
+{
+"en": "F on ¹¹B (80%) and ¹⁰B (20%).",
+"hi": "F, ¹¹B (80%) और ¹⁰B (20%) पर।"
+},
+{
+"en": "Isotope shift ≈ 0.05 ppm.",
+"hi": "Isotope shift ≈ 0.05 ppm।"
+},
+{
+"en": "Intensity 4 : 1.",
+"hi": "तीव्रता 4 : 1।"
+}
+],
+"a": {
+"en": "Isotopomers.",
+"hi": "Isotopomers।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(BP) in phosphine boranes?",
+"hi": "Phosphine boranes में ¹J(BP)?"
+},
+"steps": [
+{
+"en": "About 40–100 Hz.",
+"hi": "लगभग 40–100 Hz।"
+},
+{
+"en": "¹¹B: doublet of quartets (P and 3 H).",
+"hi": "¹¹B: doublet of quartets (P और 3 H)।"
+},
+{
+"en": "³¹P: broad 1:1:1:1 quartet.",
+"hi": "³¹P: चौड़ा 1:1:1:1 quartet।"
+}
+],
+"a": {
+"en": "Visible J(BP).",
+"hi": "दिखता J(BP)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹J(BF) in BF₄⁻ hard to see in ¹¹B?",
+"hi": "BF₄⁻ में ¹J(BF), ¹¹B में देखना कठिन क्यों?"
+},
+"steps": [
+{
+"en": "J is only ~1 Hz.",
+"hi": "J केवल ~1 Hz।"
+},
+{
+"en": "Lines are sharp but J tiny.",
+"hi": "Lines तीखी पर J बहुत छोटा।"
+},
+{
+"en": "Need high resolution for the quintet.",
+"hi": "Quintet के लिए high resolution।"
+}
+],
+"a": {
+"en": "Tiny J.",
+"hi": "बहुत छोटा J।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹³C{¹H} spectrum of an arylboronic acid, the carbon most often missing is:",
+"hi": "Arylboronic acid के ¹³C{¹H} spectrum में सबसे अधिक गायब carbon है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The ipso carbon bonded to B.",
+"hi": "B से जुड़ा ipso carbon।"
+}
+],
+"why_not": {
+"en": "A, B, D: not bonded to boron; observed normally.",
+"hi": "A, B, D: boron से जुड़े नहीं; सामान्य रूप से दिखते।"
+},
+"options": [
+{
+"en": "the para carbon",
+"hi": "the para carbon"
+},
+{
+"en": "the meta carbon",
+"hi": "the meta carbon"
+},
+{
+"en": "the ipso carbon bonded to boron",
+"hi": "the ipso carbon bonded to boron"
+},
+{
+"en": "the ortho carbon",
+"hi": "the ortho carbon"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In the ¹⁹F spectrum of NaBF₄, what percentage of the fluorine intensity belongs to the [¹⁰BF₄]⁻ isotopologue (nearest integer)?",
+"hi": "NaBF₄ के ¹⁹F spectrum में fluorine तीव्रता का कितना प्रतिशत [¹⁰BF₄]⁻ isotopologue का है (निकटतम पूर्णांक)?"
+},
+"answer": "20",
+"steps": [
+{
+"en": "¹⁰B abundance ≈ 20%.",
+"hi": "¹⁰B abundance ≈ 20%।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The ³¹P signal of a phosphine–borane R₃P·BH₃ is broadened.\nReason (R): Phosphorus-31 is itself a quadrupolar nucleus.",
+"hi": "Assertion (A): Phosphine–borane R₃P·BH₃ का ³¹P signal चौड़ा होता है।\nReason (R): Phosphorus-31 स्वयं quadrupolar nucleus है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (coupling to quadrupolar ¹¹B, ¹J(BP) 40–90 Hz); R false: ³¹P has I = ½.",
+"hi": "A सही (quadrupolar ¹¹B से coupling, ¹J(BP) 40–90 Hz); R गलत: ³¹P का I = ½।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which experiment directly shows which boron atoms in a borane cluster are bonded to each other?",
+"hi": "कौन-सा experiment सीधे दिखाता है कि borane cluster में कौन-से boron atoms आपस में जुड़े हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹¹B–¹¹B COSY.",
+"hi": "¹¹B–¹¹B COSY।"
+}
+],
+"why_not": {
+"en": "A: carbon multiplicity; B: through-space H; C: no boron.",
+"hi": "A: carbon multiplicity; B: through-space H; C: boron नहीं।"
+},
+"options": [
+{
+"en": "¹³C DEPT",
+"hi": "¹³C DEPT"
+},
+{
+"en": "¹H NOESY",
+"hi": "¹H NOESY"
+},
+{
+"en": "¹⁹F{¹H}",
+"hi": "¹⁹F{¹H}"
+},
+{
+"en": "¹¹B–¹¹B COSY",
+"hi": "¹¹B–¹¹B COSY"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the ¹⁹F spectrum of NaBF₄, the two isotopomer signals have intensities in the ratio:",
+"hi": "NaBF₄ के ¹⁹F spectrum में दो isotopomer signals का तीव्रता अनुपात:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "¹¹B : ¹⁰B = 80 : 20 = 4 : 1.",
+"hi": "¹¹B : ¹⁰B = 80 : 20 = 4 : 1।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong abundances.",
+"hi": "A, C, D: गलत abundances।"
+},
+"options": [
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "4 : 1",
+"hi": "4 : 1"
+},
+{
+"en": "3 : 1",
+"hi": "3 : 1"
+},
+{
+"en": "1 : 4",
+"hi": "1 : 4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Couplings to ¹¹B are often not resolved because:",
+"hi": "¹¹B से couplings अक्सर resolve क्यों नहीं होतीं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Fast quadrupolar relaxation averages the boron spin states.",
+"hi": "तेज़ quadrupolar relaxation, boron spin states को औसत करता।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "J is always zero",
+"hi": "J is always zero"
+},
+{
+"en": "boron is 1% abundant",
+"hi": "boron is 1% abundant"
+},
+{
+"en": "fast relaxation averages them",
+"hi": "fast relaxation averages them"
+},
+{
+"en": "boron is paramagnetic",
+"hi": "boron is paramagnetic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹¹B signal of R₃P·BH₃ (coupled) is ideally a:",
+"hi": "R₃P·BH₃ का (coupled) ¹¹B signal आदर्श रूप से है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Doublet (P) of quartets (3 H).",
+"hi": "Doublet (P) of quartets (3 H)।"
+}
+],
+"why_not": {
+"en": "A: decoupled, no P. B: BH₄⁻. C: B₂H₆.",
+"hi": "A: decoupled, P नहीं। B: BH₄⁻। C: B₂H₆।"
+},
+"options": [
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "quintet",
+"hi": "quintet"
+},
+{
+"en": "triplet of triplets",
+"hi": "triplet of triplets"
+},
+{
+"en": "doublet of quartets",
+"hi": "doublet of quartets"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A missing C–B carbon in ¹³C{¹H} can be recovered with:",
+"hi": "¹³C{¹H} में गायब C–B carbon कैसे वापस लाया जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "¹¹B decoupling: ¹³C{¹H,¹¹B}.",
+"hi": "¹¹B decoupling: ¹³C{¹H,¹¹B}।"
+}
+],
+"why_not": {
+"en": "B: doesn't remove B broadening. C, D: worse.",
+"hi": "B: B broadening नहीं हटाता। C, D: बदतर।"
+},
+"options": [
+{
+"en": "¹³C{¹H,¹¹B}",
+"hi": "¹³C{¹H,¹¹B}"
+},
+{
+"en": "DEPT-135",
+"hi": "DEPT-135"
+},
+{
+"en": "fewer scans",
+"hi": "fewer scans"
+},
+{
+"en": "a smaller field",
+"hi": "a smaller field"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Boron also couples to carbon, fluorine, phosphorus, nitrogen and other boron atoms, but these couplings are often hidden by the fast relaxation of boron. Seen from the other nucleus, a spin-½ partner X coupled to ¹¹B should give a 1:1:1:1 quartet, but if the boron spin flips quickly the quartet broadens and, in the limit, collapses into one line (scalar relaxation or self-decoupling). The practical result in ¹³C NMR is well known to synthetic chemists: the carbon directly bonded to boron (for example the ipso carbon of an arylboronic acid or pinacol ester, or the α-carbon of an alkylborane) is broadened by ¹J(BC) ≈ 40–70 Hz and fast ¹¹B relaxation, and is frequently not observed at all. Its absence should be reported rather than taken as evidence against the structure.",
+"hi": "Boron, carbon, fluorine, phosphorus, nitrogen और दूसरे boron atoms से भी couple करता है, पर ये couplings अक्सर boron के तेज़ relaxation से छिप जाते हैं। दूसरे nucleus की ओर से देखें तो ¹¹B से coupled spin-½ साथी X को 1:1:1:1 quartet देना चाहिए, पर अगर boron spin तेज़ी से पलटता है तो quartet चौड़ा होता है और सीमा में एक line में ढह जाता है (scalar relaxation या self-decoupling)। ¹³C NMR में व्यावहारिक परिणाम synthetic chemists को अच्छी तरह ज्ञात है: boron से सीधे जुड़ा carbon (जैसे arylboronic acid या pinacol ester का ipso carbon, या alkylborane का α-carbon), ¹J(BC) ≈ 40–70 Hz और तेज़ ¹¹B relaxation से चौड़ा होता है, और अक्सर बिल्कुल नहीं दिखता। इसकी अनुपस्थिति को structure के विरुद्ध प्रमाण मानने के बजाय रिपोर्ट करना चाहिए।"
+},
+{
+"en": "Where boron is tetrahedral and relaxes slowly, couplings become visible. In phosphine–boranes R₃P·BH₃ the ³¹P signal is a broad 1:1:1:1 quartet with ¹J(¹¹B³¹P) of roughly 40–90 Hz, and it sharpens to a singlet under ¹¹B decoupling; the same coupling is often seen in the ¹¹B spectrum as a doublet of quartets. For fluoroborates the one-bond B–F coupling is small (only about 1 Hz in [BF₄]⁻, where it is sometimes resolved because the line is so sharp), and the more obvious feature in the ¹⁹F spectrum is the isotope shift: [¹⁰BF₄]⁻ and [¹¹BF₄]⁻ give two signals about 0.05 ppm apart in a 1:4 ratio, a fingerprint for fluorine bonded to boron. Boron–boron couplings ¹J(BB) are measured in diboron compounds and clusters by 2D ¹¹B–¹¹B COSY, which shows which boron atoms are directly bonded even when the splittings themselves are unresolved.",
+"hi": "जहाँ boron tetrahedral है और धीरे relax होता है, वहाँ couplings दिखते हैं। Phosphine–boranes R₃P·BH₃ में ³¹P signal, लगभग 40–90 Hz के ¹J(¹¹B³¹P) के साथ चौड़ा 1:1:1:1 quartet है, और ¹¹B decoupling में singlet बन जाता है; यही coupling अक्सर ¹¹B spectrum में doublet of quartets के रूप में दिखता है। Fluoroborates के लिए one-bond B–F coupling छोटा है ([BF₄]⁻ में सिर्फ लगभग 1 Hz, जहाँ line इतनी पतली होने से कभी-कभी resolve होता है), और ¹⁹F spectrum में अधिक स्पष्ट विशेषता isotope shift है: [¹⁰BF₄]⁻ और [¹¹BF₄]⁻, 1:4 अनुपात में लगभग 0.05 ppm दूर दो signals देते हैं, boron से जुड़े fluorine का fingerprint। Boron–boron couplings ¹J(BB), diboron compounds और clusters में 2D ¹¹B–¹¹B COSY से मापे जाते हैं, जो दिखाता है कि कौन-से boron atoms सीधे जुड़े हैं भले ही splittings स्वयं resolved न हों।"
+}
+],
+"fig": "w06_other",
+"key": {
+"en": "Fast ¹¹B relaxation hides couplings (self-decoupling). ¹³C bonded to B: broad (¹J(BC) ≈ 40–70 Hz), often missing. R₃P·BH₃: ³¹P broad 1:1:1:1 q, ¹J(BP) ≈ 40–90 Hz. [BF₄]⁻: ¹J(BF) ≈ 1 Hz; ¹⁹F shows ¹⁰B/¹¹B isotope shift ≈ 0.05 ppm, 1:4. ¹¹B–¹¹B COSY maps B–B bonds.",
+"hi": "तेज़ ¹¹B relaxation couplings छिपाता है (self-decoupling)। B से जुड़ा ¹³C: चौड़ा (¹J(BC) ≈ 40–70 Hz), अक्सर गायब। R₃P·BH₃: ³¹P चौड़ा 1:1:1:1 q, ¹J(BP) ≈ 40–90 Hz। [BF₄]⁻: ¹J(BF) ≈ 1 Hz; ¹⁹F, ¹⁰B/¹¹B isotope shift ≈ 0.05 ppm, 1:4 दिखाता है। ¹¹B–¹¹B COSY, B–B bonds दिखाता है।"
+},
+"figs": [
+"w06_other"
+]
+}
+]
+},
+"SPC-11-07": {
+"examples": [
+{
+"q": {
+"en": "Order line widths: [BF₄]⁻, BH₃·THF, BMe₃.",
+"hi": "Line widths क्रम: [BF₄]⁻, BH₃·THF, BMe₃।"
+},
+"steps": [
+{
+"en": "[BF₄]⁻ Td: ~1 Hz.",
+"hi": "[BF₄]⁻ Td: ~1 Hz।"
+},
+{
+"en": "BH₃·THF: distorted tetrahedral: tens of Hz.",
+"hi": "BH₃·THF: विकृत tetrahedral: दसियों Hz।"
+},
+{
+"en": "BMe₃ trigonal: hundreds of Hz.",
+"hi": "BMe₃ trigonal: सैकड़ों Hz।"
+}
+],
+"a": {
+"en": "Td < adduct < trigonal.",
+"hi": "Td < adduct < trigonal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Line width 150 Hz: T₂?",
+"hi": "Line width 150 Hz: T₂?"
+},
+"steps": [
+{
+"en": "Δν½ = 1/(πT₂).",
+"hi": "Δν½ = 1/(πT₂)।"
+},
+{
+"en": "T₂ = 1/(π × 150).",
+"hi": "T₂ = 1/(π × 150)।"
+},
+{
+"en": "≈ 2.1 ms.",
+"hi": "≈ 2.1 ms।"
+}
+],
+"a": {
+"en": "2.1 ms",
+"hi": "2.1 ms"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does warming sharpen quadrupolar lines?",
+"hi": "गर्म करने से quadrupolar lines तीखी क्यों?"
+},
+"steps": [
+{
+"en": "Lower viscosity.",
+"hi": "कम viscosity।"
+},
+{
+"en": "Faster tumbling (shorter τc).",
+"hi": "तेज़ tumbling (छोटा τc)।"
+},
+{
+"en": "Slower quadrupolar relaxation → narrower.",
+"hi": "धीमा quadrupolar relaxation → पतला।"
+}
+],
+"a": {
+"en": "Shorter τc.",
+"hi": "छोटा τc।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Boronic acid ⇌ boronate exchange: what is seen?",
+"hi": "Boronic acid ⇌ boronate exchange: क्या दिखता?"
+},
+"steps": [
+{
+"en": "Fast exchange: one averaged line.",
+"hi": "तेज़ exchange: एक औसत line।"
+},
+{
+"en": "Position = mole-fraction average.",
+"hi": "स्थिति = mole-fraction औसत।"
+},
+{
+"en": "Slow exchange: two lines.",
+"hi": "धीमा exchange: दो lines।"
+}
+],
+"a": {
+"en": "Averaging.",
+"hi": "Averaging।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fluxional [B₃H₈]⁻ at low temperature?",
+"hi": "कम तापमान पर fluxional [B₃H₈]⁻?"
+},
+"steps": [
+{
+"en": "Room T: all B, all H averaged.",
+"hi": "कमरे का T: सभी B, सभी H औसत।"
+},
+{
+"en": "Cooling slows H migration.",
+"hi": "ठंडा करने पर H migration धीमा।"
+},
+{
+"en": "Separate signals may appear.",
+"hi": "अलग signals आ सकते।"
+}
+],
+"a": {
+"en": "Decoalescence.",
+"hi": "Decoalescence।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lewis adduct dissociates partly: effect?",
+"hi": "Lewis adduct आंशिक रूप से टूटता: प्रभाव?"
+},
+"steps": [
+{
+"en": "Free and bound borane exchange.",
+"hi": "Free और bound borane exchange।"
+},
+{
+"en": "Averaged δ between the two.",
+"hi": "दोनों के बीच औसत δ।"
+},
+{
+"en": "Excess base pushes δ to the adduct value.",
+"hi": "ज़्यादा base, δ को adduct मान की ओर ले जाता।"
+}
+],
+"a": {
+"en": "Averaged shift.",
+"hi": "औसत shift।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which compound gives the broadest ¹¹B line?",
+"hi": "कौन-सा compound सबसे चौड़ी ¹¹B line देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Trigonal B(C₆F₅)₃: large EFG.",
+"hi": "Trigonal B(C₆F₅)₃: बड़ा EFG।"
+}
+],
+"why_not": {
+"en": "B, C, D: tetrahedral, small EFG, sharp.",
+"hi": "B, C, D: tetrahedral, छोटा EFG, पतला।"
+},
+"options": [
+{
+"en": "B(C₆F₅)₃",
+"hi": "B(C₆F₅)₃"
+},
+{
+"en": "[BPh₄]⁻",
+"hi": "[BPh₄]⁻"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+},
+{
+"en": "[BF₄]⁻",
+"hi": "[BF₄]⁻"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Warming a solution of a trigonal borane sharpens its ¹¹B signal.\nReason (R): Quadrupolar line width is proportional to the correlation time, which shortens on heating.",
+"hi": "Assertion (A): Trigonal borane के solution को गर्म करना उसका ¹¹B signal पतला करता है।\nReason (R): Quadrupolar line width, correlation time के अनुपात में है, जो गर्म करने पर छोटा होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[B₃H₈]⁻ shows one ¹¹B and one ¹H signal at room temperature because:",
+"hi": "[B₃H₈]⁻ कमरे के तापमान पर एक ¹¹B और एक ¹H signal दिखाता है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fluxional: all B and H exchange rapidly.",
+"hi": "Fluxional: सभी B और H तेज़ी से exchange करते हैं।"
+}
+],
+"why_not": {
+"en": "A: the static structure has two kinds of B; C: false; D: diamagnetic.",
+"hi": "A: static structure में दो प्रकार के B; C: गलत; D: diamagnetic।"
+},
+"options": [
+{
+"en": "all boron atoms are equivalent in the static structure",
+"hi": "all boron atoms are equivalent in the static structure"
+},
+{
+"en": "the cluster is fluxional and the sites exchange rapidly",
+"hi": "the cluster is fluxional and the sites exchange rapidly"
+},
+{
+"en": "boron is NMR-silent",
+"hi": "boron is NMR-silent"
+},
+{
+"en": "the anion is paramagnetic",
+"hi": "the anion is paramagnetic"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A ¹¹B line is 300 Hz wide. Using Δν½ = 1/(πT₂), estimate T₂ (ms, one decimal).",
+"hi": "एक ¹¹B line 300 Hz चौड़ी है। Δν½ = 1/(πT₂) लेकर T₂ (ms, एक दशमलव) अनुमानित कीजिए।"
+},
+"answer": "1.1",
+"steps": [
+{
+"en": "T₂ = 1/(π × 300) = 1.06 × 10⁻³ s ≈ 1.1 ms.",
+"hi": "T₂ = 1/(π × 300) = 1.06 × 10⁻³ s ≈ 1.1 ms।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which gives the sharpest ¹¹B line?",
+"hi": "कौन सबसे तीखी ¹¹B line देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "[BF₄]⁻ (tetrahedral, small field gradient).",
+"hi": "[BF₄]⁻ (tetrahedral, छोटा field gradient)।"
+}
+],
+"why_not": {
+"en": "A, B, D: trigonal, broad.",
+"hi": "A, B, D: trigonal, चौड़ा।"
+},
+"options": [
+{
+"en": "BMe₃",
+"hi": "BMe₃"
+},
+{
+"en": "B(OMe)₃",
+"hi": "B(OMe)₃"
+},
+{
+"en": "[BF₄]⁻",
+"hi": "[BF₄]⁻"
+},
+{
+"en": "BCl₃",
+"hi": "BCl₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹¹B line 150 Hz wide corresponds to T₂ of about:",
+"hi": "150 Hz चौड़ी ¹¹B line का T₂ लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1/(π × 150) ≈ 2.1 ms.",
+"hi": "1/(π × 150) ≈ 2.1 ms।"
+}
+],
+"why_not": {
+"en": "A: 1/150. B, C: decimal errors.",
+"hi": "A: 1/150। B, C: दशमलव गलती।"
+},
+"options": [
+{
+"en": "6.7 ms",
+"hi": "6.7 ms"
+},
+{
+"en": "0.2 ms",
+"hi": "0.2 ms"
+},
+{
+"en": "21 ms",
+"hi": "21 ms"
+},
+{
+"en": "2.1 ms",
+"hi": "2.1 ms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A boronic acid and its boronate in fast exchange give:",
+"hi": "तेज़ exchange में boronic acid और उसका boronate देते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One line at the weighted average shift.",
+"hi": "भारित औसत shift पर एक line।"
+}
+],
+"why_not": {
+"en": "B: slow exchange. C, D: no.",
+"hi": "B: धीमा exchange। C, D: नहीं।"
+},
+"options": [
+{
+"en": "one averaged line",
+"hi": "one averaged line"
+},
+{
+"en": "two sharp lines",
+"hi": "two sharp lines"
+},
+{
+"en": "no signal",
+"hi": "no signal"
+},
+{
+"en": "a quintet",
+"hi": "a quintet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cooling a fluxional borane hydride can:",
+"hi": "Fluxional borane hydride को ठंडा करने से:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Slow exchange so separate signals appear.",
+"hi": "Exchange धीमा, अलग signals आते।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: no.",
+"hi": "A: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "merge all signals",
+"hi": "merge all signals"
+},
+{
+"en": "resolve separate signals",
+"hi": "resolve separate signals"
+},
+{
+"en": "remove all B–H coupling",
+"hi": "remove all B–H coupling"
+},
+{
+"en": "make ¹¹B spin-½",
+"hi": "make ¹¹B spin-½"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The width of a ¹¹B line carries structural information. For a quadrupolar nucleus the line width is proportional to the square of the quadrupolar coupling constant (the product of Q and the electric field gradient at boron) times the molecular correlation time τc (SPC-09-06). At a tetrahedral boron the four bonds produce a nearly spherical electron distribution and a field gradient close to zero, so [BF₄]⁻, [BH₄]⁻ and [BPh₄]⁻ give lines of a few hertz, and even unsymmetrical adducts L·BX₃ are usually only tens of hertz wide. At a trigonal-planar boron, with an empty p orbital on one axis, the field gradient is large and lines are typically 100–500 Hz wide. A broad line is therefore not a sign of impurity or poor shimming; it is the expected appearance of three-coordinate boron.",
+"hi": "¹¹B line की चौड़ाई structural जानकारी रखती है। Quadrupolar nucleus के लिए line width, quadrupolar coupling constant (Q और boron पर electric field gradient का गुणनफल) के वर्ग गुणा molecular correlation time τc के अनुपात में है (SPC-09-06)। Tetrahedral boron पर चार bonds लगभग गोलाकार electron वितरण और शून्य के पास field gradient बनाते हैं, इसलिए [BF₄]⁻, [BH₄]⁻ और [BPh₄]⁻ कुछ hertz की lines देते हैं, और असममित adducts L·BX₃ भी आम तौर पर सिर्फ दसियों hertz चौड़े हैं। Trigonal-planar boron पर, एक axis पर खाली p orbital के साथ, field gradient बड़ा है और lines आम तौर पर 100–500 Hz चौड़ी हैं। इसलिए चौड़ी line, impurity या खराब shimming का संकेत नहीं है; यह three-coordinate boron का अपेक्षित रूप है।"
+},
+{
+"en": "Because line width scales with τc, large molecules, polymers and viscous solutions give broader boron signals, and warming the sample sharpens them, sometimes enough to resolve B–H couplings that are invisible at room temperature. Exchange processes are also common for boron compounds and are studied by variable-temperature NMR. Lewis adducts may dissociate and re-form, boronic acids exchange with their boroxines and with diols, alkyl groups redistribute between boranes (R₃B + BX₃ ⇌ mixed species), and in boron hydride clusters hydrogen atoms move between bridging and terminal positions. Depending on the rate, separate signals, broadened signals or a single averaged signal appear. Fluxional clusters such as [B₃H₈]⁻ show one averaged ¹¹B and one averaged ¹H signal at room temperature, because all boron and all hydrogen atoms exchange positions rapidly.",
+"hi": "क्योंकि line width, τc के साथ बढ़ती है, बड़े molecules, polymers और viscous solutions चौड़े boron signals देते हैं, और sample गर्म करना उन्हें पतला करता है, कभी-कभी इतना कि कमरे के तापमान पर अदृश्य B–H couplings resolve हो जाते हैं। Boron compounds के लिए exchange प्रक्रियाएँ भी आम हैं और variable-temperature NMR से अध्ययन की जाती हैं। Lewis adducts अलग होकर फिर बन सकते हैं, boronic acids अपने boroxines और diols के साथ exchange करते हैं, alkyl groups boranes के बीच पुनर्वितरित होते हैं (R₃B + BX₃ ⇌ मिश्रित species), और boron hydride clusters में hydrogen atoms, bridging और terminal स्थितियों के बीच चलते हैं। दर के अनुसार अलग signals, चौड़े signals या एक औसत signal दिखता है। [B₃H₈]⁻ जैसे fluxional clusters कमरे के तापमान पर एक औसत ¹¹B और एक औसत ¹H signal दिखाते हैं, क्योंकि सभी boron और सभी hydrogen atoms तेज़ी से स्थिति बदलते हैं।"
+}
+],
+"fig": "w07_width",
+"key": {
+"en": "Δν½ ∝ (e²qQ/h)² τc: Td borates a few Hz; L·BX₃ tens of Hz; trigonal BX₃ ≈ 100–500 Hz (intrinsically broad). Heating or lower viscosity sharpens. Exchange (adduct dissociation, boronic acid/boroxine/diol, alkyl redistribution, cluster fluxionality) → VT NMR; [B₃H₈]⁻ averaged at room temperature.",
+"hi": "Δν½ ∝ (e²qQ/h)² τc: Td borates कुछ Hz; L·BX₃ दसियों Hz; trigonal BX₃ ≈ 100–500 Hz (स्वाभाविक रूप से चौड़ा)। गर्म करना या कम viscosity पतला करता है। Exchange (adduct विघटन, boronic acid/boroxine/diol, alkyl पुनर्वितरण, cluster fluxionality) → VT NMR; [B₃H₈]⁻ कमरे के तापमान पर औसत।"
+},
+"figs": [
+"w07_width"
+]
+}
+]
+},
+"SPC-11-08": {
+"examples": [
+{
+"q": {
+"en": "B₅H₉: assign the two ¹¹B{¹H} signals.",
+"hi": "B₅H₉: दो ¹¹B{¹H} signals assign कीजिए।"
+},
+"steps": [
+{
+"en": "Apical B (1): about −52.",
+"hi": "Apical B (1): लगभग −52।"
+},
+{
+"en": "Basal B (4): about −13.",
+"hi": "Basal B (4): लगभग −13।"
+},
+{
+"en": "Integral 1 : 4.",
+"hi": "Integral 1 : 4।"
+}
+],
+"a": {
+"en": "Apex upfield.",
+"hi": "Apex upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do closo hydroborate anions appear?",
+"hi": "Closo hydroborate anions कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "Deltahedral clusters, delocalised bonding.",
+"hi": "Deltahedral clusters, delocalised bonding।"
+},
+{
+"en": "[B₁₂H₁₂]²⁻ ≈ −15.",
+"hi": "[B₁₂H₁₂]²⁻ ≈ −15।"
+},
+{
+"en": "Mostly upfield of BF₃·OEt₂.",
+"hi": "ज़्यादातर BF₃·OEt₂ से upfield।"
+}
+],
+"a": {
+"en": "Upfield.",
+"hi": "Upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Count signals of [B₁₀H₁₀]²⁻.",
+"hi": "[B₁₀H₁₀]²⁻ के signals गिनिए।"
+},
+"steps": [
+{
+"en": "Bicapped square antiprism.",
+"hi": "Bicapped square antiprism।"
+},
+{
+"en": "2 apical + 8 equatorial B.",
+"hi": "2 apical + 8 equatorial B।"
+},
+{
+"en": "Two signals, 1 : 4.",
+"hi": "दो signals, 1 : 4।"
+}
+],
+"a": {
+"en": "2 signals.",
+"hi": "2 signals।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ortho-Carborane: ¹¹B{¹H} pattern?",
+"hi": "ortho-Carborane: ¹¹B{¹H} pattern?"
+},
+"steps": [
+{
+"en": "C₂ᵥ symmetry.",
+"hi": "C₂ᵥ symmetry।"
+},
+{
+"en": "Four B environments.",
+"hi": "चार B environments।"
+},
+{
+"en": "Ratio 2 : 2 : 4 : 2.",
+"hi": "अनुपात 2 : 2 : 4 : 2।"
+}
+],
+"a": {
+"en": "2:2:4:2",
+"hi": "2:2:4:2"
+},
+"mols": []
+},
+{
+"q": {
+"en": "para-Carborane: how many ¹¹B signals?",
+"hi": "para-Carborane: कितने ¹¹B signals?"
+},
+"steps": [
+{
+"en": "D₅d symmetry.",
+"hi": "D₅d symmetry।"
+},
+{
+"en": "All ten B equivalent.",
+"hi": "सभी दस B समान।"
+},
+{
+"en": "One signal.",
+"hi": "एक signal।"
+}
+],
+"a": {
+"en": "1 signal.",
+"hi": "1 signal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do coupled spectra help cluster assignments?",
+"hi": "Coupled spectra cluster assignments में क्यों मदद करते?"
+},
+"steps": [
+{
+"en": "Each B–H vertex is a doublet.",
+"hi": "हर B–H vertex doublet।"
+},
+{
+"en": "Substituted B (no H) stays a singlet.",
+"hi": "Substituted B (बिना H) singlet रहता।"
+},
+{
+"en": "Finds the site of substitution.",
+"hi": "Substitution की जगह मिलती।"
+}
+],
+"a": {
+"en": "Doublet vs singlet.",
+"hi": "Doublet बनाम singlet।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many ¹¹B{¹H} signals does [B₁₂H₁₂]²⁻ show?",
+"hi": "[B₁₂H₁₂]²⁻ कितने ¹¹B{¹H} signals दिखाता है?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "Perfect icosahedron: all B equivalent, 1.",
+"hi": "पूर्ण icosahedron: सभी B समान, 1।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In B₅H₉ the apical boron appears:",
+"hi": "B₅H₉ में apical boron दिखता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Far upfield (≈ −52) of basal (≈ −12.5).",
+"hi": "Basal (≈ −12.5) से बहुत upfield (≈ −52)।"
+}
+],
+"why_not": {
+"en": "A, B: wrong; D: trialkylborane region.",
+"hi": "A, B: गलत; D: trialkylborane क्षेत्र।"
+},
+"options": [
+{
+"en": "downfield of the basal borons",
+"hi": "downfield of the basal borons"
+},
+{
+"en": "at the same shift as the basal borons",
+"hi": "at the same shift as the basal borons"
+},
+{
+"en": "far upfield of the basal borons",
+"hi": "far upfield of the basal borons"
+},
+{
+"en": "near δ +86",
+"hi": "near δ +86"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ortho-Carborane shows a single ¹¹B{¹H} signal.\nReason (R): Every boron in a carborane carries one terminal hydrogen.",
+"hi": "Assertion (A): ortho-Carborane एक ¹¹B{¹H} signal दिखाता है।\nReason (R): Carborane में हर boron एक terminal hydrogen रखता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: four environments, 2:2:4:2; R true.",
+"hi": "A गलत: चार वातावरण, 2:2:4:2; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹¹B{¹H} intensity ratio for ortho-carborane is:",
+"hi": "ortho-carborane का ¹¹B{¹H} तीव्रता अनुपात है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2:2:4:2 (B9,12; B8,10; B4,5,7,11; B3,6).",
+"hi": "2:2:4:2 (B9,12; B8,10; B4,5,7,11; B3,6)।"
+}
+],
+"why_not": {
+"en": "B: no; C: B₅H₉; D: p-carborane (one signal).",
+"hi": "B: नहीं; C: B₅H₉; D: p-carborane (एक signal)।"
+},
+"options": [
+{
+"en": "2:2:4:2",
+"hi": "2:2:4:2"
+},
+{
+"en": "1:1:1",
+"hi": "1:1:1"
+},
+{
+"en": "4:1",
+"hi": "4:1"
+},
+{
+"en": "10",
+"hi": "10"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "para-Carborane, C₂B₁₀H₁₂, shows how many ¹¹B{¹H} signals?",
+"hi": "para-Carborane, C₂B₁₀H₁₂, कितने ¹¹B{¹H} signals दिखाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "All ten B equivalent: one.",
+"hi": "सभी दस B समान: एक।"
+}
+],
+"why_not": {
+"en": "A: ortho. B, C: meta-type counts.",
+"hi": "A: ortho। B, C: meta-प्रकार गिनती।"
+},
+"options": [
+{
+"en": "four",
+"hi": "four"
+},
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "one",
+"hi": "one"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[B₁₀H₁₀]²⁻ shows ¹¹B{¹H} signals in the ratio:",
+"hi": "[B₁₀H₁₀]²⁻ के ¹¹B{¹H} signals का अनुपात:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2 apical : 8 equatorial = 1 : 4.",
+"hi": "2 apical : 8 equatorial = 1 : 4।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong symmetry.",
+"hi": "B, C, D: गलत symmetry।"
+},
+"options": [
+{
+"en": "1 : 4",
+"hi": "1 : 4"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "2 : 2 : 4 : 2",
+"hi": "2 : 2 : 4 : 2"
+},
+{
+"en": "one signal",
+"hi": "one signal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the coupled ¹¹B spectrum of a substituted carborane, a singlet identifies:",
+"hi": "Substituted carborane के coupled ¹¹B spectrum में singlet पहचानता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A boron with no terminal H (substituted vertex).",
+"hi": "बिना terminal H का boron (substituted vertex)।"
+}
+],
+"why_not": {
+"en": "A: doublet. C: not seen in ¹¹B. D: no.",
+"hi": "A: doublet। C: ¹¹B में नहीं दिखता। D: नहीं।"
+},
+"options": [
+{
+"en": "a B–H vertex",
+"hi": "a B–H vertex"
+},
+{
+"en": "the substituted boron",
+"hi": "the substituted boron"
+},
+{
+"en": "a carbon atom",
+"hi": "a carbon atom"
+},
+{
+"en": "an impurity only",
+"hi": "an impurity only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[B₁₂H₁₂]²⁻ appears near:",
+"hi": "[B₁₂H₁₂]²⁻ कहाँ आता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "δ ≈ −15.",
+"hi": "δ ≈ −15।"
+}
+],
+"why_not": {
+"en": "A BMe₃. B boronic acid. D B₅H₉ apex.",
+"hi": "A BMe₃। B boronic acid। D B₅H₉ apex।"
+},
+"options": [
+{
+"en": "+86",
+"hi": "+86"
+},
+{
+"en": "+30",
+"hi": "+30"
+},
+{
+"en": "−15",
+"hi": "−15"
+},
+{
+"en": "−52",
+"hi": "−52"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Boron hydride clusters and carboranes were among the first great successes of ¹¹B NMR, because their structures, held together by multicentre bonds, were hard to establish by other means. Boron in polyhedral clusters is generally shielded, with shifts between about +20 and −60, and the shift depends strongly on the position of the atom in the polyhedron. A boron at an apex with low connectivity is typically far upfield of boron atoms in a belt or base. In pentaborane(9), B₅H₉, a square pyramid, the four basal borons appear near −12.5 and the single apical boron near −52, each a doublet from its terminal B–H (¹J ≈ 160–175 Hz) with the basal signals further broadened by bridging hydrogens. The integral ratio 4:1 and the number of distinct signals give the symmetry of the cluster immediately.",
+"hi": "Boron hydride clusters और carboranes, ¹¹B NMR की पहली बड़ी सफलताओं में से थे, क्योंकि multicentre bonds से जुड़ी उनकी structures दूसरे तरीकों से स्थापित करना कठिन था। Polyhedral clusters में boron आम तौर पर shielded है, लगभग +20 और −60 के बीच shifts के साथ, और shift, polyhedron में atom की स्थिति पर तीव्रता से निर्भर है। कम connectivity वाले apex पर boron, आम तौर पर belt या base के boron atoms से बहुत upfield है। Pentaborane(9) B₅H₉, एक square pyramid, में चार basal borons, −12.5 के पास और अकेला apical boron, −52 के पास दिखते हैं, हर एक अपने terminal B–H (¹J ≈ 160–175 Hz) से doublet, basal signals bridging hydrogens से और चौड़े। 4:1 integral अनुपात और अलग signals की संख्या तुरंत cluster की symmetry देते हैं।"
+},
+{
+"en": "In the icosahedral carboranes C₂B₁₀H₁₂ every boron carries one terminal hydrogen, so the ¹¹B spectrum shows one doublet per boron environment (¹J(BH) ≈ 140–190 Hz). ortho-Carborane (1,2-C₂B₁₀H₁₂) has four kinds of boron in the ratio 2:2:4:2, appearing between about −2 and −15, and its meta and para isomers have fewer environments because of their higher symmetry; para-carborane (1,12) has all ten borons equivalent. The closo dianion [B₁₂H₁₂]²⁻ is a perfect icosahedron and shows a single doublet near −15. Decaborane(14), B₁₀H₁₄, gives four signals between about +12 and −36. Because several signals in carboranes lie within a few ppm, overlap is common, especially at low field; 2D methods (topic 09) and substituent effects (replacing one B–H by B–X changes the shifts of the substituted boron and its antipodal neighbour in a characteristic way) are used for assignment. Wade's electron-counting rules, which predict closo, nido and arachno structures, are tested routinely by comparing the predicted symmetry with the number and intensities of ¹¹B signals.",
+"hi": "Icosahedral carboranes C₂B₁₀H₁₂ में हर boron एक terminal hydrogen रखता है, इसलिए ¹¹B spectrum हर boron वातावरण का एक doublet (¹J(BH) ≈ 140–190 Hz) दिखाता है। ortho-Carborane (1,2-C₂B₁₀H₁₂) में 2:2:4:2 अनुपात में चार प्रकार के boron हैं, लगभग −2 और −15 के बीच दिखते हुए, और इसके meta और para isomers में ऊँची symmetry के कारण कम वातावरण हैं; para-carborane (1,12) में सभी दस borons समान हैं। Closo dianion [B₁₂H₁₂]²⁻ एक पूर्ण icosahedron है और −15 के पास एक doublet दिखाता है। Decaborane(14), B₁₀H₁₄, लगभग +12 और −36 के बीच चार signals देता है। क्योंकि carboranes में कई signals कुछ ppm के भीतर हैं, overlap आम है, खासकर कम field पर; assignment के लिए 2D methods (topic 09) और substituent प्रभाव (एक B–H को B–X से बदलना, substituted boron और उसके antipodal पड़ोसी के shifts को विशिष्ट तरीके से बदलता है) इस्तेमाल होते हैं। Wade के electron-counting नियम, जो closo, nido और arachno structures बताते हैं, ¹¹B signals की संख्या और तीव्रताओं से अनुमानित symmetry की तुलना करके नियमित रूप से परखे जाते हैं।"
+}
+],
+"fig": "w08_clusters",
+"key": {
+"en": "Cluster boron: ≈ +20 to −60; apex and low-connectivity sites upfield (B₅H₉: basal −12.5, apical −52, 4:1). Each B–H terminal gives a doublet (¹J ≈ 140–190 Hz). o-carborane: 4 signals 2:2:4:2 (−2 to −15); p-carborane: 1 signal; [B₁₂H₁₂]²⁻: one doublet ≈ −15; B₁₀H₁₄: +12 to −36. Signal count and ratio test Wade's rules.",
+"hi": "Cluster boron: ≈ +20 से −60; apex और कम-connectivity sites upfield (B₅H₉: basal −12.5, apical −52, 4:1)। हर terminal B–H एक doublet देता है (¹J ≈ 140–190 Hz)। o-carborane: 4 signals 2:2:4:2 (−2 से −15); p-carborane: 1 signal; [B₁₂H₁₂]²⁻: एक doublet ≈ −15; B₁₀H₁₄: +12 से −36। Signal गिनती और अनुपात, Wade के नियम परखते हैं।"
+},
+"figs": [
+"w08_clusters"
+]
+}
+]
+},
+"SPC-11-09": {
+"examples": [
+{
+"q": {
+"en": "What does ¹¹B–¹¹B COSY show?",
+"hi": "¹¹B–¹¹B COSY क्या दिखाता?"
+},
+"steps": [
+{
+"en": "Cross peaks between bonded B atoms.",
+"hi": "जुड़े B atoms के बीच cross peaks।"
+},
+{
+"en": "Maps cluster connectivity.",
+"hi": "Cluster connectivity बताता।"
+},
+{
+"en": "Run with ¹H decoupling.",
+"hi": "¹H decoupling के साथ।"
+}
+],
+"a": {
+"en": "B–B connectivity.",
+"hi": "B–B connectivity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use ¹H–¹¹B HMQC/HSQC?",
+"hi": "¹H–¹¹B HMQC/HSQC क्यों?"
+},
+"steps": [
+{
+"en": "Proton detection: more sensitive.",
+"hi": "Proton detection: ज़्यादा sensitive।"
+},
+{
+"en": "Links each B–H proton to its boron.",
+"hi": "हर B–H proton को उसके boron से जोड़ता।"
+},
+{
+"en": "Resolves overlapped ¹¹B signals.",
+"hi": "Overlapped ¹¹B signals अलग।"
+}
+],
+"a": {
+"en": "H–B links.",
+"hi": "H–B links।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare ¹¹B and ¹¹B{¹H}: what do you learn?",
+"hi": "¹¹B और ¹¹B{¹H} तुलना: क्या सीखते?"
+},
+"steps": [
+{
+"en": "Multiplets collapse on decoupling.",
+"hi": "Decoupling पर multiplets सिमटते।"
+},
+{
+"en": "Count H on each B.",
+"hi": "हर B पर H गिनिए।"
+},
+{
+"en": "Decoupled spectrum gives clean shifts.",
+"hi": "Decoupled spectrum साफ़ shifts देता।"
+}
+],
+"a": {
+"en": "H count per B.",
+"hi": "प्रति B H गिनती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Can a 60–90 MHz benchtop record ¹¹B?",
+"hi": "क्या 60–90 MHz benchtop ¹¹B ले सकता?"
+},
+"steps": [
+{
+"en": "Yes: ¹¹B is sensitive.",
+"hi": "हाँ: ¹¹B sensitive है।"
+},
+{
+"en": "Shifts are large vs line widths.",
+"hi": "Line widths की तुलना में shifts बड़े।"
+},
+{
+"en": "Good for reaction monitoring.",
+"hi": "Reaction monitoring के लिए अच्छा।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benchtop limitation for ¹¹B?",
+"hi": "¹¹B के लिए benchtop सीमा?"
+},
+"steps": [
+{
+"en": "Lower field: couplings relatively bigger.",
+"hi": "कम field: couplings तुलनात्मक रूप से बड़ी।"
+},
+{
+"en": "Close signals overlap.",
+"hi": "पास के signals overlap।"
+},
+{
+"en": "Clusters harder than simple boranes.",
+"hi": "Simple boranes से clusters कठिन।"
+}
+],
+"a": {
+"en": "Overlap.",
+"hi": "Overlap।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "2D time: 128 increments × 4 scans × 0.5 s?",
+"hi": "2D समय: 128 increments × 4 scans × 0.5 s?"
+},
+"steps": [
+{
+"en": "128 × 4 = 512 transients.",
+"hi": "128 × 4 = 512 transients।"
+},
+{
+"en": "× 0.5 s.",
+"hi": "× 0.5 s।"
+},
+{
+"en": "256 s ≈ 4.3 min.",
+"hi": "256 s ≈ 4.3 min।"
+}
+],
+"a": {
+"en": "≈ 4.3 min",
+"hi": "≈ 4.3 min"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "To detect the boron of a pinacol boronate ester by ¹H detection, use:",
+"hi": "Pinacol boronate ester के boron को ¹H detection से detect करने के लिए इस्तेमाल कीजिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹H–¹¹B HMBC (no B–H bond).",
+"hi": "¹H–¹¹B HMBC (B–H bond नहीं)।"
+}
+],
+"why_not": {
+"en": "A: needs B–H; B: one boron; C: no correlation.",
+"hi": "A: B–H चाहिए; B: एक boron; C: कोई correlation नहीं।"
+},
+"options": [
+{
+"en": "¹H–¹¹B HSQC",
+"hi": "¹H–¹¹B HSQC"
+},
+{
+"en": "¹¹B–¹¹B COSY",
+"hi": "¹¹B–¹¹B COSY"
+},
+{
+"en": "¹H{¹¹B} only",
+"hi": "¹H{¹¹B} only"
+},
+{
+"en": "¹H–¹¹B HMBC",
+"hi": "¹H–¹¹B HMBC"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A 2D ¹H–¹¹B experiment uses 64 increments, 8 scans each and a 1.0 s repetition time. What is the minimum time in seconds?",
+"hi": "2D ¹H–¹¹B experiment, 64 increments, हर एक में 8 scans और 1.0 s repetition time इस्तेमाल करता है। न्यूनतम समय seconds में क्या है?"
+},
+"answer": "512",
+"steps": [
+{
+"en": "64 × 8 × 1.0 = 512 s.",
+"hi": "64 × 8 × 1.0 = 512 s।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A ¹H–¹¹B HSQC of ortho-carborane on a 90 MHz benchtop instrument resolves four boron environments.\nReason (R): Benchtop spectrometers use permanent magnets.",
+"hi": "Assertion (A): 90 MHz benchtop instrument पर ortho-carborane का ¹H–¹¹B HSQC चार boron वातावरण resolve करता है।\nReason (R): Benchtop spectrometers, permanent magnets इस्तेमाल करते हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; resolution comes from spreading signals over two dimensions, not from the magnet type: R does not explain A.",
+"hi": "दोनों सही; resolution, signals को दो आयामों में फैलाने से है, magnet प्रकार से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Comparing a ¹¹B spectrum with a ¹¹B{¹H} spectrum mainly tells you:",
+"hi": "¹¹B spectrum की ¹¹B{¹H} spectrum से तुलना मुख्यतः बताती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The number of H on each boron.",
+"hi": "हर boron पर H की संख्या।"
+}
+],
+"why_not": {
+"en": "A, B, D: not from this comparison.",
+"hi": "A, B, D: इस तुलना से नहीं।"
+},
+"options": [
+{
+"en": "the boron isotope ratio",
+"hi": "the boron isotope ratio"
+},
+{
+"en": "the ¹³C shifts",
+"hi": "the ¹³C shifts"
+},
+{
+"en": "the number of hydrogens on each boron",
+"hi": "the number of hydrogens on each boron"
+},
+{
+"en": "the molecular mass",
+"hi": "the molecular mass"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹¹B–¹¹B COSY spectrum reveals:",
+"hi": "¹¹B–¹¹B COSY spectrum बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Which boron atoms are bonded.",
+"hi": "कौन से boron atoms जुड़े हैं।"
+}
+],
+"why_not": {
+"en": "B: coupled 1D. C, D: no.",
+"hi": "B: coupled 1D। C, D: नहीं।"
+},
+"options": [
+{
+"en": "B–B connectivity",
+"hi": "B–B connectivity"
+},
+{
+"en": "B–H count",
+"hi": "B–H count"
+},
+{
+"en": "boron oxidation state",
+"hi": "boron oxidation state"
+},
+{
+"en": "¹⁰B content",
+"hi": "¹⁰B content"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹H–¹¹B HSQC is more sensitive than direct ¹¹B detection mainly because it:",
+"hi": "¹H–¹¹B HSQC, direct ¹¹B detection से ज़्यादा sensitive क्यों? क्योंकि यह:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Detects the high-γ proton.",
+"hi": "ऊँचे γ वाले proton को detect करता।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "decouples ¹⁹F",
+"hi": "decouples ¹⁹F"
+},
+{
+"en": "detects ¹H",
+"hi": "detects ¹H"
+},
+{
+"en": "uses ¹⁰B",
+"hi": "uses ¹⁰B"
+},
+{
+"en": "needs no pulses",
+"hi": "needs no pulses"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 2D experiment with 128 increments, 4 scans each and 0.5 s per scan takes about:",
+"hi": "128 increments, हर एक 4 scans और प्रति scan 0.5 s वाला 2D experiment लगभग लेता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "128 × 4 × 0.5 = 256 s.",
+"hi": "128 × 4 × 0.5 = 256 s।"
+}
+],
+"why_not": {
+"en": "A, B, D: arithmetic.",
+"hi": "A, B, D: गणित।"
+},
+"options": [
+{
+"en": "64 s",
+"hi": "64 s"
+},
+{
+"en": "1024 s",
+"hi": "1024 s"
+},
+{
+"en": "256 s",
+"hi": "256 s"
+},
+{
+"en": "32 s",
+"hi": "32 s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A main drawback of benchtop ¹¹B NMR is:",
+"hi": "Benchtop ¹¹B NMR की एक मुख्य कमी:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Overlap of close signals at low field.",
+"hi": "कम field पर पास signals का overlap।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "no signal at all",
+"hi": "no signal at all"
+},
+{
+"en": "needs ¹⁰B labelling",
+"hi": "needs ¹⁰B labelling"
+},
+{
+"en": "cannot detect boronic acids",
+"hi": "cannot detect boronic acids"
+},
+{
+"en": "overlap of close signals",
+"hi": "overlap of close signals"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Several pulse experiments extend what one-dimensional ¹¹B spectra can show. ¹¹B{¹H} removes proton couplings, and comparing it with the coupled spectrum counts hydrogens on each boron (topic 05). ¹H{¹¹B} sharpens B–H proton signals so that they can be integrated and correlated. Selective boron decoupling, irradiating one boron signal at a time while observing the proton spectrum, assigns each B–H proton to its boron. Two-dimensional ¹¹B–¹¹B COSY gives cross-peaks between directly bonded boron atoms and is the standard way to map connectivity in boranes and carboranes. Heteronuclear correlation experiments, ¹H–¹¹B HSQC (or HMQC) through ¹J(BH) and ¹H–¹¹B HMBC through long-range B–C–H or B–O–C–H couplings, spread overlapping signals into two dimensions and reach boron atoms that carry no hydrogen, such as boronate esters.",
+"hi": "कई pulse experiments, one-dimensional ¹¹B spectra जो दिखा सकते हैं उसे बढ़ाते हैं। ¹¹B{¹H}, proton couplings हटाता है, और coupled spectrum से उसकी तुलना हर boron पर hydrogens गिनती है (topic 05)। ¹H{¹¹B}, B–H proton signals पतले करता है ताकि उन्हें integrate और correlate किया जा सके। Selective boron decoupling, proton spectrum देखते हुए एक बार में एक boron signal को irradiate करना, हर B–H proton को उसके boron से assign करता है। Two-dimensional ¹¹B–¹¹B COSY, सीधे जुड़े boron atoms के बीच cross-peaks देता है और boranes और carboranes में connectivity दर्शाने का मानक तरीका है। Heteronuclear correlation experiments, ¹J(BH) के माध्यम से ¹H–¹¹B HSQC (या HMQC) और long-range B–C–H या B–O–C–H couplings के माध्यम से ¹H–¹¹B HMBC, overlapping signals को दो आयामों में फैलाते हैं और hydrogen रहित boron atoms तक पहुँचते हैं, जैसे boronate esters।"
+},
+{
+"en": "These experiments now run on benchtop instruments too. On a 90 MHz benchtop spectrometer, the one-dimensional ¹¹B{¹H} spectrum of ortho-carborane resolves only three of its four boron signals and the ¹H{¹¹B} spectrum only two of four proton signals, because the dispersion in hertz is small at low field. A ¹H–¹¹B HSQC recorded in about 17 minutes (8 scans per increment, 64 increments, 1 s repetition) separates all four B–H pairs, giving the expected four boron environments. The fast relaxation of ¹¹B, which makes quadrupolar lines broad, is an advantage here because experiments can be repeated quickly. Such methods matter for boron-containing drugs (bortezomib, ixazomib, tavaborole, crisaborole, vaborbactam) and for carborane derivatives designed for boron neutron capture therapy, where the boron environment must be confirmed in quality control.",
+"hi": "ये experiments अब benchtop instruments पर भी चलते हैं। 90 MHz benchtop spectrometer पर ortho-carborane का one-dimensional ¹¹B{¹H} spectrum अपने चार boron signals में से सिर्फ तीन resolve करता है और ¹H{¹¹B} spectrum चार proton signals में से सिर्फ दो, क्योंकि कम field पर hertz में dispersion छोटा है। लगभग 17 मिनट में दर्ज ¹H–¹¹B HSQC (प्रति increment 8 scans, 64 increments, 1 s repetition) सभी चार B–H जोड़ों को अलग करता है, अपेक्षित चार boron वातावरण देते हुए। ¹¹B का तेज़ relaxation, जो quadrupolar lines को चौड़ा बनाता है, यहाँ लाभ है क्योंकि experiments जल्दी दोहराए जा सकते हैं। ऐसी methods boron युक्त drugs (bortezomib, ixazomib, tavaborole, crisaborole, vaborbactam) और boron neutron capture therapy के लिए बनाए carborane derivatives के लिए मायने रखती हैं, जहाँ quality control में boron वातावरण की पुष्टि करनी होती है।"
+}
+],
+"fig": "w09_hsqc",
+"key": {
+"en": "¹¹B{¹H} vs ¹¹B: count H. ¹H{¹¹B}: sharp B–H protons; selective ¹¹B decoupling assigns them. ¹¹B–¹¹B COSY: B–B connectivity. ¹H–¹¹B HSQC (¹J) resolves overlapping B–H; ¹H–¹¹B HMBC reaches B without H (boronate esters). Benchtop 90 MHz: o-carborane HSQC ≈ 17 min; fast ¹¹B relaxation allows quick repetition.",
+"hi": "¹¹B{¹H} बनाम ¹¹B: H गिनिए। ¹H{¹¹B}: पतले B–H protons; selective ¹¹B decoupling उन्हें assign करता है। ¹¹B–¹¹B COSY: B–B connectivity। ¹H–¹¹B HSQC (¹J), overlapping B–H resolve करता है; ¹H–¹¹B HMBC, बिना H वाले B तक (boronate esters)। Benchtop 90 MHz: o-carborane HSQC ≈ 17 min; तेज़ ¹¹B relaxation जल्दी दोहराने देता है।"
+},
+"figs": [
+"w09_hsqc"
+]
+}
+]
+},
+"SPC-11-10": {
+"examples": [
+{
+"q": {
+"en": "Observed δ = +17; acid +29, boronate +5. Fraction boronate?",
+"hi": "देखा δ = +17; acid +29, boronate +5। Boronate भाग?"
+},
+"steps": [
+{
+"en": "x = (29 − 17)/(29 − 5).",
+"hi": "x = (29 − 17)/(29 − 5)।"
+},
+{
+"en": "= 12/24.",
+"hi": "= 12/24।"
+},
+{
+"en": "0.50: pH ≈ pKa.",
+"hi": "0.50: pH ≈ pKa।"
+}
+],
+"a": {
+"en": "0.50",
+"hi": "0.50"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A dried boronic acid shows δ +33 instead of +29. Why?",
+"hi": "सुखाया boronic acid δ +29 के बजाय +33। क्यों?"
+},
+"steps": [
+{
+"en": "Dehydration to boroxine (RBO)₃.",
+"hi": "Boroxine (RBO)₃ में dehydration।"
+},
+{
+"en": "Boroxines a few ppm downfield.",
+"hi": "Boroxines कुछ ppm downfield।"
+},
+{
+"en": "Add water to reverse.",
+"hi": "पानी डालकर उलटिए।"
+}
+],
+"a": {
+"en": "Boroxine.",
+"hi": "Boroxine।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Boronic acid + diol (sugar) at pH 8: signal?",
+"hi": "pH 8 पर boronic acid + diol (sugar): signal?"
+},
+"steps": [
+{
+"en": "Cyclic boronate ester forms.",
+"hi": "Cyclic boronate ester बनता।"
+},
+{
+"en": "Tetrahedral anionic ester ≈ +9.",
+"hi": "Tetrahedral anionic ester ≈ +9।"
+},
+{
+"en": "Basis of sugar sensors.",
+"hi": "Sugar sensors का आधार।"
+}
+],
+"a": {
+"en": "Upfield ester.",
+"hi": "Upfield ester।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Borate glass: BO₃ vs BO₄ units.",
+"hi": "Borate glass: BO₃ बनाम BO₄ units।"
+},
+"steps": [
+{
+"en": "BO₃: broad, ~+12 to +18.",
+"hi": "BO₃: चौड़ा, ~+12 से +18।"
+},
+{
+"en": "BO₄: sharp, ~0.",
+"hi": "BO₄: तीखा, ~0।"
+},
+{
+"en": "Integrate (solid-state MAS) for N₄ fraction.",
+"hi": "N₄ भाग के लिए integrate (solid-state MAS)।"
+}
+],
+"a": {
+"en": "N₄ = BO₄ fraction.",
+"hi": "N₄ = BO₄ भाग।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Test Lewis acidity by ¹¹B?",
+"hi": "¹¹B से Lewis acidity जाँच?"
+},
+"steps": [
+{
+"en": "Add a Lewis base (e.g. MeCN, pyridine).",
+"hi": "Lewis base (जैसे MeCN, pyridine) डालिए।"
+},
+{
+"en": "Upfield shift shows adduct.",
+"hi": "Upfield shift, adduct दिखाता।"
+},
+{
+"en": "Gutmann–Beckett uses ³¹P of Et₃PO instead.",
+"hi": "Gutmann–Beckett बजाय Et₃PO का ³¹P लेता।"
+}
+],
+"a": {
+"en": "Adduct shift.",
+"hi": "Adduct shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Boron drugs: what does ¹¹B confirm?",
+"hi": "Boron drugs: ¹¹B क्या पक्का करता?"
+},
+"steps": [
+{
+"en": "Bortezomib boronic acid: trigonal/tetrahedral form.",
+"hi": "Bortezomib boronic acid: trigonal/tetrahedral रूप।"
+},
+{
+"en": "BNCT agents (BPA, BSH) identity and purity.",
+"hi": "BNCT agents (BPA, BSH) पहचान और purity।"
+},
+{
+"en": "Boric acid impurity at +19.",
+"hi": "Boric acid impurity +19 पर।"
+}
+],
+"a": {
+"en": "Form and purity.",
+"hi": "रूप और purity।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Under basic Suzuki conditions, ArB(OH)₂ (δ ≈ +29) is converted into:",
+"hi": "Basic Suzuki परिस्थितियों में ArB(OH)₂ (δ ≈ +29) बदलता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ArB(OH)₃⁻, four-coordinate, ≈ +3 to +8.",
+"hi": "ArB(OH)₃⁻, four-coordinate, ≈ +3 से +8।"
+}
+],
+"why_not": {
+"en": "A: dehydration product; C, D: unrelated.",
+"hi": "A: dehydration product; C, D: असंबंधित।"
+},
+"options": [
+{
+"en": "the boroxine at +33",
+"hi": "the boroxine at +33"
+},
+{
+"en": "the boronate ArB(OH)₃⁻ near +3 to +8",
+"hi": "the boronate ArB(OH)₃⁻ near +3 to +8"
+},
+{
+"en": "a trialkylborane at +86",
+"hi": "a trialkylborane at +86"
+},
+{
+"en": "[BH₄]⁻",
+"hi": "[BH₄]⁻"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Limiting shifts are +29 (acid) and +5 (boronate). The observed averaged shift is +23. What fraction (two decimals) is present as boronate?",
+"hi": "सीमांत shifts +29 (acid) और +5 (boronate) हैं। देखा गया औसत shift +23 है। कितना अंश (दो दशमलव) boronate के रूप में है?"
+},
+"answer": "0.25",
+"steps": [
+{
+"en": "(29 − 23)/(29 − 5) = 6/24 = 0.25.",
+"hi": "(29 − 23)/(29 − 5) = 6/24 = 0.25।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In borate glasses ¹¹B NMR can measure the fraction of BO₄ units.\nReason (R): Tetrahedral BO₄ and trigonal BO₃ units give distinct ¹¹B signals.",
+"hi": "Assertion (A): Borate glasses में ¹¹B NMR, BO₄ units का अंश माप सकता है।\nReason (R): Tetrahedral BO₄ और trigonal BO₃ units अलग ¹¹B signals देते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A stored boronic acid now shows a new ¹¹B signal at δ +19. The most likely cause is:",
+"hi": "रखे हुए boronic acid में अब δ +19 पर नया ¹¹B signal दिखता है। सबसे संभावित कारण है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Protodeboronation/oxidation releasing B(OH)₃.",
+"hi": "Protodeboronation/oxidation से B(OH)₃ मुक्त होना।"
+}
+],
+"why_not": {
+"en": "A: +33; B: would be upfield and sharper; C: broad hump near 0.",
+"hi": "A: +33; B: upfield और पतला होता; C: 0 के पास चौड़ा उभार।"
+},
+"options": [
+{
+"en": "boroxine formation",
+"hi": "boroxine formation"
+},
+{
+"en": "adduct with the solvent",
+"hi": "adduct with the solvent"
+},
+{
+"en": "the glass background",
+"hi": "the glass background"
+},
+{
+"en": "protodeboronation or oxidation giving boric acid",
+"hi": "protodeboronation or oxidation giving boric acid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A boronic acid sample stored dry shows its signal ~4 ppm downfield. The likely cause is:",
+"hi": "सूखा रखा boronic acid sample, signal ~4 ppm downfield दिखाता। संभावित कारण:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Boroxine formation.",
+"hi": "Boroxine बनना।"
+}
+],
+"why_not": {
+"en": "A: upfield. B: B(OH)₃ +19. D: no B left on Ar.",
+"hi": "A: upfield। B: B(OH)₃ +19। D: Ar पर B नहीं।"
+},
+"options": [
+{
+"en": "boronate formation",
+"hi": "boronate formation"
+},
+{
+"en": "protodeboronation",
+"hi": "protodeboronation"
+},
+{
+"en": "boroxine formation",
+"hi": "boroxine formation"
+},
+{
+"en": "oxidation to phenol",
+"hi": "oxidation to phenol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "PhB(OH)₂ has pKa ≈ 8.8 (acid +29, boronate +5). At pH 10.8 its ¹¹B signal is closest to:",
+"hi": "PhB(OH)₂ का pKa ≈ 8.8 (acid +29, boronate +5)। pH 10.8 पर इसका ¹¹B signal किसके सबसे पास है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two units above pKa: ~99% boronate, δ ≈ +5.",
+"hi": "pKa से दो इकाई ऊपर: ~99% boronate, δ ≈ +5।"
+}
+],
+"why_not": {
+"en": "A: acid. B: pH = pKa. D: boric acid.",
+"hi": "A: acid। B: pH = pKa। D: boric acid।"
+},
+"options": [
+{
+"en": "+29",
+"hi": "+29"
+},
+{
+"en": "+17",
+"hi": "+17"
+},
+{
+"en": "+5",
+"hi": "+5"
+},
+{
+"en": "+19",
+"hi": "+19"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In solid-state ¹¹B NMR of borate glass, BO₄ units appear:",
+"hi": "Borate glass के solid-state ¹¹B NMR में BO₄ units दिखते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "As a sharp peak near 0.",
+"hi": "0 के पास तीखा peak।"
+}
+],
+"why_not": {
+"en": "A: BR₃. B: BO₃. C: no H.",
+"hi": "A: BR₃। B: BO₃। C: H नहीं।"
+},
+"options": [
+{
+"en": "broad near +86",
+"hi": "broad near +86"
+},
+{
+"en": "broad near +15",
+"hi": "broad near +15"
+},
+{
+"en": "as a quintet",
+"hi": "as a quintet"
+},
+{
+"en": "sharp near 0",
+"hi": "sharp near 0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Gutmann–Beckett Lewis acidity test observes:",
+"hi": "Gutmann–Beckett Lewis acidity test क्या देखता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "³¹P of Et₃PO bound to the acid.",
+"hi": "Acid से जुड़े Et₃PO का ³¹P।"
+}
+],
+"why_not": {
+"en": "B, C, D: not this method.",
+"hi": "B, C, D: यह method नहीं।"
+},
+"options": [
+{
+"en": "³¹P of Et₃PO",
+"hi": "³¹P of Et₃PO"
+},
+{
+"en": "¹¹B of BF₃",
+"hi": "¹¹B of BF₃"
+},
+{
+"en": "¹H of water",
+"hi": "¹H of water"
+},
+{
+"en": "¹⁹F of BF₄⁻",
+"hi": "¹⁹F of BF₄⁻"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In everyday synthesis the most common use of ¹¹B NMR is to check boron reagents and follow their reactions. Arylboronic acids (δ ≈ +29, broad) exist in equilibrium with their cyclic anhydrides, the boroxines (≈ +33), and the ratio changes with drying and with water content, which is why the melting points and even the apparent purity of boronic acids vary. Pinacol and other diol esters lie near +30 to +31. Under the basic conditions of Suzuki coupling, the boron becomes four-coordinate: hydroxide converts ArB(OH)₂ into ArB(OH)₃⁻ (≈ +3 to +8, much sharper), the species that transfers its aryl group to palladium. Protodeboronation or oxidation releases boric acid (≈ +19). A short ¹¹B spectrum therefore checks the quality of a boronic acid and the state of a reaction in a minute.",
+"hi": "रोज़मर्रा के synthesis में ¹¹B NMR का सबसे आम उपयोग boron reagents जाँचना और उनकी reactions का पीछा करना है। Arylboronic acids (δ ≈ +29, चौड़ा) अपने cyclic anhydrides, boroxines (≈ +33) के साथ साम्य में होते हैं, और अनुपात सुखाने और पानी की मात्रा के साथ बदलता है, इसीलिए boronic acids के melting points और प्रत्यक्ष शुद्धता भी बदलती है। Pinacol और दूसरे diol esters, +30 से +31 के पास हैं। Suzuki coupling की basic परिस्थितियों में boron four-coordinate बन जाता है: hydroxide, ArB(OH)₂ को ArB(OH)₃⁻ (≈ +3 से +8, बहुत पतला) में बदलता है, वह species जो अपना aryl group palladium को देती है। Protodeboronation या oxidation, boric acid (≈ +19) छोड़ता है। इसलिए एक छोटा ¹¹B spectrum, एक मिनट में boronic acid की गुणवत्ता और reaction की स्थिति जाँचता है।"
+},
+{
+"en": "The same trigonal–tetrahedral switch is exploited in several other fields. In ¹¹B NMR titrations the fraction of tetrahedral boronate is followed as the pH changes, giving the pKa of a boronic acid (typically 8–9, lower for electron-poor aryl groups) and its binding constants with diols and sugars, which is the basis of boronic-acid glucose sensors. The Lewis acidity of boranes used in catalysis and frustrated Lewis pairs is compared through the complexation shifts of their adducts. In materials, solid-state ¹¹B NMR distinguishes trigonal BO₃ units (about +10 to +20, broad quadrupolar patterns) from tetrahedral BO₄ units (about 0, sharp) in borate and borosilicate glasses, and the BO₄ fraction controls the properties of the glass. In medicine, the boron-rich carboranes and [B₁₂H₁₂]²⁻ derivatives used for boron neutron capture therapy, and boronic acid drugs such as the proteasome inhibitor bortezomib, are characterized by the same principles.",
+"hi": "यही trigonal–tetrahedral बदलाव कई दूसरे क्षेत्रों में इस्तेमाल होता है। ¹¹B NMR titrations में pH बदलने के साथ tetrahedral boronate के अंश का पीछा किया जाता है, जो boronic acid का pKa (आम तौर पर 8–9, electron-poor aryl groups के लिए कम) और diols और sugars के साथ उसके binding constants देता है, जो boronic-acid glucose sensors का आधार है। Catalysis और frustrated Lewis pairs में इस्तेमाल boranes की Lewis acidity की तुलना उनके adducts के complexation shifts से होती है। Materials में solid-state ¹¹B NMR, borate और borosilicate glasses में trigonal BO₃ units (लगभग +10 से +20, चौड़े quadrupolar patterns) को tetrahedral BO₄ units (लगभग 0, पतले) से अलग करता है, और BO₄ अंश glass के गुणों को नियंत्रित करता है। Medicine में boron neutron capture therapy के लिए इस्तेमाल boron-समृद्ध carboranes और [B₁₂H₁₂]²⁻ derivatives, और proteasome inhibitor bortezomib जैसे boronic acid drugs, इन्हीं सिद्धांतों से पहचाने जाते हैं।"
+}
+],
+"fig": "w10_boronic",
+"key": {
+"en": "ArB(OH)₂ ≈ +29 (broad) ⇌ boroxine ≈ +33; ArBpin ≈ +31; base → ArB(OH)₃⁻ ≈ +3 to +8 (sharp; Suzuki transmetallating species); B(OH)₃ ≈ +19 flags protodeboronation. ¹¹B titrations give boronic acid pKa and diol binding. Complexation shifts rank Lewis acids. Solid state: BO₃ vs BO₄ in glasses. BNCT carboranes and boronic acid drugs.",
+"hi": "ArB(OH)₂ ≈ +29 (चौड़ा) ⇌ boroxine ≈ +33; ArBpin ≈ +31; base → ArB(OH)₃⁻ ≈ +3 से +8 (पतला; Suzuki transmetallating species); B(OH)₃ ≈ +19, protodeboronation दर्शाता है। ¹¹B titrations, boronic acid pKa और diol binding देते हैं। Complexation shifts, Lewis acids को क्रम देते हैं। Solid state: glasses में BO₃ बनाम BO₄। BNCT carboranes और boronic acid drugs।"
+},
+"figs": [
+"w10_boronic"
+]
+}
+]
+}
+}
+}
