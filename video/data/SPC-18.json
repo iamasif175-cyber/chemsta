@@ -1,0 +1,4419 @@
+{
+"chapter": "SPC-18",
+"topics": {
+"SPC-18-01": {
+"examples": [
+{
+"q": {
+"en": "Why can't optical pumping invert a two-level system?",
+"hi": "Optical pumping दो-level system को invert क्यों नहीं कर सकता?"
+},
+"steps": [
+{
+"en": "Absorption and stimulated emission rates are equal (B₁₂ = B₂₁).",
+"hi": "Absorption और stimulated emission rates बराबर (B₁₂ = B₂₁)।"
+},
+{
+"en": "Strong pumping only equalises populations.",
+"hi": "तेज़ pumping केवल populations बराबर करता।"
+},
+{
+"en": "N₂ never exceeds N₁.",
+"hi": "N₂ कभी N₁ से ज़्यादा नहीं।"
+}
+],
+"a": {
+"en": "Saturation, not inversion.",
+"hi": "Saturation, inversion नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Gain condition in a laser medium.",
+"hi": "Laser medium में gain शर्त।"
+},
+"steps": [
+{
+"en": "Net stimulated emission > absorption.",
+"hi": "Net stimulated emission > absorption।"
+},
+{
+"en": "Needs N₂ > N₁ (equal g).",
+"hi": "N₂ > N₁ चाहिए (बराबर g)।"
+},
+{
+"en": "Gain must exceed cavity losses (threshold).",
+"hi": "Gain को cavity losses से ज़्यादा (threshold)।"
+}
+],
+"a": {
+"en": "Inversion + threshold.",
+"hi": "Inversion + threshold।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Boltzmann ratio for a 2 eV gap at 300 K.",
+"hi": "300 K पर 2 eV gap के लिए Boltzmann अनुपात।"
+},
+"steps": [
+{
+"en": "kT = 0.0259 eV.",
+"hi": "kT = 0.0259 eV।"
+},
+{
+"en": "e^(−2/0.0259) = e^(−77).",
+"hi": "e^(−2/0.0259) = e^(−77)।"
+},
+{
+"en": "≈ 10⁻³⁴: essentially empty.",
+"hi": "≈ 10⁻³⁴: लगभग ख़ाली।"
+}
+],
+"a": {
+"en": "≈ 10⁻³⁴",
+"hi": "≈ 10⁻³⁴"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Four-level Nd:YAG.",
+"hi": "Four-level Nd:YAG।"
+},
+"steps": [
+{
+"en": "Pump to upper bands; fast decay to ⁴F₃/₂.",
+"hi": "ऊपरी bands तक pump; ⁴F₃/₂ पर तेज़ decay।"
+},
+{
+"en": "Laser ⁴F₃/₂ → ⁴I₁₁/₂ at 1064 nm.",
+"hi": "Laser ⁴F₃/₂ → ⁴I₁₁/₂, 1064 nm पर।"
+},
+{
+"en": "Lower level empties fast: easy inversion.",
+"hi": "निचला level जल्दी ख़ाली: आसान inversion।"
+}
+],
+"a": {
+"en": "Low threshold.",
+"hi": "कम threshold।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ruby: why high threshold?",
+"hi": "Ruby: threshold ऊँचा क्यों?"
+},
+"steps": [
+{
+"en": "Three-level: lower laser level is ground.",
+"hi": "Three-level: निचला laser level ground।"
+},
+{
+"en": "Must excite over half the ions.",
+"hi": "आधे से ज़्यादा ions excite करने हैं।"
+},
+{
+"en": "Pulsed operation.",
+"hi": "Pulsed operation।"
+}
+],
+"a": {
+"en": "Ground-state lower level.",
+"hi": "Ground-state निचला level।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nd:YAG photon energy.",
+"hi": "Nd:YAG photon energy।"
+},
+"steps": [
+{
+"en": "E = 1239.84/λ(nm).",
+"hi": "E = 1239.84/λ(nm)।"
+},
+{
+"en": "1239.84/1064.",
+"hi": "1239.84/1064।"
+},
+{
+"en": "≈ 1.165 eV.",
+"hi": "≈ 1.165 eV।"
+}
+],
+"a": {
+"en": "1.165 eV",
+"hi": "1.165 eV"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Light amplification in a laser medium requires:",
+"hi": "Laser medium में प्रकाश amplification के लिए चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Population inversion, N₂ > N₁.",
+"hi": "Population inversion, N₂ > N₁।"
+}
+],
+"why_not": {
+"en": "A: N₁ > N₂; C: cannot invert; D: incoherent.",
+"hi": "A: N₁ > N₂; C: उलट नहीं सकता; D: incoherent।"
+},
+"options": [
+{
+"en": "thermal equilibrium",
+"hi": "thermal equilibrium"
+},
+{
+"en": "population inversion",
+"hi": "population inversion"
+},
+{
+"en": "a two-level system",
+"hi": "a two-level system"
+},
+{
+"en": "spontaneous emission only",
+"hi": "spontaneous emission only"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Photon energy (eV, three decimals) of the ruby laser line at 694.3 nm (E = 1239.84/λ).",
+"hi": "694.3 nm पर ruby laser line की photon energy (eV, तीन दशमलव) (E = 1239.84/λ)।"
+},
+"answer": "1.786",
+"steps": [
+{
+"en": "1239.84/694.3 = 1.786 eV.",
+"hi": "1239.84/694.3 = 1.786 eV।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Four-level lasers usually have much lower thresholds than three-level lasers.\nReason (R): In a four-level laser the lower laser level is almost empty.",
+"hi": "Assertion (A): Four-level lasers की threshold, three-level lasers से आम तौर पर बहुत कम होती है।\nReason (R): Four-level laser में निचला laser level लगभग खाली होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a ruby laser the lower laser level is:",
+"hi": "Ruby laser में निचला laser level है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The ground state (three-level).",
+"hi": "Ground state (three-level)।"
+}
+],
+"why_not": {
+"en": "A: four-level; B: upper; D: no.",
+"hi": "A: four-level; B: ऊपरी; D: नहीं।"
+},
+"options": [
+{
+"en": "a short-lived excited level",
+"hi": "a short-lived excited level"
+},
+{
+"en": "the pump band",
+"hi": "the pump band"
+},
+{
+"en": "the ground state",
+"hi": "the ground state"
+},
+{
+"en": "an ionized state",
+"hi": "an ionized state"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Optical pumping cannot invert a two-level system because:",
+"hi": "Optical pumping दो-level system invert क्यों नहीं कर सकता?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Absorption and stimulated emission are equally likely.",
+"hi": "Absorption और stimulated emission बराबर संभावित।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "B₁₂ = B₂₁",
+"hi": "B₁₂ = B₂₁"
+},
+{
+"en": "A is zero",
+"hi": "A is zero"
+},
+{
+"en": "the lifetime is infinite",
+"hi": "the lifetime is infinite"
+},
+{
+"en": "photons are absorbed only once",
+"hi": "photons are absorbed only once"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Nd:YAG laser line at 1064 nm corresponds to a photon energy of:",
+"hi": "1064 nm पर Nd:YAG laser line की photon energy:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1239.84/1064 ≈ 1.165 eV.",
+"hi": "1239.84/1064 ≈ 1.165 eV।"
+}
+],
+"why_not": {
+"en": "A ruby. C 532 nm. D: no.",
+"hi": "A ruby। C 532 nm। D: नहीं।"
+},
+"options": [
+{
+"en": "1.786 eV",
+"hi": "1.786 eV"
+},
+{
+"en": "1.165 eV",
+"hi": "1.165 eV"
+},
+{
+"en": "2.33 eV",
+"hi": "2.33 eV"
+},
+{
+"en": "0.117 eV",
+"hi": "0.117 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nd:YAG works as a four-level laser because its lower laser level:",
+"hi": "Nd:YAG four-level laser क्यों है? क्योंकि इसका निचला laser level:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Lies above the ground state and empties fast.",
+"hi": "Ground state से ऊपर है और जल्दी ख़ाली होता।"
+}
+],
+"why_not": {
+"en": "A: three-level. B: bad. D: no.",
+"hi": "A: three-level। B: बुरा। D: नहीं।"
+},
+"options": [
+{
+"en": "is the ground state",
+"hi": "is the ground state"
+},
+{
+"en": "is long-lived",
+"hi": "is long-lived"
+},
+{
+"en": "empties quickly above the ground state",
+"hi": "empties quickly above the ground state"
+},
+{
+"en": "is degenerate with the upper level",
+"hi": "is degenerate with the upper level"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Lasing starts when the gain exceeds:",
+"hi": "Lasing तब शुरू होता है जब gain पार करे:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The cavity losses (threshold).",
+"hi": "Cavity losses (threshold)।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the condition.",
+"hi": "A, B, C: शर्त नहीं।"
+},
+"options": [
+{
+"en": "the pump power",
+"hi": "the pump power"
+},
+{
+"en": "the photon energy",
+"hi": "the photon energy"
+},
+{
+"en": "kT",
+"hi": "kT"
+},
+{
+"en": "the cavity losses",
+"hi": "the cavity losses"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "LASER stands for light amplification by stimulated emission of radiation. In SPC-14 we saw that a photon passing through a sample can cause either absorption (rate B₁₂ρN₁) or stimulated emission (rate B₂₁ρN₂), with B₁₂ = B₂₁ for non-degenerate levels. The light is therefore amplified only if N₂ > N₁, a population inversion, which can never be reached at thermal equilibrium, where the Boltzmann distribution always favours the lower level. With only two levels, pumping cannot produce an inversion either: the best a strong pump can do is equalize the populations (saturation). A laser therefore needs three or four levels and a way of pumping energy in, by a flash lamp, another laser, an electric discharge or a current.",
+"hi": "LASER का अर्थ है light amplification by stimulated emission of radiation। SPC-14 में हमने देखा कि sample से गुज़रता photon या तो absorption (दर B₁₂ρN₁) या stimulated emission (दर B₂₁ρN₂) कर सकता है, non-degenerate levels के लिए B₁₂ = B₂₁ के साथ। इसलिए प्रकाश तभी amplify होता है जब N₂ > N₁, population inversion, जो thermal equilibrium पर कभी नहीं पहुँचता, जहाँ Boltzmann distribution हमेशा निचले level को पसंद करती है। सिर्फ दो levels के साथ pumping भी inversion नहीं बना सकता: तीव्र pump अधिक से अधिक populations बराबर कर सकता है (saturation)। इसलिए laser को तीन या चार levels और energy डालने का तरीका चाहिए, flash lamp, दूसरे laser, electric discharge या current से।"
+},
+{
+"en": "In a three-level laser such as ruby (Cr³⁺ in Al₂O₃), atoms are pumped from the ground level 1 to a broad band 3, relax quickly without radiation to a long-lived (metastable) level 2, and lase from 2 back to the ground level at 694.3 nm. Because the lower laser level is the ground state, more than half of all the atoms must be moved to level 2 before there is any gain, so ruby lasers need intense flash-lamp pumping and usually work in pulses. In a four-level laser such as Nd:YAG (Nd³⁺ in yttrium aluminium garnet, 1064 nm), the lower laser level 1 lies above the ground state and empties rapidly, so it is almost unpopulated and even a small population in level 2 gives an inversion. Four-level lasers therefore have low thresholds and can run continuously. Whatever the scheme, laser light has four characteristic properties: it is highly monochromatic, coherent (all waves in phase), highly collimated (a beam that spreads very little) and, in pulsed operation, extremely intense.",
+"hi": "Ruby (Al₂O₃ में Cr³⁺) जैसे three-level laser में atoms, ground level 1 से चौड़े band 3 में pump होते हैं, बिना radiation के जल्दी लंबे-जीवित (metastable) level 2 पर relax होते हैं, और 694.3 nm पर 2 से वापस ground level पर lase करते हैं। क्योंकि निचला laser level, ground state है, किसी भी gain से पहले सभी atoms के आधे से अधिक को level 2 पर ले जाना पड़ता है, इसलिए ruby lasers को तीव्र flash-lamp pumping चाहिए और वे आम तौर पर pulses में काम करते हैं। Nd:YAG (yttrium aluminium garnet में Nd³⁺, 1064 nm) जैसे four-level laser में निचला laser level 1, ground state से ऊपर है और तेज़ी से खाली होता है, इसलिए यह लगभग unpopulated है और level 2 में छोटी population भी inversion देती है। इसलिए four-level lasers की threshold कम है और वे लगातार चल सकते हैं। योजना चाहे जो हो, laser प्रकाश के चार विशिष्ट गुण हैं: यह अत्यधिक monochromatic, coherent (सभी तरंगें phase में), अत्यधिक collimated (बहुत कम फैलने वाली beam) और, pulsed संचालन में, अत्यधिक तीव्र है।"
+}
+],
+"fig": "l01_inversion",
+"key": {
+"en": "Gain needs N₂ > N₁ (population inversion); impossible at equilibrium or with two levels. Three-level (ruby 694.3 nm): lower level = ground, > half the atoms must be excited, pulsed. Four-level (Nd:YAG 1064 nm): lower level empties fast, low threshold, CW possible. Laser light: monochromatic, coherent, collimated, intense.",
+"hi": "Gain के लिए N₂ > N₁ (population inversion); equilibrium या दो levels से असंभव। Three-level (ruby 694.3 nm): निचला level = ground, आधे से अधिक atoms उत्तेजित, pulsed। Four-level (Nd:YAG 1064 nm): निचला level तेज़ी से खाली, कम threshold, CW संभव। Laser प्रकाश: monochromatic, coherent, collimated, तीव्र।"
+},
+"figs": [
+"l01_inversion"
+]
+}
+]
+},
+"SPC-18-02": {
+"examples": [
+{
+"q": {
+"en": "Mode spacing for L = 0.50 m.",
+"hi": "L = 0.50 m के लिए mode spacing।"
+},
+"steps": [
+{
+"en": "Δν = c/2L.",
+"hi": "Δν = c/2L।"
+},
+{
+"en": "3.0 × 10⁸ / 1.0.",
+"hi": "3.0 × 10⁸ / 1.0।"
+},
+{
+"en": "300 MHz.",
+"hi": "300 MHz।"
+}
+],
+"a": {
+"en": "300 MHz",
+"hi": "300 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Modes under a 1.5 GHz gain curve (Δν = 300 MHz).",
+"hi": "1.5 GHz gain curve के नीचे modes (Δν = 300 MHz)।"
+},
+"steps": [
+{
+"en": "1500/300.",
+"hi": "1500/300।"
+},
+{
+"en": "≈ 5 modes.",
+"hi": "≈ 5 modes।"
+},
+{
+"en": "Etalon selects one.",
+"hi": "Etalon एक चुनता।"
+}
+],
+"a": {
+"en": "~5",
+"hi": "~5"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is a cavity needed at all?",
+"hi": "Cavity की ज़रूरत क्यों?"
+},
+"steps": [
+{
+"en": "Photons pass many times.",
+"hi": "Photons कई बार गुज़रते।"
+},
+{
+"en": "Gain builds up.",
+"hi": "Gain बढ़ता।"
+},
+{
+"en": "Only standing-wave modes survive.",
+"hi": "केवल standing-wave modes बचते।"
+}
+],
+"a": {
+"en": "Feedback.",
+"hi": "Feedback।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Q-switched pulse: 0.5 J in 10 ns. Peak power?",
+"hi": "Q-switched pulse: 10 ns में 0.5 J। Peak power?"
+},
+"steps": [
+{
+"en": "P = E/t.",
+"hi": "P = E/t।"
+},
+{
+"en": "0.5/(10 × 10⁻⁹).",
+"hi": "0.5/(10 × 10⁻⁹)।"
+},
+{
+"en": "5 × 10⁷ W (50 MW).",
+"hi": "5 × 10⁷ W (50 MW)।"
+}
+],
+"a": {
+"en": "50 MW",
+"hi": "50 MW"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mode locking: pulse width vs gain bandwidth.",
+"hi": "Mode locking: pulse width बनाम gain bandwidth।"
+},
+"steps": [
+{
+"en": "Δt ≈ 1/Δν_gain.",
+"hi": "Δt ≈ 1/Δν_gain।"
+},
+{
+"en": "Ti:sapphire Δν ≈ 100 THz.",
+"hi": "Ti:sapphire Δν ≈ 100 THz।"
+},
+{
+"en": "Δt ≈ 10 fs.",
+"hi": "Δt ≈ 10 fs।"
+}
+],
+"a": {
+"en": "~10 fs",
+"hi": "~10 fs"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pulse train period for L = 1.5 m.",
+"hi": "L = 1.5 m के लिए pulse train period।"
+},
+"steps": [
+{
+"en": "T = 2L/c.",
+"hi": "T = 2L/c।"
+},
+{
+"en": "3.0/(3.0 × 10⁸).",
+"hi": "3.0/(3.0 × 10⁸)।"
+},
+{
+"en": "10 ns (100 MHz).",
+"hi": "10 ns (100 MHz)।"
+}
+],
+"a": {
+"en": "10 ns",
+"hi": "10 ns"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Mode spacing (MHz) for a 0.30 m laser cavity (c = 3.0 × 10⁸ m s⁻¹).",
+"hi": "0.30 m laser cavity के लिए mode spacing (MHz) (c = 3.0 × 10⁸ m s⁻¹)।"
+},
+"answer": "500",
+"steps": [
+{
+"en": "c/2L = 3.0 × 10⁸/0.60 = 500 MHz.",
+"hi": "c/2L = 3.0 × 10⁸/0.60 = 500 MHz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which technique gives the shortest laser pulses?",
+"hi": "कौन-सी तकनीक सबसे छोटे laser pulses देती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Mode locking (fs).",
+"hi": "Mode locking (fs)।"
+}
+],
+"why_not": {
+"en": "A: ns; B: no pulses; C: µs.",
+"hi": "A: ns; B: pulses नहीं; C: µs।"
+},
+"options": [
+{
+"en": "Q-switching",
+"hi": "Q-switching"
+},
+{
+"en": "continuous operation",
+"hi": "continuous operation"
+},
+{
+"en": "flash-lamp pumping",
+"hi": "flash-lamp pumping"
+},
+{
+"en": "mode locking",
+"hi": "mode locking"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ti:sapphire lasers can produce pulses of a few femtoseconds.\nReason (R): Ti:sapphire has a very narrow gain bandwidth.",
+"hi": "Assertion (A): Ti:sapphire lasers, कुछ femtoseconds के pulses बना सकते हैं।\nReason (R): Ti:sapphire की gain bandwidth बहुत संकरी है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: its gain is very broad (≈ 300 nm), which allows short pulses.",
+"hi": "A सही; R गलत: इसका gain बहुत चौड़ा है (≈ 300 nm), जो छोटे pulses संभव बनाता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Mode-locked pulses from a 1.5 m cavity are separated by:",
+"hi": "1.5 m cavity से mode-locked pulses का अंतर है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2L/c = 10 ns.",
+"hi": "2L/c = 10 ns।"
+}
+],
+"why_not": {
+"en": "B: L/c; C: frequency, not time; D: no.",
+"hi": "B: L/c; C: frequency, समय नहीं; D: नहीं।"
+},
+"options": [
+{
+"en": "10 ns",
+"hi": "10 ns"
+},
+{
+"en": "5 ns",
+"hi": "5 ns"
+},
+{
+"en": "100 MHz",
+"hi": "100 MHz"
+},
+{
+"en": "1 µs",
+"hi": "1 µs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The longitudinal mode spacing of a laser cavity of length L is:",
+"hi": "L लंबाई वाली laser cavity का longitudinal mode spacing:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "c/2L.",
+"hi": "c/2L।"
+}
+],
+"why_not": {
+"en": "A: missing 2. C: pulse period. D: no.",
+"hi": "A: 2 छूटा। C: pulse period। D: नहीं।"
+},
+"options": [
+{
+"en": "c/L",
+"hi": "c/L"
+},
+{
+"en": "c/2L",
+"hi": "c/2L"
+},
+{
+"en": "2L/c",
+"hi": "2L/c"
+},
+{
+"en": "L/c",
+"hi": "L/c"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Q-switched pulse of 0.5 J lasting 10 ns has a peak power of about:",
+"hi": "10 ns चलने वाले 0.5 J के Q-switched pulse की peak power लगभग:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0.5/10⁻⁸ = 5 × 10⁷ W.",
+"hi": "0.5/10⁻⁸ = 5 × 10⁷ W।"
+}
+],
+"why_not": {
+"en": "A, B, D: powers of ten.",
+"hi": "A, B, D: दस की घात।"
+},
+"options": [
+{
+"en": "5 W",
+"hi": "5 W"
+},
+{
+"en": "50 kW",
+"hi": "50 kW"
+},
+{
+"en": "50 MW",
+"hi": "50 MW"
+},
+{
+"en": "5 GW",
+"hi": "5 GW"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The shortest pulse a mode-locked laser can give is set mainly by:",
+"hi": "Mode-locked laser का सबसे छोटा pulse मुख्यतः किससे तय होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The gain bandwidth (Δt ≈ 1/Δν).",
+"hi": "Gain bandwidth (Δt ≈ 1/Δν)।"
+}
+],
+"why_not": {
+"en": "A: pulse spacing. B, C: no.",
+"hi": "A: pulse spacing। B, C: नहीं।"
+},
+"options": [
+{
+"en": "the cavity length",
+"hi": "the cavity length"
+},
+{
+"en": "the pump energy",
+"hi": "the pump energy"
+},
+{
+"en": "the mirror reflectivity",
+"hi": "the mirror reflectivity"
+},
+{
+"en": "the gain bandwidth",
+"hi": "the gain bandwidth"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An etalon placed inside a laser cavity is used to:",
+"hi": "Laser cavity के अंदर रखा etalon किस लिए इस्तेमाल होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Select a single longitudinal mode.",
+"hi": "एक single longitudinal mode चुनने।"
+}
+],
+"why_not": {
+"en": "B: SHG crystal. C: Pockels cell. D: mode locking.",
+"hi": "B: SHG crystal। C: Pockels cell। D: mode locking।"
+},
+"options": [
+{
+"en": "select a single mode",
+"hi": "select a single mode"
+},
+{
+"en": "double the frequency",
+"hi": "double the frequency"
+},
+{
+"en": "Q-switch the laser",
+"hi": "Q-switch the laser"
+},
+{
+"en": "shorten the pulses",
+"hi": "shorten the pulses"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Gain alone produces only amplified spontaneous emission. To build up an intense, monochromatic beam, the gain medium is placed between two mirrors, one fully reflecting and one partly transmitting (the output coupler), forming an optical cavity. Light that travels along the axis passes through the medium many times and is amplified on each pass, while light in other directions is lost. Only waves that form standing waves in the cavity survive, which requires the cavity length L to be a whole number of half-wavelengths, L = nλ/2. These allowed frequencies are the longitudinal modes, spaced by Δν = c/2L: for L = 1.5 m, 100 MHz. Several modes usually lie under the gain curve of the medium, so a laser may oscillate at several closely spaced frequencies unless an étalon or other element inside the cavity selects one, giving single-mode output with a line width that can be below 1 MHz.",
+"hi": "सिर्फ gain से amplified spontaneous emission बनता है। तीव्र, monochromatic beam बनाने के लिए gain medium को दो mirrors के बीच रखा जाता है, एक पूरी तरह परावर्तक और एक आंशिक पारगामी (output coupler), optical cavity बनाते हुए। Axis पर चलने वाला प्रकाश medium से कई बार गुज़रता है और हर बार amplify होता है, जबकि दूसरी दिशाओं का प्रकाश खो जाता है। सिर्फ cavity में standing waves बनाने वाली तरंगें बचती हैं, जिसके लिए cavity लंबाई L, आधी-wavelengths की पूर्ण संख्या होनी चाहिए, L = nλ/2। ये अनुमत frequencies, longitudinal modes हैं, Δν = c/2L से अलग: L = 1.5 m के लिए 100 MHz। आम तौर पर कई modes, medium के gain curve के नीचे होते हैं, इसलिए laser कई पास-पास frequencies पर oscillate कर सकता है जब तक cavity के अंदर étalon या कोई और तत्व एक को न चुने, 1 MHz से कम line width वाला single-mode output देते हुए।"
+},
+{
+"en": "If, instead, all the modes under the gain curve are made to oscillate with fixed phase relationships (mode locking, achieved with a fast modulator or a saturable absorber in the cavity), they interfere constructively at one point that travels back and forth in the cavity. The output becomes a train of short pulses separated by the round-trip time 2L/c, each about 1/(NΔν) long for N locked modes; the wider the gain bandwidth, the shorter the pulse. Titanium–sapphire, whose gain extends over about 300 nm, produces pulses of a few femtoseconds this way. A different technique, Q-switching, gives single intense pulses: a shutter (an electro-optic Pockels cell, for example) keeps the cavity lossy while the pump builds up a large inversion, then opens suddenly, so all the stored energy is released in one pulse of about 5–20 ns with peak powers of tens of megawatts. Q-switched Nd:YAG lasers are the workhorses for pumping other lasers and generating harmonics.",
+"hi": "अगर इसके बजाय gain curve के नीचे सभी modes को स्थिर phase संबंधों के साथ oscillate कराया जाए (mode locking, cavity में तेज़ modulator या saturable absorber से), तो वे एक बिंदु पर रचनात्मक interference करते हैं जो cavity में आगे-पीछे चलता है। Output, round-trip समय 2L/c से अलग छोटे pulses की श्रृंखला बनता है, N locked modes के लिए हर एक लगभग 1/(NΔν) लंबा; gain bandwidth जितनी चौड़ी, pulse उतना छोटा। Titanium–sapphire, जिसका gain लगभग 300 nm तक फैला है, इसी तरह कुछ femtoseconds के pulses बनाता है। एक अलग तकनीक, Q-switching, एकल तीव्र pulses देती है: एक shutter (उदाहरण के लिए electro-optic Pockels cell) cavity को lossy रखता है जबकि pump बड़ा inversion बनाता है, फिर अचानक खुलता है, इसलिए सारी संग्रहित energy, दसियों megawatts की peak powers के साथ लगभग 5–20 ns के एक pulse में निकलती है। Q-switched Nd:YAG lasers, दूसरे lasers pump करने और harmonics बनाने के मुख्य साधन हैं।"
+}
+],
+"fig": "l02_cavity",
+"key": {
+"en": "Cavity: L = nλ/2; longitudinal modes spaced c/2L (1.5 m → 100 MHz); étalon selects a single mode. Mode locking: phase-locked modes → pulses every 2L/c, width ≈ 1/(NΔν); broad gain (Ti:sapphire) → fs. Q-switching: store inversion, release one 5–20 ns pulse, MW peak power.",
+"hi": "Cavity: L = nλ/2; longitudinal modes c/2L दूर (1.5 m → 100 MHz); étalon एक mode चुनता है। Mode locking: phase-locked modes → हर 2L/c पर pulses, चौड़ाई ≈ 1/(NΔν); चौड़ा gain (Ti:sapphire) → fs। Q-switching: inversion संग्रहित, एक 5–20 ns pulse में मुक्त, MW peak power।"
+},
+"figs": [
+"l02_cavity"
+]
+}
+]
+},
+"SPC-18-03": {
+"examples": [
+{
+"q": {
+"en": "Harmonics of a 1064 nm laser.",
+"hi": "1064 nm laser के harmonics।"
+},
+"steps": [
+{
+"en": "2nd: 532 nm (green).",
+"hi": "2nd: 532 nm (हरा)।"
+},
+{
+"en": "3rd: 355 nm.",
+"hi": "3rd: 355 nm।"
+},
+{
+"en": "4th: 266 nm.",
+"hi": "4th: 266 nm।"
+}
+],
+"a": {
+"en": "532, 355, 266",
+"hi": "532, 355, 266"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does SHG need a non-centrosymmetric crystal?",
+"hi": "SHG को non-centrosymmetric crystal क्यों?"
+},
+"steps": [
+{
+"en": "Needs χ⁽²⁾ (P ∝ E²).",
+"hi": "χ⁽²⁾ चाहिए (P ∝ E²)।"
+},
+{
+"en": "Inversion symmetry makes χ⁽²⁾ = 0.",
+"hi": "Inversion symmetry से χ⁽²⁾ = 0।"
+},
+{
+"en": "KDP, BBO lack a centre.",
+"hi": "KDP, BBO का centre नहीं।"
+}
+],
+"a": {
+"en": "χ⁽²⁾ ≠ 0.",
+"hi": "χ⁽²⁾ ≠ 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "SHG intensity vs input.",
+"hi": "SHG तीव्रता बनाम input।"
+},
+"steps": [
+{
+"en": "I(2ω) ∝ I(ω)².",
+"hi": "I(2ω) ∝ I(ω)²।"
+},
+{
+"en": "Double input → ×4.",
+"hi": "Input दोगुना → ×4।"
+},
+{
+"en": "Pulsed lasers work best.",
+"hi": "Pulsed lasers सबसे अच्छे।"
+}
+],
+"a": {
+"en": "Quadratic.",
+"hi": "Quadratic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sum-frequency of 1064 and 532 nm.",
+"hi": "1064 और 532 nm का sum-frequency।"
+},
+"steps": [
+{
+"en": "9398 + 18 797 cm⁻¹.",
+"hi": "9398 + 18 797 cm⁻¹।"
+},
+{
+"en": "= 28 195 cm⁻¹.",
+"hi": "= 28 195 cm⁻¹।"
+},
+{
+"en": "λ ≈ 355 nm (third harmonic).",
+"hi": "λ ≈ 355 nm (third harmonic)।"
+}
+],
+"a": {
+"en": "355 nm",
+"hi": "355 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Optical parametric oscillator (OPO).",
+"hi": "Optical parametric oscillator (OPO)।"
+},
+"steps": [
+{
+"en": "Pump splits: ω_p = ω_s + ω_i.",
+"hi": "Pump बँटता: ω_p = ω_s + ω_i।"
+},
+{
+"en": "Crystal angle chooses the pair.",
+"hi": "Crystal angle जोड़ा चुनता।"
+},
+{
+"en": "Widely tunable output.",
+"hi": "चौड़ा tunable output।"
+}
+],
+"a": {
+"en": "Tunable.",
+"hi": "Tunable।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is phase matching achieved?",
+"hi": "Phase matching कैसे होता?"
+},
+"steps": [
+{
+"en": "Birefringent crystal.",
+"hi": "Birefringent crystal।"
+},
+{
+"en": "Choose angle so n(ω) = n(2ω).",
+"hi": "Angle ऐसा कि n(ω) = n(2ω)।"
+},
+{
+"en": "Waves stay in step.",
+"hi": "Waves क़दम में रहतीं।"
+}
+],
+"a": {
+"en": "Angle tuning.",
+"hi": "Angle tuning।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the wavelength (nm) of the second harmonic of a 1064 nm laser?",
+"hi": "1064 nm laser के second harmonic की wavelength (nm) क्या है?"
+},
+"answer": "532",
+"steps": [
+{
+"en": "1064/2 = 532 nm.",
+"hi": "1064/2 = 532 nm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Second harmonic generation requires a crystal that:",
+"hi": "Second harmonic generation के लिए ऐसा crystal चाहिए जो:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Lacks a centre of symmetry (χ⁽²⁾ ≠ 0).",
+"hi": "Symmetry centre रहित हो (χ⁽²⁾ ≠ 0)।"
+}
+],
+"why_not": {
+"en": "A, D: χ⁽²⁾ = 0; C: absorbs.",
+"hi": "A, D: χ⁽²⁾ = 0; C: absorb करता है।"
+},
+"options": [
+{
+"en": "has a centre of symmetry",
+"hi": "has a centre of symmetry"
+},
+{
+"en": "lacks a centre of symmetry",
+"hi": "lacks a centre of symmetry"
+},
+{
+"en": "is a metal",
+"hi": "is a metal"
+},
+{
+"en": "is isotropic glass",
+"hi": "is isotropic glass"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Phase matching greatly increases the efficiency of frequency doubling.\nReason (R): It keeps the fundamental and harmonic waves in phase through the crystal.",
+"hi": "Assertion (A): Phase matching, frequency doubling की दक्षता बहुत बढ़ाता है।\nReason (R): यह crystal में fundamental और harmonic तरंगों को phase में रखता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A 532 nm beam (18 797 cm⁻¹) is Raman shifted once in H₂ (4155 cm⁻¹). Wavelength of the first Stokes beam (nm, nearest integer)?",
+"hi": "532 nm beam (18 797 cm⁻¹) को H₂ (4155 cm⁻¹) में एक बार Raman shift किया जाता है। पहली Stokes beam की wavelength (nm, निकटतम पूर्णांक)?"
+},
+"answer": "683",
+"steps": [
+{
+"en": "14 642 cm⁻¹ → 683 nm.",
+"hi": "14 642 cm⁻¹ → 683 nm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The third harmonic of a 1064 nm laser is at:",
+"hi": "1064 nm laser का third harmonic:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1064/3 ≈ 355 nm.",
+"hi": "1064/3 ≈ 355 nm।"
+}
+],
+"why_not": {
+"en": "A 2nd. B 4th. D: ×3.",
+"hi": "A 2nd। B 4th। D: ×3।"
+},
+"options": [
+{
+"en": "532 nm",
+"hi": "532 nm"
+},
+{
+"en": "266 nm",
+"hi": "266 nm"
+},
+{
+"en": "355 nm",
+"hi": "355 nm"
+},
+{
+"en": "3192 nm",
+"hi": "3192 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Doubling the fundamental intensity changes the second-harmonic intensity by:",
+"hi": "Fundamental तीव्रता दोगुनी करने पर second-harmonic तीव्रता:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "× 4 (I² dependence).",
+"hi": "× 4 (I² निर्भरता)।"
+}
+],
+"why_not": {
+"en": "A: linear. B, C: no.",
+"hi": "A: linear। B, C: नहीं।"
+},
+"options": [
+{
+"en": "× 2",
+"hi": "× 2"
+},
+{
+"en": "× ½",
+"hi": "× ½"
+},
+{
+"en": "× 1",
+"hi": "× 1"
+},
+{
+"en": "× 4",
+"hi": "× 4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An OPO produces tunable light by:",
+"hi": "OPO tunable light कैसे बनाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Splitting a pump photon into signal and idler.",
+"hi": "Pump photon को signal और idler में बाँटकर।"
+}
+],
+"why_not": {
+"en": "B: SFG. C, D: no.",
+"hi": "B: SFG। C, D: नहीं।"
+},
+"options": [
+{
+"en": "splitting a pump photon into two",
+"hi": "splitting a pump photon into two"
+},
+{
+"en": "adding two photons",
+"hi": "adding two photons"
+},
+{
+"en": "stimulated Raman",
+"hi": "stimulated Raman"
+},
+{
+"en": "electrical tuning only",
+"hi": "electrical tuning only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Sum-frequency mixing of 1064 and 532 nm gives:",
+"hi": "1064 और 532 nm का sum-frequency mixing देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "355 nm.",
+"hi": "355 nm।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "798 nm",
+"hi": "798 nm"
+},
+{
+"en": "355 nm",
+"hi": "355 nm"
+},
+{
+"en": "266 nm",
+"hi": "266 nm"
+},
+{
+"en": "1596 nm",
+"hi": "1596 nm"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "At the very high electric fields of a pulsed laser, the polarization P induced in a material is no longer simply proportional to the field E. It contains terms in E², E³ and so on, P = ε₀(χ⁽¹⁾E + χ⁽²⁾E² + χ⁽³⁾E³ + …). If E oscillates at frequency ω, the E² term oscillates at 2ω and the material radiates light at twice the frequency: second harmonic generation (frequency doubling). Crystals without a centre of symmetry, such as potassium dihydrogen phosphate (KDP), β-barium borate (BBO) and lithium niobate, have χ⁽²⁾ ≠ 0. Doubling the 1064 nm output of Nd:YAG gives green 532 nm light; mixing 1064 and 532 nm (sum-frequency generation) gives 355 nm; doubling 532 nm gives 266 nm. These are the third and fourth harmonics.",
+"hi": "Pulsed laser के बहुत ऊँचे electric fields पर, material में प्रेरित polarization P, field E के सरल अनुपात में नहीं रहता। इसमें E², E³ इत्यादि पद होते हैं, P = ε₀(χ⁽¹⁾E + χ⁽²⁾E² + χ⁽³⁾E³ + …)। अगर E, frequency ω पर oscillate करे, तो E² पद 2ω पर oscillate करता है और material दोगुनी frequency पर प्रकाश radiate करता है: second harmonic generation (frequency doubling)। Symmetry centre रहित crystals, जैसे potassium dihydrogen phosphate (KDP), β-barium borate (BBO) और lithium niobate, का χ⁽²⁾ ≠ 0 है। Nd:YAG के 1064 nm output को दोगुना करने से हरा 532 nm प्रकाश मिलता है; 1064 और 532 nm मिलाने (sum-frequency generation) से 355 nm; 532 nm को दोगुना करने से 266 nm। ये तीसरे और चौथे harmonics हैं।"
+},
+{
+"en": "Harmonic generation is efficient only if the fundamental and harmonic waves stay in phase as they travel through the crystal; otherwise the harmonic generated at different points interferes destructively. Normally the refractive index differs at ω and 2ω, but in birefringent crystals the two waves can be given different polarizations and the crystal turned to an angle where their refractive indices are equal. This phase matching makes conversion efficiencies of 30–50% possible. Other non-linear processes extend the range further: optical parametric oscillators split a pump photon into two photons of tunable frequency, and stimulated Raman shifting in high-pressure hydrogen moves a laser line by multiples of the H₂ vibration (4155 cm⁻¹). The third-order term χ⁽³⁾ is responsible for the coherent Raman techniques of topic 06. With these tools, intense tunable light can now be produced from the vacuum ultraviolet to the far infrared.",
+"hi": "Harmonic generation तभी कुशल है जब crystal से गुज़रते हुए fundamental और harmonic तरंगें phase में रहें; अन्यथा अलग बिंदुओं पर बना harmonic विनाशक interference करता है। सामान्यतः refractive index, ω और 2ω पर अलग होता है, पर birefringent crystals में दोनों तरंगों को अलग polarizations दिए जा सकते हैं और crystal को ऐसे कोण पर घुमाया जा सकता है जहाँ उनके refractive indices बराबर हों। यह phase matching, 30–50% रूपांतरण दक्षता संभव बनाता है। दूसरी non-linear प्रक्रियाएँ सीमा और बढ़ाती हैं: optical parametric oscillators, pump photon को tunable frequency के दो photons में बाँटते हैं, और high-pressure hydrogen में stimulated Raman shifting, laser line को H₂ vibration (4155 cm⁻¹) के गुणजों से खिसकाता है। तीसरे-क्रम पद χ⁽³⁾, topic 06 की coherent Raman तकनीकों के लिए ज़िम्मेदार है। इन साधनों से अब vacuum ultraviolet से far infrared तक तीव्र tunable प्रकाश बनाया जा सकता है।"
+}
+],
+"fig": "l03_pulses_harmonics",
+"key": {
+"en": "Non-linear polarization P = ε₀(χ⁽¹⁾E + χ⁽²⁾E² + χ⁽³⁾E³ …). χ⁽²⁾ (non-centrosymmetric crystals: KDP, BBO): doubling and sum frequencies; Nd:YAG 1064 → 532 → 355 → 266 nm. Phase matching by angle in birefringent crystals. OPOs (tunable), Raman shifting in H₂ (4155 cm⁻¹). χ⁽³⁾: CARS, stimulated Raman.",
+"hi": "Non-linear polarization P = ε₀(χ⁽¹⁾E + χ⁽²⁾E² + χ⁽³⁾E³ …)। χ⁽²⁾ (non-centrosymmetric crystals: KDP, BBO): doubling और sum frequencies; Nd:YAG 1064 → 532 → 355 → 266 nm। Birefringent crystals में कोण से phase matching। OPOs (tunable), H₂ में Raman shifting (4155 cm⁻¹)। χ⁽³⁾: CARS, stimulated Raman।"
+},
+"figs": [
+"l03_pulses_harmonics"
+]
+}
+]
+},
+"SPC-18-04": {
+"examples": [
+{
+"q": {
+"en": "Ti:sapphire: why tunable?",
+"hi": "Ti:sapphire: tunable क्यों?"
+},
+"steps": [
+{
+"en": "Ti³⁺ d–d band broadened by vibrations.",
+"hi": "Ti³⁺ d–d band vibrations से चौड़ा।"
+},
+{
+"en": "Emission 700–1000 nm.",
+"hi": "Emission 700–1000 nm।"
+},
+{
+"en": "Broad gain → fs pulses too.",
+"hi": "चौड़ा gain → fs pulses भी।"
+}
+],
+"a": {
+"en": "Vibronic broadening.",
+"hi": "Vibronic broadening।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diode laser wavelength from band gap.",
+"hi": "Band gap से diode laser wavelength।"
+},
+"steps": [
+{
+"en": "λ ≈ 1240/E_g(eV) nm.",
+"hi": "λ ≈ 1240/E_g(eV) nm।"
+},
+{
+"en": "GaAs E_g 1.42 eV.",
+"hi": "GaAs E_g 1.42 eV।"
+},
+{
+"en": "≈ 873 nm.",
+"hi": "≈ 873 nm।"
+}
+],
+"a": {
+"en": "≈ 870 nm",
+"hi": "≈ 870 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are diode lasers so common?",
+"hi": "Diode lasers इतने आम क्यों?"
+},
+"steps": [
+{
+"en": "Pumped by electric current.",
+"hi": "Electric current से pump।"
+},
+{
+"en": "Tiny, efficient, cheap.",
+"hi": "छोटे, efficient, सस्ते।"
+},
+{
+"en": "CD players, pointers, telecom.",
+"hi": "CD players, pointers, telecom।"
+}
+],
+"a": {
+"en": "Electrical pumping.",
+"hi": "Electrical pumping।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Match lasers to wavelengths.",
+"hi": "Lasers को wavelengths से मिलाइए।"
+},
+"steps": [
+{
+"en": "He–Ne 633 nm; Ar⁺ 488/514 nm.",
+"hi": "He–Ne 633 nm; Ar⁺ 488/514 nm।"
+},
+{
+"en": "KrF 248 nm; ArF 193 nm.",
+"hi": "KrF 248 nm; ArF 193 nm।"
+},
+{
+"en": "CO₂ 10.6 µm; N₂ 337 nm.",
+"hi": "CO₂ 10.6 µm; N₂ 337 nm।"
+}
+],
+"a": {
+"en": "Fixed lines.",
+"hi": "स्थिर lines।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are dye lasers tunable?",
+"hi": "Dye lasers tunable क्यों?"
+},
+"steps": [
+{
+"en": "Large organic dyes: broad S₁ → S₀ bands.",
+"hi": "बड़े organic dyes: चौड़े S₁ → S₀ bands।"
+},
+{
+"en": "Grating selects λ.",
+"hi": "Grating λ चुनता।"
+},
+{
+"en": "Change dye for other ranges.",
+"hi": "दूसरी range के लिए dye बदलिए।"
+}
+],
+"a": {
+"en": "Broad fluorescence.",
+"hi": "चौड़ा fluorescence।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Excimer: why no ground-state bottleneck?",
+"hi": "Excimer: ground-state bottleneck क्यों नहीं?"
+},
+"steps": [
+{
+"en": "KrF bound only in excited state.",
+"hi": "KrF केवल excited state में bound।"
+},
+{
+"en": "Ground state dissociates at once.",
+"hi": "Ground state तुरंत टूटता।"
+},
+{
+"en": "Lower level always empty.",
+"hi": "निचला level हमेशा ख़ाली।"
+}
+],
+"a": {
+"en": "Repulsive ground state.",
+"hi": "Repulsive ground state।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which laser emits in the mid-infrared near 10.6 µm?",
+"hi": "कौन-सा laser 10.6 µm के पास mid-infrared में emit करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CO₂.",
+"hi": "CO₂।"
+}
+],
+"why_not": {
+"en": "A: visible; B: UV; C: red.",
+"hi": "A: visible; B: UV; C: लाल।"
+},
+"options": [
+{
+"en": "Ar⁺",
+"hi": "Ar⁺"
+},
+{
+"en": "KrF excimer",
+"hi": "KrF excimer"
+},
+{
+"en": "He–Ne",
+"hi": "He–Ne"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Inversion in an excimer laser is automatic because:",
+"hi": "Excimer laser में inversion स्वचालित है क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The ground state is repulsive.",
+"hi": "Ground state repulsive है।"
+}
+],
+"why_not": {
+"en": "B: would hinder; C, A: no.",
+"hi": "B: बाधा होगी; C, A: नहीं।"
+},
+"options": [
+{
+"en": "it is pumped by another laser",
+"hi": "it is pumped by another laser"
+},
+{
+"en": "the upper state is very short-lived",
+"hi": "the upper state is very short-lived"
+},
+{
+"en": "it uses a dye",
+"hi": "it uses a dye"
+},
+{
+"en": "the ground state is repulsive",
+"hi": "the ground state is repulsive"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Diode laser wavelengths depend on the semiconductor material.\nReason (R): Emission occurs across the band gap when electrons and holes recombine.",
+"hi": "Assertion (A): Diode laser wavelengths, semiconductor material पर निर्भर हैं।\nReason (R): Electrons और holes पुनर्संयोजित होने पर emission, band gap के पार होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the photon energy (eV, two decimals) of an ArF laser at 193 nm?",
+"hi": "193 nm पर ArF laser की photon energy (eV, दो दशमलव) क्या है?"
+},
+"answer": "6.42",
+"steps": [
+{
+"en": "1239.84/193 = 6.42 eV.",
+"hi": "1239.84/193 = 6.42 eV।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The KrF excimer laser emits at:",
+"hi": "KrF excimer laser कहाँ emit करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "248 nm.",
+"hi": "248 nm।"
+}
+],
+"why_not": {
+"en": "A ArF. B He–Ne. C CO₂.",
+"hi": "A ArF। B He–Ne। C CO₂।"
+},
+"options": [
+{
+"en": "193 nm",
+"hi": "193 nm"
+},
+{
+"en": "633 nm",
+"hi": "633 nm"
+},
+{
+"en": "10.6 µm",
+"hi": "10.6 µm"
+},
+{
+"en": "248 nm",
+"hi": "248 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A GaAs diode (E_g ≈ 1.42 eV) emits near:",
+"hi": "GaAs diode (E_g ≈ 1.42 eV) लगभग कहाँ emit करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1240/1.42 ≈ 873 nm.",
+"hi": "1240/1.42 ≈ 873 nm।"
+}
+],
+"why_not": {
+"en": "B, C, D: wrong.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "870 nm",
+"hi": "870 nm"
+},
+{
+"en": "430 nm",
+"hi": "430 nm"
+},
+{
+"en": "1.42 µm",
+"hi": "1.42 µm"
+},
+{
+"en": "532 nm",
+"hi": "532 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ti:sapphire is widely tunable because:",
+"hi": "Ti:sapphire चौड़ा tunable क्यों है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Its Ti³⁺ emission is a broad vibronic band.",
+"hi": "इसका Ti³⁺ emission चौड़ा vibronic band है।"
+}
+],
+"why_not": {
+"en": "A, C, D: other lasers.",
+"hi": "A, C, D: दूसरे lasers।"
+},
+"options": [
+{
+"en": "it is a gas",
+"hi": "it is a gas"
+},
+{
+"en": "its emission band is broad",
+"hi": "its emission band is broad"
+},
+{
+"en": "it uses dyes",
+"hi": "it uses dyes"
+},
+{
+"en": "it has a repulsive ground state",
+"hi": "it has a repulsive ground state"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dye lasers are tunable because dye molecules have:",
+"hi": "Dye lasers tunable क्यों हैं? क्योंकि dye molecules के:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Broad fluorescence bands.",
+"hi": "चौड़े fluorescence bands।"
+}
+],
+"why_not": {
+"en": "A: gas lasers. B: no. D: excimer.",
+"hi": "A: gas lasers। B: नहीं। D: excimer।"
+},
+"options": [
+{
+"en": "sharp atomic lines",
+"hi": "sharp atomic lines"
+},
+{
+"en": "no excited states",
+"hi": "no excited states"
+},
+{
+"en": "broad fluorescence bands",
+"hi": "broad fluorescence bands"
+},
+{
+"en": "a repulsive ground state",
+"hi": "a repulsive ground state"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Solid-state lasers use ions doped into a crystal or glass. Ruby (Cr³⁺:Al₂O₃) was the first laser (1960), emitting at 694.3 nm. Nd:YAG lases at 1064 nm and is the most widely used pulsed laser in laboratories and industry. Titanium–sapphire (Ti³⁺:Al₂O₃) has a very broad vibronic emission band and is tunable from about 700 to 1000 nm, which also makes it the standard source of femtosecond pulses. Semiconductor diode lasers produce light where electrons and holes recombine at a p–n junction; their wavelength is set by the band gap (GaN in the violet near 405 nm, GaAs near 840 nm, InGaAsP at 1300–1550 nm for optical fibres). They are tiny, efficient and cheap, and are used to pump other solid-state lasers, in optical communication and in tunable diode-laser absorption spectroscopy of gases.",
+"hi": "Solid-state lasers, crystal या glass में doped ions उपयोग करते हैं। Ruby (Cr³⁺:Al₂O₃) पहला laser (1960) था, 694.3 nm पर emit करता हुआ। Nd:YAG, 1064 nm पर lase करता है और प्रयोगशालाओं तथा उद्योग में सबसे अधिक उपयोग होने वाला pulsed laser है। Titanium–sapphire (Ti³⁺:Al₂O₃) का बहुत चौड़ा vibronic emission band है और लगभग 700 से 1000 nm तक tunable है, जो इसे femtosecond pulses का मानक स्रोत भी बनाता है। Semiconductor diode lasers, वहाँ प्रकाश बनाते हैं जहाँ p–n junction पर electrons और holes पुनर्संयोजित होते हैं; उनकी wavelength, band gap से तय होती है (violet में 405 nm के पास GaN, 840 nm के पास GaAs, optical fibres के लिए 1300–1550 nm पर InGaAsP)। वे बहुत छोटे, कुशल और सस्ते हैं, और दूसरे solid-state lasers pump करने, optical communication में और gases की tunable diode-laser absorption spectroscopy में उपयोग होते हैं।"
+},
+{
+"en": "Gas lasers include atomic, ionic and molecular systems. The argon-ion laser gives strong continuous lines at 488.0 and 514.5 nm and was long the standard source for Raman spectroscopy. The nitrogen laser emits 337.1 nm pulses from the C³Πᵤ → B³Πg transition of N₂; it is self-terminating because the lower level is long-lived. Excimer lasers use molecules such as ArF, KrF and XeCl that are bound only in an excited state: the ground state is repulsive, so the lower laser level falls apart at once and inversion is automatic; they give intense UV pulses at 193, 248 and 308 nm, used in photolithography for computer chips and in eye surgery (ArF, 193 nm). The CO₂ laser operates on vibration–rotation transitions near 10.6 µm (the 001 → 100 band, with N₂ transferring energy to the 001 level) and gives continuous powers of kilowatts for cutting and welding, and lines for infrared photochemistry. Finally, dye lasers use solutions of fluorescent dyes such as rhodamine 6G; their broad emission and a grating in the cavity make them continuously tunable over tens of nanometres, and changing the dye covers the visible spectrum.",
+"hi": "Gas lasers में atomic, ionic और molecular systems शामिल हैं। Argon-ion laser, 488.0 और 514.5 nm पर तीव्र continuous lines देता है और लंबे समय तक Raman spectroscopy का मानक स्रोत था। Nitrogen laser, N₂ के C³Πᵤ → B³Πg transition से 337.1 nm pulses emit करता है; यह self-terminating है क्योंकि निचला level दीर्घजीवी है। Excimer lasers, ArF, KrF और XeCl जैसे molecules उपयोग करते हैं जो सिर्फ excited state में बंधे हैं: ground state repulsive है, इसलिए निचला laser level तुरंत टूट जाता है और inversion स्वचालित है; वे 193, 248 और 308 nm पर तीव्र UV pulses देते हैं, computer chips के photolithography और आँख की surgery (ArF, 193 nm) में उपयोग। CO₂ laser, 10.6 µm के पास vibration–rotation transitions पर काम करता है (001 → 100 band, N₂ द्वारा 001 level को energy देते हुए) और काटने व जोड़ने के लिए kilowatts की continuous powers, और infrared photochemistry के लिए lines देता है। अंत में dye lasers, rhodamine 6G जैसे fluorescent dyes के solutions उपयोग करते हैं; उनका चौड़ा emission और cavity में grating उन्हें दसियों nanometres तक लगातार tunable बनाते हैं, और dye बदलने से visible spectrum ढक जाता है।"
+}
+],
+"fig": "l04_laser_table",
+"key": {
+"en": "Solid state: ruby 694.3 nm; Nd:YAG 1064 nm; Ti:sapphire 700–1000 nm tunable, fs; diodes (band gap: GaN 405, GaAs ≈ 840, InGaAsP 1300–1550 nm). Gas: Ar⁺ 488.0/514.5 nm; N₂ 337.1 nm (self-terminating); excimers ArF 193, KrF 248, XeCl 308 nm (repulsive ground state); CO₂ ≈ 10.6 µm. Dye lasers: tunable visible.",
+"hi": "Solid state: ruby 694.3 nm; Nd:YAG 1064 nm; Ti:sapphire 700–1000 nm tunable, fs; diodes (band gap: GaN 405, GaAs ≈ 840, InGaAsP 1300–1550 nm)। Gas: Ar⁺ 488.0/514.5 nm; N₂ 337.1 nm (self-terminating); excimers ArF 193, KrF 248, XeCl 308 nm (repulsive ground state); CO₂ ≈ 10.6 µm। Dye lasers: tunable visible।"
+},
+"figs": [
+"l04_laser_table"
+]
+}
+]
+},
+"SPC-18-05": {
+"examples": [
+{
+"q": {
+"en": "Energy flow in He–Ne.",
+"hi": "He–Ne में energy flow।"
+},
+"steps": [
+{
+"en": "Discharge excites He to metastable 2¹S/2³S.",
+"hi": "Discharge He को metastable 2¹S/2³S पर excite।"
+},
+{
+"en": "Collisions pass energy to nearly equal Ne levels.",
+"hi": "Collisions लगभग बराबर Ne levels को energy देते।"
+},
+{
+"en": "Ne lases (633 nm red line).",
+"hi": "Ne lase करता (633 nm लाल line)।"
+}
+],
+"a": {
+"en": "He → Ne transfer.",
+"hi": "He → Ne transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use He at all?",
+"hi": "He क्यों इस्तेमाल?"
+},
+"steps": [
+{
+"en": "He metastables store energy (long-lived).",
+"hi": "He metastables energy रखते (लंबे)।"
+},
+{
+"en": "Selective pumping of Ne upper level.",
+"hi": "Ne ऊपरी level का चयनात्मक pumping।"
+},
+{
+"en": "Inversion in Ne.",
+"hi": "Ne में inversion।"
+}
+],
+"a": {
+"en": "Energy reservoir.",
+"hi": "Energy reservoir।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "He–Ne uses in spectroscopy.",
+"hi": "Spectroscopy में He–Ne उपयोग।"
+},
+"steps": [
+{
+"en": "Stable single wavelength.",
+"hi": "स्थिर single wavelength।"
+},
+{
+"en": "Calibrates FT-IR mirror position.",
+"hi": "FT-IR mirror स्थिति calibrate।"
+},
+{
+"en": "Alignment beam.",
+"hi": "Alignment beam।"
+}
+],
+"a": {
+"en": "Reference.",
+"hi": "Reference।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CO₂ laser: role of N₂.",
+"hi": "CO₂ laser: N₂ की भूमिका।"
+},
+"steps": [
+{
+"en": "N₂ v = 1 at 2331 cm⁻¹, metastable (no dipole).",
+"hi": "N₂ v = 1, 2331 cm⁻¹ पर, metastable (dipole नहीं)।"
+},
+{
+"en": "Near CO₂ (001) at 2349 cm⁻¹.",
+"hi": "CO₂ (001) के पास, 2349 cm⁻¹।"
+},
+{
+"en": "Collisions pump CO₂ upper level.",
+"hi": "Collisions CO₂ ऊपरी level pump करते।"
+}
+],
+"a": {
+"en": "Resonant transfer.",
+"hi": "Resonant transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CO₂ laser lines.",
+"hi": "CO₂ laser lines।"
+},
+"steps": [
+{
+"en": "(001) → (100): ~960 cm⁻¹ = 10.4–10.6 µm.",
+"hi": "(001) → (100): ~960 cm⁻¹ = 10.4–10.6 µm।"
+},
+{
+"en": "(001) → (020): ~1060 cm⁻¹ = 9.4–9.6 µm.",
+"hi": "(001) → (020): ~1060 cm⁻¹ = 9.4–9.6 µm।"
+},
+{
+"en": "Many rotational lines (P, R).",
+"hi": "कई rotational lines (P, R)।"
+}
+],
+"a": {
+"en": "10.6 and 9.6 µm.",
+"hi": "10.6 और 9.6 µm।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Role of He in the CO₂ laser.",
+"hi": "CO₂ laser में He की भूमिका।"
+},
+"steps": [
+{
+"en": "Removes heat (high thermal conductivity).",
+"hi": "गर्मी हटाता (ऊँची thermal conductivity)।"
+},
+{
+"en": "Depopulates lower laser levels.",
+"hi": "निचले laser levels ख़ाली करता।"
+},
+{
+"en": "Keeps inversion.",
+"hi": "Inversion बनाए रखता।"
+}
+],
+"a": {
+"en": "Cooling.",
+"hi": "Cooling।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the He–Ne laser, the role of helium is to:",
+"hi": "He–Ne laser में helium की भूमिका है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Transfer energy from its metastable levels to neon.",
+"hi": "अपने metastable levels से neon को energy देना।"
+}
+],
+"why_not": {
+"en": "A: neon emits; B, D: no.",
+"hi": "A: neon emit करता है; B, D: नहीं।"
+},
+"options": [
+{
+"en": "emit the 632.8 nm light",
+"hi": "emit the 632.8 nm light"
+},
+{
+"en": "cool the mirrors",
+"hi": "cool the mirrors"
+},
+{
+"en": "transfer energy to neon's upper laser levels",
+"hi": "transfer energy to neon's upper laser levels"
+},
+{
+"en": "absorb the infrared lines",
+"hi": "absorb the infrared lines"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Wavelength (nm, nearest integer) of a transition between levels at 20.66 and 18.70 eV.",
+"hi": "20.66 और 18.70 eV पर levels के बीच transition की wavelength (nm, निकटतम पूर्णांक)।"
+},
+"answer": "633",
+"steps": [
+{
+"en": "1239.84/1.96 = 633 nm.",
+"hi": "1239.84/1.96 = 633 nm।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Nitrogen is added to the CO₂ laser gas.\nReason (R): N₂ has no permanent dipole moment.",
+"hi": "Assertion (A): CO₂ laser gas में nitrogen मिलाई जाती है।\nReason (R): N₂ का कोई permanent dipole moment नहीं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but N₂ is added because N₂(v = 1) at 2331 cm⁻¹ transfers energy to CO₂(001) at 2349 cm⁻¹: R does not explain A.",
+"hi": "दोनों सही, पर N₂ इसलिए मिलाई जाती है क्योंकि 2331 cm⁻¹ पर N₂(v = 1), 2349 cm⁻¹ पर CO₂(001) को energy देता है: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "He–Ne lasers are used inside FT-IR spectrometers mainly as:",
+"hi": "FT-IR spectrometers के अंदर He–Ne lasers मुख्यतः उपयोग होते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A wavelength reference for the moving mirror.",
+"hi": "Moving mirror के लिए wavelength संदर्भ के रूप में।"
+}
+],
+"why_not": {
+"en": "A: globar; C, D: no.",
+"hi": "A: globar; C, D: नहीं।"
+},
+"options": [
+{
+"en": "the IR source",
+"hi": "the IR source"
+},
+{
+"en": "a wavelength reference for the mirror position",
+"hi": "a wavelength reference for the mirror position"
+},
+{
+"en": "a detector",
+"hi": "a detector"
+},
+{
+"en": "a heater",
+"hi": "a heater"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 9.6 µm band of the CO₂ laser is the transition:",
+"hi": "CO₂ laser का 9.6 µm band किस transition का है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(001) → (020).",
+"hi": "(001) → (020)।"
+}
+],
+"why_not": {
+"en": "B: 10.6 µm. C, D: no.",
+"hi": "B: 10.6 µm। C, D: नहीं।"
+},
+"options": [
+{
+"en": "(001) → (020)",
+"hi": "(001) → (020)"
+},
+{
+"en": "(001) → (100)",
+"hi": "(001) → (100)"
+},
+{
+"en": "(100) → (000)",
+"hi": "(100) → (000)"
+},
+{
+"en": "N₂ v = 1 → 0",
+"hi": "N₂ v = 1 → 0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 10.6 µm CO₂ laser line is the transition:",
+"hi": "10.6 µm CO₂ laser line किस transition की है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "(001) → (100).",
+"hi": "(001) → (100)।"
+}
+],
+"why_not": {
+"en": "A: 9.6 µm. C, D: no.",
+"hi": "A: 9.6 µm। C, D: नहीं।"
+},
+"options": [
+{
+"en": "(001) → (020)",
+"hi": "(001) → (020)"
+},
+{
+"en": "(001) → (100)",
+"hi": "(001) → (100)"
+},
+{
+"en": "(100) → (000)",
+"hi": "(100) → (000)"
+},
+{
+"en": "(010) → (000)",
+"hi": "(010) → (000)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the He–Ne laser, the lasing species is:",
+"hi": "He–Ne laser में lasing species है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ne.",
+"hi": "Ne।"
+}
+],
+"why_not": {
+"en": "A: pump store. B, D: no.",
+"hi": "A: pump store। B, D: नहीं।"
+},
+"options": [
+{
+"en": "He",
+"hi": "He"
+},
+{
+"en": "He₂",
+"hi": "He₂"
+},
+{
+"en": "Ne",
+"hi": "Ne"
+},
+{
+"en": "HeNe⁺",
+"hi": "HeNe⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Helium in the CO₂ laser gas mainly:",
+"hi": "CO₂ laser gas में helium मुख्यतः:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cools the gas and empties lower levels.",
+"hi": "Gas ठंडा करता और निचले levels ख़ाली करता।"
+}
+],
+"why_not": {
+"en": "A: He–Ne Ne. B: N₂. C: no.",
+"hi": "A: He–Ne Ne। B: N₂। C: नहीं।"
+},
+"options": [
+{
+"en": "lases at 633 nm",
+"hi": "lases at 633 nm"
+},
+{
+"en": "pumps the upper level",
+"hi": "pumps the upper level"
+},
+{
+"en": "absorbs 10.6 µm",
+"hi": "absorbs 10.6 µm"
+},
+{
+"en": "cools the gas",
+"hi": "cools the gas"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The helium–neon laser, the familiar red laser of laboratories and early barcode scanners, shows clearly how energy transfer can create an inversion. In an electric discharge through a He–Ne mixture (about 5 : 1), electron impact excites helium atoms to the metastable 2¹S (20.61 eV) and 2³S (19.82 eV) levels, which cannot radiate to the ground state (spin- and parity-forbidden). Neon happens to have levels of almost the same energy: 2p⁵5s near 20.66 eV and 2p⁵4s near 19.78 eV. In collisions helium hands its energy to neon, selectively filling these levels. Lasing then occurs from 2p⁵5s to 2p⁵3p at 632.8 nm (the red line), from 2p⁵5s to 2p⁵4p at 3.39 µm, and from 2p⁵4s to 2p⁵3p at 1.15 µm. The 2p⁵3p levels empty quickly to 2p⁵3s, which in turn is depopulated by collisions with the walls of the narrow discharge tube.",
+"hi": "Helium–neon laser, प्रयोगशालाओं और शुरुआती barcode scanners का परिचित लाल laser, स्पष्ट दिखाता है कि energy transfer कैसे inversion बना सकता है। He–Ne मिश्रण (लगभग 5 : 1) में electric discharge में, electron impact, helium atoms को metastable 2¹S (20.61 eV) और 2³S (19.82 eV) levels तक उत्तेजित करता है, जो ground state पर radiate नहीं कर सकते (spin- और parity-forbidden)। संयोग से neon के लगभग समान energy के levels हैं: 20.66 eV के पास 2p⁵5s और 19.78 eV के पास 2p⁵4s। Collisions में helium अपनी energy neon को देता है, इन levels को चयनात्मक रूप से भरते हुए। फिर lasing, 2p⁵5s से 2p⁵3p पर 632.8 nm (लाल line), 2p⁵5s से 2p⁵4p पर 3.39 µm, और 2p⁵4s से 2p⁵3p पर 1.15 µm पर होती है। 2p⁵3p levels, 2p⁵3s पर जल्दी खाली होते हैं, जो बदले में संकरी discharge tube की दीवारों से collisions से खाली होता है।"
+},
+{
+"en": "Energy transfer between near-resonant levels is a general principle in laser design. In the CO₂ laser, N₂ molecules excited in the discharge have v = 1 at 2331 cm⁻¹, almost equal to the 001 level of CO₂ at 2349 cm⁻¹, and transfer their energy efficiently; helium is added to cool the gas and empty the lower laser levels. Because only the 632.8 nm line is wanted in most He–Ne lasers, the mirrors are made reflective only at that wavelength, and the competing 3.39 µm transition, which shares the same upper level, is suppressed. The output is continuous, typically 1–10 mW, with excellent beam quality and a narrow line, which made He–Ne lasers standard for alignment, interferometry (they are the reference lasers inside FT-IR spectrometers) and holography. The overall efficiency is low (below 0.1%), a reminder that lasers trade efficiency for the special properties of their light.",
+"hi": "लगभग-अनुनादी levels के बीच energy transfer, laser डिज़ाइन का एक सामान्य सिद्धांत है। CO₂ laser में discharge में उत्तेजित N₂ molecules का v = 1, 2331 cm⁻¹ पर है, CO₂ के 2349 cm⁻¹ पर 001 level के लगभग बराबर, और वे अपनी energy कुशलता से देते हैं; gas ठंडा करने और निचले laser levels खाली करने के लिए helium मिलाया जाता है। क्योंकि अधिकतर He–Ne lasers में सिर्फ 632.8 nm line चाहिए, mirrors सिर्फ उसी wavelength पर परावर्तक बनाए जाते हैं, और प्रतिस्पर्धी 3.39 µm transition, जो समान ऊपरी level साझा करता है, दबाया जाता है। Output continuous है, आम तौर पर 1–10 mW, उत्कृष्ट beam गुणवत्ता और संकरी line के साथ, जिसने He–Ne lasers को alignment, interferometry (वे FT-IR spectrometers के अंदर reference lasers हैं) और holography के लिए मानक बनाया। कुल दक्षता कम है (0.1% से कम), याद दिलाते हुए कि lasers, अपने प्रकाश के विशेष गुणों के लिए दक्षता का त्याग करते हैं।"
+}
+],
+"fig": "l05_hene",
+"key": {
+"en": "He–Ne: discharge excites He 2¹S (20.61) and 2³S (19.82 eV), metastable; collisions transfer to Ne 2p⁵5s (20.66) and 2p⁵4s (19.78 eV). Lines: 632.8 nm (5s → 3p), 3.39 µm (5s → 4p), 1.15 µm (4s → 3p); 3p → 3s fast; 3s emptied at walls. CO₂ laser: N₂(v = 1) 2331 → CO₂(001) 2349 cm⁻¹. CW, mW, efficiency < 0.1%; FT-IR reference.",
+"hi": "He–Ne: discharge, He 2¹S (20.61) और 2³S (19.82 eV) उत्तेजित करता है, metastable; collisions, Ne 2p⁵5s (20.66) और 2p⁵4s (19.78 eV) को transfer करते हैं। Lines: 632.8 nm (5s → 3p), 3.39 µm (5s → 4p), 1.15 µm (4s → 3p); 3p → 3s तेज़; 3s दीवारों पर खाली। CO₂ laser: N₂(v = 1) 2331 → CO₂(001) 2349 cm⁻¹। CW, mW, दक्षता < 0.1%; FT-IR reference।"
+},
+"figs": [
+"l05_hene"
+]
+}
+]
+},
+"SPC-18-06": {
+"examples": [
+{
+"q": {
+"en": "Stimulated Raman lines of H₂ pumped at 532 nm.",
+"hi": "532 nm पर pumped H₂ की stimulated Raman lines।"
+},
+"steps": [
+{
+"en": "Pump 18 797; shift 4155 cm⁻¹.",
+"hi": "Pump 18 797; shift 4155 cm⁻¹।"
+},
+{
+"en": "1st Stokes 14 642 → 683 nm.",
+"hi": "1st Stokes 14 642 → 683 nm।"
+},
+{
+"en": "2nd Stokes 10 487 → 954 nm.",
+"hi": "2nd Stokes 10 487 → 954 nm।"
+}
+],
+"a": {
+"en": "683, 954 nm",
+"hi": "683, 954 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does stimulated Raman pick one mode?",
+"hi": "Stimulated Raman एक mode क्यों चुनता?"
+},
+"steps": [
+{
+"en": "Gain is highest for the strongest Raman mode.",
+"hi": "सबसे तेज़ Raman mode का gain सबसे ऊँचा।"
+},
+{
+"en": "That mode grows exponentially.",
+"hi": "वह mode exponentially बढ़ता।"
+},
+{
+"en": "Others are outcompeted.",
+"hi": "बाकी पीछे रह जाते।"
+}
+],
+"a": {
+"en": "Highest gain.",
+"hi": "सबसे ऊँचा gain।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hyper-Raman position.",
+"hi": "Hyper-Raman स्थिति।"
+},
+"steps": [
+{
+"en": "Two pump photons in, one out.",
+"hi": "दो pump photons अंदर, एक बाहर।"
+},
+{
+"en": "ν̃ = 2ν̃₀ − ν̃_vib.",
+"hi": "ν̃ = 2ν̃₀ − ν̃_vib।"
+},
+{
+"en": "Near the second harmonic.",
+"hi": "Second harmonic के पास।"
+}
+],
+"a": {
+"en": "2ν̃₀ − ν̃_vib",
+"hi": "2ν̃₀ − ν̃_vib"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CARS signal with pump 18 797, Stokes 17 797 cm⁻¹.",
+"hi": "Pump 18 797, Stokes 17 797 cm⁻¹ के साथ CARS signal।"
+},
+"steps": [
+{
+"en": "ν̃_CARS = 2ν̃_p − ν̃_s.",
+"hi": "ν̃_CARS = 2ν̃_p − ν̃_s।"
+},
+{
+"en": "37 594 − 17 797.",
+"hi": "37 594 − 17 797।"
+},
+{
+"en": "= 19 797 cm⁻¹ (505.1 nm).",
+"hi": "= 19 797 cm⁻¹ (505.1 nm)।"
+}
+],
+"a": {
+"en": "19 797 cm⁻¹",
+"hi": "19 797 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which vibration does that CARS probe?",
+"hi": "वह CARS कौन सा vibration जाँचता?"
+},
+"steps": [
+{
+"en": "ν̃_p − ν̃_s.",
+"hi": "ν̃_p − ν̃_s।"
+},
+{
+"en": "18 797 − 17 797.",
+"hi": "18 797 − 17 797।"
+},
+{
+"en": "1000 cm⁻¹ mode.",
+"hi": "1000 cm⁻¹ mode।"
+}
+],
+"a": {
+"en": "1000 cm⁻¹",
+"hi": "1000 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CARS in flames.",
+"hi": "Flames में CARS।"
+},
+"steps": [
+{
+"en": "Coherent, laser-like beam.",
+"hi": "Coherent, laser जैसा beam।"
+},
+{
+"en": "Escapes bright flame emission.",
+"hi": "चमकते flame emission से बचता।"
+},
+{
+"en": "N₂ band shape gives temperature.",
+"hi": "N₂ band आकार तापमान देता।"
+}
+],
+"a": {
+"en": "Thermometry.",
+"hi": "Thermometry।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Pump 18 000 cm⁻¹, Stokes beam 16 500 cm⁻¹. At what wavenumber (cm⁻¹) is the CARS signal?",
+"hi": "Pump 18 000 cm⁻¹, Stokes beam 16 500 cm⁻¹। CARS signal किस wavenumber (cm⁻¹) पर है?"
+},
+"answer": "19500",
+"steps": [
+{
+"en": "2ω₁ − ω₂ = 36 000 − 16 500 = 19 500 cm⁻¹.",
+"hi": "2ω₁ − ω₂ = 36 000 − 16 500 = 19 500 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A major advantage of CARS over spontaneous Raman is that:",
+"hi": "Spontaneous Raman पर CARS का मुख्य लाभ है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The coherent anti-Stokes beam avoids fluorescence.",
+"hi": "Coherent anti-Stokes beam, fluorescence से बचती है।"
+}
+],
+"why_not": {
+"en": "A: needs two; C, D: no.",
+"hi": "A: दो चाहिए; C, D: नहीं।"
+},
+"options": [
+{
+"en": "it needs only one laser",
+"hi": "it needs only one laser"
+},
+{
+"en": "its signal is a coherent beam above all input frequencies, free of fluorescence",
+"hi": "its signal is a coherent beam above all input frequencies, free of fluorescence"
+},
+{
+"en": "it works without a sample",
+"hi": "it works without a sample"
+},
+{
+"en": "it measures IR-active modes only",
+"hi": "it measures IR-active modes only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hyper Raman spectroscopy can detect modes that are silent in both IR and Raman spectra.\nReason (R): Hyper Raman activity follows the symmetry of products of three coordinates.",
+"hi": "Assertion (A): Hyper Raman spectroscopy, IR और Raman दोनों spectra में silent modes detect कर सकती है।\nReason (R): Hyper Raman activity, तीन coordinates के गुणनफलों की symmetry का पालन करती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In stimulated Raman scattering of benzene, the Stokes lines are spaced by:",
+"hi": "Benzene के stimulated Raman scattering में Stokes lines का अंतर है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The strongest Raman mode, 992 cm⁻¹ ring breathing.",
+"hi": "सबसे तीव्र Raman mode, 992 cm⁻¹ ring breathing।"
+}
+],
+"why_not": {
+"en": "A: only the strongest; B, D: no.",
+"hi": "A: सिर्फ सबसे तीव्र; B, D: नहीं।"
+},
+"options": [
+{
+"en": "all Raman modes equally",
+"hi": "all Raman modes equally"
+},
+{
+"en": "the C–H stretch",
+"hi": "the C–H stretch"
+},
+{
+"en": "the 992 cm⁻¹ ring-breathing mode",
+"hi": "the 992 cm⁻¹ ring-breathing mode"
+},
+{
+"en": "the laser line width",
+"hi": "the laser line width"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In CARS, the vibration probed has wavenumber:",
+"hi": "CARS में जाँचे गए vibration का wavenumber:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ν̃_p − ν̃_s.",
+"hi": "ν̃_p − ν̃_s।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "ν̃_p + ν̃_s",
+"hi": "ν̃_p + ν̃_s"
+},
+{
+"en": "ν̃_p − ν̃_s",
+"hi": "ν̃_p − ν̃_s"
+},
+{
+"en": "2ν̃_p",
+"hi": "2ν̃_p"
+},
+{
+"en": "ν̃_s",
+"hi": "ν̃_s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first Stokes line of H₂ (4155 cm⁻¹) pumped at 532 nm (18 797 cm⁻¹) lies at:",
+"hi": "532 nm (18 797 cm⁻¹) पर pumped H₂ (4155 cm⁻¹) की पहली Stokes line:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "14 642 cm⁻¹ → 683 nm.",
+"hi": "14 642 cm⁻¹ → 683 nm।"
+}
+],
+"why_not": {
+"en": "A anti-Stokes. B pump. D 2nd Stokes.",
+"hi": "A anti-Stokes। B pump। D 2nd Stokes।"
+},
+"options": [
+{
+"en": "436 nm",
+"hi": "436 nm"
+},
+{
+"en": "532 nm",
+"hi": "532 nm"
+},
+{
+"en": "683 nm",
+"hi": "683 nm"
+},
+{
+"en": "954 nm",
+"hi": "954 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hyper-Raman scattered light appears near:",
+"hi": "Hyper-Raman बिखरी light कहाँ दिखती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2ν̃₀ − ν̃_vib.",
+"hi": "2ν̃₀ − ν̃_vib।"
+}
+],
+"why_not": {
+"en": "A, B: normal Raman. C: IR.",
+"hi": "A, B: normal Raman। C: IR।"
+},
+"options": [
+{
+"en": "ν̃₀ − ν̃_vib",
+"hi": "ν̃₀ − ν̃_vib"
+},
+{
+"en": "ν̃₀ + ν̃_vib",
+"hi": "ν̃₀ + ν̃_vib"
+},
+{
+"en": "ν̃_vib",
+"hi": "ν̃_vib"
+},
+{
+"en": "2ν̃₀ − ν̃_vib",
+"hi": "2ν̃₀ − ν̃_vib"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CARS is used to measure flame temperatures because:",
+"hi": "Flame तापमान मापने के लिए CARS क्यों इस्तेमाल होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Its coherent beam escapes flame emission.",
+"hi": "इसका coherent beam flame emission से बचता है।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "its coherent beam rejects flame light",
+"hi": "its coherent beam rejects flame light"
+},
+{
+"en": "it needs no lasers",
+"hi": "it needs no lasers"
+},
+{
+"en": "flames are transparent to IR",
+"hi": "flames are transparent to IR"
+},
+{
+"en": "it measures dipoles",
+"hi": "it measures dipoles"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Intense laser beams make new forms of Raman spectroscopy possible. In stimulated Raman scattering a powerful pulse at ω₁ passing through a Raman-active medium (for example liquid benzene or hydrogen gas) produces Stokes radiation at ω₁ − ωᵥ so strongly that it is itself amplified: the medium behaves as a laser on the Stokes line, and further lines at ω₁ − 2ωᵥ, ω₁ − 3ωᵥ and anti-Stokes lines appear, emitted in cones around the forward direction. Only the strongest Raman mode (the 992 cm⁻¹ ring-breathing mode of benzene) takes part. Hyper Raman scattering uses the term in E² of the induced dipole: two laser photons are absorbed and a photon at 2ω₁ − ωᵥ is scattered. Its selection rules differ from both IR and Raman (a mode is hyper-Raman active if it transforms like products of three coordinates such as xyz), so it can reveal 'silent' modes that appear in neither ordinary spectrum.",
+"hi": "तीव्र laser beams, Raman spectroscopy के नए रूप संभव बनाती हैं। Stimulated Raman scattering में Raman-active medium (उदाहरण के लिए liquid benzene या hydrogen gas) से गुज़रता ω₁ पर शक्तिशाली pulse, ω₁ − ωᵥ पर इतना तीव्र Stokes radiation बनाता है कि वह स्वयं amplify होता है: medium, Stokes line पर laser की तरह व्यवहार करता है, और ω₁ − 2ωᵥ, ω₁ − 3ωᵥ पर अतिरिक्त lines तथा anti-Stokes lines, आगे की दिशा के चारों ओर cones में emit होती दिखती हैं। सिर्फ सबसे तीव्र Raman mode (benzene का 992 cm⁻¹ ring-breathing mode) भाग लेता है। Hyper Raman scattering, प्रेरित dipole के E² पद का उपयोग करता है: दो laser photons absorb होते हैं और 2ω₁ − ωᵥ पर photon scatter होता है। इसके selection rules, IR और Raman दोनों से अलग हैं (mode, hyper-Raman active है अगर वह xyz जैसे तीन coordinates के गुणनफलों की तरह transform हो), इसलिए यह ऐसे 'silent' modes प्रकट कर सकता है जो किसी सामान्य spectrum में नहीं दिखते।"
+},
+{
+"en": "The most widely used non-linear Raman method is coherent anti-Stokes Raman scattering (CARS). Two laser beams, a pump at ω₁ and a tunable Stokes beam at ω₂, are focused together into the sample. When ω₁ − ω₂ equals a Raman-active vibration ωᵥ, the molecules are driven coherently, and a third interaction with the pump produces a new, laser-like beam at the anti-Stokes frequency ω_as = 2ω₁ − ω₂. Because the signal comes out as a beam in a direction fixed by phase matching, at a frequency higher than any of the input beams, it can be separated cleanly from fluorescence, which always lies at lower frequency. CARS signals are millions of times stronger than spontaneous Raman scattering, and CARS is used to measure temperatures and concentrations in flames and engines (from the rotational and vibrational populations of N₂), and, as CARS microscopy, to image lipids in living cells without staining by tuning to the C–H stretch near 2850 cm⁻¹.",
+"hi": "सबसे अधिक उपयोग होने वाली non-linear Raman विधि coherent anti-Stokes Raman scattering (CARS) है। दो laser beams, ω₁ पर pump और ω₂ पर tunable Stokes beam, sample में साथ केंद्रित की जाती हैं। जब ω₁ − ω₂, किसी Raman-active vibration ωᵥ के बराबर हो, molecules coherently चलाए जाते हैं, और pump से तीसरी interaction, anti-Stokes frequency ω_as = 2ω₁ − ω₂ पर नई, laser-जैसी beam बनाती है। क्योंकि signal, phase matching से तय दिशा में beam के रूप में, किसी भी input beam से ऊँची frequency पर निकलता है, इसे fluorescence से साफ अलग किया जा सकता है, जो हमेशा कम frequency पर होता है। CARS signals, spontaneous Raman scattering से लाखों गुना तीव्र हैं, और CARS, flames और engines में तापमान और concentrations मापने (N₂ की rotational और vibrational populations से), और CARS microscopy के रूप में, 2850 cm⁻¹ के पास C–H stretch पर tune करके, जीवित cells में बिना staining के lipids का चित्र बनाने में उपयोग होता है।"
+}
+],
+"fig": "l06_raman_lasers",
+"key": {
+"en": "Stimulated Raman: intense ω₁ → amplified Stokes ω₁ − nωᵥ, strongest mode only (benzene 992 cm⁻¹), Raman shifters. Hyper Raman: 2ω₁ − ωᵥ, own selection rules, silent modes. CARS: ω₁ − ω₂ = ωᵥ → coherent beam at ω_as = 2ω₁ − ω₂; phase matched, above all inputs, fluorescence-free, very strong; flames, combustion thermometry, label-free microscopy.",
+"hi": "Stimulated Raman: तीव्र ω₁ → amplified Stokes ω₁ − nωᵥ, सिर्फ सबसे तीव्र mode (benzene 992 cm⁻¹), Raman shifters। Hyper Raman: 2ω₁ − ωᵥ, अपने selection rules, silent modes। CARS: ω₁ − ω₂ = ωᵥ → ω_as = 2ω₁ − ω₂ पर coherent beam; phase matched, सभी inputs से ऊपर, fluorescence-मुक्त, बहुत तीव्र; flames, combustion thermometry, label-free microscopy।"
+},
+"figs": [
+"l06_raman_lasers"
+]
+}
+]
+},
+"SPC-18-07": {
+"examples": [
+{
+"q": {
+"en": "Two-photon parity rule.",
+"hi": "Two-photon parity rule।"
+},
+"steps": [
+{
+"en": "Each photon flips parity.",
+"hi": "हर photon parity पलटता।"
+},
+{
+"en": "Two photons: g → g, u → u.",
+"hi": "दो photons: g → g, u → u।"
+},
+{
+"en": "Complements one-photon g ↔ u.",
+"hi": "One-photon g ↔ u का पूरक।"
+}
+],
+"a": {
+"en": "g → g.",
+"hi": "g → g।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Atomic two-photon: s → s or s → d.",
+"hi": "Atomic two-photon: s → s या s → d।"
+},
+"steps": [
+{
+"en": "Δl = 0, ±2.",
+"hi": "Δl = 0, ±2।"
+},
+{
+"en": "1s → 2s in H (243 nm × 2).",
+"hi": "H में 1s → 2s (243 nm × 2)।"
+},
+{
+"en": "One-photon forbidden.",
+"hi": "One-photon forbidden।"
+}
+],
+"a": {
+"en": "Δl = 0, ±2.",
+"hi": "Δl = 0, ±2।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two 532 nm photons: total energy?",
+"hi": "दो 532 nm photons: कुल energy?"
+},
+"steps": [
+{
+"en": "18 797 × 2.",
+"hi": "18 797 × 2।"
+},
+{
+"en": "37 594 cm⁻¹.",
+"hi": "37 594 cm⁻¹।"
+},
+{
+"en": "Like one 266 nm photon.",
+"hi": "एक 266 nm photon जैसा।"
+}
+],
+"a": {
+"en": "37 594 cm⁻¹",
+"hi": "37 594 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "(2+1) REMPI.",
+"hi": "(2+1) REMPI।"
+},
+"steps": [
+{
+"en": "Two photons reach a resonant state.",
+"hi": "दो photons resonant state तक।"
+},
+{
+"en": "A third photon ionizes.",
+"hi": "तीसरा photon ionize करता।"
+},
+{
+"en": "Ion signal jumps at resonance.",
+"hi": "Resonance पर ion signal उछलता।"
+}
+],
+"a": {
+"en": "2 + 1 photons.",
+"hi": "2 + 1 photons।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is REMPI so sensitive?",
+"hi": "REMPI इतना sensitive क्यों?"
+},
+"steps": [
+{
+"en": "Ions are detected almost one by one.",
+"hi": "Ions लगभग एक-एक detect।"
+},
+{
+"en": "No background light.",
+"hi": "Background light नहीं।"
+},
+{
+"en": "Mass-selected with TOF.",
+"hi": "TOF से mass-selected।"
+}
+],
+"a": {
+"en": "Ion counting.",
+"hi": "Ion counting।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Infrared multiphoton dissociation (IRMPD).",
+"hi": "Infrared multiphoton dissociation (IRMPD)।"
+},
+"steps": [
+{
+"en": "Many IR photons absorbed (CO₂ laser).",
+"hi": "कई IR photons absorb (CO₂ laser)।"
+},
+{
+"en": "Energy climbs vibrational ladder.",
+"hi": "Energy vibrational सीढ़ी चढ़ती।"
+},
+{
+"en": "Bond breaks; isotope-selective.",
+"hi": "Bond टूटता; isotope-selective।"
+}
+],
+"a": {
+"en": "Climbing the ladder.",
+"hi": "सीढ़ी चढ़ना।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a centrosymmetric molecule, which transition is two-photon allowed by parity?",
+"hi": "Centrosymmetric molecule में parity से कौन-सा transition two-photon अनुमत है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "g ↔ g.",
+"hi": "g ↔ g।"
+}
+],
+"why_not": {
+"en": "A, B: one-photon rule; C: no.",
+"hi": "A, B: one-photon नियम; C: नहीं।"
+},
+"options": [
+{
+"en": "g ↔ u",
+"hi": "g ↔ u"
+},
+{
+"en": "u ↔ g",
+"hi": "u ↔ g"
+},
+{
+"en": "none",
+"hi": "none"
+},
+{
+"en": "g ↔ g",
+"hi": "g ↔ g"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Absorbing one photon from each of two counter-propagating beams gives Doppler-free spectra.\nReason (R): The Doppler shifts of the two photons are equal and opposite.",
+"hi": "Assertion (A): दो विपरीत-दिशा beams में से हर एक से एक photon absorb करना Doppler-free spectra देता है।\nReason (R): दोनों photons के Doppler shifts बराबर और विपरीत हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "REMPI combined with time-of-flight detection is especially useful because it is:",
+"hi": "Time-of-flight detection के साथ REMPI विशेष रूप से उपयोगी है क्योंकि यह है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mass-selective and very sensitive.",
+"hi": "Mass-चयनात्मक और बहुत sensitive।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "a one-photon method",
+"hi": "a one-photon method"
+},
+{
+"en": "insensitive to clusters",
+"hi": "insensitive to clusters"
+},
+{
+"en": "mass-selective and very sensitive",
+"hi": "mass-selective and very sensitive"
+},
+{
+"en": "limited to atoms",
+"hi": "limited to atoms"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Two photons of 500 nm are absorbed together. What is the total excitation energy in cm⁻¹?",
+"hi": "500 nm के दो photons एक साथ absorb होते हैं। कुल excitation energy cm⁻¹ में क्या है?"
+},
+"answer": "40000",
+"steps": [
+{
+"en": "2 × 20 000 = 40 000 cm⁻¹.",
+"hi": "2 × 20 000 = 40 000 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 1s → 2s transition of hydrogen is observed by:",
+"hi": "Hydrogen का 1s → 2s transition किससे देखा जाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two-photon absorption (Δl = 0).",
+"hi": "Two-photon absorption (Δl = 0)।"
+}
+],
+"why_not": {
+"en": "A: Δl = 0 forbidden. B, D: no.",
+"hi": "A: Δl = 0 forbidden। B, D: नहीं।"
+},
+"options": [
+{
+"en": "one-photon absorption",
+"hi": "one-photon absorption"
+},
+{
+"en": "microwave",
+"hi": "microwave"
+},
+{
+"en": "two-photon absorption",
+"hi": "two-photon absorption"
+},
+{
+"en": "Raman only",
+"hi": "Raman only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In (2+1) REMPI the number of photons absorbed is:",
+"hi": "(2+1) REMPI में absorb photons की संख्या:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Three.",
+"hi": "तीन।"
+}
+],
+"why_not": {
+"en": "A, B, C: miscounted.",
+"hi": "A, B, C: गलत गिनती।"
+},
+"options": [
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "four",
+"hi": "four"
+},
+{
+"en": "three",
+"hi": "three"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two photons of 532 nm together deliver:",
+"hi": "532 nm के दो photons मिलकर देते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "37 594 cm⁻¹.",
+"hi": "37 594 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B: one photon. C, D: no.",
+"hi": "B: एक photon। C, D: नहीं।"
+},
+"options": [
+{
+"en": "37 594 cm⁻¹",
+"hi": "37 594 cm⁻¹"
+},
+{
+"en": "18 797 cm⁻¹",
+"hi": "18 797 cm⁻¹"
+},
+{
+"en": "9398 cm⁻¹",
+"hi": "9398 cm⁻¹"
+},
+{
+"en": "56 391 cm⁻¹",
+"hi": "56 391 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Infrared multiphoton dissociation uses intense pulses from a:",
+"hi": "Infrared multiphoton dissociation किसके तेज़ pulses इस्तेमाल करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CO₂ laser.",
+"hi": "CO₂ laser।"
+}
+],
+"why_not": {
+"en": "A, C, D: visible/UV.",
+"hi": "A, C, D: visible/UV।"
+},
+"options": [
+{
+"en": "He–Ne laser",
+"hi": "He–Ne laser"
+},
+{
+"en": "CO₂ laser",
+"hi": "CO₂ laser"
+},
+{
+"en": "N₂ laser",
+"hi": "N₂ laser"
+},
+{
+"en": "Ar⁺ laser",
+"hi": "Ar⁺ laser"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With intense lasers a molecule can absorb two or more photons simultaneously through a virtual intermediate state, provided their energies add up to a real transition. Two-photon absorption has selection rules different from one-photon absorption: because each photon carries the dipole operator, the product of two dipole operators is g, so g ↔ g and u ↔ u transitions are allowed in centrosymmetric molecules, while g ↔ u are forbidden, the reverse of the Laporte rule. Two-photon spectra therefore reach states invisible in ordinary absorption, as in the rich two-photon fluorescence excitation spectrum of 1,4-difluorobenzene described by Hollas. In addition, using two counter-propagating photons from the same laser cancels the Doppler shift, giving Doppler-free two-photon spectroscopy, which has measured the 1s → 2s transition of hydrogen to about one part in 10¹⁵.",
+"hi": "तीव्र lasers के साथ molecule, आभासी मध्यवर्ती state के माध्यम से एक साथ दो या अधिक photons absorb कर सकता है, बशर्ते उनकी energies जुड़कर वास्तविक transition बनें। Two-photon absorption के selection rules, one-photon absorption से अलग हैं: क्योंकि हर photon dipole operator रखता है, दो dipole operators का गुणनफल g है, इसलिए centrosymmetric molecules में g ↔ g और u ↔ u transitions अनुमत हैं, जबकि g ↔ u forbidden, Laporte नियम का उल्टा। इसलिए two-photon spectra ऐसी states तक पहुँचते हैं जो सामान्य absorption में अदृश्य हैं, जैसे Hollas द्वारा वर्णित 1,4-difluorobenzene का समृद्ध two-photon fluorescence excitation spectrum। इसके अलावा, एक ही laser के दो विपरीत-दिशा photons का उपयोग Doppler shift रद्द करता है, Doppler-free two-photon spectroscopy देते हुए, जिसने hydrogen का 1s → 2s transition लगभग 10¹⁵ में एक भाग तक मापा है।"
+},
+{
+"en": "If further photons are absorbed after a resonant intermediate state, the molecule can be ionized: resonance-enhanced multiphoton ionization (REMPI). In a (2 + 1) scheme two photons reach a real excited state and a third ionizes it; the ions or electrons are collected with near-perfect efficiency, so REMPI is extremely sensitive and, combined with a time-of-flight mass spectrometer, gives the spectrum of one mass-selected species in a mixture. In the infrared, molecules such as SF₆ can absorb tens of CO₂-laser photons near 10.6 µm in a single nanosecond pulse and climb the vibrational ladder until they dissociate (infrared multiphoton dissociation). The first few steps must be resonant, which makes the process isotope selective: ³²SF₆ and ³⁴SF₆ absorb at slightly different wavenumbers, so tuning the laser to one isotopologue dissociates it preferentially, the basis of laser isotope separation, studied for enriching uranium (as UF₆) and for producing stable isotopes for medicine and research.",
+"hi": "अगर अनुनादी मध्यवर्ती state के बाद और photons absorb हों, तो molecule ionize हो सकता है: resonance-enhanced multiphoton ionization (REMPI)। (2 + 1) योजना में दो photons वास्तविक excited state तक पहुँचते हैं और तीसरा उसे ionize करता है; ions या electrons लगभग पूर्ण दक्षता से इकट्ठे होते हैं, इसलिए REMPI अत्यंत sensitive है और, time-of-flight mass spectrometer के साथ, मिश्रण में एक mass-चयनित species का spectrum देती है। Infrared में SF₆ जैसे molecules, एक nanosecond pulse में 10.6 µm के पास दसियों CO₂-laser photons absorb कर सकते हैं और vibrational सीढ़ी चढ़कर dissociate हो जाते हैं (infrared multiphoton dissociation)। पहले कुछ कदम अनुनादी होने चाहिए, जो प्रक्रिया को isotope चयनात्मक बनाता है: ³²SF₆ और ³⁴SF₆ थोड़े अलग wavenumbers पर absorb करते हैं, इसलिए laser को एक isotopologue पर tune करने से वह अधिमानतः dissociate होता है, laser isotope separation का आधार, जिसका अध्ययन uranium (UF₆ के रूप में) समृद्ध करने और चिकित्सा तथा अनुसंधान के लिए स्थिर isotopes बनाने के लिए किया गया।"
+}
+],
+"fig": "l07_multiphoton",
+"key": {
+"en": "Two-photon: virtual intermediate; centrosymmetric g ↔ g, u ↔ u allowed, g ↔ u forbidden; reaches dark states; counter-propagating beams → Doppler-free (H 1s → 2s). REMPI (2 + 1): resonant state then ionization; ions/electrons detected; mass-selective with TOF. IR multiphoton dissociation (SF₆, CO₂ laser 10.6 µm): isotope-selective, laser isotope separation.",
+"hi": "Two-photon: आभासी मध्यवर्ती; centrosymmetric g ↔ g, u ↔ u अनुमत, g ↔ u forbidden; dark states तक पहुँच; विपरीत-दिशा beams → Doppler-free (H 1s → 2s)। REMPI (2 + 1): अनुनादी state फिर ionization; ions/electrons detect; TOF के साथ mass-चयनात्मक। IR multiphoton dissociation (SF₆, CO₂ laser 10.6 µm): isotope-चयनात्मक, laser isotope separation।"
+},
+"figs": [
+"l07_multiphoton"
+]
+}
+]
+},
+"SPC-18-08": {
+"examples": [
+{
+"q": {
+"en": "Ring-down time, L = 1.0 m, R = 0.9998.",
+"hi": "Ring-down time, L = 1.0 m, R = 0.9998।"
+},
+"steps": [
+{
+"en": "τ = L/[c(1 − R)].",
+"hi": "τ = L/[c(1 − R)]।"
+},
+{
+"en": "1.0/(3 × 10⁸ × 2 × 10⁻⁴).",
+"hi": "1.0/(3 × 10⁸ × 2 × 10⁻⁴)।"
+},
+{
+"en": "≈ 16.7 µs.",
+"hi": "≈ 16.7 µs।"
+}
+],
+"a": {
+"en": "16.7 µs",
+"hi": "16.7 µs"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Absorber shortens τ from 20 to 18 µs. α?",
+"hi": "Absorber τ को 20 से 18 µs घटाता। α?"
+},
+"steps": [
+{
+"en": "α = (1/c)(1/τ − 1/τ₀).",
+"hi": "α = (1/c)(1/τ − 1/τ₀)।"
+},
+{
+"en": "(1/18 − 1/20) µs⁻¹ = 5.56 × 10³ s⁻¹.",
+"hi": "(1/18 − 1/20) µs⁻¹ = 5.56 × 10³ s⁻¹।"
+},
+{
+"en": "÷ 3 × 10⁸ → 1.85 × 10⁻⁵ m⁻¹.",
+"hi": "÷ 3 × 10⁸ → 1.85 × 10⁻⁵ m⁻¹।"
+}
+],
+"a": {
+"en": "≈ 1.9 × 10⁻⁵ m⁻¹",
+"hi": "≈ 1.9 × 10⁻⁵ m⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is CRDS so sensitive?",
+"hi": "CRDS इतना sensitive क्यों?"
+},
+"steps": [
+{
+"en": "Light passes the sample thousands of times.",
+"hi": "Light sample से हज़ारों बार गुज़रती।"
+},
+{
+"en": "Effective path: kilometres.",
+"hi": "प्रभावी path: kilometres।"
+},
+{
+"en": "Measures a time, not an intensity.",
+"hi": "समय मापता, तीव्रता नहीं।"
+}
+],
+"a": {
+"en": "Long path.",
+"hi": "लंबा path।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "LIDAR echo after 20 µs: distance?",
+"hi": "20 µs बाद LIDAR echo: दूरी?"
+},
+"steps": [
+{
+"en": "d = ct/2.",
+"hi": "d = ct/2।"
+},
+{
+"en": "3 × 10⁸ × 20 × 10⁻⁶ / 2.",
+"hi": "3 × 10⁸ × 20 × 10⁻⁶ / 2।"
+},
+{
+"en": "3 km.",
+"hi": "3 km।"
+}
+],
+"a": {
+"en": "3 km",
+"hi": "3 km"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How DIAL measures ozone.",
+"hi": "DIAL ozone कैसे मापता।"
+},
+"steps": [
+{
+"en": "Two wavelengths: on and off an O₃ band.",
+"hi": "दो wavelengths: O₃ band पर और बाहर।"
+},
+{
+"en": "Ratio of echoes removes scattering effects.",
+"hi": "Echoes का अनुपात scattering प्रभाव हटाता।"
+},
+{
+"en": "Gives O₃ vs range.",
+"hi": "दूरी के साथ O₃ देता।"
+}
+],
+"a": {
+"en": "On/off ratio.",
+"hi": "On/off अनुपात।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What sets LIDAR range resolution?",
+"hi": "LIDAR range resolution क्या तय करता?"
+},
+"steps": [
+{
+"en": "Pulse length.",
+"hi": "Pulse लंबाई।"
+},
+{
+"en": "Δd = cΔt/2.",
+"hi": "Δd = cΔt/2।"
+},
+{
+"en": "10 ns → 1.5 m.",
+"hi": "10 ns → 1.5 m।"
+}
+],
+"a": {
+"en": "Short pulses.",
+"hi": "छोटे pulses।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Ring-down time (µs, one decimal) for L = 0.60 m, R = 0.9999 (c = 3.0 × 10⁸ m s⁻¹).",
+"hi": "L = 0.60 m, R = 0.9999 के लिए ring-down समय (µs, एक दशमलव) (c = 3.0 × 10⁸ m s⁻¹)।"
+},
+"answer": "20.0",
+"steps": [
+{
+"en": "0.60/(3 × 10⁸ × 10⁻⁴) = 20.0 µs.",
+"hi": "0.60/(3 × 10⁸ × 10⁻⁴) = 20.0 µs।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CRDS is insensitive to laser intensity fluctuations because it measures:",
+"hi": "CRDS, laser तीव्रता उतार-चढ़ाव से असंवेदनशील है क्योंकि यह मापती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A decay rate, not an intensity ratio.",
+"hi": "क्षय दर, तीव्रता अनुपात नहीं।"
+}
+],
+"why_not": {
+"en": "A: affected; C, D: no.",
+"hi": "A: प्रभावित; C, D: नहीं।"
+},
+"options": [
+{
+"en": "an absolute intensity",
+"hi": "an absolute intensity"
+},
+{
+"en": "a decay rate",
+"hi": "a decay rate"
+},
+{
+"en": "fluorescence",
+"hi": "fluorescence"
+},
+{
+"en": "a Raman shift",
+"hi": "a Raman shift"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A LIDAR echo returns after 40 µs. Distance in km (c = 3.0 × 10⁸ m s⁻¹)?",
+"hi": "LIDAR echo 40 µs बाद लौटती है। km में दूरी (c = 3.0 × 10⁸ m s⁻¹)?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "ct/2 = 6.0 km.",
+"hi": "ct/2 = 6.0 km।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): DIAL needs only a single laser wavelength.\nReason (R): Comparing on- and off-resonance returns cancels scattering effects common to both and isolates absorption by the target gas.",
+"hi": "Assertion (A): DIAL को सिर्फ एक laser wavelength चाहिए।\nReason (R): On- और off-resonance returns की तुलना, दोनों में साझा scattering प्रभाव रद्द करती है और लक्ष्य gas का absorption अलग करती है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false (two wavelengths are used); R true.",
+"hi": "A गलत (दो wavelengths उपयोग होती हैं); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In DIAL, the 'off' wavelength is chosen so that it:",
+"hi": "DIAL में 'off' wavelength ऐसी चुनी जाती है कि यह:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Is scattered like the 'on' line but not absorbed by the target gas.",
+"hi": "'on' line की तरह बिखरे पर target gas इसे absorb न करे।"
+}
+],
+"why_not": {
+"en": "A: the 'on' line. B, C: no.",
+"hi": "A: 'on' line। B, C: नहीं।"
+},
+"options": [
+{
+"en": "is absorbed strongly",
+"hi": "is absorbed strongly"
+},
+{
+"en": "ionizes the gas",
+"hi": "ionizes the gas"
+},
+{
+"en": "is in the X-ray region",
+"hi": "is in the X-ray region"
+},
+{
+"en": "is not absorbed by the target gas",
+"hi": "is not absorbed by the target gas"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For L = 1.0 m and R = 0.9998, the empty-cavity ring-down time is about:",
+"hi": "L = 1.0 m और R = 0.9998 के लिए ख़ाली cavity का ring-down time लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1/(3 × 10⁸ × 2 × 10⁻⁴) ≈ 16.7 µs.",
+"hi": "1/(3 × 10⁸ × 2 × 10⁻⁴) ≈ 16.7 µs।"
+}
+],
+"why_not": {
+"en": "B, D: decimal. C: ×2.",
+"hi": "B, D: दशमलव। C: ×2।"
+},
+"options": [
+{
+"en": "16.7 µs",
+"hi": "16.7 µs"
+},
+{
+"en": "1.67 µs",
+"hi": "1.67 µs"
+},
+{
+"en": "33 µs",
+"hi": "33 µs"
+},
+{
+"en": "167 µs",
+"hi": "167 µs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "LIDAR range resolution with 10 ns pulses is about:",
+"hi": "10 ns pulses के साथ LIDAR range resolution लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "cΔt/2 = 1.5 m.",
+"hi": "cΔt/2 = 1.5 m।"
+}
+],
+"why_not": {
+"en": "A: no ÷2. C, D: decimal.",
+"hi": "A: ÷2 नहीं। C, D: दशमलव।"
+},
+"options": [
+{
+"en": "3 m",
+"hi": "3 m"
+},
+{
+"en": "1.5 m",
+"hi": "1.5 m"
+},
+{
+"en": "15 m",
+"hi": "15 m"
+},
+{
+"en": "0.15 m",
+"hi": "0.15 m"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CRDS reaches very high sensitivity mainly because:",
+"hi": "CRDS बहुत ऊँची sensitivity मुख्यतः क्यों पाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Light makes thousands of passes (very long path).",
+"hi": "Light हज़ारों बार गुज़रती (बहुत लंबा path)।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "it uses X-rays",
+"hi": "it uses X-rays"
+},
+{
+"en": "samples are cooled",
+"hi": "samples are cooled"
+},
+{
+"en": "the effective path is very long",
+"hi": "the effective path is very long"
+},
+{
+"en": "it needs no mirrors",
+"hi": "it needs no mirrors"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Cavity ring-down spectroscopy (CRDS) measures very weak absorption by timing rather than by comparing intensities. A short laser pulse is injected into an optical cavity formed by two mirrors of extremely high reflectivity (R ≈ 99.99%). The pulse bounces back and forth thousands of times, and on each reflection a tiny fraction leaks out to a detector, giving an exponentially decaying signal. For an empty cavity the 1/e ring-down time is τ₀ = L/[c(1 − R)]; for L = 1 m and R = 0.9999 this is about 33 µs, corresponding to an effective path of about 10 km. A sample in the cavity adds a loss per pass αℓ and shortens the decay: αℓ = (L/c)(1/τ − 1/τ₀). Because only the decay rate is measured, fluctuations in the laser intensity do not matter, and absorptions of 10⁻⁶ per pass or less are detected. Hollas illustrates this with the very weak, spin-forbidden b¹Σg⁺ ← X³Σg⁻ band of O₂ in the red.",
+"hi": "Cavity ring-down spectroscopy (CRDS), तीव्रताओं की तुलना के बजाय समय मापकर बहुत कमज़ोर absorption मापती है। एक छोटा laser pulse, अत्यंत ऊँची परावर्तकता (R ≈ 99.99%) वाले दो mirrors से बनी optical cavity में डाला जाता है। Pulse हज़ारों बार आगे-पीछे उछलता है, और हर परावर्तन पर एक छोटा अंश detector तक रिसता है, exponentially घटता signal देते हुए। खाली cavity के लिए 1/e ring-down समय τ₀ = L/[c(1 − R)] है; L = 1 m और R = 0.9999 के लिए यह लगभग 33 µs है, लगभग 10 km के प्रभावी path के संगत। Cavity में sample, प्रति pass loss αℓ जोड़ता है और क्षय छोटा करता है: αℓ = (L/c)(1/τ − 1/τ₀)। क्योंकि सिर्फ क्षय दर मापी जाती है, laser तीव्रता में उतार-चढ़ाव मायने नहीं रखते, और प्रति pass 10⁻⁶ या कम absorptions detect होते हैं। Hollas इसे लाल क्षेत्र में O₂ के बहुत कमज़ोर, spin-forbidden b¹Σg⁺ ← X³Σg⁻ band से दिखाते हैं।"
+},
+{
+"en": "LIDAR (light detection and ranging) turns the atmosphere itself into the sample cell. A pulsed laser fires into the sky and a telescope collects light scattered back by molecules, aerosols and clouds; the time delay t gives the distance ct/2, so the signal is recorded as a function of range. In differential absorption LIDAR (DIAL) two wavelengths are used, one absorbed by the target gas and one nearby that is not, and the ratio of their return signals as a function of range gives the concentration profile. Ozone in the stratosphere is mapped with the 308 nm XeCl excimer line, close to the peak of the Huggins absorption band, and a reference wavelength produced by Raman shifting in hydrogen (topic 03); water vapour, SO₂ and NO₂ are mapped in the same way. Fluorescence LIDAR detects sodium atoms in the upper atmosphere and oil films on the sea, and Raman LIDAR measures N₂, H₂O and temperature from the Raman-shifted return light.",
+"hi": "LIDAR (light detection and ranging), वायुमंडल को ही sample cell बना देता है। एक pulsed laser आकाश में fire करता है और telescope, molecules, aerosols और बादलों से वापस scatter हुआ प्रकाश इकट्ठा करता है; समय विलंब t, दूरी ct/2 देता है, इसलिए signal, range के फलन के रूप में दर्ज होता है। Differential absorption LIDAR (DIAL) में दो wavelengths उपयोग होती हैं, एक लक्ष्य gas द्वारा absorb और पास की एक जो नहीं, और range के फलन के रूप में उनके लौटते signals का अनुपात concentration profile देता है। Stratosphere में ozone का नक्शा 308 nm XeCl excimer line से बनता है, Huggins absorption band के शिखर के पास, और hydrogen में Raman shifting से बनी संदर्भ wavelength (topic 03) से; जल-वाष्प, SO₂ और NO₂ का नक्शा इसी तरह बनता है। Fluorescence LIDAR, ऊपरी वायुमंडल में sodium atoms और समुद्र पर तेल की परतें detect करता है, और Raman LIDAR, Raman-shifted लौटते प्रकाश से N₂, H₂O और तापमान मापता है।"
+}
+],
+"fig": "l08_crds_lidar",
+"key": {
+"en": "CRDS: τ₀ = L/[c(1 − R)] (1 m, R = 0.9999 → 33 µs, ≈ 10 km path); αℓ = (L/c)(1/τ − 1/τ₀); immune to intensity noise; ≈ 10⁻⁶ per pass; O₂ b ← X. LIDAR: range = ct/2; DIAL on/off wavelengths → concentration profiles (O₃ at 308 nm with Raman-shifted reference; H₂O, SO₂); fluorescence and Raman LIDAR.",
+"hi": "CRDS: τ₀ = L/[c(1 − R)] (1 m, R = 0.9999 → 33 µs, ≈ 10 km path); αℓ = (L/c)(1/τ − 1/τ₀); तीव्रता noise से अप्रभावित; ≈ 10⁻⁶ प्रति pass; O₂ b ← X। LIDAR: range = ct/2; DIAL on/off wavelengths → concentration profiles (308 nm पर O₃, Raman-shifted संदर्भ के साथ; H₂O, SO₂); fluorescence और Raman LIDAR।"
+},
+"figs": [
+"l08_crds_lidar"
+]
+}
+]
+},
+"SPC-18-09": {
+"examples": [
+{
+"q": {
+"en": "Delay for 15 µm extra path.",
+"hi": "15 µm अतिरिक्त path के लिए delay।"
+},
+"steps": [
+{
+"en": "1 µm ≈ 3.336 fs.",
+"hi": "1 µm ≈ 3.336 fs।"
+},
+{
+"en": "15 × 3.336.",
+"hi": "15 × 3.336।"
+},
+{
+"en": "≈ 50 fs.",
+"hi": "≈ 50 fs।"
+}
+],
+"a": {
+"en": "≈ 50 fs",
+"hi": "≈ 50 fs"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Wave packet period 330 fs: vibrational wavenumber?",
+"hi": "Wave packet period 330 fs: vibrational wavenumber?"
+},
+"steps": [
+{
+"en": "ν = 1/T = 3.03 × 10¹² Hz.",
+"hi": "ν = 1/T = 3.03 × 10¹² Hz।"
+},
+{
+"en": "÷ c (3 × 10¹⁰ cm/s).",
+"hi": "÷ c (3 × 10¹⁰ cm/s)।"
+},
+{
+"en": "≈ 101 cm⁻¹.",
+"hi": "≈ 101 cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 100 cm⁻¹",
+"hi": "≈ 100 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a short pulse make a wave packet?",
+"hi": "छोटा pulse wave packet क्यों बनाता?"
+},
+"steps": [
+{
+"en": "Short pulse = broad spectrum.",
+"hi": "छोटा pulse = चौड़ा spectrum।"
+},
+{
+"en": "Excites several v levels coherently.",
+"hi": "कई v levels coherently excite।"
+},
+{
+"en": "Superposition moves like a classical particle.",
+"hi": "Superposition classical कण जैसा चलता।"
+}
+],
+"a": {
+"en": "Coherent superposition.",
+"hi": "Coherent superposition।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NaI: what does the pump do?",
+"hi": "NaI: pump क्या करता?"
+},
+"steps": [
+{
+"en": "Excites to the covalent curve.",
+"hi": "Covalent curve पर excite।"
+},
+{
+"en": "Wave packet moves outward.",
+"hi": "Wave packet बाहर चलता।"
+},
+{
+"en": "Meets ionic curve at ~6.9 Å.",
+"hi": "~6.9 Å पर ionic curve से मिलता।"
+}
+],
+"a": {
+"en": "Covalent → crossing.",
+"hi": "Covalent → crossing।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do Na atoms appear in steps?",
+"hi": "Na atoms क़दमों में क्यों आते?"
+},
+"steps": [
+{
+"en": "At each pass of the crossing a fraction leaks out.",
+"hi": "Crossing से हर गुज़र पर कुछ हिस्सा निकलता।"
+},
+{
+"en": "Rest bounces back (ionic well).",
+"hi": "बाकी वापस उछलता (ionic well)।"
+},
+{
+"en": "Period ~1 ps.",
+"hi": "Period ~1 ps।"
+}
+],
+"a": {
+"en": "Step-wise leakage.",
+"hi": "क़दमवार रिसाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Zewail's femtochemistry.",
+"hi": "Zewail की femtochemistry।"
+},
+"steps": [
+{
+"en": "Pump–probe on fs scale.",
+"hi": "fs scale पर pump–probe।"
+},
+{
+"en": "Watches bonds break in real time.",
+"hi": "Bonds टूटते real time में देखता।"
+},
+{
+"en": "Nobel Prize 1999.",
+"hi": "Nobel Prize 1999।"
+}
+],
+"a": {
+"en": "Real-time chemistry.",
+"hi": "Real-time chemistry।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "An extra optical path of 30 µm delays the probe by how many fs (1 µm = 3.3 fs)?",
+"hi": "30 µm अतिरिक्त optical path, probe को कितने fs विलंबित करता है (1 µm = 3.3 fs)?"
+},
+"answer": "100",
+"steps": [
+{
+"en": "30 × 3.3 = 100 fs (99).",
+"hi": "30 × 3.3 = 100 fs (99)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the NaI pump–probe experiment, free Na atoms appear:",
+"hi": "NaI pump–probe experiment में मुक्त Na atoms दिखते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "In steps, once per vibrational period.",
+"hi": "चरणों में, हर vibrational आवर्तकाल पर एक बार।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "all at once",
+"hi": "all at once"
+},
+{
+"en": "in steps, once per vibrational period",
+"hi": "in steps, once per vibrational period"
+},
+{
+"en": "only after 1 ms",
+"hi": "only after 1 ms"
+},
+{
+"en": "never",
+"hi": "never"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A femtosecond pump pulse can create a vibrational wave packet.\nReason (R): A short pulse has a broad spectrum and excites several vibrational levels coherently.",
+"hi": "Assertion (A): Femtosecond pump pulse, vibrational wave packet बना सकता है।\nReason (R): छोटे pulse का spectrum चौड़ा होता है और यह कई vibrational levels coherently उत्तेजित करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using 14.4/r = 2.08 eV, at what distance (Å, one decimal) do the NaI diabatic curves cross?",
+"hi": "14.4/r = 2.08 eV लेकर NaI के diabatic curves किस दूरी (Å, एक दशमलव) पर काटते हैं?"
+},
+"answer": "6.9",
+"steps": [
+{
+"en": "r = 14.4/2.08 = 6.9 Å.",
+"hi": "r = 14.4/2.08 = 6.9 Å।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a pump–probe experiment, the delay between pulses is set by:",
+"hi": "Pump–probe प्रयोग में pulses के बीच delay किससे तय होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A movable mirror changing the optical path.",
+"hi": "Optical path बदलने वाला movable mirror।"
+}
+],
+"why_not": {
+"en": "B: far too slow. C, D: no.",
+"hi": "B: बहुत धीमा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a movable mirror (path length)",
+"hi": "a movable mirror (path length)"
+},
+{
+"en": "fast electronics",
+"hi": "fast electronics"
+},
+{
+"en": "the pump wavelength",
+"hi": "the pump wavelength"
+},
+{
+"en": "the sample temperature",
+"hi": "the sample temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A wave packet oscillates with a 330 fs period. The vibrational wavenumber is about:",
+"hi": "Wave packet 330 fs period से दोलन करता है। Vibrational wavenumber लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1/(330 fs × c) ≈ 100 cm⁻¹.",
+"hi": "1/(330 fs × c) ≈ 100 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A, C, D: off by factors.",
+"hi": "A, C, D: गुणकों से ग़लत।"
+},
+"options": [
+{
+"en": "1000 cm⁻¹",
+"hi": "1000 cm⁻¹"
+},
+{
+"en": "100 cm⁻¹",
+"hi": "100 cm⁻¹"
+},
+{
+"en": "10 cm⁻¹",
+"hi": "10 cm⁻¹"
+},
+{
+"en": "3000 cm⁻¹",
+"hi": "3000 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In NaI femtochemistry, the wave packet partly leaks to Na + I at:",
+"hi": "NaI femtochemistry में wave packet आंशिक रूप से Na + I पर किस जगह रिसता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The covalent–ionic crossing (~6.9 Å).",
+"hi": "Covalent–ionic crossing (~6.9 Å)।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "the equilibrium distance",
+"hi": "the equilibrium distance"
+},
+{
+"en": "the ionization limit",
+"hi": "the ionization limit"
+},
+{
+"en": "the curve crossing",
+"hi": "the curve crossing"
+},
+{
+"en": "zero distance",
+"hi": "zero distance"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A femtosecond pulse excites a wave packet because it:",
+"hi": "Femtosecond pulse wave packet क्यों बनाता है? क्योंकि यह:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Has a broad spectrum covering several levels.",
+"hi": "कई levels ढकने वाला चौड़ा spectrum रखता है।"
+}
+],
+"why_not": {
+"en": "A, B: not the reason. C: opposite.",
+"hi": "A, B: कारण नहीं। C: उल्टा।"
+},
+"options": [
+{
+"en": "is very intense",
+"hi": "is very intense"
+},
+{
+"en": "is polarised",
+"hi": "is polarised"
+},
+{
+"en": "is monochromatic",
+"hi": "is monochromatic"
+},
+{
+"en": "has a broad spectrum",
+"hi": "has a broad spectrum"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Mode-locked lasers produce pulses of 10–100 fs, shorter than a molecular vibration (a 1000 cm⁻¹ vibration has a period of 33 fs). This allows real-time observation of chemical reactions, femtochemistry, for which Zewail received the 1999 Nobel Prize. The basic experiment is pump–probe: a first pulse (pump) excites the molecule, creating a wave packet, a coherent superposition of vibrational levels that behaves like a localized particle moving on the excited-state potential; a second pulse (probe), delayed by a precisely controlled time (1 µm of extra optical path = 3.3 fs), detects where the wave packet is, by absorption, fluorescence or ionization. Scanning the delay produces a movie of the nuclear motion. Because a short pulse contains a wide range of frequencies (uncertainty principle: a 50 fs pulse has a width of about 300 cm⁻¹), the pump excites several vibrational levels at once, which is exactly what is needed to form a wave packet.",
+"hi": "Mode-locked lasers, 10–100 fs के pulses बनाते हैं, molecular vibration से छोटे (1000 cm⁻¹ vibration का आवर्तकाल 33 fs है)। यह रासायनिक reactions का वास्तविक-समय अवलोकन, femtochemistry, संभव बनाता है, जिसके लिए Zewail को 1999 का Nobel पुरस्कार मिला। मूल experiment pump–probe है: पहला pulse (pump) molecule उत्तेजित करता है, एक wave packet बनाते हुए, vibrational levels का coherent अध्यारोपण जो excited-state potential पर चलते localized कण की तरह व्यवहार करता है; दूसरा pulse (probe), सटीक नियंत्रित समय (1 µm अतिरिक्त optical path = 3.3 fs) से विलंबित, absorption, fluorescence या ionization से पता लगाता है कि wave packet कहाँ है। विलंब scan करने से nuclear गति की फ़िल्म बनती है। क्योंकि छोटे pulse में frequencies की चौड़ी सीमा होती है (uncertainty सिद्धांत: 50 fs pulse की चौड़ाई लगभग 300 cm⁻¹), pump एक साथ कई vibrational levels उत्तेजित करता है, जो ठीक wave packet बनाने के लिए चाहिए।"
+},
+{
+"en": "The classic example is sodium iodide. The ground state V₀ is ionic (Na⁺I⁻) near its equilibrium distance, but at large separation it correlates with neutral Na + I atoms, because the ionic asymptote lies about 2 eV higher (ionization energy of Na 5.14 eV minus electron affinity of I 3.06 eV). The first excited state V₁ is covalent at short range and ionic at long range. The two diabatic curves would cross near 6.9 Å, where 14.4/r eV equals 2.08 eV, but since both states have the same symmetry the crossing is avoided. A pump pulse near 310 nm lifts the molecule to V₁; the wave packet moves outward to the avoided crossing, where part of it (about 10%) passes onto the lower curve and separates as Na + I, while the rest is reflected and returns about 1.25 ps later. A probe tuned to free Na atoms therefore sees their number grow in steps, one per vibrational period, and a probe tuned to the bound complex sees it oscillate. The experiment shows directly a transition state (the activated complex at the crossing) and the dynamics of curve crossing that underlie many photochemical reactions.",
+"hi": "क्लासिक उदाहरण sodium iodide है। Ground state V₀ अपनी equilibrium दूरी के पास ionic (Na⁺I⁻) है, पर बड़े अलगाव पर neutral Na + I atoms से correlate होती है, क्योंकि ionic asymptote लगभग 2 eV ऊँचा है (Na की ionization energy 5.14 eV घटा I की electron affinity 3.06 eV)। पहली excited state V₁, कम दूरी पर covalent और अधिक दूरी पर ionic है। दोनों diabatic curves, 6.9 Å के पास काटते, जहाँ 14.4/r eV, 2.08 eV के बराबर है, पर क्योंकि दोनों states की symmetry समान है, crossing avoided है। 310 nm के पास pump pulse molecule को V₁ पर उठाता है; wave packet बाहर avoided crossing तक चलता है, जहाँ इसका भाग (लगभग 10%) निचले curve पर जाकर Na + I के रूप में अलग होता है, जबकि बाकी परावर्तित होकर लगभग 1.25 ps बाद लौटता है। इसलिए मुक्त Na atoms पर tune probe उनकी संख्या को हर vibrational आवर्तकाल पर एक, चरणों में बढ़ते देखता है, और बंधे complex पर tune probe उसे दोलन करते देखता है। Experiment सीधे transition state (crossing पर activated complex) और curve crossing की dynamics दिखाता है जो कई photochemical reactions के मूल में हैं।"
+}
+],
+"fig": "l09_femto_nai",
+"key": {
+"en": "Femtochemistry: pulses 10–100 fs < vibrational period; pump creates a wave packet (broad bandwidth: 50 fs ≈ 300 cm⁻¹), delayed probe (1 µm path = 3.3 fs) locates it. NaI: ionic V₀ at short r, covalent asymptote; avoided crossing ≈ 6.9 Å (14.4/r = 2.08 eV); ≈ 10% escape per pass; period ≈ 1.25 ps; free Na appears in steps.",
+"hi": "Femtochemistry: pulses 10–100 fs < vibrational आवर्तकाल; pump, wave packet बनाता है (चौड़ी bandwidth: 50 fs ≈ 300 cm⁻¹), विलंबित probe (1 µm path = 3.3 fs) उसका पता लगाता है। NaI: कम r पर ionic V₀, covalent asymptote; avoided crossing ≈ 6.9 Å (14.4/r = 2.08 eV); प्रति pass ≈ 10% निकलते; आवर्तकाल ≈ 1.25 ps; मुक्त Na चरणों में।"
+},
+"figs": [
+"l09_femto_nai"
+]
+}
+]
+},
+"SPC-18-10": {
+"examples": [
+{
+"q": {
+"en": "Temperatures in a supersonic jet.",
+"hi": "Supersonic jet में तापमान।"
+},
+"steps": [
+{
+"en": "Translation: ~1 K.",
+"hi": "Translation: ~1 K।"
+},
+{
+"en": "Rotation: a few K.",
+"hi": "Rotation: कुछ K।"
+},
+{
+"en": "Vibration: tens of K (cools least).",
+"hi": "Vibration: दसियों K (सबसे कम ठंडा)।"
+}
+],
+"a": {
+"en": "T_trans < T_rot < T_vib.",
+"hi": "T_trans < T_rot < T_vib।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the jet cool?",
+"hi": "Jet क्यों ठंडा होता?"
+},
+"steps": [
+{
+"en": "Gas expands through a small nozzle.",
+"hi": "Gas छोटे nozzle से फैलती।"
+},
+{
+"en": "Random motion converted to directed flow.",
+"hi": "Random गति, directed flow में बदलती।"
+},
+{
+"en": "Collisions transfer rotational energy away.",
+"hi": "Collisions rotational energy दूर ले जाते।"
+}
+],
+"a": {
+"en": "Adiabatic expansion.",
+"hi": "Adiabatic expansion।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do van der Waals complexes form in jets?",
+"hi": "Jets में van der Waals complexes क्यों बनते?"
+},
+"steps": [
+{
+"en": "Very low temperature.",
+"hi": "बहुत कम तापमान।"
+},
+{
+"en": "Weak bonds survive.",
+"hi": "कमज़ोर bonds बचते।"
+},
+{
+"en": "e.g. benzene–Ar.",
+"hi": "जैसे benzene–Ar।"
+}
+],
+"a": {
+"en": "Cold.",
+"hi": "ठंडा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "LIF excitation spectrum.",
+"hi": "LIF excitation spectrum।"
+},
+"steps": [
+{
+"en": "Scan the laser, collect all fluorescence.",
+"hi": "Laser scan, सारा fluorescence इकट्ठा।"
+},
+{
+"en": "Peaks = excited-state levels.",
+"hi": "Peaks = excited-state levels।"
+},
+{
+"en": "Like an absorption spectrum.",
+"hi": "Absorption spectrum जैसा।"
+}
+],
+"a": {
+"en": "Upper-state levels.",
+"hi": "ऊपरी-state levels।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hole burning: separating conformers.",
+"hi": "Hole burning: conformers अलग करना।"
+},
+"steps": [
+{
+"en": "Burn laser depletes one conformer.",
+"hi": "Burn laser एक conformer घटाता।"
+},
+{
+"en": "Probe bands of that conformer drop.",
+"hi": "उस conformer के probe bands गिरते।"
+},
+{
+"en": "Assigns bands to each species.",
+"hi": "हर species को bands assign।"
+}
+],
+"a": {
+"en": "Conformer-selective.",
+"hi": "Conformer-selective।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mass-selected spectra in a jet.",
+"hi": "Jet में mass-selected spectra।"
+},
+"steps": [
+{
+"en": "REMPI + time-of-flight.",
+"hi": "REMPI + time-of-flight।"
+},
+{
+"en": "Monomer, dimer, clusters separated.",
+"hi": "Monomer, dimer, clusters अलग।"
+},
+{
+"en": "Spectrum for each mass.",
+"hi": "हर mass के लिए spectrum।"
+}
+],
+"a": {
+"en": "REMPI-TOF.",
+"hi": "REMPI-TOF।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Supersonic jet cooling simplifies spectra mainly by:",
+"hi": "Supersonic jet cooling, spectra को मुख्यतः किससे सरल करती है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reducing rotational and vibrational temperatures.",
+"hi": "Rotational और vibrational तापमान घटाकर।"
+}
+],
+"why_not": {
+"en": "A: the opposite; B, C: no.",
+"hi": "A: उल्टा; B, C: नहीं।"
+},
+"options": [
+{
+"en": "increasing pressure broadening",
+"hi": "increasing pressure broadening"
+},
+{
+"en": "removing the electronic transition",
+"hi": "removing the electronic transition"
+},
+{
+"en": "ionizing the molecules",
+"hi": "ionizing the molecules"
+},
+{
+"en": "reducing rotational and vibrational temperatures",
+"hi": "reducing rotational and vibrational temperatures"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dispersed (single vibronic level) fluorescence mainly gives information on:",
+"hi": "Dispersed (single vibronic level) fluorescence मुख्यतः जानकारी देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Vibrational levels of the ground electronic state.",
+"hi": "Ground electronic state के vibrational levels।"
+}
+],
+"why_not": {
+"en": "A: excitation spectra; B: ZEKE/PES; D: NMR.",
+"hi": "A: excitation spectra; B: ZEKE/PES; D: NMR।"
+},
+"options": [
+{
+"en": "excited-state rotational levels",
+"hi": "excited-state rotational levels"
+},
+{
+"en": "ionization energies",
+"hi": "ionization energies"
+},
+{
+"en": "ground-state vibrational levels",
+"hi": "ground-state vibrational levels"
+},
+{
+"en": "nuclear spins",
+"hi": "nuclear spins"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ZEKE spectroscopy resolves rotational structure of cations.\nReason (R): ZEKE detects electrons of all kinetic energies with a hemispherical analyser.",
+"hi": "Assertion (A): ZEKE spectroscopy, cations की rotational structure resolve करती है।\nReason (R): ZEKE, hemispherical analyser से सभी kinetic energies के electrons detect करती है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (≈ 0.2 cm⁻¹); R false: only threshold electrons from high Rydberg states, field-ionized after a delay.",
+"hi": "A सही (≈ 0.2 cm⁻¹); R गलत: सिर्फ ऊँची Rydberg states से threshold electrons, विलंब के बाद field-ionized।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Find J_max (nearest integer) for B = 0.2 cm⁻¹ at 5 K (kT/hc = 3.48 cm⁻¹).",
+"hi": "5 K (kT/hc = 3.48 cm⁻¹) पर B = 0.2 cm⁻¹ के लिए J_max (निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "2",
+"steps": [
+{
+"en": "√(3.48/0.4) − 0.5 = 2.95 − 0.5 ≈ 2.",
+"hi": "√(3.48/0.4) − 0.5 = 2.95 − 0.5 ≈ 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a supersonic jet, which degree of freedom cools least?",
+"hi": "Supersonic jet में कौन सी degree of freedom सबसे कम ठंडी होती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Vibration.",
+"hi": "Vibration।"
+}
+],
+"why_not": {
+"en": "A, C: cool more. D: no.",
+"hi": "A, C: ज़्यादा ठंडे। D: नहीं।"
+},
+"options": [
+{
+"en": "translation",
+"hi": "translation"
+},
+{
+"en": "vibration",
+"hi": "vibration"
+},
+{
+"en": "rotation",
+"hi": "rotation"
+},
+{
+"en": "all equally",
+"hi": "all equally"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A laser-induced fluorescence excitation spectrum maps:",
+"hi": "Laser-induced fluorescence excitation spectrum क्या दिखाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Excited-state levels.",
+"hi": "Excited-state levels।"
+}
+],
+"why_not": {
+"en": "A: dispersed fluorescence. B: TOF. D: Stark.",
+"hi": "A: dispersed fluorescence। B: TOF। D: Stark।"
+},
+"options": [
+{
+"en": "ground-state vibrational levels",
+"hi": "ground-state vibrational levels"
+},
+{
+"en": "ion masses",
+"hi": "ion masses"
+},
+{
+"en": "excited-state levels",
+"hi": "excited-state levels"
+},
+{
+"en": "dipole moments",
+"hi": "dipole moments"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To assign bands to different conformers in a jet, use:",
+"hi": "Jet में अलग conformers को bands assign करने के लिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Hole-burning spectroscopy.",
+"hi": "Hole-burning spectroscopy।"
+}
+],
+"why_not": {
+"en": "A, B, C: not jet methods.",
+"hi": "A, B, C: jet methods नहीं।"
+},
+"options": [
+{
+"en": "NMR",
+"hi": "NMR"
+},
+{
+"en": "Raman",
+"hi": "Raman"
+},
+{
+"en": "XPS",
+"hi": "XPS"
+},
+{
+"en": "hole burning",
+"hi": "hole burning"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Weakly bound complexes such as benzene–Ar form in jets because:",
+"hi": "Benzene–Ar जैसे कमज़ोर complexes jets में क्यों बनते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The gas is extremely cold.",
+"hi": "Gas बेहद ठंडी है।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "the gas is extremely cold",
+"hi": "the gas is extremely cold"
+},
+{
+"en": "the pressure is very high",
+"hi": "the pressure is very high"
+},
+{
+"en": "lasers create them",
+"hi": "lasers create them"
+},
+{
+"en": "argon is reactive",
+"hi": "argon is reactive"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "When a gas at high pressure (often a few per cent of the sample seeded in helium or argon at 1–10 bar) expands through a small nozzle into vacuum, the random thermal motion of the molecules is converted into directed flow. Within a few nozzle diameters collisions cease, and the molecules are left with very low internal temperatures: rotational temperatures of 1–10 K, translational temperatures even lower and vibrational temperatures of tens of kelvin. Such a supersonic jet greatly simplifies spectra. Hot bands disappear, only the lowest few rotational levels are populated so bands become narrow, and weakly bound species that would fall apart at room temperature, such as van der Waals complexes (benzene–argon, s-tetrazine dimers) and hydrogen-bonded clusters (water clusters), are formed and preserved. Because the molecules travel in one direction, Doppler broadening across the jet is also small.",
+"hi": "जब उच्च दबाव पर gas (अक्सर 1–10 bar पर helium या argon में कुछ प्रतिशत sample) छोटे nozzle से vacuum में फैलती है, तो molecules की अनियमित thermal गति, दिशात्मक प्रवाह में बदल जाती है। कुछ nozzle व्यासों के भीतर collisions रुक जाते हैं, और molecules बहुत कम आंतरिक तापमानों के साथ रह जाते हैं: 1–10 K के rotational तापमान, translational तापमान और भी कम और दसियों kelvin के vibrational तापमान। ऐसा supersonic jet, spectra को बहुत सरल बनाता है। Hot bands गायब होते हैं, सिर्फ सबसे निचले कुछ rotational levels populated होते हैं इसलिए bands संकरे होते हैं, और कमज़ोर बंधी species जो कमरे के तापमान पर टूट जातीं, जैसे van der Waals complexes (benzene–argon, s-tetrazine dimers) और hydrogen-bonded clusters (water clusters), बनती और संरक्षित रहती हैं। क्योंकि molecules एक दिशा में चलते हैं, jet के आर-पार Doppler broadening भी छोटा है।"
+},
+{
+"en": "Several laser techniques are used on jets. In fluorescence excitation spectroscopy a tunable laser crosses the jet and the total fluorescence is recorded as the laser is scanned; the result resembles an absorption spectrum but is far more sensitive. In single vibronic level (dispersed) fluorescence the laser is fixed on one vibronic band, exciting a single vibrational level of the excited state, and the emitted fluorescence is dispersed with a monochromator; the spectrum reveals the vibrational levels of the ground electronic state and their Franck–Condon factors, as in the pyrazine and benzene studies described by Hollas. REMPI with mass selection (topic 07) identifies which cluster produces each band. Finally, zero-kinetic-energy (ZEKE) photoelectron spectroscopy uses a tunable laser to excite molecules to very high Rydberg states just below each ionization threshold, then ionizes them with a small delayed electric field; only threshold electrons are counted, giving photoelectron spectra with resolutions of about 0.2 cm⁻¹, enough to resolve the rotational and low-frequency vibrational structure of cations, a thousand times better than conventional UPS (SPC-17).",
+"hi": "Jets पर कई laser तकनीकें उपयोग होती हैं। Fluorescence excitation spectroscopy में tunable laser, jet को पार करता है और laser scan करते हुए कुल fluorescence दर्ज होता है; परिणाम absorption spectrum जैसा दिखता है पर कहीं अधिक sensitive है। Single vibronic level (dispersed) fluorescence में laser एक vibronic band पर स्थिर रहता है, excited state का एक vibrational level उत्तेजित करते हुए, और emitted fluorescence को monochromator से फैलाया जाता है; spectrum, ground electronic state के vibrational levels और उनके Franck–Condon factors प्रकट करता है, जैसे Hollas द्वारा वर्णित pyrazine और benzene अध्ययनों में। Mass चयन के साथ REMPI (topic 07) पहचानता है कि कौन-सा cluster हर band बनाता है। अंत में zero-kinetic-energy (ZEKE) photoelectron spectroscopy, tunable laser से molecules को हर ionization threshold के ठीक नीचे बहुत ऊँची Rydberg states तक उत्तेजित करती है, फिर उन्हें छोटे विलंबित electric field से ionize करती है; सिर्फ threshold electrons गिने जाते हैं, लगभग 0.2 cm⁻¹ resolution वाले photoelectron spectra देते हुए, cations की rotational और कम-frequency vibrational structure resolve करने के लिए पर्याप्त, पारंपरिक UPS (SPC-17) से हज़ार गुना बेहतर।"
+}
+],
+"fig": "l10_jets",
+"key": {
+"en": "Supersonic jet: high-pressure seeded expansion → T(rot) 1–10 K, T(vib) tens of K; no hot bands, narrow bands, clusters and van der Waals complexes survive. Fluorescence excitation (scan laser), dispersed/SVL fluorescence (fixed laser → ground-state levels, FC factors), mass-selected REMPI, ZEKE (≈ 0.2 cm⁻¹ ion spectra).",
+"hi": "Supersonic jet: high-pressure seeded expansion → T(rot) 1–10 K, T(vib) दसियों K; hot bands नहीं, संकरे bands, clusters और van der Waals complexes बचते हैं। Fluorescence excitation (laser scan), dispersed/SVL fluorescence (स्थिर laser → ground-state levels, FC factors), mass-चयनित REMPI, ZEKE (≈ 0.2 cm⁻¹ ion spectra)।"
+},
+"figs": [
+"l10_jets"
+]
+}
+]
+}
+}
+}
