@@ -1,0 +1,4441 @@
+{
+"chapter": "SPC-15",
+"topics": {
+"SPC-15-01": {
+"examples": [
+{
+"q": {
+"en": "Practical form of ω̃ for a diatomic.",
+"hi": "Diatomic के लिए ω̃ का व्यावहारिक रूप।"
+},
+"steps": [
+{
+"en": "ω̃ = (1/2πc) √(k/μ).",
+"hi": "ω̃ = (1/2πc) √(k/μ)।"
+},
+{
+"en": "With k in N m⁻¹ and μ in u:",
+"hi": "k को N m⁻¹ और μ को u में:"
+},
+{
+"en": "ω̃ ≈ 130.3 √(k/μ) cm⁻¹.",
+"hi": "ω̃ ≈ 130.3 √(k/μ) cm⁻¹।"
+}
+],
+"a": {
+"en": "130.3 √(k/μ)",
+"hi": "130.3 √(k/μ)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Harmonic levels of a 2000 cm⁻¹ oscillator.",
+"hi": "2000 cm⁻¹ oscillator के harmonic levels।"
+},
+"steps": [
+{
+"en": "G(v) = ω̃(v + ½).",
+"hi": "G(v) = ω̃(v + ½)।"
+},
+{
+"en": "v = 0: 1000; v = 1: 3000; v = 2: 5000.",
+"hi": "v = 0: 1000; v = 1: 3000; v = 2: 5000।"
+},
+{
+"en": "Equal spacing 2000 cm⁻¹.",
+"hi": "बराबर spacing 2000 cm⁻¹।"
+}
+],
+"a": {
+"en": "1000, 3000, 5000",
+"hi": "1000, 3000, 5000"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is there zero-point energy?",
+"hi": "Zero-point energy क्यों है?"
+},
+"steps": [
+{
+"en": "v = 0 still has ½ω̃.",
+"hi": "v = 0 में भी ½ω̃।"
+},
+{
+"en": "Uncertainty principle forbids rest.",
+"hi": "Uncertainty principle विराम मना करता।"
+},
+{
+"en": "Bond always vibrates.",
+"hi": "Bond हमेशा vibrate करता।"
+}
+],
+"a": {
+"en": "½ω̃.",
+"hi": "½ω̃।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Force constant of CO (ω̃ = 2170, μ = 6.857 u).",
+"hi": "CO का force constant (ω̃ = 2170, μ = 6.857 u)।"
+},
+"steps": [
+{
+"en": "k = μ (ω̃/130.3)².",
+"hi": "k = μ (ω̃/130.3)²।"
+},
+{
+"en": "(2170/130.3)² = 277.3.",
+"hi": "(2170/130.3)² = 277.3।"
+},
+{
+"en": "× 6.857 ≈ 1900 N m⁻¹.",
+"hi": "× 6.857 ≈ 1900 N m⁻¹।"
+}
+],
+"a": {
+"en": "≈ 1900 N m⁻¹",
+"hi": "≈ 1900 N m⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Force constant of HCl (ω̃ = 2990, μ = 0.980 u).",
+"hi": "HCl का force constant (ω̃ = 2990, μ = 0.980 u)।"
+},
+"steps": [
+{
+"en": "(2990/130.3)² = 526.6.",
+"hi": "(2990/130.3)² = 526.6।"
+},
+{
+"en": "× 0.980.",
+"hi": "× 0.980।"
+},
+{
+"en": "≈ 516 N m⁻¹.",
+"hi": "≈ 516 N m⁻¹।"
+}
+],
+"a": {
+"en": "≈ 516 N m⁻¹",
+"hi": "≈ 516 N m⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C–H at 2900: predict C–D.",
+"hi": "C–H 2900 पर: C–D predict।"
+},
+"steps": [
+{
+"en": "μ(C–H) = 0.923, μ(C–D) = 1.714 u.",
+"hi": "μ(C–H) = 0.923, μ(C–D) = 1.714 u।"
+},
+{
+"en": "ω̃ ∝ 1/√μ: × √(0.923/1.714) = 0.734.",
+"hi": "ω̃ ∝ 1/√μ: × √(0.923/1.714) = 0.734।"
+},
+{
+"en": "≈ 2130 cm⁻¹.",
+"hi": "≈ 2130 cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 2130 cm⁻¹",
+"hi": "≈ 2130 cm⁻¹"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A bond has k = 500 N m⁻¹ and μ = 1.00 u. Calculate ω (cm⁻¹, nearest 10).",
+"hi": "एक bond का k = 500 N m⁻¹ और μ = 1.00 u है। ω (cm⁻¹, निकटतम 10) निकालिए।"
+},
+"answer": "2910",
+"steps": [
+{
+"en": "ω = √(k/μ)/(2πc) = √(500/1.661×10⁻²⁷)/(2π × 2.998×10¹⁰) ≈ 2910 cm⁻¹.",
+"hi": "ω = √(k/μ)/(2πc) = √(500/1.661×10⁻²⁷)/(2π × 2.998×10¹⁰) ≈ 2910 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which diatomic has the largest force constant?",
+"hi": "किस diatomic का force constant सबसे बड़ा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "N₂ (triple bond, 2241 N m⁻¹).",
+"hi": "N₂ (triple bond, 2241 N m⁻¹)।"
+}
+],
+"why_not": {
+"en": "B: double; C, D: single bonds.",
+"hi": "B: double; C, D: single bonds।"
+},
+"options": [
+{
+"en": "N₂",
+"hi": "N₂"
+},
+{
+"en": "O₂",
+"hi": "O₂"
+},
+{
+"en": "Cl₂",
+"hi": "Cl₂"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HCl vibrates at a much higher wavenumber than Cl₂.\nReason (R): The H–Cl bond has a much larger force constant than the Cl–Cl bond.",
+"hi": "Assertion (A): HCl, Cl₂ से बहुत ऊँचे wavenumber पर vibrate करता है।\nReason (R): H–Cl bond का force constant, Cl–Cl bond से बहुत बड़ा है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true (516 vs 320 N m⁻¹), but the main cause is the small reduced mass of HCl (0.98 vs 17.5 u): R does not explain A.",
+"hi": "दोनों सही (516 बनाम 320 N m⁻¹), पर मुख्य कारण HCl का छोटा reduced mass (0.98 बनाम 17.5 u) है: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "An O–H stretch is at 3600 cm⁻¹. Estimate the O–D stretch (cm⁻¹, nearest 10) using a factor √2.",
+"hi": "एक O–H stretch 3600 cm⁻¹ पर है। √2 गुणक लेकर O–D stretch (cm⁻¹, निकटतम 10) अनुमानित कीजिए।"
+},
+"answer": "2550",
+"steps": [
+{
+"en": "3600/1.414 = 2546 ≈ 2550 cm⁻¹.",
+"hi": "3600/1.414 = 2546 ≈ 2550 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The harmonic oscillator levels G(v) are:",
+"hi": "Harmonic oscillator levels G(v) हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ω̃(v + ½): equally spaced.",
+"hi": "ω̃(v + ½): बराबर दूरी।"
+}
+],
+"why_not": {
+"en": "B: box-like. C: rotor. D: no.",
+"hi": "B: box-जैसा। C: rotor। D: नहीं।"
+},
+"options": [
+{
+"en": "ω̃(v + ½)",
+"hi": "ω̃(v + ½)"
+},
+{
+"en": "ω̃v²",
+"hi": "ω̃v²"
+},
+{
+"en": "Bv(v+1)",
+"hi": "Bv(v+1)"
+},
+{
+"en": "ω̃/v",
+"hi": "ω̃/v"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CO (ω̃ = 2170 cm⁻¹, μ = 6.857 u) has a force constant of about:",
+"hi": "CO (ω̃ = 2170 cm⁻¹, μ = 6.857 u) का force constant लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "6.857 × (2170/130.3)² ≈ 1900 N m⁻¹.",
+"hi": "6.857 × (2170/130.3)² ≈ 1900 N m⁻¹।"
+}
+],
+"why_not": {
+"en": "A: HCl. C, D: decimal errors.",
+"hi": "A: HCl। C, D: दशमलव गलतियाँ।"
+},
+"options": [
+{
+"en": "516 N m⁻¹",
+"hi": "516 N m⁻¹"
+},
+{
+"en": "1900 N m⁻¹",
+"hi": "1900 N m⁻¹"
+},
+{
+"en": "190 N m⁻¹",
+"hi": "190 N m⁻¹"
+},
+{
+"en": "19 000 N m⁻¹",
+"hi": "19 000 N m⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Replacing H by D lowers a stretching wavenumber mainly because:",
+"hi": "H को D से बदलने पर stretching wavenumber मुख्यतः क्यों घटता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The reduced mass increases; k is unchanged.",
+"hi": "Reduced mass बढ़ता है; k नहीं बदलता।"
+}
+],
+"why_not": {
+"en": "A, B: isotopes do not change the potential. D: no.",
+"hi": "A, B: isotopes potential नहीं बदलते। D: नहीं।"
+},
+"options": [
+{
+"en": "k decreases",
+"hi": "k decreases"
+},
+{
+"en": "the bond lengthens",
+"hi": "the bond lengthens"
+},
+{
+"en": "μ increases",
+"hi": "μ increases"
+},
+{
+"en": "the dipole vanishes",
+"hi": "the dipole vanishes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The zero-point energy of a harmonic oscillator is:",
+"hi": "Harmonic oscillator की zero-point energy:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "½ω̃.",
+"hi": "½ω̃।"
+}
+],
+"why_not": {
+"en": "A: classical. B, C: no.",
+"hi": "A: classical। B, C: नहीं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "ω̃",
+"hi": "ω̃"
+},
+{
+"en": "2ω̃",
+"hi": "2ω̃"
+},
+{
+"en": "½ω̃",
+"hi": "½ω̃"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The simplest model of a vibrating bond is two masses joined by a spring that obeys Hooke's law: the restoring force is −kx, where x = r − rₑ is the displacement from the equilibrium length and k is the force constant. The potential energy is V = ½kx², a parabola. Quantum mechanics gives equally spaced levels, G(v) = ω(v + ½) with v = 0, 1, 2…, where the vibration wavenumber is ω = (1/2πc)√(k/μ) and μ is the reduced mass. Two consequences follow immediately. First, the lowest level has a zero-point energy ½ω: a molecule can never be completely still. Second, ω depends on both the stiffness of the bond and the masses: heavy atoms or weak bonds vibrate slowly, light atoms or strong bonds vibrate fast.",
+"hi": "Vibrating bond का सबसे सरल model, Hooke नियम का पालन करने वाले spring से जुड़े दो masses है: restoring बल −kx है, जहाँ x = r − rₑ, equilibrium लंबाई से विस्थापन है और k force constant है। Potential energy V = ½kx², एक parabola है। Quantum mechanics समान दूरी वाले levels देती है, G(v) = ω(v + ½), v = 0, 1, 2… के साथ, जहाँ vibration wavenumber ω = (1/2πc)√(k/μ) है और μ reduced mass है। दो परिणाम तुरंत निकलते हैं। पहला, सबसे निचले level की zero-point energy ½ω है: molecule कभी पूरी तरह स्थिर नहीं हो सकता। दूसरा, ω, bond की कठोरता और masses दोनों पर निर्भर है: भारी atoms या कमज़ोर bonds धीरे vibrate करते हैं, हल्के atoms या मज़बूत bonds तेज़।"
+},
+{
+"en": "Force constants are a direct measure of bond strength and correlate with bond order. In units of N m⁻¹ (100 N m⁻¹ = 1 aJ Å⁻² = 1 mdyn Å⁻¹), N≡N is about 2240, C≡O 1855, O=O 1140, H–Cl 516 and Cl–Cl only 320. Yet HCl vibrates at about 2990 cm⁻¹ while Cl₂ vibrates at only 557 cm⁻¹, because the reduced mass of HCl (0.98 u) is almost that of a hydrogen atom. This is why every X–H stretch lies above 2500 cm⁻¹ in the IR spectrum, and why replacing H by D lowers a stretching wavenumber by roughly a factor of √2: μ almost doubles while k is unchanged (isotopes do not change the electronic potential). The same reasoning underlies the IR correlation chart of SPC-02: triple bonds above double bonds above single bonds, and bonds to H highest of all.",
+"hi": "Force constants, bond शक्ति का सीधा माप हैं और bond order से सहसंबंधित हैं। N m⁻¹ units में (100 N m⁻¹ = 1 aJ Å⁻² = 1 mdyn Å⁻¹), N≡N लगभग 2240, C≡O 1855, O=O 1140, H–Cl 516 और Cl–Cl सिर्फ 320 है। फिर भी HCl लगभग 2990 cm⁻¹ पर vibrate करता है जबकि Cl₂ सिर्फ 557 cm⁻¹ पर, क्योंकि HCl का reduced mass (0.98 u) लगभग hydrogen atom जितना है। इसीलिए IR spectrum में हर X–H stretch 2500 cm⁻¹ से ऊपर है, और H को D से बदलने पर stretching wavenumber मोटे तौर पर √2 गुना घटता है: μ लगभग दोगुना होता है जबकि k अपरिवर्तित (isotopes, electronic potential नहीं बदलते)। यही तर्क SPC-02 के IR correlation chart के पीछे है: triple bonds, double bonds से ऊपर, वे single bonds से ऊपर, और H से bonds सबसे ऊपर।"
+}
+],
+"fig": "s02_force_constants",
+"key": {
+"en": "Hooke: V = ½kx²; G(v) = ω(v + ½); ω = (1/2πc)√(k/μ); zero-point energy ½ω. k (N m⁻¹): N₂ 2241, CO 1855, O₂ 1141, HCl 516, Cl₂ 320. Light atoms raise ω (X–H > 2500 cm⁻¹); H → D lowers stretches by ≈ √2.",
+"hi": "Hooke: V = ½kx²; G(v) = ω(v + ½); ω = (1/2πc)√(k/μ); zero-point energy ½ω। k (N m⁻¹): N₂ 2241, CO 1855, O₂ 1141, HCl 516, Cl₂ 320। हल्के atoms ω बढ़ाते हैं (X–H > 2500 cm⁻¹); H → D, stretches को ≈ √2 घटाता है।"
+},
+"figs": [
+"s02_force_constants"
+]
+}
+]
+},
+"SPC-15-02": {
+"examples": [
+{
+"q": {
+"en": "HCl: ωₑ = 2991, ωₑxₑ = 52.8. Fundamental and first overtone?",
+"hi": "HCl: ωₑ = 2991, ωₑxₑ = 52.8। Fundamental और first overtone?"
+},
+"steps": [
+{
+"en": "ν̃(1←0) = ωₑ − 2ωₑxₑ = 2885.",
+"hi": "ν̃(1←0) = ωₑ − 2ωₑxₑ = 2885।"
+},
+{
+"en": "ν̃(2←0) = 2ωₑ − 6ωₑxₑ = 5665.",
+"hi": "ν̃(2←0) = 2ωₑ − 6ωₑxₑ = 5665।"
+},
+{
+"en": "Overtone < 2 × fundamental.",
+"hi": "Overtone < 2 × fundamental।"
+}
+],
+"a": {
+"en": "2885, 5665 cm⁻¹",
+"hi": "2885, 5665 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Find ωₑ and ωₑxₑ from 1←0 = 2143, 2←0 = 4260.",
+"hi": "1←0 = 2143, 2←0 = 4260 से ωₑ और ωₑxₑ।"
+},
+"steps": [
+{
+"en": "ωₑ − 2x = 2143; 2ωₑ − 6x = 4260.",
+"hi": "ωₑ − 2x = 2143; 2ωₑ − 6x = 4260।"
+},
+{
+"en": "Double first: 2ωₑ − 4x = 4286 → 2x = 26, x = 13.",
+"hi": "पहले को दोगुना: 2ωₑ − 4x = 4286 → 2x = 26, x = 13।"
+},
+{
+"en": "ωₑ = 2169.",
+"hi": "ωₑ = 2169।"
+}
+],
+"a": {
+"en": "ωₑ 2169, ωₑxₑ 13",
+"hi": "ωₑ 2169, ωₑxₑ 13"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do levels converge?",
+"hi": "Levels पास क्यों आते?"
+},
+"steps": [
+{
+"en": "Real potential softens at large r.",
+"hi": "असली potential बड़े r पर नरम।"
+},
+{
+"en": "Spacing ΔG = ωₑ − 2ωₑxₑ(v+1).",
+"hi": "Spacing ΔG = ωₑ − 2ωₑxₑ(v+1)।"
+},
+{
+"en": "Falls to zero at dissociation.",
+"hi": "Dissociation पर शून्य।"
+}
+],
+"a": {
+"en": "Anharmonicity.",
+"hi": "Anharmonicity।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "D₀ from Dₑ for HCl (Dₑ ≈ 37 240 cm⁻¹).",
+"hi": "HCl के लिए Dₑ से D₀ (Dₑ ≈ 37 240 cm⁻¹)।"
+},
+"steps": [
+{
+"en": "G(0) ≈ ωₑ/2 − ωₑxₑ/4 = 1495.5 − 13.2.",
+"hi": "G(0) ≈ ωₑ/2 − ωₑxₑ/4 = 1495.5 − 13.2।"
+},
+{
+"en": "= 1482 cm⁻¹.",
+"hi": "= 1482 cm⁻¹।"
+},
+{
+"en": "D₀ = Dₑ − G(0) ≈ 35 760 cm⁻¹.",
+"hi": "D₀ = Dₑ − G(0) ≈ 35 760 cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 35 760 cm⁻¹",
+"hi": "≈ 35 760 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Highest bound level for ωₑ = 1000, ωₑxₑ = 10.",
+"hi": "ωₑ = 1000, ωₑxₑ = 10 के लिए सबसे ऊँचा bound level।"
+},
+"steps": [
+{
+"en": "v_max ≈ ωₑ/(2ωₑxₑ) − ½.",
+"hi": "v_max ≈ ωₑ/(2ωₑxₑ) − ½।"
+},
+{
+"en": "50 − 0.5.",
+"hi": "50 − 0.5।"
+},
+{
+"en": "v ≈ 49.",
+"hi": "v ≈ 49।"
+}
+],
+"a": {
+"en": "v ≈ 49",
+"hi": "v ≈ 49"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is D₀ the same for H₂ and D₂ only at the Dₑ level?",
+"hi": "H₂ और D₂ के लिए केवल Dₑ स्तर पर D₀ बराबर क्यों?"
+},
+"steps": [
+{
+"en": "Same potential: same Dₑ.",
+"hi": "वही potential: वही Dₑ।"
+},
+{
+"en": "Zero-point energy smaller for D₂.",
+"hi": "D₂ की zero-point energy छोटी।"
+},
+{
+"en": "So D₀(D₂) > D₀(H₂).",
+"hi": "इसलिए D₀(D₂) > D₀(H₂)।"
+}
+],
+"a": {
+"en": "D₀(D₂) larger.",
+"hi": "D₀(D₂) बड़ा।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "For a molecule with ωₑ = 1580 and ωₑxₑ = 12 cm⁻¹, find the 1–0 wavenumber.",
+"hi": "ωₑ = 1580 और ωₑxₑ = 12 cm⁻¹ वाले molecule के लिए 1–0 wavenumber निकालिए।"
+},
+"answer": "1556",
+"steps": [
+{
+"en": "ωₑ − 2ωₑxₑ = 1556 cm⁻¹.",
+"hi": "ωₑ − 2ωₑxₑ = 1556 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "D₀ and Dₑ are related by:",
+"hi": "D₀ और Dₑ का संबंध है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D₀ = Dₑ − G(0).",
+"hi": "D₀ = Dₑ − G(0)।"
+}
+],
+"why_not": {
+"en": "A: wrong sign; B, D: no.",
+"hi": "A: गलत चिह्न; B, D: नहीं।"
+},
+"options": [
+{
+"en": "D₀ = Dₑ + G(0)",
+"hi": "D₀ = Dₑ + G(0)"
+},
+{
+"en": "D₀ = Dₑ",
+"hi": "D₀ = Dₑ"
+},
+{
+"en": "D₀ = Dₑ − G(0)",
+"hi": "D₀ = Dₑ − G(0)"
+},
+{
+"en": "D₀ = 2Dₑ",
+"hi": "D₀ = 2Dₑ"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Birge–Sponer extrapolation usually overestimates Dₑ.\nReason (R): Real level spacings fall more slowly near dissociation than a linear extrapolation assumes.",
+"hi": "Assertion (A): Birge–Sponer extrapolation आम तौर पर Dₑ का अधिक अनुमान देता है।\nReason (R): वास्तविक level spacings, dissociation के पास रैखिक extrapolation की धारणा से धीरे घटते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: near dissociation the spacings fall faster than linear (the ΔG plot curves down), so the straight line overestimates the area.",
+"hi": "A सही; R गलत: dissociation के पास spacings रैखिक से तेज़ घटते हैं (ΔG plot नीचे मुड़ता है), इसलिए सीधी रेखा क्षेत्रफल का अधिक अनुमान देती है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using Dₑ ≈ ωₑ²/4ωₑxₑ, estimate Dₑ (cm⁻¹, nearest 100) for ωₑ = 2170, ωₑxₑ = 13.3 cm⁻¹.",
+"hi": "Dₑ ≈ ωₑ²/4ωₑxₑ लेकर ωₑ = 2170, ωₑxₑ = 13.3 cm⁻¹ के लिए Dₑ (cm⁻¹, निकटतम 100) अनुमानित कीजिए।"
+},
+"answer": "88500",
+"steps": [
+{
+"en": "2170²/53.2 = 88 500 cm⁻¹.",
+"hi": "2170²/53.2 = 88 500 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "As v increases, the spacing between anharmonic vibrational levels:",
+"hi": "v बढ़ने पर anharmonic vibrational levels के बीच spacing:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Decreases (levels converge).",
+"hi": "घटती है (levels पास आते)।"
+}
+],
+"why_not": {
+"en": "A: no. C: harmonic. D: no.",
+"hi": "A: नहीं। C: harmonic। D: नहीं।"
+},
+"options": [
+{
+"en": "increases",
+"hi": "increases"
+},
+{
+"en": "decreases",
+"hi": "decreases"
+},
+{
+"en": "stays constant",
+"hi": "stays constant"
+},
+{
+"en": "oscillates",
+"hi": "oscillates"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bands at 2143 (1←0) and 4260 cm⁻¹ (2←0) give ωₑxₑ =",
+"hi": "2143 (1←0) और 4260 cm⁻¹ (2←0) bands से ωₑxₑ ="
+},
+"answer": "C",
+"steps": [
+{
+"en": "2 × 2143 − 4260 = 26 = 2ωₑxₑ → 13.",
+"hi": "2 × 2143 − 4260 = 26 = 2ωₑxₑ → 13।"
+}
+],
+"why_not": {
+"en": "A: 2x. B, D: wrong factor.",
+"hi": "A: 2x। B, D: गलत गुणक।"
+},
+"options": [
+{
+"en": "26 cm⁻¹",
+"hi": "26 cm⁻¹"
+},
+{
+"en": "6.5 cm⁻¹",
+"hi": "6.5 cm⁻¹"
+},
+{
+"en": "13 cm⁻¹",
+"hi": "13 cm⁻¹"
+},
+{
+"en": "52 cm⁻¹",
+"hi": "52 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with H₂, D₂ has:",
+"hi": "H₂ की तुलना में D₂ का:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Same Dₑ but larger D₀ (smaller zero-point energy).",
+"hi": "वही Dₑ पर बड़ा D₀ (छोटी zero-point energy)।"
+}
+],
+"why_not": {
+"en": "A: same potential. B, C: wrong.",
+"hi": "A: वही potential। B, C: गलत।"
+},
+"options": [
+{
+"en": "larger Dₑ",
+"hi": "larger Dₑ"
+},
+{
+"en": "smaller D₀",
+"hi": "smaller D₀"
+},
+{
+"en": "same D₀",
+"hi": "same D₀"
+},
+{
+"en": "larger D₀, same Dₑ",
+"hi": "larger D₀, same Dₑ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For ωₑ = 1000 and ωₑxₑ = 10 cm⁻¹, the highest bound level is about:",
+"hi": "ωₑ = 1000 और ωₑxₑ = 10 cm⁻¹ के लिए सबसे ऊँचा bound level लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ωₑ/2ωₑxₑ − ½ ≈ 49.",
+"hi": "ωₑ/2ωₑxₑ − ½ ≈ 49।"
+}
+],
+"why_not": {
+"en": "B: no ½ factor. C, D: no.",
+"hi": "B: ½ factor नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "v = 49",
+"hi": "v = 49"
+},
+{
+"en": "v = 100",
+"hi": "v = 100"
+},
+{
+"en": "v = 10",
+"hi": "v = 10"
+},
+{
+"en": "v = 25",
+"hi": "v = 25"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Real bonds are not harmonic. Compressing a bond is harder than the parabola predicts, and stretching it far enough breaks it, so the potential flattens to the dissociation energy. A good model is the Morse potential, V = Dₑ[1 − exp(−a(r − rₑ))]², where Dₑ is the depth of the well. Its levels are G(v) = ωₑ(v + ½) − ωₑxₑ(v + ½)², where ωₑxₑ is the anharmonicity constant. The levels are no longer equally spaced: the gap G(v + 1) − G(v) = ωₑ − 2ωₑxₑ(v + 1) shrinks steadily and the levels converge at the dissociation limit. For H³⁵Cl, ωₑ = 2990.9 and ωₑxₑ = 52.8 cm⁻¹, so the 1–0 gap is 2885 cm⁻¹, the 2–1 gap 2780 cm⁻¹, and so on.",
+"hi": "वास्तविक bonds harmonic नहीं। Bond को दबाना parabola के अनुमान से कठिन है, और पर्याप्त खींचने पर वह टूटता है, इसलिए potential, dissociation energy पर सपाट होता है। एक अच्छा model Morse potential है, V = Dₑ[1 − exp(−a(r − rₑ))]², जहाँ Dₑ कुएँ की गहराई है। इसके levels G(v) = ωₑ(v + ½) − ωₑxₑ(v + ½)² हैं, जहाँ ωₑxₑ anharmonicity constant है। Levels अब समान दूरी पर नहीं: अंतर G(v + 1) − G(v) = ωₑ − 2ωₑxₑ(v + 1) लगातार घटता है और levels, dissociation सीमा पर converge होते हैं। H³⁵Cl के लिए ωₑ = 2990.9 और ωₑxₑ = 52.8 cm⁻¹, इसलिए 1–0 अंतर 2885 cm⁻¹, 2–1 अंतर 2780 cm⁻¹, इत्यादि।"
+},
+{
+"en": "Two dissociation energies must be distinguished. Dₑ is measured from the bottom of the potential well; D₀ is measured from the v = 0 level, which is what a chemist actually supplies to break the bond, so D₀ = Dₑ − G(0). Because the gaps shrink linearly with v, the last level is reached where the gap becomes zero, at v_max ≈ ωₑ/2ωₑxₑ − ½, and Dₑ ≈ ωₑ²/4ωₑxₑ. This Birge–Sponer extrapolation, done graphically by plotting the gaps ΔG against v + 1 and taking the area under the line, uses data from the lower levels. For HCl it gives Dₑ ≈ 42 300 cm⁻¹, about 14% higher than the experimental 37 200 cm⁻¹, because real potentials fall off more slowly near dissociation than a straight-line extrapolation assumes. Anharmonicity also makes overtones and hot bands possible (topic 03) and explains why isotope shifts are slightly smaller than √2.",
+"hi": "दो dissociation energies अलग करनी चाहिए। Dₑ, potential कुएँ के तल से मापी जाती है; D₀, v = 0 level से, जो chemist वास्तव में bond तोड़ने के लिए देता है, इसलिए D₀ = Dₑ − G(0)। क्योंकि अंतर v के साथ रैखिक घटते हैं, अंतिम level वहाँ पहुँचता है जहाँ अंतर शून्य हो, v_max ≈ ωₑ/2ωₑxₑ − ½ पर, और Dₑ ≈ ωₑ²/4ωₑxₑ। यह Birge–Sponer extrapolation, अंतरों ΔG को v + 1 के विरुद्ध plot करके और रेखा के नीचे का क्षेत्रफल लेकर graphically किया जाता है, निचले levels के data उपयोग करता है। HCl के लिए यह Dₑ ≈ 42 300 cm⁻¹ देता है, प्रायोगिक 37 200 cm⁻¹ से लगभग 14% अधिक, क्योंकि वास्तविक potentials, dissociation के पास सीधी-रेखा extrapolation की धारणा से धीरे गिरते हैं। Anharmonicity, overtones और hot bands को भी संभव बनाती है (topic 03) और समझाती है कि isotope shifts, √2 से थोड़े छोटे क्यों हैं।"
+}
+],
+"fig": "s01_morse",
+"key": {
+"en": "Morse: V = Dₑ[1 − e^(−a(r − rₑ))]²; G(v) = ωₑ(v + ½) − ωₑxₑ(v + ½)²; gaps ΔG = ωₑ − 2ωₑxₑ(v + 1) shrink. D₀ = Dₑ − G(0). Birge–Sponer: Dₑ ≈ ωₑ²/4ωₑxₑ, v_max ≈ ωₑ/2ωₑxₑ − ½ (overestimates). HCl: ωₑ 2990.9, ωₑxₑ 52.8 cm⁻¹.",
+"hi": "Morse: V = Dₑ[1 − e^(−a(r − rₑ))]²; G(v) = ωₑ(v + ½) − ωₑxₑ(v + ½)²; अंतर ΔG = ωₑ − 2ωₑxₑ(v + 1) घटते हैं। D₀ = Dₑ − G(0)। Birge–Sponer: Dₑ ≈ ωₑ²/4ωₑxₑ, v_max ≈ ωₑ/2ωₑxₑ − ½ (अधिक अनुमान)। HCl: ωₑ 2990.9, ωₑxₑ 52.8 cm⁻¹।"
+},
+"figs": [
+"s01_morse"
+]
+}
+]
+},
+"SPC-15-03": {
+"examples": [
+{
+"q": {
+"en": "IR active: HCl, N₂, CO, O₂?",
+"hi": "IR active: HCl, N₂, CO, O₂?"
+},
+"steps": [
+{
+"en": "Dipole must change during vibration.",
+"hi": "Vibration के दौरान dipole बदलना चाहिए।"
+},
+{
+"en": "HCl, CO: yes.",
+"hi": "HCl, CO: हाँ।"
+},
+{
+"en": "N₂, O₂: no (homonuclear).",
+"hi": "N₂, O₂: नहीं (homonuclear)।"
+}
+],
+"a": {
+"en": "HCl, CO.",
+"hi": "HCl, CO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Harmonic specific selection rule?",
+"hi": "Harmonic specific selection rule?"
+},
+"steps": [
+{
+"en": "Δv = ±1.",
+"hi": "Δv = ±1।"
+},
+{
+"en": "Linear dipole change only.",
+"hi": "केवल linear dipole बदलाव।"
+},
+{
+"en": "Overtones need anharmonicity.",
+"hi": "Overtones को anharmonicity चाहिए।"
+}
+],
+"a": {
+"en": "Δv = ±1.",
+"hi": "Δv = ±1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are IR intensities large for C=O?",
+"hi": "C=O के लिए IR तीव्रता बड़ी क्यों?"
+},
+"steps": [
+{
+"en": "Polar bond.",
+"hi": "Polar bond।"
+},
+{
+"en": "Large dμ/dr.",
+"hi": "बड़ा dμ/dr।"
+},
+{
+"en": "Intensity ∝ (dμ/dr)².",
+"hi": "तीव्रता ∝ (dμ/dr)²।"
+}
+],
+"a": {
+"en": "Large dμ/dr.",
+"hi": "बड़ा dμ/dr।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Overtone intensities.",
+"hi": "Overtone तीव्रताएँ।"
+},
+"steps": [
+{
+"en": "Allowed by anharmonicity.",
+"hi": "Anharmonicity से allowed।"
+},
+{
+"en": "Typically 10–100× weaker.",
+"hi": "आमतौर पर 10–100× कमज़ोर।"
+},
+{
+"en": "Used in near-IR analysis.",
+"hi": "Near-IR analysis में इस्तेमाल।"
+}
+],
+"a": {
+"en": "Weak.",
+"hi": "कमज़ोर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hot band position vs fundamental.",
+"hi": "Hot band स्थिति बनाम fundamental।"
+},
+"steps": [
+{
+"en": "2←1 = ωₑ − 4ωₑxₑ.",
+"hi": "2←1 = ωₑ − 4ωₑxₑ।"
+},
+{
+"en": "1←0 = ωₑ − 2ωₑxₑ.",
+"hi": "1←0 = ωₑ − 2ωₑxₑ।"
+},
+{
+"en": "Hot band lower by 2ωₑxₑ.",
+"hi": "Hot band 2ωₑxₑ नीचे।"
+}
+],
+"a": {
+"en": "Lower by 2ωₑxₑ.",
+"hi": "2ωₑxₑ नीचे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Combination band ν₁ + ν₂.",
+"hi": "Combination band ν₁ + ν₂।"
+},
+"steps": [
+{
+"en": "Two modes excited at once.",
+"hi": "दो modes एक साथ excited।"
+},
+{
+"en": "Near ν₁ + ν₂ (slightly lower).",
+"hi": "ν₁ + ν₂ के पास (थोड़ा नीचे)।"
+},
+{
+"en": "Weak, like overtones.",
+"hi": "Overtones जैसा कमज़ोर।"
+}
+],
+"a": {
+"en": "≈ ν₁ + ν₂.",
+"hi": "≈ ν₁ + ν₂।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule has no infrared vibrational spectrum?",
+"hi": "किस molecule का कोई infrared vibrational spectrum नहीं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "N₂: homonuclear, dipole never changes.",
+"hi": "N₂: homonuclear, dipole कभी नहीं बदलता।"
+}
+],
+"why_not": {
+"en": "A–C: heteronuclear.",
+"hi": "A–C: heteronuclear।"
+},
+"options": [
+{
+"en": "CO",
+"hi": "CO"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "NO",
+"hi": "NO"
+},
+{
+"en": "N₂",
+"hi": "N₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hot band can be recognized because its intensity:",
+"hi": "Hot band पहचाना जा सकता है क्योंकि उसकी तीव्रता:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Increases with temperature.",
+"hi": "तापमान के साथ बढ़ती है।"
+}
+],
+"why_not": {
+"en": "A, C, D: not characteristic.",
+"hi": "A, C, D: विशिष्ट नहीं।"
+},
+"options": [
+{
+"en": "is independent of temperature",
+"hi": "is independent of temperature"
+},
+{
+"en": "increases with temperature",
+"hi": "increases with temperature"
+},
+{
+"en": "decreases with temperature",
+"hi": "decreases with temperature"
+},
+{
+"en": "depends on pressure only",
+"hi": "depends on pressure only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The first overtone of HCl lies slightly below twice the fundamental.\nReason (R): Anharmonicity makes the vibrational levels converge.",
+"hi": "Assertion (A): HCl का पहला overtone, fundamental के दोगुने से थोड़ा नीचे है।\nReason (R): Anharmonicity, vibrational levels को converge करती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (5668 < 2 × 2886).",
+"hi": "दोनों सही; R, A को समझाता है (5668 < 2 × 2886)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A vibration at 414 cm⁻¹: what fraction (two decimals) of molecules are in v = 1 relative to v = 0 at 298 K (kT/hc = 207 cm⁻¹)?",
+"hi": "414 cm⁻¹ का vibration: 298 K (kT/hc = 207 cm⁻¹) पर v = 0 के सापेक्ष v = 1 में molecules का अंश (दो दशमलव) क्या है?"
+},
+"answer": "0.14",
+"steps": [
+{
+"en": "e⁻² = 0.14.",
+"hi": "e⁻² = 0.14।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The gross selection rule for IR absorption is that the vibration must:",
+"hi": "IR absorption के gross selection rule के लिए vibration को:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Change the dipole moment.",
+"hi": "Dipole moment बदलना।"
+}
+],
+"why_not": {
+"en": "A: Raman. B, D: no.",
+"hi": "A: Raman। B, D: नहीं।"
+},
+"options": [
+{
+"en": "change the polarisability",
+"hi": "change the polarisability"
+},
+{
+"en": "be totally symmetric",
+"hi": "be totally symmetric"
+},
+{
+"en": "change the dipole moment",
+"hi": "change the dipole moment"
+},
+{
+"en": "involve hydrogen",
+"hi": "involve hydrogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Relative to the fundamental, the 2←1 hot band lies lower by:",
+"hi": "Fundamental के सापेक्ष 2←1 hot band कितना नीचे है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2ωₑxₑ.",
+"hi": "2ωₑxₑ।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "ωₑ",
+"hi": "ωₑ"
+},
+{
+"en": "ωₑxₑ/2",
+"hi": "ωₑxₑ/2"
+},
+{
+"en": "4ωₑxₑ",
+"hi": "4ωₑxₑ"
+},
+{
+"en": "2ωₑxₑ",
+"hi": "2ωₑxₑ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IR band intensity is proportional to:",
+"hi": "IR band तीव्रता किसके समानुपाती है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(dμ/dr)².",
+"hi": "(dμ/dr)²।"
+}
+],
+"why_not": {
+"en": "B: permanent dipole. C: Raman. D: position.",
+"hi": "B: permanent dipole। C: Raman। D: स्थिति।"
+},
+"options": [
+{
+"en": "(dμ/dr)²",
+"hi": "(dμ/dr)²"
+},
+{
+"en": "μ²",
+"hi": "μ²"
+},
+{
+"en": "dα/dr",
+"hi": "dα/dr"
+},
+{
+"en": "k",
+"hi": "k"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A weak band near ν₁ + ν₂ is a:",
+"hi": "ν₁ + ν₂ के पास कमज़ोर band है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Combination band.",
+"hi": "Combination band।"
+}
+],
+"why_not": {
+"en": "A: below fundamental. C, D: no.",
+"hi": "A: fundamental के नीचे। C, D: नहीं।"
+},
+"options": [
+{
+"en": "hot band",
+"hi": "hot band"
+},
+{
+"en": "combination band",
+"hi": "combination band"
+},
+{
+"en": "fundamental",
+"hi": "fundamental"
+},
+{
+"en": "Rayleigh line",
+"hi": "Rayleigh line"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A vibration absorbs infrared radiation only if the electric dipole moment changes during the motion: the gross selection rule is (dμ/dx)ₑ ≠ 0. Heteronuclear diatomics such as HCl and CO satisfy it; homonuclear diatomics such as N₂, O₂ and H₂ do not, which is why the atmosphere's main components do not absorb in the infrared while CO₂ and H₂O do. The size of dμ/dx sets the intensity: C=O and O–H stretches are strong because the bond dipole changes a lot, C=C stretches of symmetrical alkenes are weak. In the harmonic approximation the specific selection rule is Δv = ±1, so a harmonic molecule would show one line, at ω.",
+"hi": "कोई vibration, infrared radiation तभी absorb करता है जब गति के दौरान electric dipole moment बदले: gross selection rule (dμ/dx)ₑ ≠ 0 है। HCl और CO जैसे heteronuclear diatomics इसे पूरा करते हैं; N₂, O₂ और H₂ जैसे homonuclear diatomics नहीं, इसीलिए वायुमंडल के मुख्य घटक infrared में absorb नहीं करते जबकि CO₂ और H₂O करते हैं। dμ/dx का आकार तीव्रता तय करता है: C=O और O–H stretches तीव्र हैं क्योंकि bond dipole बहुत बदलता है, symmetrical alkenes के C=C stretches कमज़ोर। Harmonic approximation में specific selection rule Δv = ±1 है, इसलिए harmonic molecule सिर्फ ω पर एक line दिखाता।"
+},
+{
+"en": "Two effects add weak extra bands. Mechanical anharmonicity (topic 02) and electrical anharmonicity (a dipole that is not linear in x) relax the rule, so overtones with Δv = ±2, ±3 appear, each much weaker than the one before: for HCl the 1–0 fundamental is at 2886 cm⁻¹, the 2–0 overtone at 5668 cm⁻¹ and the 3–0 at 8347 cm⁻¹. Overtones are not exact multiples of the fundamental, and the shortfall measures the anharmonicity. Hot bands start from v = 1 and need that level to be populated. The Boltzmann ratio N₁/N₀ = exp(−hcΔG/kT) is only about 10⁻⁶ for HCl at room temperature but 0.36 for I₂ (213 cm⁻¹), so hot bands are important for low-frequency vibrations and grow in intensity on heating, which is how they are recognized. Near-infrared spectroscopy, used widely in industry and agriculture, relies on overtones and combinations of C–H, N–H and O–H stretches.",
+"hi": "दो प्रभाव कमज़ोर अतिरिक्त bands जोड़ते हैं। Mechanical anharmonicity (topic 02) और electrical anharmonicity (ऐसा dipole जो x में रैखिक नहीं) नियम को ढीला करते हैं, इसलिए Δv = ±2, ±3 वाले overtones दिखते हैं, हर एक पिछले से बहुत कमज़ोर: HCl के लिए 1–0 fundamental 2886 cm⁻¹ पर, 2–0 overtone 5668 cm⁻¹ पर और 3–0, 8347 cm⁻¹ पर। Overtones, fundamental के सटीक गुणज नहीं, और कमी anharmonicity मापती है। Hot bands, v = 1 से शुरू होते हैं और उस level का populated होना ज़रूरी है। Boltzmann अनुपात N₁/N₀ = exp(−hcΔG/kT), कमरे के तापमान पर HCl के लिए सिर्फ लगभग 10⁻⁶ पर I₂ (213 cm⁻¹) के लिए 0.36 है, इसलिए hot bands, कम-frequency vibrations के लिए महत्वपूर्ण हैं और गर्म करने पर तीव्रता में बढ़ते हैं, इसी से पहचाने जाते हैं। Industry और कृषि में व्यापक रूप से उपयोग होने वाली near-infrared spectroscopy, C–H, N–H और O–H stretches के overtones और combinations पर निर्भर है।"
+}
+],
+"fig": "s03_ir_rules",
+"key": {
+"en": "IR gross rule: (dμ/dx) ≠ 0 (HCl, CO yes; N₂, O₂, H₂ no); intensity ∝ (dμ/dx)². Harmonic Δv = ±1; anharmonic Δv = ±2, ±3 weak overtones, not exact multiples. Hot bands from v = 1, grow with T; N₁/N₀ = e^(−hcΔG/kT). NIR uses overtones.",
+"hi": "IR gross rule: (dμ/dx) ≠ 0 (HCl, CO हाँ; N₂, O₂, H₂ नहीं); तीव्रता ∝ (dμ/dx)²। Harmonic Δv = ±1; anharmonic Δv = ±2, ±3 कमज़ोर overtones, सटीक गुणज नहीं। Hot bands v = 1 से, T के साथ बढ़ते; N₁/N₀ = e^(−hcΔG/kT)। NIR, overtones उपयोग करता है।"
+},
+"figs": [
+"s03_ir_rules"
+]
+}
+]
+},
+"SPC-15-04": {
+"examples": [
+{
+"q": {
+"en": "Rotational structure of an HCl IR band.",
+"hi": "HCl IR band की rotational structure।"
+},
+"steps": [
+{
+"en": "ΔJ = −1: P branch (low ν̃).",
+"hi": "ΔJ = −1: P branch (कम ν̃)।"
+},
+{
+"en": "ΔJ = +1: R branch (high ν̃).",
+"hi": "ΔJ = +1: R branch (ऊँचा ν̃)।"
+},
+{
+"en": "No Q branch; gap of ~4B at the centre.",
+"hi": "Q branch नहीं; केंद्र पर ~4B gap।"
+}
+],
+"a": {
+"en": "P and R.",
+"hi": "P और R।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Line spacing near the centre for HCl (B ≈ 10.4).",
+"hi": "HCl (B ≈ 10.4) के लिए केंद्र के पास line spacing।"
+},
+"steps": [
+{
+"en": "Spacing ≈ 2B ≈ 21 cm⁻¹.",
+"hi": "Spacing ≈ 2B ≈ 21 cm⁻¹।"
+},
+{
+"en": "Central gap ≈ 4B ≈ 42 cm⁻¹.",
+"hi": "केंद्रीय gap ≈ 4B ≈ 42 cm⁻¹।"
+},
+{
+"en": "Band origin in the gap.",
+"hi": "Band origin gap में।"
+}
+],
+"a": {
+"en": "21 and 42 cm⁻¹",
+"hi": "21 और 42 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does NO show a Q branch?",
+"hi": "NO, Q branch क्यों दिखाता?"
+},
+"steps": [
+{
+"en": "Unpaired electron: Λ ≠ 0 (²Π).",
+"hi": "Unpaired electron: Λ ≠ 0 (²Π)।"
+},
+{
+"en": "Electronic angular momentum allows ΔJ = 0.",
+"hi": "Electronic angular momentum, ΔJ = 0 allow करता।"
+},
+{
+"en": "Weak Q branch appears.",
+"hi": "कमज़ोर Q branch आता।"
+}
+],
+"a": {
+"en": "Λ ≠ 0.",
+"hi": "Λ ≠ 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do R-branch lines converge?",
+"hi": "R-branch lines पास क्यों आतीं?"
+},
+"steps": [
+{
+"en": "B₁ < B₀ (longer bond in v = 1).",
+"hi": "B₁ < B₀ (v = 1 में लंबा bond)।"
+},
+{
+"en": "R spacing shrinks, P spacing grows.",
+"hi": "R spacing घटती, P spacing बढ़ती।"
+},
+{
+"en": "May form a band head.",
+"hi": "Band head बन सकता।"
+}
+],
+"a": {
+"en": "B₁ < B₀.",
+"hi": "B₁ < B₀।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Combination difference for B₁.",
+"hi": "B₁ के लिए combination difference।"
+},
+"steps": [
+{
+"en": "R(J) − P(J) shares the lower J.",
+"hi": "R(J) − P(J) निचला J बाँटता।"
+},
+{
+"en": "= 4B₁(J + ½).",
+"hi": "= 4B₁(J + ½)।"
+},
+{
+"en": "Gives upper-state B.",
+"hi": "ऊपरी state का B देता।"
+}
+],
+"a": {
+"en": "4B₁(J+½)",
+"hi": "4B₁(J+½)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "R(0) − P(2) = 62.6 cm⁻¹. B₀?",
+"hi": "R(0) − P(2) = 62.6 cm⁻¹। B₀?"
+},
+"steps": [
+{
+"en": "R(J−1) − P(J+1) = 4B₀(J+½), J = 1.",
+"hi": "R(J−1) − P(J+1) = 4B₀(J+½), J = 1।"
+},
+{
+"en": "62.6 = 6B₀.",
+"hi": "62.6 = 6B₀।"
+},
+{
+"en": "B₀ ≈ 10.43 cm⁻¹.",
+"hi": "B₀ ≈ 10.43 cm⁻¹।"
+}
+],
+"a": {
+"en": "10.43 cm⁻¹",
+"hi": "10.43 cm⁻¹"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the IR band of HCl, the R branch lies:",
+"hi": "HCl के IR band में R branch है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "On the high-wavenumber side (ΔJ = +1).",
+"hi": "ऊँचे-wavenumber ओर (ΔJ = +1)।"
+}
+],
+"why_not": {
+"en": "A: P branch; C: no line there; D: no.",
+"hi": "A: P branch; C: वहाँ line नहीं; D: नहीं।"
+},
+"options": [
+{
+"en": "on the low-wavenumber side",
+"hi": "on the low-wavenumber side"
+},
+{
+"en": "on the high-wavenumber side",
+"hi": "on the high-wavenumber side"
+},
+{
+"en": "exactly at ν₀",
+"hi": "exactly at ν₀"
+},
+{
+"en": "on both sides",
+"hi": "on both sides"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "R(1) − P(3) = 104.4 cm⁻¹ for a diatomic. Find B₀ (cm⁻¹, two decimals).",
+"hi": "एक diatomic के लिए R(1) − P(3) = 104.4 cm⁻¹। B₀ (cm⁻¹, दो दशमलव) निकालिए।"
+},
+"answer": "10.44",
+"steps": [
+{
+"en": "J = 2: 4B₀(2.5) = 10B₀ = 104.4 → B₀ = 10.44.",
+"hi": "J = 2: 4B₀(2.5) = 10B₀ = 104.4 → B₀ = 10.44।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lines in the R branch of HCl get closer together at high J.\nReason (R): B₁ is larger than B₀.",
+"hi": "Assertion (A): HCl की R branch की lines, ऊँचे J पर पास-पास होती हैं।\nReason (R): B₁, B₀ से बड़ा है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: B₁ < B₀ (bond longer in v = 1).",
+"hi": "A सही; R गलत: B₁ < B₀ (v = 1 में bond लंबा)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair of lines shares the same upper level?",
+"hi": "कौन-सी lines की जोड़ी समान ऊपरी level साझा करती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "R(J − 1) and P(J + 1).",
+"hi": "R(J − 1) और P(J + 1)।"
+}
+],
+"why_not": {
+"en": "A: same lower level; B, C: no.",
+"hi": "A: समान निचला level; B, C: नहीं।"
+},
+"options": [
+{
+"en": "R(J) and P(J)",
+"hi": "R(J) and P(J)"
+},
+{
+"en": "R(J) and R(J + 1)",
+"hi": "R(J) and R(J + 1)"
+},
+{
+"en": "P(J) and P(J + 1)",
+"hi": "P(J) and P(J + 1)"
+},
+{
+"en": "R(J − 1) and P(J + 1)",
+"hi": "R(J − 1) and P(J + 1)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The central gap in the vibration–rotation band of HCl is about:",
+"hi": "HCl के vibration–rotation band में केंद्रीय gap लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4B.",
+"hi": "4B।"
+}
+],
+"why_not": {
+"en": "A: no. B: line spacing. C: Raman.",
+"hi": "A: नहीं। B: line spacing। C: Raman।"
+},
+"options": [
+{
+"en": "B",
+"hi": "B"
+},
+{
+"en": "2B",
+"hi": "2B"
+},
+{
+"en": "6B",
+"hi": "6B"
+},
+{
+"en": "4B",
+"hi": "4B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "R(J) − P(J) gives information about:",
+"hi": "R(J) − P(J) किसकी जानकारी देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The upper-state rotational constant B₁.",
+"hi": "ऊपरी state का rotational constant B₁।"
+}
+],
+"why_not": {
+"en": "B: R(J−1) − P(J+1). C, D: no.",
+"hi": "B: R(J−1) − P(J+1)। C, D: नहीं।"
+},
+"options": [
+{
+"en": "B₁ (upper state)",
+"hi": "B₁ (upper state)"
+},
+{
+"en": "B₀ (lower state)",
+"hi": "B₀ (lower state)"
+},
+{
+"en": "ωₑxₑ",
+"hi": "ωₑxₑ"
+},
+{
+"en": "the band origin only",
+"hi": "the band origin only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The band origin ν₀ of a diatomic IR band lies:",
+"hi": "Diatomic IR band का band origin ν₀ कहाँ है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "In the gap between P(1) and R(0).",
+"hi": "P(1) और R(0) के बीच gap में।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "at the first R line",
+"hi": "at the first R line"
+},
+{
+"en": "in the gap between P(1) and R(0)",
+"hi": "in the gap between P(1) and R(0)"
+},
+{
+"en": "at the strongest P line",
+"hi": "at the strongest P line"
+},
+{
+"en": "at 2B",
+"hi": "at 2B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which diatomic shows a Q branch in its IR fundamental?",
+"hi": "किस diatomic के IR fundamental में Q branch है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "NO (²Π, Λ ≠ 0).",
+"hi": "NO (²Π, Λ ≠ 0)।"
+}
+],
+"why_not": {
+"en": "A, B, D: ¹Σ, no Q branch.",
+"hi": "A, B, D: ¹Σ, Q branch नहीं।"
+},
+"options": [
+{
+"en": "HCl",
+"hi": "HCl"
+},
+{
+"en": "CO",
+"hi": "CO"
+},
+{
+"en": "NO",
+"hi": "NO"
+},
+{
+"en": "HBr",
+"hi": "HBr"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In the gas phase each vibrational transition carries rotational structure, because the molecule changes its rotational state at the same time. For a diatomic with a Σ electronic state the rule is ΔJ = ±1 (ΔJ = 0 is forbidden), so the band splits into two branches. Lines with ΔJ = +1 form the R branch on the high-wavenumber side, and lines with ΔJ = −1 form the P branch on the low side. With rotational constants B₀ (lower) and B₁ (upper), R(J) = ν₀ + (B₁ + B₀)(J + 1) + (B₁ − B₀)(J + 1)² and P(J) = ν₀ − (B₁ + B₀)J + (B₁ − B₀)J². There is no line at the band origin ν₀, so a gap of about 4B separates the branches; the intensities follow the rotational populations of the lower level.",
+"hi": "Gas phase में हर vibrational transition, rotational structure रखता है, क्योंकि molecule एक साथ अपनी rotational state बदलता है। Σ electronic state वाले diatomic के लिए नियम ΔJ = ±1 है (ΔJ = 0 forbidden), इसलिए band दो branches में बँटता है। ΔJ = +1 वाली lines ऊँचे-wavenumber ओर R branch बनाती हैं, और ΔJ = −1 वाली lines निचली ओर P branch। Rotational constants B₀ (निचला) और B₁ (ऊपरी) के साथ R(J) = ν₀ + (B₁ + B₀)(J + 1) + (B₁ − B₀)(J + 1)² और P(J) = ν₀ − (B₁ + B₀)J + (B₁ − B₀)J²। Band origin ν₀ पर कोई line नहीं, इसलिए लगभग 4B का अंतर branches को अलग करता है; तीव्रताएँ निचले level की rotational populations का पालन करती हैं।"
+},
+{
+"en": "Because the bond is slightly longer on average in v = 1, B₁ is a little smaller than B₀ (for HCl, B₀ = 10.440 and B₁ = 10.136 cm⁻¹). The (B₁ − B₀) terms make the R-branch lines crowd together at high J and the P-branch lines spread apart. B₀ and B₁ can be found separately using combination differences. Two lines that share the same upper level, R(J − 1) and P(J + 1), differ only in the lower level: R(J − 1) − P(J + 1) = 4B₀(J + ½). Two lines that share the same lower level, R(J) and P(J), give R(J) − P(J) = 4B₁(J + ½). The dependence of B on v gives the vibration–rotation interaction constant α (Bᵥ = Bₑ − α(v + ½); for HCl Bₑ = 10.593 and α = 0.307 cm⁻¹), and Bₑ gives the equilibrium bond length rₑ. In real HCl spectra each line is doubled by H³⁷Cl, about 2 cm⁻¹ lower and one-third as intense.",
+"hi": "क्योंकि v = 1 में bond औसतन थोड़ा लंबा है, B₁, B₀ से थोड़ा छोटा है (HCl के लिए B₀ = 10.440 और B₁ = 10.136 cm⁻¹)। (B₁ − B₀) पद, R-branch lines को ऊँचे J पर पास-पास और P-branch lines को दूर-दूर करते हैं। B₀ और B₁, combination differences से अलग-अलग निकाले जा सकते हैं। समान ऊपरी level वाली दो lines, R(J − 1) और P(J + 1), सिर्फ निचले level में अलग हैं: R(J − 1) − P(J + 1) = 4B₀(J + ½)। समान निचले level वाली दो lines, R(J) और P(J), R(J) − P(J) = 4B₁(J + ½) देती हैं। v पर B की निर्भरता, vibration–rotation interaction constant α देती है (Bᵥ = Bₑ − α(v + ½); HCl के लिए Bₑ = 10.593 और α = 0.307 cm⁻¹), और Bₑ, equilibrium bond length rₑ देता है। वास्तविक HCl spectra में हर line, H³⁷Cl से दोहरी होती है, लगभग 2 cm⁻¹ नीचे और एक-तिहाई तीव्र।"
+}
+],
+"fig": "s04_hcl_band",
+"key": {
+"en": "Diatomic band: ΔJ = ±1; R (ΔJ = +1) high side, P (ΔJ = −1) low side, gap ≈ 4B at ν₀. B₁ < B₀: R converges, P spreads. Combination differences: R(J − 1) − P(J + 1) = 4B₀(J + ½); R(J) − P(J) = 4B₁(J + ½). Bᵥ = Bₑ − α(v + ½). HCl: B₀ 10.440, B₁ 10.136, ν₀ 2885.98 cm⁻¹.",
+"hi": "Diatomic band: ΔJ = ±1; R (ΔJ = +1) ऊँची ओर, P (ΔJ = −1) निचली ओर, ν₀ पर अंतर ≈ 4B। B₁ < B₀: R converge, P फैलता। Combination differences: R(J − 1) − P(J + 1) = 4B₀(J + ½); R(J) − P(J) = 4B₁(J + ½)। Bᵥ = Bₑ − α(v + ½)। HCl: B₀ 10.440, B₁ 10.136, ν₀ 2885.98 cm⁻¹।"
+},
+"figs": [
+"s04_hcl_band"
+]
+}
+]
+},
+"SPC-15-05": {
+"examples": [
+{
+"q": {
+"en": "Stokes and anti-Stokes for a 532 nm laser, band at 1000 cm⁻¹.",
+"hi": "532 nm laser, 1000 cm⁻¹ band के लिए Stokes और anti-Stokes।"
+},
+"steps": [
+{
+"en": "Laser 18 797 cm⁻¹.",
+"hi": "Laser 18 797 cm⁻¹।"
+},
+{
+"en": "Stokes 17 797 → 561.9 nm.",
+"hi": "Stokes 17 797 → 561.9 nm।"
+},
+{
+"en": "Anti-Stokes 19 797 → 505.1 nm.",
+"hi": "Anti-Stokes 19 797 → 505.1 nm।"
+}
+],
+"a": {
+"en": "561.9, 505.1 nm",
+"hi": "561.9, 505.1 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is anti-Stokes weaker?",
+"hi": "Anti-Stokes कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "Starts from v = 1.",
+"hi": "v = 1 से शुरू।"
+},
+{
+"en": "Boltzmann: few molecules there.",
+"hi": "Boltzmann: वहाँ कम molecules।"
+},
+{
+"en": "Ratio gives temperature.",
+"hi": "अनुपात तापमान देता।"
+}
+],
+"a": {
+"en": "Population.",
+"hi": "Population।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N₂ vibration: IR or Raman?",
+"hi": "N₂ vibration: IR या Raman?"
+},
+"steps": [
+{
+"en": "No dipole change: IR inactive.",
+"hi": "Dipole बदलाव नहीं: IR inactive।"
+},
+{
+"en": "Polarisability changes.",
+"hi": "Polarisability बदलती।"
+},
+{
+"en": "Raman active at 2331 cm⁻¹.",
+"hi": "2331 cm⁻¹ पर Raman active।"
+}
+],
+"a": {
+"en": "Raman.",
+"hi": "Raman।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Depolarisation ratio ρ: meaning.",
+"hi": "Depolarisation ratio ρ: अर्थ।"
+},
+"steps": [
+{
+"en": "ρ = I⊥/I∥.",
+"hi": "ρ = I⊥/I∥।"
+},
+{
+"en": "ρ < ¾: polarised → totally symmetric.",
+"hi": "ρ < ¾: polarised → totally symmetric।"
+},
+{
+"en": "ρ = ¾: depolarised → non-totally symmetric.",
+"hi": "ρ = ¾: depolarised → non-totally symmetric।"
+}
+],
+"a": {
+"en": "Assign symmetry.",
+"hi": "Symmetry assign।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do lasers suit Raman?",
+"hi": "Lasers Raman के लिए उपयुक्त क्यों?"
+},
+"steps": [
+{
+"en": "Raman signals are very weak (~10⁻⁶ of Rayleigh).",
+"hi": "Raman signals बहुत कमज़ोर (Rayleigh का ~10⁻⁶)।"
+},
+{
+"en": "Need intense monochromatic light.",
+"hi": "तेज़ monochromatic light चाहिए।"
+},
+{
+"en": "Polarised: allows ρ.",
+"hi": "Polarised: ρ संभव।"
+}
+],
+"a": {
+"en": "Intense, polarised.",
+"hi": "तेज़, polarised।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fluorescence spoils a Raman spectrum. Fix?",
+"hi": "Fluorescence, Raman spectrum बिगाड़ता। सुधार?"
+},
+"steps": [
+{
+"en": "Move to a longer wavelength (785 or 1064 nm).",
+"hi": "लंबी wavelength (785 या 1064 nm) पर जाइए।"
+},
+{
+"en": "Less electronic excitation.",
+"hi": "कम electronic excitation।"
+},
+{
+"en": "Raman signal weaker but cleaner.",
+"hi": "Raman signal कमज़ोर पर साफ़।"
+}
+],
+"a": {
+"en": "Red/NIR laser.",
+"hi": "Red/NIR laser।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The gross selection rule for vibrational Raman scattering is that the vibration must change the:",
+"hi": "Vibrational Raman scattering का gross selection rule है कि vibration को बदलना चाहिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Polarizability.",
+"hi": "Polarizability।"
+}
+],
+"why_not": {
+"en": "A: IR; B, D: no.",
+"hi": "A: IR; B, D: नहीं।"
+},
+"options": [
+{
+"en": "dipole moment",
+"hi": "dipole moment"
+},
+{
+"en": "magnetic moment",
+"hi": "magnetic moment"
+},
+{
+"en": "polarizability",
+"hi": "polarizability"
+},
+{
+"en": "nuclear spin",
+"hi": "nuclear spin"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A 633 nm laser (15 798 cm⁻¹) excites a band at 1000 cm⁻¹. At what wavelength (nm, one decimal) is the Stokes line?",
+"hi": "633 nm laser (15 798 cm⁻¹), 1000 cm⁻¹ band उत्तेजित करता है। Stokes line किस wavelength (nm, एक दशमलव) पर है?"
+},
+"answer": "675.8",
+"steps": [
+{
+"en": "14 798 cm⁻¹ → 10⁷/14 798 = 675.8 nm.",
+"hi": "14 798 cm⁻¹ → 10⁷/14 798 = 675.8 nm।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A Raman band with depolarization ratio 0.02 belongs to a totally symmetric vibration.\nReason (R): Non-totally-symmetric vibrations give ρ = 3/4.",
+"hi": "Assertion (A): 0.02 depolarization ratio वाला Raman band, totally symmetric vibration का है।\nReason (R): Non-totally-symmetric vibrations, ρ = 3/4 देते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (only totally symmetric modes can have ρ < ¾).",
+"hi": "दोनों सही; R, A को समझाता है (सिर्फ totally symmetric modes का ρ < ¾ हो सकता है)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Raman is often preferred to IR for aqueous solutions because:",
+"hi": "जलीय solutions के लिए IR की तुलना में Raman अक्सर पसंद है क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Water is a weak Raman scatterer but a strong IR absorber.",
+"hi": "पानी कमज़ोर Raman scatterer पर तीव्र IR absorber है।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "water has no vibrations",
+"hi": "water has no vibrations"
+},
+{
+"en": "water is a weak Raman scatterer",
+"hi": "water is a weak Raman scatterer"
+},
+{
+"en": "Raman needs no laser",
+"hi": "Raman needs no laser"
+},
+{
+"en": "Raman lines are always stronger",
+"hi": "Raman lines are always stronger"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The N₂ stretching vibration is:",
+"hi": "N₂ stretching vibration है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Raman active, IR inactive.",
+"hi": "Raman active, IR inactive।"
+}
+],
+"why_not": {
+"en": "B, C: no dipole change. D: α changes.",
+"hi": "B, C: dipole बदलाव नहीं। D: α बदलता।"
+},
+"options": [
+{
+"en": "Raman active only",
+"hi": "Raman active only"
+},
+{
+"en": "IR active only",
+"hi": "IR active only"
+},
+{
+"en": "both",
+"hi": "both"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Anti-Stokes Raman lines are weaker than Stokes lines because:",
+"hi": "Anti-Stokes Raman lines, Stokes lines से कमज़ोर क्यों?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Few molecules are in v = 1.",
+"hi": "v = 1 में कम molecules।"
+}
+],
+"why_not": {
+"en": "A: higher frequency. C, D: no.",
+"hi": "A: ऊँची frequency। C, D: नहीं।"
+},
+"options": [
+{
+"en": "they are at lower frequency",
+"hi": "they are at lower frequency"
+},
+{
+"en": "few molecules start in v = 1",
+"hi": "few molecules start in v = 1"
+},
+{
+"en": "they are forbidden",
+"hi": "they are forbidden"
+},
+{
+"en": "the laser is polarised",
+"hi": "the laser is polarised"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Raman band with ρ = 0.75 belongs to a vibration that is:",
+"hi": "ρ = 0.75 वाला Raman band किस vibration का है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Not totally symmetric (depolarised).",
+"hi": "Totally symmetric नहीं (depolarised)।"
+}
+],
+"why_not": {
+"en": "A: ρ < 0.75. B, D: not implied.",
+"hi": "A: ρ < 0.75। B, D: निहित नहीं।"
+},
+"options": [
+{
+"en": "totally symmetric",
+"hi": "totally symmetric"
+},
+{
+"en": "IR inactive only",
+"hi": "IR inactive only"
+},
+{
+"en": "non-totally symmetric",
+"hi": "non-totally symmetric"
+},
+{
+"en": "an overtone",
+"hi": "an overtone"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To avoid fluorescence in Raman spectra, use:",
+"hi": "Raman spectra में fluorescence से बचने के लिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A longer-wavelength (NIR) laser.",
+"hi": "लंबी wavelength (NIR) laser।"
+}
+],
+"why_not": {
+"en": "A, B, C: increase fluorescence.",
+"hi": "A, B, C: fluorescence बढ़ाते।"
+},
+"options": [
+{
+"en": "a UV lamp",
+"hi": "a UV lamp"
+},
+{
+"en": "higher laser power",
+"hi": "higher laser power"
+},
+{
+"en": "a shorter-wavelength laser",
+"hi": "a shorter-wavelength laser"
+},
+{
+"en": "a near-IR laser",
+"hi": "a near-IR laser"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Raman spectroscopy measures vibrations by scattering instead of absorption. A monochromatic laser beam (visible or near-infrared, far from any absorption) induces an oscillating dipole μ = αE in the molecule, where α is the polarizability. If α changes as the molecule vibrates, the induced dipole oscillates not only at the laser frequency ν₀ but also at ν₀ ± ν_vib. Scattered light at ν₀ is Rayleigh scattering; at ν₀ − ν_vib it is Stokes Raman scattering (the molecule gains a quantum of vibration) and at ν₀ + ν_vib anti-Stokes scattering (the molecule loses one). The gross selection rule is therefore that the polarizability must change during the vibration, and the specific rule for a harmonic vibration is again Δv = ±1. Raman shifts are quoted as wavenumber differences from the laser line, so they can be compared directly with IR wavenumbers.",
+"hi": "Raman spectroscopy, absorption के बजाय scattering से vibrations मापती है। Monochromatic laser beam (visible या near-infrared, किसी absorption से दूर), molecule में oscillating dipole μ = αE प्रेरित करता है, जहाँ α polarizability है। अगर molecule के vibrate करने पर α बदले, तो प्रेरित dipole सिर्फ laser frequency ν₀ पर नहीं बल्कि ν₀ ± ν_vib पर भी oscillate करता है। ν₀ पर scattered प्रकाश Rayleigh scattering है; ν₀ − ν_vib पर Stokes Raman scattering (molecule एक vibration quantum पाता है) और ν₀ + ν_vib पर anti-Stokes scattering (molecule एक खोता है)। इसलिए gross selection rule है कि vibration के दौरान polarizability बदलनी चाहिए, और harmonic vibration के लिए specific rule फिर Δv = ±1 है। Raman shifts, laser line से wavenumber अंतर के रूप में दिए जाते हैं, इसलिए उनकी IR wavenumbers से सीधी तुलना हो सकती है।"
+},
+{
+"en": "Anti-Stokes lines start from v = 1 and are weaker by roughly the Boltzmann factor exp(−hcΔν̃/kT), multiplied by a smaller (ν₀ + ν)⁴/(ν₀ − ν)⁴ factor from the ν⁴ dependence of scattering. For the 459 cm⁻¹ band of CCl₄ at 298 K the ratio is about 0.11, and the ratio can be used as a thermometer. A second, very useful measurement is the depolarization ratio ρ, the intensity scattered with polarization perpendicular to that of the laser divided by the parallel intensity. For linearly polarized laser light ρ lies between 0 and ¾; totally symmetric vibrations give polarized bands with ρ < ¾ (the 459 cm⁻¹ band of CCl₄ has ρ close to zero), and all other vibrations give depolarized bands with ρ = ¾. Raman spectra need no special cell windows, work well in water (which is a weak Raman scatterer), and give strong bands for symmetric, non-polar bonds such as C=C, S–S and metal–metal bonds that are weak in the infrared. Fluorescence from the sample or impurities is the main practical problem, often avoided with a near-infrared (1064 nm) laser.",
+"hi": "Anti-Stokes lines, v = 1 से शुरू होती हैं और मोटे तौर पर Boltzmann गुणक exp(−hcΔν̃/kT) से कमज़ोर हैं, scattering की ν⁴ निर्भरता से एक छोटे (ν₀ + ν)⁴/(ν₀ − ν)⁴ गुणक से गुणा करके। 298 K पर CCl₄ के 459 cm⁻¹ band के लिए अनुपात लगभग 0.11 है, और अनुपात thermometer के रूप में उपयोग हो सकता है। दूसरा, बहुत उपयोगी माप depolarization ratio ρ है, laser के लंबवत polarization के साथ scattered तीव्रता बटा समानांतर तीव्रता। Linearly polarized laser प्रकाश के लिए ρ, 0 और ¾ के बीच है; totally symmetric vibrations, ρ < ¾ वाले polarized bands देते हैं (CCl₄ के 459 cm⁻¹ band का ρ शून्य के पास), और बाकी सभी vibrations, ρ = ¾ वाले depolarized bands। Raman spectra को विशेष cell windows नहीं चाहिए, पानी में अच्छा काम करते हैं (जो कमज़ोर Raman scatterer है), और C=C, S–S और metal–metal bonds जैसे symmetric, non-polar bonds के लिए तीव्र bands देते हैं जो infrared में कमज़ोर हैं। Sample या impurities से fluorescence मुख्य व्यावहारिक समस्या है, जो अक्सर near-infrared (1064 nm) laser से टाली जाती है।"
+}
+],
+"fig": "s05_raman",
+"key": {
+"en": "Induced dipole μ = αE; Raman needs dα/dx ≠ 0; Δv = ±1. Stokes ν₀ − ν (strong), anti-Stokes ν₀ + ν (≈ e^(−hcΔν̃/kT) weaker). Depolarization ratio: ρ < ¾ polarized = totally symmetric; ρ = ¾ depolarized. Strong for symmetric non-polar bonds; works in water; fluorescence is the problem.",
+"hi": "प्रेरित dipole μ = αE; Raman के लिए dα/dx ≠ 0; Δv = ±1। Stokes ν₀ − ν (तीव्र), anti-Stokes ν₀ + ν (≈ e^(−hcΔν̃/kT) कमज़ोर)। Depolarization ratio: ρ < ¾ polarized = totally symmetric; ρ = ¾ depolarized। Symmetric non-polar bonds के लिए तीव्र; पानी में काम करता है; fluorescence समस्या है।"
+},
+"figs": [
+"s05_raman"
+]
+}
+]
+},
+"SPC-15-06": {
+"examples": [
+{
+"q": {
+"en": "Normal modes of H₂O, CO₂, NH₃, CH₄.",
+"hi": "H₂O, CO₂, NH₃, CH₄ के normal modes।"
+},
+"steps": [
+{
+"en": "Non-linear: 3N − 6; linear: 3N − 5.",
+"hi": "Non-linear: 3N − 6; linear: 3N − 5।"
+},
+{
+"en": "H₂O 3; CO₂ 4.",
+"hi": "H₂O 3; CO₂ 4।"
+},
+{
+"en": "NH₃ 6; CH₄ 9.",
+"hi": "NH₃ 6; CH₄ 9।"
+}
+],
+"a": {
+"en": "3, 4, 6, 9",
+"hi": "3, 4, 6, 9"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzene: how many modes?",
+"hi": "Benzene: कितने modes?"
+},
+"steps": [
+{
+"en": "N = 12, non-linear.",
+"hi": "N = 12, non-linear।"
+},
+{
+"en": "3 × 12 − 6.",
+"hi": "3 × 12 − 6।"
+},
+{
+"en": "30 modes.",
+"hi": "30 modes।"
+}
+],
+"a": {
+"en": "30",
+"hi": "30"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why subtract 6 (or 5)?",
+"hi": "6 (या 5) क्यों घटाएँ?"
+},
+"steps": [
+{
+"en": "3 translations.",
+"hi": "3 translations।"
+},
+{
+"en": "3 rotations (2 for linear).",
+"hi": "3 rotations (linear के लिए 2)।"
+},
+{
+"en": "Rest are vibrations.",
+"hi": "बाकी vibrations।"
+}
+],
+"a": {
+"en": "Remove T and R.",
+"hi": "T और R हटाइए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Describe the three modes of H₂O.",
+"hi": "H₂O के तीन modes बताइए।"
+},
+"steps": [
+{
+"en": "ν₁ symmetric stretch ≈ 3657.",
+"hi": "ν₁ symmetric stretch ≈ 3657।"
+},
+{
+"en": "ν₂ bend ≈ 1595.",
+"hi": "ν₂ bend ≈ 1595।"
+},
+{
+"en": "ν₃ antisymmetric stretch ≈ 3756.",
+"hi": "ν₃ antisymmetric stretch ≈ 3756।"
+}
+],
+"a": {
+"en": "Two stretches, one bend.",
+"hi": "दो stretches, एक bend।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When is a group frequency reliable?",
+"hi": "Group frequency कब भरोसेमंद?"
+},
+"steps": [
+{
+"en": "Mode localised in one bond.",
+"hi": "Mode एक bond में सीमित।"
+},
+{
+"en": "Different mass or k from neighbours.",
+"hi": "पड़ोसियों से अलग mass या k।"
+},
+{
+"en": "e.g. C=O, O–H, C≡N.",
+"hi": "जैसे C=O, O–H, C≡N।"
+}
+],
+"a": {
+"en": "Weak coupling.",
+"hi": "कमज़ोर coupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are bends lower than stretches?",
+"hi": "Bends, stretches से नीचे क्यों?"
+},
+"steps": [
+{
+"en": "Bending force constants are smaller.",
+"hi": "Bending force constants छोटे।"
+},
+{
+"en": "Same masses.",
+"hi": "वही masses।"
+},
+{
+"en": "Lower ω̃.",
+"hi": "कम ω̃।"
+}
+],
+"a": {
+"en": "Smaller k.",
+"hi": "छोटा k।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many normal modes does ethyne (HC≡CH) have?",
+"hi": "Ethyne (HC≡CH) के कितने normal modes हैं?"
+},
+"answer": "7",
+"steps": [
+{
+"en": "Linear, N = 4: 3 × 4 − 5 = 7.",
+"hi": "Linear, N = 4: 3 × 4 − 5 = 7।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which CO₂ vibration is Raman active but IR inactive?",
+"hi": "CO₂ का कौन-सा vibration Raman active पर IR inactive है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Symmetric stretch ν₁ (1333 cm⁻¹).",
+"hi": "Symmetric stretch ν₁ (1333 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "B, C: IR active only; A: no.",
+"hi": "B, C: सिर्फ IR active; A: नहीं।"
+},
+"options": [
+{
+"en": "none",
+"hi": "none"
+},
+{
+"en": "bend",
+"hi": "bend"
+},
+{
+"en": "antisymmetric stretch",
+"hi": "antisymmetric stretch"
+},
+{
+"en": "symmetric stretch",
+"hi": "symmetric stretch"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The C=O stretch behaves as a good group frequency in most carbonyl compounds.\nReason (R): Its force constant and frequency differ strongly from those of neighbouring vibrations, so it mixes little.",
+"hi": "Assertion (A): अधिकतर carbonyl compounds में C=O stretch अच्छी group frequency की तरह व्यवहार करता है।\nReason (R): इसका force constant और frequency पड़ोसी vibrations से बहुत अलग हैं, इसलिए यह कम मिलता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In H₂O, which mode has the lowest wavenumber?",
+"hi": "H₂O में किस mode का wavenumber सबसे कम है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The bend (1595 cm⁻¹).",
+"hi": "Bend (1595 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "A: 3657; B: 3756; C: no.",
+"hi": "A: 3657; B: 3756; C: नहीं।"
+},
+"options": [
+{
+"en": "symmetric stretch",
+"hi": "symmetric stretch"
+},
+{
+"en": "antisymmetric stretch",
+"hi": "antisymmetric stretch"
+},
+{
+"en": "they are equal",
+"hi": "they are equal"
+},
+{
+"en": "bend",
+"hi": "bend"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many normal modes does benzene have?",
+"hi": "Benzene के कितने normal modes हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3 × 12 − 6 = 30.",
+"hi": "3 × 12 − 6 = 30।"
+}
+],
+"why_not": {
+"en": "A: 3N. C: 3N − 5. D: N.",
+"hi": "A: 3N। C: 3N − 5। D: N।"
+},
+"options": [
+{
+"en": "36",
+"hi": "36"
+},
+{
+"en": "30",
+"hi": "30"
+},
+{
+"en": "31",
+"hi": "31"
+},
+{
+"en": "12",
+"hi": "12"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A linear molecule has 3N − 5 modes because it has:",
+"hi": "Linear molecule के 3N − 5 modes क्यों हैं? क्योंकि इसके:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only two rotations.",
+"hi": "केवल दो rotations।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "no translations",
+"hi": "no translations"
+},
+{
+"en": "four rotations",
+"hi": "four rotations"
+},
+{
+"en": "only two rotations",
+"hi": "only two rotations"
+},
+{
+"en": "no dipole",
+"hi": "no dipole"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A good group frequency requires the vibration to be:",
+"hi": "अच्छी group frequency के लिए vibration होना चाहिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Localised, weakly coupled to the rest.",
+"hi": "सीमित, बाकी से कमज़ोर coupled।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, C: no.",
+"hi": "A: उल्टा। B, C: नहीं।"
+},
+"options": [
+{
+"en": "spread over the whole skeleton",
+"hi": "spread over the whole skeleton"
+},
+{
+"en": "always IR inactive",
+"hi": "always IR inactive"
+},
+{
+"en": "below 500 cm⁻¹",
+"hi": "below 500 cm⁻¹"
+},
+{
+"en": "localised in one bond",
+"hi": "localised in one bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The H₂O antisymmetric stretch ν₃ is near:",
+"hi": "H₂O antisymmetric stretch ν₃ कहाँ है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ 3756 cm⁻¹.",
+"hi": "≈ 3756 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B bend. C ν₁. D CO₂.",
+"hi": "B bend। C ν₁। D CO₂।"
+},
+"options": [
+{
+"en": "3756 cm⁻¹",
+"hi": "3756 cm⁻¹"
+},
+{
+"en": "1595 cm⁻¹",
+"hi": "1595 cm⁻¹"
+},
+{
+"en": "3657 cm⁻¹",
+"hi": "3657 cm⁻¹"
+},
+{
+"en": "2350 cm⁻¹",
+"hi": "2350 cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A molecule of N atoms has 3N degrees of freedom. Three describe translation of the whole molecule and three describe rotation (only two for a linear molecule, because rotation about the axis moves no nuclei), leaving 3N − 6 vibrations for a non-linear molecule and 3N − 5 for a linear one. These vibrations are not motions of single bonds; they are normal modes, collective motions in which every atom moves in phase, at the same frequency, along its own direction. Any vibration of the molecule, however complicated, is a sum of normal modes. H₂O (N = 3, bent) has three: a symmetric stretch (3657 cm⁻¹), a bend (1595 cm⁻¹) and an antisymmetric stretch (3756 cm⁻¹). CO₂ (N = 3, linear) has four: the symmetric stretch (1333 cm⁻¹), a doubly degenerate bend (667 cm⁻¹) and the antisymmetric stretch (2349 cm⁻¹).",
+"hi": "N atoms के molecule के 3N degrees of freedom हैं। तीन पूरे molecule का translation और तीन rotation बताते हैं (linear molecule के लिए सिर्फ दो, क्योंकि axis के बारे में rotation कोई nucleus नहीं हिलाता), non-linear molecule के लिए 3N − 6 और linear के लिए 3N − 5 vibrations छोड़ते हुए। ये vibrations एकल bonds की गतियाँ नहीं; ये normal modes हैं, सामूहिक गतियाँ जिनमें हर atom phase में, समान frequency पर, अपनी दिशा में चलता है। Molecule का कोई भी vibration, कितना भी जटिल, normal modes का योग है। H₂O (N = 3, bent) के तीन हैं: symmetric stretch (3657 cm⁻¹), bend (1595 cm⁻¹) और antisymmetric stretch (3756 cm⁻¹)। CO₂ (N = 3, linear) के चार हैं: symmetric stretch (1333 cm⁻¹), दोहरा degenerate bend (667 cm⁻¹) और antisymmetric stretch (2349 cm⁻¹)।"
+},
+{
+"en": "In larger molecules many normal modes are still localized mainly in one group, which is why group frequencies work (SPC-02): a carbonyl stretch is mostly C=O motion because the C=O force constant and the masses differ strongly from those of the rest of the molecule. Hollas illustrates this with crotonaldehyde, CH₃CH=CHCHO (N = 11, 27 fundamentals), whose infrared and Raman spectra give ν(C=O) 1693, ν(C=C) 1641 and the aldehyde C–H stretch at 2727 cm⁻¹, alongside methyl stretches and deformations. Modes of similar frequency and the same symmetry mix, so skeletal vibrations below about 1300 cm⁻¹ are usually spread over many bonds; this is the origin of the fingerprint region. Stretching vibrations generally lie above bending vibrations of the same atoms, because angles are easier to deform than bonds are to stretch (in H₂O the bend is less than half the stretches).",
+"hi": "बड़े molecules में कई normal modes अब भी मुख्यतः एक group में localized हैं, इसीलिए group frequencies काम करती हैं (SPC-02): carbonyl stretch ज़्यादातर C=O गति है क्योंकि C=O force constant और masses, molecule के बाकी भाग से बहुत अलग हैं। Hollas इसे crotonaldehyde, CH₃CH=CHCHO (N = 11, 27 fundamentals) से दिखाते हैं, जिसके infrared और Raman spectra, methyl stretches और deformations के साथ ν(C=O) 1693, ν(C=C) 1641 और 2727 cm⁻¹ पर aldehyde C–H stretch देते हैं। समान frequency और समान symmetry के modes मिलते हैं, इसलिए लगभग 1300 cm⁻¹ से नीचे के skeletal vibrations आम तौर पर कई bonds में फैले होते हैं; यही fingerprint region का मूल है। Stretching vibrations आम तौर पर उन्हीं atoms के bending vibrations से ऊपर हैं, क्योंकि angles को मोड़ना bonds को खींचने से आसान है (H₂O में bend, stretches के आधे से कम है)।"
+}
+],
+"fig": "s06_modes",
+"key": {
+"en": "3N degrees of freedom; vibrations 3N − 6 (non-linear), 3N − 5 (linear). Normal modes: all atoms in phase at one frequency. H₂O: 3657, 1595, 3756 cm⁻¹. CO₂: 1333 (Raman), 667 ×2 and 2349 (IR). Group frequencies when a mode is localized; mixing below ≈ 1300 cm⁻¹ gives the fingerprint; stretches > bends.",
+"hi": "3N degrees of freedom; vibrations 3N − 6 (non-linear), 3N − 5 (linear)। Normal modes: सभी atoms एक frequency पर phase में। H₂O: 3657, 1595, 3756 cm⁻¹। CO₂: 1333 (Raman), 667 ×2 और 2349 (IR)। Mode localized होने पर group frequencies; ≈ 1300 cm⁻¹ से नीचे mixing से fingerprint; stretches > bends।"
+},
+"figs": [
+"s06_modes"
+]
+}
+]
+},
+"SPC-15-07": {
+"examples": [
+{
+"q": {
+"en": "Point groups: BF₃, XeF₄, SF₆, CO₂.",
+"hi": "Point groups: BF₃, XeF₄, SF₆, CO₂।"
+},
+"steps": [
+{
+"en": "BF₃: D₃h.",
+"hi": "BF₃: D₃h।"
+},
+{
+"en": "XeF₄: D₄h; SF₆: Oₕ.",
+"hi": "XeF₄: D₄h; SF₆: Oₕ।"
+},
+{
+"en": "CO₂: D∞h.",
+"hi": "CO₂: D∞h।"
+}
+],
+"a": {
+"en": "D₃h, D₄h, Oₕ, D∞h",
+"hi": "D₃h, D₄h, Oₕ, D∞h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Symmetry species of H₂O modes.",
+"hi": "H₂O modes की symmetry species।"
+},
+"steps": [
+{
+"en": "C₂ᵥ.",
+"hi": "C₂ᵥ।"
+},
+{
+"en": "ν₁, ν₂: A₁.",
+"hi": "ν₁, ν₂: A₁।"
+},
+{
+"en": "ν₃: B₂.",
+"hi": "ν₃: B₂।"
+}
+],
+"a": {
+"en": "2A₁ + B₂",
+"hi": "2A₁ + B₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Character contributions of an unmoved atom.",
+"hi": "न हिलने वाले atom का character योगदान।"
+},
+"steps": [
+{
+"en": "E: 3; σ: 1.",
+"hi": "E: 3; σ: 1।"
+},
+{
+"en": "C₂: −1; C₃: 0; C₄: 1.",
+"hi": "C₂: −1; C₃: 0; C₄: 1।"
+},
+{
+"en": "i: −3.",
+"hi": "i: −3।"
+}
+],
+"a": {
+"en": "Per-atom χ.",
+"hi": "प्रति atom χ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γ(3N) of NH₃ (C₃ᵥ).",
+"hi": "NH₃ (C₃ᵥ) का Γ(3N)।"
+},
+"steps": [
+{
+"en": "Unmoved atoms: E 4, C₃ 1, σᵥ 2.",
+"hi": "न हिलने वाले atoms: E 4, C₃ 1, σᵥ 2।"
+},
+{
+"en": "χ = 4×3, 1×0, 2×1 = 12, 0, 2.",
+"hi": "χ = 4×3, 1×0, 2×1 = 12, 0, 2।"
+},
+{
+"en": "Γ(3N) = 3A₁ + A₂ + 4E.",
+"hi": "Γ(3N) = 3A₁ + A₂ + 4E।"
+}
+],
+"a": {
+"en": "12, 0, 2",
+"hi": "12, 0, 2"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γ(vib) of NH₃.",
+"hi": "NH₃ का Γ(vib)।"
+},
+"steps": [
+{
+"en": "Remove T (A₁ + E) and R (A₂ + E).",
+"hi": "T (A₁ + E) और R (A₂ + E) हटाइए।"
+},
+{
+"en": "3A₁ + A₂ + 4E − A₁ − A₂ − 2E.",
+"hi": "3A₁ + A₂ + 4E − A₁ − A₂ − 2E।"
+},
+{
+"en": "= 2A₁ + 2E (6 modes).",
+"hi": "= 2A₁ + 2E (6 modes)।"
+}
+],
+"a": {
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γ(vib) of BF₃ (D₃h).",
+"hi": "BF₃ (D₃h) का Γ(vib)।"
+},
+"steps": [
+{
+"en": "4 atoms: 6 modes.",
+"hi": "4 atoms: 6 modes।"
+},
+{
+"en": "A₁′ + A₂″ + 2E′.",
+"hi": "A₁′ + A₂″ + 2E′।"
+},
+{
+"en": "E′ counts twice: 6.",
+"hi": "E′ दो बार गिना: 6।"
+}
+],
+"a": {
+"en": "A₁′ + A₂″ + 2E′",
+"hi": "A₁′ + A₂″ + 2E′"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The point group of NH₃ is:",
+"hi": "NH₃ का point group है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C₃ᵥ.",
+"hi": "C₃ᵥ।"
+}
+],
+"why_not": {
+"en": "A: planar (BF₃); C: CH₄; D: H₂O.",
+"hi": "A: planar (BF₃); C: CH₄; D: H₂O।"
+},
+"options": [
+{
+"en": "D₃h",
+"hi": "D₃h"
+},
+{
+"en": "C₃ᵥ",
+"hi": "C₃ᵥ"
+},
+{
+"en": "Td",
+"hi": "Td"
+},
+{
+"en": "C₂ᵥ",
+"hi": "C₂ᵥ"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For H₂O, χ(Γ(3N)) = 9, −1, 1, 3 and B₂ has characters 1, −1, −1, 1. How many B₂ are in Γ(3N)?",
+"hi": "H₂O के लिए χ(Γ(3N)) = 9, −1, 1, 3 और B₂ के characters 1, −1, −1, 1 हैं। Γ(3N) में कितने B₂ हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "¼(9 + 1 − 1 + 3) = 3.",
+"hi": "¼(9 + 1 − 1 + 3) = 3।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Under a C₂ rotation, each atom that stays in place contributes −1 to χ(Γ(3N)).\nReason (R): For a rotation by θ the contribution per atom is 1 + 2cos θ.",
+"hi": "Assertion (A): C₂ rotation के अंतर्गत, अपनी जगह रहने वाला हर atom χ(Γ(3N)) में −1 योगदान देता है।\nReason (R): θ से rotation के लिए प्रति atom योगदान 1 + 2cos θ है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (θ = 180° gives −1).",
+"hi": "दोनों सही; R, A को समझाता है (θ = 180° से −1)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Γ(vib) for CH₄ (Td) is:",
+"hi": "CH₄ (Td) के लिए Γ(vib) है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A₁ + E + 2T₂ (9 modes).",
+"hi": "A₁ + E + 2T₂ (9 modes)।"
+}
+],
+"why_not": {
+"en": "A: NH₃; B: wrong count; C: H₂O.",
+"hi": "A: NH₃; B: गलत गिनती; C: H₂O।"
+},
+"options": [
+{
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+{
+"en": "A₁ + 2E + T₂",
+"hi": "A₁ + 2E + T₂"
+},
+{
+"en": "2A₁ + B₂",
+"hi": "2A₁ + B₂"
+},
+{
+"en": "A₁ + E + 2T₂",
+"hi": "A₁ + E + 2T₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The point group of BF₃ is:",
+"hi": "BF₃ का point group:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D₃h.",
+"hi": "D₃h।"
+}
+],
+"why_not": {
+"en": "A NH₃. B CH₄. D H₂O.",
+"hi": "A NH₃। B CH₄। D H₂O।"
+},
+"options": [
+{
+"en": "C₃ᵥ",
+"hi": "C₃ᵥ"
+},
+{
+"en": "Td",
+"hi": "Td"
+},
+{
+"en": "D₃h",
+"hi": "D₃h"
+},
+{
+"en": "C₂ᵥ",
+"hi": "C₂ᵥ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Γ(vib) for NH₃ is:",
+"hi": "NH₃ का Γ(vib):"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2A₁ + 2E.",
+"hi": "2A₁ + 2E।"
+}
+],
+"why_not": {
+"en": "A: too many. B: 5 modes. C: H₂O.",
+"hi": "A: बहुत ज़्यादा। B: 5 modes। C: H₂O।"
+},
+"options": [
+{
+"en": "3A₁ + 3E",
+"hi": "3A₁ + 3E"
+},
+{
+"en": "A₁ + 2E",
+"hi": "A₁ + 2E"
+},
+{
+"en": "2A₁ + B₂",
+"hi": "2A₁ + B₂"
+},
+{
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An atom on the inversion centre contributes to χ(i):",
+"hi": "Inversion centre पर atom χ(i) में योगदान देता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "−3.",
+"hi": "−3।"
+}
+],
+"why_not": {
+"en": "B: E. C: C₂. D: C₃.",
+"hi": "B: E। C: C₂। D: C₃।"
+},
+"options": [
+{
+"en": "−3",
+"hi": "−3"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The vibrational species of BF₃ are:",
+"hi": "BF₃ की vibrational species:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A₁′ + A₂″ + 2E′.",
+"hi": "A₁′ + A₂″ + 2E′।"
+}
+],
+"why_not": {
+"en": "A NH₃. C CH₄. D: SF₆-like.",
+"hi": "A NH₃। C CH₄। D: SF₆-जैसा।"
+},
+"options": [
+{
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+{
+"en": "A₁′ + A₂″ + 2E′",
+"hi": "A₁′ + A₂″ + 2E′"
+},
+{
+"en": "A₁ + E + 2T₂",
+"hi": "A₁ + E + 2T₂"
+},
+{
+"en": "A₁g + Eg + 2T₁u",
+"hi": "A₁g + Eg + 2T₁u"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Symmetry makes the counting and classification of vibrations systematic. Each molecule belongs to a point group, the set of symmetry operations (rotations Cₙ, reflections σ, inversion i, improper rotations Sₙ) that leave it unchanged; H₂O belongs to C₂ᵥ, NH₃ to C₃ᵥ, CH₄ to Td, XeF₄ to D₄h and CO₂ to D∞h. The character table of the group lists its irreducible representations, or symmetry species (A₁, A₂, B₁, B₂ for C₂ᵥ), and the characters, +1 or −1 for non-degenerate species, that describe how something behaves under each operation. Every normal mode belongs to one symmetry species: in H₂O the symmetric stretch and the bend are A₁ (unchanged by every operation) and the antisymmetric stretch is B₂ (reversed by the C₂ rotation).",
+"hi": "Symmetry, vibrations की गिनती और वर्गीकरण को व्यवस्थित बनाती है। हर molecule एक point group का है, symmetry operations (rotations Cₙ, reflections σ, inversion i, improper rotations Sₙ) का समूह जो उसे अपरिवर्तित छोड़ते हैं; H₂O, C₂ᵥ का है, NH₃ C₃ᵥ का, CH₄ Td का, XeF₄ D₄h का और CO₂ D∞h का। Group की character table उसके irreducible representations, या symmetry species (C₂ᵥ के लिए A₁, A₂, B₁, B₂), और characters सूचीबद्ध करती है, non-degenerate species के लिए +1 या −1, जो बताते हैं कि कुछ हर operation के अंतर्गत कैसे व्यवहार करता है। हर normal mode एक symmetry species का होता है: H₂O में symmetric stretch और bend A₁ हैं (हर operation से अपरिवर्तित) और antisymmetric stretch B₂ है (C₂ rotation से उलटा)।"
+},
+{
+"en": "To find the species of all vibrations without drawing them, build the reducible representation Γ(3N) of all atomic displacements. Its character for each operation is (number of atoms left in place) × (contribution per atom): 3 for E, −1 for C₂, +1 for a reflection, −3 for i, and 1 + 2cos θ for a rotation by θ. For H₂O (molecular plane yz) the characters are 9, −1, 1, 3. The reduction formula, n(Γᵢ) = (1/h)Σ χ(R)χᵢ(R) summed over the h operations, gives Γ(3N) = 3A₁ + A₂ + 2B₁ + 3B₂. Removing translations (the species of x, y, z: A₁ + B₁ + B₂) and rotations (R_x, R_y, R_z: B₂ + B₁ + A₂) leaves Γ(vib) = 2A₁ + B₂, exactly the three modes drawn in topic 06. The same procedure gives Γ(vib) = 2A₁ + 2E for NH₃ (C₃ᵥ, four distinct frequencies) and A₁ + E + 2T₂ for CH₄ (Td).",
+"hi": "सभी vibrations की species बिना बनाए जानने के लिए, सभी atomic displacements का reducible representation Γ(3N) बनाइए। हर operation के लिए इसका character (अपनी जगह छोड़े गए atoms की संख्या) × (प्रति atom योगदान) है: E के लिए 3, C₂ के लिए −1, reflection के लिए +1, i के लिए −3, और θ से rotation के लिए 1 + 2cos θ। H₂O (molecular plane yz) के लिए characters 9, −1, 1, 3 हैं। Reduction सूत्र, n(Γᵢ) = (1/h)Σ χ(R)χᵢ(R), h operations पर योग, Γ(3N) = 3A₁ + A₂ + 2B₁ + 3B₂ देता है। Translations (x, y, z की species: A₁ + B₁ + B₂) और rotations (R_x, R_y, R_z: B₂ + B₁ + A₂) हटाने पर Γ(vib) = 2A₁ + B₂ बचता है, ठीक topic 06 में बने तीन modes। यही प्रक्रिया NH₃ (C₃ᵥ, चार अलग frequencies) के लिए Γ(vib) = 2A₁ + 2E और CH₄ (Td) के लिए A₁ + E + 2T₂ देती है।"
+}
+],
+"fig": "s07_c2v",
+"key": {
+"en": "Point group → character table → species. Γ(3N): χ = (unshifted atoms) × (E 3, C₂ −1, σ 1, i −3, Cₙ 1 + 2cos θ). n(Γᵢ) = (1/h)Σχ(R)χᵢ(R). Γ(vib) = Γ(3N) − Γ(trans) − Γ(rot). H₂O 2A₁ + B₂; NH₃ 2A₁ + 2E; CH₄ A₁ + E + 2T₂.",
+"hi": "Point group → character table → species। Γ(3N): χ = (अविस्थापित atoms) × (E 3, C₂ −1, σ 1, i −3, Cₙ 1 + 2cos θ)। n(Γᵢ) = (1/h)Σχ(R)χᵢ(R)। Γ(vib) = Γ(3N) − Γ(trans) − Γ(rot)। H₂O 2A₁ + B₂; NH₃ 2A₁ + 2E; CH₄ A₁ + E + 2T₂।"
+},
+"figs": [
+"s07_c2v"
+]
+}
+]
+},
+"SPC-15-08": {
+"examples": [
+{
+"q": {
+"en": "IR and Raman counts for NH₃.",
+"hi": "NH₃ के लिए IR और Raman गिनती।"
+},
+"steps": [
+{
+"en": "A₁ (z) and E (x,y): IR active.",
+"hi": "A₁ (z) और E (x,y): IR active।"
+},
+{
+"en": "Both also have quadratic functions: Raman.",
+"hi": "दोनों के quadratic functions: Raman।"
+},
+{
+"en": "4 IR, 4 Raman, all coincident.",
+"hi": "4 IR, 4 Raman, सभी मेल।"
+}
+],
+"a": {
+"en": "4 and 4.",
+"hi": "4 और 4।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "IR and Raman counts for BF₃.",
+"hi": "BF₃ के लिए IR और Raman गिनती।"
+},
+"steps": [
+{
+"en": "IR: A₂″ (z), 2E′ (x,y): 3 bands.",
+"hi": "IR: A₂″ (z), 2E′ (x,y): 3 bands।"
+},
+{
+"en": "Raman: A₁′, 2E′: 3 bands.",
+"hi": "Raman: A₁′, 2E′: 3 bands।"
+},
+{
+"en": "Two coincidences (E′).",
+"hi": "दो मेल (E′)।"
+}
+],
+"a": {
+"en": "3 IR, 3 Raman.",
+"hi": "3 IR, 3 Raman।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "SF₆: active modes?",
+"hi": "SF₆: active modes?"
+},
+"steps": [
+{
+"en": "Γ = A₁g + Eg + 2T₁u + T₂g + T₂u.",
+"hi": "Γ = A₁g + Eg + 2T₁u + T₂g + T₂u।"
+},
+{
+"en": "IR: 2T₁u (2 bands). Raman: A₁g, Eg, T₂g (3).",
+"hi": "IR: 2T₁u (2 bands)। Raman: A₁g, Eg, T₂g (3)।"
+},
+{
+"en": "T₂u silent.",
+"hi": "T₂u silent।"
+}
+],
+"a": {
+"en": "2 IR, 3 Raman, 1 silent.",
+"hi": "2 IR, 3 Raman, 1 silent।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pyramidal vs planar AX₃ from spectra.",
+"hi": "Spectra से pyramidal बनाम planar AX₃।"
+},
+"steps": [
+{
+"en": "Pyramidal C₃ᵥ: 4 IR, 4 Raman, all coincident.",
+"hi": "Pyramidal C₃ᵥ: 4 IR, 4 Raman, सभी मेल।"
+},
+{
+"en": "Planar D₃h: 3 IR, 3 Raman, 2 coincident.",
+"hi": "Planar D₃h: 3 IR, 3 Raman, 2 मेल।"
+},
+{
+"en": "Count bands to decide.",
+"hi": "Bands गिनकर तय।"
+}
+],
+"a": {
+"en": "Counting.",
+"hi": "गिनती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Linear vs bent XY₂.",
+"hi": "Linear बनाम bent XY₂।"
+},
+"steps": [
+{
+"en": "Linear D∞h: mutual exclusion; 2 IR, 1 Raman.",
+"hi": "Linear D∞h: mutual exclusion; 2 IR, 1 Raman।"
+},
+{
+"en": "Bent C₂ᵥ: 3 IR, 3 Raman, coincident.",
+"hi": "Bent C₂ᵥ: 3 IR, 3 Raman, मेल।"
+},
+{
+"en": "CO₂ linear; SO₂ bent.",
+"hi": "CO₂ linear; SO₂ bent।"
+}
+],
+"a": {
+"en": "Exclusion = centre.",
+"hi": "Exclusion = centre।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Tetrahedral AX₄: expected bands.",
+"hi": "Tetrahedral AX₄: अपेक्षित bands।"
+},
+"steps": [
+{
+"en": "Γ = A₁ + E + 2T₂.",
+"hi": "Γ = A₁ + E + 2T₂।"
+},
+{
+"en": "IR: 2T₂ (2).",
+"hi": "IR: 2T₂ (2)।"
+},
+{
+"en": "Raman: all 4; 2 coincident.",
+"hi": "Raman: सभी 4; 2 मेल।"
+}
+],
+"a": {
+"en": "2 IR, 4 Raman.",
+"hi": "2 IR, 4 Raman।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule obeys the rule of mutual exclusion?",
+"hi": "कौन-सा molecule mutual exclusion के नियम का पालन करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "SF₆ (Oh, centre of inversion).",
+"hi": "SF₆ (Oh, inversion centre)।"
+}
+],
+"why_not": {
+"en": "A, B, D: no centre of inversion.",
+"hi": "A, B, D: inversion centre नहीं।"
+},
+"options": [
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "SF₆",
+"hi": "SF₆"
+},
+{
+"en": "CH₃Cl",
+"hi": "CH₃Cl"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many IR-active fundamentals does CH₄ have (count distinct frequencies)?",
+"hi": "CH₄ के कितने IR-active fundamentals हैं (अलग frequencies गिनिए)?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Only the two T₂ modes.",
+"hi": "सिर्फ दो T₂ modes।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): trans-L₄M(CO)₂ shows only one ν(CO) band in the IR.\nReason (R): Both CO stretching combinations of the trans isomer are IR active.",
+"hi": "Assertion (A): trans-L₄M(CO)₂, IR में सिर्फ एक ν(CO) band दिखाता है।\nReason (R): trans isomer के दोनों CO stretching combinations IR active हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the symmetric (A₁g) combination is IR inactive.",
+"hi": "A सही; R गलत: symmetric (A₁g) combination IR inactive है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An AX₄ molecule shows 3 IR and 3 Raman fundamentals with no coincidences. Its likely shape is:",
+"hi": "एक AX₄ molecule, बिना coincidences के 3 IR और 3 Raman fundamentals दिखाता है। इसका संभावित आकार है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Square planar (D₄h), as XeF₄.",
+"hi": "Square planar (D₄h), XeF₄ जैसा।"
+}
+],
+"why_not": {
+"en": "A: 2 IR, 4 R, coincident; C, D: no centre, coincidences expected.",
+"hi": "A: 2 IR, 4 R, coincident; C, D: centre नहीं, coincidences अपेक्षित।"
+},
+"options": [
+{
+"en": "tetrahedral",
+"hi": "tetrahedral"
+},
+{
+"en": "square planar",
+"hi": "square planar"
+},
+{
+"en": "see-saw",
+"hi": "see-saw"
+},
+{
+"en": "trigonal pyramidal with one X apical",
+"hi": "trigonal pyramidal with one X apical"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A pyramidal AX₃ molecule (C₃ᵥ) shows how many IR fundamentals?",
+"hi": "Pyramidal AX₃ molecule (C₃ᵥ) कितने IR fundamentals दिखाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2A₁ + 2E, all IR active: 4.",
+"hi": "2A₁ + 2E, सभी IR active: 4।"
+}
+],
+"why_not": {
+"en": "A: planar. B: no. C: counts E twice.",
+"hi": "A: planar। B: नहीं। C: E को दो बार गिनता।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many IR-active fundamentals does planar BF₃ have?",
+"hi": "Planar BF₃ के कितने IR-active fundamentals हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A₂″ + 2E′ = 3.",
+"hi": "A₂″ + 2E′ = 3।"
+}
+],
+"why_not": {
+"en": "B: pyramidal. C: all modes. D: no.",
+"hi": "B: pyramidal। C: सभी modes। D: नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In SF₆, the number of modes inactive in both IR and Raman is:",
+"hi": "SF₆ में IR और Raman दोनों में inactive modes की संख्या:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One (T₂u).",
+"hi": "एक (T₂u)।"
+}
+],
+"why_not": {
+"en": "A, C, D: miscounted.",
+"hi": "A, C, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A tetrahedral AX₄ molecule shows how many Raman fundamentals?",
+"hi": "Tetrahedral AX₄ molecule कितने Raman fundamentals दिखाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A₁ + E + 2T₂ = 4.",
+"hi": "A₁ + E + 2T₂ = 4।"
+}
+],
+"why_not": {
+"en": "A: IR count. B, D: no.",
+"hi": "A: IR गिनती। B, D: नहीं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "9",
+"hi": "9"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Symmetry also gives the selection rules. A fundamental is infrared active if its symmetry species is the same as that of x, y or z (a component of the dipole moment), and Raman active if its species is the same as that of a quadratic function such as x², xy or x² − y² (a component of the polarizability). These labels appear in the last columns of every character table. In C₂ᵥ every species except A₂ contains x, y or z, so all three H₂O fundamentals are IR active, and all are Raman active. In Td only T₂ is IR active, so CH₄ (A₁ + E + 2T₂) shows two IR fundamentals and four Raman fundamentals, two of them coinciding. Some modes belong to species that are neither: these silent modes, like B₂u of XeF₄, appear in neither spectrum.",
+"hi": "Symmetry, selection rules भी देती है। कोई fundamental infrared active है अगर उसकी symmetry species, x, y या z (dipole moment का घटक) की species के समान हो, और Raman active अगर उसकी species, x², xy या x² − y² जैसे quadratic function (polarizability का घटक) के समान हो। ये labels हर character table के अंतिम columns में होते हैं। C₂ᵥ में A₂ के अलावा हर species में x, y या z है, इसलिए H₂O के तीनों fundamentals IR active हैं, और सभी Raman active। Td में सिर्फ T₂, IR active है, इसलिए CH₄ (A₁ + E + 2T₂) दो IR fundamentals और चार Raman fundamentals दिखाता है, जिनमें दो मेल खाते हैं। कुछ modes ऐसी species के हैं जो दोनों नहीं: ये silent modes, जैसे XeF₄ का B₂u, किसी spectrum में नहीं दिखते।"
+},
+{
+"en": "For molecules with a centre of inversion the rule of mutual exclusion follows: x, y, z are antisymmetric to inversion (u species) and quadratic functions are symmetric (g species), so no fundamental can be active in both spectra. CO₂, benzene, SF₆, XeF₄ and trans-L₄M(CO)₂ obey it; any band that appears at the same wavenumber in both IR and Raman spectra proves there is no centre of symmetry. Counting bands thus becomes a structural tool. XeF₄ shows three IR and three Raman fundamentals with no coincidences, consistent with square-planar D₄h and not with tetrahedral Td (2 IR, 4 Raman, 2 coincident). For metal carbonyls, only the C–O stretches need to be counted: a trans-L₄M(CO)₂ complex shows one IR ν(CO) band, a cis isomer two. Band counts can be fewer than predicted (weak or overlapping bands), so negative evidence is weaker than positive evidence.",
+"hi": "Inversion centre वाले molecules के लिए mutual exclusion का नियम निकलता है: x, y, z, inversion के प्रति antisymmetric हैं (u species) और quadratic functions symmetric (g species), इसलिए कोई fundamental दोनों spectra में active नहीं हो सकता। CO₂, benzene, SF₆, XeF₄ और trans-L₄M(CO)₂ इसका पालन करते हैं; IR और Raman दोनों spectra में समान wavenumber पर दिखने वाला कोई भी band सिद्ध करता है कि symmetry centre नहीं है। इस प्रकार bands गिनना एक structural साधन बनता है। XeF₄ बिना coincidences के तीन IR और तीन Raman fundamentals दिखाता है, square-planar D₄h से संगत और tetrahedral Td (2 IR, 4 Raman, 2 coincident) से नहीं। Metal carbonyls के लिए सिर्फ C–O stretches गिनने होते हैं: trans-L₄M(CO)₂ complex एक IR ν(CO) band दिखाता है, cis isomer दो। Band गिनती अनुमान से कम हो सकती है (कमज़ोर या overlapping bands), इसलिए नकारात्मक साक्ष्य सकारात्मक से कमज़ोर है।"
+}
+],
+"fig": "s08_counting",
+"key": {
+"en": "IR active: species of x, y, z. Raman active: species of x², xy, … Silent: neither. Mutual exclusion with a centre of inversion (u IR only, g Raman only); a coincidence proves no centre. Td AX₄: 2 IR, 4 R; D₄h AX₄: 3 IR, 3 R, none common. trans-M(CO)₂ 1 IR ν(CO), cis 2.",
+"hi": "IR active: x, y, z की species। Raman active: x², xy, … की species। Silent: दोनों नहीं। Inversion centre के साथ mutual exclusion (u सिर्फ IR, g सिर्फ Raman); coincidence सिद्ध करता है कि centre नहीं। Td AX₄: 2 IR, 4 R; D₄h AX₄: 3 IR, 3 R, कोई साझा नहीं। trans-M(CO)₂ 1 IR ν(CO), cis 2।"
+},
+"figs": [
+"s08_counting"
+]
+}
+]
+},
+"SPC-15-09": {
+"examples": [
+{
+"q": {
+"en": "CO₂ ν₂ bend (667 cm⁻¹): band type?",
+"hi": "CO₂ ν₂ bend (667 cm⁻¹): band प्रकार?"
+},
+"steps": [
+{
+"en": "Dipole change ⊥ to axis.",
+"hi": "Dipole बदलाव axis के ⊥।"
+},
+{
+"en": "Perpendicular band.",
+"hi": "Perpendicular band।"
+},
+{
+"en": "P, Q and R branches.",
+"hi": "P, Q और R branches।"
+}
+],
+"a": {
+"en": "PQR.",
+"hi": "PQR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HCN C–H stretch: band type?",
+"hi": "HCN C–H stretch: band प्रकार?"
+},
+"steps": [
+{
+"en": "Dipole change ∥ to axis.",
+"hi": "Dipole बदलाव axis के ∥।"
+},
+{
+"en": "Parallel band.",
+"hi": "Parallel band।"
+},
+{
+"en": "P and R only.",
+"hi": "केवल P और R।"
+}
+],
+"a": {
+"en": "PR.",
+"hi": "PR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does the perpendicular band have a Q branch?",
+"hi": "Perpendicular band में Q branch क्यों?"
+},
+"steps": [
+{
+"en": "Vibrational angular momentum l = ±1.",
+"hi": "Vibrational angular momentum l = ±1।"
+},
+{
+"en": "ΔJ = 0 becomes allowed.",
+"hi": "ΔJ = 0 allowed।"
+},
+{
+"en": "Strong central Q.",
+"hi": "तेज़ केंद्रीय Q।"
+}
+],
+"a": {
+"en": "Δl = ±1.",
+"hi": "Δl = ±1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Symmetric-top parallel band.",
+"hi": "Symmetric-top parallel band।"
+},
+"steps": [
+{
+"en": "ΔK = 0, ΔJ = 0, ±1.",
+"hi": "ΔK = 0, ΔJ = 0, ±1।"
+},
+{
+"en": "P, Q, R branches.",
+"hi": "P, Q, R branches।"
+},
+{
+"en": "Q branch present (unlike linear parallel).",
+"hi": "Q branch मौजूद (linear parallel के विपरीत)।"
+}
+],
+"a": {
+"en": "PQR.",
+"hi": "PQR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Asymmetric-top bands.",
+"hi": "Asymmetric-top bands।"
+},
+"steps": [
+{
+"en": "Types A, B, C by axis.",
+"hi": "Axis से प्रकार A, B, C।"
+},
+{
+"en": "Different contours.",
+"hi": "अलग contours।"
+},
+{
+"en": "Contour assigns the axis of dipole change.",
+"hi": "Contour dipole बदलाव का axis assign करता।"
+}
+],
+"a": {
+"en": "A/B/C types.",
+"hi": "A/B/C प्रकार।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "PR separation and B.",
+"hi": "PR separation और B।"
+},
+"steps": [
+{
+"en": "Branch-maximum separation ∝ √(BT).",
+"hi": "Branch-maximum separation ∝ √(BT)।"
+},
+{
+"en": "Estimate B from low-resolution contour.",
+"hi": "कम resolution contour से B अनुमान।"
+},
+{
+"en": "Useful for large molecules.",
+"hi": "बड़े molecules के लिए उपयोगी।"
+}
+],
+"a": {
+"en": "Δν ∝ √(BT).",
+"hi": "Δν ∝ √(BT)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A perpendicular band of a linear molecule is recognized by:",
+"hi": "Linear molecule का perpendicular band पहचाना जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A strong central Q branch.",
+"hi": "तीव्र केंद्रीय Q branch से।"
+}
+],
+"why_not": {
+"en": "A: parallel; B, C: no.",
+"hi": "A: parallel; B, C: नहीं।"
+},
+"options": [
+{
+"en": "a gap at the centre",
+"hi": "a gap at the centre"
+},
+{
+"en": "only an R branch",
+"hi": "only an R branch"
+},
+{
+"en": "no rotational structure",
+"hi": "no rotational structure"
+},
+{
+"en": "a strong central Q branch",
+"hi": "a strong central Q branch"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "If B = 0.39 cm⁻¹ and only even J levels exist in the ground state of CO₂, what is the spacing (cm⁻¹, two decimals) between P-branch lines?",
+"hi": "अगर B = 0.39 cm⁻¹ और CO₂ की ground state में सिर्फ सम J levels हैं, तो P-branch lines के बीच अंतर (cm⁻¹, दो दशमलव) क्या है?"
+},
+"answer": "1.56",
+"steps": [
+{
+"en": "4B = 1.56 cm⁻¹.",
+"hi": "4B = 1.56 cm⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The antisymmetric stretch of CO₂ gives a parallel band with no Q branch.\nReason (R): Its dipole change is perpendicular to the molecular axis.",
+"hi": "Assertion (A): CO₂ का antisymmetric stretch, बिना Q branch के parallel band देता है।\nReason (R): इसका dipole परिवर्तन, molecular axis के लंबवत है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the dipole change is along the axis.",
+"hi": "A सही; R गलत: dipole परिवर्तन axis पर है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a perpendicular band of a prolate symmetric top, the sub-band Q branches are spaced by about:",
+"hi": "Prolate symmetric top के perpendicular band में sub-band Q branches लगभग किस अंतर पर हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "2(A − B).",
+"hi": "2(A − B)।"
+}
+],
+"why_not": {
+"en": "B, C: line spacings within a branch; D: no.",
+"hi": "B, C: branch के भीतर line spacings; D: नहीं।"
+},
+"options": [
+{
+"en": "2(A − B)",
+"hi": "2(A − B)"
+},
+{
+"en": "2B",
+"hi": "2B"
+},
+{
+"en": "4B",
+"hi": "4B"
+},
+{
+"en": "A + B",
+"hi": "A + B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The C–H stretch of HCN gives a band with:",
+"hi": "HCN का C–H stretch कैसा band देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "P and R branches (parallel).",
+"hi": "P और R branches (parallel)।"
+}
+],
+"why_not": {
+"en": "B: perpendicular. C, D: no.",
+"hi": "B: perpendicular। C, D: नहीं।"
+},
+"options": [
+{
+"en": "P and R only",
+"hi": "P and R only"
+},
+{
+"en": "P, Q and R",
+"hi": "P, Q and R"
+},
+{
+"en": "Q only",
+"hi": "Q only"
+},
+{
+"en": "no rotational structure",
+"hi": "no rotational structure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The CO₂ bending mode at 667 cm⁻¹ shows:",
+"hi": "667 cm⁻¹ पर CO₂ bending mode दिखाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A strong Q branch (perpendicular).",
+"hi": "तेज़ Q branch (perpendicular)।"
+}
+],
+"why_not": {
+"en": "A: parallel. C, D: no.",
+"hi": "A: parallel। C, D: नहीं।"
+},
+"options": [
+{
+"en": "no Q branch",
+"hi": "no Q branch"
+},
+{
+"en": "a strong Q branch",
+"hi": "a strong Q branch"
+},
+{
+"en": "only an R branch",
+"hi": "only an R branch"
+},
+{
+"en": "no IR band",
+"hi": "no IR band"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A parallel band of a symmetric top (e.g. CH₃Cl) has:",
+"hi": "Symmetric top (जैसे CH₃Cl) के parallel band में:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "P, Q and R branches.",
+"hi": "P, Q और R branches।"
+}
+],
+"why_not": {
+"en": "A: linear parallel. B, D: no.",
+"hi": "A: linear parallel। B, D: नहीं।"
+},
+"options": [
+{
+"en": "P and R only",
+"hi": "P and R only"
+},
+{
+"en": "Q only",
+"hi": "Q only"
+},
+{
+"en": "P, Q and R",
+"hi": "P, Q and R"
+},
+{
+"en": "no structure",
+"hi": "no structure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The separation of the P and R branch maxima increases with:",
+"hi": "P और R branch maxima के बीच दूरी किसके साथ बढ़ती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "∝ √(BT): higher temperature.",
+"hi": "∝ √(BT): ऊँचा तापमान।"
+}
+],
+"why_not": {
+"en": "A, B, C: decrease it.",
+"hi": "A, B, C: घटाते।"
+},
+"options": [
+{
+"en": "lower temperature",
+"hi": "lower temperature"
+},
+{
+"en": "heavier molecules",
+"hi": "heavier molecules"
+},
+{
+"en": "smaller B",
+"hi": "smaller B"
+},
+{
+"en": "higher temperature",
+"hi": "higher temperature"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In the gas phase, vibrational bands of polyatomic molecules also show rotational structure, and its shape reveals the symmetry of the vibration. For a linear molecule there are two types. In a parallel band the dipole oscillates along the molecular axis (Σ⁺–Σ⁺, like the antisymmetric stretch ν₃ of CO₂ at 2349 cm⁻¹); the rules are ΔJ = ±1 only, so the band looks like the HCl band, with P and R branches and a gap in the middle. In a perpendicular band the dipole oscillates perpendicular to the axis (Π–Σ⁺, like the bend ν₂ of CO₂ at 667 cm⁻¹); the vibration carries angular momentum about the axis and ΔJ = 0 is also allowed, giving a sharp, intense Q branch at the band centre between P and R. For CO₂ only even-J levels exist in the ground state, because the ¹⁶O nuclei have I = 0 (topic 10 of SPC-14), so the lines are 4B apart.",
+"hi": "Gas phase में polyatomic molecules के vibrational bands भी rotational structure दिखाते हैं, और उसका आकार vibration की symmetry प्रकट करता है। Linear molecule के लिए दो प्रकार हैं। Parallel band में dipole, molecular axis पर oscillate करता है (Σ⁺–Σ⁺, जैसे 2349 cm⁻¹ पर CO₂ का antisymmetric stretch ν₃); नियम सिर्फ ΔJ = ±1 हैं, इसलिए band, HCl band जैसा दिखता है, P और R branches और बीच में अंतर के साथ। Perpendicular band में dipole, axis के लंबवत oscillate करता है (Π–Σ⁺, जैसे 667 cm⁻¹ पर CO₂ का bend ν₂); vibration, axis के बारे में angular momentum रखता है और ΔJ = 0 भी अनुमत है, P और R के बीच band केंद्र पर तीक्ष्ण, तीव्र Q branch देते हुए। CO₂ के लिए ground state में सिर्फ सम-J levels होते हैं, क्योंकि ¹⁶O nuclei का I = 0 है (SPC-14 का topic 10), इसलिए lines 4B दूर हैं।"
+},
+{
+"en": "Symmetric rotors show the same two types, now labelled by whether the dipole change is parallel or perpendicular to the top axis. Parallel bands of a symmetric top (ΔK = 0) have P, Q and R branches, the Q branch being weaker than in perpendicular bands, and perpendicular bands (ΔK = ±1) consist of many overlapping sub-bands, each with its own Q branch, giving a characteristic regular series of Q-branch spikes spaced by about 2(A − B). Asymmetric rotors give A-, B- and C-type bands, according to which principal axis the dipole change lies along. In practice band contours are used in two ways: in high-resolution gas-phase work to assign the symmetry of each fundamental, and, even at low resolution, to tell IR bands of different symmetry apart (for example the a₁ and e fundamentals of CH₃X). In liquids and solids the rotational structure collapses into a single broad band.",
+"hi": "Symmetric rotors वही दो प्रकार दिखाते हैं, अब इस अनुसार लेबल कि dipole परिवर्तन, top axis के समानांतर है या लंबवत। Symmetric top के parallel bands (ΔK = 0) में P, Q और R branches हैं, Q branch, perpendicular bands से कमज़ोर, और perpendicular bands (ΔK = ±1) कई overlapping sub-bands से बने हैं, हर एक का अपना Q branch, लगभग 2(A − B) दूर Q-branch spikes की विशिष्ट नियमित श्रृंखला देते हुए। Asymmetric rotors, A-, B- और C-type bands देते हैं, इस अनुसार कि dipole परिवर्तन किस principal axis पर है। व्यवहार में band contours दो तरह उपयोग होते हैं: high-resolution gas-phase कार्य में हर fundamental की symmetry assign करने के लिए, और, कम resolution पर भी, अलग symmetry के IR bands अलग करने के लिए (जैसे CH₃X के a₁ और e fundamentals)। Liquids और solids में rotational structure एक चौड़े band में सिमट जाती है।"
+}
+],
+"fig": "s09_band_types",
+"key": {
+"en": "Linear: parallel band (dipole change along axis, Σ–Σ): P, R, central gap (CO₂ ν₃). Perpendicular (Π–Σ): P, Q, R with strong Q (CO₂ ν₂). Symmetric tops: parallel ΔK = 0; perpendicular ΔK = ±1, series of Q spikes ≈ 2(A − B) apart. Asymmetric: A/B/C-type. Contour → symmetry of the mode.",
+"hi": "Linear: parallel band (axis पर dipole परिवर्तन, Σ–Σ): P, R, केंद्रीय अंतर (CO₂ ν₃)। Perpendicular (Π–Σ): तीव्र Q के साथ P, Q, R (CO₂ ν₂)। Symmetric tops: parallel ΔK = 0; perpendicular ΔK = ±1, ≈ 2(A − B) दूर Q spikes की श्रृंखला। Asymmetric: A/B/C-type। Contour → mode की symmetry।"
+},
+"figs": [
+"s09_band_types"
+]
+}
+]
+},
+"SPC-15-10": {
+"examples": [
+{
+"q": {
+"en": "CO₂ Fermi dyad at 1285 and 1388 cm⁻¹.",
+"hi": "1285 और 1388 cm⁻¹ पर CO₂ Fermi dyad।"
+},
+"steps": [
+{
+"en": "ν₁ (≈ 1337) and 2ν₂ (≈ 1334) nearly degenerate.",
+"hi": "ν₁ (≈ 1337) और 2ν₂ (≈ 1334) लगभग degenerate।"
+},
+{
+"en": "Both Σg⁺: they mix.",
+"hi": "दोनों Σg⁺: मिलते।"
+},
+{
+"en": "Push apart; share intensity.",
+"hi": "दूर धकेलते; तीव्रता बाँटते।"
+}
+],
+"a": {
+"en": "Fermi resonance.",
+"hi": "Fermi resonance।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Aldehyde C–H doublet near 2720 and 2820.",
+"hi": "2720 और 2820 के पास aldehyde C–H doublet।"
+},
+"steps": [
+{
+"en": "C–H stretch near 2800.",
+"hi": "C–H stretch 2800 के पास।"
+},
+{
+"en": "Overtone of C–H bend near 2780.",
+"hi": "C–H bend का overtone 2780 के पास।"
+},
+{
+"en": "Fermi resonance splits them.",
+"hi": "Fermi resonance उन्हें बाँटता।"
+}
+],
+"a": {
+"en": "Fermi doublet.",
+"hi": "Fermi doublet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Effect of deuteration on a Fermi pair?",
+"hi": "Fermi pair पर deuteration का प्रभाव?"
+},
+"steps": [
+{
+"en": "Shifts one level more than the other.",
+"hi": "एक level को दूसरे से ज़्यादा खिसकाता।"
+},
+{
+"en": "Near-degeneracy lost.",
+"hi": "लगभग-degeneracy ख़त्म।"
+},
+{
+"en": "Resonance disappears.",
+"hi": "Resonance गायब।"
+}
+],
+"a": {
+"en": "Breaks resonance.",
+"hi": "Resonance तोड़ता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NH₃ inversion doubling in v = 0.",
+"hi": "v = 0 में NH₃ inversion doubling।"
+},
+"steps": [
+{
+"en": "Two equivalent pyramids.",
+"hi": "दो समान pyramids।"
+},
+{
+"en": "Tunnelling splits each level.",
+"hi": "Tunnelling हर level बाँटता।"
+},
+{
+"en": "0.79 cm⁻¹ (23.8 GHz).",
+"hi": "0.79 cm⁻¹ (23.8 GHz)।"
+}
+],
+"a": {
+"en": "0.79 cm⁻¹",
+"hi": "0.79 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ND₃ vs NH₃ splitting?",
+"hi": "ND₃ बनाम NH₃ splitting?"
+},
+"steps": [
+{
+"en": "Heavier: tunnels less.",
+"hi": "भारी: कम tunnel।"
+},
+{
+"en": "Splitting much smaller.",
+"hi": "Splitting बहुत छोटा।"
+},
+{
+"en": "≈ 0.05 cm⁻¹.",
+"hi": "≈ 0.05 cm⁻¹।"
+}
+],
+"a": {
+"en": "Smaller.",
+"hi": "छोटा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ethane torsion barrier ≈ 12 kJ/mol in cm⁻¹?",
+"hi": "Ethane torsion barrier ≈ 12 kJ/mol cm⁻¹ में?"
+},
+"steps": [
+{
+"en": "1 cm⁻¹ = 11.96 J/mol.",
+"hi": "1 cm⁻¹ = 11.96 J/mol।"
+},
+{
+"en": "12 000/11.96.",
+"hi": "12 000/11.96।"
+},
+{
+"en": "≈ 1000 cm⁻¹.",
+"hi": "≈ 1000 cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 1000 cm⁻¹",
+"hi": "≈ 1000 cm⁻¹"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Fermi resonance requires the two interacting levels to have:",
+"hi": "Fermi resonance के लिए दोनों interacting levels की:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Similar energy and the same symmetry.",
+"hi": "समान energy और समान symmetry।"
+}
+],
+"why_not": {
+"en": "A: no mixing; C: a result, not a condition; D: no.",
+"hi": "A: mixing नहीं; C: परिणाम, शर्त नहीं; D: नहीं।"
+},
+"options": [
+{
+"en": "different symmetries",
+"hi": "different symmetries"
+},
+{
+"en": "similar energy and the same symmetry",
+"hi": "similar energy and the same symmetry"
+},
+{
+"en": "equal intensities",
+"hi": "equal intensities"
+},
+{
+"en": "different electronic states",
+"hi": "different electronic states"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Convert the NH₃ inversion barrier of 2020 cm⁻¹ to kJ mol⁻¹ (one decimal).",
+"hi": "NH₃ inversion barrier 2020 cm⁻¹ को kJ mol⁻¹ (एक दशमलव) में बदलिए।"
+},
+"answer": "24.2",
+"steps": [
+{
+"en": "2020 × 11.96 J mol⁻¹ = 24.2 kJ mol⁻¹.",
+"hi": "2020 × 11.96 J mol⁻¹ = 24.2 kJ mol⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The inversion splitting of NH₃ is larger in v₂ = 1 than in v = 0.\nReason (R): Higher levels lie closer to the top of the barrier, so tunnelling is faster.",
+"hi": "Assertion (A): NH₃ का inversion splitting, v = 0 की तुलना में v₂ = 1 में बड़ा है।\nReason (R): ऊँचे levels, barrier शीर्ष के पास हैं, इसलिए tunnelling तेज़ है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true (36 vs 0.79 cm⁻¹); R explains A.",
+"hi": "दोनों सही (36 बनाम 0.79 cm⁻¹); R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which has the lowest barrier to internal rotation?",
+"hi": "किसका internal rotation barrier सबसे कम है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Toluene (≈ 5 cm⁻¹).",
+"hi": "Toluene (≈ 5 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "A: 960; B: 1207; C: 375 cm⁻¹.",
+"hi": "A: 960; B: 1207; C: 375 cm⁻¹।"
+},
+"options": [
+{
+"en": "ethane",
+"hi": "ethane"
+},
+{
+"en": "phenol OH torsion",
+"hi": "phenol OH torsion"
+},
+{
+"en": "methanol",
+"hi": "methanol"
+},
+{
+"en": "toluene methyl",
+"hi": "toluene methyl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 1285/1388 cm⁻¹ pair in the Raman spectrum of CO₂ arises from:",
+"hi": "CO₂ के Raman spectrum में 1285/1388 cm⁻¹ जोड़ा किससे आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fermi resonance of ν₁ with 2ν₂.",
+"hi": "ν₁ और 2ν₂ का Fermi resonance।"
+}
+],
+"why_not": {
+"en": "A, C, D: not this pair.",
+"hi": "A, C, D: यह जोड़ा नहीं।"
+},
+"options": [
+{
+"en": "isotopes",
+"hi": "isotopes"
+},
+{
+"en": "Fermi resonance",
+"hi": "Fermi resonance"
+},
+{
+"en": "hot bands",
+"hi": "hot bands"
+},
+{
+"en": "rotational structure",
+"hi": "rotational structure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with NH₃, the inversion splitting of ND₃ is:",
+"hi": "NH₃ की तुलना में ND₃ का inversion splitting:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Much smaller (heavier, less tunnelling).",
+"hi": "बहुत छोटा (भारी, कम tunnelling)।"
+}
+],
+"why_not": {
+"en": "A, B: wrong. D: still finite.",
+"hi": "A, B: गलत। D: अभी भी सीमित।"
+},
+"options": [
+{
+"en": "larger",
+"hi": "larger"
+},
+{
+"en": "equal",
+"hi": "equal"
+},
+{
+"en": "much smaller",
+"hi": "much smaller"
+},
+{
+"en": "zero exactly",
+"hi": "zero exactly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two weak bands near 2720 and 2820 cm⁻¹ in aldehydes are due to:",
+"hi": "Aldehydes में 2720 और 2820 cm⁻¹ के पास दो कमज़ोर bands किससे?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fermi resonance of the C–H stretch with a bending overtone.",
+"hi": "C–H stretch और bending overtone का Fermi resonance।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "two C=O groups",
+"hi": "two C=O groups"
+},
+{
+"en": "O–H stretches",
+"hi": "O–H stretches"
+},
+{
+"en": "conformers",
+"hi": "conformers"
+},
+{
+"en": "Fermi resonance",
+"hi": "Fermi resonance"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A torsional barrier of 12 kJ mol⁻¹ corresponds to about:",
+"hi": "12 kJ mol⁻¹ का torsional barrier लगभग किसके बराबर?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "12 000/11.96 ≈ 1000 cm⁻¹.",
+"hi": "12 000/11.96 ≈ 1000 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B, C, D: decimal errors.",
+"hi": "B, C, D: दशमलव गलतियाँ।"
+},
+"options": [
+{
+"en": "1000 cm⁻¹",
+"hi": "1000 cm⁻¹"
+},
+{
+"en": "100 cm⁻¹",
+"hi": "100 cm⁻¹"
+},
+{
+"en": "12 cm⁻¹",
+"hi": "12 cm⁻¹"
+},
+{
+"en": "10 000 cm⁻¹",
+"hi": "10 000 cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Anharmonicity couples vibrations as well as distorting each one. When a fundamental and an overtone or combination level happen to have almost the same energy and the same symmetry species, they mix: the two levels push each other apart and share their intensity. This is Fermi resonance. The classic case is CO₂. The symmetric stretch ν₁ would lie near 1337 cm⁻¹, and the overtone of the bend, 2ν₂ (2 × 667 cm⁻¹), has a σg⁺ component near 1334 cm⁻¹, of the same symmetry. Instead of one strong and one very weak Raman band, CO₂ shows two strong bands at 1285 and 1388 cm⁻¹, each about half ν₁ and half 2ν₂. Fermi resonance is common in carbonyl compounds (aldehyde C–H stretch doublet near 2820 and 2720 cm⁻¹ with the overtone of the C–H bend), in CCl₄ (the 762/790 cm⁻¹ doublet) and in benzoyl chlorides; recognizing it prevents a doublet being mistaken for two different groups.",
+"hi": "Anharmonicity, हर vibration को विकृत करने के साथ vibrations को जोड़ती भी है। जब fundamental और कोई overtone या combination level लगभग समान energy और समान symmetry species के हों, वे मिलते हैं: दोनों levels एक-दूसरे को दूर धकेलते और अपनी तीव्रता बाँटते हैं। यह Fermi resonance है। क्लासिक मामला CO₂ है। Symmetric stretch ν₁ लगभग 1337 cm⁻¹ पर होता, और bend का overtone 2ν₂ (2 × 667 cm⁻¹), उसी symmetry का लगभग 1334 cm⁻¹ पर σg⁺ घटक रखता है। एक तीव्र और एक बहुत कमज़ोर Raman band के बजाय CO₂, 1285 और 1388 cm⁻¹ पर दो तीव्र bands दिखाता है, हर एक लगभग आधा ν₁ और आधा 2ν₂। Fermi resonance, carbonyl compounds (C–H bend के overtone के साथ 2820 और 2720 cm⁻¹ के पास aldehyde C–H stretch doublet), CCl₄ (762/790 cm⁻¹ doublet) और benzoyl chlorides में सामान्य है; इसे पहचानना doublet को दो अलग groups समझने से रोकता है।"
+},
+{
+"en": "Some vibrations are so anharmonic that the oscillator model fails altogether. In NH₃ the umbrella (inversion) motion has a potential with two minima, one for each pyramidal form, separated by a barrier of 2020 cm⁻¹ at the planar geometry. Because the molecule can tunnel through the barrier, every level is split into a doublet; the splitting is 0.79 cm⁻¹ in v = 0 (the transition used in the first maser, at 23.8 GHz) and about 36 cm⁻¹ in v₂ = 1, increasing as the levels approach the top of the barrier. Torsional vibrations about single bonds are similar, with periodic potentials of three or more minima. Hollas lists barrier heights such as 960 cm⁻¹ (11.5 kJ mol⁻¹) for the methyl torsion in ethane, 375 cm⁻¹ for CH₃OH, 1207 cm⁻¹ for the OH torsion in phenol and only about 5 cm⁻¹ for toluene, where the six-fold barrier is almost flat. Ring-puckering vibrations of small rings show the same double-minimum behaviour. These large-amplitude motions connect vibrational spectroscopy with conformational analysis.",
+"hi": "कुछ vibrations इतने anharmonic हैं कि oscillator model पूरी तरह विफल होता है। NH₃ में umbrella (inversion) गति का potential, हर pyramidal रूप के लिए एक, दो minima रखता है, planar geometry पर 2020 cm⁻¹ के barrier से अलग। क्योंकि molecule barrier से tunnel कर सकता है, हर level doublet में बँटता है; splitting v = 0 में 0.79 cm⁻¹ है (पहले maser में उपयोग transition, 23.8 GHz पर) और v₂ = 1 में लगभग 36 cm⁻¹, levels के barrier शीर्ष के पास आने पर बढ़ते हुए। Single bonds के बारे में torsional vibrations समान हैं, तीन या अधिक minima वाले periodic potentials के साथ। Hollas, barrier ऊँचाइयाँ सूचीबद्ध करते हैं जैसे ethane में methyl torsion के लिए 960 cm⁻¹ (11.5 kJ mol⁻¹), CH₃OH के लिए 375 cm⁻¹, phenol में OH torsion के लिए 1207 cm⁻¹ और toluene के लिए सिर्फ लगभग 5 cm⁻¹, जहाँ छह-गुना barrier लगभग सपाट है। छोटे rings के ring-puckering vibrations वही double-minimum व्यवहार दिखाते हैं। ये बड़े-आयाम गतियाँ, vibrational spectroscopy को conformational analysis से जोड़ती हैं।"
+}
+],
+"fig": "s10_fermi_inversion",
+"key": {
+"en": "Fermi resonance: fundamental + overtone/combination of the same symmetry and similar energy mix, repel and share intensity (CO₂ 1285/1388 cm⁻¹ Raman; aldehyde C–H 2820/2720; CCl₄ 762/790). NH₃ inversion: double well, barrier 2020 cm⁻¹, tunnelling doublets 0.79 cm⁻¹ (v = 0), 36 cm⁻¹ (v₂ = 1). Torsion barriers: ethane 960, CH₃OH 375, phenol 1207, toluene ≈ 5 cm⁻¹.",
+"hi": "Fermi resonance: समान symmetry और समान energy के fundamental + overtone/combination मिलते, दूर होते और तीव्रता बाँटते हैं (CO₂ 1285/1388 cm⁻¹ Raman; aldehyde C–H 2820/2720; CCl₄ 762/790)। NH₃ inversion: double well, barrier 2020 cm⁻¹, tunnelling doublets 0.79 cm⁻¹ (v = 0), 36 cm⁻¹ (v₂ = 1)। Torsion barriers: ethane 960, CH₃OH 375, phenol 1207, toluene ≈ 5 cm⁻¹।"
+},
+"figs": [
+"s10_fermi_inversion"
+]
+}
+]
+}
+}
+}
