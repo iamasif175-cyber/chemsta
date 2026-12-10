@@ -1,0 +1,5244 @@
+{
+"chapter": "SPC-08",
+"topics": {
+"SPC-08-01": {
+"examples": [
+{
+"q": {
+"en": "Name the four periods of a 2D experiment.",
+"hi": "2D experiment के चार periods बताइए।"
+},
+"steps": [
+{
+"en": "Preparation: pulses create coherence.",
+"hi": "Preparation: pulses coherence बनाते हैं।"
+},
+{
+"en": "Evolution t₁ (incremented) and mixing (transfer).",
+"hi": "Evolution t₁ (बढ़ाया जाता) और mixing (transfer)।"
+},
+{
+"en": "Detection t₂: the FID.",
+"hi": "Detection t₂: FID।"
+}
+],
+"a": {
+"en": "Prep, t₁, mix, t₂.",
+"hi": "Prep, t₁, mix, t₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Time for 256 increments × 4 scans, 1.5 s per scan?",
+"hi": "256 increments × 4 scans, प्रति scan 1.5 s: समय?"
+},
+"steps": [
+{
+"en": "Total scans 1024.",
+"hi": "कुल scans 1024।"
+},
+{
+"en": "× 1.5 s = 1536 s.",
+"hi": "× 1.5 s = 1536 s।"
+},
+{
+"en": "≈ 26 min.",
+"hi": "≈ 26 min।"
+}
+],
+"a": {
+"en": "≈ 26 min",
+"hi": "≈ 26 min"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does F₁ arise?",
+"hi": "F₁ कैसे बनता है?"
+},
+"steps": [
+{
+"en": "t₁ is stepped in equal increments.",
+"hi": "t₁ बराबर increments में बढ़ाया जाता है।"
+},
+{
+"en": "Each FID is modulated by the t₁ evolution.",
+"hi": "हर FID, t₁ evolution से बदलता है।"
+},
+{
+"en": "FT over t₁ gives the F₁ axis.",
+"hi": "t₁ पर FT, F₁ axis देता है।"
+}
+],
+"a": {
+"en": "FT along t₁.",
+"hi": "t₁ पर FT।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does a diagonal peak mean in COSY?",
+"hi": "COSY में diagonal peak का क्या मतलब है?"
+},
+"steps": [
+{
+"en": "F₁ = F₂: magnetization not transferred.",
+"hi": "F₁ = F₂: magnetization transfer नहीं हुआ।"
+},
+{
+"en": "Reproduces the 1D spectrum.",
+"hi": "1D spectrum दोहराता है।"
+},
+{
+"en": "No connectivity information.",
+"hi": "कोई जुड़ाव जानकारी नहीं।"
+}
+],
+"a": {
+"en": "No transfer.",
+"hi": "Transfer नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cross-peak at (1.2, 4.1) in COSY?",
+"hi": "COSY में (1.2, 4.1) पर cross-peak?"
+},
+"steps": [
+{
+"en": "Off the diagonal.",
+"hi": "Diagonal से बाहर।"
+},
+{
+"en": "Transfer between δ 1.2 and δ 4.1.",
+"hi": "δ 1.2 और δ 4.1 के बीच transfer।"
+},
+{
+"en": "They are coupled; symmetric partner at (4.1, 1.2).",
+"hi": "वे coupled हैं; symmetric साथी (4.1, 1.2) पर।"
+}
+],
+"a": {
+"en": "Coupled pair.",
+"hi": "Coupled जोड़ी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why has HSQC no diagonal?",
+"hi": "HSQC में diagonal क्यों नहीं?"
+},
+"steps": [
+{
+"en": "F₁ is ¹³C, F₂ is ¹H.",
+"hi": "F₁, ¹³C है, F₂, ¹H।"
+},
+{
+"en": "Different nuclei on the two axes.",
+"hi": "दोनों axes पर अलग nuclei।"
+},
+{
+"en": "Only cross-peaks appear.",
+"hi": "सिर्फ़ cross-peaks आते हैं।"
+}
+],
+"a": {
+"en": "Heteronuclear.",
+"hi": "Heteronuclear।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a 2D experiment, the period that is incremented from one FID to the next is:",
+"hi": "2D experiment में एक FID से अगले तक बढ़ाया जाने वाला period है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "t₁ (evolution).",
+"hi": "t₁ (evolution)।"
+}
+],
+"why_not": {
+"en": "A: recorded directly; C, D: usually fixed.",
+"hi": "A: सीधे दर्ज; C, D: आम तौर पर स्थिर।"
+},
+"options": [
+{
+"en": "t₂ (detection)",
+"hi": "t₂ (detection)"
+},
+{
+"en": "t₁ (evolution)",
+"hi": "t₁ (evolution)"
+},
+{
+"en": "the relaxation delay",
+"hi": "the relaxation delay"
+},
+{
+"en": "the mixing time",
+"hi": "the mixing time"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a homonuclear 2D spectrum a cross-peak at (F₁, F₂) = (2.1, 4.0) must be accompanied by a peak at:",
+"hi": "Homonuclear 2D spectrum में (F₁, F₂) = (2.1, 4.0) पर cross-peak के साथ होना चाहिए एक peak:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Symmetric partner (4.0, 2.1).",
+"hi": "Symmetric साथी (4.0, 2.1)।"
+}
+],
+"why_not": {
+"en": "A: diagonal peaks also exist, but the mirror cross-peak is required; B: axial position; D: meaningless.",
+"hi": "A: diagonal peaks भी हैं, पर दर्पण cross-peak ज़रूरी; B: axial स्थिति; D: अर्थहीन।"
+},
+"options": [
+{
+"en": "(2.1, 2.1) only",
+"hi": "(2.1, 2.1) only"
+},
+{
+"en": "(0, 4.0)",
+"hi": "(0, 4.0)"
+},
+{
+"en": "(4.0, 2.1)",
+"hi": "(4.0, 2.1)"
+},
+{
+"en": "(6.1, 6.1)",
+"hi": "(6.1, 6.1)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An HSQC spectrum has no diagonal.\nReason (R): Its two axes are different nuclei, ¹H in F₂ and ¹³C in F₁.",
+"hi": "Assertion (A): HSQC spectrum में diagonal नहीं होता।\nReason (R): इसके दोनों axes अलग nuclei हैं, F₂ में ¹H और F₁ में ¹³C।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A 2D experiment uses 512 increments with 8 scans each and d1 + AQ = 1.0 s. How long does it take (min, nearest integer)?",
+"hi": "एक 2D experiment, 512 increments, हर एक में 8 scans और d1 + AQ = 1.0 s इस्तेमाल करता है। इसमें कितना समय लगता है (min, निकटतम पूर्णांक)?"
+},
+"answer": "68",
+"steps": [
+{
+"en": "512 × 8 × 1.0 = 4096 s ≈ 68 min.",
+"hi": "512 × 8 × 1.0 = 4096 s ≈ 68 min।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The F₁ axis of a 2D spectrum comes from Fourier transformation over:",
+"hi": "2D spectrum का F₁ axis किस पर Fourier transformation से आता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The incremented t₁ period.",
+"hi": "बढ़ाया गया t₁ period।"
+}
+],
+"why_not": {
+"en": "B: gives F₂. C, D: fixed.",
+"hi": "B: F₂ देता। C, D: स्थिर।"
+},
+"options": [
+{
+"en": "the incremented t₁",
+"hi": "the incremented t₁"
+},
+{
+"en": "the detection period t₂",
+"hi": "the detection period t₂"
+},
+{
+"en": "the mixing time",
+"hi": "the mixing time"
+},
+{
+"en": "the relaxation delay",
+"hi": "the relaxation delay"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "256 increments × 4 scans at 1.5 s per scan take about:",
+"hi": "256 increments × 4 scans, प्रति scan 1.5 s, लगभग कितना समय लेते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "1024 × 1.5 s ≈ 26 min.",
+"hi": "1024 × 1.5 s ≈ 26 min।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic.",
+"hi": "A, C, D: गणित।"
+},
+"options": [
+{
+"en": "6 min",
+"hi": "6 min"
+},
+{
+"en": "26 min",
+"hi": "26 min"
+},
+{
+"en": "64 min",
+"hi": "64 min"
+},
+{
+"en": "4 h",
+"hi": "4 h"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Diagonal peaks in a COSY correspond to:",
+"hi": "COSY में diagonal peaks किसके बराबर हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Magnetization that did not transfer.",
+"hi": "जो magnetization transfer नहीं हुआ।"
+}
+],
+"why_not": {
+"en": "A: cross-peaks. B: NOESY cross-peaks. D: no.",
+"hi": "A: cross-peaks। B: NOESY cross-peaks। D: नहीं।"
+},
+"options": [
+{
+"en": "coupled pairs",
+"hi": "coupled pairs"
+},
+{
+"en": "NOEs",
+"hi": "NOEs"
+},
+{
+"en": "the 1D spectrum (no transfer)",
+"hi": "the 1D spectrum (no transfer)"
+},
+{
+"en": "artefacts only",
+"hi": "artefacts only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a 2D experiment, transfer of magnetization between spins happens during the:",
+"hi": "2D experiment में spins के बीच magnetization transfer कब होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Mixing period.",
+"hi": "Mixing period।"
+}
+],
+"why_not": {
+"en": "A, B, C: other roles.",
+"hi": "A, B, C: दूसरी भूमिकाएँ।"
+},
+"options": [
+{
+"en": "preparation",
+"hi": "preparation"
+},
+{
+"en": "relaxation delay",
+"hi": "relaxation delay"
+},
+{
+"en": "detection",
+"hi": "detection"
+},
+{
+"en": "mixing period",
+"hi": "mixing period"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Every 2D experiment has four periods. In the preparation period the spins relax and are excited by a pulse. In the evolution period, of length t₁, the magnetization precesses at its own frequency (a chemical shift, and sometimes coupling). In the mixing period some of that magnetization is transferred to other nuclei by a chosen mechanism: J coupling (COSY, TOCSY), cross-relaxation (NOESY), one-bond C–H coupling (HSQC) or long-range coupling (HMBC). In the detection period, t₂, the FID is recorded as in any 1D experiment. The key idea is that t₁ is not a real time axis that can be sampled in one scan: the whole experiment is repeated many times (typically 128–1024 'increments'), each time with t₁ increased by a fixed step. The amplitude or phase of each recorded FID is modulated by what happened during t₁.",
+"hi": "हर 2D experiment के चार periods होते हैं। Preparation period में spins relax होते हैं और pulse से excite होते हैं। Evolution period में, जिसकी length t₁ है, magnetization अपनी frequency (chemical shift, और कभी-कभी coupling) पर precess करता है। Mixing period में उस magnetization का कुछ भाग, चुनी गई क्रियाविधि से दूसरे nuclei तक पहुँचता है: J coupling (COSY, TOCSY), cross-relaxation (NOESY), one-bond C–H coupling (HSQC) या long-range coupling (HMBC)। Detection period, t₂, में FID किसी भी 1D experiment की तरह दर्ज होता है। मुख्य विचार यह है कि t₁ एक वास्तविक time axis नहीं है जिसे एक scan में sample किया जा सके: पूरा experiment कई बार (आम तौर पर 128–1024 'increments') दोहराया जाता है, हर बार t₁ एक निश्चित step से बढ़ाकर। हर दर्ज FID का amplitude या phase, t₁ के दौरान हुई घटना से modulate होता है।"
+},
+{
+"en": "Fourier transformation of each FID with respect to t₂ gives a series of 1D spectra whose peaks oscillate in intensity as t₁ increases. A second Fourier transformation, along t₁, converts those oscillations into a second frequency axis F₁. The result is a surface with two frequency axes, shown as a contour plot seen from above, usually with the normal 1D spectra drawn along the edges. A peak at (F₁, F₂) means: magnetization that precessed at frequency F₁ during t₁ was detected at frequency F₂. In homonuclear experiments (both axes ¹H) magnetization that stayed on the same nucleus gives a diagonal peak (F₁ = F₂), and magnetization that was transferred gives a cross-peak at the frequencies of the two nuclei involved; the spectrum is symmetric about the diagonal. In heteronuclear experiments F₁ is the ¹³C (or ¹⁵N) shift and F₂ the ¹H shift, there is no diagonal, and each cross-peak links a proton to a heteronucleus.",
+"hi": "हर FID का t₂ के सापेक्ष Fourier transformation, 1D spectra की श्रृंखला देता है जिनके peaks की तीव्रता t₁ बढ़ने के साथ oscillate करती है। t₁ के साथ दूसरा Fourier transformation, उन oscillations को दूसरे frequency axis F₁ में बदलता है। परिणाम दो frequency axes वाली सतह है, जिसे ऊपर से देखे contour plot के रूप में दिखाया जाता है, आम तौर पर किनारों पर सामान्य 1D spectra के साथ। (F₁, F₂) पर peak का अर्थ है: t₁ के दौरान frequency F₁ पर precess करने वाला magnetization, frequency F₂ पर detect हुआ। Homonuclear experiments (दोनों axes ¹H) में उसी nucleus पर रहा magnetization diagonal peak (F₁ = F₂) देता है, और स्थानांतरित magnetization शामिल दो nuclei की frequencies पर cross-peak देता है; spectrum, diagonal के सापेक्ष symmetric है। Heteronuclear experiments में F₁, ¹³C (या ¹⁵N) shift और F₂, ¹H shift है, कोई diagonal नहीं, और हर cross-peak एक proton को heteronucleus से जोड़ता है।"
+},
+{
+"en": "Cross-peaks carry all the information; diagonal peaks only repeat the 1D spectrum. Reading a 2D spectrum therefore means locating each cross-peak and dropping vertical and horizontal lines to the projections to identify the two signals it connects. Because the projections are just 1D spectra, a 2D map also resolves overlap: two multiplets that coincide in the ¹H spectrum may be separated in F₁ if their carbons (HSQC) or coupling partners (COSY) differ.",
+"hi": "सारी जानकारी cross-peaks में है; diagonal peaks सिर्फ 1D spectrum दोहराते हैं। इसलिए 2D spectrum पढ़ने का अर्थ है हर cross-peak खोजना और projections तक ऊर्ध्वाधर और क्षैतिज रेखाएँ खींचकर उन दो signals को पहचानना जिन्हें वह जोड़ता है। क्योंकि projections सिर्फ 1D spectra हैं, 2D map, overlap को भी हल करता है: ¹H spectrum में मिलते दो multiplets, F₁ में अलग हो सकते हैं अगर उनके carbons (HSQC) या coupling साथी (COSY) अलग हों।"
+}
+],
+"fig": "t01_principle",
+"key": {
+"en": "Preparation – evolution (t₁, incremented) – mixing (transfer) – detection (t₂). Two Fourier transforms give F₁ × F₂. Diagonal peaks: no transfer; cross-peaks: correlation. Homonuclear maps are symmetric; heteronuclear maps (¹H in F₂, ¹³C/¹⁵N in F₁) have no diagonal.",
+"hi": "Preparation – evolution (t₁, incremented) – mixing (transfer) – detection (t₂)। दो Fourier transforms, F₁ × F₂ देते हैं। Diagonal peaks: कोई transfer नहीं; cross-peaks: correlation। Homonuclear maps symmetric हैं; heteronuclear maps (F₂ में ¹H, F₁ में ¹³C/¹⁵N) में diagonal नहीं।"
+},
+"figs": [
+"t01_principle"
+]
+}
+]
+},
+"SPC-08-02": {
+"examples": [
+{
+"q": {
+"en": "COSY of ethyl acetate: which cross-peaks?",
+"hi": "Ethyl acetate का COSY: कौन से cross-peaks?"
+},
+"steps": [
+{
+"en": "OCH₂ (4.1) couples to CH₃ (1.2).",
+"hi": "OCH₂ (4.1), CH₃ (1.2) से couple।"
+},
+{
+"en": "Acetyl CH₃ (2.0) isolated.",
+"hi": "Acetyl CH₃ (2.0) अलग।"
+},
+{
+"en": "One cross-peak pair only.",
+"hi": "सिर्फ़ एक cross-peak जोड़ी।"
+}
+],
+"a": {
+"en": "4.1 ↔ 1.2.",
+"hi": "4.1 ↔ 1.2।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Trace propan-1-ol by COSY.",
+"hi": "COSY से propan-1-ol trace कीजिए।"
+},
+"steps": [
+{
+"en": "CH₃ (0.9) ↔ CH₂ (1.6).",
+"hi": "CH₃ (0.9) ↔ CH₂ (1.6)।"
+},
+{
+"en": "CH₂ (1.6) ↔ CH₂O (3.6).",
+"hi": "CH₂ (1.6) ↔ CH₂O (3.6)।"
+},
+{
+"en": "Chain CH₃–CH₂–CH₂O.",
+"hi": "Chain CH₃–CH₂–CH₂O।"
+}
+],
+"a": {
+"en": "Walk the chain.",
+"hi": "Chain पर चलिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why no COSY cross-peak across an oxygen?",
+"hi": "Oxygen के पार COSY cross-peak क्यों नहीं?"
+},
+"steps": [
+{
+"en": "H–C–O–C–H is four bonds.",
+"hi": "H–C–O–C–H चार bonds है।"
+},
+{
+"en": "⁴J usually ≈ 0.",
+"hi": "⁴J आमतौर पर ≈ 0।"
+},
+{
+"en": "COSY sees mainly ²J and ³J.",
+"hi": "COSY मुख्यतः ²J और ³J देखता है।"
+}
+],
+"a": {
+"en": "Too many bonds.",
+"hi": "बहुत ज़्यादा bonds।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are COSY cross-peaks antiphase?",
+"hi": "COSY cross-peaks antiphase क्यों?"
+},
+"steps": [
+{
+"en": "Transfer goes through the active coupling.",
+"hi": "Transfer, active coupling से होता है।"
+},
+{
+"en": "Lines alternate + and −.",
+"hi": "Lines + और − बदलती हैं।"
+},
+{
+"en": "Small J lets them cancel.",
+"hi": "छोटा J उन्हें रद्द होने देता है।"
+}
+],
+"a": {
+"en": "Active-coupling transfer.",
+"hi": "Active-coupling transfer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Advantage of DQF-COSY?",
+"hi": "DQF-COSY का लाभ?"
+},
+"steps": [
+{
+"en": "Filters out singlets (no coupling).",
+"hi": "Singlets हटाता है (coupling नहीं)।"
+},
+{
+"en": "Diagonal becomes weak and antiphase.",
+"hi": "Diagonal कमज़ोर और antiphase।"
+},
+{
+"en": "Cross-peaks near the diagonal visible.",
+"hi": "Diagonal के पास cross-peaks दिखते।"
+}
+],
+"a": {
+"en": "Cleaner diagonal.",
+"hi": "साफ़ diagonal।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A 1 Hz coupling shows no cross-peak. Why?",
+"hi": "1 Hz coupling, cross-peak नहीं दिखाती। क्यों?"
+},
+"steps": [
+{
+"en": "Antiphase lines 1 Hz apart.",
+"hi": "Antiphase lines 1 Hz दूर।"
+},
+{
+"en": "Linewidth ~1 Hz makes them cancel.",
+"hi": "~1 Hz linewidth उन्हें रद्द करता।"
+},
+{
+"en": "Use long-range COSY (delay).",
+"hi": "Long-range COSY (delay) लीजिए।"
+}
+],
+"a": {
+"en": "Cancellation.",
+"hi": "रद्द होना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which signal of propyl acetate shows no COSY peak?",
+"hi": "Propyl acetate का कौन सा signal COSY peak नहीं दिखाता?"
+},
+"steps": [
+{
+"en": "Propyl: OCH₂–CH₂–CH₃ all coupled.",
+"hi": "Propyl: OCH₂–CH₂–CH₃ सब coupled।"
+},
+{
+"en": "Acetyl CH₃ has no H neighbours.",
+"hi": "Acetyl CH₃ के H पड़ोसी नहीं।"
+},
+{
+"en": "Acetyl singlet (2.05).",
+"hi": "Acetyl singlet (2.05)।"
+}
+],
+"a": {
+"en": "CH₃CO.",
+"hi": "CH₃CO।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Weak COSY peak H-2 ↔ H-4 in (E)-but-2-enal?",
+"hi": "(E)-But-2-enal में कमज़ोर COSY peak H-2 ↔ H-4?"
+},
+"steps": [
+{
+"en": "Four-bond allylic coupling.",
+"hi": "Four-bond allylic coupling।"
+},
+{
+"en": "Transmitted through π.",
+"hi": "π से पहुँचता।"
+},
+{
+"en": "Small but visible.",
+"hi": "छोटा पर दिखता।"
+}
+],
+"a": {
+"en": "Allylic ⁴J.",
+"hi": "Allylic ⁴J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How many spin systems in butyl acetate?",
+"hi": "Butyl acetate में कितने spin systems?"
+},
+"steps": [
+{
+"en": "Butyl chain: one.",
+"hi": "Butyl chain: एक।"
+},
+{
+"en": "Acetyl CH₃: one (isolated).",
+"hi": "Acetyl CH₃: एक (अलग)।"
+},
+{
+"en": "Two.",
+"hi": "दो।"
+}
+],
+"a": {
+"en": "2",
+"hi": "2"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the COSY of ethyl acetate, the acetyl CH₃ singlet shows:",
+"hi": "Ethyl acetate के COSY में acetyl CH₃ singlet दिखाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "No coupled neighbour: diagonal only.",
+"hi": "कोई coupled पड़ोसी नहीं: सिर्फ diagonal।"
+}
+],
+"why_not": {
+"en": "A–C: it has no resolved coupling.",
+"hi": "A–C: इसका कोई resolved coupling नहीं।"
+},
+"options": [
+{
+"en": "a cross-peak to OCH₂",
+"hi": "a cross-peak to OCH₂"
+},
+{
+"en": "a cross-peak to CH₃CH₂",
+"hi": "a cross-peak to CH₃CH₂"
+},
+{
+"en": "cross-peaks to all protons",
+"hi": "cross-peaks to all protons"
+},
+{
+"en": "only a diagonal peak",
+"hi": "only a diagonal peak"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair is least likely to give a COSY cross-peak?",
+"hi": "किस जोड़े से COSY cross-peak मिलने की संभावना सबसे कम है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "No coupling path across a quaternary C with ⁵J.",
+"hi": "Quaternary C के पार ⁵J से coupling नहीं।"
+}
+],
+"why_not": {
+"en": "B, C, D: sizeable couplings give clear cross-peaks.",
+"hi": "B, C, D: बड़े couplings स्पष्ट cross-peaks देते हैं।"
+},
+"options": [
+{
+"en": "two methyl groups on opposite sides of a quaternary carbon and a C=O (⁵J)",
+"hi": "two methyl groups on opposite sides of a quaternary carbon and a C=O (⁵J)"
+},
+{
+"en": "vicinal CH–CH (³J ≈ 7 Hz)",
+"hi": "vicinal CH–CH (³J ≈ 7 Hz)"
+},
+{
+"en": "geminal diastereotopic CH₂ protons",
+"hi": "geminal diastereotopic CH₂ protons"
+},
+{
+"en": "trans vinyl protons",
+"hi": "trans vinyl protons"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): DQF-COSY spectra lack the strong diagonal peaks of methyl singlets.\nReason (R): Uncoupled spins cannot form double-quantum coherence.",
+"hi": "Assertion (A): DQF-COSY spectra में methyl singlets के मज़बूत diagonal peaks नहीं होते।\nReason (R): Uncoupled spins, double-quantum coherence नहीं बना सकते।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A small coupling (≈ 1 Hz) can fail to give a COSY cross-peak.\nReason (R): COSY cross-peaks are in-phase and add up whatever the coupling size.",
+"hi": "Assertion (A): छोटा coupling (≈ 1 Hz) COSY cross-peak देने में विफल हो सकता है।\nReason (R): COSY cross-peaks in-phase हैं और coupling के आकार की परवाह किए बिना जुड़ते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: cross-peaks are antiphase and partly cancel when J is small compared with the line width.",
+"hi": "A सही; R गलत: cross-peaks antiphase हैं और जब J, line width की तुलना में छोटा हो तो आंशिक रूप से रद्द होते हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the COSY of propyl acetate, which signal shows no cross-peak?",
+"hi": "Propyl acetate के COSY में कौन-सा signal कोई cross-peak नहीं दिखाता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The acetyl CH₃ (δ 2.05) has no proton within three bonds.",
+"hi": "Acetyl CH₃ (δ 2.05) के तीन bonds के भीतर कोई proton नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, C: all belong to the coupled propyl chain.",
+"hi": "A, B, C: सभी coupled propyl chain के हैं।"
+},
+"options": [
+{
+"en": "OCH₂ at δ 4.02",
+"hi": "OCH₂ at δ 4.02"
+},
+{
+"en": "CH₂ at δ 1.64",
+"hi": "CH₂ at δ 1.64"
+},
+{
+"en": "CH₃ at δ 0.94",
+"hi": "CH₃ at δ 0.94"
+},
+{
+"en": "COCH₃ at δ 2.05",
+"hi": "COCH₃ at δ 2.05"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In (E)-but-2-enal a weak COSY cross-peak joins H-2 and the CH₃ group.\nReason (R): COSY cross-peaks appear only for protons on adjacent carbons.",
+"hi": "Assertion (A): (E)-but-2-enal में एक कमज़ोर COSY cross-peak, H-2 और CH₃ group को जोड़ता है।\nReason (R): COSY cross-peaks सिर्फ आसन्न carbons के protons के लिए दिखते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (allylic ⁴J ≈ 1.6 Hz); R false: any resolved J, including ⁴J, can give a cross-peak.",
+"hi": "A सही (allylic ⁴J ≈ 1.6 Hz); R गलत: कोई भी resolved J, ⁴J सहित, cross-peak दे सकता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "DQF-COSY is preferred over plain COSY mainly because it:",
+"hi": "DQF-COSY, सामान्य COSY से मुख्यतः क्यों पसंद है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Suppresses singlets and weakens the diagonal.",
+"hi": "Singlets दबाता और diagonal कमज़ोर करता।"
+}
+],
+"why_not": {
+"en": "A: half the signal. C: no. D: no.",
+"hi": "A: आधा signal। C: नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "is more sensitive",
+"hi": "is more sensitive"
+},
+{
+"en": "suppresses singlets and the strong diagonal",
+"hi": "suppresses singlets and the strong diagonal"
+},
+{
+"en": "shows NOEs",
+"hi": "shows NOEs"
+},
+{
+"en": "needs no phase cycling",
+"hi": "needs no phase cycling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the COSY of propan-1-ol, the CH₃ at 0.9 correlates with:",
+"hi": "Propan-1-ol के COSY में 0.9 पर CH₃ किससे correlate करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The middle CH₂ at 1.6.",
+"hi": "1.6 पर बीच का CH₂।"
+}
+],
+"why_not": {
+"en": "A: four bonds. B: exchange. D: no.",
+"hi": "A: चार bonds। B: exchange। D: नहीं।"
+},
+"options": [
+{
+"en": "CH₂O at 3.6",
+"hi": "CH₂O at 3.6"
+},
+{
+"en": "the OH",
+"hi": "the OH"
+},
+{
+"en": "CH₂ at 1.6",
+"hi": "CH₂ at 1.6"
+},
+{
+"en": "nothing",
+"hi": "nothing"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "COSY (correlation spectroscopy), the first and simplest 2D experiment, consists of just two 90° pulses separated by t₁: 90° – t₁ – 90° – acquire. During t₁ each proton evolves at its chemical shift and under its couplings. The second pulse transfers part of the magnetization of a proton to the protons it is coupled to (coherence transfer), so a cross-peak appears at (δA, δX) whenever A and X share a resolved J coupling, usually ²J or ³J, occasionally ⁴J (allylic, W). A COSY spectrum therefore shows the coupling network: by starting at one diagonal peak, moving horizontally to a cross-peak, then vertically back to the diagonal, and repeating, one can walk along a chain of coupled protons.",
+"hi": "COSY (correlation spectroscopy), पहला और सबसे सरल 2D experiment, सिर्फ t₁ से अलग दो 90° pulses से बना है: 90° – t₁ – 90° – acquire। t₁ के दौरान हर proton अपने chemical shift पर और अपने couplings के अधीन evolve करता है। दूसरा pulse, proton के magnetization का एक भाग उन protons तक पहुँचाता है जिनसे वह coupled है (coherence transfer), इसलिए जब भी A और X का resolved J coupling हो, आम तौर पर ²J या ³J, कभी-कभी ⁴J (allylic, W), तो (δA, δX) पर cross-peak दिखता है। इसलिए COSY spectrum, coupling network दिखाता है: एक diagonal peak से शुरू करके, क्षैतिज रूप से cross-peak तक, फिर ऊर्ध्वाधर रूप से diagonal पर लौटकर, और दोहराकर, coupled protons की chain के साथ चला जा सकता है।"
+},
+{
+"en": "In butan-2-ol the CH₃ doublet (1.18) shows a cross-peak to H-2 (3.72), H-2 shows another to the CH₂ (1.48), and the CH₂ shows one to the terminal CH₃ (0.93), which gives the complete C-1–C-2–C-3–C-4 chain. A methyl singlet or an isolated group gives only a diagonal peak. Cross-peak intensity depends on the size of J relative to the line width: large couplings (7–15 Hz) give strong cross-peaks, small ones (1–2 Hz) weak ones, and couplings smaller than the line width may not appear at all. The absence of a cross-peak is therefore weaker evidence than its presence. In the standard COSY the cross-peak multiplets are antiphase (alternately positive and negative lines separated by the active coupling), so if two lines of a cross-peak overlap they can cancel each other.",
+"hi": "Butan-2-ol में CH₃ doublet (1.18), H-2 (3.72) से cross-peak दिखाता है, H-2, CH₂ (1.48) से दूसरा, और CH₂, terminal CH₃ (0.93) से एक, जो पूरी C-1–C-2–C-3–C-4 chain देता है। Methyl singlet या अलग-थलग group सिर्फ diagonal peak देता है। Cross-peak तीव्रता, line width के सापेक्ष J के आकार पर निर्भर है: बड़े couplings (7–15 Hz) मज़बूत cross-peaks देते हैं, छोटे (1–2 Hz) कमज़ोर, और line width से छोटे couplings शायद दिखें ही नहीं। इसलिए cross-peak की अनुपस्थिति, उसकी उपस्थिति से कमज़ोर प्रमाण है। Standard COSY में cross-peak multiplets antiphase हैं (active coupling से अलग, बारी-बारी से positive और negative lines), इसलिए अगर cross-peak की दो lines overlap करें तो वे एक दूसरे को रद्द कर सकती हैं।"
+},
+{
+"en": "The double-quantum-filtered COSY (DQF-COSY) adds a third pulse and selects only magnetization that passed through a double-quantum state. Uncoupled singlets (solvent, methyl singlets, t-butyl groups) cannot form double-quantum coherence and are removed, and the diagonal peaks become antiphase and much less intense, so cross-peaks close to the diagonal are easier to see. DQF-COSY costs a factor of two in sensitivity but gives cleaner spectra that can also be phased for accurate measurement of coupling constants.",
+"hi": "Double-quantum-filtered COSY (DQF-COSY) तीसरा pulse जोड़ता है और सिर्फ उस magnetization को चुनता है जो double-quantum state से गुज़रा हो। Uncoupled singlets (solvent, methyl singlets, t-butyl groups) double-quantum coherence नहीं बना सकते और हट जाते हैं, और diagonal peaks antiphase और बहुत कम तीव्र हो जाते हैं, इसलिए diagonal के पास के cross-peaks देखना आसान है। DQF-COSY की sensitivity में दो गुना कमी है पर यह साफ़ spectra देता है जिन्हें coupling constants के सटीक मापन के लिए phase भी किया जा सकता है।"
+},
+{
+"en": "Reading a COSY always starts the same way: find the diagonal, pick one diagonal peak, move horizontally (or vertically) to a cross-peak, then drop back to the diagonal to identify the partner. In propyl acetate the OCH₂ triplet (δ 4.02) has a cross-peak to the CH₂ at δ 1.64, and that CH₂ has a second cross-peak to the CH₃ at δ 0.94. The three groups form one spin system, O–CH₂–CH₂–CH₃. The acetyl singlet at δ 2.05 has no cross-peak at all: it is an isolated spin system, separated from every other proton by the carbonyl carbon (four or more bonds away).",
+"hi": "COSY पढ़ना हमेशा एक तरह शुरू होता है: diagonal ढूँढिए, एक diagonal peak चुनिए, क्षैतिज (या ऊर्ध्वाधर) cross-peak तक जाइए, फिर diagonal पर लौटकर partner पहचानिए। Propyl acetate में OCH₂ triplet (δ 4.02) का δ 1.64 के CH₂ से cross-peak है, और उस CH₂ का δ 0.94 के CH₃ से दूसरा cross-peak है। तीनों groups एक spin system बनाते हैं, O–CH₂–CH₂–CH₃। δ 2.05 के acetyl singlet का कोई cross-peak नहीं: यह isolated spin system है, carbonyl carbon द्वारा बाकी protons से अलग (चार या अधिक bonds दूर)।"
+},
+{
+"en": "Cross-peak intensity follows the size of J. In (E)-but-2-enal (crotonaldehyde) the strong cross-peaks are CHO ↔ H-2 (³J 7.8 Hz), H-2 ↔ H-3 (³J 15.6 Hz, trans) and H-3 ↔ CH₃ (³J 6.9 Hz). A weak cross-peak also joins H-2 and the CH₃ through the allylic ⁴J of about 1.6 Hz. Long-range peaks like this are useful because they reach across a double bond or an aromatic ring, but they are faint, so their absence proves little.",
+"hi": "Cross-peak की तीव्रता J के आकार के अनुसार होती है। (E)-but-2-enal (crotonaldehyde) में मज़बूत cross-peaks हैं CHO ↔ H-2 (³J 7.8 Hz), H-2 ↔ H-3 (³J 15.6 Hz, trans) और H-3 ↔ CH₃ (³J 6.9 Hz)। एक कमज़ोर cross-peak लगभग 1.6 Hz के allylic ⁴J से H-2 और CH₃ को भी जोड़ता है। ऐसे long-range peaks उपयोगी हैं क्योंकि वे double bond या aromatic ring के पार पहुँचते हैं, पर धुंधले होते हैं, इसलिए उनकी अनुपस्थिति कम सिद्ध करती है।"
+}
+],
+"fig": "t02_cosy",
+"key": {
+"en": "COSY: 90° – t₁ – 90°; cross-peak at (δA, δX) when A and X are J-coupled (²J, ³J, sometimes ⁴J). Walk the chain via diagonal → cross-peak → diagonal. Small J → weak/absent cross-peaks; antiphase lines can cancel. DQF-COSY removes singlets and cleans the diagonal.",
+"hi": "COSY: 90° – t₁ – 90°; जब A और X, J-coupled हों (²J, ³J, कभी-कभी ⁴J) तो (δA, δX) पर cross-peak। Diagonal → cross-peak → diagonal से chain पर चलिए। छोटा J → कमज़ोर/अनुपस्थित cross-peaks; antiphase lines रद्द हो सकती हैं। DQF-COSY, singlets हटाता है और diagonal साफ़ करता है।"
+},
+"figs": [
+"t02_cosy",
+"z01_cosy_propylacetate",
+"z02_cosy_butenal"
+]
+}
+]
+},
+"SPC-08-03": {
+"examples": [
+{
+"q": {
+"en": "How does TOCSY differ from COSY?",
+"hi": "TOCSY, COSY से कैसे अलग है?"
+},
+"steps": [
+{
+"en": "A spin-lock mixes all coupled spins.",
+"hi": "Spin-lock सभी coupled spins मिलाता है।"
+},
+{
+"en": "Magnetization relays along the chain.",
+"hi": "Magnetization chain में आगे जाता है।"
+},
+{
+"en": "Cross-peaks to every spin in the system.",
+"hi": "System के हर spin तक cross-peaks।"
+}
+],
+"a": {
+"en": "Relay, whole system.",
+"hi": "Relay, पूरा system।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Effect of mixing time 20 vs 100 ms?",
+"hi": "Mixing time 20 बनाम 100 ms का प्रभाव?"
+},
+"steps": [
+{
+"en": "20 ms: mainly direct neighbours.",
+"hi": "20 ms: मुख्यतः सीधे पड़ोसी।"
+},
+{
+"en": "100 ms: relay further along.",
+"hi": "100 ms: chain में आगे relay।"
+},
+{
+"en": "Longer mixing → longer reach.",
+"hi": "लंबा mixing → लंबी पहुँच।"
+}
+],
+"a": {
+"en": "Reach grows.",
+"hi": "पहुँच बढ़ती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "TOCSY from the NH of valine in a peptide?",
+"hi": "Peptide में valine के NH से TOCSY?"
+},
+"steps": [
+{
+"en": "NH ↔ Hα ↔ Hβ ↔ two CH₃.",
+"hi": "NH ↔ Hα ↔ Hβ ↔ दो CH₃।"
+},
+{
+"en": "All seen in the NH column.",
+"hi": "सब NH column में।"
+},
+{
+"en": "Pattern identifies valine.",
+"hi": "Pattern, valine पहचानता।"
+}
+],
+"a": {
+"en": "Residue fingerprint.",
+"hi": "Residue fingerprint।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does TOCSY stop at a carbonyl?",
+"hi": "TOCSY, carbonyl पर क्यों रुकता है?"
+},
+"steps": [
+{
+"en": "No H on C=O.",
+"hi": "C=O पर H नहीं।"
+},
+{
+"en": "Couplings across it ≈ 0.",
+"hi": "इसके पार couplings ≈ 0।"
+},
+{
+"en": "Spin system ends.",
+"hi": "Spin system खत्म।"
+}
+],
+"a": {
+"en": "Break in coupling.",
+"hi": "Coupling टूटना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Spin systems in butyl propanoate?",
+"hi": "Butyl propanoate में spin systems?"
+},
+"steps": [
+{
+"en": "CH₃CH₂CO: one.",
+"hi": "CH₃CH₂CO: एक।"
+},
+{
+"en": "OCH₂CH₂CH₂CH₃: one.",
+"hi": "OCH₂CH₂CH₂CH₃: एक।"
+},
+{
+"en": "Two, split by the ester.",
+"hi": "दो, ester से बँटे।"
+}
+],
+"a": {
+"en": "2",
+"hi": "2"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What joins separate spin systems?",
+"hi": "अलग spin systems को क्या जोड़ता है?"
+},
+"steps": [
+{
+"en": "TOCSY cannot.",
+"hi": "TOCSY नहीं कर सकता।"
+},
+{
+"en": "HMBC across C=O, O, N.",
+"hi": "C=O, O, N के पार HMBC।"
+},
+{
+"en": "Or NOESY in space.",
+"hi": "या space में NOESY।"
+}
+],
+"a": {
+"en": "HMBC / NOESY.",
+"hi": "HMBC / NOESY।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "TOCSY differs from COSY because it shows:",
+"hi": "TOCSY, COSY से अलग है क्योंकि यह दिखाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "All members of a spin system.",
+"hi": "Spin system के सभी सदस्य।"
+}
+],
+"why_not": {
+"en": "A: COSY; C: NOESY; D: HSQC.",
+"hi": "A: COSY; C: NOESY; D: HSQC।"
+},
+"options": [
+{
+"en": "only direct neighbours",
+"hi": "only direct neighbours"
+},
+{
+"en": "correlations among all protons of a spin system",
+"hi": "correlations among all protons of a spin system"
+},
+{
+"en": "protons close in space",
+"hi": "protons close in space"
+},
+{
+"en": "C–H one-bond pairs",
+"hi": "C–H one-bond pairs"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many separate spin systems does butyl propanoate, CH₃CH₂CO₂CH₂CH₂CH₂CH₃, show in TOCSY?",
+"hi": "Butyl propanoate, CH₃CH₂CO₂CH₂CH₂CH₂CH₃, TOCSY में कितने अलग spin systems दिखाता है?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Ester breaks the chain: 2.",
+"hi": "Ester, chain तोड़ता है: 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Lengthening the TOCSY mixing time from 20 to 100 ms mainly:",
+"hi": "TOCSY mixing time को 20 से 100 ms करने से मुख्यतः:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Relays farther along the chain.",
+"hi": "Chain में आगे तक relay।"
+}
+],
+"why_not": {
+"en": "A: different mechanism; B: no; D: resolution depends on t₁.",
+"hi": "A: अलग क्रियाविधि; B: नहीं; D: resolution, t₁ पर निर्भर।"
+},
+"options": [
+{
+"en": "converts TOCSY into NOESY",
+"hi": "converts TOCSY into NOESY"
+},
+{
+"en": "removes all cross-peaks",
+"hi": "removes all cross-peaks"
+},
+{
+"en": "extends correlations further along each spin system",
+"hi": "extends correlations further along each spin system"
+},
+{
+"en": "improves F₁ resolution",
+"hi": "improves F₁ resolution"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In a peptide TOCSY, each amino-acid residue appears as a separate spin system.\nReason (R): Amino acids contain no protons on their α-carbons.",
+"hi": "Assertion (A): Peptide TOCSY में हर amino-acid residue अलग spin system के रूप में दिखता है।\nReason (R): Amino acids के α-carbons पर protons नहीं होते।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the break is the peptide C=O (no H) between residues.",
+"hi": "A सही; R गलत: residues के बीच peptide C=O (H नहीं) से टूट।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TOCSY cross-peaks appear between protons that are:",
+"hi": "TOCSY cross-peaks किन protons के बीच आते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "In the same coupled spin system.",
+"hi": "एक ही coupled spin system में।"
+}
+],
+"why_not": {
+"en": "A: NOESY. B: no. C: EXSY.",
+"hi": "A: NOESY। B: नहीं। C: EXSY।"
+},
+"options": [
+{
+"en": "within 5 Å",
+"hi": "within 5 Å"
+},
+{
+"en": "on the same carbon only",
+"hi": "on the same carbon only"
+},
+{
+"en": "exchanging",
+"hi": "exchanging"
+},
+{
+"en": "in the same spin system",
+"hi": "in the same spin system"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TOCSY relay is interrupted by:",
+"hi": "TOCSY relay किससे रुकता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A carbon or heteroatom without H (no coupling).",
+"hi": "बिना H का carbon या heteroatom (coupling नहीं)।"
+}
+],
+"why_not": {
+"en": "B: relays. C: extends. D: no.",
+"hi": "B: relay करता। C: बढ़ाता। D: नहीं।"
+},
+"options": [
+{
+"en": "a carbonyl or ether oxygen",
+"hi": "a carbonyl or ether oxygen"
+},
+{
+"en": "a CH₂ group",
+"hi": "a CH₂ group"
+},
+{
+"en": "a long mixing time",
+"hi": "a long mixing time"
+},
+{
+"en": "deuterated solvent",
+"hi": "deuterated solvent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a peptide TOCSY, the NH column of valine shows:",
+"hi": "Peptide TOCSY में valine का NH column दिखाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hα, Hβ and both γ-CH₃.",
+"hi": "Hα, Hβ और दोनों γ-CH₃।"
+}
+],
+"why_not": {
+"en": "A: short mixing. C: NOESY. D: no.",
+"hi": "A: छोटा mixing। C: NOESY। D: नहीं।"
+},
+"options": [
+{
+"en": "only Hα",
+"hi": "only Hα"
+},
+{
+"en": "Hα, Hβ and the γ-methyls",
+"hi": "Hα, Hβ and the γ-methyls"
+},
+{
+"en": "neighbouring residues",
+"hi": "neighbouring residues"
+},
+{
+"en": "carbon peaks",
+"hi": "carbon peaks"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many spin systems does ethyl acetate contain?",
+"hi": "Ethyl acetate में कितने spin systems हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ethyl and isolated acetyl: 2.",
+"hi": "Ethyl और अलग acetyl: 2।"
+}
+],
+"why_not": {
+"en": "A, B, D: miscounts.",
+"hi": "A, B, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "COSY shows only direct coupling partners. TOCSY (total correlation spectroscopy) replaces the second pulse of COSY with an isotropic mixing sequence, a train of pulses (a spin lock, such as MLEV-17 or DIPSI) applied for a mixing time τm of typically 20–120 ms. During this period all the protons experience the same effective field, their chemical-shift differences are suppressed, and magnetization flows freely along the chain of couplings, much as in a strongly coupled system. Magnetization starting on proton A reaches B, then C, D and so on, as long as each link in the chain has a resolvable J. The result is that every proton in a spin system (a group of protons connected by an unbroken chain of couplings) shows cross-peaks to every other proton in the same system.",
+"hi": "COSY सिर्फ सीधे coupling साथी दिखाता है। TOCSY (total correlation spectroscopy), COSY के दूसरे pulse को isotropic mixing sequence से बदलता है, pulses की एक श्रृंखला (spin lock, जैसे MLEV-17 या DIPSI) जो आम तौर पर 20–120 ms के mixing time τm तक लगाई जाती है। इस period में सभी protons समान effective field महसूस करते हैं, उनके chemical-shift अंतर दब जाते हैं, और magnetization couplings की chain के साथ स्वतंत्र रूप से बहता है, लगभग strongly coupled system की तरह। Proton A पर शुरू होने वाला magnetization B तक, फिर C, D और आगे पहुँचता है, जब तक chain की हर कड़ी में resolvable J हो। परिणाम यह कि spin system (couplings की अटूट chain से जुड़े protons का समूह) का हर proton, उसी system के हर दूसरे proton से cross-peaks दिखाता है।"
+},
+{
+"en": "The mixing time controls how far the magnetization travels. A short τm (about 20 ms) gives mainly direct (COSY-like) correlations; a long τm (80–120 ms) spreads magnetization through the whole spin system. Comparing TOCSY spectra with two mixing times shows which correlations are direct and which are relayed. Spin systems are broken wherever the chain contains an atom without protons or a coupling too small to transfer: a carbonyl group, a quaternary carbon, an ester or ether oxygen or an amide bond. That is exactly what makes TOCSY so useful for oligomers: in a peptide each amino acid residue is a separate spin system (the amide bond interrupts the chain), and in an oligosaccharide each sugar ring is a separate system. A single row through the anomeric proton or the amide NH shows all the protons of that residue, and the pattern identifies the residue type.",
+"hi": "Mixing time तय करता है कि magnetization कितनी दूर जाता है। छोटा τm (लगभग 20 ms) मुख्यतः सीधे (COSY जैसे) correlations देता है; लंबा τm (80–120 ms) magnetization को पूरे spin system में फैलाता है। दो mixing times वाले TOCSY spectra की तुलना दिखाती है कि कौन-से correlations सीधे हैं और कौन-से relayed। Spin systems वहाँ टूटते हैं जहाँ chain में protons रहित atom या transfer के लिए बहुत छोटा coupling हो: carbonyl group, quaternary carbon, ester या ether oxygen या amide bond। यही TOCSY को oligomers के लिए इतना उपयोगी बनाता है: peptide में हर amino acid residue अलग spin system है (amide bond, chain को तोड़ता है), और oligosaccharide में हर sugar ring अलग system है। Anomeric proton या amide NH से एक row, उस residue के सभी protons दिखाती है, और pattern, residue का प्रकार पहचानता है।"
+},
+{
+"en": "Compare the two maps row by row. In the COSY of butyl acetate the row through the OCH₂ (δ 4.06) has only one cross-peak, to its neighbour b (δ 1.61). In the TOCSY the same row shows b, c (δ 1.38) and d (δ 0.93): magnetization has been relayed along the whole unbroken chain during the mixing time. The acetyl singlet still has no cross-peak in either map, because the relay stops at the ester oxygen. One row of a TOCSY therefore lists every proton of one spin system, which is how sugars, amino acids and the components of a mixture are separated.",
+"hi": "दोनों maps की row-by-row तुलना कीजिए। Butyl acetate के COSY में OCH₂ (δ 4.06) से जाने वाली row में सिर्फ एक cross-peak है, पड़ोसी b (δ 1.61) से। TOCSY में वही row b, c (δ 1.38) और d (δ 0.93) दिखाती है: mixing time में magnetization पूरी अटूट chain पर relay हुआ। Acetyl singlet का किसी map में cross-peak नहीं, क्योंकि relay ester oxygen पर रुकता है। इसलिए TOCSY की एक row, एक spin system के हर proton की सूची देती है; इसी से sugars, amino acids और mixture के घटक अलग किए जाते हैं।"
+}
+],
+"fig": "t03_tocsy",
+"key": {
+"en": "TOCSY: isotropic mixing (spin lock, τm 20–120 ms) relays magnetization along unbroken J chains; every member of a spin system correlates with every other. Short τm ≈ COSY; long τm = whole system. Chains break at C=O, quaternary C, O, N–C=O: one spin system per amino-acid residue or sugar ring.",
+"hi": "TOCSY: isotropic mixing (spin lock, τm 20–120 ms), अटूट J chains के साथ magnetization को relay करता है; spin system का हर सदस्य हर दूसरे से correlate करता है। छोटा τm ≈ COSY; लंबा τm = पूरा system। Chains, C=O, quaternary C, O, N–C=O पर टूटती हैं: हर amino-acid residue या sugar ring के लिए एक spin system।"
+},
+"figs": [
+"t03_tocsy",
+"z03_cosy_tocsy_butylacetate"
+]
+}
+]
+},
+"SPC-08-04": {
+"examples": [
+{
+"q": {
+"en": "Reference 2.5 Å gives volume 64; unknown 1. Distance?",
+"hi": "Reference 2.5 Å, volume 64; unknown 1। दूरी?"
+},
+"steps": [
+{
+"en": "r = r_ref (V_ref/V)^(1/6).",
+"hi": "r = r_ref (V_ref/V)^(1/6)।"
+},
+{
+"en": "64^(1/6) = 2.",
+"hi": "64^(1/6) = 2।"
+},
+{
+"en": "5.0 Å.",
+"hi": "5.0 Å।"
+}
+],
+"a": {
+"en": "5.0 Å",
+"hi": "5.0 Å"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why short mixing times for distances?",
+"hi": "दूरियों के लिए छोटे mixing times क्यों?"
+},
+"steps": [
+{
+"en": "Long mixing allows spin diffusion.",
+"hi": "लंबा mixing, spin diffusion होने देता।"
+},
+{
+"en": "Relayed NOEs fake short distances.",
+"hi": "Relayed NOEs झूठी छोटी दूरियाँ देते।"
+},
+{
+"en": "Short mixing keeps the r⁻⁶ rule.",
+"hi": "छोटा mixing, r⁻⁶ नियम रखता।"
+}
+],
+"a": {
+"en": "Avoid spin diffusion.",
+"hi": "Spin diffusion से बचें।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NOESY of methyl crotonate: CH₃ ↔ H-2 cross-peak?",
+"hi": "Methyl crotonate का NOESY: CH₃ ↔ H-2 cross-peak?"
+},
+"steps": [
+{
+"en": "In E, CH₃ is cis to H-2.",
+"hi": "E में CH₃, H-2 के cis।"
+},
+{
+"en": "Close in space: NOE.",
+"hi": "Space में पास: NOE।"
+},
+{
+"en": "Confirms E geometry.",
+"hi": "E geometry पुष्ट।"
+}
+],
+"a": {
+"en": "E isomer.",
+"hi": "E isomer।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Small molecule NOESY: sign of cross-peaks?",
+"hi": "छोटे molecule NOESY: cross-peaks का चिह्न?"
+},
+"steps": [
+{
+"en": "Positive NOE (fast tumbling).",
+"hi": "Positive NOE (तेज़ tumbling)।"
+},
+{
+"en": "NOESY cross-peaks opposite to diagonal.",
+"hi": "NOESY cross-peaks, diagonal के उल्टे।"
+},
+{
+"en": "Same-sign peaks = exchange.",
+"hi": "एक-चिह्न peaks = exchange।"
+}
+],
+"a": {
+"en": "Opposite to diagonal.",
+"hi": "Diagonal के उल्टे।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Protein NOESY peaks?",
+"hi": "Protein NOESY peaks?"
+},
+"steps": [
+{
+"en": "Slow tumbling: negative NOE.",
+"hi": "धीमा tumbling: negative NOE।"
+},
+{
+"en": "Cross-peaks same sign as diagonal.",
+"hi": "Cross-peaks, diagonal के एक-चिह्न।"
+},
+{
+"en": "Exchange also same sign: use ROESY to separate.",
+"hi": "Exchange भी एक-चिह्न: अलग करने को ROESY।"
+}
+],
+"a": {
+"en": "Same sign.",
+"hi": "एक-चिह्न।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does ROESY tell NOE from exchange?",
+"hi": "ROESY, NOE को exchange से कैसे अलग करता है?"
+},
+"steps": [
+{
+"en": "ROE cross-peaks opposite to diagonal.",
+"hi": "ROE cross-peaks, diagonal के उल्टे।"
+},
+{
+"en": "Exchange peaks same sign as diagonal.",
+"hi": "Exchange peaks, diagonal के एक-चिह्न।"
+},
+{
+"en": "Sign separates them.",
+"hi": "चिह्न अलग करता।"
+}
+],
+"a": {
+"en": "Opposite signs.",
+"hi": "उल्टे चिह्न।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A reference NOESY cross-peak for 2.5 Å has volume 64; an unknown pair has volume 1. Estimate the distance (Å, one decimal).",
+"hi": "2.5 Å के reference NOESY cross-peak का volume 64 है; एक अज्ञात जोड़े का volume 1। दूरी अनुमानित कीजिए (Å, एक दशमलव)।"
+},
+"answer": "5.0",
+"steps": [
+{
+"en": "2.5 × 64^(1/6) = 2.5 × 2 = 5.0.",
+"hi": "2.5 × 64^(1/6) = 2.5 × 2 = 5.0।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the NOESY of a small molecule, a cross-peak with the same sign as the diagonal indicates:",
+"hi": "छोटे molecule के NOESY में diagonal जैसे चिह्न वाला cross-peak दर्शाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Chemical exchange (EXSY).",
+"hi": "Chemical exchange (EXSY)।"
+}
+],
+"why_not": {
+"en": "A: small-molecule NOEs have the opposite sign; B, C: not the usual explanation.",
+"hi": "A: छोटे molecule के NOEs का चिह्न विपरीत; B, C: सामान्य व्याख्या नहीं।"
+},
+"options": [
+{
+"en": "a strong NOE",
+"hi": "a strong NOE"
+},
+{
+"en": "a TOCSY artefact only possible in COSY",
+"hi": "a TOCSY artefact only possible in COSY"
+},
+{
+"en": "an error in phasing only",
+"hi": "an error in phasing only"
+},
+{
+"en": "chemical exchange between the two sites",
+"hi": "chemical exchange between the two sites"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a protein of 20 kDa, NOESY cross-peaks have:",
+"hi": "20 kDa protein के लिए NOESY cross-peaks का होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Negative NOE: same sign as diagonal.",
+"hi": "Negative NOE: diagonal जैसा चिह्न।"
+}
+],
+"why_not": {
+"en": "B: small molecules; C: only near the zero-crossing; A: no.",
+"hi": "B: छोटे molecules; C: सिर्फ zero-crossing के पास; A: नहीं।"
+},
+"options": [
+{
+"en": "random sign",
+"hi": "random sign"
+},
+{
+"en": "the opposite sign to the diagonal",
+"hi": "the opposite sign to the diagonal"
+},
+{
+"en": "zero intensity always",
+"hi": "zero intensity always"
+},
+{
+"en": "the same sign as the diagonal",
+"hi": "the same sign as the diagonal"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Short mixing times are used in protein NOESY.\nReason (R): Long mixing times allow spin diffusion, which creates misleading cross-peaks between distant protons.",
+"hi": "Assertion (A): Protein NOESY में छोटे mixing times इस्तेमाल होते हैं।\nReason (R): लंबे mixing times, spin diffusion होने देते हैं, जो दूर के protons के बीच भ्रामक cross-peaks बनाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A NOESY volume 64× smaller than a 2.5 Å reference corresponds to:",
+"hi": "2.5 Å reference से 64× छोटा NOESY volume किस दूरी के बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2.5 × 64^(1/6) = 5.0 Å.",
+"hi": "2.5 × 64^(1/6) = 5.0 Å।"
+}
+],
+"why_not": {
+"en": "A: linear. B: r⁻³. D: too small.",
+"hi": "A: linear। B: r⁻³। D: बहुत छोटा।"
+},
+"options": [
+{
+"en": "160 Å",
+"hi": "160 Å"
+},
+{
+"en": "10 Å",
+"hi": "10 Å"
+},
+{
+"en": "5.0 Å",
+"hi": "5.0 Å"
+},
+{
+"en": "3.0 Å",
+"hi": "3.0 Å"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a small-molecule ROESY, chemical-exchange cross-peaks have:",
+"hi": "छोटे molecule ROESY में chemical-exchange cross-peaks का चिह्न:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The same sign as the diagonal.",
+"hi": "Diagonal जैसा।"
+}
+],
+"why_not": {
+"en": "A: present. B: ROE peaks. C: no.",
+"hi": "A: मौजूद। B: ROE peaks। C: नहीं।"
+},
+"options": [
+{
+"en": "no intensity",
+"hi": "no intensity"
+},
+{
+"en": "the opposite sign to the diagonal",
+"hi": "the opposite sign to the diagonal"
+},
+{
+"en": "random sign",
+"hi": "random sign"
+},
+{
+"en": "the same sign as the diagonal",
+"hi": "the same sign as the diagonal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Long NOESY mixing times in proteins cause errors mainly through:",
+"hi": "Proteins में लंबे NOESY mixing times मुख्यतः किससे गलतियाँ देते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Spin diffusion.",
+"hi": "Spin diffusion।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the main problem.",
+"hi": "B, C, D: मुख्य समस्या नहीं।"
+},
+"options": [
+{
+"en": "spin diffusion",
+"hi": "spin diffusion"
+},
+{
+"en": "J coupling",
+"hi": "J coupling"
+},
+{
+"en": "folding",
+"hi": "folding"
+},
+{
+"en": "T₁ noise",
+"hi": "T₁ noise"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A NOESY cross-peak between the CH₃ and H-2 of methyl crotonate shows that they are:",
+"hi": "Methyl crotonate के CH₃ और H-2 के बीच NOESY cross-peak दिखाता है कि वे:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Close in space (cis): E alkene.",
+"hi": "Space में पास (cis): E alkene।"
+}
+],
+"why_not": {
+"en": "A: COSY. C: EXSY. D: no.",
+"hi": "A: COSY। C: EXSY। D: नहीं।"
+},
+"options": [
+{
+"en": "coupled by ³J",
+"hi": "coupled by ³J"
+},
+{
+"en": "close in space",
+"hi": "close in space"
+},
+{
+"en": "exchanging",
+"hi": "exchanging"
+},
+{
+"en": "on the same carbon",
+"hi": "on the same carbon"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "NOESY is the 2D version of the transient NOE experiment (SPC-07). Its sequence is 90° – t₁ – 90° – τm – 90° – acquire. The first two pulses label each proton's z-magnetization with its chemical shift; during the mixing time τm cross-relaxation transfers some of that labelled magnetization to nearby protons; the last pulse reads it out. A cross-peak at (δA, δB) means that A and B are close in space, normally within about 5 Å, regardless of how many bonds separate them. Mixing times are typically 0.3–1 s for small molecules (their NOEs build slowly) and 50–150 ms for proteins (to avoid spin diffusion, in which magnetization hops onwards through a third proton and gives misleading long-range peaks). At short τm the cross-peak volume is proportional to r⁻⁶, so a known distance (a geminal CH₂, 1.78 Å, or an aromatic ortho pair, 2.5 Å) can calibrate the others: r = r_ref (V_ref/V)^(1/6).",
+"hi": "NOESY, transient NOE experiment (SPC-07) का 2D रूप है। इसका sequence 90° – t₁ – 90° – τm – 90° – acquire है। पहले दो pulses, हर proton के z-magnetization पर उसके chemical shift का label लगाते हैं; mixing time τm के दौरान cross-relaxation, उस labelled magnetization का कुछ भाग पास के protons तक पहुँचाता है; अंतिम pulse उसे पढ़ता है। (δA, δB) पर cross-peak का अर्थ है कि A और B, space में पास हैं, सामान्यतः लगभग 5 Å के भीतर, चाहे कितने भी bonds उन्हें अलग करें। Mixing times आम तौर पर छोटे molecules के लिए 0.3–1 s (उनके NOEs धीरे बनते हैं) और proteins के लिए 50–150 ms हैं (spin diffusion से बचने के लिए, जिसमें magnetization तीसरे proton से आगे कूदता है और भ्रामक long-range peaks देता है)। छोटे τm पर cross-peak volume, r⁻⁶ के अनुपात में है, इसलिए एक ज्ञात दूरी (geminal CH₂, 1.78 Å, या aromatic ortho जोड़ा, 2.5 Å) दूसरों को calibrate कर सकती है: r = r_ref (V_ref/V)^(1/6)।"
+},
+{
+"en": "The phase of the cross-peaks relative to the diagonal is informative. For small, fast-tumbling molecules the NOE is positive and NOESY cross-peaks have the opposite sign to the diagonal peaks; for large molecules the NOE is negative and cross-peaks have the same sign as the diagonal. Near the zero-crossing (MW roughly 700–1500) NOESY cross-peaks are weak or absent, and ROESY is used instead: its cross-peaks always have the opposite sign to the diagonal. Chemical exchange also produces cross-peaks in a NOESY spectrum, between the two sites that interconvert, and these always have the same sign as the diagonal. The experiment used in this way is called EXSY; for a small molecule, a same-sign cross-peak therefore signals exchange (for example between rotamers of an amide, or between two conformers of a ring), not proximity. In ROESY, TOCSY-type artefacts can appear with the same sign as the diagonal and must not be mistaken for ROEs.",
+"hi": "Diagonal के सापेक्ष cross-peaks की phase जानकारी देती है। छोटे, तेज़ी से tumble करते molecules के लिए NOE positive है और NOESY cross-peaks का चिह्न diagonal peaks के विपरीत है; बड़े molecules के लिए NOE negative है और cross-peaks का चिह्न diagonal जैसा है। Zero-crossing के पास (MW मोटे तौर पर 700–1500) NOESY cross-peaks कमज़ोर या अनुपस्थित हैं, और इसके बजाय ROESY इस्तेमाल होता है: इसके cross-peaks का चिह्न हमेशा diagonal के विपरीत है। Chemical exchange भी NOESY spectrum में आपस में बदलने वाली दो sites के बीच cross-peaks देता है, और इनका चिह्न हमेशा diagonal जैसा होता है। इस तरह इस्तेमाल होने वाले experiment को EXSY कहते हैं; छोटे molecule के लिए same-sign cross-peak इसलिए exchange का संकेत है (जैसे amide के rotamers के बीच, या ring की दो conformers के बीच), निकटता का नहीं। ROESY में TOCSY-प्रकार के artefacts, diagonal जैसे चिह्न के साथ आ सकते हैं और उन्हें ROEs नहीं समझना चाहिए।"
+},
+{
+"en": "NOESY looks exactly like COSY but means something different: a cross-peak says two protons are within about 5 Å, whatever the number of bonds between them. In methyl (E)-but-2-enoate, H-2 (δ 5.84) and the CH₃ (δ 1.88) are on opposite ends of the double bond but on the same side, so they give a strong NOE. In the Z isomer they would be on opposite sides and the H-2 ↔ CH₃ peak would vanish. Always check NOE conclusions against J: here J(H2,H3) = 15.6 Hz independently confirms trans protons.",
+"hi": "NOESY बिल्कुल COSY जैसा दिखता है पर अर्थ अलग है: cross-peak बताता है कि दो protons लगभग 5 Å के भीतर हैं, बीच में चाहे कितने bonds हों। Methyl (E)-but-2-enoate में H-2 (δ 5.84) और CH₃ (δ 1.88), double bond के विपरीत सिरों पर पर एक ही ओर हैं, इसलिए मज़बूत NOE देते हैं। Z isomer में वे विपरीत ओर होते और H-2 ↔ CH₃ peak गायब हो जाता। NOE निष्कर्षों को हमेशा J से जाँचिए: यहाँ J(H2,H3) = 15.6 Hz स्वतंत्र रूप से trans protons की पुष्टि करता है।"
+}
+],
+"fig": "t04_noesy",
+"key": {
+"en": "NOESY: 90° – t₁ – 90° – τm – 90°; cross-peak = r < ≈ 5 Å; volume ∝ r⁻⁶ (calibrate with a known distance). Small molecules: opposite sign to diagonal; large: same sign; MW 700–1500: use ROESY (always opposite). Same-sign peaks in a small molecule = exchange (EXSY).",
+"hi": "NOESY: 90° – t₁ – 90° – τm – 90°; cross-peak = r < ≈ 5 Å; volume ∝ r⁻⁶ (ज्ञात दूरी से calibrate)। छोटे molecules: diagonal के विपरीत चिह्न; बड़े: समान चिह्न; MW 700–1500: ROESY (हमेशा विपरीत)। छोटे molecule में same-sign peaks = exchange (EXSY)।"
+},
+"figs": [
+"t04_noesy",
+"z04_noesy_crotonate"
+]
+}
+]
+},
+"SPC-08-05": {
+"examples": [
+{
+"q": {
+"en": "Why detect ¹H rather than ¹³C in HSQC?",
+"hi": "HSQC में ¹³C के बजाय ¹H क्यों detect करें?"
+},
+"steps": [
+{
+"en": "¹H has higher γ.",
+"hi": "¹H का γ ऊँचा।"
+},
+{
+"en": "Detected signal ∝ γ^(3/2) of the observed nucleus.",
+"hi": "Detected signal ∝ observed nucleus का γ^(3/2)।"
+},
+{
+"en": "Gain (γH/γC)^(3/2) ≈ 8.",
+"hi": "लाभ (γH/γC)^(3/2) ≈ 8।"
+}
+],
+"a": {
+"en": "≈ 8× gain.",
+"hi": "≈ 8× लाभ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is HSQC preferred to HMQC?",
+"hi": "HSQC, HMQC से क्यों पसंद है?"
+},
+"steps": [
+{
+"en": "HMQC peaks broadened by H–H couplings in F₁.",
+"hi": "HMQC peaks, F₁ में H–H couplings से चौड़े।"
+},
+{
+"en": "HSQC gives sharper F₁ lines.",
+"hi": "HSQC, F₁ में तीखी lines देता।"
+},
+{
+"en": "Better resolution.",
+"hi": "बेहतर resolution।"
+}
+],
+"a": {
+"en": "Sharper F₁.",
+"hi": "तीखा F₁।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹H–¹⁵N HSQC gain from inverse detection?",
+"hi": "Inverse detection से ¹H–¹⁵N HSQC लाभ?"
+},
+"steps": [
+{
+"en": "(γH/γN)^(3/2).",
+"hi": "(γH/γN)^(3/2)।"
+},
+{
+"en": "9.9^1.5.",
+"hi": "9.9^1.5।"
+},
+{
+"en": "≈ 31×.",
+"hi": "≈ 31×।"
+}
+],
+"a": {
+"en": "≈ 31×",
+"hi": "≈ 31×"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which carbons are missing from HSQC?",
+"hi": "HSQC से कौन से carbons गायब हैं?"
+},
+"steps": [
+{
+"en": "Only one-bond C–H correlations.",
+"hi": "सिर्फ़ one-bond C–H correlations।"
+},
+{
+"en": "Quaternary C has no H.",
+"hi": "Quaternary C पर H नहीं।"
+},
+{
+"en": "C=O, ipso, CR₄ absent.",
+"hi": "C=O, ipso, CR₄ गायब।"
+}
+],
+"a": {
+"en": "Quaternary.",
+"hi": "Quaternary।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two ¹H at 2.6 and 3.1 on one carbon at δC 41?",
+"hi": "δC 41 पर एक carbon से दो ¹H, 2.6 और 3.1 पर?"
+},
+"steps": [
+{
+"en": "Same carbon, two H.",
+"hi": "एक carbon, दो H।"
+},
+{
+"en": "Different shifts: diastereotopic CH₂.",
+"hi": "अलग shifts: diastereotopic CH₂।"
+},
+{
+"en": "Near a stereocentre.",
+"hi": "Stereocentre के पास।"
+}
+],
+"a": {
+"en": "Diastereotopic CH₂.",
+"hi": "Diastereotopic CH₂।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does HSQC resolve overlapping ¹H signals?",
+"hi": "HSQC, overlapping ¹H signals को कैसे अलग करता है?"
+},
+"steps": [
+{
+"en": "Overlapping ¹H attached to different carbons.",
+"hi": "Overlapping ¹H, अलग carbons से जुड़े।"
+},
+{
+"en": "¹³C shifts spread widely.",
+"hi": "¹³C shifts बहुत फैले।"
+},
+{
+"en": "Separate cross-peaks in F₁.",
+"hi": "F₁ में अलग cross-peaks।"
+}
+],
+"a": {
+"en": "Spread by δC.",
+"hi": "δC से फैलाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Edited HSQC: phases?",
+"hi": "Edited HSQC: phases?"
+},
+"steps": [
+{
+"en": "CH and CH₃: one phase.",
+"hi": "CH और CH₃: एक phase।"
+},
+{
+"en": "CH₂: opposite phase.",
+"hi": "CH₂: उल्टा phase।"
+},
+{
+"en": "Like DEPT-135, but 2D.",
+"hi": "DEPT-135 जैसा, पर 2D।"
+}
+],
+"a": {
+"en": "CH₂ opposite.",
+"hi": "CH₂ उल्टा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HSQC peaks for ethyl 3-hydroxybutanoate?",
+"hi": "Ethyl 3-hydroxybutanoate के HSQC peaks?"
+},
+"steps": [
+{
+"en": "Protonated C: CH₃, CH₂(α), CH(OH), OCH₂, CH₃.",
+"hi": "Protonated C: CH₃, CH₂(α), CH(OH), OCH₂, CH₃।"
+},
+{
+"en": "α-CH₂ diastereotopic: two peaks.",
+"hi": "α-CH₂ diastereotopic: दो peaks।"
+},
+{
+"en": "Six cross-peaks.",
+"hi": "छह cross-peaks।"
+}
+],
+"a": {
+"en": "6",
+"hi": "6"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Edited HSQC shows two CH₂-phase peaks at one δC. Meaning?",
+"hi": "Edited HSQC में एक δC पर दो CH₂-phase peaks। मतलब?"
+},
+"steps": [
+{
+"en": "Same carbon.",
+"hi": "एक ही carbon।"
+},
+{
+"en": "CH₂ phase confirms CH₂.",
+"hi": "CH₂ phase, CH₂ पुष्ट।"
+},
+{
+"en": "Diastereotopic protons.",
+"hi": "Diastereotopic protons।"
+}
+],
+"a": {
+"en": "Diastereotopic CH₂.",
+"hi": "Diastereotopic CH₂।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate the sensitivity gain (γH/γC)^(3/2) of HSQC over HETCOR, using γH/γC = 3.98 (nearest integer).",
+"hi": "γH/γC = 3.98 लेकर HETCOR पर HSQC का sensitivity लाभ (γH/γC)^(3/2) अनुमानित कीजिए (निकटतम पूर्णांक)।"
+},
+"answer": "8",
+"steps": [
+{
+"en": "3.98^1.5 ≈ 7.9 → 8.",
+"hi": "3.98^1.5 ≈ 7.9 → 8।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbons give no cross-peak in a ¹H–¹³C HSQC?",
+"hi": "¹H–¹³C HSQC में कौन-से carbons कोई cross-peak नहीं देते?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "No attached H: quaternary.",
+"hi": "जुड़ा H नहीं: quaternary।"
+}
+],
+"why_not": {
+"en": "A, C, D: each has attached H.",
+"hi": "A, C, D: हर एक पर जुड़ा H है।"
+},
+"options": [
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "quaternary carbons",
+"hi": "quaternary carbons"
+},
+{
+"en": "CH₂",
+"hi": "CH₂"
+},
+{
+"en": "aromatic CH",
+"hi": "aromatic CH"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Two HSQC cross-peaks at δH 2.6 and 3.1 share δC 41.0. They are most likely:",
+"hi": "δH 2.6 और 3.1 पर दो HSQC cross-peaks, δC 41.0 साझा करते हैं। वे सबसे संभवतः हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Diastereotopic H of one CH₂.",
+"hi": "एक CH₂ के diastereotopic H।"
+}
+],
+"why_not": {
+"en": "A: different carbons would differ in δC; C: unnecessary; D: OH does not appear in ¹³C HSQC.",
+"hi": "A: अलग carbons का δC अलग; C: अनावश्यक; D: OH, ¹³C HSQC में नहीं दिखता।"
+},
+"options": [
+{
+"en": "two different CH₃ groups",
+"hi": "two different CH₃ groups"
+},
+{
+"en": "the two diastereotopic protons of one CH₂",
+"hi": "the two diastereotopic protons of one CH₂"
+},
+{
+"en": "an impurity",
+"hi": "an impurity"
+},
+{
+"en": "a CH and an OH",
+"hi": "a CH and an OH"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HSQC is now preferred to HMQC for routine work.\nReason (R): HMQC is much less sensitive than HETCOR.",
+"hi": "Assertion (A): सामान्य काम के लिए HSQC को अब HMQC से अधिक पसंद किया जाता है।\nReason (R): HMQC, HETCOR से बहुत कम sensitive है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: HMQC is also ¹H-detected and sensitive; its drawback is F₁ broadening by H–H couplings.",
+"hi": "A सही; R गलत: HMQC भी ¹H-detected और sensitive है; इसकी कमी, H–H couplings से F₁ का चौड़ा होना है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an edited HSQC, two cross-peaks of CH₂ phase appear at the same δC but different δH. The best explanation is:",
+"hi": "Edited HSQC में CH₂ phase के दो cross-peaks, समान δC पर पर अलग δH पर दिखते हैं। सबसे अच्छी व्याख्या है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "One CH₂ with diastereotopic protons.",
+"hi": "Diastereotopic protons वाला एक CH₂।"
+}
+],
+"why_not": {
+"en": "B: CH₃ would have the other phase; C: no H, no peak; D: unlikely at the same δC.",
+"hi": "B: CH₃ की phase दूसरी होती; C: H नहीं, peak नहीं; D: समान δC पर असंभावित।"
+},
+"options": [
+{
+"en": "one CH₂ with diastereotopic protons",
+"hi": "one CH₂ with diastereotopic protons"
+},
+{
+"en": "two unrelated CH₃ groups",
+"hi": "two unrelated CH₃ groups"
+},
+{
+"en": "a quaternary carbon",
+"hi": "a quaternary carbon"
+},
+{
+"en": "an impurity",
+"hi": "an impurity"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many cross-peaks does the HSQC of ethyl 3-hydroxybutanoate show (the CH₂ protons are diastereotopic; ignore OH)?",
+"hi": "Ethyl 3-hydroxybutanoate का HSQC कितने cross-peaks दिखाता है (CH₂ protons diastereotopic हैं; OH अनदेखा कीजिए)?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "CH, OCH₂, 2 × CH₂(42.8), two CH₃ = 6.",
+"hi": "CH, OCH₂, 2 × CH₂(42.8), दो CH₃ = 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an edited HSQC, CH₂ cross-peaks appear:",
+"hi": "Edited HSQC में CH₂ cross-peaks कैसे आते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "With phase opposite to CH and CH₃.",
+"hi": "CH और CH₃ के उल्टे phase में।"
+}
+],
+"why_not": {
+"en": "A: quaternary. B: no. C: no diagonal.",
+"hi": "A: quaternary। B: नहीं। C: diagonal नहीं।"
+},
+"options": [
+{
+"en": "absent",
+"hi": "absent"
+},
+{
+"en": "with the same phase as CH₃",
+"hi": "with the same phase as CH₃"
+},
+{
+"en": "only on the diagonal",
+"hi": "only on the diagonal"
+},
+{
+"en": "with phase opposite to CH/CH₃",
+"hi": "with phase opposite to CH/CH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The approximate sensitivity gain of ¹H-detected ¹H–¹⁵N HSQC over direct ¹⁵N detection is:",
+"hi": "Direct ¹⁵N detection पर ¹H-detected ¹H–¹⁵N HSQC का लगभग sensitivity लाभ:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(9.9)^1.5 ≈ 31.",
+"hi": "(9.9)^1.5 ≈ 31।"
+}
+],
+"why_not": {
+"en": "B: ¹³C. C: INEPT ¹³C. D: too large.",
+"hi": "B: ¹³C। C: INEPT ¹³C। D: बहुत बड़ा।"
+},
+"options": [
+{
+"en": "≈ 31×",
+"hi": "≈ 31×"
+},
+{
+"en": "≈ 8×",
+"hi": "≈ 8×"
+},
+{
+"en": "≈ 4×",
+"hi": "≈ 4×"
+},
+{
+"en": "≈ 1000×",
+"hi": "≈ 1000×"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Heteronuclear correlation links each proton to the carbon (or nitrogen) it is bonded to. The first such experiment, HETCOR, excited the protons, used INEPT-type transfer through ¹J(CH) and detected ¹³C, with the ¹³C shift on F₂ and the ¹H shift on F₁. Modern practice turns this around. In inverse-detected experiments (HMQC and HSQC) both excitation and detection are on ¹H, and the ¹³C shift is recorded indirectly during t₁. Sensitivity scales roughly as γ(excited) × γ(detected)^(3/2), so detecting ¹H instead of ¹³C gains a factor of about (γH/γC)^(3/2) ≈ 8 over HETCOR, and about 30 over direct ¹³C detection. An HSQC on a few milligrams takes minutes, whereas a ¹³C spectrum of the same sample may take hours. The challenge, solved by gradients, is to suppress the protons attached to ¹²C (99%) and observe only the 1% attached to ¹³C.",
+"hi": "Heteronuclear correlation हर proton को उस carbon (या nitrogen) से जोड़ता है जिससे वह bonded है। पहला ऐसा experiment, HETCOR, protons को excite करता था, ¹J(CH) के माध्यम से INEPT-प्रकार का transfer इस्तेमाल करता था और ¹³C detect करता था, F₂ पर ¹³C shift और F₁ पर ¹H shift के साथ। आधुनिक व्यवहार इसे उलट देता है। Inverse-detected experiments (HMQC और HSQC) में excitation और detection दोनों ¹H पर होते हैं, और ¹³C shift, t₁ के दौरान अप्रत्यक्ष रूप से दर्ज होता है। Sensitivity मोटे तौर पर γ(excited) × γ(detected)^(3/2) के अनुसार बढ़ती है, इसलिए ¹³C के बजाय ¹H detect करना HETCOR पर लगभग (γH/γC)^(3/2) ≈ 8 और सीधे ¹³C detection पर लगभग 30 का लाभ देता है। कुछ milligrams पर HSQC मिनटों में होता है, जबकि उसी sample का ¹³C spectrum घंटों ले सकता है। चुनौती, जिसे gradients हल करते हैं, ¹²C से जुड़े protons (99%) को दबाना और सिर्फ ¹³C से जुड़े 1% को देखना है।"
+},
+{
+"en": "In an HSQC spectrum each CH, CH₂ or CH₃ gives one cross-peak at (δH, δC); quaternary carbons give none. Two diastereotopic protons on the same carbon give two cross-peaks at the same δC, which immediately identifies them as a CH₂ pair even when they are far apart in the ¹H spectrum. Protons on O or N do not appear in a ¹³C HSQC. In multiplicity-edited HSQC, a DEPT-like element makes CH and CH₃ cross-peaks one phase (often drawn in one colour) and CH₂ cross-peaks the opposite phase, so the experiment does the work of DEPT-135 with far greater sensitivity. HMQC gives the same correlations but its peaks are broadened in F₁ by ¹H–¹H couplings; HSQC gives sharper F₁ lines and is now preferred. The same experiment with ¹⁵N (¹H–¹⁵N HSQC) shows one peak for every N–H group and is the starting point of protein NMR (topic 10).",
+"hi": "HSQC spectrum में हर CH, CH₂ या CH₃, (δH, δC) पर एक cross-peak देता है; quaternary carbons कोई नहीं देते। एक ही carbon पर दो diastereotopic protons, समान δC पर दो cross-peaks देते हैं, जो उन्हें तुरंत CH₂ जोड़े के रूप में पहचानता है, भले ही ¹H spectrum में वे दूर हों। O या N पर protons, ¹³C HSQC में नहीं दिखते। Multiplicity-edited HSQC में DEPT जैसा तत्व, CH और CH₃ cross-peaks को एक phase (अक्सर एक रंग में) और CH₂ cross-peaks को विपरीत phase में रखता है, इसलिए यह experiment कहीं अधिक sensitivity के साथ DEPT-135 का काम करता है। HMQC वही correlations देता है पर उसके peaks, F₁ में ¹H–¹H couplings से चौड़े होते हैं; HSQC, F₁ में पतली lines देता है और अब पसंद किया जाता है। ¹⁵N के साथ वही experiment (¹H–¹⁵N HSQC) हर N–H group के लिए एक peak दिखाता है और protein NMR का प्रारंभ बिंदु है (topic 10)।"
+},
+{
+"en": "HSQC spreads the crowded ¹H axis over the wide ¹³C axis. In ethyl 3-hydroxybutanoate the CH–OH (δH 4.20) and the OCH₂ (δH 4.16) overlap in the ¹H spectrum, but in the HSQC they sit at δC 64.2 and 60.6 and the edited version even colours them differently (CH blue, CH₂ red). The ring-free CH₂ next to the stereocentre shows two red peaks at the same δC (42.8) but different δH (2.48 and 2.40): its two protons are diastereotopic. Carbons without hydrogen (C=O at 172.9) never appear.",
+"hi": "HSQC भीड़भरे ¹H axis को चौड़े ¹³C axis पर फैला देता है। Ethyl 3-hydroxybutanoate में CH–OH (δH 4.20) और OCH₂ (δH 4.16), ¹H spectrum में overlap करते हैं, पर HSQC में वे δC 64.2 और 60.6 पर बैठते हैं और edited version उन्हें अलग रंग भी देता है (CH नीला, CH₂ लाल)। Stereocentre के पास का CH₂, एक ही δC (42.8) पर पर अलग δH (2.48 और 2.40) पर दो लाल peaks दिखाता है: इसके दो protons diastereotopic हैं। बिना hydrogen वाले carbons (172.9 पर C=O) कभी नहीं दिखते।"
+}
+],
+"fig": "t05_hsqc",
+"key": {
+"en": "HSQC/HMQC: ¹H-detected one-bond ¹H–¹³C correlation, ≈ 8× HETCOR and ≈ 30× direct ¹³C. One peak per C–H pair; quaternary C and OH/NH absent; diastereotopic CH₂ gives two peaks at one δC. Edited HSQC: CH/CH₃ vs CH₂ phases. HSQC sharper than HMQC in F₁.",
+"hi": "HSQC/HMQC: ¹H-detected one-bond ¹H–¹³C correlation, ≈ 8× HETCOR और ≈ 30× सीधा ¹³C। हर C–H जोड़े का एक peak; quaternary C और OH/NH अनुपस्थित; diastereotopic CH₂, एक δC पर दो peaks देता है। Edited HSQC: CH/CH₃ बनाम CH₂ phases। F₁ में HSQC, HMQC से पतला।"
+},
+"figs": [
+"t05_hsqc",
+"z05_hsqc_hydroxyester"
+]
+}
+]
+},
+"SPC-08-06": {
+"examples": [
+{
+"q": {
+"en": "Which correlations does HMBC show?",
+"hi": "HMBC कौन से correlations दिखाता है?"
+},
+"steps": [
+{
+"en": "²J and ³J C–H (2–3 bonds).",
+"hi": "²J और ³J C–H (2–3 bonds)।"
+},
+{
+"en": "One-bond peaks suppressed (filter).",
+"hi": "One-bond peaks दबे (filter)।"
+},
+{
+"en": "Reaches quaternary carbons.",
+"hi": "Quaternary carbons तक पहुँचता।"
+}
+],
+"a": {
+"en": "Long-range C–H.",
+"hi": "Long-range C–H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HMBC delay for nJ = 8 Hz?",
+"hi": "nJ = 8 Hz के लिए HMBC delay?"
+},
+"steps": [
+{
+"en": "Δ = 1/(2 ⁿJ).",
+"hi": "Δ = 1/(2 ⁿJ)।"
+},
+{
+"en": "1/16 s.",
+"hi": "1/16 s।"
+},
+{
+"en": "62.5 ms.",
+"hi": "62.5 ms।"
+}
+],
+"a": {
+"en": "≈ 63 ms",
+"hi": "≈ 63 ms"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HMBC of the OCH₃ of methyl benzoate?",
+"hi": "Methyl benzoate के OCH₃ का HMBC?"
+},
+"steps": [
+{
+"en": "H–C–O–C=O: three bonds.",
+"hi": "H–C–O–C=O: तीन bonds।"
+},
+{
+"en": "Cross-peak to C=O (~167).",
+"hi": "C=O (~167) पर cross-peak।"
+},
+{
+"en": "Proves the methyl ester.",
+"hi": "Methyl ester साबित।"
+}
+],
+"a": {
+"en": "OCH₃ → C=O.",
+"hi": "OCH₃ → C=O।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can an expected ³J HMBC peak be missing?",
+"hi": "अपेक्षित ³J HMBC peak क्यों गायब हो सकता है?"
+},
+"steps": [
+{
+"en": "³J depends on dihedral angle (Karplus).",
+"hi": "³J, dihedral angle पर निर्भर (Karplus)।"
+},
+{
+"en": "Near 90°, J ≈ 0.",
+"hi": "90° के पास, J ≈ 0।"
+},
+{
+"en": "Absence proves little.",
+"hi": "अनुपस्थिति कम साबित करती।"
+}
+],
+"a": {
+"en": "Small ³J.",
+"hi": "छोटा ³J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "In benzene rings, which HMBC peaks are strongest?",
+"hi": "Benzene rings में कौन से HMBC peaks सबसे मज़बूत?"
+},
+"steps": [
+{
+"en": "³J (meta carbon) ≈ 7–8 Hz.",
+"hi": "³J (meta carbon) ≈ 7–8 Hz।"
+},
+{
+"en": "²J (ortho) ≈ 1 Hz: weak.",
+"hi": "²J (ortho) ≈ 1 Hz: कमज़ोर।"
+},
+{
+"en": "Three-bond peaks dominate.",
+"hi": "Three-bond peaks हावी।"
+}
+],
+"a": {
+"en": "³J > ²J.",
+"hi": "³J > ²J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can 2-bond and 3-bond HMBC peaks not be told apart directly?",
+"hi": "2-bond और 3-bond HMBC peaks को सीधे अलग क्यों नहीं कर सकते?"
+},
+"steps": [
+{
+"en": "Both appear in one spectrum.",
+"hi": "दोनों एक spectrum में।"
+},
+{
+"en": "Size depends on J, not bond count.",
+"hi": "आकार, J पर निर्भर, bond गिनती पर नहीं।"
+},
+{
+"en": "Use H2BC or combine with COSY.",
+"hi": "H2BC लीजिए या COSY से मिलाइए।"
+}
+],
+"a": {
+"en": "Ambiguous.",
+"hi": "अस्पष्ट।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "4′-Methylacetophenone: acetyl CH₃ HMBC?",
+"hi": "4′-Methylacetophenone: acetyl CH₃ HMBC?"
+},
+"steps": [
+{
+"en": "²J to C=O (197).",
+"hi": "C=O (197) पर ²J।"
+},
+{
+"en": "³J to ring ipso C (135).",
+"hi": "Ring ipso C (135) पर ³J।"
+},
+{
+"en": "Links acetyl to the ring.",
+"hi": "Acetyl को ring से जोड़ता।"
+}
+],
+"a": {
+"en": "C=O and C-1′.",
+"hi": "C=O और C-1′।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Join the two halves of an ester with HMBC.",
+"hi": "HMBC से ester के दो हिस्से जोड़िए।"
+},
+"steps": [
+{
+"en": "Acyl α-H → C=O (²J).",
+"hi": "Acyl α-H → C=O (²J)।"
+},
+{
+"en": "OCH₂/OCH₃ → C=O (³J).",
+"hi": "OCH₂/OCH₃ → C=O (³J)।"
+},
+{
+"en": "Both meet at C=O.",
+"hi": "दोनों C=O पर मिलते।"
+}
+],
+"a": {
+"en": "Via C=O.",
+"hi": "C=O से।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is HMBC key for quaternary carbons?",
+"hi": "Quaternary carbons के लिए HMBC क्यों ज़रूरी?"
+},
+"steps": [
+{
+"en": "No H: absent in HSQC/DEPT.",
+"hi": "H नहीं: HSQC/DEPT में गायब।"
+},
+{
+"en": "Nearby H show long-range peaks.",
+"hi": "पास के H, long-range peaks दिखाते।"
+},
+{
+"en": "Places C=O, ipso C and C(CH₃)₃.",
+"hi": "C=O, ipso C और C(CH₃)₃ रखता।"
+}
+],
+"a": {
+"en": "Only route.",
+"hi": "एकमात्र रास्ता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "HMBC correlates protons with carbons that are usually:",
+"hi": "HMBC, protons को आम तौर पर किन carbons से correlate करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two or three bonds away.",
+"hi": "दो या तीन bonds दूर।"
+}
+],
+"why_not": {
+"en": "B: HSQC; C: NOESY; A: no.",
+"hi": "B: HSQC; C: NOESY; A: नहीं।"
+},
+"options": [
+{
+"en": "on another molecule",
+"hi": "on another molecule"
+},
+{
+"en": "directly bonded only",
+"hi": "directly bonded only"
+},
+{
+"en": "close in space only",
+"hi": "close in space only"
+},
+{
+"en": "two or three bonds away",
+"hi": "two or three bonds away"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What HMBC long-range delay (ms, nearest integer) corresponds to 1/(2ⁿJ) for ⁿJ = 8 Hz?",
+"hi": "ⁿJ = 8 Hz के लिए 1/(2ⁿJ) से कौन-सा HMBC long-range delay (ms, निकटतम पूर्णांक) है?"
+},
+"answer": "63",
+"steps": [
+{
+"en": "1/16 s = 62.5 ms → 63.",
+"hi": "1/16 s = 62.5 ms → 63।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an aromatic ring, the strongest HMBC correlations of a ring proton are usually to:",
+"hi": "Aromatic ring में ring proton के सबसे मज़बूत HMBC correlations आम तौर पर होते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³J (meta) > ²J (ortho).",
+"hi": "³J (meta) > ²J (ortho)।"
+}
+],
+"why_not": {
+"en": "A: suppressed; B: ²J small in arenes; C: usually weak.",
+"hi": "A: दबा हुआ; B: arenes में ²J छोटा; C: आम तौर पर कमज़ोर।"
+},
+"options": [
+{
+"en": "the carbon it is bonded to",
+"hi": "the carbon it is bonded to"
+},
+{
+"en": "the ortho carbons (²J)",
+"hi": "the ortho carbons (²J)"
+},
+{
+"en": "the para carbon (⁴J)",
+"hi": "the para carbon (⁴J)"
+},
+{
+"en": "the meta carbons (³J)",
+"hi": "the meta carbons (³J)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An expected three-bond HMBC correlation can be absent.\nReason (R): ³J(CH) depends on the dihedral angle and approaches zero near 90°.",
+"hi": "Assertion (A): अपेक्षित three-bond HMBC correlation अनुपस्थित हो सकता है।\nReason (R): ³J(CH), dihedral angle पर निर्भर है और 90° के पास शून्य की ओर जाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (Karplus).",
+"hi": "दोनों सही; R, A को समझाता है (Karplus)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the HMBC of 4′-methylacetophenone, the acetyl CH₃ (δ 2.57) correlates with:",
+"hi": "4′-Methylacetophenone के HMBC में acetyl CH₃ (δ 2.57) correlate करता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C=O (²J) and C-1′ (³J).",
+"hi": "C=O (²J) और C-1′ (³J)।"
+}
+],
+"why_not": {
+"en": "A: ring CH₃ peaks; B: one-bond, suppressed; C: too far.",
+"hi": "A: ring CH₃ peaks; B: one-bond, दबाया गया; C: बहुत दूर।"
+},
+"options": [
+{
+"en": "C-4′ and C-3′/5′",
+"hi": "C-4′ and C-3′/5′"
+},
+{
+"en": "only its own carbon at 26.5",
+"hi": "only its own carbon at 26.5"
+},
+{
+"en": "the ring CH₃ carbon",
+"hi": "the ring CH₃ carbon"
+},
+{
+"en": "C=O and C-1′",
+"hi": "C=O and C-1′"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HMBC can connect the two halves of an ester across the C(=O)–O unit.\nReason (R): Protons of the O-alkyl group show a three-bond correlation to the carbonyl carbon.",
+"hi": "Assertion (A): HMBC, C(=O)–O इकाई के पार ester के दोनों हिस्सों को जोड़ सकता है।\nReason (R): O-alkyl group के protons, carbonyl carbon से three-bond correlation दिखाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (e.g. OCH₂ at 4.12 → C=O at 174.5 in ethyl propanoate).",
+"hi": "दोनों सही; R, A को समझाता है (जैसे ethyl propanoate में 4.12 पर OCH₂ → 174.5 पर C=O)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To connect an OCH₃ group to a particular ester carbonyl, use:",
+"hi": "OCH₃ group को खास ester carbonyl से जोड़ने के लिए लीजिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "HMBC (³J H–C–O–C=O).",
+"hi": "HMBC (³J H–C–O–C=O)।"
+}
+],
+"why_not": {
+"en": "A, D: no H across O. C: one bond.",
+"hi": "A, D: O के पार H नहीं। C: one bond।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "TOCSY",
+"hi": "TOCSY"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A missing ³J HMBC correlation is best explained by:",
+"hi": "गायब ³J HMBC correlation को सबसे अच्छा कैसे समझाएँ?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A dihedral angle near 90° (small ³J).",
+"hi": "90° के पास dihedral angle (छोटा ³J)।"
+}
+],
+"why_not": {
+"en": "A: not proof. B: no. D: removes ¹J only.",
+"hi": "A: सबूत नहीं। B: नहीं। D: सिर्फ़ ¹J हटाता।"
+},
+"options": [
+{
+"en": "a wrong structure, always",
+"hi": "a wrong structure, always"
+},
+{
+"en": "too much sample",
+"hi": "too much sample"
+},
+{
+"en": "a near-90° dihedral angle",
+"hi": "a near-90° dihedral angle"
+},
+{
+"en": "the one-bond filter",
+"hi": "the one-bond filter"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "HSQC links each proton to its own carbon but says nothing about how the CH, CH₂ and CH₃ pieces are joined, and it is blind to quaternary carbons. HMBC (heteronuclear multiple-bond correlation) fills this gap. It is tuned to the small long-range couplings ²J(CH) and ³J(CH), typically 2–10 Hz, by using a long evolution delay of about 1/(2ⁿJ) ≈ 60 ms (for ⁿJ ≈ 8 Hz), and it begins with a low-pass J filter that removes most of the much larger one-bond correlations. A cross-peak at (δH, δC) means that the proton is two or three bonds (occasionally four, in conjugated or W-shaped systems) from that carbon. Because the path may pass through a carbonyl carbon, a quaternary carbon or a heteroatom, HMBC joins the spin systems that COSY and TOCSY leave separate.",
+"hi": "HSQC हर proton को उसके अपने carbon से जोड़ता है पर यह कुछ नहीं बताता कि CH, CH₂ और CH₃ टुकड़े कैसे जुड़े हैं, और यह quaternary carbons को नहीं देखता। HMBC (heteronuclear multiple-bond correlation) यह कमी भरता है। यह छोटे long-range couplings ²J(CH) और ³J(CH), आम तौर पर 2–10 Hz, के लिए लगभग 1/(2ⁿJ) ≈ 60 ms (ⁿJ ≈ 8 Hz के लिए) के लंबे evolution delay से tune किया जाता है, और low-pass J filter से शुरू होता है जो बहुत बड़े one-bond correlations का अधिकांश भाग हटाता है। (δH, δC) पर cross-peak का अर्थ है कि proton उस carbon से दो या तीन bonds दूर है (कभी-कभी चार, conjugated या W-आकार systems में)। क्योंकि रास्ता carbonyl carbon, quaternary carbon या heteroatom से गुज़र सकता है, HMBC उन spin systems को जोड़ता है जिन्हें COSY और TOCSY अलग छोड़ देते हैं।"
+},
+{
+"en": "Reading HMBC needs care. A cross-peak does not tell whether the coupling is ²J or ³J, and in aromatic rings ³J (about 7–8 Hz) is usually larger than ²J (about 1–2 Hz), so the strongest correlations of an aromatic proton are to the carbons meta to it. ³J follows a Karplus-type dependence on the dihedral angle, so a correlation can be missing when the H–C–C–C dihedral is near 90°. Residual one-bond correlations sometimes leak through the filter; they appear as doublets split by ¹J (about 140 Hz) centred on the HSQC position and should be ignored. The safest method is to combine HMBC with HSQC: first mark the one-bond positions, then use HMBC to build a list of carbons two or three bonds from each proton, and look for structures that satisfy every correlation. Methyl singlets are the best starting points, because their three equivalent protons give strong HMBC peaks to the carbons two and three bonds away, defining a small fragment around each methyl.",
+"hi": "HMBC पढ़ने में सावधानी चाहिए। Cross-peak यह नहीं बताता कि coupling ²J है या ³J, और aromatic rings में ³J (लगभग 7–8 Hz) आम तौर पर ²J (लगभग 1–2 Hz) से बड़ा है, इसलिए aromatic proton के सबसे मज़बूत correlations, उसके meta carbons से होते हैं। ³J, dihedral angle पर Karplus-प्रकार की निर्भरता रखता है, इसलिए H–C–C–C dihedral 90° के पास होने पर correlation गायब हो सकता है। बचे हुए one-bond correlations कभी-कभी filter से रिस जाते हैं; वे HSQC स्थिति पर केंद्रित, ¹J (लगभग 140 Hz) से बँटे doublets के रूप में दिखते हैं और उन्हें अनदेखा करना चाहिए। सबसे सुरक्षित तरीका HMBC को HSQC से मिलाना है: पहले one-bond स्थितियाँ चिह्नित कीजिए, फिर HMBC से हर proton से दो या तीन bonds दूर carbons की सूची बनाइए, और हर correlation को संतुष्ट करने वाली structures खोजिए। Methyl singlets सबसे अच्छे प्रारंभ बिंदु हैं, क्योंकि उनके तीन समान protons, दो और तीन bonds दूर carbons से मज़बूत HMBC peaks देते हैं, हर methyl के चारों ओर छोटा टुकड़ा तय करते हुए।"
+},
+{
+"en": "HMBC is the experiment that crosses quaternary carbons. In 4′-methylacetophenone the acetyl CH₃ (δ 2.57) correlates with the C=O (197.8, two bonds) and with C-1′ (134.7, three bonds), which puts the acetyl group on C-1′. The ring CH₃ (δ 2.41) correlates with C-4′ (143.8) and C-3′/5′ (129.2), which puts it on C-4′. The ring protons H-2′/6′ (δ 7.86) correlate with the C=O, closing the connection. Because the two substituted ring carbons are different and each methyl sees only its own, the groups must be para.",
+"hi": "HMBC वह experiment है जो quaternary carbons के पार जाता है। 4′-Methylacetophenone में acetyl CH₃ (δ 2.57), C=O (197.8, दो bonds) और C-1′ (134.7, तीन bonds) से correlate करता है, जो acetyl group को C-1′ पर रखता है। Ring CH₃ (δ 2.41), C-4′ (143.8) और C-3′/5′ (129.2) से correlate करता है, जो इसे C-4′ पर रखता है। Ring protons H-2′/6′ (δ 7.86), C=O से correlate करके संबंध पूरा करते हैं। क्योंकि दोनों substituted ring carbons अलग हैं और हर methyl सिर्फ अपना देखता है, groups para होने चाहिए।"
+}
+],
+"fig": "t06_hmbc",
+"key": {
+"en": "HMBC: ²J/³J(CH) (2–10 Hz), delay ≈ 60 ms, ¹J suppressed by a low-pass filter. Joins fragments across C=O, quaternary C, O and N. Cannot tell ²J from ³J; aromatic ³J > ²J; ³J can vanish near 90° dihedral; ¹J leaks appear as ±70 Hz doublets. Start from methyl singlets.",
+"hi": "HMBC: ²J/³J(CH) (2–10 Hz), delay ≈ 60 ms, ¹J को low-pass filter दबाता है। C=O, quaternary C, O और N के पार टुकड़े जोड़ता है। ²J को ³J से अलग नहीं कर सकता; aromatic ³J > ²J; 90° dihedral के पास ³J गायब हो सकता है; ¹J रिसाव ±70 Hz doublets के रूप में। Methyl singlets से शुरू कीजिए।"
+},
+"figs": [
+"t06_hmbc",
+"z06_hmbc_methylacetophenone"
+]
+}
+]
+},
+"SPC-08-07": {
+"examples": [
+{
+"q": {
+"en": "Write the COSY sequence.",
+"hi": "COSY sequence लिखिए।"
+},
+"steps": [
+{
+"en": "90° – t₁ – 90° – acquire (t₂).",
+"hi": "90° – t₁ – 90° – acquire (t₂)।"
+},
+{
+"en": "First pulse: excitation; t₁: shift labelling.",
+"hi": "पहला pulse: excitation; t₁: shift labelling।"
+},
+{
+"en": "Second pulse: transfer between coupled spins.",
+"hi": "दूसरा pulse: coupled spins के बीच transfer।"
+}
+],
+"a": {
+"en": "90–t₁–90.",
+"hi": "90–t₁–90।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Write the NOESY sequence.",
+"hi": "NOESY sequence लिखिए।"
+},
+"steps": [
+{
+"en": "90° – t₁ – 90° – τm – 90° – acquire.",
+"hi": "90° – t₁ – 90° – τm – 90° – acquire।"
+},
+{
+"en": "Second 90° stores magnetization on z.",
+"hi": "दूसरा 90°, magnetization को z पर रखता।"
+},
+{
+"en": "Cross-relaxation during τm; third 90° reads.",
+"hi": "τm में cross-relaxation; तीसरा 90° पढ़ता।"
+}
+],
+"a": {
+"en": "Three 90° pulses.",
+"hi": "तीन 90° pulses।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the TOCSY mixing do?",
+"hi": "TOCSY mixing क्या करता है?"
+},
+"steps": [
+{
+"en": "A spin-lock (e.g. MLEV-17, DIPSI).",
+"hi": "एक spin-lock (जैसे MLEV-17, DIPSI)।"
+},
+{
+"en": "Shifts are suppressed; couplings act.",
+"hi": "Shifts दबे; couplings काम करते।"
+},
+{
+"en": "Magnetization flows along the chain.",
+"hi": "Magnetization chain में बहता।"
+}
+],
+"a": {
+"en": "Isotropic mixing.",
+"hi": "Isotropic mixing।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Outline HSQC.",
+"hi": "HSQC की रूपरेखा।"
+},
+"steps": [
+{
+"en": "INEPT: ¹H → ¹³C.",
+"hi": "INEPT: ¹H → ¹³C।"
+},
+{
+"en": "t₁: ¹³C shift evolves.",
+"hi": "t₁: ¹³C shift बदलता।"
+},
+{
+"en": "Reverse INEPT: ¹³C → ¹H; detect ¹H with ¹³C decoupling.",
+"hi": "Reverse INEPT: ¹³C → ¹H; ¹³C decoupling के साथ ¹H detect।"
+}
+],
+"a": {
+"en": "INEPT–t₁–reverse INEPT.",
+"hi": "INEPT–t₁–reverse INEPT।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does HMBC suppress one-bond peaks?",
+"hi": "HMBC, one-bond peaks कैसे दबाता है?"
+},
+"steps": [
+{
+"en": "A low-pass J filter tuned to ¹J ≈ 145 Hz.",
+"hi": "¹J ≈ 145 Hz पर tuned low-pass J filter।"
+},
+{
+"en": "Removes direct correlations.",
+"hi": "सीधे correlations हटाता।"
+},
+{
+"en": "Long delay (~60 ms) then selects ⁿJ.",
+"hi": "लंबा delay (~60 ms) फिर ⁿJ चुनता।"
+}
+],
+"a": {
+"en": "J filter.",
+"hi": "J filter।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is HMBC run without ¹³C decoupling?",
+"hi": "HMBC बिना ¹³C decoupling क्यों चलाया जाता है?"
+},
+"steps": [
+{
+"en": "Long delays already lose signal.",
+"hi": "लंबे delays पहले से signal खोते।"
+},
+{
+"en": "Decoupling over long acquisitions heats the sample.",
+"hi": "लंबे acquisitions में decoupling, sample गर्म करती।"
+},
+{
+"en": "Residual ¹J peaks appear as doublets, easy to spot.",
+"hi": "बचे ¹J peaks, doublets दिखते, पहचानना आसान।"
+}
+],
+"a": {
+"en": "Practicality.",
+"hi": "व्यावहारिकता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the NOESY sequence, the second 90° pulse:",
+"hi": "NOESY sequence में दूसरा 90° pulse:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stores the shift-labelled magnetization along z for cross-relaxation.",
+"hi": "Cross-relaxation के लिए shift-labelled magnetization को z के साथ संग्रहीत करता है।"
+}
+],
+"why_not": {
+"en": "A: not used; C: the third pulse precedes acquisition; D: that is ROESY/TOCSY.",
+"hi": "A: इस्तेमाल नहीं; C: तीसरा pulse acquisition से पहले; D: वह ROESY/TOCSY।"
+},
+"options": [
+{
+"en": "decouples ¹³C",
+"hi": "decouples ¹³C"
+},
+{
+"en": "stores the frequency-labelled magnetization along z for mixing",
+"hi": "stores the frequency-labelled magnetization along z for mixing"
+},
+{
+"en": "starts acquisition",
+"hi": "starts acquisition"
+},
+{
+"en": "applies the spin lock",
+"hi": "applies the spin lock"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HSQC can be described as:",
+"hi": "HSQC का वर्णन किया जा सकता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "INEPT – t₁ – reverse INEPT.",
+"hi": "INEPT – t₁ – reverse INEPT।"
+}
+],
+"why_not": {
+"en": "A, C: different transfer; D: that is a 1D ¹³C spectrum.",
+"hi": "A, C: अलग transfer; D: वह 1D ¹³C spectrum।"
+},
+"options": [
+{
+"en": "a COSY with ¹³C pulses",
+"hi": "a COSY with ¹³C pulses"
+},
+{
+"en": "INEPT to ¹³C, ¹³C evolution in t₁, reverse INEPT to ¹H",
+"hi": "INEPT to ¹³C, ¹³C evolution in t₁, reverse INEPT to ¹H"
+},
+{
+"en": "a NOESY with long mixing",
+"hi": "a NOESY with long mixing"
+},
+{
+"en": "direct ¹³C detection with ¹H decoupling",
+"hi": "direct ¹³C detection with ¹H decoupling"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Standard COSY cross-peaks consist of antiphase multiplets.\nReason (R): The transferred magnetization is created from antiphase coherence developed under the active coupling during t₁.",
+"hi": "Assertion (A): Standard COSY cross-peaks, antiphase multiplets से बने हैं।\nReason (R): स्थानांतरित magnetization, t₁ के दौरान active coupling के अधीन बने antiphase coherence से बनता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): HMBC is usually acquired without ¹³C decoupling.\nReason (R): Gradients cannot be used in HMBC.",
+"hi": "Assertion (A): HMBC आम तौर पर ¹³C decoupling के बिना लिया जाता है।\nReason (R): HMBC में gradients इस्तेमाल नहीं हो सकते।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: gradients are routinely used in HMBC.",
+"hi": "A सही; R गलत: HMBC में gradients सामान्य रूप से इस्तेमाल होते हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The basic COSY pulse sequence is:",
+"hi": "मूल COSY pulse sequence है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "90° – t₁ – 90° – acquire.",
+"hi": "90° – t₁ – 90° – acquire।"
+}
+],
+"why_not": {
+"en": "B: inversion recovery. C: spin echo. D: no.",
+"hi": "B: inversion recovery। C: spin echo। D: नहीं।"
+},
+"options": [
+{
+"en": "90° – t₁ – 90° – acquire",
+"hi": "90° – t₁ – 90° – acquire"
+},
+{
+"en": "180° – τ – 90°",
+"hi": "180° – τ – 90°"
+},
+{
+"en": "90° – τ – 180° – τ",
+"hi": "90° – τ – 180° – τ"
+},
+{
+"en": "spin-lock only",
+"hi": "spin-lock only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HSQC transfers magnetization ¹H → ¹³C and back using:",
+"hi": "HSQC, ¹H → ¹³C और वापस magnetization किससे भेजता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "INEPT steps.",
+"hi": "INEPT steps।"
+}
+],
+"why_not": {
+"en": "A, C, D: other mechanisms.",
+"hi": "A, C, D: दूसरे mechanisms।"
+},
+"options": [
+{
+"en": "NOE",
+"hi": "NOE"
+},
+{
+"en": "INEPT",
+"hi": "INEPT"
+},
+{
+"en": "spin-lock",
+"hi": "spin-lock"
+},
+{
+"en": "saturation transfer",
+"hi": "saturation transfer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HMBC removes one-bond correlations with a:",
+"hi": "HMBC, one-bond correlations किससे हटाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Low-pass J filter.",
+"hi": "Low-pass J filter।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the filter.",
+"hi": "A, B, D: filter नहीं।"
+},
+"options": [
+{
+"en": "gradient echo",
+"hi": "gradient echo"
+},
+{
+"en": "presaturation pulse",
+"hi": "presaturation pulse"
+},
+{
+"en": "low-pass J filter",
+"hi": "low-pass J filter"
+},
+{
+"en": "spin-lock",
+"hi": "spin-lock"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In TOCSY, transfer through the whole spin system occurs during:",
+"hi": "TOCSY में पूरे spin system में transfer कब होता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The spin-lock mixing period.",
+"hi": "Spin-lock mixing period।"
+}
+],
+"why_not": {
+"en": "A: labelling. B: FID. C: recovery.",
+"hi": "A: labelling। B: FID। C: वापसी।"
+},
+"options": [
+{
+"en": "t₁",
+"hi": "t₁"
+},
+{
+"en": "detection",
+"hi": "detection"
+},
+{
+"en": "the relaxation delay",
+"hi": "the relaxation delay"
+},
+{
+"en": "the spin-lock",
+"hi": "the spin-lock"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The pulse sequences of the main 2D experiments are short combinations of the building blocks met in SPC-07. COSY is two 90° pulses: the second one converts the antiphase magnetization created by J coupling during t₁ into observable magnetization on the coupling partner, which is why COSY cross-peaks are antiphase. TOCSY replaces that second pulse with a spin lock, during which the chemical-shift differences are removed and in-phase magnetization flows along the coupling network. NOESY uses three 90° pulses: the second stores the shift-labelled magnetization along z, where it can exchange by cross-relaxation during τm, and the third reads it out. ROESY instead keeps the magnetization in the xy plane during mixing with a spin lock, so it measures the always-positive rotating-frame NOE.",
+"hi": "मुख्य 2D experiments के pulse sequences, SPC-07 में मिले मूल घटकों के छोटे संयोजन हैं। COSY दो 90° pulses है: दूसरा, t₁ के दौरान J coupling से बने antiphase magnetization को coupling साथी पर observable magnetization में बदलता है, इसीलिए COSY cross-peaks antiphase हैं। TOCSY उस दूसरे pulse को spin lock से बदलता है, जिसके दौरान chemical-shift अंतर हट जाते हैं और in-phase magnetization, coupling network के साथ बहता है। NOESY तीन 90° pulses इस्तेमाल करता है: दूसरा, shift-labelled magnetization को z के साथ संग्रहीत करता है, जहाँ τm के दौरान cross-relaxation से वह exchange हो सकता है, और तीसरा उसे पढ़ता है। ROESY इसके बजाय mixing के दौरान spin lock से magnetization को xy plane में रखता है, इसलिए यह हमेशा positive rotating-frame NOE मापता है।"
+},
+{
+"en": "HSQC is an INEPT transfer from ¹H to ¹³C (delays of 1/(4J)), an evolution period t₁ during which the carbon magnetization precesses at the ¹³C chemical shift (a 180° ¹H pulse in the middle removes the C–H coupling), and a reverse INEPT that returns the magnetization to the protons for detection with ¹³C decoupling. The magnetization therefore starts and ends on ¹H, which explains the sensitivity. HMQC achieves the same correlation through heteronuclear multiple-quantum coherence, which is simpler but leaves ¹H–¹H couplings active during t₁ and broadens the F₁ lines. HMBC has a long delay (about 60 ms) to let long-range couplings evolve, no refocusing of those couplings and no ¹³C decoupling during acquisition, and its peaks are usually displayed in magnitude mode. In all of them, pulsed field gradients select the wanted coherence pathway, for example suppressing the 99% of protons attached to ¹²C in a single scan.",
+"hi": "HSQC, ¹H से ¹³C तक INEPT transfer (1/(4J) के delays), एक evolution period t₁ जिसके दौरान carbon magnetization, ¹³C chemical shift पर precess करता है (बीच में 180° ¹H pulse, C–H coupling हटाता है), और reverse INEPT है जो magnetization को ¹³C decoupling के साथ detection के लिए protons पर लौटाता है। इसलिए magnetization, ¹H पर शुरू और समाप्त होता है, जो sensitivity समझाता है। HMQC वही correlation, heteronuclear multiple-quantum coherence से पाता है, जो सरल है पर t₁ के दौरान ¹H–¹H couplings को सक्रिय छोड़ता है और F₁ lines चौड़ी करता है। HMBC में long-range couplings को evolve होने देने के लिए लंबा delay (लगभग 60 ms) है, उन couplings का कोई refocusing नहीं और acquisition के दौरान ¹³C decoupling नहीं, और उसके peaks आम तौर पर magnitude mode में दिखाए जाते हैं। इन सभी में pulsed field gradients, चाहा गया coherence pathway चुनते हैं, जैसे एक scan में ¹²C से जुड़े 99% protons को दबाना।"
+}
+],
+"fig": "t07_sequences",
+"key": {
+"en": "COSY: two 90° (antiphase cross-peaks). TOCSY: spin lock (in-phase relay). NOESY: 90°–t₁–90°–τm–90° (z storage). ROESY: spin lock (rotating frame). HSQC: INEPT – t₁ (¹³C shift) – reverse INEPT. HMQC: multiple-quantum, F₁ broadened. HMBC: ≈ 60 ms delay, no decoupling, magnitude mode. Gradients select pathways.",
+"hi": "COSY: दो 90° (antiphase cross-peaks)। TOCSY: spin lock (in-phase relay)। NOESY: 90°–t₁–90°–τm–90° (z storage)। ROESY: spin lock (rotating frame)। HSQC: INEPT – t₁ (¹³C shift) – reverse INEPT। HMQC: multiple-quantum, F₁ चौड़ा। HMBC: ≈ 60 ms delay, decoupling नहीं, magnitude mode। Gradients, pathways चुनते हैं।"
+},
+"figs": [
+"t07_sequences"
+]
+}
+]
+},
+"SPC-08-08": {
+"examples": [
+{
+"q": {
+"en": "SW₁ 4000 Hz, 256 increments: F₁ resolution?",
+"hi": "SW₁ 4000 Hz, 256 increments: F₁ resolution?"
+},
+"steps": [
+{
+"en": "Δν = SW₁ / increments.",
+"hi": "Δν = SW₁ / increments।"
+},
+{
+"en": "4000/256.",
+"hi": "4000/256।"
+},
+{
+"en": "≈ 16 Hz per point (before zero-filling).",
+"hi": "≈ 16 Hz प्रति point (zero-filling से पहले)।"
+}
+],
+"a": {
+"en": "≈ 16 Hz",
+"hi": "≈ 16 Hz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Halve SW₁ for HSQC from 160 to 80 ppm: effect?",
+"hi": "HSQC का SW₁ 160 से 80 ppm करने पर प्रभाव?"
+},
+"steps": [
+{
+"en": "Same increments: resolution doubles.",
+"hi": "उतने ही increments: resolution दोगुना।"
+},
+{
+"en": "Or same resolution in half the time.",
+"hi": "या आधे समय में उतना ही resolution।"
+},
+{
+"en": "Peaks outside fold.",
+"hi": "बाहर के peaks fold होते।"
+}
+],
+"a": {
+"en": "Better resolution, folding risk.",
+"hi": "बेहतर resolution, folding का खतरा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does NUS save time?",
+"hi": "NUS समय कैसे बचाता है?"
+},
+"steps": [
+{
+"en": "Records only a subset of t₁ increments.",
+"hi": "t₁ increments का सिर्फ़ एक हिस्सा दर्ज।"
+},
+{
+"en": "Reconstructs the rest computationally.",
+"hi": "बाकी गणना से बनाता।"
+},
+{
+"en": "25–50% sampling common.",
+"hi": "25–50% sampling आम।"
+}
+],
+"a": {
+"en": "Fewer increments.",
+"hi": "कम increments।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What are t₁ noise streaks?",
+"hi": "t₁ noise streaks क्या हैं?"
+},
+"steps": [
+{
+"en": "Vertical streaks along F₁ at strong peaks.",
+"hi": "मज़बूत peaks पर F₁ के साथ खड़ी धारियाँ।"
+},
+{
+"en": "From instability between increments.",
+"hi": "Increments के बीच अस्थिरता से।"
+},
+{
+"en": "Reduce with stable temperature, no spinning.",
+"hi": "स्थिर तापमान, बिना spinning से घटाइए।"
+}
+],
+"a": {
+"en": "Instability.",
+"hi": "अस्थिरता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Identify a folded peak.",
+"hi": "Folded peak पहचानिए।"
+},
+"steps": [
+{
+"en": "Change SW₁ slightly.",
+"hi": "SW₁ थोड़ा बदलिए।"
+},
+{
+"en": "Real peaks stay; folded ones move.",
+"hi": "असली peaks रहते; folded खिसकते।"
+},
+{
+"en": "Then widen SW₁ or accept it.",
+"hi": "फिर SW₁ बढ़ाइए या स्वीकारिए।"
+}
+],
+"a": {
+"en": "It moves with SW₁.",
+"hi": "SW₁ के साथ खिसकता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are COSY diagonal peaks sometimes huge and distorted?",
+"hi": "COSY diagonal peaks कभी-कभी विशाल और विकृत क्यों?"
+},
+"steps": [
+{
+"en": "Dispersive diagonal in magnitude/phase mode.",
+"hi": "Magnitude/phase mode में dispersive diagonal।"
+},
+{
+"en": "Hides nearby cross-peaks.",
+"hi": "पास के cross-peaks छिपाता।"
+},
+{
+"en": "Use DQF-COSY.",
+"hi": "DQF-COSY लीजिए।"
+}
+],
+"a": {
+"en": "Use DQF.",
+"hi": "DQF लीजिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A COSY has SW₁ = 4000 Hz and 200 increments. Estimate the F₁ digital resolution (Hz per point).",
+"hi": "एक COSY का SW₁ = 4000 Hz और 200 increments है। F₁ digital resolution (Hz प्रति point) अनुमानित कीजिए।"
+},
+"answer": "20",
+"steps": [
+{
+"en": "4000/200 = 20.",
+"hi": "4000/200 = 20।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Non-uniform sampling (NUS) saves time by:",
+"hi": "Non-uniform sampling (NUS) समय बचाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Recording a subset of t₁ increments.",
+"hi": "t₁ increments का उपसमूह दर्ज करके।"
+}
+],
+"why_not": {
+"en": "B, C, A: not how NUS works.",
+"hi": "B, C, A: NUS ऐसे काम नहीं करता।"
+},
+"options": [
+{
+"en": "skipping the Fourier transform",
+"hi": "skipping the Fourier transform"
+},
+{
+"en": "using fewer scans in t₂",
+"hi": "using fewer scans in t₂"
+},
+{
+"en": "removing the relaxation delay",
+"hi": "removing the relaxation delay"
+},
+{
+"en": "recording only a subset of t₁ increments and reconstructing",
+"hi": "recording only a subset of t₁ increments and reconstructing"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A suspicious HSQC peak moves when SW₁ is changed while all others stay put. It is:",
+"hi": "SW₁ बदलने पर एक संदिग्ध HSQC peak खिसकता है जबकि बाकी सब यथावत रहते हैं। यह है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Folded (aliased) peak.",
+"hi": "Folded (aliased) peak।"
+}
+],
+"why_not": {
+"en": "A: streaks through intense signals; B: at F₁ = 0; C: HMBC doublets.",
+"hi": "A: तीव्र signals से धारियाँ; B: F₁ = 0 पर; C: HMBC doublets।"
+},
+"options": [
+{
+"en": "t₁ noise",
+"hi": "t₁ noise"
+},
+{
+"en": "an axial peak",
+"hi": "an axial peak"
+},
+{
+"en": "a ¹J leak",
+"hi": "a ¹J leak"
+},
+{
+"en": "a folded peak",
+"hi": "a folded peak"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Increasing F₁ resolution in a 2D experiment is costly in time.\nReason (R): Every t₁ increment requires a complete acquisition with all its scans.",
+"hi": "Assertion (A): 2D experiment में F₁ resolution बढ़ाना समय में महँगा है।\nReason (R): हर t₁ increment को अपने सभी scans के साथ पूरा acquisition चाहिए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "SW₁ = 4000 Hz with 256 increments gives an F₁ digital resolution of about:",
+"hi": "SW₁ = 4000 Hz और 256 increments से F₁ digital resolution लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4000/256 ≈ 16 Hz.",
+"hi": "4000/256 ≈ 16 Hz।"
+}
+],
+"why_not": {
+"en": "A, B, C: arithmetic.",
+"hi": "A, B, C: गणित।"
+},
+"options": [
+{
+"en": "1.6 Hz",
+"hi": "1.6 Hz"
+},
+{
+"en": "0.06 Hz",
+"hi": "0.06 Hz"
+},
+{
+"en": "256 Hz",
+"hi": "256 Hz"
+},
+{
+"en": "16 Hz",
+"hi": "16 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A peak that moves when SW₁ is changed slightly is:",
+"hi": "SW₁ थोड़ा बदलने पर खिसकने वाला peak है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Folded (aliased).",
+"hi": "Folded (aliased)।"
+}
+],
+"why_not": {
+"en": "B: stays. C: streak. D: stays.",
+"hi": "B: रहता। C: धारी। D: रहता।"
+},
+"options": [
+{
+"en": "folded",
+"hi": "folded"
+},
+{
+"en": "a real cross-peak",
+"hi": "a real cross-peak"
+},
+{
+"en": "t₁ noise",
+"hi": "t₁ noise"
+},
+{
+"en": "a diagonal peak",
+"hi": "a diagonal peak"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Non-uniform sampling reduces experiment time by:",
+"hi": "Non-uniform sampling, experiment समय कैसे घटाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Recording only some t₁ increments.",
+"hi": "सिर्फ़ कुछ t₁ increments दर्ज करके।"
+}
+],
+"why_not": {
+"en": "A, C, D: not NUS.",
+"hi": "A, C, D: NUS नहीं।"
+},
+"options": [
+{
+"en": "fewer scans per FID only",
+"hi": "fewer scans per FID only"
+},
+{
+"en": "skipping some t₁ increments",
+"hi": "skipping some t₁ increments"
+},
+{
+"en": "shorter acquisition only",
+"hi": "shorter acquisition only"
+},
+{
+"en": "using a stronger magnet",
+"hi": "using a stronger magnet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Vertical streaks through strong peaks in a 2D spectrum are called:",
+"hi": "2D spectrum में मज़बूत peaks से खड़ी धारियाँ कहलाती हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "t₁ noise.",
+"hi": "t₁ noise।"
+}
+],
+"why_not": {
+"en": "A: moves. B: 1D artefact. D: no.",
+"hi": "A: खिसकता। B: 1D artefact। D: नहीं।"
+},
+"options": [
+{
+"en": "folding",
+"hi": "folding"
+},
+{
+"en": "spinning sidebands",
+"hi": "spinning sidebands"
+},
+{
+"en": "t₁ noise",
+"hi": "t₁ noise"
+},
+{
+"en": "diagonal peaks",
+"hi": "diagonal peaks"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The indirect dimension behaves differently from the direct one. The F₁ spectral width is set by the t₁ increment (SW₁ = 1/Δt₁), and F₁ resolution by the maximum t₁ reached, roughly SW₁ divided by the number of increments. Each increment is a complete FID with all its scans, so F₁ resolution is expensive: a COSY with 256 increments over a 5 kHz width has about 20 Hz per point in F₁, far coarser than the 0.3 Hz per point easily reached in F₂. The total time is increments × scans × (relaxation delay + acquisition time): 256 × 4 × 1.5 s ≈ 26 min. In practice the minimum number of scans per increment is often set by the phase cycle or gradient scheme rather than by sensitivity. For heteronuclear spectra the ¹³C spectral width in F₁ is large (25–40 kHz), so F₁ resolution is coarse; setting a narrower F₁ window centred on the region of interest improves it, at the risk of folding.",
+"hi": "Indirect आयाम, direct आयाम से अलग व्यवहार करता है। F₁ spectral width, t₁ increment से तय होती है (SW₁ = 1/Δt₁), और F₁ resolution, पहुँचे गए अधिकतम t₁ से, मोटे तौर पर SW₁ को increments की संख्या से भाग देकर। हर increment अपने सभी scans के साथ पूरा FID है, इसलिए F₁ resolution महँगा है: 5 kHz width पर 256 increments वाले COSY में F₁ में लगभग 20 Hz प्रति point है, F₂ में आसानी से मिलने वाले 0.3 Hz प्रति point से बहुत मोटा। कुल समय increments × scans × (relaxation delay + acquisition time) है: 256 × 4 × 1.5 s ≈ 26 min। व्यवहार में प्रति increment scans की न्यूनतम संख्या अक्सर sensitivity के बजाय phase cycle या gradient योजना से तय होती है। Heteronuclear spectra के लिए F₁ में ¹³C spectral width बड़ी (25–40 kHz) है, इसलिए F₁ resolution मोटा है; रुचि वाले क्षेत्र पर केंद्रित संकरी F₁ window इसे सुधारती है, folding के जोखिम पर।"
+},
+{
+"en": "Several techniques reduce the cost. Linear prediction extrapolates the truncated t₁ data before Fourier transformation, improving F₁ resolution without extra measuring time. Non-uniform sampling (NUS) records only a selected subset (for example 25–50%) of the t₁ increments and reconstructs the full spectrum mathematically, making experiments two to four times faster or allowing higher resolution in the same time. Window functions (sine-bell or squared sine-bell) are applied in both dimensions to sharpen the cross-peaks and reduce truncation artefacts, and zero-filling in F₁ smooths the contours.",
+"hi": "कई तकनीकें खर्च घटाती हैं। Linear prediction, Fourier transformation से पहले कटे हुए t₁ data को आगे बढ़ाता है, अतिरिक्त माप समय के बिना F₁ resolution सुधारते हुए। Non-uniform sampling (NUS), t₁ increments का सिर्फ चुना हुआ उपसमूह (जैसे 25–50%) दर्ज करता है और पूरा spectrum गणितीय रूप से पुनर्निर्मित करता है, experiments को दो से चार गुना तेज़ बनाते हुए या उसी समय में ऊँचा resolution देते हुए। Window functions (sine-bell या squared sine-bell) दोनों आयामों में लगाए जाते हैं ताकि cross-peaks तेज़ हों और truncation artefacts घटें, और F₁ में zero-filling, contours को चिकना करता है।"
+},
+{
+"en": "Typical artefacts are worth recognizing. t₁ noise appears as streaks parallel to F₁ through intense signals (solvent, methyl singlets), caused by instability between increments. Axial peaks lie along F₁ = 0 (the centre of F₁). Folded peaks appear at a wrong F₁ position when a signal lies outside SW₁; changing SW₁ moves them, while real peaks stay. Truncation produces 'sinc wiggles' along F₁ when too few increments are recorded. In HMBC, one-bond leakage gives ¹J doublets. Gradient-selected experiments suppress most of these in a single scan, which is one reason modern spectra are so much cleaner than those of the 1980s.",
+"hi": "विशिष्ट artefacts पहचानने लायक हैं। t₁ noise, तीव्र signals (solvent, methyl singlets) से होकर F₁ के समानांतर धारियों के रूप में दिखता है, increments के बीच अस्थिरता के कारण। Axial peaks, F₁ = 0 (F₁ के केंद्र) के साथ होते हैं। जब signal, SW₁ के बाहर हो तो folded peaks गलत F₁ स्थिति पर दिखते हैं; SW₁ बदलने से वे खिसकते हैं, जबकि असली peaks रहते हैं। बहुत कम increments दर्ज करने पर truncation, F₁ के साथ 'sinc wiggles' बनाता है। HMBC में one-bond रिसाव, ¹J doublets देता है। Gradient-selected experiments इनमें से अधिकांश को एक scan में दबाते हैं, यह एक कारण है कि आधुनिक spectra 1980s की तुलना में इतने साफ़ हैं।"
+}
+],
+"fig": "t08_sampling",
+"key": {
+"en": "SW₁ = 1/Δt₁; F₁ resolution ≈ SW₁/increments (expensive); time = increments × scans × (d1 + AQ). Linear prediction and NUS save time. Artefacts: t₁ noise (streaks), axial peaks (F₁ = 0), folding (moves when SW₁ changes), truncation wiggles, ¹J leakage in HMBC.",
+"hi": "SW₁ = 1/Δt₁; F₁ resolution ≈ SW₁/increments (महँगा); समय = increments × scans × (d1 + AQ)। Linear prediction और NUS समय बचाते हैं। Artefacts: t₁ noise (धारियाँ), axial peaks (F₁ = 0), folding (SW₁ बदलने पर खिसकता), truncation wiggles, HMBC में ¹J रिसाव।"
+},
+"figs": [
+"t08_sampling"
+]
+}
+]
+},
+"SPC-08-09": {
+"examples": [
+{
+"q": {
+"en": "Give the usual order of 2D experiments for a new compound.",
+"hi": "नए compound के लिए 2D experiments का सामान्य क्रम बताइए।"
+},
+"steps": [
+{
+"en": "HSQC: H on each C, CH/CH₂/CH₃ (edited).",
+"hi": "HSQC: हर C पर H, CH/CH₂/CH₃ (edited)।"
+},
+{
+"en": "COSY/TOCSY: spin systems.",
+"hi": "COSY/TOCSY: spin systems।"
+},
+{
+"en": "HMBC to join them; NOESY for stereochemistry.",
+"hi": "उन्हें जोड़ने को HMBC; stereochemistry को NOESY।"
+}
+],
+"a": {
+"en": "HSQC → COSY → HMBC → NOESY.",
+"hi": "HSQC → COSY → HMBC → NOESY।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₁₁H₁₄O₂: HSQC H sum = 13. What follows?",
+"hi": "C₁₁H₁₄O₂: HSQC H जोड़ = 13। आगे क्या?"
+},
+"steps": [
+{
+"en": "Formula has 14 H.",
+"hi": "Formula में 14 H।"
+},
+{
+"en": "One H not on carbon.",
+"hi": "एक H, carbon पर नहीं।"
+},
+{
+"en": "An OH (or NH): check IR/D₂O.",
+"hi": "OH (या NH): IR/D₂O जाँचिए।"
+}
+],
+"a": {
+"en": "One exchangeable H.",
+"hi": "एक exchangeable H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why start with HSQC?",
+"hi": "HSQC से क्यों शुरू?"
+},
+"steps": [
+{
+"en": "Sensitive and fast.",
+"hi": "Sensitive और तेज़।"
+},
+{
+"en": "Ties every ¹H to its ¹³C.",
+"hi": "हर ¹H को उसके ¹³C से जोड़ता।"
+},
+{
+"en": "Labels all later peaks.",
+"hi": "बाद के सभी peaks को label करता।"
+}
+],
+"a": {
+"en": "Anchors assignment.",
+"hi": "Assignment का आधार।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why test alternative structures?",
+"hi": "वैकल्पिक structures क्यों परखें?"
+},
+"steps": [
+{
+"en": "Several structures may fit most data.",
+"hi": "कई structures, ज़्यादातर data में फ़िट।"
+},
+{
+"en": "Predict key HMBC/NOE for each.",
+"hi": "हर एक के लिए मुख्य HMBC/NOE अनुमान।"
+},
+{
+"en": "Keep the one that fits all.",
+"hi": "जो सब में फ़िट, वही रखिए।"
+}
+],
+"a": {
+"en": "Exclude rivals.",
+"hi": "प्रतिद्वंद्वी बाहर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "One HMBC peak suggests a link. Enough?",
+"hi": "एक HMBC peak जुड़ाव सुझाता है। काफ़ी?"
+},
+"steps": [
+{
+"en": "Could be ²J, ³J or even ⁴J.",
+"hi": "²J, ³J या ⁴J भी हो सकता।"
+},
+{
+"en": "Need two or more consistent peaks.",
+"hi": "दो या ज़्यादा सुसंगत peaks चाहिए।"
+},
+{
+"en": "Cross-check with other data.",
+"hi": "दूसरे data से जाँचिए।"
+}
+],
+"a": {
+"en": "No: need several.",
+"hi": "नहीं: कई चाहिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CH₃ singlet at 2.13 → HMBC to δC 207 and 50. Meaning?",
+"hi": "2.13 पर CH₃ singlet → δC 207 और 50 पर HMBC। मतलब?"
+},
+"steps": [
+{
+"en": "207: ketone C=O (²J).",
+"hi": "207: ketone C=O (²J)।"
+},
+{
+"en": "50: CH₂ next to C=O (³J).",
+"hi": "50: C=O के पास CH₂ (³J)।"
+},
+{
+"en": "CH₃–CO–CH₂– fragment.",
+"hi": "CH₃–CO–CH₂– fragment।"
+}
+],
+"a": {
+"en": "Methyl ketone.",
+"hi": "Methyl ketone।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a structure determination, which experiment is usually used first to list the C–H pairs?",
+"hi": "Structure निर्धारण में C–H जोड़ों की सूची बनाने के लिए आम तौर पर पहले कौन-सा experiment?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "HSQC.",
+"hi": "HSQC।"
+}
+],
+"why_not": {
+"en": "A: stereochemistry, later; C: connects fragments after; D: exchange.",
+"hi": "A: stereochemistry, बाद में; C: बाद में टुकड़े जोड़ता है; D: exchange।"
+},
+"options": [
+{
+"en": "NOESY",
+"hi": "NOESY"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "EXSY",
+"hi": "EXSY"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For C₁₁H₁₄O₂, adding up the hydrogens on all protonated carbons identified by HSQC gives 14. How many OH groups are present?",
+"hi": "C₁₁H₁₄O₂ के लिए, HSQC से पहचाने गए सभी protonated carbons पर hydrogens जोड़ने से 14 मिलते हैं। कितने OH groups हैं?"
+},
+"answer": "0",
+"steps": [
+{
+"en": "14 − 14 = 0.",
+"hi": "14 − 14 = 0।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the worked problem, the CH₃ singlet at 2.13 correlates in HMBC with C=O (208) and CH₂ (45.4). This fragment is:",
+"hi": "हल की गई समस्या में 2.13 पर CH₃ singlet, HMBC में C=O (208) और CH₂ (45.4) से correlate करता है। यह टुकड़ा है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "CH₃–CO–CH₂.",
+"hi": "CH₃–CO–CH₂।"
+}
+],
+"why_not": {
+"en": "A: would correlate with 158; B: CH₃ would be a triplet; D: ester C=O ≈ 170 and OCH₃ ≈ 52.",
+"hi": "A: 158 से correlate करता; B: CH₃ triplet होता; D: ester C=O ≈ 170 और OCH₃ ≈ 52।"
+},
+"options": [
+{
+"en": "CH₃O–Ar",
+"hi": "CH₃O–Ar"
+},
+{
+"en": "CH₃–CH₂–CO",
+"hi": "CH₃–CH₂–CO"
+},
+{
+"en": "CH₃–CO–CH₂",
+"hi": "CH₃–CO–CH₂"
+},
+{
+"en": "CH₃–O–CO",
+"hi": "CH₃–O–CO"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): One HMBC correlation is enough to prove how two fragments are joined.\nReason (R): HMBC cannot distinguish two-bond from three-bond correlations.",
+"hi": "Assertion (A): दो टुकड़े कैसे जुड़े हैं, यह सिद्ध करने के लिए एक HMBC correlation पर्याप्त है।\nReason (R): HMBC, two-bond को three-bond correlations से अलग नहीं कर सकता।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false (independent confirmation needed); R true.",
+"hi": "A गलत (स्वतंत्र पुष्टि चाहिए); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To link two spin systems across a quaternary carbon, the key experiment is:",
+"hi": "Quaternary carbon के पार दो spin systems जोड़ने के लिए मुख्य experiment:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "HMBC.",
+"hi": "HMBC।"
+}
+],
+"why_not": {
+"en": "A: stops. B: one bond. D: no links.",
+"hi": "A: रुकता। B: one bond। D: links नहीं।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "DEPT",
+"hi": "DEPT"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For C₁₁H₁₄O₂, the HSQC accounts for 13 H. This suggests:",
+"hi": "C₁₁H₁₄O₂ के लिए HSQC, 13 H का हिसाब देता है। यह बताता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One H on O (an OH).",
+"hi": "O पर एक H (OH)।"
+}
+],
+"why_not": {
+"en": "A, B: do not change H count. C: unlikely.",
+"hi": "A, B: H गिनती नहीं बदलते। C: असंभावित।"
+},
+"options": [
+{
+"en": "a quaternary carbon",
+"hi": "a quaternary carbon"
+},
+{
+"en": "symmetry",
+"hi": "symmetry"
+},
+{
+"en": "an error in HSQC",
+"hi": "an error in HSQC"
+},
+{
+"en": "one exchangeable H (e.g. OH)",
+"hi": "one exchangeable H (e.g. OH)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A methyl singlet at 2.13 with HMBC to δC 207 indicates a:",
+"hi": "δC 207 पर HMBC वाला 2.13 का methyl singlet बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Methyl ketone.",
+"hi": "Methyl ketone।"
+}
+],
+"why_not": {
+"en": "B: OCH₃ 3.7, C=O 170. C: ~2.8–3. D: ~2.3, no C=O.",
+"hi": "B: OCH₃ 3.7, C=O 170। C: ~2.8–3। D: ~2.3, C=O नहीं।"
+},
+"options": [
+{
+"en": "methyl ketone",
+"hi": "methyl ketone"
+},
+{
+"en": "methyl ester",
+"hi": "methyl ester"
+},
+{
+"en": "N-methyl",
+"hi": "N-methyl"
+},
+{
+"en": "aryl methyl",
+"hi": "aryl methyl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A proposed structure is accepted only when:",
+"hi": "प्रस्तावित structure तभी स्वीकार होता है जब:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It explains all correlations and rivals are excluded.",
+"hi": "यह सभी correlations समझाए और प्रतिद्वंद्वी बाहर हों।"
+}
+],
+"why_not": {
+"en": "A, C, D: partial.",
+"hi": "A, C, D: आंशिक।"
+},
+"options": [
+{
+"en": "one HMBC peak fits",
+"hi": "one HMBC peak fits"
+},
+{
+"en": "all data fit and alternatives are excluded",
+"hi": "all data fit and alternatives are excluded"
+},
+{
+"en": "the HSQC fits",
+"hi": "the HSQC fits"
+},
+{
+"en": "the formula fits",
+"hi": "the formula fits"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A structure determination with 2D NMR follows a fixed order. (1) From HRMS obtain the molecular formula and DBE. (2) From ¹H, ¹³C and edited HSQC (or DEPT) list every carbon with its attached protons, count the hydrogens on carbon, and deduce how many are on O or N. (3) From COSY (and TOCSY) assemble spin systems, the chains of coupled CH groups. (4) From HMBC join the spin systems through quaternary carbons and heteroatoms; methyl singlets and other isolated groups are the best anchors. (5) Check the proposed structure against every signal, coupling constant and correlation, and make sure the chemical shifts are reasonable. (6) Finally use NOESY/ROESY and coupling constants to establish relative stereochemistry.",
+"hi": "2D NMR से structure निर्धारण एक निश्चित क्रम में चलता है। (1) HRMS से molecular formula और DBE पाइए। (2) ¹H, ¹³C और edited HSQC (या DEPT) से हर carbon को उसके जुड़े protons के साथ सूचीबद्ध कीजिए, carbon पर hydrogens गिनिए, और निकालिए कि कितने O या N पर हैं। (3) COSY (और TOCSY) से spin systems, coupled CH groups की chains, बनाइए। (4) HMBC से quaternary carbons और heteroatoms के माध्यम से spin systems जोड़िए; methyl singlets और दूसरे अलग-थलग groups सबसे अच्छे लंगर हैं। (5) प्रस्तावित structure को हर signal, coupling constant और correlation से जाँचिए, और सुनिश्चित कीजिए कि chemical shifts उचित हैं। (6) अंत में relative stereochemistry के लिए NOESY/ROESY और coupling constants इस्तेमाल कीजिए।"
+},
+{
+"en": "Worked problem. C₁₁H₁₄O₂ (DBE 5) gives the data in the table. HSQC pairs six proton signals with six carbons, and three carbons (208.0, 158.0, 133.0) carry no hydrogen; all 14 H are on carbon, so there is no OH. The two 2H doublets at 7.10 and 6.83 (J = 8.6 Hz, coupled to each other in COSY) with only four aromatic carbon signals indicate a para-disubstituted benzene (DBE 4). The remaining DBE is the ketone at 208.0. COSY shows a single other spin system: two mutually coupled CH₂ triplets (2.84 and 2.72), i.e. an isolated –CH₂–CH₂– unit. HMBC now joins the pieces. The CH₃ singlet at 2.13 correlates with C=O (208.0) and with the CH₂ at 45.4: CH₃–CO–CH₂. The CH₂ at 2.72 also correlates with 208.0, confirming that it is the α-CH₂, and with 29.0 and 133.0. The CH₂ at 2.84 correlates with the ipso carbon 133.0 and the ring CH at 129.3, so it is attached to the ring. The OCH₃ (3.78, ¹³C 55.3) correlates only with 158.0, the oxygen-bearing ring carbon, and the ring proton at 7.10 correlates with 158.0 (three bonds) and with the benzylic carbon 29.0. Every correlation fits 4-(4-methoxyphenyl)butan-2-one.",
+"hi": "हल की गई समस्या। C₁₁H₁₄O₂ (DBE 5), table का data देता है। HSQC छह proton signals को छह carbons से जोड़ता है, और तीन carbons (208.0, 158.0, 133.0) पर hydrogen नहीं है; सभी 14 H, carbon पर हैं, इसलिए कोई OH नहीं। 7.10 और 6.83 पर दो 2H doublets (J = 8.6 Hz, COSY में आपस में coupled) सिर्फ चार aromatic carbon signals के साथ, para-disubstituted benzene (DBE 4) दर्शाते हैं। बचा DBE, 208.0 पर ketone है। COSY सिर्फ एक दूसरा spin system दिखाता है: दो आपस में coupled CH₂ triplets (2.84 और 2.72), यानी अलग-थलग –CH₂–CH₂– इकाई। HMBC अब टुकड़े जोड़ता है। 2.13 पर CH₃ singlet, C=O (208.0) और 45.4 वाले CH₂ से correlate करता है: CH₃–CO–CH₂। 2.72 वाला CH₂ भी 208.0 से correlate करता है, पुष्टि करते हुए कि यह α-CH₂ है, और 29.0 और 133.0 से। 2.84 वाला CH₂, ipso carbon 133.0 और ring CH 129.3 से correlate करता है, इसलिए यह ring से जुड़ा है। OCH₃ (3.78, ¹³C 55.3) सिर्फ 158.0, oxygen-वाले ring carbon, से correlate करता है, और 7.10 वाला ring proton, 158.0 (तीन bonds) और benzylic carbon 29.0 से correlate करता है। हर correlation, 4-(4-methoxyphenyl)butan-2-one से मेल खाता है।"
+}
+],
+"fig": "t09_problem",
+"key": {
+"en": "Order: formula/DBE → HSQC (C–H inventory, H on heteroatoms) → COSY/TOCSY (spin systems) → HMBC (join through C=O, quaternary C, O, N; start from methyl singlets) → check everything → NOESY/ROESY and J for stereochemistry.",
+"hi": "क्रम: formula/DBE → HSQC (C–H सूची, heteroatoms पर H) → COSY/TOCSY (spin systems) → HMBC (C=O, quaternary C, O, N के माध्यम से जोड़ें; methyl singlets से शुरू) → सब कुछ जाँचें → stereochemistry के लिए NOESY/ROESY और J।"
+},
+"figs": [
+"t09_problem",
+"z07_hmbc_problem"
+]
+}
+]
+},
+"SPC-08-10": {
+"examples": [
+{
+"q": {
+"en": "What does a ¹H–¹⁵N HSQC of a protein show?",
+"hi": "Protein का ¹H–¹⁵N HSQC क्या दिखाता है?"
+},
+"steps": [
+{
+"en": "One peak per backbone NH.",
+"hi": "हर backbone NH का एक peak।"
+},
+{
+"en": "Plus side-chain NH₂ (Asn, Gln) and Trp NH.",
+"hi": "साथ में side-chain NH₂ (Asn, Gln) और Trp NH।"
+},
+{
+"en": "Proline has none.",
+"hi": "Proline का कोई नहीं।"
+}
+],
+"a": {
+"en": "A fingerprint.",
+"hi": "एक fingerprint।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How is a ligand-binding site found?",
+"hi": "Ligand-binding site कैसे मिलती है?"
+},
+"steps": [
+{
+"en": "Record HSQC with and without ligand.",
+"hi": "Ligand के साथ और बिना HSQC दर्ज।"
+},
+{
+"en": "Peaks that shift mark contact residues.",
+"hi": "खिसकने वाले peaks, contact residues बताते।"
+},
+{
+"en": "Chemical-shift perturbation mapping.",
+"hi": "Chemical-shift perturbation mapping।"
+}
+],
+"a": {
+"en": "Shift perturbation.",
+"hi": "Shift perturbation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sequential NOEs in an unlabelled peptide?",
+"hi": "Unlabelled peptide में sequential NOEs?"
+},
+"steps": [
+{
+"en": "Hα(i) ↔ NH(i+1).",
+"hi": "Hα(i) ↔ NH(i+1)।"
+},
+{
+"en": "NH(i) ↔ NH(i+1) in helices.",
+"hi": "Helices में NH(i) ↔ NH(i+1)।"
+},
+{
+"en": "Walk residue to residue.",
+"hi": "Residue से residue चलिए।"
+}
+],
+"a": {
+"en": "αN(i,i+1).",
+"hi": "αN(i,i+1)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which experiment answers 'which H is on which C'?",
+"hi": "कौन सा experiment 'कौन सा H किस C पर' का जवाब देता है?"
+},
+"steps": [
+{
+"en": "One-bond C–H.",
+"hi": "One-bond C–H।"
+},
+{
+"en": "HSQC.",
+"hi": "HSQC।"
+},
+{
+"en": "Edited HSQC also gives multiplicity.",
+"hi": "Edited HSQC, multiplicity भी देता।"
+}
+],
+"a": {
+"en": "HSQC.",
+"hi": "HSQC।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which experiment shows a cis relationship?",
+"hi": "कौन सा experiment cis संबंध दिखाता है?"
+},
+"steps": [
+{
+"en": "Through-space proximity.",
+"hi": "Through-space निकटता।"
+},
+{
+"en": "NOESY (small) or ROESY (mid-size).",
+"hi": "NOESY (छोटा) या ROESY (मध्यम)।"
+},
+{
+"en": "Cross-peak between the two H.",
+"hi": "दोनों H के बीच cross-peak।"
+}
+],
+"a": {
+"en": "NOESY/ROESY.",
+"hi": "NOESY/ROESY।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Link two fragments across C=O?",
+"hi": "C=O के पार दो fragments जोड़ें?"
+},
+"steps": [
+{
+"en": "No H on C=O.",
+"hi": "C=O पर H नहीं।"
+},
+{
+"en": "HMBC from H on both sides.",
+"hi": "दोनों तरफ़ के H से HMBC।"
+},
+{
+"en": "Both see the same C=O.",
+"hi": "दोनों एक ही C=O देखते।"
+}
+],
+"a": {
+"en": "HMBC.",
+"hi": "HMBC।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹H–¹⁵N HSQC of a protein shows one peak for each:",
+"hi": "Protein का ¹H–¹⁵N HSQC हर किसके लिए एक peak दिखाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Backbone N–H (not Pro).",
+"hi": "Backbone N–H (Pro नहीं)।"
+}
+],
+"why_not": {
+"en": "B, C, D: not N–H groups.",
+"hi": "B, C, D: N–H groups नहीं।"
+},
+"options": [
+{
+"en": "backbone amide N–H (except proline)",
+"hi": "backbone amide N–H (except proline)"
+},
+{
+"en": "α-carbon",
+"hi": "α-carbon"
+},
+{
+"en": "carbonyl group",
+"hi": "carbonyl group"
+},
+{
+"en": "disulfide bond",
+"hi": "disulfide bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Sequential assignment of an unlabelled peptide relies on NOEs such as:",
+"hi": "Unlabelled peptide का sequential assignment जैसे NOEs पर निर्भर है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "dαN(i, i+1) and dNN.",
+"hi": "dαN(i, i+1) और dNN।"
+}
+],
+"why_not": {
+"en": "A: a coupling, not an NOE; C: long-range, not sequential; D: needs labelling.",
+"hi": "A: coupling है, NOE नहीं; C: long-range, sequential नहीं; D: labelling चाहिए।"
+},
+"options": [
+{
+"en": "¹J(N–H)",
+"hi": "¹J(N–H)"
+},
+{
+"en": "Hα(i)–NH(i+1) and NH(i)–NH(i+1)",
+"hi": "Hα(i)–NH(i+1) and NH(i)–NH(i+1)"
+},
+{
+"en": "Hα(i)–Hα(i+10) only",
+"hi": "Hα(i)–Hα(i+10) only"
+},
+{
+"en": "¹³C–¹³C couplings",
+"hi": "¹³C–¹³C couplings"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To link two spin systems separated by a carbonyl group in a small molecule, the best experiment is:",
+"hi": "छोटे molecule में carbonyl group से अलग दो spin systems जोड़ने के लिए सबसे अच्छा experiment है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "HMBC.",
+"hi": "HMBC।"
+}
+],
+"why_not": {
+"en": "A, B, D: blocked by the carbonyl, which has no H.",
+"hi": "A, B, D: carbonyl (H नहीं) से रुके।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "TOCSY",
+"hi": "TOCSY"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "DQF-COSY",
+"hi": "DQF-COSY"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ligand binding can be detected from a protein's ¹H–¹⁵N HSQC.\nReason (R): The ligand contributes its own ¹⁵N peaks to the protein HSQC.",
+"hi": "Assertion (A): Protein के ¹H–¹⁵N HSQC से ligand binding पहचाना जा सकता है।\nReason (R): Ligand, protein HSQC में अपने ¹⁵N peaks जोड़ता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the unlabelled ligand gives no peaks; binding shifts the protein's own amide peaks near the site.",
+"hi": "A सही; R गलत: unlabelled ligand कोई peaks नहीं देता; binding, site के पास protein के अपने amide peaks को खिसकाता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which residue gives no backbone peak in a ¹H–¹⁵N HSQC?",
+"hi": "¹H–¹⁵N HSQC में कौन सा residue backbone peak नहीं देता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Proline (no NH).",
+"hi": "Proline (NH नहीं)।"
+}
+],
+"why_not": {
+"en": "A, C, D: have NH.",
+"hi": "A, C, D: NH है।"
+},
+"options": [
+{
+"en": "glycine",
+"hi": "glycine"
+},
+{
+"en": "proline",
+"hi": "proline"
+},
+{
+"en": "alanine",
+"hi": "alanine"
+},
+{
+"en": "tryptophan",
+"hi": "tryptophan"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Residues whose HSQC peaks shift on adding a ligand are probably:",
+"hi": "Ligand डालने पर जिन residues के HSQC peaks खिसकते हैं, वे शायद:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "At or near the binding site.",
+"hi": "Binding site पर या पास।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "unfolded",
+"hi": "unfolded"
+},
+{
+"en": "prolines",
+"hi": "prolines"
+},
+{
+"en": "at the binding site",
+"hi": "at the binding site"
+},
+{
+"en": "unaffected",
+"hi": "unaffected"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To show that two ring substituents of a natural product (MW 900) are cis, use:",
+"hi": "Natural product (MW 900) के दो ring substituents cis हैं, दिखाने के लिए लीजिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "ROESY (NOE near zero at this size).",
+"hi": "ROESY (इस size पर NOE लगभग शून्य)।"
+}
+],
+"why_not": {
+"en": "A, B, C: through bonds.",
+"hi": "A, B, C: bonds से।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "ROESY",
+"hi": "ROESY"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The best experiment to find which proton is attached to which carbon is:",
+"hi": "कौन सा proton किस carbon से जुड़ा है, यह जानने का सबसे अच्छा experiment:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "HSQC.",
+"hi": "HSQC।"
+}
+],
+"why_not": {
+"en": "B: long range. C, D: H–H.",
+"hi": "B: long range। C, D: H–H।"
+},
+"options": [
+{
+"en": "HSQC",
+"hi": "HSQC"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "TOCSY",
+"hi": "TOCSY"
+},
+{
+"en": "NOESY",
+"hi": "NOESY"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The same experiments, extended to three and four dimensions, solve the structures of proteins and nucleic acids in solution. Proteins up to about 30 kDa are studied routinely, larger ones with special methods. The protein is expressed in bacteria grown on ¹⁵NH₄Cl and ¹³C-glucose so that every N and C is magnetic. The ¹H–¹⁵N HSQC, with one peak for each backbone N–H (every residue except proline) and for side-chain NH₂ groups, is the protein's fingerprint: a well-dispersed spectrum shows a folded protein, a collapsed one an unfolded protein. Assignment links each peak to its residue. In unlabelled peptides this is done with homonuclear spectra: TOCSY identifies the residue type from its spin system, and NOESY connects each residue to the next through short sequential distances, the Hα(i)–NH(i+1) (dαN) and NH(i)–NH(i+1) (dNN) NOEs. In labelled proteins, triple-resonance 3D experiments (HNCA, HNCACB and others) link the NH of one residue to the Cα of the same and the previous residue through one- and two-bond couplings.",
+"hi": "वही experiments, तीन और चार आयामों तक बढ़ाकर, solution में proteins और nucleic acids की structures हल करते हैं। लगभग 30 kDa तक के proteins सामान्य रूप से अध्ययन किए जाते हैं, बड़े विशेष तरीकों से। Protein को ¹⁵NH₄Cl और ¹³C-glucose पर उगाए bacteria में express किया जाता है ताकि हर N और C magnetic हो। ¹H–¹⁵N HSQC, हर backbone N–H (proline को छोड़ हर residue) और side-chain NH₂ groups के लिए एक peak के साथ, protein का fingerprint है: अच्छी तरह फैला spectrum, folded protein दिखाता है, सिकुड़ा हुआ unfolded protein। Assignment, हर peak को उसके residue से जोड़ता है। Unlabelled peptides में यह homonuclear spectra से होता है: TOCSY, spin system से residue का प्रकार पहचानता है, और NOESY, छोटी sequential दूरियों, Hα(i)–NH(i+1) (dαN) और NH(i)–NH(i+1) (dNN) NOEs के माध्यम से हर residue को अगले से जोड़ता है। Labelled proteins में triple-resonance 3D experiments (HNCA, HNCACB और अन्य), one- और two-bond couplings के माध्यम से एक residue के NH को उसी और पिछले residue के Cα से जोड़ते हैं।"
+},
+{
+"en": "Once assigned, thousands of NOEs between protons that are far apart in the sequence but close in space are converted into distance restraints (strong, medium, weak: up to about 2.5, 3.5 and 5 Å), coupling constants into dihedral-angle restraints, and a computer calculates an ensemble of structures that satisfy them all. Kurt Wüthrich shared the 2002 Nobel Prize in Chemistry for this method. Special techniques extend it: TROSY selects the slowest-relaxing component of each multiplet and allows complexes of hundreds of kDa to be studied, and residual dipolar couplings in weakly aligned samples add long-range orientation information. NMR is also used to screen drug candidates: binding of a small molecule shifts particular peaks in the ¹H–¹⁵N HSQC of the target protein (chemical-shift perturbation, 'SAR by NMR'), revealing both binding and the binding site.",
+"hi": "Assign होने के बाद, sequence में दूर पर space में पास protons के बीच हज़ारों NOEs, दूरी restraints (मज़बूत, मध्यम, कमज़ोर: लगभग 2.5, 3.5 और 5 Å तक) में, coupling constants, dihedral-angle restraints में बदले जाते हैं, और computer उन सबको संतुष्ट करने वाली structures का समूह गणना करता है। Kurt Wüthrich को इस विधि के लिए 2002 का Chemistry Nobel Prize (साझा) मिला। विशेष तकनीकें इसे बढ़ाती हैं: TROSY हर multiplet के सबसे धीमे relax होने वाले घटक को चुनता है और सैकड़ों kDa के complexes के अध्ययन की अनुमति देता है, और कमज़ोर रूप से aligned samples में residual dipolar couplings, long-range orientation जानकारी जोड़ते हैं। NMR, drug उम्मीदवारों की screening में भी इस्तेमाल होता है: छोटे molecule का binding, target protein के ¹H–¹⁵N HSQC में खास peaks को खिसकाता है (chemical-shift perturbation, 'SAR by NMR'), binding और binding site दोनों प्रकट करते हुए।"
+}
+],
+"fig": "t10_protein",
+"key": {
+"en": "Proteins: ¹⁵N/¹³C labelling; ¹H–¹⁵N HSQC fingerprint (one peak per non-Pro NH); assignment by TOCSY + sequential NOEs (dαN, dNN) or triple-resonance 3D; NOE distance restraints → structure ensemble (Wüthrich, 2002). TROSY for large systems; HSQC shift perturbation for ligand binding.",
+"hi": "Proteins: ¹⁵N/¹³C labelling; ¹H–¹⁵N HSQC fingerprint (हर non-Pro NH का एक peak); TOCSY + sequential NOEs (dαN, dNN) या triple-resonance 3D से assignment; NOE दूरी restraints → structure समूह (Wüthrich, 2002)। बड़े systems के लिए TROSY; ligand binding के लिए HSQC shift perturbation।"
+},
+"figs": [
+"t10_protein",
+"t11_chooser"
+]
+}
+]
+},
+"SPC-08-11": {
+"examples": [
+{
+"q": {
+"en": "What does a 2D J-resolved spectrum separate?",
+"hi": "2D J-resolved spectrum क्या अलग करता है?"
+},
+"steps": [
+{
+"en": "F₂: chemical shift (after tilt).",
+"hi": "F₂: chemical shift (tilt के बाद)।"
+},
+{
+"en": "F₁: J couplings.",
+"hi": "F₁: J couplings।"
+},
+{
+"en": "Projection gives a 'decoupled' ¹H spectrum.",
+"hi": "Projection, 'decoupled' ¹H spectrum देता।"
+}
+],
+"a": {
+"en": "δ and J apart.",
+"hi": "δ और J अलग।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "J-resolved spots for a triplet?",
+"hi": "Triplet के J-resolved spots?"
+},
+"steps": [
+{
+"en": "Each multiplet line becomes one spot.",
+"hi": "हर multiplet line एक spot बनती।"
+},
+{
+"en": "Spots aligned along F₁ at one δ.",
+"hi": "Spots, एक δ पर F₁ के साथ।"
+},
+{
+"en": "Three spots.",
+"hi": "तीन spots।"
+}
+],
+"a": {
+"en": "3",
+"hi": "3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When is J-resolved useful?",
+"hi": "J-resolved कब उपयोगी है?"
+},
+"steps": [
+{
+"en": "Overlapping multiplets.",
+"hi": "Overlapping multiplets।"
+},
+{
+"en": "Reads J of each without overlap.",
+"hi": "Overlap के बिना हर एक का J पढ़ता।"
+},
+{
+"en": "Used in metabolomics for clean profiles.",
+"hi": "Metabolomics में साफ़ profiles के लिए।"
+}
+],
+"a": {
+"en": "Crowded spectra.",
+"hi": "भीड़ भरे spectra।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does INADEQUATE show?",
+"hi": "INADEQUATE क्या दिखाता है?"
+},
+"steps": [
+{
+"en": "Direct ¹³C–¹³C bonds.",
+"hi": "सीधे ¹³C–¹³C bonds।"
+},
+{
+"en": "Double-quantum filter keeps only ¹³C pairs.",
+"hi": "Double-quantum filter सिर्फ़ ¹³C जोड़े रखता।"
+},
+{
+"en": "Traces the carbon skeleton.",
+"hi": "Carbon skeleton खोजता।"
+}
+],
+"a": {
+"en": "C–C connectivity.",
+"hi": "C–C जुड़ाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is INADEQUATE so insensitive?",
+"hi": "INADEQUATE इतना insensitive क्यों?"
+},
+"steps": [
+{
+"en": "Needs two adjacent ¹³C.",
+"hi": "दो पास के ¹³C चाहिए।"
+},
+{
+"en": "Probability 0.011² ≈ 1 in 8000.",
+"hi": "संभावना 0.011² ≈ 8000 में 1।"
+},
+{
+"en": "Needs very concentrated samples.",
+"hi": "बहुत concentrated samples चाहिए।"
+}
+],
+"a": {
+"en": "1 in 8000.",
+"hi": "8000 में 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do a bonded pair's peaks appear?",
+"hi": "Bonded जोड़ी के peaks कहाँ आते हैं?"
+},
+"steps": [
+{
+"en": "F₁: sum of offsets δA + δB.",
+"hi": "F₁: offsets का जोड़ δA + δB।"
+},
+{
+"en": "F₂: two doublets at δA and δB.",
+"hi": "F₂: δA और δB पर दो doublets।"
+},
+{
+"en": "Same F₁ row shows the bond.",
+"hi": "एक ही F₁ row, bond दिखाती।"
+}
+],
+"a": {
+"en": "Shared F₁ = δA + δB.",
+"hi": "साझा F₁ = δA + δB।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a tilted 2D J-resolved ¹H spectrum, the F₁ axis carries:",
+"hi": "Tilted 2D J-resolved ¹H spectrum में F₁ axis पर होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Coupling constants J (Hz).",
+"hi": "Coupling constants J (Hz)।"
+}
+],
+"why_not": {
+"en": "A: HSQC; C, D: other experiments.",
+"hi": "A: HSQC; C, D: दूसरे experiments।"
+},
+"options": [
+{
+"en": "¹³C shifts",
+"hi": "¹³C shifts"
+},
+{
+"en": "coupling constants J",
+"hi": "coupling constants J"
+},
+{
+"en": "relaxation times",
+"hi": "relaxation times"
+},
+{
+"en": "NOE intensities",
+"hi": "NOE intensities"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many spots does the CH₂ of an isolated CH₃CH₂O group show in its J-resolved column?",
+"hi": "Isolated CH₃CH₂O group का CH₂, अपने J-resolved column में कितने spots दिखाता है?"
+},
+"answer": "4",
+"steps": [
+{
+"en": "Quartet: 4 spots.",
+"hi": "Quartet: 4 spots।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an INADEQUATE spectrum, the two doublets of a bonded pair at δA and δB lie:",
+"hi": "INADEQUATE spectrum में δA और δB पर bonded pair के दो doublets होते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "On one F₁ row (∝ δA + δB), midpoint on F₁ = 2F₂.",
+"hi": "एक F₁ row पर (∝ δA + δB), मध्यबिंदु F₁ = 2F₂ पर।"
+}
+],
+"why_not": {
+"en": "A: COSY-like; C: J-resolved-like; D: no.",
+"hi": "A: COSY-जैसा; C: J-resolved-जैसा; D: नहीं।"
+},
+"options": [
+{
+"en": "on the diagonal F₁ = F₂",
+"hi": "on the diagonal F₁ = F₂"
+},
+{
+"en": "on one F₁ row, centred on F₁ = 2F₂",
+"hi": "on one F₁ row, centred on F₁ = 2F₂"
+},
+{
+"en": "in one F₂ column",
+"hi": "in one F₂ column"
+},
+{
+"en": "anywhere, at random",
+"hi": "anywhere, at random"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): INADEQUATE is one of the least sensitive common 2D experiments.\nReason (R): Only about 1 molecule in 8000 contains a given ¹³C–¹³C pair at natural abundance.",
+"hi": "Assertion (A): INADEQUATE सबसे कम sensitive सामान्य 2D experiments में से एक है।\nReason (R): Natural abundance पर लगभग 8000 में 1 molecule में ही दिया गया ¹³C–¹³C pair होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (0.011² ≈ 1/8000).",
+"hi": "दोनों सही; R, A को समझाता है (0.011² ≈ 1/8000)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "INADEQUATE reveals:",
+"hi": "INADEQUATE दिखाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Direct carbon–carbon bonds.",
+"hi": "सीधे carbon–carbon bonds।"
+}
+],
+"why_not": {
+"en": "B: HSQC. C: NOESY. D: COSY.",
+"hi": "B: HSQC। C: NOESY। D: COSY।"
+},
+"options": [
+{
+"en": "direct C–C bonds",
+"hi": "direct C–C bonds"
+},
+{
+"en": "C–H one-bond links",
+"hi": "C–H one-bond links"
+},
+{
+"en": "NOEs",
+"hi": "NOEs"
+},
+{
+"en": "H–H couplings",
+"hi": "H–H couplings"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The fraction of molecules with two adjacent ¹³C atoms (natural abundance) is about:",
+"hi": "दो पास के ¹³C atoms वाले molecules (natural abundance) का अंश लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "0.011² ≈ 1/8000.",
+"hi": "0.011² ≈ 1/8000।"
+}
+],
+"why_not": {
+"en": "A: one ¹³C. C: no. D: too small.",
+"hi": "A: एक ¹³C। C: नहीं। D: बहुत छोटा।"
+},
+"options": [
+{
+"en": "1/90",
+"hi": "1/90"
+},
+{
+"en": "1/8000",
+"hi": "1/8000"
+},
+{
+"en": "1/100",
+"hi": "1/100"
+},
+{
+"en": "1/1 000 000",
+"hi": "1/1 000 000"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A triplet in a 2D J-resolved spectrum gives how many spots?",
+"hi": "2D J-resolved spectrum में triplet कितने spots देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Three, one per line.",
+"hi": "तीन, हर line का एक।"
+}
+],
+"why_not": {
+"en": "A: projection. B, D: no.",
+"hi": "A: projection। B, D: नहीं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The F₂ projection of a tilted J-resolved ¹H spectrum gives:",
+"hi": "Tilted J-resolved spectrum का F₂ projection देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A ¹H spectrum with each multiplet collapsed to a singlet.",
+"hi": "हर multiplet singlet में सिमटा ¹H spectrum।"
+}
+],
+"why_not": {
+"en": "A, B: no. C: F₁ axis.",
+"hi": "A, B: नहीं। C: F₁ axis।"
+},
+"options": [
+{
+"en": "a ¹³C spectrum",
+"hi": "a ¹³C spectrum"
+},
+{
+"en": "a COSY",
+"hi": "a COSY"
+},
+{
+"en": "only J values",
+"hi": "only J values"
+},
+{
+"en": "a broadband 'decoupled' ¹H spectrum",
+"hi": "a broadband 'decoupled' ¹H spectrum"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Two older experiments complete the toolbox. The first, 2D J-resolved spectroscopy, separates the two kinds of information in a multiplet. A spin echo refocuses chemical shift but not homonuclear coupling, so during t₁ only J evolves; after the 2D transform and a 45° tilt, shifts run along F₂ and couplings along F₁. Each multiplet stands upright in its own column. Projected onto F₂, every multiplet collapses to a single line: a 'proton-decoupled proton spectrum' that is useful for crowded mixtures and metabolomics.",
+"hi": "दो पुराने experiments toolbox पूरा करते हैं। पहला, 2D J-resolved spectroscopy, multiplet की दो प्रकार की जानकारी अलग करता है। Spin echo, chemical shift को refocus करता है पर homonuclear coupling को नहीं, इसलिए t₁ में सिर्फ J evolve होता है; 2D transform और 45° tilt के बाद shifts F₂ पर और couplings F₁ पर चलते हैं। हर multiplet अपने column में सीधा खड़ा होता है। F₂ पर project करने पर हर multiplet एक line बन जाता है: 'proton-decoupled proton spectrum', जो भीड़भरे mixtures और metabolomics में उपयोगी है।"
+},
+{
+"en": "The second, INADEQUATE, shows which carbon is bonded to which, directly. It selects only molecules that contain two neighbouring ¹³C atoms, through a double-quantum filter; every other signal, including the huge isolated-¹³C signal, is cancelled. Each C–C bond then gives a pair of doublets (split by ¹J(C,C) ≈ 35–40 Hz for sp³ carbons) on one horizontal row. The row height is the sum of the two offsets, so the midpoint of the pair always lies on the line F₁ = 2F₂. Following shared carbons from row to row traces the skeleton. The price is sensitivity: only about 1 molecule in 8000 has the right pair, so concentrated samples and long runs are needed.",
+"hi": "दूसरा, INADEQUATE, सीधे दिखाता है कि कौन-सा carbon किससे जुड़ा है। यह double-quantum filter से सिर्फ उन molecules को चुनता है जिनमें दो पड़ोसी ¹³C atoms हैं; बाकी हर signal, विशाल isolated-¹³C signal सहित, रद्द हो जाता है। फिर हर C–C bond एक क्षैतिज row पर doublets की एक जोड़ी देता है (sp³ carbons के लिए ¹J(C,C) ≈ 35–40 Hz से बँटी)। Row की ऊँचाई दोनों offsets का योग है, इसलिए जोड़ी का मध्यबिंदु हमेशा F₁ = 2F₂ रेखा पर होता है। Rows में साझा carbons का पीछा करने से skeleton मिलता है। कीमत sensitivity है: लगभग 8000 में 1 molecule में सही जोड़ी होती है, इसलिए गाढ़े samples और लंबे runs चाहिए।"
+}
+],
+"fig": "z08_jres",
+"key": null,
+"figs": [
+"z08_jres",
+"z09_inadequate"
+]
+}
+]
+}
+}
+}

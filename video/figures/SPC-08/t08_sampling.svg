@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Sampling in t₁: resolution and time cost" style="font-family:inherit">
+<text x="180.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">quantity</text>
+<text x="450.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">relation</text>
+<text x="730.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">typical value</text>
+<rect x="20" y="95" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="120.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">F₁ spectral width</text>
+<text x="450.0" y="120.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">1 / Δt₁ (increment)</text>
+<text x="730.0" y="120.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">¹H 5 kHz; ¹³C 25–40 kHz</text>
+<rect x="20" y="151" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="176.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">F₁ resolution</text>
+<text x="450.0" y="176.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">≈ 1 / t₁,max = SW₁ / number of increments</text>
+<text x="730.0" y="176.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">COSY 256 incr. → ≈ 20 Hz/pt</text>
+<rect x="20" y="207" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="232.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">experiment time</text>
+<text x="450.0" y="232.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">increments × scans × (d1 + AQ)</text>
+<text x="730.0" y="232.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">256 × 4 × 1.5 s ≈ 26 min</text>
+<rect x="20" y="263" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="288.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">linear prediction</text>
+<text x="450.0" y="288.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">extends truncated t₁ data</text>
+<text x="730.0" y="288.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">better F₁ resolution, no extra time</text>
+<rect x="20" y="319" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="344.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">non-uniform sampling (NUS)</text>
+<text x="450.0" y="344.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">record a subset of t₁ points</text>
+<text x="730.0" y="344.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">2–4× faster, reconstructed</text>
+<rect x="20" y="375" width="840" height="38" rx="10" class="fk-band"/>
+<text x="180.0" y="400.0" font-size="11.5" text-anchor="middle" font-weight="700" class="fk-ink fk-t">folding in F₁</text>
+<text x="450.0" y="400.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">signal outside SW₁ appears at wrong δ</text>
+<text x="730.0" y="400.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-ink fk-t">check with a second SW₁</text>
+<text x="450.0" y="480.0" font-size="12" text-anchor="middle" font-weight="400" class="fk-mut fk-t">F₂ resolution is cheap (a longer FID); F₁ resolution costs one complete FID per increment</text>
+</svg>
