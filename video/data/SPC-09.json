@@ -1,0 +1,4469 @@
+{
+"chapter": "SPC-09",
+"topics": {
+"SPC-09-01": {
+"examples": [
+{
+"q": {
+"en": "Which nuclei have I = 0?",
+"hi": "किन nuclei का I = 0 है?"
+},
+"steps": [
+{
+"en": "Even mass number and even atomic number.",
+"hi": "Even mass number और even atomic number।"
+},
+{
+"en": "Examples: ¹²C, ¹⁶O, ³²S, ²⁸Si.",
+"hi": "उदाहरण: ¹²C, ¹⁶O, ³²S, ²⁸Si।"
+},
+{
+"en": "NMR-silent.",
+"hi": "NMR-silent।"
+}
+],
+"a": {
+"en": "Even–even nuclei.",
+"hi": "Even–even nuclei।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Spin type of ¹⁴N (Z = 7, A = 14)?",
+"hi": "¹⁴N (Z = 7, A = 14) का spin प्रकार?"
+},
+"steps": [
+{
+"en": "Even mass, odd Z.",
+"hi": "Even mass, odd Z।"
+},
+{
+"en": "Integer spin.",
+"hi": "Integer spin।"
+},
+{
+"en": "I = 1.",
+"hi": "I = 1।"
+}
+],
+"a": {
+"en": "I = 1",
+"hi": "I = 1"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is silicon NMR done on ²⁹Si?",
+"hi": "Silicon NMR, ²⁹Si पर क्यों?"
+},
+"steps": [
+{
+"en": "²⁸Si (92%) has I = 0.",
+"hi": "²⁸Si (92%) का I = 0।"
+},
+{
+"en": "²⁹Si (4.7%) has I = ½.",
+"hi": "²⁹Si (4.7%) का I = ½।"
+},
+{
+"en": "Only ²⁹Si is observable.",
+"hi": "सिर्फ़ ²⁹Si दिखता।"
+}
+],
+"a": {
+"en": "²⁹Si only.",
+"hi": "सिर्फ़ ²⁹Si।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Classify ¹⁹F, ¹¹B, ²³Na, ³¹P.",
+"hi": "¹⁹F, ¹¹B, ²³Na, ³¹P classify कीजिए।"
+},
+"steps": [
+{
+"en": "Spin-½: ¹⁹F, ³¹P.",
+"hi": "Spin-½: ¹⁹F, ³¹P।"
+},
+{
+"en": "Quadrupolar (I = 3/2): ¹¹B, ²³Na.",
+"hi": "Quadrupolar (I = 3/2): ¹¹B, ²³Na।"
+},
+{
+"en": "Spin-½ give sharp lines.",
+"hi": "Spin-½, तीखी lines देते।"
+}
+],
+"a": {
+"en": "Two of each.",
+"hi": "हर एक के दो।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹⁵N used instead of ¹⁴N for sharp spectra?",
+"hi": "तीखे spectra के लिए ¹⁴N के बजाय ¹⁵N क्यों?"
+},
+"steps": [
+{
+"en": "¹⁴N (I = 1) is quadrupolar: broad.",
+"hi": "¹⁴N (I = 1) quadrupolar: चौड़ा।"
+},
+{
+"en": "¹⁵N (I = ½) gives sharp lines.",
+"hi": "¹⁵N (I = ½) तीखी lines देता।"
+},
+{
+"en": "Price: 0.37% abundance.",
+"hi": "कीमत: 0.37% abundance।"
+}
+],
+"a": {
+"en": "Spin-½.",
+"hi": "Spin-½।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹F frequency on a 400 MHz magnet?",
+"hi": "400 MHz magnet पर ¹⁹F frequency?"
+},
+"steps": [
+{
+"en": "γF/γH = 0.94094.",
+"hi": "γF/γH = 0.94094।"
+},
+{
+"en": "400 × 0.94094.",
+"hi": "400 × 0.94094।"
+},
+{
+"en": "376.4 MHz.",
+"hi": "376.4 MHz।"
+}
+],
+"a": {
+"en": "376.4 MHz",
+"hi": "376.4 MHz"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these nuclei is NMR-silent?",
+"hi": "इनमें से कौन-सा nucleus NMR-silent है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "¹²C: 6 protons, 6 neutrons, I = 0.",
+"hi": "¹²C: 6 protons, 6 neutrons, I = 0।"
+}
+],
+"why_not": {
+"en": "A: I = ½; C: I = ½; D: I = 1.",
+"hi": "A: I = ½; C: I = ½; D: I = 1।"
+},
+"options": [
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "¹²C",
+"hi": "¹²C"
+},
+{
+"en": "¹⁵N",
+"hi": "¹⁵N"
+},
+{
+"en": "²H",
+"hi": "²H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus is quadrupolar?",
+"hi": "कौन-सा nucleus quadrupolar है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹¹B has I = 3/2.",
+"hi": "¹¹B का I = 3/2 है।"
+}
+],
+"why_not": {
+"en": "A, B, D: all I = ½.",
+"hi": "A, B, D: सभी I = ½।"
+},
+"options": [
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+},
+{
+"en": "¹¹B",
+"hi": "¹¹B"
+},
+{
+"en": "¹¹⁹Sn",
+"hi": "¹¹⁹Sn"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "γ(¹⁹F)/γ(¹H) = 0.94094. At what frequency (MHz, one decimal) does ¹⁹F resonate on a 500 MHz spectrometer?",
+"hi": "γ(¹⁹F)/γ(¹H) = 0.94094। 500 MHz spectrometer पर ¹⁹F किस frequency (MHz, एक दशमलव) पर resonate करता है?"
+},
+"answer": "470.5",
+"steps": [
+{
+"en": "0.94094 × 500 = 470.47 ≈ 470.5 MHz.",
+"hi": "0.94094 × 500 = 470.47 ≈ 470.5 MHz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹⁶O gives no NMR signal.\nReason (R): ¹⁶O has an even number of protons and of neutrons, so I = 0.",
+"hi": "Assertion (A): ¹⁶O कोई NMR signal नहीं देता।\nReason (R): ¹⁶O में protons और neutrons दोनों सम हैं, इसलिए I = 0।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus is NMR-active?",
+"hi": "कौन सा nucleus NMR-active है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "²⁹Si has I = ½.",
+"hi": "²⁹Si का I = ½।"
+}
+],
+"why_not": {
+"en": "B, C, D: even–even, I = 0.",
+"hi": "B, C, D: even–even, I = 0।"
+},
+"options": [
+{
+"en": "²⁹Si",
+"hi": "²⁹Si"
+},
+{
+"en": "²⁸Si",
+"hi": "²⁸Si"
+},
+{
+"en": "³²S",
+"hi": "³²S"
+},
+{
+"en": "¹⁶O",
+"hi": "¹⁶O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A nucleus with even mass number and odd atomic number has:",
+"hi": "Even mass number और odd atomic number वाले nucleus का:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Integer spin (I = 1, 2, 3 …).",
+"hi": "Integer spin (I = 1, 2, 3 …)।"
+}
+],
+"why_not": {
+"en": "A: even–even. C, D: odd mass.",
+"hi": "A: even–even। C, D: odd mass।"
+},
+"options": [
+{
+"en": "I = 0",
+"hi": "I = 0"
+},
+{
+"en": "integer spin",
+"hi": "integer spin"
+},
+{
+"en": "half-integer spin",
+"hi": "half-integer spin"
+},
+{
+"en": "I = ½ always",
+"hi": "I = ½ always"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which of these nuclei gives sharp lines because it is spin-½?",
+"hi": "कौन सा nucleus spin-½ होने से तीखी lines देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "³¹P.",
+"hi": "³¹P।"
+}
+],
+"why_not": {
+"en": "A, B, D: quadrupolar.",
+"hi": "A, B, D: quadrupolar।"
+},
+"options": [
+{
+"en": "¹¹B",
+"hi": "¹¹B"
+},
+{
+"en": "²³Na",
+"hi": "²³Na"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁴N",
+"hi": "¹⁴N"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a 400 MHz spectrometer (γF/γH = 0.94094) ¹⁹F resonates at about:",
+"hi": "400 MHz spectrometer (γF/γH = 0.94094) पर ¹⁹F लगभग कहाँ resonate करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "376 MHz.",
+"hi": "376 MHz।"
+}
+],
+"why_not": {
+"en": "A: ¹³C. B: ³¹P. C: no.",
+"hi": "A: ¹³C। B: ³¹P। C: नहीं।"
+},
+"options": [
+{
+"en": "100 MHz",
+"hi": "100 MHz"
+},
+{
+"en": "162 MHz",
+"hi": "162 MHz"
+},
+{
+"en": "425 MHz",
+"hi": "425 MHz"
+},
+{
+"en": "376 MHz",
+"hi": "376 MHz"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Whether a nucleus can be studied by NMR depends on its spin quantum number I. Nuclei with an even number of protons and an even number of neutrons (¹²C, ¹⁶O, ³²S) have I = 0 and are NMR-silent. All others have a spin and a magnetic moment and fall into two families. Spin-½ nuclei (¹H, ¹³C, ¹⁵N, ¹⁹F, ²⁹Si, ³¹P, ⁷⁷Se, ¹¹⁹Sn, ¹²⁵Te, ¹⁹⁵Pt, ¹⁰³Rh and many more) have a spherical distribution of nuclear charge, relax slowly and give sharp lines; they behave just like ¹H and ¹³C. Nuclei with I > ½ (²H, ⁷Li, ¹¹B, ¹⁴N, ¹⁷O, ²³Na, ²⁷Al, ⁵¹V, ⁵⁹Co…) have a non-spherical charge distribution, described by the electric quadrupole moment Q; they relax quickly and often give broad lines (topic 06). Most elements have at least one usable isotope, and some have a choice: nitrogen (¹⁴N abundant but quadrupolar, ¹⁵N sharp but rare), boron (¹¹B preferred to ¹⁰B), tin (¹¹⁹Sn preferred to ¹¹⁷Sn), selenium (⁷⁷Se only).",
+"hi": "कोई nucleus NMR से अध्ययन किया जा सकता है या नहीं, यह उसके spin quantum number I पर निर्भर है। सम protons और सम neutrons वाले nuclei (¹²C, ¹⁶O, ³²S) का I = 0 है और वे NMR-silent हैं। बाकी सभी में spin और magnetic moment है और वे दो परिवारों में आते हैं। Spin-½ nuclei (¹H, ¹³C, ¹⁵N, ¹⁹F, ²⁹Si, ³¹P, ⁷⁷Se, ¹¹⁹Sn, ¹²⁵Te, ¹⁹⁵Pt, ¹⁰³Rh और कई अन्य) में nuclear charge का गोलाकार वितरण है, वे धीरे relax होते हैं और पतली lines देते हैं; वे ठीक ¹H और ¹³C की तरह व्यवहार करते हैं। I > ½ वाले nuclei (²H, ⁷Li, ¹¹B, ¹⁴N, ¹⁷O, ²³Na, ²⁷Al, ⁵¹V, ⁵⁹Co…) में अगोलाकार charge वितरण है, जिसे electric quadrupole moment Q से वर्णित किया जाता है; वे जल्दी relax होते हैं और अक्सर चौड़ी lines देते हैं (topic 06)। अधिकांश elements में कम से कम एक उपयोगी isotope है, और कुछ में विकल्प है: nitrogen (¹⁴N प्रचुर पर quadrupolar, ¹⁵N पतला पर दुर्लभ), boron (¹⁰B से ¹¹B बेहतर), tin (¹¹⁷Sn से ¹¹⁹Sn बेहतर), selenium (सिर्फ ⁷⁷Se)।"
+},
+{
+"en": "Each nucleus has its own magnetogyric ratio γ, so in a given magnet each resonates in its own frequency window: on a '400 MHz' spectrometer (9.4 T) ¹⁹F appears at 376 MHz, ³¹P at 162 MHz, ¹¹B at 128 MHz, ¹¹⁹Sn at 149 MHz, ¹²⁵Te at 126 MHz, ¹³C at 101 MHz, ⁷⁷Se at 76 MHz, ¹⁹⁵Pt at 86 MHz, ¹⁵N at 41 MHz and ¹⁰³Rh at only 12.6 MHz. A multinuclear (broadband) probe and transmitter can be tuned across this range; the nucleus is chosen simply by setting the frequency. Some nuclei (¹⁵N, ²⁹Si, ¹¹⁹Sn) have a negative γ, which matters for the NOE (topic 07) but not for the position of the signal.",
+"hi": "हर nucleus का अपना magnetogyric ratio γ है, इसलिए किसी दिए गए magnet में हर एक अपनी frequency window में resonate करता है: '400 MHz' spectrometer (9.4 T) पर ¹⁹F 376 MHz पर, ³¹P 162 MHz पर, ¹¹B 128 MHz पर, ¹¹⁹Sn 149 MHz पर, ¹²⁵Te 126 MHz पर, ¹³C 101 MHz पर, ⁷⁷Se 76 MHz पर, ¹⁹⁵Pt 86 MHz पर, ¹⁵N 41 MHz पर और ¹⁰³Rh सिर्फ 12.6 MHz पर दिखता है। Multinuclear (broadband) probe और transmitter को इस पूरी range में tune किया जा सकता है; nucleus सिर्फ frequency तय करके चुना जाता है। कुछ nuclei (¹⁵N, ²⁹Si, ¹¹⁹Sn) का γ negative है, जो NOE (topic 07) के लिए मायने रखता है पर signal की स्थिति के लिए नहीं।"
+}
+],
+"fig": "u01_nuclei",
+"key": {
+"en": "I = 0: silent (even Z, even N). I = ½: sharp lines, behave like ¹H/¹³C. I > ½: quadrupolar (Q), fast relaxation, often broad. ν ∝ γ: each nucleus has its own window (¹⁹F 376, ³¹P 162, ¹¹B 128, ¹⁵N 41 MHz at 9.4 T).",
+"hi": "I = 0: silent (सम Z, सम N)। I = ½: पतली lines, ¹H/¹³C जैसे। I > ½: quadrupolar (Q), तेज़ relaxation, अक्सर चौड़ी। ν ∝ γ: हर nucleus की अपनी window (9.4 T पर ¹⁹F 376, ³¹P 162, ¹¹B 128, ¹⁵N 41 MHz)।"
+},
+"figs": [
+"u01_nuclei"
+]
+}
+]
+},
+"SPC-09-02": {
+"examples": [
+{
+"q": {
+"en": "Define receptivity.",
+"hi": "Receptivity परिभाषित कीजिए।"
+},
+"steps": [
+{
+"en": "Sensitivity ∝ |γ|³ I(I+1) per nucleus.",
+"hi": "Sensitivity ∝ |γ|³ I(I+1) प्रति nucleus।"
+},
+{
+"en": "× natural abundance.",
+"hi": "× natural abundance।"
+},
+{
+"en": "Usually quoted relative to ¹³C = 1.",
+"hi": "आमतौर पर ¹³C = 1 के सापेक्ष।"
+}
+],
+"a": {
+"en": "|γ|³ I(I+1) × abundance.",
+"hi": "|γ|³ I(I+1) × abundance।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order ¹H, ¹⁹F, ³¹P, ¹³C, ¹⁵N by receptivity.",
+"hi": "Receptivity से ¹H, ¹⁹F, ³¹P, ¹³C, ¹⁵N का क्रम।"
+},
+"steps": [
+{
+"en": "¹H 5870, ¹⁹F 4900, ³¹P 391 (¹³C = 1).",
+"hi": "¹H 5870, ¹⁹F 4900, ³¹P 391 (¹³C = 1)।"
+},
+{
+"en": "¹³C 1.",
+"hi": "¹³C 1।"
+},
+{
+"en": "¹⁵N 0.022.",
+"hi": "¹⁵N 0.022।"
+}
+],
+"a": {
+"en": "¹H > ¹⁹F > ³¹P > ¹³C > ¹⁵N.",
+"hi": "¹H > ¹⁹F > ³¹P > ¹³C > ¹⁵N।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹⁵N so poor?",
+"hi": "¹⁵N इतना कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "Small |γ| (≈ ¹H/10): |γ|³ ≈ 10⁻³.",
+"hi": "छोटा |γ| (≈ ¹H/10): |γ|³ ≈ 10⁻³।"
+},
+{
+"en": "Only 0.37% abundant.",
+"hi": "सिर्फ़ 0.37% abundant।"
+},
+{
+"en": "Combined: ~1/45 of ¹³C.",
+"hi": "मिलकर: ¹³C का ~1/45।"
+}
+],
+"a": {
+"en": "Low γ and abundance.",
+"hi": "कम γ और abundance।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Receptivity 1/10 of ¹³C: time for the same S/N?",
+"hi": "¹³C का 1/10 receptivity: वही S/N पाने का समय?"
+},
+"steps": [
+{
+"en": "Signal ∝ receptivity.",
+"hi": "Signal ∝ receptivity।"
+},
+{
+"en": "Time ∝ 1/(receptivity)².",
+"hi": "समय ∝ 1/(receptivity)²।"
+},
+{
+"en": "100× longer.",
+"hi": "100× लंबा।"
+}
+],
+"a": {
+"en": "100×",
+"hi": "100×"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹³C takes 10 min. ²⁹Si (receptivity 2.2) for equal S/N?",
+"hi": "¹³C में 10 min। बराबर S/N के लिए ²⁹Si (receptivity 2.2)?"
+},
+"steps": [
+{
+"en": "Time ∝ 1/R².",
+"hi": "समय ∝ 1/R²।"
+},
+{
+"en": "10/2.2² ≈ 10/4.8.",
+"hi": "10/2.2² ≈ 10/4.8।"
+},
+{
+"en": "≈ 2 min (ignoring T₁, NOE).",
+"hi": "≈ 2 min (T₁, NOE छोड़कर)।"
+}
+],
+"a": {
+"en": "≈ 2 min",
+"hi": "≈ 2 min"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How does labelling help ¹⁵N?",
+"hi": "Labelling, ¹⁵N की कैसे मदद करता है?"
+},
+"steps": [
+{
+"en": "Raise abundance 0.37% → 99%.",
+"hi": "Abundance 0.37% → 99%।"
+},
+{
+"en": "Receptivity × 270.",
+"hi": "Receptivity × 270।"
+},
+{
+"en": "Time ÷ ~70 000.",
+"hi": "समय ÷ ~70 000।"
+}
+],
+"a": {
+"en": "Huge gain.",
+"hi": "बड़ा लाभ।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus has the highest receptivity?",
+"hi": "किस nucleus की receptivity सबसे अधिक है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "¹⁹F: Dᶜ ≈ 4900.",
+"hi": "¹⁹F: Dᶜ ≈ 4900।"
+}
+],
+"why_not": {
+"en": "B: 391; C: 777; D: 2.2.",
+"hi": "B: 391; C: 777; D: 2.2।"
+},
+"options": [
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹¹B",
+"hi": "¹¹B"
+},
+{
+"en": "²⁹Si",
+"hi": "²⁹Si"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Nucleus X has a receptivity one tenth that of ¹³C. By what factor must the measuring time be increased to reach the same S/N, other things being equal?",
+"hi": "Nucleus X की receptivity, ¹³C की एक-दसवीं है। समान S/N पाने के लिए माप समय कितने गुना बढ़ाना होगा, बाकी समान रहते हुए?"
+},
+"answer": "100",
+"steps": [
+{
+"en": "Time ∝ 1/D²: 10² = 100.",
+"hi": "समय ∝ 1/D²: 10² = 100।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To double the S/N of a spectrum, the number of scans must be multiplied by:",
+"hi": "Spectrum का S/N दोगुना करने के लिए scans की संख्या को गुणा करना होगा:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "S/N ∝ √n: ×4.",
+"hi": "S/N ∝ √n: ×4।"
+}
+],
+"why_not": {
+"en": "A: gives ×1.41; B: ×1.19; D: ×2.83.",
+"hi": "A: ×1.41 देता है; B: ×1.19; D: ×2.83।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "√2",
+"hi": "√2"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): At natural abundance, ¹⁵N is more receptive than ¹³C.\nReason (R): ¹⁵N is a spin-½ nucleus.",
+"hi": "Assertion (A): Natural abundance पर ¹⁵N, ¹³C से अधिक receptive है।\nReason (R): ¹⁵N एक spin-½ nucleus है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: Dᶜ(¹⁵N) = 0.023 (low γ, 0.37% abundance); R true.",
+"hi": "A गलत: Dᶜ(¹⁵N) = 0.023 (कम γ, 0.37% abundance); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Receptivity depends on γ as:",
+"hi": "Receptivity, γ पर कैसे निर्भर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "|γ|³.",
+"hi": "|γ|³।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong power.",
+"hi": "A, C, D: गलत घात।"
+},
+"options": [
+{
+"en": "γ",
+"hi": "γ"
+},
+{
+"en": "|γ|³",
+"hi": "|γ|³"
+},
+{
+"en": "γ²",
+"hi": "γ²"
+},
+{
+"en": "1/γ",
+"hi": "1/γ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A nucleus with receptivity 1/10 that of ¹³C needs, for the same S/N, a time longer by:",
+"hi": "¹³C के 1/10 receptivity वाले nucleus को उसी S/N के लिए कितना ज़्यादा समय चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(10)² = 100.",
+"hi": "(10)² = 100।"
+}
+],
+"why_not": {
+"en": "A: linear. B: no. D: cube.",
+"hi": "A: linear। B: नहीं। D: घन।"
+},
+"options": [
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "√10",
+"hi": "√10"
+},
+{
+"en": "100",
+"hi": "100"
+},
+{
+"en": "1000",
+"hi": "1000"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus has the lowest receptivity?",
+"hi": "किस nucleus की receptivity सबसे कम है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁵N (≈ 0.022 × ¹³C).",
+"hi": "¹⁵N (≈ 0.022 × ¹³C)।"
+}
+],
+"why_not": {
+"en": "A, B, C: high.",
+"hi": "A, B, C: ऊँची।"
+},
+"options": [
+{
+"en": "¹H",
+"hi": "¹H"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+},
+{
+"en": "¹⁵N",
+"hi": "¹⁵N"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Enriching a sample in ¹⁵N mainly raises its:",
+"hi": "Sample को ¹⁵N में enrich करने से मुख्यतः क्या बढ़ता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Natural abundance factor, so receptivity.",
+"hi": "Abundance, इसलिए receptivity।"
+}
+],
+"why_not": {
+"en": "B, C, D: fixed.",
+"hi": "B, C, D: स्थिर।"
+},
+"options": [
+{
+"en": "receptivity",
+"hi": "receptivity"
+},
+{
+"en": "γ",
+"hi": "γ"
+},
+{
+"en": "spin",
+"hi": "spin"
+},
+{
+"en": "chemical shift range",
+"hi": "chemical shift range"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "How easy a nucleus is to observe is summarized by its receptivity, the signal it gives relative to a standard nucleus under the same conditions. Three factors multiply. A larger γ gives a larger population difference, a larger magnetic moment and a higher detection frequency, so the signal scales roughly as |γ|³. The spin enters as I(I + 1). And only the magnetic isotope contributes, so the natural abundance enters directly. Receptivity is usually quoted relative to ¹³C (Dᶜ = 1) or to ¹H (Dᴴ = 1): ¹H 5870, ¹⁹F 4900, ¹¹B 777, ³¹P 391, ¹¹⁹Sn 27, ¹⁹⁵Pt 21, ¹²⁵Te 13, ⁷⁷Se 3.2, ²⁹Si 2.2, ¹³C 1, ¹⁰³Rh 0.19, ¹⁷O 0.065 and ¹⁵N 0.023. ¹⁹F and ³¹P are almost as easy as ¹H; ⁷⁷Se, ²⁹Si and ¹¹⁹Sn are comparable to or easier than ¹³C; ¹⁵N, ¹⁷O and ¹⁰³Rh are very hard by direct observation.",
+"hi": "कोई nucleus देखना कितना आसान है, इसे उसकी receptivity से सारांशित किया जाता है, यानी समान परिस्थितियों में standard nucleus की तुलना में वह कितना signal देता है। तीन गुणक गुणा होते हैं। बड़ा γ बड़ा population अंतर, बड़ा magnetic moment और ऊँची detection frequency देता है, इसलिए signal मोटे तौर पर |γ|³ के अनुसार बढ़ता है। Spin, I(I + 1) के रूप में आता है। और सिर्फ magnetic isotope योगदान देता है, इसलिए natural abundance सीधे आती है। Receptivity आम तौर पर ¹³C (Dᶜ = 1) या ¹H (Dᴴ = 1) के सापेक्ष दी जाती है: ¹H 5870, ¹⁹F 4900, ¹¹B 777, ³¹P 391, ¹¹⁹Sn 27, ¹⁹⁵Pt 21, ¹²⁵Te 13, ⁷⁷Se 3.2, ²⁹Si 2.2, ¹³C 1, ¹⁰³Rh 0.19, ¹⁷O 0.065 और ¹⁵N 0.023। ¹⁹F और ³¹P लगभग ¹H जितने आसान हैं; ⁷⁷Se, ²⁹Si और ¹¹⁹Sn, ¹³C के तुलनीय या आसान हैं; ¹⁵N, ¹⁷O और ¹⁰³Rh, सीधे observation से बहुत कठिन हैं।"
+},
+{
+"en": "Receptivity translates directly into measuring time. Signal-to-noise grows only as the square root of the number of scans, so the time needed to reach a given S/N varies as 1/D². A nucleus ten times less receptive than ¹³C needs about 100 times as long. Receptivity is not the whole story, however. The relaxation time decides how fast scans can be repeated (long T₁ for ²⁹Si and ¹⁵N slows things down, fast quadrupolar relaxation lets ¹¹B or ¹⁴N spectra be acquired very rapidly), the line width decides how tall the signal is, and the NOE can raise or lower the signal (topic 07). Where natural abundance is the problem, isotopic enrichment (¹⁵N-labelled proteins, ¹³C-labelled metabolites, ¹⁷O-labelled water) raises the receptivity by up to the inverse of the natural abundance.",
+"hi": "Receptivity सीधे माप समय में बदलती है। Signal-to-noise, scans की संख्या के सिर्फ square root के साथ बढ़ता है, इसलिए किसी S/N तक पहुँचने का समय 1/D² के अनुसार बदलता है। ¹³C से दस गुना कम receptive nucleus को लगभग 100 गुना अधिक समय चाहिए। फिर भी receptivity पूरी कहानी नहीं है। Relaxation time तय करता है कि scans कितनी तेज़ी से दोहराए जा सकते हैं (²⁹Si और ¹⁵N का लंबा T₁ धीमा करता है, तेज़ quadrupolar relaxation ¹¹B या ¹⁴N spectra बहुत तेज़ी से लेने देता है), line width तय करती है कि signal कितना ऊँचा है, और NOE signal को बढ़ा या घटा सकता है (topic 07)। जहाँ natural abundance समस्या है, वहाँ isotopic enrichment (¹⁵N-labelled proteins, ¹³C-labelled metabolites, ¹⁷O-labelled पानी), receptivity को natural abundance के व्युत्क्रम तक बढ़ाता है।"
+}
+],
+"fig": "u02_receptivity",
+"key": {
+"en": "Receptivity D ∝ |γ|³ · I(I + 1) · abundance; Dᶜ (¹³C = 1): ¹⁹F 4900, ¹¹B 777, ³¹P 391, ⁷⁷Se 3.2, ²⁹Si 2.2, ¹⁵N 0.023. Time for equal S/N ∝ 1/D². T₁, line width and NOE also matter; enrichment helps rare isotopes.",
+"hi": "Receptivity D ∝ |γ|³ · I(I + 1) · abundance; Dᶜ (¹³C = 1): ¹⁹F 4900, ¹¹B 777, ³¹P 391, ⁷⁷Se 3.2, ²⁹Si 2.2, ¹⁵N 0.023। समान S/N का समय ∝ 1/D²। T₁, line width और NOE भी मायने रखते हैं; enrichment दुर्लभ isotopes में मदद करता है।"
+},
+"figs": [
+"u02_receptivity"
+]
+}
+]
+},
+"SPC-09-03": {
+"examples": [
+{
+"q": {
+"en": "Name the reference compounds for ¹¹B, ¹⁹F, ³¹P, ²⁹Si.",
+"hi": "¹¹B, ¹⁹F, ³¹P, ²⁹Si के reference compounds बताइए।"
+},
+"steps": [
+{
+"en": "¹¹B: BF₃·OEt₂; ¹⁹F: CFCl₃.",
+"hi": "¹¹B: BF₃·OEt₂; ¹⁹F: CFCl₃।"
+},
+{
+"en": "³¹P: 85% H₃PO₄.",
+"hi": "³¹P: 85% H₃PO₄।"
+},
+{
+"en": "²⁹Si: TMS.",
+"hi": "²⁹Si: TMS।"
+}
+],
+"a": {
+"en": "Each nucleus its own.",
+"hi": "हर nucleus का अपना।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 85% H₃PO₄ used externally?",
+"hi": "85% H₃PO₄ को external क्यों रखते हैं?"
+},
+"steps": [
+{
+"en": "It would react with or protonate samples.",
+"hi": "यह samples से react या protonate करता।"
+},
+{
+"en": "Placed in a separate capillary.",
+"hi": "अलग capillary में रखा।"
+},
+{
+"en": "Or replaced by the Ξ method.",
+"hi": "या Ξ method से बदला।"
+}
+],
+"a": {
+"en": "Reactive standard.",
+"hi": "Reactive standard।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Two ¹⁵N scales: CH₃NO₂ and liquid NH₃. Relation?",
+"hi": "दो ¹⁵N scales: CH₃NO₂ और liquid NH₃। संबंध?"
+},
+"steps": [
+{
+"en": "CH₃NO₂ is at ≈ +380 ppm on the NH₃ scale.",
+"hi": "NH₃ scale पर CH₃NO₂ ≈ +380 ppm।"
+},
+{
+"en": "δ(NH₃) = δ(CH₃NO₂) + 380.",
+"hi": "δ(NH₃) = δ(CH₃NO₂) + 380।"
+},
+{
+"en": "Always state which scale.",
+"hi": "हमेशा scale बताइए।"
+}
+],
+"a": {
+"en": "Offset ≈ 380 ppm.",
+"hi": "Offset ≈ 380 ppm।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "TMS ¹H at 400.130 MHz. ³¹P zero (Ξ = 40.480742%)?",
+"hi": "TMS ¹H 400.130 MHz पर। ³¹P शून्य (Ξ = 40.480742%)?"
+},
+"steps": [
+{
+"en": "ν = Ξ × ν(TMS ¹H).",
+"hi": "ν = Ξ × ν(TMS ¹H)।"
+},
+{
+"en": "400.130 × 0.40480742.",
+"hi": "400.130 × 0.40480742।"
+},
+{
+"en": "161.976 MHz.",
+"hi": "161.976 MHz।"
+}
+],
+"a": {
+"en": "161.98 MHz",
+"hi": "161.98 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the Ξ method convenient?",
+"hi": "Ξ method सुविधाजनक क्यों?"
+},
+"steps": [
+{
+"en": "Only the ¹H TMS signal is needed.",
+"hi": "सिर्फ़ ¹H TMS signal चाहिए।"
+},
+{
+"en": "Zero for every nucleus follows by multiplication.",
+"hi": "हर nucleus का शून्य गुणा से मिलता।"
+},
+{
+"en": "No reactive reference in the tube.",
+"hi": "Tube में reactive reference नहीं।"
+}
+],
+"a": {
+"en": "One reference for all.",
+"hi": "सबके लिए एक reference।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹¹B zero (Ξ = 32.083974%) at 400.130 MHz?",
+"hi": "400.130 MHz पर ¹¹B शून्य (Ξ = 32.083974%)?"
+},
+"steps": [
+{
+"en": "400.130 × 0.32083974.",
+"hi": "400.130 × 0.32083974।"
+},
+{
+"en": "= 128.377 MHz.",
+"hi": "= 128.377 MHz।"
+},
+{
+"en": "BF₃·OEt₂ position.",
+"hi": "BF₃·OEt₂ की स्थिति।"
+}
+],
+"a": {
+"en": "128.38 MHz",
+"hi": "128.38 MHz"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The primary chemical-shift reference for ³¹P is:",
+"hi": "³¹P के लिए primary chemical-shift reference है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "85% H₃PO₄.",
+"hi": "85% H₃PO₄।"
+}
+],
+"why_not": {
+"en": "A: ¹H, ¹³C, ²⁹Si; B: ¹⁹F; C: ¹¹B.",
+"hi": "A: ¹H, ¹³C, ²⁹Si; B: ¹⁹F; C: ¹¹B।"
+},
+"options": [
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "CFCl₃",
+"hi": "CFCl₃"
+},
+{
+"en": "BF₃·OEt₂",
+"hi": "BF₃·OEt₂"
+},
+{
+"en": "85% H₃PO₄",
+"hi": "85% H₃PO₄"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "The ¹H signal of TMS is at 400.130 MHz and Ξ(¹⁹F) = 94.094011%. At what frequency (MHz, one decimal) is δF = 0?",
+"hi": "TMS का ¹H signal 400.130 MHz पर है और Ξ(¹⁹F) = 94.094011%। δF = 0 किस frequency (MHz, एक दशमलव) पर है?"
+},
+"answer": "376.5",
+"steps": [
+{
+"en": "0.94094011 × 400.130 = 376.498 ≈ 376.5 MHz.",
+"hi": "0.94094011 × 400.130 = 376.498 ≈ 376.5 MHz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "CH₃NO₂ is δN = 0 on one ¹⁵N scale. On the liquid-NH₃ scale its shift is about:",
+"hi": "एक ¹⁵N scale पर CH₃NO₂, δN = 0 है। Liquid-NH₃ scale पर इसका shift लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Scales differ by 380.5 ppm; nitromethane is to high frequency: +380.5.",
+"hi": "Scales 380.5 ppm से अलग; nitromethane ऊँची frequency पर: +380.5।"
+}
+],
+"why_not": {
+"en": "A: wrong sign; C: different zero; D: no basis.",
+"hi": "A: गलत चिह्न; C: अलग शून्य; D: कोई आधार नहीं।"
+},
+"options": [
+{
+"en": "−380.5",
+"hi": "−380.5"
+},
+{
+"en": "+380.5",
+"hi": "+380.5"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "+190",
+"hi": "+190"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): With the Ξ method, no ³¹P reference compound needs to be placed in the sample.\nReason (R): Ξ values change with the magnetic field strength of the spectrometer.",
+"hi": "Assertion (A): Ξ method में sample में कोई ³¹P reference compound रखने की ज़रूरत नहीं।\nReason (R): Ξ मान spectrometer की magnetic field strength के साथ बदलते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: Ξ is a frequency ratio, the same at every field.",
+"hi": "A सही; R गलत: Ξ frequency अनुपात है, हर field पर समान।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The chemical-shift reference for ¹⁹F NMR is:",
+"hi": "¹⁹F NMR का chemical-shift reference है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "CFCl₃.",
+"hi": "CFCl₃।"
+}
+],
+"why_not": {
+"en": "A: ¹H/¹³C/²⁹Si. B: ¹¹B. D: ³¹P.",
+"hi": "A: ¹H/¹³C/²⁹Si। B: ¹¹B। D: ³¹P।"
+},
+"options": [
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "BF₃·OEt₂",
+"hi": "BF₃·OEt₂"
+},
+{
+"en": "CFCl₃",
+"hi": "CFCl₃"
+},
+{
+"en": "85% H₃PO₄",
+"hi": "85% H₃PO₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With TMS ¹H at 400.130 MHz and Ξ(³¹P) = 40.480742%, δP = 0 lies at:",
+"hi": "TMS ¹H 400.130 MHz और Ξ(³¹P) = 40.480742% पर δP = 0 कहाँ है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "161.98 MHz.",
+"hi": "161.98 MHz।"
+}
+],
+"why_not": {
+"en": "A: ¹³C. B: ¹⁹F. C: no.",
+"hi": "A: ¹³C। B: ¹⁹F। C: नहीं।"
+},
+"options": [
+{
+"en": "100.62 MHz",
+"hi": "100.62 MHz"
+},
+{
+"en": "376.50 MHz",
+"hi": "376.50 MHz"
+},
+{
+"en": "40.48 MHz",
+"hi": "40.48 MHz"
+},
+{
+"en": "161.98 MHz",
+"hi": "161.98 MHz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A nitrogen at δN = −20 on the CH₃NO₂ scale lies on the NH₃ scale at about:",
+"hi": "CH₃NO₂ scale पर δN = −20 वाला nitrogen, NH₃ scale पर लगभग कहाँ है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "−20 + 380 = 360.",
+"hi": "−20 + 380 = 360।"
+}
+],
+"why_not": {
+"en": "B: wrong sign. C, D: no conversion.",
+"hi": "B: गलत चिह्न। C, D: बदला नहीं।"
+},
+"options": [
+{
+"en": "+360",
+"hi": "+360"
+},
+{
+"en": "−400",
+"hi": "−400"
+},
+{
+"en": "−20",
+"hi": "−20"
+},
+{
+"en": "+20",
+"hi": "+20"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Ξ referencing method needs only:",
+"hi": "Ξ referencing method को सिर्फ़ क्या चाहिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The ¹H frequency of TMS.",
+"hi": "TMS की ¹H frequency।"
+}
+],
+"why_not": {
+"en": "A, C, D: not needed.",
+"hi": "A, C, D: ज़रूरी नहीं।"
+},
+"options": [
+{
+"en": "an internal X reference",
+"hi": "an internal X reference"
+},
+{
+"en": "the ¹H frequency of TMS",
+"hi": "the ¹H frequency of TMS"
+},
+{
+"en": "a capillary of each standard",
+"hi": "a capillary of each standard"
+},
+{
+"en": "a second magnet",
+"hi": "a second magnet"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Chemical shifts of any nucleus are defined exactly as for ¹H: δ = (ν − ν_ref)/ν_ref × 10⁶, with δ positive to higher frequency (deshielded). Each nucleus needs its own reference compound: TMS for ¹H, ¹³C and ²⁹Si; CFCl₃ for ¹⁹F; 85% H₃PO₄ for ³¹P; BF₃·OEt₂ for ¹¹B; CH₃NO₂ (or liquid NH₃) for ¹⁵N; Se(CH₃)₂, Te(CH₃)₂ and Sn(CH₃)₄ for ⁷⁷Se, ¹²⁵Te and ¹¹⁹Sn; and Na₂[PtCl₆] for ¹⁹⁵Pt. Many of these cannot be added to the sample (H₃PO₄ is a reactive acid, CFCl₃ is volatile, the dimethyl chalcogenides are toxic and malodorous), so they are used externally in a sealed capillary or replaced by secondary standards.",
+"hi": "किसी भी nucleus के chemical shifts ठीक ¹H की तरह परिभाषित हैं: δ = (ν − ν_ref)/ν_ref × 10⁶, ऊँची frequency (deshielded) की ओर δ positive। हर nucleus को अपना reference compound चाहिए: ¹H, ¹³C और ²⁹Si के लिए TMS; ¹⁹F के लिए CFCl₃; ³¹P के लिए 85% H₃PO₄; ¹¹B के लिए BF₃·OEt₂; ¹⁵N के लिए CH₃NO₂ (या liquid NH₃); ⁷⁷Se, ¹²⁵Te और ¹¹⁹Sn के लिए Se(CH₃)₂, Te(CH₃)₂ और Sn(CH₃)₄; और ¹⁹⁵Pt के लिए Na₂[PtCl₆]। इनमें से कई sample में नहीं मिलाए जा सकते (H₃PO₄ प्रतिक्रियाशील acid है, CFCl₃ वाष्पशील है, dimethyl chalcogenides विषैले और दुर्गंधयुक्त हैं), इसलिए वे sealed capillary में बाहरी रूप से इस्तेमाल होते हैं या secondary standards से बदले जाते हैं।"
+},
+{
+"en": "The modern solution is the unified scale recommended by IUPAC. The frequency of each reference, expressed as a percentage of the ¹H frequency of TMS in the same magnetic field, is a constant called Ξ: 25.145020% for ¹³C, 40.480742% for ³¹P, 94.094011% for ¹⁹F, 32.083974% for ¹¹B. Once the ¹H spectrum of the sample has been referenced to TMS (or to the residual solvent signal), the zero of any other nucleus follows by multiplying by its Ξ, with no reference compound in the tube. Two warnings apply. The ¹⁵N literature uses two scales (CH₃NO₂ = 0 or NH₃(l) = 0) that differ by 380.5 ppm, so the scale must always be stated. And shifts of heavy nuclei depend noticeably on solvent, concentration and temperature (¹⁹⁵Pt by about 1 ppm per kelvin), so these conditions must be reported too.",
+"hi": "आधुनिक समाधान IUPAC द्वारा अनुशंसित unified scale है। हर reference की frequency, उसी magnetic field में TMS की ¹H frequency के प्रतिशत के रूप में, एक स्थिरांक है जिसे Ξ कहते हैं: ¹³C के लिए 25.145020%, ³¹P के लिए 40.480742%, ¹⁹F के लिए 94.094011%, ¹¹B के लिए 32.083974%। Sample का ¹H spectrum, TMS (या residual solvent signal) पर reference होने के बाद, किसी भी दूसरे nucleus का शून्य उसके Ξ से गुणा करके मिलता है, tube में कोई reference compound नहीं। दो चेतावनियाँ लागू हैं। ¹⁵N साहित्य दो scales इस्तेमाल करता है (CH₃NO₂ = 0 या NH₃(l) = 0) जो 380.5 ppm से अलग हैं, इसलिए scale हमेशा बताना चाहिए। और भारी nuclei के shifts, solvent, concentration और तापमान पर स्पष्ट रूप से निर्भर हैं (¹⁹⁵Pt लगभग 1 ppm प्रति kelvin), इसलिए ये परिस्थितियाँ भी बतानी चाहिए।"
+}
+],
+"fig": "u03_reference",
+"key": {
+"en": "δ = (ν − ν_ref)/ν_ref × 10⁶, positive = high frequency for all nuclei. References: TMS, CFCl₃, 85% H₃PO₄, BF₃·OEt₂, CH₃NO₂/NH₃, SeMe₂, TeMe₂, SnMe₄, Na₂PtCl₆. Ξ scale: ν₀(X) = Ξ × ν(¹H, TMS)/100. State the ¹⁵N scale (380.5 ppm apart), solvent and temperature.",
+"hi": "δ = (ν − ν_ref)/ν_ref × 10⁶, सभी nuclei के लिए positive = ऊँची frequency। References: TMS, CFCl₃, 85% H₃PO₄, BF₃·OEt₂, CH₃NO₂/NH₃, SeMe₂, TeMe₂, SnMe₄, Na₂PtCl₆। Ξ scale: ν₀(X) = Ξ × ν(¹H, TMS)/100। ¹⁵N scale (380.5 ppm दूर), solvent और तापमान बताइए।"
+},
+"figs": [
+"u03_reference"
+]
+}
+]
+},
+"SPC-09-04": {
+"examples": [
+{
+"q": {
+"en": "Why is the ¹H shift range small?",
+"hi": "¹H shift range छोटी क्यों?"
+},
+"steps": [
+{
+"en": "H has only a 1s electron.",
+"hi": "H के पास सिर्फ़ 1s electron।"
+},
+{
+"en": "No low-lying p or d orbitals: σp small.",
+"hi": "नीचे p या d orbitals नहीं: σp छोटा।"
+},
+{
+"en": "Diamagnetic term dominates: ~15 ppm.",
+"hi": "Diamagnetic पद हावी: ~15 ppm।"
+}
+],
+"a": {
+"en": "Only σd.",
+"hi": "सिर्फ़ σd।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What controls σp?",
+"hi": "σp को क्या नियंत्रित करता है?"
+},
+"steps": [
+{
+"en": "σp ∝ −⟨r⁻³⟩/ΔE.",
+"hi": "σp ∝ −⟨r⁻³⟩/ΔE।"
+},
+{
+"en": "Small HOMO–LUMO gap → large deshielding.",
+"hi": "छोटा HOMO–LUMO gap → बड़ी deshielding।"
+},
+{
+"en": "Compact p/d orbitals (large ⟨r⁻³⟩) increase it.",
+"hi": "Compact p/d orbitals (बड़ा ⟨r⁻³⟩) बढ़ाते।"
+}
+],
+"a": {
+"en": "1/ΔE and ⟨r⁻³⟩.",
+"hi": "1/ΔE और ⟨r⁻³⟩।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are coloured metal complexes often far downfield?",
+"hi": "रंगीन metal complexes अक्सर बहुत downfield क्यों?"
+},
+"steps": [
+{
+"en": "Colour means a small ΔE.",
+"hi": "रंग मतलब छोटा ΔE।"
+},
+{
+"en": "Large paramagnetic term.",
+"hi": "बड़ा paramagnetic पद।"
+},
+{
+"en": "Big positive shifts (e.g. ⁵⁹Co).",
+"hi": "बड़े positive shifts (जैसे ⁵⁹Co)।"
+}
+],
+"a": {
+"en": "Small ΔE.",
+"hi": "छोटा ΔE।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare shift ranges of ¹H, ¹³C, ³¹P, ¹⁹⁵Pt.",
+"hi": "¹H, ¹³C, ³¹P, ¹⁹⁵Pt की shift ranges तुलना।"
+},
+"steps": [
+{
+"en": "¹H ~15; ¹³C ~250 ppm.",
+"hi": "¹H ~15; ¹³C ~250 ppm।"
+},
+{
+"en": "³¹P ~700 ppm.",
+"hi": "³¹P ~700 ppm।"
+},
+{
+"en": "¹⁹⁵Pt ~13 000 ppm.",
+"hi": "¹⁹⁵Pt ~13 000 ppm।"
+}
+],
+"a": {
+"en": "Grows with Z.",
+"hi": "Z के साथ बढ़ती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹⁵Pt shifts 1 ppm/K. Effect of a 5 K temperature drift?",
+"hi": "¹⁹⁵Pt shifts 1 ppm/K। 5 K drift का प्रभाव?"
+},
+"steps": [
+{
+"en": "5 ppm change.",
+"hi": "5 ppm बदलाव।"
+},
+{
+"en": "At 86 MHz: 430 Hz.",
+"hi": "86 MHz पर: 430 Hz।"
+},
+{
+"en": "State the temperature.",
+"hi": "तापमान बताइए।"
+}
+],
+"a": {
+"en": "5 ppm",
+"hi": "5 ppm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why must the spectral width be wide for heavy nuclei?",
+"hi": "Heavy nuclei के लिए spectral width चौड़ी क्यों?"
+},
+"steps": [
+{
+"en": "Signals may lie anywhere over thousands of ppm.",
+"hi": "Signals हज़ारों ppm में कहीं भी।"
+},
+{
+"en": "A narrow window folds or misses them.",
+"hi": "पतली window उन्हें fold या छोड़ती।"
+},
+{
+"en": "Search with wide windows first.",
+"hi": "पहले चौड़ी windows से खोजिए।"
+}
+],
+"a": {
+"en": "Avoid missing peaks.",
+"hi": "Peaks न छूटें।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus has the widest chemical-shift range?",
+"hi": "किस nucleus की chemical-shift range सबसे चौड़ी है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁹⁵Pt: over 10 000 ppm.",
+"hi": "¹⁹⁵Pt: 10 000 ppm से अधिक।"
+}
+],
+"why_not": {
+"en": "A: ≈ 15; B: ≈ 250; C: ≈ 800 ppm.",
+"hi": "A: ≈ 15; B: ≈ 250; C: ≈ 800 ppm।"
+},
+"options": [
+{
+"en": "¹H",
+"hi": "¹H"
+},
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁹⁵Pt",
+"hi": "¹⁹⁵Pt"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The paramagnetic shielding term σp is roughly proportional to:",
+"hi": "Paramagnetic shielding पद σp मोटे तौर पर अनुपात में है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "⟨r⁻³⟩/ΔE.",
+"hi": "⟨r⁻³⟩/ΔE।"
+}
+],
+"why_not": {
+"en": "A, C: wrong dependence on ΔE; D: s electrons give σd.",
+"hi": "A, C: ΔE पर गलत निर्भरता; D: s electrons σd देते हैं।"
+},
+"options": [
+{
+"en": "ΔE × ⟨r⁻³⟩",
+"hi": "ΔE × ⟨r⁻³⟩"
+},
+{
+"en": "⟨r⁻³⟩/ΔE",
+"hi": "⟨r⁻³⟩/ΔE"
+},
+{
+"en": "ΔE/⟨r⁻³⟩",
+"hi": "ΔE/⟨r⁻³⟩"
+},
+{
+"en": "the number of s electrons only",
+"hi": "the number of s electrons only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹H chemical shifts span only about 15 ppm.\nReason (R): Hydrogen has only an s electron, so its paramagnetic shielding term is very small.",
+"hi": "Assertion (A): ¹H chemical shifts सिर्फ लगभग 15 ppm फैले हैं।\nReason (R): Hydrogen में सिर्फ s electron है, इसलिए इसका paramagnetic shielding पद बहुत छोटा है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A ¹⁹⁵Pt shift changes by about 1 ppm per kelvin. By how many ppm (nearest integer) may it move if the probe is 25 K warmer than in the literature measurement?",
+"hi": "¹⁹⁵Pt shift लगभग 1 ppm प्रति kelvin बदलता है। अगर probe, साहित्य माप से 25 K गर्म हो तो यह कितने ppm (निकटतम पूर्णांक) खिसक सकता है?"
+},
+"answer": "25",
+"steps": [
+{
+"en": "1 × 25 = 25 ppm: temperature must be reported.",
+"hi": "1 × 25 = 25 ppm: तापमान बताना चाहिए।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which nucleus has the widest chemical-shift range?",
+"hi": "किस nucleus की chemical-shift range सबसे चौड़ी है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁹⁵Pt (~13 000 ppm).",
+"hi": "¹⁹⁵Pt (~13 000 ppm)।"
+}
+],
+"why_not": {
+"en": "A, B, C: narrower.",
+"hi": "A, B, C: पतली।"
+},
+"options": [
+{
+"en": "¹H",
+"hi": "¹H"
+},
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁹⁵Pt",
+"hi": "¹⁹⁵Pt"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The paramagnetic shielding term is large when:",
+"hi": "Paramagnetic shielding पद कब बड़ा होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ΔE is small and ⟨r⁻³⟩ large.",
+"hi": "ΔE छोटा और ⟨r⁻³⟩ बड़ा।"
+}
+],
+"why_not": {
+"en": "B: no p/d. C, D: small σp.",
+"hi": "B: p/d नहीं। C, D: छोटा σp।"
+},
+"options": [
+{
+"en": "the HOMO–LUMO gap is small",
+"hi": "the HOMO–LUMO gap is small"
+},
+{
+"en": "only s electrons are present",
+"hi": "only s electrons are present"
+},
+{
+"en": "the molecule is saturated",
+"hi": "the molecule is saturated"
+},
+{
+"en": "the nucleus is light",
+"hi": "the nucleus is light"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹⁹⁵Pt signal that drifts 1 ppm per K moves, over a 5 K change, by:",
+"hi": "1 ppm प्रति K खिसकने वाला ¹⁹⁵Pt signal, 5 K बदलाव पर कितना खिसकता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "5 ppm.",
+"hi": "5 ppm।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic.",
+"hi": "A, C, D: गणित।"
+},
+"options": [
+{
+"en": "0.2 ppm",
+"hi": "0.2 ppm"
+},
+{
+"en": "5 ppm",
+"hi": "5 ppm"
+},
+{
+"en": "50 ppm",
+"hi": "50 ppm"
+},
+{
+"en": "1 ppm",
+"hi": "1 ppm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹H shifts span only about 15 ppm because hydrogen:",
+"hi": "¹H shifts सिर्फ़ लगभग 15 ppm क्यों फैले हैं? Hydrogen:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Has no low-lying p/d orbitals.",
+"hi": "नीचे p/d orbitals नहीं।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the reason.",
+"hi": "A, B, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "is light",
+"hi": "is light"
+},
+{
+"en": "has spin ½",
+"hi": "has spin ½"
+},
+{
+"en": "lacks low-lying p/d orbitals",
+"hi": "lacks low-lying p/d orbitals"
+},
+{
+"en": "is abundant",
+"hi": "is abundant"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The shielding of any nucleus is the sum of two contributions (Ramsey). The diamagnetic term σd comes from the circulation of electrons in the ground state; it dominates for ¹H, which has only an s electron, and is the reason ¹H shifts span only about 15 ppm. The paramagnetic term σp has the opposite sign (it deshields) and arises because the magnetic field mixes low-lying excited electronic states into the ground state. It is large when there are p or d electrons near the nucleus, and it scales roughly as ⟨r⁻³⟩/ΔE, where ⟨r⁻³⟩ measures how close the valence p or d electrons are to the nucleus and ΔE is an average excitation energy. Heavier nuclei have more valence electrons in p and d orbitals and smaller excitation energies, so σp is large and very sensitive to the surroundings. That is why shift ranges increase dramatically down the periodic table: ¹³C about 250 ppm, ³¹P about 800, ⁷⁷Se about 3000, ¹²⁵Te about 5000, ¹⁹⁵Pt over 10 000.",
+"hi": "किसी भी nucleus की shielding दो योगदानों का योग है (Ramsey)। Diamagnetic पद σd, ground state में electrons के परिसंचरण से आता है; यह ¹H के लिए हावी है, जिसमें सिर्फ एक s electron है, और यही कारण है कि ¹H shifts सिर्फ लगभग 15 ppm फैले हैं। Paramagnetic पद σp का चिह्न विपरीत है (यह deshield करता है) और यह इसलिए आता है क्योंकि magnetic field, नीचे के excited electronic states को ground state में मिला देता है। यह तब बड़ा है जब nucleus के पास p या d electrons हों, और मोटे तौर पर ⟨r⁻³⟩/ΔE के अनुसार बढ़ता है, जहाँ ⟨r⁻³⟩ मापता है कि valence p या d electrons, nucleus के कितने पास हैं और ΔE एक औसत excitation energy है। भारी nuclei में p और d orbitals में अधिक valence electrons और छोटी excitation energies हैं, इसलिए σp बड़ा और परिवेश के प्रति बहुत संवेदनशील है। इसीलिए periodic table में नीचे जाने पर shift ranges नाटकीय रूप से बढ़ती हैं: ¹³C लगभग 250 ppm, ³¹P लगभग 800, ⁷⁷Se लगभग 3000, ¹²⁵Te लगभग 5000, ¹⁹⁵Pt 10 000 से अधिक।"
+},
+{
+"en": "Several practical consequences follow. First, heavy-nucleus shifts respond strongly to oxidation state, coordination number and the nature of attached atoms, so a single shift often identifies the type of centre: tellurium(−II), (+II) and (+IV) compounds lie in clearly separated regions of the ¹²⁵Te spectrum, and three- versus four-coordinate boron differ by tens of ppm in ¹¹B. Second, shifts change by many ppm with small structural changes, such as a different halide, a change of solvent or a few degrees of temperature, so comparisons must be made under the same conditions. Third, the huge ranges make overlap rare: a mixture of ³¹P-containing species usually shows one clean line per compound, which is why ³¹P NMR is so useful for following reactions. Finally, the electronegativity rule familiar from ¹H (more electronegative neighbours deshield) does not always hold for heavy nuclei, because σp depends on ΔE and orbital populations in less intuitive ways.",
+"hi": "कई व्यावहारिक परिणाम निकलते हैं। पहला, भारी-nucleus shifts, oxidation state, coordination number और जुड़े atoms की प्रकृति पर तीव्र प्रतिक्रिया देते हैं, इसलिए एक shift अक्सर केंद्र का प्रकार पहचान लेता है: tellurium(−II), (+II) और (+IV) compounds, ¹²⁵Te spectrum के स्पष्ट रूप से अलग क्षेत्रों में हैं, और तीन- बनाम चार-coordinate boron, ¹¹B में दसियों ppm से अलग हैं। दूसरा, छोटे structural बदलावों से shifts कई ppm बदलते हैं, जैसे अलग halide, solvent का बदलाव या कुछ डिग्री तापमान, इसलिए तुलनाएँ समान परिस्थितियों में करनी चाहिए। तीसरा, विशाल ranges, overlap को दुर्लभ बनाती हैं: ³¹P युक्त species का mixture आम तौर पर हर compound के लिए एक साफ़ line दिखाता है, इसीलिए reactions का पीछा करने में ³¹P NMR इतना उपयोगी है। अंत में, ¹H से परिचित electronegativity नियम (अधिक electronegative पड़ोसी deshield करते हैं) भारी nuclei के लिए हमेशा लागू नहीं होता, क्योंकि σp, ΔE और orbital populations पर कम सहज तरीकों से निर्भर है।"
+}
+],
+"fig": "u04_ranges",
+"key": {
+"en": "σ = σd (diamagnetic, shields) + σp (paramagnetic, deshields, ∝ ⟨r⁻³⟩/ΔE). σp dominates for p- and d-block nuclei → ranges ¹H 15, ¹³C 250, ³¹P 800, ⁷⁷Se 3000, ¹²⁵Te 5000, ¹⁹⁵Pt > 10⁴ ppm. Shifts report oxidation state and coordination number; overlap rare; strong solvent/temperature effects.",
+"hi": "σ = σd (diamagnetic, shield करता) + σp (paramagnetic, deshield करता, ∝ ⟨r⁻³⟩/ΔE)। p- और d-block nuclei के लिए σp हावी → ranges ¹H 15, ¹³C 250, ³¹P 800, ⁷⁷Se 3000, ¹²⁵Te 5000, ¹⁹⁵Pt > 10⁴ ppm। Shifts, oxidation state और coordination number बताते हैं; overlap दुर्लभ; solvent/तापमान के मज़बूत प्रभाव।"
+},
+"figs": [
+"u04_ranges"
+]
+}
+]
+},
+"SPC-09-05": {
+"examples": [
+{
+"q": {
+"en": "¹H spectrum of BH₄⁻ (¹¹B, I = 3/2, 80%)?",
+"hi": "BH₄⁻ (¹¹B, I = 3/2, 80%) का ¹H spectrum?"
+},
+"steps": [
+{
+"en": "2nI + 1 = 2(1)(3/2) + 1 = 4.",
+"hi": "2nI + 1 = 2(1)(3/2) + 1 = 4।"
+},
+{
+"en": "1:1:1:1 quartet from ¹¹B.",
+"hi": "¹¹B से 1:1:1:1 quartet।"
+},
+{
+"en": "Plus a weaker septet from ¹⁰B (I = 3).",
+"hi": "साथ में ¹⁰B (I = 3) से कमज़ोर septet।"
+}
+],
+"a": {
+"en": "1:1:1:1 quartet.",
+"hi": "1:1:1:1 quartet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "³¹P{¹H} of PF₆⁻?",
+"hi": "PF₆⁻ का ³¹P{¹H}?"
+},
+"steps": [
+{
+"en": "Six equivalent ¹⁹F (I = ½).",
+"hi": "छह समान ¹⁹F (I = ½)।"
+},
+{
+"en": "n + 1 = 7.",
+"hi": "n + 1 = 7।"
+},
+{
+"en": "1:6:15:20:15:6:1 septet, J ≈ 710 Hz.",
+"hi": "1:6:15:20:15:6:1 septet, J ≈ 710 Hz।"
+}
+],
+"a": {
+"en": "Septet.",
+"hi": "Septet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lines for ¹³C coupled to three ²H?",
+"hi": "तीन ²H से coupled ¹³C की lines?"
+},
+"steps": [
+{
+"en": "2nI + 1 = 2·3·1 + 1.",
+"hi": "2nI + 1 = 2·3·1 + 1।"
+},
+{
+"en": "7 lines.",
+"hi": "7 lines।"
+},
+{
+"en": "1:3:6:7:6:3:1.",
+"hi": "1:3:6:7:6:3:1।"
+}
+],
+"a": {
+"en": "7",
+"hi": "7"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sn satellites in ¹H spectra of Me₄Sn?",
+"hi": "Me₄Sn के ¹H spectra में Sn satellites?"
+},
+"steps": [
+{
+"en": "¹¹⁷Sn (7.7%) and ¹¹⁹Sn (8.6%), both I = ½.",
+"hi": "¹¹⁷Sn (7.7%) और ¹¹⁹Sn (8.6%), दोनों I = ½।"
+},
+{
+"en": "Each gives a doublet around the main peak.",
+"hi": "हर एक, मुख्य peak के चारों ओर doublet देता।"
+},
+{
+"en": "Two pairs of satellites.",
+"hi": "Satellites के दो जोड़े।"
+}
+],
+"a": {
+"en": "Two satellite pairs.",
+"hi": "दो satellite जोड़े।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹⁵Pt (33.8%) satellites in ³¹P{¹H}: intensities?",
+"hi": "³¹P{¹H} में ¹⁹⁵Pt (33.8%) satellites: intensities?"
+},
+"steps": [
+{
+"en": "66.2% central singlet.",
+"hi": "66.2% केंद्रीय singlet।"
+},
+{
+"en": "33.8% split into a doublet.",
+"hi": "33.8% doublet में बँटा।"
+},
+{
+"en": "Each satellite 16.9%: ratio ≈ 1:4:1.",
+"hi": "हर satellite 16.9%: ratio ≈ 1:4:1।"
+}
+],
+"a": {
+"en": "1:4:1",
+"hi": "1:4:1"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why compare reduced couplings K?",
+"hi": "Reduced couplings K की तुलना क्यों?"
+},
+"steps": [
+{
+"en": "J ∝ γA γB.",
+"hi": "J ∝ γA γB।"
+},
+{
+"en": "K = 4π²J/(h γA γB) removes γ.",
+"hi": "K = 4π²J/(h γA γB), γ हटाता।"
+},
+{
+"en": "Compares bonding across nuclei.",
+"hi": "Nuclei के पार bonding की तुलना।"
+}
+],
+"a": {
+"en": "Removes γ.",
+"hi": "γ हटाता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does a ¹³C signal coupled to three equivalent ²H nuclei (I = 1) show, as in CD₃ groups?",
+"hi": "तीन समान ²H nuclei (I = 1) से coupled ¹³C signal कितनी lines दिखाता है, जैसे CD₃ groups में?"
+},
+"answer": "7",
+"steps": [
+{
+"en": "2nI + 1 = 2 × 3 × 1 + 1 = 7.",
+"hi": "2nI + 1 = 2 × 3 × 1 + 1 = 7।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The main pattern in the ¹H spectrum of BH₄⁻ is:",
+"hi": "BH₄⁻ के ¹H spectrum में मुख्य pattern है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Coupling to one ¹¹B (I = 3/2): 2I + 1 = 4 equal lines.",
+"hi": "एक ¹¹B (I = 3/2) से coupling: 2I + 1 = 4 समान lines।"
+}
+],
+"why_not": {
+"en": "B: Pascal pattern needs spin-½ partners; C: the ¹¹B spectrum; D: ignores coupling.",
+"hi": "B: Pascal pattern को spin-½ साथी चाहिए; C: ¹¹B spectrum; D: coupling की अनदेखी।"
+},
+"options": [
+{
+"en": "a 1:1:1:1 quartet",
+"hi": "a 1:1:1:1 quartet"
+},
+{
+"en": "a 1:3:3:1 quartet",
+"hi": "a 1:3:3:1 quartet"
+},
+{
+"en": "a 1:4:6:4:1 quintet",
+"hi": "a 1:4:6:4:1 quintet"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "⁷⁷Se has a natural abundance of 7.6%. What percentage of the total ³¹P intensity of Ph₃P=Se lies in each ⁷⁷Se satellite (one decimal)?",
+"hi": "⁷⁷Se की natural abundance 7.6% है। Ph₃P=Se की कुल ³¹P तीव्रता का कितना प्रतिशत हर ⁷⁷Se satellite में है (एक दशमलव)?"
+},
+"answer": "3.8",
+"steps": [
+{
+"en": "Each satellite = a/2 = 3.8%.",
+"hi": "हर satellite = a/2 = 3.8%।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): One-bond ¹⁹⁵Pt–³¹P couplings (1500–6000 Hz) are much larger than one-bond ³¹P–¹H couplings (140–700 Hz).\nReason (R): ¹⁹⁵Pt has a natural abundance of 33.8%.",
+"hi": "Assertion (A): One-bond ¹⁹⁵Pt–³¹P couplings (1500–6000 Hz), one-bond ³¹P–¹H couplings (140–700 Hz) से बहुत बड़े हैं।\nReason (R): ¹⁹⁵Pt की natural abundance 33.8% है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but abundance does not determine J; the large Fermi contact term at the heavy nucleus (high s-electron density) does.",
+"hi": "दोनों सही, पर abundance, J तय नहीं करती; भारी nucleus पर बड़ा Fermi contact पद (उच्च s-electron घनत्व) करता है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ³¹P signal of PF₆⁻ is a:",
+"hi": "PF₆⁻ का ³¹P signal है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Septet (six ¹⁹F).",
+"hi": "Septet (छह ¹⁹F)।"
+}
+],
+"why_not": {
+"en": "B: five. C: one F. D: no F coupling.",
+"hi": "B: पाँच। C: एक F। D: F coupling नहीं।"
+},
+"options": [
+{
+"en": "septet",
+"hi": "septet"
+},
+{
+"en": "sextet",
+"hi": "sextet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the ³¹P{¹H} spectrum of a Pt(II) phosphine complex, each ¹⁹⁵Pt satellite carries about:",
+"hi": "Pt(II) phosphine complex के ³¹P{¹H} spectrum में हर ¹⁹⁵Pt satellite में लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "33.8/2 = 16.9%.",
+"hi": "33.8/2 = 16.9%।"
+}
+],
+"why_not": {
+"en": "A: both. C: centre. D: no.",
+"hi": "A: दोनों। C: केंद्र। D: नहीं।"
+},
+"options": [
+{
+"en": "33.8%",
+"hi": "33.8%"
+},
+{
+"en": "16.9%",
+"hi": "16.9%"
+},
+{
+"en": "66.2%",
+"hi": "66.2%"
+},
+{
+"en": "8.5%",
+"hi": "8.5%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H coupled to one ¹¹B (I = 3/2) appears as a:",
+"hi": "एक ¹¹B (I = 3/2) से coupled ¹H कैसे दिखता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1:1:1:1 quartet.",
+"hi": "1:1:1:1 quartet।"
+}
+],
+"why_not": {
+"en": "A: three spin-½. B: two spin-½. D: one spin-½.",
+"hi": "A: तीन spin-½। B: दो spin-½। D: एक spin-½।"
+},
+"options": [
+{
+"en": "1:3:3:1 quartet",
+"hi": "1:3:3:1 quartet"
+},
+{
+"en": "1:2:1 triplet",
+"hi": "1:2:1 triplet"
+},
+{
+"en": "1:1:1:1 quartet",
+"hi": "1:1:1:1 quartet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Reduced coupling constants K are used to:",
+"hi": "Reduced coupling constants K किसलिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Compare couplings independent of γ.",
+"hi": "γ से स्वतंत्र couplings की तुलना।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "measure T₁",
+"hi": "measure T₁"
+},
+{
+"en": "reference shifts",
+"hi": "reference shifts"
+},
+{
+"en": "count nuclei",
+"hi": "count nuclei"
+},
+{
+"en": "compare couplings free of γ",
+"hi": "compare couplings free of γ"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A nucleus X couples to its neighbours just as protons do, but the multiplicity rule must allow for the spin of the partner. A signal coupled to n equivalent nuclei of spin I splits into 2nI + 1 lines. For spin-½ partners this is the familiar n + 1 rule with Pascal intensities; for a single partner of spin I it gives 2I + 1 lines of equal intensity. The borohydride ion shows both: its ¹H spectrum is a 1:1:1:1 quartet from coupling to ¹¹B (I = 3/2, ¹J ≈ 81 Hz), with a weaker seven-line pattern from the 20% of molecules containing ¹⁰B (I = 3, ¹J ≈ 27 Hz) underneath, while the ¹¹B spectrum is a 1:4:6:4:1 quintet from the four equivalent protons. Because each coupling constant is proportional to the γ values of both partners, the ratio of ¹J(¹¹B–H) to ¹J(¹⁰B–H) equals γ(¹¹B)/γ(¹⁰B) ≈ 2.99.",
+"hi": "Nucleus X अपने पड़ोसियों से ठीक protons की तरह couple करता है, पर multiplicity नियम को साथी के spin का ध्यान रखना होता है। Spin I के n समान nuclei से coupled signal, 2nI + 1 lines में बँटता है। Spin-½ साथियों के लिए यह Pascal तीव्रताओं वाला परिचित n + 1 नियम है; spin I के एक साथी के लिए यह समान तीव्रता की 2I + 1 lines देता है। Borohydride ion दोनों दिखाता है: इसका ¹H spectrum, ¹¹B (I = 3/2, ¹J ≈ 81 Hz) से coupling के कारण 1:1:1:1 quartet है, जिसके नीचे ¹⁰B (I = 3, ¹J ≈ 27 Hz) युक्त 20% molecules से कमज़ोर सात-line pattern है, जबकि ¹¹B spectrum, चार समान protons से 1:4:6:4:1 quintet है। क्योंकि हर coupling constant दोनों साथियों के γ मानों के अनुपात में है, ¹J(¹¹B–H) से ¹J(¹⁰B–H) का अनुपात, γ(¹¹B)/γ(¹⁰B) ≈ 2.99 के बराबर है।"
+},
+{
+"en": "When the coupled isotope has low natural abundance, most molecules do not contain it and give an uncoupled central line; the small fraction that does gives a pair of weak lines, the satellites, symmetrically placed J Hz apart around the centre. Each satellite contains half the abundance of the rare isotope. In ³¹P spectra of platinum phosphine complexes the ¹⁹⁵Pt satellites (33.8% abundance) are about one quarter of the central line (1:4:1). In phosphine selenides R₃P=Se the ⁷⁷Se satellites (7.6%) are each 3.8% of the total, and ¹J(PSe) can be read without observing selenium at all. In the ¹H spectrum of TMS small ²⁹Si satellites appear 6.6 Hz apart. Satellites carry two kinds of information: their spacing gives the coupling constant, and their intensity proves which element is attached (a 1:4:1 pattern means platinum).",
+"hi": "जब coupled isotope की natural abundance कम हो, तो अधिकांश molecules में वह नहीं होता और वे uncoupled केंद्रीय line देते हैं; जो छोटा अंश उसे रखता है, वह कमज़ोर lines का एक जोड़ा देता है, satellites, जो केंद्र के चारों ओर J Hz दूर symmetrically रखे होते हैं। हर satellite में दुर्लभ isotope की abundance का आधा होता है। Platinum phosphine complexes के ³¹P spectra में ¹⁹⁵Pt satellites (33.8% abundance) केंद्रीय line के लगभग एक-चौथाई हैं (1:4:1)। Phosphine selenides R₃P=Se में ⁷⁷Se satellites (7.6%) हर एक कुल का 3.8% हैं, और selenium को बिल्कुल देखे बिना ¹J(PSe) पढ़ा जा सकता है। TMS के ¹H spectrum में छोटे ²⁹Si satellites, 6.6 Hz दूर दिखते हैं। Satellites दो प्रकार की जानकारी देते हैं: उनकी दूरी coupling constant देती है, और उनकी तीव्रता सिद्ध करती है कि कौन-सा element जुड़ा है (1:4:1 pattern का अर्थ platinum)।"
+},
+{
+"en": "Because J between two nuclei depends on both magnetogyric ratios, couplings involving different isotopes are compared through the reduced coupling constant K = 4π²J/(hγAγB), which removes the nuclear factors and leaves the electronic part. One-bond couplings to heavy nuclei can be very large (¹J(PtP) 1500–6000 Hz, ¹J(PSe) 500–1100 Hz, ¹J(PH) 140–700 Hz) and are dominated by the Fermi contact term, proportional to the s character of the bond. A larger s contribution, for example a shorter, stronger bond or a weaker ligand trans to it, increases ¹J. This makes coupling constants sensitive probes of bonding, as the examples in SPC-10 and SPC-13 show.",
+"hi": "क्योंकि दो nuclei के बीच J, दोनों magnetogyric ratios पर निर्भर है, अलग isotopes वाले couplings की तुलना reduced coupling constant K = 4π²J/(hγAγB) से की जाती है, जो nuclear गुणकों को हटाकर electronic भाग छोड़ता है। भारी nuclei से one-bond couplings बहुत बड़े हो सकते हैं (¹J(PtP) 1500–6000 Hz, ¹J(PSe) 500–1100 Hz, ¹J(PH) 140–700 Hz) और Fermi contact पद से हावी हैं, जो bond के s character के अनुपात में है। बड़ा s योगदान, जैसे छोटा, मज़बूत bond या उसके trans कमज़ोर ligand, ¹J बढ़ाता है। यह coupling constants को bonding की संवेदनशील probes बनाता है, जैसा SPC-10 और SPC-13 के उदाहरण दिखाते हैं।"
+}
+],
+"fig": "u05_patterns",
+"key": {
+"en": "Multiplicity 2nI + 1 (n + 1 for spin-½; 2I + 1 equal lines for one spin-I partner). Satellites: rare isotope (abundance a) gives two lines of a/2 each, J apart (¹⁹⁵Pt 1:4:1, ⁷⁷Se 3.8% each). J ∝ γAγB → compare via K; ¹J dominated by Fermi contact ∝ s character.",
+"hi": "Multiplicity 2nI + 1 (spin-½ के लिए n + 1; एक spin-I साथी के लिए 2I + 1 समान lines)। Satellites: दुर्लभ isotope (abundance a), J दूर a/2 की दो lines देता है (¹⁹⁵Pt 1:4:1, ⁷⁷Se हर एक 3.8%)। J ∝ γAγB → K से तुलना; ¹J, s character के अनुपात वाले Fermi contact से हावी।"
+},
+"figs": [
+"u05_patterns",
+"u06_satellites"
+]
+}
+]
+},
+"SPC-09-06": {
+"examples": [
+{
+"q": {
+"en": "Why are quadrupolar lines broad?",
+"hi": "Quadrupolar lines चौड़ी क्यों?"
+},
+"steps": [
+{
+"en": "The nuclear quadrupole couples to electric field gradients.",
+"hi": "Nuclear quadrupole, electric field gradients से couple करता।"
+},
+{
+"en": "Tumbling makes this a fast relaxation route.",
+"hi": "Tumbling इसे तेज़ relaxation रास्ता बनाता।"
+},
+{
+"en": "Short T₂ → broad lines.",
+"hi": "छोटा T₂ → चौड़ी lines।"
+}
+],
+"a": {
+"en": "Quadrupolar relaxation.",
+"hi": "Quadrupolar relaxation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the ¹⁴N signal of NH₄⁺ sharp?",
+"hi": "NH₄⁺ का ¹⁴N signal तीखा क्यों?"
+},
+"steps": [
+{
+"en": "Tetrahedral: cubic symmetry.",
+"hi": "Tetrahedral: cubic symmetry।"
+},
+{
+"en": "Electric field gradient ≈ 0.",
+"hi": "Electric field gradient ≈ 0।"
+},
+{
+"en": "Slow quadrupolar relaxation.",
+"hi": "धीमा quadrupolar relaxation।"
+}
+],
+"a": {
+"en": "Zero EFG.",
+"hi": "शून्य EFG।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Spin factor f(I) = (2I+3)/[I²(2I−1)] for I = 1 and 5/2?",
+"hi": "I = 1 और 5/2 के लिए spin factor f(I) = (2I+3)/[I²(2I−1)]?"
+},
+"steps": [
+{
+"en": "I = 1: 5/(1×1) = 5.",
+"hi": "I = 1: 5/(1×1) = 5।"
+},
+{
+"en": "I = 5/2: 8/(6.25×4) = 0.32.",
+"hi": "I = 5/2: 8/(6.25×4) = 0.32।"
+},
+{
+"en": "Higher I: narrower lines (other things equal).",
+"hi": "ऊँचा I: पतली lines (बाकी समान)।"
+}
+],
+"a": {
+"en": "5 vs 0.32",
+"hi": "5 बनाम 0.32"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do amide N–H protons look broad?",
+"hi": "Amide N–H protons चौड़े क्यों दिखते?"
+},
+"steps": [
+{
+"en": "Coupled to ¹⁴N (I = 1).",
+"hi": "¹⁴N (I = 1) से coupled।"
+},
+{
+"en": "¹⁴N relaxes at an intermediate rate.",
+"hi": "¹⁴N मध्यम दर से relax।"
+},
+{
+"en": "Partially averaged triplet → broad hump.",
+"hi": "आंशिक औसत triplet → चौड़ा उभार।"
+}
+],
+"a": {
+"en": "Partial self-decoupling.",
+"hi": "आंशिक self-decoupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does ¹H{¹¹B} do for boranes?",
+"hi": "Boranes के लिए ¹H{¹¹B} क्या करता है?"
+},
+"steps": [
+{
+"en": "Irradiates ¹¹B.",
+"hi": "¹¹B irradiate।"
+},
+{
+"en": "Removes broad B–H coupling.",
+"hi": "चौड़ी B–H coupling हटाता।"
+},
+{
+"en": "Sharp B–H proton signals.",
+"hi": "तीखे B–H proton signals।"
+}
+],
+"a": {
+"en": "Sharpens B–H.",
+"hi": "B–H तीखा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is no C–Cl coupling seen in ¹³C?",
+"hi": "¹³C में C–Cl coupling क्यों नहीं दिखती?"
+},
+"steps": [
+{
+"en": "³⁵Cl/³⁷Cl are quadrupolar (I = 3/2).",
+"hi": "³⁵Cl/³⁷Cl quadrupolar (I = 3/2)।"
+},
+{
+"en": "Very fast relaxation.",
+"hi": "बहुत तेज़ relaxation।"
+},
+{
+"en": "Coupling fully averaged.",
+"hi": "Coupling पूरी तरह औसत।"
+}
+],
+"a": {
+"en": "Self-decoupled.",
+"hi": "Self-decoupled।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which species gives the sharpest ¹⁴N signal?",
+"hi": "कौन-सी species सबसे पतला ¹⁴N signal देती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Tetrahedral NMe₄⁺: EFG = 0.",
+"hi": "Tetrahedral NMe₄⁺: EFG = 0।"
+}
+],
+"why_not": {
+"en": "A, B, D: non-cubic nitrogen with a large electric field gradient.",
+"hi": "A, B, D: बड़े electric field gradient वाला non-cubic nitrogen।"
+},
+"options": [
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "acetonitrile",
+"hi": "acetonitrile"
+},
+{
+"en": "NMe₄⁺",
+"hi": "NMe₄⁺"
+},
+{
+"en": "N,N-dimethylformamide",
+"hi": "N,N-dimethylformamide"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the spin factor f(I) = (2I + 3)/[I²(2I − 1)] for I = 3/2 (two decimals).",
+"hi": "I = 3/2 के लिए spin गुणक f(I) = (2I + 3)/[I²(2I − 1)] निकालिए (दो दशमलव)।"
+},
+"answer": "1.33",
+"steps": [
+{
+"en": "6/(2.25 × 2) = 1.33.",
+"hi": "6/(2.25 × 2) = 1.33।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): N–H protons of amides often appear as broad signals.\nReason (R): Fast quadrupolar relaxation of ¹⁴N partly averages the ¹⁴N–¹H coupling.",
+"hi": "Assertion (A): Amides के N–H protons अक्सर चौड़े signals के रूप में दिखते हैं।\nReason (R): ¹⁴N का तेज़ quadrupolar relaxation, ¹⁴N–¹H coupling को आंशिक रूप से औसत करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (with exchange as a further cause).",
+"hi": "दोनों सही; R, A को समझाता है (exchange एक अतिरिक्त कारण)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Recording the ¹H spectrum of a borane with ¹¹B decoupling, ¹H{¹¹B}, causes the B–H signals to:",
+"hi": "Borane का ¹H spectrum, ¹¹B decoupling ¹H{¹¹B} के साथ दर्ज करने से B–H signals:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Collapse from broad quartets to sharp singlets.",
+"hi": "चौड़े quartets से पतले singlets में ढह जाते हैं।"
+}
+],
+"why_not": {
+"en": "A: they sharpen; C: decoupling removes splitting; D: decoupling does not shift signals.",
+"hi": "A: वे पतले होते हैं; C: decoupling splitting हटाता है; D: decoupling signals नहीं खिसकाता।"
+},
+"options": [
+{
+"en": "disappear",
+"hi": "disappear"
+},
+{
+"en": "collapse into sharp singlets",
+"hi": "collapse into sharp singlets"
+},
+{
+"en": "split into septets",
+"hi": "split into septets"
+},
+{
+"en": "move by 100 ppm",
+"hi": "move by 100 ppm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The main cause of broad lines for quadrupolar nuclei is:",
+"hi": "Quadrupolar nuclei की चौड़ी lines का मुख्य कारण:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Quadrupolar relaxation via field gradients.",
+"hi": "Field gradients से quadrupolar relaxation।"
+}
+],
+"why_not": {
+"en": "A, C, D: minor.",
+"hi": "A, C, D: छोटे।"
+},
+"options": [
+{
+"en": "dipolar coupling to ¹H",
+"hi": "dipolar coupling to ¹H"
+},
+{
+"en": "quadrupolar relaxation",
+"hi": "quadrupolar relaxation"
+},
+{
+"en": "chemical exchange",
+"hi": "chemical exchange"
+},
+{
+"en": "poor shimming",
+"hi": "poor shimming"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The spin factor (2I+3)/[I²(2I−1)] for I = 1 is:",
+"hi": "I = 1 के लिए spin factor (2I+3)/[I²(2I−1)]:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "5/1 = 5.",
+"hi": "5/1 = 5।"
+}
+],
+"why_not": {
+"en": "A: I = 3/2. B: 5/2. D: no.",
+"hi": "A: I = 3/2। B: 5/2। D: नहीं।"
+},
+"options": [
+{
+"en": "1.33",
+"hi": "1.33"
+},
+{
+"en": "0.32",
+"hi": "0.32"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Couplings of ¹³C to ³⁵Cl are not seen because chlorine:",
+"hi": "¹³C की ³⁵Cl से couplings क्यों नहीं दिखतीं? Chlorine:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Relaxes very fast (self-decoupling).",
+"hi": "बहुत तेज़ relax (self-decoupling)।"
+}
+],
+"why_not": {
+"en": "A: I = 3/2. B, C: not the reason.",
+"hi": "A: I = 3/2। B, C: कारण नहीं।"
+},
+"options": [
+{
+"en": "has I = 0",
+"hi": "has I = 0"
+},
+{
+"en": "is too heavy",
+"hi": "is too heavy"
+},
+{
+"en": "is diamagnetic",
+"hi": "is diamagnetic"
+},
+{
+"en": "relaxes too fast",
+"hi": "relaxes too fast"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A sharp ¹⁴N line is expected for:",
+"hi": "तीखी ¹⁴N line किसके लिए अपेक्षित है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A cubic environment such as NH₄⁺.",
+"hi": "NH₄⁺ जैसा cubic environment।"
+}
+],
+"why_not": {
+"en": "B, C, D: large EFG.",
+"hi": "B, C, D: बड़ा EFG।"
+},
+"options": [
+{
+"en": "NH₄⁺",
+"hi": "NH₄⁺"
+},
+{
+"en": "an amide",
+"hi": "an amide"
+},
+{
+"en": "pyridine",
+"hi": "pyridine"
+},
+{
+"en": "an amine RNH₂",
+"hi": "an amine RNH₂"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A nucleus with I > ½ has an electric quadrupole moment Q: its positive charge is distributed like a rugby ball (Q > 0) or a discus (Q < 0) rather than a sphere. Such a nucleus interacts not only with the magnetic field but also with the electric field gradient (EFG) created by the surrounding electrons. As the molecule tumbles, the orientation of the EFG at the nucleus fluctuates, and this provides a very efficient relaxation mechanism. Quadrupolar T₁ and T₂ values are short (milliseconds or less for many nuclei), and since the line width is 1/(πT₂), lines are broad. In the extreme-narrowing limit the line width is proportional to f(I) × (e²qQ/h)² × (1 + η²/3) × τc, where e²qQ/h is the quadrupolar coupling constant (the product of Q and the EFG), η measures the asymmetry of the EFG, τc is the correlation time and f(I) = (2I + 3)/[I²(2I − 1)].",
+"hi": "I > ½ वाले nucleus में electric quadrupole moment Q होता है: इसका positive charge, गोले के बजाय rugby ball (Q > 0) या discus (Q < 0) की तरह बँटा है। ऐसा nucleus सिर्फ magnetic field से ही नहीं बल्कि आसपास के electrons द्वारा बने electric field gradient (EFG) से भी interact करता है। Molecule के tumble करने पर nucleus पर EFG का orientation fluctuate करता है, और यह बहुत कुशल relaxation क्रियाविधि देता है। Quadrupolar T₁ और T₂ मान छोटे हैं (कई nuclei के लिए milliseconds या कम), और क्योंकि line width 1/(πT₂) है, lines चौड़ी हैं। Extreme-narrowing limit में line width, f(I) × (e²qQ/h)² × (1 + η²/3) × τc के अनुपात में है, जहाँ e²qQ/h, quadrupolar coupling constant (Q और EFG का गुणनफल) है, η, EFG की असममिति मापता है, τc, correlation time है और f(I) = (2I + 3)/[I²(2I − 1)]।"
+},
+{
+"en": "This formula explains the practical rules. Line width grows with Q² (⁷Li and ²H, with small Q, give sharp lines; ¹⁷O and ⁵⁵Mn broader ones), falls with higher spin through f(I) (I = 7/2 nuclei such as ⁵¹V and ⁵⁹Co are better than I = 1), and depends on the square of the EFG. The EFG is zero at a site of cubic symmetry, so tetrahedral and octahedral species give remarkably sharp lines even for strongly quadrupolar nuclei: ¹⁴N in NH₄⁺ or NMe₄⁺, ¹¹B in BH₄⁻ or BF₄⁻, ²⁷Al in [Al(H₂O)₆]³⁺, ⁵⁹Co in [Co(NH₃)₆]³⁺. Lowering the symmetry, for example in pyridine (¹⁴N) or a trigonal-planar borane (¹¹B), broadens the line considerably. Line width also grows with τc, so large molecules and viscous solvents broaden quadrupolar signals, and heating sharpens them.",
+"hi": "यह सूत्र व्यावहारिक नियम समझाता है। Line width, Q² के साथ बढ़ती है (छोटे Q वाले ⁷Li और ²H पतली lines देते हैं; ¹⁷O और ⁵⁵Mn चौड़ी), f(I) के माध्यम से ऊँचे spin के साथ घटती है (⁵¹V और ⁵⁹Co जैसे I = 7/2 nuclei, I = 1 से बेहतर हैं), और EFG के वर्ग पर निर्भर है। Cubic symmetry वाली site पर EFG शून्य है, इसलिए tetrahedral और octahedral species, अत्यधिक quadrupolar nuclei के लिए भी उल्लेखनीय रूप से पतली lines देती हैं: NH₄⁺ या NMe₄⁺ में ¹⁴N, BH₄⁻ या BF₄⁻ में ¹¹B, [Al(H₂O)₆]³⁺ में ²⁷Al, [Co(NH₃)₆]³⁺ में ⁵⁹Co। Symmetry घटाना, जैसे pyridine (¹⁴N) या trigonal-planar borane (¹¹B) में, line को काफ़ी चौड़ा करता है। Line width, τc के साथ भी बढ़ती है, इसलिए बड़े molecules और viscous solvents, quadrupolar signals को चौड़ा करते हैं, और गर्म करना उन्हें पतला करता है।"
+},
+{
+"en": "Fast quadrupolar relaxation also affects the neighbours of the quadrupolar nucleus. A proton attached to ¹⁴N ought to be a 1:1:1 triplet, but if the ¹⁴N spin flips faster than the coupling can be resolved, the proton sees an average and the triplet collapses into one broad line (self-decoupling). This is why N–H protons of amides and amines are usually broad, whereas in the highly symmetric NH₄⁺ ion the triplet (J ≈ 52 Hz) is sharp. Similarly, the B–H protons of boranes appear as broadened quartets; irradiating the boron (¹H{¹¹B} decoupling) collapses them into sharp singlets and is the standard way to record ¹H spectra of boron hydrides.",
+"hi": "तेज़ quadrupolar relaxation, quadrupolar nucleus के पड़ोसियों को भी प्रभावित करता है। ¹⁴N से जुड़ा proton 1:1:1 triplet होना चाहिए, पर अगर ¹⁴N spin, coupling resolve होने से तेज़ी से flip करे, तो proton औसत देखता है और triplet एक चौड़ी line में ढह जाता है (self-decoupling)। इसीलिए amides और amines के N–H protons आम तौर पर चौड़े होते हैं, जबकि अत्यधिक symmetric NH₄⁺ ion में triplet (J ≈ 52 Hz) पतला है। इसी तरह, boranes के B–H protons चौड़े quartets के रूप में दिखते हैं; boron को irradiate करना (¹H{¹¹B} decoupling) उन्हें पतले singlets में समेटता है और boron hydrides के ¹H spectra दर्ज करने का मानक तरीका है।"
+}
+],
+"fig": "u07_quadrupolar",
+"key": {
+"en": "Quadrupolar (I > ½): EFG fluctuations → fast relaxation, broad lines; Δν½ ∝ f(I)(e²qQ/h)²(1 + η²/3)τc. Small Q, high I, cubic symmetry (EFG = 0), small molecules and higher T → sharper. Neighbours self-decouple: broad N–H, smeared B–H; fix with ¹H{¹¹B} decoupling.",
+"hi": "Quadrupolar (I > ½): EFG fluctuations → तेज़ relaxation, चौड़ी lines; Δν½ ∝ f(I)(e²qQ/h)²(1 + η²/3)τc। छोटा Q, ऊँचा I, cubic symmetry (EFG = 0), छोटे molecules और ऊँचा T → पतला। पड़ोसी self-decouple: चौड़ा N–H, धुँधला B–H; ¹H{¹¹B} decoupling से ठीक।"
+},
+"figs": [
+"u07_quadrupolar"
+]
+}
+]
+},
+"SPC-09-07": {
+"examples": [
+{
+"q": {
+"en": "Max NOE factor for ¹⁵N{¹H}?",
+"hi": "¹⁵N{¹H} का अधिकतम NOE factor?"
+},
+"steps": [
+{
+"en": "η = γH/(2γN) = 1/(2 × −0.1014).",
+"hi": "η = γH/(2γN) = 1/(2 × −0.1014)।"
+},
+{
+"en": "η = −4.93.",
+"hi": "η = −4.93।"
+},
+{
+"en": "1 + η = −3.93: inverted, larger signal.",
+"hi": "1 + η = −3.93: उल्टा, बड़ा signal।"
+}
+],
+"a": {
+"en": "−3.9",
+"hi": "−3.9"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can ²⁹Si signals vanish under ¹H decoupling?",
+"hi": "¹H decoupling में ²⁹Si signals क्यों गायब हो सकते?"
+},
+"steps": [
+{
+"en": "γSi < 0: η ≈ −2.5.",
+"hi": "γSi < 0: η ≈ −2.5।"
+},
+{
+"en": "1 + η ranges from +1 to −1.5.",
+"hi": "1 + η, +1 से −1.5 तक।"
+},
+{
+"en": "Partial NOE can give ≈ 0.",
+"hi": "आंशिक NOE, ≈ 0 दे सकता।"
+}
+],
+"a": {
+"en": "Negative γ.",
+"hi": "Negative γ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How to avoid a nulled NOE?",
+"hi": "Nulled NOE से कैसे बचें?"
+},
+"steps": [
+{
+"en": "Use inverse-gated decoupling.",
+"hi": "Inverse-gated decoupling लीजिए।"
+},
+{
+"en": "Or polarization transfer (INEPT/DEPT).",
+"hi": "या polarization transfer (INEPT/DEPT)।"
+},
+{
+"en": "Both avoid the NOE.",
+"hi": "दोनों NOE से बचते।"
+}
+],
+"a": {
+"en": "Inverse-gated or INEPT.",
+"hi": "Inverse-gated या INEPT।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Broad hump near δSi −110 in a ²⁹Si spectrum?",
+"hi": "²⁹Si spectrum में δSi −110 के पास चौड़ा उभार?"
+},
+"steps": [
+{
+"en": "Glass tube and probe contain SiO₂.",
+"hi": "Glass tube और probe में SiO₂।"
+},
+{
+"en": "Background signal.",
+"hi": "Background signal।"
+},
+{
+"en": "Subtract a blank or use PTFE/sapphire tubes.",
+"hi": "Blank घटाइए या PTFE/sapphire tubes।"
+}
+],
+"a": {
+"en": "Glass background.",
+"hi": "Glass background।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why add Cr(acac)₃ for ²⁹Si?",
+"hi": "²⁹Si के लिए Cr(acac)₃ क्यों?"
+},
+"steps": [
+{
+"en": "²⁹Si T₁ can be minutes.",
+"hi": "²⁹Si T₁ मिनटों का हो सकता।"
+},
+{
+"en": "Paramagnetic Cr shortens it.",
+"hi": "Paramagnetic Cr इसे छोटा करता।"
+},
+{
+"en": "Faster repetition; also kills NOE.",
+"hi": "तेज़ दोहराव; NOE भी मिटाता।"
+}
+],
+"a": {
+"en": "Shorter T₁.",
+"hi": "छोटा T₁।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Quantitative ²⁹Si integrals: what settings?",
+"hi": "Quantitative ²⁹Si integrals: कौन सी settings?"
+},
+"steps": [
+{
+"en": "Inverse-gated ¹H decoupling.",
+"hi": "Inverse-gated ¹H decoupling।"
+},
+{
+"en": "Delay ≥ 5T₁ (or relaxation agent).",
+"hi": "Delay ≥ 5T₁ (या relaxation agent)।"
+},
+{
+"en": "No NOE distortions.",
+"hi": "NOE विकृति नहीं।"
+}
+],
+"a": {
+"en": "Inverse-gated + delay.",
+"hi": "Inverse-gated + delay।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "γ(¹⁵N)/γ(¹H) = −0.1014. Calculate the maximum NOE factor 1 + η, where η = γH/(2γN) (one decimal).",
+"hi": "γ(¹⁵N)/γ(¹H) = −0.1014। अधिकतम NOE गुणक 1 + η निकालिए, जहाँ η = γH/(2γN) (एक दशमलव)।"
+},
+"answer": "-3.9",
+"steps": [
+{
+"en": "η = 1/(2 × −0.1014) = −4.93; 1 + η = −3.9.",
+"hi": "η = 1/(2 × −0.1014) = −4.93; 1 + η = −3.9।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Under continuous ¹H decoupling, whose signal is most likely to vanish because of a partial NOE?",
+"hi": "लगातार ¹H decoupling में, किसका signal आंशिक NOE के कारण सबसे अधिक गायब होने की संभावना है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹¹⁹Sn: maximum 1 + η = −0.34, so a partial NOE passes through zero.",
+"hi": "¹¹⁹Sn: अधिकतम 1 + η = −0.34, इसलिए आंशिक NOE शून्य से गुज़रता है।"
+}
+],
+"why_not": {
+"en": "A, B: positive γ, NOE only enhances; C: ¹⁹F also has positive γ.",
+"hi": "A, B: positive γ, NOE सिर्फ बढ़ाता है; C: ¹⁹F का γ भी positive है।"
+},
+"options": [
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+},
+{
+"en": "¹¹⁹Sn",
+"hi": "¹¹⁹Sn"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Inverse-gated decoupling gives quantitative ²⁹Si integrals when the relaxation delay is long enough.\nReason (R): In inverse-gated decoupling the decoupler is on only during the relaxation delay.",
+"hi": "Assertion (A): Relaxation delay पर्याप्त लंबा हो तो inverse-gated decoupling, quantitative ²⁹Si integrals देता है।\nReason (R): Inverse-gated decoupling में decoupler सिर्फ relaxation delay के दौरान चालू रहता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the decoupler is on only during acquisition, so no NOE builds up.",
+"hi": "A सही; R गलत: decoupler सिर्फ acquisition के दौरान चालू रहता है, इसलिए NOE नहीं बनता।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A broad hump near δSi ≈ −110 in a ²⁹Si spectrum of a dilute silane usually comes from:",
+"hi": "Dilute silane के ²⁹Si spectrum में δSi ≈ −110 के पास चौड़ा उभार आम तौर पर आता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The glass of the tube and probe.",
+"hi": "Tube और probe के glass से।"
+}
+],
+"why_not": {
+"en": "B: sharp lines; C: no silicon; A: no silicon.",
+"hi": "B: पतली lines; C: silicon नहीं; A: silicon नहीं।"
+},
+"options": [
+{
+"en": "Cr(acac)₃",
+"hi": "Cr(acac)₃"
+},
+{
+"en": "the silane itself",
+"hi": "the silane itself"
+},
+{
+"en": "the deuterated solvent",
+"hi": "the deuterated solvent"
+},
+{
+"en": "the glass NMR tube and probe insert",
+"hi": "the glass NMR tube and probe insert"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For nuclei with negative γ, a full ¹H NOE makes the signal:",
+"hi": "Negative γ वाले nuclei के लिए पूरा ¹H NOE, signal को बनाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Inverted (negative) and enhanced.",
+"hi": "उल्टा (negative) और बढ़ा।"
+}
+],
+"why_not": {
+"en": "A: only partial NOE. B, D: no.",
+"hi": "A: सिर्फ़ आंशिक NOE। B, D: नहीं।"
+},
+"options": [
+{
+"en": "disappear always",
+"hi": "disappear always"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "inverted",
+"hi": "inverted"
+},
+{
+"en": "split",
+"hi": "split"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A broad ²⁹Si signal at δ ≈ −110 in a dilute sample is usually:",
+"hi": "Dilute sample में δ ≈ −110 पर चौड़ा ²⁹Si signal आमतौर पर है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Background from glass/quartz.",
+"hi": "Glass/quartz से background।"
+}
+],
+"why_not": {
+"en": "A: too broad. B: δ 0. C: no.",
+"hi": "A: बहुत चौड़ा। B: δ 0। C: नहीं।"
+},
+"options": [
+{
+"en": "the sample's Si–O",
+"hi": "the sample's Si–O"
+},
+{
+"en": "TMS",
+"hi": "TMS"
+},
+{
+"en": "a folded peak",
+"hi": "a folded peak"
+},
+{
+"en": "the glass tube and probe",
+"hi": "the glass tube and probe"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For ¹⁵N (γN/γH = −0.1014) the maximum NOE factor 1 + η is about:",
+"hi": "¹⁵N (γN/γH = −0.1014) के लिए अधिकतम NOE factor 1 + η लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1 − 4.93 = −3.9.",
+"hi": "1 − 4.93 = −3.9।"
+}
+],
+"why_not": {
+"en": "B: ¹³C. C, D: no.",
+"hi": "B: ¹³C। C, D: नहीं।"
+},
+"options": [
+{
+"en": "−3.9",
+"hi": "−3.9"
+},
+{
+"en": "+3.0",
+"hi": "+3.0"
+},
+{
+"en": "+1.5",
+"hi": "+1.5"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cr(acac)₃ is added to ²⁹Si samples to:",
+"hi": "²⁹Si samples में Cr(acac)₃ क्यों डालते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Shorten T₁.",
+"hi": "T₁ छोटा करने को।"
+}
+],
+"why_not": {
+"en": "A, C: no. D: removes NOE.",
+"hi": "A, C: नहीं। D: NOE हटाता।"
+},
+"options": [
+{
+"en": "lock the field",
+"hi": "lock the field"
+},
+{
+"en": "shorten T₁",
+"hi": "shorten T₁"
+},
+{
+"en": "reference shifts",
+"hi": "reference shifts"
+},
+{
+"en": "increase NOE",
+"hi": "increase NOE"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Directly observed X spectra are normally recorded with ¹H decoupling, which collapses the proton couplings and concentrates the signal into fewer lines. Decoupling also produces a heteronuclear NOE (SPC-07), and here the sign of γ matters. The maximum enhancement is η = γH/(2γX), and the signal is multiplied by 1 + η. For nuclei with positive γ (¹³C, ³¹P) this is a gain: up to ×3.0 for ¹³C and ×2.2 for ³¹P. For nuclei with negative γ (¹⁵N, ²⁹Si, ¹¹⁹Sn) η is negative, so the signal can be inverted (²⁹Si up to ×−1.5, ¹⁵N up to ×−3.9) or, if the NOE is only partly developed, almost cancelled. ¹¹⁹Sn is notorious: its maximum factor is only −0.34, and a partial NOE can make the signal vanish completely. For heavy nuclei relaxed mainly by chemical-shift anisotropy (⁷⁷Se, ¹²⁵Te, ¹⁹⁵Pt) the NOE is small and of little consequence.",
+"hi": "सीधे देखे गए X spectra सामान्यतः ¹H decoupling के साथ दर्ज होते हैं, जो proton couplings को समेटता है और signal को कम lines में केंद्रित करता है। Decoupling, heteronuclear NOE (SPC-07) भी पैदा करता है, और यहाँ γ का चिह्न मायने रखता है। अधिकतम वृद्धि η = γH/(2γX) है, और signal, 1 + η से गुणा होता है। Positive γ वाले nuclei (¹³C, ³¹P) के लिए यह लाभ है: ¹³C के लिए ×3.0 तक और ³¹P के लिए ×2.2 तक। Negative γ वाले nuclei (¹⁵N, ²⁹Si, ¹¹⁹Sn) के लिए η negative है, इसलिए signal उलट सकता है (²⁹Si ×−1.5 तक, ¹⁵N ×−3.9 तक) या, अगर NOE सिर्फ आंशिक रूप से बना हो, लगभग रद्द हो सकता है। ¹¹⁹Sn कुख्यात है: इसका अधिकतम गुणक सिर्फ −0.34 है, और आंशिक NOE, signal को पूरी तरह गायब कर सकता है। मुख्यतः chemical-shift anisotropy से relax होने वाले भारी nuclei (⁷⁷Se, ¹²⁵Te, ¹⁹⁵Pt) के लिए NOE छोटा और कम महत्व का है।"
+},
+{
+"en": "Three remedies are used. Inverse-gated decoupling (decoupler on only during acquisition) gives decoupled singlets without any NOE, so negative-γ signals cannot vanish and integrals become quantitative, at the cost of the NOE gain. Polarization transfer (INEPT or DEPT, SPC-07) starts from proton magnetization, bypasses the NOE entirely, raises the signal by about |γH/γX| (×5 for ²⁹Si, ×10 for ¹⁵N) and lets scans repeat at the rate of the proton T₁; it needs a resolved coupling to protons, which ²⁹Si and ¹¹⁹Sn methyl and phenyl groups provide through two- and three-bond couplings. Finally, a paramagnetic relaxation agent such as Cr(acac)₃ shortens the long T₁ values typical of ²⁹Si and ¹⁵N (often 30–100 s) and quenches the NOE. Two further practical points: glass NMR tubes and probe inserts contain silicon and boron, so ²⁹Si and ¹¹B spectra show a broad background hump that must be suppressed or subtracted; and very wide spectral windows (several hundred kHz for ¹⁹⁵Pt) require short pulses and careful setting of the transmitter offset.",
+"hi": "तीन उपाय इस्तेमाल होते हैं। Inverse-gated decoupling (decoupler सिर्फ acquisition के दौरान चालू), बिना किसी NOE के decoupled singlets देता है, इसलिए negative-γ signals गायब नहीं हो सकते और integrals quantitative बनते हैं, NOE लाभ की कीमत पर। Polarization transfer (INEPT या DEPT, SPC-07), proton magnetization से शुरू होता है, NOE को पूरी तरह बायपास करता है, signal को लगभग |γH/γX| से बढ़ाता है (²⁹Si के लिए ×5, ¹⁵N के लिए ×10) और scans को proton T₁ की दर पर दोहराने देता है; इसे protons से resolved coupling चाहिए, जो ²⁹Si और ¹¹⁹Sn methyl और phenyl groups, two- और three-bond couplings से देते हैं। अंत में, Cr(acac)₃ जैसा paramagnetic relaxation agent, ²⁹Si और ¹⁵N के विशिष्ट लंबे T₁ मानों (अक्सर 30–100 s) को छोटा करता है और NOE को दबाता है। दो और व्यावहारिक बिंदु: glass NMR tubes और probe inserts में silicon और boron होते हैं, इसलिए ²⁹Si और ¹¹B spectra एक चौड़ा background उभार दिखाते हैं जिसे दबाना या घटाना होता है; और बहुत चौड़ी spectral windows (¹⁹⁵Pt के लिए कई सौ kHz) को छोटे pulses और transmitter offset की सावधान स्थापना चाहिए।"
+}
+],
+"fig": "u08_noe",
+"key": {
+"en": "NOE factor 1 + η with η = γH/(2γX): ¹³C ×3.0, ³¹P ×2.2; negative γ → ²⁹Si ×−1.5, ¹⁵N ×−3.9, ¹¹⁹Sn ×−0.34 (can vanish). Remedies: inverse-gated decoupling, INEPT/DEPT (gain ≈ |γH/γX|, ¹H T₁ repetition), Cr(acac)₃. Watch glass background (²⁹Si, ¹¹B) and very wide windows.",
+"hi": "NOE गुणक 1 + η, η = γH/(2γX): ¹³C ×3.0, ³¹P ×2.2; negative γ → ²⁹Si ×−1.5, ¹⁵N ×−3.9, ¹¹⁹Sn ×−0.34 (गायब हो सकता)। उपाय: inverse-gated decoupling, INEPT/DEPT (लाभ ≈ |γH/γX|, ¹H T₁ repetition), Cr(acac)₃। Glass background (²⁹Si, ¹¹B) और बहुत चौड़ी windows पर ध्यान।"
+},
+"figs": [
+"u08_noe"
+]
+}
+]
+},
+"SPC-09-08": {
+"examples": [
+{
+"q": {
+"en": "Gain of ¹H-detected ¹H–¹³C HSQC over direct ¹³C (no NOE)?",
+"hi": "Direct ¹³C (NOE बिना) पर ¹H-detected ¹H–¹³C HSQC का लाभ?"
+},
+"steps": [
+{
+"en": "(γH/γC)^(5/2).",
+"hi": "(γH/γC)^(5/2)।"
+},
+{
+"en": "3.98^2.5.",
+"hi": "3.98^2.5।"
+},
+{
+"en": "≈ 32.",
+"hi": "≈ 32।"
+}
+],
+"a": {
+"en": "≈ 32×",
+"hi": "≈ 32×"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Same for ¹⁵N (γH/γN = 9.86)?",
+"hi": "¹⁵N (γH/γN = 9.86) के लिए?"
+},
+"steps": [
+{
+"en": "9.86^2.5.",
+"hi": "9.86^2.5।"
+},
+{
+"en": "≈ 305.",
+"hi": "≈ 305।"
+},
+{
+"en": "Huge time saving.",
+"hi": "बहुत समय बचत।"
+}
+],
+"a": {
+"en": "≈ 300×",
+"hi": "≈ 300×"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is indirect detection better?",
+"hi": "Indirect detection बेहतर क्यों?"
+},
+"steps": [
+{
+"en": "Start with ¹H polarization (large).",
+"hi": "¹H polarization (बड़ा) से शुरू।"
+},
+{
+"en": "Detect at the ¹H frequency (better coil response).",
+"hi": "¹H frequency पर detect (बेहतर coil प्रतिक्रिया)।"
+},
+{
+"en": "Repeat at ¹H T₁.",
+"hi": "¹H T₁ पर दोहराव।"
+}
+],
+"a": {
+"en": "Excite and detect ¹H.",
+"hi": "¹H excite और detect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HMBC delay for a 5 Hz ¹H–X coupling?",
+"hi": "5 Hz ¹H–X coupling के लिए HMBC delay?"
+},
+"steps": [
+{
+"en": "Δ = 1/(2J).",
+"hi": "Δ = 1/(2J)।"
+},
+{
+"en": "1/10 s.",
+"hi": "1/10 s।"
+},
+{
+"en": "100 ms.",
+"hi": "100 ms।"
+}
+],
+"a": {
+"en": "100 ms",
+"hi": "100 ms"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How to observe ¹⁰³Rh (very low γ)?",
+"hi": "¹⁰³Rh (बहुत कम γ) कैसे देखें?"
+},
+"steps": [
+{
+"en": "Need a proton coupled to Rh (e.g. Rh–H or Rh–P–CH).",
+"hi": "Rh से coupled proton चाहिए (जैसे Rh–H या Rh–P–CH)।"
+},
+{
+"en": "¹H–¹⁰³Rh HMQC/HMBC.",
+"hi": "¹H–¹⁰³Rh HMQC/HMBC।"
+},
+{
+"en": "Read δRh from F₁.",
+"hi": "F₁ से δRh पढ़िए।"
+}
+],
+"a": {
+"en": "Indirect via ¹H.",
+"hi": "¹H से indirect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Requirement for any ¹H–X correlation?",
+"hi": "किसी भी ¹H–X correlation की ज़रूरत?"
+},
+"steps": [
+{
+"en": "A resolved J(H,X) coupling.",
+"hi": "Resolved J(H,X) coupling।"
+},
+{
+"en": "Delay set by that J.",
+"hi": "उस J से तय delay।"
+},
+{
+"en": "No coupling, no transfer.",
+"hi": "Coupling नहीं, transfer नहीं।"
+}
+],
+"a": {
+"en": "Measurable J(H,X).",
+"hi": "मापने योग्य J(H,X)।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using γH/γN = 9.86, estimate the gain (γH/γX)^(5/2) of ¹H–¹⁵N HSQC over direct ¹⁵N observation (nearest hundred).",
+"hi": "γH/γN = 9.86 लेकर, सीधे ¹⁵N observation पर ¹H–¹⁵N HSQC का लाभ (γH/γX)^(5/2) अनुमानित कीजिए (निकटतम सौ)।"
+},
+"answer": "300",
+"steps": [
+{
+"en": "9.86² × √9.86 = 97.2 × 3.14 ≈ 305 → 300.",
+"hi": "9.86² × √9.86 = 97.2 × 3.14 ≈ 305 → 300।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a ¹H–X HMBC through a 5 Hz long-range coupling, the transfer delay 1/(2J) is:",
+"hi": "5 Hz long-range coupling के माध्यम से ¹H–X HMBC के लिए transfer delay 1/(2J) है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1/10 s = 100 ms.",
+"hi": "1/10 s = 100 ms।"
+}
+],
+"why_not": {
+"en": "A: far too short; B: 1/(4J); D: 1/J.",
+"hi": "A: बहुत छोटा; B: 1/(4J); D: 1/J।"
+},
+"options": [
+{
+"en": "5 ms",
+"hi": "5 ms"
+},
+{
+"en": "50 ms",
+"hi": "50 ms"
+},
+{
+"en": "100 ms",
+"hi": "100 ms"
+},
+{
+"en": "200 ms",
+"hi": "200 ms"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A ¹H–¹⁰³Rh correlation is possible only for complexes that contain a Rh–H bond.\nReason (R): Correlations can also be transferred through long-range couplings to ligand protons, or relayed through ³¹P.",
+"hi": "Assertion (A): ¹H–¹⁰³Rh correlation सिर्फ Rh–H bond वाले complexes के लिए संभव है।\nReason (R): Correlations, ligand protons से long-range couplings के माध्यम से या ³¹P से relay होकर भी स्थानांतरित हो सकते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false; R true: long-range ¹H–Rh couplings or ³¹P–¹⁰³Rh HMQC work without a hydride.",
+"hi": "A गलत; R सही: long-range ¹H–Rh couplings या ³¹P–¹⁰³Rh HMQC, hydride के बिना काम करते हैं।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Indirect (¹H-detected) experiments are more sensitive than direct X detection mainly because:",
+"hi": "Indirect (¹H-detected) experiments, सीधे X detection से अधिक sensitive मुख्यतः इसलिए हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both excitation and detection use the high-γ proton.",
+"hi": "Excitation और detection दोनों ऊँचे-γ proton का उपयोग करते हैं।"
+}
+],
+"why_not": {
+"en": "A: false; C: not the reason (often the opposite); D: false.",
+"hi": "A: गलत; C: कारण नहीं; D: गलत।"
+},
+"options": [
+{
+"en": "X nuclei have no spin",
+"hi": "X nuclei have no spin"
+},
+{
+"en": "the proton has the larger γ for both polarization and detection",
+"hi": "the proton has the larger γ for both polarization and detection"
+},
+{
+"en": "protons relax more slowly",
+"hi": "protons relax more slowly"
+},
+{
+"en": "¹H spectra need no Fourier transform",
+"hi": "¹H spectra need no Fourier transform"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H–X HMBC through a 5 Hz coupling uses a delay 1/(2J) of:",
+"hi": "5 Hz coupling से ¹H–X HMBC का delay 1/(2J):"
+},
+"answer": "D",
+"steps": [
+{
+"en": "100 ms.",
+"hi": "100 ms।"
+}
+],
+"why_not": {
+"en": "A, B, C: arithmetic.",
+"hi": "A, B, C: गणित।"
+},
+"options": [
+{
+"en": "5 ms",
+"hi": "5 ms"
+},
+{
+"en": "50 ms",
+"hi": "50 ms"
+},
+{
+"en": "200 ms",
+"hi": "200 ms"
+},
+{
+"en": "100 ms",
+"hi": "100 ms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The gain (γH/γX)^(5/2) for ¹⁵N (γH/γN = 9.86) is about:",
+"hi": "¹⁵N (γH/γN = 9.86) के लिए लाभ (γH/γX)^(5/2) लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ 300.",
+"hi": "≈ 300।"
+}
+],
+"why_not": {
+"en": "B: ^1.5. C: linear. D: too big.",
+"hi": "B: ^1.5। C: linear। D: बहुत बड़ा।"
+},
+"options": [
+{
+"en": "300",
+"hi": "300"
+},
+{
+"en": "31",
+"hi": "31"
+},
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "3000",
+"hi": "3000"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H–¹⁰³Rh correlation needs:",
+"hi": "¹H–¹⁰³Rh correlation के लिए चाहिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A measurable ¹H–¹⁰³Rh coupling.",
+"hi": "मापने योग्य ¹H–¹⁰³Rh coupling।"
+}
+],
+"why_not": {
+"en": "A: 100% already. C: I = ½. D: no.",
+"hi": "A: पहले से 100%। C: I = ½। D: नहीं।"
+},
+"options": [
+{
+"en": "¹⁰³Rh enrichment",
+"hi": "¹⁰³Rh enrichment"
+},
+{
+"en": "a resolved J(H,Rh)",
+"hi": "a resolved J(H,Rh)"
+},
+{
+"en": "a quadrupolar Rh",
+"hi": "a quadrupolar Rh"
+},
+{
+"en": "a paramagnetic sample",
+"hi": "a paramagnetic sample"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Indirect detection is more sensitive mainly because:",
+"hi": "Indirect detection मुख्यतः ज़्यादा sensitive क्यों है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹H is both excited and detected.",
+"hi": "¹H, excite और detect दोनों होता।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "X nuclei relax faster",
+"hi": "X nuclei relax faster"
+},
+{
+"en": "the magnet is stronger",
+"hi": "the magnet is stronger"
+},
+{
+"en": "¹H is excited and detected",
+"hi": "¹H is excited and detected"
+},
+{
+"en": "no decoupling is used",
+"hi": "no decoupling is used"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The most powerful way to observe an insensitive nucleus is not to detect it at all, but to detect the protons coupled to it. In a ¹H–X HMQC or HSQC (SPC-08) magnetization starts on ¹H, is transferred to X through J(HX), evolves at the X chemical shift during t₁, returns to ¹H and is detected there. The gain over direct observation (without NOE) is roughly (γH/γX)^(5/2): about 32 for ¹³C, 57 for ²⁹Si, 47 for ¹⁹⁵Pt, 300 for ¹⁵N and over 5000 for ¹⁰³Rh. The X chemical shift is read from the F₁ axis with the resolution set by the number of increments, which is usually ample for identification. Because the experiment only needs a resolved coupling, long-range couplings work too: ¹H–¹⁵N HMBC through ²J and ³J(NH) gives the shifts of nitrogen atoms in heterocycles and natural products with no NH at all, and ¹H–²⁹Si HMBC through Si–C–H couplings of 6–8 Hz identifies silyl groups.",
+"hi": "Insensitive nucleus को देखने का सबसे शक्तिशाली तरीका उसे detect करना नहीं, बल्कि उससे coupled protons को detect करना है। ¹H–X HMQC या HSQC (SPC-08) में magnetization, ¹H पर शुरू होता है, J(HX) के माध्यम से X तक पहुँचता है, t₁ के दौरान X chemical shift पर evolve करता है, ¹H पर लौटता है और वहाँ detect होता है। सीधे observation (NOE के बिना) पर लाभ मोटे तौर पर (γH/γX)^(5/2) है: ¹³C के लिए लगभग 32, ²⁹Si के लिए 57, ¹⁹⁵Pt के लिए 47, ¹⁵N के लिए 300 और ¹⁰³Rh के लिए 5000 से अधिक। X chemical shift, F₁ axis से पढ़ा जाता है, increments की संख्या से तय resolution के साथ, जो पहचान के लिए आम तौर पर पर्याप्त है। क्योंकि experiment को सिर्फ resolved coupling चाहिए, long-range couplings भी काम करते हैं: ²J और ³J(NH) के माध्यम से ¹H–¹⁵N HMBC, heterocycles और natural products में बिना किसी NH वाले nitrogen atoms के shifts देता है, और 6–8 Hz के Si–C–H couplings के माध्यम से ¹H–²⁹Si HMBC, silyl groups पहचानता है।"
+},
+{
+"en": "For metals the same idea is decisive. ¹⁰³Rh (100% abundant but with a tiny γ) and ¹⁸³W are almost impossible to observe directly at natural abundance, yet ¹H–¹⁰³Rh HMQC on a rhodium hydride or on a complex with ¹H-bearing phosphines gives the rhodium shift in minutes. When the metal carries no hydrogen, a third nucleus can relay the information: ³¹P–¹⁰³Rh or ³¹P–¹⁹⁵Pt HMQC uses the large one-bond metal–phosphorus coupling. The delay in the transfer steps is set to about 1/(2J) for the coupling used (about 4 ms for a one-bond coupling of 120 Hz, 60–100 ms for a long-range coupling of 5–8 Hz). The same principle works for quadrupolar nuclei with reasonably sharp lines: ¹H–¹¹B HMQC correlates each B–H proton with its boron and resolves the overlapping signals of boranes and carboranes, even on benchtop instruments.",
+"hi": "Metals के लिए यही विचार निर्णायक है। ¹⁰³Rh (100% प्रचुर पर बहुत छोटे γ के साथ) और ¹⁸³W को natural abundance पर सीधे देखना लगभग असंभव है, फिर भी rhodium hydride पर या ¹H-वाले phosphines वाले complex पर ¹H–¹⁰³Rh HMQC, मिनटों में rhodium shift देता है। जब metal पर hydrogen नहीं होता, तो तीसरा nucleus जानकारी relay कर सकता है: ³¹P–¹⁰³Rh या ³¹P–¹⁹⁵Pt HMQC बड़े one-bond metal–phosphorus coupling का उपयोग करता है। Transfer steps में delay, इस्तेमाल किए coupling के लिए लगभग 1/(2J) रखा जाता है (120 Hz one-bond coupling के लिए लगभग 4 ms, 5–8 Hz long-range coupling के लिए 60–100 ms)। यही सिद्धांत काफ़ी पतली lines वाले quadrupolar nuclei के लिए भी काम करता है: ¹H–¹¹B HMQC हर B–H proton को उसके boron से correlate करता है और boranes और carboranes के overlapping signals को अलग करता है, benchtop instruments पर भी।"
+}
+],
+"fig": "u09_indirect",
+"key": {
+"en": "¹H-detected HMQC/HSQC/HMBC gain ≈ (γH/γX)^(5/2): ¹³C 32, ²⁹Si 57, ¹⁹⁵Pt 47, ¹⁵N 300, ¹⁰³Rh > 5000. Needs a resolved J; delay ≈ 1/(2J). Long-range versions (¹H–¹⁵N, ¹H–²⁹Si HMBC) need no direct X–H bond; ³¹P–M HMQC relays through phosphorus; ¹H–¹¹B HMQC for boranes.",
+"hi": "¹H-detected HMQC/HSQC/HMBC लाभ ≈ (γH/γX)^(5/2): ¹³C 32, ²⁹Si 57, ¹⁹⁵Pt 47, ¹⁵N 300, ¹⁰³Rh > 5000। Resolved J चाहिए; delay ≈ 1/(2J)। Long-range रूप (¹H–¹⁵N, ¹H–²⁹Si HMBC) को सीधा X–H bond नहीं चाहिए; ³¹P–M HMQC, phosphorus से relay करता है; boranes के लिए ¹H–¹¹B HMQC।"
+},
+"figs": [
+"u09_indirect"
+]
+}
+]
+},
+"SPC-09-09": {
+"examples": [
+{
+"q": {
+"en": "Field of a 60 MHz benchtop instrument?",
+"hi": "60 MHz benchtop instrument का field?"
+},
+"steps": [
+{
+"en": "ν(¹H) = 42.58 MHz per tesla.",
+"hi": "ν(¹H) = 42.58 MHz प्रति tesla।"
+},
+{
+"en": "60/42.58.",
+"hi": "60/42.58।"
+},
+{
+"en": "≈ 1.4 T (permanent magnet).",
+"hi": "≈ 1.4 T (permanent magnet)।"
+}
+],
+"a": {
+"en": "≈ 1.4 T",
+"hi": "≈ 1.4 T"
+},
+"mols": []
+},
+{
+"q": {
+"en": "³¹P frequency on a 60 MHz benchtop?",
+"hi": "60 MHz benchtop पर ³¹P frequency?"
+},
+"steps": [
+{
+"en": "Ξ(³¹P) ≈ 40.48%.",
+"hi": "Ξ(³¹P) ≈ 40.48%।"
+},
+{
+"en": "60 × 0.4048.",
+"hi": "60 × 0.4048।"
+},
+{
+"en": "24.3 MHz.",
+"hi": "24.3 MHz।"
+}
+],
+"a": {
+"en": "24.3 MHz",
+"hi": "24.3 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do ¹⁹F and ³¹P suit benchtop NMR?",
+"hi": "¹⁹F और ³¹P, benchtop NMR के लिए क्यों उपयुक्त?"
+},
+"steps": [
+{
+"en": "100% abundant, high receptivity.",
+"hi": "100% abundant, ऊँची receptivity।"
+},
+{
+"en": "Wide shift ranges: little overlap at low field.",
+"hi": "चौड़ी shift ranges: कम field पर कम overlap।"
+},
+{
+"en": "Good results in minutes.",
+"hi": "मिनटों में अच्छे परिणाम।"
+}
+],
+"a": {
+"en": "Sensitive and dispersed.",
+"hi": "Sensitive और फैले।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Quantify a fluorinated drug in a tablet by ¹⁹F NMR.",
+"hi": "Tablet में fluorinated drug को ¹⁹F NMR से मापिए।"
+},
+"steps": [
+{
+"en": "Excipients contain no F.",
+"hi": "Excipients में F नहीं।"
+},
+{
+"en": "Add a fluorinated internal standard.",
+"hi": "Fluorinated internal standard डालिए।"
+},
+{
+"en": "Compare integrals (long delay).",
+"hi": "Integrals तुलना (लंबा delay)।"
+}
+],
+"a": {
+"en": "qNMR with ¹⁹F.",
+"hi": "¹⁹F से qNMR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Follow LiPF₆ decomposition in a battery electrolyte.",
+"hi": "Battery electrolyte में LiPF₆ विघटन पर नज़र।"
+},
+"steps": [
+{
+"en": "PF₆⁻: ³¹P septet, ¹⁹F doublet.",
+"hi": "PF₆⁻: ³¹P septet, ¹⁹F doublet।"
+},
+{
+"en": "Hydrolysis gives PO₂F₂⁻ (³¹P triplet).",
+"hi": "Hydrolysis, PO₂F₂⁻ देता (³¹P triplet)।"
+},
+{
+"en": "Multiplicity counts F on P.",
+"hi": "Multiplicity, P पर F गिनती।"
+}
+],
+"a": {
+"en": "³¹P/¹⁹F patterns.",
+"hi": "³¹P/¹⁹F patterns।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why ⁷Li NMR in battery research?",
+"hi": "Battery research में ⁷Li NMR क्यों?"
+},
+"steps": [
+{
+"en": "⁷Li: 92.4% abundant, high receptivity.",
+"hi": "⁷Li: 92.4% abundant, ऊँची receptivity।"
+},
+{
+"en": "Distinguishes Li in electrolyte, SEI, metal.",
+"hi": "Electrolyte, SEI, metal में Li अलग।"
+},
+{
+"en": "Detects lithium plating.",
+"hi": "Lithium plating पकड़ता।"
+}
+],
+"a": {
+"en": "Lithium environments.",
+"hi": "Lithium environments।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Typical benchtop NMR spectrometers use magnetic fields of:",
+"hi": "विशिष्ट benchtop NMR spectrometers की magnetic fields होती हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1.4–2.4 T permanent magnets.",
+"hi": "1.4–2.4 T permanent magnets।"
+}
+],
+"why_not": {
+"en": "B: superconducting high-field; C: Earth-field range is lower still; D: unrealistic.",
+"hi": "B: superconducting high-field; C: बहुत कम; D: अवास्तविक।"
+},
+"options": [
+{
+"en": "1.4–2.4 T",
+"hi": "1.4–2.4 T"
+},
+{
+"en": "9.4–23.5 T",
+"hi": "9.4–23.5 T"
+},
+{
+"en": "0.01–0.05 T",
+"hi": "0.01–0.05 T"
+},
+{
+"en": "50–100 T",
+"hi": "50–100 T"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "On a 60 MHz benchtop instrument, at what frequency (MHz, one decimal) does ³¹P resonate? (γP/γH = 0.405)",
+"hi": "60 MHz benchtop instrument पर ³¹P किस frequency (MHz, एक दशमलव) पर resonate करता है? (γP/γH = 0.405)"
+},
+"answer": "24.3",
+"steps": [
+{
+"en": "0.405 × 60 = 24.3 MHz.",
+"hi": "0.405 × 60 = 24.3 MHz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹⁹F NMR can quantify a fluorinated drug directly in a tablet formulation.\nReason (R): Common excipients such as lactose, starch and cellulose contain no fluorine, so they give no ¹⁹F background.",
+"hi": "Assertion (A): ¹⁹F NMR, tablet formulation में fluorinated drug को सीधे मात्रात्मक कर सकता है।\nReason (R): Lactose, starch और cellulose जैसे आम excipients में fluorine नहीं होता, इसलिए वे कोई ¹⁹F background नहीं देते।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The decomposition of LiPF₆ in a lithium-ion battery electrolyte to fluorophosphates is best followed by:",
+"hi": "Lithium-ion battery electrolyte में LiPF₆ का fluorophosphates में विघटन सबसे अच्छा देखा जाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁹F and ³¹P NMR (with ⁷Li for lithium species).",
+"hi": "¹⁹F और ³¹P NMR (lithium species के लिए ⁷Li के साथ)।"
+}
+],
+"why_not": {
+"en": "A: carbon is not in PF₆⁻; B: very insensitive; C: no silicon.",
+"hi": "A: PF₆⁻ में carbon नहीं; B: बहुत insensitive; C: silicon नहीं।"
+},
+"options": [
+{
+"en": "¹³C NMR only",
+"hi": "¹³C NMR only"
+},
+{
+"en": "¹⁷O NMR at natural abundance",
+"hi": "¹⁷O NMR at natural abundance"
+},
+{
+"en": "²⁹Si NMR",
+"hi": "²⁹Si NMR"
+},
+{
+"en": "¹⁹F and ³¹P NMR",
+"hi": "¹⁹F and ³¹P NMR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A 60 MHz benchtop NMR magnet has a field of about:",
+"hi": "60 MHz benchtop NMR magnet का field लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "60/42.58 ≈ 1.4 T.",
+"hi": "60/42.58 ≈ 1.4 T।"
+}
+],
+"why_not": {
+"en": "B: 400 MHz. C: too low. D: 600 MHz.",
+"hi": "B: 400 MHz। C: बहुत कम। D: 600 MHz।"
+},
+"options": [
+{
+"en": "1.4 T",
+"hi": "1.4 T"
+},
+{
+"en": "9.4 T",
+"hi": "9.4 T"
+},
+{
+"en": "0.14 T",
+"hi": "0.14 T"
+},
+{
+"en": "14 T",
+"hi": "14 T"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a LiPF₆ electrolyte, the hydrolysis product PO₂F₂⁻ shows a ³¹P:",
+"hi": "LiPF₆ electrolyte में hydrolysis product PO₂F₂⁻ का ³¹P है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Triplet (two ¹⁹F).",
+"hi": "Triplet (दो ¹⁹F)।"
+}
+],
+"why_not": {
+"en": "A: PF₆⁻. C: one F. D: no F.",
+"hi": "A: PF₆⁻। C: एक F। D: F नहीं।"
+},
+"options": [
+{
+"en": "septet",
+"hi": "septet"
+},
+{
+"en": "triplet",
+"hi": "triplet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹⁹F NMR can quantify a fluorinated drug in a tablet because:",
+"hi": "¹⁹F NMR, tablet में fluorinated drug क्यों माप सकता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Excipients have no fluorine.",
+"hi": "Excipients में fluorine नहीं।"
+}
+],
+"why_not": {
+"en": "A: false. B: irrelevant. D: standard used.",
+"hi": "A: गलत। B: असंबद्ध। D: standard लगता।"
+},
+"options": [
+{
+"en": "¹⁹F is quadrupolar",
+"hi": "¹⁹F is quadrupolar"
+},
+{
+"en": "tablets dissolve fast",
+"hi": "tablets dissolve fast"
+},
+{
+"en": "excipients give no ¹⁹F signal",
+"hi": "excipients give no ¹⁹F signal"
+},
+{
+"en": "¹⁹F needs no standard",
+"hi": "¹⁹F needs no standard"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a 60 MHz benchtop, ³¹P (Ξ ≈ 40.48%) resonates near:",
+"hi": "60 MHz benchtop पर ³¹P (Ξ ≈ 40.48%) कहाँ resonate करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "24.3 MHz.",
+"hi": "24.3 MHz।"
+}
+],
+"why_not": {
+"en": "A: ¹H. B: ¹³C. C: ¹⁹F.",
+"hi": "A: ¹H। B: ¹³C। C: ¹⁹F।"
+},
+"options": [
+{
+"en": "60 MHz",
+"hi": "60 MHz"
+},
+{
+"en": "15.1 MHz",
+"hi": "15.1 MHz"
+},
+{
+"en": "56.5 MHz",
+"hi": "56.5 MHz"
+},
+{
+"en": "24.3 MHz",
+"hi": "24.3 MHz"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Multinuclear NMR is no longer confined to large high-field instruments. Benchtop spectrometers (typically 1.4–2.4 T, 60–100 MHz for ¹H) use permanent magnets that need no liquid helium or nitrogen and can sit in a synthesis or quality-control laboratory. Since 2019 broadband benchtop instruments have been able to tune to many X nuclei (for example ⁷Li, ¹¹B, ¹³C, ¹⁹F, ²³Na, ²⁷Al, ²⁹Si, ³¹P, ⁵¹V, ⁵⁹Co, ⁶³Cu, ¹¹⁹Sn, ¹²⁹Xe, ¹⁹⁵Pt and ²⁰⁷Pb). The low field reduces dispersion, so ¹H spectra are crowded, but this matters much less for X nuclei with wide shift ranges: a 300 ppm window of ³¹P or a 200 ppm window of ¹¹B still separates most species, and spin-½ X nuclei with high receptivity (¹⁹F, ³¹P) give good spectra in minutes. Quadrupolar nuclei are a special case: their line widths are not field-dependent in the same way, so ⁷Li, ¹¹B and ²⁷Al work well at low field.",
+"hi": "Multinuclear NMR अब बड़े high-field instruments तक सीमित नहीं है। Benchtop spectrometers (आम तौर पर 1.4–2.4 T, ¹H के लिए 60–100 MHz) permanent magnets इस्तेमाल करते हैं जिन्हें liquid helium या nitrogen नहीं चाहिए और जो synthesis या quality-control प्रयोगशाला में रखे जा सकते हैं। 2019 से broadband benchtop instruments कई X nuclei पर tune हो सकते हैं (जैसे ⁷Li, ¹¹B, ¹³C, ¹⁹F, ²³Na, ²⁷Al, ²⁹Si, ³¹P, ⁵¹V, ⁵⁹Co, ⁶³Cu, ¹¹⁹Sn, ¹²⁹Xe, ¹⁹⁵Pt और ²⁰⁷Pb)। कम field, dispersion घटाता है, इसलिए ¹H spectra भीड़ भरे होते हैं, पर चौड़ी shift ranges वाले X nuclei के लिए यह बहुत कम मायने रखता है: ³¹P की 300 ppm window या ¹¹B की 200 ppm window अब भी अधिकांश species को अलग करती है, और ऊँची receptivity वाले spin-½ X nuclei (¹⁹F, ³¹P) मिनटों में अच्छे spectra देते हैं। Quadrupolar nuclei विशेष मामला हैं: उनकी line widths उसी तरह field पर निर्भर नहीं, इसलिए ⁷Li, ¹¹B और ²⁷Al कम field पर अच्छा काम करते हैं।"
+},
+{
+"en": "Typical applications show why the nucleus, rather than ¹H, is often the best handle. ¹⁹F NMR measures fluorinated drugs and agrochemicals directly in formulations, where ¹H is swamped by excipients. ³¹P NMR follows ligand synthesis (phosphine versus phosphine oxide), checks the purity of phosphorus reagents and quantifies organophosphate pesticides or flame retardants. ⁷Li, ¹⁹F and ³¹P together analyse lithium-ion battery electrolytes (LiPF₆ and its decomposition to fluorophosphates). ¹¹B monitors boronic acid and borate ester chemistry used in Suzuki coupling and boron-containing drugs. ²⁷Al and ²⁹Si characterize aluminosilicate and silicone materials. In each case an X spectrum gives a few well-separated signals that can be integrated (with the precautions of topic 07) for quantitative analysis.",
+"hi": "विशिष्ट applications दिखाते हैं कि ¹H के बजाय nucleus अक्सर सबसे अच्छा साधन क्यों है। ¹⁹F NMR, formulations में fluorinated drugs और agrochemicals को सीधे मापता है, जहाँ ¹H, excipients में डूब जाता है। ³¹P NMR, ligand synthesis (phosphine बनाम phosphine oxide) का पीछा करता है, phosphorus reagents की शुद्धता जाँचता है और organophosphate pesticides या flame retardants को मात्रात्मक करता है। ⁷Li, ¹⁹F और ³¹P मिलकर lithium-ion battery electrolytes (LiPF₆ और उसका fluorophosphates में विघटन) का विश्लेषण करते हैं। ¹¹B, Suzuki coupling और boron-युक्त drugs में इस्तेमाल होने वाली boronic acid और borate ester chemistry पर नज़र रखता है। ²⁷Al और ²⁹Si, aluminosilicate और silicone materials की विशेषता बताते हैं। हर मामले में X spectrum कुछ अच्छी तरह अलग signals देता है जिन्हें मात्रात्मक विश्लेषण के लिए (topic 07 की सावधानियों के साथ) integrate किया जा सकता है।"
+}
+],
+"fig": null,
+"key": {
+"en": "Benchtop (1.4–2.4 T, permanent magnet, no cryogens) broadband instruments observe many X nuclei. Low field hurts ¹H dispersion but X nuclei with wide shift ranges stay resolved; ¹⁹F, ³¹P fast; quadrupolar ⁷Li, ¹¹B, ²⁷Al fine. Uses: ¹⁹F drugs, ³¹P ligands/reagents/pesticides, ⁷Li/¹⁹F/³¹P battery electrolytes, ¹¹B boronic acids, ²⁷Al/²⁹Si materials.",
+"hi": "Benchtop (1.4–2.4 T, permanent magnet, cryogens नहीं) broadband instruments कई X nuclei देखते हैं। कम field, ¹H dispersion को नुकसान पहुँचाता है पर चौड़ी shift ranges वाले X nuclei अलग रहते हैं; ¹⁹F, ³¹P तेज़; quadrupolar ⁷Li, ¹¹B, ²⁷Al ठीक। उपयोग: ¹⁹F drugs, ³¹P ligands/reagents/pesticides, ⁷Li/¹⁹F/³¹P battery electrolytes, ¹¹B boronic acids, ²⁷Al/²⁹Si materials।"
+}
+}
+]
+},
+"SPC-09-10": {
+"examples": [
+{
+"q": {
+"en": "Choose a nucleus to study a phosphine ligand on Pd.",
+"hi": "Pd पर phosphine ligand पढ़ने के लिए nucleus चुनिए।"
+},
+"steps": [
+{
+"en": "³¹P: 100%, spin-½, sensitive.",
+"hi": "³¹P: 100%, spin-½, sensitive।"
+},
+{
+"en": "Large shift changes on coordination.",
+"hi": "Coordination पर बड़े shift बदलाव।"
+},
+{
+"en": "³¹P{¹H}.",
+"hi": "³¹P{¹H}।"
+}
+],
+"a": {
+"en": "³¹P.",
+"hi": "³¹P।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Study a borane: which nucleus and why?",
+"hi": "Borane पढ़ना: कौन सा nucleus और क्यों?"
+},
+"steps": [
+{
+"en": "¹¹B: 80%, I = 3/2, receptive.",
+"hi": "¹¹B: 80%, I = 3/2, receptive।"
+},
+{
+"en": "Lines broad but shifts informative.",
+"hi": "Lines चौड़ी पर shifts जानकारी भरे।"
+},
+{
+"en": "¹¹B{¹H} counts B–H by coupling.",
+"hi": "¹¹B{¹H}, coupling से B–H गिनता।"
+}
+],
+"a": {
+"en": "¹¹B.",
+"hi": "¹¹B।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Track a Sn–C bond reaction.",
+"hi": "Sn–C bond reaction पर नज़र।"
+},
+"steps": [
+{
+"en": "¹¹⁹Sn: spin-½, 8.6%, good receptivity.",
+"hi": "¹¹⁹Sn: spin-½, 8.6%, अच्छी receptivity।"
+},
+{
+"en": "Wide shift range distinguishes products.",
+"hi": "चौड़ी shift range, products अलग करती।"
+},
+{
+"en": "Or Sn satellites in ¹H.",
+"hi": "या ¹H में Sn satellites।"
+}
+],
+"a": {
+"en": "¹¹⁹Sn.",
+"hi": "¹¹⁹Sn।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis- vs trans-[PtCl₂(PR₃)₂] by ¹J(PtP)?",
+"hi": "¹J(PtP) से cis- बनाम trans-[PtCl₂(PR₃)₂]?"
+},
+"steps": [
+{
+"en": "cis: P trans to Cl: ¹J ≈ 3500 Hz.",
+"hi": "cis: P, Cl के trans: ¹J ≈ 3500 Hz।"
+},
+{
+"en": "trans: P trans to P: ¹J ≈ 2400 Hz.",
+"hi": "trans: P, P के trans: ¹J ≈ 2400 Hz।"
+},
+{
+"en": "Larger J → cis.",
+"hi": "बड़ा J → cis।"
+}
+],
+"a": {
+"en": "cis larger.",
+"hi": "cis बड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹J(PtP) smaller when P is trans to P?",
+"hi": "P, P के trans होने पर ¹J(PtP) छोटा क्यों?"
+},
+"steps": [
+{
+"en": "Phosphine has a strong trans influence.",
+"hi": "Phosphine का मज़बूत trans influence।"
+},
+{
+"en": "Weakens the opposite Pt–P bond.",
+"hi": "विपरीत Pt–P bond कमज़ोर।"
+},
+{
+"en": "Less s character → smaller J.",
+"hi": "कम s character → छोटा J।"
+}
+],
+"a": {
+"en": "Trans influence.",
+"hi": "Trans influence।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(PSe) 690, 760, 840 Hz: most basic phosphine?",
+"hi": "¹J(PSe) 690, 760, 840 Hz: सबसे basic phosphine?"
+},
+"steps": [
+{
+"en": "Electron-withdrawing groups raise ¹J(PSe).",
+"hi": "Electron-withdrawing groups, ¹J(PSe) बढ़ाते।"
+},
+{
+"en": "Smallest J = most electron-rich.",
+"hi": "सबसे छोटा J = सबसे electron-rich।"
+},
+{
+"en": "690 Hz.",
+"hi": "690 Hz।"
+}
+],
+"a": {
+"en": "690 Hz",
+"hi": "690 Hz"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a Pt(II) phosphine complex, ¹J(PtP) ≈ 3670 Hz indicates that the phosphorus is trans to:",
+"hi": "Pt(II) phosphine complex में ¹J(PtP) ≈ 3670 Hz दर्शाता है कि phosphorus trans है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A weak-trans-influence ligand: chloride.",
+"hi": "कमज़ोर trans influence वाला ligand: chloride।"
+}
+],
+"why_not": {
+"en": "A: gives ≈ 2600 Hz; C, D: strong trans influence, smaller ¹J.",
+"hi": "A: ≈ 2600 Hz देता है; C, D: मज़बूत trans influence, छोटा ¹J।"
+},
+"options": [
+{
+"en": "another phosphine",
+"hi": "another phosphine"
+},
+{
+"en": "chloride",
+"hi": "chloride"
+},
+{
+"en": "a hydride",
+"hi": "a hydride"
+},
+{
+"en": "a methyl group",
+"hi": "a methyl group"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(PtP) in trans-[PtCl₂(PPh₃)₂] is smaller than in the cis isomer.\nReason (R): A phosphine has a stronger trans influence than chloride, reducing the Pt 6s contribution to the Pt–P bond trans to it.",
+"hi": "Assertion (A): trans-[PtCl₂(PPh₃)₂] में ¹J(PtP), cis isomer से छोटा है।\nReason (R): Phosphine का trans influence, chloride से मज़बूत है, जो उसके trans Pt–P bond में Pt 6s योगदान घटाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (≈ 2630 vs ≈ 3670 Hz).",
+"hi": "दोनों सही; R, A को समझाता है (≈ 2630 बनाम ≈ 3670 Hz)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "¹⁹⁵Pt is 33.8% abundant. What percentage of the total ³¹P intensity of a monoplatinum phosphine complex lies in each ¹⁹⁵Pt satellite (one decimal)?",
+"hi": "¹⁹⁵Pt, 33.8% प्रचुर है। एक monoplatinum phosphine complex की कुल ³¹P तीव्रता का कितना प्रतिशत हर ¹⁹⁵Pt satellite में है (एक दशमलव)?"
+},
+"answer": "16.9",
+"steps": [
+{
+"en": "33.8/2 = 16.9% (centre 66.2%: about 1:4:1).",
+"hi": "33.8/2 = 16.9% (केंद्र 66.2%: लगभग 1:4:1)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phosphine selenides R₃P=Se of three phosphines show ¹J(PSe) = 690, 760 and 850 Hz. The phosphine with ¹J(PSe) = 850 Hz is:",
+"hi": "तीन phosphines के phosphine selenides R₃P=Se, ¹J(PSe) = 690, 760 और 850 Hz दिखाते हैं। ¹J(PSe) = 850 Hz वाला phosphine है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Largest ¹J(PSe) → most electron-poor P → weakest σ-donor.",
+"hi": "सबसे बड़ा ¹J(PSe) → सबसे electron-poor P → सबसे कमज़ोर σ-donor।"
+}
+],
+"why_not": {
+"en": "A, B: these give the smallest ¹J(PSe); D: the trend is well established.",
+"hi": "A, B: ये सबसे छोटा ¹J(PSe) देते हैं; D: प्रवृत्ति स्थापित है।"
+},
+"options": [
+{
+"en": "the strongest σ-donor",
+"hi": "the strongest σ-donor"
+},
+{
+"en": "the most basic",
+"hi": "the most basic"
+},
+{
+"en": "the weakest σ-donor",
+"hi": "the weakest σ-donor"
+},
+{
+"en": "impossible to rank",
+"hi": "impossible to rank"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The best nucleus for following phosphine coordination to a metal is:",
+"hi": "Metal से phosphine coordination पर नज़र के लिए सबसे अच्छा nucleus:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "³¹P.",
+"hi": "³¹P।"
+}
+],
+"why_not": {
+"en": "A: indirect. C, D: absent or poor.",
+"hi": "A: indirect। C, D: अनुपस्थित या कमज़ोर।"
+},
+"options": [
+{
+"en": "¹³C",
+"hi": "¹³C"
+},
+{
+"en": "³¹P",
+"hi": "³¹P"
+},
+{
+"en": "¹⁵N",
+"hi": "¹⁵N"
+},
+{
+"en": "¹⁷O",
+"hi": "¹⁷O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pt(II) bis(phosphine) dichloride with ¹J(PtP) ≈ 3500 Hz is most likely:",
+"hi": "¹J(PtP) ≈ 3500 Hz वाला Pt(II) bis(phosphine) dichloride शायद है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "cis (P trans to Cl).",
+"hi": "cis (P, Cl के trans)।"
+}
+],
+"why_not": {
+"en": "A: ≈ 2400 Hz. B, D: no.",
+"hi": "A: ≈ 2400 Hz। B, D: नहीं।"
+},
+"options": [
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "tetrahedral",
+"hi": "tetrahedral"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "paramagnetic",
+"hi": "paramagnetic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Among phosphine selenides with ¹J(PSe) = 690, 760, 840 Hz, the parent phosphine that is most σ-basic has:",
+"hi": "¹J(PSe) = 690, 760, 840 Hz वाले phosphine selenides में सबसे σ-basic parent phosphine का:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The smallest ¹J(PSe), 690 Hz.",
+"hi": "सबसे छोटा ¹J(PSe), 690 Hz।"
+}
+],
+"why_not": {
+"en": "A: least basic. B: middle. C: no.",
+"hi": "A: सबसे कम basic। B: बीच। C: नहीं।"
+},
+"options": [
+{
+"en": "840 Hz",
+"hi": "840 Hz"
+},
+{
+"en": "760 Hz",
+"hi": "760 Hz"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+},
+{
+"en": "690 Hz",
+"hi": "690 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To study a borane cluster, the natural nucleus to observe is:",
+"hi": "Borane cluster पढ़ने के लिए स्वाभाविक nucleus:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "¹¹B.",
+"hi": "¹¹B।"
+}
+],
+"why_not": {
+"en": "C: less receptive, I = 3. B, D: absent.",
+"hi": "C: कम receptive, I = 3। B, D: अनुपस्थित।"
+},
+"options": [
+{
+"en": "¹¹B",
+"hi": "¹¹B"
+},
+{
+"en": "²⁹Si",
+"hi": "²⁹Si"
+},
+{
+"en": "¹⁰B",
+"hi": "¹⁰B"
+},
+{
+"en": "¹⁹F",
+"hi": "¹⁹F"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The art of multinuclear NMR is choosing the nucleus that answers the question. Three questions guide the choice. Where is the information? A nucleus at the reactive centre (the phosphorus of a ligand, the metal, the boron of a Lewis acid) reports directly on bonding there, whereas ¹H and ¹³C may be too remote. Is the nucleus observable? Receptivity, line width (quadrupolar or not) and relaxation decide whether direct observation is practical or whether indirect detection is needed. What will the spectrum show? Wide shift ranges separate species, large couplings to neighbours and satellites prove connectivity, and coupling constants report on geometry and bonding. Combining several nuclei usually gives the most secure answer: for example ¹H, ³¹P and ¹⁹⁵Pt for a platinum phosphine hydride, or ¹H, ¹¹B and ¹³C for an organoborane.",
+"hi": "Multinuclear NMR की कला, प्रश्न का उत्तर देने वाला nucleus चुनने में है। तीन प्रश्न चुनाव का मार्गदर्शन करते हैं। जानकारी कहाँ है? प्रतिक्रियाशील केंद्र पर nucleus (ligand का phosphorus, metal, Lewis acid का boron) वहाँ की bonding के बारे में सीधे बताता है, जबकि ¹H और ¹³C बहुत दूर हो सकते हैं। क्या nucleus देखा जा सकता है? Receptivity, line width (quadrupolar या नहीं) और relaxation तय करते हैं कि सीधा observation व्यावहारिक है या indirect detection चाहिए। Spectrum क्या दिखाएगा? चौड़ी shift ranges, species को अलग करती हैं, पड़ोसियों से बड़े couplings और satellites, connectivity सिद्ध करते हैं, और coupling constants, geometry और bonding बताते हैं। कई nuclei मिलाना आम तौर पर सबसे सुरक्षित उत्तर देता है: जैसे platinum phosphine hydride के लिए ¹H, ³¹P और ¹⁹⁵Pt, या organoborane के लिए ¹H, ¹¹B और ¹³C।"
+},
+{
+"en": "A classic example is the pair of square-planar isomers cis- and trans-[PtCl₂(PPh₃)₂]. Both show a single ³¹P{¹H} signal, since the two phosphines are equivalent in each, and the shifts differ by only a few ppm. The ¹⁹⁵Pt satellites settle the question. In the cis isomer each phosphorus is trans to chloride, a ligand of weak trans influence, and the Pt–P bond keeps a large share of platinum 6s character, so ¹J(PtP) is large, about 3670 Hz. In the trans isomer each phosphorus is trans to the other phosphine, a ligand of strong trans influence, and ¹J(PtP) falls to about 2630 Hz. The same reasoning, using ¹J(PtP), ²J(PP) between inequivalent phosphines (small, about 10–20 Hz, when cis; large, several hundred Hz, when trans) and metal satellites, is applied routinely throughout coordination chemistry (SPC-10, SPC-13). A second example from main-group chemistry: the ⁷⁷Se satellites of phosphine selenides R₃P=Se give ¹J(PSe), which rises as the substituents R become more electron-withdrawing (higher s character in the P–Se bond) and is used to rank the σ-donor strength of the parent phosphines.",
+"hi": "एक प्रसिद्ध उदाहरण square-planar isomers cis- और trans-[PtCl₂(PPh₃)₂] का जोड़ा है। दोनों एक ³¹P{¹H} signal दिखाते हैं, क्योंकि हर एक में दोनों phosphines समान हैं, और shifts सिर्फ कुछ ppm से अलग हैं। ¹⁹⁵Pt satellites प्रश्न हल करते हैं। Cis isomer में हर phosphorus, chloride के trans है, जो कमज़ोर trans influence वाला ligand है, और Pt–P bond, platinum 6s character का बड़ा हिस्सा रखता है, इसलिए ¹J(PtP) बड़ा है, लगभग 3670 Hz। Trans isomer में हर phosphorus, दूसरे phosphine के trans है, जो मज़बूत trans influence वाला ligand है, और ¹J(PtP) घटकर लगभग 2630 Hz हो जाता है। यही तर्क, ¹J(PtP), असमान phosphines के बीच ²J(PP) (cis होने पर छोटा, लगभग 10–20 Hz; trans होने पर बड़ा, कई सौ Hz) और metal satellites का उपयोग करते हुए, coordination chemistry में (SPC-10, SPC-13) नियमित रूप से लागू होता है। Main-group chemistry से दूसरा उदाहरण: phosphine selenides R₃P=Se के ⁷⁷Se satellites, ¹J(PSe) देते हैं, जो substituents R के अधिक electron-withdrawing होने पर बढ़ता है (P–Se bond में ऊँचा s character) और मूल phosphines की σ-donor शक्ति को क्रम देने में इस्तेमाल होता है।"
+}
+],
+"fig": "u10_pt_example",
+"key": {
+"en": "Choose the nucleus by: where the information is (reactive centre), whether it is observable (receptivity, quadrupole, T₁, indirect detection), what it shows (shift range, couplings, satellites). ¹J(PtP): ≈ 3500–4000 Hz P trans to Cl (cis isomer), ≈ 2400–2800 Hz P trans to P (trans isomer). ¹J(PSe) of R₃P=Se rises with electron-withdrawing R: ranks phosphine σ-donor strength.",
+"hi": "Nucleus इससे चुनिए: जानकारी कहाँ है (प्रतिक्रियाशील केंद्र), क्या वह देखा जा सकता है (receptivity, quadrupole, T₁, indirect detection), वह क्या दिखाता है (shift range, couplings, satellites)। ¹J(PtP): ≈ 3500–4000 Hz P, Cl के trans (cis isomer), ≈ 2400–2800 Hz P, P के trans (trans isomer)। R₃P=Se का ¹J(PSe), electron-withdrawing R के साथ बढ़ता है: phosphine σ-donor शक्ति का क्रम।"
+},
+"figs": [
+"u10_pt_example"
+]
+}
+]
+}
+}
+}
