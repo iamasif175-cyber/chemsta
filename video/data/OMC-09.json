@@ -1,0 +1,4659 @@
+{
+"chapter": "OMC-09",
+"topics": {
+"OMC-09-01": {
+"examples": [
+{
+"q": {
+"en": "1 mol% catalyst, 90% yield: TON?",
+"hi": "1 mol% catalyst, 90% yield: TON?"
+},
+"steps": [
+{
+"en": "TON = mol product / mol catalyst.",
+"hi": "TON = mol product / mol catalyst।"
+},
+{
+"en": "0.90 / 0.01.",
+"hi": "0.90 / 0.01।"
+},
+{
+"en": "TON = 90.",
+"hi": "TON = 90।"
+}
+],
+"a": {
+"en": "90",
+"hi": "90"
+},
+"mols": []
+},
+{
+"q": {
+"en": "TON 5000 in 2 h: TOF?",
+"hi": "2 h में TON 5000: TOF?"
+},
+"steps": [
+{
+"en": "TOF = TON / time.",
+"hi": "TOF = TON / time।"
+},
+{
+"en": "5000 / 2 h.",
+"hi": "5000 / 2 h।"
+},
+{
+"en": "2500 h⁻¹ (≈ 0.69 s⁻¹).",
+"hi": "2500 h⁻¹ (≈ 0.69 s⁻¹)।"
+}
+],
+"a": {
+"en": "2500 h⁻¹",
+"hi": "2500 h⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why report TOF at low conversion?",
+"hi": "कम conversion पर TOF क्यों बताएँ?"
+},
+"steps": [
+{
+"en": "Rate falls as substrate is used.",
+"hi": "Substrate खत्म होने पर rate गिरता।"
+},
+{
+"en": "Catalyst may decay.",
+"hi": "Catalyst decay हो सकता।"
+},
+{
+"en": "Initial TOF compares catalysts fairly.",
+"hi": "Initial TOF catalysts की निष्पक्ष तुलना।"
+}
+],
+"a": {
+"en": "Initial rate",
+"hi": "Initial rate"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What a catalyst cannot change.",
+"hi": "Catalyst क्या नहीं बदल सकता।"
+},
+"steps": [
+{
+"en": "ΔG° and K are fixed.",
+"hi": "ΔG° और K तय।"
+},
+{
+"en": "Catalyst lowers ΔG‡ both ways.",
+"hi": "Catalyst दोनों ओर ΔG‡ घटाता।"
+},
+{
+"en": "Equilibrium reached faster, not shifted.",
+"hi": "Equilibrium जल्दी, खिसकता नहीं।"
+}
+],
+"a": {
+"en": "Not K",
+"hi": "K नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sabatier principle.",
+"hi": "Sabatier principle।"
+},
+"steps": [
+{
+"en": "Substrate must bind well enough to react.",
+"hi": "Substrate को react करने लायक बँधना चाहिए।"
+},
+{
+"en": "Product must leave easily.",
+"hi": "Product को आसानी से निकलना चाहिए।"
+},
+{
+"en": "Best catalysts bind intermediately: volcano plot.",
+"hi": "सबसे अच्छे catalysts मध्यम बाँधते: volcano plot।"
+}
+],
+"a": {
+"en": "Not too strong",
+"hi": "बहुत मज़बूत नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Types of selectivity.",
+"hi": "Selectivity के प्रकार।"
+},
+"steps": [
+{
+"en": "Chemo: which group reacts.",
+"hi": "Chemo: कौन सा group react करता।"
+},
+{
+"en": "Regio: which end (n/iso).",
+"hi": "Regio: कौन सा सिरा (n/iso)।"
+},
+{
+"en": "Stereo/enantio: which isomer (ee).",
+"hi": "Stereo/enantio: कौन सा isomer (ee)।"
+}
+],
+"a": {
+"en": "Chemo, regio, stereo",
+"hi": "Chemo, regio, stereo"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A reaction uses 0.02 mol% catalyst and gives 75% yield. What is the turnover number?",
+"hi": "एक reaction, 0.02 mol% catalyst use करती है और 75% yield देती है। Turnover number क्या है?"
+},
+"answer": "3750",
+"steps": [
+{
+"en": "S/C = 100/0.02 = 5000; TON = 5000 × 0.75 = 3750.",
+"hi": "S/C = 100/0.02 = 5000; TON = 5000 × 0.75 = 3750।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A catalyst changes which of the following for a reversible reaction?",
+"hi": "Reversible reaction के लिए catalyst इनमें से क्या बदलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It lowers the barrier, so both forward and reverse rates rise; K and ΔG° are unchanged.",
+"hi": "यह barrier घटाता है, इसलिए forward और reverse दोनों दरें बढ़ती हैं; K और ΔG° अपरिवर्तित।"
+}
+],
+"why_not": {
+"en": "A, C, D: thermodynamic quantities that a catalyst cannot change.",
+"hi": "A, C, D: thermodynamic राशियाँ जो catalyst नहीं बदल सकता।"
+},
+"options": [
+{
+"en": "The equilibrium constant",
+"hi": "The equilibrium constant"
+},
+{
+"en": "The rate at which equilibrium is reached",
+"hi": "The rate at which equilibrium is reached"
+},
+{
+"en": "ΔG° of the reaction",
+"hi": "ΔG° of the reaction"
+},
+{
+"en": "The equilibrium yield",
+"hi": "The equilibrium yield"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hydrogenation gives 90% of the R alcohol and 10% of the S alcohol. The ee is:",
+"hi": "एक hydrogenation, 90% R alcohol और 10% S alcohol देता है। ee है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "ee = 90 − 10 = 80% (R).",
+"hi": "ee = 90 − 10 = 80% (R)।"
+}
+],
+"why_not": {
+"en": "A: the fraction of R, not the excess. B: the minor fraction. D: half the excess.",
+"hi": "A: R का अंश, अधिकता नहीं। B: गौण अंश। D: अधिकता का आधा।"
+},
+"options": [
+{
+"en": "90%",
+"hi": "90%"
+},
+{
+"en": "10%",
+"hi": "10%"
+},
+{
+"en": "80%",
+"hi": "80%"
+},
+{
+"en": "45%",
+"hi": "45%"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Ethylene is hydrogenated more slowly than 1-hexene by Wilkinson's catalyst.\nReason (R): Ethylene binds rhodium so strongly that the stable ethylene complex removes catalyst from the cycle.",
+"hi": "Assertion (A): Wilkinson's catalyst से ethylene, 1-hexene से धीरे hydrogenate होता है।\nReason (R): Ethylene, rhodium से इतनी मज़बूती से जुड़ता है कि स्थिर ethylene complex, catalyst को cycle से हटा देता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R is the Sabatier explanation of A.",
+"hi": "दोनों सही; R, A की Sabatier व्याख्या है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With 1 mol% catalyst and 90% yield, the TON is:",
+"hi": "1 mol% catalyst और 90% yield के साथ TON है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "0.90/0.01 = 90.",
+"hi": "0.90/0.01 = 90।"
+}
+],
+"why_not": {
+"en": "B, C, D: arithmetic.",
+"hi": "B, C, D: गणित।"
+},
+"options": [
+{
+"en": "90",
+"hi": "90"
+},
+{
+"en": "0.9",
+"hi": "0.9"
+},
+{
+"en": "9000",
+"hi": "9000"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TOF is defined as:",
+"hi": "TOF की परिभाषा:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Turnovers per unit time.",
+"hi": "प्रति इकाई समय turnovers।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "product per gram of catalyst",
+"hi": "product per gram of catalyst"
+},
+{
+"en": "turnovers per unit time",
+"hi": "turnovers per unit time"
+},
+{
+"en": "the equilibrium constant",
+"hi": "the equilibrium constant"
+},
+{
+"en": "yield × ee",
+"hi": "yield × ee"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Sabatier principle says the best catalyst binds the substrate:",
+"hi": "Sabatier principle कहता है कि सबसे अच्छा catalyst substrate को बाँधता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Neither too weakly nor too strongly.",
+"hi": "न बहुत कमज़ोर न बहुत मज़बूत।"
+}
+],
+"why_not": {
+"en": "A: product sticks. B: no reaction. D: no.",
+"hi": "A: product चिपकता। B: reaction नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "as strongly as possible",
+"hi": "as strongly as possible"
+},
+{
+"en": "not at all",
+"hi": "not at all"
+},
+{
+"en": "neither too weakly nor too strongly",
+"hi": "neither too weakly nor too strongly"
+},
+{
+"en": "only covalently",
+"hi": "only covalently"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A choice between n- and iso-aldehyde in hydroformylation is a question of:",
+"hi": "Hydroformylation में n- और iso-aldehyde के बीच चुनाव किस selectivity का प्रश्न है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Regioselectivity.",
+"hi": "Regioselectivity।"
+}
+],
+"why_not": {
+"en": "A, B, C: other ideas.",
+"hi": "A, B, C: अन्य विचार।"
+},
+"options": [
+{
+"en": "chemoselectivity",
+"hi": "chemoselectivity"
+},
+{
+"en": "enantioselectivity",
+"hi": "enantioselectivity"
+},
+{
+"en": "TON",
+"hi": "TON"
+},
+{
+"en": "regioselectivity",
+"hi": "regioselectivity"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A catalyst speeds up a reaction without being consumed. It opens a new pathway made of several steps, each with a lower barrier than the uncatalysed reaction, and it is regenerated at the end of every cycle. The catalyst does not change the equilibrium constant. Hydrogenation of ethylene, for example, is strongly favourable (ΔG° about −101 kJ mol⁻¹) but does not occur at room temperature without a catalyst. The catalyst lowers the kinetic barrier, not the thermodynamic driving force. In a homogeneous catalyst the species added (the precatalyst) is often not the one that turns over. RhCl(PPh₃)₃, for instance, must first lose a phosphine. The active species is usually present at low concentration and is hard to observe.",
+"hi": "Catalyst, reaction को बिना ख़र्च हुए तेज़ करता है। यह कई steps से बना नया मार्ग खोलता है, हर एक का barrier, uncatalysed reaction से कम, और हर cycle के अंत में पुनर्जीवित होता है। Catalyst, equilibrium constant नहीं बदलता। उदाहरण के लिए ethylene का hydrogenation तीव्र अनुकूल है (ΔG° लगभग −101 kJ mol⁻¹) पर catalyst के बिना कमरे के तापमान पर नहीं होता। Catalyst, kinetic barrier घटाता है, thermodynamic प्रेरक बल नहीं। Homogeneous catalyst में मिलाई गई species (precatalyst) अक्सर वह नहीं होती जो turnover करती है। उदाहरण के लिए RhCl(PPh₃)₃ को पहले एक phosphine खोना होता है। Active species आमतौर पर कम सांद्रता में होती है और देखना कठिन है।"
+},
+{
+"en": "Catalyst performance is described by a few numbers. The turnover number (TON) is the number of moles of product formed per mole of catalyst before the catalyst dies. With 0.01 mol% catalyst (a substrate-to-catalyst ratio of 10 000) and a 90% yield, the TON is 9000. The turnover frequency (TOF) is the TON per unit time, in h⁻¹ or s⁻¹. Because the rate falls as substrate is consumed, the initial TOF, measured from the linear start of the reaction, is usually quoted. Industry needs both: a high TOF for productivity and a high TON for low cost and low metal contamination of the product. In enzymology the equivalent of TOF is kcat.",
+"hi": "Catalyst प्रदर्शन कुछ संख्याओं से बताया जाता है। Turnover number (TON), catalyst के मरने से पहले प्रति mole catalyst बने उत्पाद के moles की संख्या है। 0.01 mol% catalyst (substrate-to-catalyst अनुपात 10 000) और 90% yield के साथ TON 9000 है। Turnover frequency (TOF), प्रति इकाई समय TON है, h⁻¹ या s⁻¹ में। चूँकि substrate ख़र्च होने के साथ दर गिरती है, आमतौर पर reaction की रैखिक शुरुआत से मापा गया initial TOF बताया जाता है। उद्योग को दोनों चाहिए: उत्पादकता के लिए ऊँचा TOF और कम लागत और उत्पाद में कम metal संदूषण के लिए ऊँचा TON। Enzymology में TOF का समतुल्य kcat है।"
+},
+{
+"en": "The slowest step of the cycle at steady state is the turnover-limiting step; lowering its barrier raises the TOF, while speeding up other steps has little effect. The Sabatier principle states that a good catalyst binds the substrate strongly enough to activate it but weakly enough to release the product. Too-strong binding traps the catalyst; ethylene, for example, binds Wilkinson's catalyst so well that it is hydrogenated only slowly. Selectivity is just as important as rate. A catalyst can be chemoselective (C=C over C=O), regioselective (terminal over internal, linear over branched aldehyde), diastereoselective, or enantioselective, measured by the enantiomeric excess (ee), where 0% is racemic and above about 90% is usually considered good.",
+"hi": "Steady state पर cycle का सबसे धीमा step, turnover-limiting step है; इसका barrier घटाने से TOF बढ़ता है, जबकि दूसरे steps को तेज़ करने का कम असर होता है। Sabatier principle कहता है कि अच्छा catalyst, substrate को activate करने लायक मज़बूती से पर उत्पाद छोड़ने लायक कमज़ोरी से बाँधता है। बहुत मज़बूत जुड़ाव catalyst को फँसाता है; उदाहरण के लिए ethylene, Wilkinson's catalyst से इतनी अच्छी तरह जुड़ता है कि यह धीरे ही hydrogenate होता है। Selectivity, दर जितनी ही महत्वपूर्ण है। Catalyst, chemoselective (C=O से C=C), regioselective (internal से terminal, branched से linear aldehyde), diastereoselective, या enantioselective हो सकता है, enantiomeric excess (ee) से मापा, जहाँ 0% racemic है और लगभग 90% से ऊपर आमतौर पर अच्छा माना जाता है।"
+}
+],
+"fig": "c01_basics",
+"key": {
+"en": "Catalyst: new multistep path, lower barriers, regenerated; K unchanged. Precatalyst ≠ active species. TON = mol P / mol cat (e.g. 0.01 mol%, 90% yield → 9000); TOF = TON/time (initial TOF). Turnover-limiting step controls TOF. Sabatier: bind S enough to activate, release P. Selectivity: chemo, regio (n/iso), diastereo, enantio (ee).",
+"hi": "Catalyst: नया बहु-step मार्ग, कम barriers, पुनर्जीवित; K अपरिवर्तित। Precatalyst ≠ active species। TON = mol P / mol cat (जैसे 0.01 mol%, 90% yield → 9000); TOF = TON/समय (initial TOF)। Turnover-limiting step, TOF नियंत्रित करता है। Sabatier: S को activate करने लायक बाँधो, P छोड़ो। Selectivity: chemo, regio (n/iso), diastereo, enantio (ee)।"
+},
+"figs": [
+"c01_basics"
+]
+}
+]
+},
+"OMC-09-02": {
+"examples": [
+{
+"q": {
+"en": "Three ways to split H₂.",
+"hi": "H₂ को तोड़ने के तीन तरीके।"
+},
+"steps": [
+{
+"en": "Oxidative addition: M + H₂ → MH₂ (ox. state +2).",
+"hi": "Oxidative addition: M + H₂ → MH₂ (ox. state +2)।"
+},
+{
+"en": "Heterolytic: M–X + H₂ → M–H + HX.",
+"hi": "Heterolytic: M–X + H₂ → M–H + HX।"
+},
+{
+"en": "σ-bond metathesis: d⁰ M–R + H₂ → M–H + RH.",
+"hi": "σ-bond metathesis: d⁰ M–R + H₂ → M–H + RH।"
+}
+],
+"a": {
+"en": "OA, heterolytic, σBM",
+"hi": "OA, heterolytic, σBM"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can't Cp*₂LuMe do oxidative addition?",
+"hi": "Cp*₂LuMe oxidative addition क्यों नहीं कर सकता?"
+},
+"steps": [
+{
+"en": "Lu(III) is d⁰.",
+"hi": "Lu(III) d⁰ है।"
+},
+{
+"en": "No d electrons to give.",
+"hi": "देने के लिए d electrons नहीं।"
+},
+{
+"en": "Uses σ-bond metathesis instead.",
+"hi": "इसके बजाय σ-bond metathesis।"
+}
+],
+"a": {
+"en": "d⁰: σBM",
+"hi": "d⁰: σBM"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Heterolytic splitting example.",
+"hi": "Heterolytic splitting का उदाहरण।"
+},
+"steps": [
+{
+"en": "RuCl₂(PPh₃)₃ + H₂ + base.",
+"hi": "RuCl₂(PPh₃)₃ + H₂ + base।"
+},
+{
+"en": "H⁻ to Ru, H⁺ to base (as HCl salt).",
+"hi": "H⁻ Ru को, H⁺ base को (HCl salt)।"
+},
+{
+"en": "RuHCl(PPh₃)₃, no ox. state change.",
+"hi": "RuHCl(PPh₃)₃, ox. state बदलाव नहीं।"
+}
+],
+"a": {
+"en": "M–H + H⁺",
+"hi": "M–H + H⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Homogeneous advantages.",
+"hi": "Homogeneous लाभ।"
+},
+"steps": [
+{
+"en": "Well-defined single site.",
+"hi": "सुपरिभाषित single site।"
+},
+{
+"en": "Tunable ligands, high selectivity.",
+"hi": "Tunable ligands, ऊँची selectivity।"
+},
+{
+"en": "Mechanism can be studied.",
+"hi": "Mechanism अध्ययन योग्य।"
+}
+],
+"a": {
+"en": "Selective, tunable",
+"hi": "Selective, tunable"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Heterogeneous advantages.",
+"hi": "Heterogeneous लाभ।"
+},
+"steps": [
+{
+"en": "Easy separation (filter).",
+"hi": "आसान अलगाव (filter)।"
+},
+{
+"en": "Robust at high T.",
+"hi": "ऊँचे T पर मज़बूत।"
+},
+{
+"en": "Industrial bulk hydrogenation.",
+"hi": "Industrial bulk hydrogenation।"
+}
+],
+"a": {
+"en": "Easy separation",
+"hi": "आसान अलगाव"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Stereochemistry of homogeneous hydrogenation.",
+"hi": "Homogeneous hydrogenation की stereochemistry।"
+},
+"steps": [
+{
+"en": "Both H come from the metal.",
+"hi": "दोनों H metal से।"
+},
+{
+"en": "Delivered to the same face.",
+"hi": "एक ही face पर।"
+},
+{
+"en": "Syn (cis) addition.",
+"hi": "Syn (cis) addition।"
+}
+],
+"a": {
+"en": "Syn",
+"hi": "Syn"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Cp*₂LuH activates H₂ by:",
+"hi": "Cp*₂LuH, H₂ को किससे activate करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Lu(III) is d⁰ and cannot be oxidized: σ-bond metathesis.",
+"hi": "Lu(III), d⁰ है और oxidize नहीं हो सकता: σ-bond metathesis।"
+}
+],
+"why_not": {
+"en": "A: needs Lu(V), impossible. B: no basic ligand. C: one metal only.",
+"hi": "A: Lu(V) चाहिए, असंभव। B: कोई basic ligand नहीं। C: सिर्फ एक metal।"
+},
+"options": [
+{
+"en": "Oxidative addition",
+"hi": "Oxidative addition"
+},
+{
+"en": "Heterolytic cleavage with an amide base",
+"hi": "Heterolytic cleavage with an amide base"
+},
+{
+"en": "Homolytic cleavage between two metals",
+"hi": "Homolytic cleavage between two metals"
+},
+{
+"en": "σ-Bond metathesis",
+"hi": "σ-Bond metathesis"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cyclohexene is hydrogenated with D₂. Which catalyst gives only cis-1,2-dideuteriocyclohexane?",
+"hi": "Cyclohexene को D₂ से hydrogenate किया जाता है। कौन-सा catalyst सिर्फ cis-1,2-dideuteriocyclohexane देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Homogeneous Rh: insertion then fast irreversible RE, no exchange.",
+"hi": "Homogeneous Rh: insertion फिर तेज़ अपरिवर्तनीय RE, कोई exchange नहीं।"
+}
+],
+"why_not": {
+"en": "B, C, D: surface catalysts with reversible steps that scramble D.",
+"hi": "B, C, D: reversible steps वाले surface catalysts जो D फेरबदल करते हैं।"
+},
+"options": [
+{
+"en": "RhCl(PPh₃)₃",
+"hi": "RhCl(PPh₃)₃"
+},
+{
+"en": "Pd/C",
+"hi": "Pd/C"
+},
+{
+"en": "Raney nickel",
+"hi": "Raney nickel"
+},
+{
+"en": "PtO₂ (Adams' catalyst)",
+"hi": "PtO₂ (Adams' catalyst)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which catalyst in the TOF comparison hydrogenates the tetrasubstituted alkene 2,3-dimethylbut-2-ene at thousands of turnovers per hour?",
+"hi": "TOF तुलना में कौन-सा catalyst, tetrasubstituted alkene 2,3-dimethylbut-2-ene को प्रति घंटे हज़ारों turnovers पर hydrogenate करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Crabtree's [Ir(cod)(PCy₃)(py)]⁺: about 4000 h⁻¹.",
+"hi": "Crabtree का [Ir(cod)(PCy₃)(py)]⁺: लगभग 4000 h⁻¹।"
+}
+],
+"why_not": {
+"en": "A, C: very slow or inactive for hindered alkenes. D: much slower for tetrasubstituted alkenes.",
+"hi": "A, C: hindered alkenes के लिए बहुत धीमे या inactive। D: tetrasubstituted alkenes के लिए कहीं धीमा।"
+},
+"options": [
+{
+"en": "RhCl(PPh₃)₃",
+"hi": "RhCl(PPh₃)₃"
+},
+{
+"en": "[Ir(cod)(PCy₃)(py)]PF₆",
+"hi": "[Ir(cod)(PCy₃)(py)]PF₆"
+},
+{
+"en": "HRuCl(PPh₃)₃",
+"hi": "HRuCl(PPh₃)₃"
+},
+{
+"en": "[Rh(nbd)(PPh₃)₂]⁺",
+"hi": "[Rh(nbd)(PPh₃)₂]⁺"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hydrogenases split H₂ heterolytically.\nReason (R): Heterolytic cleavage gives two hydride ligands on one metal.",
+"hi": "Assertion (A): Hydrogenases, H₂ को heterolytically तोड़ते हैं।\nReason (R): Heterolytic cleavage, एक metal पर दो hydride ligands देता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (H⁻ on metal, H⁺ on base); R describes oxidative addition, so R false.",
+"hi": "A सही (metal पर H⁻, base पर H⁺); R, oxidative addition का वर्णन है, इसलिए R गलत।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which mode of H₂ activation releases a proton that must be taken up by a base?",
+"hi": "H₂ activation का कौन सा mode proton छोड़ता है जिसे base लेना चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Heterolytic cleavage.",
+"hi": "Heterolytic cleavage।"
+}
+],
+"why_not": {
+"en": "A, B, D: no free H⁺.",
+"hi": "A, B, D: free H⁺ नहीं।"
+},
+"options": [
+{
+"en": "oxidative addition",
+"hi": "oxidative addition"
+},
+{
+"en": "σ-bond metathesis",
+"hi": "σ-bond metathesis"
+},
+{
+"en": "heterolytic cleavage",
+"hi": "heterolytic cleavage"
+},
+{
+"en": "reductive elimination",
+"hi": "reductive elimination"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Oxidative addition of H₂ to a metal changes its oxidation state by:",
+"hi": "Metal पर H₂ का oxidative addition oxidation state कितना बदलता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "+2.",
+"hi": "+2।"
+}
+],
+"why_not": {
+"en": "A: heterolytic. B, C: no.",
+"hi": "A: heterolytic। B, C: नहीं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "−2",
+"hi": "−2"
+},
+{
+"en": "+1",
+"hi": "+1"
+},
+{
+"en": "+2",
+"hi": "+2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In heterolytic H₂ splitting, the metal oxidation state:",
+"hi": "Heterolytic H₂ splitting में metal oxidation state:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Does not change.",
+"hi": "नहीं बदलता।"
+}
+],
+"why_not": {
+"en": "B: OA. C, D: no.",
+"hi": "B: OA। C, D: नहीं।"
+},
+"options": [
+{
+"en": "does not change",
+"hi": "does not change"
+},
+{
+"en": "rises by 2",
+"hi": "rises by 2"
+},
+{
+"en": "falls by 2",
+"hi": "falls by 2"
+},
+{
+"en": "rises by 1",
+"hi": "rises by 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A main advantage of heterogeneous over homogeneous catalysts is:",
+"hi": "Homogeneous पर heterogeneous catalysts का मुख्य लाभ:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Easy separation from products.",
+"hi": "Products से आसान अलगाव।"
+}
+],
+"why_not": {
+"en": "A, C, D: homogeneous advantages.",
+"hi": "A, C, D: homogeneous लाभ।"
+},
+"options": [
+{
+"en": "higher selectivity",
+"hi": "higher selectivity"
+},
+{
+"en": "easy separation",
+"hi": "easy separation"
+},
+{
+"en": "well-defined active sites",
+"hi": "well-defined active sites"
+},
+{
+"en": "easier mechanistic study",
+"hi": "easier mechanistic study"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hydrogenation of an alkene needs two hydrogen atoms delivered to the same face of the C=C bond. H₂ itself is unreactive: its σ bond is strong (436 kJ mol⁻¹) and it has no low-lying empty orbital. Metals activate it in three ways. (1) Oxidative addition: an electron-rich, coordinatively unsaturated metal such as Rh(I) or Ir(I) splits H₂ into two hydrides, M(n) → M(n+2)(H)₂. This is the route of Wilkinson's and Crabtree's catalysts. It passes through a σ-H₂ complex (the Kubas dihydrogen complexes of OMC-04 show this stage frozen). (2) σ-Bond metathesis: d⁰ metals (lanthanides, Sc, early transition metals) cannot be oxidized further. H₂ reacts with an M–C or M–H bond through a four-centre transition state, giving M–H and R–H. (3) Heterolytic cleavage: H₂ is split into H⁻ on the metal and H⁺ on a base. The base can be external or part of a ligand (an amide N, an alkoxide O). This is how Noyori's catalysts and the hydrogenase enzymes work.",
+"hi": "Alkene के hydrogenation को C=C bond के एक ही face पर दो hydrogen atoms चाहिए। H₂ खुद अप्रतिक्रियाशील है: इसका σ bond मज़बूत है (436 kJ mol⁻¹) और इसके पास कोई नीचा खाली orbital नहीं है। Metals इसे तीन तरह activate करते हैं। (1) Oxidative addition: Rh(I) या Ir(I) जैसा electron-rich, coordinatively unsaturated metal, H₂ को दो hydrides में तोड़ता है, M(n) → M(n+2)(H)₂। यह Wilkinson और Crabtree के catalysts का मार्ग है। यह σ-H₂ complex से गुज़रता है (OMC-04 के Kubas dihydrogen complexes यह चरण रुका हुआ दिखाते हैं)। (2) σ-Bond metathesis: d⁰ metals (lanthanides, Sc, early transition metals) आगे oxidize नहीं हो सकते। H₂, four-centre transition state से M–C या M–H bond से react करता है, M–H और R–H देते हुए। (3) Heterolytic cleavage: H₂, metal पर H⁻ और base पर H⁺ में टूटता है। Base बाहरी हो सकता है या ligand का हिस्सा (amide N, alkoxide O)। Noyori के catalysts और hydrogenase enzymes इसी तरह काम करते हैं।"
+},
+{
+"en": "These mechanisms lead to catalysts with very different speeds and preferences. The table compares turnover frequencies for alkene hydrogenation at 25 °C and 1 atm H₂. Wilkinson's catalyst hydrogenates 1-hexene and cyclohexene at about 650–700 h⁻¹ but 1-methylcyclohexene only at 13 h⁻¹. Cationic rhodium complexes are faster for terminal alkenes. Crabtree's iridium catalyst is fast for all of them, including the tetrasubstituted 2,3-dimethylbut-2-ene (4000 h⁻¹). HRuCl(PPh₃)₃ is extremely selective for terminal alkenes. The lutetium hydride Cp*₂LuH, working by σ-bond metathesis, reaches 120 000 h⁻¹ for 1-hexene, but it is destroyed by air, water and polar functional groups.",
+"hi": "ये mechanisms बहुत अलग गति और पसंद वाले catalysts देते हैं। Table, 25 °C और 1 atm H₂ पर alkene hydrogenation की turnover frequencies की तुलना करती है। Wilkinson's catalyst, 1-hexene और cyclohexene को लगभग 650–700 h⁻¹ पर पर 1-methylcyclohexene को सिर्फ 13 h⁻¹ पर hydrogenate करता है। Cationic rhodium complexes, terminal alkenes के लिए तेज़ हैं। Crabtree का iridium catalyst सभी के लिए तेज़ है, tetrasubstituted 2,3-dimethylbut-2-ene (4000 h⁻¹) सहित। HRuCl(PPh₃)₃, terminal alkenes के लिए अत्यंत चयनात्मक है। Lutetium hydride Cp*₂LuH, σ-bond metathesis से काम करते हुए, 1-hexene के लिए 120 000 h⁻¹ तक पहुँचता है, पर हवा, पानी और polar functional groups से नष्ट होता है।"
+},
+{
+"en": "Homogeneous catalysts have clear advantages over heterogeneous ones such as Pd/C or Raney nickel. They work under milder conditions, show predictable chemoselectivity (C=C reduced in the presence of C=O, NO₂ or C–Halogen bonds), add both H atoms cis without scrambling (with D₂, deuterium appears only at the two former alkene carbons), cause little double-bond migration, and can be made enantioselective. Their main drawbacks are catalyst cost, separation from the product, and sensitivity to air. These issues are addressed by high TON, biphasic systems and supported catalysts.",
+"hi": "Pd/C या Raney nickel जैसे heterogeneous catalysts पर homogeneous catalysts के स्पष्ट लाभ हैं। वे हल्की परिस्थितियों में काम करते हैं, अनुमानित chemoselectivity दिखाते हैं (C=O, NO₂ या C–Halogen bonds की उपस्थिति में C=C reduce), दोनों H atoms बिना फेरबदल के cis जोड़ते हैं (D₂ के साथ deuterium सिर्फ दो पूर्व alkene carbons पर दिखता है), कम double-bond migration करते हैं, और enantioselective बनाए जा सकते हैं। उनकी मुख्य कमियाँ catalyst लागत, उत्पाद से अलगाव, और हवा के प्रति संवेदनशीलता हैं। इन मुद्दों को ऊँचे TON, biphasic systems और supported catalysts से हल किया जाता है।"
+}
+],
+"fig": "c02_h2_activation",
+"key": {
+"en": "H₂ activation: oxidative addition (Rh(I), Ir(I) → M(III)(H)₂, via σ-H₂), σ-bond metathesis (d⁰ Lu, Sc, Zr; 4-centre TS), heterolytic (M–H⁻ + BH⁺; Ru amido, hydrogenases). TOF (h⁻¹, 1-hexene): Wilkinson 650, Schrock–Osborn 4000, Crabtree 6400 (also tetrasubstituted 4000), HRuCl(PPh₃)₃ 9000, Cp*₂LuH 120 000. Homogeneous: mild, chemoselective, cis, enantioselective; harder separation.",
+"hi": "H₂ activation: oxidative addition (Rh(I), Ir(I) → M(III)(H)₂, σ-H₂ से), σ-bond metathesis (d⁰ Lu, Sc, Zr; 4-centre TS), heterolytic (M–H⁻ + BH⁺; Ru amido, hydrogenases)। TOF (h⁻¹, 1-hexene): Wilkinson 650, Schrock–Osborn 4000, Crabtree 6400 (tetrasubstituted भी 4000), HRuCl(PPh₃)₃ 9000, Cp*₂LuH 120 000। Homogeneous: हल्का, chemoselective, cis, enantioselective; अलगाव कठिन।"
+},
+"figs": [
+"c02_h2_activation"
+]
+}
+]
+},
+"OMC-09-03": {
+"examples": [
+{
+"q": {
+"en": "First step of Wilkinson's catalysis.",
+"hi": "Wilkinson catalysis का पहला step।"
+},
+"steps": [
+{
+"en": "RhCl(PPh₃)₃ is 16 e⁻.",
+"hi": "RhCl(PPh₃)₃ 16 e⁻ है।"
+},
+{
+"en": "Loses PPh₃.",
+"hi": "PPh₃ खोता।"
+},
+{
+"en": "RhCl(PPh₃)₂, 14 e⁻, very reactive.",
+"hi": "RhCl(PPh₃)₂, 14 e⁻, बहुत reactive।"
+}
+],
+"a": {
+"en": "PPh₃ loss",
+"hi": "PPh₃ loss"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Outline the Halpern cycle.",
+"hi": "Halpern cycle की रूपरेखा।"
+},
+"steps": [
+{
+"en": "OA of H₂: RhH₂Cl(PPh₃)₂.",
+"hi": "H₂ का OA: RhH₂Cl(PPh₃)₂।"
+},
+{
+"en": "Alkene binds, inserts into Rh–H (slow step).",
+"hi": "Alkene बँधता, Rh–H में insert (slow step)।"
+},
+{
+"en": "Reductive elimination of alkane.",
+"hi": "Alkane का reductive elimination।"
+}
+],
+"a": {
+"en": "OA, insertion, RE",
+"hi": "OA, insertion, RE"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Oxidation states in the cycle.",
+"hi": "Cycle में oxidation states।"
+},
+"steps": [
+{
+"en": "Start Rh(I).",
+"hi": "Rh(I) से शुरू।"
+},
+{
+"en": "After OA: Rh(III).",
+"hi": "OA के बाद: Rh(III)।"
+},
+{
+"en": "After RE: back to Rh(I).",
+"hi": "RE के बाद: फिर Rh(I)।"
+}
+],
+"a": {
+"en": "Rh(I)/Rh(III)",
+"hi": "Rh(I)/Rh(III)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rank rates: 1-hexene, cis-2-hexene, 2-methyl-2-pentene.",
+"hi": "Rate क्रम: 1-hexene, cis-2-hexene, 2-methyl-2-pentene।"
+},
+"steps": [
+{
+"en": "Less substituted binds better.",
+"hi": "कम substituted बेहतर बँधता।"
+},
+{
+"en": "Terminal > cis-disubstituted > trisubstituted.",
+"hi": "Terminal > cis-disubstituted > trisubstituted।"
+},
+{
+"en": "Sterics control rate.",
+"hi": "Sterics rate नियंत्रित करते।"
+}
+],
+"a": {
+"en": "1-hexene fastest",
+"hi": "1-hexene सबसे तेज़"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Selective reduction of limonene.",
+"hi": "Limonene का चयनात्मक reduction।"
+},
+"steps": [
+{
+"en": "Isopropenyl: 1,1-disubstituted.",
+"hi": "Isopropenyl: 1,1-disubstituted।"
+},
+{
+"en": "Ring C=C: trisubstituted.",
+"hi": "Ring C=C: trisubstituted।"
+},
+{
+"en": "Only the isopropenyl is reduced.",
+"hi": "केवल isopropenyl reduce होता।"
+}
+],
+"a": {
+"en": "Less hindered C=C",
+"hi": "कम hindered C=C"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does ethylene react slowly?",
+"hi": "Ethylene धीरे क्यों react करता?"
+},
+"steps": [
+{
+"en": "Ethylene binds Rh very strongly.",
+"hi": "Ethylene, Rh से बहुत मज़बूती से बँधता।"
+},
+{
+"en": "Forms a stable RhCl(C₂H₄)(PPh₃)₂.",
+"hi": "स्थिर RhCl(C₂H₄)(PPh₃)₂ बनता।"
+},
+{
+"en": "Blocks H₂ addition.",
+"hi": "H₂ addition रोकता।"
+}
+],
+"a": {
+"en": "Too strong binding",
+"hi": "बहुत मज़बूत binding"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the valence electron count of the active species RhCl(PPh₃)₂ in Wilkinson's catalysis?",
+"hi": "Wilkinson's catalysis में active species RhCl(PPh₃)₂ की valence electron गिनती क्या है?"
+},
+"answer": "14",
+"steps": [
+{
+"en": "Rh 9 + Cl 1 + 2 × 2 = 14.",
+"hi": "Rh 9 + Cl 1 + 2 × 2 = 14।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Adding extra PPh₃ to a hydrogenation with RhCl(PPh₃)₃:",
+"hi": "RhCl(PPh₃)₃ वाले hydrogenation में अतिरिक्त PPh₃ मिलाना:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "It shifts the dissociation equilibrium back and slows the reaction.",
+"hi": "यह dissociation साम्य को वापस खिसकाता है और reaction धीमा करता है।"
+}
+],
+"why_not": {
+"en": "A, B: ignore the need for a vacant site. D: no such reaction.",
+"hi": "A, B: खाली site की ज़रूरत अनदेखी। D: ऐसी कोई reaction नहीं।"
+},
+"options": [
+{
+"en": "Speeds it up by stabilizing Rh(I)",
+"hi": "Speeds it up by stabilizing Rh(I)"
+},
+{
+"en": "Has no effect",
+"hi": "Has no effect"
+},
+{
+"en": "Slows it down",
+"hi": "Slows it down"
+},
+{
+"en": "Changes the product to an alkyl phosphonium salt",
+"hi": "Changes the product to an alkyl phosphonium salt"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Limonene (a ring trisubstituted C=C plus an isopropenyl group) is hydrogenated with Wilkinson's catalyst. Which C=C reacts?",
+"hi": "Limonene (ring में trisubstituted C=C और एक isopropenyl group) को Wilkinson's catalyst से hydrogenate किया जाता है। कौन-सा C=C react करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The less hindered 1,1-disubstituted isopropenyl C=C.",
+"hi": "कम hindered 1,1-disubstituted isopropenyl C=C।"
+}
+],
+"why_not": {
+"en": "B: more hindered, much slower. C: ignores steric selectivity. D: no basis.",
+"hi": "B: ज़्यादा hindered, कहीं धीमा। C: steric selectivity अनदेखी। D: कोई आधार नहीं।"
+},
+"options": [
+{
+"en": "The exocyclic isopropenyl C=C",
+"hi": "The exocyclic isopropenyl C=C"
+},
+{
+"en": "The ring trisubstituted C=C",
+"hi": "The ring trisubstituted C=C"
+},
+{
+"en": "Both equally",
+"hi": "Both equally"
+},
+{
+"en": "Neither; limonene poisons the catalyst",
+"hi": "Neither; limonene poisons the catalyst"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): RhCl(PEt₃)₃ is a poor hydrogenation catalyst compared with RhCl(PPh₃)₃.\nReason (R): Migratory insertion is the turnover-limiting step in Wilkinson's catalyst.",
+"hi": "Assertion (A): RhCl(PPh₃)₃ की तुलना में RhCl(PEt₃)₃ ख़राब hydrogenation catalyst है।\nReason (R): Wilkinson's catalyst में migratory insertion, turnover-limiting step है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but A is explained by PEt₃ not dissociating, not by which step is slow.",
+"hi": "दोनों सही, पर A की व्याख्या PEt₃ का dissociate न होना है, न कि कौन-सा step धीमा है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Halpern cycle, Rh cycles between oxidation states:",
+"hi": "Halpern cycle में Rh किन oxidation states के बीच चलता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "+1 and +3.",
+"hi": "+1 और +3।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "0 and +2",
+"hi": "0 and +2"
+},
+{
+"en": "+1 and +3",
+"hi": "+1 and +3"
+},
+{
+"en": "+2 and +4",
+"hi": "+2 and +4"
+},
+{
+"en": "−1 and +1",
+"hi": "−1 and +1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which alkene is hydrogenated fastest by Wilkinson's catalyst?",
+"hi": "Wilkinson catalyst से कौन सा alkene सबसे तेज़ hydrogenate होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A terminal alkene such as 1-hexene.",
+"hi": "1-hexene जैसा terminal alkene।"
+}
+],
+"why_not": {
+"en": "A, B: hindered. D: binds too strongly.",
+"hi": "A, B: hindered। D: बहुत मज़बूत बँधता।"
+},
+"options": [
+{
+"en": "2,3-dimethyl-2-butene",
+"hi": "2,3-dimethyl-2-butene"
+},
+{
+"en": "2-methyl-2-pentene",
+"hi": "2-methyl-2-pentene"
+},
+{
+"en": "1-hexene",
+"hi": "1-hexene"
+},
+{
+"en": "ethylene",
+"hi": "ethylene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rate-determining step in Wilkinson's hydrogenation is usually:",
+"hi": "Wilkinson hydrogenation में rate-determining step आम तौर पर:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Migratory insertion of the alkene into Rh–H.",
+"hi": "Rh–H में alkene का migratory insertion।"
+}
+],
+"why_not": {
+"en": "A, B, C: faster steps.",
+"hi": "A, B, C: तेज़ steps।"
+},
+"options": [
+{
+"en": "PPh₃ dissociation",
+"hi": "PPh₃ dissociation"
+},
+{
+"en": "H₂ oxidative addition",
+"hi": "H₂ oxidative addition"
+},
+{
+"en": "product release",
+"hi": "product release"
+},
+{
+"en": "alkene insertion into Rh–H",
+"hi": "alkene insertion into Rh–H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Wilkinson's catalyst hydrogenates tetrasubstituted alkenes very poorly because they:",
+"hi": "Wilkinson catalyst tetrasubstituted alkenes को बहुत कम hydrogenate करता है क्योंकि वे:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Are too hindered to bind Rh.",
+"hi": "Rh से बँधने के लिए बहुत hindered।"
+}
+],
+"why_not": {
+"en": "B: ethylene. C, D: false.",
+"hi": "B: ethylene। C, D: गलत।"
+},
+"options": [
+{
+"en": "are too hindered to bind Rh",
+"hi": "are too hindered to bind Rh"
+},
+{
+"en": "bind Rh too strongly",
+"hi": "bind Rh too strongly"
+},
+{
+"en": "have no π bond",
+"hi": "have no π bond"
+},
+{
+"en": "oxidize Rh",
+"hi": "oxidize Rh"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Chlorotris(triphenylphosphine)rhodium(I), RhCl(PPh₃)₃, was reported by Wilkinson's group (and independently by Coffey at ICI) in 1965–66. It was the first homogeneous catalyst to hydrogenate alkenes quickly at room temperature and 1 atm H₂. It is made by heating RhCl₃·3H₂O with excess PPh₃ in ethanol, which reduces Rh(III) to Rh(I), and it is a red-violet, 16-electron square-planar d⁸ complex. The mechanism was established in detail by Halpern. RhCl(PPh₃)₃ itself reacts slowly; in solution it loses a small amount of PPh₃ to give the 14-electron RhCl(PPh₃)₂, solvated by the solvent. This species adds H₂ much faster. The cis-dihydride RhH₂Cl(PPh₃)₂ binds the alkene, migratory insertion of the alkene into an Rh–H bond gives an alkyl hydride, and reductive elimination releases the alkane.",
+"hi": "Chlorotris(triphenylphosphine)rhodium(I), RhCl(PPh₃)₃, Wilkinson के समूह (और स्वतंत्र रूप से ICI में Coffey) ने 1965–66 में बताया। यह कमरे के तापमान और 1 atm H₂ पर alkenes को तेज़ी से hydrogenate करने वाला पहला homogeneous catalyst था। यह RhCl₃·3H₂O को ethanol में अतिरिक्त PPh₃ के साथ गर्म करके बनता है, जो Rh(III) को Rh(I) में reduce करता है, और यह लाल-बैंगनी, 16-electron square-planar d⁸ complex है। Mechanism को Halpern ने विस्तार से स्थापित किया। RhCl(PPh₃)₃ खुद धीरे react करता है; घोल में यह थोड़ा PPh₃ खोकर 14-electron RhCl(PPh₃)₂ देता है, solvent से solvated। यह species, H₂ कहीं तेज़ी से जोड़ती है। cis-dihydride RhH₂Cl(PPh₃)₂, alkene बाँधता है, Rh–H bond में alkene का migratory insertion, alkyl hydride देता है, और reductive elimination, alkane मुक्त करता है।"
+},
+{
+"en": "Several observations support the dissociative mechanism. Adding free PPh₃ slows the reaction, because it pulls the equilibrium back toward RhCl(PPh₃)₃. The analogue RhCl(PEt₃)₃ is inactive: the small, basic PEt₃ does not dissociate. The dimer [RhCl(PPh₃)₂]₂, which forms when too little phosphine is present, is catalytically inactive. Kinetic and NMR studies show that the alkene inserts into the Rh–H bond trans to Cl, and that insertion, not H₂ addition, is turnover-limiting. A small change in the phosphine therefore changes the catalyst completely, through the balance between dissociation and binding.",
+"hi": "कई अवलोकन dissociative mechanism का समर्थन करते हैं। Free PPh₃ मिलाना reaction को धीमा करता है, क्योंकि यह साम्य को RhCl(PPh₃)₃ की ओर वापस खींचता है। Analogue RhCl(PEt₃)₃ inactive है: छोटा, basic PEt₃ dissociate नहीं होता। Dimer [RhCl(PPh₃)₂]₂, जो बहुत कम phosphine होने पर बनता है, catalytically inactive है। Kinetic और NMR अध्ययन दिखाते हैं कि alkene, Cl के trans वाले Rh–H bond में insert होता है, और कि insertion, H₂ addition नहीं, turnover-limiting है। इसलिए phosphine में छोटा बदलाव, dissociation और binding के संतुलन के ज़रिए catalyst को पूरी तरह बदल देता है।"
+},
+{
+"en": "The selectivity of Wilkinson's catalyst follows from the crowded rhodium centre. Unhindered alkenes react fastest: terminal > cis-disubstituted > trans-disubstituted, while tri- and tetrasubstituted alkenes react very slowly. A molecule with two C=C bonds can therefore be hydrogenated at the less hindered one only, as in the selective reduction of the terminal alkene of limonene or carvone-type substrates. Ethylene, however, reacts slowly because it binds too strongly and forms a stable RhCl(C₂H₄)(PPh₃)₂. Other functional groups (C=O, CO₂R, CN, NO₂, aryl halides) are untouched. One limitation is with aldehydes. Wilkinson's complex decarbonylates them stoichiometrically (RCHO → RH + RhCl(CO)(PPh₃)₂), the Tsuji–Wilkinson reaction, and the CO complex formed is no longer an active catalyst.",
+"hi": "Wilkinson's catalyst की selectivity, भीड़ वाले rhodium केंद्र से आती है। Unhindered alkenes सबसे तेज़ react करते हैं: terminal > cis-disubstituted > trans-disubstituted, जबकि tri- और tetrasubstituted alkenes बहुत धीरे react करते हैं। इसलिए दो C=C bonds वाले अणु को सिर्फ कम hindered वाले पर hydrogenate किया जा सकता है, जैसे limonene या carvone-प्रकार substrates के terminal alkene का चयनात्मक reduction। पर ethylene धीरे react करता है क्योंकि यह बहुत मज़बूती से जुड़ता है और स्थिर RhCl(C₂H₄)(PPh₃)₂ बनाता है। दूसरे functional groups (C=O, CO₂R, CN, NO₂, aryl halides) अछूते रहते हैं। एक सीमा aldehydes के साथ है। Wilkinson's complex उन्हें stoichiometrically decarbonylate करता है (RCHO → RH + RhCl(CO)(PPh₃)₂), Tsuji–Wilkinson reaction, और बना CO complex अब active catalyst नहीं है।"
+}
+],
+"fig": "c03_wilkinson",
+"key": {
+"en": "RhCl(PPh₃)₃ (16 e⁻, d⁸) → −PPh₃ → RhCl(PPh₃)₂ (14 e⁻) → +H₂ (OA) → RhH₂Cl(PPh₃)₂ → +alkene → insertion (turnover-limiting) → RE alkane. Evidence: PPh₃ inhibits; PEt₃ analogue inactive; [RhCl(PPh₃)₂]₂ inactive. Selectivity: terminal > cis > trans ≫ tri/tetra; C₂H₄ binds too well; other groups tolerated; aldehydes decarbonylated (Tsuji–Wilkinson).",
+"hi": "RhCl(PPh₃)₃ (16 e⁻, d⁸) → −PPh₃ → RhCl(PPh₃)₂ (14 e⁻) → +H₂ (OA) → RhH₂Cl(PPh₃)₂ → +alkene → insertion (turnover-limiting) → RE alkane। प्रमाण: PPh₃ रोकता है; PEt₃ analogue inactive; [RhCl(PPh₃)₂]₂ inactive। Selectivity: terminal > cis > trans ≫ tri/tetra; C₂H₄ बहुत अच्छी तरह जुड़ता है; दूसरे groups सहे जाते हैं; aldehydes decarbonylate होते हैं (Tsuji–Wilkinson)।"
+},
+"figs": [
+"c03_wilkinson"
+]
+}
+]
+},
+"OMC-09-04": {
+"examples": [
+{
+"q": {
+"en": "Crabtree's catalyst.",
+"hi": "Crabtree catalyst।"
+},
+"steps": [
+{
+"en": "[Ir(cod)(PCy₃)(py)]PF₆.",
+"hi": "[Ir(cod)(PCy₃)(py)]PF₆।"
+},
+{
+"en": "H₂ removes cod as cyclooctane.",
+"hi": "H₂, cod को cyclooctane बनाकर हटाता।"
+},
+{
+"en": "Very active Ir(I) cation.",
+"hi": "बहुत active Ir(I) cation।"
+}
+],
+"a": {
+"en": "Cationic Ir",
+"hi": "Cationic Ir"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does Crabtree's catalyst reduce tetrasubstituted alkenes?",
+"hi": "Crabtree catalyst tetrasubstituted alkenes क्यों reduce करता?"
+},
+"steps": [
+{
+"en": "Cationic metal: strong alkene binding.",
+"hi": "Cationic metal: मज़बूत alkene binding।"
+},
+{
+"en": "Small, open coordination sphere.",
+"hi": "छोटा, खुला coordination sphere।"
+},
+{
+"en": "Non-coordinating CH₂Cl₂ solvent.",
+"hi": "Non-coordinating CH₂Cl₂ solvent।"
+}
+],
+"a": {
+"en": "Open cation",
+"hi": "खुला cation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Deactivation of Crabtree's catalyst.",
+"hi": "Crabtree catalyst का deactivation।"
+},
+"steps": [
+{
+"en": "Without substrate, Ir hydrides aggregate.",
+"hi": "Substrate के बिना Ir hydrides जुड़ते।"
+},
+{
+"en": "Form inactive hydride-bridged trimers.",
+"hi": "Inactive hydride-bridged trimers।"
+},
+{
+"en": "Use with substrate present.",
+"hi": "Substrate के साथ इस्तेमाल।"
+}
+],
+"a": {
+"en": "Trimers",
+"hi": "Trimers"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Directed hydrogenation.",
+"hi": "Directed hydrogenation।"
+},
+"steps": [
+{
+"en": "OH binds the cationic Ir or Rh.",
+"hi": "OH, cationic Ir या Rh से बँधता।"
+},
+{
+"en": "H₂ delivered to the face of the OH.",
+"hi": "OH वाले face पर H₂।"
+},
+{
+"en": "High diastereoselectivity.",
+"hi": "ऊँची diastereoselectivity।"
+}
+],
+"a": {
+"en": "Same face as OH",
+"hi": "OH वाला face"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use CH₂Cl₂ for directed hydrogenation?",
+"hi": "Directed hydrogenation के लिए CH₂Cl₂ क्यों?"
+},
+"steps": [
+{
+"en": "THF or MeOH would bind the metal.",
+"hi": "THF या MeOH metal से बँधते।"
+},
+{
+"en": "Would compete with the OH.",
+"hi": "OH से प्रतिस्पर्धा।"
+},
+{
+"en": "CH₂Cl₂ is non-coordinating.",
+"hi": "CH₂Cl₂ non-coordinating।"
+}
+],
+"a": {
+"en": "Non-coordinating",
+"hi": "Non-coordinating"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cp*₂LuH as a hydrogenation catalyst.",
+"hi": "Hydrogenation catalyst के रूप में Cp*₂LuH।"
+},
+"steps": [
+{
+"en": "Alkene inserts into Lu–H.",
+"hi": "Alkene, Lu–H में insert।"
+},
+{
+"en": "Lu–R + H₂ by σ-bond metathesis.",
+"hi": "σ-bond metathesis से Lu–R + H₂।"
+},
+{
+"en": "Very fast for simple alkenes.",
+"hi": "सरल alkenes के लिए बहुत तेज़।"
+}
+],
+"a": {
+"en": "Insertion + σBM",
+"hi": "Insertion + σBM"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Why is Crabtree's catalyst used in CH₂Cl₂ rather than in THF or methanol?",
+"hi": "Crabtree's catalyst को THF या methanol के बजाय CH₂Cl₂ में क्यों use किया जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Coordinating solvents occupy the vacant sites of the cationic iridium.",
+"hi": "Coordinating solvents, cationic iridium की खाली sites घेरते हैं।"
+}
+],
+"why_not": {
+"en": "B: minor effect. C, D: not the reason.",
+"hi": "B: मामूली प्रभाव। C, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "Coordinating solvents block the vacant sites",
+"hi": "Coordinating solvents block the vacant sites"
+},
+{
+"en": "CH₂Cl₂ dissolves more H₂",
+"hi": "CH₂Cl₂ dissolves more H₂"
+},
+{
+"en": "THF reduces Ir(I) to Ir metal",
+"hi": "THF reduces Ir(I) to Ir metal"
+},
+{
+"en": "Methanol protonates the cod ligand",
+"hi": "Methanol protonates the cod ligand"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A cyclic homoallylic alcohol is hydrogenated with [Ir(cod)(PCy₃)(py)]⁺ in CH₂Cl₂. The new C–H bonds form:",
+"hi": "एक cyclic homoallylic alcohol को CH₂Cl₂ में [Ir(cod)(PCy₃)(py)]⁺ से hydrogenate किया जाता है। नए C–H bonds बनते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "OH binds Ir with the C=C, so H is delivered on the OH face.",
+"hi": "OH, C=C के साथ Ir से जुड़ता है, इसलिए H, OH वाले face पर पहुँचता है।"
+}
+],
+"why_not": {
+"en": "A: behaviour of Pd/C. B: no direction. C: not needed; OH itself directs.",
+"hi": "A: Pd/C का व्यवहार। B: कोई निर्देशन नहीं। C: ज़रूरी नहीं; OH खुद निर्देशित करता है।"
+},
+"options": [
+{
+"en": "On the less hindered face, anti to OH",
+"hi": "On the less hindered face, anti to OH"
+},
+{
+"en": "As a 1:1 mixture of faces",
+"hi": "As a 1:1 mixture of faces"
+},
+{
+"en": "Only after OH is converted into an ester",
+"hi": "Only after OH is converted into an ester"
+},
+{
+"en": "On the same face as the OH group",
+"hi": "On the same face as the OH group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the absence of substrate, Crabtree's catalyst under H₂ is deactivated by forming:",
+"hi": "Substrate के बिना H₂ में Crabtree's catalyst किसके बनने से deactivate होता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hydride-bridged Ir₃ clusters.",
+"hi": "Hydride-bridged Ir₃ clusters।"
+}
+],
+"why_not": {
+"en": "A: not the main pathway. C: requires extra cod. D: not the observed product.",
+"hi": "A: मुख्य मार्ग नहीं। C: अतिरिक्त cod चाहिए। D: देखा गया उत्पाद नहीं।"
+},
+"options": [
+{
+"en": "Ir metal colloid only",
+"hi": "Ir metal colloid only"
+},
+{
+"en": "Inactive hydride-bridged Ir₃ clusters",
+"hi": "Inactive hydride-bridged Ir₃ clusters"
+},
+{
+"en": "[Ir(cod)₂]⁺",
+"hi": "[Ir(cod)₂]⁺"
+},
+{
+"en": "IrH₅(PCy₃)₂ that is still highly active",
+"hi": "IrH₅(PCy₃)₂ that is still highly active"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cp*₂LuH hydrogenates methyl acrylate rapidly.\nReason (R): Lu(III) is d⁰, so it cannot undergo oxidative addition of H₂.",
+"hi": "Assertion (A): Cp*₂LuH, methyl acrylate को तेज़ी से hydrogenate करता है।\nReason (R): Lu(III), d⁰ है, इसलिए H₂ का oxidative addition नहीं कर सकता।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: the oxophilic Lu is destroyed by the ester. R true.",
+"hi": "A गलत: oxophilic Lu, ester से नष्ट होता है। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a directed hydrogenation with Crabtree's catalyst, H₂ adds:",
+"hi": "Crabtree catalyst से directed hydrogenation में H₂ जुड़ता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "On the same face as the OH group.",
+"hi": "OH group वाले face पर।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "on the face opposite OH",
+"hi": "on the face opposite OH"
+},
+{
+"en": "randomly",
+"hi": "randomly"
+},
+{
+"en": "only to the OH",
+"hi": "only to the OH"
+},
+{
+"en": "on the same face as OH",
+"hi": "on the same face as OH"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When Crabtree's catalyst is activated with H₂, the cod ligand is:",
+"hi": "जब Crabtree catalyst H₂ से activate होता है, cod ligand:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Hydrogenated to cyclooctane and lost.",
+"hi": "Cyclooctane में hydrogenate होकर निकलता।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "hydrogenated to cyclooctane",
+"hi": "hydrogenated to cyclooctane"
+},
+{
+"en": "kept as a spectator",
+"hi": "kept as a spectator"
+},
+{
+"en": "oxidized",
+"hi": "oxidized"
+},
+{
+"en": "converted to benzene",
+"hi": "converted to benzene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cp*₂LuH hydrogenates alkenes using insertion followed by:",
+"hi": "Cp*₂LuH alkenes को insertion के बाद किससे hydrogenate करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "σ-bond metathesis with H₂.",
+"hi": "H₂ के साथ σ-bond metathesis।"
+}
+],
+"why_not": {
+"en": "A, C: need d electrons. D: no.",
+"hi": "A, C: d electrons चाहिए। D: नहीं।"
+},
+"options": [
+{
+"en": "oxidative addition",
+"hi": "oxidative addition"
+},
+{
+"en": "σ-bond metathesis",
+"hi": "σ-bond metathesis"
+},
+{
+"en": "reductive elimination",
+"hi": "reductive elimination"
+},
+{
+"en": "β-elimination",
+"hi": "β-elimination"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with Wilkinson's catalyst, Crabtree's catalyst is:",
+"hi": "Wilkinson catalyst की तुलना में Crabtree catalyst:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Much more active for hindered alkenes.",
+"hi": "Hindered alkenes के लिए कहीं ज़्यादा active।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "neutral",
+"hi": "neutral"
+},
+{
+"en": "inactive for alkenes",
+"hi": "inactive for alkenes"
+},
+{
+"en": "much more active for hindered alkenes",
+"hi": "much more active for hindered alkenes"
+},
+{
+"en": "a Pd catalyst",
+"hi": "a Pd catalyst"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Replacing the chloride of Wilkinson's catalyst by a weakly coordinating anion gave faster, more versatile catalysts. Schrock and Osborn (1970s) used cationic [Rh(diene)(PR₃)₂]⁺ complexes (diene = cod or nbd). Under H₂ the diene is hydrogenated off, leaving [RhH₂(PR₃)₂(solvent)₂]⁺. The positive charge makes rhodium more electrophilic and the solvent ligands are easily replaced, so terminal alkenes react much faster (about 4000 h⁻¹). Ketones are also reduced, especially with basic phosphines. Crabtree (1977–79) then made the iridium analogue [Ir(cod)(PCy₃)(py)]PF₆. It has only one phosphine plus a pyridine and is used in non-coordinating CH₂Cl₂. Hydrogenation of the cod frees two sites on a small, very reactive iridium centre, and the catalyst hydrogenates even tetrasubstituted alkenes at thousands of turnovers per hour.",
+"hi": "Wilkinson's catalyst के chloride को कमज़ोर coordinating anion से बदलने से तेज़, ज़्यादा बहुमुखी catalysts मिले। Schrock और Osborn (1970 का दशक) ने cationic [Rh(diene)(PR₃)₂]⁺ complexes use किए (diene = cod या nbd)। H₂ में diene, hydrogenate होकर निकल जाता है, [RhH₂(PR₃)₂(solvent)₂]⁺ छोड़ते हुए। धनात्मक charge, rhodium को ज़्यादा electrophilic बनाता है और solvent ligands आसानी से बदलते हैं, इसलिए terminal alkenes कहीं तेज़ react करते हैं (लगभग 4000 h⁻¹)। Ketones भी reduce होते हैं, खासकर basic phosphines के साथ। Crabtree (1977–79) ने फिर iridium analogue [Ir(cod)(PCy₃)(py)]PF₆ बनाया। इसमें सिर्फ एक phosphine और एक pyridine है और यह non-coordinating CH₂Cl₂ में use होता है। cod का hydrogenation, छोटे, बहुत reactive iridium केंद्र पर दो sites मुक्त करता है, और catalyst, tetrasubstituted alkenes को भी प्रति घंटे हज़ारों turnovers पर hydrogenate करता है।"
+},
+{
+"en": "Cationic catalysts have one more valuable property: polar groups in the substrate can coordinate to the metal and direct the hydrogenation. In a cyclic allylic or homoallylic alcohol, the OH binds iridium or rhodium together with the C=C bond, and both hydrogen atoms are delivered to the face of the alkene that carries the OH group. Diastereoselectivities above 99:1 are common (Crabtree, Stork, Brown). Heterogeneous Pd/C gives mixtures, because hydrogen is delivered from the less hindered face. Amides, esters, ethers and ketones can also direct. The limitation of Crabtree's catalyst is deactivation. In the absence of substrate, the iridium hydrides assemble into inactive hydride-bridged Ir₃ clusters, so the catalyst should be used with substrate present from the start.",
+"hi": "Cationic catalysts का एक और मूल्यवान गुण है: substrate में polar groups, metal से coordinate होकर hydrogenation को निर्देशित कर सकते हैं। Cyclic allylic या homoallylic alcohol में OH, C=C bond के साथ iridium या rhodium से जुड़ता है, और दोनों hydrogen atoms, alkene के उस face पर पहुँचते हैं जिस पर OH group है। 99:1 से ऊपर की diastereoselectivities आम हैं (Crabtree, Stork, Brown)। Heterogeneous Pd/C मिश्रण देता है, क्योंकि hydrogen, कम hindered face से पहुँचता है। Amides, esters, ethers और ketones भी निर्देशित कर सकते हैं। Crabtree's catalyst की सीमा deactivation है। Substrate न होने पर iridium hydrides, inactive hydride-bridged Ir₃ clusters में जुड़ जाते हैं, इसलिए catalyst को शुरुआत से substrate के साथ use करना चाहिए।"
+},
+{
+"en": "Two further classes complete the picture. HRuCl(PPh₃)₃ already carries a hydride. It hydrogenates terminal alkenes very fast (about 9000 h⁻¹) but internal ones hardly at all, through insertion into Ru–H followed by heterolytic reaction of the alkyl with H₂. Its selectivity for terminal alkenes is among the highest known. Early-metal and lanthanide hydrides such as Cp*₂LuH, (Cp*₂SmH)₂ and Cp*₂ZrH₂ hydrogenate alkenes by insertion followed by σ-bond metathesis of the alkyl with H₂. With no d electrons for oxidative addition they still reach extraordinary rates (Marks: 120 000 h⁻¹ for 1-hexene at 25 °C), but their extreme oxophilicity limits them to hydrocarbons.",
+"hi": "दो और वर्ग चित्र पूरा करते हैं। HRuCl(PPh₃)₃ में पहले से hydride है। यह terminal alkenes को बहुत तेज़ (लगभग 9000 h⁻¹) पर internal वालों को लगभग नहीं hydrogenate करता है, Ru–H में insertion फिर H₂ के साथ alkyl की heterolytic reaction से। Terminal alkenes के लिए इसकी selectivity, ज्ञात में सबसे ऊँची में से है। Cp*₂LuH, (Cp*₂SmH)₂ और Cp*₂ZrH₂ जैसे early-metal और lanthanide hydrides, insertion फिर H₂ के साथ alkyl के σ-bond metathesis से alkenes को hydrogenate करते हैं। Oxidative addition के लिए कोई d electrons न होने पर भी वे असाधारण दरों तक पहुँचते हैं (Marks: 25 °C पर 1-hexene के लिए 120 000 h⁻¹), पर उनकी अत्यधिक oxophilicity उन्हें hydrocarbons तक सीमित करती है।"
+}
+],
+"fig": "c04_cationic",
+"key": {
+"en": "Schrock–Osborn [Rh(diene)(PR₃)₂]⁺: diene hydrogenated off, solvent sites; faster; ketones. Crabtree [Ir(cod)(PCy₃)(py)]PF₆ in CH₂Cl₂: tetrasubstituted alkenes (4000 h⁻¹); deactivates to Ir₃ hydride clusters. Directed hydrogenation: OH, C=O, OR bind cationic M → H₂ on same face, dr > 99:1. HRuCl(PPh₃)₃: terminal-selective. Cp*₂LuH: σ-bond metathesis, 120 000 h⁻¹, hydrocarbons only.",
+"hi": "Schrock–Osborn [Rh(diene)(PR₃)₂]⁺: diene hydrogenate होकर निकलता है, solvent sites; तेज़; ketones। CH₂Cl₂ में Crabtree [Ir(cod)(PCy₃)(py)]PF₆: tetrasubstituted alkenes (4000 h⁻¹); Ir₃ hydride clusters में deactivate। Directed hydrogenation: OH, C=O, OR, cationic M से जुड़ते हैं → एक ही face पर H₂, dr > 99:1। HRuCl(PPh₃)₃: terminal-selective। Cp*₂LuH: σ-bond metathesis, 120 000 h⁻¹, सिर्फ hydrocarbons।"
+},
+"figs": [
+"c04_cationic"
+]
+}
+]
+},
+"OMC-09-05": {
+"examples": [
+{
+"q": {
+"en": "Monsanto L-DOPA process.",
+"hi": "Monsanto L-DOPA process।"
+},
+"steps": [
+{
+"en": "Substrate: a (Z)-enamide.",
+"hi": "Substrate: (Z)-enamide।"
+},
+{
+"en": "Catalyst: [Rh(DIPAMP)]⁺.",
+"hi": "Catalyst: [Rh(DIPAMP)]⁺।"
+},
+{
+"en": "High ee; Knowles, Nobel 2001.",
+"hi": "ऊँचा ee; Knowles, Nobel 2001।"
+}
+],
+"a": {
+"en": "Rh–DIPAMP",
+"hi": "Rh–DIPAMP"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do enamides give high ee?",
+"hi": "Enamides ऊँचा ee क्यों देते?"
+},
+"steps": [
+{
+"en": "Amide C=O also binds Rh.",
+"hi": "Amide C=O भी Rh से बँधता।"
+},
+{
+"en": "Chelate fixes the substrate.",
+"hi": "Chelate substrate को तय करता।"
+},
+{
+"en": "Chiral ligand distinguishes faces well.",
+"hi": "Chiral ligand faces को अच्छी तरह अलग करता।"
+}
+],
+"a": {
+"en": "Two-point binding",
+"hi": "दो-बिंदु binding"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ΔΔG‡ for er 95 : 5 at 298 K.",
+"hi": "298 K पर er 95 : 5 के लिए ΔΔG‡।"
+},
+"steps": [
+{
+"en": "ΔΔG‡ = RT ln(95/5).",
+"hi": "ΔΔG‡ = RT ln(95/5)।"
+},
+{
+"en": "8.314 × 298 × ln 19 = 7295 J mol⁻¹.",
+"hi": "8.314 × 298 × ln 19 = 7295 J mol⁻¹।"
+},
+{
+"en": "≈ 7.3 kJ mol⁻¹.",
+"hi": "≈ 7.3 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "7.3 kJ mol⁻¹",
+"hi": "7.3 kJ mol⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Halpern's major–minor finding.",
+"hi": "Halpern की major–minor खोज।"
+},
+"steps": [
+{
+"en": "Two diastereomeric catalyst–substrate adducts.",
+"hi": "दो diastereomeric catalyst–substrate adducts।"
+},
+{
+"en": "Major adduct reacts slowly.",
+"hi": "Major adduct धीरे react करता।"
+},
+{
+"en": "Minor adduct reacts much faster: gives main product.",
+"hi": "Minor adduct बहुत तेज़: मुख्य product देता।"
+}
+],
+"a": {
+"en": "Curtin–Hammett",
+"hi": "Curtin–Hammett"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is the observed adduct misleading?",
+"hi": "देखा गया adduct भ्रामक क्यों?"
+},
+"steps": [
+{
+"en": "NMR sees the most abundant adduct.",
+"hi": "NMR सबसे अधिक adduct देखता।"
+},
+{
+"en": "Product comes from the most reactive.",
+"hi": "Product सबसे reactive से आता।"
+},
+{
+"en": "Selectivity set by transition states.",
+"hi": "Selectivity transition states से तय।"
+}
+],
+"a": {
+"en": "TS control",
+"hi": "TS control"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ru–BINAP for alkenes.",
+"hi": "Alkenes के लिए Ru–BINAP।"
+},
+"steps": [
+{
+"en": "Ru(OAc)₂(BINAP).",
+"hi": "Ru(OAc)₂(BINAP)।"
+},
+{
+"en": "Hydrogenates acrylic acids.",
+"hi": "Acrylic acids hydrogenate करता।"
+},
+{
+"en": "(S)-naproxen with high ee.",
+"hi": "ऊँचे ee के साथ (S)-naproxen।"
+}
+],
+"a": {
+"en": "Naproxen",
+"hi": "Naproxen"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A hydrogenation gives an enantiomer ratio of 99 : 1. Calculate ΔΔG‡ at 298 K in kJ mol⁻¹ (one decimal).",
+"hi": "एक hydrogenation, 99 : 1 का enantiomer अनुपात देता है। 298 K पर ΔΔG‡ kJ mol⁻¹ में निकालिए (एक दशमलव)।"
+},
+"answer": "11.4",
+"steps": [
+{
+"en": "RT ln 99 = 2.478 × 4.595 = 11.4 kJ mol⁻¹.",
+"hi": "RT ln 99 = 2.478 × 4.595 = 11.4 kJ mol⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand did Knowles use in the Monsanto L-DOPA process?",
+"hi": "Knowles ने Monsanto L-DOPA process में कौन-सा ligand use किया?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The P-stereogenic diphosphine DIPAMP with cationic Rh.",
+"hi": "Cationic Rh के साथ P-stereogenic diphosphine DIPAMP।"
+}
+],
+"why_not": {
+"en": "A: Noyori's ligand. B: Burk, later. D: ferrocenyl, later.",
+"hi": "A: Noyori का ligand। B: Burk, बाद में। D: ferrocenyl, बाद में।"
+},
+"options": [
+{
+"en": "BINAP",
+"hi": "BINAP"
+},
+{
+"en": "DuPhos",
+"hi": "DuPhos"
+},
+{
+"en": "DIPAMP",
+"hi": "DIPAMP"
+},
+{
+"en": "Josiphos",
+"hi": "Josiphos"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "According to Halpern, the enantiomer formed in excess in Rh–diphosphine enamide hydrogenation comes from:",
+"hi": "Halpern के अनुसार Rh–diphosphine enamide hydrogenation में अधिक बनने वाला enantiomer कहाँ से आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The minor, more reactive diastereomeric adduct (Curtin–Hammett).",
+"hi": "Minor, ज़्यादा reactive diastereomeric adduct (Curtin–Hammett)।"
+}
+],
+"why_not": {
+"en": "A: the 'lock-and-key' expectation, wrong here. C: no reaction without Rh. D: rates differ greatly.",
+"hi": "A: 'lock-and-key' अपेक्षा, यहाँ गलत। C: Rh के बिना reaction नहीं। D: दरें बहुत अलग।"
+},
+"options": [
+{
+"en": "The major adduct seen by NMR",
+"hi": "The major adduct seen by NMR"
+},
+{
+"en": "The minor catalyst–substrate adduct",
+"hi": "The minor catalyst–substrate adduct"
+},
+{
+"en": "The free, unbound enamide",
+"hi": "The free, unbound enamide"
+},
+{
+"en": "Equal contributions from both adducts",
+"hi": "Equal contributions from both adducts"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): (Z)-Enamides give much higher ee than simple styrenes with cationic Rh–diphosphine catalysts.\nReason (R): The amide C=O chelates to rhodium with the C=C, fixing the face presented to the metal.",
+"hi": "Assertion (A): Cationic Rh–diphosphine catalysts के साथ (Z)-enamides, सरल styrenes से कहीं ऊँचा ee देते हैं।\nReason (R): Amide C=O, C=C के साथ rhodium से chelate करता है, metal को पेश face तय करते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; chelation explains the higher ee.",
+"hi": "दोनों सही; chelation, ऊँचे ee को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An er of 95 : 5 at 298 K corresponds to ΔΔG‡ of about:",
+"hi": "298 K पर 95 : 5 का er लगभग कितने ΔΔG‡ के बराबर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "RT ln 19 ≈ 7.3 kJ mol⁻¹.",
+"hi": "RT ln 19 ≈ 7.3 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "B, C: factor 10. D: no.",
+"hi": "B, C: 10 का गुणक। D: नहीं।"
+},
+"options": [
+{
+"en": "7.3 kJ mol⁻¹",
+"hi": "7.3 kJ mol⁻¹"
+},
+{
+"en": "0.73 kJ mol⁻¹",
+"hi": "0.73 kJ mol⁻¹"
+},
+{
+"en": "73 kJ mol⁻¹",
+"hi": "73 kJ mol⁻¹"
+},
+{
+"en": "19 kJ mol⁻¹",
+"hi": "19 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(Z)-Enamides are ideal substrates for Rh asymmetric hydrogenation because:",
+"hi": "(Z)-Enamides, Rh asymmetric hydrogenation के लिए आदर्श क्यों हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The amide C=O also binds Rh (chelation).",
+"hi": "Amide C=O भी Rh से बँधता (chelation)।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "they are very hindered",
+"hi": "they are very hindered"
+},
+{
+"en": "they are gases",
+"hi": "they are gases"
+},
+{
+"en": "the amide C=O also binds Rh",
+"hi": "the amide C=O also binds Rh"
+},
+{
+"en": "they have no C=C",
+"hi": "they have no C=C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "(S)-Naproxen is made industrially by asymmetric hydrogenation with:",
+"hi": "(S)-Naproxen industrially किससे asymmetric hydrogenation द्वारा बनता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ru–BINAP.",
+"hi": "Ru–BINAP।"
+}
+],
+"why_not": {
+"en": "A, C, D: not chiral.",
+"hi": "A, C, D: chiral नहीं।"
+},
+"options": [
+{
+"en": "Wilkinson's catalyst",
+"hi": "Wilkinson's catalyst"
+},
+{
+"en": "Ru–BINAP",
+"hi": "Ru–BINAP"
+},
+{
+"en": "Crabtree's catalyst",
+"hi": "Crabtree's catalyst"
+},
+{
+"en": "Pd/C",
+"hi": "Pd/C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Halpern showed that the minor catalyst–substrate adduct gives the main product because it:",
+"hi": "Halpern ने दिखाया कि minor catalyst–substrate adduct मुख्य product देता है क्योंकि यह:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reacts much faster with H₂.",
+"hi": "H₂ के साथ बहुत तेज़ react करता।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "is more stable",
+"hi": "is more stable"
+},
+{
+"en": "is the only one formed",
+"hi": "is the only one formed"
+},
+{
+"en": "binds H₂ weakly",
+"hi": "binds H₂ weakly"
+},
+{
+"en": "reacts much faster",
+"hi": "reacts much faster"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "If a prochiral alkene is hydrogenated by a catalyst carrying a chiral ligand, the two faces of the alkene react through diastereomeric transition states and one enantiomer is formed in excess. The first industrial example came from Knowles at Monsanto in the early 1970s. Parkinson's disease is treated with L-DOPA. Its precursor, a (Z)-α-acetamidocinnamic acid derivative (an enamide), was hydrogenated with a cationic rhodium complex of the P-stereogenic diphosphine DIPAMP. The product was 97.5 : 2.5 L : D (95% ee) at full conversion, and acid hydrolysis gave L-DOPA. Knowles shared the 2001 Nobel Prize with Noyori and Sharpless. The enamide substrate is important: its amide C=O binds rhodium along with the C=C, forming a chelate that fixes the orientation of the alkene.",
+"hi": "अगर prochiral alkene को chiral ligand वाले catalyst से hydrogenate किया जाए, तो alkene के दो faces, diastereomeric transition states से react करते हैं और एक enantiomer अधिक बनता है। पहला औद्योगिक उदाहरण 1970 के दशक की शुरुआत में Monsanto में Knowles से आया। Parkinson's disease का इलाज L-DOPA से होता है। इसके precursor, (Z)-α-acetamidocinnamic acid derivative (एक enamide), को P-stereogenic diphosphine DIPAMP के cationic rhodium complex से hydrogenate किया गया। पूरे conversion पर उत्पाद 97.5 : 2.5 L : D (95% ee) था, और acid hydrolysis ने L-DOPA दिया। Knowles ने 2001 का Nobel Prize, Noyori और Sharpless के साथ बाँटा। Enamide substrate महत्वपूर्ण है: इसका amide C=O, C=C के साथ rhodium से जुड़ता है, chelate बनाते हुए जो alkene का अभिविन्यास तय करता है।"
+},
+{
+"en": "Halpern's mechanistic studies (around 1980) gave a surprising answer to the question of where the selectivity comes from. With cationic Rh–diphosphine catalysts the enamide binds first, forming two diastereomeric catalyst–substrate chelates that interconvert rapidly. One of them dominates in solution and can be seen by NMR or crystallized: the major adduct. But the product does not come from it. The minor adduct, present in small amounts, adds H₂ several hundred times faster. Because the two adducts equilibrate faster than either reacts (Curtin–Hammett conditions), the product ratio depends on the difference in transition-state energies, not on which adduct is more stable. This 'anti lock-and-key' behaviour shows that the observable intermediate need not be the productive one.",
+"hi": "Halpern के mechanistic अध्ययनों (लगभग 1980) ने इस प्रश्न का आश्चर्यजनक उत्तर दिया कि selectivity कहाँ से आती है। Cationic Rh–diphosphine catalysts के साथ enamide पहले जुड़ता है, दो diastereomeric catalyst–substrate chelates बनाते हुए जो तेज़ी से आपस में बदलते हैं। उनमें से एक घोल में हावी है और NMR से देखा या crystallize किया जा सकता है: major adduct। पर उत्पाद उससे नहीं आता। Minor adduct, थोड़ी मात्रा में मौजूद, H₂ को कई सौ गुना तेज़ जोड़ता है। चूँकि दोनों adducts, किसी के भी react करने से तेज़ साम्य में आते हैं (Curtin–Hammett परिस्थितियाँ), उत्पाद अनुपात, transition-state ऊर्जाओं के अंतर पर निर्भर है, न कि कौन-सा adduct ज़्यादा स्थिर है। यह 'anti lock-and-key' व्यवहार दिखाता है कि दिखने वाला intermediate ज़रूरी नहीं कि उत्पादक हो।"
+},
+{
+"en": "After DIPAMP, many families of chiral diphosphines were developed. Each is a different way of placing chirality near the metal (OMC-05-06). There are P-stereogenic ligands (DIPAMP), axially chiral biaryls (BINAP), chiral backbones carrying phospholanes (Burk's DuPhos), and planar-chiral ferrocenes (Josiphos). Noyori's ruthenium(II)–BINAP catalysts, such as Ru(OAc)₂(BINAP), widened the substrate range beyond enamides. They hydrogenate α,β-unsaturated carboxylic acids (a route to (S)-naproxen), allylic alcohols (geraniol to citronellol with high ee, leaving the remote C=C untouched), and enamides with the opposite sense of induction to Rh. With β-keto esters they give β-hydroxy esters in above 99% ee. Ruthenium works through monohydride intermediates rather than the dihydride route of rhodium, which partly explains its broader scope.",
+"hi": "DIPAMP के बाद chiral diphosphines के कई परिवार विकसित हुए। हर एक, metal के पास chirality रखने का अलग तरीका है (OMC-05-06)। P-stereogenic ligands (DIPAMP), axially chiral biaryls (BINAP), phospholanes ढोते chiral backbones (Burk का DuPhos), और planar-chiral ferrocenes (Josiphos) हैं। Noyori के ruthenium(II)–BINAP catalysts, जैसे Ru(OAc)₂(BINAP), ने substrate दायरा enamides से आगे बढ़ाया। वे α,β-unsaturated carboxylic acids ((S)-naproxen का मार्ग), allylic alcohols (दूर वाले C=C को छुए बिना geraniol से ऊँचे ee के साथ citronellol), और Rh से उलटी प्रेरण दिशा वाले enamides को hydrogenate करते हैं। β-Keto esters के साथ वे 99% ee से ऊपर β-hydroxy esters देते हैं। Ruthenium, rhodium के dihydride मार्ग के बजाय monohydride intermediates से काम करता है, जो आंशिक रूप से इसके व्यापक दायरे को समझाता है।"
+}
+],
+"fig": "c05_asymmetric",
+"key": {
+"en": "Asymmetric hydrogenation: chiral L* makes the two alkene faces diastereomeric. Knowles/Monsanto: [Rh(DIPAMP)]⁺ + enamide → L-DOPA, 95% ee (Nobel 2001 with Noyori, Sharpless); amide C=O chelates. Halpern: major adduct observed, minor adduct reacts ~100s × faster (Curtin–Hammett, 'anti lock-and-key'). Ligands: DIPAMP, BINAP, DuPhos, Josiphos. Ru(OAc)₂(BINAP): unsaturated acids (naproxen), allylic alcohols (geraniol → citronellol), β-keto esters (> 99% ee).",
+"hi": "Asymmetric hydrogenation: chiral L*, दो alkene faces को diastereomeric बनाता है। Knowles/Monsanto: [Rh(DIPAMP)]⁺ + enamide → L-DOPA, 95% ee (Noyori, Sharpless के साथ Nobel 2001); amide C=O chelate करता है। Halpern: major adduct दिखता है, minor adduct ~सैकड़ों × तेज़ react करता है (Curtin–Hammett, 'anti lock-and-key')। Ligands: DIPAMP, BINAP, DuPhos, Josiphos। Ru(OAc)₂(BINAP): unsaturated acids (naproxen), allylic alcohols (geraniol → citronellol), β-keto esters (> 99% ee)।"
+},
+"figs": [
+"c05_asymmetric"
+]
+}
+]
+},
+"OMC-09-06": {
+"examples": [
+{
+"q": {
+"en": "Noyori bifunctional mechanism.",
+"hi": "Noyori bifunctional mechanism।"
+},
+"steps": [
+{
+"en": "Ru–H and N–H point at the C=O.",
+"hi": "Ru–H और N–H, C=O की ओर।"
+},
+{
+"en": "H⁻ to C and H⁺ to O together.",
+"hi": "H⁻ C को और H⁺ O को एक साथ।"
+},
+{
+"en": "Ketone never binds Ru: outer sphere.",
+"hi": "Ketone कभी Ru से नहीं बँधता: outer sphere।"
+}
+],
+"a": {
+"en": "Outer-sphere",
+"hi": "Outer-sphere"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is C=O reduced but not C=C?",
+"hi": "C=O reduce होता पर C=C नहीं, क्यों?"
+},
+"steps": [
+{
+"en": "Polar H⁻/H⁺ transfer suits polar C=O.",
+"hi": "Polar H⁻/H⁺ transfer, polar C=O के लिए।"
+},
+{
+"en": "Non-polar C=C does not react.",
+"hi": "Non-polar C=C react नहीं करता।"
+},
+{
+"en": "Allylic alcohols from enones.",
+"hi": "Enones से allylic alcohols।"
+}
+],
+"a": {
+"en": "Chemoselective",
+"hi": "Chemoselective"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Transfer hydrogenation.",
+"hi": "Transfer hydrogenation।"
+},
+"steps": [
+{
+"en": "H source: i-PrOH or HCO₂H/Et₃N.",
+"hi": "H source: i-PrOH या HCO₂H/Et₃N।"
+},
+{
+"en": "Ru–TsDPEN catalyst.",
+"hi": "Ru–TsDPEN catalyst।"
+},
+{
+"en": "Formic acid releases CO₂: irreversible.",
+"hi": "Formic acid CO₂ छोड़ता: irreversible।"
+}
+],
+"a": {
+"en": "No H₂ gas",
+"hi": "H₂ gas नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Takasago key step.",
+"hi": "Takasago मुख्य step।"
+},
+"steps": [
+{
+"en": "Diethylgeranylamine (allylic amine).",
+"hi": "Diethylgeranylamine (allylic amine)।"
+},
+{
+"en": "Rh–BINAP isomerizes to an enamine.",
+"hi": "Rh–BINAP, enamine में isomerize।"
+},
+{
+"en": "Chiral, very high ee.",
+"hi": "Chiral, बहुत ऊँचा ee।"
+}
+],
+"a": {
+"en": "Asymmetric isomerization",
+"hi": "Asymmetric isomerization"
+},
+"mols": []
+},
+{
+"q": {
+"en": "From enamine to menthol.",
+"hi": "Enamine से menthol।"
+},
+"steps": [
+{
+"en": "Hydrolysis: (R)-citronellal.",
+"hi": "Hydrolysis: (R)-citronellal।"
+},
+{
+"en": "ZnBr₂ ene cyclization: isopulegol.",
+"hi": "ZnBr₂ ene cyclization: isopulegol।"
+},
+{
+"en": "Hydrogenation: (−)-menthol.",
+"hi": "Hydrogenation: (−)-menthol।"
+}
+],
+"a": {
+"en": "(−)-Menthol",
+"hi": "(−)-Menthol"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Takasago important?",
+"hi": "Takasago महत्वपूर्ण क्यों?"
+},
+"steps": [
+{
+"en": "Thousands of tonnes per year.",
+"hi": "प्रति वर्ष हज़ारों tonnes।"
+},
+{
+"en": "Very high TON.",
+"hi": "बहुत ऊँचा TON।"
+},
+{
+"en": "Showcase of Noyori's BINAP.",
+"hi": "Noyori के BINAP का उदाहरण।"
+}
+],
+"a": {
+"en": "Industrial scale",
+"hi": "Industrial scale"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In Noyori's RuCl₂(BINAP)(diamine)/base catalyst, the ketone C=O:",
+"hi": "Noyori के RuCl₂(BINAP)(diamine)/base catalyst में ketone C=O:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Does not bind Ru; Ru–H and N–H transfer in the outer sphere.",
+"hi": "Ru से नहीं जुड़ता; Ru–H और N–H, बाहरी sphere में स्थानांतरित।"
+}
+],
+"why_not": {
+"en": "A: inner-sphere route, not this catalyst. B: no Ru(0). C: no enol step.",
+"hi": "A: inner-sphere मार्ग, यह catalyst नहीं। B: कोई Ru(0) नहीं। C: कोई enol step नहीं।"
+},
+"options": [
+{
+"en": "Binds Ru and inserts into Ru–H",
+"hi": "Binds Ru and inserts into Ru–H"
+},
+{
+"en": "Undergoes oxidative addition to Ru(0)",
+"hi": "Undergoes oxidative addition to Ru(0)"
+},
+{
+"en": "Is first converted to an enol",
+"hi": "Is first converted to an enol"
+},
+{
+"en": "Receives H⁻ from Ru and H⁺ from N–H without binding Ru",
+"hi": "Receives H⁻ from Ru and H⁺ from N–H without binding Ru"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzylideneacetone, PhCH=CHCOCH₃, is reduced with RuCl₂(BINAP)(DPEN)/KOt-Bu/H₂. The main product is:",
+"hi": "Benzylideneacetone, PhCH=CHCOCH₃, को RuCl₂(BINAP)(DPEN)/KOt-Bu/H₂ से reduce किया जाता है। मुख्य उत्पाद है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C=O reduced selectively: chiral allylic alcohol.",
+"hi": "C=O चयनात्मक reduce: chiral allylic alcohol।"
+}
+],
+"why_not": {
+"en": "B: Pd/C product. C: over-reduction. A: deoxygenation, not observed.",
+"hi": "B: Pd/C उत्पाद। C: अति-reduction। A: deoxygenation, नहीं देखा।"
+},
+"options": [
+{
+"en": "PhCH=CHCH₂CH₃",
+"hi": "PhCH=CHCH₂CH₃"
+},
+{
+"en": "PhCH₂CH₂COCH₃",
+"hi": "PhCH₂CH₂COCH₃"
+},
+{
+"en": "PhCH₂CH₂CH(OH)CH₃",
+"hi": "PhCH₂CH₂CH(OH)CH₃"
+},
+{
+"en": "PhCH=CHCH(OH)CH₃",
+"hi": "PhCH=CHCH(OH)CH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Takasago synthesis of (−)-menthol, the Rh–BINAP catalyst performs:",
+"hi": "(−)-menthol के Takasago synthesis में Rh–BINAP catalyst क्या करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An enantioselective 1,3-H shift of the allylic amine to the enamine.",
+"hi": "Allylic amine का enamine में enantioselective 1,3-H shift।"
+}
+],
+"why_not": {
+"en": "A, B: not the Takasago step. C: done by ZnBr₂, not Rh.",
+"hi": "A, B: Takasago step नहीं। C: ZnBr₂ करता है, Rh नहीं।"
+},
+"options": [
+{
+"en": "Asymmetric hydrogenation of citral",
+"hi": "Asymmetric hydrogenation of citral"
+},
+{
+"en": "Asymmetric hydroformylation of myrcene",
+"hi": "Asymmetric hydroformylation of myrcene"
+},
+{
+"en": "Asymmetric cyclization of citronellal",
+"hi": "Asymmetric cyclization of citronellal"
+},
+{
+"en": "Asymmetric isomerization of an allylic amine to an enamine",
+"hi": "Asymmetric isomerization of an allylic amine to an enamine"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Formic acid/triethylamine allows complete conversion in transfer hydrogenation.\nReason (R): 2-Propanol is a stronger hydride donor than formate.",
+"hi": "Assertion (A): Formic acid/triethylamine, transfer hydrogenation में पूरा conversion संभव करता है।\nReason (R): 2-Propanol, formate से ज़्यादा मज़बूत hydride donor है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true because CO₂ escapes (irreversible); R false and irrelevant.",
+"hi": "A सही क्योंकि CO₂ निकल जाता है (अपरिवर्तनीय); R गलत और असंबद्ध।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Noyori's RuCl₂(diphosphine)(diamine) system, the added base (KOt-Bu) serves to:",
+"hi": "Noyori के RuCl₂(diphosphine)(diamine) system में डाला गया base (KOt-Bu) किस लिए है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Remove HCl to generate the active Ru–amide/Ru–H species.",
+"hi": "HCl हटाकर active Ru–amide/Ru–H species बनाने।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "oxidize Ru",
+"hi": "oxidize Ru"
+},
+{
+"en": "generate the active Ru species",
+"hi": "generate the active Ru species"
+},
+{
+"en": "deprotonate the ketone",
+"hi": "deprotonate the ketone"
+},
+{
+"en": "bind H₂",
+"hi": "bind H₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Formic acid/Et₃N drives transfer hydrogenation to completion because:",
+"hi": "Formic acid/Et₃N transfer hydrogenation को पूरा क्यों करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "CO₂ is released, making it irreversible.",
+"hi": "CO₂ निकलता, irreversible बनाता।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "it is a strong oxidant",
+"hi": "it is a strong oxidant"
+},
+{
+"en": "it binds the ketone",
+"hi": "it binds the ketone"
+},
+{
+"en": "CO₂ is lost irreversibly",
+"hi": "CO₂ is lost irreversibly"
+},
+{
+"en": "it is chiral",
+"hi": "it is chiral"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Takasago menthol process, the enamine is hydrolysed to:",
+"hi": "Takasago menthol process में enamine hydrolyse होकर बनता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(R)-Citronellal.",
+"hi": "(R)-Citronellal।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "geraniol",
+"hi": "geraniol"
+},
+{
+"en": "menthone",
+"hi": "menthone"
+},
+{
+"en": "limonene",
+"hi": "limonene"
+},
+{
+"en": "(R)-citronellal",
+"hi": "(R)-citronellal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The cyclization of citronellal to isopulegol is promoted by:",
+"hi": "Citronellal का isopulegol में cyclization किससे होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ZnBr₂ (Lewis acid ene reaction).",
+"hi": "ZnBr₂ (Lewis acid ene reaction)।"
+}
+],
+"why_not": {
+"en": "B: last step. C: isomerization. D: no.",
+"hi": "B: अंतिम step। C: isomerization। D: नहीं।"
+},
+"options": [
+{
+"en": "ZnBr₂",
+"hi": "ZnBr₂"
+},
+{
+"en": "H₂/Pd",
+"hi": "H₂/Pd"
+},
+{
+"en": "Rh–BINAP",
+"hi": "Rh–BINAP"
+},
+{
+"en": "NaBH₄",
+"hi": "NaBH₄"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Ketones are harder to hydrogenate enantioselectively than functionalized alkenes, because a simple ketone has no second group to chelate. Noyori solved this in 1995 with complexes of the type trans-RuCl₂(diphosphine)(1,2-diamine), for example RuCl₂[(S)-BINAP][(S,S)-DPEN]. Activated by base (KOt-Bu) in 2-propanol under H₂, they reduce aryl and heteroaryl ketones with very high ee, at substrate-to-catalyst ratios up to 10⁵ or more. The mechanism is unusual. The active species is an 18-electron Ru(H)₂ complex carrying an N–H group on the diamine. The ketone does not bind to ruthenium at all. Instead, the Ru–H hydride and the N–H proton are transferred together to the C=O through a six-membered ring in the outer coordination sphere, a bifunctional or metal–ligand cooperative mechanism.",
+"hi": "Ketones को functionalized alkenes से ज़्यादा कठिनाई से enantioselectively hydrogenate किया जाता है, क्योंकि सरल ketone के पास chelate करने को दूसरा group नहीं है। Noyori ने 1995 में trans-RuCl₂(diphosphine)(1,2-diamine) प्रकार के complexes से इसे हल किया, उदाहरण के लिए RuCl₂[(S)-BINAP][(S,S)-DPEN]। H₂ के तहत 2-propanol में base (KOt-Bu) से activate होकर वे aryl और heteroaryl ketones को बहुत ऊँचे ee के साथ reduce करते हैं, 10⁵ या ज़्यादा तक के substrate-to-catalyst अनुपात पर। Mechanism असामान्य है। Active species, diamine पर N–H group ढोता 18-electron Ru(H)₂ complex है। Ketone, ruthenium से बिल्कुल नहीं जुड़ता। इसके बजाय Ru–H hydride और N–H proton, बाहरी coordination sphere में six-membered ring से एक साथ C=O पर स्थानांतरित होते हैं, एक bifunctional या metal–ligand cooperative mechanism।"
+},
+{
+"en": "Because the C=O never coordinates, these catalysts reduce ketones in the presence of C=C bonds. An unsaturated ketone gives an allylic alcohol rather than a saturated ketone, the reverse of the usual chemoselectivity of metal hydrogenation. After the transfer, the 16-electron amido complex Ru(H)(NR) splits H₂ heterolytically and regenerates Ru(H)(NHR). Closely related catalysts work without H₂ gas. In transfer hydrogenation the hydrogen comes from 2-propanol (which becomes acetone) or from formic acid with triethylamine (which becomes CO₂). Noyori and Ikariya's [RuCl(η⁶-p-cymene)(TsDPEN)] is the classic example. It reduces aryl ketones and imines enantioselectively and is widely used in pharmaceutical synthesis because it needs no pressure equipment.",
+"hi": "चूँकि C=O कभी coordinate नहीं होता, ये catalysts, C=C bonds की उपस्थिति में ketones को reduce करते हैं। Unsaturated ketone, saturated ketone के बजाय allylic alcohol देता है, metal hydrogenation की सामान्य chemoselectivity का उलटा। Transfer के बाद 16-electron amido complex Ru(H)(NR), H₂ को heterolytically तोड़ता है और Ru(H)(NHR) पुनर्जीवित करता है। निकट संबंधित catalysts, H₂ गैस के बिना काम करते हैं। Transfer hydrogenation में hydrogen, 2-propanol (जो acetone बनता है) से या triethylamine के साथ formic acid (जो CO₂ बनता है) से आता है। Noyori और Ikariya का [RuCl(η⁶-p-cymene)(TsDPEN)] क्लासिक उदाहरण है। यह aryl ketones और imines को enantioselectively reduce करता है और pharmaceutical synthesis में व्यापक रूप से use होता है क्योंकि इसे दबाव उपकरण नहीं चाहिए।"
+},
+{
+"en": "Chiral catalysts can also move a double bond enantioselectively. In the Takasago menthol process (Otsuka, Noyori, Akutagawa), a cationic Rh–BINAP complex isomerizes N,N-diethylgeranylamine, an allylic amine, into the enamine of (R)-citronellal by a 1,3-hydrogen shift. The shift goes through an η³-azaallyl or iminium hydride intermediate and creates a new stereocentre with about 98% ee. Hydrolysis gives (R)-citronellal. Lewis-acid (ZnBr₂) cyclization gives isopulegol, and hydrogenation gives (−)-menthol. This process has produced thousands of tonnes a year since the 1980s and was among the first large-scale industrial uses of asymmetric catalysis, honoured in Noyori's 2001 Nobel Prize.",
+"hi": "Chiral catalysts, double bond को enantioselectively खिसका भी सकते हैं। Takasago menthol process (Otsuka, Noyori, Akutagawa) में cationic Rh–BINAP complex, N,N-diethylgeranylamine, एक allylic amine, को 1,3-hydrogen shift से (R)-citronellal के enamine में isomerize करता है। Shift, η³-azaallyl या iminium hydride intermediate से जाता है और लगभग 98% ee के साथ नया stereocentre बनाता है। Hydrolysis, (R)-citronellal देता है। Lewis-acid (ZnBr₂) cyclization, isopulegol देता है, और hydrogenation, (−)-menthol। यह process 1980 के दशक से सालाना हज़ारों टन बना रहा है और asymmetric catalysis के पहले बड़े पैमाने के औद्योगिक उपयोगों में था, Noyori के 2001 Nobel Prize में सम्मानित।"
+}
+],
+"fig": "c06_noyori",
+"key": {
+"en": "Noyori ketone hydrogenation: trans-RuCl₂(BINAP)(diamine) + KOt-Bu, i-PrOH, H₂; outer-sphere bifunctional transfer of Ru–H and N–H via 6-membered TS; C=O never binds Ru → C=O reduced before C=C; amido Ru splits H₂ heterolytically. Transfer hydrogenation: [RuCl(p-cymene)(TsDPEN)] with i-PrOH or HCO₂H/NEt₃. Takasago: Rh–BINAP isomerizes geranyl amine → (R)-citronellal enamine (≈ 98% ee) → (−)-menthol.",
+"hi": "Noyori ketone hydrogenation: trans-RuCl₂(BINAP)(diamine) + KOt-Bu, i-PrOH, H₂; 6-सदस्यीय TS से Ru–H और N–H का outer-sphere bifunctional स्थानांतरण; C=O कभी Ru से नहीं जुड़ता → C=C से पहले C=O reduce; amido Ru, H₂ को heterolytically तोड़ता है। Transfer hydrogenation: i-PrOH या HCO₂H/NEt₃ के साथ [RuCl(p-cymene)(TsDPEN)]। Takasago: Rh–BINAP, geranyl amine → (R)-citronellal enamine (≈ 98% ee) → (−)-menthol isomerize करता है।"
+},
+"figs": [
+"c06_noyori"
+]
+}
+]
+},
+"OMC-09-07": {
+"examples": [
+{
+"q": {
+"en": "Overall DuPont reaction.",
+"hi": "कुल DuPont reaction।"
+},
+"steps": [
+{
+"en": "Butadiene + 2 HCN.",
+"hi": "Butadiene + 2 HCN।"
+},
+{
+"en": "Ni(0)/aryl phosphite + Lewis acid.",
+"hi": "Ni(0)/aryl phosphite + Lewis acid।"
+},
+{
+"en": "Adiponitrile NC(CH₂)₄CN.",
+"hi": "Adiponitrile NC(CH₂)₄CN।"
+}
+],
+"a": {
+"en": "Adiponitrile",
+"hi": "Adiponitrile"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What is adiponitrile used for?",
+"hi": "Adiponitrile किस लिए?"
+},
+"steps": [
+{
+"en": "Hydrogenate to hexamethylenediamine.",
+"hi": "Hexamethylenediamine में hydrogenate।"
+},
+{
+"en": "+ adipic acid.",
+"hi": "+ adipic acid।"
+},
+{
+"en": "Nylon-6,6.",
+"hi": "Nylon-6,6।"
+}
+],
+"a": {
+"en": "Nylon-6,6",
+"hi": "Nylon-6,6"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Three stages of the process.",
+"hi": "Process के तीन चरण।"
+},
+"steps": [
+{
+"en": "First HCN: 3-PN + 2-methyl-3-butenenitrile.",
+"hi": "पहला HCN: 3-PN + 2-methyl-3-butenenitrile।"
+},
+{
+"en": "Isomerize branched to 3-PN, then to 4-PN.",
+"hi": "Branched को 3-PN, फिर 4-PN में isomerize।"
+},
+{
+"en": "Second HCN anti-Markovnikov to adiponitrile.",
+"hi": "दूसरा HCN anti-Markovnikov से adiponitrile।"
+}
+],
+"a": {
+"en": "Add, isomerize, add",
+"hi": "जोड़ो, isomerize, जोड़ो"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ni hydrocyanation cycle.",
+"hi": "Ni hydrocyanation cycle।"
+},
+"steps": [
+{
+"en": "OA of HCN to NiL₂: H–Ni–CN.",
+"hi": "NiL₂ पर HCN का OA: H–Ni–CN।"
+},
+{
+"en": "Alkene inserts into Ni–H.",
+"hi": "Alkene, Ni–H में insert।"
+},
+{
+"en": "RE of alkyl and CN: nitrile.",
+"hi": "Alkyl और CN का RE: nitrile।"
+}
+],
+"a": {
+"en": "OA, insertion, RE",
+"hi": "OA, insertion, RE"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Role of Lewis acid (e.g. BPh₃).",
+"hi": "Lewis acid (जैसे BPh₃) की भूमिका।"
+},
+"steps": [
+{
+"en": "Binds the nitrogen of Ni–CN.",
+"hi": "Ni–CN के nitrogen से बँधता।"
+},
+{
+"en": "Makes Ni more electron-poor.",
+"hi": "Ni को ज़्यादा electron-poor बनाता।"
+},
+{
+"en": "Speeds the slow RE step.",
+"hi": "धीमा RE step तेज़ करता।"
+}
+],
+"a": {
+"en": "Speeds RE",
+"hi": "RE तेज़"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why add HCN slowly?",
+"hi": "HCN धीरे क्यों डालें?"
+},
+"steps": [
+{
+"en": "Excess HCN forms Ni(CN)₂.",
+"hi": "अधिक HCN, Ni(CN)₂ बनाता।"
+},
+{
+"en": "Ni(II) cyanide is inactive.",
+"hi": "Ni(II) cyanide inactive।"
+},
+{
+"en": "Slow feed keeps Ni(0) alive.",
+"hi": "धीमा feed Ni(0) को सक्रिय रखता।"
+}
+],
+"a": {
+"en": "Avoid Ni(CN)₂",
+"hi": "Ni(CN)₂ से बचना"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Adiponitrile from the DuPont process is converted into:",
+"hi": "DuPont process से adiponitrile किसमें बदला जाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hydrogenation gives hexamethylenediamine for nylon-6,6.",
+"hi": "Hydrogenation, nylon-6,6 के लिए hexamethylenediamine देता है।"
+}
+],
+"why_not": {
+"en": "A: nylon-6 comes from caprolactam made otherwise. C: not the main use. D: different monomer.",
+"hi": "A: nylon-6, दूसरी तरह बने caprolactam से। C: मुख्य उपयोग नहीं। D: अलग monomer।"
+},
+"options": [
+{
+"en": "Caprolactam for nylon-6",
+"hi": "Caprolactam for nylon-6"
+},
+{
+"en": "Hexamethylenediamine for nylon-6,6",
+"hi": "Hexamethylenediamine for nylon-6,6"
+},
+{
+"en": "Adipic acid for polyesters only",
+"hi": "Adipic acid for polyesters only"
+},
+{
+"en": "Acrylonitrile",
+"hi": "Acrylonitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The turnover-limiting step of Ni-catalysed hydrocyanation, accelerated by Lewis acids, is:",
+"hi": "Ni-catalysed hydrocyanation का turnover-limiting step, जिसे Lewis acids तेज़ करते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reductive elimination of R–CN.",
+"hi": "R–CN का reductive elimination।"
+}
+],
+"why_not": {
+"en": "A, B, C: fast; insertion is even reversible.",
+"hi": "A, B, C: तेज़; insertion तो reversible है।"
+},
+"options": [
+{
+"en": "Oxidative addition of HCN",
+"hi": "Oxidative addition of HCN"
+},
+{
+"en": "Alkene coordination",
+"hi": "Alkene coordination"
+},
+{
+"en": "Alkene insertion into Ni–H",
+"hi": "Alkene insertion into Ni–H"
+},
+{
+"en": "Reductive elimination of R–CN",
+"hi": "Reductive elimination of R–CN"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why is HCN added slowly in nickel-catalysed hydrocyanation?",
+"hi": "Nickel-catalysed hydrocyanation में HCN धीरे क्यों मिलाया जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Excess HCN converts Ni(0) into inactive Ni(CN)₂.",
+"hi": "अतिरिक्त HCN, Ni(0) को inactive Ni(CN)₂ में बदलता है।"
+}
+],
+"why_not": {
+"en": "B: opposite of the aim. C, D: not the main reason.",
+"hi": "B: उद्देश्य के उलट। C, D: मुख्य कारण नहीं।"
+},
+"options": [
+{
+"en": "To avoid forming inactive Ni(CN)₂",
+"hi": "To avoid forming inactive Ni(CN)₂"
+},
+{
+"en": "To raise the branched/linear ratio",
+"hi": "To raise the branched/linear ratio"
+},
+{
+"en": "Because HCN polymerizes butadiene",
+"hi": "Because HCN polymerizes butadiene"
+},
+{
+"en": "To keep the phosphite from hydrolysing",
+"hi": "To keep the phosphite from hydrolysing"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The nickel catalyst converts 2-methyl-3-butenenitrile into 3-pentenenitrile.\nReason (R): Bulky phosphite ligands favour dissociation to NiL₃.",
+"hi": "Assertion (A): Nickel catalyst, 2-methyl-3-butenenitrile को 3-pentenenitrile में बदलता है।\nReason (R): Bulky phosphite ligands, NiL₃ तक dissociation पसंद करते हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but A is explained by reversible C–CN cleavage, not by ligand dissociation.",
+"hi": "दोनों सही, पर A की व्याख्या reversible C–CN cleavage है, ligand dissociation नहीं।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The DuPont process converts butadiene and HCN into:",
+"hi": "DuPont process butadiene और HCN को किसमें बदलता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Adiponitrile.",
+"hi": "Adiponitrile।"
+}
+],
+"why_not": {
+"en": "A, B, D: other products.",
+"hi": "A, B, D: अन्य products।"
+},
+"options": [
+{
+"en": "acrylonitrile",
+"hi": "acrylonitrile"
+},
+{
+"en": "caprolactam",
+"hi": "caprolactam"
+},
+{
+"en": "adiponitrile",
+"hi": "adiponitrile"
+},
+{
+"en": "acetonitrile",
+"hi": "acetonitrile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Ni hydrocyanation, a Lewis acid such as BPh₃ mainly accelerates:",
+"hi": "Ni hydrocyanation में BPh₃ जैसा Lewis acid मुख्यतः किसे तेज़ करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reductive elimination of the nitrile.",
+"hi": "Nitrile का reductive elimination।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the slow step.",
+"hi": "A, B, C: धीमा step नहीं।"
+},
+"options": [
+{
+"en": "HCN oxidative addition",
+"hi": "HCN oxidative addition"
+},
+{
+"en": "alkene binding",
+"hi": "alkene binding"
+},
+{
+"en": "ligand loss",
+"hi": "ligand loss"
+},
+{
+"en": "reductive elimination",
+"hi": "reductive elimination"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Excess HCN deactivates the nickel catalyst by forming:",
+"hi": "अधिक HCN nickel catalyst को किससे निष्क्रिय करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Inactive Ni(CN)₂.",
+"hi": "Inactive Ni(CN)₂।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "Ni(CN)₂",
+"hi": "Ni(CN)₂"
+},
+{
+"en": "Ni(CO)₄",
+"hi": "Ni(CO)₄"
+},
+{
+"en": "NiO",
+"hi": "NiO"
+},
+{
+"en": "Ni metal",
+"hi": "Ni metal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hydrogenation of adiponitrile gives:",
+"hi": "Adiponitrile का hydrogenation देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hexamethylenediamine.",
+"hi": "Hexamethylenediamine।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "adipic acid",
+"hi": "adipic acid"
+},
+{
+"en": "hexamethylenediamine",
+"hi": "hexamethylenediamine"
+},
+{
+"en": "cyclohexane",
+"hi": "cyclohexane"
+},
+{
+"en": "butadiene",
+"hi": "butadiene"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hydrocyanation adds H–CN across a C=C bond and makes a nitrile, a valuable functional group that can be hydrogenated to an amine or hydrolysed to an acid. Its main industrial use is DuPont's synthesis of adiponitrile, NC(CH₂)₄CN, which is hydrogenated to hexamethylenediamine, a monomer of nylon-6,6. Since the 1970s this route has replaced older methods. It uses a zero-valent nickel catalyst with bulky aryl phosphite ligands, NiL₄ with L = P(O-o-tolyl)₃. The bulky ligand (large cone angle) favours dissociation to the active NiL₃, and the π-acidic phosphite makes reductive elimination of the nitrile easier.",
+"hi": "Hydrocyanation, C=C bond पर H–CN जोड़कर nitrile बनाता है, एक मूल्यवान functional group जिसे amine में hydrogenate या acid में hydrolyse किया जा सकता है। इसका मुख्य औद्योगिक उपयोग DuPont का adiponitrile, NC(CH₂)₄CN, synthesis है, जिसे hexamethylenediamine में hydrogenate किया जाता है, nylon-6,6 का monomer। 1970 के दशक से इस मार्ग ने पुरानी विधियों की जगह ली है। यह bulky aryl phosphite ligands के साथ zero-valent nickel catalyst use करता है, NiL₄ जिसमें L = P(O-o-tolyl)₃। Bulky ligand (बड़ा cone angle), active NiL₃ तक dissociation पसंद करता है, और π-acidic phosphite, nitrile के reductive elimination को आसान बनाता है।"
+},
+{
+"en": "The process has three stages. (1) Butadiene adds HCN to give mainly the linear 3-pentenenitrile (3PN, about 70%) and the branched 2-methyl-3-butenenitrile (2M3BN, about 30%). These form by 1,4- and 1,2-addition through an η³-allyl nickel cyanide intermediate. (2) The same nickel catalyst isomerizes 2M3BN to 3PN by C–CN bond cleavage and recombination, and then moves the double bond of 3PN to the terminal position, giving 4-pentenenitrile. Isomerization is possible because insertion into Ni–H is reversible. (3) A second HCN adds to 4-pentenenitrile in the anti-Markovnikov sense, the CN going to the terminal carbon, to give adiponitrile. This step needs a Lewis acid promoter such as BPh₃, ZnCl₂ or AlCl₃.",
+"hi": "Process के तीन चरण हैं। (1) Butadiene, HCN जोड़कर मुख्यतः linear 3-pentenenitrile (3PN, लगभग 70%) और branched 2-methyl-3-butenenitrile (2M3BN, लगभग 30%) देता है। ये η³-allyl nickel cyanide intermediate से 1,4- और 1,2-addition द्वारा बनते हैं। (2) वही nickel catalyst, C–CN bond तोड़कर और फिर जोड़कर 2M3BN को 3PN में isomerize करता है, और फिर 3PN के double bond को terminal स्थिति पर ले जाता है, 4-pentenenitrile देते हुए। Isomerization इसलिए संभव है कि Ni–H में insertion, reversible है। (3) दूसरा HCN, anti-Markovnikov दिशा में 4-pentenenitrile पर जुड़ता है, CN, terminal carbon पर जाते हुए, adiponitrile देने के लिए। इस step को BPh₃, ZnCl₂ या AlCl₃ जैसा Lewis acid promoter चाहिए।"
+},
+{
+"en": "The catalytic cycle follows the familiar pattern. NiL₃ adds H–CN oxidatively to give H–NiL₂(CN) (with loss of L), the alkene binds and inserts into the Ni–H bond to give an alkylnickel cyanide, and reductive elimination of R–CN regenerates Ni(0). Reductive elimination of the C–CN bond is turnover-limiting. A Lewis acid binds to the nitrogen of the Ni–C≡N ligand, withdraws electron density and speeds this step; it also favours the linear product. The main deactivation pathway is reaction of Ni(0) with excess HCN to form Ni(CN)₂, which is inactive, so HCN is added slowly. Enantioselective hydrocyanation is also possible. RajanBabu and Casalnuovo used nickel with sugar-derived diphosphinite ligands to hydrocyanate 6-methoxy-2-vinylnaphthalene to the branched nitrile, a precursor of (S)-naproxen, with above 90% ee.",
+"hi": "Catalytic cycle, परिचित पैटर्न मानता है। NiL₃, H–CN को oxidatively जोड़कर H–NiL₂(CN) देता है (L की हानि के साथ), alkene जुड़ता है और Ni–H bond में insert होकर alkylnickel cyanide देता है, और R–CN का reductive elimination, Ni(0) पुनर्जीवित करता है। C–CN bond का reductive elimination, turnover-limiting है। Lewis acid, Ni–C≡N ligand के nitrogen से जुड़ता है, electron density खींचता है और इस step को तेज़ करता है; यह linear उत्पाद को भी पसंद करता है। मुख्य deactivation मार्ग, अतिरिक्त HCN से Ni(0) की reaction द्वारा Ni(CN)₂ बनना है, जो inactive है, इसलिए HCN धीरे मिलाया जाता है। Enantioselective hydrocyanation भी संभव है। RajanBabu और Casalnuovo ने sugar-derived diphosphinite ligands के साथ nickel से 6-methoxy-2-vinylnaphthalene को branched nitrile में hydrocyanate किया, (S)-naproxen का precursor, 90% ee से ऊपर।"
+}
+],
+"fig": "c07_adiponitrile",
+"key": {
+"en": "Hydrocyanation: H–CN across C=C. DuPont adiponitrile (nylon-6,6): NiL₄, L = P(O-o-tolyl)₃ (bulky phosphite, NiL₃ active). Butadiene + HCN → 3PN (≈ 70%) + 2M3BN (≈ 30%, isomerized); 3PN → 4PN; + HCN, Lewis acid (BPh₃, ZnCl₂) → NC(CH₂)₄CN (anti-Markovnikov). Cycle: OA of HCN, insertion (reversible, isomerizes), RE of R–CN (slow, LA-assisted). Deactivation: Ni(CN)₂. Asymmetric: naproxen nitrile > 90% ee.",
+"hi": "Hydrocyanation: C=C पर H–CN। DuPont adiponitrile (nylon-6,6): NiL₄, L = P(O-o-tolyl)₃ (bulky phosphite, NiL₃ active)। Butadiene + HCN → 3PN (≈ 70%) + 2M3BN (≈ 30%, isomerized); 3PN → 4PN; + HCN, Lewis acid (BPh₃, ZnCl₂) → NC(CH₂)₄CN (anti-Markovnikov)। Cycle: HCN का OA, insertion (reversible, isomerize करता है), R–CN का RE (धीमा, LA-assisted)। Deactivation: Ni(CN)₂। Asymmetric: naproxen nitrile > 90% ee।"
+},
+"figs": [
+"c07_adiponitrile",
+"c08_hcn_cycle"
+]
+}
+]
+},
+"OMC-09-08": {
+"examples": [
+{
+"q": {
+"en": "Chalk–Harrod steps.",
+"hi": "Chalk–Harrod steps।"
+},
+"steps": [
+{
+"en": "OA of R₃Si–H to Pt(0).",
+"hi": "Pt(0) पर R₃Si–H का OA।"
+},
+{
+"en": "Alkene inserts into Pt–H.",
+"hi": "Alkene, Pt–H में insert।"
+},
+{
+"en": "RE of C–Si.",
+"hi": "C–Si का RE।"
+}
+],
+"a": {
+"en": "OA, insertion, RE",
+"hi": "OA, insertion, RE"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Modified Chalk–Harrod.",
+"hi": "Modified Chalk–Harrod।"
+},
+"steps": [
+{
+"en": "Alkene inserts into Pt–Si instead.",
+"hi": "Alkene इसके बजाय Pt–Si में insert।"
+},
+{
+"en": "Then C–H reductive elimination.",
+"hi": "फिर C–H reductive elimination।"
+},
+{
+"en": "Explains vinylsilane by-products.",
+"hi": "Vinylsilane by-products समझाता।"
+}
+],
+"a": {
+"en": "Insertion into M–Si",
+"hi": "M–Si में insertion"
+},
+"mols": []
+},
+{
+"q": {
+"en": "1-Hexene + HSiCl₃ product.",
+"hi": "1-Hexene + HSiCl₃ product।"
+},
+"steps": [
+{
+"en": "Si adds to terminal carbon.",
+"hi": "Si, terminal carbon पर।"
+},
+{
+"en": "Anti-Markovnikov.",
+"hi": "Anti-Markovnikov।"
+},
+{
+"en": "n-HexSiCl₃.",
+"hi": "n-HexSiCl₃।"
+}
+],
+"a": {
+"en": "Terminal silane",
+"hi": "Terminal silane"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Speier and Karstedt catalysts.",
+"hi": "Speier और Karstedt catalysts।"
+},
+"steps": [
+{
+"en": "Speier: H₂PtCl₆ in i-PrOH.",
+"hi": "Speier: i-PrOH में H₂PtCl₆।"
+},
+{
+"en": "Karstedt: Pt(0) with divinyltetramethyldisiloxane.",
+"hi": "Karstedt: divinyltetramethyldisiloxane के साथ Pt(0)।"
+},
+{
+"en": "Both very active (ppm levels).",
+"hi": "दोनों बहुत active (ppm स्तर)।"
+}
+],
+"a": {
+"en": "Pt catalysts",
+"hi": "Pt catalysts"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Addition-cure silicones.",
+"hi": "Addition-cure silicones।"
+},
+"steps": [
+{
+"en": "Vinyl silicone + Si–H silicone.",
+"hi": "Vinyl silicone + Si–H silicone।"
+},
+{
+"en": "Pt cross-links by hydrosilylation.",
+"hi": "Pt, hydrosilylation से cross-link।"
+},
+{
+"en": "No by-products, no shrinkage.",
+"hi": "By-products नहीं, सिकुड़न नहीं।"
+}
+],
+"a": {
+"en": "Clean curing",
+"hi": "साफ़ curing"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are these used for dental impressions?",
+"hi": "Dental impressions के लिए क्यों?"
+},
+"steps": [
+{
+"en": "No small molecules released.",
+"hi": "छोटे molecules नहीं निकलते।"
+},
+{
+"en": "Dimensionally stable.",
+"hi": "आकार में स्थिर।"
+},
+{
+"en": "Accurate copies.",
+"hi": "सटीक प्रतियाँ।"
+}
+],
+"a": {
+"en": "Dimensional stability",
+"hi": "आयामी स्थिरता"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Platinum-catalysed hydrosilylation of 1-hexene with HSiCl₃ gives mainly:",
+"hi": "HSiCl₃ के साथ 1-hexene का platinum-catalysed hydrosilylation मुख्यतः देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Anti-Markovnikov: Si on the terminal carbon.",
+"hi": "Anti-Markovnikov: terminal carbon पर Si।"
+}
+],
+"why_not": {
+"en": "A: Markovnikov, minor. B: dehydrogenative by-product. D: not formed.",
+"hi": "A: Markovnikov, गौण। B: dehydrogenative by-product। D: नहीं बनता।"
+},
+"options": [
+{
+"en": "CH₃CH(SiCl₃)(CH₂)₃CH₃",
+"hi": "CH₃CH(SiCl₃)(CH₂)₃CH₃"
+},
+{
+"en": "Hexene-1-ylsilane (vinylsilane) only",
+"hi": "Hexene-1-ylsilane (vinylsilane) only"
+},
+{
+"en": "CH₃(CH₂)₅SiCl₃",
+"hi": "CH₃(CH₂)₅SiCl₃"
+},
+{
+"en": "Cl₃Si–SiCl₃ and hexane",
+"hi": "Cl₃Si–SiCl₃ and hexane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The modified Chalk–Harrod mechanism differs from the original in that:",
+"hi": "संशोधित Chalk–Harrod mechanism मूल से इसमें अलग है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The alkene inserts into Pt–Si, then C–H reductive elimination.",
+"hi": "Alkene, Pt–Si में insert होता है, फिर C–H reductive elimination।"
+}
+],
+"why_not": {
+"en": "A, D: oxidation states unchanged between the two. C: both start with OA.",
+"hi": "A, D: दोनों में oxidation states समान। C: दोनों OA से शुरू।"
+},
+"options": [
+{
+"en": "Si–H adds to Pt(II) not Pt(0)",
+"hi": "Si–H adds to Pt(II) not Pt(0)"
+},
+{
+"en": "The alkene inserts into the Pt–Si bond",
+"hi": "The alkene inserts into the Pt–Si bond"
+},
+{
+"en": "No oxidative addition occurs",
+"hi": "No oxidative addition occurs"
+},
+{
+"en": "Platinum stays as Pt(IV) throughout",
+"hi": "Platinum stays as Pt(IV) throughout"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Addition-cure silicones are preferred for dental impressions because:",
+"hi": "Dental impressions के लिए addition-cure silicones क्यों पसंद हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "No small molecule is lost on curing, so there is no shrinkage.",
+"hi": "Curing पर कोई छोटा अणु नहीं निकलता, इसलिए सिकुड़न नहीं।"
+}
+],
+"why_not": {
+"en": "A: need ppm Pt. B: condensation cure. C: silicones are Si–O polymers.",
+"hi": "A: ppm Pt चाहिए। B: condensation cure। C: silicones, Si–O polymers हैं।"
+},
+"options": [
+{
+"en": "They cure without any catalyst",
+"hi": "They cure without any catalyst"
+},
+{
+"en": "They release acetic acid that sterilizes",
+"hi": "They release acetic acid that sterilizes"
+},
+{
+"en": "They contain no Si–O bonds",
+"hi": "They contain no Si–O bonds"
+},
+{
+"en": "Curing forms no by-product, so they do not shrink",
+"hi": "Curing forms no by-product, so they do not shrink"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Karstedt's catalyst is a Pt(IV) complex.\nReason (R): Karstedt's catalyst is active at ppm platinum levels in silicones.",
+"hi": "Assertion (A): Karstedt's catalyst एक Pt(IV) complex है।\nReason (R): Karstedt's catalyst, silicones में ppm platinum स्तर पर active है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: it is Pt(0) with divinyltetramethyldisiloxane. R true.",
+"hi": "A गलत: यह divinyltetramethyldisiloxane के साथ Pt(0) है। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first step of the Chalk–Harrod mechanism is:",
+"hi": "Chalk–Harrod mechanism का पहला step:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Oxidative addition of Si–H.",
+"hi": "Si–H का oxidative addition।"
+}
+],
+"why_not": {
+"en": "B: modified. C: last. D: side reaction.",
+"hi": "B: modified। C: अंतिम। D: side reaction।"
+},
+"options": [
+{
+"en": "oxidative addition of Si–H",
+"hi": "oxidative addition of Si–H"
+},
+{
+"en": "alkene insertion into Pt–Si",
+"hi": "alkene insertion into Pt–Si"
+},
+{
+"en": "C–Si reductive elimination",
+"hi": "C–Si reductive elimination"
+},
+{
+"en": "β-elimination",
+"hi": "β-elimination"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Karstedt's catalyst is a:",
+"hi": "Karstedt catalyst है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Pt(0) vinylsiloxane complex.",
+"hi": "Pt(0) vinylsiloxane complex।"
+}
+],
+"why_not": {
+"en": "A: Speier precursor. C, D: no.",
+"hi": "A: Speier precursor। C, D: नहीं।"
+},
+"options": [
+{
+"en": "Pt(IV) chloride",
+"hi": "Pt(IV) chloride"
+},
+{
+"en": "Pt(0) vinylsiloxane complex",
+"hi": "Pt(0) vinylsiloxane complex"
+},
+{
+"en": "Rh(I) phosphine",
+"hi": "Rh(I) phosphine"
+},
+{
+"en": "Pd(II) acetate",
+"hi": "Pd(II) acetate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Insertion of the alkene into the Pt–Si bond is the key feature of:",
+"hi": "Pt–Si bond में alkene का insertion किसकी मुख्य विशेषता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The modified Chalk–Harrod mechanism.",
+"hi": "Modified Chalk–Harrod mechanism।"
+}
+],
+"why_not": {
+"en": "A: Pt–H insertion. B, D: other reactions.",
+"hi": "A: Pt–H insertion। B, D: अन्य reactions।"
+},
+"options": [
+{
+"en": "the original Chalk–Harrod mechanism",
+"hi": "the original Chalk–Harrod mechanism"
+},
+{
+"en": "Wilkinson's cycle",
+"hi": "Wilkinson's cycle"
+},
+{
+"en": "the modified Chalk–Harrod mechanism",
+"hi": "the modified Chalk–Harrod mechanism"
+},
+{
+"en": "the Heck–Breslow mechanism",
+"hi": "the Heck–Breslow mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Addition-cure silicones cross-link by:",
+"hi": "Addition-cure silicones किससे cross-link होते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Pt-catalysed hydrosilylation.",
+"hi": "Pt-catalysed hydrosilylation।"
+}
+],
+"why_not": {
+"en": "A, B, C: other chemistry.",
+"hi": "A, B, C: अन्य chemistry।"
+},
+"options": [
+{
+"en": "radical polymerization",
+"hi": "radical polymerization"
+},
+{
+"en": "condensation with water",
+"hi": "condensation with water"
+},
+{
+"en": "metathesis",
+"hi": "metathesis"
+},
+{
+"en": "Pt-catalysed hydrosilylation",
+"hi": "Pt-catalysed hydrosilylation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hydrosilylation adds an Si–H bond across a C=C, C≡C, C=O or C=N bond. With terminal alkenes it gives alkylsilanes R–CH₂CH₂–SiR₃, with silicon on the terminal carbon (anti-Markovnikov). It is the most important way to make Si–C bonds after the Müller–Rochow direct process, and it is used on a very large scale to cure silicones. Platinum catalysts dominate. Speier's catalyst (1957), H₂PtCl₆ in 2-propanol, is reduced in situ to a Pt(0) species. Karstedt's catalyst (1973) is a Pt(0) complex of 1,3-divinyltetramethyldisiloxane, soluble in silicones and active at ppm levels. Turnover numbers approach 10⁶.",
+"hi": "Hydrosilylation, C=C, C≡C, C=O या C=N bond पर Si–H bond जोड़ता है। Terminal alkenes के साथ यह alkylsilanes R–CH₂CH₂–SiR₃ देता है, silicon, terminal carbon पर (anti-Markovnikov)। Müller–Rochow direct process के बाद यह Si–C bonds बनाने का सबसे महत्वपूर्ण तरीका है, और silicones को cure करने में बहुत बड़े पैमाने पर use होता है। Platinum catalysts हावी हैं। Speier's catalyst (1957), 2-propanol में H₂PtCl₆, in situ Pt(0) species में reduce होता है। Karstedt's catalyst (1973), 1,3-divinyltetramethyldisiloxane का Pt(0) complex है, silicones में घुलनशील और ppm स्तर पर active। Turnover numbers, 10⁶ के करीब पहुँचते हैं।"
+},
+{
+"en": "Chalk and Harrod (1965) proposed the classic mechanism. (1) Oxidative addition of the Si–H bond to Pt(0) gives H–Pt(II)–SiR₃. (2) The alkene binds. (3) The alkene inserts into the Pt–H bond, giving an alkyl with platinum on the terminal carbon. (4) Reductive elimination of the C–Si bond releases the alkylsilane. In the modified Chalk–Harrod mechanism the alkene inserts into the Pt–Si bond instead, and the C–H bond is formed by reductive elimination. This route explains by-products such as vinylsilanes, which arise when β-hydride elimination from the silylalkyl intermediate competes (dehydrogenative silylation). It also explains isomerization of internal alkenes to terminal ones before silylation. Which pathway dominates depends on the metal and ligands.",
+"hi": "Chalk और Harrod (1965) ने क्लासिक mechanism प्रस्तावित किया। (1) Pt(0) पर Si–H bond का oxidative addition, H–Pt(II)–SiR₃ देता है। (2) Alkene जुड़ता है। (3) Alkene, Pt–H bond में insert होता है, terminal carbon पर platinum वाला alkyl देते हुए। (4) C–Si bond का reductive elimination, alkylsilane मुक्त करता है। संशोधित Chalk–Harrod mechanism में alkene इसके बजाय Pt–Si bond में insert होता है, और C–H bond, reductive elimination से बनता है। यह मार्ग vinylsilanes जैसे by-products समझाता है, जो तब बनते हैं जब silylalkyl intermediate से β-hydride elimination होड़ करता है (dehydrogenative silylation)। यह silylation से पहले internal alkenes के terminal में isomerization को भी समझाता है। कौन-सा मार्ग हावी है, यह metal और ligands पर निर्भर है।"
+},
+{
+"en": "The largest application is in silicone materials. Addition-cure silicones mix a vinyl-functional polysiloxane with a polysiloxane carrying Si–H groups and a few ppm of Karstedt's catalyst. Hydrosilylation cross-links the chains into a rubber without by-products or shrinkage, giving release coatings for labels, encapsulants for electronics, medical tubing and dental impression materials. Inhibitors such as alkynols or maleates are added to prevent premature curing at room temperature. Other uses include making silane coupling agents (for example from allyl derivatives) and silicon dendrimers. Hydrosilylation of ketones followed by hydrolysis is a mild reduction to alcohols. Because platinum is expensive and stays in the product, catalysts based on iron, cobalt and nickel with redox-active or pincer ligands are being developed actively.",
+"hi": "सबसे बड़ा उपयोग silicone materials में है। Addition-cure silicones, vinyl-functional polysiloxane को Si–H groups ढोते polysiloxane और Karstedt's catalyst के कुछ ppm के साथ मिलाते हैं। Hydrosilylation, chains को बिना by-products या सिकुड़न के rubber में cross-link करता है, labels के लिए release coatings, electronics के लिए encapsulants, medical tubing और dental impression materials देते हुए। कमरे के तापमान पर समय से पहले curing रोकने के लिए alkynols या maleates जैसे inhibitors मिलाए जाते हैं। दूसरे उपयोगों में silane coupling agents बनाना (उदाहरण के लिए allyl derivatives से) और silicon dendrimers शामिल हैं। Ketones का hydrosilylation फिर hydrolysis, alcohols तक हल्का reduction है। चूँकि platinum महँगा है और उत्पाद में रहता है, redox-active या pincer ligands के साथ iron, cobalt और nickel पर आधारित catalysts सक्रिय रूप से विकसित किए जा रहे हैं।"
+}
+],
+"fig": "c09_hydrosilylation",
+"key": {
+"en": "Hydrosilylation: Si–H across C=C (anti-Markovnikov, terminal Si), C≡C (vinylsilanes), C=O (silyl ethers). Catalysts: Speier H₂PtCl₆/i-PrOH (1957), Karstedt Pt(0)–divinyltetramethyldisiloxane (1973), TON ≈ 10⁶. Chalk–Harrod (1965): OA Si–H, alkene insertion into Pt–H, RE C–Si. Modified CH: insertion into Pt–Si, C–H RE; explains vinylsilanes and isomerization. Uses: addition-cure silicones, coupling agents; Fe/Co/Ni alternatives.",
+"hi": "Hydrosilylation: C=C पर Si–H (anti-Markovnikov, terminal Si), C≡C (vinylsilanes), C=O (silyl ethers)। Catalysts: Speier H₂PtCl₆/i-PrOH (1957), Karstedt Pt(0)–divinyltetramethyldisiloxane (1973), TON ≈ 10⁶। Chalk–Harrod (1965): Si–H का OA, Pt–H में alkene insertion, C–Si का RE। Modified CH: Pt–Si में insertion, C–H RE; vinylsilanes और isomerization समझाता है। उपयोग: addition-cure silicones, coupling agents; Fe/Co/Ni विकल्प।"
+},
+"figs": [
+"c09_hydrosilylation"
+]
+}
+]
+},
+"OMC-09-09": {
+"examples": [
+{
+"q": {
+"en": "Heck–Breslow cycle.",
+"hi": "Heck–Breslow cycle।"
+},
+"steps": [
+{
+"en": "HCo(CO)₄ loses CO: HCo(CO)₃.",
+"hi": "HCo(CO)₄ CO खोता: HCo(CO)₃।"
+},
+{
+"en": "Alkene inserts; CO inserts: acyl.",
+"hi": "Alkene insert; CO insert: acyl।"
+},
+{
+"en": "H₂ OA then RE: aldehyde.",
+"hi": "H₂ OA फिर RE: aldehyde।"
+}
+],
+"a": {
+"en": "Aldehyde",
+"hi": "Aldehyde"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rate law of Co hydroformylation.",
+"hi": "Co hydroformylation का rate law।"
+},
+"steps": [
+{
+"en": "Rate ∝ [alkene][Co][H₂]/[CO].",
+"hi": "Rate ∝ [alkene][Co][H₂]/[CO]।"
+},
+{
+"en": "CO inhibits: must leave first.",
+"hi": "CO रोकता: पहले निकलना चाहिए।"
+},
+{
+"en": "Doubling H₂ doubles rate.",
+"hi": "H₂ दोगुना, rate दोगुना।"
+}
+],
+"a": {
+"en": "CO inhibits",
+"hi": "CO रोकता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Product of propene hydroformylation.",
+"hi": "Propene hydroformylation का product।"
+},
+"steps": [
+{
+"en": "n-Butanal and isobutanal.",
+"hi": "n-Butanal और isobutanal।"
+},
+{
+"en": "n-Butanal → aldol → 2-ethylhexanol.",
+"hi": "n-Butanal → aldol → 2-ethylhexanol।"
+},
+{
+"en": "Plasticizer alcohol (phthalates).",
+"hi": "Plasticizer alcohol (phthalates)।"
+}
+],
+"a": {
+"en": "2-Ethylhexanol",
+"hi": "2-Ethylhexanol"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why high CO pressure for Co?",
+"hi": "Co के लिए ऊँचा CO दबाव क्यों?"
+},
+"steps": [
+{
+"en": "CO slows the rate.",
+"hi": "CO rate धीमा करता।"
+},
+{
+"en": "But HCo(CO)₄ decomposes to Co metal without CO.",
+"hi": "पर CO के बिना HCo(CO)₄, Co metal में टूटता।"
+},
+{
+"en": "Pressure keeps the catalyst alive.",
+"hi": "दबाव catalyst को सक्रिय रखता।"
+}
+],
+"a": {
+"en": "Catalyst stability",
+"hi": "Catalyst stability"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Shell catalyst HCo(CO)₃(PBu₃).",
+"hi": "Shell catalyst HCo(CO)₃(PBu₃)।"
+},
+"steps": [
+{
+"en": "PBu₃ stabilizes: lower pressure.",
+"hi": "PBu₃ स्थिर करता: कम दबाव।"
+},
+{
+"en": "More hydridic: aldehyde → alcohol.",
+"hi": "ज़्यादा hydridic: aldehyde → alcohol।"
+},
+{
+"en": "Higher n/iso but less active.",
+"hi": "ऊँचा n/iso पर कम active।"
+}
+],
+"a": {
+"en": "Alcohols, higher n",
+"hi": "Alcohols, ऊँचा n"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Typical Co conditions.",
+"hi": "सामान्य Co शर्तें।"
+},
+"steps": [
+{
+"en": "About 140–180 °C.",
+"hi": "लगभग 140–180 °C।"
+},
+{
+"en": "200–300 bar syngas.",
+"hi": "200–300 bar syngas।"
+},
+{
+"en": "n/iso about 3–4 : 1.",
+"hi": "n/iso लगभग 3–4 : 1।"
+}
+],
+"a": {
+"en": "Harsh",
+"hi": "कठोर"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "For cobalt hydroformylation, rate ∝ [alkene][Co][H₂]/[CO]. By what factor does the rate change if both H₂ and CO pressures are doubled?",
+"hi": "Cobalt hydroformylation के लिए दर ∝ [alkene][Co][H₂]/[CO]। H₂ और CO दोनों दबाव दोगुने करने पर दर किस गुणक से बदलती है?"
+},
+"answer": "1",
+"steps": [
+{
+"en": "2/2 = 1: no change.",
+"hi": "2/2 = 1: कोई बदलाव नहीं।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The main industrial product of propene hydroformylation is converted into which plasticizer alcohol?",
+"hi": "Propene hydroformylation का मुख्य औद्योगिक उत्पाद किस plasticizer alcohol में बदला जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Butanal → aldol → hydrogenation → 2-ethylhexanol.",
+"hi": "Butanal → aldol → hydrogenation → 2-ethylhexanol।"
+}
+],
+"why_not": {
+"en": "B: from the iso aldehyde, minor. C: from formaldehyde/isobutanal. D: not from propene.",
+"hi": "B: iso aldehyde से, गौण। C: formaldehyde/isobutanal से। D: propene से नहीं।"
+},
+"options": [
+{
+"en": "2-Ethylhexanol",
+"hi": "2-Ethylhexanol"
+},
+{
+"en": "Isobutanol",
+"hi": "Isobutanol"
+},
+{
+"en": "Neopentyl glycol",
+"hi": "Neopentyl glycol"
+},
+{
+"en": "1-Octanol",
+"hi": "1-Octanol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with HCo(CO)₄, the Shell catalyst HCo(CO)₃(PBu₃):",
+"hi": "HCo(CO)₄ की तुलना में Shell catalyst HCo(CO)₃(PBu₃):"
+},
+"answer": "C",
+"steps": [
+{
+"en": "More stable (lower pressure), higher n/iso (≈ 7), gives alcohols, slower, more alkane.",
+"hi": "ज़्यादा स्थिर (कम दबाव), ऊँचा n/iso (≈ 7), alcohols देता है, धीमा, ज़्यादा alkane।"
+}
+],
+"why_not": {
+"en": "A: slower, lower pressure. B: opposite. D: still isomerizes.",
+"hi": "A: धीमा, कम दबाव। B: उलटा। D: अब भी isomerize करता है।"
+},
+"options": [
+{
+"en": "Is faster and needs higher pressure",
+"hi": "Is faster and needs higher pressure"
+},
+{
+"en": "Gives lower n/iso but no alkane",
+"hi": "Gives lower n/iso but no alkane"
+},
+{
+"en": "Works at lower pressure, gives higher n/iso and alcohols",
+"hi": "Works at lower pressure, gives higher n/iso and alcohols"
+},
+{
+"en": "Cannot isomerize internal alkenes",
+"hi": "Cannot isomerize internal alkenes"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cobalt hydroformylation is run at high CO pressure even though CO inhibits the rate.\nReason (R): At low CO pressure HCo(CO)₄ decomposes to cobalt metal.",
+"hi": "Assertion (A): Cobalt hydroformylation, ऊँचे CO दबाव पर चलाया जाता है, भले ही CO दर को रोकता है।\nReason (R): कम CO दबाव पर HCo(CO)₄, cobalt धातु में विघटित होता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In cobalt hydroformylation, raising the CO pressure:",
+"hi": "Cobalt hydroformylation में CO दबाव बढ़ाने से:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Lowers the rate (CO inhibits).",
+"hi": "Rate घटता (CO रोकता)।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: no.",
+"hi": "A: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "raises the rate",
+"hi": "raises the rate"
+},
+{
+"en": "lowers the rate",
+"hi": "lowers the rate"
+},
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "stops aldehyde formation",
+"hi": "stops aldehyde formation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Shell cobalt catalyst gives mainly alcohols because HCo(CO)₃(PBu₃) is:",
+"hi": "Shell cobalt catalyst मुख्यतः alcohols क्यों देता? क्योंकि HCo(CO)₃(PBu₃):"
+},
+"answer": "C",
+"steps": [
+{
+"en": "More hydridic, reducing aldehydes in situ.",
+"hi": "ज़्यादा hydridic, in situ aldehydes reduce करता।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, D: no.",
+"hi": "A: उल्टा। B, D: नहीं।"
+},
+"options": [
+{
+"en": "more acidic",
+"hi": "more acidic"
+},
+{
+"en": "a Rh complex",
+"hi": "a Rh complex"
+},
+{
+"en": "more hydridic",
+"hi": "more hydridic"
+},
+{
+"en": "a carbene",
+"hi": "a carbene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Heck–Breslow cycle, the acyl group is formed by:",
+"hi": "Heck–Breslow cycle में acyl group किससे बनता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Migratory insertion of CO into Co–alkyl.",
+"hi": "Co–alkyl में CO का migratory insertion।"
+}
+],
+"why_not": {
+"en": "A, B, C: other steps.",
+"hi": "A, B, C: अन्य steps।"
+},
+"options": [
+{
+"en": "H₂ oxidative addition",
+"hi": "H₂ oxidative addition"
+},
+{
+"en": "alkene insertion",
+"hi": "alkene insertion"
+},
+{
+"en": "reductive elimination",
+"hi": "reductive elimination"
+},
+{
+"en": "CO migratory insertion",
+"hi": "CO migratory insertion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Unmodified HCo(CO)₄ hydroformylation of propene gives an n/iso ratio of about:",
+"hi": "Unmodified HCo(CO)₄ से propene hydroformylation का n/iso अनुपात लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "3–4 : 1.",
+"hi": "3–4 : 1।"
+}
+],
+"why_not": {
+"en": "B: Rh/wide bite angle. C, D: no.",
+"hi": "B: Rh/चौड़ा bite angle। C, D: नहीं।"
+},
+"options": [
+{
+"en": "3–4 : 1",
+"hi": "3–4 : 1"
+},
+{
+"en": "50 : 1",
+"hi": "50 : 1"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "1 : 10",
+"hi": "1 : 10"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Hydroformylation, also called the oxo reaction, adds H and CHO across a C=C bond using a mixture of CO and H₂ (synthesis gas): RCH=CH₂ + CO + H₂ → RCH₂CH₂CHO (linear, n) + RCH(CH₃)CHO (branched, iso). Otto Roelen discovered it in 1938 at Ruhrchemie while studying the Fischer–Tropsch reaction. It is now the largest homogeneously catalysed process, producing over ten million tonnes of aldehydes and alcohols a year. The most important product is butanal from propene. Its aldol condensation and hydrogenation give 2-ethylhexanol, the alcohol used in phthalate plasticizers for PVC. Higher alkenes give detergent alcohols. Because the linear aldehyde is usually wanted, the n/iso ratio is a key measure of catalyst quality.",
+"hi": "Hydroformylation, जिसे oxo reaction भी कहते हैं, CO और H₂ के मिश्रण (synthesis gas) से C=C bond पर H और CHO जोड़ता है: RCH=CH₂ + CO + H₂ → RCH₂CH₂CHO (linear, n) + RCH(CH₃)CHO (branched, iso)। Otto Roelen ने इसे 1938 में Ruhrchemie में Fischer–Tropsch reaction का अध्ययन करते हुए खोजा। यह अब सबसे बड़ा homogeneously catalysed process है, सालाना दस million टन से ज़्यादा aldehydes और alcohols बनाता है। सबसे महत्वपूर्ण उत्पाद propene से butanal है। इसका aldol condensation और hydrogenation, 2-ethylhexanol देते हैं, PVC के लिए phthalate plasticizers में use होने वाला alcohol। ऊँचे alkenes, detergent alcohols देते हैं। चूँकि आमतौर पर linear aldehyde चाहिए, n/iso अनुपात, catalyst गुणवत्ता का मुख्य माप है।"
+},
+{
+"en": "The original catalyst is cobalt. Under synthesis gas Co₂(CO)₈ forms HCo(CO)₄, a strong acid and an 18-electron hydride. Heck and Breslow (1961) proposed the mechanism still used today. (1) HCo(CO)₄ loses CO to give 16-electron HCo(CO)₃. (2) The alkene binds. (3) It inserts into Co–H, giving a linear or branched alkyl; this step decides n/iso. (4) CO adds to give RCo(CO)₄. (5) CO migratory insertion gives the acyl RC(O)Co(CO)₃. (6) H₂ adds oxidatively, or reacts with a second HCo(CO)₄. (7) The aldehyde is reductively eliminated and HCo(CO)₃ regenerated. The rate law, rate ∝ [alkene][Co][H₂]/[CO], shows inverse dependence on CO, because CO must dissociate in step 1. CO pressure cannot be lowered much, however, because HCo(CO)₄ then decomposes to cobalt metal. The cobalt process therefore runs at 110–160 °C and 200–300 bar, with an n/iso ratio of only about 3–4 : 1.",
+"hi": "मूल catalyst cobalt है। Synthesis gas में Co₂(CO)₈, HCo(CO)₄ बनाता है, एक तीव्र acid और 18-electron hydride। Heck और Breslow (1961) ने वह mechanism प्रस्तावित किया जो आज भी use होता है। (1) HCo(CO)₄, CO खोकर 16-electron HCo(CO)₃ देता है। (2) Alkene जुड़ता है। (3) यह Co–H में insert होता है, linear या branched alkyl देते हुए; यह step, n/iso तय करता है। (4) CO जुड़कर RCo(CO)₄ देता है। (5) CO migratory insertion, acyl RC(O)Co(CO)₃ देता है। (6) H₂, oxidatively जुड़ता है, या दूसरे HCo(CO)₄ से react करता है। (7) Aldehyde, reductively eliminate होता है और HCo(CO)₃ पुनर्जीवित। Rate law, दर ∝ [alkene][Co][H₂]/[CO], CO पर उलटी निर्भरता दिखाता है, क्योंकि step 1 में CO को dissociate होना होता है। पर CO दबाव बहुत घटाया नहीं जा सकता, क्योंकि तब HCo(CO)₄, cobalt धातु में विघटित होता है। इसलिए cobalt process, 110–160 °C और 200–300 bar पर चलता है, सिर्फ लगभग 3–4 : 1 के n/iso अनुपात के साथ।"
+},
+{
+"en": "Shell improved the cobalt process in the 1960s by adding a trialkylphosphine. HCo(CO)₃(PBu₃) is more stable, so the pressure can drop to 50–100 bar. It is bulkier and its hydride more hydridic, so n/iso rises to about 7 : 1. It is also a good hydrogenation catalyst, so the aldehydes are reduced directly to alcohols, which is useful for detergent alcohols from higher alkenes. The costs are a lower rate (higher temperatures, 160–200 °C, are needed) and more hydrogenation of the alkene feed to alkane (up to about 15%). Cobalt is still used for long-chain and internal alkenes, which it isomerizes to terminal ones before hydroformylation. For propene and butene, rhodium has largely taken over (OMC-09-10).",
+"hi": "Shell ने 1960 के दशक में trialkylphosphine मिलाकर cobalt process सुधारा। HCo(CO)₃(PBu₃) ज़्यादा स्थिर है, इसलिए दबाव 50–100 bar तक गिर सकता है। यह ज़्यादा bulky है और इसका hydride ज़्यादा hydridic, इसलिए n/iso लगभग 7 : 1 तक बढ़ता है। यह अच्छा hydrogenation catalyst भी है, इसलिए aldehydes सीधे alcohols में reduce होते हैं, जो ऊँचे alkenes से detergent alcohols के लिए उपयोगी है। कीमतें हैं कम दर (ऊँचे तापमान, 160–200 °C, चाहिए) और alkene feed का alkane में ज़्यादा hydrogenation (लगभग 15% तक)। Cobalt अब भी long-chain और internal alkenes के लिए use होता है, जिन्हें यह hydroformylation से पहले terminal में isomerize करता है। Propene और butene के लिए rhodium ने बड़े पैमाने पर जगह ले ली है (OMC-09-10)।"
+}
+],
+"fig": "c10_co_oxo",
+"key": {
+"en": "Hydroformylation (oxo, Roelen 1938): RCH=CH₂ + CO + H₂ → n- and iso-aldehydes; > 10 Mt/yr; butanal → 2-ethylhexanol (plasticizers). Co: HCo(CO)₄ (from Co₂(CO)₈); Heck–Breslow: −CO, alkene, insertion (n/iso), +CO, acyl, +H₂, RE; rate ∝ [alkene][Co][H₂]/[CO]; 110–160 °C, 200–300 bar, n/iso ≈ 3–4. Shell Co/PBu₃: 50–100 bar, n/iso ≈ 7, alcohols directly, more alkane.",
+"hi": "Hydroformylation (oxo, Roelen 1938): RCH=CH₂ + CO + H₂ → n- और iso-aldehydes; > 10 Mt/वर्ष; butanal → 2-ethylhexanol (plasticizers)। Co: HCo(CO)₄ (Co₂(CO)₈ से); Heck–Breslow: −CO, alkene, insertion (n/iso), +CO, acyl, +H₂, RE; दर ∝ [alkene][Co][H₂]/[CO]; 110–160 °C, 200–300 bar, n/iso ≈ 3–4। Shell Co/PBu₃: 50–100 bar, n/iso ≈ 7, सीधे alcohols, ज़्यादा alkane।"
+},
+"figs": [
+"c10_co_oxo",
+"c11_oxo_table"
+]
+}
+]
+},
+"OMC-09-10": {
+"examples": [
+{
+"q": {
+"en": "Rh low-pressure oxo catalyst.",
+"hi": "Rh low-pressure oxo catalyst।"
+},
+"steps": [
+{
+"en": "HRh(CO)(PPh₃)₃.",
+"hi": "HRh(CO)(PPh₃)₃।"
+},
+{
+"en": "≈ 100 °C, 10–20 bar.",
+"hi": "≈ 100 °C, 10–20 bar।"
+},
+{
+"en": "Far milder than Co.",
+"hi": "Co से कहीं हल्का।"
+}
+],
+"a": {
+"en": "Mild",
+"hi": "हल्का"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Role of excess PPh₃.",
+"hi": "अधिक PPh₃ की भूमिका।"
+},
+"steps": [
+{
+"en": "Keeps two PPh₃ on Rh.",
+"hi": "Rh पर दो PPh₃ बनाए रखता।"
+},
+{
+"en": "Bulky Rh favours anti-Markovnikov insertion.",
+"hi": "Bulky Rh, anti-Markovnikov insertion पसंद।"
+},
+{
+"en": "Higher n/iso.",
+"hi": "ऊँचा n/iso।"
+}
+],
+"a": {
+"en": "Higher linear",
+"hi": "ज़्यादा linear"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bite angle and n/iso.",
+"hi": "Bite angle और n/iso।"
+},
+"steps": [
+{
+"en": "BISBI, Xantphos: wide (~110°).",
+"hi": "BISBI, Xantphos: चौड़ा (~110°)।"
+},
+{
+"en": "Bis-equatorial chelation.",
+"hi": "Bis-equatorial chelation।"
+},
+{
+"en": "n/iso very high.",
+"hi": "n/iso बहुत ऊँचा।"
+}
+],
+"a": {
+"en": "Wide → linear",
+"hi": "चौड़ा → linear"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ruhrchemie/Rhône-Poulenc process.",
+"hi": "Ruhrchemie/Rhône-Poulenc process।"
+},
+"steps": [
+{
+"en": "Rh with water-soluble TPPTS.",
+"hi": "Water-soluble TPPTS के साथ Rh।"
+},
+{
+"en": "Catalyst in water, butanal in organic phase.",
+"hi": "Catalyst पानी में, butanal organic phase में।"
+},
+{
+"en": "Separate by phase separation.",
+"hi": "Phase separation से अलग।"
+}
+],
+"a": {
+"en": "Biphasic",
+"hi": "Biphasic"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why not for 1-octene?",
+"hi": "1-octene के लिए क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Long alkenes poorly soluble in water.",
+"hi": "लंबे alkenes पानी में कम घुलनशील।"
+},
+{
+"en": "Little reaction at the interface.",
+"hi": "Interface पर कम reaction।"
+},
+{
+"en": "Works for propene, butene.",
+"hi": "Propene, butene के लिए काम करता।"
+}
+],
+"a": {
+"en": "Solubility",
+"hi": "घुलनशीलता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Asymmetric hydroformylation.",
+"hi": "Asymmetric hydroformylation।"
+},
+"steps": [
+{
+"en": "Rh with chiral phosphine–phosphite (BINAPHOS).",
+"hi": "Chiral phosphine–phosphite (BINAPHOS) के साथ Rh।"
+},
+{
+"en": "Branched chiral aldehydes.",
+"hi": "Branched chiral aldehydes।"
+},
+{
+"en": "Styrene → 2-arylpropanal.",
+"hi": "Styrene → 2-arylpropanal।"
+}
+],
+"a": {
+"en": "Chiral branched",
+"hi": "Chiral branched"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In the Rh low-pressure oxo process, a large excess of PPh₃ is used to:",
+"hi": "Rh low-pressure oxo process में PPh₃ की बड़ी अधिकता किसलिए use की जाती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Favour HRh(CO)(PPh₃)₂, the crowded species giving high n/iso.",
+"hi": "HRh(CO)(PPh₃)₂ पसंद करना, ऊँचा n/iso देने वाली भीड़ वाली species।"
+}
+],
+"why_not": {
+"en": "A: excess PPh₃ lowers the rate. C: not its role. D: that is TPPTS.",
+"hi": "A: अतिरिक्त PPh₃ दर घटाता है। C: इसकी भूमिका नहीं। D: वह TPPTS है।"
+},
+"options": [
+{
+"en": "Increase the reaction rate",
+"hi": "Increase the reaction rate"
+},
+{
+"en": "Raise the linear/branched ratio",
+"hi": "Raise the linear/branched ratio"
+},
+{
+"en": "Reduce Rh(III) to Rh(I)",
+"hi": "Reduce Rh(III) to Rh(I)"
+},
+{
+"en": "Make the catalyst water-soluble",
+"hi": "Make the catalyst water-soluble"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which diphosphine gives n/iso about 96 : 4 by bis-equatorial chelation?",
+"hi": "कौन-सा diphosphine, bis-equatorial chelation से लगभग 96 : 4 का n/iso देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "BISBI (bite angle ≈ 113°).",
+"hi": "BISBI (bite angle ≈ 113°)।"
+}
+],
+"why_not": {
+"en": "A: small bite angle (≈ 85°), equatorial–apical. B: for branched, asymmetric. D: hydrogenation ligand.",
+"hi": "A: छोटा bite angle (≈ 85°), equatorial–apical। B: branched, asymmetric के लिए। D: hydrogenation ligand।"
+},
+"options": [
+{
+"en": "dppe",
+"hi": "dppe"
+},
+{
+"en": "BINAPHOS",
+"hi": "BINAPHOS"
+},
+{
+"en": "BISBI",
+"hi": "BISBI"
+},
+{
+"en": "DIPAMP",
+"hi": "DIPAMP"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Ruhrchemie/Rhône-Poulenc process separates the catalyst from butanal by:",
+"hi": "Ruhrchemie/Rhône-Poulenc process, catalyst को butanal से कैसे अलग करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Rh/TPPTS stays in water; butanal forms an organic layer that is decanted.",
+"hi": "Rh/TPPTS पानी में रहता है; butanal, organic परत बनाता है जिसे decant किया जाता है।"
+}
+],
+"why_not": {
+"en": "B: the LPO route, with thermal stress. C: not supported. D: would destroy the catalyst.",
+"hi": "B: LPO मार्ग, thermal तनाव के साथ। C: supported नहीं। D: catalyst नष्ट करेगा।"
+},
+"options": [
+{
+"en": "Phase separation of an aqueous catalyst layer",
+"hi": "Phase separation of an aqueous catalyst layer"
+},
+{
+"en": "Distillation of butanal from the catalyst",
+"hi": "Distillation of butanal from the catalyst"
+},
+{
+"en": "Filtration of a solid-supported catalyst",
+"hi": "Filtration of a solid-supported catalyst"
+},
+{
+"en": "Precipitation of Rh as metal",
+"hi": "Precipitation of Rh as metal"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The aqueous Rh/TPPTS process is used for propene but not for 1-octene.\nReason (R): Rhodium catalysts cannot hydroformylate alkenes longer than C₄.",
+"hi": "Assertion (A): Aqueous Rh/TPPTS process, propene के लिए use होता है पर 1-octene के लिए नहीं।\nReason (R): Rhodium catalysts, C₄ से लंबे alkenes को hydroformylate नहीं कर सकते।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (1-octene too insoluble in water); R false: Rh/PPh₃ in organic solvent hydroformylates 1-octene.",
+"hi": "A सही (1-octene पानी में बहुत अघुलनशील); R गलत: organic solvent में Rh/PPh₃, 1-octene को hydroformylate करता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Rh low-pressure oxo process operates at about:",
+"hi": "Rh low-pressure oxo process लगभग किन शर्तों पर चलता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "≈ 100 °C and 10–20 bar.",
+"hi": "≈ 100 °C और 10–20 bar।"
+}
+],
+"why_not": {
+"en": "C: cobalt. A, B: no.",
+"hi": "C: cobalt। A, B: नहीं।"
+},
+"options": [
+{
+"en": "400 °C and 1 bar",
+"hi": "400 °C and 1 bar"
+},
+{
+"en": "25 °C and 1000 bar",
+"hi": "25 °C and 1000 bar"
+},
+{
+"en": "180 °C and 300 bar",
+"hi": "180 °C and 300 bar"
+},
+{
+"en": "100 °C and 10–20 bar",
+"hi": "100 °C and 10–20 bar"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "TPPTS is used in the Ruhrchemie/Rhône-Poulenc process because it is:",
+"hi": "Ruhrchemie/Rhône-Poulenc process में TPPTS क्यों इस्तेमाल होता है? क्योंकि यह:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Water-soluble (sulfonated).",
+"hi": "Water-soluble (sulfonated)।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "water-soluble",
+"hi": "water-soluble"
+},
+{
+"en": "chiral",
+"hi": "chiral"
+},
+{
+"en": "a carbene",
+"hi": "a carbene"
+},
+{
+"en": "volatile",
+"hi": "volatile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Asymmetric Rh hydroformylation of styrene aims mainly at:",
+"hi": "Styrene के asymmetric Rh hydroformylation का मुख्य लक्ष्य:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The chiral branched aldehyde.",
+"hi": "Chiral branched aldehyde।"
+}
+],
+"why_not": {
+"en": "A: achiral. C, D: no.",
+"hi": "A: achiral। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the linear aldehyde",
+"hi": "the linear aldehyde"
+},
+{
+"en": "the chiral branched aldehyde",
+"hi": "the chiral branched aldehyde"
+},
+{
+"en": "ethylbenzene",
+"hi": "ethylbenzene"
+},
+{
+"en": "styrene oxide",
+"hi": "styrene oxide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with cobalt, rhodium hydroformylation catalysts are:",
+"hi": "Cobalt की तुलना में rhodium hydroformylation catalysts:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Far more active, used under milder conditions.",
+"hi": "कहीं ज़्यादा active, हल्की शर्तों में।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, D: no.",
+"hi": "A: उल्टा। B, D: नहीं।"
+},
+"options": [
+{
+"en": "less active",
+"hi": "less active"
+},
+{
+"en": "used only to make alcohols",
+"hi": "used only to make alcohols"
+},
+{
+"en": "far more active and milder",
+"hi": "far more active and milder"
+},
+{
+"en": "platinum-based",
+"hi": "platinum-based"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Rhodium is about a thousand times more active than cobalt for hydroformylation, so it works at low pressure and concentration. Wilkinson showed in the 1960s that HRh(CO)(PPh₃)₃ hydroformylates terminal alkenes at mild conditions with high selectivity for linear aldehydes. Union Carbide, Davy and Johnson Matthey commercialized this as the low-pressure oxo (LPO) process in 1976. Propene is converted at 80–120 °C and 15–25 bar with a large excess of PPh₃. The excess phosphine is essential. The active species form by dissociation of PPh₃ or CO, giving HRh(CO)(PPh₃)₂ and HRh(CO)₂(PPh₃). Keeping [PPh₃] high favours the bis(phosphine) species, which is more crowded and gives n/iso of 10–16 : 1. Alkene hydrogenation stays below 2%.",
+"hi": "Hydroformylation के लिए rhodium, cobalt से लगभग हज़ार गुना ज़्यादा active है, इसलिए यह कम दबाव और सांद्रता पर काम करता है। Wilkinson ने 1960 के दशक में दिखाया कि HRh(CO)(PPh₃)₃, हल्की परिस्थितियों में linear aldehydes के लिए ऊँची selectivity के साथ terminal alkenes को hydroformylate करता है। Union Carbide, Davy और Johnson Matthey ने इसे 1976 में low-pressure oxo (LPO) process के रूप में व्यावसायिक बनाया। Propene को 80–120 °C और 15–25 bar पर PPh₃ की बड़ी अधिकता के साथ बदला जाता है। अतिरिक्त phosphine ज़रूरी है। Active species, PPh₃ या CO के dissociation से बनती हैं, HRh(CO)(PPh₃)₂ और HRh(CO)₂(PPh₃) देते हुए। [PPh₃] ऊँचा रखना bis(phosphine) species पसंद करता है, जो ज़्यादा भीड़ वाली है और 10–16 : 1 का n/iso देती है। Alkene hydrogenation 2% से नीचे रहता है।"
+},
+{
+"en": "Ligand design has pushed selectivity further. In the trigonal-bipyramidal intermediate HRh(CO)(P–P)(alkene), a diphosphine can occupy two equatorial positions (natural bite angle near 120°) or one equatorial and one apical position (near 90°). Bis-equatorial chelation, favoured by wide-bite-angle ligands, crowds the equatorial plane where the alkene inserts and favours the less hindered primary alkyl (OMC-05-05). Eastman's BISBI (bite angle about 113°) gives n/iso 96 : 4. Xantphos-type ligands (van Leeuwen) give similar results, and a dibenzophosphole analogue reached 99.4 : 0.6. Bulky phosphites (for example tris(2,4-di-tert-butylphenyl) phosphite) give very active catalysts that can even hydroformylate internal and branched alkenes.",
+"hi": "Ligand design ने selectivity को और आगे बढ़ाया है। Trigonal-bipyramidal intermediate HRh(CO)(P–P)(alkene) में diphosphine, दो equatorial स्थितियाँ (natural bite angle 120° के पास) या एक equatorial और एक apical स्थिति (90° के पास) घेर सकता है। चौड़े bite angle वाले ligands से पसंद किया गया bis-equatorial chelation, equatorial तल को भीड़ वाला बनाता है जहाँ alkene insert होता है और कम hindered primary alkyl पसंद करता है (OMC-05-05)। Eastman का BISBI (bite angle लगभग 113°), 96 : 4 का n/iso देता है। Xantphos-प्रकार ligands (van Leeuwen) समान परिणाम देते हैं, और dibenzophosphole analogue, 99.4 : 0.6 तक पहुँचा। Bulky phosphites (उदाहरण के लिए tris(2,4-di-tert-butylphenyl) phosphite) बहुत active catalysts देते हैं जो internal और branched alkenes को भी hydroformylate कर सकते हैं।"
+},
+{
+"en": "Rhodium is costly, so catalyst recovery is essential. In the Ruhrchemie/Rhône-Poulenc process (1984) the ligand is TPPTS, P(C₆H₄-m-SO₃Na)₃, which makes the rhodium complex water-soluble. Propene reacts at the interface of the aqueous catalyst phase. The butanal forms a separate organic layer that is simply decanted, and rhodium losses are at the parts-per-billion level. The process gives n/iso about 19 : 1 at 110–130 °C and 40–60 bar, but it is limited to alkenes with some water solubility (propene, butene). Two further variants complete the picture. Asymmetric hydroformylation with Rh–(R,S)-BINAPHOS (Takaya and Nozaki, 1993) converts styrenes and vinyl acetate into branched chiral aldehydes with high ee. In alkoxycarbonylation, a palladium catalyst with a bulky diphosphine converts ethylene, CO and methanol into methyl propanoate in the Lucite Alpha process, the first step of a route to methyl methacrylate.",
+"hi": "Rhodium महँगा है, इसलिए catalyst recovery ज़रूरी है। Ruhrchemie/Rhône-Poulenc process (1984) में ligand, TPPTS, P(C₆H₄-m-SO₃Na)₃ है, जो rhodium complex को पानी में घुलनशील बनाता है। Propene, aqueous catalyst phase के interface पर react करता है। Butanal, एक अलग organic परत बनाता है जिसे बस decant किया जाता है, और rhodium हानि parts-per-billion स्तर पर है। Process, 110–130 °C और 40–60 bar पर लगभग 19 : 1 का n/iso देता है, पर कुछ पानी-घुलनशीलता वाले alkenes (propene, butene) तक सीमित है। दो और रूप चित्र पूरा करते हैं। Rh–(R,S)-BINAPHOS (Takaya और Nozaki, 1993) से asymmetric hydroformylation, styrenes और vinyl acetate को ऊँचे ee के साथ branched chiral aldehydes में बदलता है। Alkoxycarbonylation में bulky diphosphine के साथ palladium catalyst, Lucite Alpha process में ethylene, CO और methanol को methyl propanoate में बदलता है, methyl methacrylate के मार्ग का पहला step।"
+}
+],
+"fig": "c12_rh_oxo",
+"key": {
+"en": "Rh oxo (LPO, 1976): HRh(CO)(PPh₃)₃ + excess PPh₃, 80–120 °C, 15–25 bar, n/iso 10–16, < 2% alkane; Rh ≈ 10³ × Co activity. Bite angle: bis-equatorial wide-bite diphosphines (BISBI 96:4, Xantphos, dibenzophosphole 99.4:0.6); bulky phosphites very active. RCH/RP 1984: Rh/TPPTS in water, n/iso ≈ 19, ppb Rh loss. Asymmetric: Rh–BINAPHOS, branched aldehydes. Pd alkoxycarbonylation: C₂H₄ + CO + MeOH → methyl propanoate (Lucite Alpha → MMA).",
+"hi": "Rh oxo (LPO, 1976): HRh(CO)(PPh₃)₃ + अतिरिक्त PPh₃, 80–120 °C, 15–25 bar, n/iso 10–16, < 2% alkane; Rh ≈ 10³ × Co activity। Bite angle: bis-equatorial चौड़े-bite diphosphines (BISBI 96:4, Xantphos, dibenzophosphole 99.4:0.6); bulky phosphites बहुत active। RCH/RP 1984: पानी में Rh/TPPTS, n/iso ≈ 19, ppb Rh हानि। Asymmetric: Rh–BINAPHOS, branched aldehydes। Pd alkoxycarbonylation: C₂H₄ + CO + MeOH → methyl propanoate (Lucite Alpha → MMA)।"
+},
+"figs": [
+"c12_rh_oxo"
+]
+}
+]
+}
+}
+}
