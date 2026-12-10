@@ -1,0 +1,4485 @@
+{
+"chapter": "SPC-17",
+"topics": {
+"SPC-17-01": {
+"examples": [
+{
+"q": {
+"en": "He II (40.8 eV) gives Eₖ = 25.2 eV. I?",
+"hi": "He II (40.8 eV) से Eₖ = 25.2 eV। I?"
+},
+"steps": [
+{
+"en": "I = hν − Eₖ.",
+"hi": "I = hν − Eₖ।"
+},
+{
+"en": "40.8 − 25.2.",
+"hi": "40.8 − 25.2।"
+},
+{
+"en": "15.6 eV (N₂ first band).",
+"hi": "15.6 eV (N₂ पहला band)।"
+}
+],
+"a": {
+"en": "15.6 eV",
+"hi": "15.6 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Binding energy in a solid with Al Kα.",
+"hi": "Al Kα के साथ solid में binding energy।"
+},
+"steps": [
+{
+"en": "BE = hν − Eₖ − φ.",
+"hi": "BE = hν − Eₖ − φ।"
+},
+{
+"en": "1486.6 − 1197.0 − 4.6.",
+"hi": "1486.6 − 1197.0 − 4.6।"
+},
+{
+"en": "= 285.0 eV (C 1s).",
+"hi": "= 285.0 eV (C 1s)।"
+}
+],
+"a": {
+"en": "285.0 eV",
+"hi": "285.0 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does UPS not reach core levels?",
+"hi": "UPS core levels तक क्यों नहीं पहुँचता?"
+},
+"steps": [
+{
+"en": "He I is only 21.2 eV.",
+"hi": "He I केवल 21.2 eV।"
+},
+{
+"en": "Core levels need hundreds of eV.",
+"hi": "Core levels को सैकड़ों eV।"
+},
+{
+"en": "UPS = valence; XPS = core.",
+"hi": "UPS = valence; XPS = core।"
+}
+],
+"a": {
+"en": "Too little energy.",
+"hi": "बहुत कम energy।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Common photon sources.",
+"hi": "आम photon sources।"
+},
+"steps": [
+{
+"en": "He I 21.22 eV, He II 40.81 eV (UPS).",
+"hi": "He I 21.22 eV, He II 40.81 eV (UPS)।"
+},
+{
+"en": "Mg Kα 1253.6, Al Kα 1486.6 eV (XPS).",
+"hi": "Mg Kα 1253.6, Al Kα 1486.6 eV (XPS)।"
+},
+{
+"en": "Synchrotron: tunable.",
+"hi": "Synchrotron: tunable।"
+}
+],
+"a": {
+"en": "Line sources.",
+"hi": "Line sources।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is UPS resolution better than XPS?",
+"hi": "UPS resolution, XPS से बेहतर क्यों?"
+},
+"steps": [
+{
+"en": "He I line width ~ 3 meV.",
+"hi": "He I line width ~ 3 meV।"
+},
+{
+"en": "Al Kα ~ 0.85 eV (unmonochromated).",
+"hi": "Al Kα ~ 0.85 eV (unmonochromated)।"
+},
+{
+"en": "UPS resolves vibrations.",
+"hi": "UPS vibrations अलग करता।"
+}
+],
+"a": {
+"en": "Narrow source.",
+"hi": "पतला source।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the electron analyser measure?",
+"hi": "Electron analyser क्या मापता?"
+},
+"steps": [
+{
+"en": "Kinetic energy of electrons.",
+"hi": "Electrons की kinetic energy।"
+},
+{
+"en": "Hemispherical analyser bends paths.",
+"hi": "Hemispherical analyser रास्ते मोड़ता।"
+},
+{
+"en": "Ultra-high vacuum needed.",
+"hi": "Ultra-high vacuum चाहिए।"
+}
+],
+"a": {
+"en": "Eₖ.",
+"hi": "Eₖ।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "He I photoelectrons from a molecule have Eₖ = 11.0 eV. Find the ionization energy (eV, two decimals).",
+"hi": "एक molecule से He I photoelectrons का Eₖ = 11.0 eV है। Ionization energy (eV, दो दशमलव) निकालिए।"
+},
+"answer": "10.22",
+"steps": [
+{
+"en": "21.22 − 11.0 = 10.22 eV.",
+"hi": "21.22 − 11.0 = 10.22 eV।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which source can ionize the C 1s level?",
+"hi": "कौन-सा स्रोत C 1s level ionize कर सकता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Al Kα (1486.6 eV).",
+"hi": "Al Kα (1486.6 eV)।"
+}
+],
+"why_not": {
+"en": "A, B: < 41 eV; D: ≈ 2 eV.",
+"hi": "A, B: < 41 eV; D: ≈ 2 eV।"
+},
+"options": [
+{
+"en": "He I",
+"hi": "He I"
+},
+{
+"en": "He II",
+"hi": "He II"
+},
+{
+"en": "Al Kα",
+"hi": "Al Kα"
+},
+{
+"en": "a visible laser",
+"hi": "a visible laser"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): UPS spectra can show vibrational structure but XPS spectra usually cannot.\nReason (R): The photon line width and analyser resolution are much smaller in UPS than in XPS.",
+"hi": "Assertion (A): UPS spectra vibrational structure दिखा सकते हैं पर XPS spectra आम तौर पर नहीं।\nReason (R): Photon line चौड़ाई और analyser resolution, UPS में XPS से बहुत छोटे हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (≈ 10–20 meV vs ≈ 0.2–1 eV).",
+"hi": "दोनों सही; R, A को समझाता है (≈ 10–20 meV बनाम ≈ 0.2–1 eV)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Photoelectron spectra are usually plotted against binding energy because:",
+"hi": "Photoelectron spectra आम तौर पर binding energy के विरुद्ध plot होते हैं क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It is independent of the photon source.",
+"hi": "यह photon स्रोत से स्वतंत्र है।"
+}
+],
+"why_not": {
+"en": "A: Eₖ is what is measured; C, D: no.",
+"hi": "A: Eₖ ही मापा जाता है; C, D: नहीं।"
+},
+"options": [
+{
+"en": "kinetic energy cannot be measured",
+"hi": "kinetic energy cannot be measured"
+},
+{
+"en": "binding energy does not depend on the source",
+"hi": "binding energy does not depend on the source"
+},
+{
+"en": "it removes Auger peaks",
+"hi": "it removes Auger peaks"
+},
+{
+"en": "it improves resolution",
+"hi": "it improves resolution"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a fixed photon energy, a photoelectron has higher kinetic energy when:",
+"hi": "स्थिर photon energy पर photoelectron की kinetic energy ज़्यादा कब होती है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Eₖ = hν − I: smaller I.",
+"hi": "Eₖ = hν − I: छोटा I।"
+}
+],
+"why_not": {
+"en": "B: lowers Eₖ. C: larger I. D: no.",
+"hi": "B: Eₖ घटाता। C: बड़ा I। D: नहीं।"
+},
+"options": [
+{
+"en": "the ionization energy is smaller",
+"hi": "the ionization energy is smaller"
+},
+{
+"en": "the photon energy is lower",
+"hi": "the photon energy is lower"
+},
+{
+"en": "the electron is in a core level",
+"hi": "the electron is in a core level"
+},
+{
+"en": "the analyser is colder",
+"hi": "the analyser is colder"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a solid, BE = hν − Eₖ − φ. With Al Kα, Eₖ = 1197.0 eV and φ = 4.6 eV, BE =",
+"hi": "Solid के लिए BE = hν − Eₖ − φ। Al Kα, Eₖ = 1197.0 eV और φ = 4.6 eV पर BE ="
+},
+"answer": "B",
+"steps": [
+{
+"en": "1486.6 − 1197.0 − 4.6 = 285.0 eV.",
+"hi": "1486.6 − 1197.0 − 4.6 = 285.0 eV।"
+}
+],
+"why_not": {
+"en": "A: φ ignored. C: Eₖ. D: sign.",
+"hi": "A: φ छोड़ा। C: Eₖ। D: sign।"
+},
+"options": [
+{
+"en": "289.6 eV",
+"hi": "289.6 eV"
+},
+{
+"en": "285.0 eV",
+"hi": "285.0 eV"
+},
+{
+"en": "1197.0 eV",
+"hi": "1197.0 eV"
+},
+{
+"en": "280.4 eV",
+"hi": "280.4 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "UPS can resolve vibrational structure mainly because:",
+"hi": "UPS vibrational structure क्यों अलग कर पाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "He I line is very narrow.",
+"hi": "He I line बहुत पतली है।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "UPS uses X-rays",
+"hi": "UPS uses X-rays"
+},
+{
+"en": "UPS needs no vacuum",
+"hi": "UPS needs no vacuum"
+},
+{
+"en": "the He I source is very narrow",
+"hi": "the He I source is very narrow"
+},
+{
+"en": "valence electrons are heavier",
+"hi": "valence electrons are heavier"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A common laboratory XPS source is:",
+"hi": "आम laboratory XPS source:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Al Kα (1486.6 eV).",
+"hi": "Al Kα (1486.6 eV)।"
+}
+],
+"why_not": {
+"en": "A: UPS. B: UV–vis. C: IR.",
+"hi": "A: UPS। B: UV–vis। C: IR।"
+},
+"options": [
+{
+"en": "He I lamp",
+"hi": "He I lamp"
+},
+{
+"en": "deuterium lamp",
+"hi": "deuterium lamp"
+},
+{
+"en": "Globar",
+"hi": "Globar"
+},
+{
+"en": "Al Kα",
+"hi": "Al Kα"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Photoelectron spectroscopy (PES) is the photoelectric effect applied to free molecules and surfaces. A photon of known energy hν removes an electron from an orbital with ionization energy I, and the excess appears as kinetic energy of the electron: Eₖ = hν − I (the recoil of the ion is negligible). Measuring Eₖ therefore gives I for every orbital the photon can reach. Two energy ranges are used. Ultraviolet photoelectron spectroscopy (UPS) uses a helium discharge lamp, whose He I line (1s2p → 1s², 58.4 nm) gives 21.22 eV photons and whose He II line (30.4 nm) gives 40.81 eV; these reach valence orbitals, since the lowest ionization energies of molecules are around 10 eV. X-ray photoelectron spectroscopy (XPS), also called ESCA (electron spectroscopy for chemical analysis), uses Mg Kα (1253.6 eV) or Al Kα (1486.6 eV) X-rays, which can also remove core electrons. Synchrotron radiation provides intense, tunable photons across the whole range.",
+"hi": "Photoelectron spectroscopy (PES), मुक्त molecules और surfaces पर लगाया photoelectric effect है। ज्ञात energy hν का photon, ionization energy I वाले orbital से electron हटाता है, और अतिरिक्त energy electron की kinetic energy बनती है: Eₖ = hν − I (ion का recoil नगण्य)। इसलिए Eₖ मापना हर उस orbital के लिए I देता है जहाँ photon पहुँच सकता है। दो energy क्षेत्र उपयोग होते हैं। Ultraviolet photoelectron spectroscopy (UPS), helium discharge lamp उपयोग करती है, जिसकी He I line (1s2p → 1s², 58.4 nm) 21.22 eV photons और He II line (30.4 nm) 40.81 eV देती है; ये valence orbitals तक पहुँचते हैं, क्योंकि molecules की सबसे कम ionization energies लगभग 10 eV हैं। X-ray photoelectron spectroscopy (XPS), जिसे ESCA (electron spectroscopy for chemical analysis) भी कहते हैं, Mg Kα (1253.6 eV) या Al Kα (1486.6 eV) X-rays उपयोग करती है, जो core electrons भी हटा सकते हैं। Synchrotron radiation पूरे क्षेत्र में तीव्र, tunable photons देता है।"
+},
+{
+"en": "The photoelectrons are sorted by kinetic energy in an electrostatic analyser, usually a hemispherical one in which only electrons of a chosen energy follow the curved path between two charged hemispheres to the detector (an electron multiplier or channel plate). Scanning the voltage, or retarding the electrons before the analyser, sweeps through the spectrum. The whole instrument works in high vacuum so that electrons are not scattered on the way. Resolution is limited by the analyser and by the width of the photon line: UPS reaches about 10–20 meV (a few tens of meV in routine work), enough to resolve vibrational structure, whereas XPS with a monochromated X-ray source reaches about 0.2–0.5 eV, which is too broad for vibrations but quite enough to distinguish atoms of the same element in different environments. Spectra are normally plotted against ionization (binding) energy rather than kinetic energy, so that peaks do not move when the source changes.",
+"hi": "Photoelectrons को electrostatic analyser में kinetic energy से छाँटा जाता है, आम तौर पर hemispherical, जिसमें सिर्फ चुनी energy के electrons दो charged hemispheres के बीच मुड़े रास्ते से detector (electron multiplier या channel plate) तक पहुँचते हैं। Voltage scan करने, या analyser से पहले electrons को धीमा करने से spectrum पूरा होता है। पूरा instrument high vacuum में काम करता है ताकि electrons रास्ते में scatter न हों। Resolution, analyser और photon line की चौड़ाई से सीमित है: UPS लगभग 10–20 meV तक पहुँचती है (routine कार्य में कुछ दसियों meV), vibrational structure resolve करने के लिए पर्याप्त, जबकि monochromated X-ray स्रोत के साथ XPS लगभग 0.2–0.5 eV तक, जो vibrations के लिए बहुत चौड़ा पर अलग वातावरणों में एक ही तत्व के atoms अलग करने के लिए पर्याप्त है। Spectra आम तौर पर kinetic energy के बजाय ionization (binding) energy के विरुद्ध plot होते हैं, ताकि स्रोत बदलने पर peaks न खिसकें।"
+}
+],
+"fig": "p01_photoemission",
+"key": {
+"en": "Eₖ = hν − I. UPS: He I 21.22 eV, He II 40.81 eV; valence orbitals; resolution 10–20 meV (vibrations). XPS (ESCA): Mg Kα 1253.6, Al Kα 1486.6 eV; core levels; 0.2–1 eV. Hemispherical analyser, high vacuum, plot vs binding energy. 1 eV = 96.485 kJ mol⁻¹ = 8065.5 cm⁻¹.",
+"hi": "Eₖ = hν − I। UPS: He I 21.22 eV, He II 40.81 eV; valence orbitals; resolution 10–20 meV (vibrations)। XPS (ESCA): Mg Kα 1253.6, Al Kα 1486.6 eV; core levels; 0.2–1 eV। Hemispherical analyser, high vacuum, binding energy के विरुद्ध plot। 1 eV = 96.485 kJ mol⁻¹ = 8065.5 cm⁻¹।"
+},
+"figs": [
+"p01_photoemission"
+]
+}
+]
+},
+"SPC-17-02": {
+"examples": [
+{
+"q": {
+"en": "Koopmans' estimate for an orbital at −11.0 eV.",
+"hi": "−11.0 eV पर orbital के लिए Koopmans अनुमान।"
+},
+"steps": [
+{
+"en": "I ≈ −ε.",
+"hi": "I ≈ −ε।"
+},
+{
+"en": "11.0 eV.",
+"hi": "11.0 eV।"
+},
+{
+"en": "Real values often differ by ~1 eV.",
+"hi": "असली values अक्सर ~1 eV अलग।"
+}
+],
+"a": {
+"en": "≈ 11.0 eV",
+"hi": "≈ 11.0 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Koopmans' theorem approximate?",
+"hi": "Koopmans theorem approximate क्यों?"
+},
+"steps": [
+{
+"en": "Orbitals relax after ionization (lowers I).",
+"hi": "Ionization के बाद orbitals relax (I घटाता)।"
+},
+{
+"en": "Electron correlation changes (raises I).",
+"hi": "Electron correlation बदलता (I बढ़ाता)।"
+},
+{
+"en": "Errors partly cancel.",
+"hi": "गलतियाँ आंशिक cancel।"
+}
+],
+"a": {
+"en": "Relaxation, correlation.",
+"hi": "Relaxation, correlation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does Koopmans fail badly?",
+"hi": "Koopmans कहाँ बुरी तरह विफल?"
+},
+"steps": [
+{
+"en": "N₂: predicts π below σ wrongly.",
+"hi": "N₂: π को σ से नीचे ग़लत predict।"
+},
+{
+"en": "Core ionization: big relaxation.",
+"hi": "Core ionization: बड़ा relaxation।"
+},
+{
+"en": "Transition-metal d levels.",
+"hi": "Transition-metal d levels।"
+}
+],
+"a": {
+"en": "Ordering errors.",
+"hi": "क्रम गलतियाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Read the N₂ UPS bands.",
+"hi": "N₂ UPS bands पढ़िए।"
+},
+"steps": [
+{
+"en": "15.6 eV (3σg): short progression → weakly bonding.",
+"hi": "15.6 eV (3σg): छोटी progression → कमज़ोर bonding।"
+},
+{
+"en": "16.7 eV (1πu): long progression, spacing 1810 → bonding.",
+"hi": "16.7 eV (1πu): लंबी progression, spacing 1810 → bonding।"
+},
+{
+"en": "18.8 eV (2σu): short → weakly antibonding.",
+"hi": "18.8 eV (2σu): छोटी → कमज़ोर antibonding।"
+}
+],
+"a": {
+"en": "Shapes give character.",
+"hi": "आकार character देता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ion vibrational spacing vs neutral.",
+"hi": "Ion vibrational spacing बनाम neutral।"
+},
+"steps": [
+{
+"en": "Lower: bonding electron removed.",
+"hi": "कम: bonding electron हटा।"
+},
+{
+"en": "Higher: antibonding removed.",
+"hi": "ज़्यादा: antibonding हटा।"
+},
+{
+"en": "Similar: non-bonding.",
+"hi": "समान: non-bonding।"
+}
+],
+"a": {
+"en": "Spacing tells.",
+"hi": "Spacing बताती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Adiabatic vs vertical IE.",
+"hi": "Adiabatic बनाम vertical IE।"
+},
+"steps": [
+{
+"en": "Adiabatic: v′ = 0 line.",
+"hi": "Adiabatic: v′ = 0 line।"
+},
+{
+"en": "Vertical: most intense line.",
+"hi": "Vertical: सबसे तेज़ line।"
+},
+{
+"en": "Equal if geometry barely changes.",
+"hi": "Geometry मुश्किल से बदले तो बराबर।"
+}
+],
+"a": {
+"en": "Two definitions.",
+"hi": "दो परिभाषाएँ।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A UPS band that is a long vibrational progression with smaller spacing than the neutral molecule indicates removal of an electron from:",
+"hi": "Neutral molecule से छोटे spacing वाली लंबी vibrational progression वाला UPS band, किससे electron हटाना दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A bonding orbital.",
+"hi": "Bonding orbital।"
+}
+],
+"why_not": {
+"en": "A: short progression; C: larger spacing; D: XPS.",
+"hi": "A: छोटी progression; C: बड़ा spacing; D: XPS।"
+},
+"options": [
+{
+"en": "a non-bonding orbital",
+"hi": "a non-bonding orbital"
+},
+{
+"en": "a bonding orbital",
+"hi": "a bonding orbital"
+},
+{
+"en": "an antibonding orbital",
+"hi": "an antibonding orbital"
+},
+{
+"en": "a core orbital",
+"hi": "a core orbital"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A calculated orbital energy is −15.5 eV. What ionization energy (eV) does Koopmans' theorem predict?",
+"hi": "एक गणना की orbital energy −15.5 eV है। Koopmans' theorem कौन-सी ionization energy (eV) बताता है?"
+},
+"answer": "15.5",
+"steps": [
+{
+"en": "I ≈ −ε = 15.5 eV.",
+"hi": "I ≈ −ε = 15.5 eV।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Koopmans' theorem gives exact ionization energies.\nReason (R): It neglects orbital relaxation and correlation changes on ionization.",
+"hi": "Assertion (A): Koopmans' theorem सटीक ionization energies देता है।\nReason (R): यह ionization पर orbital relaxation और correlation परिवर्तनों की अनदेखी करता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false; R true.",
+"hi": "A गलत; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a band with a short progression, the adiabatic and vertical ionization energies are:",
+"hi": "छोटी progression वाले band के लिए adiabatic और vertical ionization energies हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Equal (0–0 is the strongest component).",
+"hi": "बराबर (0–0 सबसे तीव्र घटक)।"
+}
+],
+"why_not": {
+"en": "A: long progressions; B, D: no.",
+"hi": "A: लंबी progressions; B, D: नहीं।"
+},
+"options": [
+{
+"en": "very different",
+"hi": "very different"
+},
+{
+"en": "undefined",
+"hi": "undefined"
+},
+{
+"en": "equal",
+"hi": "equal"
+},
+{
+"en": "negative",
+"hi": "negative"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A UPS band whose ion vibrational spacing is larger than the neutral's comes from:",
+"hi": "जिस UPS band की ion vibrational spacing neutral से बड़ी हो, वह आता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An antibonding orbital.",
+"hi": "Antibonding orbital से।"
+}
+],
+"why_not": {
+"en": "A: spacing lower. C: no structure. D: similar spacing.",
+"hi": "A: spacing कम। C: structure नहीं। D: समान spacing।"
+},
+"options": [
+{
+"en": "a bonding orbital",
+"hi": "a bonding orbital"
+},
+{
+"en": "an antibonding orbital",
+"hi": "an antibonding orbital"
+},
+{
+"en": "a core orbital",
+"hi": "a core orbital"
+},
+{
+"en": "a lone pair always",
+"hi": "a lone pair always"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Orbital relaxation after ionization makes the true IE:",
+"hi": "Ionization के बाद orbital relaxation सच्ची IE को बनाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Lower than the Koopmans estimate.",
+"hi": "Koopmans अनुमान से कम।"
+}
+],
+"why_not": {
+"en": "A: correlation effect. B, D: no.",
+"hi": "A: correlation प्रभाव। B, D: नहीं।"
+},
+"options": [
+{
+"en": "higher than −ε",
+"hi": "higher than −ε"
+},
+{
+"en": "exactly −ε",
+"hi": "exactly −ε"
+},
+{
+"en": "lower than −ε",
+"hi": "lower than −ε"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The N₂ UPS band at 16.7 eV has a long progression because the ionized 1πu orbital is:",
+"hi": "N₂ का 16.7 eV UPS band लंबी progression क्यों दिखाता है? क्योंकि ionized 1πu orbital:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Strongly bonding.",
+"hi": "मज़बूत bonding है।"
+}
+],
+"why_not": {
+"en": "A, B: short/higher. C: no.",
+"hi": "A, B: छोटा/ऊँचा। C: नहीं।"
+},
+"options": [
+{
+"en": "non-bonding",
+"hi": "non-bonding"
+},
+{
+"en": "antibonding",
+"hi": "antibonding"
+},
+{
+"en": "a core level",
+"hi": "a core level"
+},
+{
+"en": "strongly bonding",
+"hi": "strongly bonding"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The adiabatic ionization energy corresponds to:",
+"hi": "Adiabatic ionization energy किससे मेल खाती है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Formation of the ion in v′ = 0.",
+"hi": "v′ = 0 में ion बनना।"
+}
+],
+"why_not": {
+"en": "B: vertical. C, D: no.",
+"hi": "B: vertical। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the v′ = 0 line",
+"hi": "the v′ = 0 line"
+},
+{
+"en": "the most intense line",
+"hi": "the most intense line"
+},
+{
+"en": "the band centre",
+"hi": "the band centre"
+},
+{
+"en": "the highest v′",
+"hi": "the highest v′"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "PES connects directly with molecular-orbital theory through Koopmans' theorem: the ionization energy for removing an electron from orbital i is approximately equal to minus the orbital energy calculated for the neutral molecule, Iᵢ ≈ −εᵢ. Each band in a photoelectron spectrum therefore corresponds to one occupied MO, and the spectrum is, to a first approximation, a picture of the occupied orbital energy levels. The approximation neglects two effects that partly cancel: the other electrons relax towards the new hole after ionization (which lowers I), and electron correlation changes (which raises it). For valence orbitals Koopmans' theorem is usually good to about 1 eV and almost always gives the right order of orbitals; for core orbitals relaxation is larger (10–20 eV).",
+"hi": "PES, Koopmans' theorem के माध्यम से molecular-orbital सिद्धांत से सीधे जुड़ती है: orbital i से electron हटाने की ionization energy, neutral molecule के लिए गणना की orbital energy के लगभग ऋणात्मक के बराबर है, Iᵢ ≈ −εᵢ। इसलिए photoelectron spectrum का हर band एक occupied MO से संगत है, और spectrum, पहले approximation में, occupied orbital energy levels का चित्र है। Approximation दो प्रभाव अनदेखा करता है जो आंशिक रूप से रद्द होते हैं: ionization के बाद दूसरे electrons नए hole की ओर relax होते हैं (जो I घटाता है), और electron correlation बदलता है (जो इसे बढ़ाता है)। Valence orbitals के लिए Koopmans' theorem आम तौर पर लगभग 1 eV तक अच्छा है और लगभग हमेशा orbitals का सही क्रम देता है; core orbitals के लिए relaxation बड़ा है (10–20 eV)।"
+},
+{
+"en": "In UPS each band shows vibrational structure of the ion, governed by the Franck–Condon principle (SPC-16). Its shape tells you the bonding character of the orbital the electron came from. Removing an electron from a non-bonding or weakly bonding orbital hardly changes the bond length, so the band is a short progression dominated by its first (0–0) component, and the adiabatic ionization energy (to v′ = 0 of the ion) equals the vertical one (to the most intense component). Removing a strongly bonding electron lengthens the bond and gives a long progression with a lower vibrational spacing than in the neutral molecule; removing an antibonding electron shortens the bond and raises the spacing. N₂ illustrates this: the first band (15.58 eV, σg2p) is short and the ion has rₑ = 1.116 Å, almost the 1.098 Å of N₂; the second (16.69 eV, πᵤ2p) is a long progression and the A state of N₂⁺ has rₑ = 1.175 Å; the third (18.76 eV, σᵤ*2s) is again short. The vibrational spacings give the force constants of each ion state.",
+"hi": "UPS में हर band, Franck–Condon सिद्धांत (SPC-16) से नियंत्रित, ion की vibrational structure दिखाता है। इसका आकार बताता है कि electron जिस orbital से आया उसका bonding स्वभाव क्या है। Non-bonding या कमज़ोर bonding orbital से electron हटाने पर bond length मुश्किल से बदलती है, इसलिए band छोटी progression है जिसमें पहला (0–0) घटक हावी है, और adiabatic ionization energy (ion के v′ = 0 तक), vertical वाली (सबसे तीव्र घटक तक) के बराबर है। मज़बूत bonding electron हटाने से bond लंबा होता है और neutral molecule से कम vibrational spacing वाली लंबी progression मिलती है; antibonding electron हटाने से bond छोटा होता है और spacing बढ़ता है। N₂ इसे दिखाता है: पहला band (15.58 eV, σg2p) छोटा है और ion का rₑ = 1.116 Å, N₂ के 1.098 Å के लगभग बराबर; दूसरा (16.69 eV, πᵤ2p) लंबी progression है और N₂⁺ की A state का rₑ = 1.175 Å; तीसरा (18.76 eV, σᵤ*2s) फिर छोटा है। Vibrational spacings, हर ion state के force constants देते हैं।"
+}
+],
+"fig": "p02_n2_pes",
+"key": {
+"en": "Koopmans: Iᵢ ≈ −εᵢ; one band per occupied MO; error ≈ 1 eV (relaxation vs correlation). Band shape (Franck–Condon): short progression = non-/weakly bonding; long progression, lower ω = bonding; higher ω = antibonding. Adiabatic (v′ = 0) vs vertical (most intense). N₂: 15.58 (σg2p), 16.69 (πᵤ2p, rₑ 1.175 Å), 18.76 eV (σᵤ*2s).",
+"hi": "Koopmans: Iᵢ ≈ −εᵢ; हर occupied MO का एक band; त्रुटि ≈ 1 eV (relaxation बनाम correlation)। Band आकार (Franck–Condon): छोटी progression = non-/कमज़ोर bonding; लंबी progression, कम ω = bonding; ऊँचा ω = antibonding। Adiabatic (v′ = 0) बनाम vertical (सबसे तीव्र)। N₂: 15.58 (σg2p), 16.69 (πᵤ2p, rₑ 1.175 Å), 18.76 eV (σᵤ*2s)।"
+},
+"figs": [
+"p02_n2_pes"
+]
+}
+]
+},
+"SPC-17-03": {
+"examples": [
+{
+"q": {
+"en": "Kr UPS: two lines. Why?",
+"hi": "Kr UPS: दो lines। क्यों?"
+},
+"steps": [
+{
+"en": "Kr⁺ 4p⁵: ²P₃/₂ and ²P₁/₂.",
+"hi": "Kr⁺ 4p⁵: ²P₃/₂ और ²P₁/₂।"
+},
+{
+"en": "Spin–orbit splitting ≈ 0.67 eV.",
+"hi": "Spin–orbit splitting ≈ 0.67 eV।"
+},
+{
+"en": "Intensity 2 : 1 (2J+1 = 4 : 2).",
+"hi": "तीव्रता 2 : 1 (2J+1 = 4 : 2)।"
+}
+],
+"a": {
+"en": "Spin–orbit doublet.",
+"hi": "Spin–orbit doublet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Trend Ar < Kr < Xe splitting.",
+"hi": "Ar < Kr < Xe splitting रुझान।"
+},
+"steps": [
+{
+"en": "Ar 0.18, Kr 0.67, Xe 1.3 eV.",
+"hi": "Ar 0.18, Kr 0.67, Xe 1.3 eV।"
+},
+{
+"en": "Spin–orbit grows with Z.",
+"hi": "Z के साथ spin–orbit बढ़ता।"
+},
+{
+"en": "Heavier → larger.",
+"hi": "भारी → बड़ा।"
+}
+],
+"a": {
+"en": "Grows with Z.",
+"hi": "Z के साथ बढ़ता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HX⁺ X²Π splitting order.",
+"hi": "HX⁺ X²Π splitting क्रम।"
+},
+"steps": [
+{
+"en": "HCl⁺ 0.08, HBr⁺ 0.33, HI⁺ 0.66 eV.",
+"hi": "HCl⁺ 0.08, HBr⁺ 0.33, HI⁺ 0.66 eV।"
+},
+{
+"en": "Halogen lone pair carries it.",
+"hi": "Halogen lone pair इसे रखता।"
+},
+{
+"en": "Follows halogen Z.",
+"hi": "Halogen Z का पालन।"
+}
+],
+"a": {
+"en": "HI largest.",
+"hi": "HI सबसे बड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign the first band of H₂O (12.6 eV).",
+"hi": "H₂O का पहला band (12.6 eV) assign कीजिए।"
+},
+"steps": [
+{
+"en": "Sharp, little vibrational structure.",
+"hi": "तीखा, कम vibrational structure।"
+},
+{
+"en": "Out-of-plane 1b₁ lone pair.",
+"hi": "Out-of-plane 1b₁ lone pair।"
+},
+{
+"en": "Non-bonding.",
+"hi": "Non-bonding।"
+}
+],
+"a": {
+"en": "O lone pair.",
+"hi": "O lone pair।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lone-pair bands in amines and ethers.",
+"hi": "Amines और ethers में lone-pair bands।"
+},
+"steps": [
+{
+"en": "Lowest IE (~9–10 eV).",
+"hi": "सबसे कम IE (~9–10 eV)।"
+},
+{
+"en": "Sharp first band.",
+"hi": "तीखा पहला band।"
+},
+{
+"en": "Shift with substituents.",
+"hi": "Substituents से खिसकते।"
+}
+],
+"a": {
+"en": "First, sharp.",
+"hi": "पहला, तीखा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do lone-pair bands lack long progressions?",
+"hi": "Lone-pair bands में लंबी progressions क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Removing a non-bonding electron barely changes bonds.",
+"hi": "Non-bonding electron हटाने से bonds मुश्किल से बदलते।"
+},
+{
+"en": "Geometry similar in ion.",
+"hi": "Ion में geometry समान।"
+},
+{
+"en": "Short progression.",
+"hi": "छोटी progression।"
+}
+],
+"a": {
+"en": "Non-bonding.",
+"hi": "Non-bonding।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the intensity ratio ²P³⁄₂ : ²P½ in the photoelectron spectrum of argon?",
+"hi": "Argon के photoelectron spectrum में ²P³⁄₂ : ²P½ तीव्रता अनुपात क्या है?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "(2J + 1): 4 : 2 = 2.",
+"hi": "(2J + 1): 4 : 2 = 2।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ion has the largest X²Π spin–orbit splitting?",
+"hi": "किस ion का X²Π spin–orbit splitting सबसे बड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "HI⁺ (0.66 eV).",
+"hi": "HI⁺ (0.66 eV)।"
+}
+],
+"why_not": {
+"en": "A–C: lighter halogens, smaller.",
+"hi": "A–C: हल्के halogens, छोटा।"
+},
+"options": [
+{
+"en": "HF⁺",
+"hi": "HF⁺"
+},
+{
+"en": "HCl⁺",
+"hi": "HCl⁺"
+},
+{
+"en": "HBr⁺",
+"hi": "HBr⁺"
+},
+{
+"en": "HI⁺",
+"hi": "HI⁺"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The first band of HBr in UPS consists of sharp, short progressions.\nReason (R): The HOMO of HBr is a non-bonding bromine lone pair.",
+"hi": "Assertion (A): UPS में HBr का पहला band तीक्ष्ण, छोटी progressions से बना है।\nReason (R): HBr का HOMO एक non-bonding bromine lone pair है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Lone-pair ionizations in UPS typically appear:",
+"hi": "UPS में lone-pair ionizations आम तौर पर दिखते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "At low ionization energy, as sharp bands.",
+"hi": "कम ionization energy पर, तीक्ष्ण bands के रूप में।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "at the highest ionization energies",
+"hi": "at the highest ionization energies"
+},
+{
+"en": "at low ionization energy as sharp bands",
+"hi": "at low ionization energy as sharp bands"
+},
+{
+"en": "only with X-rays",
+"hi": "only with X-rays"
+},
+{
+"en": "as continua",
+"hi": "as continua"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The spin–orbit splitting of the noble-gas ion ²P doublet is largest for:",
+"hi": "Noble-gas ion ²P doublet का spin–orbit splitting सबसे बड़ा किसके लिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Xe (heaviest).",
+"hi": "Xe (सबसे भारी)।"
+}
+],
+"why_not": {
+"en": "A, B, D: lighter.",
+"hi": "A, B, D: हल्के।"
+},
+"options": [
+{
+"en": "Ne",
+"hi": "Ne"
+},
+{
+"en": "Ar",
+"hi": "Ar"
+},
+{
+"en": "Xe",
+"hi": "Xe"
+},
+{
+"en": "Kr",
+"hi": "Kr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first UPS band of water (12.6 eV) is due to:",
+"hi": "पानी का पहला UPS band (12.6 eV) किससे है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The O lone pair (1b₁).",
+"hi": "O lone pair (1b₁)।"
+}
+],
+"why_not": {
+"en": "A: deeper. B: XPS. C: empty.",
+"hi": "A: गहरा। B: XPS। C: ख़ाली।"
+},
+"options": [
+{
+"en": "O–H σ bonding",
+"hi": "O–H σ bonding"
+},
+{
+"en": "the O 1s level",
+"hi": "the O 1s level"
+},
+{
+"en": "an antibonding orbital",
+"hi": "an antibonding orbital"
+},
+{
+"en": "the O lone pair",
+"hi": "the O lone pair"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ionizing a p electron from a closed-shell noble gas gives an ion term:",
+"hi": "Closed-shell noble gas से p electron ionize करने पर ion term:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "p⁵: ²P (split into J = 3/2, 1/2).",
+"hi": "p⁵: ²P (J = 3/2, 1/2 में बँटा)।"
+}
+],
+"why_not": {
+"en": "B: neutral. C: p². D: s hole.",
+"hi": "B: neutral। C: p²। D: s hole।"
+},
+"options": [
+{
+"en": "²P",
+"hi": "²P"
+},
+{
+"en": "¹S",
+"hi": "¹S"
+},
+{
+"en": "³P",
+"hi": "³P"
+},
+{
+"en": "²S",
+"hi": "²S"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Lone-pair ionizations usually give UPS bands that are:",
+"hi": "Lone-pair ionizations आमतौर पर UPS bands देते हैं जो:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Sharp with short progressions.",
+"hi": "छोटी progressions के साथ तीखे।"
+}
+],
+"why_not": {
+"en": "A: bonding. C, D: no.",
+"hi": "A: bonding। C, D: नहीं।"
+},
+"options": [
+{
+"en": "broad with long progressions",
+"hi": "broad with long progressions"
+},
+{
+"en": "sharp with short progressions",
+"hi": "sharp with short progressions"
+},
+{
+"en": "absent",
+"hi": "absent"
+},
+{
+"en": "at core energies",
+"hi": "at core energies"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Photoelectron spectra of atoms and molecules containing heavier atoms also show spin–orbit splitting. Removing a 3p electron from argon (configuration 3p⁶) leaves the ion in the configuration 3p⁵, whose term ²P splits into ²P³⁄₂ and ²P½ levels. Because the subshell is more than half full, ²P³⁄₂ lies lower. The He I spectrum of argon therefore shows two peaks, at 15.759 and 15.937 eV, separated by 0.178 eV, with intensities in the ratio of their degeneracies, (2J + 1) = 4 : 2 = 2 : 1. Spin–orbit coupling grows rapidly with nuclear charge: the splitting is 0.665 eV for krypton and 1.306 eV for xenon (Hollas's Table 8.1).",
+"hi": "भारी atoms वाले atoms और molecules के photoelectron spectra भी spin–orbit splitting दिखाते हैं। Argon (configuration 3p⁶) से 3p electron हटाने पर ion, configuration 3p⁵ में रहता है, जिसका term ²P, ²P³⁄₂ और ²P½ levels में बँटता है। क्योंकि subshell आधे से अधिक भरा है, ²P³⁄₂ नीचे है। इसलिए argon का He I spectrum 15.759 और 15.937 eV पर दो peaks दिखाता है, 0.178 eV दूर, तीव्रताएँ उनकी degeneracies के अनुपात में, (2J + 1) = 4 : 2 = 2 : 1। Spin–orbit coupling, nuclear charge के साथ तेज़ी से बढ़ता है: splitting krypton के लिए 0.665 eV और xenon के लिए 1.306 eV है (Hollas की Table 8.1)।"
+},
+{
+"en": "The same effect helps assign molecular spectra. In the hydrogen halides HX the highest occupied orbital is a non-bonding π lone pair, mostly on X. Ionizing it gives the X²Π state of HX⁺, which is split by spin–orbit coupling by 0.08 eV in HCl⁺, 0.33 eV in HBr⁺ and 0.66 eV in HI⁺, approaching the values for the free halogen atoms; the size of the splitting confirms that the orbital is localized on the halogen. Because the orbital is non-bonding, each component is a short vibrational progression. Lone-pair bands of other molecules (oxygen in water, ethers and ketones; nitrogen in amines; sulfur and halogen lone pairs) are similarly sharp and appear at the low-energy end of the spectrum, which makes UPS a direct way to measure the energies of the orbitals that control basicity and nucleophilicity. Benzene, for example, has its first band at 9.26 eV from the degenerate e₁g π orbital. Comparing He I and He II spectra helps assignments further, because the relative intensities of bands change with photon energy in a way that depends on the atomic character of the orbital.",
+"hi": "यही प्रभाव molecular spectra assign करने में मदद करता है। Hydrogen halides HX में सबसे ऊँचा occupied orbital, non-bonding π lone pair है, ज़्यादातर X पर। इसे ionize करने से HX⁺ की X²Π state मिलती है, जो spin–orbit coupling से HCl⁺ में 0.08 eV, HBr⁺ में 0.33 eV और HI⁺ में 0.66 eV बँटती है, मुक्त halogen atoms के मानों के पास आते हुए; splitting का आकार पुष्टि करता है कि orbital, halogen पर localized है। क्योंकि orbital non-bonding है, हर घटक छोटी vibrational progression है। दूसरे molecules के lone-pair bands (पानी, ethers और ketones में oxygen; amines में nitrogen; sulfur और halogen lone pairs) इसी तरह तीक्ष्ण हैं और spectrum के कम-energy छोर पर दिखते हैं, जो UPS को basicity और nucleophilicity नियंत्रित करने वाले orbitals की energies मापने का सीधा तरीका बनाता है। उदाहरण के लिए benzene का पहला band 9.26 eV पर degenerate e₁g π orbital से है। He I और He II spectra की तुलना assignments में और मदद करती है, क्योंकि bands की सापेक्ष तीव्रताएँ photon energy के साथ orbital के atomic स्वभाव पर निर्भर तरीके से बदलती हैं।"
+}
+],
+"fig": "p03_spin_orbit",
+"key": {
+"en": "Ar 3p⁵⁺: ²P³⁄₂ 15.759, ²P½ 15.937 eV (split 0.178; Kr 0.665, Xe 1.306 eV); intensity 2 : 1 = (2J + 1). HX⁺ X²Π split 0.08 (Cl), 0.33 (Br), 0.66 eV (I): halogen lone pair. Lone-pair bands sharp, low I; benzene first I 9.26 eV (e₁g π). He I vs He II intensities aid assignment.",
+"hi": "Ar 3p⁵⁺: ²P³⁄₂ 15.759, ²P½ 15.937 eV (split 0.178; Kr 0.665, Xe 1.306 eV); तीव्रता 2 : 1 = (2J + 1)। HX⁺ X²Π split 0.08 (Cl), 0.33 (Br), 0.66 eV (I): halogen lone pair। Lone-pair bands तीक्ष्ण, कम I; benzene पहला I 9.26 eV (e₁g π)। He I बनाम He II तीव्रताएँ assignment में मदद करती हैं।"
+},
+"figs": [
+"p03_spin_orbit"
+]
+}
+]
+},
+"SPC-17-04": {
+"examples": [
+{
+"q": {
+"en": "Identify peaks at 285, 400, 531, 686 eV.",
+"hi": "285, 400, 531, 686 eV पर peaks पहचानिए।"
+},
+"steps": [
+{
+"en": "285: C 1s; 400: N 1s.",
+"hi": "285: C 1s; 400: N 1s।"
+},
+{
+"en": "531: O 1s.",
+"hi": "531: O 1s।"
+},
+{
+"en": "686: F 1s.",
+"hi": "686: F 1s।"
+}
+],
+"a": {
+"en": "C, N, O, F.",
+"hi": "C, N, O, F।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Si and Cl regions.",
+"hi": "Si और Cl क्षेत्र।"
+},
+"steps": [
+{
+"en": "Si 2p ≈ 99 (element) to 103 (SiO₂).",
+"hi": "Si 2p ≈ 99 (element) से 103 (SiO₂)।"
+},
+{
+"en": "Cl 2p ≈ 199.",
+"hi": "Cl 2p ≈ 199।"
+},
+{
+"en": "S 2p ≈ 164 (sulfide/thiol).",
+"hi": "S 2p ≈ 164 (sulfide/thiol)।"
+}
+],
+"a": {
+"en": "Fingerprint table.",
+"hi": "Fingerprint table।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can XPS not see H?",
+"hi": "XPS, H क्यों नहीं देख सकता?"
+},
+"steps": [
+{
+"en": "H has no core level.",
+"hi": "H का core level नहीं।"
+},
+{
+"en": "1s is the valence level, tiny cross-section.",
+"hi": "1s valence level, बहुत छोटा cross-section।"
+},
+{
+"en": "Same for He.",
+"hi": "He के लिए भी।"
+}
+],
+"a": {
+"en": "No core level.",
+"hi": "Core level नहीं।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Atomic % from areas.",
+"hi": "Areas से atomic %।"
+},
+"steps": [
+{
+"en": "C 1s area 300 (S = 1.0), O 1s area 290 (S = 2.9).",
+"hi": "C 1s area 300 (S = 1.0), O 1s area 290 (S = 2.9)।"
+},
+{
+"en": "C: 300; O: 100 (after dividing).",
+"hi": "C: 300; O: 100 (भाग के बाद)।"
+},
+{
+"en": "C 75%, O 25%.",
+"hi": "C 75%, O 25%।"
+}
+],
+"a": {
+"en": "75 : 25",
+"hi": "75 : 25"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Charging in an insulator.",
+"hi": "Insulator में charging।"
+},
+"steps": [
+{
+"en": "Surface becomes positive.",
+"hi": "Surface positive बनती।"
+},
+{
+"en": "Peaks shift to higher BE.",
+"hi": "Peaks ऊँचे BE पर।"
+},
+{
+"en": "Reference adventitious C 1s to 284.8 eV.",
+"hi": "Adventitious C 1s को 284.8 eV पर reference।"
+}
+],
+"a": {
+"en": "Reference to C 1s.",
+"hi": "C 1s से reference।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Distinguish Auger peaks from photo peaks.",
+"hi": "Auger peaks को photo peaks से अलग।"
+},
+"steps": [
+{
+"en": "Change Mg Kα → Al Kα.",
+"hi": "Mg Kα → Al Kα बदलिए।"
+},
+{
+"en": "Photo peaks keep BE, Auger peaks shift in BE by 233 eV.",
+"hi": "Photo peaks का BE वही, Auger peaks BE में 233 eV खिसकते।"
+},
+{
+"en": "Auger keep constant Eₖ.",
+"hi": "Auger का Eₖ स्थिर।"
+}
+],
+"a": {
+"en": "Switch source.",
+"hi": "Source बदलिए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which element cannot be detected by XPS?",
+"hi": "XPS से कौन-सा तत्व detect नहीं हो सकता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Hydrogen: no core electrons.",
+"hi": "Hydrogen: कोई core electrons नहीं।"
+}
+],
+"why_not": {
+"en": "B–D: have core levels.",
+"hi": "B–D: core levels हैं।"
+},
+"options": [
+{
+"en": "lithium",
+"hi": "lithium"
+},
+{
+"en": "hydrogen",
+"hi": "hydrogen"
+},
+{
+"en": "carbon",
+"hi": "carbon"
+},
+{
+"en": "fluorine",
+"hi": "fluorine"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "By how many eV does a photoelectron peak move in kinetic energy when the source changes from Mg Kα (1253.6) to Al Kα (1486.6)?",
+"hi": "स्रोत Mg Kα (1253.6) से Al Kα (1486.6) बदलने पर photoelectron peak, kinetic energy में कितने eV खिसकता है?"
+},
+"answer": "233",
+"steps": [
+{
+"en": "1486.6 − 1253.6 = 233 eV.",
+"hi": "1486.6 − 1253.6 = 233 eV।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Insulating samples show all XPS peaks at too high binding energy unless corrected.\nReason (R): The surface charges positively as photoelectrons leave.",
+"hi": "Assertion (A): Insulating samples, सुधार के बिना सभी XPS peaks बहुत ऊँची binding energy पर दिखाते हैं।\nReason (R): Photoelectrons निकलने पर surface positive charge होती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The XPS peak near 531 eV is due to:",
+"hi": "531 eV के पास XPS peak है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "O 1s.",
+"hi": "O 1s।"
+}
+],
+"why_not": {
+"en": "A ≈ 285, B ≈ 400, D ≈ 686 eV.",
+"hi": "A ≈ 285, B ≈ 400, D ≈ 686 eV।"
+},
+"options": [
+{
+"en": "C 1s",
+"hi": "C 1s"
+},
+{
+"en": "N 1s",
+"hi": "N 1s"
+},
+{
+"en": "O 1s",
+"hi": "O 1s"
+},
+{
+"en": "F 1s",
+"hi": "F 1s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An XPS peak near 686 eV is due to:",
+"hi": "686 eV के पास XPS peak किसका है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "F 1s.",
+"hi": "F 1s।"
+}
+],
+"why_not": {
+"en": "A 285. B 400. C 531.",
+"hi": "A 285। B 400। C 531।"
+},
+"options": [
+{
+"en": "C 1s",
+"hi": "C 1s"
+},
+{
+"en": "N 1s",
+"hi": "N 1s"
+},
+{
+"en": "O 1s",
+"hi": "O 1s"
+},
+{
+"en": "F 1s",
+"hi": "F 1s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Corrected areas C 300 and O 100 give a surface composition of:",
+"hi": "Corrected areas C 300 और O 100 से surface composition:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C 75%, O 25%.",
+"hi": "C 75%, O 25%।"
+}
+],
+"why_not": {
+"en": "B, C, D: arithmetic.",
+"hi": "B, C, D: गणित।"
+},
+"options": [
+{
+"en": "C 75%, O 25%",
+"hi": "C 75%, O 25%"
+},
+{
+"en": "C 50%, O 50%",
+"hi": "C 50%, O 50%"
+},
+{
+"en": "C 25%, O 75%",
+"hi": "C 25%, O 75%"
+},
+{
+"en": "C 100%",
+"hi": "C 100%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Charging shifts are usually corrected by setting:",
+"hi": "Charging shifts आमतौर पर किसे set करके ठीक किए जाते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Adventitious C 1s to 284.8 eV.",
+"hi": "Adventitious C 1s को 284.8 eV।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "O 1s to 0 eV",
+"hi": "O 1s to 0 eV"
+},
+{
+"en": "adventitious C 1s to 284.8 eV",
+"hi": "adventitious C 1s to 284.8 eV"
+},
+{
+"en": "the Fermi level to 100 eV",
+"hi": "the Fermi level to 100 eV"
+},
+{
+"en": "Au 4f to 0 eV",
+"hi": "Au 4f to 0 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Si 2p peak of SiO₂ lies near:",
+"hi": "SiO₂ का Si 2p peak कहाँ है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "≈ 103 eV.",
+"hi": "≈ 103 eV।"
+}
+],
+"why_not": {
+"en": "A: Si⁰. B: C. D: O.",
+"hi": "A: Si⁰। B: C। D: O।"
+},
+"options": [
+{
+"en": "99 eV",
+"hi": "99 eV"
+},
+{
+"en": "285 eV",
+"hi": "285 eV"
+},
+{
+"en": "103 eV",
+"hi": "103 eV"
+},
+{
+"en": "531 eV",
+"hi": "531 eV"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "X-ray photons can remove electrons from core orbitals, which are localized on single atoms and hardly involved in bonding. Their binding energies are therefore characteristic of each element and rise steeply with atomic number for the same shell: about 285 eV for C 1s, 400 eV for N 1s, 531 eV for O 1s and 686 eV for F 1s in solids (gas-phase values, measured from the vacuum level, are a few eV higher: C 1s in CO is 295.8 eV). Beyond about sodium the 1s level moves out of range of Al Kα photons, and the 2p (Si 2p ≈ 99 eV, S 2p ≈ 165 eV, Cl 2p ≈ 200 eV, Cu 2p ≈ 933 eV), 3d or 4f levels are used instead. A survey spectrum over 0–1100 eV thus identifies every element present except hydrogen and helium, which have no core electrons, with detection limits of about 0.1 atom per cent.",
+"hi": "X-ray photons, core orbitals से electrons हटा सकते हैं, जो एकल atoms पर localized हैं और bonding में मुश्किल से शामिल हैं। इसलिए उनकी binding energies हर तत्व की विशिष्ट हैं और एक ही shell के लिए atomic number के साथ तेज़ी से बढ़ती हैं: solids में C 1s के लिए लगभग 285 eV, N 1s 400 eV, O 1s 531 eV और F 1s 686 eV (gas-phase मान, vacuum level से मापे, कुछ eV ऊँचे: CO में C 1s 295.8 eV)। लगभग sodium के बाद 1s level, Al Kα photons की पहुँच से बाहर जाता है, और 2p (Si 2p ≈ 99 eV, S 2p ≈ 165 eV, Cl 2p ≈ 200 eV, Cu 2p ≈ 933 eV), 3d या 4f levels उपयोग होते हैं। इस प्रकार 0–1100 eV पर survey spectrum, hydrogen और helium को छोड़कर, जिनके core electrons नहीं, हर उपस्थित तत्व पहचानता है, लगभग 0.1 atom प्रतिशत की detection सीमा के साथ।"
+},
+{
+"en": "Quantitative analysis uses peak areas. The area of a core peak is proportional to the number of atoms in the sampled volume multiplied by a sensitivity factor (photoionization cross-section, analyser transmission and escape depth), so dividing each area by its tabulated factor and normalizing gives the atomic composition of the surface, typically to ±10%. Besides the main photoelectron lines a survey spectrum contains Auger peaks (topic 07), which can be recognized because their kinetic energy does not change when the X-ray source is switched from Mg to Al, while photoelectron peaks shift by 233 eV in kinetic energy. Insulating samples charge positively as electrons leave, shifting all peaks to higher apparent binding energy; this is corrected with a low-energy electron flood gun and by referencing to the C 1s peak of adventitious hydrocarbon at 284.8 eV. Satellite peaks (shake-up, when a valence electron is excited at the same time, and multiplet splitting in paramagnetic ions) carry extra information, for example distinguishing Cu(II), which shows strong shake-up satellites, from Cu(I).",
+"hi": "Quantitative analysis, peak areas उपयोग करता है। Core peak का क्षेत्रफल, sampled volume में atoms की संख्या को sensitivity factor (photoionization cross-section, analyser transmission और escape depth) से गुणा करने के अनुपात में है, इसलिए हर क्षेत्रफल को सारणीबद्ध factor से भाग देकर normalize करने पर surface की atomic संरचना मिलती है, आम तौर पर ±10% तक। मुख्य photoelectron lines के अलावा survey spectrum में Auger peaks (topic 07) होते हैं, जो पहचाने जा सकते हैं क्योंकि X-ray स्रोत Mg से Al बदलने पर उनकी kinetic energy नहीं बदलती, जबकि photoelectron peaks, kinetic energy में 233 eV खिसकते हैं। Insulating samples, electrons निकलने पर positive charge हो जाते हैं, सभी peaks को ऊँची प्रत्यक्ष binding energy पर खिसकाते हुए; यह low-energy electron flood gun से और 284.8 eV पर adventitious hydrocarbon के C 1s peak से संदर्भित करके सुधारा जाता है। Satellite peaks (shake-up, जब एक साथ valence electron उत्तेजित हो, और paramagnetic ions में multiplet splitting) अतिरिक्त जानकारी रखते हैं, उदाहरण के लिए Cu(II), जो तीव्र shake-up satellites दिखाता है, को Cu(I) से अलग करना।"
+}
+],
+"fig": "p04_xps_survey",
+"key": {
+"en": "Core binding energies identify elements: C 1s ≈ 285, N 1s 400, O 1s 531, F 1s 686 eV; heavier atoms by 2p/3d/4f. All elements but H, He; ≈ 0.1 at.%. Areas ÷ sensitivity factors → composition. Auger peaks fixed in Eₖ when source changes. Charging corrected (C 1s 284.8 eV). Shake-up satellites (Cu(II)).",
+"hi": "Core binding energies तत्व पहचानती हैं: C 1s ≈ 285, N 1s 400, O 1s 531, F 1s 686 eV; भारी atoms 2p/3d/4f से। H, He के अलावा सभी तत्व; ≈ 0.1 at.%। Areas ÷ sensitivity factors → संरचना। स्रोत बदलने पर Auger peaks, Eₖ में स्थिर। Charging सुधार (C 1s 284.8 eV)। Shake-up satellites (Cu(II))।"
+},
+"figs": [
+"p04_xps_survey"
+]
+}
+]
+},
+"SPC-17-05": {
+"examples": [
+{
+"q": {
+"en": "C 1s of polymer carbons.",
+"hi": "Polymer carbons का C 1s।"
+},
+"steps": [
+{
+"en": "C–C/C–H 285.0.",
+"hi": "C–C/C–H 285.0।"
+},
+{
+"en": "C–O 286.5; C=O 288; O–C=O 289.",
+"hi": "C–O 286.5; C=O 288; O–C=O 289।"
+},
+{
+"en": "CF₂ 292, CF₃ 293.",
+"hi": "CF₂ 292, CF₃ 293।"
+}
+],
+"a": {
+"en": "~1.5 eV per O.",
+"hi": "प्रति O ~1.5 eV।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do electronegative neighbours raise BE?",
+"hi": "Electronegative पड़ोसी BE क्यों बढ़ाते?"
+},
+"steps": [
+{
+"en": "Electron density pulled away.",
+"hi": "Electron density खिंचती।"
+},
+{
+"en": "Core electrons feel more nuclear charge.",
+"hi": "Core electrons ज़्यादा nuclear charge महसूस करते।"
+},
+{
+"en": "Harder to remove.",
+"hi": "हटाना कठिन।"
+}
+],
+"a": {
+"en": "Less shielding.",
+"hi": "कम shielding।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Assign C 1s in ethyl trifluoroacetate.",
+"hi": "Ethyl trifluoroacetate में C 1s assign।"
+},
+"steps": [
+{
+"en": "CF₃ highest (~293).",
+"hi": "CF₃ सबसे ऊँचा (~293)।"
+},
+{
+"en": "C=O next (~289).",
+"hi": "C=O अगला (~289)।"
+},
+{
+"en": "OCH₂ ~ 286.7; CH₃ ~ 285.",
+"hi": "OCH₂ ~ 286.7; CH₃ ~ 285।"
+}
+],
+"a": {
+"en": "Four peaks.",
+"hi": "चार peaks।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ti 2p₃/₂: Ti metal vs TiO₂.",
+"hi": "Ti 2p₃/₂: Ti metal बनाम TiO₂।"
+},
+"steps": [
+{
+"en": "Ti⁰ ≈ 454.0 eV.",
+"hi": "Ti⁰ ≈ 454.0 eV।"
+},
+{
+"en": "Ti⁴⁺ ≈ 458.8 eV.",
+"hi": "Ti⁴⁺ ≈ 458.8 eV।"
+},
+{
+"en": "Shift ~4.8 eV.",
+"hi": "Shift ~4.8 eV।"
+}
+],
+"a": {
+"en": "Oxidation shifts up.",
+"hi": "Oxidation ऊपर खिसकाता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cu(II) vs Cu(I) by XPS.",
+"hi": "XPS से Cu(II) बनाम Cu(I)।"
+},
+"steps": [
+{
+"en": "2p₃/₂ positions close (932–934).",
+"hi": "2p₃/₂ स्थितियाँ पास (932–934)।"
+},
+{
+"en": "Cu(II), d⁹: strong shake-up satellites.",
+"hi": "Cu(II), d⁹: तेज़ shake-up satellites।"
+},
+{
+"en": "Cu(I), d¹⁰: none.",
+"hi": "Cu(I), d¹⁰: नहीं।"
+}
+],
+"a": {
+"en": "Satellites decide.",
+"hi": "Satellites तय करते।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mixed Fe surface: 707 and 711 eV.",
+"hi": "Mixed Fe surface: 707 और 711 eV।"
+},
+"steps": [
+{
+"en": "707: Fe metal.",
+"hi": "707: Fe metal।"
+},
+{
+"en": "711: Fe³⁺ oxide.",
+"hi": "711: Fe³⁺ oxide।"
+},
+{
+"en": "Thin oxide over metal.",
+"hi": "Metal पर पतला oxide।"
+}
+],
+"a": {
+"en": "Metal + oxide.",
+"hi": "Metal + oxide।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which carbon of CF₃COOCH₂CH₃ has the highest C 1s binding energy?",
+"hi": "CF₃COOCH₂CH₃ के किस carbon की C 1s binding energy सबसे ऊँची है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CF₃ (three F neighbours).",
+"hi": "CF₃ (तीन F पड़ोसी)।"
+}
+],
+"why_not": {
+"en": "A: lowest; B, C: intermediate.",
+"hi": "A: सबसे कम; B, C: मध्यवर्ती।"
+},
+"options": [
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "OCH₂",
+"hi": "OCH₂"
+},
+{
+"en": "C=O",
+"hi": "C=O"
+},
+{
+"en": "CF₃",
+"hi": "CF₃"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "C 1s is 295.8 eV in CO and 297.8 eV in CO₂. What is the chemical shift (eV)?",
+"hi": "C 1s, CO में 295.8 eV और CO₂ में 297.8 eV है। Chemical shift (eV) क्या है?"
+},
+"answer": "2.0",
+"steps": [
+{
+"en": "2.0 eV.",
+"hi": "2.0 eV।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The S 2p binding energy of sulfate is higher than that of sulfide.\nReason (R): A higher oxidation state leaves less valence electron density on the atom, so core electrons are held more tightly.",
+"hi": "Assertion (A): Sulfate की S 2p binding energy, sulfide से ऊँची है।\nReason (R): ऊँची oxidation state, atom पर कम valence electron घनत्व छोड़ती है, इसलिए core electrons अधिक कसकर पकड़े जाते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (≈ 169 vs 162 eV).",
+"hi": "दोनों सही; R, A को समझाता है (≈ 169 बनाम 162 eV)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The O 1s binding energy is lower in CO₂ (539.8 eV) than in CO (541.1 eV). This shows that:",
+"hi": "O 1s binding energy, CO₂ (539.8 eV) में CO (541.1 eV) से कम है। यह दिखाता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Final-state relaxation and charge both matter.",
+"hi": "Final-state relaxation और charge दोनों मायने रखते हैं।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "XPS cannot detect oxygen",
+"hi": "XPS cannot detect oxygen"
+},
+{
+"en": "shifts reflect both initial-state charge and final-state relaxation",
+"hi": "shifts reflect both initial-state charge and final-state relaxation"
+},
+{
+"en": "CO₂ is ionic",
+"hi": "CO₂ is ionic"
+},
+{
+"en": "the values are mislabelled",
+"hi": "the values are mislabelled"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A C 1s component at about 288 eV in an oxidised polymer suggests:",
+"hi": "Oxidised polymer में लगभग 288 eV पर C 1s component बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A C=O carbon.",
+"hi": "C=O carbon।"
+}
+],
+"why_not": {
+"en": "B ~293. C 285. D ~282.",
+"hi": "B ~293। C 285। D ~282।"
+},
+"options": [
+{
+"en": "C=O carbon",
+"hi": "C=O carbon"
+},
+{
+"en": "CF₃ carbon",
+"hi": "CF₃ carbon"
+},
+{
+"en": "C–C carbon",
+"hi": "C–C carbon"
+},
+{
+"en": "a carbide",
+"hi": "a carbide"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ti metal (454.0 eV) is oxidised to TiO₂. The Ti 2p₃/₂ peak moves to about:",
+"hi": "Ti metal (454.0 eV) TiO₂ में oxidise होता है। Ti 2p₃/₂ peak लगभग जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "≈ 458.8 eV.",
+"hi": "≈ 458.8 eV।"
+}
+],
+"why_not": {
+"en": "A: wrong direction. C: no change. D: O 1s.",
+"hi": "A: गलत दिशा। C: बदलाव नहीं। D: O 1s।"
+},
+"options": [
+{
+"en": "449 eV",
+"hi": "449 eV"
+},
+{
+"en": "458.8 eV",
+"hi": "458.8 eV"
+},
+{
+"en": "454.0 eV",
+"hi": "454.0 eV"
+},
+{
+"en": "531 eV",
+"hi": "531 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cu(II) is distinguished from Cu(I) by XPS mainly through:",
+"hi": "XPS से Cu(II) को Cu(I) से मुख्यतः कैसे अलग किया जाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Shake-up satellites (d⁹).",
+"hi": "Shake-up satellites (d⁹)।"
+}
+],
+"why_not": {
+"en": "A, B, D: not decisive.",
+"hi": "A, B, D: निर्णायक नहीं।"
+},
+"options": [
+{
+"en": "the O 1s peak",
+"hi": "the O 1s peak"
+},
+{
+"en": "a huge 2p shift",
+"hi": "a huge 2p shift"
+},
+{
+"en": "shake-up satellites",
+"hi": "shake-up satellites"
+},
+{
+"en": "missing 2p peaks",
+"hi": "missing 2p peaks"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Electronegative neighbours raise core binding energies because they:",
+"hi": "Electronegative पड़ोसी core binding energies क्यों बढ़ाते हैं? क्योंकि वे:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Remove valence density, reducing shielding.",
+"hi": "Valence density हटाते, shielding घटाते।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, C: no.",
+"hi": "A: उल्टा। B, C: नहीं।"
+},
+"options": [
+{
+"en": "add electrons",
+"hi": "add electrons"
+},
+{
+"en": "change the photon energy",
+"hi": "change the photon energy"
+},
+{
+"en": "increase the work function",
+"hi": "increase the work function"
+},
+{
+"en": "reduce valence shielding",
+"hi": "reduce valence shielding"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Although core orbitals do not take part in bonding, their energies shift by a few eV when the chemical environment of the atom changes. This chemical shift arises because removing valence electron density from an atom (for example by bonding it to more electronegative neighbours, or raising its oxidation state) reduces the screening of the nucleus, so the core electrons are held more tightly and their binding energy rises. In the gas phase the C 1s ionization energy is 295.8 eV in CO and 297.8 eV in CO₂, where carbon has two oxygen neighbours. The classic illustration is the C 1s spectrum of ethyl trifluoroacetate, CF₃COOCH₂CH₃, which shows four separate peaks, one for each kind of carbon, in the order CF₃ (three fluorines, largest shift, about 8 eV) > C=O (two oxygens) > OCH₂ (one oxygen) > CH₃ (none, lowest binding energy). The shifts correlate well with the electronegativity of the neighbours and with the atomic charges from calculations.",
+"hi": "यद्यपि core orbitals bonding में भाग नहीं लेते, atom का रासायनिक वातावरण बदलने पर उनकी energies कुछ eV खिसकती हैं। यह chemical shift इसलिए आता है क्योंकि atom से valence electron घनत्व हटाना (जैसे अधिक electronegative पड़ोसियों से bond करके, या उसकी oxidation state बढ़ाकर), nucleus की screening घटाता है, इसलिए core electrons अधिक कसकर पकड़े जाते हैं और उनकी binding energy बढ़ती है। Gas phase में C 1s ionization energy, CO में 295.8 eV और CO₂ में 297.8 eV है, जहाँ carbon के दो oxygen पड़ोसी हैं। क्लासिक उदाहरण ethyl trifluoroacetate, CF₃COOCH₂CH₃, का C 1s spectrum है, जो हर प्रकार के carbon के लिए एक, चार अलग peaks दिखाता है, क्रम में CF₃ (तीन fluorines, सबसे बड़ा shift, लगभग 8 eV) > C=O (दो oxygens) > OCH₂ (एक oxygen) > CH₃ (कोई नहीं, सबसे कम binding energy)। Shifts, पड़ोसियों की electronegativity और गणनाओं के atomic charges से अच्छी तरह सहसंबंधित हैं।"
+},
+{
+"en": "Chemical shifts make XPS an oxidation-state probe. Sulfur 2p binding energies run from about 162 eV in sulfides (S²⁻) through 164 eV in elemental sulfur and thiols to about 169 eV in sulfates (S⁺⁶); nitrogen 1s distinguishes amines (≈ 399 eV) from ammonium and nitro groups (≈ 402 and 406 eV); and metal 2p or 4f peaks separate metals from their oxides (Al 2p in Al metal ≈ 72.7 eV and in Al₂O₃ ≈ 74.5 eV), which is how corrosion layers, catalyst surfaces and battery electrodes are characterized. Two cautions apply. First, the shift is not purely an initial-state charge effect: differences in final-state relaxation can partly cancel it, which is why oxygen's O 1s is actually slightly lower in CO₂ (539.8 eV) than in CO (541.1 eV) even though the C 1s order is the expected one. Second, shifts of 1 eV or less overlap within the resolution and must be found by curve fitting with sensible constraints on width and area.",
+"hi": "Chemical shifts, XPS को oxidation-state probe बनाते हैं। Sulfur 2p binding energies, sulfides (S²⁻) में लगभग 162 eV से, elemental sulfur और thiols में 164 eV होते हुए, sulfates (S⁺⁶) में लगभग 169 eV तक जाती हैं; nitrogen 1s, amines (≈ 399 eV) को ammonium और nitro groups (≈ 402 और 406 eV) से अलग करता है; और metal 2p या 4f peaks, metals को उनके oxides से अलग करते हैं (Al metal में Al 2p ≈ 72.7 eV और Al₂O₃ में ≈ 74.5 eV), इसी तरह corrosion layers, catalyst surfaces और battery electrodes चिह्नित किए जाते हैं। दो सावधानियाँ लागू हैं। पहला, shift पूरी तरह initial-state charge प्रभाव नहीं: final-state relaxation में अंतर इसे आंशिक रूप से रद्द कर सकते हैं, इसीलिए oxygen का O 1s वास्तव में CO₂ (539.8 eV) में CO (541.1 eV) से थोड़ा कम है जबकि C 1s क्रम अपेक्षित है। दूसरा, 1 eV या कम के shifts, resolution के भीतर overlap करते हैं और चौड़ाई और क्षेत्रफल पर समझदार प्रतिबंधों के साथ curve fitting से निकालने पड़ते हैं।"
+}
+],
+"fig": "p05_chemical_shift",
+"key": {
+"en": "Chemical shift: fewer valence electrons (electronegative neighbours, higher oxidation state) → higher core binding energy. CO 295.8, CO₂ 297.8 eV (C 1s). CF₃COOCH₂CH₃: CF₃ > C=O > OCH₂ > CH₃. S 2p: S²⁻ ≈ 162, S⁰ ≈ 164, SO₄²⁻ ≈ 169 eV. Final-state relaxation can modify shifts (O 1s CO 541.1 > CO₂ 539.8).",
+"hi": "Chemical shift: कम valence electrons (electronegative पड़ोसी, ऊँची oxidation state) → ऊँची core binding energy। CO 295.8, CO₂ 297.8 eV (C 1s)। CF₃COOCH₂CH₃: CF₃ > C=O > OCH₂ > CH₃। S 2p: S²⁻ ≈ 162, S⁰ ≈ 164, SO₄²⁻ ≈ 169 eV। Final-state relaxation, shifts बदल सकता है (O 1s CO 541.1 > CO₂ 539.8)।"
+},
+"figs": [
+"p05_chemical_shift"
+]
+}
+]
+},
+"SPC-17-06": {
+"examples": [
+{
+"q": {
+"en": "Depth giving 95% of the signal (λ = 2 nm).",
+"hi": "Signal का 95% देने वाली गहराई (λ = 2 nm)।"
+},
+"steps": [
+{
+"en": "I(d) = I₀ e^(−d/λ).",
+"hi": "I(d) = I₀ e^(−d/λ)।"
+},
+{
+"en": "95% from d = 3λ.",
+"hi": "95%, d = 3λ से।"
+},
+{
+"en": "≈ 6 nm.",
+"hi": "≈ 6 nm।"
+}
+],
+"a": {
+"en": "≈ 6 nm",
+"hi": "≈ 6 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Angle-resolved XPS at θ = 60° from normal.",
+"hi": "Normal से θ = 60° पर angle-resolved XPS।"
+},
+"steps": [
+{
+"en": "Sampling depth = 3λ cos θ.",
+"hi": "Sampling depth = 3λ cos θ।"
+},
+{
+"en": "3 × 2 × 0.5.",
+"hi": "3 × 2 × 0.5।"
+},
+{
+"en": "3 nm: more surface-sensitive.",
+"hi": "3 nm: ज़्यादा surface-sensitive।"
+}
+],
+"a": {
+"en": "3 nm",
+"hi": "3 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why ultra-high vacuum?",
+"hi": "Ultra-high vacuum क्यों?"
+},
+"steps": [
+{
+"en": "Electrons must reach the analyser.",
+"hi": "Electrons को analyser तक पहुँचना है।"
+},
+{
+"en": "Surfaces must stay clean.",
+"hi": "Surfaces साफ़ रहें।"
+},
+{
+"en": "~10⁻⁹ mbar.",
+"hi": "~10⁻⁹ mbar।"
+}
+],
+"a": {
+"en": "Clean, free path.",
+"hi": "साफ़, खुला रास्ता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Doublet area ratios.",
+"hi": "Doublet area ratios।"
+},
+"steps": [
+{
+"en": "p: 2p₃/₂ : 2p₁/₂ = 2 : 1.",
+"hi": "p: 2p₃/₂ : 2p₁/₂ = 2 : 1।"
+},
+{
+"en": "d: 3 : 2.",
+"hi": "d: 3 : 2।"
+},
+{
+"en": "f: 4 : 3.",
+"hi": "f: 4 : 3।"
+}
+],
+"a": {
+"en": "(2j+1) ratios.",
+"hi": "(2j+1) ratios।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Au 4f doublet: splitting use.",
+"hi": "Au 4f doublet: splitting का उपयोग।"
+},
+"steps": [
+{
+"en": "Au 4f₇/₂ 84.0 eV (calibration).",
+"hi": "Au 4f₇/₂ 84.0 eV (calibration)।"
+},
+{
+"en": "4f₅/₂ 3.7 eV higher.",
+"hi": "4f₅/₂ 3.7 eV ऊपर।"
+},
+{
+"en": "Area 4 : 3.",
+"hi": "Area 4 : 3।"
+}
+],
+"a": {
+"en": "Reference standard.",
+"hi": "Reference standard।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CO adsorbed: molecular or dissociated?",
+"hi": "Adsorbed CO: molecular या dissociated?"
+},
+"steps": [
+{
+"en": "Molecular CO: O 1s ~532–533.",
+"hi": "Molecular CO: O 1s ~532–533।"
+},
+{
+"en": "Dissociated: O 1s ~530 (oxide), C 1s ~283 (carbide).",
+"hi": "Dissociated: O 1s ~530 (oxide), C 1s ~283 (carbide)।"
+},
+{
+"en": "Peak positions decide.",
+"hi": "Peak स्थितियाँ तय करतीं।"
+}
+],
+"a": {
+"en": "BE fingerprint.",
+"hi": "BE fingerprint।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "With a mean free path of 2 nm, what fraction (two decimals) of photoelectrons from 2 nm depth escape without loss (normal emission)?",
+"hi": "2 nm mean free path के साथ, 2 nm गहराई से photoelectrons का कितना अंश (दो दशमलव) बिना हानि निकलता है (normal emission)?"
+},
+"answer": "0.37",
+"steps": [
+{
+"en": "e⁻¹ = 0.37.",
+"hi": "e⁻¹ = 0.37।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The area ratio of a 3d⁵⁄₂ : 3d³⁄₂ doublet is:",
+"hi": "3d⁵⁄₂ : 3d³⁄₂ doublet का क्षेत्रफल अनुपात है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "6 : 4 = 3 : 2.",
+"hi": "6 : 4 = 3 : 2।"
+}
+],
+"why_not": {
+"en": "A: p; D: f; B: no.",
+"hi": "A: p; D: f; B: नहीं।"
+},
+"options": [
+{
+"en": "2 : 1",
+"hi": "2 : 1"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "3 : 2",
+"hi": "3 : 2"
+},
+{
+"en": "4 : 3",
+"hi": "4 : 3"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): XPS mainly analyses the top few nanometres of a solid.\nReason (R): X-rays penetrate only a few nanometres into solids.",
+"hi": "Assertion (A): XPS मुख्यतः solid के शीर्ष कुछ nanometres का विश्लेषण करती है।\nReason (R): X-rays, solids में सिर्फ कुछ nanometres penetrate करती हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: X-rays penetrate micrometres; it is the electrons that cannot escape from deeper.",
+"hi": "A सही; R गलत: X-rays micrometres तक जाती हैं; electrons गहराई से निकल नहीं पाते।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NO adsorbed on Fe at low coverage shows an N 1s peak mainly at 397 eV. This indicates:",
+"hi": "कम coverage पर Fe पर adsorbed NO, मुख्यतः 397 eV पर N 1s peak दिखाता है। यह दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Dissociation into N and O atoms.",
+"hi": "N और O atoms में dissociation।"
+}
+],
+"why_not": {
+"en": "A: ≈ 400 eV; C, D: no.",
+"hi": "A: ≈ 400 eV; C, D: नहीं।"
+},
+"options": [
+{
+"en": "intact NO",
+"hi": "intact NO"
+},
+{
+"en": "dissociation into N and O atoms",
+"hi": "dissociation into N and O atoms"
+},
+{
+"en": "formation of N₂ gas",
+"hi": "formation of N₂ gas"
+},
+{
+"en": "no adsorption",
+"hi": "no adsorption"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "About 95% of the XPS signal comes from a depth of:",
+"hi": "XPS signal का लगभग 95% किस गहराई से आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3λ.",
+"hi": "3λ।"
+}
+],
+"why_not": {
+"en": "A: 63%. C, D: no.",
+"hi": "A: 63%। C, D: नहीं।"
+},
+"options": [
+{
+"en": "λ",
+"hi": "λ"
+},
+{
+"en": "3λ",
+"hi": "3λ"
+},
+{
+"en": "10λ",
+"hi": "10λ"
+},
+{
+"en": "λ/3",
+"hi": "λ/3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tilting the sample to collect electrons at 60° from the normal makes XPS:",
+"hi": "Normal से 60° पर electrons लेने को sample झुकाने से XPS:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "More surface-sensitive (3λ cos θ).",
+"hi": "ज़्यादा surface-sensitive (3λ cos θ)।"
+}
+],
+"why_not": {
+"en": "A, B, D: opposite or wrong.",
+"hi": "A, B, D: उल्टा या गलत।"
+},
+"options": [
+{
+"en": "bulk-sensitive",
+"hi": "bulk-sensitive"
+},
+{
+"en": "blind to the surface",
+"hi": "blind to the surface"
+},
+{
+"en": "more surface-sensitive",
+"hi": "more surface-sensitive"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The 2p₃/₂ : 2p₁/₂ area ratio is:",
+"hi": "2p₃/₂ : 2p₁/₂ area ratio:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2 : 1.",
+"hi": "2 : 1।"
+}
+],
+"why_not": {
+"en": "A d. B f. C: no.",
+"hi": "A d। B f। C: नहीं।"
+},
+"options": [
+{
+"en": "3 : 2",
+"hi": "3 : 2"
+},
+{
+"en": "4 : 3",
+"hi": "4 : 3"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "2 : 1",
+"hi": "2 : 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "After CO adsorption, an O 1s peak at 530 eV and a C 1s peak at 283 eV indicate:",
+"hi": "CO adsorption के बाद 530 eV पर O 1s और 283 eV पर C 1s peak बताते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Dissociation to O and C atoms.",
+"hi": "O और C atoms में dissociation।"
+}
+],
+"why_not": {
+"en": "B: ~532. C, D: no.",
+"hi": "B: ~532। C, D: नहीं।"
+},
+"options": [
+{
+"en": "dissociated CO",
+"hi": "dissociated CO"
+},
+{
+"en": "molecular CO",
+"hi": "molecular CO"
+},
+{
+"en": "CO₂ formation",
+"hi": "CO₂ formation"
+},
+{
+"en": "no adsorption",
+"hi": "no adsorption"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "XPS is above all a surface technique. Photoelectrons with kinetic energies of 100–1500 eV travel only about 1–3 nm through a solid before losing energy in inelastic collisions; the inelastic mean free path follows a 'universal curve' with a minimum of about 0.5 nm near 50–100 eV. Only the outermost few atomic layers contribute to the sharp peaks, and electrons from deeper atoms that have lost energy form the rising background on the high-binding-energy side of each peak. Tilting the sample (angle-resolved XPS) makes the escape path more grazing and the analysis even more surface sensitive, and sputtering away layers with an argon-ion beam gives depth profiles. For solids, binding energies are measured from the Fermi level, the highest occupied level of a metal, rather than from the vacuum level; the two differ by the work function, which is why solid-state values are a few eV below gas-phase ones.",
+"hi": "XPS सबसे बढ़कर surface तकनीक है। 100–1500 eV kinetic energies वाले photoelectrons, inelastic collisions में energy खोने से पहले solid में सिर्फ लगभग 1–3 nm चलते हैं; inelastic mean free path एक 'universal curve' का पालन करता है, 50–100 eV के पास लगभग 0.5 nm के न्यूनतम के साथ। सिर्फ सबसे बाहरी कुछ atomic परतें तीक्ष्ण peaks में योगदान देती हैं, और गहरे atoms से energy खो चुके electrons, हर peak की ऊँची-binding-energy ओर बढ़ता background बनाते हैं। Sample झुकाने (angle-resolved XPS) से escape path अधिक तिरछा और analysis और भी surface sensitive होता है, और argon-ion beam से परतें sputter करके depth profiles मिलते हैं। Solids के लिए binding energies, vacuum level के बजाय Fermi level, metal का सबसे ऊँचा occupied level, से मापी जाती हैं; दोनों में work function का अंतर है, इसीलिए solid-state मान, gas-phase वालों से कुछ eV नीचे हैं।"
+},
+{
+"en": "Core levels with ℓ > 0 appear as spin–orbit doublets, labelled by j = ℓ ± ½: 2p³⁄₂ and 2p½, 3d⁵⁄₂ and 3d³⁄₂, 4f⁷⁄₂ and 4f⁵⁄₂, with area ratios set by 2j + 1 (2 : 1, 3 : 2, 4 : 3). For copper the 2p³⁄₂ and 2p½ peaks lie near 932.7 and 952.5 eV. In a 60 : 40 Cu–Pd alloy the Cu 2p³⁄₂ peak shifts by 0.94 eV and the Pd peaks narrow, showing how alloying changes the electronic structure; the valence-band region near the Fermi edge changes shape as well. XPS can also follow chemistry on surfaces. Hollas describes nitric oxide adsorbed on iron at 85 K: at low coverage the N 1s spectrum shows mainly a peak at about 397 eV from nitrogen atoms (the NO has dissociated) and a weak one at 400 eV from intact NO; as coverage increases the intact-NO peak grows, and warming to 280 K dissociates almost all of it. The O 1s region confirms this, with oxygen atoms near 529 eV and NO near 530.5 eV.",
+"hi": "ℓ > 0 वाले core levels, j = ℓ ± ½ से लेबल spin–orbit doublets के रूप में दिखते हैं: 2p³⁄₂ और 2p½, 3d⁵⁄₂ और 3d³⁄₂, 4f⁷⁄₂ और 4f⁵⁄₂, 2j + 1 से तय क्षेत्रफल अनुपातों के साथ (2 : 1, 3 : 2, 4 : 3)। Copper के लिए 2p³⁄₂ और 2p½ peaks, 932.7 और 952.5 eV के पास हैं। 60 : 40 Cu–Pd alloy में Cu 2p³⁄₂ peak, 0.94 eV खिसकता है और Pd peaks संकरे होते हैं, दिखाते हुए कि alloy बनाना electronic संरचना कैसे बदलता है; Fermi edge के पास valence-band क्षेत्र का आकार भी बदलता है। XPS, surfaces पर chemistry का पीछा भी कर सकती है। Hollas, 85 K पर iron पर adsorbed nitric oxide बताते हैं: कम coverage पर N 1s spectrum मुख्यतः nitrogen atoms से लगभग 397 eV पर peak दिखाता है (NO dissociate हो चुका) और अखंड NO से 400 eV पर कमज़ोर peak; coverage बढ़ने पर अखंड-NO peak बढ़ता है, और 280 K तक गर्म करने से लगभग सब dissociate होता है। O 1s क्षेत्र इसकी पुष्टि करता है, oxygen atoms 529 eV के पास और NO 530.5 eV के पास।"
+}
+],
+"fig": "p06_surfaces",
+"key": {
+"en": "Mean free path 1–3 nm (min ≈ 0.5 nm at 50–100 eV): XPS samples the top few layers; inelastic background; angle-resolved XPS and ion-sputter depth profiles. Solids: binding energy from the Fermi level (differs from vacuum by the work function). Doublets j = ℓ ± ½, areas 2j + 1 (2p 2 : 1, 3d 3 : 2, 4f 4 : 3). NO/Fe: N atoms 397, NO 400 eV.",
+"hi": "Mean free path 1–3 nm (50–100 eV पर न्यूनतम ≈ 0.5 nm): XPS शीर्ष कुछ परतें जाँचती है; inelastic background; angle-resolved XPS और ion-sputter depth profiles। Solids: Fermi level से binding energy (vacuum से work function का अंतर)। Doublets j = ℓ ± ½, क्षेत्रफल 2j + 1 (2p 2 : 1, 3d 3 : 2, 4f 4 : 3)। NO/Fe: N atoms 397, NO 400 eV।"
+},
+"figs": [
+"p06_surfaces"
+]
+}
+]
+},
+"SPC-17-07": {
+"examples": [
+{
+"q": {
+"en": "Steps of a KLL Auger process.",
+"hi": "KLL Auger प्रक्रिया के चरण।"
+},
+"steps": [
+{
+"en": "Core K hole created.",
+"hi": "Core K hole बनता।"
+},
+{
+"en": "L electron fills it.",
+"hi": "L electron इसे भरता।"
+},
+{
+"en": "Energy ejects another L electron.",
+"hi": "Energy दूसरा L electron निकालती।"
+}
+],
+"a": {
+"en": "Three electrons.",
+"hi": "तीन electrons।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is Auger Eₖ independent of the source?",
+"hi": "Auger Eₖ source से स्वतंत्र क्यों?"
+},
+"steps": [
+{
+"en": "Energy comes from the relaxation.",
+"hi": "Energy relaxation से आती।"
+},
+{
+"en": "Only atomic levels matter.",
+"hi": "केवल atomic levels मायने रखते।"
+},
+{
+"en": "Same Eₖ with X-rays or electrons.",
+"hi": "X-rays या electrons से वही Eₖ।"
+}
+],
+"a": {
+"en": "Atomic levels.",
+"hi": "Atomic levels।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why can H and He give no Auger signal?",
+"hi": "H और He का Auger signal क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Need at least three electrons.",
+"hi": "कम से कम तीन electrons चाहिए।"
+},
+{
+"en": "H has 1, He has 2.",
+"hi": "H के 1, He के 2।"
+},
+{
+"en": "Li is the first possible.",
+"hi": "Li पहला संभव।"
+}
+],
+"a": {
+"en": "Too few electrons.",
+"hi": "बहुत कम electrons।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Depth profiling with AES.",
+"hi": "AES से depth profiling।"
+},
+"steps": [
+{
+"en": "Alternate Ar⁺ sputtering and analysis.",
+"hi": "Ar⁺ sputtering और analysis बारी-बारी।"
+},
+{
+"en": "Signal vs sputter time.",
+"hi": "Signal बनाम sputter time।"
+},
+{
+"en": "Composition vs depth.",
+"hi": "Composition बनाम गहराई।"
+}
+],
+"a": {
+"en": "Sputter + measure.",
+"hi": "Sputter + मापिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does AES give better lateral resolution than XPS?",
+"hi": "AES, XPS से बेहतर lateral resolution क्यों?"
+},
+"steps": [
+{
+"en": "Electron beam focuses to ~10 nm.",
+"hi": "Electron beam ~10 nm तक focus।"
+},
+{
+"en": "X-ray spots are µm-sized.",
+"hi": "X-ray spots µm-आकार।"
+},
+{
+"en": "Scanning Auger maps.",
+"hi": "Scanning Auger maps।"
+}
+],
+"a": {
+"en": "Fine electron probe.",
+"hi": "बारीक electron probe।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Chemical information from Auger.",
+"hi": "Auger से chemical जानकारी।"
+},
+"steps": [
+{
+"en": "Peak shifts and shape changes.",
+"hi": "Peak shifts और आकार बदलाव।"
+},
+{
+"en": "Si LVV: Si vs SiO₂ differ ~16 eV.",
+"hi": "Si LVV: Si बनाम SiO₂ ~16 eV अलग।"
+},
+{
+"en": "Auger parameter combines with XPS.",
+"hi": "Auger parameter, XPS से मिलता।"
+}
+],
+"a": {
+"en": "Line shape.",
+"hi": "Line आकार।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate a KL₁L₂,₃ Auger energy (eV) for E(K) = 1560, E(L₁) = 118, E*(L₂,₃) = 85 eV.",
+"hi": "E(K) = 1560, E(L₁) = 118, E*(L₂,₃) = 85 eV के लिए KL₁L₂,₃ Auger energy (eV) अनुमानित कीजिए।"
+},
+"answer": "1357",
+"steps": [
+{
+"en": "1560 − 118 − 85 = 1357 eV.",
+"hi": "1560 − 118 − 85 = 1357 eV।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The kinetic energy of an Auger electron depends on:",
+"hi": "Auger electron की kinetic energy निर्भर है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Only the atom's energy levels.",
+"hi": "सिर्फ atom के energy levels पर।"
+}
+],
+"why_not": {
+"en": "A: photoelectrons; C, D: no.",
+"hi": "A: photoelectrons; C, D: नहीं।"
+},
+"options": [
+{
+"en": "the X-ray source energy",
+"hi": "the X-ray source energy"
+},
+{
+"en": "only the atom's energy levels",
+"hi": "only the atom's energy levels"
+},
+{
+"en": "the analyser voltage",
+"hi": "the analyser voltage"
+},
+{
+"en": "the sample temperature",
+"hi": "the sample temperature"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Scanning Auger microscopy maps elements with nanometre lateral resolution.\nReason (R): Auger electrons are excited by a finely focused electron beam.",
+"hi": "Assertion (A): Scanning Auger microscopy, nanometre lateral resolution के साथ तत्वों का नक्शा बनाती है।\nReason (R): Auger electrons, बारीक केंद्रित electron beam से उत्तेजित होते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Thiosulfate S₂O₃²⁻ shows two sulfur Auger peaks because:",
+"hi": "Thiosulfate S₂O₃²⁻ दो sulfur Auger peaks दिखाता है क्योंकि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Its two S atoms are in different chemical environments.",
+"hi": "इसके दो S atoms अलग रासायनिक वातावरणों में हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the cause.",
+"hi": "A, B, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "of spin–orbit splitting only",
+"hi": "of spin–orbit splitting only"
+},
+{
+"en": "sulfur has two isotopes",
+"hi": "sulfur has two isotopes"
+},
+{
+"en": "its two S atoms are in different environments",
+"hi": "its two S atoms are in different environments"
+},
+{
+"en": "of sample charging",
+"hi": "of sample charging"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The lightest element that can show an Auger process is:",
+"hi": "Auger प्रक्रिया दिखाने वाला सबसे हल्का element:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Li (three electrons).",
+"hi": "Li (तीन electrons)।"
+}
+],
+"why_not": {
+"en": "A, B: too few electrons. D: not lightest.",
+"hi": "A, B: बहुत कम electrons। D: सबसे हल्का नहीं।"
+},
+"options": [
+{
+"en": "H",
+"hi": "H"
+},
+{
+"en": "He",
+"hi": "He"
+},
+{
+"en": "Li",
+"hi": "Li"
+},
+{
+"en": "C",
+"hi": "C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "AES is used for depth profiling by combining it with:",
+"hi": "Depth profiling के लिए AES को किसके साथ जोड़ा जाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ion sputtering.",
+"hi": "Ion sputtering।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "a laser",
+"hi": "a laser"
+},
+{
+"en": "NMR",
+"hi": "NMR"
+},
+{
+"en": "cooling",
+"hi": "cooling"
+},
+{
+"en": "ion sputtering",
+"hi": "ion sputtering"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "AES offers better lateral resolution than XPS because:",
+"hi": "AES, XPS से बेहतर lateral resolution क्यों देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Electron beams focus to ~10 nm.",
+"hi": "Electron beams ~10 nm तक focus होते हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "electron beams can be focused finely",
+"hi": "electron beams can be focused finely"
+},
+{
+"en": "Auger electrons are faster",
+"hi": "Auger electrons are faster"
+},
+{
+"en": "it needs no vacuum",
+"hi": "it needs no vacuum"
+},
+{
+"en": "it detects H",
+"hi": "it detects H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A KLL Auger process involves how many electrons?",
+"hi": "KLL Auger प्रक्रिया में कितने electrons शामिल हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three (K hole + two L).",
+"hi": "तीन (K hole + दो L)।"
+}
+],
+"why_not": {
+"en": "A, C, D: miscounted.",
+"hi": "A, C, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "three",
+"hi": "three"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "four",
+"hi": "four"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "After a core electron has been removed, the ion is left with a hole in an inner shell and is very unstable. It relaxes within about 10⁻¹⁵–10⁻¹⁴ s in one of two ways: an electron from a higher shell drops into the hole and the energy released is either emitted as an X-ray photon (X-ray fluorescence, topic 08) or given to another electron, which is ejected as an Auger electron. The Auger process is labelled by the three levels involved. In a KL₁L₂,₃ process, for example, the initial hole is in the K shell, an L₁ (2s) electron fills it, and an L₂,₃ (2p) electron is ejected, leaving a doubly charged ion with two holes. Its kinetic energy is approximately Eₖ ≈ E(K) − E(L₁) − E*(L₂,₃), where E* is the binding energy of the L₂,₃ electron in the already-ionized atom. Because only the atom's own levels appear, the Auger energy does not depend on how the first hole was made: by X-rays, or, as is usual in Auger electron spectroscopy (AES), by a focused beam of electrons of a few keV.",
+"hi": "Core electron हटने के बाद ion आंतरिक shell में hole के साथ रहता है और बहुत अस्थिर है। यह लगभग 10⁻¹⁵–10⁻¹⁴ s में दो तरीकों में से एक में relax होता है: ऊँचे shell से electron hole में गिरता है और निकली energy या तो X-ray photon के रूप में emit होती है (X-ray fluorescence, topic 08) या किसी दूसरे electron को दी जाती है, जो Auger electron के रूप में निकलता है। Auger प्रक्रिया शामिल तीन levels से लेबल होती है। उदाहरण के लिए KL₁L₂,₃ प्रक्रिया में प्रारंभिक hole K shell में है, L₁ (2s) electron उसे भरता है, और L₂,₃ (2p) electron निकलता है, दो holes वाला doubly charged ion छोड़ते हुए। इसकी kinetic energy लगभग Eₖ ≈ E(K) − E(L₁) − E*(L₂,₃) है, जहाँ E*, पहले से ionized atom में L₂,₃ electron की binding energy है। क्योंकि सिर्फ atom के अपने levels आते हैं, Auger energy इस पर निर्भर नहीं कि पहला hole कैसे बना: X-rays से, या, जैसा Auger electron spectroscopy (AES) में सामान्य है, कुछ keV के electrons की केंद्रित beam से।"
+},
+{
+"en": "Auger electrons typically have kinetic energies of 50–2000 eV, exactly the range where the mean free path is smallest, so AES samples only the top 1–3 nm, like XPS. Because the exciting electron beam can be focused to a few nanometres and scanned, scanning Auger microscopy maps the distribution of elements across a surface with very high lateral resolution, which is used to locate contaminants on microchips and grain-boundary segregation in metals. AES is most sensitive for light elements (Z = 3–30), where Auger emission dominates over fluorescence; it cannot detect hydrogen or helium, which need three electrons for the process. Chemical shifts in AES are often larger than in XPS because the final state has two holes: magnesium and magnesium oxide differ by about 5 eV in the Mg KLL peak but much less in XPS, and the thiosulfate ion, with sulfur in two environments (formally S(+6) and S(−2)), gives two clearly separated sulfur KLL peaks. Spectra of solids are often recorded in derivative form, dN(E)/dE, to make the small peaks stand out from the large background of secondary electrons.",
+"hi": "Auger electrons की kinetic energies आम तौर पर 50–2000 eV हैं, ठीक वह क्षेत्र जहाँ mean free path सबसे छोटा है, इसलिए AES, XPS की तरह, सिर्फ शीर्ष 1–3 nm जाँचती है। क्योंकि उत्तेजक electron beam कुछ nanometres तक केंद्रित और scan की जा सकती है, scanning Auger microscopy बहुत ऊँचे lateral resolution के साथ surface पर तत्वों के वितरण का नक्शा बनाती है, जो microchips पर contaminants और metals में grain-boundary segregation खोजने में उपयोग होता है। AES हल्के तत्वों (Z = 3–30) के लिए सबसे sensitive है, जहाँ Auger emission, fluorescence पर हावी है; यह hydrogen या helium detect नहीं कर सकती, जिन्हें प्रक्रिया के लिए तीन electrons चाहिए। AES में chemical shifts अक्सर XPS से बड़े होते हैं क्योंकि final state में दो holes हैं: magnesium और magnesium oxide, Mg KLL peak में लगभग 5 eV अलग हैं पर XPS में बहुत कम, और thiosulfate ion, दो वातावरणों में sulfur के साथ (औपचारिक रूप से S(+6) और S(−2)), दो स्पष्ट अलग sulfur KLL peaks देता है। Solids के spectra अक्सर derivative रूप, dN(E)/dE, में दर्ज होते हैं ताकि छोटे peaks, secondary electrons के बड़े background से अलग दिखें।"
+}
+],
+"fig": "p07_auger",
+"key": {
+"en": "Core hole → electron fills it → energy to a second electron (Auger) or a photon (XRF). KL₁L₂,₃: Eₖ ≈ E(K) − E(L₁) − E*(L₂,₃); independent of excitation; doubly charged ion. AES: electron-beam excitation, 50–2000 eV, top 1–3 nm, nm-scale mapping; light elements (not H, He). Larger chemical shifts (Mg/MgO ≈ 5 eV; S₂O₃²⁻ two S peaks). Derivative spectra.",
+"hi": "Core hole → electron उसे भरता है → energy दूसरे electron (Auger) या photon (XRF) को। KL₁L₂,₃: Eₖ ≈ E(K) − E(L₁) − E*(L₂,₃); उत्तेजना से स्वतंत्र; doubly charged ion। AES: electron-beam उत्तेजना, 50–2000 eV, शीर्ष 1–3 nm, nm-पैमाना mapping; हल्के तत्व (H, He नहीं)। बड़े chemical shifts (Mg/MgO ≈ 5 eV; S₂O₃²⁻ दो S peaks)। Derivative spectra।"
+},
+"figs": [
+"p07_auger"
+]
+}
+]
+},
+"SPC-17-08": {
+"examples": [
+{
+"q": {
+"en": "Name the main X-ray lines.",
+"hi": "मुख्य X-ray lines के नाम।"
+},
+"steps": [
+{
+"en": "Kα: L → K.",
+"hi": "Kα: L → K।"
+},
+{
+"en": "Kβ: M → K (higher energy, weaker).",
+"hi": "Kβ: M → K (ऊँची energy, कमज़ोर)।"
+},
+{
+"en": "Lα: M → L.",
+"hi": "Lα: M → L।"
+}
+],
+"a": {
+"en": "Kα, Kβ, Lα.",
+"hi": "Kα, Kβ, Lα।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is 2s → 1s (L₁ → K) absent?",
+"hi": "2s → 1s (L₁ → K) क्यों नहीं?"
+},
+"steps": [
+{
+"en": "Δl = 0.",
+"hi": "Δl = 0।"
+},
+{
+"en": "Dipole rule needs Δl = ±1.",
+"hi": "Dipole rule को Δl = ±1।"
+},
+{
+"en": "Only L₂,₃ (2p) → K.",
+"hi": "केवल L₂,₃ (2p) → K।"
+}
+],
+"a": {
+"en": "Δl = ±1.",
+"hi": "Δl = ±1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cu Kα and Kβ energies.",
+"hi": "Cu Kα और Kβ energies।"
+},
+"steps": [
+{
+"en": "Kα ≈ 8.05 keV.",
+"hi": "Kα ≈ 8.05 keV।"
+},
+{
+"en": "Kβ ≈ 8.9 keV.",
+"hi": "Kβ ≈ 8.9 keV।"
+},
+{
+"en": "Kα used in X-ray diffraction.",
+"hi": "Kα, X-ray diffraction में।"
+}
+],
+"a": {
+"en": "8.05, 8.9 keV",
+"hi": "8.05, 8.9 keV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Estimate Fe Kα from Moseley.",
+"hi": "Moseley से Fe Kα अनुमान।"
+},
+"steps": [
+{
+"en": "E ≈ 10.2 (Z − 1)² eV.",
+"hi": "E ≈ 10.2 (Z − 1)² eV।"
+},
+{
+"en": "Z = 26: 10.2 × 625.",
+"hi": "Z = 26: 10.2 × 625।"
+},
+{
+"en": "≈ 6.38 keV (obs. 6.40).",
+"hi": "≈ 6.38 keV (देखा 6.40)।"
+}
+],
+"a": {
+"en": "6.38 keV",
+"hi": "6.38 keV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Identify an element with Kα = 8.0 keV.",
+"hi": "Kα = 8.0 keV वाला element पहचानिए।"
+},
+"steps": [
+{
+"en": "(Z − 1)² = 8000/10.2 = 784.",
+"hi": "(Z − 1)² = 8000/10.2 = 784।"
+},
+{
+"en": "Z − 1 = 28.",
+"hi": "Z − 1 = 28।"
+},
+{
+"en": "Z = 29: Cu.",
+"hi": "Z = 29: Cu।"
+}
+],
+"a": {
+"en": "Copper",
+"hi": "Copper"
+},
+"mols": []
+},
+{
+"q": {
+"en": "XRF quantitative analysis.",
+"hi": "XRF quantitative analysis।"
+},
+"steps": [
+{
+"en": "Line energy identifies element.",
+"hi": "Line energy element पहचानती।"
+},
+{
+"en": "Intensity gives amount (vs standards).",
+"hi": "तीव्रता मात्रा देती (standards के सापेक्ष)।"
+},
+{
+"en": "Matrix effects need correction.",
+"hi": "Matrix effects को सुधार।"
+}
+],
+"a": {
+"en": "Energy + intensity.",
+"hi": "Energy + तीव्रता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using E(Kα) ≈ 10.2 eV (Z − 1)², estimate Kα of nickel (Z = 28) in keV (two decimals).",
+"hi": "E(Kα) ≈ 10.2 eV (Z − 1)² लेकर nickel (Z = 28) का Kα keV में (दो दशमलव) अनुमानित कीजिए।"
+},
+"answer": "7.44",
+"steps": [
+{
+"en": "10.2 × 27² = 7436 eV = 7.44 keV.",
+"hi": "10.2 × 27² = 7436 eV = 7.44 keV।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which transition does not appear as an X-ray fluorescence line?",
+"hi": "कौन-सा transition X-ray fluorescence line के रूप में नहीं दिखता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "L₁ (2s) → K (1s): Δℓ = 0.",
+"hi": "L₁ (2s) → K (1s): Δℓ = 0।"
+}
+],
+"why_not": {
+"en": "B, C, A: Δℓ = ±1.",
+"hi": "B, C, A: Δℓ = ±1।"
+},
+"options": [
+{
+"en": "M₃ → K",
+"hi": "M₃ → K"
+},
+{
+"en": "L₂ → K",
+"hi": "L₂ → K"
+},
+{
+"en": "L₃ → K",
+"hi": "L₃ → K"
+},
+{
+"en": "L₁ → K",
+"hi": "L₁ → K"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Kα₁ is about twice as intense as Kα₂.\nReason (R): The L₃ level (j = 3/2) has twice the degeneracy of L₂ (j = 1/2).",
+"hi": "Assertion (A): Kα₁, Kα₂ से लगभग दोगुना तीव्र है।\nReason (R): L₃ level (j = 3/2) की degeneracy, L₂ (j = 1/2) से दोगुनी है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moseley's law showed that the periodic table is ordered by:",
+"hi": "Moseley नियम ने दिखाया कि periodic table किससे क्रमबद्ध है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Atomic number.",
+"hi": "Atomic number।"
+}
+],
+"why_not": {
+"en": "A: the older basis; B, C: no.",
+"hi": "A: पुराना आधार; B, C: नहीं।"
+},
+"options": [
+{
+"en": "atomic mass",
+"hi": "atomic mass"
+},
+{
+"en": "density",
+"hi": "density"
+},
+{
+"en": "electronegativity",
+"hi": "electronegativity"
+},
+{
+"en": "atomic number",
+"hi": "atomic number"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Kβ line arises from a transition:",
+"hi": "Kβ line किस transition से आती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "M → K.",
+"hi": "M → K।"
+}
+],
+"why_not": {
+"en": "A Kα. B Lα. C: absorption.",
+"hi": "A Kα। B Lα। C: absorption।"
+},
+"options": [
+{
+"en": "L → K",
+"hi": "L → K"
+},
+{
+"en": "M → L",
+"hi": "M → L"
+},
+{
+"en": "K → L",
+"hi": "K → L"
+},
+{
+"en": "M → K",
+"hi": "M → K"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An element shows Kα at 8.0 keV. Using E ≈ 10.2(Z − 1)² eV it is:",
+"hi": "एक element का Kα 8.0 keV पर। E ≈ 10.2(Z − 1)² eV से यह है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Z − 1 = 28 → Z = 29, Cu.",
+"hi": "Z − 1 = 28 → Z = 29, Cu।"
+}
+],
+"why_not": {
+"en": "B 28. C 26. D 30.",
+"hi": "B 28। C 26। D 30।"
+},
+"options": [
+{
+"en": "Cu",
+"hi": "Cu"
+},
+{
+"en": "Ni",
+"hi": "Ni"
+},
+{
+"en": "Fe",
+"hi": "Fe"
+},
+{
+"en": "Zn",
+"hi": "Zn"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moseley's law says √ν of a characteristic X-ray line is proportional to:",
+"hi": "Moseley का नियम कहता है कि characteristic X-ray line का √ν समानुपाती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "(Z − σ): atomic number minus screening.",
+"hi": "(Z − σ): atomic number माइनस screening।"
+}
+],
+"why_not": {
+"en": "A: the old ordering. C, D: no.",
+"hi": "A: पुराना क्रम। C, D: नहीं।"
+},
+"options": [
+{
+"en": "atomic mass",
+"hi": "atomic mass"
+},
+{
+"en": "Z − σ",
+"hi": "Z − σ"
+},
+{
+"en": "density",
+"hi": "density"
+},
+{
+"en": "valence",
+"hi": "valence"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In XRF, the amount of an element is obtained from:",
+"hi": "XRF में element की मात्रा किससे मिलती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Line intensity compared with standards.",
+"hi": "Standards से तुलना में line तीव्रता।"
+}
+],
+"why_not": {
+"en": "A: identity. B, D: no.",
+"hi": "A: पहचान। B, D: नहीं।"
+},
+"options": [
+{
+"en": "the line energy",
+"hi": "the line energy"
+},
+{
+"en": "the line width only",
+"hi": "the line width only"
+},
+{
+"en": "the line intensity vs standards",
+"hi": "the line intensity vs standards"
+},
+{
+"en": "the Auger peak",
+"hi": "the Auger peak"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "If the energy released when a core hole is filled is emitted as a photon, the result is X-ray fluorescence (XRF). The lines are named after the shell of the original hole: K lines when the hole was in the K shell (Kα from L → K, Kβ from M → K), L lines when it was in the L shell. The selection rules are those of an electric-dipole transition of the electron that fills the hole: Δℓ = ±1 and Δj = 0, ±1 (Δn is not restricted). Therefore an L₁ (2s) → K (1s) transition is forbidden as fluorescence, while L₂ (2p½) → K gives Kα₂ and L₃ (2p³⁄₂) → K gives Kα₁. Kα₁ is twice as intense as Kα₂ because of the 2j + 1 degeneracies of the upper levels (4 : 2). In tin the two lines are at 0.491 and 0.495 Å, a splitting that reflects the 206 eV spin–orbit separation of L₂ and L₃; for calcium the splitting is only about 3 eV and usually unresolved.",
+"hi": "अगर core hole भरने पर निकली energy photon के रूप में emit हो, तो परिणाम X-ray fluorescence (XRF) है। Lines, मूल hole के shell के नाम पर रखी जाती हैं: hole K shell में होने पर K lines (L → K से Kα, M → K से Kβ), L shell में होने पर L lines। Selection rules, hole भरने वाले electron के electric-dipole transition के हैं: Δℓ = ±1 और Δj = 0, ±1 (Δn प्रतिबंधित नहीं)। इसलिए L₁ (2s) → K (1s) transition, fluorescence के रूप में forbidden है, जबकि L₂ (2p½) → K, Kα₂ देता है और L₃ (2p³⁄₂) → K, Kα₁। ऊपरी levels की 2j + 1 degeneracies (4 : 2) के कारण Kα₁, Kα₂ से दोगुना तीव्र है। Tin में दोनों lines 0.491 और 0.495 Å पर हैं, L₂ और L₃ के 206 eV spin–orbit अंतर को दर्शाता splitting; calcium के लिए splitting सिर्फ लगभग 3 eV और आम तौर पर unresolved है।"
+},
+{
+"en": "The energies of characteristic X-ray lines depend on atomic number in a strikingly simple way, discovered by Moseley in 1913: the square root of the frequency of a given line is linear in Z. For Kα, treating the L electron as moving in a hydrogen-like field screened by the remaining K electron, E(Kα) ≈ ¾ × 13.6 eV × (Z − 1)² ≈ 10.2 eV × (Z − 1)². This gives about 3.7 keV for calcium, 8.0 keV for copper (measured 8.05 keV, the Cu Kα used in X-ray diffraction) and 24.5 keV for tin (measured 25.3 keV). Moseley's law established atomic number, rather than atomic mass, as the basis of the periodic table and predicted missing elements. Because each element has its own set of lines, measuring the wavelengths (wavelength-dispersive XRF, with a crystal analyser) or energies (energy-dispersive XRF, with a semiconductor detector) of the emitted X-rays identifies the elements, and the intensities measure their amounts.",
+"hi": "विशिष्ट X-ray lines की energies, atomic number पर आश्चर्यजनक रूप से सरल तरीके से निर्भर हैं, जिसे Moseley ने 1913 में खोजा: किसी दी गई line की frequency का वर्गमूल, Z में रैखिक है। Kα के लिए, L electron को बचे K electron से screened hydrogen-जैसे field में चलता मानकर, E(Kα) ≈ ¾ × 13.6 eV × (Z − 1)² ≈ 10.2 eV × (Z − 1)²। यह calcium के लिए लगभग 3.7 keV, copper के लिए 8.0 keV (मापा 8.05 keV, X-ray diffraction में उपयोग होने वाला Cu Kα) और tin के लिए 24.5 keV (मापा 25.3 keV) देता है। Moseley नियम ने atomic mass के बजाय atomic number को periodic table का आधार स्थापित किया और लापता तत्वों का अनुमान दिया। क्योंकि हर तत्व की lines का अपना समूह है, emitted X-rays की wavelengths (wavelength-dispersive XRF, crystal analyser के साथ) या energies (energy-dispersive XRF, semiconductor detector के साथ) मापने से तत्व पहचाने जाते हैं, और तीव्रताएँ उनकी मात्राएँ मापती हैं।"
+}
+],
+"fig": "p08_xrf",
+"key": {
+"en": "XRF: K lines (Kα L → K, Kβ M → K), L lines; rules Δℓ = ±1, Δj = 0, ±1 (L₁ → K forbidden). Kα₁ (L₃) : Kα₂ (L₂) = 2 : 1. Sn Kα₁ 0.491, Kα₂ 0.495 Å. Moseley: √ν ∝ Z; E(Kα) ≈ 10.2 eV (Z − 1)² (Cu ≈ 8.0 keV). WDXRF (crystal) vs EDXRF (semiconductor detector).",
+"hi": "XRF: K lines (Kα L → K, Kβ M → K), L lines; नियम Δℓ = ±1, Δj = 0, ±1 (L₁ → K forbidden)। Kα₁ (L₃) : Kα₂ (L₂) = 2 : 1। Sn Kα₁ 0.491, Kα₂ 0.495 Å। Moseley: √ν ∝ Z; E(Kα) ≈ 10.2 eV (Z − 1)² (Cu ≈ 8.0 keV)। WDXRF (crystal) बनाम EDXRF (semiconductor detector)।"
+},
+"figs": [
+"p08_xrf"
+]
+}
+]
+},
+"SPC-17-09": {
+"examples": [
+{
+"q": {
+"en": "Fluorescence yield vs Z.",
+"hi": "Z के साथ fluorescence yield।"
+},
+"steps": [
+{
+"en": "ω ≈ Z⁴/(Z⁴ + 1.12 × 10⁶).",
+"hi": "ω ≈ Z⁴/(Z⁴ + 1.12 × 10⁶)।"
+},
+{
+"en": "C (Z = 6): ~0.001.",
+"hi": "C (Z = 6): ~0.001।"
+},
+{
+"en": "Mo (Z = 42): ~0.74.",
+"hi": "Mo (Z = 42): ~0.74।"
+}
+],
+"a": {
+"en": "Rises with Z.",
+"hi": "Z के साथ बढ़ता।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where do Auger and fluorescence cross (ω = 0.5)?",
+"hi": "Auger और fluorescence कहाँ बराबर (ω = 0.5)?"
+},
+"steps": [
+{
+"en": "Z⁴ = 1.12 × 10⁶.",
+"hi": "Z⁴ = 1.12 × 10⁶।"
+},
+{
+"en": "Z ≈ 32.5.",
+"hi": "Z ≈ 32.5।"
+},
+{
+"en": "Near Ge/As.",
+"hi": "Ge/As के पास।"
+}
+],
+"a": {
+"en": "Z ≈ 32",
+"hi": "Z ≈ 32"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is XRF poor for light elements?",
+"hi": "XRF हल्के elements के लिए कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "Very low ω: Auger wins.",
+"hi": "बहुत कम ω: Auger जीतता।"
+},
+{
+"en": "Soft X-rays absorbed by air/window.",
+"hi": "Soft X-rays air/window में absorb।"
+},
+{
+"en": "Below Na hard to detect.",
+"hi": "Na से नीचे detect कठिन।"
+}
+],
+"a": {
+"en": "Low ω.",
+"hi": "कम ω।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Thin oxide film on silicon: which method?",
+"hi": "Silicon पर पतली oxide film: कौन सा method?"
+},
+"steps": [
+{
+"en": "Need surface + oxidation state.",
+"hi": "Surface + oxidation state चाहिए।"
+},
+{
+"en": "XPS: Si 2p 99 vs 103.",
+"hi": "XPS: Si 2p 99 बनाम 103।"
+},
+{
+"en": "XPS.",
+"hi": "XPS।"
+}
+],
+"a": {
+"en": "XPS",
+"hi": "XPS"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Heavy metals in soil: which method?",
+"hi": "मिट्टी में heavy metals: कौन सा method?"
+},
+"steps": [
+{
+"en": "Bulk, many elements, non-destructive.",
+"hi": "Bulk, कई elements, non-destructive।"
+},
+{
+"en": "Portable instruments exist.",
+"hi": "Portable instruments हैं।"
+},
+{
+"en": "XRF.",
+"hi": "XRF।"
+}
+],
+"a": {
+"en": "XRF",
+"hi": "XRF"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Grain-boundary segregation, nanometre scale.",
+"hi": "Grain-boundary segregation, nanometre scale।"
+},
+"steps": [
+{
+"en": "Need fine lateral resolution.",
+"hi": "बारीक lateral resolution चाहिए।"
+},
+{
+"en": "Focused electron beam.",
+"hi": "Focused electron beam।"
+},
+{
+"en": "Scanning AES.",
+"hi": "Scanning AES।"
+}
+],
+"a": {
+"en": "AES",
+"hi": "AES"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For K holes, X-ray fluorescence dominates over Auger emission for:",
+"hi": "K holes के लिए X-ray fluorescence, Auger emission पर हावी है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Heavy elements (Z > ≈ 32).",
+"hi": "भारी तत्वों के लिए (Z > ≈ 32)।"
+}
+],
+"why_not": {
+"en": "A: Auger dominates; B, D: no.",
+"hi": "A: Auger हावी; B, D: नहीं।"
+},
+"options": [
+{
+"en": "carbon and oxygen",
+"hi": "carbon and oxygen"
+},
+{
+"en": "all elements equally",
+"hi": "all elements equally"
+},
+{
+"en": "heavy elements",
+"hi": "heavy elements"
+},
+{
+"en": "hydrogen only",
+"hi": "hydrogen only"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): XRF is a poor tool for distinguishing oxidation states.\nReason (R): Both levels involved in an X-ray transition shift by similar amounts with chemical environment.",
+"hi": "Assertion (A): XRF, oxidation states अलग करने के लिए कमज़ोर साधन है।\nReason (R): X-ray transition में शामिल दोनों levels, रासायनिक वातावरण के साथ समान मात्रा से खिसकते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which technique is best for non-destructive bulk analysis of lead in a painting?",
+"hi": "किसी चित्र में lead के non-destructive bulk analysis के लिए कौन-सी तकनीक सर्वश्रेष्ठ है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "XRF.",
+"hi": "XRF।"
+}
+],
+"why_not": {
+"en": "A: surface, vacuum; C: valence; D: structural, synchrotron.",
+"hi": "A: surface, vacuum; C: valence; D: structural, synchrotron।"
+},
+"options": [
+{
+"en": "AES",
+"hi": "AES"
+},
+{
+"en": "XRF",
+"hi": "XRF"
+},
+{
+"en": "UPS",
+"hi": "UPS"
+},
+{
+"en": "EXAFS",
+"hi": "EXAFS"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using ω = Z⁴/(Z⁴ + 1.12 × 10⁶), estimate the K fluorescence yield of copper (Z = 29), two decimals.",
+"hi": "ω = Z⁴/(Z⁴ + 1.12 × 10⁶) लेकर copper (Z = 29) का K fluorescence yield (दो दशमलव) अनुमानित कीजिए।"
+},
+"answer": "0.39",
+"steps": [
+{
+"en": "29⁴ = 707 281; ω = 707 281/1 827 281 = 0.39.",
+"hi": "29⁴ = 707 281; ω = 707 281/1 827 281 = 0.39।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The K-shell fluorescence yield equals Auger yield (ω = 0.5) near:",
+"hi": "K-shell fluorescence yield, Auger yield के बराबर (ω = 0.5) कहाँ?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Z ≈ 32.",
+"hi": "Z ≈ 32।"
+}
+],
+"why_not": {
+"en": "B, D: Auger dominates. C: XRF dominates.",
+"hi": "B, D: Auger हावी। C: XRF हावी।"
+},
+"options": [
+{
+"en": "Z ≈ 32",
+"hi": "Z ≈ 32"
+},
+{
+"en": "Z ≈ 6",
+"hi": "Z ≈ 6"
+},
+{
+"en": "Z ≈ 80",
+"hi": "Z ≈ 80"
+},
+{
+"en": "Z ≈ 11",
+"hi": "Z ≈ 11"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To measure a 2 nm oxide on silicon and its oxidation state, use:",
+"hi": "Silicon पर 2 nm oxide और उसका oxidation state मापने के लिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "XPS.",
+"hi": "XPS।"
+}
+],
+"why_not": {
+"en": "A: bulk, no oxidation state. C, D: not ideal.",
+"hi": "A: bulk, oxidation state नहीं। C, D: आदर्श नहीं।"
+},
+"options": [
+{
+"en": "XRF",
+"hi": "XRF"
+},
+{
+"en": "XPS",
+"hi": "XPS"
+},
+{
+"en": "EXAFS of the bulk",
+"hi": "EXAFS of the bulk"
+},
+{
+"en": "IR only",
+"hi": "IR only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Nanometre-scale maps of surface composition are best made by:",
+"hi": "Surface composition के nanometre-scale maps सबसे अच्छे किससे बनते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Scanning Auger microscopy.",
+"hi": "Scanning Auger microscopy।"
+}
+],
+"why_not": {
+"en": "A, B, D: poor lateral resolution.",
+"hi": "A, B, D: कमज़ोर lateral resolution।"
+},
+"options": [
+{
+"en": "bulk XRF",
+"hi": "bulk XRF"
+},
+{
+"en": "UPS",
+"hi": "UPS"
+},
+{
+"en": "scanning AES",
+"hi": "scanning AES"
+},
+{
+"en": "EXAFS",
+"hi": "EXAFS"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "XRF is weak for carbon mainly because carbon has:",
+"hi": "Carbon के लिए XRF कमज़ोर मुख्यतः क्यों है? क्योंकि carbon का:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A very small fluorescence yield.",
+"hi": "बहुत छोटा fluorescence yield।"
+}
+],
+"why_not": {
+"en": "A, B, C: false.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "no K shell",
+"hi": "no K shell"
+},
+{
+"en": "too many electrons",
+"hi": "too many electrons"
+},
+{
+"en": "high Z",
+"hi": "high Z"
+},
+{
+"en": "a tiny fluorescence yield",
+"hi": "a tiny fluorescence yield"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Auger emission and X-ray fluorescence compete for every core hole, and the competition is decided by atomic number. The fluorescence yield ω, the fraction of holes that decay by photon emission, is tiny for light elements (about 0.1% for carbon K holes) and grows roughly as Z⁴/(Z⁴ + constant), passing 50% for K holes near germanium (Z ≈ 32) and approaching 1 for the heaviest elements. Fluorescence yields are always lower for L and M holes than for K holes of the same element. As a result, AES is the natural choice for light elements and XRF for heavier ones. The two techniques also differ in depth: Auger electrons escape from only a few nanometres, whereas X-ray photons escape from micrometres to millimetres, so XRF measures the bulk composition and AES the surface.",
+"hi": "Auger emission और X-ray fluorescence हर core hole के लिए प्रतिस्पर्धा करते हैं, और प्रतिस्पर्धा atomic number से तय होती है। Fluorescence yield ω, photon emission से क्षय होने वाले holes का अंश, हल्के तत्वों के लिए बहुत छोटा है (carbon K holes के लिए लगभग 0.1%) और मोटे तौर पर Z⁴/(Z⁴ + constant) के रूप में बढ़ता है, K holes के लिए germanium (Z ≈ 32) के पास 50% पार करते हुए और सबसे भारी तत्वों के लिए 1 के पास पहुँचते हुए। समान तत्व के K holes की तुलना में L और M holes के लिए fluorescence yields हमेशा कम हैं। परिणामस्वरूप AES हल्के तत्वों के लिए और XRF भारी तत्वों के लिए स्वाभाविक विकल्प है। दोनों तकनीकें गहराई में भी अलग हैं: Auger electrons सिर्फ कुछ nanometres से निकलते हैं, जबकि X-ray photons micrometres से millimetres तक से, इसलिए XRF bulk संरचना और AES surface मापती है।"
+},
+{
+"en": "There is also an important difference in chemical information. In XRF the photon energy is the difference between two core levels, and a change in chemical environment shifts both levels by almost the same amount, so the chemical shift of an X-ray line is very small (fractions of an eV) and rarely useful. XRF is therefore an elemental, not a chemical, technique; it is fast, non-destructive, needs little sample preparation and is highly quantitative (after correction for absorption and enhancement by the matrix), with detection limits down to parts per million. Handheld EDXRF analysers sort scrap alloys, check toys and paints for lead, analyse soils and ores, and examine paintings and archaeological objects without damage. AES, by contrast, has larger chemical shifts and nanometre spatial resolution but is less quantitative. XPS sits between them: surface sensitive like AES, with chemical-state information from shifts, and quantitative to about ±10%.",
+"hi": "रासायनिक जानकारी में भी महत्वपूर्ण अंतर है। XRF में photon energy दो core levels का अंतर है, और रासायनिक वातावरण में परिवर्तन दोनों levels को लगभग समान मात्रा से खिसकाता है, इसलिए X-ray line का chemical shift बहुत छोटा (eV के अंश) और शायद ही उपयोगी है। इसलिए XRF एक तत्वीय, न कि रासायनिक, तकनीक है; यह तेज़, non-destructive है, कम sample तैयारी चाहिए और अत्यधिक quantitative है (matrix द्वारा absorption और enhancement के सुधार के बाद), parts per million तक detection सीमा के साथ। Handheld EDXRF analysers, scrap alloys छाँटते हैं, खिलौनों और paints में lead जाँचते हैं, मिट्टी और अयस्कों का विश्लेषण करते हैं, और चित्रों और पुरातात्विक वस्तुओं की बिना नुकसान जाँच करते हैं। इसके विपरीत AES के chemical shifts बड़े और nanometre spatial resolution है पर कम quantitative है। XPS दोनों के बीच है: AES की तरह surface sensitive, shifts से chemical-state जानकारी के साथ, और लगभग ±10% तक quantitative।"
+}
+],
+"fig": "p09_auger_vs_xrf",
+"key": {
+"en": "Fluorescence yield ω (K) ≈ Z⁴/(Z⁴ + const): ≈ 0.001 for C, 0.5 near Z ≈ 32, → 1 for heavy atoms; lower for L, M holes. AES: light elements, surface (nm), larger shifts, nm mapping. XRF: heavier elements, bulk (µm–mm), negligible shifts, highly quantitative (ppm), non-destructive. XPS: surface, chemical state, ±10%.",
+"hi": "Fluorescence yield ω (K) ≈ Z⁴/(Z⁴ + const): C के लिए ≈ 0.001, Z ≈ 32 के पास 0.5, भारी atoms के लिए → 1; L, M holes के लिए कम। AES: हल्के तत्व, surface (nm), बड़े shifts, nm mapping। XRF: भारी तत्व, bulk (µm–mm), नगण्य shifts, अत्यधिक quantitative (ppm), non-destructive। XPS: surface, chemical state, ±10%।"
+},
+"figs": [
+"p09_auger_vs_xrf"
+]
+}
+]
+},
+"SPC-17-10": {
+"examples": [
+{
+"q": {
+"en": "What does an absorption edge mark?",
+"hi": "Absorption edge क्या दिखाता?"
+},
+"steps": [
+{
+"en": "Photon energy reaches a core BE.",
+"hi": "Photon energy core BE तक पहुँचती।"
+},
+{
+"en": "Sharp rise in absorption.",
+"hi": "Absorption में तेज़ उछाल।"
+},
+{
+"en": "K, L₁, L₂, L₃ edges.",
+"hi": "K, L₁, L₂, L₃ edges।"
+}
+],
+"a": {
+"en": "Core threshold.",
+"hi": "Core threshold।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pre-edge peak in a Fe K-edge.",
+"hi": "Fe K-edge में pre-edge peak।"
+},
+"steps": [
+{
+"en": "1s → 3d.",
+"hi": "1s → 3d।"
+},
+{
+"en": "Weak in octahedral (centrosymmetric).",
+"hi": "Octahedral (centrosymmetric) में कमज़ोर।"
+},
+{
+"en": "Strong in tetrahedral (p–d mixing).",
+"hi": "Tetrahedral (p–d mixing) में तेज़।"
+}
+],
+"a": {
+"en": "Geometry probe.",
+"hi": "Geometry probe।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Edge shift with oxidation state.",
+"hi": "Oxidation state के साथ edge shift।"
+},
+"steps": [
+{
+"en": "Higher oxidation → higher edge energy.",
+"hi": "ऊँचा oxidation → ऊँची edge energy।"
+},
+{
+"en": "~1–3 eV per unit.",
+"hi": "प्रति इकाई ~1–3 eV।"
+},
+{
+"en": "Compare with standards.",
+"hi": "Standards से तुलना।"
+}
+],
+"a": {
+"en": "XANES fingerprint.",
+"hi": "XANES fingerprint।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Origin of EXAFS oscillations.",
+"hi": "EXAFS oscillations का स्रोत।"
+},
+"steps": [
+{
+"en": "Outgoing photoelectron wave.",
+"hi": "बाहर जाती photoelectron wave।"
+},
+{
+"en": "Back-scattered by neighbours.",
+"hi": "पड़ोसियों से back-scatter।"
+},
+{
+"en": "Interference modulates absorption.",
+"hi": "Interference, absorption को modulate करता।"
+}
+],
+"a": {
+"en": "Interference.",
+"hi": "Interference।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "k at 100 eV above the edge.",
+"hi": "Edge से 100 eV ऊपर k।"
+},
+"steps": [
+{
+"en": "k = 0.5123 √E.",
+"hi": "k = 0.5123 √E।"
+},
+{
+"en": "0.5123 × 10.",
+"hi": "0.5123 × 10।"
+},
+{
+"en": "5.12 Å⁻¹.",
+"hi": "5.12 Å⁻¹।"
+}
+],
+"a": {
+"en": "5.12 Å⁻¹",
+"hi": "5.12 Å⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does EXAFS give?",
+"hi": "EXAFS क्या देता?"
+},
+"steps": [
+{
+"en": "Distances (±0.02 Å).",
+"hi": "दूरियाँ (±0.02 Å)।"
+},
+{
+"en": "Coordination numbers (±20%).",
+"hi": "Coordination numbers (±20%)।"
+},
+{
+"en": "Neighbour type; no crystals needed.",
+"hi": "पड़ोसी प्रकार; crystals ज़रूरी नहीं।"
+}
+],
+"a": {
+"en": "Local structure.",
+"hi": "Local structure।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate k (Å⁻¹, two decimals) 400 eV above an absorption edge (k = 0.5123√E).",
+"hi": "Absorption edge से 400 eV ऊपर k (Å⁻¹, दो दशमलव) निकालिए (k = 0.5123√E)।"
+},
+"answer": "10.25",
+"steps": [
+{
+"en": "0.5123 × 20 = 10.25 Å⁻¹.",
+"hi": "0.5123 × 20 = 10.25 Å⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which sample shows no EXAFS?",
+"hi": "कौन-सा sample कोई EXAFS नहीं दिखाता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A monatomic gas such as Kr: no neighbours to scatter.",
+"hi": "Kr जैसी monatomic gas: scatter करने को कोई पड़ोसी नहीं।"
+}
+],
+"why_not": {
+"en": "B–A: have neighbours.",
+"hi": "B–A: पड़ोसी हैं।"
+},
+"options": [
+{
+"en": "an iron protein",
+"hi": "an iron protein"
+},
+{
+"en": "Br₂ gas",
+"hi": "Br₂ gas"
+},
+{
+"en": "a copper foil",
+"hi": "a copper foil"
+},
+{
+"en": "krypton gas",
+"hi": "krypton gas"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The K-edge of a metal shifts to higher energy when the metal is oxidized.\nReason (R): Oxidation increases the effective nuclear charge felt by the 1s electron.",
+"hi": "Assertion (A): Metal oxidize होने पर उसकी K-edge ऊँची energy पर खिसकती है।\nReason (R): Oxidation, 1s electron द्वारा महसूस effective nuclear charge बढ़ाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Fourier transform of χ(k) gives mainly:",
+"hi": "χ(k) का Fourier transform मुख्यतः देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Distances to neighbouring shells (radial distribution).",
+"hi": "पड़ोसी shells तक दूरियाँ (radial वितरण)।"
+}
+],
+"why_not": {
+"en": "A: XANES; B: IR; C: XPS.",
+"hi": "A: XANES; B: IR; C: XPS।"
+},
+"options": [
+{
+"en": "oxidation states",
+"hi": "oxidation states"
+},
+{
+"en": "vibrational frequencies",
+"hi": "vibrational frequencies"
+},
+{
+"en": "binding energies",
+"hi": "binding energies"
+},
+{
+"en": "distances to neighbouring atoms",
+"hi": "distances to neighbouring atoms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "EXAFS oscillations arise from:",
+"hi": "EXAFS oscillations किससे आते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Interference of outgoing and back-scattered photoelectron waves.",
+"hi": "बाहर जाती और back-scattered photoelectron waves का interference।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "nuclear spin",
+"hi": "nuclear spin"
+},
+{
+"en": "Auger emission",
+"hi": "Auger emission"
+},
+{
+"en": "photoelectron wave interference",
+"hi": "photoelectron wave interference"
+},
+{
+"en": "lattice vibrations only",
+"hi": "lattice vibrations only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong 1s → 3d pre-edge peak in a metal K-edge suggests:",
+"hi": "Metal K-edge में तेज़ 1s → 3d pre-edge peak बताता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Tetrahedral (non-centrosymmetric) site.",
+"hi": "Tetrahedral (non-centrosymmetric) site।"
+}
+],
+"why_not": {
+"en": "A: weak. B: no 3d hole. D: no.",
+"hi": "A: कमज़ोर। B: 3d hole नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "octahedral site",
+"hi": "octahedral site"
+},
+{
+"en": "a d¹⁰ metal",
+"hi": "a d¹⁰ metal"
+},
+{
+"en": "tetrahedral site",
+"hi": "tetrahedral site"
+},
+{
+"en": "a metal atom in vacuum",
+"hi": "a metal atom in vacuum"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "XANES (the near-edge region) mainly reports on:",
+"hi": "XANES (near-edge क्षेत्र) मुख्यतः किसकी जानकारी देता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Oxidation state and site symmetry.",
+"hi": "Oxidation state और site symmetry।"
+}
+],
+"why_not": {
+"en": "A, B: EXAFS. C: NMR.",
+"hi": "A, B: EXAFS। C: NMR।"
+},
+"options": [
+{
+"en": "bond lengths to 0.02 Å",
+"hi": "bond lengths to 0.02 Å"
+},
+{
+"en": "exact coordination numbers",
+"hi": "exact coordination numbers"
+},
+{
+"en": "nuclear spins",
+"hi": "nuclear spins"
+},
+{
+"en": "oxidation state and site symmetry",
+"hi": "oxidation state and site symmetry"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A key advantage of EXAFS over diffraction is that it:",
+"hi": "Diffraction की तुलना में EXAFS का मुख्य लाभ:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Works on non-crystalline samples.",
+"hi": "Non-crystalline samples पर काम करता है।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "works on non-crystalline samples",
+"hi": "works on non-crystalline samples"
+},
+{
+"en": "gives full 3D structures",
+"hi": "gives full 3D structures"
+},
+{
+"en": "detects hydrogen easily",
+"hi": "detects hydrogen easily"
+},
+{
+"en": "needs no X-rays",
+"hi": "needs no X-rays"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "If, instead of analysing emitted electrons or photons, we measure how a sample absorbs X-rays as their energy is scanned, we obtain an X-ray absorption spectrum. The absorption coefficient follows the Beer–Lambert law and falls smoothly with energy except at absorption edges, where the photon becomes able to ionize a new core level (K edge for 1s, L edges for 2s and 2p). Just below the edge there may be weak pre-edge peaks from transitions of the core electron into empty bound orbitals (for example 1s → 3d in transition-metal ions, which is weak in centrosymmetric sites and strong in tetrahedral ones). The region from just below to about 50 eV above the edge, called XANES (X-ray absorption near-edge structure), is sensitive to oxidation state and geometry: the edge moves to higher energy by roughly 1–3 eV per unit increase in oxidation state, which is used to follow the oxidation state of metals in catalysts, batteries and enzymes while they work.",
+"hi": "अगर emitted electrons या photons का विश्लेषण करने के बजाय हम मापें कि energy scan करने पर sample X-rays को कैसे absorb करता है, तो X-ray absorption spectrum मिलता है। Absorption coefficient, Beer–Lambert नियम का पालन करता है और absorption edges को छोड़कर energy के साथ सहज रूप से घटता है, जहाँ photon नया core level ionize करने योग्य होता है (1s के लिए K edge, 2s और 2p के लिए L edges)। Edge के ठीक नीचे core electron के खाली bound orbitals में transitions से कमज़ोर pre-edge peaks हो सकते हैं (उदाहरण के लिए transition-metal ions में 1s → 3d, जो centrosymmetric sites में कमज़ोर और tetrahedral में तीव्र है)। Edge के ठीक नीचे से लगभग 50 eV ऊपर तक का क्षेत्र, XANES (X-ray absorption near-edge structure), oxidation state और geometry के प्रति संवेदनशील है: oxidation state में हर इकाई वृद्धि पर edge मोटे तौर पर 1–3 eV ऊँची energy पर जाती है, जिसका उपयोग catalysts, batteries और enzymes में metals की oxidation state को उनके काम करते समय ट्रैक करने में होता है।"
+},
+{
+"en": "Beyond the edge, up to about 1000 eV above it, the absorption of atoms in molecules or solids shows gentle oscillations, the extended X-ray absorption fine structure (EXAFS). A free atom such as krypton shows none; Br₂ does. The photoelectron leaves the absorbing atom as a spherical wave of wave vector k = √[2mₑ(hν − I)]/ħ, is scattered back by neighbouring atoms, and the outgoing and returning waves interfere at the absorbing atom, increasing or decreasing the probability of absorption as k changes. The fractional modulation χ(k) is a sum of damped sine waves, χ(k) = Σⱼ [Nⱼ|fⱼ(k)|/(kRⱼ²)] e^(−2σⱼ²k²) e^(−2Rⱼ/λ) sin[2kRⱼ + δⱼ(k)], one for each shell j of Nⱼ neighbours at distance Rⱼ, damped by thermal and static disorder (the Debye–Waller factor σⱼ) and by the photoelectron's finite mean free path λ. A Fourier transform of χ(k) gives a radial distribution with peaks near each Rⱼ (shifted slightly by the phase δⱼ), and fitting gives distances to about ±0.02 Å and coordination numbers to about ±20%. EXAFS needs an intense tunable source, a synchrotron, and its great strength is that it works for any phase and only for the chosen element: glasses, solutions, catalysts, nanoparticles and the metal sites of proteins.",
+"hi": "Edge से आगे, उससे लगभग 1000 eV ऊपर तक, molecules या solids में atoms का absorption हल्के दोलन दिखाता है, extended X-ray absorption fine structure (EXAFS)। Krypton जैसा मुक्त atom कोई नहीं दिखाता; Br₂ दिखाता है। Photoelectron, absorbing atom को wave vector k = √[2mₑ(hν − I)]/ħ की गोलीय तरंग के रूप में छोड़ता है, पड़ोसी atoms से वापस scatter होता है, और जाती और लौटती तरंगें absorbing atom पर interfere करती हैं, k बदलने पर absorption की संभावना बढ़ाते या घटाते हुए। Fractional modulation χ(k), damped sine तरंगों का योग है, χ(k) = Σⱼ [Nⱼ|fⱼ(k)|/(kRⱼ²)] e^(−2σⱼ²k²) e^(−2Rⱼ/λ) sin[2kRⱼ + δⱼ(k)], दूरी Rⱼ पर Nⱼ पड़ोसियों के हर shell j के लिए एक, thermal और static disorder (Debye–Waller factor σⱼ) और photoelectron के सीमित mean free path λ से damped। χ(k) का Fourier transform हर Rⱼ के पास peaks वाला radial वितरण देता है (phase δⱼ से थोड़ा खिसका), और fitting लगभग ±0.02 Å तक दूरियाँ और लगभग ±20% तक coordination numbers देती है। EXAFS को तीव्र tunable स्रोत, synchrotron, चाहिए, और इसकी बड़ी ताकत यह है कि यह किसी भी phase के लिए और सिर्फ चुने तत्व के लिए काम करती है: glasses, solutions, catalysts, nanoparticles और proteins के metal sites।"
+}
+],
+"fig": "p10_exafs",
+"key": {
+"en": "Absorption edges (K, L) = core ionization onsets; pre-edge (1s → 3d, stronger without inversion centre). XANES: edge shifts ≈ 1–3 eV per oxidation-state unit; geometry. EXAFS: back-scattering interference; k = √[2mₑ(hν − I)]/ħ; χ(k) = Σ Nⱼ|fⱼ|/(kRⱼ²) e^(−2σⱼ²k²) e^(−2Rⱼ/λ) sin(2kRⱼ + δⱼ); Fourier transform → Rⱼ (±0.02 Å), Nⱼ (±20%). Needs synchrotron; any phase, element-specific.",
+"hi": "Absorption edges (K, L) = core ionization की शुरुआत; pre-edge (1s → 3d, inversion centre के बिना अधिक तीव्र)। XANES: oxidation-state इकाई पर edge ≈ 1–3 eV खिसकती है; geometry। EXAFS: back-scattering interference; k = √[2mₑ(hν − I)]/ħ; χ(k) = Σ Nⱼ|fⱼ|/(kRⱼ²) e^(−2σⱼ²k²) e^(−2Rⱼ/λ) sin(2kRⱼ + δⱼ); Fourier transform → Rⱼ (±0.02 Å), Nⱼ (±20%)। Synchrotron चाहिए; कोई भी phase, तत्व-विशिष्ट।"
+},
+"figs": [
+"p10_exafs"
+]
+}
+]
+}
+}
+}
