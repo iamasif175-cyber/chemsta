@@ -1,0 +1,4485 @@
+{
+"chapter": "SPC-13",
+"topics": {
+"SPC-13-01": {
+"examples": [
+{
+"q": {
+"en": "New Pd phosphine complex: which spectra first?",
+"hi": "नया Pd phosphine complex: पहले कौन से spectra?"
+},
+"steps": [
+{
+"en": "³¹P{¹H}: count P environments.",
+"hi": "³¹P{¹H}: P environments गिनिए।"
+},
+{
+"en": "¹H: hydrides, ligands, integrals.",
+"hi": "¹H: hydrides, ligands, integrals।"
+},
+{
+"en": "Then ¹³C, 2D as needed.",
+"hi": "फिर ज़रूरत पर ¹³C, 2D।"
+}
+],
+"a": {
+"en": "³¹P then ¹H.",
+"hi": "³¹P फिर ¹H।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why check for metal satellites?",
+"hi": "Metal satellites क्यों देखें?"
+},
+"steps": [
+{
+"en": "Pt, W, Ag, Rh have spin-½ isotopes.",
+"hi": "Pt, W, Ag, Rh के spin-½ isotopes।"
+},
+{
+"en": "Satellites prove a ligand is on the metal.",
+"hi": "Satellites साबित करते कि ligand metal पर है।"
+},
+{
+"en": "J size gives trans partner.",
+"hi": "J आकार trans साथी देता।"
+}
+],
+"a": {
+"en": "Proof of binding.",
+"hi": "Binding का सबूत।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Paramagnetic suspicion: what signs?",
+"hi": "Paramagnetic संदेह: क्या संकेत?"
+},
+"steps": [
+{
+"en": "Very broad lines.",
+"hi": "बहुत चौड़ी lines।"
+},
+{
+"en": "Shifts outside normal ranges (±100 ppm).",
+"hi": "सामान्य ranges से बाहर shifts (±100 ppm)।"
+},
+{
+"en": "Check with Evans method.",
+"hi": "Evans method से जाँचिए।"
+}
+],
+"a": {
+"en": "Broad, odd shifts.",
+"hi": "चौड़ा, अजीब shifts।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A hydride is a dd (J 160, 18 Hz). Simplify?",
+"hi": "Hydride dd (J 160, 18 Hz)। सरल कीजिए?"
+},
+"steps": [
+{
+"en": "Record ¹H{³¹P}.",
+"hi": "¹H{³¹P} लीजिए।"
+},
+{
+"en": "P couplings vanish.",
+"hi": "P couplings गायब।"
+},
+{
+"en": "Remaining splitting = metal or H.",
+"hi": "बचा splitting = metal या H।"
+}
+],
+"a": {
+"en": "Decouple P.",
+"hi": "P decouple।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which P couples to the hydride?",
+"hi": "कौन सा P hydride से couple करता?"
+},
+"steps": [
+{
+"en": "Selectively decouple one ³¹P frequency.",
+"hi": "एक ³¹P frequency selectively decouple।"
+},
+{
+"en": "Watch which splitting collapses.",
+"hi": "देखिए कौन सा splitting सिमटता।"
+},
+{
+"en": "Assign trans/cis P.",
+"hi": "Trans/cis P assign।"
+}
+],
+"a": {
+"en": "Selective ³¹P decoupling.",
+"hi": "Selective ³¹P decoupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bridging B–H–M hydride: confirm?",
+"hi": "Bridging B–H–M hydride: पक्का कीजिए?"
+},
+"steps": [
+{
+"en": "Broad due to ¹¹B.",
+"hi": "¹¹B से चौड़ा।"
+},
+{
+"en": "¹H{¹¹B}: sharpens.",
+"hi": "¹H{¹¹B}: तीखा।"
+},
+{
+"en": "Shows H is on B.",
+"hi": "दिखाता H, B पर है।"
+}
+],
+"a": {
+"en": "¹H{¹¹B}.",
+"hi": "¹H{¹¹B}।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For a new platinum phosphine complex, the quickest first spectrum to record is usually:",
+"hi": "नए platinum phosphine complex के लिए सबसे तेज़ पहला spectrum आम तौर पर है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "³¹P{¹H}: few lines, satellites, J(PP).",
+"hi": "³¹P{¹H}: कम lines, satellites, J(PP)।"
+}
+],
+"why_not": {
+"en": "A: slower; B: slow and crowded; D: irrelevant.",
+"hi": "A: धीमा; B: धीमा और भीड़भरा; D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "¹⁹⁵Pt direct",
+"hi": "¹⁹⁵Pt direct"
+},
+{
+"en": "¹³C{¹H}",
+"hi": "¹³C{¹H}"
+},
+{
+"en": "³¹P{¹H}",
+"hi": "³¹P{¹H}"
+},
+{
+"en": "¹⁷O",
+"hi": "¹⁷O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Rh–H–B bridging hydride multiplet becomes an apparent triplet on ¹¹B decoupling. The triplet arises from coupling to:",
+"hi": "Rh–H–B bridging hydride multiplet, ¹¹B decoupling पर प्रत्यक्ष triplet बनता है। Triplet coupling से आता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two phosphorus atoms (Rh doublet small/unresolved).",
+"hi": "दो phosphorus atoms (Rh doublet छोटा/अनसुलझा)।"
+}
+],
+"why_not": {
+"en": "B: boron is decoupled; C: Rh gives a doublet; D: no.",
+"hi": "B: boron decoupled है; C: Rh doublet देता है; D: नहीं।"
+},
+"options": [
+{
+"en": "two ³¹P nuclei",
+"hi": "two ³¹P nuclei"
+},
+{
+"en": "two ¹¹B nuclei",
+"hi": "two ¹¹B nuclei"
+},
+{
+"en": "the ¹⁰³Rh nucleus only",
+"hi": "the ¹⁰³Rh nucleus only"
+},
+{
+"en": "three protons",
+"hi": "three protons"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What percentage of a Pt-bound ³¹P signal's total intensity lies in each ¹⁹⁵Pt satellite (one decimal)?",
+"hi": "Pt-बंधे ³¹P signal की कुल तीव्रता का कितना प्रतिशत हर ¹⁹⁵Pt satellite में है (एक दशमलव)?"
+},
+"answer": "16.9",
+"steps": [
+{
+"en": "33.8/2 = 16.9%.",
+"hi": "33.8/2 = 16.9%।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹H{³¹P} spectra simplify hydride signals of phosphine complexes.\nReason (R): ³¹P has a natural abundance of 100%.",
+"hi": "Assertion (A): ¹H{³¹P} spectra, phosphine complexes के hydride signals सरल करते हैं।\nReason (R): ³¹P की natural abundance 100% है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; simplification comes from removing P–H couplings by decoupling, not from abundance: R does not explain A.",
+"hi": "दोनों सही; सरलता decoupling से P–H couplings हटाने से आती है, abundance से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹⁹⁵Pt satellites around a ³¹P signal prove that the phosphine:",
+"hi": "³¹P signal के आसपास ¹⁹⁵Pt satellites साबित करते हैं कि phosphine:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Is bonded to platinum.",
+"hi": "Platinum से जुड़ा है।"
+}
+],
+"why_not": {
+"en": "B, C, D: no Pt coupling.",
+"hi": "B, C, D: Pt coupling नहीं।"
+},
+"options": [
+{
+"en": "is bonded to Pt",
+"hi": "is bonded to Pt"
+},
+{
+"en": "is free",
+"hi": "is free"
+},
+{
+"en": "is oxidised",
+"hi": "is oxidised"
+},
+{
+"en": "is paramagnetic",
+"hi": "is paramagnetic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To find which of two phosphines couples to a hydride, use:",
+"hi": "दो phosphines में से कौन hydride से couple करता है, जानने के लिए:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Selective ³¹P decoupling.",
+"hi": "Selective ³¹P decoupling।"
+}
+],
+"why_not": {
+"en": "A, C: not P. D: no.",
+"hi": "A, C: P नहीं। D: नहीं।"
+},
+"options": [
+{
+"en": "¹³C{¹H}",
+"hi": "¹³C{¹H}"
+},
+{
+"en": "selective ³¹P decoupling",
+"hi": "selective ³¹P decoupling"
+},
+{
+"en": "DEPT-135",
+"hi": "DEPT-135"
+},
+{
+"en": "a higher temperature",
+"hi": "a higher temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Very broad ¹H lines spread over ±100 ppm suggest the complex is:",
+"hi": "±100 ppm में फैली बहुत चौड़ी ¹H lines बताती हैं कि complex है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Paramagnetic.",
+"hi": "Paramagnetic।"
+}
+],
+"why_not": {
+"en": "A: normal range. B, D: not this.",
+"hi": "A: सामान्य range। B, D: यह नहीं।"
+},
+"options": [
+{
+"en": "diamagnetic d⁸",
+"hi": "diamagnetic d⁸"
+},
+{
+"en": "an ion pair",
+"hi": "an ion pair"
+},
+{
+"en": "paramagnetic",
+"hi": "paramagnetic"
+},
+{
+"en": "fluxional only",
+"hi": "fluxional only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A broad hydride sharpens on ¹¹B decoupling. The hydride is:",
+"hi": "Broad hydride ¹¹B decoupling पर तीखा होता है। Hydride है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Bonded to boron (B–H–M).",
+"hi": "Boron से जुड़ा (B–H–M)।"
+}
+],
+"why_not": {
+"en": "A, B, C: no B.",
+"hi": "A, B, C: B नहीं।"
+},
+"options": [
+{
+"en": "terminal on M only",
+"hi": "terminal on M only"
+},
+{
+"en": "η²-H₂",
+"hi": "η²-H₂"
+},
+{
+"en": "agostic C–H",
+"hi": "agostic C–H"
+},
+{
+"en": "bonded to boron",
+"hi": "bonded to boron"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A good routine begins with the simplest informative spectrum. When phosphorus is present, a ³¹P{¹H} spectrum is usually recorded first: it takes minutes, contains few lines, shows how many phosphorus-containing species are present and, through metal satellites and P–P couplings, often reveals the coordination geometry at once. The ¹H spectrum then counts ligands by integration and shows characteristic regions: hydrides and agostic hydrogens upfield of TMS, coordinated olefins and arenes shifted upfield from their free positions, and σ-bonded alkyl groups near 0 ppm. ¹³C spectra identify carbonyl, carbene and alkyl carbons bonded to the metal, often recognised by couplings to the metal or to phosphorus. Whenever a spin-½ metal isotope is present (¹⁰³Rh 100%, ¹⁹⁵Pt 33.8%, ¹⁸³W 14.3%, ¹⁰⁷/¹⁰⁹Ag, ¹¹⁹Sn), its couplings or satellites prove which atoms are bonded to it.",
+"hi": "एक अच्छी दिनचर्या सबसे सरल जानकारीपूर्ण spectrum से शुरू होती है। जब phosphorus उपस्थित हो, तो आम तौर पर पहले ³¹P{¹H} spectrum दर्ज किया जाता है: इसमें मिनट लगते हैं, कुछ lines होती हैं, यह दिखाता है कि कितनी phosphorus युक्त species हैं और metal satellites और P–P couplings के माध्यम से अक्सर तुरंत coordination geometry प्रकट करता है। फिर ¹H spectrum, integration से ligands गिनता है और विशिष्ट क्षेत्र दिखाता है: TMS से upfield hydrides और agostic hydrogens, अपनी मुक्त स्थितियों से upfield खिसके coordinated olefins और arenes, और 0 ppm के पास σ-bonded alkyl groups। ¹³C spectra, metal से जुड़े carbonyl, carbene और alkyl carbons पहचानते हैं, अक्सर metal या phosphorus से couplings से पहचाने जाते हुए। जब भी spin-½ metal isotope उपस्थित हो (¹⁰³Rh 100%, ¹⁹⁵Pt 33.8%, ¹⁸³W 14.3%, ¹⁰⁷/¹⁰⁹Ag, ¹¹⁹Sn), उसके couplings या satellites सिद्ध करते हैं कि कौन-से atoms उससे जुड़े हैं।"
+},
+{
+"en": "Because metal complexes often contain several coupling partners at once, selective decoupling is a powerful assignment tool. Recording the ¹H spectrum with ³¹P decoupling, ¹H{³¹P}, removes all phosphorus splittings and leaves only H–H and H–metal couplings; ¹H{¹¹B} removes boron couplings; and comparing the multiplicity in each experiment tells which nucleus causes which splitting. In a rhodium hydridoborate complex, for example, the bridging Rh–H–B hydride appears as a complex multiplet; with ¹¹B decoupling it becomes an apparent triplet from two phosphorus atoms, and with ³¹P decoupling the remaining pattern shows the couplings to rhodium (≈ 31 Hz) and boron (≈ 89 Hz). Two-dimensional ¹H–¹³C, ¹H–¹⁵N, ¹H–³¹P and ¹H–metal correlations (SPC-08, SPC-09) complete the assignment. Practical points matter too: many complexes are air-sensitive, paramagnetic impurities broaden lines, and dissolved complexes may exchange ligands with the solvent, so solvent choice and temperature are part of the experiment.",
+"hi": "क्योंकि metal complexes में अक्सर एक साथ कई coupling साथी होते हैं, selective decoupling एक शक्तिशाली assignment साधन है। ³¹P decoupling के साथ ¹H spectrum दर्ज करना, ¹H{³¹P}, सभी phosphorus splittings हटाता है और सिर्फ H–H और H–metal couplings छोड़ता है; ¹H{¹¹B}, boron couplings हटाता है; और हर experiment में multiplicity की तुलना बताती है कि कौन-सा nucleus कौन-सा splitting देता है। उदाहरण के लिए rhodium hydridoborate complex में bridging Rh–H–B hydride जटिल multiplet के रूप में दिखता है; ¹¹B decoupling के साथ यह दो phosphorus atoms से प्रत्यक्ष triplet बनता है, और ³¹P decoupling के साथ बचा pattern rhodium (≈ 31 Hz) और boron (≈ 89 Hz) से couplings दिखाता है। Two-dimensional ¹H–¹³C, ¹H–¹⁵N, ¹H–³¹P और ¹H–metal correlations (SPC-08, SPC-09) assignment पूरा करते हैं। व्यावहारिक बिंदु भी मायने रखते हैं: कई complexes हवा-संवेदनशील हैं, paramagnetic impurities lines चौड़ी करती हैं, और घुले complexes solvent से ligands exchange कर सकते हैं, इसलिए solvent चुनाव और तापमान experiment का भाग हैं।"
+}
+],
+"fig": "y01_h_map",
+"key": {
+"en": "Routine: ³¹P{¹H} first (species count, satellites, J(PP)); ¹H integrals and regions (hydrides < 0, η²-olefins 0–5, arenes 4–6, M–CH₃ ≈ 0); ¹³C for CO, carbenes, M–C. Spin-½ metals (¹⁰³Rh, ¹⁹⁵Pt, ¹⁸³W, Ag, Sn) prove bonding. Selective decoupling (¹H{³¹P}, ¹H{¹¹B}) assigns couplings; 2D H–X correlations; watch air sensitivity, paramagnetic impurities, solvent exchange.",
+"hi": "दिनचर्या: पहले ³¹P{¹H} (species गिनती, satellites, J(PP)); ¹H integrals और क्षेत्र (hydrides < 0, η²-olefins 0–5, arenes 4–6, M–CH₃ ≈ 0); CO, carbenes, M–C के लिए ¹³C। Spin-½ metals (¹⁰³Rh, ¹⁹⁵Pt, ¹⁸³W, Ag, Sn) bonding सिद्ध करते हैं। Selective decoupling (¹H{³¹P}, ¹H{¹¹B}) couplings assign करता है; 2D H–X correlations; हवा-संवेदनशीलता, paramagnetic impurities, solvent exchange पर ध्यान।"
+},
+"figs": [
+"y01_h_map"
+]
+}
+]
+},
+"SPC-13-02": {
+"examples": [
+{
+"q": {
+"en": "Typical late-metal hydride shift?",
+"hi": "सामान्य late-metal hydride shift?"
+},
+"steps": [
+{
+"en": "δ −5 to −25.",
+"hi": "δ −5 से −25।"
+},
+{
+"en": "Far upfield of TMS.",
+"hi": "TMS से बहुत upfield।"
+},
+{
+"en": "Paramagnetic shielding from metal d electrons.",
+"hi": "Metal d electrons से paramagnetic shielding।"
+}
+],
+"a": {
+"en": "−5 to −25.",
+"hi": "−5 से −25।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cp₂ZrH₂-type hydrides: where?",
+"hi": "Cp₂ZrH₂-प्रकार hydrides: कहाँ?"
+},
+"steps": [
+{
+"en": "d⁰ early metals.",
+"hi": "d⁰ early metals।"
+},
+{
+"en": "No d electrons to shield.",
+"hi": "Shield करने को d electrons नहीं।"
+},
+{
+"en": "Downfield, often +3 to +10.",
+"hi": "Downfield, अक्सर +3 से +10।"
+}
+],
+"a": {
+"en": "Downfield.",
+"hi": "Downfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "HCo(CO)₄ at δ −10.7: consistent?",
+"hi": "HCo(CO)₄ δ −10.7 पर: सही?"
+},
+"steps": [
+{
+"en": "Late metal d⁸.",
+"hi": "Late metal d⁸।"
+},
+{
+"en": "Typical upfield range.",
+"hi": "सामान्य upfield range।"
+},
+{
+"en": "Yes, terminal hydride.",
+"hi": "हाँ, terminal hydride।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hydride cis to 2 P, trans to Cl in Pt(II).",
+"hi": "Pt(II) में hydride 2 P के cis, Cl के trans।"
+},
+"steps": [
+{
+"en": "²J(PH) cis ≈ 15 Hz × 2: triplet.",
+"hi": "²J(PH) cis ≈ 15 Hz × 2: triplet।"
+},
+{
+"en": "Pt satellites, ¹J(PtH) ≈ 1300 Hz.",
+"hi": "Pt satellites, ¹J(PtH) ≈ 1300 Hz।"
+},
+{
+"en": "Triplet with satellites.",
+"hi": "Satellites वाला triplet।"
+}
+],
+"a": {
+"en": "t + satellites.",
+"hi": "t + satellites।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hydride trans to P: coupling?",
+"hi": "P के trans hydride: coupling?"
+},
+"steps": [
+{
+"en": "²J(PH) trans 100–200 Hz.",
+"hi": "²J(PH) trans 100–200 Hz।"
+},
+{
+"en": "cis only 10–30 Hz.",
+"hi": "cis केवल 10–30 Hz।"
+},
+{
+"en": "Large doublet = trans P.",
+"hi": "बड़ा doublet = trans P।"
+}
+],
+"a": {
+"en": "Big J trans.",
+"hi": "Trans में बड़ा J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rh–H: extra splitting?",
+"hi": "Rh–H: अतिरिक्त splitting?"
+},
+"steps": [
+{
+"en": "¹⁰³Rh 100%, I = ½.",
+"hi": "¹⁰³Rh 100%, I = ½।"
+},
+{
+"en": "¹J(RhH) ≈ 10–30 Hz.",
+"hi": "¹J(RhH) ≈ 10–30 Hz।"
+},
+{
+"en": "Every Rh hydride doubled.",
+"hi": "हर Rh hydride दोगुना।"
+}
+],
+"a": {
+"en": "Rh doublet.",
+"hi": "Rh doublet।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A terminal hydride of a late transition metal typically appears near:",
+"hi": "Late transition metal का terminal hydride आम तौर पर कहाँ के पास दिखता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "δ −5 to −25.",
+"hi": "δ −5 से −25।"
+}
+],
+"why_not": {
+"en": "A–C: organic or early-metal regions.",
+"hi": "A–C: organic या early-metal क्षेत्र।"
+},
+"options": [
+{
+"en": "δ +10",
+"hi": "δ +10"
+},
+{
+"en": "δ +2",
+"hi": "δ +2"
+},
+{
+"en": "δ 0",
+"hi": "δ 0"
+},
+{
+"en": "δ −15",
+"hi": "δ −15"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hydride signal is a doublet (J = 160 Hz) of triplets (J = 18 Hz). The hydride is:",
+"hi": "एक hydride signal, triplets (J = 18 Hz) का doublet (J = 160 Hz) है। Hydride है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Trans to one P, cis to two equivalent P.",
+"hi": "एक P के trans, दो समान P के cis।"
+}
+],
+"why_not": {
+"en": "A: quartet of small J; C: impossible geometry for one H; D: no P couplings.",
+"hi": "A: छोटे J का quartet; C: एक H के लिए असंभव geometry; D: P couplings नहीं।"
+},
+"options": [
+{
+"en": "cis to three equivalent P",
+"hi": "cis to three equivalent P"
+},
+{
+"en": "trans to one P and cis to two equivalent P",
+"hi": "trans to one P and cis to two equivalent P"
+},
+{
+"en": "trans to two P",
+"hi": "trans to two P"
+},
+{
+"en": "not bonded to any P",
+"hi": "not bonded to any P"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Late-metal hydrides resonate far upfield of TMS.\nReason (R): Paramagnetic shielding contributions from the metal d electrons strongly affect the hydride shift.",
+"hi": "Assertion (A): Late-metal hydrides, TMS से बहुत upfield resonate करते हैं।\nReason (R): Metal d electrons से paramagnetic shielding योगदान, hydride shift को तीव्रता से प्रभावित करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (DFT analysis).",
+"hi": "दोनों सही; R, A को समझाता है (DFT विश्लेषण)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many lines does a hydride show if it is cis to two equivalent phosphines and bonded to ¹⁰³Rh (all couplings resolved)?",
+"hi": "अगर hydride, दो समान phosphines के cis और ¹⁰³Rh से जुड़ा हो (सभी couplings resolved) तो वह कितनी lines दिखाता है?"
+},
+"answer": "6",
+"steps": [
+{
+"en": "Triplet (2 P) × doublet (Rh) = 6.",
+"hi": "Triplet (2 P) × doublet (Rh) = 6।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A d⁰ zirconocene hydride typically appears:",
+"hi": "d⁰ zirconocene hydride सामान्यतः कहाँ आता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Downfield, about +3 to +10.",
+"hi": "Downfield, लगभग +3 से +10।"
+}
+],
+"why_not": {
+"en": "A: late metals. C, D: no.",
+"hi": "A: late metals। C, D: नहीं।"
+},
+"options": [
+{
+"en": "at −20",
+"hi": "at −20"
+},
+{
+"en": "downfield, +3 to +10",
+"hi": "downfield, +3 to +10"
+},
+{
+"en": "at −40",
+"hi": "at −40"
+},
+{
+"en": "at 0 exactly",
+"hi": "at 0 exactly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hydride shows ²J(PH) = 150 Hz. The phosphine is:",
+"hi": "Hydride ²J(PH) = 150 Hz दिखाता है। Phosphine है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "trans to the hydride.",
+"hi": "Hydride के trans।"
+}
+],
+"why_not": {
+"en": "A: 10–30. B, D: no.",
+"hi": "A: 10–30। B, D: नहीं।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "not bonded",
+"hi": "not bonded"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "bridging",
+"hi": "bridging"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Every hydride signal of a mononuclear Rh complex is split by about 10–30 Hz because of:",
+"hi": "Mononuclear Rh complex का हर hydride signal लगभग 10–30 Hz से किससे बँटता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹J(¹⁰³Rh,H): 100% spin-½.",
+"hi": "¹J(¹⁰³Rh,H): 100% spin-½।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "H–H coupling",
+"hi": "H–H coupling"
+},
+{
+"en": "C–H coupling",
+"hi": "C–H coupling"
+},
+{
+"en": "fast exchange",
+"hi": "fast exchange"
+},
+{
+"en": "¹J(¹⁰³Rh,¹H)",
+"hi": "¹J(¹⁰³Rh,¹H)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹J(¹⁹⁵Pt,¹H) of a Pt(II) hydride is typically:",
+"hi": "Pt(II) hydride का ¹J(¹⁹⁵Pt,¹H) सामान्यतः:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ 500–1500 Hz.",
+"hi": "≈ 500–1500 Hz।"
+}
+],
+"why_not": {
+"en": "B Rh–H. C trans P–H. D long range.",
+"hi": "B Rh–H। C trans P–H। D long range।"
+},
+"options": [
+{
+"en": "500–1500 Hz",
+"hi": "500–1500 Hz"
+},
+{
+"en": "10–30 Hz",
+"hi": "10–30 Hz"
+},
+{
+"en": "100–200 Hz",
+"hi": "100–200 Hz"
+},
+{
+"en": "2–5 Hz",
+"hi": "2–5 Hz"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Transition-metal hydrides occur in hydrogenation, hydroformylation and many other catalytic cycles, and their ¹H signals are among the most characteristic in chemistry. For late transition metals (Ru, Rh, Ir, Pd, Pt and their neighbours) terminal hydrides usually appear between about δ −5 and −25, far from almost all organic signals. Five-coordinate square-pyramidal d⁶ complexes in which the hydride lies trans to a vacant site are extreme: an iridium example appears near −44. Early transition metals and d¹⁰ metals behave differently: zirconocene hydrides appear near +0.5 to +7.5 and a zinc hydride near +4. These unusual positions are not explained simply by 'extra electron density' on hydrogen. DFT calculations show that the paramagnetic shielding contributions arising from the metal d electrons (the same σp term that dominates heavy-nucleus shifts) are responsible, which is why hydride shifts depend so strongly on the metal, its d-electron count and the ligand trans to the hydride.",
+"hi": "Transition-metal hydrides, hydrogenation, hydroformylation और कई दूसरे catalytic cycles में होते हैं, और उनके ¹H signals, chemistry के सबसे विशिष्ट signals में से हैं। Late transition metals (Ru, Rh, Ir, Pd, Pt और उनके पड़ोसी) के लिए terminal hydrides आम तौर पर δ −5 और −25 के बीच दिखते हैं, लगभग सभी organic signals से दूर। Five-coordinate square-pyramidal d⁶ complexes जिनमें hydride, खाली site के trans है, चरम हैं: एक iridium उदाहरण −44 के पास दिखता है। Early transition metals और d¹⁰ metals अलग व्यवहार करते हैं: zirconocene hydrides +0.5 से +7.5 के पास और zinc hydride +4 के पास दिखता है। ये असामान्य स्थितियाँ hydrogen पर 'अतिरिक्त electron घनत्व' से सरलता से नहीं समझाई जातीं। DFT गणनाएँ दिखाती हैं कि metal d electrons से उत्पन्न paramagnetic shielding योगदान (वही σp पद जो भारी-nucleus shifts पर हावी है) ज़िम्मेदार हैं, इसीलिए hydride shifts, metal, उसकी d-electron गिनती और hydride के trans ligand पर इतनी तीव्रता से निर्भर हैं।"
+},
+{
+"en": "The multiplicity of a hydride signal is often more informative than its shift. Coupling to phosphorus depends strongly on geometry: a phosphine cis to the hydride gives ²J(P,H) of roughly 6–25 Hz, while a phosphine trans to it gives a much larger value, roughly 140–180 Hz. A hydride cis to two equivalent phosphines is thus a small triplet; a hydride trans to one phosphine and cis to two others is a large doublet of small triplets. On rhodium every line is split again by ¹J(Rh,H), typically 10–30 Hz, and on platinum the hydride carries ¹⁹⁵Pt satellites with very large ¹J(Pt,H) of several hundred to about 1700 Hz. Bridging hydrides (M–H–M) generally appear at somewhat less negative shifts than terminal ones, and when both are present the terminal hydride is usually the more upfield. Some bridging hydrides, especially between d¹⁰ or early metals (Ag, Zn, Ta), even appear downfield of TMS, so shift alone is never decisive.",
+"hi": "Hydride signal की multiplicity अक्सर उसके shift से अधिक जानकारीपूर्ण है। Phosphorus से coupling, geometry पर तीव्रता से निर्भर है: hydride के cis phosphine, मोटे तौर पर 6–25 Hz का ²J(P,H) देता है, जबकि उसके trans phosphine बहुत बड़ा मान देता है, मोटे तौर पर 140–180 Hz। इसलिए दो समान phosphines के cis hydride छोटा triplet है; एक phosphine के trans और दो अन्य के cis hydride, छोटे triplets का बड़ा doublet है। Rhodium पर हर line फिर ¹J(Rh,H) से बँटती है, आम तौर पर 10–30 Hz, और platinum पर hydride, कई सौ से लगभग 1700 Hz के बहुत बड़े ¹J(Pt,H) के साथ ¹⁹⁵Pt satellites रखता है। Bridging hydrides (M–H–M) आम तौर पर terminal वालों से कुछ कम negative shifts पर दिखते हैं, और जब दोनों उपस्थित हों तो terminal hydride आम तौर पर अधिक upfield होता है। कुछ bridging hydrides, खासकर d¹⁰ या early metals (Ag, Zn, Ta) के बीच, TMS से downfield भी दिखते हैं, इसलिए अकेला shift कभी निर्णायक नहीं।"
+}
+],
+"fig": "y02_hydride_pj",
+"key": {
+"en": "Late-metal terminal hydrides δ ≈ −5 to −25 (to −45 trans to a vacant site); early-metal and d¹⁰ hydrides can be positive. Shifts arise from metal-based paramagnetic terms. ²J(P,H): cis ≈ 6–25 Hz, trans ≈ 140–180 Hz. ¹J(Rh,H) ≈ 10–30 Hz; ¹J(Pt,H) ≈ 700–1800 Hz (satellites). Terminal hydride usually upfield of bridging.",
+"hi": "Late-metal terminal hydrides δ ≈ −5 से −25 (खाली site के trans −45 तक); early-metal और d¹⁰ hydrides positive हो सकते हैं। Shifts, metal-आधारित paramagnetic पदों से। ²J(P,H): cis ≈ 6–25 Hz, trans ≈ 140–180 Hz। ¹J(Rh,H) ≈ 10–30 Hz; ¹J(Pt,H) ≈ 700–1800 Hz (satellites)। Terminal hydride आम तौर पर bridging से upfield।"
+},
+"figs": [
+"y02_hydride_pj"
+]
+}
+]
+},
+"SPC-13-03": {
+"examples": [
+{
+"q": {
+"en": "¹J(HD) = 32 Hz: H–H distance?",
+"hi": "¹J(HD) = 32 Hz: H–H दूरी?"
+},
+"steps": [
+{
+"en": "d = 1.42 − 0.0167 J.",
+"hi": "d = 1.42 − 0.0167 J।"
+},
+{
+"en": "1.42 − 0.534.",
+"hi": "1.42 − 0.534।"
+},
+{
+"en": "≈ 0.89 Å: true η²-H₂.",
+"hi": "≈ 0.89 Å: सच्चा η²-H₂।"
+}
+],
+"a": {
+"en": "0.89 Å",
+"hi": "0.89 Å"
+},
+"mols": []
+},
+{
+"q": {
+"en": "η²-HD signal shape?",
+"hi": "η²-HD signal रूप?"
+},
+"steps": [
+{
+"en": "H coupled to D (I = 1).",
+"hi": "H, D (I = 1) से coupled।"
+},
+{
+"en": "2nI + 1 = 3.",
+"hi": "2nI + 1 = 3।"
+},
+{
+"en": "1:1:1 triplet, J ≈ 20–34 Hz.",
+"hi": "1:1:1 triplet, J ≈ 20–34 Hz।"
+}
+],
+"a": {
+"en": "1:1:1 triplet.",
+"hi": "1:1:1 triplet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Short T₁ (20 ms) for a high-field ¹H signal?",
+"hi": "High-field ¹H signal का छोटा T₁ (20 ms)?"
+},
+"steps": [
+{
+"en": "Close H–H dipolar relaxation.",
+"hi": "पास H–H dipolar relaxation।"
+},
+{
+"en": "η²-H₂ < 40 ms (400 MHz).",
+"hi": "η²-H₂ < 40 ms (400 MHz)।"
+},
+{
+"en": "Classical hydrides > 100 ms.",
+"hi": "Classical hydrides > 100 ms।"
+}
+],
+"a": {
+"en": "Dihydrogen.",
+"hi": "Dihydrogen।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(CH) = 85 Hz for an M–CH₃ proton set?",
+"hi": "M–CH₃ proton set के लिए ¹J(CH) = 85 Hz?"
+},
+"steps": [
+{
+"en": "Normal sp³ ≈ 125 Hz.",
+"hi": "सामान्य sp³ ≈ 125 Hz।"
+},
+{
+"en": "C–H weakened by M···H.",
+"hi": "M···H से C–H कमज़ोर।"
+},
+{
+"en": "Agostic interaction.",
+"hi": "Agostic interaction।"
+}
+],
+"a": {
+"en": "Agostic.",
+"hi": "Agostic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Agostic H: ¹H shift?",
+"hi": "Agostic H: ¹H shift?"
+},
+"steps": [
+{
+"en": "Often upfield (0 to −10).",
+"hi": "अक्सर upfield (0 से −10)।"
+},
+{
+"en": "Fast rotation averages CH₃.",
+"hi": "तेज़ rotation CH₃ औसत करता।"
+},
+{
+"en": "Averaged ¹J smaller than 125.",
+"hi": "औसत ¹J, 125 से छोटा।"
+}
+],
+"a": {
+"en": "Upfield, small J.",
+"hi": "Upfield, छोटा J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Silane σ-complex M(η²-H–SiR₃): evidence?",
+"hi": "Silane σ-complex M(η²-H–SiR₃): सबूत?"
+},
+"steps": [
+{
+"en": "¹J(SiH) free ≈ 200 Hz.",
+"hi": "¹J(SiH) free ≈ 200 Hz।"
+},
+{
+"en": "σ-complex ≈ 40–70 Hz.",
+"hi": "σ-complex ≈ 40–70 Hz।"
+},
+{
+"en": "Classical silyl hydride < 20 Hz.",
+"hi": "Classical silyl hydride < 20 Hz।"
+}
+],
+"a": {
+"en": "Intermediate J.",
+"hi": "बीच का J।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹H signal of an η²-HD ligand appears as:",
+"hi": "η²-HD ligand का ¹H signal दिखता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "1:1:1 triplet from ²H (I = 1), J ≈ 25–34 Hz.",
+"hi": "²H (I = 1) से 1:1:1 triplet, J ≈ 25–34 Hz।"
+}
+],
+"why_not": {
+"en": "A: dihydride-like; B: two spin-½ partners; D: ignores D.",
+"hi": "A: dihydride-जैसा; B: दो spin-½ साथी; D: D की अनदेखी।"
+},
+"options": [
+{
+"en": "a doublet, J ≈ 2 Hz",
+"hi": "a doublet, J ≈ 2 Hz"
+},
+{
+"en": "a 1:2:1 triplet",
+"hi": "a 1:2:1 triplet"
+},
+{
+"en": "a 1:1:1 triplet, J ≈ 30 Hz",
+"hi": "a 1:1:1 triplet, J ≈ 30 Hz"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate the H–H distance (Å, two decimals) for ¹J(H,D) = 28 Hz using d = 1.42 − 0.0167J.",
+"hi": "d = 1.42 − 0.0167J लेकर ¹J(H,D) = 28 Hz के लिए H–H दूरी (Å, दो दशमलव) अनुमानित कीजिए।"
+},
+"answer": "0.95",
+"steps": [
+{
+"en": "1.42 − 0.468 = 0.95 Å.",
+"hi": "1.42 − 0.468 = 0.95 Å।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): An agostic C–H···M interaction lowers ¹J(¹³C,¹H) below the normal sp³ value.\nReason (R): Agostic C–H bonds are always seen as separate signals at room temperature.",
+"hi": "Assertion (A): Agostic C–H···M interaction, ¹J(¹³C,¹H) को सामान्य sp³ मान से नीचे लाता है।\nReason (R): Agostic C–H bonds कमरे के तापमान पर हमेशा अलग signals के रूप में दिखते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: exchange with normal C–H bonds often averages them; cooling may be needed.",
+"hi": "A सही; R गलत: सामान्य C–H bonds से exchange अक्सर उन्हें औसत करता है; ठंडा करना पड़ सकता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ¹J(¹³C,¹H) value most strongly suggests an agostic interaction?",
+"hi": "कौन-सा ¹J(¹³C,¹H) मान agostic interaction का सबसे प्रबल संकेत है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "65 Hz, far below 125 Hz.",
+"hi": "65 Hz, 125 Hz से बहुत नीचे।"
+}
+],
+"why_not": {
+"en": "B: normal sp³; C: sp²; D: sp.",
+"hi": "B: सामान्य sp³; C: sp²; D: sp।"
+},
+"options": [
+{
+"en": "65 Hz",
+"hi": "65 Hz"
+},
+{
+"en": "128 Hz",
+"hi": "128 Hz"
+},
+{
+"en": "160 Hz",
+"hi": "160 Hz"
+},
+{
+"en": "250 Hz",
+"hi": "250 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A classical dihydride M(H)(D) shows ¹J(H,D) of about:",
+"hi": "Classical dihydride M(H)(D) का ¹J(H,D) लगभग:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "< 2 Hz (no H–D bond).",
+"hi": "< 2 Hz (H–D bond नहीं)।"
+}
+],
+"why_not": {
+"en": "A: free HD. B: η²-HD. D: no.",
+"hi": "A: free HD। B: η²-HD। D: नहीं।"
+},
+"options": [
+{
+"en": "43 Hz",
+"hi": "43 Hz"
+},
+{
+"en": "30 Hz",
+"hi": "30 Hz"
+},
+{
+"en": "< 2 Hz",
+"hi": "< 2 Hz"
+},
+{
+"en": "150 Hz",
+"hi": "150 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A high-field signal with T₁(min) = 20 ms at 400 MHz most likely belongs to:",
+"hi": "400 MHz पर T₁(min) = 20 ms वाला high-field signal शायद किसका है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "An η²-H₂ ligand.",
+"hi": "η²-H₂ ligand।"
+}
+],
+"why_not": {
+"en": "A > 100 ms. B, C: no.",
+"hi": "A > 100 ms। B, C: नहीं।"
+},
+"options": [
+{
+"en": "a terminal hydride",
+"hi": "a terminal hydride"
+},
+{
+"en": "a methyl group",
+"hi": "a methyl group"
+},
+{
+"en": "an agostic C–H",
+"hi": "an agostic C–H"
+},
+{
+"en": "an η²-H₂ ligand",
+"hi": "an η²-H₂ ligand"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹J(Si,H) = 55 Hz in a silane complex indicates:",
+"hi": "Silane complex में ¹J(Si,H) = 55 Hz बताता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An η²-H–Si σ-complex.",
+"hi": "η²-H–Si σ-complex।"
+}
+],
+"why_not": {
+"en": "B ~200. C < 20. D no.",
+"hi": "B ~200। C < 20। D नहीं।"
+},
+"options": [
+{
+"en": "a σ-complex",
+"hi": "a σ-complex"
+},
+{
+"en": "free silane",
+"hi": "free silane"
+},
+{
+"en": "classical silyl hydride",
+"hi": "classical silyl hydride"
+},
+{
+"en": "a Si–Si bond",
+"hi": "a Si–Si bond"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Agostic C–H···M bonds show ¹J(C,H):",
+"hi": "Agostic C–H···M bonds का ¹J(C,H):"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Below 125 Hz (75–100).",
+"hi": "125 Hz से नीचे (75–100)।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "above 160 Hz",
+"hi": "above 160 Hz"
+},
+{
+"en": "below the normal 125 Hz",
+"hi": "below the normal 125 Hz"
+},
+{
+"en": "exactly 125 Hz",
+"hi": "exactly 125 Hz"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Molecular hydrogen can bind side-on to a metal as an η²-H₂ ligand, donating its σ electrons and accepting back-donation into σ*. The first such complex, W(η²-H₂)(CO)₃(PiPr₃)₂, has an H–H distance of 0.89 Å, about 20% longer than in free H₂. Deciding between a dihydrogen complex M(η²-H₂) and a classical dihydride M(H)₂ is a classic NMR problem. The key is the HD isotopomer: replacing one H by D (for example by using HD gas or partial deuteration) gives a ¹H signal split into a 1:1:1 triplet by ²H (I = 1). In an η²-HD complex ¹J(H,D) is large, typically 25–34 Hz (free HD 43.2 Hz; the tungsten complex about 34 Hz), whereas in a dihydride the H and D are not bonded and J(H,D) is only 1–2 Hz. The coupling even gives the H–H distance through empirical relations such as d(H–H) ≈ 1.42 − 0.0167 ¹J(H,D) Å. η²-H₂ ligands also relax very fast because the two protons are so close (T₁ of a few milliseconds), so a short T₁ is a second diagnostic.",
+"hi": "Molecular hydrogen, metal से side-on η²-H₂ ligand के रूप में बंध सकता है, अपने σ electrons देते हुए और σ* में back-donation लेते हुए। पहला ऐसा complex, W(η²-H₂)(CO)₃(PiPr₃)₂, 0.89 Å की H–H दूरी रखता है, मुक्त H₂ से लगभग 20% लंबी। Dihydrogen complex M(η²-H₂) और classical dihydride M(H)₂ में तय करना एक प्रसिद्ध NMR समस्या है। कुंजी HD isotopomer है: एक H को D से बदलना (जैसे HD gas या आंशिक deuteration से) ²H (I = 1) से 1:1:1 triplet में बँटा ¹H signal देता है। η²-HD complex में ¹J(H,D) बड़ा है, आम तौर पर 25–34 Hz (मुक्त HD 43.2 Hz; tungsten complex लगभग 34 Hz), जबकि dihydride में H और D जुड़े नहीं और J(H,D) सिर्फ 1–2 Hz है। Coupling, d(H–H) ≈ 1.42 − 0.0167 ¹J(H,D) Å जैसे empirical संबंधों से H–H दूरी भी देता है। η²-H₂ ligands भी बहुत तेज़ी से relax होते हैं क्योंकि दोनों protons इतने पास हैं (कुछ milliseconds का T₁), इसलिए छोटा T₁ दूसरा diagnostic है।"
+},
+{
+"en": "The same idea extends to σ-complexes of other X–H bonds. In an agostic interaction a C–H bond of a ligand donates its bonding electrons to an empty metal orbital, forming a three-centre two-electron C–H···M bond. The agostic hydrogen moves to low frequency (hydride-like shifts, often 0 to −12 ppm) and ¹J(¹³C,¹H) drops sharply below the normal 125–135 Hz of an sp³ C–H. Classic examples are α-agostic tantalum neopentyl complexes (¹J(C,H) ≈ 98 Hz, with the CH₂ carbon unusually far downfield), β-agostic molybdenum and palladium alkyls (≈ 88 and 65 Hz, the palladium example relevant to olefin polymerization) and a ruthenium complex with ¹J(C,H) of only 39 Hz. Because the C–H···M and normal C–H bonds of a CH₂ or CH₃ group usually exchange rapidly, the observed value is an average, and cooling may be needed to see the full effect. Silanes and stannanes form analogous η²-Si–H···M complexes recognised by reduced ¹J(Si,H). A neighbouring CH₂ group in a molybdenum complex showing δH −1.06 and ¹J(C,H) = 101 Hz, beside a normal CH₂ at 2.96 and 125 Hz, is a typical NMR signature.",
+"hi": "यही विचार दूसरे X–H bonds के σ-complexes तक फैलता है। Agostic interaction में ligand का C–H bond अपने bonding electrons, खाली metal orbital को देता है, three-centre two-electron C–H···M bond बनाते हुए। Agostic hydrogen कम frequency पर जाता है (hydride-जैसे shifts, अक्सर 0 से −12 ppm) और ¹J(¹³C,¹H), sp³ C–H के सामान्य 125–135 Hz से बहुत नीचे गिरता है। प्रसिद्ध उदाहरण α-agostic tantalum neopentyl complexes (¹J(C,H) ≈ 98 Hz, CH₂ carbon असामान्य रूप से बहुत downfield), β-agostic molybdenum और palladium alkyls (≈ 88 और 65 Hz, palladium उदाहरण olefin polymerization से संबंधित) और सिर्फ 39 Hz के ¹J(C,H) वाला ruthenium complex हैं। क्योंकि CH₂ या CH₃ group के C–H···M और सामान्य C–H bonds आम तौर पर तेज़ी से exchange करते हैं, देखा गया मान औसत है, और पूरा प्रभाव देखने के लिए ठंडा करना पड़ सकता है। Silanes और stannanes, कम ¹J(Si,H) से पहचाने जाने वाले समान η²-Si–H···M complexes बनाते हैं। Molybdenum complex में δH −1.06 और ¹J(C,H) = 101 Hz दिखाता पड़ोसी CH₂ group, 2.96 और 125 Hz के सामान्य CH₂ के बगल में, एक विशिष्ट NMR पहचान है।"
+}
+],
+"fig": "y03_h2_agostic",
+"key": {
+"en": "η²-H₂ vs dihydride: HD isotopomer ¹H 1:1:1 triplet; ¹J(H,D) ≈ 25–34 Hz (η²-H₂; free HD 43.2) vs 1–2 Hz (dihydride); d(H–H) ≈ 1.42 − 0.0167 J Å; very short T₁. Agostic C–H···M: low-frequency δH, ¹J(C,H) ≪ 125 Hz (98, 88, 65, 39 Hz examples), often averaged, cool to resolve. η²-Si–H: reduced ¹J(Si,H).",
+"hi": "η²-H₂ बनाम dihydride: HD isotopomer ¹H 1:1:1 triplet; ¹J(H,D) ≈ 25–34 Hz (η²-H₂; मुक्त HD 43.2) बनाम 1–2 Hz (dihydride); d(H–H) ≈ 1.42 − 0.0167 J Å; बहुत छोटा T₁। Agostic C–H···M: कम-frequency δH, ¹J(C,H) ≪ 125 Hz (98, 88, 65, 39 Hz उदाहरण), अक्सर औसत, resolve करने को ठंडा कीजिए। η²-Si–H: कम ¹J(Si,H)।"
+},
+"figs": [
+"y03_h2_agostic"
+]
+}
+]
+},
+"SPC-13-04": {
+"examples": [
+{
+"q": {
+"en": "Pt–CH₃: ¹H features?",
+"hi": "Pt–CH₃: ¹H विशेषताएँ?"
+},
+"steps": [
+{
+"en": "δ ≈ 0.3–1.",
+"hi": "δ ≈ 0.3–1।"
+},
+{
+"en": "²J(PtH) ≈ 60–90 Hz satellites.",
+"hi": "²J(PtH) ≈ 60–90 Hz satellites।"
+},
+{
+"en": "³J(PH) splitting.",
+"hi": "³J(PH) splitting।"
+}
+],
+"a": {
+"en": "Upfield + satellites.",
+"hi": "Upfield + satellites।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pt–CH₃ ¹³C?",
+"hi": "Pt–CH₃ ¹³C?"
+},
+"steps": [
+{
+"en": "Upfield, often < 0 to 10.",
+"hi": "Upfield, अक्सर < 0 से 10।"
+},
+{
+"en": "¹J(PtC) ≈ 500–700 Hz.",
+"hi": "¹J(PtC) ≈ 500–700 Hz।"
+},
+{
+"en": "²J(PC) trans large.",
+"hi": "²J(PC) trans बड़ा।"
+}
+],
+"a": {
+"en": "Big ¹J(PtC).",
+"hi": "बड़ा ¹J(PtC)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "M–CH₂CN vs M–CH₃ shift?",
+"hi": "M–CH₂CN बनाम M–CH₃ shift?"
+},
+"steps": [
+{
+"en": "CN withdraws.",
+"hi": "CN खींचता।"
+},
+{
+"en": "CH₂ downfield.",
+"hi": "CH₂ downfield।"
+},
+{
+"en": "Same logic as organic chemistry.",
+"hi": "Organic chemistry जैसा तर्क।"
+}
+],
+"a": {
+"en": "Downfield.",
+"hi": "Downfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Zeise's salt ethylene: ¹³C and ¹H?",
+"hi": "Zeise's salt ethylene: ¹³C और ¹H?"
+},
+"steps": [
+{
+"en": "Free C₂H₄: C 123, H 5.4.",
+"hi": "Free C₂H₄: C 123, H 5.4।"
+},
+{
+"en": "Bound: C ≈ 67, H ≈ 4.6.",
+"hi": "जुड़ा: C ≈ 67, H ≈ 4.6।"
+},
+{
+"en": "Upfield: back-donation, sp³ character.",
+"hi": "Upfield: back-donation, sp³ character।"
+}
+],
+"a": {
+"en": "Upfield.",
+"hi": "Upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Place CO, Fischer carbene, Cp in ¹³C.",
+"hi": "CO, Fischer carbene, Cp को ¹³C में रखिए।"
+},
+"steps": [
+{
+"en": "M–CO: 180–230.",
+"hi": "M–CO: 180–230।"
+},
+{
+"en": "Fischer carbene: 250–370.",
+"hi": "Fischer carbene: 250–370।"
+},
+{
+"en": "Cp: 80–95.",
+"hi": "Cp: 80–95।"
+}
+],
+"a": {
+"en": "Carbene most downfield.",
+"hi": "Carbene सबसे downfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Schrock alkylidene M=CHR: ¹H?",
+"hi": "Schrock alkylidene M=CHR: ¹H?"
+},
+"steps": [
+{
+"en": "α-H very downfield.",
+"hi": "α-H बहुत downfield।"
+},
+{
+"en": "δ ≈ 10–13.",
+"hi": "δ ≈ 10–13।"
+},
+{
+"en": "Carbon ≈ 220–300.",
+"hi": "Carbon ≈ 220–300।"
+}
+],
+"a": {
+"en": "δ 10–13.",
+"hi": "δ 10–13।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "On coordination to an electron-rich metal, the ¹H signals of ethylene move:",
+"hi": "Electron-समृद्ध metal से coordination पर ethylene के ¹H signals जाते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Upfield, by back-donation into π*.",
+"hi": "Upfield, π* में back-donation से।"
+}
+],
+"why_not": {
+"en": "A: wrong direction; C: they change; D: hydride region.",
+"hi": "A: गलत दिशा; C: वे बदलते हैं; D: hydride क्षेत्र।"
+},
+"options": [
+{
+"en": "downfield to ≈ 8",
+"hi": "downfield to ≈ 8"
+},
+{
+"en": "upfield to ≈ 2–4",
+"hi": "upfield to ≈ 2–4"
+},
+{
+"en": "nowhere",
+"hi": "nowhere"
+},
+{
+"en": "to ≈ −20",
+"hi": "to ≈ −20"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹³C signal at δ 340 in a tungsten complex is most likely:",
+"hi": "Tungsten complex में δ 340 पर ¹³C signal सबसे संभवतः है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fischer carbene carbon.",
+"hi": "Fischer carbene carbon।"
+}
+],
+"why_not": {
+"en": "A: ≈ 0; B: 180–230; C: 80–100.",
+"hi": "A: ≈ 0; B: 180–230; C: 80–100।"
+},
+"options": [
+{
+"en": "W–CH₃",
+"hi": "W–CH₃"
+},
+{
+"en": "terminal CO",
+"hi": "terminal CO"
+},
+{
+"en": "η⁶-arene CH",
+"hi": "η⁶-arene CH"
+},
+{
+"en": "a Fischer carbene carbon",
+"hi": "a Fischer carbene carbon"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In [PtRL₃]⁺, the CH₂ protons of R = CH₂NO₂ are far downfield of the CH₃ protons of R = CH₃.\nReason (R): Electron-withdrawing substituents deshield protons on the metal-bound carbon, as in organic chemistry.",
+"hi": "Assertion (A): [PtRL₃]⁺ में R = CH₂NO₂ के CH₂ protons, R = CH₃ के CH₃ protons से बहुत downfield हैं।\nReason (R): Electron-withdrawing substituents, organic chemistry की तरह metal-बंधे carbon के protons को deshield करते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true (4.38 vs 0.28); R explains A.",
+"hi": "दोनों सही (4.38 बनाम 0.28); R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Pt–CH₃ protons show ¹⁹⁵Pt satellites 56 Hz apart. What is ²J(Pt,H) in Hz?",
+"hi": "Pt–CH₃ protons, 56 Hz दूर ¹⁹⁵Pt satellites दिखाते हैं। ²J(Pt,H) Hz में क्या है?"
+},
+"answer": "56",
+"steps": [
+{
+"en": "Satellite separation = J = 56 Hz.",
+"hi": "Satellite दूरी = J = 56 Hz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Terminal metal carbonyl carbons usually appear near δC:",
+"hi": "Terminal metal carbonyl carbons सामान्यतः δC कहाँ आते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "180–230.",
+"hi": "180–230।"
+}
+],
+"why_not": {
+"en": "A Cp. B arenes. C Fischer carbenes.",
+"hi": "A Cp। B arenes। C Fischer carbenes।"
+},
+"options": [
+{
+"en": "80–95",
+"hi": "80–95"
+},
+{
+"en": "120–130",
+"hi": "120–130"
+},
+{
+"en": "300–370",
+"hi": "300–370"
+},
+{
+"en": "180–230",
+"hi": "180–230"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Zeise's salt, the ethylene ¹³C signal (free 123) moves to about:",
+"hi": "Zeise's salt में ethylene ¹³C signal (free 123) लगभग कहाँ जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "≈ 67: upfield.",
+"hi": "≈ 67: upfield।"
+}
+],
+"why_not": {
+"en": "B: unchanged. C, D: wrong direction.",
+"hi": "B: बदलाव नहीं। C, D: गलत दिशा।"
+},
+"options": [
+{
+"en": "67",
+"hi": "67"
+},
+{
+"en": "123",
+"hi": "123"
+},
+{
+"en": "180",
+"hi": "180"
+},
+{
+"en": "250",
+"hi": "250"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pt–CH₃ carbon shows ¹J(Pt,C) of about:",
+"hi": "Pt–CH₃ carbon का ¹J(Pt,C) लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "500–700 Hz.",
+"hi": "500–700 Hz।"
+}
+],
+"why_not": {
+"en": "A: ²J(PtH). C: too small. D: ¹J(PtP).",
+"hi": "A: ²J(PtH)। C: बहुत छोटा। D: ¹J(PtP)।"
+},
+"options": [
+{
+"en": "60–90 Hz",
+"hi": "60–90 Hz"
+},
+{
+"en": "500–700 Hz",
+"hi": "500–700 Hz"
+},
+{
+"en": "10 Hz",
+"hi": "10 Hz"
+},
+{
+"en": "3000 Hz",
+"hi": "3000 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A ¹H signal at δ 12 in a tantalum complex most likely belongs to:",
+"hi": "Tantalum complex में δ 12 पर ¹H signal शायद किसका है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An alkylidene M=CH–R.",
+"hi": "Alkylidene M=CH–R।"
+}
+],
+"why_not": {
+"en": "A, D: upfield. B: 4–6.",
+"hi": "A, D: upfield। B: 4–6।"
+},
+"options": [
+{
+"en": "a hydride",
+"hi": "a hydride"
+},
+{
+"en": "a Cp ring",
+"hi": "a Cp ring"
+},
+{
+"en": "an alkylidene α-H",
+"hi": "an alkylidene α-H"
+},
+{
+"en": "a methyl",
+"hi": "a methyl"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Organic ligands keep their familiar NMR behaviour when bonded to a metal, with predictable changes. σ-Bonded alkyl groups appear at low frequency: M–CH₃ protons usually near 0–1 ppm and their carbons near −10 to +15 ppm, while electron-withdrawing substituents move them downfield as in organic chemistry (in a cationic platinum complex Pt–CH₂NO₂ appears at δH 4.38, compared with 0.28 for Pt–CH₃). Coupling to the metal identifies the M–C carbon and its protons: ²J(Pt,H) for Pt–CH₃ is typically 55–75 Hz and ¹J(Pt,C) several hundred hertz. For tetraalkyls of the group 4 metals, the M–CH₂ protons move steadily upfield down the group (Ti 2.38, Zr 1.18, Hf 0.57 for M(CH₂SiMe₃)₄).",
+"hi": "Organic ligands, metal से जुड़ने पर अपना परिचित NMR व्यवहार रखते हैं, अनुमानित बदलावों के साथ। σ-Bonded alkyl groups कम frequency पर दिखते हैं: M–CH₃ protons आम तौर पर 0–1 ppm के पास और उनके carbons −10 से +15 ppm के पास, जबकि electron-withdrawing substituents उन्हें organic chemistry की तरह downfield ले जाते हैं (cationic platinum complex में Pt–CH₂NO₂, δH 4.38 पर दिखता है, Pt–CH₃ के 0.28 की तुलना में)। Metal से coupling, M–C carbon और उसके protons पहचानता है: Pt–CH₃ के लिए ²J(Pt,H) आम तौर पर 55–75 Hz और ¹J(Pt,C) कई सौ hertz। Group 4 metals के tetraalkyls के लिए M–CH₂ protons, group में नीचे लगातार upfield जाते हैं (M(CH₂SiMe₃)₄ के लिए Ti 2.38, Zr 1.18, Hf 0.57)।"
+},
+{
+"en": "π-Bonded ligands show the effect of back-donation. When an olefin, diene or arene binds a metal, electron density flows from filled metal d orbitals into the ligand's π* orbitals, the C=C bond order falls, and both protons and carbons move strongly upfield: η²-olefin protons usually lie between about 0 and 5 ppm (free ethylene 5.3) and their carbons between about 40 and 80 (free ethylene 123), while η⁶-arene protons appear near 4–6 ppm. The size of the shift depends on the metal, its oxidation state and the other ligands: low oxidation states and strong σ-donor co-ligands increase back-donation and push the signals further upfield, so there is no fixed rule. Vicinal ³J(H,H) values in coordinated olefins may also fall below their free values. Carbon-based ligands bonded through carbon multiple bonds appear far downfield in ¹³C: terminal carbonyls near 180–230, Fischer carbenes M=C(OR)R near 300–370, and N-heterocyclic carbene carbons near 170–220, often split by phosphorus or metal couplings that confirm their position.",
+"hi": "π-Bonded ligands, back-donation का प्रभाव दिखाते हैं। जब olefin, diene या arene किसी metal से बंधता है, तो भरे metal d orbitals से electron घनत्व, ligand के π* orbitals में बहता है, C=C bond order घटता है, और protons और carbons दोनों तीव्रता से upfield जाते हैं: η²-olefin protons आम तौर पर लगभग 0 और 5 ppm के बीच (मुक्त ethylene 5.3) और उनके carbons लगभग 40 और 80 के बीच (मुक्त ethylene 123), जबकि η⁶-arene protons, 4–6 ppm के पास दिखते हैं। Shift का आकार metal, उसकी oxidation state और दूसरे ligands पर निर्भर है: कम oxidation states और मज़बूत σ-donor co-ligands, back-donation बढ़ाते हैं और signals को और upfield धकेलते हैं, इसलिए कोई निश्चित नियम नहीं। Coordinated olefins में vicinal ³J(H,H) मान भी उनके मुक्त मानों से नीचे गिर सकते हैं। Carbon multiple bonds से जुड़े carbon-आधारित ligands, ¹³C में बहुत downfield दिखते हैं: terminal carbonyls, 180–230 के पास, Fischer carbenes M=C(OR)R, 300–370 के पास, और N-heterocyclic carbene carbons, 170–220 के पास, अक्सर phosphorus या metal couplings से बँटे जो उनकी स्थिति की पुष्टि करते हैं।"
+}
+],
+"fig": "y04_ligands",
+"key": {
+"en": "σ-alkyls: M–CH₃ δH ≈ 0–1, δC ≈ −10 to +15; ²J(Pt,H) 55–75 Hz; EWG moves downfield; group 4 M–CH₂ upfield down the group. π-ligands: back-donation → upfield (η²-olefin H 0–5, C 40–80; η⁶-arene H 4–6), more for low oxidation state and strong σ-donor co-ligands; ³J(H,H) reduced. ¹³C: M–CO 180–230; Fischer carbene 300–370; NHC 170–220.",
+"hi": "σ-alkyls: M–CH₃ δH ≈ 0–1, δC ≈ −10 से +15; ²J(Pt,H) 55–75 Hz; EWG downfield ले जाता; group 4 M–CH₂, group में नीचे upfield। π-ligands: back-donation → upfield (η²-olefin H 0–5, C 40–80; η⁶-arene H 4–6), कम oxidation state और मज़बूत σ-donor co-ligands के लिए अधिक; ³J(H,H) कम। ¹³C: M–CO 180–230; Fischer carbene 300–370; NHC 170–220।"
+},
+"figs": [
+"y04_ligands"
+]
+}
+]
+},
+"SPC-13-05": {
+"examples": [
+{
+"q": {
+"en": "Why do metal shifts span thousands of ppm?",
+"hi": "Metal shifts हज़ारों ppm क्यों?"
+},
+"steps": [
+{
+"en": "σp dominates.",
+"hi": "σp हावी।"
+},
+{
+"en": "Low-lying d–d excited states.",
+"hi": "नीचे d–d excited states।"
+},
+{
+"en": "¹⁹⁵Pt ~15 000 ppm range.",
+"hi": "¹⁹⁵Pt ~15 000 ppm range।"
+}
+],
+"a": {
+"en": "σp and ΔE.",
+"hi": "σp और ΔE।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Strong-field vs weak-field ligands on δM?",
+"hi": "δM पर strong-field बनाम weak-field ligands?"
+},
+"steps": [
+{
+"en": "Strong field: large ΔE.",
+"hi": "Strong field: बड़ा ΔE।"
+},
+{
+"en": "Smaller σp → shielded.",
+"hi": "छोटा σp → shielded।"
+},
+{
+"en": "Weak-field (halides, O donors): deshielded.",
+"hi": "Weak-field (halides, O donors): deshielded।"
+}
+],
+"a": {
+"en": "Strong field upfield.",
+"hi": "Strong field upfield।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Same oxidation state, 1000 ppm apart?",
+"hi": "वही oxidation state, 1000 ppm दूर?"
+},
+"steps": [
+{
+"en": "Ligand field changes ΔE.",
+"hi": "Ligand field, ΔE बदलता।"
+},
+{
+"en": "Oxidation state is not the main factor.",
+"hi": "Oxidation state मुख्य कारक नहीं।"
+},
+{
+"en": "Compare within a ligand series.",
+"hi": "Ligand series में तुलना।"
+}
+],
+"a": {
+"en": "Ligands matter.",
+"hi": "Ligands मायने रखते।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Measure δ(¹⁰³Rh) of a Rh phosphine complex.",
+"hi": "Rh phosphine complex का δ(¹⁰³Rh) मापिए।"
+},
+"steps": [
+{
+"en": "Direct: very insensitive (low γ).",
+"hi": "Direct: बहुत insensitive (कम γ)।"
+},
+{
+"en": "³¹P–¹⁰³Rh HMQC via ¹J(RhP).",
+"hi": "¹J(RhP) से ³¹P–¹⁰³Rh HMQC।"
+},
+{
+"en": "Minutes instead of hours.",
+"hi": "घंटों के बजाय मिनट।"
+}
+],
+"a": {
+"en": "Indirect via ³¹P.",
+"hi": "³¹P से indirect।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹⁵Pt directly: feasible?",
+"hi": "¹⁹⁵Pt सीधे: संभव?"
+},
+"steps": [
+{
+"en": "33.8%, I = ½, decent γ.",
+"hi": "33.8%, I = ½, ठीक γ।"
+},
+{
+"en": "Yes, direct is common.",
+"hi": "हाँ, direct आम।"
+},
+{
+"en": "Wide window: find with ³¹P first.",
+"hi": "चौड़ी window: पहले ³¹P से ढूँढिए।"
+}
+],
+"a": {
+"en": "Yes.",
+"hi": "हाँ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁹⁵Pt spectrum of a Pt(PR₃)₂ fragment?",
+"hi": "Pt(PR₃)₂ fragment का ¹⁹⁵Pt spectrum?"
+},
+"steps": [
+{
+"en": "Two equivalent P.",
+"hi": "दो समान P।"
+},
+{
+"en": "¹J(PtP) 2000–4000 Hz.",
+"hi": "¹J(PtP) 2000–4000 Hz।"
+},
+{
+"en": "1:2:1 triplet.",
+"hi": "1:2:1 triplet।"
+}
+],
+"a": {
+"en": "Triplet.",
+"hi": "Triplet।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which ¹⁰³Rh complex is expected at the highest frequency?",
+"hi": "कौन-सा ¹⁰³Rh complex सबसे ऊँची frequency पर अपेक्षित है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Hard O donors: small ΔE, large σp.",
+"hi": "Hard O donors: छोटा ΔE, बड़ा σp।"
+}
+],
+"why_not": {
+"en": "A, B, D: soft ligands, low frequency.",
+"hi": "A, B, D: नरम ligands, कम frequency।"
+},
+"options": [
+{
+"en": "[RhH(CO)(PPh₃)₃]",
+"hi": "[RhH(CO)(PPh₃)₃]"
+},
+{
+"en": "[Rh(Cp)(CO)₂]",
+"hi": "[Rh(Cp)(CO)₂]"
+},
+{
+"en": "[Rh(H₂O)₆]³⁺",
+"hi": "[Rh(H₂O)₆]³⁺"
+},
+{
+"en": "[Rh(PPh₃)₂(C₂H₄)Cl]",
+"hi": "[Rh(PPh₃)₂(C₂H₄)Cl]"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹⁰³Rh shift of an insensitive Rh hydride is best measured by:",
+"hi": "Insensitive Rh hydride का ¹⁰³Rh shift सबसे अच्छी तरह मापा जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "¹H–¹⁰³Rh HMQC.",
+"hi": "¹H–¹⁰³Rh HMQC।"
+}
+],
+"why_not": {
+"en": "A: very insensitive; C, D: no Rh information.",
+"hi": "A: बहुत insensitive; C, D: Rh जानकारी नहीं।"
+},
+"options": [
+{
+"en": "direct ¹⁰³Rh with NOE",
+"hi": "direct ¹⁰³Rh with NOE"
+},
+{
+"en": "¹H–¹⁰³Rh HMQC",
+"hi": "¹H–¹⁰³Rh HMQC"
+},
+{
+"en": "¹³C DEPT",
+"hi": "¹³C DEPT"
+},
+{
+"en": "¹⁹F NMR",
+"hi": "¹⁹F NMR"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Metal chemical shifts are determined mainly by the formal oxidation state.\nReason (R): The paramagnetic term depends on 1/ΔE, which is sensitive to the donor atoms.",
+"hi": "Assertion (A): Metal chemical shifts मुख्यतः formal oxidation state से तय होते हैं।\nReason (R): Paramagnetic पद, 1/ΔE पर निर्भर है, जो donor atoms के प्रति संवेदनशील है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: donor set and geometry dominate; R true.",
+"hi": "A गलत: donor set और geometry हावी हैं; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A ¹⁹⁵Pt signal is split by two equivalent F (large J) and by six equivalent F of two CF₃ groups (small J). How many lines appear in total?",
+"hi": "एक ¹⁹⁵Pt signal, दो समान F (बड़ा J) और दो CF₃ groups के छह समान F (छोटा J) से बँटा है। कुल कितनी lines दिखती हैं?"
+},
+"answer": "21",
+"steps": [
+{
+"en": "Triplet × septet = 3 × 7 = 21.",
+"hi": "Triplet × septet = 3 × 7 = 21।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ¹⁹⁵Pt signal of a complex with two equivalent phosphines is a:",
+"hi": "दो समान phosphines वाले complex का ¹⁹⁵Pt signal है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1:2:1 triplet.",
+"hi": "1:2:1 triplet।"
+}
+],
+"why_not": {
+"en": "B: one P. C: three P. D: no P.",
+"hi": "B: एक P। C: तीन P। D: P नहीं।"
+},
+"options": [
+{
+"en": "triplet",
+"hi": "triplet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Metal shifts are controlled mainly by:",
+"hi": "Metal shifts मुख्यतः किससे नियंत्रित होते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The paramagnetic term (ligand field, ΔE).",
+"hi": "Paramagnetic पद (ligand field, ΔE)।"
+}
+],
+"why_not": {
+"en": "A: small. C, D: minor.",
+"hi": "A: छोटा। C, D: गौण।"
+},
+"options": [
+{
+"en": "the diamagnetic term",
+"hi": "the diamagnetic term"
+},
+{
+"en": "the paramagnetic term",
+"hi": "the paramagnetic term"
+},
+{
+"en": "the solvent only",
+"hi": "the solvent only"
+},
+{
+"en": "the isotope mass",
+"hi": "the isotope mass"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The fastest way to obtain δ(¹⁰³Rh) for a Rh phosphine complex is:",
+"hi": "Rh phosphine complex का δ(¹⁰³Rh) पाने का सबसे तेज़ तरीक़ा:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "³¹P–¹⁰³Rh HMQC.",
+"hi": "³¹P–¹⁰³Rh HMQC।"
+}
+],
+"why_not": {
+"en": "A: insensitive. B, D: no.",
+"hi": "A: insensitive। B, D: नहीं।"
+},
+"options": [
+{
+"en": "direct ¹⁰³Rh with NOE",
+"hi": "direct ¹⁰³Rh with NOE"
+},
+{
+"en": "¹³C DEPT",
+"hi": "¹³C DEPT"
+},
+{
+"en": "³¹P–¹⁰³Rh HMQC",
+"hi": "³¹P–¹⁰³Rh HMQC"
+},
+{
+"en": "¹⁹F NMR",
+"hi": "¹⁹F NMR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Replacing chloride ligands by strong-field CN⁻ usually moves the metal signal:",
+"hi": "Chloride ligands को strong-field CN⁻ से बदलने पर metal signal सामान्यतः:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Upfield (larger ΔE).",
+"hi": "Upfield (बड़ा ΔE)।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, C: no.",
+"hi": "A: उल्टा। B, C: नहीं।"
+},
+"options": [
+{
+"en": "downfield",
+"hi": "downfield"
+},
+{
+"en": "nowhere",
+"hi": "nowhere"
+},
+{
+"en": "to 0 exactly",
+"hi": "to 0 exactly"
+},
+{
+"en": "upfield",
+"hi": "upfield"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Transition-metal nuclei themselves can be observed when they have spin ½ (⁵⁷Fe, ¹⁰³Rh, ¹⁰⁹Ag, ¹⁸³W, ¹⁸⁷Os, ¹⁹⁵Pt) or relatively small quadrupole moments (⁵¹V, ⁵⁹Co, ⁹⁵Mo). Their shift ranges are enormous, routinely thousands of ppm and more than 10 000 ppm for ⁵⁷Fe, ¹⁰³Rh or ¹⁹⁵Pt. The reason is again the paramagnetic term, σp ∝ ⟨r⁻³⟩/ΔE, where ΔE now involves metal d-orbital excitations. Many metal complexes are coloured because these gaps are small, so 1/ΔE is large and very sensitive to the ligands. For rhodium, 'hard' donors (oxygen of water or ethers, chloride, amines) give small ligand-field splittings and high-frequency shifts, whereas 'soft' ligands (phosphines, thiolates, olefins, CO, hydride, Cp) give larger splittings and low-frequency shifts. Formal oxidation state was once thought to control metal shifts, because early studies compared high-oxidation-state anions such as PtCl₆²⁻ and RhCl₆³⁻ with lower-oxidation-state complexes, but the donor set and geometry are usually more important; for polyoxotungstates the ¹⁸³W shift does correlate with the calculated charge on tungsten.",
+"hi": "Transition-metal nuclei स्वयं देखे जा सकते हैं जब उनका spin ½ हो (⁵⁷Fe, ¹⁰³Rh, ¹⁰⁹Ag, ¹⁸³W, ¹⁸⁷Os, ¹⁹⁵Pt) या अपेक्षाकृत छोटे quadrupole moments हों (⁵¹V, ⁵⁹Co, ⁹⁵Mo)। उनकी shift ranges विशाल हैं, नियमित रूप से हज़ारों ppm और ⁵⁷Fe, ¹⁰³Rh या ¹⁹⁵Pt के लिए 10 000 ppm से अधिक। कारण फिर paramagnetic पद है, σp ∝ ⟨r⁻³⟩/ΔE, जहाँ ΔE अब metal d-orbital excitations से जुड़ा है। कई metal complexes रंगीन हैं क्योंकि ये अंतराल छोटे हैं, इसलिए 1/ΔE बड़ा और ligands के प्रति बहुत संवेदनशील है। Rhodium के लिए 'hard' donors (पानी या ethers का oxygen, chloride, amines) छोटे ligand-field splittings और high-frequency shifts देते हैं, जबकि 'soft' ligands (phosphines, thiolates, olefins, CO, hydride, Cp) बड़े splittings और low-frequency shifts देते हैं। कभी माना जाता था कि formal oxidation state, metal shifts नियंत्रित करती है, क्योंकि शुरुआती अध्ययनों ने PtCl₆²⁻ और RhCl₆³⁻ जैसे ऊँची-oxidation-state anions की तुलना कम-oxidation-state complexes से की, पर donor set और geometry आम तौर पर अधिक महत्वपूर्ण हैं; polyoxotungstates के लिए ¹⁸³W shift, tungsten पर गणना किए charge से संबंधित है।"
+},
+{
+"en": "Metal spectra are often more useful for their multiplicity than for their shift. A ¹⁹⁵Pt spectrum of a platinum(IV) fluoride complex showing a triplet of septets proves two directly bonded fluorines (large ¹J(Pt,F)) and two CF₃ groups (smaller ²J(Pt,F)); a ¹⁰³Rh signal that is a singlet with proton decoupling but a triplet in the hydride-coupled spectrum proves a dihydride. Because many metal nuclei are very insensitive (¹⁰³Rh receptivity only 0.19 relative to ¹³C), their shifts are now usually measured indirectly by ¹H–M or ³¹P–M HMQC (SPC-09-08), which detects the abundant, sensitive ¹H or ³¹P and correlates it with the metal through ¹J or ²J. ¹⁹⁵Pt (33.8%, receptivity ≈ 21) is often observed directly. Metal shifts also depend strongly on temperature and solvent (¹⁹⁵Pt by about 1 ppm per kelvin), and computed shifts from DFT now agree well with experiment, which helps assignment.",
+"hi": "Metal spectra अक्सर अपने shift से अधिक अपनी multiplicity के लिए उपयोगी हैं। Platinum(IV) fluoride complex का triplet of septets दिखाता ¹⁹⁵Pt spectrum, दो सीधे जुड़े fluorines (बड़ा ¹J(Pt,F)) और दो CF₃ groups (छोटा ²J(Pt,F)) सिद्ध करता है; proton decoupling के साथ singlet पर hydride-coupled spectrum में triplet ¹⁰³Rh signal, dihydride सिद्ध करता है। क्योंकि कई metal nuclei बहुत insensitive हैं (¹⁰³Rh receptivity, ¹³C के सापेक्ष सिर्फ 0.19), उनके shifts अब आम तौर पर ¹H–M या ³¹P–M HMQC (SPC-09-08) से अप्रत्यक्ष रूप से मापे जाते हैं, जो प्रचुर, sensitive ¹H या ³¹P detect करता है और उसे ¹J या ²J के माध्यम से metal से correlate करता है। ¹⁹⁵Pt (33.8%, receptivity ≈ 21) अक्सर सीधे देखा जाता है। Metal shifts, तापमान और solvent पर भी तीव्रता से निर्भर हैं (¹⁹⁵Pt लगभग 1 ppm प्रति kelvin), और DFT से गणना किए shifts अब experiment से अच्छी तरह मेल खाते हैं, जो assignment में मदद करता है।"
+}
+],
+"fig": "y05_metal_shifts",
+"key": {
+"en": "Metal shifts: thousands of ppm (⁵⁷Fe, ¹⁰³Rh, ¹⁹⁵Pt > 10⁴), σp ∝ ⟨r⁻³⟩/ΔE with metal d–d gaps. Hard donors (O, Cl, N) → high frequency; soft (P, olefin, CO, H, Cp) → low frequency; oxidation state not decisive. Multiplicity counts bonded spin-½ ligands. Insensitive metals via ¹H–M or ³¹P–M HMQC; ¹⁹⁵Pt direct; strong T and solvent dependence; DFT helps.",
+"hi": "Metal shifts: हज़ारों ppm (⁵⁷Fe, ¹⁰³Rh, ¹⁹⁵Pt > 10⁴), metal d–d अंतराल के साथ σp ∝ ⟨r⁻³⟩/ΔE। Hard donors (O, Cl, N) → high frequency; soft (P, olefin, CO, H, Cp) → low frequency; oxidation state निर्णायक नहीं। Multiplicity, जुड़े spin-½ ligands गिनती है। Insensitive metals, ¹H–M या ³¹P–M HMQC से; ¹⁹⁵Pt सीधे; तीव्र T और solvent निर्भरता; DFT मदद करता है।"
+},
+"figs": [
+"y05_metal_shifts"
+]
+}
+]
+},
+"SPC-13-06": {
+"examples": [
+{
+"q": {
+"en": "Order: ¹J(PtP), ¹J(RhP), ¹J(WP).",
+"hi": "क्रम: ¹J(PtP), ¹J(RhP), ¹J(WP)।"
+},
+"steps": [
+{
+"en": "Pt–P: 1500–5000 Hz.",
+"hi": "Pt–P: 1500–5000 Hz।"
+},
+{
+"en": "W–P: 200–400 Hz.",
+"hi": "W–P: 200–400 Hz।"
+},
+{
+"en": "Rh–P: 80–200 Hz.",
+"hi": "Rh–P: 80–200 Hz।"
+}
+],
+"a": {
+"en": "Pt > W > Rh.",
+"hi": "Pt > W > Rh।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is ¹J(PtP) so large?",
+"hi": "¹J(PtP) इतना बड़ा क्यों?"
+},
+"steps": [
+{
+"en": "Large γ(¹⁹⁵Pt) and s density at heavy nucleus.",
+"hi": "बड़ा γ(¹⁹⁵Pt) और भारी nucleus पर s density।"
+},
+{
+"en": "Fermi contact ∝ |ψs(0)|².",
+"hi": "Fermi contact ∝ |ψs(0)|²।"
+},
+{
+"en": "Relativistic s contraction.",
+"hi": "Relativistic s contraction।"
+}
+],
+"a": {
+"en": "Heavy-atom s density.",
+"hi": "भारी atom s density।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compare couplings of different metals fairly.",
+"hi": "अलग metals की couplings उचित तुलना।"
+},
+"steps": [
+{
+"en": "Divide by γ's: reduced coupling K.",
+"hi": "γ's से भाग: reduced coupling K।"
+},
+{
+"en": "Removes nuclear factor.",
+"hi": "Nuclear factor हटाता।"
+},
+{
+"en": "Shows bonding differences.",
+"hi": "Bonding अंतर दिखाता।"
+}
+],
+"a": {
+"en": "Use K.",
+"hi": "K लीजिए।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Silver phosphine: two doublets in ³¹P?",
+"hi": "Silver phosphine: ³¹P में दो doublets?"
+},
+"steps": [
+{
+"en": "¹⁰⁷Ag (52%) and ¹⁰⁹Ag (48%), both I = ½.",
+"hi": "¹⁰⁷Ag (52%) और ¹⁰⁹Ag (48%), दोनों I = ½।"
+},
+{
+"en": "J ratio = γ ratio ≈ 1.15.",
+"hi": "J अनुपात = γ अनुपात ≈ 1.15।"
+},
+{
+"en": "Two overlapping doublets.",
+"hi": "दो overlapping doublets।"
+}
+],
+"a": {
+"en": "Two isotopes.",
+"hi": "दो isotopes।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(AgP) drops from AgL⁺ to AgL₄⁺. Why?",
+"hi": "AgL⁺ से AgL₄⁺ तक ¹J(AgP) घटता। क्यों?"
+},
+"steps": [
+{
+"en": "Ag s orbital shared by more ligands.",
+"hi": "Ag s orbital ज़्यादा ligands में बँटा।"
+},
+{
+"en": "Less s character per Ag–P bond.",
+"hi": "प्रति Ag–P bond कम s character।"
+},
+{
+"en": "J falls with coordination number.",
+"hi": "Coordination number से J घटता।"
+}
+],
+"a": {
+"en": "s character diluted.",
+"hi": "s character पतला।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Tungsten satellites intensity?",
+"hi": "Tungsten satellites तीव्रता?"
+},
+"steps": [
+{
+"en": "¹⁸³W 14.3%, I = ½.",
+"hi": "¹⁸³W 14.3%, I = ½।"
+},
+{
+"en": "Each satellite ≈ 7%.",
+"hi": "हर satellite ≈ 7%।"
+},
+{
+"en": "Centre ≈ 86%.",
+"hi": "केंद्र ≈ 86%।"
+}
+],
+"a": {
+"en": "7% each.",
+"hi": "हर एक 7%।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A ³¹P signal of a silver phosphine shows two overlapping doublets with J = 613 and 707 Hz. The inner doublet is due to:",
+"hi": "Silver phosphine का ³¹P signal, J = 613 और 707 Hz के दो overlapping doublets दिखाता है। अंदर का doublet है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹⁰⁷Ag (smaller γ).",
+"hi": "¹⁰⁷Ag (छोटा γ)।"
+}
+],
+"why_not": {
+"en": "B: outer (larger γ); C, A: not present.",
+"hi": "B: बाहर (बड़ा γ); C, A: उपस्थित नहीं।"
+},
+"options": [
+{
+"en": "¹H",
+"hi": "¹H"
+},
+{
+"en": "¹⁰⁹Ag",
+"hi": "¹⁰⁹Ag"
+},
+{
+"en": "¹⁹⁵Pt",
+"hi": "¹⁹⁵Pt"
+},
+{
+"en": "¹⁰⁷Ag",
+"hi": "¹⁰⁷Ag"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using the ratio ¹J(Pt,C)(aryl)/¹J(Pt,C)(methyl) = 817/594, calculate the ratio (two decimals).",
+"hi": "अनुपात ¹J(Pt,C)(aryl)/¹J(Pt,C)(methyl) = 817/594 निकालिए (दो दशमलव)।"
+},
+"answer": "1.38",
+"steps": [
+{
+"en": "817/594 = 1.38 (cf. s-character ratio 33/25 = 1.32).",
+"hi": "817/594 = 1.38 (s-character अनुपात 33/25 = 1.32 से तुलना)।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(¹⁰⁷Ag,³¹P) decreases from Ag(PEt₃)⁺ to Ag(PEt₃)₄⁺.\nReason (R): The silver s character is shared among more ligands as the coordination number increases.",
+"hi": "Assertion (A): ¹J(¹⁰⁷Ag,³¹P), Ag(PEt₃)⁺ से Ag(PEt₃)₄⁺ तक घटता है।\nReason (R): Coordination number बढ़ने पर silver s character अधिक ligands में बँटता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true (712 → 218 Hz); R explains A.",
+"hi": "दोनों सही (712 → 218 Hz); R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which one-bond coupling is typically the largest?",
+"hi": "कौन-सा one-bond coupling आम तौर पर सबसे बड़ा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹J(Pt,Sn) > 20 000 Hz.",
+"hi": "¹J(Pt,Sn) > 20 000 Hz।"
+}
+],
+"why_not": {
+"en": "A: < 30 Hz; B: 125–250; C: 1500–5000 Hz.",
+"hi": "A: < 30 Hz; B: 125–250; C: 1500–5000 Hz।"
+},
+"options": [
+{
+"en": "¹J(Rh,H)",
+"hi": "¹J(Rh,H)"
+},
+{
+"en": "¹J(C,H)",
+"hi": "¹J(C,H)"
+},
+{
+"en": "¹J(Pt,P)",
+"hi": "¹J(Pt,P)"
+},
+{
+"en": "¹J(Pt,Sn)",
+"hi": "¹J(Pt,Sn)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "¹J(¹⁰³Rh,³¹P) is typically:",
+"hi": "¹J(¹⁰³Rh,³¹P) सामान्यतः:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "80–200 Hz.",
+"hi": "80–200 Hz।"
+}
+],
+"why_not": {
+"en": "A Pt. C too small. D Ag/Se range.",
+"hi": "A Pt। C बहुत छोटा। D Ag/Se range।"
+},
+"options": [
+{
+"en": "1500–5000 Hz",
+"hi": "1500–5000 Hz"
+},
+{
+"en": "80–200 Hz",
+"hi": "80–200 Hz"
+},
+{
+"en": "5–15 Hz",
+"hi": "5–15 Hz"
+},
+{
+"en": "700 Hz",
+"hi": "700 Hz"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Each ¹⁸³W satellite carries about what fraction of the ³¹P intensity?",
+"hi": "हर ¹⁸³W satellite, ³¹P तीव्रता का लगभग कितना हिस्सा रखता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "14.3/2 ≈ 7%.",
+"hi": "14.3/2 ≈ 7%।"
+}
+],
+"why_not": {
+"en": "A: both. B: Pt. D: no.",
+"hi": "A: दोनों। B: Pt। D: नहीं।"
+},
+"options": [
+{
+"en": "14%",
+"hi": "14%"
+},
+{
+"en": "17%",
+"hi": "17%"
+},
+{
+"en": "7%",
+"hi": "7%"
+},
+{
+"en": "33%",
+"hi": "33%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To compare coupling constants involving different metals, use:",
+"hi": "अलग metals वाली coupling constants की तुलना के लिए लीजिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Reduced coupling constants K.",
+"hi": "Reduced coupling constants K।"
+}
+],
+"why_not": {
+"en": "A: includes γ. B, C: unrelated.",
+"hi": "A: γ शामिल। B, C: असंबंधित।"
+},
+"options": [
+{
+"en": "raw J only",
+"hi": "raw J only"
+},
+{
+"en": "chemical shifts",
+"hi": "chemical shifts"
+},
+{
+"en": "line widths",
+"hi": "line widths"
+},
+{
+"en": "reduced coupling constants",
+"hi": "reduced coupling constants"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Increasing the coordination number of Ag(I) phosphines generally makes ¹J(Ag,P):",
+"hi": "Ag(I) phosphines का coordination number बढ़ाने पर ¹J(Ag,P) सामान्यतः:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Smaller.",
+"hi": "छोटा।"
+}
+],
+"why_not": {
+"en": "B: opposite. C, D: no.",
+"hi": "B: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "smaller",
+"hi": "smaller"
+},
+{
+"en": "larger",
+"hi": "larger"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "One-bond couplings to metals follow the Fermi-contact picture of SPC-09: they scale with the magnetogyric ratios of both nuclei and with the s character of the bond. Heavy metals have large s-electron densities at the nucleus, so couplings involving them can be very large: ¹J(Pt,H) up to about 1700 Hz, ¹J(Pt,P) 1500–5000 Hz, ¹J(Pt,Sn) often above 20 000 Hz (31 570 Hz in one Pt–SnCl₃ complex). Metals with small γ give small couplings: ¹J(Rh,H) is often below 30 Hz and ¹J(Rh,P) about 80–200 Hz. The hybridization of the carbon partner is visible in ¹J(Pt,C): about 594 Hz to a CH₃ group, 817 Hz to an aryl carbon and 1036 Hz to cyanide carbon in comparable complexes, close to the sp³ : sp² : sp ratio of s character, and up to 1700–1800 Hz for carbonyl ligands.",
+"hi": "Metals से one-bond couplings, SPC-09 के Fermi-contact चित्र का पालन करते हैं: वे दोनों nuclei के magnetogyric ratios और bond के s character के साथ बढ़ते हैं। भारी metals के nucleus पर बड़ा s-electron घनत्व है, इसलिए उनसे जुड़े couplings बहुत बड़े हो सकते हैं: ¹J(Pt,H) लगभग 1700 Hz तक, ¹J(Pt,P) 1500–5000 Hz, ¹J(Pt,Sn) अक्सर 20 000 Hz से ऊपर (एक Pt–SnCl₃ complex में 31 570 Hz)। छोटे γ वाले metals छोटे couplings देते हैं: ¹J(Rh,H) अक्सर 30 Hz से नीचे और ¹J(Rh,P) लगभग 80–200 Hz। Carbon साथी का hybridization, ¹J(Pt,C) में दिखता है: तुलनीय complexes में CH₃ group से लगभग 594 Hz, aryl carbon से 817 Hz और cyanide carbon से 1036 Hz, s character के sp³ : sp² : sp अनुपात के पास, और carbonyl ligands के लिए 1700–1800 Hz तक।"
+},
+{
+"en": "Several patterns are worth recognising. Silver has two spin-½ isotopes of almost equal abundance, ¹⁰⁷Ag (52%) and ¹⁰⁹Ag (48%), with γ in the ratio about 1 : 1.15. A phosphorus bonded to silver therefore shows two overlapping doublets, the outer pair from ¹⁰⁹Ag and the inner pair from ¹⁰⁷Ag (for example ¹J = 707 and 613 Hz). The coupling also reports the coordination number: in Ag(PEt₃)ₙ⁺ ¹J(¹⁰⁷Ag,P) falls from about 712 Hz (n = 1) to 482, 304 and 218 Hz (n = 2, 3, 4), because the metal s character is shared among more ligands; Pt(0) and Ag(I) phosphines show the same trend. The oxidation state matters as well: rhodium(I) phosphines typically show larger ¹J(Rh,P) (≈ 120–200 Hz) than rhodium(III) (≈ 80–120 Hz). Couplings between two different isotopes of one element, such as ¹¹⁷Sn–¹¹⁹Sn in [Rh(SnCl₃)ₙ] species, behave like couplings between different nuclei and can be very large; integrating tin satellites against the main signal also counts the SnCl₃ ligands.",
+"hi": "कई patterns पहचानने योग्य हैं। Silver के लगभग समान abundance के दो spin-½ isotopes हैं, ¹⁰⁷Ag (52%) और ¹⁰⁹Ag (48%), γ के लगभग 1 : 1.15 अनुपात के साथ। इसलिए silver से जुड़ा phosphorus दो overlapping doublets दिखाता है, बाहर का जोड़ा ¹⁰⁹Ag से और अंदर का जोड़ा ¹⁰⁷Ag से (जैसे ¹J = 707 और 613 Hz)। Coupling, coordination number भी बताता है: Ag(PEt₃)ₙ⁺ में ¹J(¹⁰⁷Ag,P) लगभग 712 Hz (n = 1) से 482, 304 और 218 Hz (n = 2, 3, 4) तक गिरता है, क्योंकि metal s character अधिक ligands में बँटता है; Pt(0) और Ag(I) phosphines यही प्रवृत्ति दिखाते हैं। Oxidation state भी मायने रखती है: rhodium(I) phosphines आम तौर पर rhodium(III) (≈ 80–120 Hz) से बड़ा ¹J(Rh,P) (≈ 120–200 Hz) दिखाते हैं। एक element के दो अलग isotopes के बीच couplings, जैसे [Rh(SnCl₃)ₙ] species में ¹¹⁷Sn–¹¹⁹Sn, अलग nuclei के बीच couplings की तरह व्यवहार करते हैं और बहुत बड़े हो सकते हैं; मुख्य signal के विरुद्ध tin satellites को integrate करना SnCl₃ ligands भी गिनता है।"
+}
+],
+"fig": "y06_one_bond",
+"key": {
+"en": "¹J(M,X) ∝ γMγX × s character. Large: ¹J(Pt,H) ≤ ≈ 1700, ¹J(Pt,P) 1500–5000, ¹J(Pt,Sn) > 20 000 Hz. Small: ¹J(Rh,H) < 30, ¹J(Rh,P) 80–200 Hz. ¹J(Pt,C): CH₃ 594 < aryl 817 < CN 1036 (sp³ < sp² < sp). ¹⁰⁷/¹⁰⁹Ag: two doublets (inner ¹⁰⁷, outer ¹⁰⁹). ¹J falls with coordination number (Ag(PEt₃)ₙ⁺ 712 → 218 Hz) and for Rh(III) vs Rh(I).",
+"hi": "¹J(M,X) ∝ γMγX × s character। बड़े: ¹J(Pt,H) ≤ ≈ 1700, ¹J(Pt,P) 1500–5000, ¹J(Pt,Sn) > 20 000 Hz। छोटे: ¹J(Rh,H) < 30, ¹J(Rh,P) 80–200 Hz। ¹J(Pt,C): CH₃ 594 < aryl 817 < CN 1036 (sp³ < sp² < sp)। ¹⁰⁷/¹⁰⁹Ag: दो doublets (अंदर ¹⁰⁷, बाहर ¹⁰⁹)। ¹J, coordination number के साथ गिरता है (Ag(PEt₃)ₙ⁺ 712 → 218 Hz) और Rh(I) की तुलना में Rh(III) के लिए।"
+},
+"figs": [
+"y06_one_bond"
+]
+}
+]
+},
+"SPC-13-07": {
+"examples": [
+{
+"q": {
+"en": "cis vs trans-[PtCl₂(PBu₃)₂] from ¹J(PtP).",
+"hi": "¹J(PtP) से cis बनाम trans-[PtCl₂(PBu₃)₂]।"
+},
+"steps": [
+{
+"en": "cis: P trans to Cl, ≈ 3500 Hz.",
+"hi": "cis: P, Cl के trans, ≈ 3500 Hz।"
+},
+{
+"en": "trans: P trans to P, ≈ 2400 Hz.",
+"hi": "trans: P, P के trans, ≈ 2400 Hz।"
+},
+{
+"en": "Bigger J → weaker trans ligand.",
+"hi": "बड़ा J → कमज़ोर trans ligand।"
+}
+],
+"a": {
+"en": "cis larger.",
+"hi": "cis बड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Trans-influence series from ¹J(PtP).",
+"hi": "¹J(PtP) से trans-influence series।"
+},
+"steps": [
+{
+"en": "Strong: H⁻, R⁻, PR₃.",
+"hi": "मज़बूत: H⁻, R⁻, PR₃।"
+},
+{
+"en": "Medium: CO, alkenes.",
+"hi": "मध्यम: CO, alkenes।"
+},
+{
+"en": "Weak: Cl⁻, NO₃⁻, O-donors.",
+"hi": "कमज़ोर: Cl⁻, NO₃⁻, O-donors।"
+}
+],
+"a": {
+"en": "H > R > PR₃ > … > Cl.",
+"hi": "H > R > PR₃ > … > Cl।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "J falls 3499 → 2412 Hz (Cl → CN trans). Δ?",
+"hi": "J, 3499 → 2412 Hz (Cl → CN trans)। Δ?"
+},
+"steps": [
+{
+"en": "3499 − 2412.",
+"hi": "3499 − 2412।"
+},
+{
+"en": "= 1087 Hz.",
+"hi": "= 1087 Hz।"
+},
+{
+"en": "CN⁻ much stronger trans influence.",
+"hi": "CN⁻ का बहुत मज़बूत trans influence।"
+}
+],
+"a": {
+"en": "1087 Hz",
+"hi": "1087 Hz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(Pt,C) of a methyl trans to Cl vs trans to PR₃?",
+"hi": "Cl के trans बनाम PR₃ के trans methyl का ¹J(Pt,C)?"
+},
+"steps": [
+{
+"en": "Trans to Cl: larger.",
+"hi": "Cl के trans: बड़ा।"
+},
+{
+"en": "Trans to PR₃: smaller.",
+"hi": "PR₃ के trans: छोटा।"
+},
+{
+"en": "Same trend as ¹J(PtP).",
+"hi": "¹J(PtP) जैसा रुझान।"
+}
+],
+"a": {
+"en": "Weak trans → big J.",
+"hi": "कमज़ोर trans → बड़ा J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹J(PtH) and trans ligand?",
+"hi": "¹J(PtH) और trans ligand?"
+},
+"steps": [
+{
+"en": "H trans to Cl: ≈ 1300 Hz.",
+"hi": "Cl के trans H: ≈ 1300 Hz।"
+},
+{
+"en": "H trans to PR₃ or R: < 1000 Hz.",
+"hi": "PR₃ या R के trans H: < 1000 Hz।"
+},
+{
+"en": "Locates H relative to ligands.",
+"hi": "Ligands के सापेक्ष H की जगह।"
+}
+],
+"a": {
+"en": "Trend holds.",
+"hi": "रुझान लागू।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does a strong trans ligand reduce J?",
+"hi": "मज़बूत trans ligand J क्यों घटाता?"
+},
+"steps": [
+{
+"en": "Both trans ligands share one Pt s/p set.",
+"hi": "दोनों trans ligands एक Pt s/p set बाँटते।"
+},
+{
+"en": "Strong σ donor takes more s.",
+"hi": "मज़बूत σ donor ज़्यादा s लेता।"
+},
+{
+"en": "Less s for the opposite bond.",
+"hi": "विपरीत bond के लिए कम s।"
+}
+],
+"a": {
+"en": "Shared s orbital.",
+"hi": "बँटा s orbital।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In PtX(CH₃)(dppe), the largest ¹J(Pt,P) for the P trans to X is found when X is:",
+"hi": "PtX(CH₃)(dppe) में X के trans P का सबसे बड़ा ¹J(Pt,P) तब मिलता है जब X है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Weakest donor: nitrate (4510 Hz).",
+"hi": "सबसे कमज़ोर donor: nitrate (4510 Hz)।"
+}
+],
+"why_not": {
+"en": "A, C, D: strong donors, smaller J.",
+"hi": "A, C, D: मज़बूत donors, छोटा J।"
+},
+"options": [
+{
+"en": "CH₃",
+"hi": "CH₃"
+},
+{
+"en": "ONO₂ (nitrate)",
+"hi": "ONO₂ (nitrate)"
+},
+{
+"en": "CN",
+"hi": "CN"
+},
+{
+"en": "C≡CPh",
+"hi": "C≡CPh"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "In [PtXL₃]⁺, ¹J(Pt,P trans to X) is 3499 Hz for X = Cl and 2412 Hz for X = CN. What is the difference in Hz?",
+"hi": "[PtXL₃]⁺ में X = Cl के लिए ¹J(Pt,P trans X) 3499 Hz और X = CN के लिए 2412 Hz है। Hz में अंतर क्या है?"
+},
+"answer": "1087",
+"steps": [
+{
+"en": "3499 − 2412 = 1087 Hz.",
+"hi": "3499 − 2412 = 1087 Hz।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): ¹J(Pt,¹³CO) is smaller when hydride rather than nitrate is trans to CO.\nReason (R): Hydride is a weaker σ-donor than nitrate.",
+"hi": "Assertion (A): CO के trans nitrate के बजाय hydride होने पर ¹J(Pt,¹³CO) छोटा है।\nReason (R): Hydride, nitrate से कमज़ोर σ-donor है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (990 vs 1817 Hz); R false: hydride is a much stronger donor.",
+"hi": "A सही (990 बनाम 1817 Hz); R गलत: hydride बहुत मज़बूत donor है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which order of trans influence is consistent with the coupling data?",
+"hi": "Coupling data से कौन-सा trans influence क्रम संगत है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "O-donor < Cl < CN < CH₃ < H.",
+"hi": "O-donor < Cl < CN < CH₃ < H।"
+}
+],
+"why_not": {
+"en": "B: reversed; C: scrambled; D: no.",
+"hi": "B: उलटा; C: गड़बड़; D: नहीं।"
+},
+"options": [
+{
+"en": "NO₃⁻ < Cl⁻ < CN⁻ < CH₃⁻ < H⁻",
+"hi": "NO₃⁻ < Cl⁻ < CN⁻ < CH₃⁻ < H⁻"
+},
+{
+"en": "H⁻ < CH₃⁻ < CN⁻ < Cl⁻ < NO₃⁻",
+"hi": "H⁻ < CH₃⁻ < CN⁻ < Cl⁻ < NO₃⁻"
+},
+{
+"en": "Cl⁻ < NO₃⁻ < H⁻ < CN⁻ < CH₃⁻",
+"hi": "Cl⁻ < NO₃⁻ < H⁻ < CN⁻ < CH₃⁻"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In cis- and trans-[PtCl₂(PR₃)₂], the larger ¹J(Pt,P) belongs to:",
+"hi": "cis- और trans-[PtCl₂(PR₃)₂] में बड़ा ¹J(Pt,P) किसका है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "cis (P trans to Cl).",
+"hi": "cis (P, Cl के trans)।"
+}
+],
+"why_not": {
+"en": "A: P trans to P. B, D: no.",
+"hi": "A: P के trans P। B, D: नहीं।"
+},
+"options": [
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "both equal",
+"hi": "both equal"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand has the strongest trans influence?",
+"hi": "किस ligand का trans influence सबसे मज़बूत है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Hydride.",
+"hi": "Hydride।"
+}
+],
+"why_not": {
+"en": "A, B, C: weak.",
+"hi": "A, B, C: कमज़ोर।"
+},
+"options": [
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "NO₃⁻",
+"hi": "NO₃⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "H⁻",
+"hi": "H⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pt hydride with ¹J(Pt,H) ≈ 1300 Hz has the hydride trans to:",
+"hi": "¹J(Pt,H) ≈ 1300 Hz वाले Pt hydride में hydride किसके trans है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A weak trans-influence ligand such as Cl.",
+"hi": "Cl जैसा कमज़ोर trans-influence ligand।"
+}
+],
+"why_not": {
+"en": "B, C, D: strong, smaller J.",
+"hi": "B, C, D: मज़बूत, छोटा J।"
+},
+"options": [
+{
+"en": "Cl",
+"hi": "Cl"
+},
+{
+"en": "a methyl",
+"hi": "a methyl"
+},
+{
+"en": "a phosphine",
+"hi": "a phosphine"
+},
+{
+"en": "another hydride",
+"hi": "another hydride"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A strong trans ligand lowers ¹J(Pt,X) for the opposite bond because:",
+"hi": "मज़बूत trans ligand विपरीत bond का ¹J(Pt,X) क्यों घटाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It takes more of the shared Pt s character.",
+"hi": "यह बँटे Pt s character का ज़्यादा हिस्सा लेता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: false.",
+"hi": "A, C, D: गलत।"
+},
+"options": [
+{
+"en": "it adds electrons to X",
+"hi": "it adds electrons to X"
+},
+{
+"en": "it uses more of the shared Pt s orbital",
+"hi": "it uses more of the shared Pt s orbital"
+},
+{
+"en": "it makes Pt paramagnetic",
+"hi": "it makes Pt paramagnetic"
+},
+{
+"en": "it changes γ",
+"hi": "it changes γ"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The trans influence, the ability of a ligand to weaken the bond opposite to it, is read most directly from one-bond couplings. A strong σ-donor competes for the metal s and p orbitals shared with the trans ligand, reducing the s character of that M–L bond and so its ¹J. The classic data come from platinum phosphines because ³¹P spectra are easy to record. In [PtXL₃]⁺ (L = PEt₃), ¹J(Pt,P) for the phosphorus trans to X falls from about 3500 Hz for X = Cl to about 2400 Hz for X = CN, whereas the coupling to the two mutually trans phosphines changes by only about 130 Hz. In PtX(CH₃)(dppe) the phosphorus trans to X spans an even wider range, from about 4510 Hz (X = nitrate, a weak donor) to about 2350 Hz (X = CH₂COCH₃, a strong carbon donor), while the coupling to the phosphorus trans to CH₃ stays near 1620–1880 Hz throughout.",
+"hi": "Trans influence, ligand की अपने सामने के bond को कमज़ोर करने की क्षमता, one-bond couplings से सबसे सीधे पढ़ा जाता है। मज़बूत σ-donor, trans ligand के साथ साझा metal s और p orbitals के लिए प्रतिस्पर्धा करता है, उस M–L bond का s character और इसलिए उसका ¹J घटाते हुए। प्रसिद्ध data platinum phosphines से आता है क्योंकि ³¹P spectra दर्ज करना आसान है। [PtXL₃]⁺ (L = PEt₃) में X के trans phosphorus का ¹J(Pt,P), X = Cl के लिए लगभग 3500 Hz से X = CN के लिए लगभग 2400 Hz तक गिरता है, जबकि दो आपस में trans phosphines से coupling सिर्फ लगभग 130 Hz बदलता है। PtX(CH₃)(dppe) में X के trans phosphorus और भी चौड़ी range घेरता है, लगभग 4510 Hz (X = nitrate, कमज़ोर donor) से लगभग 2350 Hz (X = CH₂COCH₃, मज़बूत carbon donor) तक, जबकि CH₃ के trans phosphorus से coupling पूरे समय 1620–1880 Hz के पास रहता है।"
+},
+{
+"en": "The same principle applies to other couplings. In trans-Pt(X)(Ph)(AsMe₃)₂⁺ the ipso carbon shows ¹J(Pt,C) of 858 Hz when X = Cl but only 502 Hz when X is a carbene; in trans-Pt(X)(CO)(PPh₃)₂ the carbonyl coupling ¹J(Pt,CO) is 1817 Hz for X = nitrate but 990 Hz for X = H, because hydride is a much stronger σ-donor. Rhodium phosphines and ¹J(Rh,P) behave similarly (Wilkinson's catalyst, SPC-10-09). Approximate trans-influence order from these data: weak O-donors (nitrate, carboxylate) < Cl < Br, I < N-donors < S-donors, CN⁻ < aryl, alkyl, acetylide < phosphines < carbenes, hydride. The coupling constant therefore tells which ligand lies opposite a phosphorus or carbon, and the method works best when comparing closely related complexes because cis influences also contribute.",
+"hi": "यही सिद्धांत दूसरे couplings पर लागू होता है। trans-Pt(X)(Ph)(AsMe₃)₂⁺ में ipso carbon, X = Cl होने पर 858 Hz का ¹J(Pt,C) पर X carbene होने पर सिर्फ 502 Hz दिखाता है; trans-Pt(X)(CO)(PPh₃)₂ में carbonyl coupling ¹J(Pt,CO), X = nitrate के लिए 1817 Hz पर X = H के लिए 990 Hz है, क्योंकि hydride बहुत मज़बूत σ-donor है। Rhodium phosphines और ¹J(Rh,P) समान व्यवहार करते हैं (Wilkinson का catalyst, SPC-10-09)। इन data से अनुमानित trans-influence क्रम: कमज़ोर O-donors (nitrate, carboxylate) < Cl < Br, I < N-donors < S-donors, CN⁻ < aryl, alkyl, acetylide < phosphines < carbenes, hydride। इसलिए coupling constant बताता है कि phosphorus या carbon के सामने कौन-सा ligand है, और method, निकट संबंधित complexes की तुलना में सबसे अच्छा काम करता है क्योंकि cis influences भी योगदान देते हैं।"
+}
+],
+"fig": "y07_trans_influence",
+"key": {
+"en": "Trans influence: strong σ-donor trans to M–L lowers ¹J(M,L). [PtXL₃]⁺: ¹J(Pt,P trans X) 3500 (Cl) → 2400 Hz (CN); PtX(CH₃)(dppe): 4510 (ONO₂) → 2350 Hz (CH₂COCH₃); P trans to CH₃ ≈ constant. ¹J(Pt,C_ipso) 858 (Cl) vs 502 Hz (carbene); ¹J(Pt,CO) 1817 (NO₃) vs 990 Hz (H). Order: O-donors < Cl < N, S, CN < C-donors < PR₃ < carbene, H.",
+"hi": "Trans influence: M–L के trans मज़बूत σ-donor, ¹J(M,L) घटाता है। [PtXL₃]⁺: ¹J(Pt,P trans X) 3500 (Cl) → 2400 Hz (CN); PtX(CH₃)(dppe): 4510 (ONO₂) → 2350 Hz (CH₂COCH₃); CH₃ के trans P ≈ स्थिर। ¹J(Pt,C_ipso) 858 (Cl) बनाम 502 Hz (carbene); ¹J(Pt,CO) 1817 (NO₃) बनाम 990 Hz (H)। क्रम: O-donors < Cl < N, S, CN < C-donors < PR₃ < carbene, H।"
+},
+"figs": [
+"y07_trans_influence"
+]
+}
+]
+},
+"SPC-13-08": {
+"examples": [
+{
+"q": {
+"en": "²J(PP) 20 vs 450 Hz in Pt(II).",
+"hi": "Pt(II) में ²J(PP) 20 बनाम 450 Hz।"
+},
+"steps": [
+{
+"en": "cis: 10–40 Hz.",
+"hi": "cis: 10–40 Hz।"
+},
+{
+"en": "trans: 300–600 Hz.",
+"hi": "trans: 300–600 Hz।"
+},
+{
+"en": "20 cis; 450 trans.",
+"hi": "20 cis; 450 trans।"
+}
+],
+"a": {
+"en": "Size → geometry.",
+"hi": "आकार → geometry।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "²J(PH) trans 150, cis?",
+"hi": "²J(PH) trans 150, cis?"
+},
+"steps": [
+{
+"en": "Ratio about 10.",
+"hi": "अनुपात लगभग 10।"
+},
+{
+"en": "150/10.",
+"hi": "150/10।"
+},
+{
+"en": "≈ 15 Hz.",
+"hi": "≈ 15 Hz।"
+}
+],
+"a": {
+"en": "≈ 15 Hz",
+"hi": "≈ 15 Hz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "mer-RhCl₃(PR₃)₃: ³¹P pattern?",
+"hi": "mer-RhCl₃(PR₃)₃: ³¹P pattern?"
+},
+"steps": [
+{
+"en": "Two mutually trans P: doublet of doublets (Rh, P).",
+"hi": "दो परस्पर trans P: doublet of doublets (Rh, P)।"
+},
+{
+"en": "Unique P: doublet of triplets.",
+"hi": "अनोखा P: doublet of triplets।"
+},
+{
+"en": "Integral 2 : 1.",
+"hi": "Integral 2 : 1।"
+}
+],
+"a": {
+"en": "dd + dt.",
+"hi": "dd + dt।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans-[PdCl₂(PMe₃)₂] CH₃ in ¹H: why a triplet?",
+"hi": "trans-[PdCl₂(PMe₃)₂] का CH₃ ¹H में: triplet क्यों?"
+},
+"steps": [
+{
+"en": "²J(PP) trans is large.",
+"hi": "²J(PP) trans बड़ा।"
+},
+{
+"en": "Two P strongly coupled: X₉AA′X′₉.",
+"hi": "दो P मज़बूत coupled: X₉AA′X′₉।"
+},
+{
+"en": "Methyls look coupled to both P: virtual triplet.",
+"hi": "Methyls दोनों P से coupled दिखते: virtual triplet।"
+}
+],
+"a": {
+"en": "Virtual coupling.",
+"hi": "Virtual coupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Same ligand cis: pattern?",
+"hi": "वही ligand cis: pattern?"
+},
+"steps": [
+{
+"en": "²J(PP) small.",
+"hi": "²J(PP) छोटा।"
+},
+{
+"en": "No virtual coupling.",
+"hi": "Virtual coupling नहीं।"
+},
+{
+"en": "Simple doublet for CH₃.",
+"hi": "CH₃ के लिए सरल doublet।"
+}
+],
+"a": {
+"en": "Doublet.",
+"hi": "Doublet।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "³J(Pt,C) and dihedral angle?",
+"hi": "³J(Pt,C) और dihedral angle?"
+},
+"steps": [
+{
+"en": "Karplus-type dependence.",
+"hi": "Karplus-प्रकार निर्भरता।"
+},
+{
+"en": "Anti (180°): large (~30 Hz).",
+"hi": "Anti (180°): बड़ा (~30 Hz)।"
+},
+{
+"en": "Gauche (60°): small (<10).",
+"hi": "Gauche (60°): छोटा (<10)।"
+}
+],
+"a": {
+"en": "Karplus.",
+"hi": "Karplus।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Two inequivalent phosphines on Pt(II) show ²J(P,P) = 18 Hz. They are:",
+"hi": "Pt(II) पर दो असमान phosphines, ²J(P,P) = 18 Hz दिखाते हैं। वे हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Small J: cis.",
+"hi": "छोटा J: cis।"
+}
+],
+"why_not": {
+"en": "A: hundreds of Hz; B, D: inconsistent.",
+"hi": "A: सैकड़ों Hz; B, D: असंगत।"
+},
+"options": [
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "not bonded to Pt",
+"hi": "not bonded to Pt"
+},
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "bridging",
+"hi": "bridging"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The PMe₃ carbons of trans-[PdCl₂(PMe₃)₂] appear as a virtual triplet in ¹³C{¹H}.\nReason (R): The two trans phosphorus atoms are strongly coupled to each other.",
+"hi": "Assertion (A): trans-[PdCl₂(PMe₃)₂] के PMe₃ carbons, ¹³C{¹H} में virtual triplet के रूप में दिखते हैं।\nReason (R): दोनों trans phosphorus atoms आपस में मज़बूती से coupled हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "If ²J(P,H) trans is 160 Hz and the trans/cis ratio is about 10, estimate ²J(P,H) cis in Hz.",
+"hi": "अगर ²J(P,H) trans 160 Hz है और trans/cis अनुपात लगभग 10 है, तो ²J(P,H) cis Hz में अनुमानित कीजिए।"
+},
+"answer": "16",
+"steps": [
+{
+"en": "160/10 = 16 Hz.",
+"hi": "160/10 = 16 Hz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "³J(Pt,C) is below 5 Hz in one diastereomer and about 26 Hz in another. The 26 Hz isomer has a Pt–N–C–C dihedral angle near:",
+"hi": "एक diastereomer में ³J(Pt,C) 5 Hz से नीचे और दूसरे में लगभग 26 Hz है। 26 Hz isomer का Pt–N–C–C dihedral angle लगभग है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Karplus: 180°.",
+"hi": "Karplus: 180°।"
+}
+],
+"why_not": {
+"en": "A: gives < 5 Hz; B, C: intermediate.",
+"hi": "A: < 5 Hz देता है; B, C: मध्यवर्ती।"
+},
+"options": [
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "45°",
+"hi": "45°"
+},
+{
+"en": "180°",
+"hi": "180°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The PMe₃ methyl protons of cis-[PdCl₂(PMe₃)₂] appear as a:",
+"hi": "cis-[PdCl₂(PMe₃)₂] के PMe₃ methyl protons दिखते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Simple doublet (²J(PP) small).",
+"hi": "सरल doublet (²J(PP) छोटा)।"
+}
+],
+"why_not": {
+"en": "A: trans isomer. B, C: no.",
+"hi": "A: trans isomer। B, C: नहीं।"
+},
+"options": [
+{
+"en": "virtual triplet",
+"hi": "virtual triplet"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "doublet",
+"hi": "doublet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In mer-RhCl₃(PR₃)₃, the unique phosphine appears as a:",
+"hi": "mer-RhCl₃(PR₃)₃ में अनोखा phosphine दिखता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Doublet (Rh) of triplets (2 P).",
+"hi": "Doublet (Rh) of triplets (2 P)।"
+}
+],
+"why_not": {
+"en": "B: mutually trans pair. C, D: no.",
+"hi": "B: परस्पर trans जोड़ा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "doublet of triplets",
+"hi": "doublet of triplets"
+},
+{
+"en": "doublet of doublets",
+"hi": "doublet of doublets"
+},
+{
+"en": "singlet",
+"hi": "singlet"
+},
+{
+"en": "quartet",
+"hi": "quartet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "²J(P,P) = 480 Hz in a square-planar Pt(II) complex shows the phosphines are:",
+"hi": "Square-planar Pt(II) complex में ²J(P,P) = 480 Hz दिखाता है कि phosphines हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Mutually trans.",
+"hi": "परस्पर trans।"
+}
+],
+"why_not": {
+"en": "A: 10–40. C, D: no.",
+"hi": "A: 10–40। C, D: नहीं।"
+},
+"options": [
+{
+"en": "cis",
+"hi": "cis"
+},
+{
+"en": "trans",
+"hi": "trans"
+},
+{
+"en": "bridging",
+"hi": "bridging"
+},
+{
+"en": "free",
+"hi": "free"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "³J(Pt,C) is largest when the Pt–X–Y–C dihedral angle is about:",
+"hi": "Pt–X–Y–C dihedral angle लगभग कितना हो तो ³J(Pt,C) सबसे बड़ा?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "180° (anti).",
+"hi": "180° (anti)।"
+}
+],
+"why_not": {
+"en": "A, B, D: smaller J.",
+"hi": "A, B, D: छोटा J।"
+},
+"options": [
+{
+"en": "60°",
+"hi": "60°"
+},
+{
+"en": "90°",
+"hi": "90°"
+},
+{
+"en": "180°",
+"hi": "180°"
+},
+{
+"en": "30°",
+"hi": "30°"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Couplings across the metal between two ligand atoms depend on their relative positions. For two phosphines on second- and third-row metals of groups 9 and 10, ²J(P,P) is typically 200–400 Hz (up to about 600) when they are trans and roughly 0–50 Hz when they are cis; the two have opposite signs, and distortions from 90° and 180° change them, so intermediate values signal distorted geometries. For group 6 carbonyls the difference is smaller (in W(CO)₄L₂, about 20–30 Hz cis and 50–115 Hz trans). The same rule holds for phosphorus to hydride (cis 6–25 Hz, trans 140–180 Hz, ratio roughly 10:1), phosphorus to carbon, and even ¹³C or ¹⁵N to hydride, where the trans coupling is many times the cis. Chelating diphosphines that form five-membered rings, such as dppe, need care: phosphorus atoms couple both through the metal and through the two-carbon backbone, and the two contributions add or cancel.",
+"hi": "Metal के पार दो ligand atoms के बीच couplings, उनकी सापेक्ष स्थितियों पर निर्भर हैं। Groups 9 और 10 के second- और third-row metals पर दो phosphines के लिए ²J(P,P) आम तौर पर trans होने पर 200–400 Hz (लगभग 600 तक) और cis होने पर मोटे तौर पर 0–50 Hz है; दोनों के चिह्न विपरीत हैं, और 90° और 180° से विकृतियाँ उन्हें बदलती हैं, इसलिए मध्यवर्ती मान विकृत geometries दर्शाते हैं। Group 6 carbonyls के लिए अंतर छोटा है (W(CO)₄L₂ में लगभग 20–30 Hz cis और 50–115 Hz trans)। यही नियम phosphorus से hydride (cis 6–25 Hz, trans 140–180 Hz, अनुपात मोटे तौर पर 10:1), phosphorus से carbon, और ¹³C या ¹⁵N से hydride पर भी लागू है, जहाँ trans coupling, cis का कई गुना है। Five-membered rings बनाने वाले chelating diphosphines, जैसे dppe, में सावधानी चाहिए: phosphorus atoms, metal और दो-carbon backbone दोनों के माध्यम से couple करते हैं, और दोनों योगदान जुड़ते या रद्द होते हैं।"
+},
+{
+"en": "Three-bond couplings involving a metal follow Karplus-type relations just like ³J(H,H). In a platinum–amine complex with two diastereomers, ³J(Pt,C) to a methyl carbon is below 5 Hz when the Pt–N–C–CH₃ dihedral angle is near 90° and about 26 Hz when it is near 180°, which assigns the diastereomers. Vinyl phosphine oxides and sulfides show the familiar cis < trans pattern for ³J(P,H) (≈ 22–26 Hz cis, ≈ 42–47 Hz trans). Strong P–P coupling also produces second-order effects in ¹H and ¹³C spectra: when two trans phosphines are strongly coupled, a carbon or proton coupled to only one of them appears as a 'virtual' triplet (or a filled-in triplet) instead of a doublet. Recognising virtual coupling is itself a sign of a trans-bis(phosphine) arrangement, whereas cis isomers give simple doublets. Allyl ligands show different ²J(Pt,H) values for the syn and anti protons because the anti hydrogens bend away from the metal.",
+"hi": "Metal से जुड़े three-bond couplings, ³J(H,H) की तरह Karplus-type संबंधों का पालन करते हैं। दो diastereomers वाले platinum–amine complex में methyl carbon तक ³J(Pt,C), Pt–N–C–CH₃ dihedral angle 90° के पास होने पर 5 Hz से नीचे और 180° के पास होने पर लगभग 26 Hz है, जो diastereomers assign करता है। Vinyl phosphine oxides और sulfides, ³J(P,H) के लिए परिचित cis < trans pattern दिखाते हैं (≈ 22–26 Hz cis, ≈ 42–47 Hz trans)। मज़बूत P–P coupling, ¹H और ¹³C spectra में second-order प्रभाव भी पैदा करता है: जब दो trans phosphines मज़बूती से coupled हों, तो उनमें से सिर्फ एक से coupled carbon या proton, doublet के बजाय 'virtual' triplet (या filled-in triplet) के रूप में दिखता है। Virtual coupling पहचानना स्वयं trans-bis(phosphine) व्यवस्था का संकेत है, जबकि cis isomers सरल doublets देते हैं। Allyl ligands, syn और anti protons के लिए अलग ²J(Pt,H) मान दिखाते हैं क्योंकि anti hydrogens, metal से दूर मुड़ते हैं।"
+}
+],
+"fig": "y08_two_bond",
+"key": {
+"en": "²J(P,P): trans ≈ 200–600 Hz, cis ≈ 0–50 Hz (Pd, Pt, Rh, Ir), smaller contrast for W(CO)₄L₂ (20–30 vs 50–115). ²J(P,H): cis 6–25, trans 140–180 Hz; ¹³C/¹⁵N to hydride: trans ≫ cis. dppe-type rings: backbone and metal paths add/cancel. ³J(Pt,C) Karplus: 90° < 5 Hz, 180° ≈ 26 Hz. Virtual triplets indicate strongly coupled trans phosphines.",
+"hi": "²J(P,P): trans ≈ 200–600 Hz, cis ≈ 0–50 Hz (Pd, Pt, Rh, Ir), W(CO)₄L₂ के लिए छोटा अंतर (20–30 बनाम 50–115)। ²J(P,H): cis 6–25, trans 140–180 Hz; hydride से ¹³C/¹⁵N: trans ≫ cis। dppe-type rings: backbone और metal रास्ते जुड़ते/रद्द होते हैं। ³J(Pt,C) Karplus: 90° < 5 Hz, 180° ≈ 26 Hz। Virtual triplets, मज़बूती से coupled trans phosphines दर्शाते हैं।"
+},
+"figs": [
+"y08_two_bond"
+]
+}
+]
+},
+"SPC-13-09": {
+"examples": [
+{
+"q": {
+"en": "D(A) = 8, D(B) = 4 (×10⁻¹⁰ m² s⁻¹). Size ratio?",
+"hi": "D(A) = 8, D(B) = 4 (×10⁻¹⁰ m² s⁻¹)। आकार अनुपात?"
+},
+"steps": [
+{
+"en": "Stokes–Einstein: r ∝ 1/D.",
+"hi": "Stokes–Einstein: r ∝ 1/D।"
+},
+{
+"en": "r(B)/r(A) = 2.",
+"hi": "r(B)/r(A) = 2।"
+},
+{
+"en": "Volume ratio 2³ = 8.",
+"hi": "Volume अनुपात 2³ = 8।"
+}
+],
+"a": {
+"en": "B twice as big.",
+"hi": "B दोगुना बड़ा।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Monomer or dimer by DOSY?",
+"hi": "DOSY से monomer या dimer?"
+},
+"steps": [
+{
+"en": "Compare D with a reference of known size.",
+"hi": "ज्ञात आकार के reference से D तुलना।"
+},
+{
+"en": "Dimer: volume ×2, r ×1.26.",
+"hi": "Dimer: volume ×2, r ×1.26।"
+},
+{
+"en": "D smaller by ~1.26.",
+"hi": "D ~1.26 छोटा।"
+}
+],
+"a": {
+"en": "D ratio.",
+"hi": "D अनुपात।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does PGSE measure?",
+"hi": "PGSE क्या मापता?"
+},
+"steps": [
+{
+"en": "Signal decay vs gradient strength.",
+"hi": "Gradient ताकत के साथ signal decay।"
+},
+{
+"en": "Fit gives diffusion coefficient D.",
+"hi": "Fit से diffusion coefficient D।"
+},
+{
+"en": "Large species decay slowly.",
+"hi": "बड़े species धीरे decay।"
+}
+],
+"a": {
+"en": "Diffusion D.",
+"hi": "Diffusion D।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cation and anion same D in CDCl₃?",
+"hi": "CDCl₃ में cation और anion का वही D?"
+},
+"steps": [
+{
+"en": "They diffuse together.",
+"hi": "वे साथ diffuse करते।"
+},
+{
+"en": "Tight ion pair.",
+"hi": "Tight ion pair।"
+},
+{
+"en": "Low-polarity solvent.",
+"hi": "कम polarity solvent।"
+}
+],
+"a": {
+"en": "Ion pair.",
+"hi": "Ion pair।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Same salt in MeOH: D(anion) > D(cation).",
+"hi": "वही salt MeOH में: D(anion) > D(cation)।"
+},
+"steps": [
+{
+"en": "Ions move separately.",
+"hi": "Ions अलग चलते।"
+},
+{
+"en": "Small anion faster.",
+"hi": "छोटा anion तेज़।"
+},
+{
+"en": "Dissociated ions.",
+"hi": "Dissociated ions।"
+}
+],
+"a": {
+"en": "Free ions.",
+"hi": "Free ions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Where does BF₄⁻ sit relative to the cation?",
+"hi": "BF₄⁻ cation के सापेक्ष कहाँ बैठता?"
+},
+"steps": [
+{
+"en": "¹⁹F–¹H HOESY.",
+"hi": "¹⁹F–¹H HOESY।"
+},
+{
+"en": "Cross peaks to nearby cation H.",
+"hi": "पास के cation H से cross peaks।"
+},
+{
+"en": "Maps anion position.",
+"hi": "Anion की जगह बताता।"
+}
+],
+"a": {
+"en": "HOESY.",
+"hi": "HOESY।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a PGSE experiment, larger molecules show:",
+"hi": "PGSE experiment में बड़े molecules दिखाते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Smaller D: slower signal decay.",
+"hi": "छोटा D: धीमा signal घटना।"
+}
+],
+"why_not": {
+"en": "A: small molecules; C, D: no.",
+"hi": "A: छोटे molecules; C, D: नहीं।"
+},
+"options": [
+{
+"en": "faster signal decay",
+"hi": "faster signal decay"
+},
+{
+"en": "slower signal decay (smaller D)",
+"hi": "slower signal decay (smaller D)"
+},
+{
+"en": "no decay",
+"hi": "no decay"
+},
+{
+"en": "negative D",
+"hi": "negative D"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Species A has D = 10.0 and species B has D = 5.0 × 10⁻¹⁰ m² s⁻¹ (same conditions). What is rₕ(B)/rₕ(A)?",
+"hi": "Species A का D = 10.0 और species B का D = 5.0 × 10⁻¹⁰ m² s⁻¹ है (समान परिस्थितियाँ)। rₕ(B)/rₕ(A) क्या है?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "D ∝ 1/rₕ: 10/5 = 2.",
+"hi": "D ∝ 1/rₕ: 10/5 = 2।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In methanol the cation and anion of a palladium salt always show identical D values.\nReason (R): Identical D values for cation and anion indicate tight ion pairing.",
+"hi": "Assertion (A): Methanol में palladium salt के cation और anion हमेशा समान D मान दिखाते हैं।\nReason (R): Cation और anion के समान D मान, tight ion pairing दर्शाते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: polar solvents separate ions (different D); R true.",
+"hi": "A गलत: polar solvents, ions अलग करते हैं (अलग D); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "After establishing ion pairing by PGSE, which experiment shows where the anion sits relative to the cation?",
+"hi": "PGSE से ion pairing स्थापित करने के बाद, कौन-सा experiment दिखाता है कि anion, cation के सापेक्ष कहाँ बैठता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹H–¹⁹F HOESY.",
+"hi": "¹H–¹⁹F HOESY।"
+}
+],
+"why_not": {
+"en": "A, B, D: no through-space H–F information.",
+"hi": "A, B, D: through-space H–F जानकारी नहीं।"
+},
+"options": [
+{
+"en": "DEPT",
+"hi": "DEPT"
+},
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "¹H–¹⁹F HOESY",
+"hi": "¹H–¹⁹F HOESY"
+},
+{
+"en": "¹³C{¹H}",
+"hi": "¹³C{¹H}"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cation and anion of a salt show identical diffusion coefficients in CDCl₃. This means:",
+"hi": "CDCl₃ में salt के cation और anion के diffusion coefficients एक जैसे। मतलब:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "They form an ion pair.",
+"hi": "वे ion pair बनाते हैं।"
+}
+],
+"why_not": {
+"en": "B: different D. C, D: no.",
+"hi": "B: अलग D। C, D: नहीं।"
+},
+"options": [
+{
+"en": "they form an ion pair",
+"hi": "they form an ion pair"
+},
+{
+"en": "they are fully dissociated",
+"hi": "they are fully dissociated"
+},
+{
+"en": "the salt decomposed",
+"hi": "the salt decomposed"
+},
+{
+"en": "D cannot be measured",
+"hi": "D cannot be measured"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a 2D DOSY spectrum, all signals of one molecule appear:",
+"hi": "2D DOSY spectrum में एक molecule के सभी signals दिखते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "In one row at the same D.",
+"hi": "एक ही D पर एक row में।"
+}
+],
+"why_not": {
+"en": "A: separate molecules. C, D: no.",
+"hi": "A: अलग molecules। C, D: नहीं।"
+},
+"options": [
+{
+"en": "at different D values",
+"hi": "at different D values"
+},
+{
+"en": "in one row at the same D",
+"hi": "in one row at the same D"
+},
+{
+"en": "only on the diagonal",
+"hi": "only on the diagonal"
+},
+{
+"en": "only at low field",
+"hi": "only at low field"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To locate a BF₄⁻ anion relative to the cation's protons, use:",
+"hi": "Cation के protons के सापेक्ष BF₄⁻ anion की जगह जानने के लिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "¹⁹F–¹H HOESY.",
+"hi": "¹⁹F–¹H HOESY।"
+}
+],
+"why_not": {
+"en": "A, B, D: no anion contact.",
+"hi": "A, B, D: anion संपर्क नहीं।"
+},
+"options": [
+{
+"en": "COSY",
+"hi": "COSY"
+},
+{
+"en": "DEPT",
+"hi": "DEPT"
+},
+{
+"en": "¹⁹F–¹H HOESY",
+"hi": "¹⁹F–¹H HOESY"
+},
+{
+"en": "¹³C{¹H}",
+"hi": "¹³C{¹H}"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A dimer compared with its monomer has a diffusion coefficient about:",
+"hi": "Monomer की तुलना में dimer का diffusion coefficient लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1.26 times smaller (2^(1/3)).",
+"hi": "1.26 गुना छोटा (2^(1/3))।"
+}
+],
+"why_not": {
+"en": "A: wrong sign. B: volume³. C: no.",
+"hi": "A: गलत दिशा। B: volume³। C: नहीं।"
+},
+"options": [
+{
+"en": "2 times larger",
+"hi": "2 times larger"
+},
+{
+"en": "8 times smaller",
+"hi": "8 times smaller"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "1.26 times smaller",
+"hi": "1.26 times smaller"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Pulsed-field-gradient spin-echo (PGSE) experiments and their two-dimensional form, DOSY, measure translational diffusion coefficients D in solution. A series of spectra is recorded with increasing gradient strength; each signal decays as ln(I/I₀) = −(γδG)²D(Δ − δ/3), so the slope of the plot gives D for every resolved signal. Large species diffuse slowly (small slope), small species quickly. Through the Stokes–Einstein relation D = kT/(cπηrₕ), D gives a hydrodynamic radius rₕ; for organometallic complexes the factor c lies between 4 and 6 rather than the ideal 6, and corrections for the size of solvent molecules improve the estimate. In practice D values (usually ± 1–2%) are often compared with an internal standard such as tetrakis(trimethylsilyl)silane, and rₕ is compared with the size from an X-ray structure: a gold cluster with rₕ ≈ 9 Å by DOSY versus 8.5 Å in the crystal stays intact in solution, while a larger rₕ indicates aggregation, as found for copper phosphoramidite catalysts that are dinuclear rather than mononuclear in solution.",
+"hi": "Pulsed-field-gradient spin-echo (PGSE) experiments और उनका two-dimensional रूप, DOSY, solution में translational diffusion coefficients D मापते हैं। बढ़ती gradient शक्ति के साथ spectra की एक श्रृंखला दर्ज की जाती है; हर signal ln(I/I₀) = −(γδG)²D(Δ − δ/3) के अनुसार घटता है, इसलिए plot का slope हर resolved signal के लिए D देता है। बड़ी species धीरे diffuse करती हैं (छोटा slope), छोटी species तेज़ी से। Stokes–Einstein संबंध D = kT/(cπηrₕ) के माध्यम से D, hydrodynamic radius rₕ देता है; organometallic complexes के लिए गुणक c, आदर्श 6 के बजाय 4 और 6 के बीच है, और solvent molecules के आकार के सुधार अनुमान बेहतर करते हैं। व्यवहार में D मान (आम तौर पर ± 1–2%) अक्सर tetrakis(trimethylsilyl)silane जैसे internal standard से तुलना किए जाते हैं, और rₕ की तुलना X-ray structure के आकार से की जाती है: DOSY से rₕ ≈ 9 Å बनाम crystal में 8.5 Å वाला gold cluster, solution में अखंड रहता है, जबकि बड़ा rₕ aggregation दर्शाता है, जैसा copper phosphoramidite catalysts के लिए पाया गया जो solution में mononuclear के बजाय dinuclear हैं।"
+},
+{
+"en": "Diffusion data are particularly valuable for ions. If the cation and anion can be observed separately, for example the cation by ¹H and the anion by ¹⁹F (BF₄⁻, PF₆⁻, triflate), ¹¹B or ³¹P, identical D values show that they diffuse together as an ion pair, while different values show separated ions. A palladium allyl triflate in CDCl₃ gives D = 6.99 × 10⁻¹⁰ m² s⁻¹ for both ions (strong ion pairing); in a polar solvent such as methanol the two values differ. Intermediate differences measure the degree of ion pairing, and, unlike conductivity, the method works in both polar and non-polar solvents. The same logic reveals hydrogen-bonded anions (a PF₆⁻ diffusing with an indole N–H cation), host–guest inclusion (an encapsulated guest diffuses as slowly as its host) and multi-ion aggregates (identical ¹H, ¹⁹F and ⁷Li D values in a ruthenium–lithium borate cluster). ¹H–¹⁹F HOESY, a heteronuclear NOE experiment, is then used to locate where the anion sits relative to the cation, which matters because ion pairing can change the rate and selectivity of cationic catalysts.",
+"hi": "Diffusion data, ions के लिए विशेष रूप से मूल्यवान है। अगर cation और anion अलग देखे जा सकें, जैसे cation ¹H से और anion ¹⁹F (BF₄⁻, PF₆⁻, triflate), ¹¹B या ³¹P से, तो समान D मान दिखाते हैं कि वे ion pair के रूप में साथ diffuse करते हैं, जबकि अलग मान अलग ions दिखाते हैं। CDCl₃ में palladium allyl triflate दोनों ions के लिए D = 6.99 × 10⁻¹⁰ m² s⁻¹ देता है (मज़बूत ion pairing); methanol जैसे polar solvent में दोनों मान अलग होते हैं। मध्यवर्ती अंतर, ion pairing की मात्रा मापते हैं, और conductivity के विपरीत, method polar और non-polar दोनों solvents में काम करता है। यही तर्क hydrogen-bonded anions (indole N–H cation के साथ diffuse करता PF₆⁻), host–guest inclusion (encapsulated guest अपने host जितना धीरे diffuse करता है) और multi-ion aggregates (ruthenium–lithium borate cluster में समान ¹H, ¹⁹F और ⁷Li D मान) प्रकट करता है। फिर ¹H–¹⁹F HOESY, एक heteronuclear NOE experiment, यह जानने के लिए इस्तेमाल होता है कि anion, cation के सापेक्ष कहाँ बैठता है, जो मायने रखता है क्योंकि ion pairing, cationic catalysts की दर और selectivity बदल सकता है।"
+}
+],
+"fig": "y09_diffusion",
+"key": {
+"en": "PGSE/DOSY: ln(I/I₀) = −(γδG)²D(Δ − δ/3); slope ∝ D. Stokes–Einstein D = kT/(cπηrₕ), c ≈ 4–6. Compare rₕ with X-ray size → aggregation, nuclearity (Au cluster 9 vs 8.5 Å). Cation (¹H) and anion (¹⁹F, ¹¹B, ³¹P): same D → ion pair (Pd allyl triflate, CDCl₃, 6.99 × 10⁻¹⁰ m² s⁻¹ both); polar solvents separate. Also H-bonding, host–guest, aggregates; HOESY locates the anion.",
+"hi": "PGSE/DOSY: ln(I/I₀) = −(γδG)²D(Δ − δ/3); slope ∝ D। Stokes–Einstein D = kT/(cπηrₕ), c ≈ 4–6। rₕ की X-ray आकार से तुलना → aggregation, nuclearity (Au cluster 9 बनाम 8.5 Å)। Cation (¹H) और anion (¹⁹F, ¹¹B, ³¹P): समान D → ion pair (Pd allyl triflate, CDCl₃, दोनों 6.99 × 10⁻¹⁰ m² s⁻¹); polar solvents अलग करते हैं। साथ ही H-bonding, host–guest, aggregates; HOESY, anion की स्थिति बताता है।"
+},
+"figs": [
+"y09_diffusion"
+]
+}
+]
+},
+"SPC-13-10": {
+"examples": [
+{
+"q": {
+"en": "Cp ring in CpFe(CO)₂(η¹-C₅H₅): ¹H?",
+"hi": "CpFe(CO)₂(η¹-C₅H₅) में Cp ring: ¹H?"
+},
+"steps": [
+{
+"en": "η¹ ring should give several signals.",
+"hi": "η¹ ring को कई signals देने चाहिए।"
+},
+{
+"en": "Room T: one sharp line (ring whizzing).",
+"hi": "कमरे का T: एक तीखी line (ring whizzing)।"
+},
+{
+"en": "Cooling separates them.",
+"hi": "ठंडा करने पर अलग।"
+}
+],
+"a": {
+"en": "Fluxional.",
+"hi": "Fluxional।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "η³-allyl: syn/anti exchange?",
+"hi": "η³-allyl: syn/anti exchange?"
+},
+"steps": [
+{
+"en": "η³→η¹→η³ shift.",
+"hi": "η³→η¹→η³ shift।"
+},
+{
+"en": "Rotation about C–C in η¹ form.",
+"hi": "η¹ रूप में C–C के चारों ओर rotation।"
+},
+{
+"en": "Syn and anti H average.",
+"hi": "Syn और anti H औसत।"
+}
+],
+"a": {
+"en": "η³–η¹–η³.",
+"hi": "η³–η¹–η³।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Olefin rotation in a Rh–ethylene complex?",
+"hi": "Rh–ethylene complex में olefin rotation?"
+},
+"steps": [
+{
+"en": "Low T: inner/outer H separate.",
+"hi": "कम T: inner/outer H अलग।"
+},
+{
+"en": "Warm: coalescence.",
+"hi": "गर्म: coalescence।"
+},
+{
+"en": "Rotation about M–olefin axis.",
+"hi": "M–olefin axis के चारों ओर rotation।"
+}
+],
+"a": {
+"en": "VT NMR.",
+"hi": "VT NMR।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Δν = 100 Hz coalesce at 300 K. k and ΔG‡?",
+"hi": "Δν = 100 Hz, 300 K पर coalesce। k और ΔG‡?"
+},
+"steps": [
+{
+"en": "k = 2.22 × 100 = 222 s⁻¹.",
+"hi": "k = 2.22 × 100 = 222 s⁻¹।"
+},
+{
+"en": "ΔG‡ = 19.14 T (10.32 + log(T/k)) J/mol.",
+"hi": "ΔG‡ = 19.14 T (10.32 + log(T/k)) J/mol।"
+},
+{
+"en": "≈ 60.0 kJ/mol.",
+"hi": "≈ 60.0 kJ/mol।"
+}
+],
+"a": {
+"en": "≈ 60 kJ/mol",
+"hi": "≈ 60 kJ/mol"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Exchange too slow to broaden lines?",
+"hi": "Lines चौड़ा करने के लिए बहुत धीमा exchange?"
+},
+"steps": [
+{
+"en": "Use EXSY (2D NOESY-type).",
+"hi": "EXSY (2D NOESY-प्रकार) लीजिए।"
+},
+{
+"en": "Cross peaks between exchanging sites.",
+"hi": "Exchange sites के बीच cross peaks।"
+},
+{
+"en": "Or saturation transfer.",
+"hi": "या saturation transfer।"
+}
+],
+"a": {
+"en": "EXSY.",
+"hi": "EXSY।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does higher field raise Tc?",
+"hi": "ऊँचा field Tc क्यों बढ़ाता?"
+},
+"steps": [
+{
+"en": "Δν in Hz grows with field.",
+"hi": "Hz में Δν field के साथ बढ़ता।"
+},
+{
+"en": "Need larger k to coalesce.",
+"hi": "Coalesce के लिए बड़ा k।"
+},
+{
+"en": "Higher temperature needed.",
+"hi": "ऊँचा तापमान चाहिए।"
+}
+],
+"a": {
+"en": "Δν grows.",
+"hi": "Δν बढ़ता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Two signals 150 Hz apart coalesce. Calculate k at coalescence (s⁻¹, nearest integer).",
+"hi": "150 Hz दूर दो signals coalesce होते हैं। Coalescence पर k निकालिए (s⁻¹, निकटतम पूर्णांक)।"
+},
+"answer": "333",
+"steps": [
+{
+"en": "π × 150/√2 = 333 s⁻¹.",
+"hi": "π × 150/√2 = 333 s⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pd complex shows one broad ³¹P signal at 298 K and separate coupled signals for complex and free ligand at 203 K. This indicates:",
+"hi": "एक Pd complex, 298 K पर एक चौड़ा ³¹P signal और 203 K पर complex और मुक्त ligand के अलग coupled signals दिखाता है। यह दर्शाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ligand exchange fast at room temperature, slow when cold.",
+"hi": "कमरे के तापमान पर ligand exchange तेज़, ठंडे में धीमा।"
+}
+],
+"why_not": {
+"en": "B: reversible change; C: would not sharpen; D: ³¹P is spin ½.",
+"hi": "B: उलटने योग्य बदलाव; C: पतला न होता; D: ³¹P spin ½ है।"
+},
+"options": [
+{
+"en": "ligand exchange that is fast at 298 K and slow at 203 K",
+"hi": "ligand exchange that is fast at 298 K and slow at 203 K"
+},
+{
+"en": "decomposition on cooling",
+"hi": "decomposition on cooling"
+},
+{
+"en": "paramagnetism",
+"hi": "paramagnetism"
+},
+{
+"en": "a quadrupolar ³¹P nucleus",
+"hi": "a quadrupolar ³¹P nucleus"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The same exchange process coalesces at a higher temperature on a 600 MHz instrument than on a 300 MHz instrument.\nReason (R): ΔG‡ of the process depends on the spectrometer frequency.",
+"hi": "Assertion (A): समान exchange प्रक्रिया 600 MHz instrument पर 300 MHz instrument से ऊँचे तापमान पर coalesce होती है।\nReason (R): प्रक्रिया का ΔG‡, spectrometer frequency पर निर्भर है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (Δν in Hz doubles); R false: ΔG‡ is a molecular property.",
+"hi": "A सही (Hz में Δν दोगुना); R गलत: ΔG‡ एक molecular गुण है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which experiment is best for exchange too slow to broaden lines (k ≈ 1 s⁻¹)?",
+"hi": "Lines चौड़ी करने के लिए बहुत धीमे exchange (k ≈ 1 s⁻¹) के लिए कौन-सा experiment सबसे अच्छा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "2D EXSY or magnetization transfer.",
+"hi": "2D EXSY या magnetization transfer।"
+}
+],
+"why_not": {
+"en": "A, C, D: not exchange experiments.",
+"hi": "A, C, D: exchange experiments नहीं।"
+},
+"options": [
+{
+"en": "¹³C DEPT",
+"hi": "¹³C DEPT"
+},
+{
+"en": "2D EXSY",
+"hi": "2D EXSY"
+},
+{
+"en": "HMBC",
+"hi": "HMBC"
+},
+{
+"en": "¹H{³¹P}",
+"hi": "¹H{³¹P}"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An η¹-C₅H₅ ring showing one sharp ¹H line at room temperature is:",
+"hi": "कमरे के तापमान पर एक तीखी ¹H line दिखाने वाला η¹-C₅H₅ ring:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fluxional (ring whizzing).",
+"hi": "Fluxional (ring whizzing)।"
+}
+],
+"why_not": {
+"en": "A: not η¹. C, D: no.",
+"hi": "A: η¹ नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "η⁵-bound",
+"hi": "η⁵-bound"
+},
+{
+"en": "fluxional",
+"hi": "fluxional"
+},
+{
+"en": "paramagnetic",
+"hi": "paramagnetic"
+},
+{
+"en": "free cyclopentadiene",
+"hi": "free cyclopentadiene"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An exchange has k = 222 s⁻¹ at its coalescence temperature of 300 K. ΔG‡ is about:",
+"hi": "एक exchange का k = 222 s⁻¹ अपने coalescence तापमान 300 K पर है। ΔG‡ लगभग:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "19.14 × 300 × (10.32 + log(300/222)) ≈ 60 kJ/mol.",
+"hi": "19.14 × 300 × (10.32 + log(300/222)) ≈ 60 kJ/mol।"
+}
+],
+"why_not": {
+"en": "A, B, D: arithmetic.",
+"hi": "A, B, D: गणित।"
+},
+"options": [
+{
+"en": "30 kJ/mol",
+"hi": "30 kJ/mol"
+},
+{
+"en": "45 kJ/mol",
+"hi": "45 kJ/mol"
+},
+{
+"en": "60 kJ/mol",
+"hi": "60 kJ/mol"
+},
+{
+"en": "90 kJ/mol",
+"hi": "90 kJ/mol"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Syn and anti protons of an η³-allyl ligand exchange through:",
+"hi": "η³-allyl ligand के syn और anti protons किसके ज़रिए exchange करते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "η³→η¹→η³ with rotation.",
+"hi": "Rotation के साथ η³→η¹→η³।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the usual path.",
+"hi": "A, B, C: सामान्य रास्ता नहीं।"
+},
+"options": [
+{
+"en": "H transfer to metal",
+"hi": "H transfer to metal"
+},
+{
+"en": "ligand loss",
+"hi": "ligand loss"
+},
+{
+"en": "oxidation",
+"hi": "oxidation"
+},
+{
+"en": "η³–η¹–η³ interconversion",
+"hi": "η³–η¹–η³ interconversion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moving to a higher-field spectrometer, the coalescence temperature of an exchange:",
+"hi": "ऊँचे field spectrometer पर exchange का coalescence तापमान:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Rises (Δν in Hz is larger).",
+"hi": "बढ़ता (Hz में Δν बड़ा)।"
+}
+],
+"why_not": {
+"en": "B: opposite. C, D: no.",
+"hi": "B: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "rises",
+"hi": "rises"
+},
+{
+"en": "falls",
+"hi": "falls"
+},
+{
+"en": "is unchanged",
+"hi": "is unchanged"
+},
+{
+"en": "disappears",
+"hi": "disappears"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Many complexes are fluxional: ligands rotate, exchange positions, dissociate and re-bind, or interconvert between isomers on the NMR timescale. Variable-temperature (VT) spectra reveal these processes. Several examples from organometallic chemistry illustrate the range: restricted rotation of an allyl phenyl group in a ruthenium allyl cation gives five separate aromatic signals at low temperature but three at room temperature; exchange of a palladium complex with free ligand gives one broad ³¹P signal at room temperature but separate, coupled signals at 203 K; the anionic phosphide ligand in a platinum complex inverts rapidly at room temperature (one broad signal) but shows two diastereomers below about 233 K (barrier about 13 kcal mol⁻¹, ≈ 54 kJ mol⁻¹); and a molybdenum σ-silane and its silyl hydride isomer give separate signals when cold that coalesce to an averaged signal near 368 K.",
+"hi": "कई complexes fluxional हैं: ligands घूमते हैं, स्थितियाँ बदलते हैं, अलग होकर फिर बंधते हैं, या NMR timescale पर isomers के बीच बदलते हैं। Variable-temperature (VT) spectra इन प्रक्रियाओं को प्रकट करते हैं। Organometallic chemistry के कई उदाहरण range दिखाते हैं: ruthenium allyl cation में allyl phenyl group का सीमित घूर्णन कम तापमान पर पाँच अलग aromatic signals पर कमरे के तापमान पर तीन देता है; palladium complex का मुक्त ligand से exchange, कमरे के तापमान पर एक चौड़ा ³¹P signal पर 203 K पर अलग, coupled signals देता है; platinum complex में anionic phosphide ligand, कमरे के तापमान पर तेज़ी से invert होता है (एक चौड़ा signal) पर लगभग 233 K से नीचे दो diastereomers दिखाता है (barrier लगभग 13 kcal mol⁻¹, ≈ 54 kJ mol⁻¹); और molybdenum σ-silane और उसका silyl hydride isomer ठंडे में अलग signals देते हैं जो 368 K के पास औसत signal में coalesce होते हैं।"
+},
+{
+"en": "Quantitative information comes from line-shape analysis. For two equally populated sites separated by Δν (Hz), slow exchange gives two sharp lines; as the rate constant k increases the lines broaden, move together and merge at the coalescence temperature Tc, where k = πΔν/√2 ≈ 2.22Δν; at faster rates a single line narrows at the average position. The free energy of activation at coalescence follows from ΔG‡ = R·Tc·[22.96 + ln(Tc/Δν)] J mol⁻¹. Full line-shape fitting over a range of temperatures gives rate constants between about 10 and 10⁵ s⁻¹ and, through an Eyring plot, ΔH‡ and ΔS‡; a large negative ΔS‡ suggests an associative process, and dependence on added ligand concentration distinguishes intermolecular from intramolecular exchange. Because Δν in hertz grows with field, coalescence occurs at a higher temperature on a higher-field instrument. Slower processes (k ≈ 0.1–10 s⁻¹) are measured by magnetization transfer (selective inversion of one site) or by two-dimensional EXSY, which has the same pulse sequence as NOESY (SPC-08) and shows exchange cross-peaks with the same sign as the diagonal.",
+"hi": "मात्रात्मक जानकारी line-shape analysis से आती है। Δν (Hz) से अलग दो समान रूप से populated sites के लिए धीमा exchange दो पतली lines देता है; जैसे-जैसे rate constant k बढ़ता है, lines चौड़ी होती हैं, पास आती हैं और coalescence temperature Tc पर मिल जाती हैं, जहाँ k = πΔν/√2 ≈ 2.22Δν; तेज़ दरों पर एक line औसत स्थिति पर पतली होती है। Coalescence पर activation free energy, ΔG‡ = R·Tc·[22.96 + ln(Tc/Δν)] J mol⁻¹ से मिलती है। तापमानों की range पर पूरी line-shape fitting, लगभग 10 और 10⁵ s⁻¹ के बीच rate constants और Eyring plot के माध्यम से ΔH‡ और ΔS‡ देती है; बड़ा negative ΔS‡, associative प्रक्रिया सुझाता है, और जोड़े गए ligand concentration पर निर्भरता, intermolecular को intramolecular exchange से अलग करती है। क्योंकि hertz में Δν, field के साथ बढ़ता है, ऊँचे-field instrument पर coalescence ऊँचे तापमान पर होता है। धीमी प्रक्रियाएँ (k ≈ 0.1–10 s⁻¹), magnetization transfer (एक site का selective inversion) या two-dimensional EXSY से मापी जाती हैं, जिसका pulse sequence, NOESY (SPC-08) जैसा है और जो diagonal जैसे चिह्न वाले exchange cross-peaks दिखाता है।"
+}
+],
+"fig": "y10_exchange",
+"key": {
+"en": "VT NMR: slow exchange → separate lines; coalescence at Tc with k = πΔν/√2 ≈ 2.22Δν; fast → one averaged line. ΔG‡ = R·Tc·[22.96 + ln(Tc/Δν)] J mol⁻¹. Line-shape fitting k ≈ 10–10⁵ s⁻¹; Eyring → ΔH‡, ΔS‡; ligand-concentration dependence → inter- vs intramolecular. Higher field → higher Tc. Slow exchange: magnetization transfer, 2D EXSY. Examples: allyl rotation, ligand exchange, phosphide inversion (≈ 54 kJ mol⁻¹), silane/hydride isomers.",
+"hi": "VT NMR: धीमा exchange → अलग lines; Tc पर coalescence, k = πΔν/√2 ≈ 2.22Δν; तेज़ → एक औसत line। ΔG‡ = R·Tc·[22.96 + ln(Tc/Δν)] J mol⁻¹। Line-shape fitting k ≈ 10–10⁵ s⁻¹; Eyring → ΔH‡, ΔS‡; ligand-concentration निर्भरता → inter- बनाम intramolecular। ऊँचा field → ऊँचा Tc। धीमा exchange: magnetization transfer, 2D EXSY। उदाहरण: allyl घूर्णन, ligand exchange, phosphide inversion (≈ 54 kJ mol⁻¹), silane/hydride isomers।"
+},
+"figs": [
+"y10_exchange"
+]
+}
+]
+}
+}
+}
