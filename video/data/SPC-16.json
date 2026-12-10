@@ -1,0 +1,4441 @@
+{
+"chapter": "SPC-16",
+"topics": {
+"SPC-16-01": {
+"examples": [
+{
+"q": {
+"en": "Wavelength of Hα (3 → 2).",
+"hi": "Hα (3 → 2) की wavelength।"
+},
+"steps": [
+{
+"en": "ν̃ = R_H(1/4 − 1/9) = R_H × 5/36.",
+"hi": "ν̃ = R_H(1/4 − 1/9) = R_H × 5/36।"
+},
+{
+"en": "109 677 × 0.1389 = 15 233 cm⁻¹.",
+"hi": "109 677 × 0.1389 = 15 233 cm⁻¹।"
+},
+{
+"en": "λ = 10⁷/15 233 ≈ 656.5 nm (red).",
+"hi": "λ = 10⁷/15 233 ≈ 656.5 nm (लाल)।"
+}
+],
+"a": {
+"en": "656.5 nm",
+"hi": "656.5 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Name the series by lower level.",
+"hi": "निचले level से series का नाम।"
+},
+"steps": [
+{
+"en": "n₁ = 1: Lyman (UV).",
+"hi": "n₁ = 1: Lyman (UV)।"
+},
+{
+"en": "n₁ = 2: Balmer (visible).",
+"hi": "n₁ = 2: Balmer (visible)।"
+},
+{
+"en": "n₁ = 3: Paschen (IR).",
+"hi": "n₁ = 3: Paschen (IR)।"
+}
+],
+"a": {
+"en": "Lyman, Balmer, Paschen.",
+"hi": "Lyman, Balmer, Paschen।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ionization energy of H in eV.",
+"hi": "H की ionization energy eV में।"
+},
+"steps": [
+{
+"en": "= R_H = 109 677 cm⁻¹.",
+"hi": "= R_H = 109 677 cm⁻¹।"
+},
+{
+"en": "÷ 8066 cm⁻¹/eV.",
+"hi": "÷ 8066 cm⁻¹/eV।"
+},
+{
+"en": "≈ 13.6 eV.",
+"hi": "≈ 13.6 eV।"
+}
+],
+"a": {
+"en": "13.6 eV",
+"hi": "13.6 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Balmer series limit.",
+"hi": "Balmer series limit।"
+},
+"steps": [
+{
+"en": "n₂ → ∞: ν̃ = R_H/4.",
+"hi": "n₂ → ∞: ν̃ = R_H/4।"
+},
+{
+"en": "= 27 419 cm⁻¹.",
+"hi": "= 27 419 cm⁻¹।"
+},
+{
+"en": "λ ≈ 364.7 nm.",
+"hi": "λ ≈ 364.7 nm।"
+}
+],
+"a": {
+"en": "364.7 nm",
+"hi": "364.7 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ionization energy of He⁺.",
+"hi": "He⁺ की ionization energy।"
+},
+"steps": [
+{
+"en": "Hydrogen-like: E ∝ Z².",
+"hi": "Hydrogen-like: E ∝ Z²।"
+},
+{
+"en": "Z = 2: × 4.",
+"hi": "Z = 2: × 4।"
+},
+{
+"en": "13.6 × 4 = 54.4 eV.",
+"hi": "13.6 × 4 = 54.4 eV।"
+}
+],
+"a": {
+"en": "54.4 eV",
+"hi": "54.4 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is R slightly larger for He⁺ than H?",
+"hi": "He⁺ के लिए R, H से थोड़ा बड़ा क्यों?"
+},
+"steps": [
+{
+"en": "R depends on reduced mass μ.",
+"hi": "R, reduced mass μ पर निर्भर।"
+},
+{
+"en": "Heavier nucleus: μ closer to mₑ.",
+"hi": "भारी nucleus: μ, mₑ के क़रीब।"
+},
+{
+"en": "Slightly larger R.",
+"hi": "थोड़ा बड़ा R।"
+}
+],
+"a": {
+"en": "Reduced mass.",
+"hi": "Reduced mass।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the wavenumber (cm⁻¹, nearest integer) of the Lyman α line (2 → 1) using R_H = 109 678 cm⁻¹.",
+"hi": "R_H = 109 678 cm⁻¹ लेकर Lyman α line (2 → 1) का wavenumber (cm⁻¹, निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "82259",
+"steps": [
+{
+"en": "R_H × 3/4 = 82 259 cm⁻¹ (≈ 82 258).",
+"hi": "R_H × 3/4 = 82 259 cm⁻¹ (≈ 82 258)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Balmer series of hydrogen consists of transitions ending on:",
+"hi": "Hydrogen की Balmer series में transitions समाप्त होते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "n = 2.",
+"hi": "n = 2 पर।"
+}
+],
+"why_not": {
+"en": "A: Lyman; C: Paschen; D: ionization.",
+"hi": "A: Lyman; C: Paschen; D: ionization।"
+},
+"options": [
+{
+"en": "n = 1",
+"hi": "n = 1"
+},
+{
+"en": "n = 2",
+"hi": "n = 2"
+},
+{
+"en": "n = 3",
+"hi": "n = 3"
+},
+{
+"en": "n = ∞",
+"hi": "n = ∞"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the ionization energy (eV, one decimal) of Li²⁺ from its ground state?",
+"hi": "Li²⁺ की ground state से ionization energy (eV, एक दशमलव) क्या है?"
+},
+"answer": "122.4",
+"steps": [
+{
+"en": "Z² × 13.6 = 9 × 13.6 = 122.4 eV.",
+"hi": "Z² × 13.6 = 9 × 13.6 = 122.4 eV।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Balmer lines of D are at slightly higher wavenumber than those of H.\nReason (R): The Rydberg constant depends on the reduced mass of the electron and nucleus.",
+"hi": "Assertion (A): D की Balmer lines, H वालों से थोड़े ऊँचे wavenumber पर हैं।\nReason (R): Rydberg constant, electron और nucleus के reduced mass पर निर्भर है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (heavier nucleus, larger μ, larger R).",
+"hi": "दोनों सही; R, A को समझाता है (भारी nucleus, बड़ा μ, बड़ा R)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Hα line of hydrogen (3 → 2) is at about:",
+"hi": "Hydrogen की Hα line (3 → 2) लगभग कहाँ है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "R_H × 5/36 → 656 nm.",
+"hi": "R_H × 5/36 → 656 nm।"
+}
+],
+"why_not": {
+"en": "B Hβ. C Lyman α. D Paschen α.",
+"hi": "B Hβ। C Lyman α। D Paschen α।"
+},
+"options": [
+{
+"en": "656 nm",
+"hi": "656 nm"
+},
+{
+"en": "486 nm",
+"hi": "486 nm"
+},
+{
+"en": "122 nm",
+"hi": "122 nm"
+},
+{
+"en": "1875 nm",
+"hi": "1875 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ionization energy of He⁺ is about:",
+"hi": "He⁺ की ionization energy लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "13.6 × Z² = 54.4 eV.",
+"hi": "13.6 × Z² = 54.4 eV।"
+}
+],
+"why_not": {
+"en": "A H. C ×2. D Li²⁺.",
+"hi": "A H। C ×2। D Li²⁺।"
+},
+"options": [
+{
+"en": "13.6 eV",
+"hi": "13.6 eV"
+},
+{
+"en": "54.4 eV",
+"hi": "54.4 eV"
+},
+{
+"en": "27.2 eV",
+"hi": "27.2 eV"
+},
+{
+"en": "122.4 eV",
+"hi": "122.4 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The series limit of the Balmer series lies at about:",
+"hi": "Balmer series की series limit लगभग कहाँ है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "R_H/4 → 364.7 nm.",
+"hi": "R_H/4 → 364.7 nm।"
+}
+],
+"why_not": {
+"en": "A Lyman limit. B Hα. D Paschen limit.",
+"hi": "A Lyman limit। B Hα। D Paschen limit।"
+},
+"options": [
+{
+"en": "91.2 nm",
+"hi": "91.2 nm"
+},
+{
+"en": "656 nm",
+"hi": "656 nm"
+},
+{
+"en": "364.7 nm",
+"hi": "364.7 nm"
+},
+{
+"en": "820 nm",
+"hi": "820 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Paschen series ends on:",
+"hi": "Paschen series किस पर ख़त्म होती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "n = 3.",
+"hi": "n = 3।"
+}
+],
+"why_not": {
+"en": "A Lyman. B Balmer. C Brackett.",
+"hi": "A Lyman। B Balmer। C Brackett।"
+},
+"options": [
+{
+"en": "n = 1",
+"hi": "n = 1"
+},
+{
+"en": "n = 2",
+"hi": "n = 2"
+},
+{
+"en": "n = 4",
+"hi": "n = 4"
+},
+{
+"en": "n = 3",
+"hi": "n = 3"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The hydrogen atom is the one system whose electronic energies are known exactly: Eₙ = −R_H hc/n², where n = 1, 2, 3… is the principal quantum number and R_H = 109 677.6 cm⁻¹ is the Rydberg constant for hydrogen. The energies depend only on n, so all orbitals of the same shell (2s and 2p, for example) are degenerate apart from tiny relativistic and quantum-electrodynamic effects. Transitions between levels give lines at ν̃ = R_H(1/n″² − 1/n′²). Lines ending on n″ = 1 form the Lyman series in the vacuum ultraviolet, those ending on n″ = 2 the Balmer series in the visible, and those ending on n″ = 3 the Paschen series in the infrared. Within each series the lines crowd together towards a series limit (n′ → ∞), beyond which there is a continuum because the electron is free.",
+"hi": "Hydrogen atom वह एकमात्र system है जिसकी electronic energies ठीक-ठीक ज्ञात हैं: Eₙ = −R_H hc/n², जहाँ n = 1, 2, 3… principal quantum number है और R_H = 109 677.6 cm⁻¹, hydrogen का Rydberg constant है। Energies सिर्फ n पर निर्भर हैं, इसलिए एक ही shell के सभी orbitals (जैसे 2s और 2p), बहुत छोटे relativistic और quantum-electrodynamic प्रभावों के अलावा, degenerate हैं। Levels के बीच transitions, ν̃ = R_H(1/n″² − 1/n′²) पर lines देते हैं। n″ = 1 पर समाप्त होने वाली lines, vacuum ultraviolet में Lyman series बनाती हैं, n″ = 2 पर समाप्त होने वाली visible में Balmer series, और n″ = 3 पर समाप्त होने वाली infrared में Paschen series। हर series में lines, series limit (n′ → ∞) की ओर पास-पास होती हैं, जिसके आगे continuum है क्योंकि electron मुक्त है।"
+},
+{
+"en": "The series limit of the Lyman series equals the ionization energy, R_H = 109 678 cm⁻¹ = 13.6 eV, and measuring a series limit is the classical way of finding ionization energies of atoms and molecules. The first Balmer line, Hα (3 → 2), at 656.3 nm in air is the red line that colours emission nebulae and solar prominences. For hydrogen-like ions (He⁺, Li²⁺) the energies scale as Z², so the He⁺ lines are four times higher in wavenumber than the corresponding H lines, and the small dependence of the Rydberg constant on the reduced mass of electron and nucleus separates the lines of H and D by about 0.03%: this is how deuterium was discovered in 1932. Spin–orbit coupling and other small effects split each level slightly (fine structure); the Lamb shift between 2²S½ and 2²P½ of about 0.035 cm⁻¹ was one of the founding measurements of quantum electrodynamics.",
+"hi": "Lyman series की series limit, ionization energy के बराबर है, R_H = 109 678 cm⁻¹ = 13.6 eV, और series limit मापना atoms और molecules की ionization energies जानने का शास्त्रीय तरीका है। पहली Balmer line, Hα (3 → 2), हवा में 656.3 nm पर, वह लाल line है जो emission nebulae और solar prominences को रंग देती है। Hydrogen-जैसे ions (He⁺, Li²⁺) के लिए energies Z² के अनुसार बढ़ती हैं, इसलिए He⁺ lines, संगत H lines से wavenumber में चार गुना ऊँची हैं, और electron और nucleus के reduced mass पर Rydberg constant की छोटी निर्भरता, H और D की lines को लगभग 0.03% से अलग करती है: इसी तरह 1932 में deuterium खोजा गया। Spin–orbit coupling और दूसरे छोटे प्रभाव हर level को थोड़ा बाँटते हैं (fine structure); 2²S½ और 2²P½ के बीच लगभग 0.035 cm⁻¹ का Lamb shift, quantum electrodynamics के आधारभूत मापों में से एक था।"
+}
+],
+"fig": "e01_hydrogen",
+"key": {
+"en": "Eₙ = −R_H hc/n²; ν̃ = R_H(1/n″² − 1/n′²); R_H = 109 677.6 cm⁻¹. Lyman (n″ = 1, UV), Balmer (2, visible), Paschen (3, IR). Series limit = ionization energy (13.6 eV). Hydrogen-like ions ∝ Z². H/D isotope shift; fine structure and Lamb shift.",
+"hi": "Eₙ = −R_H hc/n²; ν̃ = R_H(1/n″² − 1/n′²); R_H = 109 677.6 cm⁻¹। Lyman (n″ = 1, UV), Balmer (2, visible), Paschen (3, IR)। Series limit = ionization energy (13.6 eV)। Hydrogen-जैसे ions ∝ Z²। H/D isotope shift; fine structure और Lamb shift।"
+},
+"figs": [
+"e01_hydrogen"
+]
+}
+]
+},
+"SPC-16-02": {
+"examples": [
+{
+"q": {
+"en": "Term symbol of the N atom ground state (2p³).",
+"hi": "N atom ground state (2p³) का term symbol।"
+},
+"steps": [
+{
+"en": "Three unpaired electrons: S = 3/2.",
+"hi": "तीन unpaired electrons: S = 3/2।"
+},
+{
+"en": "m_l +1, 0, −1: L = 0.",
+"hi": "m_l +1, 0, −1: L = 0।"
+},
+{
+"en": "⁴S₃/₂.",
+"hi": "⁴S₃/₂।"
+}
+],
+"a": {
+"en": "⁴S₃/₂",
+"hi": "⁴S₃/₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Levels of a ³P term.",
+"hi": "³P term के levels।"
+},
+"steps": [
+{
+"en": "L = 1, S = 1.",
+"hi": "L = 1, S = 1।"
+},
+{
+"en": "J = 2, 1, 0.",
+"hi": "J = 2, 1, 0।"
+},
+{
+"en": "³P₂, ³P₁, ³P₀ (9 states).",
+"hi": "³P₂, ³P₁, ³P₀ (9 states)।"
+}
+],
+"a": {
+"en": "J = 2, 1, 0",
+"hi": "J = 2, 1, 0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Degeneracy of a ⁴F term.",
+"hi": "⁴F term की degeneracy।"
+},
+"steps": [
+{
+"en": "(2S + 1)(2L + 1).",
+"hi": "(2S + 1)(2L + 1)।"
+},
+{
+"en": "4 × 7.",
+"hi": "4 × 7।"
+},
+{
+"en": "28 states.",
+"hi": "28 states।"
+}
+],
+"a": {
+"en": "28",
+"hi": "28"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ground level of carbon (2p²).",
+"hi": "Carbon (2p²) का ground level।"
+},
+"steps": [
+{
+"en": "Terms ³P, ¹D, ¹S; Hund 1 → ³P.",
+"hi": "Terms ³P, ¹D, ¹S; Hund 1 → ³P।"
+},
+{
+"en": "Shell less than half full.",
+"hi": "Shell आधे से कम भरा।"
+},
+{
+"en": "Lowest J: ³P₀.",
+"hi": "सबसे कम J: ³P₀।"
+}
+],
+"a": {
+"en": "³P₀",
+"hi": "³P₀"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ground term of Fe²⁺ (d⁶).",
+"hi": "Fe²⁺ (d⁶) का ground term।"
+},
+"steps": [
+{
+"en": "4 unpaired: S = 2.",
+"hi": "4 unpaired: S = 2।"
+},
+{
+"en": "Max L = 2: D.",
+"hi": "अधिकतम L = 2: D।"
+},
+{
+"en": "More than half full: J = L + S = 4 → ⁵D₄.",
+"hi": "आधे से ज़्यादा: J = L + S = 4 → ⁵D₄।"
+}
+],
+"a": {
+"en": "⁵D₄",
+"hi": "⁵D₄"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ground term of Mn²⁺ (d⁵).",
+"hi": "Mn²⁺ (d⁵) का ground term।"
+},
+"steps": [
+{
+"en": "Five unpaired: S = 5/2.",
+"hi": "पाँच unpaired: S = 5/2।"
+},
+{
+"en": "Σm_l = 0: L = 0.",
+"hi": "Σm_l = 0: L = 0।"
+},
+{
+"en": "⁶S₅/₂.",
+"hi": "⁶S₅/₂।"
+}
+],
+"a": {
+"en": "⁶S₅/₂",
+"hi": "⁶S₅/₂"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which terms arise from the p² configuration?",
+"hi": "p² configuration से कौन-से terms बनते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "³P, ¹D, ¹S.",
+"hi": "³P, ¹D, ¹S।"
+}
+],
+"why_not": {
+"en": "A, B: violate Pauli; D: p³.",
+"hi": "A, B: Pauli उल्लंघन; D: p³।"
+},
+"options": [
+{
+"en": "³P, ³D, ³S",
+"hi": "³P, ³D, ³S"
+},
+{
+"en": "¹P, ³D",
+"hi": "¹P, ³D"
+},
+{
+"en": "³P, ¹D, ¹S",
+"hi": "³P, ¹D, ¹S"
+},
+{
+"en": "⁴S, ²D, ²P",
+"hi": "⁴S, ²D, ²P"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground level of the oxygen atom (2p⁴) is:",
+"hi": "Oxygen atom (2p⁴) का ground level है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³P₂ (more than half full: highest J).",
+"hi": "³P₂ (आधे से अधिक भरा: सबसे ऊँचा J)।"
+}
+],
+"why_not": {
+"en": "A: carbon; B, C: excited terms.",
+"hi": "A: carbon; B, C: excited terms।"
+},
+"options": [
+{
+"en": "³P₀",
+"hi": "³P₀"
+},
+{
+"en": "¹D₂",
+"hi": "¹D₂"
+},
+{
+"en": "¹S₀",
+"hi": "¹S₀"
+},
+{
+"en": "³P₂",
+"hi": "³P₂"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The ground term of Ti²⁺ (d²) is ³F.\nReason (R): For two equivalent d electrons the term of highest L is always the ground term.",
+"hi": "Assertion (A): Ti²⁺ (d²) का ground term ³F है।\nReason (R): दो equivalent d electrons के लिए सबसे ऊँचे L का term हमेशा ground term है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: highest S first (¹G has higher L but lies above ³F).",
+"hi": "A सही; R गलत: पहले सबसे ऊँचा S (¹G का L ऊँचा पर ³F से ऊपर)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many states (2J + 1 summed) belong to a ³D term?",
+"hi": "एक ³D term में कितनी states (2J + 1 का योग) हैं?"
+},
+"answer": "15",
+"steps": [
+{
+"en": "(2S + 1)(2L + 1) = 3 × 5 = 15.",
+"hi": "(2S + 1)(2L + 1) = 3 × 5 = 15।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground level of the carbon atom is:",
+"hi": "Carbon atom का ground level:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "³P₀ (less than half full).",
+"hi": "³P₀ (आधे से कम भरा)।"
+}
+],
+"why_not": {
+"en": "A: O atom. C, D: excited.",
+"hi": "A: O atom। C, D: excited।"
+},
+"options": [
+{
+"en": "³P₂",
+"hi": "³P₂"
+},
+{
+"en": "³P₀",
+"hi": "³P₀"
+},
+{
+"en": "¹D₂",
+"hi": "¹D₂"
+},
+{
+"en": "¹S₀",
+"hi": "¹S₀"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground term of the nitrogen atom is:",
+"hi": "Nitrogen atom का ground term:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "⁴S₃/₂.",
+"hi": "⁴S₃/₂।"
+}
+],
+"why_not": {
+"en": "A, B: excited. D: carbon.",
+"hi": "A, B: excited। D: carbon।"
+},
+"options": [
+{
+"en": "²P₁/₂",
+"hi": "²P₁/₂"
+},
+{
+"en": "²D₅/₂",
+"hi": "²D₅/₂"
+},
+{
+"en": "⁴S₃/₂",
+"hi": "⁴S₃/₂"
+},
+{
+"en": "³P₀",
+"hi": "³P₀"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground term of Mn²⁺ (d⁵, high spin) is:",
+"hi": "Mn²⁺ (d⁵, high spin) का ground term:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "⁶S₅/₂.",
+"hi": "⁶S₅/₂।"
+}
+],
+"why_not": {
+"en": "A Fe²⁺. B, C: no.",
+"hi": "A Fe²⁺। B, C: नहीं।"
+},
+"options": [
+{
+"en": "⁵D₄",
+"hi": "⁵D₄"
+},
+{
+"en": "⁴F₉/₂",
+"hi": "⁴F₉/₂"
+},
+{
+"en": "²S₁/₂",
+"hi": "²S₁/₂"
+},
+{
+"en": "⁶S₅/₂",
+"hi": "⁶S₅/₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a shell more than half full, Hund's third rule puts lowest the level with:",
+"hi": "आधे से ज़्यादा भरे shell के लिए Hund का तीसरा नियम सबसे नीचे किस level को रखता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The highest J.",
+"hi": "सबसे ऊँचा J।"
+}
+],
+"why_not": {
+"en": "B: less than half full. C, D: no.",
+"hi": "B: आधे से कम भरा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "the highest J",
+"hi": "the highest J"
+},
+{
+"en": "the lowest J",
+"hi": "the lowest J"
+},
+{
+"en": "J = 0 always",
+"hi": "J = 0 always"
+},
+{
+"en": "J = L",
+"hi": "J = L"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In an atom with several electrons, the orbital angular momenta of the individual electrons (ℓ) and their spins (s) couple together. For light atoms the Russell–Saunders (LS) coupling scheme works well: the orbital momenta combine to a total L, the spins combine to a total S, and then L and S couple to give J = L + S, L + S − 1, …, |L − S|. A term is written ²ˢ⁺¹L, using S, P, D, F… for L = 0, 1, 2, 3…, and the superscript 2S + 1 is the multiplicity (singlet, doublet, triplet…). Each term splits into levels labelled by J as a subscript, for example ³P₀, ³P₁, ³P₂. Filled shells contribute nothing (L = S = 0), so only the open shell needs to be considered.",
+"hi": "कई electrons वाले atom में, अलग-अलग electrons के orbital angular momenta (ℓ) और उनके spins (s) आपस में couple होते हैं। हल्के atoms के लिए Russell–Saunders (LS) coupling योजना अच्छी तरह काम करती है: orbital momenta कुल L में जुड़ते हैं, spins कुल S में, और फिर L और S couple होकर J = L + S, L + S − 1, …, |L − S| देते हैं। Term को ²ˢ⁺¹L लिखा जाता है, L = 0, 1, 2, 3… के लिए S, P, D, F… लेकर, और superscript 2S + 1 multiplicity है (singlet, doublet, triplet…)। हर term, subscript J से लेबल levels में बँटता है, जैसे ³P₀, ³P₁, ³P₂। भरे shells कुछ योगदान नहीं देते (L = S = 0), इसलिए सिर्फ खुले shell पर विचार करना होता है।"
+},
+{
+"en": "Equivalent electrons (in the same subshell) are restricted by the Pauli principle, so not every combination of L and S is allowed. The two 2p electrons of carbon have 15 allowed microstates, which group into three terms: ³P (9 states), ¹D (5) and ¹S (1); Hollas's Table 7.2 lists the terms of other configurations, such as ¹S, ³P, ¹D, ³F, ¹G for d². Hund's rules identify the ground term: (1) the term of highest multiplicity lies lowest; (2) of these, the one with highest L lies lowest; (3) for a subshell less than half full the level with lowest J lies lowest, and for more than half full the highest J. Carbon (p²) therefore has a ³P₀ ground state, with ¹D at 10 193 cm⁻¹ and ¹S at 21 648 cm⁻¹, while oxygen (p⁴, more than half full) has ³P₂. These term symbols reappear for transition-metal ions in ligand fields (Tanabe–Sugano diagrams) and in the ESR and magnetism of complexes.",
+"hi": "Equivalent electrons (एक ही subshell में), Pauli सिद्धांत से प्रतिबंधित हैं, इसलिए L और S का हर संयोजन अनुमत नहीं। Carbon के दो 2p electrons के 15 अनुमत microstates हैं, जो तीन terms में बँटते हैं: ³P (9 states), ¹D (5) और ¹S (1); Hollas की Table 7.2 दूसरे configurations के terms सूचीबद्ध करती है, जैसे d² के लिए ¹S, ³P, ¹D, ³F, ¹G। Hund के नियम ground term पहचानते हैं: (1) सबसे ऊँची multiplicity का term सबसे नीचे; (2) उनमें सबसे ऊँचे L वाला सबसे नीचे; (3) आधे से कम भरे subshell के लिए सबसे कम J वाला level सबसे नीचे, और आधे से अधिक भरे के लिए सबसे ऊँचा J। इसलिए carbon (p²) की ground state ³P₀ है, ¹D 10 193 cm⁻¹ पर और ¹S 21 648 cm⁻¹ पर, जबकि oxygen (p⁴, आधे से अधिक भरा) की ³P₂। ये term symbols, ligand fields में transition-metal ions (Tanabe–Sugano diagrams) और complexes के ESR और magnetism में फिर आते हैं।"
+}
+],
+"fig": "e02_terms",
+"key": {
+"en": "LS coupling: L = Σℓ, S = Σs, J = L + S … |L − S|; term ²ˢ⁺¹L_J. Filled shells: ¹S₀. p²: ³P, ¹D, ¹S (15 microstates). Hund: max S, then max L, then J min ( half). C ³P₀, O ³P₂.",
+"hi": "LS coupling: L = Σℓ, S = Σs, J = L + S … |L − S|; term ²ˢ⁺¹L_J। भरे shells: ¹S₀। p²: ³P, ¹D, ¹S (15 microstates)। Hund: अधिकतम S, फिर अधिकतम L, फिर J न्यूनतम ( आधा)। C ³P₀, O ³P₂।"
+},
+"figs": [
+"e02_terms"
+]
+}
+]
+},
+"SPC-16-03": {
+"examples": [
+{
+"q": {
+"en": "Atomic selection rules (Russell–Saunders).",
+"hi": "Atomic selection rules (Russell–Saunders)।"
+},
+"steps": [
+{
+"en": "Δl = ±1 for the electron.",
+"hi": "Electron के लिए Δl = ±1।"
+},
+{
+"en": "ΔS = 0; ΔL = 0, ±1.",
+"hi": "ΔS = 0; ΔL = 0, ±1।"
+},
+{
+"en": "ΔJ = 0, ±1 (not 0 ↔ 0).",
+"hi": "ΔJ = 0, ±1 (0 ↔ 0 नहीं)।"
+}
+],
+"a": {
+"en": "Δl = ±1, ΔS = 0.",
+"hi": "Δl = ±1, ΔS = 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is 3s → 4s allowed in Na?",
+"hi": "Na में 3s → 4s allowed?"
+},
+"steps": [
+{
+"en": "Δl = 0.",
+"hi": "Δl = 0।"
+},
+{
+"en": "Violates Δl = ±1.",
+"hi": "Δl = ±1 का उल्लंघन।"
+},
+{
+"en": "Forbidden.",
+"hi": "Forbidden।"
+}
+],
+"a": {
+"en": "Forbidden.",
+"hi": "Forbidden।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why Δl = ±1?",
+"hi": "Δl = ±1 क्यों?"
+},
+"steps": [
+{
+"en": "Photon carries one unit of angular momentum.",
+"hi": "Photon एक इकाई angular momentum ले जाता।"
+},
+{
+"en": "Parity must change.",
+"hi": "Parity बदलनी चाहिए।"
+},
+{
+"en": "Electric-dipole transitions.",
+"hi": "Electric-dipole transitions।"
+}
+],
+"a": {
+"en": "Photon spin 1.",
+"hi": "Photon spin 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Origin of the sodium D doublet.",
+"hi": "Sodium D doublet का स्रोत।"
+},
+"steps": [
+{
+"en": "3p splits by spin–orbit: ²P₃/₂ and ²P₁/₂.",
+"hi": "3p, spin–orbit से बँटता: ²P₃/₂ और ²P₁/₂।"
+},
+{
+"en": "Both decay to 3s ²S₁/₂.",
+"hi": "दोनों 3s ²S₁/₂ पर decay।"
+},
+{
+"en": "Lines at 589.0 and 589.6 nm.",
+"hi": "589.0 और 589.6 nm पर lines।"
+}
+],
+"a": {
+"en": "Spin–orbit.",
+"hi": "Spin–orbit।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Quantum defect for Na 3s (IE 41 449 cm⁻¹).",
+"hi": "Na 3s (IE 41 449 cm⁻¹) के लिए quantum defect।"
+},
+"steps": [
+{
+"en": "IE = R/(n − δ)².",
+"hi": "IE = R/(n − δ)²।"
+},
+{
+"en": "n − δ = √(109 737/41 449) = 1.627.",
+"hi": "n − δ = √(109 737/41 449) = 1.627।"
+},
+{
+"en": "δ = 3 − 1.627 ≈ 1.37.",
+"hi": "δ = 3 − 1.627 ≈ 1.37।"
+}
+],
+"a": {
+"en": "δ ≈ 1.37",
+"hi": "δ ≈ 1.37"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do quantum defects fall s > p > d?",
+"hi": "Quantum defects s > p > d क्यों?"
+},
+"steps": [
+{
+"en": "s electrons penetrate the core most.",
+"hi": "s electrons core में सबसे ज़्यादा घुसते।"
+},
+{
+"en": "Feel more nuclear charge.",
+"hi": "ज़्यादा nuclear charge महसूस।"
+},
+{
+"en": "d hardly penetrate: δ ≈ 0.",
+"hi": "d मुश्किल से घुसते: δ ≈ 0।"
+}
+],
+"a": {
+"en": "Penetration.",
+"hi": "Penetration।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which sodium transition is forbidden?",
+"hi": "Sodium का कौन-सा transition forbidden है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4s → 3s (Δℓ = 0).",
+"hi": "4s → 3s (Δℓ = 0)।"
+}
+],
+"why_not": {
+"en": "B–D: Δℓ = ±1.",
+"hi": "B–D: Δℓ = ±1।"
+},
+"options": [
+{
+"en": "4p → 3s",
+"hi": "4p → 3s"
+},
+{
+"en": "4s → 3s",
+"hi": "4s → 3s"
+},
+{
+"en": "3d → 3p",
+"hi": "3d → 3p"
+},
+{
+"en": "4s → 3p",
+"hi": "4s → 3p"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Two lines are at 588.995 and 589.592 nm. What is their separation in cm⁻¹ (one decimal)?",
+"hi": "दो lines 588.995 और 589.592 nm पर हैं। cm⁻¹ में उनका अंतर (एक दशमलव) क्या है?"
+},
+"answer": "17.2",
+"steps": [
+{
+"en": "16 978.1 − 16 960.9 = 17.2 cm⁻¹.",
+"hi": "16 978.1 − 16 960.9 = 17.2 cm⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In sodium the 3s level lies far below 3p.\nReason (R): An s electron penetrates the core and feels a larger effective nuclear charge.",
+"hi": "Assertion (A): Sodium में 3s level, 3p से बहुत नीचे है।\nReason (R): s electron, core में penetrate करता है और बड़ा effective nuclear charge महसूस करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which J transition is forbidden?",
+"hi": "कौन-सा J transition forbidden है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "J = 0 ↔ J = 0.",
+"hi": "J = 0 ↔ J = 0।"
+}
+],
+"why_not": {
+"en": "A, C, D: ΔJ = 0, ±1 allowed.",
+"hi": "A, C, D: ΔJ = 0, ±1 अनुमत।"
+},
+"options": [
+{
+"en": "J = 1 → 0",
+"hi": "J = 1 → 0"
+},
+{
+"en": "J = 0 → 0",
+"hi": "J = 0 → 0"
+},
+{
+"en": "J = 2 → 1",
+"hi": "J = 2 → 1"
+},
+{
+"en": "J = 1 → 1",
+"hi": "J = 1 → 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The spin selection rule for atomic electric-dipole transitions is:",
+"hi": "Atomic electric-dipole transitions का spin selection rule:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "ΔS = 0.",
+"hi": "ΔS = 0।"
+}
+],
+"why_not": {
+"en": "A, B, D: violate spin rule.",
+"hi": "A, B, D: spin rule का उल्लंघन।"
+},
+"options": [
+{
+"en": "ΔS = ±1",
+"hi": "ΔS = ±1"
+},
+{
+"en": "ΔS = ±2",
+"hi": "ΔS = ±2"
+},
+{
+"en": "ΔS = 0",
+"hi": "ΔS = 0"
+},
+{
+"en": "any ΔS",
+"hi": "any ΔS"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The sodium D doublet arises because the 3p level is split by:",
+"hi": "Sodium D doublet इसलिए है क्योंकि 3p level किससे बँटता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Spin–orbit coupling.",
+"hi": "Spin–orbit coupling।"
+}
+],
+"why_not": {
+"en": "A, C: need fields. B: much smaller.",
+"hi": "A, C: field चाहिए। B: बहुत छोटा।"
+},
+"options": [
+{
+"en": "the Zeeman effect",
+"hi": "the Zeeman effect"
+},
+{
+"en": "hyperfine coupling",
+"hi": "hyperfine coupling"
+},
+{
+"en": "the Stark effect",
+"hi": "the Stark effect"
+},
+{
+"en": "spin–orbit coupling",
+"hi": "spin–orbit coupling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Quantum defects in alkali atoms are largest for:",
+"hi": "Alkali atoms में quantum defects सबसे बड़े किसके लिए हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "s electrons (most penetrating).",
+"hi": "s electrons (सबसे ज़्यादा penetrating)।"
+}
+],
+"why_not": {
+"en": "B, C, D: less penetration.",
+"hi": "B, C, D: कम penetration।"
+},
+"options": [
+{
+"en": "s electrons",
+"hi": "s electrons"
+},
+{
+"en": "p electrons",
+"hi": "p electrons"
+},
+{
+"en": "d electrons",
+"hi": "d electrons"
+},
+{
+"en": "f electrons",
+"hi": "f electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which transition is allowed in a one-electron atom?",
+"hi": "एक-electron atom में कौन सा transition allowed है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3d → 2p (Δl = −1).",
+"hi": "3d → 2p (Δl = −1)।"
+}
+],
+"why_not": {
+"en": "A Δl 0. C Δl −2. D Δl −2.",
+"hi": "A Δl 0। C Δl −2। D Δl −2।"
+},
+"options": [
+{
+"en": "3s → 2s",
+"hi": "3s → 2s"
+},
+{
+"en": "3d → 2p",
+"hi": "3d → 2p"
+},
+{
+"en": "3d → 1s",
+"hi": "3d → 1s"
+},
+{
+"en": "4f → 2p",
+"hi": "4f → 2p"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Alkali metal atoms have one electron outside closed shells, so their terms are all doublets: ²S, ²P, ²D… The selection rules for electric-dipole transitions in atoms are Δℓ = ±1 for the electron that jumps (so s ↔ p, p ↔ d are allowed but s ↔ s and s ↔ d are not), ΔL = 0, ±1, ΔJ = 0, ±1 (but not J = 0 ↔ 0) and, in Russell–Saunders coupling, ΔS = 0. In sodium the strongest transition is 3p → 3s. Spin–orbit coupling splits 3p into ²P½ and ²P³⁄₂, separated by 17.2 cm⁻¹, so the line is a doublet: D₁ at 589.592 nm and D₂ at 588.995 nm, the yellow light of sodium street lamps and of sodium salts in a flame. Other series end on 3s (principal series from np), on 3p (sharp series from ns and diffuse series from nd) and on 3d (fundamental series from nf).",
+"hi": "Alkali metal atoms का closed shells के बाहर एक electron है, इसलिए उनके सभी terms doublets हैं: ²S, ²P, ²D… Atoms में electric-dipole transitions के selection rules हैं: कूदने वाले electron के लिए Δℓ = ±1 (इसलिए s ↔ p, p ↔ d अनुमत पर s ↔ s और s ↔ d नहीं), ΔL = 0, ±1, ΔJ = 0, ±1 (पर J = 0 ↔ 0 नहीं) और, Russell–Saunders coupling में, ΔS = 0। Sodium में सबसे तीव्र transition 3p → 3s है। Spin–orbit coupling, 3p को 17.2 cm⁻¹ दूर ²P½ और ²P³⁄₂ में बाँटता है, इसलिए line doublet है: D₁ 589.592 nm पर और D₂ 588.995 nm पर, sodium street lamps और flame में sodium salts का पीला प्रकाश। दूसरी series 3s पर समाप्त होती हैं (np से principal series), 3p पर (ns से sharp series और nd से diffuse series) और 3d पर (nf से fundamental series)।"
+},
+{
+"en": "Unlike hydrogen, the levels of an alkali atom depend on ℓ as well as n: 3s lies well below 3p, which lies below 3d. The reason is penetration. An s electron has a finite probability of being close to the nucleus, inside the core of inner electrons, where it feels a much larger effective nuclear charge; p electrons penetrate less and d electrons hardly at all. The energies can be written in hydrogen-like form, Eₙℓ = −R hc/(n − δℓ)², where δℓ is the quantum defect, large for s (about 1.35 for Na), smaller for p (0.86) and close to zero for d and f. This same penetration effect explains why 4s fills before 3d in the periodic table and why the first ionization energies of the alkali metals (Na 5.14 eV) are so low compared with hydrogen. Atomic emission and atomic absorption spectrometry rely on these sharp, element-specific lines for trace analysis of metals.",
+"hi": "Hydrogen के विपरीत, alkali atom के levels, n के साथ ℓ पर भी निर्भर हैं: 3s, 3p से काफी नीचे है, जो 3d से नीचे है। कारण penetration है। s electron की nucleus के पास, आंतरिक electrons के core के अंदर, होने की निश्चित संभावना है, जहाँ वह बहुत बड़ा effective nuclear charge महसूस करता है; p electrons कम penetrate करते हैं और d electrons लगभग नहीं। Energies को hydrogen-जैसे रूप में लिखा जा सकता है, Eₙℓ = −R hc/(n − δℓ)², जहाँ δℓ quantum defect है, s के लिए बड़ा (Na के लिए लगभग 1.35), p के लिए छोटा (0.86) और d तथा f के लिए शून्य के पास। यही penetration प्रभाव समझाता है कि periodic table में 4s, 3d से पहले क्यों भरता है और alkali metals की पहली ionization energies (Na 5.14 eV), hydrogen की तुलना में इतनी कम क्यों हैं। Atomic emission और atomic absorption spectrometry, metals के trace analysis के लिए इन तीक्ष्ण, तत्व-विशिष्ट lines पर निर्भर हैं।"
+}
+],
+"fig": "e03_sodium",
+"key": {
+"en": "Atomic rules: Δℓ = ±1, ΔL = 0, ±1, ΔJ = 0, ±1 (not 0 ↔ 0), ΔS = 0. Na: 3p → 3s D lines, D₂ 588.995 nm (²P³⁄₂), D₁ 589.592 nm (²P½), split 17.2 cm⁻¹. Penetration: s < p < d in energy; quantum defect δ (Na: s 1.35, p 0.86, d ≈ 0). Series: principal, sharp, diffuse, fundamental.",
+"hi": "Atomic नियम: Δℓ = ±1, ΔL = 0, ±1, ΔJ = 0, ±1 (0 ↔ 0 नहीं), ΔS = 0। Na: 3p → 3s D lines, D₂ 588.995 nm (²P³⁄₂), D₁ 589.592 nm (²P½), 17.2 cm⁻¹ से बँटी। Penetration: energy में s < p < d; quantum defect δ (Na: s 1.35, p 0.86, d ≈ 0)। Series: principal, sharp, diffuse, fundamental।"
+},
+"figs": [
+"e03_sodium"
+]
+}
+]
+},
+"SPC-16-04": {
+"examples": [
+{
+"q": {
+"en": "Why is the He triplet below its singlet?",
+"hi": "He triplet अपने singlet से नीचे क्यों?"
+},
+"steps": [
+{
+"en": "Triplet: spatially antisymmetric.",
+"hi": "Triplet: spatially antisymmetric।"
+},
+{
+"en": "Electrons keep apart (Fermi hole).",
+"hi": "Electrons दूर रहते (Fermi hole)।"
+},
+{
+"en": "Less repulsion: lower energy.",
+"hi": "कम repulsion: कम energy।"
+}
+],
+"a": {
+"en": "Exchange.",
+"hi": "Exchange।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "He spectrum: two separate systems.",
+"hi": "He spectrum: दो अलग systems।"
+},
+"steps": [
+{
+"en": "ΔS = 0 forbids singlet ↔ triplet.",
+"hi": "ΔS = 0, singlet ↔ triplet मना करता।"
+},
+{
+"en": "Para- (singlet) and ortho- (triplet) He.",
+"hi": "Para- (singlet) और ortho- (triplet) He।"
+},
+{
+"en": "Historically thought two elements.",
+"hi": "ऐतिहासिक रूप से दो elements माने गए।"
+}
+],
+"a": {
+"en": "Two systems.",
+"hi": "दो systems।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When does ΔS = 0 break down?",
+"hi": "ΔS = 0 कब टूटता?"
+},
+"steps": [
+{
+"en": "Strong spin–orbit coupling.",
+"hi": "मज़बूत spin–orbit coupling।"
+},
+{
+"en": "Heavy atoms (Hg, Pb).",
+"hi": "भारी atoms (Hg, Pb)।"
+},
+{
+"en": "Intercombination lines appear.",
+"hi": "Intercombination lines आती।"
+}
+],
+"a": {
+"en": "Heavy atoms.",
+"hi": "भारी atoms।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Normal Zeeman: splitting in 1.0 T.",
+"hi": "Normal Zeeman: 1.0 T में splitting।"
+},
+"steps": [
+{
+"en": "Δν̃ = μ_B B/hc.",
+"hi": "Δν̃ = μ_B B/hc।"
+},
+{
+"en": "= 0.467 cm⁻¹ per tesla.",
+"hi": "= 0.467 cm⁻¹ प्रति tesla।"
+},
+{
+"en": "0.47 cm⁻¹.",
+"hi": "0.47 cm⁻¹।"
+}
+],
+"a": {
+"en": "0.47 cm⁻¹",
+"hi": "0.47 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Landé g for ²P₃/₂.",
+"hi": "²P₃/₂ के लिए Landé g।"
+},
+"steps": [
+{
+"en": "g = 1 + [J(J+1) + S(S+1) − L(L+1)]/2J(J+1).",
+"hi": "g = 1 + [J(J+1) + S(S+1) − L(L+1)]/2J(J+1)।"
+},
+{
+"en": "= 1 + [3.75 + 0.75 − 2]/7.5.",
+"hi": "= 1 + [3.75 + 0.75 − 2]/7.5।"
+},
+{
+"en": "= 4/3.",
+"hi": "= 4/3।"
+}
+],
+"a": {
+"en": "4/3",
+"hi": "4/3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Normal vs anomalous Zeeman.",
+"hi": "Normal बनाम anomalous Zeeman।"
+},
+"steps": [
+{
+"en": "Normal: singlets, S = 0, three lines.",
+"hi": "Normal: singlets, S = 0, तीन lines।"
+},
+{
+"en": "Anomalous: S ≠ 0, different g values.",
+"hi": "Anomalous: S ≠ 0, अलग g values।"
+},
+{
+"en": "More components.",
+"hi": "ज़्यादा components।"
+}
+],
+"a": {
+"en": "S decides.",
+"hi": "S तय करता।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Into how many components does a ¹D₂ → ¹P₁ line split in a weak magnetic field?",
+"hi": "कमज़ोर magnetic field में ¹D₂ → ¹P₁ line कितने घटकों में बँटती है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Normal Zeeman effect: 3.",
+"hi": "Normal Zeeman effect: 3।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For the 1s2s configuration of helium:",
+"hi": "Helium के 1s2s configuration के लिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "³S lies below ¹S (Hund, exchange).",
+"hi": "³S, ¹S से नीचे है (Hund, exchange)।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "¹S lies below ³S",
+"hi": "¹S lies below ³S"
+},
+{
+"en": "they are degenerate",
+"hi": "they are degenerate"
+},
+{
+"en": "³S lies below ¹S",
+"hi": "³S lies below ¹S"
+},
+{
+"en": "only ¹S exists",
+"hi": "only ¹S exists"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The 253.7 nm line of mercury is strong although it is a triplet–singlet transition.\nReason (R): Spin–orbit coupling in heavy atoms mixes singlet and triplet character.",
+"hi": "Assertion (A): Mercury की 253.7 nm line, triplet–singlet transition होने पर भी तीव्र है।\nReason (R): भारी atoms में spin–orbit coupling, singlet और triplet स्वभाव मिलाता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the normal Zeeman spacing (cm⁻¹, two decimals) in a 3.0 T field?",
+"hi": "3.0 T field में normal Zeeman spacing (cm⁻¹, दो दशमलव) क्या है?"
+},
+"answer": "1.40",
+"steps": [
+{
+"en": "0.467 × 3.0 = 1.40 cm⁻¹.",
+"hi": "0.467 × 3.0 = 1.40 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The normal Zeeman effect is seen for transitions between:",
+"hi": "Normal Zeeman effect किन transitions में दिखता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Singlet states (S = 0).",
+"hi": "Singlet states (S = 0)।"
+}
+],
+"why_not": {
+"en": "A, B: anomalous. C: no.",
+"hi": "A, B: anomalous। C: नहीं।"
+},
+"options": [
+{
+"en": "doublet states",
+"hi": "doublet states"
+},
+{
+"en": "triplet states",
+"hi": "triplet states"
+},
+{
+"en": "any states",
+"hi": "any states"
+},
+{
+"en": "singlet states",
+"hi": "singlet states"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Landé g factor of a ²P₃/₂ level is:",
+"hi": "²P₃/₂ level का Landé g factor:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "4/3.",
+"hi": "4/3।"
+}
+],
+"why_not": {
+"en": "B: ²P₁/₂. C: ²S₁/₂. D: singlet.",
+"hi": "B: ²P₁/₂। C: ²S₁/₂। D: singlet।"
+},
+"options": [
+{
+"en": "4/3",
+"hi": "4/3"
+},
+{
+"en": "2/3",
+"hi": "2/3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Intercombination (singlet–triplet) lines are strongest in:",
+"hi": "Intercombination (singlet–triplet) lines सबसे तेज़ किसमें हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Heavy atoms (strong spin–orbit).",
+"hi": "भारी atoms (मज़बूत spin–orbit)।"
+}
+],
+"why_not": {
+"en": "A, C, D: light.",
+"hi": "A, C, D: हल्के।"
+},
+"options": [
+{
+"en": "helium",
+"hi": "helium"
+},
+{
+"en": "mercury",
+"hi": "mercury"
+},
+{
+"en": "hydrogen",
+"hi": "hydrogen"
+},
+{
+"en": "lithium",
+"hi": "lithium"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A triplet level lies below the singlet of the same configuration because of:",
+"hi": "वही configuration के singlet से triplet level नीचे क्यों है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Reduced electron repulsion (exchange).",
+"hi": "कम electron repulsion (exchange)।"
+}
+],
+"why_not": {
+"en": "A, B, D: not the cause.",
+"hi": "A, B, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "spin–orbit coupling",
+"hi": "spin–orbit coupling"
+},
+{
+"en": "nuclear spin",
+"hi": "nuclear spin"
+},
+{
+"en": "the exchange effect",
+"hi": "the exchange effect"
+},
+{
+"en": "the Zeeman effect",
+"hi": "the Zeeman effect"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "With two valence electrons, as in helium and the alkaline-earth metals, the spins can be paired (S = 0, singlet terms) or parallel (S = 1, triplet terms). Because ΔS = 0, transitions between singlets and triplets are forbidden, so the spectrum of helium looks like the superposition of two separate atoms; they were once thought to be different species, para- and orthohelium. For the same configuration the triplet term lies below the singlet (Hund's first rule): 1s2s ³S lies about 6400 cm⁻¹ below 1s2s ¹S, because electrons with parallel spins avoid each other and repel less (exchange energy). The ΔS = 0 rule weakens as spin–orbit coupling grows with nuclear charge. In mercury the 'intercombination' line 6³P₁ → 6¹S₀ at 253.7 nm is one of the strongest lines in the spectrum and is the main emission of low-pressure mercury lamps, used in germicidal lamps and, after conversion by phosphors, in fluorescent tubes.",
+"hi": "दो valence electrons के साथ, जैसे helium और alkaline-earth metals में, spins paired (S = 0, singlet terms) या समानांतर (S = 1, triplet terms) हो सकते हैं। क्योंकि ΔS = 0, singlets और triplets के बीच transitions forbidden हैं, इसलिए helium का spectrum दो अलग atoms के अध्यारोपण जैसा दिखता है; उन्हें कभी अलग species, para- और orthohelium, माना गया था। समान configuration के लिए triplet term, singlet से नीचे है (Hund का पहला नियम): 1s2s ³S, 1s2s ¹S से लगभग 6400 cm⁻¹ नीचे है, क्योंकि समानांतर spins वाले electrons एक-दूसरे से बचते और कम प्रतिकर्षण करते हैं (exchange energy)। Nuclear charge के साथ spin–orbit coupling बढ़ने पर ΔS = 0 नियम कमज़ोर होता है। Mercury में 253.7 nm पर 'intercombination' line 6³P₁ → 6¹S₀, spectrum की सबसे तीव्र lines में से एक है और low-pressure mercury lamps का मुख्य emission है, germicidal lamps में और, phosphors द्वारा रूपांतरण के बाद, fluorescent tubes में उपयोग होता है।"
+},
+{
+"en": "A magnetic field splits each level J into 2J + 1 components labelled M_J, with energies shifted by g_J μ_B B M_J, where μ_B is the Bohr magneton and g_J the Landé g factor. For singlet states g_J = 1 and every level splits by the same amount, μ_B B (0.467 cm⁻¹ per tesla). Since the selection rule is ΔM_J = 0, ±1, a singlet–singlet line always splits into exactly three components, whatever the J values: this is the normal Zeeman effect, polarized differently along and perpendicular to the field. For states with S ≠ 0 the g factors of upper and lower levels differ, the components are no longer equally spaced and more lines appear (the anomalous Zeeman effect). Zeeman patterns identify the J values of atomic levels, measure magnetic fields of sunspots and stars, and the same physics, applied to unpaired electrons in molecules, is the basis of ESR spectroscopy.",
+"hi": "Magnetic field हर level J को M_J से लेबल 2J + 1 घटकों में बाँटता है, जिनकी energies g_J μ_B B M_J से खिसकती हैं, जहाँ μ_B Bohr magneton और g_J Landé g factor है। Singlet states के लिए g_J = 1 और हर level समान मात्रा, μ_B B (प्रति tesla 0.467 cm⁻¹), से बँटता है। क्योंकि selection rule ΔM_J = 0, ±1 है, singlet–singlet line हमेशा ठीक तीन घटकों में बँटती है, J मान चाहे जो हों: यह normal Zeeman effect है, field के साथ और लंबवत अलग polarized। S ≠ 0 वाली states के लिए ऊपरी और निचले levels के g factors अलग होते हैं, घटक अब समान दूरी पर नहीं और अधिक lines दिखती हैं (anomalous Zeeman effect)। Zeeman patterns, atomic levels के J मान पहचानते हैं, sunspots और तारों के magnetic fields मापते हैं, और यही भौतिकी, molecules में unpaired electrons पर लगाकर, ESR spectroscopy का आधार है।"
+}
+],
+"fig": "e04_zeeman_helium",
+"key": {
+"en": "Two electrons: singlets (S = 0) and triplets (S = 1); ΔS = 0 keeps them apart; triplet below singlet (exchange). Heavy atoms break ΔS = 0 (Hg 253.7 nm). Zeeman: shift g_J μ_B B M_J; ΔM_J = 0, ±1; normal (singlets, g = 1): three lines, 0.467 cm⁻¹ T⁻¹; anomalous when S ≠ 0.",
+"hi": "दो electrons: singlets (S = 0) और triplets (S = 1); ΔS = 0 उन्हें अलग रखता है; triplet, singlet से नीचे (exchange)। भारी atoms, ΔS = 0 तोड़ते हैं (Hg 253.7 nm)। Zeeman: shift g_J μ_B B M_J; ΔM_J = 0, ±1; normal (singlets, g = 1): तीन lines, 0.467 cm⁻¹ T⁻¹; S ≠ 0 पर anomalous।"
+},
+"figs": [
+"e04_zeeman_helium"
+]
+}
+]
+},
+"SPC-16-05": {
+"examples": [
+{
+"q": {
+"en": "MO filling of N₂ (10 valence e).",
+"hi": "N₂ (10 valence e) का MO भरना।"
+},
+"steps": [
+{
+"en": "σ2s² σ*2s².",
+"hi": "σ2s² σ*2s²।"
+},
+{
+"en": "π2p⁴ σ2p² (s–p mixing).",
+"hi": "π2p⁴ σ2p² (s–p mixing)।"
+},
+{
+"en": "Bond order (8 − 2)/2 = 3.",
+"hi": "Bond order (8 − 2)/2 = 3।"
+}
+],
+"a": {
+"en": "BO 3",
+"hi": "BO 3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is B₂ paramagnetic?",
+"hi": "B₂ paramagnetic क्यों?"
+},
+"steps": [
+{
+"en": "s–p mixing raises σ2p above π2p.",
+"hi": "s–p mixing, σ2p को π2p से ऊपर ले जाता।"
+},
+{
+"en": "Last 2 e go into two π orbitals.",
+"hi": "आख़िरी 2 e दो π orbitals में।"
+},
+{
+"en": "Unpaired (Hund).",
+"hi": "Unpaired (Hund)।"
+}
+],
+"a": {
+"en": "π² unpaired.",
+"hi": "π² unpaired।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ordering change across period 2.",
+"hi": "Period 2 में ordering बदलाव।"
+},
+"steps": [
+{
+"en": "Li₂–N₂: π2p below σ2p.",
+"hi": "Li₂–N₂: π2p, σ2p से नीचे।"
+},
+{
+"en": "O₂, F₂: σ2p below π2p.",
+"hi": "O₂, F₂: σ2p, π2p से नीचे।"
+},
+{
+"en": "s–p gap grows with Z.",
+"hi": "Z के साथ s–p gap बढ़ता।"
+}
+],
+"a": {
+"en": "Switch after N₂.",
+"hi": "N₂ के बाद बदलाव।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bond orders: O₂²⁻, O₂⁻, O₂, O₂⁺.",
+"hi": "Bond orders: O₂²⁻, O₂⁻, O₂, O₂⁺।"
+},
+"steps": [
+{
+"en": "Adding electrons fills π*.",
+"hi": "Electrons जोड़ना π* भरता।"
+},
+{
+"en": "1, 1.5, 2, 2.5.",
+"hi": "1, 1.5, 2, 2.5।"
+},
+{
+"en": "Bond length falls as BO rises.",
+"hi": "BO बढ़ने पर bond length घटती।"
+}
+],
+"a": {
+"en": "1, 1.5, 2, 2.5",
+"hi": "1, 1.5, 2, 2.5"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is C₂ paramagnetic?",
+"hi": "क्या C₂ paramagnetic है?"
+},
+"steps": [
+{
+"en": "8 valence e: σ2s² σ*2s² π2p⁴.",
+"hi": "8 valence e: σ2s² σ*2s² π2p⁴।"
+},
+{
+"en": "All paired.",
+"hi": "सभी paired।"
+},
+{
+"en": "Diamagnetic, BO 2.",
+"hi": "Diamagnetic, BO 2।"
+}
+],
+"a": {
+"en": "Diamagnetic.",
+"hi": "Diamagnetic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N₂ → N₂⁺: bond change?",
+"hi": "N₂ → N₂⁺: bond बदलाव?"
+},
+"steps": [
+{
+"en": "Remove bonding σ2p electron.",
+"hi": "Bonding σ2p electron हटाइए।"
+},
+{
+"en": "BO 3 → 2.5.",
+"hi": "BO 3 → 2.5।"
+},
+{
+"en": "Bond weakens, lengthens.",
+"hi": "Bond कमज़ोर, लंबा।"
+}
+],
+"a": {
+"en": "Longer.",
+"hi": "लंबा।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which species is paramagnetic?",
+"hi": "कौन-सी species paramagnetic है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "O₂: two unpaired πg* electrons.",
+"hi": "O₂: दो unpaired πg* electrons।"
+}
+],
+"why_not": {
+"en": "A–C: all electrons paired.",
+"hi": "A–C: सभी electrons paired।"
+},
+"options": [
+{
+"en": "N₂",
+"hi": "N₂"
+},
+{
+"en": "F₂",
+"hi": "F₂"
+},
+{
+"en": "O₂²⁻",
+"hi": "O₂²⁻"
+},
+{
+"en": "O₂",
+"hi": "O₂"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the bond order of O₂⁻ (one decimal)?",
+"hi": "O₂⁻ का bond order (एक दशमलव) क्या है?"
+},
+"answer": "1.5",
+"steps": [
+{
+"en": "(8 − 5)/2 = 1.5.",
+"hi": "(8 − 5)/2 = 1.5।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): O₂⁺ has a shorter bond than O₂.\nReason (R): Ionization of O₂ removes an electron from a bonding πᵤ orbital.",
+"hi": "Assertion (A): O₂⁺ का bond, O₂ से छोटा है।\nReason (R): O₂ का ionization, bonding πᵤ orbital से electron हटाता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the electron comes from antibonding πg*, so the bond order rises to 2.5.",
+"hi": "A सही; R गलत: electron antibonding πg* से आता है, इसलिए bond order 2.5 तक बढ़ता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For N₂, the highest occupied MO is:",
+"hi": "N₂ के लिए सबसे ऊँचा occupied MO है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "σg2p (above πᵤ2p due to s–p mixing).",
+"hi": "σg2p (s–p mixing से πᵤ2p के ऊपर)।"
+}
+],
+"why_not": {
+"en": "B: lies below σg2p in N₂; C: empty; A: lower.",
+"hi": "B: N₂ में σg2p से नीचे; C: खाली; A: निचला।"
+},
+"options": [
+{
+"en": "σᵤ*2s",
+"hi": "σᵤ*2s"
+},
+{
+"en": "πᵤ2p",
+"hi": "πᵤ2p"
+},
+{
+"en": "πg*2p",
+"hi": "πg*2p"
+},
+{
+"en": "σg2p",
+"hi": "σg2p"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The bond order of O₂²⁻ (peroxide) is:",
+"hi": "O₂²⁻ (peroxide) का bond order:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1.",
+"hi": "1।"
+}
+],
+"why_not": {
+"en": "B O₂⁻. C O₂. D O₂⁺.",
+"hi": "B O₂⁻। C O₂। D O₂⁺।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "1.5",
+"hi": "1.5"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "2.5",
+"hi": "2.5"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "B₂ is paramagnetic because:",
+"hi": "B₂ paramagnetic क्यों है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "s–p mixing puts π2p below σ2p; two unpaired π electrons.",
+"hi": "s–p mixing, π2p को σ2p से नीचे रखता; दो unpaired π electrons।"
+}
+],
+"why_not": {
+"en": "A: even (10). C, D: no.",
+"hi": "A: even (10)। C, D: नहीं।"
+},
+"options": [
+{
+"en": "it has an odd number of electrons",
+"hi": "it has an odd number of electrons"
+},
+{
+"en": "its last two electrons are unpaired in π orbitals",
+"hi": "its last two electrons are unpaired in π orbitals"
+},
+{
+"en": "it has a σ* electron",
+"hi": "it has a σ* electron"
+},
+{
+"en": "it is ionic",
+"hi": "it is ionic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ionizing N₂ to N₂⁺ makes the bond:",
+"hi": "N₂ को N₂⁺ में ionize करने पर bond:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Longer (BO 3 → 2.5).",
+"hi": "लंबा (BO 3 → 2.5)।"
+}
+],
+"why_not": {
+"en": "A: O₂ case. B, D: no.",
+"hi": "A: O₂ स्थिति। B, D: नहीं।"
+},
+"options": [
+{
+"en": "shorter",
+"hi": "shorter"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "longer",
+"hi": "longer"
+},
+{
+"en": "triple to double",
+"hi": "triple to double"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "C₂ in its ground state is:",
+"hi": "Ground state में C₂ है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Diamagnetic with bond order 2.",
+"hi": "Bond order 2 के साथ diamagnetic।"
+}
+],
+"why_not": {
+"en": "A, B: no unpaired. C: N₂.",
+"hi": "A, B: unpaired नहीं। C: N₂।"
+},
+"options": [
+{
+"en": "paramagnetic, BO 1",
+"hi": "paramagnetic, BO 1"
+},
+{
+"en": "paramagnetic, BO 2",
+"hi": "paramagnetic, BO 2"
+},
+{
+"en": "diamagnetic, BO 3",
+"hi": "diamagnetic, BO 3"
+},
+{
+"en": "diamagnetic, BO 2",
+"hi": "diamagnetic, BO 2"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a diatomic molecule, atomic orbitals on the two atoms combine into molecular orbitals (MOs). Two orbitals of similar energy and the same symmetry about the internuclear axis give a bonding combination, lower in energy, and an antibonding combination (*), higher. MOs are labelled by their symmetry about the axis, σ (no nodal plane containing the axis) or π (one such plane), and, for homonuclear molecules, by their behaviour on inversion through the centre: g (gerade, unchanged) or u (ungerade, changes sign). Thus 2s gives σg2s and σᵤ*2s, the 2p orbitals pointing along the axis give σg2p and σᵤ*2p, and the perpendicular 2p orbitals give the degenerate pairs πᵤ2p (bonding) and πg*2p (antibonding). For O₂ and F₂ the order is σg2p below πᵤ2p; for N₂ and lighter molecules s–p mixing raises σg2p above πᵤ2p.",
+"hi": "Diatomic molecule में दोनों atoms के atomic orbitals, molecular orbitals (MOs) में जुड़ते हैं। समान energy और internuclear axis के बारे में समान symmetry वाले दो orbitals, कम energy वाला bonding combination, और ऊँचा antibonding combination (*) देते हैं। MOs को axis के बारे में उनकी symmetry से लेबल किया जाता है, σ (axis वाला कोई nodal plane नहीं) या π (एक ऐसा plane), और homonuclear molecules के लिए केंद्र से inversion पर उनके व्यवहार से: g (gerade, अपरिवर्तित) या u (ungerade, चिह्न बदलता)। इस प्रकार 2s से σg2s और σᵤ*2s, axis पर इंगित 2p orbitals से σg2p और σᵤ*2p, और लंबवत 2p orbitals से degenerate जोड़े πᵤ2p (bonding) और πg*2p (antibonding)। O₂ और F₂ के लिए क्रम σg2p, πᵤ2p से नीचे है; N₂ और हल्के molecules के लिए s–p mixing, σg2p को πᵤ2p से ऊपर उठाता है।"
+},
+{
+"en": "Filling the MOs with electrons according to the aufbau and Pauli principles gives the ground configuration. For O₂ (12 valence electrons) it is (σg2s)²(σᵤ*2s)²(σg2p)²(πᵤ2p)⁴(πg*2p)². The bond order, half the difference between bonding and antibonding electrons, is (8 − 4)/2 = 2, and the two electrons in the degenerate πg* pair occupy separate orbitals with parallel spins (Hund's rule), so O₂ is paramagnetic, which simple Lewis structures cannot explain. Removing an electron from πg* gives O₂⁺ with bond order 2.5 and a shorter, stronger bond (1.12 Å versus 1.21 Å); adding one gives superoxide O₂⁻ (1.5) and two gives peroxide O₂²⁻ (1). N₂, with all bonding levels filled and πg* empty, has bond order 3 and the strongest common bond (about 945 kJ mol⁻¹). Heteronuclear molecules such as CO and NO use the same scheme with the orbitals weighted towards the more electronegative atom and without g/u labels.",
+"hi": "Aufbau और Pauli सिद्धांतों के अनुसार MOs को electrons से भरने पर ground configuration मिलता है। O₂ (12 valence electrons) के लिए यह (σg2s)²(σᵤ*2s)²(σg2p)²(πᵤ2p)⁴(πg*2p)² है। Bond order, bonding और antibonding electrons के अंतर का आधा, (8 − 4)/2 = 2 है, और degenerate πg* जोड़े के दो electrons अलग orbitals में समानांतर spins के साथ रहते हैं (Hund नियम), इसलिए O₂ paramagnetic है, जिसे सरल Lewis structures नहीं समझा सकतीं। πg* से एक electron हटाने पर O₂⁺ मिलता है, bond order 2.5 और छोटा, मज़बूत bond (1.12 Å बनाम 1.21 Å); एक जोड़ने पर superoxide O₂⁻ (1.5) और दो जोड़ने पर peroxide O₂²⁻ (1)। N₂, जिसमें सभी bonding levels भरे और πg* खाली है, का bond order 3 और सबसे मज़बूत सामान्य bond (लगभग 945 kJ mol⁻¹) है। CO और NO जैसे heteronuclear molecules वही योजना उपयोग करते हैं, orbitals अधिक electronegative atom की ओर भारित और बिना g/u labels के।"
+}
+],
+"fig": "e05_o2_mo",
+"key": {
+"en": "MOs: σ/π by symmetry about the axis; g/u by inversion (homonuclear). Order O₂, F₂: σg2s < σᵤ*2s < σg2p < πᵤ2p < πg*2p < σᵤ*2p (N₂ and lighter: πᵤ2p below σg2p). Bond order = ½(bonding − antibonding): N₂ 3, O₂⁺ 2.5, O₂ 2, O₂⁻ 1.5, O₂²⁻ 1. O₂ paramagnetic (πg*)².",
+"hi": "MOs: axis के बारे में symmetry से σ/π; inversion से g/u (homonuclear)। क्रम O₂, F₂: σg2s < σᵤ*2s < σg2p < πᵤ2p < πg*2p < σᵤ*2p (N₂ और हल्के: πᵤ2p, σg2p से नीचे)। Bond order = ½(bonding − antibonding): N₂ 3, O₂⁺ 2.5, O₂ 2, O₂⁻ 1.5, O₂²⁻ 1। O₂ paramagnetic (πg*)²।"
+},
+"figs": [
+"e05_o2_mo"
+]
+}
+]
+},
+"SPC-16-06": {
+"examples": [
+{
+"q": {
+"en": "Ground state term of N₂.",
+"hi": "N₂ का ground state term।"
+},
+"steps": [
+{
+"en": "All shells closed.",
+"hi": "सभी shells बंद।"
+},
+{
+"en": "Λ = 0, S = 0.",
+"hi": "Λ = 0, S = 0।"
+},
+{
+"en": "X ¹Σg⁺.",
+"hi": "X ¹Σg⁺।"
+}
+],
+"a": {
+"en": "X ¹Σg⁺",
+"hi": "X ¹Σg⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "States from O₂ π*² configuration.",
+"hi": "O₂ π*² configuration से states।"
+},
+"steps": [
+{
+"en": "Two electrons in π*g.",
+"hi": "π*g में दो electrons।"
+},
+{
+"en": "³Σg⁻ (ground), ¹Δg, ¹Σg⁺.",
+"hi": "³Σg⁻ (ground), ¹Δg, ¹Σg⁺।"
+},
+{
+"en": "a¹Δg 7882, b¹Σg⁺ 13 195 cm⁻¹.",
+"hi": "a¹Δg 7882, b¹Σg⁺ 13 195 cm⁻¹।"
+}
+],
+"a": {
+"en": "Three states.",
+"hi": "तीन states।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Meaning of Λ.",
+"hi": "Λ का अर्थ।"
+},
+"steps": [
+{
+"en": "Projection of orbital angular momentum on the axis.",
+"hi": "Axis पर orbital angular momentum का projection।"
+},
+{
+"en": "Λ = 0, 1, 2: Σ, Π, Δ.",
+"hi": "Λ = 0, 1, 2: Σ, Π, Δ।"
+},
+{
+"en": "Like s, p, d for atoms.",
+"hi": "Atoms के s, p, d जैसा।"
+}
+],
+"a": {
+"en": "Σ, Π, Δ.",
+"hi": "Σ, Π, Δ।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diatomic selection rules.",
+"hi": "Diatomic selection rules।"
+},
+"steps": [
+{
+"en": "ΔΛ = 0, ±1; ΔS = 0.",
+"hi": "ΔΛ = 0, ±1; ΔS = 0।"
+},
+{
+"en": "Homonuclear: g ↔ u.",
+"hi": "Homonuclear: g ↔ u।"
+},
+{
+"en": "Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻.",
+"hi": "Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻।"
+}
+],
+"a": {
+"en": "Four rules.",
+"hi": "चार rules।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "O₂ Schumann–Runge band B ← X.",
+"hi": "O₂ Schumann–Runge band B ← X।"
+},
+"steps": [
+{
+"en": "B³Σu⁻ ← X³Σg⁻.",
+"hi": "B³Σu⁻ ← X³Σg⁻।"
+},
+{
+"en": "ΔS = 0, g → u, Σ⁻ → Σ⁻.",
+"hi": "ΔS = 0, g → u, Σ⁻ → Σ⁻।"
+},
+{
+"en": "Allowed, strong (175–200 nm).",
+"hi": "Allowed, तेज़ (175–200 nm)।"
+}
+],
+"a": {
+"en": "Allowed.",
+"hi": "Allowed।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is b¹Σg⁺ ← X³Σg⁻ of O₂ so weak?",
+"hi": "O₂ का b¹Σg⁺ ← X³Σg⁻ इतना कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "ΔS ≠ 0.",
+"hi": "ΔS ≠ 0।"
+},
+{
+"en": "g → g.",
+"hi": "g → g।"
+},
+{
+"en": "Σ⁺ ↔ Σ⁻: triply forbidden (atmospheric A band).",
+"hi": "Σ⁺ ↔ Σ⁻: तीन बार forbidden (atmospheric A band)।"
+}
+],
+"a": {
+"en": "Triply forbidden.",
+"hi": "तीन बार forbidden।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The ground state of O₂ is:",
+"hi": "O₂ की ground state है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "X³Σg⁻.",
+"hi": "X³Σg⁻।"
+}
+],
+"why_not": {
+"en": "A: N₂; C: excited; D: O₂⁺.",
+"hi": "A: N₂; C: excited; D: O₂⁺।"
+},
+"options": [
+{
+"en": "X¹Σg⁺",
+"hi": "X¹Σg⁺"
+},
+{
+"en": "X³Σg⁻",
+"hi": "X³Σg⁻"
+},
+{
+"en": "a¹Δg",
+"hi": "a¹Δg"
+},
+{
+"en": "X²Πg",
+"hi": "X²Πg"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which transition of a homonuclear diatomic is allowed?",
+"hi": "Homonuclear diatomic का कौन-सा transition अनुमत है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "¹Πᵤ ← ¹Σg⁺.",
+"hi": "¹Πᵤ ← ¹Σg⁺।"
+}
+],
+"why_not": {
+"en": "A: g ↔ g; B: ΔΛ = 2; C: ΔS ≠ 0.",
+"hi": "A: g ↔ g; B: ΔΛ = 2; C: ΔS ≠ 0।"
+},
+"options": [
+{
+"en": "¹Πg ← ¹Σg⁺",
+"hi": "¹Πg ← ¹Σg⁺"
+},
+{
+"en": "¹Δᵤ ← ¹Σg⁺",
+"hi": "¹Δᵤ ← ¹Σg⁺"
+},
+{
+"en": "³Πᵤ ← ¹Σg⁺",
+"hi": "³Πᵤ ← ¹Σg⁺"
+},
+{
+"en": "¹Πᵤ ← ¹Σg⁺",
+"hi": "¹Πᵤ ← ¹Σg⁺"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Singlet oxygen (a¹Δg) has a very long radiative lifetime.\nReason (R): Its emission to X³Σg⁻ violates the ΔS, ΔΛ and g ↔ u selection rules.",
+"hi": "Assertion (A): Singlet oxygen (a¹Δg) का radiative lifetime बहुत लंबा है।\nReason (R): X³Σg⁻ पर इसका emission, ΔS, ΔΛ और g ↔ u selection rules का उल्लंघन करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Convert the b¹Σg⁺ energy of O₂ (13 195 cm⁻¹) to nm (nearest integer).",
+"hi": "O₂ की b¹Σg⁺ energy (13 195 cm⁻¹) को nm (निकटतम पूर्णांक) में बदलिए।"
+},
+"answer": "758",
+"steps": [
+{
+"en": "10⁷/13 195 = 758 nm.",
+"hi": "10⁷/13 195 = 758 nm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground state of N₂ is:",
+"hi": "N₂ का ground state:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "X ¹Σg⁺.",
+"hi": "X ¹Σg⁺।"
+}
+],
+"why_not": {
+"en": "A O₂. C NO-like. D: excited O₂.",
+"hi": "A O₂। C NO-जैसा। D: excited O₂।"
+},
+"options": [
+{
+"en": "X ³Σg⁻",
+"hi": "X ³Σg⁻"
+},
+{
+"en": "X ¹Σg⁺",
+"hi": "X ¹Σg⁺"
+},
+{
+"en": "X ²Πg",
+"hi": "X ²Πg"
+},
+{
+"en": "X ¹Δg",
+"hi": "X ¹Δg"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Λ = 2 for a diatomic state is labelled:",
+"hi": "Diatomic state के लिए Λ = 2 का label:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Δ.",
+"hi": "Δ।"
+}
+],
+"why_not": {
+"en": "A 0. B 1. D 3.",
+"hi": "A 0। B 1। D 3।"
+},
+"options": [
+{
+"en": "Σ",
+"hi": "Σ"
+},
+{
+"en": "Π",
+"hi": "Π"
+},
+{
+"en": "Δ",
+"hi": "Δ"
+},
+{
+"en": "Φ",
+"hi": "Φ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The O₂ Schumann–Runge system B³Σu⁻ ← X³Σg⁻ is:",
+"hi": "O₂ Schumann–Runge system B³Σu⁻ ← X³Σg⁻ है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fully allowed.",
+"hi": "पूरी तरह allowed।"
+}
+],
+"why_not": {
+"en": "A, B, C: all rules satisfied.",
+"hi": "A, B, C: सभी rules संतुष्ट।"
+},
+"options": [
+{
+"en": "spin-forbidden",
+"hi": "spin-forbidden"
+},
+{
+"en": "parity-forbidden",
+"hi": "parity-forbidden"
+},
+{
+"en": "Σ⁺–Σ⁻ forbidden",
+"hi": "Σ⁺–Σ⁻ forbidden"
+},
+{
+"en": "allowed",
+"hi": "allowed"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For Σ–Σ transitions, the reflection-symmetry rule allows:",
+"hi": "Σ–Σ transitions के लिए reflection-symmetry rule allow करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Σ⁺ ↔ Σ⁺ and Σ⁻ ↔ Σ⁻ only.",
+"hi": "केवल Σ⁺ ↔ Σ⁺ और Σ⁻ ↔ Σ⁻।"
+}
+],
+"why_not": {
+"en": "B: forbidden. C, D: no.",
+"hi": "B: forbidden। C, D: नहीं।"
+},
+"options": [
+{
+"en": "Σ⁺ ↔ Σ⁺ and Σ⁻ ↔ Σ⁻",
+"hi": "Σ⁺ ↔ Σ⁺ and Σ⁻ ↔ Σ⁻"
+},
+{
+"en": "Σ⁺ ↔ Σ⁻ only",
+"hi": "Σ⁺ ↔ Σ⁻ only"
+},
+{
+"en": "any Σ–Σ pair",
+"hi": "any Σ–Σ pair"
+},
+{
+"en": "no Σ–Σ transitions",
+"hi": "no Σ–Σ transitions"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Electronic states of linear molecules are labelled in a way that parallels atomic term symbols. The component of the total orbital angular momentum along the axis, Λ = 0, 1, 2…, gives the labels Σ, Π, Δ…; the total spin gives the multiplicity 2S + 1 as a left superscript; homonuclear molecules add g or u; and Σ states carry + or − according to their behaviour on reflection in a plane containing the axis. The ground state is labelled X, excited states of the same multiplicity A, B, C… and of different multiplicity a, b, c…. A configuration with only filled shells gives ¹Σ⁺ (¹Σg⁺ if homonuclear), which is why N₂ and F₂ have ¹Σg⁺ ground states. A partly filled degenerate shell gives several states: the (πg*)² configuration of O₂ gives ³Σg⁻, ¹Δg and ¹Σg⁺, just as p² gave ³P, ¹D and ¹S in an atom.",
+"hi": "Linear molecules की electronic states, atomic term symbols के समानांतर तरीके से लेबल होती हैं। Axis पर कुल orbital angular momentum का घटक, Λ = 0, 1, 2…, labels Σ, Π, Δ… देता है; कुल spin, बाएँ superscript के रूप में multiplicity 2S + 1 देता है; homonuclear molecules g या u जोड़ते हैं; और Σ states, axis वाले plane में reflection पर व्यवहार के अनुसार + या − रखती हैं। Ground state को X लेबल किया जाता है, समान multiplicity की excited states को A, B, C… और अलग multiplicity वालों को a, b, c…। सिर्फ भरे shells वाला configuration ¹Σ⁺ देता है (homonuclear हो तो ¹Σg⁺), इसीलिए N₂ और F₂ की ground states ¹Σg⁺ हैं। आंशिक भरा degenerate shell कई states देता है: O₂ का (πg*)² configuration ³Σg⁻, ¹Δg और ¹Σg⁺ देता है, जैसे atom में p² ने ³P, ¹D और ¹S दिए।"
+},
+{
+"en": "The electric-dipole selection rules for diatomics are ΔΛ = 0, ±1; ΔS = 0; g ↔ u only (for homonuclear molecules); and Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻ (but not Σ⁺ ↔ Σ⁻). They explain a striking fact about oxygen. Its two low-lying singlet states, a¹Δg at 7918 cm⁻¹ and b¹Σg⁺ at 13 195 cm⁻¹, are reached from X³Σg⁻ only by transitions that break ΔS = 0, g ↔ u and (for a) ΔΛ, so they absorb and emit extremely weakly; the a state lives for about an hour in the isolated gas. This 'singlet oxygen' is formed by energy transfer from excited dyes, is far more reactive than ground-state O₂ (it adds to dienes and alkenes), and is the active species in photodynamic therapy of tumours. The strong absorption of O₂ that protects us from short-wavelength UV, the Schumann–Runge bands below 200 nm, is B³Σᵤ⁻ ← X³Σg⁻, which obeys every rule.",
+"hi": "Diatomics के electric-dipole selection rules हैं: ΔΛ = 0, ±1; ΔS = 0; सिर्फ g ↔ u (homonuclear molecules के लिए); और Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻ (पर Σ⁺ ↔ Σ⁻ नहीं)। ये oxygen के एक उल्लेखनीय तथ्य को समझाते हैं। इसकी दो निचली singlet states, 7918 cm⁻¹ पर a¹Δg और 13 195 cm⁻¹ पर b¹Σg⁺, X³Σg⁻ से सिर्फ ऐसे transitions से पहुँची जाती हैं जो ΔS = 0, g ↔ u और (a के लिए) ΔΛ तोड़ते हैं, इसलिए वे बहुत कमज़ोर absorb और emit करती हैं; a state पृथक gas में लगभग एक घंटा जीवित रहती है। यह 'singlet oxygen', उत्तेजित dyes से energy transfer से बनती है, ground-state O₂ से कहीं अधिक reactive है (dienes और alkenes में जुड़ती है), और tumours की photodynamic therapy में सक्रिय species है। O₂ का तीव्र absorption जो हमें छोटी-wavelength UV से बचाता है, 200 nm से नीचे Schumann–Runge bands, B³Σᵤ⁻ ← X³Σg⁻ है, जो हर नियम का पालन करता है।"
+}
+],
+"fig": "e06_o2_states",
+"key": {
+"en": "Labels: Λ → Σ, Π, Δ; ²ˢ⁺¹ left superscript; g/u; ± for Σ. X ground; A, B… same multiplicity; a, b… different. Closed shells ¹Σ(g)⁺. O₂ (πg*)²: X³Σg⁻, a¹Δg 7918, b¹Σg⁺ 13 195 cm⁻¹. Rules: ΔΛ = 0, ±1; ΔS = 0; g ↔ u; Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻. Singlet O₂: long-lived, reactive.",
+"hi": "Labels: Λ → Σ, Π, Δ; ²ˢ⁺¹ बायाँ superscript; g/u; Σ के लिए ±। X ground; A, B… समान multiplicity; a, b… अलग। Closed shells ¹Σ(g)⁺। O₂ (πg*)²: X³Σg⁻, a¹Δg 7918, b¹Σg⁺ 13 195 cm⁻¹। नियम: ΔΛ = 0, ±1; ΔS = 0; g ↔ u; Σ⁺ ↔ Σ⁺, Σ⁻ ↔ Σ⁻। Singlet O₂: दीर्घजीवी, reactive।"
+},
+"figs": [
+"e06_o2_states"
+]
+}
+]
+},
+"SPC-16-07": {
+"examples": [
+{
+"q": {
+"en": "Progression vs sequence.",
+"hi": "Progression बनाम sequence।"
+},
+"steps": [
+{
+"en": "Progression: fixed v″, v′ = 0, 1, 2…",
+"hi": "Progression: स्थिर v″, v′ = 0, 1, 2…"
+},
+{
+"en": "Sequence: same Δv (1–0, 2–1, 3–2).",
+"hi": "Sequence: वही Δv (1–0, 2–1, 3–2)।"
+},
+{
+"en": "Progression spacings give upper ω.",
+"hi": "Progression spacings ऊपरी ω देती।"
+}
+],
+"a": {
+"en": "Two patterns.",
+"hi": "दो patterns।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Progression spacings 250, 245, 240 cm⁻¹: ωₑ′, ωₑxₑ′?",
+"hi": "Progression spacings 250, 245, 240 cm⁻¹: ωₑ′, ωₑxₑ′?"
+},
+"steps": [
+{
+"en": "ΔG = ωₑ − 2ωₑxₑ(v+1).",
+"hi": "ΔG = ωₑ − 2ωₑxₑ(v+1)।"
+},
+{
+"en": "Spacing falls by 5: 2ωₑxₑ = 5 → 2.5.",
+"hi": "Spacing 5 से घटती: 2ωₑxₑ = 5 → 2.5।"
+},
+{
+"en": "ωₑ = 250 + 5 = 255.",
+"hi": "ωₑ = 250 + 5 = 255।"
+}
+],
+"a": {
+"en": "255, 2.5 cm⁻¹",
+"hi": "255, 2.5 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are hot-band sequences weak at room temperature?",
+"hi": "कमरे के तापमान पर hot-band sequences कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "Need v″ = 1 populated.",
+"hi": "v″ = 1 populated चाहिए।"
+},
+{
+"en": "Few molecules there for large ω″.",
+"hi": "बड़े ω″ के लिए वहाँ कम molecules।"
+},
+{
+"en": "Grow on heating.",
+"hi": "गर्म करने पर बढ़ते।"
+}
+],
+"a": {
+"en": "Population.",
+"hi": "Population।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Equal bond lengths in both states: spectrum?",
+"hi": "दोनों states में बराबर bond lengths: spectrum?"
+},
+"steps": [
+{
+"en": "Wavefunctions overlap best for v′ = v″.",
+"hi": "v′ = v″ के लिए wavefunctions सबसे ज़्यादा overlap।"
+},
+{
+"en": "0–0 band dominates.",
+"hi": "0–0 band हावी।"
+},
+{
+"en": "Short progression.",
+"hi": "छोटी progression।"
+}
+],
+"a": {
+"en": "0–0 strongest.",
+"hi": "0–0 सबसे तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Excited bond much longer: spectrum?",
+"hi": "Excited bond बहुत लंबा: spectrum?"
+},
+"steps": [
+{
+"en": "Vertical line lands at high v′.",
+"hi": "Vertical line ऊँचे v′ पर गिरती।"
+},
+{
+"en": "Long progression, maximum at high v′.",
+"hi": "लंबी progression, maximum ऊँचे v′ पर।"
+},
+{
+"en": "May reach the continuum.",
+"hi": "Continuum तक पहुँच सकती।"
+}
+],
+"a": {
+"en": "Long progression.",
+"hi": "लंबी progression।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What sets band intensities?",
+"hi": "Band तीव्रताएँ क्या तय करता?"
+},
+"steps": [
+{
+"en": "Franck–Condon factor.",
+"hi": "Franck–Condon factor।"
+},
+{
+"en": "|⟨v′|v″⟩|².",
+"hi": "|⟨v′|v″⟩|²।"
+},
+{
+"en": "Overlap of vibrational wavefunctions.",
+"hi": "Vibrational wavefunctions का overlap।"
+}
+],
+"a": {
+"en": "|⟨v′|v″⟩|²",
+"hi": "|⟨v′|v″⟩|²"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "A progression whose intensity maximum lies at high v′ indicates that the excited state has:",
+"hi": "जिस progression का तीव्रता अधिकतम ऊँचे v′ पर है, वह दर्शाता है कि excited state की:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A much longer equilibrium bond length.",
+"hi": "बहुत लंबी equilibrium bond length।"
+}
+],
+"why_not": {
+"en": "A: 0–0 strongest; B: no; C: no.",
+"hi": "A: 0–0 सबसे तीव्र; B: नहीं; C: नहीं।"
+},
+"options": [
+{
+"en": "the same bond length",
+"hi": "the same bond length"
+},
+{
+"en": "a shorter bond, much stronger",
+"hi": "a shorter bond, much stronger"
+},
+{
+"en": "no vibrational levels",
+"hi": "no vibrational levels"
+},
+{
+"en": "a much longer bond length",
+"hi": "a much longer bond length"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Electronic transitions are drawn as vertical lines on potential-energy diagrams.\nReason (R): Nuclei move much more slowly than the time taken by an electronic transition.",
+"hi": "Assertion (A): Potential-energy diagrams पर electronic transitions, vertical रेखाओं के रूप में बनाए जाते हैं।\nReason (R): Nuclei, electronic transition के समय से बहुत धीरे चलते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Gaps in a progression are 210, 204 and 198 cm⁻¹ for v′ = 0→1, 1→2, 2→3. Find ωₑxₑ′ (cm⁻¹).",
+"hi": "एक progression में v′ = 0→1, 1→2, 2→3 के अंतर 210, 204 और 198 cm⁻¹ हैं। ωₑxₑ′ (cm⁻¹) निकालिए।"
+},
+"answer": "3",
+"steps": [
+{
+"en": "Gaps fall by 2ωₑxₑ′ = 6 → 3 cm⁻¹.",
+"hi": "अंतर 2ωₑxₑ′ = 6 से घटते हैं → 3 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Between different electronic states, the vibrational selection rule is:",
+"hi": "अलग electronic states के बीच vibrational selection rule है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "None: any Δv, intensities by Franck–Condon factors.",
+"hi": "कोई नहीं: कोई भी Δv, तीव्रताएँ Franck–Condon factors से।"
+}
+],
+"why_not": {
+"en": "A: IR within one state; C, D: no.",
+"hi": "A: एक state में IR; C, D: नहीं।"
+},
+"options": [
+{
+"en": "Δv = ±1 only",
+"hi": "Δv = ±1 only"
+},
+{
+"en": "no restriction on Δv",
+"hi": "no restriction on Δv"
+},
+{
+"en": "Δv = 0 only",
+"hi": "Δv = 0 only"
+},
+{
+"en": "Δv = ±2 only",
+"hi": "Δv = ±2 only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If the upper and lower states have nearly equal bond lengths, the strongest band is:",
+"hi": "अगर ऊपरी और निचली states की bond lengths लगभग बराबर हों, सबसे तेज़ band:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0–0.",
+"hi": "0–0।"
+}
+],
+"why_not": {
+"en": "A, B, D: long-bond cases.",
+"hi": "A, B, D: लंबे bond मामले।"
+},
+"options": [
+{
+"en": "5–0",
+"hi": "5–0"
+},
+{
+"en": "10–0",
+"hi": "10–0"
+},
+{
+"en": "0–0",
+"hi": "0–0"
+},
+{
+"en": "a continuum",
+"hi": "a continuum"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Progression spacings of 250, 245 and 240 cm⁻¹ give ωₑxₑ′ =",
+"hi": "250, 245 और 240 cm⁻¹ की progression spacings से ωₑxₑ′ ="
+},
+"answer": "D",
+"steps": [
+{
+"en": "Spacing falls 5 = 2ωₑxₑ → 2.5 cm⁻¹.",
+"hi": "Spacing 5 घटती = 2ωₑxₑ → 2.5 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: 2ωₑxₑ. B, C: wrong.",
+"hi": "A: 2ωₑxₑ। B, C: गलत।"
+},
+"options": [
+{
+"en": "5 cm⁻¹",
+"hi": "5 cm⁻¹"
+},
+{
+"en": "10 cm⁻¹",
+"hi": "10 cm⁻¹"
+},
+{
+"en": "1.25 cm⁻¹",
+"hi": "1.25 cm⁻¹"
+},
+{
+"en": "2.5 cm⁻¹",
+"hi": "2.5 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Franck–Condon factors measure:",
+"hi": "Franck–Condon factors मापते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Overlap of vibrational wavefunctions.",
+"hi": "Vibrational wavefunctions का overlap।"
+}
+],
+"why_not": {
+"en": "B: separate factor. C, D: no.",
+"hi": "B: अलग factor। C, D: नहीं।"
+},
+"options": [
+{
+"en": "vibrational overlap",
+"hi": "vibrational overlap"
+},
+{
+"en": "electronic dipole",
+"hi": "electronic dipole"
+},
+{
+"en": "spin multiplicity",
+"hi": "spin multiplicity"
+},
+{
+"en": "rotational constants",
+"hi": "rotational constants"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A series of bands 1–0, 2–1, 3–2 is called a:",
+"hi": "1–0, 2–1, 3–2 bands की series कहलाती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Sequence (same Δv).",
+"hi": "Sequence (वही Δv)।"
+}
+],
+"why_not": {
+"en": "A: fixed v″. C: rotation. D: no.",
+"hi": "A: स्थिर v″। C: rotation। D: नहीं।"
+},
+"options": [
+{
+"en": "progression",
+"hi": "progression"
+},
+{
+"en": "sequence",
+"hi": "sequence"
+},
+{
+"en": "branch",
+"hi": "branch"
+},
+{
+"en": "continuum",
+"hi": "continuum"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An electronic transition in a molecule is accompanied by changes in vibrational quantum number. Because there is no Δv selection rule between different electronic states (the vibrational wavefunctions belong to different potential curves), absorption from v″ = 0 gives a progression of bands, v′ = 0, 1, 2… ← v″ = 0, whose spacings decrease as the upper-state vibrational levels converge. Bands with the same Δv form sequences, and hot bands from v″ = 1, 2… appear at higher temperature. A table of band positions arranged by v′ and v″ (a Deslandres table) separates the upper-state and lower-state vibrational spacings, giving ωₑ′, ωₑxₑ′ and ωₑ″ from one spectrum. The excited state usually has a lower vibration wavenumber and a longer bond than the ground state, because the electron is promoted into an orbital that is less bonding.",
+"hi": "Molecule में electronic transition के साथ vibrational quantum number में परिवर्तन होता है। क्योंकि अलग electronic states के बीच कोई Δv selection rule नहीं (vibrational wavefunctions अलग potential curves के हैं), v″ = 0 से absorption, bands की progression देता है, v′ = 0, 1, 2… ← v″ = 0, जिनके अंतर ऊपरी-state vibrational levels के converge होने से घटते हैं। समान Δv वाले bands sequences बनाते हैं, और v″ = 1, 2… से hot bands ऊँचे तापमान पर दिखते हैं। v′ और v″ से व्यवस्थित band स्थितियों की सारणी (Deslandres table), ऊपरी और निचली state के vibrational spacings अलग करती है, एक spectrum से ωₑ′, ωₑxₑ′ और ωₑ″ देते हुए। Excited state का vibration wavenumber आम तौर पर कम और bond ground state से लंबा होता है, क्योंकि electron कम bonding orbital में जाता है।"
+},
+{
+"en": "Which bands of a progression are strongest is decided by the Franck–Condon principle. An electronic transition takes about 10⁻¹⁵ s, much faster than nuclear motion (about 10⁻¹³ s per vibration), so the nuclei have the same positions and velocities immediately before and after it: the transition is vertical on a potential-energy diagram. Quantum-mechanically, the intensity of each v′ ← v″ band is proportional to the square of the overlap integral of the two vibrational wavefunctions, the Franck–Condon factor. If the two potential curves have nearly the same rₑ, the v″ = 0 wavefunction overlaps best with v′ = 0 and the 0–0 band dominates (as in the A ← X transition of CO⁺ or photoelectron bands from non-bonding orbitals). If rₑ′ is longer, the vertical line meets the upper curve at a higher level and the progression peaks at v′ > 0. If the displacement is large, the strongest absorption lies near or beyond the dissociation limit and the spectrum ends in a continuum. The intensity pattern therefore measures how much the bond length changes on excitation.",
+"hi": "Progression के कौन-से bands सबसे तीव्र हैं, यह Franck–Condon सिद्धांत तय करता है। Electronic transition में लगभग 10⁻¹⁵ s लगते हैं, nuclear गति (प्रति vibration लगभग 10⁻¹³ s) से बहुत तेज़, इसलिए इसके ठीक पहले और बाद nuclei की समान स्थितियाँ और velocities होती हैं: potential-energy diagram पर transition vertical है। Quantum-mechanically, हर v′ ← v″ band की तीव्रता, दोनों vibrational wavefunctions के overlap integral के वर्ग, Franck–Condon factor, के अनुपात में है। अगर दोनों potential curves का rₑ लगभग समान है, तो v″ = 0 wavefunction सबसे अच्छी तरह v′ = 0 से overlap करता है और 0–0 band हावी होता है। अगर rₑ′ लंबा है, तो vertical रेखा ऊपरी curve को ऊँचे level पर मिलती है और progression, v′ > 0 पर शिखर पाती है। अगर विस्थापन बड़ा है, तो सबसे तीव्र absorption, dissociation सीमा के पास या उससे आगे है और spectrum continuum में समाप्त होता है। इसलिए तीव्रता pattern मापता है कि excitation पर bond length कितनी बदलती है।"
+}
+],
+"fig": "e07_franck_condon",
+"key": {
+"en": "No Δv rule between electronic states: progressions (v′ ← 0) and sequences (same Δv); Deslandres table gives ωₑ′, ωₑ″. Franck–Condon: transitions vertical (10⁻¹⁵ s ≪ vibration); intensity ∝ |⟨v′|v″⟩|². rₑ′ ≈ rₑ″: 0–0 strongest; rₑ′ > rₑ″: maximum at higher v′; large shift: continuum.",
+"hi": "Electronic states के बीच Δv नियम नहीं: progressions (v′ ← 0) और sequences (समान Δv); Deslandres table, ωₑ′, ωₑ″ देती है। Franck–Condon: transitions vertical (10⁻¹⁵ s ≪ vibration); तीव्रता ∝ |⟨v′|v″⟩|²। rₑ′ ≈ rₑ″: 0–0 सबसे तीव्र; rₑ′ > rₑ″: ऊँचे v′ पर अधिकतम; बड़ा विस्थापन: continuum।"
+},
+"figs": [
+"e07_franck_condon"
+]
+}
+]
+},
+"SPC-16-08": {
+"examples": [
+{
+"q": {
+"en": "Convergence limit 20 040 cm⁻¹, products I + I* (7603 cm⁻¹). D₀″?",
+"hi": "Convergence limit 20 040 cm⁻¹, products I + I* (7603 cm⁻¹)। D₀″?"
+},
+"steps": [
+{
+"en": "Limit = D₀″ + E(I*).",
+"hi": "Limit = D₀″ + E(I*)।"
+},
+{
+"en": "D₀″ = 20 040 − 7603.",
+"hi": "D₀″ = 20 040 − 7603।"
+},
+{
+"en": "= 12 437 cm⁻¹ (≈ 1.54 eV).",
+"hi": "= 12 437 cm⁻¹ (≈ 1.54 eV)।"
+}
+],
+"a": {
+"en": "12 437 cm⁻¹",
+"hi": "12 437 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "D₀′ from the same limit (0–0 at 15 770).",
+"hi": "उसी limit से D₀′ (0–0 at 15 770)।"
+},
+"steps": [
+{
+"en": "Limit = ν̃₀₀ + D₀′.",
+"hi": "Limit = ν̃₀₀ + D₀′।"
+},
+{
+"en": "D₀′ = 20 040 − 15 770.",
+"hi": "D₀′ = 20 040 − 15 770।"
+},
+{
+"en": "= 4270 cm⁻¹.",
+"hi": "= 4270 cm⁻¹।"
+}
+],
+"a": {
+"en": "4270 cm⁻¹",
+"hi": "4270 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do excited atoms often form?",
+"hi": "Excited atoms अक्सर क्यों बनते?"
+},
+"steps": [
+{
+"en": "Excited molecular state correlates to excited atoms.",
+"hi": "Excited molecular state, excited atoms से जुड़ता।"
+},
+{
+"en": "Need atomic excitation energy.",
+"hi": "Atomic excitation energy चाहिए।"
+},
+{
+"en": "Subtract it to get D₀″.",
+"hi": "D₀″ पाने को घटाइए।"
+}
+],
+"a": {
+"en": "Correlation.",
+"hi": "Correlation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Birge–Sponer: ΔG falls linearly from 200 to 0 over 40 levels.",
+"hi": "Birge–Sponer: ΔG, 40 levels में 200 से 0 तक linearly घटता।"
+},
+"steps": [
+{
+"en": "D₀ = area under ΔG vs v + ½.",
+"hi": "D₀ = ΔG बनाम v + ½ के नीचे का क्षेत्रफल।"
+},
+{
+"en": "Triangle: ½ × 40 × 200.",
+"hi": "Triangle: ½ × 40 × 200।"
+},
+{
+"en": "4000 cm⁻¹.",
+"hi": "4000 cm⁻¹।"
+}
+],
+"a": {
+"en": "4000 cm⁻¹",
+"hi": "4000 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are bands above v′ = 12 diffuse?",
+"hi": "v′ = 12 के ऊपर bands diffuse क्यों?"
+},
+"steps": [
+{
+"en": "A repulsive state crosses near v′ = 12.",
+"hi": "v′ = 12 के पास repulsive state काटता।"
+},
+{
+"en": "Molecule leaks into it and breaks up.",
+"hi": "Molecule उसमें रिसकर टूटता।"
+},
+{
+"en": "Short lifetime → broad lines.",
+"hi": "छोटा lifetime → चौड़ी lines।"
+}
+],
+"a": {
+"en": "Predissociation.",
+"hi": "Predissociation।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Continuum vs predissociation.",
+"hi": "Continuum बनाम predissociation।"
+},
+"steps": [
+{
+"en": "Continuum: above the limit, no structure at all.",
+"hi": "Continuum: limit के ऊपर, बिल्कुल structure नहीं।"
+},
+{
+"en": "Predissociation: below the limit, bands blur.",
+"hi": "Predissociation: limit के नीचे, bands धुंधले।"
+},
+{
+"en": "Sharp again above the crossing range.",
+"hi": "Crossing range के ऊपर फिर तीखे।"
+}
+],
+"a": {
+"en": "Different origins.",
+"hi": "अलग स्रोत।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A diatomic's absorption converges at 30 000 cm⁻¹ to products in which one atom is excited by 4000 cm⁻¹. What is D₀″ (cm⁻¹)?",
+"hi": "एक diatomic का absorption 30 000 cm⁻¹ पर ऐसे products पर converge होता है जिनमें एक atom 4000 cm⁻¹ से excited है। D₀″ (cm⁻¹) क्या है?"
+},
+"answer": "26000",
+"steps": [
+{
+"en": "30 000 − 4000 = 26 000 cm⁻¹.",
+"hi": "30 000 − 4000 = 26 000 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Bands that are sharp at low v′ but diffuse above a certain v′ indicate:",
+"hi": "कम v′ पर तीक्ष्ण पर किसी v′ से ऊपर diffuse bands दर्शाते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Predissociation.",
+"hi": "Predissociation।"
+}
+],
+"why_not": {
+"en": "B: affects all bands; C, A: no.",
+"hi": "B: सभी bands पर असर; C, A: नहीं।"
+},
+"options": [
+{
+"en": "the Zeeman effect",
+"hi": "the Zeeman effect"
+},
+{
+"en": "Doppler broadening",
+"hi": "Doppler broadening"
+},
+{
+"en": "a hot band",
+"hi": "a hot band"
+},
+{
+"en": "predissociation",
+"hi": "predissociation"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The convergence limit of the I₂ B ← X system lies above D₀″ of ground-state I₂.\nReason (R): The B state dissociates into one ground-state and one spin–orbit-excited iodine atom.",
+"hi": "Assertion (A): I₂ B ← X system की convergence limit, ground-state I₂ के D₀″ से ऊपर है।\nReason (R): B state, एक ground-state और एक spin–orbit-excited iodine atom में dissociate होती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (difference 7603 cm⁻¹).",
+"hi": "दोनों सही; R, A को समझाता है (अंतर 7603 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Birge–Sponer extrapolation usually gives D₀′ that is:",
+"hi": "Birge–Sponer extrapolation आम तौर पर ऐसा D₀′ देता है जो:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Too high (overestimate).",
+"hi": "बहुत ऊँचा (अधिक अनुमान)।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "exact",
+"hi": "exact"
+},
+{
+"en": "too low",
+"hi": "too low"
+},
+{
+"en": "too high",
+"hi": "too high"
+},
+{
+"en": "independent of the data",
+"hi": "independent of the data"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In ν̃(limit) = D₀″ + E(atom*), the term E(atom*) is:",
+"hi": "ν̃(limit) = D₀″ + E(atom*) में E(atom*) पद है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The excitation energy of the atomic fragment.",
+"hi": "Atomic fragment की excitation energy।"
+}
+],
+"why_not": {
+"en": "A, B, C: not in this relation.",
+"hi": "A, B, C: इस संबंध में नहीं।"
+},
+"options": [
+{
+"en": "the zero-point energy",
+"hi": "the zero-point energy"
+},
+{
+"en": "the 0–0 energy",
+"hi": "the 0–0 energy"
+},
+{
+"en": "the ionization energy",
+"hi": "the ionization energy"
+},
+{
+"en": "the atomic excitation energy",
+"hi": "the atomic excitation energy"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "ΔG falls linearly from 200 cm⁻¹ to zero over 40 levels. D₀ is about:",
+"hi": "ΔG, 40 levels में 200 cm⁻¹ से शून्य तक linearly घटता है। D₀ लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "½ × 40 × 200 = 4000 cm⁻¹.",
+"hi": "½ × 40 × 200 = 4000 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B: no ½. C, D: no.",
+"hi": "B: ½ नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "4000 cm⁻¹",
+"hi": "4000 cm⁻¹"
+},
+{
+"en": "8000 cm⁻¹",
+"hi": "8000 cm⁻¹"
+},
+{
+"en": "200 cm⁻¹",
+"hi": "200 cm⁻¹"
+},
+{
+"en": "40 cm⁻¹",
+"hi": "40 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With 0–0 at 15 770 and the limit at 20 040 cm⁻¹, D₀′ is:",
+"hi": "0–0 at 15 770 और limit 20 040 cm⁻¹ पर, D₀′:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "20 040 − 15 770 = 4270 cm⁻¹.",
+"hi": "20 040 − 15 770 = 4270 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: 0–0. C: D₀″. D: sum.",
+"hi": "A: 0–0। C: D₀″। D: योग।"
+},
+"options": [
+{
+"en": "15 770 cm⁻¹",
+"hi": "15 770 cm⁻¹"
+},
+{
+"en": "4270 cm⁻¹",
+"hi": "4270 cm⁻¹"
+},
+{
+"en": "12 437 cm⁻¹",
+"hi": "12 437 cm⁻¹"
+},
+{
+"en": "35 810 cm⁻¹",
+"hi": "35 810 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A true dissociation continuum appears:",
+"hi": "सच्चा dissociation continuum कहाँ दिखता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Above the convergence limit.",
+"hi": "Convergence limit के ऊपर।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "below the 0–0 band",
+"hi": "below the 0–0 band"
+},
+{
+"en": "only in emission",
+"hi": "only in emission"
+},
+{
+"en": "above the convergence limit",
+"hi": "above the convergence limit"
+},
+{
+"en": "at the band origin",
+"hi": "at the band origin"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Electronic spectra give dissociation energies that are hard to measure any other way. As v′ increases, the bands of a progression crowd together and finally merge into a continuum at the convergence limit, the energy at which the excited molecule falls apart. If the upper state dissociates into atoms whose energies are known, the ground-state dissociation energy follows by simple subtraction. The classic example is I₂. Its visible absorption (which makes iodine vapour violet) is B³Π(0ᵤ⁺) ← X¹Σg⁺, with bands converging on a continuum at 499 nm, 20 043 cm⁻¹. The B state dissociates to one ground-state iodine atom (²P³⁄₂) and one spin–orbit excited atom (²P½), which lies 7603 cm⁻¹ higher. Therefore D₀″ = 20 043 − 7603 = 12 440 cm⁻¹ = 1.54 eV = 149 kJ mol⁻¹, in agreement with thermochemistry.",
+"hi": "Electronic spectra ऐसी dissociation energies देते हैं जो किसी और तरीके से मापना कठिन है। v′ बढ़ने पर progression के bands पास-पास होते हैं और अंततः convergence limit पर continuum में मिलते हैं, वह energy जिस पर excited molecule टूट जाता है। अगर ऊपरी state ज्ञात energies वाले atoms में dissociate होती है, तो ground-state dissociation energy सरल घटाव से मिलती है। क्लासिक उदाहरण I₂ है। इसका visible absorption (जो iodine vapour को बैंगनी बनाता है) B³Π(0ᵤ⁺) ← X¹Σg⁺ है, 499 nm, 20 043 cm⁻¹ पर continuum पर converge होते bands के साथ। B state, एक ground-state iodine atom (²P³⁄₂) और एक spin–orbit excited atom (²P½) में dissociate होती है, जो 7603 cm⁻¹ ऊपर है। इसलिए D₀″ = 20 043 − 7603 = 12 440 cm⁻¹ = 1.54 eV = 149 kJ mol⁻¹, thermochemistry से सहमत।"
+},
+{
+"en": "When the convergence limit itself cannot be seen, because the bands become too weak near it, the excited-state dissociation energy is estimated by a Birge–Sponer extrapolation: the spacings ΔG′ are plotted against v′ + ½ and extrapolated to zero, and the area under the line gives D₀′. Because real plots curve downwards near dissociation the method overestimates, typically by several per cent for ionic or strongly bound states. A related phenomenon is predissociation. If the bound excited state is crossed by a repulsive state, molecules in levels above the crossing can switch curves and fall apart within a few vibrations; the shortened lifetime blurs the rotational structure, so bands above a certain v′ appear diffuse while those below are sharp. The onset of diffuseness gives an upper limit to the dissociation energy. In polyatomic molecules diffuse spectra can also arise from very fast internal conversion, as in the second absorption band of benzene.",
+"hi": "जब convergence limit स्वयं नहीं दिखती, क्योंकि उसके पास bands बहुत कमज़ोर हो जाते हैं, तो excited-state dissociation energy, Birge–Sponer extrapolation से अनुमानित होती है: अंतर ΔG′ को v′ + ½ के विरुद्ध plot करके शून्य तक extrapolate किया जाता है, और रेखा के नीचे का क्षेत्रफल D₀′ देता है। क्योंकि वास्तविक plots, dissociation के पास नीचे मुड़ते हैं, विधि अधिक अनुमान देती है, ionic या मज़बूती से बंधी states के लिए आम तौर पर कई प्रतिशत। एक संबंधित घटना predissociation है। अगर bound excited state को कोई repulsive state काटती है, तो crossing से ऊपर के levels में molecules curves बदलकर कुछ vibrations में टूट सकते हैं; छोटा lifetime rotational structure को धुंधला करता है, इसलिए किसी v′ से ऊपर के bands diffuse दिखते हैं जबकि नीचे वाले तीक्ष्ण। Diffuseness की शुरुआत, dissociation energy की ऊपरी सीमा देती है। Polyatomic molecules में बहुत तेज़ internal conversion से भी diffuse spectra बन सकते हैं, जैसे benzene के दूसरे absorption band में।"
+}
+],
+"fig": "e08_i2",
+"key": {
+"en": "Convergence limit = energy of dissociation products; D₀″ = limit − E(atomic excitation). I₂: limit 20 043 cm⁻¹ (499 nm), I* 7603 cm⁻¹ → D₀″ = 12 440 cm⁻¹ = 1.54 eV. Birge–Sponer for D₀′ (overestimates). Predissociation: crossing repulsive curve → diffuse bands above a threshold; gives an upper limit to D₀.",
+"hi": "Convergence limit = dissociation products की energy; D₀″ = limit − E(atomic excitation)। I₂: limit 20 043 cm⁻¹ (499 nm), I* 7603 cm⁻¹ → D₀″ = 12 440 cm⁻¹ = 1.54 eV। D₀′ के लिए Birge–Sponer (अधिक अनुमान)। Predissociation: repulsive curve crossing → सीमा से ऊपर diffuse bands; D₀ की ऊपरी सीमा देता है।"
+},
+"figs": [
+"e08_i2"
+]
+}
+]
+},
+"SPC-16-09": {
+"examples": [
+{
+"q": {
+"en": "Typical chromophore bands.",
+"hi": "सामान्य chromophore bands।"
+},
+"steps": [
+{
+"en": "C=O n→π*: ~280 nm, ε 10–100.",
+"hi": "C=O n→π*: ~280 nm, ε 10–100।"
+},
+{
+"en": "C=C π→π*: ~170–190 nm, ε ~10⁴.",
+"hi": "C=C π→π*: ~170–190 nm, ε ~10⁴।"
+},
+{
+"en": "Conjugation shifts to longer λ.",
+"hi": "Conjugation लंबी λ पर खिसकाता।"
+}
+],
+"a": {
+"en": "n→π* weak, π→π* strong.",
+"hi": "n→π* कमज़ोर, π→π* तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Solvent effect on n→π*.",
+"hi": "n→π* पर solvent प्रभाव।"
+},
+"steps": [
+{
+"en": "Polar protic solvent H-bonds the lone pair.",
+"hi": "Polar protic solvent lone pair से H-bond।"
+},
+{
+"en": "n level lowered.",
+"hi": "n level नीचे।"
+},
+{
+"en": "Blue shift (hypsochromic).",
+"hi": "Blue shift (hypsochromic)।"
+}
+],
+"a": {
+"en": "Blue shift.",
+"hi": "Blue shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Charge-transfer bands.",
+"hi": "Charge-transfer bands।"
+},
+"steps": [
+{
+"en": "Electron moves ligand → metal (LMCT) or metal → ligand.",
+"hi": "Electron ligand → metal (LMCT) या metal → ligand।"
+},
+{
+"en": "Fully allowed: ε ~10⁴.",
+"hi": "पूरी तरह allowed: ε ~10⁴।"
+},
+{
+"en": "MnO₄⁻ purple.",
+"hi": "MnO₄⁻ बैंगनी।"
+}
+],
+"a": {
+"en": "Intense.",
+"hi": "तेज़।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are octahedral d–d bands weak?",
+"hi": "Octahedral d–d bands कमज़ोर क्यों?"
+},
+"steps": [
+{
+"en": "d → d keeps parity: g → g.",
+"hi": "d → d parity रखता: g → g।"
+},
+{
+"en": "Laporte forbidden.",
+"hi": "Laporte forbidden।"
+},
+{
+"en": "ε ~1–10.",
+"hi": "ε ~1–10।"
+}
+],
+"a": {
+"en": "Laporte.",
+"hi": "Laporte।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "How do they gain intensity?",
+"hi": "वे तीव्रता कैसे पाते?"
+},
+"steps": [
+{
+"en": "Odd vibrations momentarily remove the centre.",
+"hi": "Odd vibrations क्षणिक रूप से centre हटाते।"
+},
+{
+"en": "Vibronic coupling mixes in u character.",
+"hi": "Vibronic coupling, u character मिलाता।"
+},
+{
+"en": "Weakly allowed.",
+"hi": "कमज़ोर allowed।"
+}
+],
+"a": {
+"en": "Vibronic coupling.",
+"hi": "Vibronic coupling।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Tetrahedral vs octahedral d–d intensity.",
+"hi": "Tetrahedral बनाम octahedral d–d तीव्रता।"
+},
+"steps": [
+{
+"en": "Td has no inversion centre.",
+"hi": "Td का inversion centre नहीं।"
+},
+{
+"en": "p–d mixing allowed.",
+"hi": "p–d mixing allowed।"
+},
+{
+"en": "ε ~100–1000, much stronger.",
+"hi": "ε ~100–1000, बहुत तेज़।"
+}
+],
+"a": {
+"en": "Td stronger.",
+"hi": "Td तेज़।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The weak band of acetone near 280 nm (ε ≈ 15) is due to:",
+"hi": "Acetone का 280 nm के पास कमज़ोर band (ε ≈ 15) किसके कारण है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "n → π* of C=O.",
+"hi": "C=O का n → π*।"
+}
+],
+"why_not": {
+"en": "A: strong; C: far UV; D: no metal.",
+"hi": "A: तीव्र; C: far UV; D: metal नहीं।"
+},
+"options": [
+{
+"en": "π → π*",
+"hi": "π → π*"
+},
+{
+"en": "n → π*",
+"hi": "n → π*"
+},
+{
+"en": "σ → σ*",
+"hi": "σ → σ*"
+},
+{
+"en": "d → d",
+"hi": "d → d"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The 255 nm band of benzene is weak and shows vibrational structure built on a non-totally-symmetric vibration.\nReason (R): The ¹B₂ᵤ ← ¹A₁g transition is electronically forbidden but vibronically allowed.",
+"hi": "Assertion (A): Benzene का 255 nm band कमज़ोर है और non-totally-symmetric vibration पर बनी vibrational structure दिखाता है।\nReason (R): ¹B₂ᵤ ← ¹A₁g transition, electronically forbidden पर vibronically अनुमत है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which complex has the most intense d–d bands?",
+"hi": "किस complex के d–d bands सबसे तीव्र हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Tetrahedral [CoCl₄]²⁻ (no centre of inversion).",
+"hi": "Tetrahedral [CoCl₄]²⁻ (inversion centre नहीं)।"
+}
+],
+"why_not": {
+"en": "A–C: octahedral, Laporte forbidden.",
+"hi": "A–C: octahedral, Laporte forbidden।"
+},
+"options": [
+{
+"en": "[Co(H₂O)₆]²⁺",
+"hi": "[Co(H₂O)₆]²⁺"
+},
+{
+"en": "[Ni(H₂O)₆]²⁺",
+"hi": "[Ni(H₂O)₆]²⁺"
+},
+{
+"en": "[Cr(H₂O)₆]³⁺",
+"hi": "[Cr(H₂O)₆]³⁺"
+},
+{
+"en": "[CoCl₄]²⁻",
+"hi": "[CoCl₄]²⁻"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A ketone (0.020 mol L⁻¹, 1.00 cm) shows A = 0.30 at its n → π* band. Find ε (L mol⁻¹ cm⁻¹).",
+"hi": "एक ketone (0.020 mol L⁻¹, 1.00 cm), अपने n → π* band पर A = 0.30 दिखाता है। ε (L mol⁻¹ cm⁻¹) निकालिए।"
+},
+"answer": "15",
+"steps": [
+{
+"en": "ε = A/cl = 0.30/0.020 = 15.",
+"hi": "ε = A/cl = 0.30/0.020 = 15।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a polar protic solvent, the n→π* band of a ketone shifts to:",
+"hi": "Polar protic solvent में ketone का n→π* band खिसकता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Shorter wavelength (blue shift).",
+"hi": "छोटी wavelength (blue shift)।"
+}
+],
+"why_not": {
+"en": "B: π→π* behaviour. C, D: no.",
+"hi": "B: π→π* व्यवहार। C, D: नहीं।"
+},
+"options": [
+{
+"en": "shorter wavelength",
+"hi": "shorter wavelength"
+},
+{
+"en": "longer wavelength",
+"hi": "longer wavelength"
+},
+{
+"en": "no change",
+"hi": "no change"
+},
+{
+"en": "the IR",
+"hi": "the IR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "d–d bands of octahedral complexes are weak because they are:",
+"hi": "Octahedral complexes के d–d bands कमज़ोर क्यों हैं? क्योंकि वे:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Laporte (parity) forbidden.",
+"hi": "Laporte (parity) forbidden।"
+}
+],
+"why_not": {
+"en": "A, C: would be strong. D: no.",
+"hi": "A, C: तेज़ होते। D: नहीं।"
+},
+"options": [
+{
+"en": "spin allowed and parity allowed",
+"hi": "spin allowed and parity allowed"
+},
+{
+"en": "Laporte forbidden",
+"hi": "Laporte forbidden"
+},
+{
+"en": "charge transfer",
+"hi": "charge transfer"
+},
+{
+"en": "in the IR",
+"hi": "in the IR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The intense colour of MnO₄⁻ is due to:",
+"hi": "MnO₄⁻ का तेज़ रंग किससे है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "LMCT (O → Mn).",
+"hi": "LMCT (O → Mn)।"
+}
+],
+"why_not": {
+"en": "A: d⁰ Mn(VII). B, D: no.",
+"hi": "A: d⁰ Mn(VII)। B, D: नहीं।"
+},
+"options": [
+{
+"en": "d–d transitions",
+"hi": "d–d transitions"
+},
+{
+"en": "n→π*",
+"hi": "n→π*"
+},
+{
+"en": "ligand-to-metal charge transfer",
+"hi": "ligand-to-metal charge transfer"
+},
+{
+"en": "phosphorescence",
+"hi": "phosphorescence"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Vibronic coupling makes forbidden d–d bands weakly allowed by:",
+"hi": "Vibronic coupling, forbidden d–d bands को कमज़ोर allowed कैसे बनाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Odd vibrations removing the inversion centre.",
+"hi": "Odd vibrations inversion centre हटाकर।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "changing spin",
+"hi": "changing spin"
+},
+{
+"en": "adding a magnetic field",
+"hi": "adding a magnetic field"
+},
+{
+"en": "lowering temperature",
+"hi": "lowering temperature"
+},
+{
+"en": "odd (u) vibrations",
+"hi": "odd (u) vibrations"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In polyatomic molecules the absorbing electrons are usually localized in a chromophore, a group whose transitions are roughly independent of the rest of the molecule. The orbitals involved are σ and π bonding orbitals, non-bonding lone-pair orbitals (n) and the corresponding antibonding orbitals π* and σ*. σ → σ* transitions need far-UV photons (alkanes absorb below about 160 nm). π → π* transitions of isolated C=C bonds lie near 170–190 nm with ε around 10⁴, moving to longer wavelength with conjugation (SPC-06). n → π* transitions of carbonyl groups lie at 270–300 nm but are weak, ε of only 10–30. In formaldehyde (C₂ᵥ) the n orbital has b₂ symmetry and π* has b₁, so the n → π* excited state is A₂; since no component of the dipole moment transforms as A₂ in C₂ᵥ, the transition is electronically forbidden. It appears only because certain vibrations distort the molecule and mix in allowed character, which is vibronic coupling.",
+"hi": "Polyatomic molecules में absorb करने वाले electrons आम तौर पर chromophore में localized होते हैं, ऐसा group जिसके transitions, molecule के बाकी भाग से मोटे तौर पर स्वतंत्र हैं। शामिल orbitals हैं σ और π bonding orbitals, non-bonding lone-pair orbitals (n) और संगत antibonding orbitals π* और σ*। σ → σ* transitions के लिए far-UV photons चाहिए (alkanes लगभग 160 nm से नीचे absorb करते हैं)। Isolated C=C bonds के π → π* transitions, 170–190 nm के पास ε लगभग 10⁴ के साथ हैं, conjugation के साथ लंबी wavelength पर जाते हुए (SPC-06)। Carbonyl groups के n → π* transitions 270–300 nm पर हैं पर कमज़ोर, ε सिर्फ 10–30। Formaldehyde (C₂ᵥ) में n orbital की b₂ symmetry और π* की b₁ है, इसलिए n → π* excited state A₂ है; क्योंकि C₂ᵥ में dipole moment का कोई घटक A₂ के रूप में transform नहीं होता, transition electronically forbidden है। यह सिर्फ इसलिए दिखता है क्योंकि कुछ vibrations molecule को विकृत करके अनुमत स्वभाव मिलाते हैं, जो vibronic coupling है।"
+},
+{
+"en": "The general rule is that a transition between states Γ″ and Γ′ is electronically allowed if Γ′ × Γ(μ) × Γ″ contains the totally symmetric species, where Γ(μ) is the species of x, y or z. When it does not, the vibronic product Γ′(el) × Γ′(vib) can still satisfy the rule, so forbidden transitions show weak bands built on non-totally-symmetric vibrations, often with a missing or very weak 0–0 band. Benzene is the textbook case: its 255 nm band, ¹B₂ᵤ ← ¹A₁g, is forbidden in D₆h, has ε of only about 200, and its vibrational structure is built on one quantum of an e₂g ring vibration. For centrosymmetric molecules and ions the Laporte rule (g ↔ u only) has the same effect: d–d transitions of octahedral complexes are g ↔ g, so they are weak (ε < 100) and owe their intensity to vibronic coupling, while tetrahedral complexes, which lack a centre of symmetry, have more intense d–d bands. Charge-transfer bands, by contrast, are fully allowed and very strong (ε of 10³–10⁵), which is why permanganate is intensely coloured.",
+"hi": "सामान्य नियम है कि states Γ″ और Γ′ के बीच transition, electronically अनुमत है अगर Γ′ × Γ(μ) × Γ″ में totally symmetric species हो, जहाँ Γ(μ), x, y या z की species है। जब ऐसा न हो, तब भी vibronic गुणनफल Γ′(el) × Γ′(vib) नियम पूरा कर सकता है, इसलिए forbidden transitions, non-totally-symmetric vibrations पर बने कमज़ोर bands दिखाते हैं, अक्सर अनुपस्थित या बहुत कमज़ोर 0–0 band के साथ। Benzene पाठ्यपुस्तक मामला है: इसका 255 nm band, ¹B₂ᵤ ← ¹A₁g, D₆h में forbidden है, ε सिर्फ लगभग 200, और इसकी vibrational structure, एक e₂g ring vibration के एक quantum पर बनी है। Centrosymmetric molecules और ions के लिए Laporte नियम (सिर्फ g ↔ u) का वही प्रभाव है: octahedral complexes के d–d transitions g ↔ g हैं, इसलिए कमज़ोर (ε < 100) और vibronic coupling से तीव्रता पाते हैं, जबकि tetrahedral complexes, जिनमें symmetry centre नहीं, के d–d bands अधिक तीव्र हैं। इसके विपरीत charge-transfer bands पूरी तरह अनुमत और बहुत तीव्र (ε 10³–10⁵) हैं, इसीलिए permanganate गहरा रंगीन है।"
+}
+],
+"fig": "e09_chromophores",
+"key": {
+"en": "Chromophore transitions: σ → σ* (< 160 nm), π → π* (C=C ≈ 180 nm, ε ≈ 10⁴), n → π* (C=O ≈ 280–300 nm, ε 10–30). Allowed if Γ′ × Γ(x, y, z) × Γ″ ⊃ A₁. Formaldehyde n → π* (A₂) forbidden, benzene ¹B₂ᵤ ← ¹A₁g (ε ≈ 200): vibronically allowed. Laporte: d–d weak in Oh, stronger in Td; charge transfer strong.",
+"hi": "Chromophore transitions: σ → σ* (< 160 nm), π → π* (C=C ≈ 180 nm, ε ≈ 10⁴), n → π* (C=O ≈ 280–300 nm, ε 10–30)। अनुमत अगर Γ′ × Γ(x, y, z) × Γ″ ⊃ A₁। Formaldehyde n → π* (A₂) forbidden, benzene ¹B₂ᵤ ← ¹A₁g (ε ≈ 200): vibronically अनुमत। Laporte: Oh में d–d कमज़ोर, Td में अधिक तीव्र; charge transfer तीव्र।"
+},
+"figs": [
+"e09_chromophores"
+]
+}
+]
+},
+"SPC-16-10": {
+"examples": [
+{
+"q": {
+"en": "Name the Jablonski processes.",
+"hi": "Jablonski प्रक्रियाओं के नाम।"
+},
+"steps": [
+{
+"en": "Absorption S₀ → Sₙ; vibrational relaxation; IC.",
+"hi": "Absorption S₀ → Sₙ; vibrational relaxation; IC।"
+},
+{
+"en": "Fluorescence S₁ → S₀; ISC S₁ → T₁.",
+"hi": "Fluorescence S₁ → S₀; ISC S₁ → T₁।"
+},
+{
+"en": "Phosphorescence T₁ → S₀.",
+"hi": "Phosphorescence T₁ → S₀।"
+}
+],
+"a": {
+"en": "Radiative and non-radiative.",
+"hi": "Radiative और non-radiative।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Typical lifetimes.",
+"hi": "सामान्य lifetimes।"
+},
+"steps": [
+{
+"en": "Fluorescence: ns.",
+"hi": "Fluorescence: ns।"
+},
+{
+"en": "Phosphorescence: ms to s.",
+"hi": "Phosphorescence: ms से s।"
+},
+{
+"en": "Spin-forbidden → slow.",
+"hi": "Spin-forbidden → धीमा।"
+}
+],
+"a": {
+"en": "ns vs ms–s.",
+"hi": "ns बनाम ms–s।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is fluorescence red-shifted (Stokes shift)?",
+"hi": "Fluorescence red-shifted (Stokes shift) क्यों?"
+},
+"steps": [
+{
+"en": "Relaxes to bottom of S₁ first.",
+"hi": "पहले S₁ की तली तक relax।"
+},
+{
+"en": "Emits to upper vibrational levels of S₀.",
+"hi": "S₀ के ऊपरी vibrational levels पर emit।"
+},
+{
+"en": "Less energy than absorbed.",
+"hi": "Absorbed से कम energy।"
+}
+],
+"a": {
+"en": "Stokes shift.",
+"hi": "Stokes shift।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Stern–Volmer: I₀/I = 2.0 at [Q] = 0.01 M. K_SV?",
+"hi": "Stern–Volmer: [Q] = 0.01 M पर I₀/I = 2.0। K_SV?"
+},
+"steps": [
+{
+"en": "I₀/I = 1 + K_SV[Q].",
+"hi": "I₀/I = 1 + K_SV[Q]।"
+},
+{
+"en": "1.0 = K_SV × 0.01.",
+"hi": "1.0 = K_SV × 0.01।"
+},
+{
+"en": "K_SV = 100 M⁻¹.",
+"hi": "K_SV = 100 M⁻¹।"
+}
+],
+"a": {
+"en": "100 M⁻¹",
+"hi": "100 M⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mirror-image rule.",
+"hi": "Mirror-image rule।"
+},
+"steps": [
+{
+"en": "Emission mirrors the S₀ → S₁ absorption band.",
+"hi": "Emission, S₀ → S₁ absorption band को mirror करता।"
+},
+{
+"en": "Similar vibrational spacings in S₀ and S₁.",
+"hi": "S₀ और S₁ में समान vibrational spacings।"
+},
+{
+"en": "0–0 bands nearly coincide.",
+"hi": "0–0 bands लगभग मेल।"
+}
+],
+"a": {
+"en": "Mirror images.",
+"hi": "Mirror images।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Φ_F = 0.40, τ = 5 ns: k_nr?",
+"hi": "Φ_F = 0.40, τ = 5 ns: k_nr?"
+},
+"steps": [
+{
+"en": "k_total = 1/τ = 2.0 × 10⁸ s⁻¹.",
+"hi": "k_total = 1/τ = 2.0 × 10⁸ s⁻¹।"
+},
+{
+"en": "k_F = Φ_F/τ = 0.8 × 10⁸.",
+"hi": "k_F = Φ_F/τ = 0.8 × 10⁸।"
+},
+{
+"en": "k_nr = 1.2 × 10⁸ s⁻¹.",
+"hi": "k_nr = 1.2 × 10⁸ s⁻¹।"
+}
+],
+"a": {
+"en": "1.2 × 10⁸ s⁻¹",
+"hi": "1.2 × 10⁸ s⁻¹"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "According to Kasha's rule, fluorescence occurs from:",
+"hi": "Kasha के नियम के अनुसार fluorescence होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The lowest vibrational level of S₁.",
+"hi": "S₁ के सबसे निचले vibrational level से।"
+}
+],
+"why_not": {
+"en": "A, B: relax first; D: phosphorescence.",
+"hi": "A, B: पहले relax; D: phosphorescence।"
+},
+"options": [
+{
+"en": "the state first excited",
+"hi": "the state first excited"
+},
+{
+"en": "S₂",
+"hi": "S₂"
+},
+{
+"en": "the lowest vibrational level of S₁",
+"hi": "the lowest vibrational level of S₁"
+},
+{
+"en": "T₁",
+"hi": "T₁"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A fluorophore has τ = 4.0 ns and Φ_F = 0.60. Find k_F (×10⁸ s⁻¹, one decimal).",
+"hi": "एक fluorophore का τ = 4.0 ns और Φ_F = 0.60 है। k_F (×10⁸ s⁻¹, एक दशमलव) निकालिए।"
+},
+"answer": "1.5",
+"steps": [
+{
+"en": "k_F = Φ_F/τ = 0.60/4.0 × 10⁻⁹ = 1.5 × 10⁸ s⁻¹.",
+"hi": "k_F = Φ_F/τ = 0.60/4.0 × 10⁻⁹ = 1.5 × 10⁸ s⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Phosphorescence lies at longer wavelength than fluorescence of the same molecule.\nReason (R): T₁ lies above S₁.",
+"hi": "Assertion (A): Phosphorescence, उसी molecule के fluorescence से लंबी wavelength पर है।\nReason (R): T₁, S₁ से ऊपर है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: T₁ lies below S₁ (Hund).",
+"hi": "A सही; R गलत: T₁, S₁ से नीचे है (Hund)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Adding an iodine atom to an aromatic fluorophore usually:",
+"hi": "Aromatic fluorophore में iodine atom जोड़ना आम तौर पर:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Decreases fluorescence and increases phosphorescence.",
+"hi": "Fluorescence घटाता और phosphorescence बढ़ाता है।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "increases fluorescence",
+"hi": "increases fluorescence"
+},
+{
+"en": "decreases fluorescence and increases phosphorescence",
+"hi": "decreases fluorescence and increases phosphorescence"
+},
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "removes the Stokes shift",
+"hi": "removes the Stokes shift"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phosphorescence lifetimes are typically:",
+"hi": "Phosphorescence lifetimes सामान्यतः:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "ms to s (spin-forbidden).",
+"hi": "ms से s (spin-forbidden)।"
+}
+],
+"why_not": {
+"en": "A, D: too fast. C: fluorescence.",
+"hi": "A, D: बहुत तेज़। C: fluorescence।"
+},
+"options": [
+{
+"en": "femtoseconds",
+"hi": "femtoseconds"
+},
+{
+"en": "milliseconds to seconds",
+"hi": "milliseconds to seconds"
+},
+{
+"en": "nanoseconds",
+"hi": "nanoseconds"
+},
+{
+"en": "picoseconds",
+"hi": "picoseconds"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "I₀/I = 2.0 at [Q] = 0.010 M gives a Stern–Volmer constant of:",
+"hi": "[Q] = 0.010 M पर I₀/I = 2.0 से Stern–Volmer constant:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(2 − 1)/0.010 = 100 M⁻¹.",
+"hi": "(2 − 1)/0.010 = 100 M⁻¹।"
+}
+],
+"why_not": {
+"en": "A: forgot −1. B, D: no.",
+"hi": "A: −1 भूले। B, D: नहीं।"
+},
+"options": [
+{
+"en": "200 M⁻¹",
+"hi": "200 M⁻¹"
+},
+{
+"en": "50 M⁻¹",
+"hi": "50 M⁻¹"
+},
+{
+"en": "100 M⁻¹",
+"hi": "100 M⁻¹"
+},
+{
+"en": "0.01 M⁻¹",
+"hi": "0.01 M⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With Φ_F = 0.40 and τ = 5.0 ns, the non-radiative rate constant is:",
+"hi": "Φ_F = 0.40 और τ = 5.0 ns पर non-radiative rate constant:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(1 − 0.40)/5 ns = 1.2 × 10⁸ s⁻¹.",
+"hi": "(1 − 0.40)/5 ns = 1.2 × 10⁸ s⁻¹।"
+}
+],
+"why_not": {
+"en": "A: k_F. B: total. C: no.",
+"hi": "A: k_F। B: कुल। C: नहीं।"
+},
+"options": [
+{
+"en": "0.8 × 10⁸ s⁻¹",
+"hi": "0.8 × 10⁸ s⁻¹"
+},
+{
+"en": "2.0 × 10⁸ s⁻¹",
+"hi": "2.0 × 10⁸ s⁻¹"
+},
+{
+"en": "0.4 × 10⁸ s⁻¹",
+"hi": "0.4 × 10⁸ s⁻¹"
+},
+{
+"en": "1.2 × 10⁸ s⁻¹",
+"hi": "1.2 × 10⁸ s⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Stokes shift is the difference between:",
+"hi": "Stokes shift किसके बीच अंतर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Absorption and fluorescence maxima.",
+"hi": "Absorption और fluorescence maxima।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "absorption and emission maxima",
+"hi": "absorption and emission maxima"
+},
+{
+"en": "two absorption bands",
+"hi": "two absorption bands"
+},
+{
+"en": "Raman lines",
+"hi": "Raman lines"
+},
+{
+"en": "S₁ and T₁ only",
+"hi": "S₁ and T₁ only"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A molecule that has absorbed a UV or visible photon has several ways to lose the energy, summarized in the Jablonski diagram. Absorption usually reaches a higher vibrational level of S₁ or S₂. Within picoseconds the molecule relaxes vibrationally (by collisions with solvent) and converts from S₂ to S₁ by internal conversion (IC), a radiationless transition between states of the same multiplicity. From the lowest vibrational level of S₁ it can emit fluorescence (S₁ → S₀, allowed, lifetime about 1–100 ns), return to S₀ by internal conversion, or cross to the triplet T₁ by intersystem crossing (ISC), which needs spin–orbit coupling. From T₁ it can emit phosphorescence (T₁ → S₀, spin-forbidden, lifetime milliseconds to seconds) or decay without radiation. Kasha's rule states that emission occurs from the lowest excited state of each multiplicity, whatever state was first excited; azulene, which fluoresces from S₂, is the famous exception.",
+"hi": "जिस molecule ने UV या visible photon absorb किया है उसके पास energy खोने के कई तरीके हैं, जो Jablonski diagram में संक्षेपित हैं। Absorption आम तौर पर S₁ या S₂ के ऊँचे vibrational level तक पहुँचता है। Picoseconds में molecule vibrationally relax होता है (solvent से collisions द्वारा) और internal conversion (IC), समान multiplicity की states के बीच radiationless transition, से S₂ से S₁ में आता है। S₁ के सबसे निचले vibrational level से यह fluorescence emit कर सकता है (S₁ → S₀, अनुमत, lifetime लगभग 1–100 ns), internal conversion से S₀ पर लौट सकता है, या intersystem crossing (ISC) से triplet T₁ पर जा सकता है, जिसके लिए spin–orbit coupling चाहिए। T₁ से यह phosphorescence emit कर सकता है (T₁ → S₀, spin-forbidden, lifetime milliseconds से seconds) या बिना radiation के क्षय हो सकता है। Kasha का नियम कहता है कि emission हर multiplicity की सबसे निचली excited state से होता है, पहले चाहे कोई भी state उत्तेजित हुई हो; azulene, जो S₂ से fluoresce करता है, प्रसिद्ध अपवाद है।"
+},
+{
+"en": "These processes leave fingerprints in the spectra. Because emission starts from v′ = 0 of S₁ and ends on various v″ levels of S₀, fluorescence lies at longer wavelength than absorption (the Stokes shift), and if the vibrational spacings of S₀ and S₁ are similar the fluorescence spectrum is roughly the mirror image of the first absorption band, as in anthracene. The 0–0 band is common to both. Phosphorescence lies at even longer wavelength, because T₁ lies below S₁ (Hund's rule again), and is usually seen only in rigid media or at low temperature, where collisions do not quench the long-lived triplet. The fluorescence quantum yield Φ_F (photons emitted per photon absorbed) and the lifetime are related through the radiative rate: Φ_F = k_F/(k_F + k_IC + k_ISC). Heavy atoms (Br, I, metals) speed up ISC, lowering fluorescence and raising phosphorescence (the heavy-atom effect), which is exploited in iridium and platinum OLED emitters. Fluorescence is the basis of extremely sensitive analytical methods, fluorescent probes in biology and fluorescence microscopy.",
+"hi": "ये प्रक्रियाएँ spectra में निशान छोड़ती हैं। क्योंकि emission, S₁ के v′ = 0 से शुरू होकर S₀ के विभिन्न v″ levels पर समाप्त होता है, fluorescence, absorption से लंबी wavelength पर है (Stokes shift), और अगर S₀ और S₁ के vibrational spacings समान हैं तो fluorescence spectrum, पहले absorption band का लगभग दर्पण प्रतिबिंब है, जैसे anthracene में। 0–0 band दोनों में साझा है। Phosphorescence और भी लंबी wavelength पर है, क्योंकि T₁, S₁ से नीचे है (फिर Hund नियम), और आम तौर पर सिर्फ कठोर माध्यम या कम तापमान पर दिखता है, जहाँ collisions दीर्घजीवी triplet को quench नहीं करते। Fluorescence quantum yield Φ_F (प्रति absorbed photon emitted photons) और lifetime, radiative rate से जुड़े हैं: Φ_F = k_F/(k_F + k_IC + k_ISC)। भारी atoms (Br, I, metals), ISC तेज़ करते हैं, fluorescence घटाते और phosphorescence बढ़ाते हैं (heavy-atom effect), जिसका उपयोग iridium और platinum OLED emitters में होता है। Fluorescence, अत्यंत sensitive analytical विधियों, biology में fluorescent probes और fluorescence microscopy का आधार है।"
+}
+],
+"fig": "e10_jablonski",
+"key": {
+"en": "Jablonski: absorption (10⁻¹⁵ s) → vibrational relaxation and IC (ps) → S₁; fluorescence S₁ → S₀ (ns), ISC S₁ → T₁, phosphorescence T₁ → S₀ (ms–s). Kasha: emit from lowest S₁/T₁ (azulene exception). Stokes shift, mirror image, shared 0–0. Φ_F = k_F/(k_F + k_IC + k_ISC). Heavy-atom effect boosts ISC and phosphorescence.",
+"hi": "Jablonski: absorption (10⁻¹⁵ s) → vibrational relaxation और IC (ps) → S₁; fluorescence S₁ → S₀ (ns), ISC S₁ → T₁, phosphorescence T₁ → S₀ (ms–s)। Kasha: सबसे निचले S₁/T₁ से emission (azulene अपवाद)। Stokes shift, दर्पण प्रतिबिंब, साझा 0–0। Φ_F = k_F/(k_F + k_IC + k_ISC)। Heavy-atom effect, ISC और phosphorescence बढ़ाता है।"
+},
+"figs": [
+"e10_jablonski"
+]
+}
+]
+}
+}
+}
