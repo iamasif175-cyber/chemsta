@@ -1,0 +1,4441 @@
+{
+"chapter": "SPC-14",
+"topics": {
+"SPC-14-01": {
+"examples": [
+{
+"q": {
+"en": "Convert 1000 cm⁻¹ to wavelength and frequency.",
+"hi": "1000 cm⁻¹ को wavelength और frequency में बदलिए।"
+},
+"steps": [
+{
+"en": "λ = 1/ν̃ = 10⁻³ cm = 10 µm.",
+"hi": "λ = 1/ν̃ = 10⁻³ cm = 10 µm।"
+},
+{
+"en": "ν = c ν̃ = 3.0 × 10¹⁰ × 1000.",
+"hi": "ν = c ν̃ = 3.0 × 10¹⁰ × 1000।"
+},
+{
+"en": "= 3.0 × 10¹³ Hz.",
+"hi": "= 3.0 × 10¹³ Hz।"
+}
+],
+"a": {
+"en": "10 µm, 30 THz.",
+"hi": "10 µm, 30 THz।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Energy of 1 cm⁻¹ per mole?",
+"hi": "प्रति mole 1 cm⁻¹ की energy?"
+},
+"steps": [
+{
+"en": "E = N_A h c ν̃.",
+"hi": "E = N_A h c ν̃।"
+},
+{
+"en": "= 6.022e23 × 6.626e-34 × 2.998e10.",
+"hi": "= 6.022e23 × 6.626e-34 × 2.998e10।"
+},
+{
+"en": "≈ 11.96 J mol⁻¹.",
+"hi": "≈ 11.96 J mol⁻¹।"
+}
+],
+"a": {
+"en": "11.96 J/mol",
+"hi": "11.96 J/mol"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Convert 1 eV to cm⁻¹.",
+"hi": "1 eV को cm⁻¹ में बदलिए।"
+},
+"steps": [
+{
+"en": "ν̃ = E/(hc).",
+"hi": "ν̃ = E/(hc)।"
+},
+{
+"en": "1.602e-19 / (6.626e-34 × 2.998e10).",
+"hi": "1.602e-19 / (6.626e-34 × 2.998e10)।"
+},
+{
+"en": "≈ 8066 cm⁻¹.",
+"hi": "≈ 8066 cm⁻¹।"
+}
+],
+"a": {
+"en": "8066 cm⁻¹",
+"hi": "8066 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Match region to process.",
+"hi": "क्षेत्र को प्रक्रिया से मिलाइए।"
+},
+"steps": [
+{
+"en": "Radiofrequency: nuclear spin (NMR).",
+"hi": "Radiofrequency: nuclear spin (NMR)।"
+},
+{
+"en": "Microwave: rotation; IR: vibration.",
+"hi": "Microwave: rotation; IR: vibration।"
+},
+{
+"en": "Visible/UV: electronic.",
+"hi": "Visible/UV: electronic।"
+}
+],
+"a": {
+"en": "Energy rises along the list.",
+"hi": "सूची में energy बढ़ती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A transition at 500 nm: which kind?",
+"hi": "500 nm पर transition: कौन सा?"
+},
+"steps": [
+{
+"en": "Visible region.",
+"hi": "Visible क्षेत्र।"
+},
+{
+"en": "20 000 cm⁻¹.",
+"hi": "20 000 cm⁻¹।"
+},
+{
+"en": "Electronic transition.",
+"hi": "Electronic transition।"
+}
+],
+"a": {
+"en": "Electronic.",
+"hi": "Electronic।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A line at 30 GHz: which process?",
+"hi": "30 GHz पर line: कौन सी प्रक्रिया?"
+},
+"steps": [
+{
+"en": "30 GHz ≈ 1 cm⁻¹.",
+"hi": "30 GHz ≈ 1 cm⁻¹।"
+},
+{
+"en": "Microwave region.",
+"hi": "Microwave क्षेत्र।"
+},
+{
+"en": "Pure rotation.",
+"hi": "शुद्ध rotation।"
+}
+],
+"a": {
+"en": "Rotation.",
+"hi": "Rotation।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Convert 2000 cm⁻¹ into a wavelength in µm.",
+"hi": "2000 cm⁻¹ को µm में wavelength में बदलिए।"
+},
+"answer": "5",
+"steps": [
+{
+"en": "λ = 1/2000 cm = 5.0 × 10⁻⁴ cm = 5.0 µm.",
+"hi": "λ = 1/2000 cm = 5.0 × 10⁻⁴ cm = 5.0 µm।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Pure rotational transitions of small molecules are usually observed in the:",
+"hi": "छोटे molecules के pure rotational transitions आम तौर पर कहाँ देखे जाते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Microwave and far-infrared regions.",
+"hi": "Microwave और far-infrared क्षेत्र।"
+}
+],
+"why_not": {
+"en": "A, D: electronic; C: core electrons.",
+"hi": "A, D: electronic; C: core electrons।"
+},
+"options": [
+{
+"en": "ultraviolet",
+"hi": "ultraviolet"
+},
+{
+"en": "microwave and far infrared",
+"hi": "microwave and far infrared"
+},
+{
+"en": "X-ray",
+"hi": "X-ray"
+},
+{
+"en": "visible",
+"hi": "visible"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the molar energy (kJ mol⁻¹, one decimal) of photons of wavenumber 25 000 cm⁻¹?",
+"hi": "25 000 cm⁻¹ wavenumber वाले photons की molar energy (kJ mol⁻¹, एक दशमलव) क्या है?"
+},
+"answer": "299.0",
+"steps": [
+{
+"en": "25 000 × 11.96 J mol⁻¹ = 299.0 kJ mol⁻¹.",
+"hi": "25 000 × 11.96 J mol⁻¹ = 299.0 kJ mol⁻¹।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Spectroscopists use wavenumbers because they are proportional to photon energy.\nReason (R): Photon energy is inversely proportional to wavelength.",
+"hi": "Assertion (A): Spectroscopists wavenumbers का उपयोग करते हैं क्योंकि वे photon energy के अनुपात में हैं।\nReason (R): Photon energy, wavelength के व्युत्क्रमानुपाती है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; E = hc/λ = hcν̃ explains A.",
+"hi": "दोनों सही; E = hc/λ = hcν̃, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A wavenumber of 1000 cm⁻¹ corresponds to a wavelength of:",
+"hi": "1000 cm⁻¹ wavenumber किस wavelength के बराबर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "10⁴/1000 = 10 µm.",
+"hi": "10⁴/1000 = 10 µm।"
+}
+],
+"why_not": {
+"en": "B, C, D: decimal errors.",
+"hi": "B, C, D: दशमलव गलतियाँ।"
+},
+"options": [
+{
+"en": "10 µm",
+"hi": "10 µm"
+},
+{
+"en": "1 µm",
+"hi": "1 µm"
+},
+{
+"en": "100 µm",
+"hi": "100 µm"
+},
+{
+"en": "1000 nm",
+"hi": "1000 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1 eV corresponds to about:",
+"hi": "1 eV लगभग किसके बराबर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "8066 cm⁻¹.",
+"hi": "8066 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong conversions.",
+"hi": "A, C, D: गलत conversions।"
+},
+"options": [
+{
+"en": "349 cm⁻¹",
+"hi": "349 cm⁻¹"
+},
+{
+"en": "8066 cm⁻¹",
+"hi": "8066 cm⁻¹"
+},
+{
+"en": "1 cm⁻¹",
+"hi": "1 cm⁻¹"
+},
+{
+"en": "96 cm⁻¹",
+"hi": "96 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A transition at 500 nm involves:",
+"hi": "500 nm पर transition में शामिल है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Electronic states (visible).",
+"hi": "Electronic states (visible)।"
+}
+],
+"why_not": {
+"en": "A rf. B microwave. D IR.",
+"hi": "A rf। B microwave। D IR।"
+},
+"options": [
+{
+"en": "nuclear spin",
+"hi": "nuclear spin"
+},
+{
+"en": "rotation",
+"hi": "rotation"
+},
+{
+"en": "electronic states",
+"hi": "electronic states"
+},
+{
+"en": "vibration only",
+"hi": "vibration only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "1 cm⁻¹ per mole is equivalent to about:",
+"hi": "प्रति mole 1 cm⁻¹ लगभग किसके बराबर है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "11.96 J mol⁻¹.",
+"hi": "11.96 J mol⁻¹।"
+}
+],
+"why_not": {
+"en": "A, C: wrong. B: 1 eV.",
+"hi": "A, C: गलत। B: 1 eV।"
+},
+"options": [
+{
+"en": "1 kJ mol⁻¹",
+"hi": "1 kJ mol⁻¹"
+},
+{
+"en": "96.5 kJ mol⁻¹",
+"hi": "96.5 kJ mol⁻¹"
+},
+{
+"en": "0.12 J mol⁻¹",
+"hi": "0.12 J mol⁻¹"
+},
+{
+"en": "11.96 J mol⁻¹",
+"hi": "11.96 J mol⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Electromagnetic radiation is described by its frequency ν (Hz), its wavelength λ, or its wavenumber ν̃ = 1/λ, normally quoted in cm⁻¹. The three are linked by c = νλ, so ν = cν̃. The energy of one photon is E = hν = hcν̃, which makes the wavenumber directly proportional to energy; this is why infrared, Raman and rotational spectroscopists work in cm⁻¹. Useful conversions are: 1 cm⁻¹ corresponds to 29.979 GHz, to 1.986 × 10⁻²³ J per molecule, to 1.240 × 10⁻⁴ eV and to 11.96 J mol⁻¹. A related benchmark is the thermal energy kT, which at 298 K equals about 207 cm⁻¹ (2.48 kJ mol⁻¹). Comparing a level spacing with kT tells you at once whether the upper level is populated at room temperature.",
+"hi": "Electromagnetic radiation को उसकी frequency ν (Hz), wavelength λ, या wavenumber ν̃ = 1/λ से बताया जाता है, जो आम तौर पर cm⁻¹ में दिया जाता है। तीनों c = νλ से जुड़े हैं, इसलिए ν = cν̃। एक photon की energy E = hν = hcν̃ है, जो wavenumber को सीधे energy के अनुपात में बनाती है; इसीलिए infrared, Raman और rotational spectroscopists cm⁻¹ में काम करते हैं। उपयोगी रूपांतरण: 1 cm⁻¹ बराबर है 29.979 GHz, प्रति molecule 1.986 × 10⁻²³ J, 1.240 × 10⁻⁴ eV और 11.96 J mol⁻¹ के। एक संबंधित मानक thermal energy kT है, जो 298 K पर लगभग 207 cm⁻¹ (2.48 kJ mol⁻¹) है। किसी level spacing की kT से तुलना तुरंत बताती है कि कमरे के तापमान पर ऊपरी level populated है या नहीं।"
+},
+{
+"en": "Different regions of the spectrum match different molecular motions because their level spacings differ by orders of magnitude. Nuclear and electron spin levels in a magnetic field are separated by radiofrequency and microwave energies (NMR, ESR). Rotational levels of small molecules are a few cm⁻¹ apart and are probed by microwave, millimetre-wave and far-infrared radiation. Vibrational levels lie hundreds to thousands of cm⁻¹ apart (infrared and Raman). Valence-electron excitations need visible and ultraviolet photons (tens of thousands of cm⁻¹), and removing core electrons needs X-rays. A useful habit is to estimate the energy of any spectroscopic transition in all four units and compare it with kT and with a bond energy (a C–C bond is about 350 kJ mol⁻¹, roughly 29 000 cm⁻¹).",
+"hi": "Spectrum के अलग-अलग क्षेत्र, अलग molecular गतियों से मेल खाते हैं क्योंकि उनके level spacings में कई गुना अंतर है। Magnetic field में nuclear और electron spin levels, radiofrequency और microwave energies से अलग होते हैं (NMR, ESR)। छोटे molecules के rotational levels कुछ cm⁻¹ दूर होते हैं और microwave, millimetre-wave तथा far-infrared radiation से जाँचे जाते हैं। Vibrational levels सैकड़ों से हज़ारों cm⁻¹ दूर (infrared और Raman)। Valence-electron excitations के लिए visible और ultraviolet photons (दसियों हज़ार cm⁻¹) चाहिए, और core electrons हटाने के लिए X-rays। एक उपयोगी आदत है किसी भी spectroscopic transition की energy चारों units में अनुमानित करना और उसकी तुलना kT और bond energy से करना (C–C bond लगभग 350 kJ mol⁻¹, मोटे तौर पर 29 000 cm⁻¹)।"
+}
+],
+"fig": "r01_regions",
+"key": {
+"en": "ν = c/λ = cν̃; E = hν = hcν̃ ∝ ν̃. 1 cm⁻¹ = 29.979 GHz = 1.240 × 10⁻⁴ eV = 11.96 J mol⁻¹; kT/hc = 207 cm⁻¹ at 298 K. Radio: spins; microwave: rotation; IR: vibration; UV–vis: valence electrons; X-ray: core electrons.",
+"hi": "ν = c/λ = cν̃; E = hν = hcν̃ ∝ ν̃। 1 cm⁻¹ = 29.979 GHz = 1.240 × 10⁻⁴ eV = 11.96 J mol⁻¹; 298 K पर kT/hc = 207 cm⁻¹। Radio: spins; microwave: rotation; IR: vibration; UV–vis: valence electrons; X-ray: core electrons।"
+},
+"figs": [
+"r01_regions"
+]
+}
+]
+},
+"SPC-14-02": {
+"examples": [
+{
+"q": {
+"en": "Compare spacings: box, rotor, oscillator.",
+"hi": "Spacing तुलना: box, rotor, oscillator।"
+},
+"steps": [
+{
+"en": "Box: E ∝ n², spacing grows.",
+"hi": "Box: E ∝ n², spacing बढ़ती।"
+},
+{
+"en": "Rotor: E = BJ(J+1), spacing 2B(J+1) grows.",
+"hi": "Rotor: E = BJ(J+1), spacing 2B(J+1) बढ़ती।"
+},
+{
+"en": "Harmonic oscillator: equal spacing hν.",
+"hi": "Harmonic oscillator: बराबर spacing hν।"
+}
+],
+"a": {
+"en": "Only oscillator equal.",
+"hi": "केवल oscillator बराबर।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rotor energies for J = 0–3 (B = 2 cm⁻¹).",
+"hi": "J = 0–3 के लिए rotor energies (B = 2 cm⁻¹)।"
+},
+"steps": [
+{
+"en": "E = BJ(J+1).",
+"hi": "E = BJ(J+1)।"
+},
+{
+"en": "0, 4, 12, 24 cm⁻¹.",
+"hi": "0, 4, 12, 24 cm⁻¹।"
+},
+{
+"en": "Gaps 4, 8, 12.",
+"hi": "Gaps 4, 8, 12।"
+}
+],
+"a": {
+"en": "0, 4, 12, 24",
+"hi": "0, 4, 12, 24"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Box length doubled: energies?",
+"hi": "Box length दोगुनी: energies?"
+},
+"steps": [
+{
+"en": "E ∝ 1/L².",
+"hi": "E ∝ 1/L²।"
+},
+{
+"en": "× 1/4.",
+"hi": "× 1/4।"
+},
+{
+"en": "Longer chain → lower-energy absorption.",
+"hi": "लंबी chain → कम energy absorption।"
+}
+],
+"a": {
+"en": "Quarter.",
+"hi": "चौथाई।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Degeneracy of rotor level J = 4?",
+"hi": "Rotor level J = 4 की degeneracy?"
+},
+"steps": [
+{
+"en": "g = 2J + 1.",
+"hi": "g = 2J + 1।"
+},
+{
+"en": "2 × 4 + 1.",
+"hi": "2 × 4 + 1।"
+},
+{
+"en": "= 9.",
+"hi": "= 9।"
+}
+],
+"a": {
+"en": "9",
+"hi": "9"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order of spacings: electronic, vibrational, rotational.",
+"hi": "Spacings क्रम: electronic, vibrational, rotational।"
+},
+"steps": [
+{
+"en": "Electronic ~10⁴ cm⁻¹.",
+"hi": "Electronic ~10⁴ cm⁻¹।"
+},
+{
+"en": "Vibrational ~10³.",
+"hi": "Vibrational ~10³।"
+},
+{
+"en": "Rotational ~1–10.",
+"hi": "Rotational ~1–10।"
+}
+],
+"a": {
+"en": "el ≫ vib ≫ rot.",
+"hi": "el ≫ vib ≫ rot।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is E separable into parts?",
+"hi": "E भागों में क्यों बँटता?"
+},
+"steps": [
+{
+"en": "Born–Oppenheimer: nuclei much slower.",
+"hi": "Born–Oppenheimer: nuclei बहुत धीमे।"
+},
+{
+"en": "E ≈ E_el + E_vib + E_rot.",
+"hi": "E ≈ E_el + E_vib + E_rot।"
+},
+{
+"en": "Each probed in its own region.",
+"hi": "हर एक अपने क्षेत्र में।"
+}
+],
+"a": {
+"en": "Born–Oppenheimer.",
+"hi": "Born–Oppenheimer।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which model has equally spaced energy levels?",
+"hi": "किस model के energy levels समान दूरी पर हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Harmonic oscillator.",
+"hi": "Harmonic oscillator।"
+}
+],
+"why_not": {
+"en": "A, B: gaps grow; D: gaps shrink.",
+"hi": "A, B: अंतर बढ़ते; D: अंतर घटते।"
+},
+"options": [
+{
+"en": "particle in a box",
+"hi": "particle in a box"
+},
+{
+"en": "rigid rotor",
+"hi": "rigid rotor"
+},
+{
+"en": "harmonic oscillator",
+"hi": "harmonic oscillator"
+},
+{
+"en": "hydrogen atom",
+"hi": "hydrogen atom"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What is the degeneracy of the J = 6 rotational level of a linear molecule?",
+"hi": "Linear molecule के J = 6 rotational level की degeneracy क्या है?"
+},
+"answer": "13",
+"steps": [
+{
+"en": "2J + 1 = 13.",
+"hi": "2J + 1 = 13।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Lengthening a conjugated chain shifts its absorption to longer wavelength.\nReason (R): In the particle-in-a-box model the energy gaps increase with box length.",
+"hi": "Assertion (A): Conjugated chain लंबी करने से उसका absorption लंबी wavelength पर जाता है।\nReason (R): Particle-in-a-box model में energy अंतर, box की लंबाई के साथ बढ़ते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: gaps fall as 1/L².",
+"hi": "A सही; R गलत: अंतर 1/L² के रूप में घटते हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Born–Oppenheimer picture, the correct order of energy spacings is:",
+"hi": "Born–Oppenheimer चित्र में energy spacings का सही क्रम है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Electronic ≫ vibrational ≫ rotational.",
+"hi": "Electronic ≫ vibrational ≫ rotational।"
+}
+],
+"why_not": {
+"en": "A: reversed; B: scrambled; C: no.",
+"hi": "A: उलटा; B: गड़बड़; C: नहीं।"
+},
+"options": [
+{
+"en": "rotational ≫ vibrational ≫ electronic",
+"hi": "rotational ≫ vibrational ≫ electronic"
+},
+{
+"en": "vibrational ≫ electronic ≫ rotational",
+"hi": "vibrational ≫ electronic ≫ rotational"
+},
+{
+"en": "all similar",
+"hi": "all similar"
+},
+{
+"en": "electronic ≫ vibrational ≫ rotational",
+"hi": "electronic ≫ vibrational ≫ rotational"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which model has levels whose spacing grows as 2B(J + 1)?",
+"hi": "किस model के levels की spacing 2B(J + 1) के रूप में बढ़ती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The rigid rotor.",
+"hi": "Rigid rotor।"
+}
+],
+"why_not": {
+"en": "A: equal spacing. C: continuous. D: converging.",
+"hi": "A: बराबर spacing। C: continuous। D: पास आती।"
+},
+"options": [
+{
+"en": "harmonic oscillator",
+"hi": "harmonic oscillator"
+},
+{
+"en": "rigid rotor",
+"hi": "rigid rotor"
+},
+{
+"en": "free particle",
+"hi": "free particle"
+},
+{
+"en": "hydrogen atom",
+"hi": "hydrogen atom"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a rigid rotor with B = 2 cm⁻¹, the energy of J = 3 is:",
+"hi": "B = 2 cm⁻¹ वाले rigid rotor के J = 3 की energy:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2 × 3 × 4 = 24 cm⁻¹.",
+"hi": "2 × 3 × 4 = 24 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: BJ. B: B·J². D: J = 2.",
+"hi": "A: BJ। B: B·J²। D: J = 2।"
+},
+"options": [
+{
+"en": "6 cm⁻¹",
+"hi": "6 cm⁻¹"
+},
+{
+"en": "18 cm⁻¹",
+"hi": "18 cm⁻¹"
+},
+{
+"en": "24 cm⁻¹",
+"hi": "24 cm⁻¹"
+},
+{
+"en": "12 cm⁻¹",
+"hi": "12 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Doubling the length of a particle-in-a-box changes its energies by a factor of:",
+"hi": "Particle-in-a-box की लंबाई दोगुनी करने पर energies किस गुणक से बदलती हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E ∝ 1/L²: ¼.",
+"hi": "E ∝ 1/L²: ¼।"
+}
+],
+"why_not": {
+"en": "A, C: wrong direction. B: not squared.",
+"hi": "A, C: गलत दिशा। B: वर्ग नहीं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "½",
+"hi": "½"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "¼",
+"hi": "¼"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Born–Oppenheimer approximation allows energies to be written as:",
+"hi": "Born–Oppenheimer approximation, energies को किस रूप में लिखने देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A sum E_el + E_vib + E_rot.",
+"hi": "योग E_el + E_vib + E_rot।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "E_el + E_vib + E_rot",
+"hi": "E_el + E_vib + E_rot"
+},
+{
+"en": "a product of all three",
+"hi": "a product of all three"
+},
+{
+"en": "E_rot only",
+"hi": "E_rot only"
+},
+{
+"en": "E_el only",
+"hi": "E_el only"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Three simple quantum-mechanical models explain the pattern of levels in most spectra. The particle in a one-dimensional box of length L has E = n²h²/8mL² with n = 1, 2, 3…: the levels spread out as n², the gaps grow as 3, 5, 7…, and a longer box gives smaller gaps. It is the first model of π electrons in conjugated polyenes and dyes: lengthening the chain moves absorption to longer wavelength. The rigid rotor, a dumb-bell of fixed length turning freely, has energy levels F(J) = BJ(J + 1), with J = 0, 1, 2… and each level (2J + 1)-fold degenerate; the gaps grow as 2B, 4B, 6B… The harmonic oscillator has equally spaced levels G(v) = ω(v + ½), including a zero-point energy that never vanishes.",
+"hi": "तीन सरल quantum-mechanical models, अधिकतर spectra में levels का pattern समझाते हैं। L लंबाई के एक-आयामी box में particle का E = n²h²/8mL² है, n = 1, 2, 3… के साथ: levels n² के रूप में फैलते हैं, अंतर 3, 5, 7… के रूप में बढ़ते हैं, और लंबा box छोटे अंतर देता है। यह conjugated polyenes और dyes के π electrons का पहला model है: chain लंबी करने से absorption लंबी wavelength पर जाता है। Rigid rotor, स्थिर लंबाई का स्वतंत्र घूमता dumb-bell, के energy levels F(J) = BJ(J + 1) हैं, J = 0, 1, 2… के साथ और हर level (2J + 1)-गुना degenerate; अंतर 2B, 4B, 6B… के रूप में बढ़ते हैं। Harmonic oscillator के समान दूरी वाले levels G(v) = ω(v + ½) हैं, एक zero-point energy सहित जो कभी शून्य नहीं होती।"
+},
+{
+"en": "Two further results from atomic and molecular quantum mechanics are used throughout. First, quantum numbers come with degeneracies (2J + 1 for rotation, 2ℓ + 1 for an atomic orbital), and degeneracy multiplies the population of a level. Second, angular momenta are quantized both in size, √[J(J + 1)]ħ, and in their component along an axis, M_Jħ with M_J = −J…+J. Nuclei also carry spin angular momentum I (¹H and ¹³C ½, ²H and ¹⁴N 1, ¹⁶O and ¹²C 0), which matters for NMR and, as topic 10 shows, for the intensities of rotational lines of symmetric molecules. The Born–Oppenheimer approximation lets us treat electronic, vibrational and rotational energies separately: E ≈ E(el) + E(vib) + E(rot), with each term roughly a hundred times smaller than the one before.",
+"hi": "Atomic और molecular quantum mechanics के दो और परिणाम पूरे chapter में उपयोग होते हैं। पहला, quantum numbers के साथ degeneracies आती हैं (rotation के लिए 2J + 1, atomic orbital के लिए 2ℓ + 1), और degeneracy किसी level की population को गुणा करती है। दूसरा, angular momenta आकार में, √[J(J + 1)]ħ, और किसी axis पर अपने घटक में, M_Jħ जहाँ M_J = −J…+J, दोनों में quantized हैं। Nuclei भी spin angular momentum I रखते हैं (¹H और ¹³C ½, ²H और ¹⁴N 1, ¹⁶O और ¹²C 0), जो NMR के लिए और, जैसा topic 10 दिखाता है, symmetric molecules की rotational lines की तीव्रताओं के लिए मायने रखता है। Born–Oppenheimer approximation हमें electronic, vibrational और rotational energies को अलग से लेने देता है: E ≈ E(el) + E(vib) + E(rot), हर पद पिछले से लगभग सौ गुना छोटा।"
+}
+],
+"fig": "r02_models",
+"key": {
+"en": "Box: E = n²h²/8mL² (gaps grow, shrink with L). Rigid rotor: F(J) = BJ(J + 1), degeneracy 2J + 1. Oscillator: G(v) = ω(v + ½), equal gaps, zero-point energy. Angular momentum √[J(J + 1)]ħ, components M_Jħ. Born–Oppenheimer: E(el) ≫ E(vib) ≫ E(rot).",
+"hi": "Box: E = n²h²/8mL² (अंतर बढ़ते, L से घटते)। Rigid rotor: F(J) = BJ(J + 1), degeneracy 2J + 1। Oscillator: G(v) = ω(v + ½), समान अंतर, zero-point energy। Angular momentum √[J(J + 1)]ħ, घटक M_Jħ। Born–Oppenheimer: E(el) ≫ E(vib) ≫ E(rot)।"
+},
+"figs": [
+"r02_models"
+]
+}
+]
+},
+"SPC-14-03": {
+"examples": [
+{
+"q": {
+"en": "How does A/B scale with frequency?",
+"hi": "A/B frequency के साथ कैसे बदलता?"
+},
+"steps": [
+{
+"en": "A = (8πhν³/c³) B.",
+"hi": "A = (8πhν³/c³) B।"
+},
+{
+"en": "A/B ∝ ν³.",
+"hi": "A/B ∝ ν³।"
+},
+{
+"en": "Spontaneous emission dominates at high ν.",
+"hi": "ऊँचे ν पर spontaneous emission हावी।"
+}
+],
+"a": {
+"en": "ν³.",
+"hi": "ν³।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do lasers work more easily in IR than UV?",
+"hi": "Lasers IR में UV से आसानी से क्यों?"
+},
+"steps": [
+{
+"en": "Spontaneous emission ∝ ν³.",
+"hi": "Spontaneous emission ∝ ν³।"
+},
+{
+"en": "UV: fast loss of excited state.",
+"hi": "UV: excited state जल्दी खोता।"
+},
+{
+"en": "Inversion harder at high ν.",
+"hi": "ऊँचे ν पर inversion कठिन।"
+}
+],
+"a": {
+"en": "ν³ losses.",
+"hi": "ν³ हानि।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "B₁₂ vs B₂₁ for degenerate levels?",
+"hi": "Degenerate levels के लिए B₁₂ बनाम B₂₁?"
+},
+"steps": [
+{
+"en": "g₁B₁₂ = g₂B₂₁.",
+"hi": "g₁B₁₂ = g₂B₂₁।"
+},
+{
+"en": "Equal only if g₁ = g₂.",
+"hi": "बराबर केवल अगर g₁ = g₂।"
+},
+{
+"en": "Use degeneracies.",
+"hi": "Degeneracies लीजिए।"
+}
+],
+"a": {
+"en": "g₁B₁₂ = g₂B₂₁.",
+"hi": "g₁B₁₂ = g₂B₂₁।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N₂/N₁ for ΔE = 1000 cm⁻¹ at 298 K?",
+"hi": "298 K पर ΔE = 1000 cm⁻¹ के लिए N₂/N₁?"
+},
+"steps": [
+{
+"en": "kT/hc = 207 cm⁻¹.",
+"hi": "kT/hc = 207 cm⁻¹।"
+},
+{
+"en": "exp(−1000/207) = exp(−4.83).",
+"hi": "exp(−1000/207) = exp(−4.83)।"
+},
+{
+"en": "≈ 0.008.",
+"hi": "≈ 0.008।"
+}
+],
+"a": {
+"en": "≈ 0.8%",
+"hi": "≈ 0.8%"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Absorbance 2.0: % transmitted?",
+"hi": "Absorbance 2.0: % transmitted?"
+},
+"steps": [
+{
+"en": "T = 10⁻ᴬ.",
+"hi": "T = 10⁻ᴬ।"
+},
+{
+"en": "10⁻² = 0.01.",
+"hi": "10⁻² = 0.01।"
+},
+{
+"en": "1%.",
+"hi": "1%।"
+}
+],
+"a": {
+"en": "1%",
+"hi": "1%"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ε = 1.0 × 10⁴ M⁻¹cm⁻¹, A = 0.50, l = 1 cm. c?",
+"hi": "ε = 1.0 × 10⁴ M⁻¹cm⁻¹, A = 0.50, l = 1 cm। c?"
+},
+"steps": [
+{
+"en": "c = A/(εl).",
+"hi": "c = A/(εl)।"
+},
+{
+"en": "0.50 / 10⁴.",
+"hi": "0.50 / 10⁴।"
+},
+{
+"en": "5.0 × 10⁻⁵ M.",
+"hi": "5.0 × 10⁻⁵ M।"
+}
+],
+"a": {
+"en": "5.0 × 10⁻⁵ M",
+"hi": "5.0 × 10⁻⁵ M"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Spontaneous emission is most important for transitions in the:",
+"hi": "Spontaneous emission सबसे महत्वपूर्ण है किस क्षेत्र के transitions के लिए:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A/B ∝ ν³: ultraviolet.",
+"hi": "A/B ∝ ν³: ultraviolet।"
+}
+],
+"why_not": {
+"en": "B–D: low ν, A/B tiny.",
+"hi": "B–D: कम ν, A/B बहुत छोटा।"
+},
+"options": [
+{
+"en": "ultraviolet",
+"hi": "ultraviolet"
+},
+{
+"en": "radiofrequency",
+"hi": "radiofrequency"
+},
+{
+"en": "microwave",
+"hi": "microwave"
+},
+{
+"en": "far infrared",
+"hi": "far infrared"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A solution has absorbance 1.0. What percentage of the light is transmitted?",
+"hi": "एक solution का absorbance 1.0 है। प्रकाश का कितना प्रतिशत transmitted है?"
+},
+"answer": "10",
+"steps": [
+{
+"en": "I/I₀ = 10⁻¹ = 10%.",
+"hi": "I/I₀ = 10⁻¹ = 10%।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NMR is intrinsically less sensitive than UV–visible spectroscopy.\nReason (R): Net absorption is proportional to the population difference between the two levels.",
+"hi": "Assertion (A): NMR स्वाभाविक रूप से UV–visible spectroscopy से कम sensitive है।\nReason (R): Net absorption, दोनों levels के population अंतर के अनुपात में है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (NMR ΔE ≪ kT, tiny difference).",
+"hi": "दोनों सही; R, A को समझाता है (NMR ΔE ≪ kT, बहुत छोटा अंतर)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For non-degenerate levels, the Einstein coefficients for absorption and stimulated emission are:",
+"hi": "Non-degenerate levels के लिए absorption और stimulated emission के Einstein coefficients हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Equal: B₁₂ = B₂₁.",
+"hi": "बराबर: B₁₂ = B₂₁।"
+}
+],
+"why_not": {
+"en": "A, C: no; D: that is A/B.",
+"hi": "A, C: नहीं; D: वह A/B है।"
+},
+"options": [
+{
+"en": "B₁₂ = 2B₂₁",
+"hi": "B₁₂ = 2B₂₁"
+},
+{
+"en": "equal",
+"hi": "equal"
+},
+{
+"en": "B₂₁ = 0",
+"hi": "B₂₁ = 0"
+},
+{
+"en": "related by ν³",
+"hi": "related by ν³"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Doubling the path length at constant concentration makes the absorbance:",
+"hi": "Constant concentration पर path length दोगुनी करने पर absorbance:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A = εcl: doubles.",
+"hi": "A = εcl: दोगुना।"
+}
+],
+"why_not": {
+"en": "A, B, D: not linear in l.",
+"hi": "A, B, D: l में रैखिक नहीं।"
+},
+"options": [
+{
+"en": "half",
+"hi": "half"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "double",
+"hi": "double"
+},
+{
+"en": "four times",
+"hi": "four times"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ratio A/B of Einstein coefficients is proportional to:",
+"hi": "Einstein coefficients का अनुपात A/B किसके समानुपाती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "ν³.",
+"hi": "ν³।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong power.",
+"hi": "A, B, C: गलत घात।"
+},
+"options": [
+{
+"en": "ν",
+"hi": "ν"
+},
+{
+"en": "1/ν",
+"hi": "1/ν"
+},
+{
+"en": "ν²",
+"hi": "ν²"
+},
+{
+"en": "ν³",
+"hi": "ν³"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "With ε = 1.0 × 10⁴ M⁻¹ cm⁻¹, A = 0.50 and l = 1 cm, the concentration is:",
+"hi": "ε = 1.0 × 10⁴ M⁻¹ cm⁻¹, A = 0.50 और l = 1 cm पर concentration:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "0.50/10⁴ = 5.0 × 10⁻⁵ M.",
+"hi": "0.50/10⁴ = 5.0 × 10⁻⁵ M।"
+}
+],
+"why_not": {
+"en": "B, C, D: arithmetic.",
+"hi": "B, C, D: गणित।"
+},
+"options": [
+{
+"en": "5.0 × 10⁻⁵ M",
+"hi": "5.0 × 10⁻⁵ M"
+},
+{
+"en": "5.0 × 10⁻³ M",
+"hi": "5.0 × 10⁻³ M"
+},
+{
+"en": "2.0 × 10⁻⁴ M",
+"hi": "2.0 × 10⁻⁴ M"
+},
+{
+"en": "5.0 × 10³ M",
+"hi": "5.0 × 10³ M"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At 298 K, the population ratio N₂/N₁ for ΔE = 1000 cm⁻¹ is about:",
+"hi": "298 K पर ΔE = 1000 cm⁻¹ के लिए population अनुपात N₂/N₁ लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "exp(−1000/207) ≈ 0.008.",
+"hi": "exp(−1000/207) ≈ 0.008।"
+}
+],
+"why_not": {
+"en": "A, C, D: too large.",
+"hi": "A, C, D: बहुत बड़ा।"
+},
+"options": [
+{
+"en": "0.5",
+"hi": "0.5"
+},
+{
+"en": "0.008",
+"hi": "0.008"
+},
+{
+"en": "0.2",
+"hi": "0.2"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Radiation interacts with a two-level system in three ways, described by Einstein. In absorption a photon of energy hν = E₂ − E₁ lifts a molecule from level 1 to level 2 at a rate B₁₂ρ(ν)N₁, where ρ(ν) is the radiation density and N₁ the population of the lower level. In stimulated emission a photon of the same energy triggers the reverse step at a rate B₂₁ρ(ν)N₂, releasing a second photon in phase with the first; this is the basis of the laser. In spontaneous emission the excited molecule decays without any trigger, at a rate A₂₁N₂. For non-degenerate levels B₁₂ = B₂₁, and A₂₁/B₂₁ = 8πhν³/c³. The ν³ factor is important: spontaneous emission is negligible at radio and microwave frequencies but dominant in the ultraviolet, which is why excited electronic states fluoresce within nanoseconds while nuclear spins stay excited for seconds.",
+"hi": "Radiation, two-level system से तीन तरीकों से interact करता है, जिन्हें Einstein ने बताया। Absorption में hν = E₂ − E₁ energy का photon, molecule को level 1 से level 2 पर B₁₂ρ(ν)N₁ दर से उठाता है, जहाँ ρ(ν) radiation density और N₁ निचले level की population है। Stimulated emission में समान energy का photon, B₂₁ρ(ν)N₂ दर से उल्टा कदम शुरू करता है, पहले के साथ phase में दूसरा photon छोड़ते हुए; यही laser का आधार है। Spontaneous emission में उत्तेजित molecule बिना किसी trigger के A₂₁N₂ दर से नीचे आता है। Non-degenerate levels के लिए B₁₂ = B₂₁, और A₂₁/B₂₁ = 8πhν³/c³। ν³ गुणक महत्वपूर्ण है: radio और microwave frequencies पर spontaneous emission नगण्य है पर ultraviolet में हावी, इसीलिए उत्तेजित electronic states nanoseconds में fluoresce करते हैं जबकि nuclear spins सेकंडों तक उत्तेजित रहते हैं।"
+},
+{
+"en": "Because absorption and stimulated emission have equal coefficients, the net absorption is proportional to the population difference N₁ − N₂. At thermal equilibrium the populations follow the Boltzmann distribution, N₂/N₁ = (g₂/g₁) exp(−ΔE/kT), where g are the degeneracies. For an electronic transition ΔE ≫ kT and N₂ is essentially zero, so absorption is strong. For NMR ΔE ≪ kT and the population difference is only a few parts per million, which is why NMR is intrinsically insensitive. Rotational transitions lie in between. In practice the intensity of an absorption is measured with the Beer–Lambert law, A = log₁₀(I₀/I) = εcl, where ε is the molar absorption coefficient, c the concentration and l the path length. The strength of a transition also depends on the transition moment, the integral ∫ψ₂* μ ψ₁ dτ; when symmetry makes this integral zero the transition is forbidden, which is the origin of every selection rule.",
+"hi": "क्योंकि absorption और stimulated emission के गुणांक बराबर हैं, net absorption, population अंतर N₁ − N₂ के अनुपात में है। Thermal equilibrium पर populations, Boltzmann distribution का पालन करती हैं, N₂/N₁ = (g₂/g₁) exp(−ΔE/kT), जहाँ g degeneracies हैं। Electronic transition के लिए ΔE ≫ kT और N₂ लगभग शून्य, इसलिए absorption तीव्र है। NMR के लिए ΔE ≪ kT और population अंतर सिर्फ कुछ parts per million, इसीलिए NMR स्वाभाविक रूप से insensitive है। Rotational transitions बीच में हैं। व्यवहार में absorption की तीव्रता Beer–Lambert नियम से मापी जाती है, A = log₁₀(I₀/I) = εcl, जहाँ ε molar absorption coefficient, c concentration और l path length है। Transition की शक्ति transition moment, integral ∫ψ₂* μ ψ₁ dτ, पर भी निर्भर है; जब symmetry इस integral को शून्य करती है तो transition forbidden है, यही हर selection rule का मूल है।"
+}
+],
+"fig": "r03_einstein",
+"key": {
+"en": "Absorption B₁₂ρN₁, stimulated emission B₂₁ρN₂ (B₁₂ = B₂₁), spontaneous A₂₁N₂; A/B = 8πhν³/c³. Net absorption ∝ N₁ − N₂; Boltzmann N₂/N₁ = (g₂/g₁)e^(−ΔE/kT). Beer–Lambert A = εcl. Selection rules: transition moment ∫ψ₂*μψ₁dτ ≠ 0.",
+"hi": "Absorption B₁₂ρN₁, stimulated emission B₂₁ρN₂ (B₁₂ = B₂₁), spontaneous A₂₁N₂; A/B = 8πhν³/c³। Net absorption ∝ N₁ − N₂; Boltzmann N₂/N₁ = (g₂/g₁)e^(−ΔE/kT)। Beer–Lambert A = εcl। Selection rules: transition moment ∫ψ₂*μψ₁dτ ≠ 0।"
+},
+"figs": [
+"r03_einstein"
+]
+}
+]
+},
+"SPC-14-04": {
+"examples": [
+{
+"q": {
+"en": "Lifetime 1 ns: natural width?",
+"hi": "Lifetime 1 ns: natural width?"
+},
+"steps": [
+{
+"en": "Δν = 1/(2πτ).",
+"hi": "Δν = 1/(2πτ)।"
+},
+{
+"en": "1/(2π × 10⁻⁹).",
+"hi": "1/(2π × 10⁻⁹)।"
+},
+{
+"en": "≈ 159 MHz.",
+"hi": "≈ 159 MHz।"
+}
+],
+"a": {
+"en": "159 MHz",
+"hi": "159 MHz"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does high pressure broaden lines?",
+"hi": "ऊँचा pressure lines चौड़ी क्यों करता?"
+},
+"steps": [
+{
+"en": "Collisions interrupt the state.",
+"hi": "Collisions state तोड़ते।"
+},
+{
+"en": "Shorter effective lifetime.",
+"hi": "छोटा प्रभावी lifetime।"
+},
+{
+"en": "Width ∝ pressure (Lorentzian).",
+"hi": "Width ∝ pressure (Lorentzian)।"
+}
+],
+"a": {
+"en": "Collisions.",
+"hi": "Collisions।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lifetime-limited line shape?",
+"hi": "Lifetime-limited line shape?"
+},
+"steps": [
+{
+"en": "Exponential decay in time.",
+"hi": "समय में exponential decay।"
+},
+{
+"en": "FT gives a Lorentzian.",
+"hi": "FT से Lorentzian।"
+},
+{
+"en": "Broad wings.",
+"hi": "चौड़े wings।"
+}
+],
+"a": {
+"en": "Lorentzian.",
+"hi": "Lorentzian।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Doppler width dependence?",
+"hi": "Doppler width निर्भरता?"
+},
+"steps": [
+{
+"en": "Δν ∝ ν √(T/m).",
+"hi": "Δν ∝ ν √(T/m)।"
+},
+{
+"en": "Higher ν, hotter, lighter: broader.",
+"hi": "ऊँचा ν, गर्म, हल्का: चौड़ा।"
+},
+{
+"en": "Gaussian shape.",
+"hi": "Gaussian आकार।"
+}
+],
+"a": {
+"en": "∝ ν√(T/m).",
+"hi": "∝ ν√(T/m)।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why are microwave Doppler widths tiny?",
+"hi": "Microwave Doppler widths छोटे क्यों?"
+},
+"steps": [
+{
+"en": "Width ∝ ν.",
+"hi": "Width ∝ ν।"
+},
+{
+"en": "Microwave ν is ~10⁴× smaller than UV.",
+"hi": "Microwave ν, UV से ~10⁴× छोटा।"
+},
+{
+"en": "Only kHz-scale broadening.",
+"hi": "केवल kHz-स्तर broadening।"
+}
+],
+"a": {
+"en": "Small ν.",
+"hi": "छोटा ν।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Power broadening: cause and fix?",
+"hi": "Power broadening: कारण और सुधार?"
+},
+"steps": [
+{
+"en": "Strong radiation saturates the transition.",
+"hi": "तेज़ radiation, transition saturate करता।"
+},
+{
+"en": "Shortens effective lifetime.",
+"hi": "प्रभावी lifetime छोटा।"
+},
+{
+"en": "Use lower power.",
+"hi": "कम power लीजिए।"
+}
+],
+"a": {
+"en": "Reduce power.",
+"hi": "Power घटाइए।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Estimate the natural line width (MHz, one decimal) of a state with lifetime 100 ns.",
+"hi": "100 ns lifetime वाली state की natural line width (MHz, एक दशमलव) अनुमानित कीजिए।"
+},
+"answer": "1.6",
+"steps": [
+{
+"en": "1/(2π × 10⁻⁷) = 1.6 MHz.",
+"hi": "1/(2π × 10⁻⁷) = 1.6 MHz।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Doppler broadening produces a line shape that is:",
+"hi": "Doppler broadening से बनने वाला line आकार है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Gaussian.",
+"hi": "Gaussian।"
+}
+],
+"why_not": {
+"en": "A: lifetime/pressure; B, C: no.",
+"hi": "A: lifetime/pressure; B, C: नहीं।"
+},
+"options": [
+{
+"en": "Lorentzian",
+"hi": "Lorentzian"
+},
+{
+"en": "rectangular",
+"hi": "rectangular"
+},
+{
+"en": "triangular",
+"hi": "triangular"
+},
+{
+"en": "Gaussian",
+"hi": "Gaussian"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Doppler widths are larger for ultraviolet lines than for microwave lines of the same molecule.\nReason (R): The Doppler width is proportional to the transition frequency.",
+"hi": "Assertion (A): समान molecule की microwave lines की तुलना में ultraviolet lines की Doppler widths बड़ी हैं।\nReason (R): Doppler width, transition frequency के अनुपात में है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Microwave spectra of gases are recorded at low pressure mainly to reduce:",
+"hi": "Gases के microwave spectra मुख्यतः किसे घटाने के लिए कम pressure पर दर्ज होते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Collisional (pressure) broadening.",
+"hi": "Collisional (pressure) broadening।"
+}
+],
+"why_not": {
+"en": "A: independent of p; B: fixed by τ; C: negligible.",
+"hi": "A: p से स्वतंत्र; B: τ से तय; C: नगण्य।"
+},
+"options": [
+{
+"en": "Doppler broadening",
+"hi": "Doppler broadening"
+},
+{
+"en": "natural broadening",
+"hi": "natural broadening"
+},
+{
+"en": "spontaneous emission",
+"hi": "spontaneous emission"
+},
+{
+"en": "pressure broadening",
+"hi": "pressure broadening"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Shortening the lifetime of an excited state makes its line:",
+"hi": "Excited state का lifetime छोटा करने पर उसकी line:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Broader (Δν = 1/2πτ).",
+"hi": "चौड़ी (Δν = 1/2πτ)।"
+}
+],
+"why_not": {
+"en": "A: opposite. B: Doppler. C: no.",
+"hi": "A: उल्टा। B: Doppler। C: नहीं।"
+},
+"options": [
+{
+"en": "narrower",
+"hi": "narrower"
+},
+{
+"en": "Gaussian",
+"hi": "Gaussian"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "broader",
+"hi": "broader"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Lifetime (and pressure) broadening gives a line shape that is:",
+"hi": "Lifetime (और pressure) broadening कैसा line shape देती है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Lorentzian.",
+"hi": "Lorentzian।"
+}
+],
+"why_not": {
+"en": "B: Doppler. C, D: no.",
+"hi": "B: Doppler। C, D: नहीं।"
+},
+"options": [
+{
+"en": "Lorentzian",
+"hi": "Lorentzian"
+},
+{
+"en": "Gaussian",
+"hi": "Gaussian"
+},
+{
+"en": "rectangular",
+"hi": "rectangular"
+},
+{
+"en": "triangular",
+"hi": "triangular"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Doppler width of a line increases with:",
+"hi": "Line की Doppler width किसके साथ बढ़ती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Higher temperature (∝ √T).",
+"hi": "ऊँचा तापमान (∝ √T)।"
+}
+],
+"why_not": {
+"en": "A, C: decrease it. D: affects pressure broadening.",
+"hi": "A, C: घटाते। D: pressure broadening।"
+},
+"options": [
+{
+"en": "heavier molecules",
+"hi": "heavier molecules"
+},
+{
+"en": "higher temperature",
+"hi": "higher temperature"
+},
+{
+"en": "lower frequency",
+"hi": "lower frequency"
+},
+{
+"en": "lower pressure",
+"hi": "lower pressure"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Power broadening is reduced by:",
+"hi": "Power broadening कैसे घटती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Lowering the radiation power.",
+"hi": "Radiation power घटाकर।"
+}
+],
+"why_not": {
+"en": "A, B: other broadening. D: no.",
+"hi": "A, B: दूसरी broadening। D: नहीं।"
+},
+"options": [
+{
+"en": "raising pressure",
+"hi": "raising pressure"
+},
+{
+"en": "heating the sample",
+"hi": "heating the sample"
+},
+{
+"en": "lowering the radiation power",
+"hi": "lowering the radiation power"
+},
+{
+"en": "using heavier isotopes",
+"hi": "using heavier isotopes"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "No spectral line is infinitely sharp. The most basic width is natural broadening: an excited state that lives for an average time τ has an energy uncertain by about ħ/τ, which gives a line of full width at half maximum Δν = 1/(2πτ). The shape is Lorentzian, with long wings. For rotational and vibrational states τ is long and natural widths are tiny; for electronic states with τ of nanoseconds they are tens of MHz. Collisions also interrupt the radiating molecule and shorten the effective lifetime; this pressure (or collisional) broadening is again Lorentzian and grows linearly with pressure, so microwave spectra of gases are recorded at a few pascals.",
+"hi": "कोई भी spectral line असीम रूप से तीक्ष्ण नहीं। सबसे मूल चौड़ाई natural broadening है: औसत समय τ तक जीवित उत्तेजित state की energy लगभग ħ/τ अनिश्चित है, जो full width at half maximum Δν = 1/(2πτ) की line देता है। आकार Lorentzian है, लंबे wings के साथ। Rotational और vibrational states के लिए τ लंबा है और natural widths बहुत छोटी; nanoseconds के τ वाले electronic states के लिए वे दसियों MHz हैं। Collisions भी radiating molecule को बाधित करते हैं और प्रभावी lifetime घटाते हैं; यह pressure (या collisional) broadening फिर Lorentzian है और pressure के साथ रैखिक बढ़ता है, इसलिए gases के microwave spectra कुछ pascals पर दर्ज होते हैं।"
+},
+{
+"en": "In a gas the molecules move towards and away from the detector with a Maxwell distribution of velocities, and each one sees a Doppler-shifted frequency. The result is Doppler broadening, with a Gaussian shape and a width Δν = (2ν/c)√(2kT ln2/m). It grows with frequency and temperature and falls with molecular mass: for CO at 115 GHz and 300 K it is about 0.27 MHz, small in absolute terms but often larger than the natural width. Doppler broadening can be removed with molecular beams viewed at right angles, or with sub-Doppler laser methods such as Lamb-dip spectroscopy. Finally, too much radiation saturates a transition (equalizes the populations) and broadens it; this power broadening is avoided by using low power. In liquids and solids, interactions with the surroundings dominate and rotational structure disappears altogether.",
+"hi": "Gas में molecules, velocities के Maxwell distribution के साथ detector की ओर और उससे दूर चलते हैं, और हर एक Doppler-shifted frequency देखता है। परिणाम Doppler broadening है, Gaussian आकार और चौड़ाई Δν = (2ν/c)√(2kT ln2/m) के साथ। यह frequency और तापमान के साथ बढ़ती और molecular mass के साथ घटती है: 115 GHz और 300 K पर CO के लिए यह लगभग 0.27 MHz है, निरपेक्ष रूप से छोटी पर अक्सर natural width से बड़ी। Doppler broadening, समकोण पर देखे गए molecular beams, या Lamb-dip spectroscopy जैसी sub-Doppler laser विधियों से हटाई जा सकती है। अंत में, बहुत अधिक radiation transition को saturate करता है (populations बराबर करता है) और उसे चौड़ा करता है; यह power broadening कम power से टाला जाता है। Liquids और solids में परिवेश से interactions हावी हैं और rotational structure पूरी तरह गायब हो जाती है।"
+}
+],
+"fig": "r04_lineshapes",
+"key": {
+"en": "Natural: Δν = 1/(2πτ), Lorentzian. Pressure: collisions shorten τ, Lorentzian, ∝ p. Doppler: Δν = (2ν/c)√(2kT ln2/m), Gaussian, ∝ ν√(T/m). Power: saturation. Remedies: low pressure, beams, Lamb dip, low power.",
+"hi": "Natural: Δν = 1/(2πτ), Lorentzian। Pressure: collisions τ घटाते हैं, Lorentzian, ∝ p। Doppler: Δν = (2ν/c)√(2kT ln2/m), Gaussian, ∝ ν√(T/m)। Power: saturation। उपाय: कम pressure, beams, Lamb dip, कम power।"
+},
+"figs": [
+"r04_lineshapes"
+]
+}
+]
+},
+"SPC-14-05": {
+"examples": [
+{
+"q": {
+"en": "Parts of any absorption spectrometer.",
+"hi": "किसी भी absorption spectrometer के भाग।"
+},
+"steps": [
+{
+"en": "Source.",
+"hi": "Source।"
+},
+{
+"en": "Sample cell + dispersing/interferometer element.",
+"hi": "Sample cell + dispersing/interferometer तत्व।"
+},
+{
+"en": "Detector and computer.",
+"hi": "Detector और computer।"
+}
+],
+"a": {
+"en": "Source → sample → analyser → detector.",
+"hi": "Source → sample → analyser → detector।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sources by region.",
+"hi": "क्षेत्र के अनुसार sources।"
+},
+"steps": [
+{
+"en": "Microwave: klystron or Gunn diode.",
+"hi": "Microwave: klystron या Gunn diode।"
+},
+{
+"en": "IR: glowing ceramic (Globar).",
+"hi": "IR: चमकता ceramic (Globar)।"
+},
+{
+"en": "UV–vis: deuterium and tungsten lamps.",
+"hi": "UV–vis: deuterium और tungsten lamps।"
+}
+],
+"a": {
+"en": "Region-specific.",
+"hi": "क्षेत्र-विशिष्ट।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use cell windows of KBr in IR?",
+"hi": "IR में KBr cell windows क्यों?"
+},
+"steps": [
+{
+"en": "Glass absorbs IR.",
+"hi": "Glass IR absorb करता।"
+},
+{
+"en": "KBr transparent to ~400 cm⁻¹.",
+"hi": "KBr ~400 cm⁻¹ तक पारदर्शी।"
+},
+{
+"en": "But hygroscopic.",
+"hi": "पर hygroscopic।"
+}
+],
+"a": {
+"en": "IR-transparent.",
+"hi": "IR-पारदर्शी।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Resolution 1 cm⁻¹ in FT-IR: path difference?",
+"hi": "FT-IR में 1 cm⁻¹ resolution: path difference?"
+},
+"steps": [
+{
+"en": "Δν̃ ≈ 1/Δmax.",
+"hi": "Δν̃ ≈ 1/Δmax।"
+},
+{
+"en": "Δmax = 1/1.",
+"hi": "Δmax = 1/1।"
+},
+{
+"en": "1 cm.",
+"hi": "1 cm।"
+}
+],
+"a": {
+"en": "1 cm",
+"hi": "1 cm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fellgett and Jacquinot advantages.",
+"hi": "Fellgett और Jacquinot advantages।"
+},
+"steps": [
+{
+"en": "Fellgett: all frequencies at once (multiplex).",
+"hi": "Fellgett: सभी frequencies एक साथ (multiplex)।"
+},
+{
+"en": "Jacquinot: no slit, more light.",
+"hi": "Jacquinot: slit नहीं, ज़्यादा light।"
+},
+{
+"en": "Better S/N per unit time.",
+"hi": "प्रति इकाई समय बेहतर S/N।"
+}
+],
+"a": {
+"en": "Multiplex + throughput.",
+"hi": "Multiplex + throughput।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "What does the interferogram encode?",
+"hi": "Interferogram क्या encode करता?"
+},
+"steps": [
+{
+"en": "Intensity vs mirror displacement.",
+"hi": "Mirror displacement के साथ तीव्रता।"
+},
+{
+"en": "Sum of cosines of all frequencies.",
+"hi": "सभी frequencies के cosines का योग।"
+},
+{
+"en": "FT gives the spectrum.",
+"hi": "FT से spectrum।"
+}
+],
+"a": {
+"en": "FT → spectrum.",
+"hi": "FT → spectrum।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In a classical microwave spectrometer, the source is:",
+"hi": "Classical microwave spectrometer में source है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Tunable monochromatic (klystron, Gunn diode).",
+"hi": "Tunable monochromatic (klystron, Gunn diode)।"
+}
+],
+"why_not": {
+"en": "A: IR; C: UV; D: X-ray.",
+"hi": "A: IR; C: UV; D: X-ray।"
+},
+"options": [
+{
+"en": "a globar",
+"hi": "a globar"
+},
+{
+"en": "a tunable klystron or Gunn diode",
+"hi": "a tunable klystron or Gunn diode"
+},
+{
+"en": "a deuterium lamp",
+"hi": "a deuterium lamp"
+},
+{
+"en": "an X-ray tube",
+"hi": "an X-ray tube"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "What maximum optical path difference (cm) is needed for an FT-IR resolution of 0.5 cm⁻¹?",
+"hi": "0.5 cm⁻¹ के FT-IR resolution के लिए कितना अधिकतम optical path अंतर (cm) चाहिए?"
+},
+"answer": "2",
+"steps": [
+{
+"en": "Δ ≈ 1/0.5 = 2 cm.",
+"hi": "Δ ≈ 1/0.5 = 2 cm।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): FT instruments record a spectrum faster than scanning instruments for the same signal-to-noise ratio.\nReason (R): FT instruments need no detector.",
+"hi": "Assertion (A): FT instruments, समान signal-to-noise अनुपात के लिए scanning instruments से तेज़ spectrum दर्ज करते हैं।\nReason (R): FT instruments को detector की ज़रूरत नहीं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (multiplex advantage); R false.",
+"hi": "A सही (multiplex लाभ); R गलत।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Supersonic-jet cooling simplifies rotational spectra because it:",
+"hi": "Supersonic-jet cooling, rotational spectra सरल करता है क्योंकि यह:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Populates only low J levels.",
+"hi": "सिर्फ कम J levels populate करता है।"
+}
+],
+"why_not": {
+"en": "B, C: unchanged; D: cooling narrows lines.",
+"hi": "B, C: अपरिवर्तित; D: cooling lines पतली करता है।"
+},
+"options": [
+{
+"en": "leaves only low J levels populated",
+"hi": "leaves only low J levels populated"
+},
+{
+"en": "increases B",
+"hi": "increases B"
+},
+{
+"en": "removes the dipole moment",
+"hi": "removes the dipole moment"
+},
+{
+"en": "raises the Doppler width",
+"hi": "raises the Doppler width"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In FT-IR, the spectrum is obtained from the interferogram by:",
+"hi": "FT-IR में interferogram से spectrum कैसे मिलता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Fourier transformation.",
+"hi": "Fourier transformation।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "Fourier transformation",
+"hi": "Fourier transformation"
+},
+{
+"en": "differentiation",
+"hi": "differentiation"
+},
+{
+"en": "a narrow slit",
+"hi": "a narrow slit"
+},
+{
+"en": "Boltzmann weighting",
+"hi": "Boltzmann weighting"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Fellgett (multiplex) advantage means an FT instrument:",
+"hi": "Fellgett (multiplex) advantage का मतलब है कि FT instrument:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Measures all frequencies simultaneously.",
+"hi": "सभी frequencies एक साथ मापता है।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: false.",
+"hi": "A: उल्टा। C, D: गलत।"
+},
+"options": [
+{
+"en": "uses a narrow slit",
+"hi": "uses a narrow slit"
+},
+{
+"en": "measures all frequencies at once",
+"hi": "measures all frequencies at once"
+},
+{
+"en": "needs no source",
+"hi": "needs no source"
+},
+{
+"en": "has no detector noise",
+"hi": "has no detector noise"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A common IR source is:",
+"hi": "आम IR source है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A Globar (heated SiC).",
+"hi": "Globar (गर्म SiC)।"
+}
+],
+"why_not": {
+"en": "A microwave. B UV. D no.",
+"hi": "A microwave। B UV। D नहीं।"
+},
+"options": [
+{
+"en": "a klystron",
+"hi": "a klystron"
+},
+{
+"en": "a deuterium lamp",
+"hi": "a deuterium lamp"
+},
+{
+"en": "a Globar",
+"hi": "a Globar"
+},
+{
+"en": "an X-ray tube",
+"hi": "an X-ray tube"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "IR cells often use KBr windows because KBr:",
+"hi": "IR cells में अक्सर KBr windows क्यों? क्योंकि KBr:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Is transparent in the mid-IR.",
+"hi": "Mid-IR में पारदर्शी है।"
+}
+],
+"why_not": {
+"en": "A, B: false. C: it is hygroscopic.",
+"hi": "A, B: गलत। C: यह hygroscopic है।"
+},
+"options": [
+{
+"en": "absorbs IR strongly",
+"hi": "absorbs IR strongly"
+},
+{
+"en": "is cheap glass",
+"hi": "is cheap glass"
+},
+{
+"en": "blocks moisture",
+"hi": "blocks moisture"
+},
+{
+"en": "is transparent in the mid-IR",
+"hi": "is transparent in the mid-IR"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Every absorption spectrometer has the same four parts: a source of radiation, a sample cell, something that sorts the radiation by frequency, and a detector. In microwave spectroscopy the source is itself tunable and monochromatic (klystrons in older instruments, Gunn diodes and synthesizers today), the radiation travels through a long metal waveguide that holds the gas, and a crystal diode detects it. A Stark electrode inside the cell applies an oscillating electric field that modulates the absorption lines (topic 09), so a phase-sensitive detector picks out only the absorption and rejects background. In the infrared a continuum source (a glowing globar rod) is used with a Michelson interferometer; in the visible and ultraviolet, tungsten and deuterium lamps with a grating, and photomultipliers or CCD arrays as detectors.",
+"hi": "हर absorption spectrometer के चार समान भाग हैं: radiation का स्रोत, sample cell, radiation को frequency से छाँटने वाला कुछ, और detector। Microwave spectroscopy में स्रोत स्वयं tunable और monochromatic है (पुराने instruments में klystrons, आज Gunn diodes और synthesizers), radiation gas रखने वाले लंबे धातु waveguide से गुज़रता है, और crystal diode उसे detect करता है। Cell के अंदर एक Stark electrode, oscillating electric field लगाता है जो absorption lines को modulate करता है (topic 09), इसलिए phase-sensitive detector सिर्फ absorption चुनता और background अस्वीकार करता है। Infrared में continuum स्रोत (चमकती globar छड़) Michelson interferometer के साथ उपयोग होता है; visible और ultraviolet में grating के साथ tungsten और deuterium lamps, और detectors के रूप में photomultipliers या CCD arrays।"
+},
+{
+"en": "Most modern instruments are Fourier-transform instruments. Instead of scanning frequencies one at a time, they record a signal in the time domain (an interferogram in FT-IR, a free-induction decay in FT-NMR and FT-microwave spectroscopy) that contains all frequencies at once, and a Fourier transform converts it into a spectrum. This brings the multiplex (Fellgett) advantage, since every frequency is measured for the whole recording time, and in optical instruments the throughput (Jacquinot) advantage, since no narrow slit is needed. In pulsed FT microwave spectroscopy the gas is cooled in a supersonic jet to a few kelvin, so only low J levels are populated and spectra of large, weakly bound complexes become simple. Resolution is set by the instrument as well as by the line width: an interferometer with maximum path difference Δ resolves about 1/Δ cm⁻¹, and an FID recorded for time t resolves about 1/t Hz.",
+"hi": "अधिकतर आधुनिक instruments, Fourier-transform instruments हैं। एक-एक frequency scan करने के बजाय वे time domain में signal दर्ज करते हैं (FT-IR में interferogram, FT-NMR और FT-microwave spectroscopy में free-induction decay) जिसमें सभी frequencies एक साथ होती हैं, और Fourier transform उसे spectrum में बदलता है। इससे multiplex (Fellgett) लाभ मिलता है, क्योंकि हर frequency पूरे recording समय तक मापी जाती है, और optical instruments में throughput (Jacquinot) लाभ, क्योंकि संकरे slit की ज़रूरत नहीं। Pulsed FT microwave spectroscopy में gas को supersonic jet में कुछ kelvin तक ठंडा किया जाता है, इसलिए सिर्फ कम J levels populated होते हैं और बड़े, कमज़ोर बंधे complexes के spectra सरल हो जाते हैं। Resolution, line width के साथ instrument से भी तय होता है: अधिकतम path अंतर Δ वाला interferometer लगभग 1/Δ cm⁻¹ resolve करता है, और समय t तक दर्ज FID लगभग 1/t Hz resolve करता है।"
+}
+],
+"fig": "r05_instrument",
+"key": {
+"en": "Source → sample → analyser → detector. Microwave: tunable monochromatic source, waveguide cell, Stark modulation, crystal diode. IR: globar + Michelson + DTGS/MCT. UV–vis: lamps + grating + PMT/CCD. FT: multiplex (Fellgett) and throughput (Jacquinot) advantages; resolution ≈ 1/Δ (interferometer), 1/t (FID); supersonic jets cool molecules.",
+"hi": "Source → sample → analyser → detector। Microwave: tunable monochromatic source, waveguide cell, Stark modulation, crystal diode। IR: globar + Michelson + DTGS/MCT। UV–vis: lamps + grating + PMT/CCD। FT: multiplex (Fellgett) और throughput (Jacquinot) लाभ; resolution ≈ 1/Δ (interferometer), 1/t (FID); supersonic jets, molecules ठंडा करते हैं।"
+},
+"figs": [
+"r05_instrument"
+]
+}
+]
+},
+"SPC-14-06": {
+"examples": [
+{
+"q": {
+"en": "Classify NH₃, CH₄, H₂O, HCN.",
+"hi": "NH₃, CH₄, H₂O, HCN वर्गीकृत कीजिए।"
+},
+"steps": [
+{
+"en": "HCN: linear.",
+"hi": "HCN: linear।"
+},
+{
+"en": "NH₃: oblate symmetric top; CH₄: spherical.",
+"hi": "NH₃: oblate symmetric top; CH₄: spherical।"
+},
+{
+"en": "H₂O: asymmetric top.",
+"hi": "H₂O: asymmetric top।"
+}
+],
+"a": {
+"en": "Four classes.",
+"hi": "चार वर्ग।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Prolate or oblate: CH₃Cl, C₆H₆?",
+"hi": "Prolate या oblate: CH₃Cl, C₆H₆?"
+},
+"steps": [
+{
+"en": "CH₃Cl: I_A < I_B = I_C: prolate.",
+"hi": "CH₃Cl: I_A < I_B = I_C: prolate।"
+},
+{
+"en": "C₆H₆: I_A = I_B < I_C: oblate.",
+"hi": "C₆H₆: I_A = I_B < I_C: oblate।"
+},
+{
+"en": "Cigar vs disc.",
+"hi": "Cigar बनाम disc।"
+}
+],
+"a": {
+"en": "Prolate, oblate.",
+"hi": "Prolate, oblate।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Planar molecule: I_A = 12, I_B = 30 u Å². I_C?",
+"hi": "Planar molecule: I_A = 12, I_B = 30 u Å²। I_C?"
+},
+"steps": [
+{
+"en": "Planar: I_C = I_A + I_B.",
+"hi": "Planar: I_C = I_A + I_B।"
+},
+{
+"en": "12 + 30.",
+"hi": "12 + 30।"
+},
+{
+"en": "42 u Å².",
+"hi": "42 u Å²।"
+}
+],
+"a": {
+"en": "42",
+"hi": "42"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Microwave active: HCl, N₂, CO₂, OCS?",
+"hi": "Microwave active: HCl, N₂, CO₂, OCS?"
+},
+"steps": [
+{
+"en": "Need a permanent dipole.",
+"hi": "Permanent dipole चाहिए।"
+},
+{
+"en": "HCl and OCS: yes.",
+"hi": "HCl और OCS: हाँ।"
+},
+{
+"en": "N₂, CO₂: no.",
+"hi": "N₂, CO₂: नहीं।"
+}
+],
+"a": {
+"en": "HCl, OCS.",
+"hi": "HCl, OCS।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is CH₄ microwave inactive?",
+"hi": "CH₄ microwave inactive क्यों?"
+},
+"steps": [
+{
+"en": "Tetrahedral symmetry.",
+"hi": "Tetrahedral symmetry।"
+},
+{
+"en": "Bond dipoles cancel.",
+"hi": "Bond dipoles cancel।"
+},
+{
+"en": "No permanent dipole.",
+"hi": "Permanent dipole नहीं।"
+}
+],
+"a": {
+"en": "μ = 0.",
+"hi": "μ = 0।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CH₃D vs CH₄ in microwave?",
+"hi": "Microwave में CH₃D बनाम CH₄?"
+},
+"steps": [
+{
+"en": "Isotopic substitution breaks symmetry slightly.",
+"hi": "Isotopic substitution symmetry थोड़ी तोड़ता।"
+},
+{
+"en": "Tiny dipole (~0.006 D).",
+"hi": "बहुत छोटा dipole (~0.006 D)।"
+},
+{
+"en": "Very weak spectrum.",
+"hi": "बहुत कमज़ोर spectrum।"
+}
+],
+"a": {
+"en": "Weakly active.",
+"hi": "कमज़ोर active।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "CH₃I is a:",
+"hi": "CH₃I है एक:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Prolate symmetric rotor (C₃ axis, cigar shape).",
+"hi": "Prolate symmetric rotor (C₃ axis, सिगार आकार)।"
+}
+],
+"why_not": {
+"en": "A: not linear; B: not tetrahedral; C: not disc-shaped.",
+"hi": "A: linear नहीं; B: tetrahedral नहीं; C: चकती आकार नहीं।"
+},
+"options": [
+{
+"en": "linear rotor",
+"hi": "linear rotor"
+},
+{
+"en": "spherical rotor",
+"hi": "spherical rotor"
+},
+{
+"en": "oblate symmetric rotor",
+"hi": "oblate symmetric rotor"
+},
+{
+"en": "prolate symmetric rotor",
+"hi": "prolate symmetric rotor"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule shows a pure rotational microwave spectrum?",
+"hi": "कौन-सा molecule pure rotational microwave spectrum दिखाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "OCS: linear and polar.",
+"hi": "OCS: linear और polar।"
+}
+],
+"why_not": {
+"en": "A–C: no permanent dipole.",
+"hi": "A–C: कोई permanent dipole नहीं।"
+},
+"options": [
+{
+"en": "CO₂",
+"hi": "CO₂"
+},
+{
+"en": "CH₄",
+"hi": "CH₄"
+},
+{
+"en": "N₂",
+"hi": "N₂"
+},
+{
+"en": "OCS",
+"hi": "OCS"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): SF₆ is a spherical rotor.\nReason (R): SF₆ has no permanent dipole moment.",
+"hi": "Assertion (A): SF₆ एक spherical rotor है।\nReason (R): SF₆ का कोई permanent dipole moment नहीं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; the class follows from equal moments (several C₄ axes), not from the absence of a dipole: R does not explain A.",
+"hi": "दोनों सही; वर्ग, बराबर moments (कई C₄ axes) से आता है, dipole की अनुपस्थिति से नहीं: R, A को नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For a planar molecule I(a) = 10 and I(b) = 25 u Å². What is I(c) in u Å²?",
+"hi": "एक planar molecule के लिए I(a) = 10 और I(b) = 25 u Å²। I(c) u Å² में क्या है?"
+},
+"answer": "35",
+"steps": [
+{
+"en": "Planar: I(c) = I(a) + I(b) = 35.",
+"hi": "Planar: I(c) = I(a) + I(b) = 35।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzene is a:",
+"hi": "Benzene है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Oblate symmetric top.",
+"hi": "Oblate symmetric top।"
+}
+],
+"why_not": {
+"en": "A: CH₃Cl. C: CH₄. D: CO₂.",
+"hi": "A: CH₃Cl। C: CH₄। D: CO₂।"
+},
+"options": [
+{
+"en": "prolate symmetric top",
+"hi": "prolate symmetric top"
+},
+{
+"en": "oblate symmetric top",
+"hi": "oblate symmetric top"
+},
+{
+"en": "spherical top",
+"hi": "spherical top"
+},
+{
+"en": "linear rotor",
+"hi": "linear rotor"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A spherical top such as SF₆ has moments of inertia:",
+"hi": "SF₆ जैसे spherical top के moments of inertia:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "I_A = I_B = I_C.",
+"hi": "I_A = I_B = I_C।"
+}
+],
+"why_not": {
+"en": "A prolate. B oblate. D linear.",
+"hi": "A prolate। B oblate। D linear।"
+},
+"options": [
+{
+"en": "I_A < I_B = I_C",
+"hi": "I_A < I_B = I_C"
+},
+{
+"en": "I_A = I_B < I_C",
+"hi": "I_A = I_B < I_C"
+},
+{
+"en": "I_A = I_B = I_C",
+"hi": "I_A = I_B = I_C"
+},
+{
+"en": "I_A = 0, I_B = I_C",
+"hi": "I_A = 0, I_B = I_C"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule has a pure rotational (microwave) spectrum?",
+"hi": "किस molecule का pure rotational (microwave) spectrum है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "OCS (polar linear).",
+"hi": "OCS (polar linear)।"
+}
+],
+"why_not": {
+"en": "A, B, C: no dipole.",
+"hi": "A, B, C: dipole नहीं।"
+},
+"options": [
+{
+"en": "N₂",
+"hi": "N₂"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+},
+{
+"en": "CH₄",
+"hi": "CH₄"
+},
+{
+"en": "OCS",
+"hi": "OCS"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The gross selection rule for pure rotational spectra requires:",
+"hi": "Pure rotational spectra के gross selection rule के लिए चाहिए:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A permanent dipole moment.",
+"hi": "Permanent dipole moment।"
+}
+],
+"why_not": {
+"en": "B: Raman. C: IR. D: EPR.",
+"hi": "B: Raman। C: IR। D: EPR।"
+},
+"options": [
+{
+"en": "a permanent dipole",
+"hi": "a permanent dipole"
+},
+{
+"en": "anisotropic polarisability",
+"hi": "anisotropic polarisability"
+},
+{
+"en": "a change of dipole in vibration",
+"hi": "a change of dipole in vibration"
+},
+{
+"en": "an unpaired electron",
+"hi": "an unpaired electron"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The rotation of any rigid molecule is described by three moments of inertia, I = Σmᵢrᵢ², about three mutually perpendicular principal axes a, b and c, labelled so that I(a) ≤ I(b) ≤ I(c). Each moment gives a rotational constant, A, B or C, with B = h/(8π²cI) in cm⁻¹ (or h/8π²I in Hz). The relationships among the three moments sort molecules into five classes. Linear molecules (HCl, CO, OCS, HC≡CH) have I(a) = 0 and I(b) = I(c). Symmetric rotors have two equal moments: prolate rotors, shaped like a cigar, have I(a) < I(b) = I(c) (CH₃I, CH₃C≡N, NH₃), while oblate rotors, shaped like a disc, have I(a) = I(b) < I(c) (benzene, BF₃). Spherical rotors have all three equal (CH₄, SF₆). Everything else is an asymmetric rotor (H₂O, H₂CO, SO₂).",
+"hi": "किसी भी rigid molecule का rotation, तीन परस्पर लंबवत principal axes a, b और c के बारे में तीन moments of inertia, I = Σmᵢrᵢ², से बताया जाता है, इस प्रकार लेबल किए गए कि I(a) ≤ I(b) ≤ I(c)। हर moment एक rotational constant, A, B या C देता है, cm⁻¹ में B = h/(8π²cI) (या Hz में h/8π²I)। तीनों moments के संबंध, molecules को पाँच वर्गों में छाँटते हैं। Linear molecules (HCl, CO, OCS, HC≡CH) का I(a) = 0 और I(b) = I(c)। Symmetric rotors के दो moments बराबर: prolate rotors, सिगार जैसे, I(a) < I(b) = I(c) (CH₃I, CH₃C≡N, NH₃), जबकि oblate rotors, चकती जैसे, I(a) = I(b) < I(c) (benzene, BF₃)। Spherical rotors के तीनों बराबर (CH₄, SF₆)। बाकी सब asymmetric rotor हैं (H₂O, H₂CO, SO₂)।"
+},
+{
+"en": "Symmetry decides the class without any calculation: a molecule with a Cₙ axis of order three or higher (or an S₄ axis) is at least a symmetric rotor, and one with several such axes (a tetrahedral or octahedral molecule) is a spherical rotor. Whether a molecule shows a pure rotational (microwave) spectrum depends on a different property, a permanent electric dipole moment, because the rotating dipole is what interacts with the oscillating electric field of the radiation. HCl, CO, OCS, CH₃I, NH₃ and H₂O have dipole moments and microwave spectra; N₂, CO₂, HC≡CH, benzene, CH₄ and SF₆ do not (CH₄ shows a vanishingly weak spectrum from centrifugal distortion). Molecules without a dipole can still be studied by rotational Raman spectroscopy (topic 10) or through rotational structure in vibrational and electronic bands.",
+"hi": "Symmetry, बिना गणना के वर्ग तय करती है: तीन या अधिक क्रम का Cₙ axis (या S₄ axis) रखने वाला molecule कम से कम symmetric rotor है, और कई ऐसे axes वाला (tetrahedral या octahedral molecule) spherical rotor है। Molecule pure rotational (microwave) spectrum दिखाता है या नहीं, यह एक अलग गुण, permanent electric dipole moment, पर निर्भर है, क्योंकि घूमता dipole ही radiation के oscillating electric field से interact करता है। HCl, CO, OCS, CH₃I, NH₃ और H₂O के dipole moments और microwave spectra हैं; N₂, CO₂, HC≡CH, benzene, CH₄ और SF₆ के नहीं (CH₄, centrifugal distortion से अत्यंत कमज़ोर spectrum दिखाता है)। बिना dipole वाले molecules भी rotational Raman spectroscopy (topic 10) से या vibrational और electronic bands में rotational structure से अध्ययन किए जा सकते हैं।"
+}
+],
+"fig": "r06_rotors",
+"key": {
+"en": "I = Σmr² about principal axes; B = h/(8π²cI). Linear I(a) = 0; prolate I(a) < I(b) = I(c); oblate I(a) = I(b) < I(c); spherical all equal; asymmetric all different. C₃ or higher (or S₄) → symmetric rotor. Microwave spectrum needs a permanent dipole.",
+"hi": "Principal axes के बारे में I = Σmr²; B = h/(8π²cI)। Linear I(a) = 0; prolate I(a) < I(b) = I(c); oblate I(a) = I(b) < I(c); spherical सब बराबर; asymmetric सब अलग। C₃ या ऊँचा (या S₄) → symmetric rotor। Microwave spectrum के लिए permanent dipole चाहिए।"
+},
+"figs": [
+"r06_rotors"
+]
+}
+]
+},
+"SPC-14-07": {
+"examples": [
+{
+"q": {
+"en": "Lines for B = 1.5 cm⁻¹.",
+"hi": "B = 1.5 cm⁻¹ के लिए lines।"
+},
+"steps": [
+{
+"en": "ν̃ = 2B(J+1).",
+"hi": "ν̃ = 2B(J+1)।"
+},
+{
+"en": "J=0→1: 3; 1→2: 6; 2→3: 9 cm⁻¹.",
+"hi": "J=0→1: 3; 1→2: 6; 2→3: 9 cm⁻¹।"
+},
+{
+"en": "Spacing 2B = 3 cm⁻¹.",
+"hi": "Spacing 2B = 3 cm⁻¹।"
+}
+],
+"a": {
+"en": "3, 6, 9 cm⁻¹",
+"hi": "3, 6, 9 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Selection rule for a linear rotor?",
+"hi": "Linear rotor के लिए selection rule?"
+},
+"steps": [
+{
+"en": "ΔJ = ±1.",
+"hi": "ΔJ = ±1।"
+},
+{
+"en": "Photon carries one unit of angular momentum.",
+"hi": "Photon एक इकाई angular momentum ले जाता।"
+},
+{
+"en": "Absorption: J → J + 1.",
+"hi": "Absorption: J → J + 1।"
+}
+],
+"a": {
+"en": "ΔJ = ±1.",
+"hi": "ΔJ = ±1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lines spaced 20.7 cm⁻¹ (HCl). B?",
+"hi": "Lines 20.7 cm⁻¹ दूर (HCl)। B?"
+},
+"steps": [
+{
+"en": "Spacing = 2B.",
+"hi": "Spacing = 2B।"
+},
+{
+"en": "B = 10.35 cm⁻¹.",
+"hi": "B = 10.35 cm⁻¹।"
+},
+{
+"en": "Light H → large B.",
+"hi": "हल्का H → बड़ा B।"
+}
+],
+"a": {
+"en": "10.35 cm⁻¹",
+"hi": "10.35 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "B = 10.59 cm⁻¹ for H³⁵Cl. r?",
+"hi": "H³⁵Cl के लिए B = 10.59 cm⁻¹। r?"
+},
+"steps": [
+{
+"en": "I = 16.858/B = 1.592 u Å².",
+"hi": "I = 16.858/B = 1.592 u Å²।"
+},
+{
+"en": "μ = (1.008 × 34.97)/35.98 ≈ 0.980 u.",
+"hi": "μ = (1.008 × 34.97)/35.98 ≈ 0.980 u।"
+},
+{
+"en": "r = √(I/μ) ≈ 1.27 Å.",
+"hi": "r = √(I/μ) ≈ 1.27 Å।"
+}
+],
+"a": {
+"en": "1.27 Å",
+"hi": "1.27 Å"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Reduced mass of ¹²C¹⁶O?",
+"hi": "¹²C¹⁶O का reduced mass?"
+},
+"steps": [
+{
+"en": "μ = m₁m₂/(m₁+m₂).",
+"hi": "μ = m₁m₂/(m₁+m₂)।"
+},
+{
+"en": "12 × 16 / 28.",
+"hi": "12 × 16 / 28।"
+},
+{
+"en": "6.857 u.",
+"hi": "6.857 u।"
+}
+],
+"a": {
+"en": "6.857 u",
+"hi": "6.857 u"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why is B(HCl) ≫ B(CO)?",
+"hi": "B(HCl) ≫ B(CO) क्यों?"
+},
+"steps": [
+{
+"en": "B ∝ 1/(μr²).",
+"hi": "B ∝ 1/(μr²)।"
+},
+{
+"en": "μ(HCl) ≈ 1 u vs 6.9 u.",
+"hi": "μ(HCl) ≈ 1 u बनाम 6.9 u।"
+},
+{
+"en": "Small μ → big B.",
+"hi": "छोटा μ → बड़ा B।"
+}
+],
+"a": {
+"en": "Small μ.",
+"hi": "छोटा μ।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A linear molecule has B = 2.0 cm⁻¹. At what wavenumber (cm⁻¹) is the J = 3 ← 2 line?",
+"hi": "एक linear molecule का B = 2.0 cm⁻¹ है। J = 3 ← 2 line किस wavenumber (cm⁻¹) पर है?"
+},
+"answer": "12",
+"steps": [
+{
+"en": "2B(J + 1) = 2 × 2.0 × 3 = 12.",
+"hi": "2B(J + 1) = 2 × 2.0 × 3 = 12।"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Lines of ¹²C¹⁶O are 3.845 cm⁻¹ apart (μ = 6.856 u). Using I = 16.858/B u Å², find r (Å, three decimals).",
+"hi": "¹²C¹⁶O की lines 3.845 cm⁻¹ दूर हैं (μ = 6.856 u)। I = 16.858/B u Å² लेकर r (Å, तीन दशमलव) निकालिए।"
+},
+"answer": "1.131",
+"steps": [
+{
+"en": "B = 1.9225; I = 8.769; r = √(8.769/6.856) = 1.131 Å.",
+"hi": "B = 1.9225; I = 8.769; r = √(8.769/6.856) = 1.131 Å।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the rigid-rotor microwave spectrum, the separation between the first line and the origin compared with the line spacing is:",
+"hi": "Rigid-rotor microwave spectrum में origin से पहली line की दूरी, line spacing की तुलना में है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "First line at 2B, spacing 2B: equal.",
+"hi": "पहली line 2B पर, अंतर 2B: बराबर।"
+}
+],
+"why_not": {
+"en": "C: that is rotational Raman (6B vs 4B); A, D: no.",
+"hi": "C: वह rotational Raman है (6B बनाम 4B); A, D: नहीं।"
+},
+"options": [
+{
+"en": "half",
+"hi": "half"
+},
+{
+"en": "equal",
+"hi": "equal"
+},
+{
+"en": "1.5 times",
+"hi": "1.5 times"
+},
+{
+"en": "three times",
+"hi": "three times"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Rotational lines of HCl lie at much higher wavenumber than those of CO.\nReason (R): HCl has a much larger reduced mass than CO.",
+"hi": "Assertion (A): HCl की rotational lines, CO की तुलना में बहुत ऊँचे wavenumber पर हैं।\nReason (R): HCl का reduced mass, CO से बहुत बड़ा है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: HCl's μ (0.98 u) is much smaller, so B is larger.",
+"hi": "A सही; R गलत: HCl का μ (0.98 u) बहुत छोटा है, इसलिए B बड़ा।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For B = 1.5 cm⁻¹, the J = 1 ← 0 line appears at:",
+"hi": "B = 1.5 cm⁻¹ के लिए J = 1 ← 0 line कहाँ आती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2B = 3 cm⁻¹.",
+"hi": "2B = 3 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A: B. B: J = 2 ← 1. D: no.",
+"hi": "A: B। B: J = 2 ← 1। D: नहीं।"
+},
+"options": [
+{
+"en": "1.5 cm⁻¹",
+"hi": "1.5 cm⁻¹"
+},
+{
+"en": "6 cm⁻¹",
+"hi": "6 cm⁻¹"
+},
+{
+"en": "3 cm⁻¹",
+"hi": "3 cm⁻¹"
+},
+{
+"en": "4.5 cm⁻¹",
+"hi": "4.5 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The reduced mass of ¹²C¹⁶O is:",
+"hi": "¹²C¹⁶O का reduced mass:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "12 × 16/28 = 6.857 u.",
+"hi": "12 × 16/28 = 6.857 u।"
+}
+],
+"why_not": {
+"en": "A: sum. B: average. C: product.",
+"hi": "A: योग। B: औसत। C: गुणन।"
+},
+"options": [
+{
+"en": "28 u",
+"hi": "28 u"
+},
+{
+"en": "14 u",
+"hi": "14 u"
+},
+{
+"en": "192 u",
+"hi": "192 u"
+},
+{
+"en": "6.857 u",
+"hi": "6.857 u"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rotational selection rule for a linear molecule is:",
+"hi": "Linear molecule के लिए rotational selection rule:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ΔJ = ±1.",
+"hi": "ΔJ = ±1।"
+}
+],
+"why_not": {
+"en": "B, C: Raman. D: no.",
+"hi": "B, C: Raman। D: नहीं।"
+},
+"options": [
+{
+"en": "ΔJ = ±1",
+"hi": "ΔJ = ±1"
+},
+{
+"en": "ΔJ = 0, ±2",
+"hi": "ΔJ = 0, ±2"
+},
+{
+"en": "ΔJ = ±2",
+"hi": "ΔJ = ±2"
+},
+{
+"en": "any ΔJ",
+"hi": "any ΔJ"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "HCl has a much larger B than CO mainly because of its:",
+"hi": "HCl का B, CO से बहुत बड़ा मुख्यतः किससे है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Much smaller reduced mass.",
+"hi": "बहुत छोटा reduced mass।"
+}
+],
+"why_not": {
+"en": "A: affects intensity. C: lowers B. D: no.",
+"hi": "A: तीव्रता। C: B घटाता। D: नहीं।"
+},
+"options": [
+{
+"en": "larger dipole",
+"hi": "larger dipole"
+},
+{
+"en": "smaller reduced mass",
+"hi": "smaller reduced mass"
+},
+{
+"en": "longer bond",
+"hi": "longer bond"
+},
+{
+"en": "higher symmetry",
+"hi": "higher symmetry"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For a diatomic or linear molecule treated as a rigid rotor, the rotational term values are F(J) = BJ(J + 1), with B = h/(8π²cI) and I = μr², where μ = m₁m₂/(m₁ + m₂) is the reduced mass. The selection rules are that the molecule must have a permanent dipole moment and that ΔJ = ±1. (ΔJ = +1 describes both absorption and emission when J is defined as the lower-state value.) The transition wavenumbers are therefore ν̃ = F(J + 1) − F(J) = 2B(J + 1): the first line, J = 1 ← 0, is at 2B, and the lines are evenly spaced by 2B. Measuring one line gives B; B gives I; I and μ give the bond length.",
+"hi": "Rigid rotor के रूप में लिए गए diatomic या linear molecule के लिए rotational term values F(J) = BJ(J + 1) हैं, B = h/(8π²cI) और I = μr² के साथ, जहाँ μ = m₁m₂/(m₁ + m₂) reduced mass है। Selection rules: molecule का permanent dipole moment होना चाहिए और ΔJ = ±1। (J को निचली state का मान मानने पर ΔJ = +1, absorption और emission दोनों बताता है।) इसलिए transition wavenumbers ν̃ = F(J + 1) − F(J) = 2B(J + 1) हैं: पहली line, J = 1 ← 0, 2B पर है, और lines 2B से समान दूरी पर हैं। एक line मापने से B मिलता है; B से I; I और μ से bond length।"
+},
+{
+"en": "Carbon monoxide is the textbook example. Its J = 1 ← 0 transition is at 115.271 GHz (3.845 cm⁻¹), so B₀ = 57.636 GHz = 1.9225 cm⁻¹. With μ(¹²C¹⁶O) = 6.856 u, I = h/(8π²B) = 1.45 × 10⁻⁴⁶ kg m², and r₀ = √(I/μ) = 1.131 Å. A practical shortcut is I (in u Å²) = 16.858/B (in cm⁻¹), so r = √(16.858/(Bμ)) with μ in u. Light molecules have large B and their lines fall in the far infrared: H³⁵Cl has B ≈ 10.4 cm⁻¹, so its lines are about 21 cm⁻¹ apart. Heavy molecules have small B and their spectra lie in the microwave region. The accuracy is remarkable: microwave frequencies are measured to better than one part in 10⁷, so bond lengths are known to about 0.0001 Å.",
+"hi": "Carbon monoxide पाठ्यपुस्तक उदाहरण है। इसका J = 1 ← 0 transition 115.271 GHz (3.845 cm⁻¹) पर है, इसलिए B₀ = 57.636 GHz = 1.9225 cm⁻¹। μ(¹²C¹⁶O) = 6.856 u के साथ I = h/(8π²B) = 1.45 × 10⁻⁴⁶ kg m², और r₀ = √(I/μ) = 1.131 Å। एक व्यावहारिक shortcut है I (u Å² में) = 16.858/B (cm⁻¹ में), इसलिए u में μ के साथ r = √(16.858/(Bμ))। हल्के molecules का B बड़ा है और उनकी lines far infrared में पड़ती हैं: H³⁵Cl का B ≈ 10.4 cm⁻¹ है, इसलिए उसकी lines लगभग 21 cm⁻¹ दूर हैं। भारी molecules का B छोटा है और उनके spectra microwave क्षेत्र में हैं। सटीकता उल्लेखनीय है: microwave frequencies, 10⁷ में एक भाग से बेहतर मापी जाती हैं, इसलिए bond lengths लगभग 0.0001 Å तक ज्ञात हैं।"
+}
+],
+"fig": "r07_co_spectrum",
+"key": {
+"en": "F(J) = BJ(J + 1); B = h/(8π²cI), I = μr². Rules: permanent dipole, ΔJ = ±1. Lines ν̃ = 2B(J + 1): first at 2B, spacing 2B. I (u Å²) = 16.858/B (cm⁻¹). CO: 115.271 GHz → B = 1.9225 cm⁻¹, r₀ = 1.131 Å. HCl: B ≈ 10.4 cm⁻¹, r ≈ 1.28 Å.",
+"hi": "F(J) = BJ(J + 1); B = h/(8π²cI), I = μr²। नियम: permanent dipole, ΔJ = ±1। Lines ν̃ = 2B(J + 1): पहली 2B पर, अंतर 2B। I (u Å²) = 16.858/B (cm⁻¹)। CO: 115.271 GHz → B = 1.9225 cm⁻¹, r₀ = 1.131 Å। HCl: B ≈ 10.4 cm⁻¹, r ≈ 1.28 Å।"
+},
+"figs": [
+"r07_co_spectrum"
+]
+}
+]
+},
+"SPC-14-08": {
+"examples": [
+{
+"q": {
+"en": "J_max for B = 2 cm⁻¹ at 298 K.",
+"hi": "298 K पर B = 2 cm⁻¹ के लिए J_max।"
+},
+"steps": [
+{
+"en": "J_max = √(kT/2hcB) − ½.",
+"hi": "J_max = √(kT/2hcB) − ½।"
+},
+{
+"en": "√(207/4) − 0.5 = 7.19 − 0.5.",
+"hi": "√(207/4) − 0.5 = 7.19 − 0.5।"
+},
+{
+"en": "≈ 6.7 → J = 7.",
+"hi": "≈ 6.7 → J = 7।"
+}
+],
+"a": {
+"en": "J = 7",
+"hi": "J = 7"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do intensities rise then fall with J?",
+"hi": "तीव्रता J के साथ पहले बढ़ती फिर घटती क्यों?"
+},
+"steps": [
+{
+"en": "Degeneracy 2J + 1 rises.",
+"hi": "Degeneracy 2J + 1 बढ़ती।"
+},
+{
+"en": "Boltzmann factor falls.",
+"hi": "Boltzmann factor घटता।"
+},
+{
+"en": "Product has a maximum.",
+"hi": "गुणनफल का maximum।"
+}
+],
+"a": {
+"en": "g × Boltzmann.",
+"hi": "g × Boltzmann।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cooling shifts J_max how?",
+"hi": "ठंडा करने पर J_max कैसे बदलता?"
+},
+"steps": [
+{
+"en": "J_max ∝ √T.",
+"hi": "J_max ∝ √T।"
+},
+{
+"en": "Lower T → lower J_max.",
+"hi": "कम T → कम J_max।"
+},
+{
+"en": "Jet-cooled: only low J.",
+"hi": "Jet-cooled: केवल कम J।"
+}
+],
+"a": {
+"en": "Lower.",
+"hi": "कम।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Line positions with distortion.",
+"hi": "Distortion के साथ line positions।"
+},
+"steps": [
+{
+"en": "ν̃ = 2B(J+1) − 4D(J+1)³.",
+"hi": "ν̃ = 2B(J+1) − 4D(J+1)³।"
+},
+{
+"en": "High-J lines shift down.",
+"hi": "High-J lines नीचे खिसकतीं।"
+},
+{
+"en": "Spacing shrinks slightly.",
+"hi": "Spacing थोड़ी घटती।"
+}
+],
+"a": {
+"en": "Spacing decreases.",
+"hi": "Spacing घटती।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Estimate D from B and ω̃.",
+"hi": "B और ω̃ से D अनुमान।"
+},
+"steps": [
+{
+"en": "D = 4B³/ω̃².",
+"hi": "D = 4B³/ω̃²।"
+},
+{
+"en": "HCl: B 10.6, ω̃ 2990.",
+"hi": "HCl: B 10.6, ω̃ 2990।"
+},
+{
+"en": "D ≈ 4 × 1191/8.94×10⁶ ≈ 5.3 × 10⁻⁴ cm⁻¹.",
+"hi": "D ≈ 4 × 1191/8.94×10⁶ ≈ 5.3 × 10⁻⁴ cm⁻¹।"
+}
+],
+"a": {
+"en": "≈ 5 × 10⁻⁴ cm⁻¹",
+"hi": "≈ 5 × 10⁻⁴ cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Physical meaning of distortion?",
+"hi": "Distortion का भौतिक अर्थ?"
+},
+"steps": [
+{
+"en": "Fast rotation stretches the bond.",
+"hi": "तेज़ rotation bond खींचता।"
+},
+{
+"en": "Larger I, smaller effective B.",
+"hi": "बड़ा I, छोटा प्रभावी B।"
+},
+{
+"en": "Softer bonds distort more.",
+"hi": "नरम bonds ज़्यादा distort।"
+}
+],
+"a": {
+"en": "Bond stretching.",
+"hi": "Bond खिंचाव।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Find J_max (nearest integer) for a molecule with B = 0.5 cm⁻¹ at 298 K (kT/hc = 207 cm⁻¹).",
+"hi": "298 K (kT/hc = 207 cm⁻¹) पर B = 0.5 cm⁻¹ वाले molecule के लिए J_max (निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "14",
+"steps": [
+{
+"en": "√(207/1.0) − 0.5 = 14.4 − 0.5 = 13.9 ≈ 14.",
+"hi": "√(207/1.0) − 0.5 = 14.4 − 0.5 = 13.9 ≈ 14।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Centrifugal distortion makes the spacing between successive rotational lines:",
+"hi": "Centrifugal distortion, लगातार rotational lines के बीच का अंतर बनाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Decrease slowly with J.",
+"hi": "J के साथ धीरे-धीरे घटता।"
+}
+],
+"why_not": {
+"en": "B: wrong sign; C: rigid rotor only; D: no.",
+"hi": "B: गलत चिह्न; C: सिर्फ rigid rotor; D: नहीं।"
+},
+"options": [
+{
+"en": "decrease slowly with J",
+"hi": "decrease slowly with J"
+},
+{
+"en": "increase with J",
+"hi": "increase with J"
+},
+{
+"en": "exactly 2B",
+"hi": "exactly 2B"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The centrifugal distortion constant D gives an estimate of the vibrational wavenumber of a diatomic.\nReason (R): For a diatomic D = 4B³/ω².",
+"hi": "Assertion (A): Centrifugal distortion constant D, diatomic के vibrational wavenumber का अनुमान देता है।\nReason (R): Diatomic के लिए D = 4B³/ω²।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rotational population N_J first rises with J because of the:",
+"hi": "Rotational population N_J पहले J के साथ बढ़ती है किसके कारण:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Degeneracy 2J + 1.",
+"hi": "Degeneracy 2J + 1।"
+}
+],
+"why_not": {
+"en": "A: falls with J; B, C: not population factors.",
+"hi": "A: J के साथ घटता; B, C: population गुणक नहीं।"
+},
+"options": [
+{
+"en": "Boltzmann factor",
+"hi": "Boltzmann factor"
+},
+{
+"en": "centrifugal distortion",
+"hi": "centrifugal distortion"
+},
+{
+"en": "dipole moment",
+"hi": "dipole moment"
+},
+{
+"en": "degeneracy 2J + 1",
+"hi": "degeneracy 2J + 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At 298 K, which gas has its rotational intensity maximum at the highest J?",
+"hi": "298 K पर किस gas का rotational तीव्रता maximum सबसे ऊँचे J पर है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Smallest B: I₂ (J_max ∝ 1/√B).",
+"hi": "सबसे छोटा B: I₂ (J_max ∝ 1/√B)।"
+}
+],
+"why_not": {
+"en": "A, B, C: larger B, lower J_max.",
+"hi": "A, B, C: बड़ा B, कम J_max।"
+},
+"options": [
+{
+"en": "HCl (B = 10.6 cm⁻¹)",
+"hi": "HCl (B = 10.6 cm⁻¹)"
+},
+{
+"en": "H₂ (B = 60 cm⁻¹)",
+"hi": "H₂ (B = 60 cm⁻¹)"
+},
+{
+"en": "N₂ (B = 2.0 cm⁻¹)",
+"hi": "N₂ (B = 2.0 cm⁻¹)"
+},
+{
+"en": "I₂ (B = 0.037 cm⁻¹)",
+"hi": "I₂ (B = 0.037 cm⁻¹)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The centrifugal distortion constant D can be estimated from:",
+"hi": "Centrifugal distortion constant D का अनुमान किससे लगता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "D = 4B³/ω̃².",
+"hi": "D = 4B³/ω̃²।"
+}
+],
+"why_not": {
+"en": "B: line position. C, D: no.",
+"hi": "B: line position। C, D: नहीं।"
+},
+"options": [
+{
+"en": "4B³/ω̃²",
+"hi": "4B³/ω̃²"
+},
+{
+"en": "2B(J+1)",
+"hi": "2B(J+1)"
+},
+{
+"en": "B/ω̃",
+"hi": "B/ω̃"
+},
+{
+"en": "kT/hc",
+"hi": "kT/hc"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Cooling a gas sample moves the intensity maximum of its rotational spectrum to:",
+"hi": "Gas sample को ठंडा करने पर rotational spectrum का तीव्रता maximum जाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Lower J.",
+"hi": "कम J पर।"
+}
+],
+"why_not": {
+"en": "A: opposite. C: no. D: extreme.",
+"hi": "A: उल्टा। C: नहीं। D: चरम।"
+},
+"options": [
+{
+"en": "higher J",
+"hi": "higher J"
+},
+{
+"en": "lower J",
+"hi": "lower J"
+},
+{
+"en": "the same J",
+"hi": "the same J"
+},
+{
+"en": "J = 0 only",
+"hi": "J = 0 only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Centrifugal distortion arises because rotation:",
+"hi": "Centrifugal distortion क्यों होता है? क्योंकि rotation:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Stretches the bond.",
+"hi": "Bond खींचता है।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, D: no.",
+"hi": "A: उल्टा। B, D: नहीं।"
+},
+"options": [
+{
+"en": "shortens the bond",
+"hi": "shortens the bond"
+},
+{
+"en": "removes the dipole",
+"hi": "removes the dipole"
+},
+{
+"en": "stretches the bond",
+"hi": "stretches the bond"
+},
+{
+"en": "excites vibration",
+"hi": "excites vibration"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The lines of a rotational spectrum are not equally intense. Intensity follows the population of the lower level, which is the product of a degeneracy factor that rises with J and a Boltzmann factor that falls: N_J/N₀ = (2J + 1) exp[−hcBJ(J + 1)/kT]. The product passes through a maximum at J_max = √(kT/2hcB) − ½. For CO at 298 K, kT/hc = 207 cm⁻¹ and J_max = √(207/3.845) − ½ = 6.8, so the strongest absorption starts from J = 7. Molecules with smaller B, or hotter gases, have their maximum at higher J. (Strictly, absorption intensity also depends on the frequency and on the population difference between the two levels, but the population pattern sets the overall envelope.)",
+"hi": "Rotational spectrum की lines समान तीव्र नहीं। तीव्रता निचले level की population का पालन करती है, जो J के साथ बढ़ने वाले degeneracy गुणक और घटने वाले Boltzmann गुणक का गुणनफल है: N_J/N₀ = (2J + 1) exp[−hcBJ(J + 1)/kT]। यह गुणनफल J_max = √(kT/2hcB) − ½ पर अधिकतम से गुज़रता है। 298 K पर CO के लिए kT/hc = 207 cm⁻¹ और J_max = √(207/3.845) − ½ = 6.8, इसलिए सबसे तीव्र absorption J = 7 से शुरू होता है। छोटे B वाले molecules, या गर्म gases, का अधिकतम ऊँचे J पर होता है। (सख्ती से, absorption तीव्रता frequency और दोनों levels के population अंतर पर भी निर्भर है, पर population pattern समग्र आकार तय करता है।)"
+},
+{
+"en": "A real bond is not rigid. As the molecule spins faster, centrifugal force stretches the bond, I increases and the levels lie slightly lower than BJ(J + 1). The correction is F(J) = BJ(J + 1) − DJ²(J + 1)², where D is the centrifugal distortion constant, and the transitions become ν̃ = 2B(J + 1) − 4D(J + 1)³. The spacing between adjacent lines therefore shrinks slowly with J. In the accurate CO data the spacings fall from 115.2712 GHz to 115.2049 GHz over the first six lines; plotting ν/(J + 1) against (J + 1)² gives a straight line with intercept 2B and slope −4D, yielding B = 57.636 GHz and D = 0.184 MHz. D is tiny (D/B ≈ 3 × 10⁻⁶) but measurable, and it is linked to the bond stiffness: for a diatomic D = 4B³/ω², so the rotational spectrum even gives an estimate of the vibrational wavenumber ω.",
+"hi": "वास्तविक bond rigid नहीं। Molecule के तेज़ घूमने पर centrifugal बल bond को खींचता है, I बढ़ता है और levels, BJ(J + 1) से थोड़े नीचे होते हैं। सुधार F(J) = BJ(J + 1) − DJ²(J + 1)² है, जहाँ D centrifugal distortion constant है, और transitions ν̃ = 2B(J + 1) − 4D(J + 1)³ बनते हैं। इसलिए आसन्न lines के बीच का अंतर J के साथ धीरे-धीरे घटता है। CO के सटीक data में पहली छह lines पर spacings 115.2712 GHz से 115.2049 GHz तक घटते हैं; ν/(J + 1) को (J + 1)² के विरुद्ध plot करने पर intercept 2B और slope −4D वाली सीधी रेखा मिलती है, जिससे B = 57.636 GHz और D = 0.184 MHz। D बहुत छोटा है (D/B ≈ 3 × 10⁻⁶) पर मापने योग्य, और bond की कठोरता से जुड़ा है: diatomic के लिए D = 4B³/ω², इसलिए rotational spectrum, vibrational wavenumber ω का अनुमान भी देता है।"
+}
+],
+"fig": "r08_intensity_distortion",
+"key": {
+"en": "N_J/N₀ = (2J + 1)e^(−hcBJ(J + 1)/kT); J_max = √(kT/2hcB) − ½ (CO, 298 K: J = 7). Centrifugal distortion: F(J) = BJ(J + 1) − DJ²(J + 1)²; ν̃ = 2B(J + 1) − 4D(J + 1)³; spacings shrink. Plot ν/(J + 1) vs (J + 1)²: intercept 2B, slope −4D. D = 4B³/ω² (diatomic).",
+"hi": "N_J/N₀ = (2J + 1)e^(−hcBJ(J + 1)/kT); J_max = √(kT/2hcB) − ½ (CO, 298 K: J = 7)। Centrifugal distortion: F(J) = BJ(J + 1) − DJ²(J + 1)²; ν̃ = 2B(J + 1) − 4D(J + 1)³; spacings घटते हैं। ν/(J + 1) बनाम (J + 1)² plot: intercept 2B, slope −4D। D = 4B³/ω² (diatomic)।"
+},
+"figs": [
+"r08_intensity_distortion"
+]
+}
+]
+},
+"SPC-14-09": {
+"examples": [
+{
+"q": {
+"en": "Symmetric-top energies.",
+"hi": "Symmetric-top energies।"
+},
+"steps": [
+{
+"en": "F(J,K) = BJ(J+1) + (A − B)K².",
+"hi": "F(J,K) = BJ(J+1) + (A − B)K²।"
+},
+{
+"en": "K = projection on the figure axis, |K| ≤ J.",
+"hi": "K = figure axis पर projection, |K| ≤ J।"
+},
+{
+"en": "Selection: ΔJ = ±1, ΔK = 0.",
+"hi": "Selection: ΔJ = ±1, ΔK = 0।"
+}
+],
+"a": {
+"en": "K term cancels.",
+"hi": "K पद cancel।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why do symmetric-top lines look like a linear rotor?",
+"hi": "Symmetric-top lines linear rotor जैसी क्यों?"
+},
+"steps": [
+{
+"en": "ΔK = 0: K term unchanged.",
+"hi": "ΔK = 0: K पद नहीं बदलता।"
+},
+{
+"en": "ν̃ = 2B(J+1).",
+"hi": "ν̃ = 2B(J+1)।"
+},
+{
+"en": "Distortion D_JK splits by K.",
+"hi": "Distortion D_JK, K से बाँटता।"
+}
+],
+"a": {
+"en": "Same pattern.",
+"hi": "वही pattern।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Count K components for J = 3 → 4 line.",
+"hi": "J = 3 → 4 line के लिए K components गिनिए।"
+},
+"steps": [
+{
+"en": "K = 0, 1, 2, 3.",
+"hi": "K = 0, 1, 2, 3।"
+},
+{
+"en": "Each slightly shifted by D_JK.",
+"hi": "हर एक D_JK से थोड़ा खिसका।"
+},
+{
+"en": "Four components.",
+"hi": "चार components।"
+}
+],
+"a": {
+"en": "4",
+"hi": "4"
+},
+"mols": []
+},
+{
+"q": {
+"en": "B(¹²CO) = 1.923. Predict B(¹³CO).",
+"hi": "B(¹²CO) = 1.923। B(¹³CO) predict कीजिए।"
+},
+"steps": [
+{
+"en": "B ∝ 1/μ; r unchanged.",
+"hi": "B ∝ 1/μ; r नहीं बदलता।"
+},
+{
+"en": "μ 6.857 → 7.172.",
+"hi": "μ 6.857 → 7.172।"
+},
+{
+"en": "1.923 × 6.857/7.172 ≈ 1.838.",
+"hi": "1.923 × 6.857/7.172 ≈ 1.838।"
+}
+],
+"a": {
+"en": "1.838 cm⁻¹",
+"hi": "1.838 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why use several isotopologues?",
+"hi": "कई isotopologues क्यों?"
+},
+"steps": [
+{
+"en": "One B gives one moment.",
+"hi": "एक B, एक moment देता।"
+},
+{
+"en": "Polyatomics need more data.",
+"hi": "Polyatomics को ज़्यादा data।"
+},
+{
+"en": "Substitution (Kraitchman) gives atom positions.",
+"hi": "Substitution (Kraitchman) atom स्थितियाँ देता।"
+}
+],
+"a": {
+"en": "More equations.",
+"hi": "ज़्यादा समीकरण।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Stark effect: what is measured?",
+"hi": "Stark effect: क्या मापा जाता?"
+},
+"steps": [
+{
+"en": "Electric field splits M_J levels.",
+"hi": "Electric field, M_J levels बाँटता।"
+},
+{
+"en": "Splitting ∝ μ E.",
+"hi": "Splitting ∝ μ E।"
+},
+{
+"en": "Gives the dipole moment.",
+"hi": "Dipole moment देता।"
+}
+],
+"a": {
+"en": "μ.",
+"hi": "μ।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For a symmetric rotor, the microwave selection rules are:",
+"hi": "Symmetric rotor के लिए microwave selection rules हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "ΔJ = ±1, ΔK = 0.",
+"hi": "ΔJ = ±1, ΔK = 0।"
+}
+],
+"why_not": {
+"en": "A: Raman; B, D: not for the dipole along the axis.",
+"hi": "A: Raman; B, D: axis पर dipole के लिए नहीं।"
+},
+"options": [
+{
+"en": "ΔJ = ±2, ΔK = 0",
+"hi": "ΔJ = ±2, ΔK = 0"
+},
+{
+"en": "ΔJ = 0, ΔK = ±1",
+"hi": "ΔJ = 0, ΔK = ±1"
+},
+{
+"en": "ΔJ = ±1, ΔK = 0",
+"hi": "ΔJ = ±1, ΔK = 0"
+},
+{
+"en": "ΔJ = ±1, ΔK = ±1",
+"hi": "ΔJ = ±1, ΔK = ±1"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "B(¹²C¹⁶O) = 1.923 cm⁻¹. Using μ = 6.856 and 7.172 u, predict B(¹³C¹⁶O) (cm⁻¹, three decimals).",
+"hi": "B(¹²C¹⁶O) = 1.923 cm⁻¹। μ = 6.856 और 7.172 u लेकर B(¹³C¹⁶O) (cm⁻¹, तीन दशमलव) बताइए।"
+},
+"answer": "1.838",
+"steps": [
+{
+"en": "1.923 × 6.856/7.172 = 1.838.",
+"hi": "1.923 × 6.856/7.172 = 1.838।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Stark effect is used to measure molecular dipole moments.\nReason (R): An electric field changes the bond length of a molecule.",
+"hi": "Assertion (A): Stark effect, molecular dipole moments मापने के लिए उपयोग होता है।\nReason (R): Electric field, molecule की bond length बदलता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the field splits M_J levels by an amount depending on μ.",
+"hi": "A सही; R गलत: field, μ पर निर्भर मात्रा से M_J levels बाँटता है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which bond length is the same for ¹⁴N₂ and ¹⁵N₂?",
+"hi": "¹⁴N₂ और ¹⁵N₂ के लिए कौन-सी bond length समान है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "rₑ (potential minimum).",
+"hi": "rₑ (potential minimum)।"
+}
+],
+"why_not": {
+"en": "A: zero-point averaged, isotope-dependent; C, D: no.",
+"hi": "A: zero-point औसत, isotope-निर्भर; C, D: नहीं।"
+},
+"options": [
+{
+"en": "r₀",
+"hi": "r₀"
+},
+{
+"en": "rₑ",
+"hi": "rₑ"
+},
+{
+"en": "both",
+"hi": "both"
+},
+{
+"en": "neither",
+"hi": "neither"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Isotopic substitution changes a molecule's rotational constant because it changes:",
+"hi": "Isotopic substitution rotational constant क्यों बदलता है? क्योंकि यह बदलता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The reduced mass (r unchanged).",
+"hi": "Reduced mass (r नहीं बदलता)।"
+}
+],
+"why_not": {
+"en": "B, C, D: essentially unchanged.",
+"hi": "B, C, D: लगभग अपरिवर्तित।"
+},
+"options": [
+{
+"en": "the reduced mass",
+"hi": "the reduced mass"
+},
+{
+"en": "the bond length",
+"hi": "the bond length"
+},
+{
+"en": "the dipole",
+"hi": "the dipole"
+},
+{
+"en": "the electronic state",
+"hi": "the electronic state"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A J = 3 → 4 line of a symmetric top split by centrifugal distortion shows how many K components?",
+"hi": "Centrifugal distortion से बँटी symmetric top की J = 3 → 4 line कितने K components दिखाती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "K = 0–3: four.",
+"hi": "K = 0–3: चार।"
+}
+],
+"why_not": {
+"en": "A: missed K = 0. C: 2J+1. D: no distortion.",
+"hi": "A: K = 0 छूटा। C: 2J+1। D: distortion नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "7",
+"hi": "7"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Stark effect in microwave spectra is used to determine:",
+"hi": "Microwave spectra में Stark effect किसे निर्धारित करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The dipole moment.",
+"hi": "Dipole moment।"
+}
+],
+"why_not": {
+"en": "A: from B. B, D: no.",
+"hi": "A: B से। B, D: नहीं।"
+},
+"options": [
+{
+"en": "the bond length",
+"hi": "the bond length"
+},
+{
+"en": "the nuclear spin",
+"hi": "the nuclear spin"
+},
+{
+"en": "the dipole moment",
+"hi": "the dipole moment"
+},
+{
+"en": "the temperature",
+"hi": "the temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The term in symmetric-top energies that depends on K is:",
+"hi": "Symmetric-top energies में K पर निर्भर पद:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(A − B)K².",
+"hi": "(A − B)K²।"
+}
+],
+"why_not": {
+"en": "A, B, C: J only.",
+"hi": "A, B, C: केवल J।"
+},
+"options": [
+{
+"en": "BJ(J+1)",
+"hi": "BJ(J+1)"
+},
+{
+"en": "2B(J+1)",
+"hi": "2B(J+1)"
+},
+{
+"en": "DJ²(J+1)²",
+"hi": "DJ²(J+1)²"
+},
+{
+"en": "(A − B)K²",
+"hi": "(A − B)K²"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A symmetric rotor needs a second quantum number, K, the component of the rotational angular momentum along the symmetry axis (K = 0, ±1, …, ±J). For a prolate rotor F(J, K) = BJ(J + 1) + (A − B)K², and for an oblate rotor A is replaced by C. The selection rules for the microwave spectrum are ΔJ = ±1 and ΔK = 0, because the dipole lies along the symmetry axis and rotation about that axis does not move it. The K term therefore cancels and the lines are again at 2B(J + 1); only centrifugal distortion splits each line into closely spaced K components, ν̃ = 2B(J + 1) − 4D_J(J + 1)³ − 2D_JK(J + 1)K². Counting the K components of a line tells you its J. Asymmetric rotors have no simple formula and their spectra are fitted with A, B and C.",
+"hi": "Symmetric rotor को दूसरा quantum number K चाहिए, symmetry axis पर rotational angular momentum का घटक (K = 0, ±1, …, ±J)। Prolate rotor के लिए F(J, K) = BJ(J + 1) + (A − B)K², और oblate rotor के लिए A की जगह C। Microwave spectrum के selection rules ΔJ = ±1 और ΔK = 0 हैं, क्योंकि dipole symmetry axis पर है और उस axis के बारे में rotation उसे नहीं हिलाता। इसलिए K पद रद्द होता है और lines फिर 2B(J + 1) पर हैं; सिर्फ centrifugal distortion हर line को पास-पास K घटकों में बाँटता है, ν̃ = 2B(J + 1) − 4D_J(J + 1)³ − 2D_JK(J + 1)K²। किसी line के K घटक गिनने से उसका J पता चलता है। Asymmetric rotors का कोई सरल सूत्र नहीं और उनके spectra, A, B और C से fit किए जाते हैं।"
+},
+{
+"en": "Isotopic substitution changes the masses but not the potential, so the bond length stays (almost) the same while B changes as 1/μ: ¹³C¹⁶O has B = 1.838 cm⁻¹ against 1.923 cm⁻¹ for ¹²C¹⁶O, and DCl has about half the B of HCl. For a polyatomic molecule one spectrum gives at most three moments of inertia, not enough for all bond lengths and angles; spectra of several isotopologues provide the extra equations (the substitution structure). Bond lengths come in two kinds: r₀ from B₀ in the zero-point vibrational level, which differs slightly between isotopologues, and rₑ at the minimum of the potential curve, which does not (¹⁴N₂: r₀ = 1.1001 Å, rₑ = 1.0977 Å). Finally, an electric field splits each J level into components labelled by |M_J| (the Stark effect); for a linear molecule the shift is proportional to μ²E², so measuring it gives accurate dipole moments, for example 0.715 D for OCS. Microwave spectroscopy has also identified more than a hundred molecules in interstellar clouds, from CO and HCN to the cyanopolyynes HC₂ₙ₊₁N.",
+"hi": "Isotopic substitution, masses बदलता है पर potential नहीं, इसलिए bond length (लगभग) समान रहती है जबकि B, 1/μ के रूप में बदलता है: ¹³C¹⁶O का B = 1.838 cm⁻¹, ¹²C¹⁶O के 1.923 cm⁻¹ के विरुद्ध, और DCl का B, HCl का लगभग आधा। Polyatomic molecule के लिए एक spectrum अधिकतम तीन moments of inertia देता है, सभी bond lengths और angles के लिए पर्याप्त नहीं; कई isotopologues के spectra अतिरिक्त समीकरण देते हैं (substitution structure)। Bond lengths दो प्रकार की हैं: zero-point vibrational level में B₀ से r₀, जो isotopologues में थोड़ा अलग है, और potential curve के minimum पर rₑ, जो नहीं (¹⁴N₂: r₀ = 1.1001 Å, rₑ = 1.0977 Å)। अंत में, electric field हर J level को |M_J| से लेबल घटकों में बाँटता है (Stark effect); linear molecule के लिए shift, μ²E² के अनुपात में है, इसलिए इसे मापने से सटीक dipole moments मिलते हैं, जैसे OCS के लिए 0.715 D। Microwave spectroscopy ने interstellar बादलों में सौ से अधिक molecules भी पहचाने हैं, CO और HCN से cyanopolyynes HC₂ₙ₊₁N तक।"
+}
+],
+"fig": "r09_symtop_isotopes",
+"key": {
+"en": "Symmetric rotor: F(J, K) = BJ(J + 1) + (A − B)K²; ΔJ = ±1, ΔK = 0 → lines at 2B(J + 1), split only by D_JK. Isotopes: B ∝ 1/μ, r almost unchanged; several isotopologues → full structure. r₀ (isotope-dependent) vs rₑ (not). Stark effect ∝ μ²: dipole moments.",
+"hi": "Symmetric rotor: F(J, K) = BJ(J + 1) + (A − B)K²; ΔJ = ±1, ΔK = 0 → 2B(J + 1) पर lines, सिर्फ D_JK से बँटी। Isotopes: B ∝ 1/μ, r लगभग अपरिवर्तित; कई isotopologues → पूर्ण structure। r₀ (isotope-निर्भर) बनाम rₑ (नहीं)। Stark effect ∝ μ²: dipole moments।"
+},
+"figs": [
+"r09_symtop_isotopes"
+]
+}
+]
+},
+"SPC-14-10": {
+"examples": [
+{
+"q": {
+"en": "Stokes lines for B = 2 cm⁻¹.",
+"hi": "B = 2 cm⁻¹ के लिए Stokes lines।"
+},
+"steps": [
+{
+"en": "ΔJ = +2: shift = 4B(J + 3/2).",
+"hi": "ΔJ = +2: shift = 4B(J + 3/2)।"
+},
+{
+"en": "J = 0: 6B = 12; J = 1: 10B = 20 cm⁻¹.",
+"hi": "J = 0: 6B = 12; J = 1: 10B = 20 cm⁻¹।"
+},
+{
+"en": "Spacing 4B = 8 cm⁻¹.",
+"hi": "Spacing 4B = 8 cm⁻¹।"
+}
+],
+"a": {
+"en": "12, 20, 28 …",
+"hi": "12, 20, 28 …"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which molecules give rotational Raman spectra?",
+"hi": "कौन से molecules rotational Raman spectra देते?"
+},
+"steps": [
+{
+"en": "Need anisotropic polarisability.",
+"hi": "Anisotropic polarisability चाहिए।"
+},
+{
+"en": "All linear molecules: yes (N₂, CO₂).",
+"hi": "सभी linear molecules: हाँ (N₂, CO₂)।"
+},
+{
+"en": "Spherical tops (CH₄, SF₆): no.",
+"hi": "Spherical tops (CH₄, SF₆): नहीं।"
+}
+],
+"a": {
+"en": "Anisotropy.",
+"hi": "Anisotropy।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Raman vs microwave for N₂?",
+"hi": "N₂ के लिए Raman बनाम microwave?"
+},
+"steps": [
+{
+"en": "N₂ has no dipole: no microwave.",
+"hi": "N₂ का dipole नहीं: microwave नहीं।"
+},
+{
+"en": "Polarisability anisotropic.",
+"hi": "Polarisability anisotropic।"
+},
+{
+"en": "Raman gives its B.",
+"hi": "Raman इसका B देता।"
+}
+],
+"a": {
+"en": "Raman only.",
+"hi": "केवल Raman।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why does CO₂ show only even-J lines?",
+"hi": "CO₂ केवल even-J lines क्यों दिखाता?"
+},
+"steps": [
+{
+"en": "¹⁶O nuclei are bosons with I = 0.",
+"hi": "¹⁶O nuclei, I = 0 वाले bosons।"
+},
+{
+"en": "Total wavefunction must be symmetric.",
+"hi": "कुल wavefunction symmetric होना चाहिए।"
+},
+{
+"en": "Odd-J levels do not exist.",
+"hi": "Odd-J levels मौजूद नहीं।"
+}
+],
+"a": {
+"en": "Only even J.",
+"hi": "केवल even J।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "¹⁴N₂ intensity alternation?",
+"hi": "¹⁴N₂ तीव्रता alternation?"
+},
+"steps": [
+{
+"en": "I = 1 nuclei.",
+"hi": "I = 1 nuclei।"
+},
+{
+"en": "Even : odd J weights = 2 : 1.",
+"hi": "Even : odd J weights = 2 : 1।"
+},
+{
+"en": "Alternating strong/weak lines.",
+"hi": "बारी-बारी तेज़/कमज़ोर lines।"
+}
+],
+"a": {
+"en": "2 : 1.",
+"hi": "2 : 1।"
+},
+"mols": []
+},
+{
+"q": {
+"en": "H₂: ortho vs para?",
+"hi": "H₂: ortho बनाम para?"
+},
+"steps": [
+{
+"en": "I = ½ nuclei (fermions).",
+"hi": "I = ½ nuclei (fermions)।"
+},
+{
+"en": "Odd J (ortho) : even J (para) = 3 : 1.",
+"hi": "Odd J (ortho) : even J (para) = 3 : 1।"
+},
+{
+"en": "Alternation 3 : 1.",
+"hi": "Alternation 3 : 1।"
+}
+],
+"a": {
+"en": "3 : 1.",
+"hi": "3 : 1।"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "For N₂ (B = 1.998 cm⁻¹), at what Raman shift (cm⁻¹, one decimal) is the first Stokes rotational line?",
+"hi": "N₂ (B = 1.998 cm⁻¹) के लिए पहली Stokes rotational line किस Raman shift (cm⁻¹, एक दशमलव) पर है?"
+},
+"answer": "12.0",
+"steps": [
+{
+"en": "6B = 12.0 cm⁻¹.",
+"hi": "6B = 12.0 cm⁻¹।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule has no rotational Raman spectrum?",
+"hi": "किस molecule का कोई rotational Raman spectrum नहीं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "CH₄: spherical rotor, isotropic polarizability.",
+"hi": "CH₄: spherical rotor, isotropic polarizability।"
+}
+],
+"why_not": {
+"en": "A–C: linear, anisotropic.",
+"hi": "A–C: linear, anisotropic।"
+},
+"options": [
+{
+"en": "N₂",
+"hi": "N₂"
+},
+{
+"en": "CO₂",
+"hi": "CO₂"
+},
+{
+"en": "H₂",
+"hi": "H₂"
+},
+{
+"en": "CH₄",
+"hi": "CH₄"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the rotational Raman spectrum of ¹⁶O₂ every other line is missing.\nReason (R): ¹⁶O nuclei have I = 1.",
+"hi": "Assertion (A): ¹⁶O₂ के rotational Raman spectrum में हर दूसरी line गायब है।\nReason (R): ¹⁶O nuclei का I = 1 है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: ¹⁶O has I = 0.",
+"hi": "A सही; R गलत: ¹⁶O का I = 0 है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the rotational Raman spectrum of H₂, the intensity ratio of lines from odd J to even J is:",
+"hi": "H₂ के rotational Raman spectrum में विषम J से सम J की lines का तीव्रता अनुपात है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3 : 1 (ortho : para).",
+"hi": "3 : 1 (ortho : para)।"
+}
+],
+"why_not": {
+"en": "A: no alternation; C: ¹⁴N₂; D: reversed.",
+"hi": "A: alternation नहीं; C: ¹⁴N₂; D: उलटा।"
+},
+"options": [
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "3 : 1",
+"hi": "3 : 1"
+},
+{
+"en": "2 : 1",
+"hi": "2 : 1"
+},
+{
+"en": "1 : 3",
+"hi": "1 : 3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rotational Raman lines of a linear molecule are spaced by:",
+"hi": "Linear molecule की rotational Raman lines किस दूरी पर हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4B.",
+"hi": "4B।"
+}
+],
+"why_not": {
+"en": "A: microwave. C: first line. D: no.",
+"hi": "A: microwave। C: पहली line। D: नहीं।"
+},
+"options": [
+{
+"en": "2B",
+"hi": "2B"
+},
+{
+"en": "4B",
+"hi": "4B"
+},
+{
+"en": "6B",
+"hi": "6B"
+},
+{
+"en": "B",
+"hi": "B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the rotational Raman spectrum of CO₂, only lines from:",
+"hi": "CO₂ के rotational Raman spectrum में केवल lines आती हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Even J (I = 0 ¹⁶O nuclei).",
+"hi": "Even J से (I = 0 ¹⁶O nuclei)।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, D: no.",
+"hi": "A: उल्टा। B, D: नहीं।"
+},
+"options": [
+{
+"en": "odd J appear",
+"hi": "odd J appear"
+},
+{
+"en": "J = 0 only appear",
+"hi": "J = 0 only appear"
+},
+{
+"en": "even J appear",
+"hi": "even J appear"
+},
+{
+"en": "all J appear equally",
+"hi": "all J appear equally"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In ¹⁴N₂, the intensity ratio of even-J to odd-J lines is:",
+"hi": "¹⁴N₂ में even-J से odd-J lines का तीव्रता अनुपात:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2 : 1.",
+"hi": "2 : 1।"
+}
+],
+"why_not": {
+"en": "A, C: H₂-type. B: no.",
+"hi": "A, C: H₂-प्रकार। B: नहीं।"
+},
+"options": [
+{
+"en": "1 : 3",
+"hi": "1 : 3"
+},
+{
+"en": "1 : 1",
+"hi": "1 : 1"
+},
+{
+"en": "3 : 1",
+"hi": "3 : 1"
+},
+{
+"en": "2 : 1",
+"hi": "2 : 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first Stokes rotational Raman line of a linear molecule is at a shift of:",
+"hi": "Linear molecule की पहली Stokes rotational Raman line किस shift पर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "6B.",
+"hi": "6B।"
+}
+],
+"why_not": {
+"en": "B: microwave. C: spacing. D: second line.",
+"hi": "B: microwave। C: spacing। D: दूसरी line।"
+},
+"options": [
+{
+"en": "6B",
+"hi": "6B"
+},
+{
+"en": "2B",
+"hi": "2B"
+},
+{
+"en": "4B",
+"hi": "4B"
+},
+{
+"en": "10B",
+"hi": "10B"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In Raman spectroscopy a molecule scatters monochromatic light (usually a laser). Most scattered light has the incident frequency (Rayleigh scattering), but a small fraction has gained or lost energy equal to a rotational or vibrational spacing. The gross selection rule for rotational Raman scattering is that the polarizability must be anisotropic, that is, different along different directions in the molecule. All linear molecules qualify, including N₂, O₂, H₂ and CO₂, which have no microwave spectrum, as do symmetric rotors; spherical rotors such as CH₄ and SF₆ do not. The specific rule for linear molecules is ΔJ = 0, ±2. ΔJ = 0 is the Rayleigh line; ΔJ = +2 gives Stokes lines on the low-wavenumber side and ΔJ = −2 gives anti-Stokes lines on the high side.",
+"hi": "Raman spectroscopy में molecule, monochromatic प्रकाश (आम तौर पर laser) को scatter करता है। अधिकतर scattered प्रकाश की आपतित frequency होती है (Rayleigh scattering), पर एक छोटा अंश rotational या vibrational spacing के बराबर energy पाता या खोता है। Rotational Raman scattering का gross selection rule है कि polarizability anisotropic होनी चाहिए, यानी molecule में अलग दिशाओं में अलग। सभी linear molecules योग्य हैं, N₂, O₂, H₂ और CO₂ सहित, जिनका कोई microwave spectrum नहीं, और symmetric rotors भी; CH₄ और SF₆ जैसे spherical rotors नहीं। Linear molecules के लिए specific rule ΔJ = 0, ±2 है। ΔJ = 0 Rayleigh line है; ΔJ = +2, कम-wavenumber ओर Stokes lines देता है और ΔJ = −2, ऊँची ओर anti-Stokes lines।"
+},
+{
+"en": "The Raman shift of a ΔJ = +2 line is F(J + 2) − F(J) = B(4J + 6). The first Stokes and anti-Stokes lines are therefore 6B from the exciting line and the rest are spaced by 4B, so the gap from the Rayleigh line to the first line is 1.5 times the spacing between lines. For N₂ (B = 1.998 cm⁻¹) the first line is at 12.0 cm⁻¹ and the spacing is 8.0 cm⁻¹. Nuclear spin adds a striking feature for molecules with a centre of symmetry. Because the total wavefunction must have the right symmetry when identical nuclei are exchanged, rotational levels of even and odd J have different nuclear-spin weights. For ¹⁴N₂ (I = 1) even-J and odd-J lines alternate in intensity 2 : 1; for H₂ (I = ½) odd : even is 3 : 1 (ortho and para hydrogen); and for ¹⁶O₂ and ¹²C¹⁶O₂, whose nuclei have I = 0, every other line is missing completely. Intensity alternation is thus a direct measure of nuclear spin.",
+"hi": "ΔJ = +2 line का Raman shift, F(J + 2) − F(J) = B(4J + 6) है। इसलिए पहली Stokes और anti-Stokes lines, exciting line से 6B पर हैं और बाकी 4B दूर, इसलिए Rayleigh line से पहली line का अंतर, lines के बीच के अंतर का 1.5 गुना है। N₂ (B = 1.998 cm⁻¹) के लिए पहली line 12.0 cm⁻¹ पर है और अंतर 8.0 cm⁻¹। Centre of symmetry वाले molecules के लिए nuclear spin एक आकर्षक विशेषता जोड़ता है। क्योंकि समान nuclei के विनिमय पर कुल wavefunction की सही symmetry होनी चाहिए, सम और विषम J के rotational levels के nuclear-spin भार अलग हैं। ¹⁴N₂ (I = 1) के लिए सम-J और विषम-J lines की तीव्रता 2 : 1 में बदलती है; H₂ (I = ½) के लिए विषम : सम 3 : 1 है (ortho और para hydrogen); और ¹⁶O₂ और ¹²C¹⁶O₂ के लिए, जिनके nuclei का I = 0, हर दूसरी line पूरी तरह गायब है। इस प्रकार तीव्रता alternation, nuclear spin का सीधा माप है।"
+}
+],
+"fig": "r10_raman",
+"key": {
+"en": "Rotational Raman: anisotropic polarizability (all linear molecules, symmetric rotors; not spherical). Linear: ΔJ = 0, ±2; shift B(4J + 6): first line 6B, spacing 4B; Stokes low ν̃, anti-Stokes high. Nuclear spin statistics: ¹⁴N₂ 2 : 1, H₂ 3 : 1, ¹⁶O₂/CO₂ alternate lines missing.",
+"hi": "Rotational Raman: anisotropic polarizability (सभी linear molecules, symmetric rotors; spherical नहीं)। Linear: ΔJ = 0, ±2; shift B(4J + 6): पहली line 6B, अंतर 4B; Stokes कम ν̃, anti-Stokes ऊँचा। Nuclear spin statistics: ¹⁴N₂ 2 : 1, H₂ 3 : 1, ¹⁶O₂/CO₂ एकांतर lines गायब।"
+},
+"figs": [
+"r10_raman"
+]
+}
+]
+}
+}
+}
