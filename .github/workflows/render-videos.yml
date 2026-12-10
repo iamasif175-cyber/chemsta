@@ -65,7 +65,7 @@ jobs:
           ls -la
       - name: Tools
         run: |
-          for t in 1 2 3; do sudo timeout 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 update -qq > /tmp/apt.log 2>&1 && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core > /tmp/apt.log 2>&1 && break; tail -5 /tmp/apt.log 2>/dev/null || true; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
+          for t in 1 2 3 4 5; do sudo timeout 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 update -qq > /tmp/apt.log 2>&1 && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core > /tmp/apt.log 2>&1 && break; tail -5 /tmp/apt.log 2>/dev/null || true; echo "apt attempt $t failed, retrying"; sleep 45; done; command -v ffmpeg
           pip install -q -r video/requirements.txt
           python -m playwright install --with-deps chromium > /dev/null
       - name: Render ${{ matrix.topic }} (${{ matrix.lang }})
@@ -103,7 +103,7 @@ jobs:
           gh release upload "$TAG" $FILES --clobber
       - name: Add them to the app's video index
         run: |
-          for t in 1 2 3; do sudo timeout 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 update -qq > /tmp/apt.log 2>&1 && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg > /tmp/apt.log 2>&1 && break; tail -5 /tmp/apt.log 2>/dev/null || true; echo "apt attempt $t failed, retrying"; sleep 15; done; command -v ffmpeg
+          for t in 1 2 3 4 5; do sudo timeout 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 update -qq > /tmp/apt.log 2>&1 && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg > /tmp/apt.log 2>&1 && break; tail -5 /tmp/apt.log 2>/dev/null || true; echo "apt attempt $t failed, retrying"; sleep 45; done; command -v ffmpeg
           git config user.name "Chemsta bot"; git config user.email "bot@chemsta.in"
           # Several chapters can finish together and videos.js is one line, so never rebase:
           # start again from the latest main, re-apply this chapter's entries and push; retry if someone pushed first.
