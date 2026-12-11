@@ -1,0 +1,4233 @@
+{
+"chapter": "INO-17",
+"topics": {
+"INO-17-01": {
+"examples": [
+{
+"q": {
+"en": "Taube's definition.",
+"hi": "Taube की परिभाषा।"
+},
+"steps": [
+{
+"en": "t½ < 1 min at 25 °C, 0.1 M.",
+"hi": "25 °C, 0.1 M पर t½ < 1 min।"
+}
+],
+"a": {
+"en": "Labile",
+"hi": "Labile"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Stable but labile.",
+"hi": "Stable पर labile।"
+},
+"steps": [
+{
+"en": "[Ni(CN)₄]²⁻: large K.",
+"hi": "[Ni(CN)₄]²⁻: बड़ा K।"
+},
+{
+"en": "CN⁻ exchange fast.",
+"hi": "CN⁻ exchange तेज़।"
+}
+],
+"a": {
+"en": "Thermo ≠ kinetic",
+"hi": "Thermo ≠ kinetic"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Unstable but inert.",
+"hi": "Unstable पर inert।"
+},
+"steps": [
+{
+"en": "[Co(NH₃)₆]³⁺ in acid.",
+"hi": "Acid में [Co(NH₃)₆]³⁺।"
+}
+],
+"a": {
+"en": "Survives days",
+"hi": "दिनों तक टिकता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ni²⁺ exchange.",
+"hi": "Ni²⁺ exchange।"
+},
+"steps": [
+{
+"en": "k ≈ 3 × 10⁴ s⁻¹.",
+"hi": "k ≈ 3 × 10⁴ s⁻¹।"
+},
+{
+"en": "t½ = 0.693/k.",
+"hi": "t½ = 0.693/k।"
+}
+],
+"a": {
+"en": "≈ 23 μs",
+"hi": "≈ 23 μs"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Charge/size.",
+"hi": "Charge/size।"
+},
+"steps": [
+{
+"en": "Small, highly charged → slower.",
+"hi": "छोटा, ऊँचा charge → धीमा।"
+}
+],
+"a": {
+"en": "Al³⁺ < Mg²⁺ < Na⁺",
+"hi": "Al³⁺ < Mg²⁺ < Na⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Inert d configs.",
+"hi": "Inert d configs।"
+},
+"steps": [
+{
+"en": "d³, ls d⁶.",
+"hi": "d³, ls d⁶।"
+}
+],
+"a": {
+"en": "Cr³⁺, Co³⁺",
+"hi": "Cr³⁺, Co³⁺"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [Co(NH₃)₆]³⁺ survives for days in acid although its conversion to [Co(H₂O)₆]³⁺ and NH₄⁺ has ΔG° < 0.\nReason (R): The complex is kinetically inert: thermodynamic instability does not ensure a fast reaction.",
+"hi": "Assertion (A): [Co(NH₃)₆]³⁺ acid में दिनों तक बचा रहता है जबकि [Co(H₂O)₆]³⁺ और NH₄⁺ में उसके रूपांतरण का ΔG° < 0 है।\nReason (R): Complex, kinetically inert है: thermodynamic अस्थिरता तेज़ reaction सुनिश्चित नहीं करती।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (B17).",
+"hi": "दोनों सही; R, A समझाता है (B17)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Water exchange on [Cr(H₂O)₆]³⁺ has k = 2.4 × 10⁻⁶ s⁻¹ at 298 K. Calculate the half-life in hours (nearest whole number).",
+"hi": "298 K पर [Cr(H₂O)₆]³⁺ पर water exchange का k = 2.4 × 10⁻⁶ s⁻¹ है। Half-life घंटों में (निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "80",
+"steps": [
+{
+"en": "t½ = 0.693/2.4 × 10⁻⁶ = 2.89 × 10⁵ s = 80 h (B17).",
+"hi": "t½ = 0.693/2.4 × 10⁻⁶ = 2.89 × 10⁵ s = 80 h (B17)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which aqua ion exchanges water fastest?",
+"hi": "कौन-सा aqua ion सबसे तेज़ water exchange करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "[Cu(H₂O)₆]²⁺, 4.4 × 10⁹ s⁻¹ (B17 Table 12.1).",
+"hi": "[Cu(H₂O)₆]²⁺, 4.4 × 10⁹ s⁻¹ (B17 Table 12.1)।"
+}
+],
+"why_not": {
+"en": "A: 2.4 × 10⁻⁶. B: 87. C: 3.2 × 10⁴ s⁻¹.",
+"hi": "A: 2.4 × 10⁻⁶। B: 87। C: 3.2 × 10⁴ s⁻¹।"
+},
+"options": [
+{
+"en": "[Cr(H₂O)₆]³⁺",
+"hi": "[Cr(H₂O)₆]³⁺"
+},
+{
+"en": "[V(H₂O)₆]²⁺",
+"hi": "[V(H₂O)₆]²⁺"
+},
+{
+"en": "[Ni(H₂O)₆]²⁺",
+"hi": "[Ni(H₂O)₆]²⁺"
+},
+{
+"en": "[Cu(H₂O)₆]²⁺",
+"hi": "[Cu(H₂O)₆]²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which complex is expected to be inert?",
+"hi": "कौन-सा complex inert अपेक्षित है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Low-spin d⁶, no eg electrons, high LFSE (B17).",
+"hi": "Low-spin d⁶, कोई eg electron नहीं, ऊँचा LFSE (B17)।"
+}
+],
+"why_not": {
+"en": "A: HS d⁴. C: d⁹. D: d⁸ octahedral, labile.",
+"hi": "A: HS d⁴। C: d⁹। D: octahedral d⁸, labile।"
+},
+"options": [
+{
+"en": "[Cr(H₂O)₆]²⁺",
+"hi": "[Cr(H₂O)₆]²⁺"
+},
+{
+"en": "[Co(CN)₆]³⁻",
+"hi": "[Co(CN)₆]³⁻"
+},
+{
+"en": "[Cu(H₂O)₆]²⁺",
+"hi": "[Cu(H₂O)₆]²⁺"
+},
+{
+"en": "[Ni(H₂O)₆]²⁺",
+"hi": "[Ni(H₂O)₆]²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Taube's definition, a labile complex reacts with a half-life of:",
+"hi": "Taube की परिभाषा में labile complex किस half-life से react करता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Less than about one minute at 25 °C.",
+"hi": "25 °C पर लगभग एक मिनट से कम।"
+}
+],
+"why_not": {
+"en": "B: inert.",
+"hi": "B: inert।"
+},
+"options": [
+{
+"en": "less than ~1 min",
+"hi": "less than ~1 min"
+},
+{
+"en": "more than 1 day",
+"hi": "more than 1 day"
+},
+{
+"en": "exactly 1 hour",
+"hi": "exactly 1 hour"
+},
+{
+"en": "infinite",
+"hi": "infinite"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[Ni(CN)₄]²⁻ is thermodynamically very stable yet exchanges CN⁻ rapidly. This shows that:",
+"hi": "[Ni(CN)₄]²⁻ thermodynamically बहुत stable है फिर भी CN⁻ तेज़ी से exchange करता है। यह दिखाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stability (K) and lability (rate) are independent.",
+"hi": "Stability (K) और lability (rate) स्वतंत्र हैं।"
+}
+],
+"why_not": {
+"en": "A: false.",
+"hi": "A: गलत।"
+},
+"options": [
+{
+"en": "stable complexes are always inert",
+"hi": "stable complexes are always inert"
+},
+{
+"en": "stability and lability are independent",
+"hi": "stability and lability are independent"
+},
+{
+"en": "CN⁻ is a weak ligand",
+"hi": "CN⁻ is a weak ligand"
+},
+{
+"en": "Ni²⁺ is d¹⁰",
+"hi": "Ni²⁺ is d¹⁰"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For water exchange with k = 3.0 × 10⁴ s⁻¹, the half-life is about:",
+"hi": "k = 3.0 × 10⁴ s⁻¹ वाले water exchange की half-life लगभग:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "0.693/3.0×10⁴ = 2.3 × 10⁻⁵ s.",
+"hi": "0.693/3.0×10⁴ = 2.3 × 10⁻⁵ s।"
+}
+],
+"why_not": {
+"en": "D: inverted.",
+"hi": "D: उल्टा।"
+},
+"options": [
+{
+"en": "23 s",
+"hi": "23 s"
+},
+{
+"en": "2.3 ms",
+"hi": "2.3 ms"
+},
+{
+"en": "23 μs",
+"hi": "23 μs"
+},
+{
+"en": "4.3 × 10⁴ s",
+"hi": "4.3 × 10⁴ s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Among Na⁺, Mg²⁺ and Al³⁺, water exchange is slowest for:",
+"hi": "Na⁺, Mg²⁺ और Al³⁺ में water exchange सबसे धीमा किसके लिए है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Al³⁺ (smallest, highest charge).",
+"hi": "Al³⁺ (सबसे छोटा, सबसे ऊँचा charge)।"
+}
+],
+"why_not": {
+"en": "A: fastest.",
+"hi": "A: सबसे तेज़।"
+},
+"options": [
+{
+"en": "Na⁺",
+"hi": "Na⁺"
+},
+{
+"en": "Mg²⁺",
+"hi": "Mg²⁺"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+},
+{
+"en": "Al³⁺",
+"hi": "Al³⁺"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Transition-state theory describes a reaction as a path from one energy minimum, the reactants, over a saddle point to another, the products (B17). On a reaction coordinate diagram, free energy is plotted against the extent of reaction. The highest point is the transition state; a local minimum along the path is an intermediate, which, unlike a transition state, can sometimes be detected. By the principle of microscopic reversibility the lowest-energy path is the same in both directions. The free energy of activation ΔG‡, with its enthalpy and entropy components, comes from the temperature dependence of the rate constant (the Arrhenius equation), and the pressure dependence gives the volume of activation ΔV‡, which tells whether the transition state is larger or smaller than the reactants.",
+"hi": "Transition-state theory, reaction को एक ऊर्जा न्यूनतम, reactants, से एक saddle point पर होकर दूसरे, products, तक का रास्ता बताती है (B17)। Reaction coordinate diagram पर free energy को reaction की सीमा के विरुद्ध plot करते हैं। सबसे ऊँचा बिंदु transition state है; रास्ते पर स्थानीय न्यूनतम intermediate है, जिसे transition state के विपरीत कभी-कभी पहचाना जा सकता है। Microscopic reversibility के सिद्धांत से सबसे कम ऊर्जा वाला रास्ता दोनों दिशाओं में समान है। Activation की free energy ΔG‡, अपने enthalpy और entropy घटकों के साथ, rate constant की तापमान निर्भरता (Arrhenius equation) से आती है, और दबाव निर्भरता, activation का आयतन ΔV‡ देती है, जो बताता है कि transition state, reactants से बड़ी है या छोटी।"
+},
+{
+"en": "Kinetics and thermodynamics must be kept apart (B17). Taube suggested that a complex is labile if its substitution reactions have half-lives of about a minute or less, and inert if they are slower. Inert does not mean unreactive, only slow. These kinetic terms are different from the thermodynamic terms stable and unstable. [Fe(H₂O)₅F]²⁺ is very stable, with a large formation constant, yet labile. [Co(NH₃)₆]³⁺ is thermodynamically unstable in acid, since [Co(NH₃)₆]³⁺ + 6 H₃O⁺ → [Co(H₂O)₆]³⁺ + 6 NH₄⁺ has ΔG° < 0, yet it reacts so slowly that it is inert. Diamond and graphite give the familiar example: graphite is more stable, but diamond survives because the conversion is extremely slow. Werner chose inert Co(III), Cr(III), Pt(II) and Pt(IV) complexes precisely because they could be isolated and characterized; labile complexes need fast techniques.",
+"hi": "Kinetics और thermodynamics को अलग रखना चाहिए (B17)। Taube ने सुझाया कि complex labile है अगर उसकी substitution reactions की half-lives लगभग एक मिनट या कम हों, और inert अगर धीमी। Inert का अर्थ अप्रतिक्रियाशील नहीं, केवल धीमा। ये kinetic पद, thermodynamic पदों stable और unstable से अलग हैं। [Fe(H₂O)₅F]²⁺ बहुत स्थिर है, बड़े formation constant के साथ, फिर भी labile। [Co(NH₃)₆]³⁺, acid में thermodynamically अस्थिर है, क्योंकि [Co(NH₃)₆]³⁺ + 6 H₃O⁺ → [Co(H₂O)₆]³⁺ + 6 NH₄⁺ का ΔG° < 0 है, फिर भी यह इतनी धीमी reaction करता है कि inert है। Diamond और graphite परिचित उदाहरण देते हैं: graphite अधिक स्थिर है, पर diamond बचा रहता है क्योंकि रूपांतरण अत्यंत धीमा है। Werner ने inert Co(III), Cr(III), Pt(II) और Pt(IV) complexes ठीक इसलिए चुने कि उन्हें अलग करके पहचाना जा सकता था; labile complexes के लिए तेज़ तकनीकें चाहिए।"
+},
+{
+"en": "Water exchange, [M(H₂O)ₘ]ⁿ⁺ + H₂¹⁸O ⇌ [M(H₂O)ₘ₋₁(H₂¹⁸O)]ⁿ⁺ + H₂O, is the cleanest probe of lability because the bonds made and broken are identical (B17 Table 12.1). The rate constants at 298 K span more than fifteen orders of magnitude: [Cr(H₂O)₆]³⁺ (t2g³) 2.4 × 10⁻⁶ s⁻¹, half-life about 80 hours; [V(H₂O)₆]²⁺ (t2g³) 87 s⁻¹; [Fe(H₂O)₆]³⁺ 1.6 × 10² s⁻¹; [V(H₂O)₆]³⁺ (t2g²) 5.0 × 10² s⁻¹; [Ni(H₂O)₆]²⁺ 3.2 × 10⁴ s⁻¹; [Ti(H₂O)₆]³⁺ 1.8 × 10⁵ s⁻¹; [Co(H₂O)₆]²⁺ 3.2 × 10⁶ s⁻¹; [Fe(H₂O)₆]²⁺ 4.4 × 10⁶ s⁻¹; [Zn(H₂O)₆]²⁺ above 10⁷; [Cr(H₂O)₆]²⁺ (t2g³eg¹) above 10⁸; and [Cu(H₂O)₆]²⁺ (t2g⁶eg³) 4.4 × 10⁹ s⁻¹. Two surprises stand out: Cr(II) exchanges more than 10¹³ times faster than Cr(III), and V(III) about six times faster than V(II), although electrostatics would predict the reverse.",
+"hi": "Water exchange, [M(H₂O)ₘ]ⁿ⁺ + H₂¹⁸O ⇌ [M(H₂O)ₘ₋₁(H₂¹⁸O)]ⁿ⁺ + H₂O, lability की सबसे साफ़ जाँच है क्योंकि बनने और टूटने वाले bonds समान हैं (B17 Table 12.1)। 298 K पर rate constants पंद्रह से अधिक परिमाण-क्रमों में फैले हैं: [Cr(H₂O)₆]³⁺ (t2g³) 2.4 × 10⁻⁶ s⁻¹, half-life लगभग 80 घंटे; [V(H₂O)₆]²⁺ (t2g³) 87 s⁻¹; [Fe(H₂O)₆]³⁺ 1.6 × 10² s⁻¹; [V(H₂O)₆]³⁺ (t2g²) 5.0 × 10² s⁻¹; [Ni(H₂O)₆]²⁺ 3.2 × 10⁴ s⁻¹; [Ti(H₂O)₆]³⁺ 1.8 × 10⁵ s⁻¹; [Co(H₂O)₆]²⁺ 3.2 × 10⁶ s⁻¹; [Fe(H₂O)₆]²⁺ 4.4 × 10⁶ s⁻¹; [Zn(H₂O)₆]²⁺, 10⁷ से ऊपर; [Cr(H₂O)₆]²⁺ (t2g³eg¹), 10⁸ से ऊपर; और [Cu(H₂O)₆]²⁺ (t2g⁶eg³) 4.4 × 10⁹ s⁻¹। दो आश्चर्य स्पष्ट हैं: Cr(II), Cr(III) से 10¹³ गुना से अधिक तेज़ exchange करता है, और V(III), V(II) से लगभग छह गुना तेज़, जबकि electrostatics इसका उल्टा predict करती।"
+},
+{
+"en": "The pattern follows the d configuration (B17). Inert octahedral complexes are generally those with high LFSE and no eg electrons but at least one electron in each t2g orbital: d³ and low-spin d⁴, d⁵ and d⁶. Strong-field d⁸ ions often form inert square-planar complexes. Configurations with eg electrons or empty t2g orbitals are labile: d⁰, d¹, d², high-spin d⁴ to d⁶, d⁷, d⁹ and d¹⁰, with weak-field d⁸ moderate. This explains V(II) (t2g³, relatively slow) against V(III) (t2g², faster), and Cr(III) (t2g³, inert) against Cr(II) (t2g³eg¹, with an antibonding, Jahn–Teller-active eg electron, extremely labile). Topic 3 makes the argument quantitative with ligand field activation energies.",
+"hi": "पैटर्न d configuration के अनुसार है (B17)। Inert octahedral complexes सामान्यतः वे हैं जिनका LFSE ऊँचा है और कोई eg electron नहीं पर हर t2g orbital में कम से कम एक electron है: d³ और low-spin d⁴, d⁵ और d⁶। Strong-field d⁸ ions अक्सर inert square-planar complexes बनाते हैं। eg electrons या खाली t2g orbitals वाले configurations, labile हैं: d⁰, d¹, d², high-spin d⁴ से d⁶, d⁷, d⁹ और d¹⁰, weak-field d⁸ मध्यम। यह V(II) (t2g³, अपेक्षाकृत धीमा) बनाम V(III) (t2g², तेज़), और Cr(III) (t2g³, inert) बनाम Cr(II) (t2g³eg¹, antibonding, Jahn–Teller-active eg electron के साथ, अत्यंत labile) समझाता है। Topic 3, ligand field activation energies से तर्क को मात्रात्मक बनाता है।"
+}
+],
+"fig": "gk01_profiles",
+"key": null,
+"figs": [
+"gk01_profiles",
+"gk02_water_exchange"
+]
+}
+]
+},
+"INO-17-02": {
+"examples": [
+{
+"q": {
+"en": "D mechanism.",
+"hi": "D mechanism।"
+},
+"steps": [
+{
+"en": "Lower-CN intermediate.",
+"hi": "कम-CN intermediate।"
+}
+],
+"a": {
+"en": "Dissociative",
+"hi": "Dissociative"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A mechanism.",
+"hi": "A mechanism।"
+},
+"steps": [
+{
+"en": "Higher-CN intermediate.",
+"hi": "ज़्यादा-CN intermediate।"
+}
+],
+"a": {
+"en": "Associative",
+"hi": "Associative"
+},
+"mols": []
+},
+{
+"q": {
+"en": "I mechanism.",
+"hi": "I mechanism।"
+},
+"steps": [
+{
+"en": "No intermediate.",
+"hi": "कोई intermediate नहीं।"
+},
+{
+"en": "Id or Ia.",
+"hi": "Id या Ia।"
+}
+],
+"a": {
+"en": "Interchange",
+"hi": "Interchange"
+},
+"mols": []
+},
+{
+"q": {
+"en": "D at low [Y].",
+"hi": "कम [Y] पर D।"
+},
+"steps": [
+{
+"en": "Rate ∝ [Y].",
+"hi": "Rate ∝ [Y]।"
+}
+],
+"a": {
+"en": "Second order",
+"hi": "Second order"
+},
+"mols": []
+},
+{
+"q": {
+"en": "D at high [Y].",
+"hi": "ऊँचे [Y] पर D।"
+},
+"steps": [
+{
+"en": "Rate = k₁[ML₅X].",
+"hi": "Rate = k₁[ML₅X]।"
+}
+],
+"a": {
+"en": "Saturation",
+"hi": "Saturation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ΔV‡.",
+"hi": "ΔV‡।"
+},
+"steps": [
+{
+"en": "Positive → D/Id.",
+"hi": "Positive → D/Id।"
+},
+{
+"en": "Negative → A/Ia.",
+"hi": "Negative → A/Ia।"
+}
+],
+"a": {
+"en": "Pressure studies",
+"hi": "Pressure studies"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A substitution whose rate levels off at high [Y] must follow a D mechanism.\nReason (R): Preassociation also gives saturation kinetics.",
+"hi": "Assertion (A): उच्च [Y] पर स्थिर होने वाली rate वाला substitution, D क्रियाविधि ही होगा।\nReason (R): Preassociation भी saturation kinetics देता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false; R true: test with added X (B17).",
+"hi": "A गलत; R सही: जोड़े X से जाँचें (B17)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Langford–Gray scheme, an interchange mechanism in which bond breaking to the leaving group dominates the transition state is:",
+"hi": "Langford–Gray योजना में interchange क्रियाविधि जिसमें leaving group से bond टूटना transition state पर हावी है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Id (B17 Table 12.2).",
+"hi": "Id (B17 Table 12.2)।"
+}
+],
+"why_not": {
+"en": "A, D: have intermediates. D-limit vs Id differ. Ia: bond making dominant.",
+"hi": "A, D: intermediates हैं। Ia: bond बनना हावी।"
+},
+"options": [
+{
+"en": "A",
+"hi": "A"
+},
+{
+"en": "D",
+"hi": "D"
+},
+{
+"en": "Id",
+"hi": "Id"
+},
+{
+"en": "Ia",
+"hi": "Ia"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a D mechanism, rate = k₁k₂[ML₅X][Y]/(k₋₁[X] + k₂[Y]). At high [Y] the rate becomes:",
+"hi": "D क्रियाविधि के लिए rate = k₁k₂[ML₅X][Y]/(k₋₁[X] + k₂[Y])। उच्च [Y] पर rate:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "k₂[Y] dominates: rate = k₁[ML₅X].",
+"hi": "k₂[Y] हावी: rate = k₁[ML₅X]।"
+}
+],
+"why_not": {
+"en": "B: high [X] limit. C, D: wrong.",
+"hi": "B: उच्च [X] सीमा। C, D: गलत।"
+},
+"options": [
+{
+"en": "k₁[ML₅X]",
+"hi": "k₁[ML₅X]"
+},
+{
+"en": "k₁k₂[ML₅X][Y]/k₋₁[X]",
+"hi": "k₁k₂[ML₅X][Y]/k₋₁[X]"
+},
+{
+"en": "k₂[Y]",
+"hi": "k₂[Y]"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A negative volume of activation for a substitution suggests:",
+"hi": "Substitution के लिए negative activation आयतन क्या सुझाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two species become one: associative activation (B17).",
+"hi": "दो species एक बनती हैं: associative activation (B17)।"
+}
+],
+"why_not": {
+"en": "A: ΔV‡ > 0. C: redox. D: it is informative, with care.",
+"hi": "A: ΔV‡ > 0। C: redox। D: सावधानी से, सूचनाप्रद।"
+},
+"options": [
+{
+"en": "dissociative activation",
+"hi": "dissociative activation"
+},
+{
+"en": "associative activation",
+"hi": "associative activation"
+},
+{
+"en": "outer-sphere electron transfer",
+"hi": "outer-sphere electron transfer"
+},
+{
+"en": "no mechanistic information",
+"hi": "no mechanistic information"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A substitution in which the intermediate has a lower coordination number is labelled:",
+"hi": "जिस substitution में intermediate का coordination number कम हो, उसे कहते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D (dissociative).",
+"hi": "D (dissociative)।"
+}
+],
+"why_not": {
+"en": "D: no intermediate.",
+"hi": "D: intermediate नहीं।"
+},
+"options": [
+{
+"en": "A",
+"hi": "A"
+},
+{
+"en": "Ia",
+"hi": "Ia"
+},
+{
+"en": "D",
+"hi": "D"
+},
+{
+"en": "Id",
+"hi": "Id"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Saturation kinetics (rate independent of [Y] at high [Y]) is consistent with:",
+"hi": "Saturation kinetics (ऊँचे [Y] पर rate [Y] से स्वतंत्र) किससे consistent है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A D pathway or an ion-pair pre-equilibrium followed by interchange.",
+"hi": "D pathway या ion-pair pre-equilibrium के बाद interchange।"
+}
+],
+"why_not": {
+"en": "B: would stay first order.",
+"hi": "B: first order रहेगा।"
+},
+"options": [
+{
+"en": "D or preassociation + interchange",
+"hi": "D or preassociation + interchange"
+},
+{
+"en": "only an A mechanism",
+"hi": "only an A mechanism"
+},
+{
+"en": "outer-sphere electron transfer",
+"hi": "outer-sphere electron transfer"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an associative (A) mechanism for an octahedral complex, the intermediate is:",
+"hi": "Octahedral complex के associative (A) mechanism में intermediate:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Seven-coordinate.",
+"hi": "Seven-coordinate।"
+}
+],
+"why_not": {
+"en": "B: D.",
+"hi": "B: D।"
+},
+"options": [
+{
+"en": "four-coordinate",
+"hi": "four-coordinate"
+},
+{
+"en": "five-coordinate",
+"hi": "five-coordinate"
+},
+{
+"en": "six-coordinate",
+"hi": "six-coordinate"
+},
+{
+"en": "seven-coordinate",
+"hi": "seven-coordinate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a D mechanism at low [Y], the rate is:",
+"hi": "कम [Y] पर D mechanism के लिए rate:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "First order in [Y] (overall second order).",
+"hi": "[Y] में first order (कुल second order)।"
+}
+],
+"why_not": {
+"en": "A: high [Y].",
+"hi": "A: ऊँचे [Y] पर।"
+},
+"options": [
+{
+"en": "independent of [Y]",
+"hi": "independent of [Y]"
+},
+{
+"en": "first order in [Y]",
+"hi": "first order in [Y]"
+},
+{
+"en": "second order in [Y]",
+"hi": "second order in [Y]"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Langford and Gray classified substitution mechanisms by what happens to the coordination number (B17 Table 12.2). In a dissociative (D) mechanism the leaving ligand X departs first, giving an intermediate of lower coordination number (ML₅ from ML₅X), which then picks up the entering ligand Y. In an associative (A) mechanism Y adds first, giving an intermediate of higher coordination number (ML₅XY), which then loses X. Between these limits is interchange (I), in which Y enters as X leaves, with no detectable intermediate. If bond breaking to X dominates the transition state it is dissociative interchange, Id; if bond making to Y dominates it is associative interchange, Ia. D, I and A are the stoichiometric mechanisms; the distinction between associative (a) and dissociative (d) activation is the intimate mechanism. Many reactions are classed as Ia or Id because the evidence shows the mode of activation but no intermediate can be seen.",
+"hi": "Langford और Gray ने substitution क्रियाविधियों को coordination number के साथ होने वाली घटना से वर्गीकृत किया (B17 Table 12.2)। Dissociative (D) क्रियाविधि में छोड़ने वाला ligand X पहले जाता है, कम coordination number वाला intermediate (ML₅X से ML₅) देते हुए, जो फिर आने वाले ligand Y को लेता है। Associative (A) क्रियाविधि में Y पहले जुड़ता है, अधिक coordination number वाला intermediate (ML₅XY) देते हुए, जो फिर X खोता है। इन सीमाओं के बीच interchange (I) है, जिसमें Y आता है जबकि X जाता है, बिना पहचाने जा सकने वाले intermediate के। अगर X से bond टूटना transition state पर हावी हो तो यह dissociative interchange, Id है; अगर Y से bond बनना हावी हो तो associative interchange, Ia। D, I और A, stoichiometric क्रियाविधियाँ हैं; associative (a) और dissociative (d) activation का अंतर, intimate क्रियाविधि है। कई reactions को Ia या Id कहा जाता है क्योंकि प्रमाण activation का तरीक़ा दिखाते हैं पर कोई intermediate नहीं दिखता।"
+},
+{
+"en": "Each mechanism leads to a characteristic rate law (B17). For D, ML₅X ⇌ ML₅ + X (k₁, k₋₁) followed by ML₅ + Y → ML₅Y (k₂), the steady-state approximation, d[ML₅]/dt ≈ 0, gives rate = k₁k₂[ML₅X][Y]/(k₋₁[X] + k₂[Y]). Two features are diagnostic: the rate is retarded by added X, and at high [Y] it reaches a limiting value k₁[ML₅X], independent of [Y] (saturation kinetics); at high [X] it becomes (k₁k₂/k₋₁)[ML₅X][Y]/[X]. For an irreversible interchange the rate is simply k[ML₅X][Y], second order, with no saturation. For A, the steady state for ML₅XY gives a second-order rate law too, so an A mechanism can be proved only by detecting the seven-coordinate intermediate, which is rarely possible.",
+"hi": "हर क्रियाविधि एक विशिष्ट rate law देती है (B17)। D के लिए, ML₅X ⇌ ML₅ + X (k₁, k₋₁) के बाद ML₅ + Y → ML₅Y (k₂), steady-state approximation, d[ML₅]/dt ≈ 0, rate = k₁k₂[ML₅X][Y]/(k₋₁[X] + k₂[Y]) देता है। दो विशेषताएँ पहचान कराती हैं: जोड़ा गया X, rate धीमा करता है, और ऊँचे [Y] पर यह सीमित मान k₁[ML₅X] तक पहुँचता है, [Y] से स्वतंत्र (saturation kinetics); ऊँचे [X] पर यह (k₁k₂/k₋₁)[ML₅X][Y]/[X] बनता है। अपरिवर्तनीय interchange के लिए rate बस k[ML₅X][Y] है, द्वितीय कोटि, बिना saturation। A के लिए ML₅XY का steady state भी द्वितीय-कोटि rate law देता है, इसलिए A क्रियाविधि केवल seven-coordinate intermediate पहचानकर सिद्ध हो सकती है, जो शायद ही संभव है।"
+},
+{
+"en": "A common complication is preassociation (B17). The entering ligand first forms an outer-sphere ion pair or encounter complex with the reactant in a rapid equilibrium, ML₅X + Y ⇌ {ML₅X·Y} (K₁), and this then converts to product (k₂). Under steady-state conditions with excess Y, rate = k₂K₁[M]₀[Y]/(1 + K₁[Y]), where [M]₀ is the total complex concentration. At low [Y] the rate is second order, k₂K₁[M]₀[Y]; at high [Y] it levels off at k₂[M]₀. This saturation looks just like a D mechanism, so the two can be distinguished only by controlling [X]: added leaving group slows a D reaction but does not affect preassociation. Ion pairing is easy to picture for oppositely charged species, but dipole–dipole forces can give preassociation of neutral partners too. The preassociation interchange mechanism is often called the Eigen–Wilkins mechanism, after the workers who established it for labile aqua ions.",
+"hi": "एक सामान्य जटिलता preassociation है (B17)। आने वाला ligand पहले reactant के साथ तेज़ संतुलन में outer-sphere ion pair या encounter complex बनाता है, ML₅X + Y ⇌ {ML₅X·Y} (K₁), और यह फिर product में बदलता है (k₂)। अधिक Y के साथ steady-state परिस्थितियों में rate = k₂K₁[M]₀[Y]/(1 + K₁[Y]), जहाँ [M]₀ कुल complex सांद्रता है। कम [Y] पर rate द्वितीय कोटि, k₂K₁[M]₀[Y] है; ऊँचे [Y] पर यह k₂[M]₀ पर स्थिर हो जाता है। यह saturation बिल्कुल D क्रियाविधि जैसा दिखता है, इसलिए दोनों को केवल [X] नियंत्रित करके अलग किया जा सकता है: जोड़ा गया leaving group, D reaction धीमा करता है पर preassociation को प्रभावित नहीं करता। विपरीत charge वाली species के लिए ion pairing सोचना आसान है, पर dipole–dipole बल उदासीन साथियों का भी preassociation दे सकते हैं। Preassociation interchange क्रियाविधि को अक्सर Eigen–Wilkins क्रियाविधि कहते हैं, उन वैज्ञानिकों के नाम पर जिन्होंने इसे labile aqua ions के लिए स्थापित किया।"
+},
+{
+"en": "The volume of activation gives independent evidence (B17). In a dissociative step one species becomes two, so the transition state is larger and ΔV‡ is usually positive; in an associative step two become one, and ΔV‡ is negative. Entropies of activation behave similarly, with negative ΔS‡ suggesting association. These criteria must be used with care because changes in solvation, especially for charged species, also change volume and entropy. A sound mechanistic assignment rests on several kinds of evidence together: the rate law over a wide range of [Y] and [X], the effect of the entering and leaving groups, activation parameters, and, where possible, direct detection of intermediates.",
+"hi": "Activation का आयतन स्वतंत्र प्रमाण देता है (B17)। Dissociative चरण में एक species दो बनती है, इसलिए transition state बड़ी है और ΔV‡ सामान्यतः positive; associative चरण में दो एक बनती हैं, और ΔV‡ negative। Activation की entropies भी ऐसा ही व्यवहार करती हैं, negative ΔS‡ association सुझाता है। इन मानदंडों को सावधानी से use करना चाहिए क्योंकि solvation में बदलाव, ख़ासकर charged species के लिए, आयतन और entropy भी बदलते हैं। ठोस क्रियाविधि निर्धारण कई तरह के प्रमाणों पर साथ टिका होता है: [Y] और [X] की व्यापक सीमा में rate law, आने और छोड़ने वाले groups का प्रभाव, activation parameters, और जहाँ संभव हो, intermediates की सीधी पहचान।"
+}
+],
+"fig": "gk03_mechanisms",
+"key": null,
+"figs": [
+"gk03_mechanisms"
+]
+}
+]
+},
+"INO-17-03": {
+"examples": [
+{
+"q": {
+"en": "Cr³⁺ d³.",
+"hi": "Cr³⁺ d³।"
+},
+"steps": [
+{
+"en": "Large LFAE.",
+"hi": "बड़ा LFAE।"
+}
+],
+"a": {
+"en": "Inert",
+"hi": "Inert"
+},
+"mols": []
+},
+{
+"q": {
+"en": "LFAE ls d⁶.",
+"hi": "LFAE ls d⁶।"
+},
+"steps": [
+{
+"en": "0.572 × 23 000.",
+"hi": "0.572 × 23 000।"
+}
+],
+"a": {
+"en": "13 156 cm⁻¹",
+"hi": "13 156 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁰, d¹⁰.",
+"hi": "d⁰, d¹⁰।"
+},
+"steps": [
+{
+"en": "Zero LFAE.",
+"hi": "शून्य LFAE।"
+}
+],
+"a": {
+"en": "Labile",
+"hi": "Labile"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Leaving group effect.",
+"hi": "Leaving group effect।"
+},
+"steps": [
+{
+"en": "Rate depends on X.",
+"hi": "Rate X पर निर्भर।"
+}
+],
+"a": {
+"en": "Bond breaking",
+"hi": "Bond breaking"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Entering group.",
+"hi": "Entering group।"
+},
+"steps": [
+{
+"en": "Little effect.",
+"hi": "थोड़ा effect।"
+}
+],
+"a": {
+"en": "Dissociative",
+"hi": "Dissociative"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Steric acceleration.",
+"hi": "Steric acceleration।"
+},
+"steps": [
+{
+"en": "Bulky ligands speed up.",
+"hi": "Bulky ligands तेज़ करते।"
+}
+],
+"a": {
+"en": "Relief of strain",
+"hi": "Strain से राहत"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Octahedral d³ complexes such as those of Cr(III) are substitution-inert.\nReason (R): Their LFAE for forming a square pyramid is positive, +0.200Δo.",
+"hi": "Assertion (A): Cr(III) जैसे octahedral d³ complexes substitution-inert हैं।\nReason (R): Square pyramid बनाने के लिए उनका LFAE positive, +0.200Δo है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (B17 Table 12.3).",
+"hi": "दोनों सही; R, A समझाता है (B17 Table 12.3)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Using the strong-field LFAE of 0.572Δo for low-spin d⁶, calculate the LFAE in cm⁻¹ for a complex with Δo = 20 000 cm⁻¹.",
+"hi": "Low-spin d⁶ के strong-field LFAE 0.572Δo से, Δo = 20 000 cm⁻¹ वाले complex का LFAE cm⁻¹ में निकालिए।"
+},
+"answer": "11440",
+"steps": [
+{
+"en": "0.572 × 20 000 = 11 440 cm⁻¹ (B17 Table 12.3).",
+"hi": "0.572 × 20 000 = 11 440 cm⁻¹ (B17 Table 12.3)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Order of water exchange rate (slowest first):",
+"hi": "Water exchange rate का क्रम (सबसे धीमा पहले):"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Al³⁺ < Mg²⁺ < Ca²⁺ < Sr²⁺ (B17).",
+"hi": "Al³⁺ < Mg²⁺ < Ca²⁺ < Sr²⁺ (B17)।"
+}
+],
+"why_not": {
+"en": "A: reversed. B, D: ignore charge and size.",
+"hi": "A: उल्टा। B, D: charge और आकार अनदेखा।"
+},
+"options": [
+{
+"en": "Sr²⁺ < Ca²⁺ < Mg²⁺ < Al³⁺",
+"hi": "Sr²⁺ < Ca²⁺ < Mg²⁺ < Al³⁺"
+},
+{
+"en": "Mg²⁺ < Al³⁺ < Sr²⁺ < Ca²⁺",
+"hi": "Mg²⁺ < Al³⁺ < Sr²⁺ < Ca²⁺"
+},
+{
+"en": "Al³⁺ < Mg²⁺ < Ca²⁺ < Sr²⁺",
+"hi": "Al³⁺ < Mg²⁺ < Ca²⁺ < Sr²⁺"
+},
+{
+"en": "Ca²⁺ < Sr²⁺ < Al³⁺ < Mg²⁺",
+"hi": "Ca²⁺ < Sr²⁺ < Al³⁺ < Mg²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which observation does NOT support a dissociative mechanism?",
+"hi": "कौन-सा प्रेक्षण dissociative क्रियाविधि का समर्थन नहीं करता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Steric crowding speeds D; slowing by crowding indicates association (B17).",
+"hi": "Steric भीड़ D को तेज़ करती है; भीड़ से धीमा होना association दर्शाता है (B17)।"
+}
+],
+"why_not": {
+"en": "A, B, C: all are D signs.",
+"hi": "A, B, C: सभी D संकेत।"
+},
+"options": [
+{
+"en": "rates similar for different entering ligands",
+"hi": "rates similar for different entering ligands"
+},
+{
+"en": "positive ΔV‡",
+"hi": "positive ΔV‡"
+},
+{
+"en": "linear plot of ln k against ln K",
+"hi": "linear plot of ln k against ln K"
+},
+{
+"en": "bulky spectator ligands slow the reaction",
+"hi": "bulky spectator ligands slow the reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Octahedral complexes of which configuration are typically inert?",
+"hi": "किस configuration के octahedral complexes आम तौर पर inert हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "d³ (and low-spin d⁶).",
+"hi": "d³ (और low-spin d⁶)।"
+}
+],
+"why_not": {
+"en": "A, C, D: labile.",
+"hi": "A, C, D: labile।"
+},
+"options": [
+{
+"en": "d¹⁰",
+"hi": "d¹⁰"
+},
+{
+"en": "d³",
+"hi": "d³"
+},
+{
+"en": "d⁰",
+"hi": "d⁰"
+},
+{
+"en": "high-spin d⁵",
+"hi": "high-spin d⁵"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If bulky spectator ligands speed up substitution, the mechanism is probably:",
+"hi": "अगर bulky spectator ligands substitution तेज़ करें, तो mechanism संभवतः:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Dissociative (steric strain is relieved).",
+"hi": "Dissociative (steric strain से राहत)।"
+}
+],
+"why_not": {
+"en": "B: would slow.",
+"hi": "B: धीमा करेगा।"
+},
+"options": [
+{
+"en": "dissociative",
+"hi": "dissociative"
+},
+{
+"en": "associative",
+"hi": "associative"
+},
+{
+"en": "outer-sphere",
+"hi": "outer-sphere"
+},
+{
+"en": "radical",
+"hi": "radical"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Ligand field activation energy explains why:",
+"hi": "Ligand field activation energy क्या समझाती है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "d³ and low-spin d⁶ complexes substitute slowly.",
+"hi": "d³ और low-spin d⁶ complexes धीरे substitute होते हैं।"
+}
+],
+"why_not": {
+"en": "B: opposite.",
+"hi": "B: उल्टा।"
+},
+"options": [
+{
+"en": "all complexes are labile",
+"hi": "all complexes are labile"
+},
+{
+"en": "d¹⁰ ions are inert",
+"hi": "d¹⁰ ions are inert"
+},
+{
+"en": "d³ and ls d⁶ are inert",
+"hi": "d³ and ls d⁶ are inert"
+},
+{
+"en": "Cu²⁺ is inert",
+"hi": "Cu²⁺ is inert"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a dissociative mechanism, the rate depends strongly on the:",
+"hi": "Dissociative mechanism में rate किस पर बहुत निर्भर करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Leaving group.",
+"hi": "Leaving group।"
+}
+],
+"why_not": {
+"en": "A: associative.",
+"hi": "A: associative।"
+},
+"options": [
+{
+"en": "entering group",
+"hi": "entering group"
+},
+{
+"en": "solvent viscosity only",
+"hi": "solvent viscosity only"
+},
+{
+"en": "counter-ion",
+"hi": "counter-ion"
+},
+{
+"en": "leaving group",
+"hi": "leaving group"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For octahedral complexes, most substitutions are dissociative or Id, and ligand field theory helps explain which configurations dissociate easily (B17). If a ligand is lost to form a square-pyramidal (C4v) transition state, the d-orbital energies change. The ligand field activation energy (LFAE) is the LFSE of the square pyramid minus the LFSE of the octahedron, for σ-only ligands (B17 Table 12.3, after Figure 12.4). A positive LFAE means extra electronic energy is needed to reach the transition state, so the complex should be slow; a negative or zero LFAE means no ligand field penalty. Trigonal-bipyramidal transition states give the same or larger values.",
+"hi": "Octahedral complexes के लिए अधिकांश substitutions, dissociative या Id हैं, और ligand field theory यह समझाने में मदद करती है कि कौन-से configurations आसानी से dissociate होते हैं (B17)। अगर ligand खोकर square-pyramidal (C4v) transition state बनती है, तो d-orbital ऊर्जाएँ बदलती हैं। Ligand field activation energy (LFAE), केवल-σ ligands के लिए, square pyramid का LFSE घटा octahedron का LFSE है (B17 Table 12.3, Figure 12.4 के अनुसार)। Positive LFAE का अर्थ है transition state तक पहुँचने के लिए अतिरिक्त electronic ऊर्जा चाहिए, इसलिए complex धीमा होना चाहिए; negative या शून्य LFAE का अर्थ कोई ligand field दंड नहीं। Trigonal-bipyramidal transition states समान या बड़े मान देती हैं।"
+},
+{
+"en": "The values match the labile–inert classification well (B17). In units of Δo, the LFAE is +0.200 for d³ in both strong and weak fields, and in strong fields +0.686 for d⁴, +0.629 for d⁵ and +0.572 for d⁶: these are exactly the inert configurations (d³ and low-spin d⁴ to d⁶). In weak fields d⁴ (−0.314), d⁵ (0) and d⁶ (−0.057) have no penalty, consistent with labile high-spin ions; d¹ (−0.057), d², d⁷ (−0.114) and d⁹ (−0.314) are negative, and d⁰ and d¹⁰ are zero. The model fails for d⁸ (weak field +0.200, yet [Ni(H₂O)₆]²⁺ is fairly labile, k = 3.2 × 10⁴ s⁻¹), but d⁸ ions seldom form octahedral complexes anyway. Since the LFAE is proportional to Δo, larger splittings make inert complexes even slower: second- and third-row complexes, with larger Δo, are generally more inert than their first-row analogues.",
+"hi": "मान labile–inert वर्गीकरण से अच्छी तरह मेल खाते हैं (B17)। Δo इकाइयों में LFAE, d³ के लिए strong और weak दोनों fields में +0.200 है, और strong fields में d⁴ के लिए +0.686, d⁵ के लिए +0.629 और d⁶ के लिए +0.572: ये ठीक inert configurations हैं (d³ और low-spin d⁴ से d⁶)। Weak fields में d⁴ (−0.314), d⁵ (0) और d⁶ (−0.057) का कोई दंड नहीं, labile high-spin ions से सुसंगत; d¹ (−0.057), d², d⁷ (−0.114) और d⁹ (−0.314) negative हैं, और d⁰ तथा d¹⁰ शून्य। Model, d⁸ के लिए असफल है (weak field +0.200, फिर भी [Ni(H₂O)₆]²⁺ काफ़ी labile, k = 3.2 × 10⁴ s⁻¹), पर d⁸ ions वैसे भी शायद ही octahedral complexes बनाते हैं। चूँकि LFAE, Δo के समानुपाती है, बड़े splittings inert complexes को और धीमा करते हैं: बड़े Δo वाले दूसरी और तीसरी पंक्ति के complexes सामान्यतः अपने पहली पंक्ति के समरूपों से अधिक inert हैं।"
+},
+{
+"en": "Non-ligand-field factors also matter (B17). Higher oxidation state slows exchange, and so does smaller ionic radius, both because the metal holds its ligands more tightly in a dissociative process: for main-group aqua ions the order is [Al(H₂O)₆]³⁺ < [Mg(H₂O)₆]²⁺ < [Ca(H₂O)₆]²⁺ < [Sr(H₂O)₆]²⁺. Alkali-metal aqua ions exchange in about 10⁻⁹ s; among the first-row 2+ ions only Be²⁺ and V²⁺ have half-lives as long as 0.01 s; Al³⁺ approaches 1 s. B17 lists the general signs of a dissociative mechanism: (1) the rate changes little with the entering ligand, with rate constants within a factor of about ten counting as 'similar', and aquation and anation rates often comparable; (2) a more positive complex reacts more slowly; (3) steric crowding speeds dissociation, while it would slow an A or Ia reaction; (4) the rate correlates with the strength of the M–X bond; and (5) ΔV‡ is positive.",
+"hi": "Ligand field के अलावा कारक भी मायने रखते हैं (B17)। ऊँची oxidation state, exchange धीमा करती है, और छोटी ionic radius भी, दोनों क्योंकि dissociative प्रक्रिया में metal अपने ligands को अधिक कसकर पकड़ता है: main-group aqua ions के लिए क्रम [Al(H₂O)₆]³⁺ < [Mg(H₂O)₆]²⁺ < [Ca(H₂O)₆]²⁺ < [Sr(H₂O)₆]²⁺ है। Alkali-metal aqua ions लगभग 10⁻⁹ s में exchange करते हैं; पहली पंक्ति के 2+ ions में केवल Be²⁺ और V²⁺ की half-lives 0.01 s जितनी लंबी हैं; Al³⁺, 1 s के पास है। B17, dissociative क्रियाविधि के सामान्य संकेत बताता है: (1) आने वाले ligand के साथ rate थोड़ा बदलता है, लगभग दस के गुणक के अंदर rate constants 'समान' गिने जाते हैं, और aquation तथा anation rates अक्सर तुलनीय; (2) अधिक positive complex धीमी reaction करता है; (3) steric भीड़ dissociation तेज़ करती है, जबकि A या Ia reaction को धीमा करती; (4) rate, M–X bond शक्ति से सहसंबद्ध है; और (5) ΔV‡ positive है।"
+},
+{
+"en": "The fourth criterion is expressed as a linear free-energy relationship (LFER) (B17). If the pre-exponential factor and the entropy change are similar across a series, and the activation energy depends on the reaction enthalpy, then ln k is linear in ln K. For the aquation [Co(NH₃)₅X]²⁺ + H₂O → [Co(NH₃)₅(H₂O)]³⁺ + X⁻, a plot of log k against log K for different X is a straight line: the stronger the Co–X bond, the slower the reaction. Langford argued from such data that in the transition state X⁻ is essentially dissociated, present as a solvated anion, and that water is at most weakly bound, a picture of an Id process.",
+"hi": "चौथा मानदंड linear free-energy relationship (LFER) के रूप में व्यक्त होता है (B17)। अगर pre-exponential factor और entropy परिवर्तन श्रृंखला में समान हों, और activation ऊर्जा, reaction enthalpy पर निर्भर हो, तो ln k, ln K में रैखिक है। Aquation [Co(NH₃)₅X]²⁺ + H₂O → [Co(NH₃)₅(H₂O)]³⁺ + X⁻ के लिए अलग X के साथ log k बनाम log K का plot सीधी रेखा है: Co–X bond जितना मज़बूत, reaction उतनी धीमी। Langford ने ऐसे आँकड़ों से तर्क दिया कि transition state में X⁻ मूलतः dissociated है, solvated anion के रूप में, और पानी अधिक से अधिक कमज़ोर रूप से जुड़ा है, एक Id प्रक्रिया का चित्र।"
+}
+],
+"fig": "gk04_lfae",
+"key": null,
+"figs": [
+"gk04_lfae"
+]
+}
+]
+},
+"INO-17-04": {
+"examples": [
+{
+"q": {
+"en": "Eigen–Wilkins.",
+"hi": "Eigen–Wilkins।"
+},
+"steps": [
+{
+"en": "Outer-sphere complex K_os.",
+"hi": "Outer-sphere complex K_os।"
+},
+{
+"en": "Then interchange kᵢ.",
+"hi": "फिर interchange kᵢ।"
+}
+],
+"a": {
+"en": "k_obs = K_os kᵢ",
+"hi": "k_obs = K_os kᵢ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ni²⁺ + ligands.",
+"hi": "Ni²⁺ + ligands।"
+},
+"steps": [
+{
+"en": "kᵢ similar for all Y.",
+"hi": "सभी Y के लिए kᵢ समान।"
+}
+],
+"a": {
+"en": "Id",
+"hi": "Id"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Compute kᵢ.",
+"hi": "kᵢ गणना।"
+},
+"steps": [
+{
+"en": "k = K_os kᵢ.",
+"hi": "k = K_os kᵢ।"
+},
+{
+"en": "10⁵ / 3.",
+"hi": "10⁵ / 3।"
+}
+],
+"a": {
+"en": "3 × 10⁴ s⁻¹",
+"hi": "3 × 10⁴ s⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cr(III) anation.",
+"hi": "Cr(III) anation।"
+},
+"steps": [
+{
+"en": "Rate varies with Y.",
+"hi": "Rate Y के साथ बदलता।"
+}
+],
+"a": {
+"en": "Ia",
+"hi": "Ia"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Larger metals.",
+"hi": "बड़े metals।"
+},
+"steps": [
+{
+"en": "More room for Y.",
+"hi": "Y के लिए ज़्यादा जगह।"
+}
+],
+"a": {
+"en": "Associative",
+"hi": "Associative"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ru(III)–EDTA.",
+"hi": "Ru(III)–EDTA।"
+},
+"steps": [
+{
+"en": "Strong dependence on Y.",
+"hi": "Y पर तीव्र निर्भरता।"
+}
+],
+"a": {
+"en": "Associative",
+"hi": "Associative"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): For [Ni(H₂O)₆]²⁺, the second-order constants k₂K₁ for different anions differ by about 100-fold.\nReason (R): Water exchange on [Ni(H₂O)₆]²⁺ has k = 3.2 × 10⁴ s⁻¹.",
+"hi": "Assertion (A): [Ni(H₂O)₆]²⁺ के लिए अलग anions के द्वितीय-कोटि constants k₂K₁ लगभग 100 गुना अलग हैं।\nReason (R): [Ni(H₂O)₆]²⁺ पर water exchange का k = 3.2 × 10⁴ s⁻¹ है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; the spread comes from K₁ (charge), which R does not mention (B17 Table 12.5).",
+"hi": "दोनों सही; फैलाव K₁ (charge) से आता है, जिसका R उल्लेख नहीं करता (B17 Table 12.5)।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For [Ni(H₂O)₆]²⁺ + CH₃COO⁻, k₂K₁ = 1.0 × 10⁵ M⁻¹ s⁻¹ and K₁ = 3 M⁻¹. k₂ is about:",
+"hi": "[Ni(H₂O)₆]²⁺ + CH₃COO⁻ के लिए k₂K₁ = 1.0 × 10⁵ M⁻¹ s⁻¹ और K₁ = 3 M⁻¹। k₂ लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "1.0 × 10⁵/3 ≈ 3 × 10⁴ s⁻¹ ≈ water exchange (B17).",
+"hi": "1.0 × 10⁵/3 ≈ 3 × 10⁴ s⁻¹ ≈ water exchange (B17)।"
+}
+],
+"why_not": {
+"en": "B: multiplied. C, D: arithmetic errors.",
+"hi": "B: गुणा किया। C, D: अंकगणित त्रुटियाँ।"
+},
+"options": [
+{
+"en": "3 × 10⁴ s⁻¹",
+"hi": "3 × 10⁴ s⁻¹"
+},
+{
+"en": "3 × 10⁵ s⁻¹",
+"hi": "3 × 10⁵ s⁻¹"
+},
+{
+"en": "3 × 10³ s⁻¹",
+"hi": "3 × 10³ s⁻¹"
+},
+{
+"en": "3 × 10⁻⁵ s⁻¹",
+"hi": "3 × 10⁻⁵ s⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Anation rate constants of [Cr(H₂O)₆]³⁺ span over 2000-fold for different anions, whereas those of [Cr(NH₃)₅(H₂O)]³⁺ lie within a factor of 6. The mechanisms are:",
+"hi": "[Cr(H₂O)₆]³⁺ के anation rate constants अलग anions के लिए 2000 गुना से अधिक फैले हैं, जबकि [Cr(NH₃)₅(H₂O)]³⁺ के 6 गुना के अंदर। क्रियाविधियाँ:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Hexaaqua Ia; pentaammine Id (B17 Table 12.6).",
+"hi": "Hexaaqua Ia; pentaammine Id (B17 Table 12.6)।"
+}
+],
+"why_not": {
+"en": "A, B: ignore the different spreads. D: reversed.",
+"hi": "A, B: अलग फैलाव अनदेखा। D: उल्टा।"
+},
+"options": [
+{
+"en": "both Id",
+"hi": "both Id"
+},
+{
+"en": "both Ia",
+"hi": "both Ia"
+},
+{
+"en": "[Cr(H₂O)₆]³⁺ Ia, [Cr(NH₃)₅(H₂O)]³⁺ Id",
+"hi": "[Cr(H₂O)₆]³⁺ Ia, [Cr(NH₃)₅(H₂O)]³⁺ Id"
+},
+{
+"en": "[Cr(H₂O)₆]³⁺ Id, [Cr(NH₃)₅(H₂O)]³⁺ Ia",
+"hi": "[Cr(H₂O)₆]³⁺ Id, [Cr(NH₃)₅(H₂O)]³⁺ Ia"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Water substitution in [Ru(III)(EDTA)(H₂O)]⁻ shows k from 20 000 (pyrazine) to 30 M⁻¹ s⁻¹ (CH₃CN) and ΔS‡ ≈ −20 J mol⁻¹ K⁻¹. The mechanism is:",
+"hi": "[Ru(III)(EDTA)(H₂O)]⁻ में पानी substitution, k, 20 000 (pyrazine) से 30 M⁻¹ s⁻¹ (CH₃CN) तक और ΔS‡ ≈ −20 J mol⁻¹ K⁻¹ दिखाता है। क्रियाविधि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Large Y dependence and negative ΔS‡: Ia (B17 Table 12.7).",
+"hi": "बड़ी Y निर्भरता और negative ΔS‡: Ia (B17 Table 12.7)।"
+}
+],
+"why_not": {
+"en": "A, B: would be insensitive to Y. C: needs base.",
+"hi": "A, B: Y के प्रति असंवेदी होते। C: base चाहिए।"
+},
+"options": [
+{
+"en": "D",
+"hi": "D"
+},
+{
+"en": "Id",
+"hi": "Id"
+},
+{
+"en": "SN1CB",
+"hi": "SN1CB"
+},
+{
+"en": "Ia",
+"hi": "Ia"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Eigen–Wilkins mechanism, the first step is:",
+"hi": "Eigen–Wilkins mechanism में पहला step:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Formation of an outer-sphere (encounter) complex.",
+"hi": "Outer-sphere (encounter) complex का बनना।"
+}
+],
+"why_not": {
+"en": "B: second step.",
+"hi": "B: दूसरा step।"
+},
+"options": [
+{
+"en": "outer-sphere complex formation",
+"hi": "outer-sphere complex formation"
+},
+{
+"en": "bond breaking",
+"hi": "bond breaking"
+},
+{
+"en": "electron transfer",
+"hi": "electron transfer"
+},
+{
+"en": "deprotonation",
+"hi": "deprotonation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For Ni²⁺(aq), the interchange rate constants kᵢ for different entering ligands are:",
+"hi": "Ni²⁺(aq) के लिए अलग entering ligands के interchange rate constants kᵢ:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Nearly the same, showing Id.",
+"hi": "लगभग समान, Id दिखाते हुए।"
+}
+],
+"why_not": {
+"en": "A: would be Ia.",
+"hi": "A: Ia होगा।"
+},
+"options": [
+{
+"en": "very different",
+"hi": "very different"
+},
+{
+"en": "zero",
+"hi": "zero"
+},
+{
+"en": "nearly the same",
+"hi": "nearly the same"
+},
+{
+"en": "negative",
+"hi": "negative"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Strong dependence of the rate on the entering group indicates:",
+"hi": "Entering group पर rate की तीव्र निर्भरता क्या दर्शाती है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "An associative (Ia or A) mechanism.",
+"hi": "Associative (Ia या A) mechanism।"
+}
+],
+"why_not": {
+"en": "A: little dependence.",
+"hi": "A: थोड़ी निर्भरता।"
+},
+"options": [
+{
+"en": "a D mechanism",
+"hi": "a D mechanism"
+},
+{
+"en": "an associative mechanism",
+"hi": "an associative mechanism"
+},
+{
+"en": "outer-sphere ET",
+"hi": "outer-sphere ET"
+},
+{
+"en": "no reaction",
+"hi": "no reaction"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Associative substitution is more common for:",
+"hi": "Associative substitution किसके लिए ज़्यादा आम है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Larger metal ions with room for a seventh ligand.",
+"hi": "सातवें ligand के लिए जगह वाले बड़े metal ions।"
+}
+],
+"why_not": {
+"en": "A: usually Id.",
+"hi": "A: आम तौर पर Id।"
+},
+"options": [
+{
+"en": "small first-row M²⁺",
+"hi": "small first-row M²⁺"
+},
+{
+"en": "Al³⁺",
+"hi": "Al³⁺"
+},
+{
+"en": "Be²⁺",
+"hi": "Be²⁺"
+},
+{
+"en": "larger metal ions",
+"hi": "larger metal ions"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The cleanest test of mechanism is the effect of the entering ligand (B17). For anation of [Co(NH₃)₅(H₂O)]³⁺ at 45 °C, measured under pseudo-first-order conditions with excess Yᵐ⁻, the limiting rate constants are 24, 21 and 16 × 10⁻⁶ s⁻¹ for SO₄²⁻, Cl⁻ and NCS⁻, compared with 100 × 10⁻⁶ s⁻¹ for water exchange (B17 Table 12.4). They hardly depend on the nucleophile and are close to the water-exchange rate, as expected if breaking the Co–OH₂ bond controls the rate: a D or Id process.",
+"hi": "क्रियाविधि की सबसे साफ़ जाँच आने वाले ligand का प्रभाव है (B17)। 45 °C पर [Co(NH₃)₅(H₂O)]³⁺ के anation के लिए, अधिक Yᵐ⁻ के साथ pseudo-first-order परिस्थितियों में मापे गए सीमित rate constants, SO₄²⁻, Cl⁻ और NCS⁻ के लिए 24, 21 और 16 × 10⁻⁶ s⁻¹ हैं, water exchange के 100 × 10⁻⁶ s⁻¹ की तुलना में (B17 Table 12.4)। ये nucleophile पर मुश्किल से निर्भर हैं और water-exchange rate के करीब हैं, जैसा अपेक्षित है अगर Co–OH₂ bond का टूटना rate नियंत्रित करे: D या Id प्रक्रिया।"
+},
+{
+"en": "Labile [Ni(H₂O)₆]²⁺ shows the preassociation pattern (B17 Table 12.5). Its second-order rate constants k₂K₁ vary widely, from about 3 × 10³ M⁻¹ s⁻¹ for HF to 2.9 × 10⁵ M⁻¹ s⁻¹ for CH₃PO₄²⁻, but most of the variation lies in the ion-pair constant K₁, which is calculated from an electrostatic model and is largest for doubly charged anions. The interchange rate constants k₂, obtained by dividing by K₁, lie within a factor of five of each other (about 0.6 to 3 × 10⁴ s⁻¹) and close to the water-exchange constant of 3.2 × 10⁴ s⁻¹. The entering ligand only has to be next to the complex when a water molecule leaves: an Id mechanism through an outer-sphere complex, the Eigen–Wilkins picture.",
+"hi": "Labile [Ni(H₂O)₆]²⁺, preassociation पैटर्न दिखाता है (B17 Table 12.5)। इसके द्वितीय-कोटि rate constants k₂K₁ व्यापक रूप से बदलते हैं, HF के लिए लगभग 3 × 10³ M⁻¹ s⁻¹ से CH₃PO₄²⁻ के लिए 2.9 × 10⁵ M⁻¹ s⁻¹ तक, पर अधिकांश बदलाव ion-pair constant K₁ में है, जो electrostatic model से गणना होता है और दोहरे charge वाले anions के लिए सबसे बड़ा है। K₁ से भाग देकर मिले interchange rate constants k₂, एक-दूसरे के पाँच गुना के अंदर (लगभग 0.6 से 3 × 10⁴ s⁻¹) और 3.2 × 10⁴ s⁻¹ के water-exchange constant के करीब हैं। आने वाले ligand को केवल तब complex के पास होना है जब पानी अणु जाता है: outer-sphere complex से होकर Id क्रियाविधि, Eigen–Wilkins चित्र।"
+},
+{
+"en": "Associative interchange is less common for octahedral complexes, but it occurs (B17 Table 12.6). Anation of [Cr(NH₃)₅(H₂O)]³⁺ by different anions gives rate constants within a factor of six, an Id pattern. The same anions reacting with [Cr(H₂O)₆]³⁺ give rate constants spanning more than a factor of 2000, which indicates that the entering group takes part in the transition state: Ia. The difference is attributed to the electron density at chromium: ammonia ligands donate more strongly than water, making the Cr(III) centre of [Cr(NH₃)₅(H₂O)]³⁺ less receptive to an incoming nucleophile.",
+"hi": "Octahedral complexes के लिए associative interchange कम सामान्य है, पर होता है (B17 Table 12.6)। अलग anions द्वारा [Cr(NH₃)₅(H₂O)]³⁺ का anation, छह गुना के अंदर rate constants देता है, Id पैटर्न। वही anions [Cr(H₂O)₆]³⁺ से reaction करके 2000 गुना से अधिक में फैले rate constants देते हैं, जो दर्शाता है कि आने वाला group, transition state में भाग लेता है: Ia। अंतर chromium पर electron घनत्व से जोड़ा जाता है: ammonia ligands, पानी से अधिक मज़बूती से donate करते हैं, जिससे [Cr(NH₃)₅(H₂O)]³⁺ का Cr(III) केंद्र आने वाले nucleophile के प्रति कम ग्रहणशील होता है।"
+},
+{
+"en": "The mechanism can even depend on the oxidation state of the same metal (B17). Substitution of water in [Ru(III)(EDTA)(H₂O)]⁻, where EDTA is pentadentate with one free carboxylate, has negative entropies of activation (about −20 J mol⁻¹ K⁻¹ for pyrazine and isonicotinamide) and rate constants that vary widely with the entering ligand, from 20 000 M⁻¹ s⁻¹ for pyrazine downward (B17 Table 12.7): Ia. For [Ru(II)(EDTA)(H₂O)]²⁻ the rate constants are similar for different ligands (30, 13 and 2.7 M⁻¹ s⁻¹ for isonicotinamide, CH₃CN and SCN⁻; Table 12.8): Id. B17 notes that the reason is not fully clear; hydrogen bonding of the free carboxylate to the coordinated water may open a site for entry in the Ru(III) complex, while the extra negative charge of the Ru(II) complex may weaken the Ru–OH₂ bond.",
+"hi": "क्रियाविधि एक ही metal की oxidation state पर भी निर्भर हो सकती है (B17)। [Ru(III)(EDTA)(H₂O)]⁻ में, जहाँ EDTA एक मुक्त carboxylate के साथ pentadentate है, पानी के substitution की activation entropies negative हैं (pyrazine और isonicotinamide के लिए लगभग −20 J mol⁻¹ K⁻¹) और rate constants आने वाले ligand के साथ व्यापक रूप से बदलते हैं, pyrazine के लिए 20 000 M⁻¹ s⁻¹ से नीचे (B17 Table 12.7): Ia। [Ru(II)(EDTA)(H₂O)]²⁻ के लिए अलग ligands के rate constants समान हैं (isonicotinamide, CH₃CN और SCN⁻ के लिए 30, 13 और 2.7 M⁻¹ s⁻¹; Table 12.8): Id। B17 बताता है कि कारण पूरी तरह स्पष्ट नहीं; मुक्त carboxylate का coordinated पानी से hydrogen bonding, Ru(III) complex में प्रवेश के लिए स्थल खोल सकता है, जबकि Ru(II) complex का अतिरिक्त negative charge, Ru–OH₂ bond को कमज़ोर कर सकता है।"
+}
+],
+"fig": "gk05_evidence",
+"key": null,
+"figs": [
+"gk05_evidence"
+]
+}
+]
+},
+"INO-17-05": {
+"examples": [
+{
+"q": {
+"en": "Step 1.",
+"hi": "Step 1।"
+},
+"steps": [
+{
+"en": "NH₃ deprotonated by OH⁻.",
+"hi": "OH⁻ से NH₃ deprotonated।"
+}
+],
+"a": {
+"en": "Amido conjugate base",
+"hi": "Amido conjugate base"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Step 2.",
+"hi": "Step 2।"
+},
+"steps": [
+{
+"en": "Cl⁻ leaves (labilized).",
+"hi": "Cl⁻ निकलता (labilized)।"
+}
+],
+"a": {
+"en": "Five-coordinate",
+"hi": "Five-coordinate"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Step 3.",
+"hi": "Step 3।"
+},
+"steps": [
+{
+"en": "Water adds, reprotonate.",
+"hi": "पानी जुड़ता, फिर proton।"
+}
+],
+"a": {
+"en": "[Co(NH₃)₅OH]²⁺",
+"hi": "[Co(NH₃)₅OH]²⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "No N–H.",
+"hi": "N–H नहीं।"
+},
+"steps": [
+{
+"en": "[Co(py)₄Cl₂]⁺.",
+"hi": "[Co(py)₄Cl₂]⁺।"
+}
+],
+"a": {
+"en": "Slow base hydrolysis",
+"hi": "धीमा base hydrolysis"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rate law.",
+"hi": "Rate law।"
+},
+"steps": [
+{
+"en": "k[Co][OH⁻].",
+"hi": "k[Co][OH⁻]।"
+}
+],
+"a": {
+"en": "Second order",
+"hi": "Second order"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Kinetic chelate effect.",
+"hi": "Kinetic chelate effect।"
+},
+"steps": [
+{
+"en": "en arm reattaches.",
+"hi": "en arm फिर जुड़ता।"
+}
+],
+"a": {
+"en": "Slower aquation",
+"hi": "धीमा aquation"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Base hydrolysis of [Co(NH₃)₅Cl]²⁺ has a second-order rate law.\nReason (R): The rate-determining step is attack of OH⁻ on cobalt.",
+"hi": "Assertion (A): [Co(NH₃)₅Cl]²⁺ के base hydrolysis का rate law द्वितीय कोटि है।\nReason (R): Rate-निर्धारक चरण, cobalt पर OH⁻ का आक्रमण है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: slow step is loss of Cl⁻ from the amido conjugate base (B17).",
+"hi": "A सही; R गलत: धीमा चरण, amido conjugate base से Cl⁻ का खोना है (B17)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In base hydrolysis of Co(III) ammines in ¹⁸O-enriched water, the product ¹⁸O/¹⁶O ratio:",
+"hi": "¹⁸O-समृद्ध पानी में Co(III) ammines के base hydrolysis में product ¹⁸O/¹⁶O अनुपात:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Equals that of the solvent for all leaving groups: water adds to the intermediate (B17).",
+"hi": "सभी leaving groups के लिए solvent के बराबर: पानी intermediate से जुड़ता है (B17)।"
+}
+],
+"why_not": {
+"en": "A: expected for direct OH⁻ attack (K 1.040). C, D: not observed.",
+"hi": "A: सीधे OH⁻ आक्रमण पर अपेक्षित (K 1.040)। C, D: नहीं देखा।"
+},
+"options": [
+{
+"en": "equals that of OH⁻",
+"hi": "equals that of OH⁻"
+},
+{
+"en": "equals that of the solvent",
+"hi": "equals that of the solvent"
+},
+{
+"en": "depends on the leaving group",
+"hi": "depends on the leaving group"
+},
+{
+"en": "is zero",
+"hi": "is zero"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In [Co(tren)(NH₃)Cl]²⁺ isomers, base hydrolysis is fastest when the deprotonated nitrogen is:",
+"hi": "[Co(tren)(NH₃)Cl]²⁺ isomers में base hydrolysis सबसे तेज़ कब होता है, जब deprotonated nitrogen:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Trans to Cl: about 10⁴ faster (B17).",
+"hi": "Cl के trans: लगभग 10⁴ तेज़ (B17)।"
+}
+],
+"why_not": {
+"en": "B: about 10⁴ slower. C, D: wrong.",
+"hi": "B: लगभग 10⁴ धीमा। C, D: गलत।"
+},
+"options": [
+{
+"en": "trans to the chloride",
+"hi": "trans to the chloride"
+},
+{
+"en": "cis to the chloride",
+"hi": "cis to the chloride"
+},
+{
+"en": "the ammonia only",
+"hi": "the ammonia only"
+},
+{
+"en": "not involved",
+"hi": "not involved"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The kinetic chelate effect means that aquation of [Ni(en)₃]²⁺ compared with [Ni(NH₃)₆]²⁺ is:",
+"hi": "Kinetic chelate effect का अर्थ है कि [Ni(NH₃)₆]²⁺ की तुलना में [Ni(en)₃]²⁺ का aquation:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Slower: a detached en arm stays near and re-binds (B17).",
+"hi": "धीमा: अलग हुई en भुजा पास रहती है और फिर जुड़ती है (B17)।"
+}
+],
+"why_not": {
+"en": "A: opposite. B: ignores chelation. D: it occurs, slowly.",
+"hi": "A: उल्टा। B: chelation अनदेखा। D: होता है, धीरे।"
+},
+"options": [
+{
+"en": "faster",
+"hi": "faster"
+},
+{
+"en": "the same",
+"hi": "the same"
+},
+{
+"en": "slower",
+"hi": "slower"
+},
+{
+"en": "impossible",
+"hi": "impossible"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The SN1CB mechanism requires the complex to have:",
+"hi": "SN1CB mechanism के लिए complex में होना चाहिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "An acidic N–H proton cis or trans to the leaving group.",
+"hi": "Leaving group के cis या trans में acidic N–H proton।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "a π-acceptor ligand",
+"hi": "a π-acceptor ligand"
+},
+{
+"en": "a metal–metal bond",
+"hi": "a metal–metal bond"
+},
+{
+"en": "an acidic N–H proton",
+"hi": "an acidic N–H proton"
+},
+{
+"en": "a d¹⁰ metal",
+"hi": "a d¹⁰ metal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Base hydrolysis of a complex with no N–H protons, such as [Co(py)₄Cl₂]⁺, is:",
+"hi": "N–H protons रहित complex, जैसे [Co(py)₄Cl₂]⁺, का base hydrolysis:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Slow, because no conjugate base can form.",
+"hi": "धीमा, क्योंकि conjugate base नहीं बन सकता।"
+}
+],
+"why_not": {
+"en": "B: needs N–H.",
+"hi": "B: N–H चाहिए।"
+},
+"options": [
+{
+"en": "slow",
+"hi": "slow"
+},
+{
+"en": "very fast",
+"hi": "very fast"
+},
+{
+"en": "explosive",
+"hi": "explosive"
+},
+{
+"en": "first order in OH⁻ and fast",
+"hi": "first order in OH⁻ and fast"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the SN1CB mechanism, the rate-determining step is:",
+"hi": "SN1CB mechanism में rate-determining step:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Loss of the leaving group from the amido conjugate base.",
+"hi": "Amido conjugate base से leaving group का निकलना।"
+}
+],
+"why_not": {
+"en": "A: fast pre-equilibrium.",
+"hi": "A: तेज़ pre-equilibrium।"
+},
+"options": [
+{
+"en": "deprotonation",
+"hi": "deprotonation"
+},
+{
+"en": "loss of X from the conjugate base",
+"hi": "loss of X from the conjugate base"
+},
+{
+"en": "water attack",
+"hi": "water attack"
+},
+{
+"en": "reprotonation",
+"hi": "reprotonation"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Chelate complexes are slower to lose a ligand because:",
+"hi": "Chelate complexes ligand खोने में धीमे क्यों हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A detached arm is held nearby and readily reattaches.",
+"hi": "अलग हुआ arm पास रहता है और जल्दी फिर जुड़ता है।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "they are larger",
+"hi": "they are larger"
+},
+{
+"en": "they are d¹⁰",
+"hi": "they are d¹⁰"
+},
+{
+"en": "they are charged",
+"hi": "they are charged"
+},
+{
+"en": "a detached arm reattaches",
+"hi": "a detached arm reattaches"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Base hydrolysis of cobalt(III) ammine complexes is fast and second order, rate = k[complex][OH⁻], which at first sight suggests an associative attack by hydroxide. The accepted explanation is the conjugate base mechanism, SN1CB (substitution, nucleophilic, unimolecular, conjugate base) (B17). Hydroxide first removes a proton from an amine, ammine or aqua ligand in a rapid equilibrium: [Co(NH₃)₅X]²⁺ + OH⁻ ⇌ [Co(NH₃)₄(NH₂)X]⁺ + H₂O (K). The amido conjugate base then loses X⁻ in the slow, dissociative step to give the five-coordinate [Co(NH₃)₄(NH₂)]²⁺, which adds water rapidly to form [Co(NH₃)₅(OH)]²⁺. The overall rate law kK[complex][OH⁻] is second order even though the key step is dissociative. Co(III) is especially prone to this path; its small, Lewis-acidic low-spin ion may stabilize the five-coordinate intermediate through π donation from the amido group.",
+"hi": "Cobalt(III) ammine complexes का base hydrolysis तेज़ और द्वितीय कोटि है, rate = k[complex][OH⁻], जो पहली नज़र में hydroxide के associative आक्रमण का सुझाव देता है। स्वीकृत व्याख्या conjugate base क्रियाविधि, SN1CB (substitution, nucleophilic, unimolecular, conjugate base) है (B17)। Hydroxide पहले तेज़ संतुलन में amine, ammine या aqua ligand से proton हटाता है: [Co(NH₃)₅X]²⁺ + OH⁻ ⇌ [Co(NH₃)₄(NH₂)X]⁺ + H₂O (K)। Amido conjugate base फिर धीमे, dissociative चरण में X⁻ खोकर five-coordinate [Co(NH₃)₄(NH₂)]²⁺ देता है, जो तेज़ी से पानी जोड़कर [Co(NH₃)₅(OH)]²⁺ बनाता है। कुल rate law kK[complex][OH⁻] द्वितीय कोटि है जबकि मुख्य चरण dissociative है। Co(III) विशेष रूप से इस रास्ते के लिए प्रवृत्त है; इसका छोटा, Lewis-acidic low-spin ion, amido group से π donation द्वारा five-coordinate intermediate को स्थिर कर सकता है।"
+},
+{
+"en": "Several observations support SN1CB (B17). First, the amine hydrogens undergo base-catalysed exchange with solvent deuterium, showing that deprotonation occurs. Second, when the reaction is run in ¹⁸O-enriched water, the ¹⁸O/¹⁶O ratio in the product equals that in the solvent whatever the leaving group (Cl⁻, Br⁻ or NO₃⁻); if OH⁻ attacked directly, the product would be enriched relative to the solvent because the equilibrium H₂¹⁶O + ¹⁸OH⁻ ⇌ H₂¹⁸O + ¹⁶OH⁻ has K = 1.040. Third, complexes of alkylamines RNH₂ react faster than those of NH₃, as expected if crowding favours the five-coordinate intermediate. Fourth, log kOH correlates linearly with log KOH for different leaving groups, an LFER consistent with rate-determining dissociation. Studies of [Co(tren)(NH₃)Cl]²⁺ isomers show that deprotonation of the nitrogen trans to the leaving group is about 10⁴ times more effective than deprotonation of a cis nitrogen, probably because the amido group in the trigonal plane of a trigonal-bipyramidal intermediate can best stabilize it.",
+"hi": "कई प्रेक्षण SN1CB का समर्थन करते हैं (B17)। पहला, amine hydrogens, solvent deuterium के साथ base-उत्प्रेरित exchange करते हैं, दिखाते हुए कि deprotonation होता है। दूसरा, जब reaction, ¹⁸O-समृद्ध पानी में चलाई जाती है, तो product में ¹⁸O/¹⁶O अनुपात, solvent के बराबर होता है, leaving group (Cl⁻, Br⁻ या NO₃⁻) कोई भी हो; अगर OH⁻ सीधे आक्रमण करता, तो product, solvent की तुलना में समृद्ध होता क्योंकि संतुलन H₂¹⁶O + ¹⁸OH⁻ ⇌ H₂¹⁸O + ¹⁶OH⁻ का K = 1.040 है। तीसरा, alkylamines RNH₂ के complexes, NH₃ वालों से तेज़ reaction करते हैं, जैसा अपेक्षित है अगर भीड़ five-coordinate intermediate के पक्ष में हो। चौथा, अलग leaving groups के लिए log kOH, log KOH से रैखिक रूप से सहसंबद्ध है, rate-निर्धारक dissociation से सुसंगत LFER। [Co(tren)(NH₃)Cl]²⁺ isomers के अध्ययन दिखाते हैं कि leaving group के trans वाले nitrogen का deprotonation, cis nitrogen के deprotonation से लगभग 10⁴ गुना अधिक प्रभावी है, संभवतः क्योंकि trigonal-bipyramidal intermediate के trigonal समतल में amido group उसे सबसे अच्छी तरह स्थिर कर सकता है।"
+},
+{
+"en": "For a long time ionizable N–H hydrogens were thought essential for this mechanism. In 2003, however, base hydrolysis was reported for pentaaminecobalt(III) complexes whose donors are all tertiary amines and pyridines (B17). The proposed pseudo-aminate mechanism involves deprotonation of a CH₂ group linking a pyridine α-carbon to a tertiary amine nitrogen, which provides a similar electron-donating conjugate base. The conjugate base idea therefore extends beyond N–H ligands, but in every case the rate law alone could not have revealed the mechanism; isotope labelling, steric and LFER studies were needed.",
+"hi": "लंबे समय तक इस क्रियाविधि के लिए ionizable N–H hydrogens आवश्यक माने गए। पर 2003 में ऐसे pentaaminecobalt(III) complexes का base hydrolysis रिपोर्ट हुआ जिनके सभी donors, tertiary amines और pyridines हैं (B17)। प्रस्तावित pseudo-aminate क्रियाविधि में pyridine α-carbon को tertiary amine nitrogen से जोड़ने वाले CH₂ group का deprotonation शामिल है, जो समान electron-देने वाला conjugate base प्रदान करता है। इसलिए conjugate base विचार N–H ligands से आगे फैलता है, पर हर मामले में अकेला rate law क्रियाविधि नहीं बता सकता था; isotope labelling, steric और LFER अध्ययन चाहिए थे।"
+},
+{
+"en": "Chelate rings also slow substitution kinetically, the kinetic chelate effect (B17). Removing one end of a chelate requires more enthalpy than removing a comparable monodentate ligand, and the ligand must bend and rotate to move the free donor away. Even when one end does detach, the dangling donor is held close to the metal by the rest of the ligand, so it reattaches quickly; the reverse of the first step is fast. Only if a second ligand captures the vacated site before the arm returns does substitution proceed. As a result, aquation of chelate complexes such as [Ni(en)₃]²⁺ or Co(III) en complexes is much slower than that of their ammine counterparts. This kinetic effect complements the thermodynamic, mainly entropic, chelate effect of INO-15.",
+"hi": "Chelate rings, substitution को kinetically भी धीमा करती हैं, kinetic chelate effect (B17)। Chelate का एक सिरा हटाने के लिए तुलनीय monodentate ligand हटाने से अधिक enthalpy चाहिए, और ligand को मुक्त donor को दूर ले जाने के लिए मुड़ना और घूमना पड़ता है। एक सिरा अलग हो भी जाए, तो लटकता donor, ligand के बाकी हिस्से से metal के पास रखा जाता है, इसलिए वह जल्दी फिर जुड़ता है; पहले चरण का उल्टा तेज़ है। केवल अगर कोई दूसरा ligand, भुजा लौटने से पहले खाली स्थल पकड़ ले, तभी substitution आगे बढ़ता है। परिणामस्वरूप [Ni(en)₃]²⁺ या Co(III) en complexes जैसे chelate complexes का aquation, उनके ammine समरूपों से बहुत धीमा है। यह kinetic प्रभाव, INO-15 के thermodynamic, मुख्यतः entropic, chelate effect का पूरक है।"
+}
+],
+"fig": "gk06_conjugate_base",
+"key": null,
+"figs": [
+"gk06_conjugate_base"
+]
+}
+]
+},
+"INO-17-06": {
+"examples": [
+{
+"q": {
+"en": "SP intermediate.",
+"hi": "SP intermediate।"
+},
+"steps": [
+{
+"en": "Y enters vacated site.",
+"hi": "Y खाली site में।"
+}
+],
+"a": {
+"en": "Retention",
+"hi": "Retention"
+},
+"mols": []
+},
+{
+"q": {
+"en": "TBP intermediate.",
+"hi": "TBP intermediate।"
+},
+"steps": [
+{
+"en": "Y enters one of three edges.",
+"hi": "Y तीन edges में से एक में।"
+}
+],
+"a": {
+"en": "Mixture",
+"hi": "Mixture"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans-[Co(en)₂(OH)Cl]⁺.",
+"hi": "trans-[Co(en)₂(OH)Cl]⁺।"
+},
+"steps": [
+{
+"en": "Gives cis and trans.",
+"hi": "cis और trans देता।"
+}
+],
+"a": {
+"en": "TBP route",
+"hi": "TBP route"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bailar twist.",
+"hi": "Bailar twist।"
+},
+"steps": [
+{
+"en": "Trigonal prism TS.",
+"hi": "Trigonal prism TS।"
+}
+],
+"a": {
+"en": "Δ ⇌ Λ",
+"hi": "Δ ⇌ Λ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Rây–Dutt twist.",
+"hi": "Rây–Dutt twist।"
+},
+"steps": [
+{
+"en": "Rhombic twist.",
+"hi": "Rhombic twist।"
+}
+],
+"a": {
+"en": "Alternative",
+"hi": "विकल्प"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bond rupture.",
+"hi": "Bond rupture।"
+},
+"steps": [
+{
+"en": "One arm detaches.",
+"hi": "एक arm अलग।"
+}
+],
+"a": {
+"en": "Five-coordinate",
+"hi": "Five-coordinate"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Acid hydrolysis of trans-[Co(en)₂(OH)Cl]⁺ gives only trans product.\nReason (R): A square-pyramidal intermediate leads to retention of configuration.",
+"hi": "Assertion (A): trans-[Co(en)₂(OH)Cl]⁺ का acid hydrolysis केवल trans product देता है।\nReason (R): Square-pyramidal intermediate, configuration के retention की ओर ले जाता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false (75% cis, B17 Table 12.9); R true.",
+"hi": "A गलत (75% cis, B17 Table 12.9); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dissociation from trans-[M(LL)₂BX] gives a TBP with B equatorial. Statistical products:",
+"hi": "trans-[M(LL)₂BX] से dissociation, B equatorial वाला TBP देता है। सांख्यिकीय products:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three edges: 1 trans, 2 cis (Δ and Λ) (B17 Figure 12.10).",
+"hi": "तीन किनारे: 1 trans, 2 cis (Δ और Λ) (B17 Figure 12.10)।"
+}
+],
+"why_not": {
+"en": "A: SP. C: B axial. D: wrong count.",
+"hi": "A: SP। C: B axial। D: गलत गिनती।"
+},
+"options": [
+{
+"en": "all trans",
+"hi": "all trans"
+},
+{
+"en": "1/3 trans, 2/3 cis (racemic)",
+"hi": "1/3 trans, 2/3 cis (racemic)"
+},
+{
+"en": "all cis",
+"hi": "all cis"
+},
+{
+"en": "1/2 trans, 1/2 cis",
+"hi": "1/2 trans, 1/2 cis"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Bailar twist converts Δ to Λ through a transition state that is:",
+"hi": "Bailar twist, Δ को Λ में किस transition state से बदलता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A trigonal prism (B17).",
+"hi": "Trigonal prism (B17)।"
+}
+],
+"why_not": {
+"en": "B, C: five-coordinate, ring opening. D: wrong.",
+"hi": "B, C: five-coordinate, ring खुलना। D: गलत।"
+},
+"options": [
+{
+"en": "a trigonal prism",
+"hi": "a trigonal prism"
+},
+{
+"en": "a square pyramid",
+"hi": "a square pyramid"
+},
+{
+"en": "a trigonal bipyramid",
+"hi": "a trigonal bipyramid"
+},
+{
+"en": "a tetrahedron",
+"hi": "a tetrahedron"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NMR studies of M(tfac)₃ ruled out the trigonal twist for which metals?",
+"hi": "M(tfac)₃ के NMR अध्ययनों ने किन metals के लिए trigonal twist अस्वीकार किया?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Al, Ga, In and Cr; not ruled out for Co (B17).",
+"hi": "Al, Ga, In और Cr; Co के लिए अस्वीकार नहीं (B17)।"
+}
+],
+"why_not": {
+"en": "A, B: Co not excluded. C: wrong.",
+"hi": "A, B: Co बाहर नहीं। C: गलत।"
+},
+"options": [
+{
+"en": "Co only",
+"hi": "Co only"
+},
+{
+"en": "Co and Cr",
+"hi": "Co and Cr"
+},
+{
+"en": "none",
+"hi": "none"
+},
+{
+"en": "Al, Ga, In and Cr",
+"hi": "Al, Ga, In and Cr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If a dissociative substitution goes through a square-pyramidal intermediate, the product is formed with:",
+"hi": "अगर dissociative substitution square-pyramidal intermediate से होता है, तो product बनता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Retention of configuration.",
+"hi": "Configuration की retention के साथ।"
+}
+],
+"why_not": {
+"en": "D: TBP.",
+"hi": "D: TBP।"
+},
+"options": [
+{
+"en": "inversion",
+"hi": "inversion"
+},
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "retention",
+"hi": "retention"
+},
+{
+"en": "a statistical mixture",
+"hi": "a statistical mixture"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Racemization of [M(AA)₃] without bond breaking proceeds by a:",
+"hi": "बिना bond तोड़े [M(AA)₃] का racemization किससे होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Twist mechanism (Bailar or Rây–Dutt).",
+"hi": "Twist mechanism (Bailar या Rây–Dutt)।"
+}
+],
+"why_not": {
+"en": "B: no.",
+"hi": "B: नहीं।"
+},
+"options": [
+{
+"en": "twist mechanism",
+"hi": "twist mechanism"
+},
+{
+"en": "redox step",
+"hi": "redox step"
+},
+{
+"en": "SN1CB step",
+"hi": "SN1CB step"
+},
+{
+"en": "dimerization",
+"hi": "dimerization"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A trigonal-bipyramidal intermediate usually gives:",
+"hi": "Trigonal-bipyramidal intermediate आम तौर पर देता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A mixture of stereoisomers.",
+"hi": "Stereoisomers का mixture।"
+}
+],
+"why_not": {
+"en": "A: SP.",
+"hi": "A: SP।"
+},
+"options": [
+{
+"en": "only retention",
+"hi": "only retention"
+},
+{
+"en": "only inversion",
+"hi": "only inversion"
+},
+{
+"en": "no product",
+"hi": "no product"
+},
+{
+"en": "a mixture of isomers",
+"hi": "a mixture of isomers"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the Rây–Dutt twist, the transition state is:",
+"hi": "Rây–Dutt twist में transition state:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A rhombic (C₂ᵥ) prism.",
+"hi": "Rhombic (C₂ᵥ) prism।"
+}
+],
+"why_not": {
+"en": "A: Bailar.",
+"hi": "A: Bailar।"
+},
+"options": [
+{
+"en": "a trigonal prism",
+"hi": "a trigonal prism"
+},
+{
+"en": "rhombic",
+"hi": "rhombic"
+},
+{
+"en": "tetrahedral",
+"hi": "tetrahedral"
+},
+{
+"en": "square planar",
+"hi": "square planar"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The stereochemistry of the product is a further clue to mechanism (B17). Consider a dissociative substitution of trans-[M(LL)₂BX], where LL is a chelate such as en, B is a non-leaving ligand and X the leaving group. Loss of X gives a five-coordinate intermediate. If this is a square pyramid, the entering group Y simply occupies the vacant site and the trans configuration is retained. If it rearranges to a trigonal bipyramid with B in the equatorial plane, Y can attack along any of the three edges of the equatorial triangle: one approach regenerates the trans isomer, the other two give the cis isomer, so the statistical product is two-thirds cis (as a racemic Δ/Λ mixture) and one-third trans. If B is axial in the trigonal bipyramid, only two edges are open and both give cis product.",
+"hi": "Product का stereochemistry, क्रियाविधि का एक और संकेत है (B17)। trans-[M(LL)₂BX] का dissociative substitution लीजिए, जहाँ LL, en जैसा chelate है, B न छोड़ने वाला ligand और X leaving group। X के खोने से five-coordinate intermediate बनता है। अगर यह square pyramid है, तो आने वाला group Y बस खाली स्थल लेता है और trans configuration बना रहता है। अगर यह trigonal bipyramid में पुनर्व्यवस्थित होता है जिसमें B, equatorial समतल में है, तो Y, equatorial त्रिभुज के तीन किनारों में से किसी पर आक्रमण कर सकता है: एक रास्ता trans isomer फिर बनाता है, बाकी दो cis isomer देते हैं, इसलिए सांख्यिकीय product दो-तिहाई cis (racemic Δ/Λ मिश्रण के रूप में) और एक-तिहाई trans है। अगर trigonal bipyramid में B, axial है, तो केवल दो किनारे खुले हैं और दोनों cis product देते हैं।"
+},
+{
+"en": "For cis starting materials the same reasoning predicts retention from a square pyramid and mixtures from a trigonal bipyramid: B17 counts the possibilities and finds that a cis complex with B equatorial in the trigonal bipyramid gives one-fifth trans product and the rest cis, while B axial gives one-third trans. Real data (B17 Tables 12.9 and 12.10) are less tidy because the intermediate is short-lived and solvent and ion pairing intervene. Acid hydrolysis of cis-[Co(en)₂LX]ⁿ⁺ gives 100% cis product for L = OH⁻, Br⁻, Cl⁻, N₃⁻ and NCS⁻, consistent with a square-pyramidal intermediate; trans starting materials give mixtures, from 20% cis (L = Cl⁻, X = Br⁻) to 75% cis (L = OH⁻, X = Cl⁻). Base hydrolysis, which goes by the conjugate base path, gives more rearrangement: cis complexes give between 66 and 97% cis product, and trans complexes between 6 and 94% cis.",
+"hi": "cis प्रारंभिक पदार्थों के लिए वही तर्क square pyramid से retention और trigonal bipyramid से मिश्रण predict करता है: B17 संभावनाएँ गिनता है और पाता है कि trigonal bipyramid में B equatorial वाला cis complex, एक-पाँचवाँ trans product और बाकी cis देता है, जबकि B axial एक-तिहाई trans। वास्तविक आँकड़े (B17 Tables 12.9 और 12.10) कम साफ़ हैं क्योंकि intermediate अल्पायु है और solvent तथा ion pairing हस्तक्षेप करते हैं। cis-[Co(en)₂LX]ⁿ⁺ का acid hydrolysis, L = OH⁻, Br⁻, Cl⁻, N₃⁻ और NCS⁻ के लिए 100% cis product देता है, square-pyramidal intermediate से सुसंगत; trans प्रारंभिक पदार्थ मिश्रण देते हैं, 20% cis (L = Cl⁻, X = Br⁻) से 75% cis (L = OH⁻, X = Cl⁻) तक। Base hydrolysis, जो conjugate base रास्ते से जाता है, अधिक पुनर्व्यवस्था देता है: cis complexes, 66 से 97% cis product देते हैं, और trans complexes, 6 से 94% cis।"
+},
+{
+"en": "Optical activity adds a further check (B17). Base hydrolysis of optically active Δ-cis-[Co(en)₂LX] complexes gives cis products with roughly two parts retention of configuration to one part inversion. With Λ-cis-[Co(en)₂Cl₂]⁺, the outcome depends on the hydroxide concentration: below 0.01 M OH⁻ the major product is Λ-cis-[Co(en)₂(OH)₂]⁺ (retention), but above 0.25 M OH⁻ it is the Δ isomer (inversion), attributed to ion pairs that place a water molecule on the opposite face. Such dependence on conditions shows how sensitive the stereochemical outcome is to details of the intermediate and its surroundings. Among complexes that keep both optical activity and cis/trans configuration on hydrolysis are [M(en)₂Cl₂]⁺ with M = Co, Rh and Ru.",
+"hi": "Optical activity एक और जाँच जोड़ती है (B17)। Optically active Δ-cis-[Co(en)₂LX] complexes का base hydrolysis, लगभग दो भाग configuration retention और एक भाग inversion के साथ cis products देता है। Λ-cis-[Co(en)₂Cl₂]⁺ के साथ परिणाम hydroxide सांद्रता पर निर्भर है: 0.01 M OH⁻ से नीचे मुख्य product Λ-cis-[Co(en)₂(OH)₂]⁺ है (retention), पर 0.25 M OH⁻ से ऊपर Δ isomer (inversion), जिसे उन ion pairs से जोड़ा जाता है जो पानी अणु को विपरीत फलक पर रखते हैं। परिस्थितियों पर ऐसी निर्भरता दिखाती है कि stereochemical परिणाम, intermediate और उसके परिवेश के विवरणों के प्रति कितना संवेदनशील है। Hydrolysis पर optical activity और cis/trans configuration दोनों बनाए रखने वाले complexes में M = Co, Rh और Ru के साथ [M(en)₂Cl₂]⁺ हैं।"
+},
+{
+"en": "Chelate complexes can also racemize or isomerize without any ligand leaving, by twisting (B17). In the Bailar or trigonal twist, one triangular face of the octahedron rotates against the opposite face through a trigonal-prismatic transition state, which converts Δ to Λ. Tetragonal twists (the Rây–Dutt twists) rotate pairs of donors about other axes. A third route is opening of one chelate ring to a five-coordinate intermediate, followed by reclosure. NMR studies of tris(trifluoroacetylacetonato) complexes M(tfac)₃, where the unsymmetrical ligand allows fac and mer isomers, ruled out the trigonal twist for M = Al, Ga, In and Cr, which react by ring opening, but did not rule it out for Co. For cis-α-[Co(trien)Cl₂]⁺, conversion to the β form can occur only by a trigonal twist, because the linked trien donors cannot reach the β arrangement otherwise.",
+"hi": "Chelate complexes बिना किसी ligand के जाए भी, मुड़कर racemize या isomerize हो सकते हैं (B17)। Bailar या trigonal twist में octahedron का एक त्रिकोणीय फलक, विपरीत फलक के विरुद्ध trigonal-prismatic transition state से होकर घूमता है, जो Δ को Λ में बदलता है। Tetragonal twists (Rây–Dutt twists), donors के जोड़ों को अन्य अक्षों पर घुमाते हैं। तीसरा रास्ता एक chelate ring का five-coordinate intermediate तक खुलना, फिर बंद होना है। Tris(trifluoroacetylacetonato) complexes M(tfac)₃ के NMR अध्ययनों ने, जहाँ असममित ligand fac और mer isomers संभव करता है, M = Al, Ga, In और Cr के लिए trigonal twist को अस्वीकार किया, जो ring खुलने से reaction करते हैं, पर Co के लिए नहीं। cis-α-[Co(trien)Cl₂]⁺ के लिए β रूप में रूपांतरण केवल trigonal twist से हो सकता है, क्योंकि जुड़े trien donors अन्यथा β व्यवस्था तक नहीं पहुँच सकते।"
+}
+],
+"fig": "gk07_stereo",
+"key": null,
+"figs": [
+"gk07_stereo"
+]
+}
+]
+},
+"INO-17-07": {
+"examples": [
+{
+"q": {
+"en": "k₁ path.",
+"hi": "k₁ path।"
+},
+"steps": [
+{
+"en": "Solvent attacks first.",
+"hi": "पहले solvent हमला करता।"
+}
+],
+"a": {
+"en": "Solvolysis",
+"hi": "Solvolysis"
+},
+"mols": []
+},
+{
+"q": {
+"en": "k₂ path.",
+"hi": "k₂ path।"
+},
+"steps": [
+{
+"en": "Y attacks directly.",
+"hi": "Y सीधे हमला करता।"
+}
+],
+"a": {
+"en": "Associative",
+"hi": "Associative"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Five-coordinate TS.",
+"hi": "Five-coordinate TS।"
+},
+"steps": [
+{
+"en": "TBP.",
+"hi": "TBP।"
+}
+],
+"a": {
+"en": "Retention",
+"hi": "Retention"
+},
+"mols": []
+},
+{
+"q": {
+"en": "nPt order.",
+"hi": "nPt क्रम।"
+},
+"steps": [
+{
+"en": "PPh₃ > SCN⁻ > I⁻ > Br⁻ > Cl⁻.",
+"hi": "PPh₃ > SCN⁻ > I⁻ > Br⁻ > Cl⁻।"
+}
+],
+"a": {
+"en": "Soft wins",
+"hi": "Soft जीतता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "log k₂ = s·nPt + log k_s.",
+"hi": "log k₂ = s·nPt + log k_s।"
+},
+"steps": [
+{
+"en": "s measures sensitivity.",
+"hi": "s sensitivity मापता।"
+}
+],
+"a": {
+"en": "Discrimination",
+"hi": "Discrimination"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Large s.",
+"hi": "बड़ा s।"
+},
+"steps": [
+{
+"en": "Complex is choosy.",
+"hi": "Complex चुनता।"
+}
+],
+"a": {
+"en": "Strong discrimination",
+"hi": "तीव्र discrimination"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Substitution in square-planar Pt(II) complexes generally proceeds with retention of geometry.\nReason (R): Y, X and the trans ligand T lie in the trigonal plane of a five-coordinate intermediate, so Y takes the place of X.",
+"hi": "Assertion (A): Square-planar Pt(II) complexes में substitution सामान्यतः geometry के retention के साथ होता है।\nReason (R): Y, X और trans ligand T, five-coordinate intermediate के trigonal समतल में हैं, इसलिए Y, X का स्थान लेता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (B17).",
+"hi": "दोनों सही; R, A समझाता है (B17)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For Pt(II) substitution kobs = k₁ + k₂[Y]. The k₁ term arises from:",
+"hi": "Pt(II) substitution के लिए kobs = k₁ + k₂[Y]। k₁ पद कहाँ से आता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Solvent-assisted associative path (B17).",
+"hi": "Solvent-सहायित associative रास्ता (B17)।"
+}
+],
+"why_not": {
+"en": "A: k₁ depends on solvent nucleophilicity. B, C: irrelevant.",
+"hi": "A: k₁, solvent nucleophilicity पर निर्भर। B, C: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "dissociation of X",
+"hi": "dissociation of X"
+},
+{
+"en": "conjugate base formation",
+"hi": "conjugate base formation"
+},
+{
+"en": "outer-sphere electron transfer",
+"hi": "outer-sphere electron transfer"
+},
+{
+"en": "associative attack by solvent, then fast replacement by Y",
+"hi": "associative attack by solvent, then fast replacement by Y"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which entering group has the highest nPt?",
+"hi": "किस आने वाले group का nPt सबसे ऊँचा है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PPh₃ 8.93 (B17 Table 12.12).",
+"hi": "PPh₃ 8.93 (B17 Table 12.12)।"
+}
+],
+"why_not": {
+"en": "A: 3.04. C: 3.07. D: 4.18.",
+"hi": "A: 3.04। C: 3.07। D: 4.18।"
+},
+"options": [
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "Br⁻",
+"hi": "Br⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The nucleophilic discrimination factor s is 0.44 for [Pt(dien)(H₂O)]²⁺ and 1.43 for trans-[Pt(PEt₃)₂Cl₂]. This means:",
+"hi": "Nucleophilic discrimination factor s, [Pt(dien)(H₂O)]²⁺ के लिए 0.44 और trans-[Pt(PEt₃)₂Cl₂] के लिए 1.43 है। इसका अर्थ:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Larger s: rates more sensitive to nPt (B17).",
+"hi": "बड़ा s: rates, nPt के प्रति अधिक संवेदनशील (B17)।"
+}
+],
+"why_not": {
+"en": "A: reversed. B: both associative. D: s measures entering-group sensitivity.",
+"hi": "A: उल्टा। B: दोनों associative। D: s आने वाले group की संवेदनशीलता मापता है।"
+},
+"options": [
+{
+"en": "the dien complex is more selective",
+"hi": "the dien complex is more selective"
+},
+{
+"en": "both react dissociatively",
+"hi": "both react dissociatively"
+},
+{
+"en": "the PEt₃ complex is more selective among nucleophiles",
+"hi": "the PEt₃ complex is more selective among nucleophiles"
+},
+{
+"en": "s measures the leaving group",
+"hi": "s measures the leaving group"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Square-planar Pt(II) substitution generally proceeds by an:",
+"hi": "Square-planar Pt(II) substitution आम तौर पर किससे होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Associative mechanism through a five-coordinate intermediate.",
+"hi": "Five-coordinate intermediate से associative mechanism।"
+}
+],
+"why_not": {
+"en": "B: octahedral first row.",
+"hi": "B: octahedral first row।"
+},
+"options": [
+{
+"en": "associative mechanism",
+"hi": "associative mechanism"
+},
+{
+"en": "dissociative mechanism",
+"hi": "dissociative mechanism"
+},
+{
+"en": "SN1CB mechanism",
+"hi": "SN1CB mechanism"
+},
+{
+"en": "outer-sphere mechanism",
+"hi": "outer-sphere mechanism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which entering group reacts fastest with Pt(II)?",
+"hi": "कौन सा entering group Pt(II) से सबसे तेज़ react करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "PPh₃ (soft, high nPt).",
+"hi": "PPh₃ (soft, ऊँचा nPt)।"
+}
+],
+"why_not": {
+"en": "A: hard, slow.",
+"hi": "A: hard, धीमा।"
+},
+"options": [
+{
+"en": "F⁻",
+"hi": "F⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Pt(II) complex with a large discrimination factor s:",
+"hi": "बड़े discrimination factor s वाला Pt(II) complex:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Is very sensitive to the nucleophilicity of the entering group.",
+"hi": "Entering group की nucleophilicity के प्रति बहुत sensitive है।"
+}
+],
+"why_not": {
+"en": "B: small s.",
+"hi": "B: छोटा s।"
+},
+"options": [
+{
+"en": "reacts by D",
+"hi": "reacts by D"
+},
+{
+"en": "ignores the nucleophile",
+"hi": "ignores the nucleophile"
+},
+{
+"en": "is octahedral",
+"hi": "is octahedral"
+},
+{
+"en": "is very sensitive to the nucleophile",
+"hi": "is very sensitive to the nucleophile"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Substitution at square-planar Pt(II) usually occurs with:",
+"hi": "Square-planar Pt(II) पर substitution आम तौर पर होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Retention of the cis/trans arrangement.",
+"hi": "cis/trans व्यवस्था की retention के साथ।"
+}
+],
+"why_not": {
+"en": "A, C: no.",
+"hi": "A, C: नहीं।"
+},
+"options": [
+{
+"en": "inversion",
+"hi": "inversion"
+},
+{
+"en": "retention",
+"hi": "retention"
+},
+{
+"en": "racemization",
+"hi": "racemization"
+},
+{
+"en": "loss of all ligands",
+"hi": "loss of all ligands"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Substitution in four-coordinate square-planar complexes, especially of Pt(II), Pd(II), Ni(II) and Au(III), has been studied in great detail (B17). Inert Pt(II) complexes react slowly enough for convenient study, and the open coordination sites above and below the plane make associative attack easy. The usual rate law is rate = k₁[Cplx] + k₂[Cplx][Y], or, under pseudo-first-order conditions with excess Y, kobs = k₁ + k₂[Y]. The k₂ term is direct associative attack by Y. The k₁ term, independent of [Y], is not dissociative: it is a solvent-assisted path in which a solvent molecule S attacks first, replacing X, and is then itself displaced rapidly by Y. Evidence for this assignment is that k₁ depends on the nucleophilicity of the solvent and that both paths show negative entropies and volumes of activation.",
+"hi": "चार-coordinate square-planar complexes, ख़ासकर Pt(II), Pd(II), Ni(II) और Au(III) के, substitution का बहुत विस्तार से अध्ययन हुआ है (B17)। Inert Pt(II) complexes, सुविधाजनक अध्ययन के लिए पर्याप्त धीमी reaction करते हैं, और समतल के ऊपर तथा नीचे के खुले coordination स्थल, associative आक्रमण आसान बनाते हैं। सामान्य rate law, rate = k₁[Cplx] + k₂[Cplx][Y] है, या अधिक Y के साथ pseudo-first-order परिस्थितियों में kobs = k₁ + k₂[Y]। k₂ पद, Y का सीधा associative आक्रमण है। k₁ पद, [Y] से स्वतंत्र, dissociative नहीं है: यह solvent-सहायित रास्ता है जिसमें solvent अणु S पहले आक्रमण करता है, X को बदलकर, और फिर स्वयं Y से तेज़ी से हटाया जाता है। इस निर्धारण का प्रमाण यह है कि k₁, solvent की nucleophilicity पर निर्भर है और दोनों रास्ते negative activation entropies और आयतन दिखाते हैं।"
+},
+{
+"en": "The proposed transition state or intermediate is five-coordinate (B17). Y approaches perpendicular to the plane, forming a square pyramid that rearranges to a trigonal bipyramid in which the entering group Y, the leaving group X and the ligand T trans to X lie in the trigonal plane, with the two cis ligands axial. X then leaves from the trigonal plane, and the product has Y in the position X occupied: substitution proceeds with retention of geometry. Five-coordinate Ni(II), Pd(II) and Pt(II) species such as [Ni(CN)₅]³⁻ are well known, which makes such intermediates reasonable.",
+"hi": "प्रस्तावित transition state या intermediate, five-coordinate है (B17)। Y, समतल के लंबवत् आता है, square pyramid बनाते हुए जो trigonal bipyramid में पुनर्व्यवस्थित होता है जिसमें आने वाला group Y, leaving group X और X के trans का ligand T, trigonal समतल में हैं, दो cis ligands axial। फिर X, trigonal समतल से जाता है, और product में Y, उसी स्थिति में है जहाँ X था: substitution, geometry के retention के साथ होता है। [Ni(CN)₅]³⁻ जैसी five-coordinate Ni(II), Pd(II) और Pt(II) species सुपरिचित हैं, जो ऐसे intermediates को उचित बनाती हैं।"
+},
+{
+"en": "Because the entering group is bonded in the transition state, its identity matters greatly (B17). For trans-[PtL₂Cl₂] in methanol at 30 °C, rate constants for different nucleophiles span about nine orders of magnitude. The order is approximately PR₃ > CN⁻ > SCN⁻ > I⁻ > Br⁻ > N₃⁻ > NO₂⁻ > py > NH₃ ≈ Cl⁻ > CH₃OH, with k(PPh₃)/k(CH₃OH) about 9 × 10⁸. This order resembles soft-base character: large, polarizable donors such as phosphines and iodide react fastest with the soft Pt(II) centre. The nucleophilicity of a ligand towards platinum is expressed by the parameter nPt = log(kY/kS), measured for trans-[Pt(py)₂Cl₂] in methanol, where kS is the rate constant for the solvent path. Values range from 3.04 for Cl⁻ through 5.46 for I⁻ and 5.75 for SCN⁻ to 8.93 for PPh₃ (B17 Table 12.12).",
+"hi": "चूँकि आने वाला group, transition state में जुड़ा है, उसकी पहचान बहुत मायने रखती है (B17)। 30 °C पर methanol में trans-[PtL₂Cl₂] के लिए अलग nucleophiles के rate constants लगभग नौ परिमाण-क्रमों में फैले हैं। क्रम लगभग PR₃ > CN⁻ > SCN⁻ > I⁻ > Br⁻ > N₃⁻ > NO₂⁻ > py > NH₃ ≈ Cl⁻ > CH₃OH है, k(PPh₃)/k(CH₃OH) लगभग 9 × 10⁸ के साथ। यह क्रम soft-base गुण जैसा है: phosphines और iodide जैसे बड़े, polarizable donors, soft Pt(II) केंद्र से सबसे तेज़ reaction करते हैं। Platinum की ओर ligand की nucleophilicity, parameter nPt = log(kY/kS) से व्यक्त होती है, जो methanol में trans-[Pt(py)₂Cl₂] के लिए मापा जाता है, जहाँ kS, solvent रास्ते का rate constant है। मान Cl⁻ के लिए 3.04 से I⁻ के 5.46 और SCN⁻ के 5.75 होते हुए PPh₃ के 8.93 तक हैं (B17 Table 12.12)।"
+},
+{
+"en": "For other platinum substrates, log kY = s·nPt + log kS, where the nucleophilic discrimination factor s measures how sensitive the complex is to the entering group (B17). For [Pt(dien)(H₂O)]²⁺, s = 0.44, so it discriminates little between nucleophiles; for trans-[Pt(PEt₃)₂Cl₂], s = 1.43, so it is very selective. In Table 12.12 this shows up as a much wider spread of rate constants for the PEt₃ complex, from 0.029 × 10⁻³ M⁻¹ s⁻¹ for Cl⁻ to 371 × 10⁻³ for SCN⁻, than for the pyridine complex, from 0.45 to 180 × 10⁻³. The leaving group also matters, because the M–X bond is partly broken in the transition state: for [Pt(dien)X]⁺ reacting with pyridine, rates vary by about 10⁵, with H₂O replaced fastest and strongly bound CN⁻ or NO₂⁻ slowest. Bulky ligands cis to the reaction site slow attack, which is consistent with an associative path.",
+"hi": "अन्य platinum substrates के लिए log kY = s·nPt + log kS, जहाँ nucleophilic discrimination factor s मापता है कि complex, आने वाले group के प्रति कितना संवेदनशील है (B17)। [Pt(dien)(H₂O)]²⁺ के लिए s = 0.44, इसलिए यह nucleophiles में कम भेद करता है; trans-[Pt(PEt₃)₂Cl₂] के लिए s = 1.43, इसलिए यह बहुत चयनात्मक है। Table 12.12 में यह PEt₃ complex के लिए rate constants के बहुत व्यापक फैलाव के रूप में दिखता है, Cl⁻ के 0.029 × 10⁻³ M⁻¹ s⁻¹ से SCN⁻ के 371 × 10⁻³ तक, pyridine complex के 0.45 से 180 × 10⁻³ की तुलना में। Leaving group भी मायने रखता है, क्योंकि transition state में M–X bond आंशिक रूप से टूटा है: pyridine से reaction करते [Pt(dien)X]⁺ के लिए rates लगभग 10⁵ तक बदलती हैं, H₂O सबसे तेज़ और मज़बूती से जुड़े CN⁻ या NO₂⁻ सबसे धीमे बदले जाते हैं। Reaction स्थल के cis भारी ligands आक्रमण धीमा करते हैं, जो associative रास्ते से सुसंगत है।"
+}
+],
+"fig": "gk08_square_planar",
+"key": null,
+"figs": [
+"gk08_square_planar"
+]
+}
+]
+},
+"INO-17-08": {
+"examples": [
+{
+"q": {
+"en": "cisplatin.",
+"hi": "cisplatin।"
+},
+"steps": [
+{
+"en": "[PtCl₄]²⁻ + NH₃.",
+"hi": "[PtCl₄]²⁻ + NH₃।"
+},
+{
+"en": "Cl⁻ trans to Cl⁻ replaced.",
+"hi": "Cl⁻ के trans वाला Cl⁻ बदलता।"
+}
+],
+"a": {
+"en": "cis",
+"hi": "cis"
+},
+"mols": []
+},
+{
+"q": {
+"en": "transplatin.",
+"hi": "transplatin।"
+},
+"steps": [
+{
+"en": "[Pt(NH₃)₄]²⁺ + Cl⁻.",
+"hi": "[Pt(NH₃)₄]²⁺ + Cl⁻।"
+},
+{
+"en": "NH₃ trans to Cl⁻ replaced.",
+"hi": "Cl⁻ के trans वाला NH₃ बदलता।"
+}
+],
+"a": {
+"en": "trans",
+"hi": "trans"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Series.",
+"hi": "Series।"
+},
+"steps": [
+{
+"en": "CO, CN⁻, C₂H₄ > PR₃, H⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ > H₂O.",
+"hi": "CO, CN⁻, C₂H₄ > PR₃, H⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ > H₂O।"
+}
+],
+"a": {
+"en": "trans effect",
+"hi": "trans effect"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans influence.",
+"hi": "trans influence।"
+},
+"steps": [
+{
+"en": "Ground-state bond lengthening.",
+"hi": "Ground-state bond लंबा होना।"
+}
+],
+"a": {
+"en": "Thermodynamic",
+"hi": "Thermodynamic"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans effect.",
+"hi": "trans effect।"
+},
+"steps": [
+{
+"en": "Rate of substitution.",
+"hi": "Substitution की rate।"
+}
+],
+"a": {
+"en": "Kinetic",
+"hi": "Kinetic"
+},
+"mols": []
+},
+{
+"q": {
+"en": "π acceptors.",
+"hi": "π acceptors।"
+},
+"steps": [
+{
+"en": "Stabilize TBP TS.",
+"hi": "TBP TS स्थिर करते।"
+}
+],
+"a": {
+"en": "C₂H₄, CO",
+"hi": "C₂H₄, CO"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Adding two NH₃ to [PtCl₄]²⁻ gives cis-[PtCl₂(NH₃)₂].\nReason (R): NH₃ is a stronger trans director than Cl⁻.",
+"hi": "Assertion (A): [PtCl₄]²⁻ में दो NH₃ जोड़ने पर cis-[PtCl₂(NH₃)₂] मिलता है।\nReason (R): NH₃, Cl⁻ से मज़बूत trans director है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: Cl⁻ > NH₃ (B17).",
+"hi": "A सही; R गलत: Cl⁻ > NH₃ (B17)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "For cis-PtCl₂(PEt₃)₂ → trans-PtCl₂(PEt₃)₂, ΔH° = 10.3 kJ mol⁻¹ and ΔS° = 55.6 J mol⁻¹ K⁻¹. Calculate ΔG° at 298 K in kJ mol⁻¹ (one decimal).",
+"hi": "cis-PtCl₂(PEt₃)₂ → trans-PtCl₂(PEt₃)₂ के लिए ΔH° = 10.3 kJ mol⁻¹ और ΔS° = 55.6 J mol⁻¹ K⁻¹। 298 K पर ΔG° kJ mol⁻¹ में (एक दशमलव) निकालिए।"
+},
+"answer": "-6.3",
+"steps": [
+{
+"en": "ΔG° = 10.3 − 298 × 0.0556 = 10.3 − 16.6 = −6.3 kJ mol⁻¹ (B17 problem data).",
+"hi": "ΔG° = 10.3 − 298 × 0.0556 = 10.3 − 16.6 = −6.3 kJ mol⁻¹ (B17 problem आँकड़े)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The trans influence differs from the trans effect because it:",
+"hi": "trans influence, trans effect से अलग है क्योंकि यह:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Is a ground-state property (bond lengths, IR, NMR) (B17).",
+"hi": "Ground-state गुण है (bond लंबाइयाँ, IR, NMR) (B17)।"
+}
+],
+"why_not": {
+"en": "B: that is the trans effect. C: σ mainly. D: wrong.",
+"hi": "B: वह trans effect है। C: मुख्यतः σ। D: गलत।"
+},
+"options": [
+{
+"en": "is a ground-state property",
+"hi": "is a ground-state property"
+},
+{
+"en": "is measured from rates",
+"hi": "is measured from rates"
+},
+{
+"en": "depends only on π acceptance",
+"hi": "depends only on π acceptance"
+},
+{
+"en": "applies only to Co(III)",
+"hi": "applies only to Co(III)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand is the strongest trans director?",
+"hi": "सबसे मज़बूत trans director कौन-सा ligand है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C₂H₄ (with CO, CN⁻) heads the series (B17).",
+"hi": "C₂H₄ (CO, CN⁻ के साथ) श्रृंखला में सबसे ऊपर (B17)।"
+}
+],
+"why_not": {
+"en": "A, B, C: near the bottom.",
+"hi": "A, B, C: नीचे के पास।"
+},
+"options": [
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "C₂H₄",
+"hi": "C₂H₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "transplatin is prepared by treating [Pt(NH₃)₄]²⁺ with:",
+"hi": "transplatin [Pt(NH₃)₄]²⁺ को किससे उपचारित करके बनता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two Cl⁻ (second Cl⁻ enters trans to the first).",
+"hi": "दो Cl⁻ (दूसरा Cl⁻ पहले के trans में)।"
+}
+],
+"why_not": {
+"en": "A: no change.",
+"hi": "A: कोई बदलाव नहीं।"
+},
+"options": [
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "CO",
+"hi": "CO"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The trans effect is a ___ phenomenon, while the trans influence is a ___ phenomenon.",
+"hi": "Trans effect एक ___ घटना है, जबकि trans influence एक ___ घटना।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Kinetic; thermodynamic (ground state).",
+"hi": "Kinetic; thermodynamic (ground state)।"
+}
+],
+"why_not": {
+"en": "B: reversed.",
+"hi": "B: उल्टा।"
+},
+"options": [
+{
+"en": "kinetic; thermodynamic",
+"hi": "kinetic; thermodynamic"
+},
+{
+"en": "thermodynamic; kinetic",
+"hi": "thermodynamic; kinetic"
+},
+{
+"en": "both kinetic",
+"hi": "both kinetic"
+},
+{
+"en": "both thermodynamic",
+"hi": "both thermodynamic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the trans-effect series, which ligand is weakest?",
+"hi": "Trans-effect series में कौन सा ligand सबसे कमज़ोर है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "H₂O.",
+"hi": "H₂O।"
+}
+],
+"why_not": {
+"en": "A: strongest.",
+"hi": "A: सबसे मज़बूत।"
+},
+"options": [
+{
+"en": "CN⁻",
+"hi": "CN⁻"
+},
+{
+"en": "PR₃",
+"hi": "PR₃"
+},
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "π-acceptor ligands such as C₂H₄ are strong trans directors because they:",
+"hi": "C₂H₄ जैसे π-acceptor ligands मज़बूत trans directors क्यों हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Stabilize the five-coordinate transition state.",
+"hi": "Five-coordinate transition state को स्थिर करते हैं।"
+}
+],
+"why_not": {
+"en": "A: trans influence.",
+"hi": "A: trans influence।"
+},
+"options": [
+{
+"en": "weaken the trans bond in the ground state only",
+"hi": "weaken the trans bond in the ground state only"
+},
+{
+"en": "are hard bases",
+"hi": "are hard bases"
+},
+{
+"en": "stabilize the five-coordinate TS",
+"hi": "stabilize the five-coordinate TS"
+},
+{
+"en": "are bulky",
+"hi": "are bulky"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In square-planar complexes the ligand trans to the leaving group has a large effect on the rate, much larger than the cis ligands. Chernyaev introduced the trans effect in 1926: ligands trans to strong trans-directing ligands are replaced more readily (B17). The effect can change rates by factors up to about 10⁶. A combined series, roughly in order of decreasing trans effect, is CN⁻ ≈ CO ≈ C₂H₄ > PH₃ ≈ SH₂ > NO₂⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ ≈ py > OH⁻ > H₂O. The trans effect is a kinetic phenomenon: it concerns the rate of substitution of the ligand trans to the director, not the position of an equilibrium.",
+"hi": "Square-planar complexes में leaving group के trans वाला ligand, rate पर बड़ा प्रभाव डालता है, cis ligands से बहुत बड़ा। Chernyaev ने 1926 में trans effect प्रस्तुत किया: मज़बूत trans-directing ligands के trans वाले ligands अधिक आसानी से बदले जाते हैं (B17)। प्रभाव rates को लगभग 10⁶ गुना तक बदल सकता है। संयुक्त श्रृंखला, लगभग घटते trans effect के क्रम में, CN⁻ ≈ CO ≈ C₂H₄ > PH₃ ≈ SH₂ > NO₂⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ ≈ py > OH⁻ > H₂O है। Trans effect एक kinetic घटना है: यह director के trans वाले ligand के substitution की rate से संबंधित है, संतुलन की स्थिति से नहीं।"
+},
+{
+"en": "The trans effect is a powerful synthetic tool (B17 Figure 12.13). Starting from [PtCl₄]²⁻ and adding NH₃ gives [PtCl₃(NH₃)]⁻. In the second step one of the two mutually trans chlorides is replaced, because Cl⁻ is a stronger trans director than NH₃, giving cis-[PtCl₂(NH₃)₂], the anticancer drug cisplatin. Starting instead from [Pt(NH₃)₄]²⁺ and adding Cl⁻ gives [PtCl(NH₃)₃]⁺; the next Cl⁻ replaces the NH₃ trans to the first chloride, giving trans-[PtCl₂(NH₃)₂]. Thus the order of addition determines which isomer forms. Similar sequences with NO₂⁻, which is a stronger trans director than Cl⁻ and NH₃, allow the selective synthesis of the three isomers of [Pt(NH₃)(NO₂)Cl₂]⁻-type complexes and related species.",
+"hi": "Trans effect एक शक्तिशाली synthetic उपकरण है (B17 Figure 12.13)। [PtCl₄]²⁻ से शुरू करके NH₃ जोड़ने पर [PtCl₃(NH₃)]⁻ मिलता है। दूसरे चरण में परस्पर trans दो chlorides में से एक बदलता है, क्योंकि Cl⁻, NH₃ से मज़बूत trans director है, cis-[PtCl₂(NH₃)₂] देते हुए, anticancer दवा cisplatin। इसके बजाय [Pt(NH₃)₄]²⁺ से शुरू करके Cl⁻ जोड़ने पर [PtCl(NH₃)₃]⁺ मिलता है; अगला Cl⁻, पहले chloride के trans वाले NH₃ को बदलता है, trans-[PtCl₂(NH₃)₂] देते हुए। इस प्रकार जोड़ने का क्रम तय करता है कि कौन-सा isomer बनेगा। NO₂⁻, जो Cl⁻ और NH₃ से मज़बूत trans director है, के साथ समान क्रम [Pt(NH₃)(NO₂)Cl₂]⁻-प्रकार के complexes और संबंधित species के तीनों isomers का चयनात्मक synthesis संभव करते हैं।"
+},
+{
+"en": "Two factors explain the trans effect (B17). The first is a σ effect on the ground state, called the trans influence. The trans ligand T and the leaving group X share the same metal orbitals, Pt 6px and 5dx²−y² along their common axis. A strong σ donor T forms a strong bond and takes a larger share of these orbitals, weakening the Pt–X bond; this lengthens Pt–X and raises the ground-state energy, lowering the activation energy. The trans influence is measured in the ground state, by bond lengths, IR stretching frequencies or NMR coupling constants, and follows the order H⁻ > PR₃ > SCN⁻ > I⁻ ≈ CH₃⁻ ≈ CO ≈ CN⁻ > Br⁻ > Cl⁻ > NH₃ > OH⁻. The second is a π effect on the transition state: a π-acceptor T removes electron density from the metal d orbitals, making the metal more electrophilic and stabilizing the five-coordinate transition state, in which the extra ligand adds electron density. The π-acceptor order is C₂H₄ ≈ CO > CN⁻ > NO₂⁻ > SCN⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ > OH⁻.",
+"hi": "दो कारक trans effect समझाते हैं (B17)। पहला ground state पर σ प्रभाव है, जिसे trans influence कहते हैं। Trans ligand T और leaving group X, अपनी साझा अक्ष पर समान metal orbitals, Pt 6px और 5dx²−y², साझा करते हैं। मज़बूत σ donor T, मज़बूत bond बनाता है और इन orbitals का बड़ा हिस्सा लेता है, Pt–X bond को कमज़ोर करते हुए; यह Pt–X को लंबा करता है और ground-state ऊर्जा बढ़ाता है, activation ऊर्जा घटाते हुए। Trans influence, ground state में मापा जाता है, bond लंबाइयों, IR stretching आवृत्तियों या NMR coupling constants से, और क्रम H⁻ > PR₃ > SCN⁻ > I⁻ ≈ CH₃⁻ ≈ CO ≈ CN⁻ > Br⁻ > Cl⁻ > NH₃ > OH⁻ का पालन करता है। दूसरा transition state पर π प्रभाव है: π-acceptor T, metal d orbitals से electron घनत्व हटाता है, metal को अधिक electrophilic बनाते हुए और five-coordinate transition state को स्थिर करते हुए, जिसमें अतिरिक्त ligand, electron घनत्व जोड़ता है। π-acceptor क्रम C₂H₄ ≈ CO > CN⁻ > NO₂⁻ > SCN⁻ > I⁻ > Br⁻ > Cl⁻ > NH₃ > OH⁻ है।"
+},
+{
+"en": "Combining the two gives the overall trans-effect series (B17): CO ≈ CN⁻ ≈ C₂H₄ > PR₃ ≈ H⁻ > CH₃⁻ ≈ SC(NH₂)₂ > C₆H₅⁻ > NO₂⁻ ≈ SCN⁻ ≈ I⁻ > Br⁻ > Cl⁻ > py, NH₃ ≈ OH⁻ ≈ H₂O. Ligands at the top are strong π acceptors (CO, CN⁻, C₂H₄) or very strong σ donors (H⁻, PR₃), and those at the bottom are weak in both respects. Hydride and phosphines owe their place mainly to the σ effect; CO and ethene mainly to the π effect. The same ideas carry over to organometallic chemistry (OMC-01-12), and the trans influence is also seen in octahedral complexes, although the kinetic consequences there are smaller.",
+"hi": "दोनों को मिलाने से कुल trans-effect श्रृंखला मिलती है (B17): CO ≈ CN⁻ ≈ C₂H₄ > PR₃ ≈ H⁻ > CH₃⁻ ≈ SC(NH₂)₂ > C₆H₅⁻ > NO₂⁻ ≈ SCN⁻ ≈ I⁻ > Br⁻ > Cl⁻ > py, NH₃ ≈ OH⁻ ≈ H₂O। ऊपर के ligands मज़बूत π acceptors (CO, CN⁻, C₂H₄) या बहुत मज़बूत σ donors (H⁻, PR₃) हैं, और नीचे वाले दोनों दृष्टियों से कमज़ोर। Hydride और phosphines का स्थान मुख्यतः σ प्रभाव से है; CO और ethene का मुख्यतः π प्रभाव से। यही विचार organometallic chemistry (OMC-01-12) में लागू होते हैं, और trans influence, octahedral complexes में भी दिखता है, हालाँकि वहाँ kinetic परिणाम छोटे हैं।"
+}
+],
+"fig": "gk09_trans_synthesis",
+"key": null,
+"figs": [
+"gk09_trans_synthesis",
+"gk10_trans_series"
+]
+}
+]
+},
+"INO-17-09": {
+"examples": [
+{
+"q": {
+"en": "Outer sphere.",
+"hi": "Outer sphere।"
+},
+"steps": [
+{
+"en": "Coordination shells intact.",
+"hi": "Coordination shells बरकरार।"
+}
+],
+"a": {
+"en": "Tunnelling",
+"hi": "Tunnelling"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Self-exchange.",
+"hi": "Self-exchange।"
+},
+"steps": [
+{
+"en": "[Fe(H₂O)₆]²⁺/³⁺.",
+"hi": "[Fe(H₂O)₆]²⁺/³⁺।"
+},
+{
+"en": "Bond-length change.",
+"hi": "Bond-length बदलाव।"
+}
+],
+"a": {
+"en": "Reorganization",
+"hi": "Reorganization"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Marcus.",
+"hi": "Marcus।"
+},
+"steps": [
+{
+"en": "k₁₂ ≈ (k₁₁k₂₂K₁₂f)^½.",
+"hi": "k₁₂ ≈ (k₁₁k₂₂K₁₂f)^½।"
+}
+],
+"a": {
+"en": "Cross relation",
+"hi": "Cross relation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Taube experiment.",
+"hi": "Taube experiment।"
+},
+"steps": [
+{
+"en": "[Co(NH₃)₅Cl]²⁺ + Cr²⁺.",
+"hi": "[Co(NH₃)₅Cl]²⁺ + Cr²⁺।"
+},
+{
+"en": "Cl transferred.",
+"hi": "Cl स्थानांतरित।"
+}
+],
+"a": {
+"en": "[Cr(H₂O)₅Cl]²⁺",
+"hi": "[Cr(H₂O)₅Cl]²⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bridge needed.",
+"hi": "Bridge चाहिए।"
+},
+"steps": [
+{
+"en": "Lone pair on X.",
+"hi": "X पर lone pair।"
+}
+],
+"a": {
+"en": "Cl⁻, N₃⁻, SCN⁻",
+"hi": "Cl⁻, N₃⁻, SCN⁻"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why Cr³⁺ product.",
+"hi": "Cr³⁺ product क्यों।"
+},
+"steps": [
+{
+"en": "Cr³⁺ inert, keeps Cl.",
+"hi": "Cr³⁺ inert, Cl रखता।"
+}
+],
+"a": {
+"en": "Proof",
+"hi": "प्रमाण"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cr²⁺(aq) reduces [Co(NH₃)₅Cl]²⁺ about 10¹⁰ times faster than [Co(NH₃)₆]³⁺.\nReason (R): Co(II) products are high spin and labile.",
+"hi": "Assertion (A): Cr²⁺(aq), [Co(NH₃)₅Cl]²⁺ को [Co(NH₃)₆]³⁺ से लगभग 10¹⁰ गुना तेज़ reduce करता है।\nReason (R): Co(II) products, high spin और labile हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true; the rate difference is due to the Cl bridge, not Co(II) lability (B17).",
+"hi": "दोनों सही; rate अंतर Cl bridge के कारण है, Co(II) lability के नहीं (B17)।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Rate constants for reduction by Cr²⁺ are 3 × 10⁶ M⁻¹ s⁻¹ for [Co(NH₃)₅I]²⁺ and 8.9 × 10⁻⁵ M⁻¹ s⁻¹ for [Co(NH₃)₆]³⁺. Calculate the ratio, as a power of ten rounded to the nearest integer exponent.",
+"hi": "Cr²⁺ द्वारा reduction के rate constants, [Co(NH₃)₅I]²⁺ के लिए 3 × 10⁶ और [Co(NH₃)₆]³⁺ के लिए 8.9 × 10⁻⁵ M⁻¹ s⁻¹ हैं। अनुपात को निकटतम पूर्णांक घातांक वाली दस की घात में निकालिए।"
+},
+"answer": "10^10",
+"steps": [
+{
+"en": "3 × 10⁶/8.9 × 10⁻⁵ = 3.4 × 10¹⁰, i.e. 10¹⁰ (B17 Table 12.15).",
+"hi": "3 × 10⁶/8.9 × 10⁻⁵ = 3.4 × 10¹⁰, अर्थात 10¹⁰ (B17 Table 12.15)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Taube's reaction of [Co(NH₃)₅Cl]²⁺ with Cr²⁺(aq), the chromium product is:",
+"hi": "[Co(NH₃)₅Cl]²⁺ की Cr²⁺(aq) के साथ Taube reaction में chromium product:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "[CrCl(H₂O)₅]²⁺: Cl transferred through the bridge (B17).",
+"hi": "[CrCl(H₂O)₅]²⁺: Cl, bridge से स्थानांतरित (B17)।"
+}
+],
+"why_not": {
+"en": "A: would mean outer sphere. B: NH₃ does not move. D: unoxidized.",
+"hi": "A: outer sphere दर्शाता। B: NH₃ नहीं चलता। D: oxidize नहीं हुआ।"
+},
+"options": [
+{
+"en": "[Cr(H₂O)₆]³⁺",
+"hi": "[Cr(H₂O)₆]³⁺"
+},
+{
+"en": "[Cr(NH₃)₅Cl]²⁺",
+"hi": "[Cr(NH₃)₅Cl]²⁺"
+},
+{
+"en": "[CrCl(H₂O)₅]²⁺",
+"hi": "[CrCl(H₂O)₅]²⁺"
+},
+{
+"en": "[Cr(H₂O)₆]²⁺",
+"hi": "[Cr(H₂O)₆]²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Reduction of [Co(NH₃)₆]³⁺ by [Ru(NH₃)₆]²⁺ must be outer sphere because:",
+"hi": "[Ru(NH₃)₆]²⁺ द्वारा [Co(NH₃)₆]³⁺ का reduction, outer sphere होना चाहिए क्योंकि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both inert and no ligand with a free lone pair to bridge (B17).",
+"hi": "दोनों inert और bridge के लिए मुक्त lone pair वाला कोई ligand नहीं (B17)।"
+}
+],
+"why_not": {
+"en": "A: Ru(II) ammine is inert. C: low spin. D: irrelevant to mechanism.",
+"hi": "A: Ru(II) ammine inert। C: low spin। D: क्रियाविधि से अप्रासंगिक।"
+},
+"options": [
+{
+"en": "Ru(II) is labile",
+"hi": "Ru(II) is labile"
+},
+{
+"en": "neither complex has a bridging lone pair and both are inert",
+"hi": "neither complex has a bridging lone pair and both are inert"
+},
+{
+"en": "Co(III) is high spin",
+"hi": "Co(III) is high spin"
+},
+{
+"en": "the reaction is thermodynamically unfavourable",
+"hi": "the reaction is thermodynamically unfavourable"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In outer-sphere electron transfer:",
+"hi": "Outer-sphere electron transfer में:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both coordination spheres stay intact.",
+"hi": "दोनों coordination spheres बरकरार रहते हैं।"
+}
+],
+"why_not": {
+"en": "B: inner sphere.",
+"hi": "B: inner sphere।"
+},
+"options": [
+{
+"en": "both coordination spheres stay intact",
+"hi": "both coordination spheres stay intact"
+},
+{
+"en": "a ligand bridges the metals",
+"hi": "a ligand bridges the metals"
+},
+{
+"en": "a ligand is transferred",
+"hi": "a ligand is transferred"
+},
+{
+"en": "a metal–metal bond forms",
+"hi": "a metal–metal bond forms"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand on Co(III) can act as a bridge for inner-sphere reduction by Cr²⁺?",
+"hi": "Cr²⁺ द्वारा inner-sphere reduction के लिए Co(III) पर कौन सा ligand bridge बन सकता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Cl⁻: it has a spare lone pair.",
+"hi": "Cl⁻: इसके पास अतिरिक्त lone pair है।"
+}
+],
+"why_not": {
+"en": "A: no spare lone pair.",
+"hi": "A: अतिरिक्त lone pair नहीं।"
+},
+"options": [
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "N(CH₃)₃",
+"hi": "N(CH₃)₃"
+},
+{
+"en": "Cl⁻",
+"hi": "Cl⁻"
+},
+{
+"en": "H⁻",
+"hi": "H⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Self-exchange for [Co(NH₃)₆]³⁺/²⁺ is slow mainly because:",
+"hi": "[Co(NH₃)₆]³⁺/²⁺ का self-exchange मुख्यतः धीमा क्यों है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Large change in bond lengths and spin state (ls d⁶ → hs d⁷).",
+"hi": "Bond lengths और spin state में बड़ा बदलाव (ls d⁶ → hs d⁷)।"
+}
+],
+"why_not": {
+"en": "A: minor.",
+"hi": "A: थोड़ा।"
+},
+"options": [
+{
+"en": "the ions repel",
+"hi": "the ions repel"
+},
+{
+"en": "large structural and spin reorganization",
+"hi": "large structural and spin reorganization"
+},
+{
+"en": "NH₃ bridges",
+"hi": "NH₃ bridges"
+},
+{
+"en": "it is inner sphere",
+"hi": "it is inner sphere"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Taube's experiment proved inner-sphere transfer because the chloride ended up on:",
+"hi": "Taube के experiment ने inner-sphere transfer सिद्ध किया क्योंकि chloride कहाँ पहुँचा?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The inert Cr(III) product.",
+"hi": "Inert Cr(III) product पर।"
+}
+],
+"why_not": {
+"en": "B: would be outer.",
+"hi": "B: outer होगा।"
+},
+"options": [
+{
+"en": "Co(II)",
+"hi": "Co(II)"
+},
+{
+"en": "free solution only",
+"hi": "free solution only"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "Cr(III)",
+"hi": "Cr(III)"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Oxidation–reduction reactions between complexes occur by two broad mechanisms, both classified by Taube, who received the 1983 Nobel Prize for this work (B17). In an outer-sphere reaction the electron passes between two complexes whose coordination spheres remain intact; the reactants simply approach each other. In an inner-sphere reaction a ligand first bridges the two metal ions, and the electron is transferred through this bridge. Outer-sphere transfer is forced when both reactants are inert and neither has a ligand with a free lone pair to act as a bridge, for example [Co(NH₃)₆]³⁺ or [Co(en)₃]³⁺ with [Ru(NH₃)₆]²⁺. Outer-sphere rates are governed largely by how much the metal–ligand distances must change: the Franck–Condon principle requires the bond lengths of both complexes to adjust before the electron jumps, so reactions that change the eg occupancy, as for Co(III)/Co(II) (low-spin t2g⁶ to high-spin t2g⁵eg²), are slow.",
+"hi": "Complexes के बीच oxidation–reduction reactions दो व्यापक क्रियाविधियों से होती हैं, दोनों Taube द्वारा वर्गीकृत, जिन्हें इस कार्य के लिए 1983 का Nobel Prize मिला (B17)। Outer-sphere reaction में electron दो complexes के बीच जाता है जिनके coordination spheres अक्षुण्ण रहते हैं; reactants बस एक-दूसरे के पास आते हैं। Inner-sphere reaction में एक ligand पहले दोनों metal ions को bridge करता है, और electron इस bridge से स्थानांतरित होता है। Outer-sphere स्थानांतरण तब बाध्य है जब दोनों reactants inert हों और किसी के पास bridge बनने के लिए मुक्त lone pair वाला ligand न हो, जैसे [Ru(NH₃)₆]²⁺ के साथ [Co(NH₃)₆]³⁺ या [Co(en)₃]³⁺। Outer-sphere rates मुख्यतः इससे तय होती हैं कि metal–ligand दूरियाँ कितनी बदलनी चाहिए: Franck–Condon सिद्धांत के अनुसार electron के कूदने से पहले दोनों complexes की bond लंबाइयाँ समायोजित होनी चाहिए, इसलिए eg occupancy बदलने वाली reactions, जैसे Co(III)/Co(II) (low-spin t2g⁶ से high-spin t2g⁵eg²), धीमी हैं।"
+},
+{
+"en": "B17 Table 12.14 compares outer-sphere reductions of [Co(NH₃)₅L]ⁿ⁺ by [Cr(bipy)₃]²⁺ and [Ru(NH₃)₆]²⁺. With [Cr(bipy)₃]²⁺ the rate constants range from 6.9 × 10² M⁻¹ s⁻¹ for L = NH₃ to 5 × 10⁶ for L = Br⁻; with [Ru(NH₃)₆]²⁺ from 1.1 × 10⁻² for NH₃ to 1.6 × 10³ for Br⁻. B17 explains the spread through electron tunnelling: the electron passes through the ligands, and ligands with lone pairs or π orbitals, such as the halides, provide good tunnelling paths, whereas NH₃, with neither spare lone pairs nor low-lying antibonding orbitals, does not. Ligand field energies matter too. The loss of LFSE on reduction is 39 240 cm⁻¹ for low-spin [Co(NH₃)₆]³⁺ → [Co(NH₃)₆]²⁺ but 33 480 cm⁻¹ for [Co(H₂O)₆]³⁺ → high-spin [Co(H₂O)₆]²⁺, one reason why the aqua ion (E° = +1.808 V) is a much stronger oxidant than the hexaammine (+0.108 V).",
+"hi": "B17 Table 12.14, [Cr(bipy)₃]²⁺ और [Ru(NH₃)₆]²⁺ द्वारा [Co(NH₃)₅L]ⁿ⁺ के outer-sphere reductions की तुलना करता है। [Cr(bipy)₃]²⁺ के साथ rate constants, L = NH₃ के 6.9 × 10² M⁻¹ s⁻¹ से L = Br⁻ के 5 × 10⁶ तक हैं; [Ru(NH₃)₆]²⁺ के साथ NH₃ के 1.1 × 10⁻² से Br⁻ के 1.6 × 10³ तक। B17 इस फैलाव को electron tunnelling से समझाता है: electron, ligands से होकर जाता है, और lone pairs या π orbitals वाले ligands, जैसे halides, अच्छे tunnelling रास्ते देते हैं, जबकि NH₃, जिसके पास न अतिरिक्त lone pairs न कम ऊर्जा वाले antibonding orbitals हैं, नहीं देता। Ligand field ऊर्जाएँ भी मायने रखती हैं। Reduction पर LFSE की हानि low-spin [Co(NH₃)₆]³⁺ → [Co(NH₃)₆]²⁺ के लिए 39 240 cm⁻¹ पर [Co(H₂O)₆]³⁺ → high-spin [Co(H₂O)₆]²⁺ के लिए 33 480 cm⁻¹ है, एक कारण कि aqua ion (E° = +1.808 V), hexaammine (+0.108 V) से बहुत मज़बूत oxidant है।"
+},
+{
+"en": "Taube's classic inner-sphere example is the reduction of [Co(NH₃)₅Cl]²⁺ by [Cr(H₂O)₆]²⁺ in acid (B17). Labile Cr(II) loses a water molecule and bonds to the chloride, forming the bridged complex [(NH₃)₅Co–Cl–Cr(H₂O)₅]⁴⁺. The electron moves from Cr(II) to Co(III) through the chloride, giving Co(II) and Cr(III). Now the roles reverse: Co(II) is high spin and labile, Cr(III) is inert, so the bridge breaks at cobalt and the chloride stays on chromium. The products are [Co(H₂O)₆]²⁺, five NH₄⁺ (in acid) and [CrCl(H₂O)₅]²⁺. Because Cr(III) is inert, the chloride could not have entered after the electron transfer, so its appearance on chromium proves it moved during the transfer. The feasibility of chloride transfer to Cr(II) was confirmed with the self-exchange [Cr(H₂O)₆]²⁺/[CrCl(H₂O)₅]²⁺ labelled with radioactive ⁵¹Cr: all the transferred chloride comes from [CrCl(H₂O)₅]²⁺, and none enters from free Cl⁻ even when it is in excess.",
+"hi": "Taube का शास्त्रीय inner-sphere उदाहरण acid में [Cr(H₂O)₆]²⁺ द्वारा [Co(NH₃)₅Cl]²⁺ का reduction है (B17)। Labile Cr(II) एक पानी अणु खोकर chloride से जुड़ता है, bridged complex [(NH₃)₅Co–Cl–Cr(H₂O)₅]⁴⁺ बनाते हुए। Electron, chloride से होकर Cr(II) से Co(III) जाता है, Co(II) और Cr(III) देते हुए। अब भूमिकाएँ उलटती हैं: Co(II), high spin और labile है, Cr(III) inert है, इसलिए bridge, cobalt पर टूटता है और chloride, chromium पर रहता है। Products [Co(H₂O)₆]²⁺, पाँच NH₄⁺ (acid में) और [CrCl(H₂O)₅]²⁺ हैं। चूँकि Cr(III) inert है, chloride, electron transfer के बाद प्रवेश नहीं कर सकता था, इसलिए chromium पर इसका दिखना सिद्ध करता है कि यह transfer के दौरान चला। Cr(II) तक chloride transfer की संभावना, radioactive ⁵¹Cr से labelled self-exchange [Cr(H₂O)₆]²⁺/[CrCl(H₂O)₅]²⁺ से पुष्ट हुई: सारा स्थानांतरित chloride, [CrCl(H₂O)₅]²⁺ से आता है, और अधिकता में होने पर भी मुक्त Cl⁻ से कोई नहीं आता।"
+},
+{
+"en": "Bridging ligands accelerate electron transfer dramatically (B17 Table 12.15). Reduction by Cr²⁺(aq) has rate constants of about 2 × 10⁻⁵ M⁻¹ s⁻¹ for [Co(en)₃]³⁺ and 8.9 × 10⁻⁵ for [Co(NH₃)₆]³⁺, which have no bridging lone pair, but 6 × 10⁵ for [Co(NH₃)₅Cl]²⁺, 1.4 × 10⁶ for the bromide and 3 × 10⁶ for the iodide: a factor of about 10¹⁰. Eu²⁺ and V²⁺ show much smaller increases; V²⁺ substitutes slowly (t2g³), so most of its reactions must be outer sphere or limited by the rate of forming the bridge. Other inner-sphere systems include [Co(CN)₅]³⁻, which reduces [Co(NH₃)₅X]²⁺ to give [Co(CN)₅X]³⁻ with X = F⁻, OH⁻, NCS⁻, N₃⁻ and Cl⁻, while the NH₃ complex reacts by an outer-sphere path (Table 12.16). Ligands with extended conjugation, such as 4-carboxy-N-methylpyridinium or isonicotinamide, can carry the electron along a longer bridge, and glycolate reacts faster than acetate or benzoate (Table 12.17).",
+"hi": "Bridging ligands, electron transfer को नाटकीय रूप से तेज़ करते हैं (B17 Table 12.15)। Cr²⁺(aq) द्वारा reduction के rate constants, [Co(en)₃]³⁺ के लिए लगभग 2 × 10⁻⁵ M⁻¹ s⁻¹ और [Co(NH₃)₆]³⁺ के लिए 8.9 × 10⁻⁵ हैं, जिनके पास कोई bridging lone pair नहीं, पर [Co(NH₃)₅Cl]²⁺ के लिए 6 × 10⁵, bromide के लिए 1.4 × 10⁶ और iodide के लिए 3 × 10⁶: लगभग 10¹⁰ का गुणक। Eu²⁺ और V²⁺ बहुत छोटी वृद्धि दिखाते हैं; V²⁺ धीमा substitute करता है (t2g³), इसलिए इसकी अधिकांश reactions outer sphere होनी चाहिए या bridge बनने की rate से सीमित। अन्य inner-sphere प्रणालियों में [Co(CN)₅]³⁻ है, जो [Co(NH₃)₅X]²⁺ को reduce करके X = F⁻, OH⁻, NCS⁻, N₃⁻ और Cl⁻ के साथ [Co(CN)₅X]³⁻ देता है, जबकि NH₃ complex, outer-sphere रास्ते से reaction करता है (Table 12.16)। विस्तारित conjugation वाले ligands, जैसे 4-carboxy-N-methylpyridinium या isonicotinamide, लंबे bridge पर electron ले जा सकते हैं, और glycolate, acetate या benzoate से तेज़ reaction करता है (Table 12.17)।"
+}
+],
+"fig": "gk11_inner_sphere",
+"key": null,
+"figs": [
+"gk11_inner_sphere"
+]
+}
+]
+},
+"INO-17-10": {
+"examples": [
+{
+"q": {
+"en": "Co aqua vs ammine.",
+"hi": "Co aqua बनाम ammine।"
+},
+"steps": [
+{
+"en": "[Co(H₂O)₆]³⁺/²⁺ +1.92 V.",
+"hi": "[Co(H₂O)₆]³⁺/²⁺ +1.92 V।"
+},
+{
+"en": "[Co(NH₃)₆]³⁺/²⁺ +0.11 V.",
+"hi": "[Co(NH₃)₆]³⁺/²⁺ +0.11 V।"
+}
+],
+"a": {
+"en": "NH₃ stabilizes Co³⁺",
+"hi": "NH₃, Co³⁺ स्थिर करता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fe(CN)₆.",
+"hi": "Fe(CN)₆।"
+},
+"steps": [
+{
+"en": "+0.36 V vs aqua +0.77 V.",
+"hi": "+0.36 V बनाम aqua +0.77 V।"
+}
+],
+"a": {
+"en": "CN⁻ favours Fe³⁺",
+"hi": "CN⁻, Fe³⁺ को favour"
+},
+"mols": []
+},
+{
+"q": {
+"en": "phen.",
+"hi": "phen।"
+},
+"steps": [
+{
+"en": "[Fe(phen)₃]³⁺/²⁺ +1.12 V.",
+"hi": "[Fe(phen)₃]³⁺/²⁺ +1.12 V।"
+}
+],
+"a": {
+"en": "π acceptor favours Fe²⁺",
+"hi": "π acceptor Fe²⁺ को favour"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Template synthesis.",
+"hi": "Template synthesis।"
+},
+"steps": [
+{
+"en": "Metal organizes reactants.",
+"hi": "Metal reactants व्यवस्थित करता।"
+}
+],
+"a": {
+"en": "Macrocycles",
+"hi": "Macrocycles"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Coordinated nitrile.",
+"hi": "Coordinated nitrile।"
+},
+"steps": [
+{
+"en": "Hydrolysed faster.",
+"hi": "तेज़ hydrolysis।"
+}
+],
+"a": {
+"en": "Lewis acid activation",
+"hi": "Lewis acid activation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Phthalocyanine.",
+"hi": "Phthalocyanine।"
+},
+"steps": [
+{
+"en": "Four phthalonitriles + metal.",
+"hi": "चार phthalonitriles + metal।"
+}
+],
+"a": {
+"en": "Blue pigment",
+"hi": "नीला pigment"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [Co(CN)₆]³⁻ is a stronger oxidant than [Co(H₂O)₆]³⁺.\nReason (R): Strong-field ligands stabilize low-spin Co(III), lowering E°(Co³⁺/Co²⁺).",
+"hi": "Assertion (A): [Co(CN)₆]³⁻, [Co(H₂O)₆]³⁺ से मज़बूत oxidant है।\nReason (R): Strong-field ligands, low-spin Co(III) को स्थिर करके E°(Co³⁺/Co²⁺) घटाते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: −0.83 vs +1.808 V; R true (B17).",
+"hi": "A गलत: −0.83 बनाम +1.808 V; R सही (B17)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which Cu(II)/Cu(I) couple has the highest potential?",
+"hi": "किस Cu(II)/Cu(I) couple का potential सबसे ऊँचा है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Cu²⁺ + 2CN⁻ → [Cu(CN)₂]⁻, +1.103 V (B17).",
+"hi": "Cu²⁺ + 2CN⁻ → [Cu(CN)₂]⁻, +1.103 V (B17)।"
+}
+],
+"why_not": {
+"en": "B: +0.86. C: +0.538. D: +0.153 V.",
+"hi": "B: +0.86। C: +0.538। D: +0.153 V।"
+},
+"options": [
+{
+"en": "Cu²⁺/[Cu(CN)₂]⁻",
+"hi": "Cu²⁺/[Cu(CN)₂]⁻"
+},
+{
+"en": "Cu²⁺/CuI",
+"hi": "Cu²⁺/CuI"
+},
+{
+"en": "Cu²⁺/CuCl",
+"hi": "Cu²⁺/CuCl"
+},
+{
+"en": "Cu²⁺/Cu⁺",
+"hi": "Cu²⁺/Cu⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligands best stabilize very high oxidation states such as Fe(VI)?",
+"hi": "Fe(VI) जैसी बहुत ऊँची oxidation states को कौन-से ligands सबसे अच्छा स्थिर करते हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "O²⁻ and F⁻: FeO₄²⁻ (B17).",
+"hi": "O²⁻ और F⁻: FeO₄²⁻ (B17)।"
+}
+],
+"why_not": {
+"en": "A, B, D: π acceptors favour low states.",
+"hi": "A, B, D: π acceptors कम states पसंद करते हैं।"
+},
+"options": [
+{
+"en": "CO",
+"hi": "CO"
+},
+{
+"en": "PPh₃",
+"hi": "PPh₃"
+},
+{
+"en": "O²⁻ and F⁻",
+"hi": "O²⁻ and F⁻"
+},
+{
+"en": "C₂H₄",
+"hi": "C₂H₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Phthalocyanine was discovered (1928) as a blue product formed when phthalimide was made in a cracked enamel vessel. Its formation illustrates:",
+"hi": "Phthalocyanine की खोज (1928) एक नीले product के रूप में हुई जो दरार वाले enamel पात्र में phthalimide बनाते समय बना। इसका बनना दर्शाता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Template effect: iron organized the cyclization (B17).",
+"hi": "Template effect: iron ने cyclization को व्यवस्थित किया (B17)।"
+}
+],
+"why_not": {
+"en": "A, C, D: unrelated.",
+"hi": "A, C, D: असंबंधित।"
+},
+"options": [
+{
+"en": "the trans effect",
+"hi": "the trans effect"
+},
+{
+"en": "the template effect",
+"hi": "the template effect"
+},
+{
+"en": "outer-sphere electron transfer",
+"hi": "outer-sphere electron transfer"
+},
+{
+"en": "the kinetic chelate effect",
+"hi": "the kinetic chelate effect"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Replacing water by ammonia on Co(III)/Co(II) makes E°:",
+"hi": "Co(III)/Co(II) पर पानी की जगह ammonia लाने से E°:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Much lower: Co(III) is stabilized.",
+"hi": "बहुत कम: Co(III) स्थिर होता है।"
+}
+],
+"why_not": {
+"en": "A: opposite.",
+"hi": "A: उल्टा।"
+},
+"options": [
+{
+"en": "much higher",
+"hi": "much higher"
+},
+{
+"en": "much lower",
+"hi": "much lower"
+},
+{
+"en": "unchanged",
+"hi": "unchanged"
+},
+{
+"en": "negative infinity",
+"hi": "negative infinity"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "π-acceptor ligands such as phen tend to stabilize:",
+"hi": "phen जैसे π-acceptor ligands किसको स्थिर करते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The lower oxidation state (e.g. Fe²⁺).",
+"hi": "निचला oxidation state (जैसे Fe²⁺)।"
+}
+],
+"why_not": {
+"en": "B: hard donors.",
+"hi": "B: hard donors।"
+},
+"options": [
+{
+"en": "the lower oxidation state",
+"hi": "the lower oxidation state"
+},
+{
+"en": "the higher oxidation state",
+"hi": "the higher oxidation state"
+},
+{
+"en": "neither",
+"hi": "neither"
+},
+{
+"en": "only d⁰ ions",
+"hi": "only d⁰ ions"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a template synthesis, the metal ion:",
+"hi": "Template synthesis में metal ion:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Holds the reacting groups in position for ring closure.",
+"hi": "Ring closure के लिए reacting groups को स्थिति में रखता है।"
+}
+],
+"why_not": {
+"en": "D: no.",
+"hi": "D: नहीं।"
+},
+"options": [
+{
+"en": "is the product",
+"hi": "is the product"
+},
+{
+"en": "is a reducing agent",
+"hi": "is a reducing agent"
+},
+{
+"en": "organizes reactants for ring closure",
+"hi": "organizes reactants for ring closure"
+},
+{
+"en": "is removed first",
+"hi": "is removed first"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Coordination of a nitrile to a metal ion speeds its hydrolysis because the metal:",
+"hi": "Metal ion से nitrile का coordination उसका hydrolysis तेज़ क्यों करता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Acts as a Lewis acid, making the nitrile carbon more electrophilic.",
+"hi": "Lewis acid की तरह काम करके nitrile carbon को ज़्यादा electrophilic बनाता है।"
+}
+],
+"why_not": {
+"en": "C: no.",
+"hi": "C: नहीं।"
+},
+"options": [
+{
+"en": "reduces it",
+"hi": "reduces it"
+},
+{
+"en": "adds hydrogen",
+"hi": "adds hydrogen"
+},
+{
+"en": "is a base",
+"hi": "is a base"
+},
+{
+"en": "acts as a Lewis acid",
+"hi": "acts as a Lewis acid"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Ligands change redox potentials by stabilizing one oxidation state more than the other (B17). For cobalt, E° for the Co(III)/Co(II) couple is +1.808 V for the aqua ions, +0.108 V for [Co(NH₃)₆]³⁺/²⁺ and −0.83 V for [Co(CN)₆]³⁻/⁴⁻. The strong-field ligands NH₃ and CN⁻ favour low-spin Co(III), whose t2g⁶ configuration has a large LFSE, so the oxidized form becomes progressively more stable and harder to reduce. Aqueous Co³⁺ is a strong enough oxidant to oxidize water, whereas the cyano complex of Co(II) is a strong reductant. Copper shows the opposite trend when the ligand favours Cu(I) (B17): soft ligands that bind Cu(I) strongly or form insoluble Cu(I) salts raise the potential for Cu(II) → Cu(I): Cu²⁺/Cu⁺ is +0.153 V, Cu²⁺ + Cl⁻ → CuCl is +0.538 V, Cu²⁺ + I⁻ → CuI is +0.86 V, and Cu²⁺ + 2CN⁻ → [Cu(CN)₂]⁻ is +1.103 V. Ammonia stabilizes Cu(II) more, and [Cu(NH₃)₄]²⁺/[Cu(NH₃)₂]⁺ is −0.01 V.",
+"hi": "Ligands, एक oxidation state को दूसरी से अधिक स्थिर करके redox potentials बदलते हैं (B17)। Cobalt के लिए Co(III)/Co(II) couple का E°, aqua ions के लिए +1.808 V, [Co(NH₃)₆]³⁺/²⁺ के लिए +0.108 V और [Co(CN)₆]³⁻/⁴⁻ के लिए −0.83 V है। Strong-field ligands NH₃ और CN⁻, low-spin Co(III) के पक्ष में हैं, जिसके t2g⁶ configuration का LFSE बड़ा है, इसलिए oxidized रूप क्रमशः अधिक स्थिर और reduce करने में कठिन होता है। Aqueous Co³⁺ पानी को oxidize करने लायक मज़बूत oxidant है, जबकि Co(II) का cyano complex मज़बूत reductant है। जब ligand, Cu(I) के पक्ष में हो, तो copper उल्टी प्रवृत्ति दिखाता है (B17): Cu(I) को मज़बूती से बाँधने वाले या अघुलनशील Cu(I) लवण बनाने वाले soft ligands, Cu(II) → Cu(I) का potential बढ़ाते हैं: Cu²⁺/Cu⁺ +0.153 V है, Cu²⁺ + Cl⁻ → CuCl +0.538 V, Cu²⁺ + I⁻ → CuI +0.86 V, और Cu²⁺ + 2CN⁻ → [Cu(CN)₂]⁻ +1.103 V। Ammonia, Cu(II) को अधिक स्थिर करता है, और [Cu(NH₃)₄]²⁺/[Cu(NH₃)₂]⁺ −0.01 V है।"
+},
+{
+"en": "Ligands also determine which oxidation states can exist at all (B17). Very high oxidation states are stabilized by small, highly electronegative, π-donating ligands such as oxide and fluoride: MnO₄⁻ (Mn(VII)), CrO₄²⁻ (Cr(VI)), FeO₄²⁻ (Fe(VI)), RuF₅, OsF₆ and PtF₆. Very low oxidation states, zero or negative, need π-acceptor ligands that remove electron density from the metal, as in V(CO)₆, Cr(CO)₆, [Fe(CO)₄]²⁻ and Ni(PF₃)₄, the subject of the organometallic chapters. Hard ligands therefore support high oxidation states and soft π acceptors support low ones, a pattern that links redox chemistry with HSAB.",
+"hi": "Ligands यह भी तय करते हैं कि कौन-सी oxidation states अस्तित्व में आ सकती हैं (B17)। बहुत ऊँची oxidation states, oxide और fluoride जैसे छोटे, अत्यधिक electronegative, π-donating ligands से स्थिर होती हैं: MnO₄⁻ (Mn(VII)), CrO₄²⁻ (Cr(VI)), FeO₄²⁻ (Fe(VI)), RuF₅, OsF₆ और PtF₆। बहुत कम oxidation states, शून्य या negative, को π-acceptor ligands चाहिए जो metal से electron घनत्व हटाएँ, जैसे V(CO)₆, Cr(CO)₆, [Fe(CO)₄]²⁻ और Ni(PF₃)₄ में, organometallic chapters का विषय। इसलिए hard ligands ऊँची oxidation states और soft π acceptors कम states को सहारा देते हैं, एक पैटर्न जो redox chemistry को HSAB से जोड़ता है।"
+},
+{
+"en": "Coordination also changes the reactivity of the ligands themselves (B17). A metal ion acts as a Lewis acid, polarizing a bound ligand much as a proton would but without the problem of high acidity at neutral pH. Coordination of an amino acid ester or peptide carbonyl oxygen to Co(III), for example in [Co(en)₂(glyNHR)]³⁺-type complexes, makes the carbonyl carbon more electrophilic, so that hydroxide or a coordinated hydroxide attacks it and the peptide bond is hydrolysed far faster than in free solution; this is a model for metalloprotease action. Coordinated water is more acidic than free water, which is why aqua ions of high charge are acidic and why metal-bound hydroxide can serve as a nucleophile at neutral pH.",
+"hi": "Coordination, स्वयं ligands की reactivity भी बदलता है (B17)। Metal ion, Lewis acid की तरह कार्य करता है, जुड़े ligand को लगभग वैसे ही polarize करते हुए जैसे proton करता, पर उदासीन pH पर ऊँची अम्लता की समस्या के बिना। Amino acid ester या peptide carbonyl oxygen का Co(III) से coordination, जैसे [Co(en)₂(glyNHR)]³⁺-प्रकार के complexes में, carbonyl carbon को अधिक electrophilic बनाता है, ताकि hydroxide या coordinated hydroxide उस पर आक्रमण करे और peptide bond मुक्त solution से बहुत तेज़ hydrolyse हो; यह metalloprotease क्रिया का model है। Coordinated पानी, मुक्त पानी से अधिक acidic है, इसीलिए ऊँचे charge वाले aqua ions acidic हैं और metal-जुड़ा hydroxide उदासीन pH पर nucleophile बन सकता है।"
+},
+{
+"en": "Metal ions can organize ligands so that they react with each other, the template effect (B17). The macrocycle phthalocyanine was discovered in 1928 when a blue impurity formed in an enamel vessel used to make phthalimide from phthalic anhydride and ammonia: iron from a crack in the enamel had templated the cyclization of four phthalonitrile-type units around the metal. Ni(II) similarly templates condensation of amines with carbonyl compounds to form macrocyclic Schiff-base complexes that do not form in the absence of the metal. Coordinated acetylacetonate behaves as an aromatic, quasi-benzenoid ring: its central carbon undergoes electrophilic substitution reactions such as bromination and nitration while the chelate stays bound to the metal.",
+"hi": "Metal ions, ligands को व्यवस्थित कर सकते हैं ताकि वे एक-दूसरे से reaction करें, template effect (B17)। Macrocycle phthalocyanine, 1928 में खोजा गया जब phthalic anhydride और ammonia से phthalimide बनाने में use हुए enamel पात्र में नीली अशुद्धि बनी: enamel की दरार से iron ने metal के चारों ओर चार phthalonitrile-प्रकार इकाइयों के cyclization को template किया था। Ni(II) इसी तरह amines के carbonyl compounds से condensation को template करके macrocyclic Schiff-base complexes बनाता है जो metal के बिना नहीं बनते। Coordinated acetylacetonate, aromatic, quasi-benzenoid ring की तरह व्यवहार करता है: इसका केंद्रीय carbon, bromination और nitration जैसी electrophilic substitution reactions देता है जबकि chelate, metal से जुड़ा रहता है।"
+}
+],
+"fig": "gk12_et_rates",
+"key": null,
+"figs": [
+"gk12_et_rates"
+]
+}
+]
+}
+}
+}
