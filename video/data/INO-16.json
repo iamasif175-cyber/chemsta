@@ -1,0 +1,4269 @@
+{
+"chapter": "INO-16",
+"topics": {
+"INO-16-01": {
+"examples": [
+{
+"q": {
+"en": "Absorbs 600 nm.",
+"hi": "600 nm absorb।"
+},
+"steps": [
+{
+"en": "Orange absorbed.",
+"hi": "Orange absorbed।"
+}
+],
+"a": {
+"en": "Appears blue",
+"hi": "नीला दिखता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Absorbs 430 nm.",
+"hi": "430 nm absorb।"
+},
+"steps": [
+{
+"en": "Violet absorbed.",
+"hi": "Violet absorbed।"
+}
+],
+"a": {
+"en": "Appears yellow",
+"hi": "पीला दिखता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cu²⁺(aq).",
+"hi": "Cu²⁺(aq)।"
+},
+"steps": [
+{
+"en": "Absorbs ~800 nm, red.",
+"hi": "~800 nm, लाल absorb।"
+}
+],
+"a": {
+"en": "Pale blue",
+"hi": "हल्का नीला"
+},
+"mols": []
+},
+{
+"q": {
+"en": "A = εcl.",
+"hi": "A = εcl।"
+},
+"steps": [
+{
+"en": "ε 100, c 0.020 M, l 1 cm.",
+"hi": "ε 100, c 0.020 M, l 1 cm।"
+}
+],
+"a": {
+"en": "A = 2.0",
+"hi": "A = 2.0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Transmittance.",
+"hi": "Transmittance।"
+},
+"steps": [
+{
+"en": "A = 1 → T = 10%.",
+"hi": "A = 1 → T = 10%।"
+}
+],
+"a": {
+"en": "90% absorbed",
+"hi": "90% absorbed"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cm⁻¹ to nm.",
+"hi": "cm⁻¹ से nm।"
+},
+"steps": [
+{
+"en": "λ = 10⁷/ν̃.",
+"hi": "λ = 10⁷/ν̃।"
+},
+{
+"en": "20 000 → 500 nm.",
+"hi": "20 000 → 500 nm।"
+}
+],
+"a": {
+"en": "500 nm",
+"hi": "500 nm"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): A complex that absorbs red light appears green.\nReason (R): Green is the complementary colour of red.",
+"hi": "Assertion (A): लाल प्रकाश अवशोषित करने वाला complex हरा दिखता है।\nReason (R): हरा, लाल का पूरक रंग है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (B17 Table 11.1).",
+"hi": "दोनों सही; R, A समझाता है (B17 Table 11.1)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the absorbance (two decimals) of a 0.050 mol L⁻¹ solution with ε = 10 L mol⁻¹ cm⁻¹ in a 1.00 cm cell.",
+"hi": "1.00 cm cell में ε = 10 L mol⁻¹ cm⁻¹ वाले 0.050 mol L⁻¹ solution का absorbance (दो दशमलव) निकालिए।"
+},
+"answer": "0.50",
+"steps": [
+{
+"en": "A = εlc = 10 × 1 × 0.050 = 0.50.",
+"hi": "A = εlc = 10 × 1 × 0.050 = 0.50।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An absorbance of 2.0 means that the fraction of light absorbed is:",
+"hi": "2.0 absorbance का अर्थ है अवशोषित प्रकाश का अंश:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "I/I₀ = 0.01: 99% absorbed (B17).",
+"hi": "I/I₀ = 0.01: 99% अवशोषित (B17)।"
+}
+],
+"why_not": {
+"en": "B: A = 1. A, D: wrong.",
+"hi": "B: A = 1। A, D: गलत।"
+},
+"options": [
+{
+"en": "20%",
+"hi": "20%"
+},
+{
+"en": "90%",
+"hi": "90%"
+},
+{
+"en": "99%",
+"hi": "99%"
+},
+{
+"en": "2%",
+"hi": "2%"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A band at 500 nm corresponds to:",
+"hi": "500 nm का band किसके बराबर है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "10⁷/500 = 20 000 cm⁻¹.",
+"hi": "10⁷/500 = 20 000 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic errors.",
+"hi": "A, C, D: अंकगणित त्रुटियाँ।"
+},
+"options": [
+{
+"en": "2000 cm⁻¹",
+"hi": "2000 cm⁻¹"
+},
+{
+"en": "20 000 cm⁻¹",
+"hi": "20 000 cm⁻¹"
+},
+{
+"en": "50 000 cm⁻¹",
+"hi": "50 000 cm⁻¹"
+},
+{
+"en": "5000 cm⁻¹",
+"hi": "5000 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A band at 25 000 cm⁻¹ lies at a wavelength of:",
+"hi": "25 000 cm⁻¹ पर band की wavelength:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "10⁷/25 000 = 400 nm.",
+"hi": "10⁷/25 000 = 400 nm।"
+}
+],
+"why_not": {
+"en": "B: wrong factor.",
+"hi": "B: गलत factor।"
+},
+"options": [
+{
+"en": "400 nm",
+"hi": "400 nm"
+},
+{
+"en": "250 nm",
+"hi": "250 nm"
+},
+{
+"en": "500 nm",
+"hi": "500 nm"
+},
+{
+"en": "40 nm",
+"hi": "40 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The absorbance of a solution with ε = 50 L mol⁻¹ cm⁻¹, c = 0.020 mol L⁻¹, l = 1.0 cm is:",
+"hi": "ε = 50 L mol⁻¹ cm⁻¹, c = 0.020 mol L⁻¹, l = 1.0 cm वाले solution का absorbance:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "50 × 0.020 × 1.0 = 1.0.",
+"hi": "50 × 0.020 × 1.0 = 1.0।"
+}
+],
+"why_not": {
+"en": "A: factor 10.",
+"hi": "A: factor 10।"
+},
+"options": [
+{
+"en": "0.10",
+"hi": "0.10"
+},
+{
+"en": "1.0",
+"hi": "1.0"
+},
+{
+"en": "2.5",
+"hi": "2.5"
+},
+{
+"en": "10",
+"hi": "10"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A complex absorbing orange light (about 600 nm) appears:",
+"hi": "Orange प्रकाश (लगभग 600 nm) absorb करने वाला complex दिखता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Blue, the complementary colour.",
+"hi": "नीला, complementary रंग।"
+}
+],
+"why_not": {
+"en": "A: absorbed colour.",
+"hi": "A: absorbed रंग।"
+},
+"options": [
+{
+"en": "orange",
+"hi": "orange"
+},
+{
+"en": "red",
+"hi": "red"
+},
+{
+"en": "blue",
+"hi": "blue"
+},
+{
+"en": "yellow",
+"hi": "yellow"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In A = εcl, the molar absorption coefficient ε has units:",
+"hi": "A = εcl में molar absorption coefficient ε की units:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "L mol⁻¹ cm⁻¹.",
+"hi": "L mol⁻¹ cm⁻¹।"
+}
+],
+"why_not": {
+"en": "C: A itself.",
+"hi": "C: A स्वयं।"
+},
+"options": [
+{
+"en": "mol L⁻¹",
+"hi": "mol L⁻¹"
+},
+{
+"en": "cm⁻¹",
+"hi": "cm⁻¹"
+},
+{
+"en": "dimensionless",
+"hi": "dimensionless"
+},
+{
+"en": "L mol⁻¹ cm⁻¹",
+"hi": "L mol⁻¹ cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Many gems owe their colour to transition-metal ions (B17). Emerald is green because a small amount of chromium(III) replaces aluminium in beryl, Be₃Al₂Si₆O₁₈; ruby is red because chromium(III) sits in Al₂O₃; amethyst is violet because of iron(II), iron(III) and titanium(IV) in Al₂O₃. Haem gives blood its colour, and blue CuSO₄·5H₂O is familiar from crystal-growing demonstrations. Most simple organic compounds, in contrast, are colourless. The difference is that transition-metal ions have partly filled d orbitals whose energy separations, a few tens of thousands of cm⁻¹, match visible light.",
+"hi": "कई रत्न अपना रंग transition-metal ions से पाते हैं (B17)। Emerald हरा है क्योंकि थोड़ा chromium(III), beryl Be₃Al₂Si₆O₁₈ में aluminium की जगह लेता है; ruby लाल है क्योंकि chromium(III), Al₂O₃ में बैठा है; amethyst बैंगनी है Al₂O₃ में iron(II), iron(III) और titanium(IV) के कारण। Haem रक्त को रंग देता है, और नीला CuSO₄·5H₂O, crystal उगाने के प्रदर्शनों से परिचित है। इसके विपरीत अधिकांश सरल organic compounds रंगहीन हैं। अंतर यह है कि transition-metal ions के आंशिक भरे d orbitals हैं जिनके ऊर्जा अंतर, कुछ दसियों हज़ार cm⁻¹, दृश्य प्रकाश से मेल खाते हैं।"
+},
+{
+"en": "The colour we see is the complement of the colour absorbed (B17 Table 11.1). A substance that absorbs violet light (400 to 450 nm, 22 000 to 25 000 cm⁻¹) looks yellow; blue absorption (450 to 490 nm) gives orange; green (490 to 550 nm) gives red; yellow (550 to 580 nm) gives violet; orange (580 to 650 nm) gives blue; and red (650 to 700 nm) gives green. Complementary pairs sit opposite each other on a colour wheel. Aqueous copper(II), [Cu(H₂O)₆]²⁺, absorbs broadly between about 600 and 1000 nm with a maximum near 800 nm, from the yellow into the near infrared, and so appears blue. Because many complexes have several bands of different energies and intensities, the observed colour is not always easy to predict from the spectrum.",
+"hi": "जो रंग हम देखते हैं वह अवशोषित रंग का पूरक है (B17 Table 11.1)। बैंगनी प्रकाश (400 से 450 nm, 22 000 से 25 000 cm⁻¹) अवशोषित करने वाला पदार्थ पीला दिखता है; नीला अवशोषण (450 से 490 nm) नारंगी देता है; हरा (490 से 550 nm) लाल; पीला (550 से 580 nm) बैंगनी; नारंगी (580 से 650 nm) नीला; और लाल (650 से 700 nm) हरा। पूरक जोड़े colour wheel पर आमने-सामने हैं। Aqueous copper(II), [Cu(H₂O)₆]²⁺, लगभग 600 और 1000 nm के बीच व्यापक रूप से अवशोषित करता है, लगभग 800 nm पर अधिकतम, पीले से near infrared तक, और इसलिए नीला दिखता है। चूँकि कई complexes के अलग ऊर्जा और तीव्रता वाले कई bands होते हैं, देखा गया रंग spectrum से हमेशा आसानी से predict नहीं होता।"
+},
+{
+"en": "Absorption is measured with a spectrophotometer (B17, Lee). If light of intensity I₀ enters a solution and intensity I emerges, the absorbance is A = log(I₀/I), and the Beer–Lambert law states that A = εlc, where ε is the molar absorptivity (molar absorption coefficient, older name extinction coefficient) in L mol⁻¹ cm⁻¹, l the path length in cm and c the concentration in mol L⁻¹. Absorbance is dimensionless; A = 1 means 10% of the light is transmitted and 90% absorbed, and A = 2 means 99% absorbed. Lee notes that absorbance was formerly called optical density and that cells are usually 1 cm long. A plot of ε against wavelength or wavenumber is the spectrum of the species, and it reflects transitions between its electronic states.",
+"hi": "अवशोषण spectrophotometer से मापा जाता है (B17, Lee)। अगर I₀ तीव्रता का प्रकाश solution में जाए और I तीव्रता निकले, तो absorbance A = log(I₀/I) है, और Beer–Lambert नियम कहता है A = εlc, जहाँ ε, molar absorptivity (molar absorption coefficient, पुराना नाम extinction coefficient) L mol⁻¹ cm⁻¹ में, l, cm में path लंबाई और c, mol L⁻¹ में सांद्रता है। Absorbance आयामहीन है; A = 1 का अर्थ 10% प्रकाश पारगमित और 90% अवशोषित, और A = 2 का अर्थ 99% अवशोषित। Lee बताते हैं कि absorbance को पहले optical density कहते थे और cells सामान्यतः 1 cm लंबे होते हैं। ε का तरंगदैर्ध्य या wavenumber के विरुद्ध plot, species का spectrum है, और यह उसकी electronic states के बीच transitions दर्शाता है।"
+},
+{
+"en": "Several energy units are used (B17). Energy E = hν = hc/λ, where h = 6.626 × 10⁻³⁴ J s and c = 2.998 × 10⁸ m s⁻¹. Inorganic chemists usually quote band positions as wavenumbers ν̃ = 1/λ in cm⁻¹, because wavenumber is proportional to energy: ν̃ (cm⁻¹) = 10⁷/λ (nm), so 500 nm is 20 000 cm⁻¹ and 1000 nm is 10 000 cm⁻¹. One kJ mol⁻¹ corresponds to about 83.6 cm⁻¹ (Lee uses 83.7). d–d bands are broad, typically 1000 to 3000 cm⁻¹ wide, because the electronic transition is accompanied by many unresolved vibrational and rotational changes, and because the metal–ligand distances vibrate, so the ligand field strength fluctuates about its mean (Lee).",
+"hi": "कई ऊर्जा इकाइयाँ use होती हैं (B17)। ऊर्जा E = hν = hc/λ, जहाँ h = 6.626 × 10⁻³⁴ J s और c = 2.998 × 10⁸ m s⁻¹। Inorganic chemists सामान्यतः band स्थितियाँ wavenumbers ν̃ = 1/λ, cm⁻¹ में बताते हैं, क्योंकि wavenumber ऊर्जा के समानुपाती है: ν̃ (cm⁻¹) = 10⁷/λ (nm), इसलिए 500 nm, 20 000 cm⁻¹ और 1000 nm, 10 000 cm⁻¹ है। एक kJ mol⁻¹ लगभग 83.6 cm⁻¹ के बराबर है (Lee, 83.7 use करते हैं)। d–d bands चौड़े होते हैं, सामान्यतः 1000 से 3000 cm⁻¹, क्योंकि electronic transition के साथ कई अविभाजित vibrational और rotational बदलाव होते हैं, और क्योंकि metal–ligand दूरियाँ कंपन करती हैं, इसलिए ligand field शक्ति अपने औसत के आसपास घटती-बढ़ती है (Lee)।"
+}
+],
+"fig": "gj01_colour",
+"key": null,
+"figs": [
+"gj01_colour"
+]
+}
+]
+},
+"INO-16-02": {
+"examples": [
+{
+"q": {
+"en": "p² microstates.",
+"hi": "p² microstates।"
+},
+"steps": [
+{
+"en": "C(6,2).",
+"hi": "C(6,2)।"
+}
+],
+"a": {
+"en": "15",
+"hi": "15"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d² microstates.",
+"hi": "d² microstates।"
+},
+"steps": [
+{
+"en": "C(10,2).",
+"hi": "C(10,2)।"
+}
+],
+"a": {
+"en": "45",
+"hi": "45"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁵ microstates.",
+"hi": "d⁵ microstates।"
+},
+"steps": [
+{
+"en": "C(10,5).",
+"hi": "C(10,5)।"
+}
+],
+"a": {
+"en": "252",
+"hi": "252"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Term degeneracy.",
+"hi": "Term degeneracy।"
+},
+"steps": [
+{
+"en": "(2S+1)(2L+1).",
+"hi": "(2S+1)(2L+1)।"
+},
+{
+"en": "³F: 3 × 7.",
+"hi": "³F: 3 × 7।"
+}
+],
+"a": {
+"en": "21",
+"hi": "21"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d² terms.",
+"hi": "d² terms।"
+},
+"steps": [
+{
+"en": "³F, ³P, ¹G, ¹D, ¹S.",
+"hi": "³F, ³P, ¹G, ¹D, ¹S।"
+}
+],
+"a": {
+"en": "21+9+9+5+1 = 45",
+"hi": "21+9+9+5+1 = 45"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Letters.",
+"hi": "Letters।"
+},
+"steps": [
+{
+"en": "L = 0,1,2,3,4 → S,P,D,F,G.",
+"hi": "L = 0,1,2,3,4 → S,P,D,F,G।"
+}
+],
+"a": {
+"en": "Code",
+"hi": "Code"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The p² configuration gives the terms ³P, ¹D and ¹S.\nReason (R): The p² configuration has 20 microstates.",
+"hi": "Assertion (A): p² configuration, ³P, ¹D और ¹S terms देता है।\nReason (R): p² configuration के 20 microstates हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: 6!/(2!4!) = 15 (B17).",
+"hi": "A सही; R गलत: 6!/(2!4!) = 15 (B17)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "How many microstates does a d³ configuration have?",
+"hi": "d³ configuration के कितने microstates हैं?"
+},
+"answer": "120",
+"steps": [
+{
+"en": "10!/(3!7!) = 120 (Lee).",
+"hi": "10!/(3!7!) = 120 (Lee)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many microstates does a ³F term contain?",
+"hi": "³F term में कितने microstates हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "(2L + 1)(2S + 1) = 7 × 3 = 21.",
+"hi": "(2L + 1)(2S + 1) = 7 × 3 = 21।"
+}
+],
+"why_not": {
+"en": "A, B: one factor only. C: wrong.",
+"hi": "A, B: केवल एक गुणक। C: गलत।"
+},
+"options": [
+{
+"en": "7",
+"hi": "7"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "10",
+"hi": "10"
+},
+{
+"en": "21",
+"hi": "21"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which set of terms arises from d²?",
+"hi": "d² से कौन-से terms आते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "³F, ³P, ¹G, ¹D, ¹S (B17).",
+"hi": "³F, ³P, ¹G, ¹D, ¹S (B17)।"
+}
+],
+"why_not": {
+"en": "B: p². C: d³ terms. D: d¹.",
+"hi": "B: p²। C: d³ terms। D: d¹।"
+},
+"options": [
+{
+"en": "³F, ³P, ¹G, ¹D, ¹S",
+"hi": "³F, ³P, ¹G, ¹D, ¹S"
+},
+{
+"en": "³P, ¹D, ¹S",
+"hi": "³P, ¹D, ¹S"
+},
+{
+"en": "⁴F, ⁴P, ²G",
+"hi": "⁴F, ⁴P, ²G"
+},
+{
+"en": "²D only",
+"hi": "²D only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many distinct terms arise from the d² configuration?",
+"hi": "d² configuration से कितने अलग terms बनते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Five: ³F, ³P, ¹G, ¹D, ¹S.",
+"hi": "पाँच: ³F, ³P, ¹G, ¹D, ¹S।"
+}
+],
+"why_not": {
+"en": "A: triplets only plus one.",
+"hi": "A: केवल triplets।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "7",
+"hi": "7"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The total degeneracy of a ⁴P term is:",
+"hi": "⁴P term की कुल degeneracy:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(2S+1)(2L+1) = 4 × 3 = 12.",
+"hi": "(2S+1)(2L+1) = 4 × 3 = 12।"
+}
+],
+"why_not": {
+"en": "A: spin only.",
+"hi": "A: केवल spin।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "7",
+"hi": "7"
+},
+{
+"en": "12",
+"hi": "12"
+},
+{
+"en": "16",
+"hi": "16"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A term with L = 3 is labelled:",
+"hi": "L = 3 वाला term कहलाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "F.",
+"hi": "F।"
+}
+],
+"why_not": {
+"en": "C: L = 4.",
+"hi": "C: L = 4।"
+},
+"options": [
+{
+"en": "P",
+"hi": "P"
+},
+{
+"en": "D",
+"hi": "D"
+},
+{
+"en": "G",
+"hi": "G"
+},
+{
+"en": "F",
+"hi": "F"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Among the terms of p², the one with the highest spin multiplicity is:",
+"hi": "p² के terms में सबसे ऊँची spin multiplicity वाला:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "³P.",
+"hi": "³P।"
+}
+],
+"why_not": {
+"en": "D: not from p².",
+"hi": "D: p² से नहीं।"
+},
+"options": [
+{
+"en": "³P",
+"hi": "³P"
+},
+{
+"en": "¹D",
+"hi": "¹D"
+},
+{
+"en": "¹S",
+"hi": "¹S"
+},
+{
+"en": "²P",
+"hi": "²P"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The orbital picture of INO-15 places electrons in t2g and eg as if they did not interact. In reality electrons repel each other and their spin and orbital motions couple, so a given configuration produces several states of different energy (B17). The carbon atom shows this: its 1s²2s²2p² configuration gives three main energy levels, and the lowest is split further into three, five levels in all. To describe them we combine the quantum numbers of the individual electrons. In Russell–Saunders (LS) coupling, the orbital angular momenta combine to give a total ML = Σmₗ and the spin angular momenta give MS = Σmₛ. Each allowed combination of mₗ and mₛ values for all the electrons is called a microstate.",
+"hi": "INO-15 का orbital चित्र, electrons को t2g और eg में ऐसे रखता है जैसे वे परस्पर क्रिया न करते हों। वास्तव में electrons एक-दूसरे को प्रतिकर्षित करते हैं और उनकी spin और orbital गतियाँ जुड़ती हैं, इसलिए एक configuration अलग ऊर्जा वाली कई states देता है (B17)। Carbon atom यह दिखाता है: उसका 1s²2s²2p² configuration तीन मुख्य ऊर्जा स्तर देता है, और सबसे निचला और तीन में बँटता है, कुल पाँच स्तर। उनका वर्णन करने के लिए हम अलग electrons के quantum numbers मिलाते हैं। Russell–Saunders (LS) coupling में orbital angular momenta मिलकर कुल ML = Σmₗ और spin angular momenta, MS = Σmₛ देते हैं। सभी electrons के mₗ और mₛ मानों का हर allowed संयोजन microstate कहलाता है।"
+},
+{
+"en": "To list the microstates of p², each electron may have mₗ = +1, 0 or −1 and mₛ = +½ or −½, written as a superscript + or −, so 1⁺ means mₗ = +1, mₛ = +½ (B17). Two precautions are needed: the Pauli principle forbids two electrons with the same mₗ and mₛ, so 1⁺1⁺ is not allowed; and only distinct microstates are counted, since 1⁺0⁻ and 0⁻1⁺ describe the same arrangement of two equivalent electrons. The number of microstates is i!/[j!(i − j)!], where i is the number of available (mₗ, mₛ) combinations and j the number of electrons: for p², i = 6 and j = 2, giving 15. For d², i = 10 and j = 2, giving 45 (B17 Exercise 11.1), and Lee shows that d³ gives 120. For inequivalent electrons such as s¹p¹, pairs like 0⁺0⁻ and 0⁻0⁺ are different and both count.",
+"hi": "p² के microstates सूचीबद्ध करने के लिए हर electron का mₗ = +1, 0 या −1 और mₛ = +½ या −½ हो सकता है, superscript + या − के रूप में लिखा, इसलिए 1⁺ का अर्थ mₗ = +1, mₛ = +½ (B17)। दो सावधानियाँ चाहिए: Pauli सिद्धांत समान mₗ और mₛ वाले दो electrons मना करता है, इसलिए 1⁺1⁺ allowed नहीं; और केवल अलग microstates गिने जाते हैं, क्योंकि 1⁺0⁻ और 0⁻1⁺ दो समतुल्य electrons की एक ही व्यवस्था बताते हैं। Microstates की संख्या i!/[j!(i − j)!] है, जहाँ i, उपलब्ध (mₗ, mₛ) संयोजनों की संख्या और j, electrons की संख्या: p² के लिए i = 6 और j = 2, जिससे 15। d² के लिए i = 10 और j = 2, जिससे 45 (B17 Exercise 11.1), और Lee दिखाते हैं कि d³, 120 देता है। s¹p¹ जैसे असमतुल्य electrons के लिए 0⁺0⁻ और 0⁻0⁺ जैसे जोड़े अलग हैं और दोनों गिने जाते हैं।"
+},
+{
+"en": "The microstates are arranged in a table with ML as rows and MS as columns. Collections of microstates belong to terms characterized by L and S, the largest values of ML and MS in the collection (B17). L = 0, 1, 2, 3, 4, 5 are labelled S, P, D, F, G, H, and the spin multiplicity 2S + 1 is written as a left superscript: ³D means L = 2 and 2S + 1 = 3. A term with given L and S contains (2L + 1)(2S + 1) microstates, forming a rectangular block in the table, with as many columns as its spin multiplicity. A ¹S term has one microstate; a ²P term has three rows and two columns, six microstates. Such atomic terms are called free-ion or Russell–Saunders terms, and their labels term symbols. B17 notes that S is unfortunately used both for the spin quantum number and for a term with L = 0.",
+"hi": "Microstates को ML पंक्तियों और MS स्तंभों वाली तालिका में रखा जाता है। Microstates के समूह L और S से पहचाने जाने वाले terms के हैं, जो समूह में ML और MS के सबसे बड़े मान हैं (B17)। L = 0, 1, 2, 3, 4, 5 को S, P, D, F, G, H कहते हैं, और spin multiplicity 2S + 1 को बाएँ superscript के रूप में लिखते हैं: ³D का अर्थ L = 2 और 2S + 1 = 3। दिए L और S वाले term में (2L + 1)(2S + 1) microstates होते हैं, जो तालिका में आयताकार खंड बनाते हैं, जिसमें उतने स्तंभ हैं जितनी उसकी spin multiplicity। ¹S term में एक microstate है; ²P term में तीन पंक्तियाँ और दो स्तंभ, छह microstates। ऐसे atomic terms को free-ion या Russell–Saunders terms और उनके labels को term symbols कहते हैं। B17 बताता है कि दुर्भाग्य से S, spin quantum number और L = 0 वाले term दोनों के लिए use होता है।"
+},
+{
+"en": "Reducing a microstate table means removing rectangular blocks until none is left (B17 Table 11.4). For p², the microstate with ML = +2 has MS = 0 only, so the largest block is ¹D: one column (MS = 0) and five rows (ML = +2 to −2), five microstates. Removing it leaves a block with ML = +1, 0, −1 and MS = +1, 0, −1, the ³P term with nine microstates. The single remaining microstate, ML = 0, MS = 0, is ¹S. So p² gives ³P, ¹D and ¹S, and 9 + 5 + 1 = 15 checks the count. These three terms are the three main energy levels of the carbon atom; ¹D and ¹S lie above ³P, but their relative order cannot be found by simple rules. For s¹p¹ the same procedure gives ³P and ¹P. For d² the 45 microstates reduce to ³F, ³P, ¹G, ¹D and ¹S, and B17 Table 11.5 lists the terms of all dⁿ configurations.",
+"hi": "Microstate तालिका घटाने का अर्थ है आयताकार खंड तब तक हटाना जब तक कुछ न बचे (B17 Table 11.4)। p² के लिए ML = +2 वाले microstate का केवल MS = 0 है, इसलिए सबसे बड़ा खंड ¹D है: एक स्तंभ (MS = 0) और पाँच पंक्तियाँ (ML = +2 से −2), पाँच microstates। इसे हटाने पर ML = +1, 0, −1 और MS = +1, 0, −1 वाला खंड बचता है, नौ microstates वाला ³P term। बचा अकेला microstate, ML = 0, MS = 0, ¹S है। इसलिए p², ³P, ¹D और ¹S देता है, और 9 + 5 + 1 = 15 गिनती जाँचता है। ये तीन terms, carbon atom के तीन मुख्य ऊर्जा स्तर हैं; ¹D और ¹S, ³P से ऊपर हैं, पर उनका आपसी क्रम सरल नियमों से नहीं मिलता। s¹p¹ के लिए यही प्रक्रिया ³P और ¹P देती है। d² के लिए 45 microstates, ³F, ³P, ¹G, ¹D और ¹S में घटते हैं, और B17 Table 11.5 सभी dⁿ configurations के terms देती है।"
+}
+],
+"fig": "gj02_microstates",
+"key": null,
+"figs": [
+"gj02_microstates"
+]
+}
+]
+},
+"INO-16-03": {
+"examples": [
+{
+"q": {
+"en": "d² ground term.",
+"hi": "d² ground term।"
+},
+"steps": [
+{
+"en": "ml +2, +1; S = 1.",
+"hi": "ml +2, +1; S = 1।"
+},
+{
+"en": "L = 3.",
+"hi": "L = 3।"
+}
+],
+"a": {
+"en": "³F",
+"hi": "³F"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁴ hs ground term.",
+"hi": "d⁴ hs ground term।"
+},
+"steps": [
+{
+"en": "ml 2,1,0,−1; S = 2.",
+"hi": "ml 2,1,0,−1; S = 2।"
+},
+{
+"en": "L = 2.",
+"hi": "L = 2।"
+}
+],
+"a": {
+"en": "⁵D",
+"hi": "⁵D"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁸ ground term.",
+"hi": "d⁸ ground term।"
+},
+"steps": [
+{
+"en": "Two holes like d².",
+"hi": "दो holes, d² जैसा।"
+}
+],
+"a": {
+"en": "³F",
+"hi": "³F"
+},
+"mols": []
+},
+{
+"q": {
+"en": "J for d² ³F.",
+"hi": "d² ³F के लिए J।"
+},
+"steps": [
+{
+"en": "Less than half-filled.",
+"hi": "आधे से कम भरा।"
+},
+{
+"en": "J = L − S = 2.",
+"hi": "J = L − S = 2।"
+}
+],
+"a": {
+"en": "³F₂",
+"hi": "³F₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "J for d⁸ ³F.",
+"hi": "d⁸ ³F के लिए J।"
+},
+"steps": [
+{
+"en": "More than half-filled.",
+"hi": "आधे से ज़्यादा भरा।"
+},
+{
+"en": "J = L + S = 4.",
+"hi": "J = L + S = 4।"
+}
+],
+"a": {
+"en": "³F₄",
+"hi": "³F₄"
+},
+"mols": []
+},
+{
+"q": {
+"en": "J for d⁵ ⁶S.",
+"hi": "d⁵ ⁶S के लिए J।"
+},
+"steps": [
+{
+"en": "L = 0.",
+"hi": "L = 0।"
+}
+],
+"a": {
+"en": "⁶S₅/₂",
+"hi": "⁶S₅/₂"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The ground term of d³ is ⁴F.\nReason (R): Three parallel electrons in mₗ = 2, 1, 0 give 2S + 1 = 4 and ML = 3.",
+"hi": "Assertion (A): d³ का ground term ⁴F है।\nReason (R): mₗ = 2, 1, 0 में तीन समांतर electrons, 2S + 1 = 4 और ML = 3 देते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R is the quick method (B17).",
+"hi": "दोनों सही; R त्वरित विधि है (B17)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground term of high-spin d⁵ is:",
+"hi": "High-spin d⁵ का ground term है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Five parallel spins, ML = 0: ⁶S.",
+"hi": "पाँच समांतर spins, ML = 0: ⁶S।"
+}
+],
+"why_not": {
+"en": "A: ML is 0. C: d⁴/d⁶. D: d³/d⁷.",
+"hi": "A: ML 0 है। C: d⁴/d⁶। D: d³/d⁷।"
+},
+"options": [
+{
+"en": "⁶D",
+"hi": "⁶D"
+},
+{
+"en": "⁶S",
+"hi": "⁶S"
+},
+{
+"en": "⁵D",
+"hi": "⁵D"
+},
+{
+"en": "⁴F",
+"hi": "⁴F"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The lowest state of the ³P term of carbon (p²) is:",
+"hi": "Carbon (p²) के ³P term की सबसे निचली state है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Less than half full: lowest J, ³P₀.",
+"hi": "आधे से कम भरा: सबसे कम J, ³P₀।"
+}
+],
+"why_not": {
+"en": "A: > half full rule. B: middle. D: other term.",
+"hi": "A: आधे से अधिक भरे का नियम। B: बीच। D: दूसरा term।"
+},
+"options": [
+{
+"en": "³P₂",
+"hi": "³P₂"
+},
+{
+"en": "³P₁",
+"hi": "³P₁"
+},
+{
+"en": "³P₀",
+"hi": "³P₀"
+},
+{
+"en": "¹D₂",
+"hi": "¹D₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground term of low-spin d⁴ (octahedral) is:",
+"hi": "Low-spin d⁴ (octahedral) का ground term है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two unpaired, ML = 2 + 2 + 1 + 0 = 5: ³H (B17).",
+"hi": "दो unpaired, ML = 2 + 2 + 1 + 0 = 5: ³H (B17)।"
+}
+],
+"why_not": {
+"en": "A: high spin. B, C: wrong.",
+"hi": "A: high spin। B, C: गलत।"
+},
+"options": [
+{
+"en": "⁵D",
+"hi": "⁵D"
+},
+{
+"en": "³F",
+"hi": "³F"
+},
+{
+"en": "¹I",
+"hi": "¹I"
+},
+{
+"en": "³H",
+"hi": "³H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hund's second rule says that, for the same S, the lowest term has the:",
+"hi": "Hund का दूसरा rule कहता है कि समान S के लिए सबसे निचले term में होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Largest L.",
+"hi": "सबसे बड़ा L।"
+}
+],
+"why_not": {
+"en": "C: third rule concerns J.",
+"hi": "C: तीसरा rule J के बारे में।"
+},
+"options": [
+{
+"en": "smallest L",
+"hi": "smallest L"
+},
+{
+"en": "largest L",
+"hi": "largest L"
+},
+{
+"en": "J = 0",
+"hi": "J = 0"
+},
+{
+"en": "most paired electrons",
+"hi": "most paired electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair of configurations share the ground term ³F?",
+"hi": "कौन से configurations का ground term ³F समान है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "d² and d⁸ (electron–hole pair).",
+"hi": "d² और d⁸ (electron–hole जोड़ा)।"
+}
+],
+"why_not": {
+"en": "C: ⁵D pair.",
+"hi": "C: ⁵D जोड़ा।"
+},
+"options": [
+{
+"en": "d² and d⁸",
+"hi": "d² and d⁸"
+},
+{
+"en": "d² and d³",
+"hi": "d² and d³"
+},
+{
+"en": "d⁴ and d⁶",
+"hi": "d⁴ and d⁶"
+},
+{
+"en": "d¹ and d⁵",
+"hi": "d¹ and d⁵"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a more-than-half-filled subshell, the lowest J level is:",
+"hi": "आधे से ज़्यादा भरे subshell के लिए सबसे निचला J level:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "J = L + S.",
+"hi": "J = L + S।"
+}
+],
+"why_not": {
+"en": "A: less than half.",
+"hi": "A: आधे से कम।"
+},
+"options": [
+{
+"en": "J = L − S",
+"hi": "J = L − S"
+},
+{
+"en": "J = 0",
+"hi": "J = 0"
+},
+{
+"en": "J = S",
+"hi": "J = S"
+},
+{
+"en": "J = L + S",
+"hi": "J = L + S"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hund's first rule says the ground term has the:",
+"hi": "Hund का पहला rule कहता है कि ground term में होता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Maximum spin multiplicity.",
+"hi": "अधिकतम spin multiplicity।"
+}
+],
+"why_not": {
+"en": "A: second rule is max L.",
+"hi": "A: दूसरा rule max L।"
+},
+"options": [
+{
+"en": "minimum L",
+"hi": "minimum L"
+},
+{
+"en": "minimum S",
+"hi": "minimum S"
+},
+{
+"en": "maximum S",
+"hi": "maximum S"
+},
+{
+"en": "J = 0",
+"hi": "J = 0"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For spectra we usually need only the lowest-energy term, the ground term. Hund's rules identify it (B17). First, the ground term has the highest spin multiplicity. Second, if two or more terms share that multiplicity, the one with the highest L is lowest. For p² the ground term is therefore ³P, and if a configuration gave both ⁴P and ⁴F terms, ⁴F would be lower. These rules apply to the ground term only; they do not order the excited terms.",
+"hi": "Spectra के लिए हमें सामान्यतः केवल सबसे कम ऊर्जा वाला term, ground term चाहिए। Hund के नियम इसे पहचानते हैं (B17)। पहला, ground term की spin multiplicity सबसे अधिक होती है। दूसरा, अगर दो या अधिक terms की वही multiplicity हो, तो सबसे अधिक L वाला सबसे नीचे है। इसलिए p² का ground term ³P है, और अगर कोई configuration ⁴P और ⁴F दोनों terms दे, तो ⁴F नीचे होगा। ये नियम केवल ground term पर लागू होते हैं; वे excited terms को क्रमबद्ध नहीं करते।"
+},
+{
+"en": "B17 gives a quick method for dⁿ ground terms. Draw the five d orbitals with mₗ = +2, +1, 0, −1, −2 and fill them by Hund's rule, starting from mₗ = +2. The spin multiplicity is the number of unpaired electrons plus one. The maximum ML is the sum of the mₗ values in this arrangement, and it gives the letter. For d³, three parallel electrons in +2, +1 and 0 give 2S + 1 = 4 and ML = 3, so the ground term is ⁴F. For d² the same reasoning gives ³F, for d⁴ ⁵D, for d⁵ ⁶S (one electron in each orbital, ML = 0), for d⁸ ³F and for d⁹ ²D. The method also works for low-spin octahedral arrangements: low-spin d⁴ with two paired electrons in mₗ = +2 and singles in +1 and 0 gives 2S + 1 = 3 and ML = 2 + 2 + 1 + 0 = 5, a ³H term.",
+"hi": "B17, dⁿ ground terms के लिए एक त्वरित विधि देता है। mₗ = +2, +1, 0, −1, −2 वाले पाँच d orbitals बनाइए और उन्हें mₗ = +2 से शुरू करके Hund के नियम से भरिए। Spin multiplicity, unpaired electrons की संख्या जोड़ एक है। अधिकतम ML, इस व्यवस्था में mₗ मानों का योग है, और यह अक्षर देता है। d³ के लिए +2, +1 और 0 में तीन समांतर electrons, 2S + 1 = 4 और ML = 3 देते हैं, इसलिए ground term ⁴F है। d² के लिए यही तर्क ³F, d⁴ के लिए ⁵D, d⁵ के लिए ⁶S (हर orbital में एक electron, ML = 0), d⁸ के लिए ³F और d⁹ के लिए ²D देता है। यह विधि low-spin octahedral व्यवस्थाओं के लिए भी काम करती है: mₗ = +2 में दो paired electrons और +1 तथा 0 में एक-एक वाला low-spin d⁴, 2S + 1 = 3 और ML = 2 + 2 + 1 + 0 = 5, यानी ³H term देता है।"
+},
+{
+"en": "So far orbital and spin angular momentum have been treated separately. In fact they couple, spin–orbit coupling, giving the total angular momentum quantum number J, which takes values L + S, L + S − 1, …, |L − S| and is written as a right subscript (B17). For carbon, ¹D has only J = 2 and ¹S only J = 0, but ³P has J = 2, 1 and 0, so the ground term splits into three states and carbon has the five energy levels mentioned earlier. Hund's third rule gives the lowest: for a subshell less than half full the lowest J lies lowest (³P₀ for p²); for one more than half full the highest J lies lowest; a half-filled subshell has L = 0 and only one J, as in p³ ⁴S₃/₂. B17 strictly calls the results of LS coupling terms and the results of spin–orbit coupling states.",
+"hi": "अब तक orbital और spin angular momentum को अलग माना गया। वास्तव में वे जुड़ते हैं, spin–orbit coupling, जिससे कुल angular momentum quantum number J मिलता है, जो L + S, L + S − 1, …, |L − S| मान लेता है और दाएँ subscript के रूप में लिखा जाता है (B17)। Carbon के लिए ¹D का केवल J = 2 और ¹S का केवल J = 0 है, पर ³P के J = 2, 1 और 0 हैं, इसलिए ground term तीन states में बँटता है और carbon के पहले बताए पाँच ऊर्जा स्तर हैं। Hund का तीसरा नियम सबसे निचला बताता है: आधे से कम भरी subshell के लिए सबसे कम J सबसे नीचे (p² के लिए ³P₀); आधे से अधिक भरी के लिए सबसे अधिक J सबसे नीचे; आधी भरी subshell का L = 0 और केवल एक J है, जैसे p³ ⁴S₃/₂। B17 सख़्ती से LS coupling के परिणामों को terms और spin–orbit coupling के परिणामों को states कहता है।"
+},
+{
+"en": "Spin–orbit coupling grows rapidly with atomic number (B17). In carbon the three ³P levels span only 43.5 cm⁻¹. Lead has the same p² configuration and the same pattern of terms, but its ³P₁ and ³P₂ levels lie 7 819.4 and 10 650.5 cm⁻¹ above ³P₀, while ¹D₂ and ¹S₀ are at 21 457.9 and 29 466.8 cm⁻¹. For the first transition series spin–orbit coupling is a small correction, so spectra are discussed mainly in terms of L and S, but for complexes of the heavier metals (atomic number above about 40) it can be large enough to change the appearance of spectra and to relax the spin selection rule (topic 4). It is also the reason that the spin-only magnetic moment fails for 4d and 5d metals (INO-15).",
+"hi": "Spin–orbit coupling, atomic number के साथ तेज़ी से बढ़ता है (B17)। Carbon में तीन ³P स्तर केवल 43.5 cm⁻¹ में फैले हैं। Lead का वही p² configuration और terms का वही पैटर्न है, पर उसके ³P₁ और ³P₂ स्तर, ³P₀ से 7 819.4 और 10 650.5 cm⁻¹ ऊपर हैं, जबकि ¹D₂ और ¹S₀, 21 457.9 और 29 466.8 cm⁻¹ पर हैं। पहली transition series के लिए spin–orbit coupling एक छोटा सुधार है, इसलिए spectra की चर्चा मुख्यतः L और S से होती है, पर भारी metals (atomic number लगभग 40 से ऊपर) के complexes के लिए यह इतना बड़ा हो सकता है कि spectra का रूप बदल दे और spin selection rule को ढीला करे (topic 4)। यही कारण है कि 4d और 5d metals के लिए spin-only magnetic moment असफल होता है (INO-15)।"
+}
+],
+"fig": "gj03_terms",
+"key": null,
+"figs": [
+"gj03_terms"
+]
+}
+]
+},
+"INO-16-04": {
+"examples": [
+{
+"q": {
+"en": "Laporte rule.",
+"hi": "Laporte rule।"
+},
+"steps": [
+{
+"en": "g → g forbidden.",
+"hi": "g → g forbidden।"
+}
+],
+"a": {
+"en": "d–d weak in Oh",
+"hi": "Oh में d–d कमज़ोर"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Spin rule.",
+"hi": "Spin rule।"
+},
+"steps": [
+{
+"en": "ΔS = 0 needed.",
+"hi": "ΔS = 0 चाहिए।"
+}
+],
+"a": {
+"en": "Spin-forbidden very weak",
+"hi": "Spin-forbidden बहुत कमज़ोर"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Vibronic coupling.",
+"hi": "Vibronic coupling।"
+},
+"steps": [
+{
+"en": "Vibrations break i.",
+"hi": "Vibrations i तोड़ते।"
+}
+],
+"a": {
+"en": "Some intensity",
+"hi": "कुछ intensity"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ε < 1.",
+"hi": "ε < 1।"
+},
+"steps": [
+{
+"en": "Spin + Laporte forbidden.",
+"hi": "Spin + Laporte forbidden।"
+}
+],
+"a": {
+"en": "Mn²⁺(aq)",
+"hi": "Mn²⁺(aq)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ε 1–100.",
+"hi": "ε 1–100।"
+},
+"steps": [
+{
+"en": "Laporte forbidden, Oh.",
+"hi": "Laporte forbidden, Oh।"
+}
+],
+"a": {
+"en": "Oh d–d",
+"hi": "Oh d–d"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ε > 1000.",
+"hi": "ε > 1000।"
+},
+"steps": [
+{
+"en": "Allowed.",
+"hi": "Allowed।"
+}
+],
+"a": {
+"en": "Charge transfer",
+"hi": "Charge transfer"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [CoCl₄]²⁻ absorbs much more strongly than [Co(H₂O)₆]²⁺.\nReason (R): Chloride is lower than water in the spectrochemical series.",
+"hi": "Assertion (A): [CoCl₄]²⁻, [Co(H₂O)₆]²⁺ से कहीं अधिक तीव्रता से अवशोषित करता है।\nReason (R): Spectrochemical series में chloride, पानी से नीचे है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but intensity comes from the missing centre of symmetry in the tetrahedron, not from field strength.",
+"hi": "दोनों सही, पर तीव्रता tetrahedron में centre of symmetry न होने से आती है, field शक्ति से नहीं।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "d–d transitions in centrosymmetric complexes are weak mainly because they are:",
+"hi": "Centrosymmetric complexes में d–d transitions मुख्यतः कमज़ोर हैं क्योंकि वे हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Laporte forbidden (g → g).",
+"hi": "Laporte forbidden (g → g)।"
+}
+],
+"why_not": {
+"en": "B: not generally. C, D: wrong.",
+"hi": "B: सामान्यतः नहीं। C, D: गलत।"
+},
+"options": [
+{
+"en": "Laporte forbidden",
+"hi": "Laporte forbidden"
+},
+{
+"en": "spin forbidden",
+"hi": "spin forbidden"
+},
+{
+"en": "charge-transfer bands",
+"hi": "charge-transfer bands"
+},
+{
+"en": "magnetic dipole allowed",
+"hi": "magnetic dipole allowed"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The very pale colour of [Mn(H₂O)₆]²⁺ (ε ≈ 0.02) is because its bands are:",
+"hi": "[Mn(H₂O)₆]²⁺ का बहुत हल्का रंग (ε ≈ 0.02) इसलिए है क्योंकि इसके bands हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Both spin and Laporte forbidden (Lee).",
+"hi": "Spin और Laporte दोनों forbidden (Lee)।"
+}
+],
+"why_not": {
+"en": "A: intense. B: would give ε ≈ 5. D: wrong.",
+"hi": "A: तीव्र। B: ε ≈ 5 देता। D: गलत।"
+},
+"options": [
+{
+"en": "charge transfer",
+"hi": "charge transfer"
+},
+{
+"en": "only Laporte forbidden",
+"hi": "only Laporte forbidden"
+},
+{
+"en": "both spin and Laporte forbidden",
+"hi": "both spin and Laporte forbidden"
+},
+{
+"en": "allowed but in the IR",
+"hi": "allowed but in the IR"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Vibronic coupling relaxes the Laporte rule by:",
+"hi": "Vibronic coupling, Laporte नियम को कैसे ढीला करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Vibrations momentarily remove the centre of symmetry (B17).",
+"hi": "कंपन क्षणिक रूप से centre of symmetry हटाते हैं (B17)।"
+}
+],
+"why_not": {
+"en": "A: spin–orbit. C, D: wrong.",
+"hi": "A: spin–orbit। C, D: गलत।"
+},
+"options": [
+{
+"en": "mixing singlet and triplet states",
+"hi": "mixing singlet and triplet states"
+},
+{
+"en": "temporarily removing the inversion centre",
+"hi": "temporarily removing the inversion centre"
+},
+{
+"en": "adding charge transfer",
+"hi": "adding charge transfer"
+},
+{
+"en": "pairing electrons",
+"hi": "pairing electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Charge-transfer bands typically have ε of about:",
+"hi": "Charge-transfer bands का ε आम तौर पर लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "10³–10⁵ L mol⁻¹ cm⁻¹.",
+"hi": "10³–10⁵ L mol⁻¹ cm⁻¹।"
+}
+],
+"why_not": {
+"en": "C: Oh d–d.",
+"hi": "C: Oh d–d।"
+},
+"options": [
+{
+"en": "< 1",
+"hi": "< 1"
+},
+{
+"en": "1–10",
+"hi": "1–10"
+},
+{
+"en": "10–100",
+"hi": "10–100"
+},
+{
+"en": "10³–10⁵",
+"hi": "10³–10⁵"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A transition between states of different spin multiplicity is:",
+"hi": "अलग spin multiplicity वाली states के बीच transition:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Spin-forbidden.",
+"hi": "Spin-forbidden।"
+}
+],
+"why_not": {
+"en": "A: different rule.",
+"hi": "A: अलग rule।"
+},
+"options": [
+{
+"en": "Laporte-allowed",
+"hi": "Laporte-allowed"
+},
+{
+"en": "spin-forbidden",
+"hi": "spin-forbidden"
+},
+{
+"en": "fully allowed",
+"hi": "fully allowed"
+},
+{
+"en": "a charge-transfer band",
+"hi": "a charge-transfer band"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A band with ε ≈ 500 L mol⁻¹ cm⁻¹ most likely belongs to a:",
+"hi": "ε ≈ 500 L mol⁻¹ cm⁻¹ वाला band सबसे संभवतः किसका है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Tetrahedral complex d–d band.",
+"hi": "Tetrahedral complex का d–d band।"
+}
+],
+"why_not": {
+"en": "C: much stronger.",
+"hi": "C: बहुत तीव्र।"
+},
+"options": [
+{
+"en": "tetrahedral d–d band",
+"hi": "tetrahedral d–d band"
+},
+{
+"en": "octahedral spin-forbidden band",
+"hi": "octahedral spin-forbidden band"
+},
+{
+"en": "LMCT band of MnO₄⁻",
+"hi": "LMCT band of MnO₄⁻"
+},
+{
+"en": "high-spin Mn²⁺ band",
+"hi": "high-spin Mn²⁺ band"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Laporte rule forbids transitions between:",
+"hi": "Laporte rule किनके बीच transitions forbidden करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "States of the same parity (g → g, u → u).",
+"hi": "समान parity की states (g → g, u → u)।"
+}
+],
+"why_not": {
+"en": "B: spin rule.",
+"hi": "B: spin rule।"
+},
+"options": [
+{
+"en": "g and u states",
+"hi": "g and u states"
+},
+{
+"en": "states of different spin",
+"hi": "states of different spin"
+},
+{
+"en": "states of the same parity",
+"hi": "states of the same parity"
+},
+{
+"en": "any two states",
+"hi": "any two states"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Not every transition between states appears with the same intensity. Two selection rules govern d–d spectra (B17, Lee). The Laporte rule says that transitions between states of the same parity are forbidden: g → g and u → u are forbidden, g ↔ u is allowed. Because all d orbitals are g (symmetric to inversion), pure d–d transitions in a centrosymmetric complex are Laporte forbidden, whereas d → p transitions, with Δl = ±1, are allowed. Lee gives the atomic example of calcium, where s² → s¹p¹ has ε of 5000 to 10 000 L mol⁻¹ cm⁻¹. The spin selection rule says that transitions between states of different spin multiplicity are forbidden (ΔS = 0): ⁴A2 → ⁴T1 is spin-allowed, ⁴A2 → ²A2 spin-forbidden.",
+"hi": "States के बीच हर transition समान तीव्रता से नहीं दिखता। दो selection rules, d–d spectra को नियंत्रित करते हैं (B17, Lee)। Laporte नियम कहता है कि समान parity वाली states के बीच transitions forbidden हैं: g → g और u → u forbidden, g ↔ u allowed। चूँकि सभी d orbitals g (inversion के प्रति सममित) हैं, centrosymmetric complex में शुद्ध d–d transitions, Laporte forbidden हैं, जबकि Δl = ±1 वाले d → p transitions allowed हैं। Lee, calcium का atomic उदाहरण देते हैं, जहाँ s² → s¹p¹ का ε, 5000 से 10 000 L mol⁻¹ cm⁻¹ है। Spin selection rule कहता है कि अलग spin multiplicity वाली states के बीच transitions forbidden हैं (ΔS = 0): ⁴A2 → ⁴T1, spin-allowed है, ⁴A2 → ²A2, spin-forbidden।"
+},
+{
+"en": "If these rules were absolute, most transition-metal complexes would be colourless. They are relaxed in several ways (B17). Molecular vibrations can momentarily destroy the centre of symmetry of an octahedral complex; this vibronic coupling gives d–d bands with ε of roughly 5 to 50 L mol⁻¹ cm⁻¹, which are responsible for the colours of many octahedral complexes. Complexes without a centre of symmetry, such as tetrahedral ones, mix metal p character into the d-based orbitals (sp³ and sd³ hybrids have the same symmetry), which partly lifts the Laporte restriction, so tetrahedral complexes absorb more strongly. Lee adds that octahedral complexes with unequal ligands, such as [Co(NH₃)₅Cl]²⁺, lack a centre of symmetry and are also more intensely coloured than [Co(NH₃)₆]³⁺. Finally, spin–orbit coupling mixes states of different multiplicity, so weak spin-forbidden bands with ε usually below 1 L mol⁻¹ cm⁻¹ appear for first-row complexes; for second- and third-row metals this mechanism is more important.",
+"hi": "अगर ये नियम पूर्ण होते, तो अधिकांश transition-metal complexes रंगहीन होते। ये कई तरीक़ों से ढीले होते हैं (B17)। Molecular कंपन, octahedral complex के centre of symmetry को क्षणिक रूप से नष्ट कर सकते हैं; यह vibronic coupling, लगभग 5 से 50 L mol⁻¹ cm⁻¹ ε वाले d–d bands देता है, जो कई octahedral complexes के रंगों के लिए ज़िम्मेदार हैं। Centre of symmetry के बिना complexes, जैसे tetrahedral, d-आधारित orbitals में metal p character मिलाते हैं (sp³ और sd³ hybrids की symmetry समान है), जो Laporte प्रतिबंध को आंशिक रूप से हटाता है, इसलिए tetrahedral complexes अधिक तीव्रता से अवशोषित करते हैं। Lee जोड़ते हैं कि असमान ligands वाले octahedral complexes, जैसे [Co(NH₃)₅Cl]²⁺, में centre of symmetry नहीं है और वे भी [Co(NH₃)₆]³⁺ से अधिक तीव्र रंगीन हैं। अंत में spin–orbit coupling, अलग multiplicity की states मिलाता है, इसलिए पहली पंक्ति के complexes के लिए सामान्यतः 1 L mol⁻¹ cm⁻¹ से कम ε वाले कमज़ोर spin-forbidden bands दिखते हैं; दूसरी और तीसरी पंक्ति के metals के लिए यह क्रियाविधि अधिक महत्त्वपूर्ण है।"
+},
+{
+"en": "These rules give a useful intensity scale (Lee Table 32.7, B17). Fully allowed charge-transfer bands have ε of about 10 000 L mol⁻¹ cm⁻¹ or more, often 50 000. Spin-allowed d–d bands of tetrahedral complexes, partly allowed by p–d mixing, have ε of a few hundred; [CoCl₄]²⁻ is about 600. Spin-allowed d–d bands of octahedral complexes have ε of about 5 to 50; Lee quotes 8 to 10 for [Ti(H₂O)₆]³⁺ and [V(H₂O)₆]³⁺, and about 6 for pale pink octahedral cobalt(II). Doubly forbidden bands, both Laporte and spin forbidden, have ε of only about 0.02 to 0.03, as in pale pink [Mn(H₂O)₆]²⁺. Intensity is therefore a powerful diagnostic: an ε of 600 suggests a tetrahedral complex, 10 an octahedral one, and 10⁴ a charge-transfer band.",
+"hi": "ये नियम एक उपयोगी तीव्रता पैमाना देते हैं (Lee Table 32.7, B17)। पूरी तरह allowed charge-transfer bands का ε लगभग 10 000 L mol⁻¹ cm⁻¹ या अधिक, अक्सर 50 000, है। Tetrahedral complexes के spin-allowed d–d bands, p–d मिश्रण से आंशिक allowed, का ε कुछ सौ है; [CoCl₄]²⁻ लगभग 600। Octahedral complexes के spin-allowed d–d bands का ε लगभग 5 से 50 है; Lee, [Ti(H₂O)₆]³⁺ और [V(H₂O)₆]³⁺ के लिए 8 से 10 और हल्के गुलाबी octahedral cobalt(II) के लिए लगभग 6 बताते हैं। दोहरे forbidden bands, Laporte और spin दोनों forbidden, का ε केवल लगभग 0.02 से 0.03 है, जैसे हल्के गुलाबी [Mn(H₂O)₆]²⁺ में। इसलिए तीव्रता एक शक्तिशाली पहचान साधन है: 600 का ε, tetrahedral complex, 10, octahedral, और 10⁴, charge-transfer band सुझाता है।"
+},
+{
+"en": "The spin rule also simplifies interpretation. Since spin-forbidden bands are so weak, spectra can usually be analysed by considering only excited states with the same multiplicity as the ground state (Lee). For a d² ion such as V³⁺, the ground term is ³F and the only other triplet term is ³P; the singlets ¹G, ¹D and ¹S can be ignored. In the octahedral field these two triplet terms give four states, so three spin-allowed bands are expected. The colour of [Mn(H₂O)₆]²⁺ is pale precisely because the high-spin d⁵ ion has no excited sextet states at all (topic 8).",
+"hi": "Spin नियम व्याख्या को सरल भी बनाता है। चूँकि spin-forbidden bands बहुत कमज़ोर हैं, spectra का विश्लेषण सामान्यतः केवल ground state जैसी multiplicity वाली excited states पर विचार करके किया जा सकता है (Lee)। V³⁺ जैसे d² ion के लिए ground term ³F है और एकमात्र दूसरा triplet term ³P; singlets ¹G, ¹D और ¹S अनदेखा किए जा सकते हैं। Octahedral field में ये दो triplet terms चार states देते हैं, इसलिए तीन spin-allowed bands अपेक्षित हैं। [Mn(H₂O)₆]²⁺ का रंग इसीलिए हल्का है क्योंकि high-spin d⁵ ion की कोई excited sextet state ही नहीं है (topic 8)।"
+}
+],
+"fig": "gj04_selection",
+"key": null,
+"figs": [
+"gj04_selection"
+]
+}
+]
+},
+"INO-16-05": {
+"examples": [
+{
+"q": {
+"en": "D term in Oh.",
+"hi": "Oh में D term।"
+},
+"steps": [
+{
+"en": "→ T2g + Eg.",
+"hi": "→ T2g + Eg।"
+}
+],
+"a": {
+"en": "Two",
+"hi": "दो"
+},
+"mols": []
+},
+{
+"q": {
+"en": "F term in Oh.",
+"hi": "Oh में F term।"
+},
+"steps": [
+{
+"en": "→ A2g + T2g + T1g.",
+"hi": "→ A2g + T2g + T1g।"
+}
+],
+"a": {
+"en": "Three",
+"hi": "तीन"
+},
+"mols": []
+},
+{
+"q": {
+"en": "P term in Oh.",
+"hi": "Oh में P term।"
+},
+"steps": [
+{
+"en": "→ T1g.",
+"hi": "→ T1g।"
+}
+],
+"a": {
+"en": "Not split",
+"hi": "Split नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d¹ Oh.",
+"hi": "d¹ Oh।"
+},
+"steps": [
+{
+"en": "²T2g ground.",
+"hi": "²T2g ground।"
+},
+{
+"en": "One band → ²Eg.",
+"hi": "एक band → ²Eg।"
+}
+],
+"a": {
+"en": "Δo",
+"hi": "Δo"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁹ Oh.",
+"hi": "d⁹ Oh।"
+},
+"steps": [
+{
+"en": "Hole: inverted.",
+"hi": "Hole: उल्टा।"
+},
+{
+"en": "²Eg ground.",
+"hi": "²Eg ground।"
+}
+],
+"a": {
+"en": "One band",
+"hi": "एक band"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d¹ Td.",
+"hi": "d¹ Td।"
+},
+"steps": [
+{
+"en": "Inverted vs Oh.",
+"hi": "Oh से उल्टा।"
+}
+],
+"a": {
+"en": "Like d⁹ Oh",
+"hi": "d⁹ Oh जैसा"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The ground state of octahedral d⁹ is ²Eg.\nReason (R): For d⁹ the order of states is the same as that of the orbitals, t2g below eg.",
+"hi": "Assertion (A): Octahedral d⁹ की ground state ²Eg है।\nReason (R): d⁹ के लिए states का क्रम, orbitals जैसा है, t2g, eg से नीचे।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: the hole inverts the order (Lee, B17).",
+"hi": "A सही; R गलत: hole क्रम उलटता है (Lee, B17)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an octahedral field an F term splits into:",
+"hi": "Octahedral field में F term बँटता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A2g + T1g + T2g.",
+"hi": "A2g + T1g + T2g।"
+}
+],
+"why_not": {
+"en": "A: D. B: P. C: wrong.",
+"hi": "A: D। B: P। C: गलत।"
+},
+"options": [
+{
+"en": "Eg + T2g",
+"hi": "Eg + T2g"
+},
+{
+"en": "T1g",
+"hi": "T1g"
+},
+{
+"en": "A1g + Eg",
+"hi": "A1g + Eg"
+},
+{
+"en": "A2g + T1g + T2g",
+"hi": "A2g + T1g + T2g"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tetrahedral d³ is treated with the octahedral Orgel diagram for:",
+"hi": "Tetrahedral d³ को किस octahedral Orgel diagram से देखा जाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "d¹⁰⁻ⁿ = d⁷ (B17).",
+"hi": "d¹⁰⁻ⁿ = d⁷ (B17)।"
+}
+],
+"why_not": {
+"en": "B: same n. C, D: wrong.",
+"hi": "B: वही n। C, D: गलत।"
+},
+"options": [
+{
+"en": "d⁷",
+"hi": "d⁷"
+},
+{
+"en": "d³",
+"hi": "d³"
+},
+{
+"en": "d⁸",
+"hi": "d⁸"
+},
+{
+"en": "d²",
+"hi": "d²"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which Ti(III) complex absorbs at the lowest energy?",
+"hi": "कौन-सा Ti(III) complex सबसे कम ऊर्जा पर अवशोषित करता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "[TiCl₆]³⁻ 13 000 cm⁻¹ (Lee).",
+"hi": "[TiCl₆]³⁻ 13 000 cm⁻¹ (Lee)।"
+}
+],
+"why_not": {
+"en": "A, C, D: higher Δo.",
+"hi": "A, C, D: अधिक Δo।"
+},
+"options": [
+{
+"en": "[Ti(CN)₆]³⁻",
+"hi": "[Ti(CN)₆]³⁻"
+},
+{
+"en": "[TiCl₆]³⁻",
+"hi": "[TiCl₆]³⁻"
+},
+{
+"en": "[Ti(H₂O)₆]³⁺",
+"hi": "[Ti(H₂O)₆]³⁺"
+},
+{
+"en": "[TiF₆]³⁻",
+"hi": "[TiF₆]³⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many spin-allowed d–d bands does an octahedral d¹ ion show?",
+"hi": "Octahedral d¹ ion कितने spin-allowed d–d bands दिखाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One: ²T2g → ²Eg.",
+"hi": "एक: ²T2g → ²Eg।"
+}
+],
+"why_not": {
+"en": "C: d³/d⁸.",
+"hi": "C: d³/d⁸।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The free-ion S term, placed in an octahedral field, is labelled:",
+"hi": "Free-ion S term octahedral field में रखने पर कहलाता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A1g (it does not split).",
+"hi": "A1g (यह split नहीं होता)।"
+}
+],
+"why_not": {
+"en": "A: P term.",
+"hi": "A: P term।"
+},
+"options": [
+{
+"en": "T1g",
+"hi": "T1g"
+},
+{
+"en": "Eg",
+"hi": "Eg"
+},
+{
+"en": "T2g",
+"hi": "T2g"
+},
+{
+"en": "A1g",
+"hi": "A1g"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A d–d band at 20 000 cm⁻¹ for an octahedral d¹ ion corresponds to Δo of about:",
+"hi": "Octahedral d¹ ion के लिए 20 000 cm⁻¹ पर d–d band लगभग किस Δo के बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "20 000 × 0.01196 = 239 kJ mol⁻¹.",
+"hi": "20 000 × 0.01196 = 239 kJ mol⁻¹।"
+}
+],
+"why_not": {
+"en": "D: factor 10.",
+"hi": "D: factor 10।"
+},
+"options": [
+{
+"en": "120 kJ mol⁻¹",
+"hi": "120 kJ mol⁻¹"
+},
+{
+"en": "200 kJ mol⁻¹",
+"hi": "200 kJ mol⁻¹"
+},
+{
+"en": "239 kJ mol⁻¹",
+"hi": "239 kJ mol⁻¹"
+},
+{
+"en": "2390 kJ mol⁻¹",
+"hi": "2390 kJ mol⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Orgel diagram for octahedral d⁹ is the inverse of that for octahedral d¹ because:",
+"hi": "Octahedral d⁹ का Orgel diagram octahedral d¹ का उल्टा क्यों है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "d⁹ has one hole, which behaves like a positive electron.",
+"hi": "d⁹ में एक hole है, जो positive electron जैसा व्यवहार करता है।"
+}
+],
+"why_not": {
+"en": "B: not necessarily.",
+"hi": "B: ज़रूरी नहीं।"
+},
+"options": [
+{
+"en": "d⁹ has one hole",
+"hi": "d⁹ has one hole"
+},
+{
+"en": "d⁹ is tetrahedral",
+"hi": "d⁹ is tetrahedral"
+},
+{
+"en": "d⁹ has no spin",
+"hi": "d⁹ has no spin"
+},
+{
+"en": "d⁹ is low spin",
+"hi": "d⁹ is low spin"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a complex, each free-ion term splits into states labelled by the irreducible representations of the point group (B17, Lee). S orbitals are spherical and unaffected by an octahedral field; the three p orbitals are affected equally and stay degenerate; the five d orbitals split into t2g and eg; and the seven f orbitals split into three sets. Terms behave in the same way. In Oh, an S term becomes A1g, P becomes T1g, D splits into Eg + T2g, F into A2g + T1g + T2g, G into A1g + Eg + T1g + T2g, and H into Eg + 2T1g + T2g (B17 Table 11.6; Lee Table 32.8). The spin multiplicity is unchanged, and for d configurations all labels carry g. In tetrahedral fields the same letters are used without g.",
+"hi": "Complex में हर free-ion term, point group के irreducible representations से label की गई states में बँटता है (B17, Lee)। S orbitals गोलीय हैं और octahedral field से अप्रभावित; तीन p orbitals समान रूप से प्रभावित होकर degenerate रहते हैं; पाँच d orbitals, t2g और eg में बँटते हैं; और सात f orbitals तीन sets में। Terms भी ऐसे ही व्यवहार करते हैं। Oh में S term, A1g बनता है, P, T1g, D, Eg + T2g में, F, A2g + T1g + T2g में, G, A1g + Eg + T1g + T2g में, और H, Eg + 2T1g + T2g में बँटता है (B17 Table 11.6; Lee Table 32.8)। Spin multiplicity नहीं बदलती, और d configurations के लिए सभी labels पर g है। Tetrahedral fields में वही अक्षर बिना g के use होते हैं।"
+},
+{
+"en": "For one electron, the term splitting mirrors the orbital splitting (Lee). A d¹ ion has a ²D ground term. In an octahedral field it splits into ²T2g, corresponding to the electron in t2g, and ²Eg, the electron in eg, separated by Δo. So d¹ complexes show one spin-allowed band. Lee's Ti(III) series shows how its position follows the ligand: [TiCl₆]³⁻ 13 000, [TiF₆]³⁻ 18 900, [Ti(H₂O)₆]³⁺ 20 300 and [Ti(CN)₆]³⁻ 22 300 cm⁻¹. For d⁹, as in [Cu(H₂O)₆]²⁺, there is one hole in eg instead of one electron in t2g; promoting an electron from t2g to eg is equivalent to moving the hole from eg to t2g, so the ²D term splits the other way round: ²Eg is the ground state and ²T2g lies Δo above it.",
+"hi": "एक electron के लिए term splitting, orbital splitting की प्रतिछवि है (Lee)। d¹ ion का ²D ground term है। Octahedral field में यह ²T2g, t2g में electron के अनुरूप, और ²Eg, eg में electron, में Δo के अंतर से बँटता है। इसलिए d¹ complexes एक spin-allowed band दिखाते हैं। Lee की Ti(III) श्रृंखला दिखाती है कि इसकी स्थिति ligand के अनुसार कैसे बदलती है: [TiCl₆]³⁻ 13 000, [TiF₆]³⁻ 18 900, [Ti(H₂O)₆]³⁺ 20 300 और [Ti(CN)₆]³⁻ 22 300 cm⁻¹। d⁹ के लिए, जैसे [Cu(H₂O)₆]²⁺ में, t2g में एक electron की बजाय eg में एक hole है; electron को t2g से eg में ले जाना, hole को eg से t2g में ले जाने के बराबर है, इसलिए ²D term उल्टी ओर बँटता है: ²Eg ground state है और ²T2g, Δo ऊपर।"
+},
+{
+"en": "These relationships are combined in an Orgel diagram, which plots the energies of the terms against ligand field strength (Lee). One diagram serves several configurations, through the hole formalism: high-spin d⁶ in Oh behaves like d¹ (one electron beyond a half-filled shell), high-spin d⁴ like d⁹ (one hole in a half-filled shell plus one), and a tetrahedral dⁿ ion behaves like octahedral d¹⁰⁻ⁿ because the tetrahedral splitting is inverted (B17). Thus d¹ octahedral, d⁶ octahedral, d⁴ tetrahedral and d⁹ tetrahedral share one half of the diagram, and d⁹ octahedral, d⁴ octahedral, d¹ tetrahedral and d⁶ tetrahedral the other. All give a single spin-allowed band whose energy equals Δo (or Δt).",
+"hi": "ये संबंध एक Orgel diagram में मिलाए जाते हैं, जो terms की ऊर्जाओं को ligand field शक्ति के विरुद्ध plot करता है (Lee)। Hole formalism के ज़रिए एक diagram कई configurations के काम आता है: Oh में high-spin d⁶, d¹ जैसा व्यवहार करता है (आधी भरी shell से एक electron अधिक), high-spin d⁴, d⁹ जैसा (आधी भरी shell जोड़ एक में एक hole), और tetrahedral dⁿ ion, octahedral d¹⁰⁻ⁿ जैसा क्योंकि tetrahedral splitting उल्टा है (B17)। इस तरह d¹ octahedral, d⁶ octahedral, d⁴ tetrahedral और d⁹ tetrahedral, diagram का एक आधा साझा करते हैं, और d⁹ octahedral, d⁴ octahedral, d¹ tetrahedral और d⁶ tetrahedral दूसरा। सभी एक spin-allowed band देते हैं जिसकी ऊर्जा Δo (या Δt) के बराबर है।"
+},
+{
+"en": "For two electrons the picture is richer (Lee, B17). A d² ion has ground term ³F and the excited triplet ³P. In Oh, ³F splits into ³T1g (lowest), ³T2g and ³A2g, and ³P becomes ³T1g. So three spin-allowed bands are expected, from ³T1g(F) to ³T2g, ³T1g(P) and ³A2g. Lee explains physically why there are two different t2g¹eg¹-type states: putting the excited electron into dz² while the other stays in dxz or dyz spreads the electrons over all three directions and costs less repulsion than putting both in the xy plane. For d⁸ (two holes in eg, as in Ni²⁺) and for d³ (Cr³⁺), the F splitting is inverted and the ground state is A2g. B17 draws the complete picture as a correlation diagram, linking the free-ion terms on the left to the strong-field configurations (t2g², t2g¹eg¹, eg² for d²) on the right. States of the same symmetry are joined according to the non-crossing rule: lines of the same symmetry do not cross; instead they repel and curve apart.",
+"hi": "दो electrons के लिए चित्र अधिक समृद्ध है (Lee, B17)। d² ion का ground term ³F और excited triplet ³P है। Oh में ³F, ³T1g (सबसे नीचे), ³T2g और ³A2g में बँटता है, और ³P, ³T1g बनता है। इसलिए ³T1g(F) से ³T2g, ³T1g(P) और ³A2g तक तीन spin-allowed bands अपेक्षित हैं। Lee भौतिक रूप से समझाते हैं कि t2g¹eg¹-प्रकार की दो अलग states क्यों हैं: excited electron को dz² में रखना जबकि दूसरा dxz या dyz में रहे, electrons को तीनों दिशाओं में फैलाता है और दोनों को xy समतल में रखने से कम प्रतिकर्षण की क़ीमत देता है। d⁸ (eg में दो holes, जैसे Ni²⁺) और d³ (Cr³⁺) के लिए F splitting उल्टा है और ground state, A2g है। B17 पूरा चित्र correlation diagram के रूप में बनाता है, बाईं ओर free-ion terms को दाईं ओर strong-field configurations (d² के लिए t2g², t2g¹eg¹, eg²) से जोड़ते हुए। समान symmetry वाली states non-crossing नियम से जुड़ती हैं: समान symmetry की रेखाएँ एक-दूसरे को नहीं काटतीं; इसके बजाय वे प्रतिकर्षित होकर अलग मुड़ती हैं।"
+}
+],
+"fig": "gj05_orgel_d1",
+"key": null,
+"figs": [
+"gj05_orgel_d1",
+"gj12_ti_bands"
+]
+}
+]
+},
+"INO-16-06": {
+"examples": [
+{
+"q": {
+"en": "Axes.",
+"hi": "Axes।"
+},
+"steps": [
+{
+"en": "x: Δo/B.",
+"hi": "x: Δo/B।"
+},
+{
+"en": "y: E/B.",
+"hi": "y: E/B।"
+}
+],
+"a": {
+"en": "Ground state flat",
+"hi": "Ground state सपाट"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fit two bands.",
+"hi": "दो bands fit।"
+},
+"steps": [
+{
+"en": "Find ratio ν₂/ν₁.",
+"hi": "Ratio ν₂/ν₁।"
+},
+{
+"en": "Match on diagram.",
+"hi": "Diagram पर मिलाएँ।"
+}
+],
+"a": {
+"en": "Δo/B",
+"hi": "Δo/B"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁶ crossover.",
+"hi": "d⁶ crossover।"
+},
+"steps": [
+{
+"en": "Δo/B ≈ 20.",
+"hi": "Δo/B ≈ 20।"
+}
+],
+"a": {
+"en": "hs → ls",
+"hi": "hs → ls"
+},
+"mols": []
+},
+{
+"q": {
+"en": "B from E/B.",
+"hi": "E/B से B।"
+},
+"steps": [
+{
+"en": "17 800 ÷ 29.",
+"hi": "17 800 ÷ 29।"
+}
+],
+"a": {
+"en": "614 cm⁻¹",
+"hi": "614 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "β.",
+"hi": "β।"
+},
+"steps": [
+{
+"en": "B/B₀ = 614/918.",
+"hi": "B/B₀ = 614/918।"
+}
+],
+"a": {
+"en": "0.67",
+"hi": "0.67"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nephelauxetic.",
+"hi": "Nephelauxetic।"
+},
+"steps": [
+{
+"en": "Cloud expands.",
+"hi": "Cloud फैलता।"
+}
+],
+"a": {
+"en": "B smaller",
+"hi": "B छोटा"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Racah parameter B is larger in a complex than in the free ion.\nReason (R): Delocalization of d electrons onto ligands reduces their mutual repulsion.",
+"hi": "Assertion (A): Racah parameter B, complex में free ion से बड़ा है।\nReason (R): d electrons का ligands पर delocalization, उनका परस्पर प्रतिकर्षण घटाता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: B is smaller (β < 1); R true (Lee).",
+"hi": "A गलत: B छोटा है (β < 1); R सही (Lee)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "A band at 17 800 cm⁻¹ lies at E/B = 29 on a Tanabe–Sugano diagram. Calculate B (cm⁻¹, whole number).",
+"hi": "17 800 cm⁻¹ का band, Tanabe–Sugano diagram पर E/B = 29 पर है। B (cm⁻¹, पूर्ण संख्या) निकालिए।"
+},
+"answer": "614",
+"steps": [
+{
+"en": "17 800/29 = 614.",
+"hi": "17 800/29 = 614।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a Tanabe–Sugano diagram the horizontal axis is:",
+"hi": "Tanabe–Sugano diagram में क्षैतिज अक्ष है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Δo/B; the ground state lies along it.",
+"hi": "Δo/B; ground state उसी पर है।"
+}
+],
+"why_not": {
+"en": "A: vertical. B, D: wrong.",
+"hi": "A: ऊर्ध्व। B, D: गलत।"
+},
+"options": [
+{
+"en": "E/B",
+"hi": "E/B"
+},
+{
+"en": "Δo",
+"hi": "Δo"
+},
+{
+"en": "Δo/B",
+"hi": "Δo/B"
+},
+{
+"en": "wavelength",
+"hi": "wavelength"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ³F–³P separation of a free d² ion equals:",
+"hi": "Free d² ion का ³F–³P अंतर बराबर है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "15B (B17, Lee).",
+"hi": "15B (B17, Lee)।"
+}
+],
+"why_not": {
+"en": "A: field term. C: ⁴F–²G in d³. B: wrong.",
+"hi": "A: field पद। C: d³ में ⁴F–²G। B: गलत।"
+},
+"options": [
+{
+"en": "10Dq",
+"hi": "10Dq"
+},
+{
+"en": "C",
+"hi": "C"
+},
+{
+"en": "4B + 3C",
+"hi": "4B + 3C"
+},
+{
+"en": "15B",
+"hi": "15B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The nephelauxetic effect describes the:",
+"hi": "Nephelauxetic effect किसका वर्णन करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Reduction of B in a complex due to covalency (cloud expansion).",
+"hi": "Covalency (cloud विस्तार) के कारण complex में B का घटना।"
+}
+],
+"why_not": {
+"en": "A: different.",
+"hi": "A: अलग।"
+},
+"options": [
+{
+"en": "increase of Δo",
+"hi": "increase of Δo"
+},
+{
+"en": "Jahn–Teller distortion",
+"hi": "Jahn–Teller distortion"
+},
+{
+"en": "reduction of B",
+"hi": "reduction of B"
+},
+{
+"en": "spin crossover",
+"hi": "spin crossover"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On a Tanabe–Sugano diagram, a large value of Δo/B corresponds to:",
+"hi": "Tanabe–Sugano diagram पर Δo/B का बड़ा मान किसके बराबर है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Strong-field ligands.",
+"hi": "Strong-field ligands।"
+}
+],
+"why_not": {
+"en": "C: Δo = 0.",
+"hi": "C: Δo = 0।"
+},
+"options": [
+{
+"en": "strong-field ligands",
+"hi": "strong-field ligands"
+},
+{
+"en": "weak-field ligands",
+"hi": "weak-field ligands"
+},
+{
+"en": "the free ion",
+"hi": "the free ion"
+},
+{
+"en": "high temperature",
+"hi": "high temperature"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If B = 600 cm⁻¹ in a complex and B₀ = 900 cm⁻¹ for the free ion, β is:",
+"hi": "अगर complex में B = 600 cm⁻¹ और free ion के लिए B₀ = 900 cm⁻¹, तो β:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "600/900 = 0.67.",
+"hi": "600/900 = 0.67।"
+}
+],
+"why_not": {
+"en": "A: inverted.",
+"hi": "A: उल्टा।"
+},
+"options": [
+{
+"en": "1.5",
+"hi": "1.5"
+},
+{
+"en": "0.67",
+"hi": "0.67"
+},
+{
+"en": "0.33",
+"hi": "0.33"
+},
+{
+"en": "300",
+"hi": "300"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A kink (discontinuity) in a d⁶ Tanabe–Sugano diagram marks:",
+"hi": "d⁶ Tanabe–Sugano diagram में kink किसे दर्शाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The change from high-spin to low-spin ground state.",
+"hi": "High-spin से low-spin ground state में बदलाव।"
+}
+],
+"why_not": {
+"en": "A, B: no.",
+"hi": "A, B: नहीं।"
+},
+"options": [
+{
+"en": "a forbidden band",
+"hi": "a forbidden band"
+},
+{
+"en": "a charge-transfer band",
+"hi": "a charge-transfer band"
+},
+{
+"en": "the free ion",
+"hi": "the free ion"
+},
+{
+"en": "the high-spin/low-spin change",
+"hi": "the high-spin/low-spin change"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Tanabe–Sugano diagrams, introduced in 1954, are modified correlation diagrams designed for interpreting spectra (B17, Lee). They differ from Orgel diagrams in three ways. First, the ground state is always drawn along the horizontal axis, so the vertical distance of any other line is directly its energy above the ground state. Second, both axes are divided by the Racah parameter B: the horizontal axis is Δo/B and the vertical axis E/B, which makes one diagram serve every ion with the same dⁿ configuration whatever the metal and ligands. Third, they include states of all spin multiplicities and both weak- and strong-field regions, so low-spin complexes can be treated. B17 Figure 11.7 shows simplified diagrams for d² to d⁸.",
+"hi": "Tanabe–Sugano diagrams, 1954 में प्रस्तुत, spectra की व्याख्या के लिए बनाए गए संशोधित correlation diagrams हैं (B17, Lee)। वे Orgel diagrams से तीन तरह अलग हैं। पहला, ground state हमेशा क्षैतिज अक्ष पर बनाई जाती है, इसलिए किसी भी दूसरी रेखा की ऊर्ध्व दूरी सीधे ground state से उसकी ऊर्जा है। दूसरा, दोनों अक्ष Racah parameter B से विभाजित हैं: क्षैतिज अक्ष Δo/B और ऊर्ध्व अक्ष E/B, जिससे एक diagram, metal और ligands कुछ भी हों, समान dⁿ configuration वाले हर ion के काम आता है। तीसरा, इनमें सभी spin multiplicities की states और weak- तथा strong-field दोनों क्षेत्र हैं, इसलिए low-spin complexes को संभाला जा सकता है। B17 Figure 11.7, d² से d⁸ के सरलीकृत diagrams दिखाती है।"
+},
+{
+"en": "The Racah parameters B and C measure the interelectron repulsion within the d shell (B17, Lee). Energy differences between terms of the same multiplicity depend only on B: for d², the ³F to ³P separation is 15B, and the same holds for ⁴F to ⁴P in d³. Separations between terms of different multiplicity need C as well; for d³ V²⁺, Lee gives ⁴F to ²G as 4B + 3C. For most first-row ions B is about 700 to 1000 cm⁻¹ and C about four times B (Lee). In a complex, B is smaller than in the free ion, because the d electrons are partly delocalized onto the ligands and occupy a larger volume, so they repel each other less. The ratio β = B(complex)/B(free ion), the nephelauxetic ratio (from Greek, 'cloud-expanding'), is always below one, typically 0.7 to 0.9, and decreases as covalency increases (Lee). Softer ligands give a larger nephelauxetic effect (INO-15).",
+"hi": "Racah parameters B और C, d shell के अंदर interelectron प्रतिकर्षण मापते हैं (B17, Lee)। समान multiplicity वाले terms के बीच ऊर्जा अंतर केवल B पर निर्भर है: d² के लिए ³F से ³P अंतर 15B है, और d³ में ⁴F से ⁴P के लिए भी यही। अलग multiplicity वाले terms के अंतर के लिए C भी चाहिए; d³ V²⁺ के लिए Lee, ⁴F से ²G को 4B + 3C बताते हैं। अधिकांश पहली पंक्ति के ions के लिए B लगभग 700 से 1000 cm⁻¹ और C, B का लगभग चार गुना है (Lee)। Complex में B, free ion से छोटा है, क्योंकि d electrons आंशिक रूप से ligands पर delocalized होकर बड़ा आयतन घेरते हैं, इसलिए एक-दूसरे को कम प्रतिकर्षित करते हैं। अनुपात β = B(complex)/B(free ion), nephelauxetic ratio (यूनानी से, 'बादल फैलाने वाला'), हमेशा एक से कम, सामान्यतः 0.7 से 0.9, है और covalency बढ़ने के साथ घटता है (Lee)। Softer ligands बड़ा nephelauxetic effect देते हैं (INO-15)।"
+},
+{
+"en": "The figure shows the essential features for d³ quartet states. The ground ⁴A2g lies along the axis. ⁴T2g rises in a straight line with slope 1, so its energy is exactly Δo: the lowest band of a d³ complex measures Δo directly. ⁴T1g(F) and ⁴T1g(P) have the same symmetry and therefore mix; their lines curve away from each other, the lower bending down and the upper bending up, as the non-crossing rule requires (B17, Lee). At zero field ⁴T1g(P) starts at 15B, the free-ion ⁴P energy. The lines are computed here from the standard ligand-field expressions for d³, in which ν₁ = Δo and ν₂, ν₃ come from a 2 × 2 secular equation that mixes the two T1g states. Spin-forbidden doublet states are omitted for clarity.",
+"hi": "Figure, d³ quartet states की मुख्य विशेषताएँ दिखाती है। Ground ⁴A2g अक्ष पर है। ⁴T2g, ढाल 1 वाली सीधी रेखा में उठता है, इसलिए उसकी ऊर्जा ठीक Δo है: d³ complex का सबसे निचला band सीधे Δo मापता है। ⁴T1g(F) और ⁴T1g(P) की symmetry समान है और इसलिए वे मिलते हैं; उनकी रेखाएँ एक-दूसरे से दूर मुड़ती हैं, निचली नीचे और ऊपरी ऊपर, जैसा non-crossing नियम माँगता है (B17, Lee)। शून्य field पर ⁴T1g(P), 15B से शुरू होता है, free-ion ⁴P ऊर्जा। यहाँ रेखाएँ d³ के standard ligand-field expressions से गणना की गई हैं, जिनमें ν₁ = Δo और ν₂, ν₃ एक 2 × 2 secular equation से आते हैं जो दोनों T1g states मिलाती है। स्पष्टता के लिए spin-forbidden doublet states छोड़ी गई हैं।"
+},
+{
+"en": "Configurations that can be high or low spin, d⁴ to d⁷, show a vertical line in their Tanabe–Sugano diagrams where the ground state changes (B17). For d⁴, left of Δo/B ≈ 27 the ground state is ⁵Eg (four unpaired electrons, high spin); to the right it is ³T1g, derived from the ³H free-ion term (two unpaired, low spin). Lee describes the d⁶ diagram: the ⁵D free-ion ground term splits into ⁵T2g (ground) and ⁵Eg, while a ¹A1g state from the high-energy ¹I term falls steeply with field and crosses below ⁵T2g at 10Dq/B ≈ 20; beyond that point the low-spin ¹A1g is the ground state, and the diagram is redrawn with ¹A1g as the axis. Thus high-spin [CoF₆]³⁻ shows a single band at 13 000 cm⁻¹ (⁵T2g → ⁵Eg), while low-spin [Co(en)₃]³⁺ should show the two transitions ¹A1g → ¹T1g and ¹A1g → ¹T2g. A key limitation is that the diagrams assume octahedral symmetry in both ground and excited states, so distortions split bands that the diagrams predict as single (B17).",
+"hi": "High या low spin हो सकने वाले configurations, d⁴ से d⁷, अपने Tanabe–Sugano diagrams में एक ऊर्ध्व रेखा दिखाते हैं जहाँ ground state बदलती है (B17)। d⁴ के लिए Δo/B ≈ 27 के बाईं ओर ground state, ⁵Eg है (चार unpaired electrons, high spin); दाईं ओर ³T1g है, ³H free-ion term से (दो unpaired, low spin)। Lee, d⁶ diagram बताते हैं: ⁵D free-ion ground term, ⁵T2g (ground) और ⁵Eg में बँटता है, जबकि ऊँचे ¹I term से एक ¹A1g state, field के साथ तेज़ी से गिरकर 10Dq/B ≈ 20 पर ⁵T2g से नीचे आ जाती है; उस बिंदु के बाद low-spin ¹A1g, ground state है, और diagram को ¹A1g को अक्ष बनाकर फिर बनाया जाता है। इस तरह high-spin [CoF₆]³⁻, 13 000 cm⁻¹ पर एक band (⁵T2g → ⁵Eg) दिखाता है, जबकि low-spin [Co(en)₃]³⁺ को दो transitions ¹A1g → ¹T1g और ¹A1g → ¹T2g दिखाने चाहिए। एक मुख्य सीमा यह है कि diagrams, ground और excited दोनों states में octahedral symmetry मानते हैं, इसलिए विकृतियाँ उन bands को विभाजित करती हैं जिन्हें diagrams एकल predict करते हैं (B17)।"
+}
+],
+"fig": "gj06_ts_d3",
+"key": null,
+"figs": [
+"gj06_ts_d3"
+]
+}
+]
+},
+"INO-16-07": {
+"examples": [
+{
+"q": {
+"en": "[Cr(H₂O)₆]³⁺.",
+"hi": "[Cr(H₂O)₆]³⁺।"
+},
+"steps": [
+{
+"en": "d³: ⁴A2g → ⁴T2g.",
+"hi": "d³: ⁴A2g → ⁴T2g।"
+},
+{
+"en": "17 400 cm⁻¹.",
+"hi": "17 400 cm⁻¹।"
+}
+],
+"a": {
+"en": "Δo = 17 400",
+"hi": "Δo = 17 400"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[Ni(H₂O)₆]²⁺.",
+"hi": "[Ni(H₂O)₆]²⁺।"
+},
+"steps": [
+{
+"en": "d⁸: ³A2g → ³T2g.",
+"hi": "d⁸: ³A2g → ³T2g।"
+},
+{
+"en": "8500 cm⁻¹.",
+"hi": "8500 cm⁻¹।"
+}
+],
+"a": {
+"en": "Δo = 8500",
+"hi": "Δo = 8500"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[Ti(H₂O)₆]³⁺.",
+"hi": "[Ti(H₂O)₆]³⁺।"
+},
+"steps": [
+{
+"en": "d¹: one band.",
+"hi": "d¹: एक band।"
+}
+],
+"a": {
+"en": "Δo ≈ 20 300",
+"hi": "Δo ≈ 20 300"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d² bands.",
+"hi": "d² bands।"
+},
+"steps": [
+{
+"en": "³T1g(F) → ³T2g, ³T1g(P).",
+"hi": "³T1g(F) → ³T2g, ³T1g(P)।"
+}
+],
+"a": {
+"en": "Need T–S",
+"hi": "T–S चाहिए"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁷ KCoF₃.",
+"hi": "d⁷ KCoF₃।"
+},
+"steps": [
+{
+"en": "ν₂ − ν₁ = Δo.",
+"hi": "ν₂ − ν₁ = Δo।"
+},
+{
+"en": "15 200 − 7 150.",
+"hi": "15 200 − 7 150।"
+}
+],
+"a": {
+"en": "8050 cm⁻¹",
+"hi": "8050 cm⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why not ν₁.",
+"hi": "ν₁ क्यों नहीं।"
+},
+"steps": [
+{
+"en": "T1g(F) mixes with T1g(P).",
+"hi": "T1g(F), T1g(P) से mix।"
+}
+],
+"a": {
+"en": "Use difference",
+"hi": "अंतर उपयोग"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): For [Ni(H₂O)₆]²⁺ the lowest-energy band gives Δo directly.\nReason (R): The ³T2g state does not mix with any other state of the same symmetry, so its energy above ³A2g is exactly Δo.",
+"hi": "Assertion (A): [Ni(H₂O)₆]²⁺ के लिए सबसे कम ऊर्जा का band सीधे Δo देता है।\nReason (R): ³T2g state, समान symmetry की किसी दूसरी state से नहीं मिलती, इसलिए ³A2g से उसकी ऊर्जा ठीक Δo है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (B17).",
+"hi": "दोनों सही; R, A समझाता है (B17)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "numerical",
+"stem": {
+"en": "KCoF₃ shows ν₁ = 7 150 cm⁻¹ (⁴T1g → ⁴T2g) and ν₂ = 15 200 cm⁻¹ (⁴T1g → ⁴A2g). Calculate Δo (cm⁻¹).",
+"hi": "KCoF₃, ν₁ = 7 150 cm⁻¹ (⁴T1g → ⁴T2g) और ν₂ = 15 200 cm⁻¹ (⁴T1g → ⁴A2g) दिखाता है। Δo (cm⁻¹) निकालिए।"
+},
+"answer": "8050",
+"steps": [
+{
+"en": "15 200 − 7 150 = 8 050 (Lee).",
+"hi": "15 200 − 7 150 = 8 050 (Lee)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For [V(H₂O)₆]³⁺ the band at 25 700 cm⁻¹ is assigned to ³T1g(F) → ³T1g(P) because:",
+"hi": "[V(H₂O)₆]³⁺ के लिए 25 700 cm⁻¹ band को ³T1g(F) → ³T1g(P) क्यों माना जाता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "ν₃ would be ≈ 2ν₁; the ratio 1.44 fits ν₂ (B17).",
+"hi": "ν₃ लगभग 2ν₁ होता; अनुपात 1.44, ν₂ से मेल खाता है (B17)।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the reasoning.",
+"hi": "A, B, C: तर्क नहीं।"
+},
+"options": [
+{
+"en": "it is the most intense",
+"hi": "it is the most intense"
+},
+{
+"en": "it is spin forbidden",
+"hi": "it is spin forbidden"
+},
+{
+"en": "it is charge transfer",
+"hi": "it is charge transfer"
+},
+{
+"en": "ν₃ would be about twice ν₁",
+"hi": "ν₃ would be about twice ν₁"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For which configuration does a single spin-allowed band give Δo?",
+"hi": "किस configuration के लिए एकल spin-allowed band, Δo देता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "d¹ (also d⁹, high-spin d⁴, d⁶).",
+"hi": "d¹ (और d⁹, high-spin d⁴, d⁶)।"
+}
+],
+"why_not": {
+"en": "B, C: three bands. D: none spin allowed.",
+"hi": "B, C: तीन bands। D: कोई spin allowed नहीं।"
+},
+"options": [
+{
+"en": "d¹",
+"hi": "d¹"
+},
+{
+"en": "d²",
+"hi": "d²"
+},
+{
+"en": "d³",
+"hi": "d³"
+},
+{
+"en": "d⁵ high spin",
+"hi": "d⁵ high spin"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For [Cr(H₂O)₆]³⁺ (bands at 17 400 and 24 600 cm⁻¹), Δo is:",
+"hi": "[Cr(H₂O)₆]³⁺ (bands 17 400 और 24 600 cm⁻¹) के लिए Δo:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The first band, 17 400 cm⁻¹.",
+"hi": "पहला band, 17 400 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "C: difference.",
+"hi": "C: अंतर।"
+},
+"options": [
+{
+"en": "24 600 cm⁻¹",
+"hi": "24 600 cm⁻¹"
+},
+{
+"en": "17 400 cm⁻¹",
+"hi": "17 400 cm⁻¹"
+},
+{
+"en": "7 200 cm⁻¹",
+"hi": "7 200 cm⁻¹"
+},
+{
+"en": "42 000 cm⁻¹",
+"hi": "42 000 cm⁻¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For octahedral d⁸ Ni²⁺, the lowest-energy spin-allowed band is:",
+"hi": "Octahedral d⁸ Ni²⁺ के लिए सबसे कम ऊर्जा वाला spin-allowed band:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "³A2g → ³T2g, equal to Δo.",
+"hi": "³A2g → ³T2g, Δo के बराबर।"
+}
+],
+"why_not": {
+"en": "A: highest.",
+"hi": "A: सबसे ऊँचा।"
+},
+"options": [
+{
+"en": "³A2g → ³T1g(P)",
+"hi": "³A2g → ³T1g(P)"
+},
+{
+"en": "³A2g → ¹Eg",
+"hi": "³A2g → ¹Eg"
+},
+{
+"en": "³T1g → ³T2g",
+"hi": "³T1g → ³T2g"
+},
+{
+"en": "³A2g → ³T2g",
+"hi": "³A2g → ³T2g"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Octahedral d² V³⁺ complexes need a Tanabe–Sugano diagram to find Δo because:",
+"hi": "Octahedral d² V³⁺ complexes में Δo निकालने के लिए Tanabe–Sugano diagram क्यों चाहिए?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The two ³T1g states mix, so no band equals Δo.",
+"hi": "दो ³T1g states mix होती हैं, इसलिए कोई band Δo के बराबर नहीं।"
+}
+],
+"why_not": {
+"en": "B: allowed.",
+"hi": "B: allowed।"
+},
+"options": [
+{
+"en": "there are no bands",
+"hi": "there are no bands"
+},
+{
+"en": "the bands are spin-forbidden",
+"hi": "the bands are spin-forbidden"
+},
+{
+"en": "two ³T1g states mix",
+"hi": "two ³T1g states mix"
+},
+{
+"en": "V³⁺ is tetrahedral",
+"hi": "V³⁺ is tetrahedral"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For high-spin d⁷ Co²⁺ with ν₁ = 8000 and ν₂ (to ⁴A2g) = 16 500 cm⁻¹, Δo is about:",
+"hi": "High-spin d⁷ Co²⁺ में ν₁ = 8000 और ν₂ (⁴A2g तक) = 16 500 cm⁻¹ हो तो Δo लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "ν₂ − ν₁ = 8500 cm⁻¹.",
+"hi": "ν₂ − ν₁ = 8500 cm⁻¹।"
+}
+],
+"why_not": {
+"en": "B: ν₁ alone.",
+"hi": "B: केवल ν₁।"
+},
+"options": [
+{
+"en": "8500 cm⁻¹",
+"hi": "8500 cm⁻¹"
+},
+{
+"en": "8000 cm⁻¹",
+"hi": "8000 cm⁻¹"
+},
+{
+"en": "16 500 cm⁻¹",
+"hi": "16 500 cm⁻¹"
+},
+{
+"en": "24 500 cm⁻¹",
+"hi": "24 500 cm⁻¹"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "How easily Δo is extracted from a spectrum depends on the configuration (B17). The simplest cases are d¹, high-spin d⁴, high-spin d⁶ and d⁹. Each has a single excited state of the ground-state multiplicity, so there is one spin-allowed band and its energy equals Δo. Examples are [Ti(H₂O)₆]³⁺, [Cr(H₂O)₆]²⁺, [Fe(H₂O)₆]²⁺ and [Cu(H₂O)₆]²⁺, each showing essentially one band, sometimes split by Jahn–Teller effects (topic 9).",
+"hi": "Spectrum से Δo कितनी आसानी से निकलता है, यह configuration पर निर्भर है (B17)। सबसे सरल मामले d¹, high-spin d⁴, high-spin d⁶ और d⁹ हैं। हर एक की ground-state multiplicity वाली एक ही excited state है, इसलिए एक spin-allowed band है और उसकी ऊर्जा Δo के बराबर है। उदाहरण [Ti(H₂O)₆]³⁺, [Cr(H₂O)₆]²⁺, [Fe(H₂O)₆]²⁺ और [Cu(H₂O)₆]²⁺ हैं, हर एक मूलतः एक band दिखाता है, कभी-कभी Jahn–Teller प्रभावों से विभाजित (topic 9)।"
+},
+{
+"en": "For d³ and d⁸ the ground term is F, which splits into A2g, T2g and T1g with A2g lowest (B17). The difference between A2g and T2g equals Δo, and since T2g does not mix with anything, the lowest-energy band gives Δo directly. B17 quotes about 17 500 cm⁻¹ for [Cr(H₂O)₆]³⁺ and about 8 500 cm⁻¹ for [Ni(H₂O)₆]²⁺, each the ⁴A2g → ⁴T2g or ³A2g → ³T2g transition. Lee's analysis of [CrF₆]³⁻ shows why the higher bands need care: using the free-ion B, the calculated energies of the ⁴T1g(F) and ⁴T1g(P) bands disagree with experiment, but allowing for configuration interaction between the two T1g states (an amount x lowering one and raising the other) and for a reduced B′ in the complex brings the calculated values (22 400 and 34 800 cm⁻¹) close to the observed 22 700 and 34 400 cm⁻¹.",
+"hi": "d³ और d⁸ के लिए ground term, F है, जो A2g, T2g और T1g में बँटता है, A2g सबसे नीचे (B17)। A2g और T2g का अंतर Δo के बराबर है, और चूँकि T2g किसी से नहीं मिलता, सबसे कम ऊर्जा वाला band सीधे Δo देता है। B17, [Cr(H₂O)₆]³⁺ के लिए लगभग 17 500 cm⁻¹ और [Ni(H₂O)₆]²⁺ के लिए लगभग 8 500 cm⁻¹ बताता है, हर एक ⁴A2g → ⁴T2g या ³A2g → ³T2g transition। Lee का [CrF₆]³⁻ विश्लेषण दिखाता है कि ऊँचे bands को सावधानी क्यों चाहिए: free-ion B use करने पर ⁴T1g(F) और ⁴T1g(P) bands की गणना की गई ऊर्जाएँ प्रयोग से असहमत हैं, पर दोनों T1g states के बीच configuration interaction (एक मात्रा x जो एक को नीचे और दूसरे को ऊपर करती है) और complex में घटा B′ मानने पर गणना के मान (22 400 और 34 800 cm⁻¹), देखे गए 22 700 और 34 400 cm⁻¹ के करीब आ जाते हैं।"
+},
+{
+"en": "d² and high-spin d⁷ are harder (B17). The ground state is T1g(F), which mixes with T1g(P), so the lowest band, T1g(F) → T2g, does not equal Δo exactly. One way round this is to use two excited states that do not mix: Δo = ν(T1g → A2g) − ν(T1g → T2g), the difference between the eg²-type and t2g¹eg¹-type states. Lee applies this to KCoF₃, which contains octahedral Co²⁺ (d⁷) surrounded by F⁻ and shows bands at 7 150, 15 200 and 19 200 cm⁻¹: ν₁ (⁴T1g → ⁴T2g) is 7 150 and ν₂ (⁴T1g → ⁴A2g) 15 200, so Δo = 15 200 − 7 150 ≈ 8 000 cm⁻¹ (Lee rounds ν₁ to 7 200). The difficulty is that the A2g and T1g(P) lines cross, so the assignment of the higher bands is not always clear, and overlapping bands shift apparent maxima.",
+"hi": "d² और high-spin d⁷ कठिन हैं (B17)। Ground state, T1g(F) है, जो T1g(P) से मिलती है, इसलिए सबसे निचला band, T1g(F) → T2g, ठीक Δo के बराबर नहीं। इसका एक उपाय दो ऐसी excited states use करना है जो नहीं मिलतीं: Δo = ν(T1g → A2g) − ν(T1g → T2g), eg²-प्रकार और t2g¹eg¹-प्रकार states का अंतर। Lee इसे KCoF₃ पर लगाते हैं, जिसमें F⁻ से घिरा octahedral Co²⁺ (d⁷) है और 7 150, 15 200 और 19 200 cm⁻¹ पर bands हैं: ν₁ (⁴T1g → ⁴T2g) 7 150 और ν₂ (⁴T1g → ⁴A2g) 15 200, इसलिए Δo = 15 200 − 7 150 ≈ 8 000 cm⁻¹ (Lee, ν₁ को 7 200 तक पूर्णांकित करते हैं)। कठिनाई यह है कि A2g और T1g(P) रेखाएँ एक-दूसरे को काटती हैं, इसलिए ऊँचे bands का निर्धारण हमेशा स्पष्ट नहीं, और अतिव्यापी bands, दिखने वाले अधिकतम को खिसकाते हैं।"
+},
+{
+"en": "B17's worked example uses band ratios. [V(H₂O)₆]³⁺ (d²) shows bands at 17 800 and 25 700 cm⁻¹ in solution, and a third at about 38 000 cm⁻¹ is seen in the solid, hidden by charge transfer in water. The ratio 25 700/17 800 = 1.44. From the Tanabe–Sugano diagram, ν₃ (to ³A2g) is always about twice ν₁, so the 25 700 band cannot be ν₃ and must be ν₂, ³T1g(F) → ³T1g(P). The ratio ν₂/ν₁ varies with field, and 1.44 occurs at Δo/B ≈ 31. At that point E/B is about 42 for ν₂ and about 29 for ν₁, so B = 25 700/42 ≈ 17 800/29 ≈ 610 cm⁻¹, and Δo = 31 × 610 ≈ 19 000 cm⁻¹. B17 notes that different references give slightly different band positions and hence slightly different values. For [Co(H₂O)₆]²⁺, Lee assigns a weak band near 8 000 cm⁻¹ to ⁴T1g → ⁴T2g and places ⁴T1g → ⁴T1g(P) at about 19 400 cm⁻¹ within a broad band with components near 16 000 and 21 600 cm⁻¹; B17 adds that the transition to ⁴A2g is weak because it would move two electrons at once.",
+"hi": "B17 का हल किया उदाहरण band अनुपात use करता है। [V(H₂O)₆]³⁺ (d²), solution में 17 800 और 25 700 cm⁻¹ पर bands दिखाता है, और लगभग 38 000 cm⁻¹ पर तीसरा ठोस में दिखता है, पानी में charge transfer से छिपा। अनुपात 25 700/17 800 = 1.44। Tanabe–Sugano diagram से ν₃ (³A2g तक) हमेशा ν₁ का लगभग दोगुना है, इसलिए 25 700 band, ν₃ नहीं हो सकता और ν₂, ³T1g(F) → ³T1g(P), होना चाहिए। अनुपात ν₂/ν₁, field के साथ बदलता है, और 1.44, Δo/B ≈ 31 पर आता है। उस बिंदु पर E/B, ν₂ के लिए लगभग 42 और ν₁ के लिए लगभग 29 है, इसलिए B = 25 700/42 ≈ 17 800/29 ≈ 610 cm⁻¹, और Δo = 31 × 610 ≈ 19 000 cm⁻¹। B17 बताता है कि अलग references थोड़ी अलग band स्थितियाँ और इसलिए थोड़े अलग मान देते हैं। [Co(H₂O)₆]²⁺ के लिए Lee, 8 000 cm⁻¹ के पास कमज़ोर band को ⁴T1g → ⁴T2g मानते हैं और ⁴T1g → ⁴T1g(P) को 16 000 और 21 600 cm⁻¹ के पास घटकों वाले चौड़े band के अंदर लगभग 19 400 cm⁻¹ पर रखते हैं; B17 जोड़ता है कि ⁴A2g तक transition कमज़ोर है क्योंकि वह एक साथ दो electrons ले जाएगा।"
+}
+],
+"fig": "gj07_extract",
+"key": null,
+"figs": [
+"gj07_extract"
+]
+}
+]
+},
+"INO-16-08": {
+"examples": [
+{
+"q": {
+"en": "Mn²⁺ ground.",
+"hi": "Mn²⁺ ground।"
+},
+"steps": [
+{
+"en": "⁶A1g; no other sextet.",
+"hi": "⁶A1g; कोई और sextet नहीं।"
+}
+],
+"a": {
+"en": "All spin-forbidden",
+"hi": "सब spin-forbidden"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Very pale.",
+"hi": "बहुत हल्का।"
+},
+"steps": [
+{
+"en": "ε ≈ 0.02.",
+"hi": "ε ≈ 0.02।"
+}
+],
+"a": {
+"en": "Pale pink",
+"hi": "हल्का गुलाबी"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fe³⁺(aq).",
+"hi": "Fe³⁺(aq)।"
+},
+"steps": [
+{
+"en": "Also d⁵.",
+"hi": "यह भी d⁵।"
+},
+{
+"en": "Colour from hydrolysis/LMCT.",
+"hi": "रंग hydrolysis/LMCT से।"
+}
+],
+"a": {
+"en": "Pale violet",
+"hi": "हल्का बैंगनी"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[CoCl₄]²⁻.",
+"hi": "[CoCl₄]²⁻।"
+},
+"steps": [
+{
+"en": "⁴A₂ → ⁴T₁(P).",
+"hi": "⁴A₂ → ⁴T₁(P)।"
+}
+],
+"a": {
+"en": "Visible, blue",
+"hi": "Visible, नीला"
+},
+"mols": []
+},
+{
+"q": {
+"en": "ls Co³⁺.",
+"hi": "ls Co³⁺।"
+},
+"steps": [
+{
+"en": "¹A1g → ¹T1g, ¹T2g.",
+"hi": "¹A1g → ¹T1g, ¹T2g।"
+}
+],
+"a": {
+"en": "Two bands",
+"hi": "दो bands"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Td intensity.",
+"hi": "Td intensity।"
+},
+"steps": [
+{
+"en": "No i.",
+"hi": "i नहीं।"
+}
+],
+"a": {
+"en": "ε ~ 500",
+"hi": "ε ~ 500"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [Mn(H₂O)₆]²⁺ has several very weak absorption bands.\nReason (R): High-spin d⁵ has three spin-allowed sextet excited states.",
+"hi": "Assertion (A): [Mn(H₂O)₆]²⁺ के कई बहुत कमज़ोर absorption bands हैं।\nReason (R): High-spin d⁵ की तीन spin-allowed sextet excited states हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: there are no sextet excited states (B17).",
+"hi": "A सही; R गलत: कोई sextet excited state नहीं (B17)।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The visible band of [CoCl₄]²⁻ at 15 000 cm⁻¹ is assigned to:",
+"hi": "[CoCl₄]²⁻ का 15 000 cm⁻¹ पर दृश्य band है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "⁴A₂ → ⁴T₁(P) (Lee).",
+"hi": "⁴A₂ → ⁴T₁(P) (Lee)।"
+}
+],
+"why_not": {
+"en": "A: ≈ 3 300. C: 5 800. D: wrong.",
+"hi": "A: ≈ 3 300। C: 5 800। D: गलत।"
+},
+"options": [
+{
+"en": "⁴A₂ → ⁴T₂",
+"hi": "⁴A₂ → ⁴T₂"
+},
+{
+"en": "⁴A₂ → ⁴T₁(P)",
+"hi": "⁴A₂ → ⁴T₁(P)"
+},
+{
+"en": "⁴A₂ → ⁴T₁(F)",
+"hi": "⁴A₂ → ⁴T₁(F)"
+},
+{
+"en": "charge transfer",
+"hi": "charge transfer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Some bands of [Mn(H₂O)₆]²⁺ are sharp because the excited states involved:",
+"hi": "[Mn(H₂O)₆]²⁺ के कुछ bands तीखे हैं क्योंकि शामिल excited states:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Have energies independent of Δo (horizontal lines) (Lee).",
+"hi": "की ऊर्जाएँ Δo से स्वतंत्र हैं (क्षैतिज रेखाएँ) (Lee)।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong.",
+"hi": "A, B, C: गलत।"
+},
+"options": [
+{
+"en": "are charge-transfer states",
+"hi": "are charge-transfer states"
+},
+{
+"en": "are sextets",
+"hi": "are sextets"
+},
+{
+"en": "have large Δo",
+"hi": "have large Δo"
+},
+{
+"en": "have energies independent of Δo",
+"hi": "have energies independent of Δo"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Low-spin [Co(en)₃]³⁺ shows two spin-allowed bands from the ¹A1g ground state to:",
+"hi": "Low-spin [Co(en)₃]³⁺, ¹A1g ground state से दो spin-allowed bands दिखाता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "¹T1g and ¹T2g (Lee).",
+"hi": "¹T1g और ¹T2g (Lee)।"
+}
+],
+"why_not": {
+"en": "B, C: spin forbidden. D: wrong.",
+"hi": "B, C: spin forbidden। D: गलत।"
+},
+"options": [
+{
+"en": "¹T1g and ¹T2g",
+"hi": "¹T1g and ¹T2g"
+},
+{
+"en": "⁵Eg",
+"hi": "⁵Eg"
+},
+{
+"en": "³T1g and ³T2g",
+"hi": "³T1g and ³T2g"
+},
+{
+"en": "¹Eg only",
+"hi": "¹Eg only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which aqua ion is expected to be the palest in colour?",
+"hi": "कौन सा aqua ion सबसे हल्के रंग का होने की अपेक्षा है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Mn²⁺: all d–d bands are spin-forbidden.",
+"hi": "Mn²⁺: सभी d–d bands spin-forbidden हैं।"
+}
+],
+"why_not": {
+"en": "A, B, D: spin-allowed bands.",
+"hi": "A, B, D: spin-allowed bands।"
+},
+"options": [
+{
+"en": "Cr³⁺",
+"hi": "Cr³⁺"
+},
+{
+"en": "Co²⁺",
+"hi": "Co²⁺"
+},
+{
+"en": "Mn²⁺",
+"hi": "Mn²⁺"
+},
+{
+"en": "Ni²⁺",
+"hi": "Ni²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Low-spin octahedral d⁶ complexes such as [Co(NH₃)₆]³⁺ have the ground state:",
+"hi": "[Co(NH₃)₆]³⁺ जैसे low-spin octahedral d⁶ complexes की ground state:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "¹A1g.",
+"hi": "¹A1g।"
+}
+],
+"why_not": {
+"en": "A: high spin.",
+"hi": "A: high spin।"
+},
+"options": [
+{
+"en": "⁵T2g",
+"hi": "⁵T2g"
+},
+{
+"en": "¹A1g",
+"hi": "¹A1g"
+},
+{
+"en": "³T1g",
+"hi": "³T1g"
+},
+{
+"en": "²Eg",
+"hi": "²Eg"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Tetrahedral complexes usually absorb more strongly than octahedral ones because:",
+"hi": "Tetrahedral complexes आम तौर पर octahedral से ज़्यादा तीव्र absorb क्यों करते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "They lack an inversion centre, so the Laporte rule is relaxed.",
+"hi": "इनमें inversion centre नहीं, इसलिए Laporte rule ढीला होता है।"
+}
+],
+"why_not": {
+"en": "A: smaller.",
+"hi": "A: छोटा।"
+},
+"options": [
+{
+"en": "Δt is larger",
+"hi": "Δt is larger"
+},
+{
+"en": "they are low spin",
+"hi": "they are low spin"
+},
+{
+"en": "they contain π acceptors",
+"hi": "they contain π acceptors"
+},
+{
+"en": "they lack a centre of inversion",
+"hi": "they lack a centre of inversion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The spin-allowed d–d bands of [Mn(H₂O)₆]²⁺ number:",
+"hi": "[Mn(H₂O)₆]²⁺ के spin-allowed d–d bands की संख्या:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Zero: no other sextet state exists.",
+"hi": "शून्य: कोई और sextet state नहीं।"
+}
+],
+"why_not": {
+"en": "B: d¹.",
+"hi": "B: d¹।"
+},
+"options": [
+{
+"en": "zero",
+"hi": "zero"
+},
+{
+"en": "one",
+"hi": "one"
+},
+{
+"en": "two",
+"hi": "two"
+},
+{
+"en": "three",
+"hi": "three"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "High-spin d⁵ ions, such as Mn²⁺ and Fe³⁺ with weak-field ligands, are a special case (B17, Lee). The ground term is ⁶S, which becomes ⁶A1g in an octahedral field. Every d orbital is singly occupied with parallel spins, so any d–d transition must reverse a spin. There are no excited sextet states at all, and every band is spin forbidden as well as Laporte forbidden. The result is very weak absorption: [Mn(H₂O)₆]²⁺ has ε of only about 0.02 to 0.03 L mol⁻¹ cm⁻¹, compared with 5 to 10 for spin-allowed octahedral bands, and many manganese(II) salts are off-white or very pale pink, while iron(III) alum is pale violet (Lee).",
+"hi": "High-spin d⁵ ions, जैसे weak-field ligands के साथ Mn²⁺ और Fe³⁺, एक विशेष मामला हैं (B17, Lee)। Ground term, ⁶S है, जो octahedral field में ⁶A1g बनता है। हर d orbital समांतर spins के साथ अकेले भरा है, इसलिए किसी भी d–d transition को एक spin उलटना पड़ता है। कोई excited sextet state है ही नहीं, और हर band, Laporte forbidden के साथ spin forbidden भी है। परिणाम बहुत कमज़ोर अवशोषण है: [Mn(H₂O)₆]²⁺ का ε केवल लगभग 0.02 से 0.03 L mol⁻¹ cm⁻¹ है, spin-allowed octahedral bands के 5 से 10 की तुलना में, और कई manganese(II) salts सफ़ेद-से या बहुत हल्के गुलाबी हैं, जबकि iron(III) alum हल्का बैंगनी है (Lee)।"
+},
+{
+"en": "Lee describes the spectrum of [Mn(H₂O)₆]²⁺ in detail. Of the eleven excited terms of d⁵, the four quartets ⁴G, ⁴F, ⁴D and ⁴P require reversal of only one spin; the others, doublets, are doubly spin forbidden and are not seen. In an octahedral field the four quartet terms give ten states, so up to ten very weak bands may be observed. Some bands are sharp and others broad. The reason is that the metal–ligand distances vibrate, so Δo fluctuates about a mean. For transitions to states whose energy does not depend on Δo (horizontal lines on the Orgel diagram, such as ⁴A1g and ⁴Eg from ⁴G, and ⁴Eg(D)), this fluctuation does not change the transition energy, and the bands are sharp; transitions to states with steep lines, such as ⁴T1g(G) and ⁴T2g(G), give broad bands. Lee assigns, for example, the ⁶A1g → ⁴Eg(D) band at 29 700 cm⁻¹.",
+"hi": "Lee, [Mn(H₂O)₆]²⁺ के spectrum का विस्तार से वर्णन करते हैं। d⁵ के ग्यारह excited terms में से चार quartets ⁴G, ⁴F, ⁴D और ⁴P को केवल एक spin उलटना पड़ता है; बाकी, doublets, दोहरे spin forbidden हैं और नहीं दिखते। Octahedral field में चार quartet terms दस states देते हैं, इसलिए अधिकतम दस बहुत कमज़ोर bands दिख सकते हैं। कुछ bands तीखे और दूसरे चौड़े हैं। कारण यह है कि metal–ligand दूरियाँ कंपन करती हैं, इसलिए Δo एक औसत के आसपास घटता-बढ़ता है। उन states तक transitions के लिए जिनकी ऊर्जा Δo पर निर्भर नहीं (Orgel diagram पर क्षैतिज रेखाएँ, जैसे ⁴G से ⁴A1g और ⁴Eg, और ⁴Eg(D)), यह उतार-चढ़ाव transition ऊर्जा नहीं बदलता, और bands तीखे हैं; ⁴T1g(G) और ⁴T2g(G) जैसी खड़ी रेखाओं वाली states तक transitions चौड़े bands देते हैं। Lee, उदाहरण के लिए, ⁶A1g → ⁴Eg(D) band को 29 700 cm⁻¹ पर रखते हैं।"
+},
+{
+"en": "Low-spin d⁴ to d⁷ complexes are harder to analyse, because the strong-field side of their Tanabe–Sugano diagrams contains many excited states of the ground-state multiplicity (B17). Low-spin d⁶ is the most common case: complexes such as [Co(en)₃]³⁺ and [Co(NH₃)₆]³⁺ have a ¹A1g ground state and two spin-allowed bands, to ¹T1g and ¹T2g (Lee). B17 also mentions an alternative treatment that uses the effective nuclear charge of the metal instead of Δo and includes spin–orbit interaction, proposed to be useful for intermediate-spin d⁴ to d⁶ systems.",
+"hi": "Low-spin d⁴ से d⁷ complexes का विश्लेषण कठिन है, क्योंकि उनके Tanabe–Sugano diagrams के strong-field भाग में ground-state multiplicity वाली कई excited states हैं (B17)। Low-spin d⁶ सबसे सामान्य मामला है: [Co(en)₃]³⁺ और [Co(NH₃)₆]³⁺ जैसे complexes की ¹A1g ground state और दो spin-allowed bands हैं, ¹T1g और ¹T2g तक (Lee)। B17 एक वैकल्पिक दृष्टिकोण भी बताता है जो Δo के बजाय metal का effective nuclear charge use करता है और spin–orbit परस्पर क्रिया शामिल करता है, intermediate-spin d⁴ से d⁶ तंत्रों के लिए उपयोगी प्रस्तावित।"
+},
+{
+"en": "Tetrahedral complexes absorb more strongly than octahedral ones because they have no centre of symmetry and the Laporte rule does not strictly apply; p–d mixing lends intensity (B17). Their spectra are interpreted with the hole formalism: tetrahedral dⁿ uses the octahedral d¹⁰⁻ⁿ diagram, with g subscripts dropped. Lee's example is [CoCl₄]²⁻, intensely blue with ε about 600, against about 6 for pale pink octahedral Co(II). Tetrahedral d⁷ (e⁴t2³) corresponds to octahedral d³, with a ⁴A2 ground state and three spin-allowed transitions: ⁴A2 → ⁴T1(P) at 15 000 cm⁻¹ in the visible, which gives the blue colour; ⁴A2 → ⁴T1(F) at 5 800 cm⁻¹ in the near infrared; and ⁴A2 → ⁴T2, expected near 3 300 cm⁻¹. Since ν₁ = Δt, this is consistent with the small tetrahedral splitting of about 4/9 Δo (INO-15).",
+"hi": "Tetrahedral complexes, octahedral से अधिक तीव्रता से अवशोषित करते हैं क्योंकि उनका centre of symmetry नहीं और Laporte नियम सख़्ती से लागू नहीं होता; p–d मिश्रण तीव्रता देता है (B17)। उनके spectra की व्याख्या hole formalism से होती है: tetrahedral dⁿ, octahedral d¹⁰⁻ⁿ diagram use करता है, g subscripts हटाकर। Lee का उदाहरण [CoCl₄]²⁻ है, ε लगभग 600 के साथ तीव्र नीला, हल्के गुलाबी octahedral Co(II) के लगभग 6 की तुलना में। Tetrahedral d⁷ (e⁴t2³), octahedral d³ के अनुरूप है, ⁴A2 ground state और तीन spin-allowed transitions के साथ: दृश्य में 15 000 cm⁻¹ पर ⁴A2 → ⁴T1(P), जो नीला रंग देता है; near infrared में 5 800 cm⁻¹ पर ⁴A2 → ⁴T1(F); और लगभग 3 300 cm⁻¹ पर अपेक्षित ⁴A2 → ⁴T2। चूँकि ν₁ = Δt, यह लगभग 4/9 Δo के छोटे tetrahedral splitting से सुसंगत है (INO-15)।"
+}
+],
+"fig": "gj08_intensity",
+"key": null,
+"figs": [
+"gj08_intensity"
+]
+}
+]
+},
+"INO-16-09": {
+"examples": [
+{
+"q": {
+"en": "Cu²⁺ Oh.",
+"hi": "Cu²⁺ Oh।"
+},
+"steps": [
+{
+"en": "²Eg ground.",
+"hi": "²Eg ground।"
+},
+{
+"en": "JT active.",
+"hi": "JT active।"
+}
+],
+"a": {
+"en": "Distorts",
+"hi": "Distort"
+},
+"mols": []
+},
+{
+"q": {
+"en": "z-elongation.",
+"hi": "z-elongation।"
+},
+"steps": [
+{
+"en": "dx²−y² highest.",
+"hi": "dx²−y² सबसे ऊँचा।"
+},
+{
+"en": "Hole there.",
+"hi": "Hole वहाँ।"
+}
+],
+"a": {
+"en": "²B1g",
+"hi": "²B1g"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Broad band.",
+"hi": "चौड़ा band।"
+},
+"steps": [
+{
+"en": "Several transitions overlap.",
+"hi": "कई transitions overlap।"
+}
+],
+"a": {
+"en": "Cu²⁺(aq) ~800 nm",
+"hi": "Cu²⁺(aq) ~800 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ti³⁺ band.",
+"hi": "Ti³⁺ band।"
+},
+"steps": [
+{
+"en": "Excited ²Eg JT split.",
+"hi": "Excited ²Eg JT split।"
+}
+],
+"a": {
+"en": "Shoulder",
+"hi": "Shoulder"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fe²⁺(aq).",
+"hi": "Fe²⁺(aq)।"
+},
+"steps": [
+{
+"en": "⁵T2g → ⁵Eg.",
+"hi": "⁵T2g → ⁵Eg।"
+},
+{
+"en": "Excited state JT.",
+"hi": "Excited state JT।"
+}
+],
+"a": {
+"en": "Two humps ~1000 nm",
+"hi": "~1000 nm पर दो humps"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Expected one band.",
+"hi": "अपेक्षित एक band।"
+},
+"steps": [
+{
+"en": "d¹ or hs d⁶.",
+"hi": "d¹ या hs d⁶।"
+}
+],
+"a": {
+"en": "Split by JT",
+"hi": "JT से split"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The d–d band of [Ti(H₂O)₆]³⁺ appears as two overlapping humps.\nReason (R): Ti³⁺ is a d¹ ion.",
+"hi": "Assertion (A): [Ti(H₂O)₆]³⁺ का d–d band दो अतिव्यापी कूबड़ के रूप में दिखता है।\nReason (R): Ti³⁺ एक d¹ ion है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but the humps come from Jahn–Teller splitting of the excited eg¹ state; being d¹ alone predicts one band.",
+"hi": "दोनों सही, पर कूबड़, excited eg¹ state के Jahn–Teller splitting से हैं; केवल d¹ होना एक band predict करता है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "On z-elongation of octahedral d⁹, the ground state becomes:",
+"hi": "Octahedral d⁹ के z-elongation पर ground state बनती है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "²B1g (hole in dx²−y²) (B17).",
+"hi": "²B1g (dx²−y² में hole) (B17)।"
+}
+],
+"why_not": {
+"en": "A: just above. B, D: visible-band excited states.",
+"hi": "A: ठीक ऊपर। B, D: दृश्य-band excited states।"
+},
+"options": [
+{
+"en": "²A1g",
+"hi": "²A1g"
+},
+{
+"en": "²Eg",
+"hi": "²Eg"
+},
+{
+"en": "²B1g",
+"hi": "²B1g"
+},
+{
+"en": "²B2g",
+"hi": "²B2g"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The configuration t2g⁶eg³ in Oh is labelled:",
+"hi": "Oh में configuration t2g⁶eg³ का label है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two arrangements of the hole: E.",
+"hi": "Hole की दो व्यवस्थाएँ: E।"
+}
+],
+"why_not": {
+"en": "A, C, D: wrong degeneracy.",
+"hi": "A, C, D: गलत degeneracy।"
+},
+"options": [
+{
+"en": "A",
+"hi": "A"
+},
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "T",
+"hi": "T"
+},
+{
+"en": "B",
+"hi": "B"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The two-humped band of [Fe(H₂O)₆]²⁺ near 1000 nm is due to:",
+"hi": "[Fe(H₂O)₆]²⁺ के 1000 nm के पास दो-कूबड़ band का कारण है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Jahn–Teller splitting of the ⁵Eg excited state (B17).",
+"hi": "⁵Eg excited state का Jahn–Teller splitting (B17)।"
+}
+],
+"why_not": {
+"en": "B, C, D: not the cause.",
+"hi": "B, C, D: कारण नहीं।"
+},
+"options": [
+{
+"en": "Jahn–Teller splitting of the ⁵Eg excited state",
+"hi": "Jahn–Teller splitting of the ⁵Eg excited state"
+},
+{
+"en": "two different spin states",
+"hi": "two different spin states"
+},
+{
+"en": "charge transfer",
+"hi": "charge transfer"
+},
+{
+"en": "a mixture of Fe(II) and Fe(III)",
+"hi": "a mixture of Fe(II) and Fe(III)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The broad visible band of [Cu(H₂O)₆]²⁺ lies near:",
+"hi": "[Cu(H₂O)₆]²⁺ का चौड़ा visible band लगभग कहाँ है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "About 800 nm (12 500 cm⁻¹).",
+"hi": "लगभग 800 nm (12 500 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "A: UV CT.",
+"hi": "A: UV CT।"
+},
+"options": [
+{
+"en": "300 nm",
+"hi": "300 nm"
+},
+{
+"en": "450 nm",
+"hi": "450 nm"
+},
+{
+"en": "800 nm",
+"hi": "800 nm"
+},
+{
+"en": "1500 nm",
+"hi": "1500 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The shoulder on the d–d band of [Ti(H₂O)₆]³⁺ arises because:",
+"hi": "[Ti(H₂O)₆]³⁺ के d–d band पर shoulder क्यों आता है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The ²Eg excited state is split by the Jahn–Teller effect.",
+"hi": "²Eg excited state, Jahn–Teller effect से split होती है।"
+}
+],
+"why_not": {
+"en": "A: no.",
+"hi": "A: नहीं।"
+},
+"options": [
+{
+"en": "there are two Ti sites",
+"hi": "there are two Ti sites"
+},
+{
+"en": "it is a charge-transfer band",
+"hi": "it is a charge-transfer band"
+},
+{
+"en": "spin–orbit coupling is huge",
+"hi": "spin–orbit coupling is huge"
+},
+{
+"en": "the ²Eg excited state is JT-split",
+"hi": "the ²Eg excited state is JT-split"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Jahn–Teller effects make Cu²⁺ d–d bands:",
+"hi": "Jahn–Teller effects Cu²⁺ d–d bands को बनाते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Broad and asymmetric.",
+"hi": "चौड़ा और asymmetric।"
+}
+],
+"why_not": {
+"en": "A: no.",
+"hi": "A: नहीं।"
+},
+"options": [
+{
+"en": "very sharp",
+"hi": "very sharp"
+},
+{
+"en": "broad and asymmetric",
+"hi": "broad and asymmetric"
+},
+{
+"en": "spin-forbidden",
+"hi": "spin-forbidden"
+},
+{
+"en": "absent",
+"hi": "absent"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "High-spin d⁶ Fe²⁺ in water shows one spin-allowed transition, from:",
+"hi": "पानी में high-spin d⁶ Fe²⁺ एक spin-allowed transition दिखाता है, किससे:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "⁵T2g to ⁵Eg.",
+"hi": "⁵T2g से ⁵Eg।"
+}
+],
+"why_not": {
+"en": "B: low spin.",
+"hi": "B: low spin।"
+},
+"options": [
+{
+"en": "⁵T2g → ⁵Eg",
+"hi": "⁵T2g → ⁵Eg"
+},
+{
+"en": "¹A1g → ¹T1g",
+"hi": "¹A1g → ¹T1g"
+},
+{
+"en": "⁶A1g → ⁴T1g",
+"hi": "⁶A1g → ⁴T1g"
+},
+{
+"en": "³A2g → ³T2g",
+"hi": "³A2g → ³T2g"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Simple d-electron counting predicts one band for d¹ and d⁹ complexes, yet [Ti(H₂O)₆]³⁺ and [Cu(H₂O)₆]²⁺ each show two closely overlapping bands (B17). The explanation lies in the Jahn–Teller theorem: a non-linear molecule with a degenerate electronic state distorts to lower its symmetry and remove the degeneracy (INO-15). An octahedral d⁹ complex has the configuration t2g⁶eg³ and should distort, usually by elongation along z, lowering the symmetry from Oh to D4h. The eg pair then splits into a lower a1g (dz²) and a higher b1g (dx²−y²), and t2g splits into a lower eg (dxz, dyz) and a higher b2g (dxy).",
+"hi": "सरल d-electron गिनती, d¹ और d⁹ complexes के लिए एक band predict करती है, फिर भी [Ti(H₂O)₆]³⁺ और [Cu(H₂O)₆]²⁺ हर एक दो पास-पास अतिव्यापी bands दिखाते हैं (B17)। व्याख्या Jahn–Teller theorem में है: degenerate electronic state वाला अरैखिक अणु अपनी symmetry घटाने और degeneracy हटाने के लिए विकृत होता है (INO-15)। Octahedral d⁹ complex का configuration t2g⁶eg³ है और इसे विकृत होना चाहिए, सामान्यतः z पर elongation से, symmetry को Oh से D4h तक घटाते हुए। eg जोड़ा तब निचले a1g (dz²) और ऊँचे b1g (dx²−y²) में, और t2g निचले eg (dxz, dyz) और ऊँचे b2g (dxy) में बँटता है।"
+},
+{
+"en": "To read the spectrum we need the states, not the orbitals (B17). Symmetry labels of configurations follow their degeneracy: a configuration that can be arranged in three equivalent ways is T, two ways E, one way A. For d⁹ the ²D free-ion term gives ²Eg when the hole is in eg (two arrangements) and ²T2g when the hole is in t2g (three arrangements). Because a hole in the higher eg orbitals costs less energy than a hole in the lower t2g orbitals, ²Eg is the ground state, the reverse of the orbital order. On distortion to D4h these split further. The ground state becomes ²B1g (hole in dx²−y²), with ²A1g just above it, and ²T2g splits into ²B2g and ²Eg. Excitation from ²B1g to ²A1g is too low in energy to be seen in the visible, but transitions to ²B2g and ²Eg can give two visible bands, or a broad band with a shoulder, as in [Cu(H₂O)₆]²⁺. The labels of the states in D4h again run in reverse order to those of the orbitals.",
+"hi": "Spectrum पढ़ने के लिए हमें states चाहिए, orbitals नहीं (B17)। Configurations के symmetry labels उनकी degeneracy के अनुसार हैं: तीन समतुल्य तरह व्यवस्थित हो सकने वाला configuration T, दो तरह E, एक तरह A। d⁹ के लिए ²D free-ion term, hole के eg में होने पर ²Eg (दो व्यवस्थाएँ) और t2g में होने पर ²T2g (तीन व्यवस्थाएँ) देता है। चूँकि ऊँचे eg orbitals में hole, निचले t2g orbitals में hole से कम ऊर्जा लेता है, ²Eg, ground state है, orbital क्रम का उल्टा। D4h में विकृति पर ये और बँटते हैं। Ground state ²B1g (dx²−y² में hole) बनती है, उसके ठीक ऊपर ²A1g, और ²T2g, ²B2g और ²Eg में बँटता है। ²B1g से ²A1g तक उत्तेजन दृश्य में देखने के लिए बहुत कम ऊर्जा का है, पर ²B2g और ²Eg तक transitions दो दृश्य bands, या कंधे वाला चौड़ा band, दे सकते हैं, जैसे [Cu(H₂O)₆]²⁺ में। D4h में states के labels फिर orbitals के उल्टे क्रम में हैं।"
+},
+{
+"en": "For d¹ [Ti(H₂O)₆]³⁺ the ground state t2g¹ is only weakly Jahn–Teller active, but the excited state eg¹ has an unevenly occupied eg set and is strongly distorted (B17). Excitation from t2g can therefore lead to either of two slightly different excited states (a1g and b1g in D4h), and the band appears as a broad, two-humped peak near 20 300 cm⁻¹. The same idea explains why [Fe(H₂O)₆]²⁺, high-spin d⁶ (⁵T2g → ⁵Eg, the only spin-allowed transition), shows a two-humped band near 1000 nm: its excited configuration t2g³eg³ has an uneven eg set. Lee notes that the middle band of [Ni(H₂O)₆]²⁺ also shows signs of splitting. B17 adds that low-spin Cr(II) complexes, which are tetragonally distorted, show two bands, one visible and one near infrared, where an octahedron would give one.",
+"hi": "d¹ [Ti(H₂O)₆]³⁺ के लिए ground state t2g¹ केवल कमज़ोर Jahn–Teller active है, पर excited state eg¹ में असमान भरा eg set है और यह दृढ़ता से विकृत है (B17)। इसलिए t2g से उत्तेजन दो थोड़ी अलग excited states (D4h में a1g और b1g) में से किसी तक ले जा सकता है, और band, 20 300 cm⁻¹ के पास चौड़े, दो-कूबड़ वाले peak के रूप में दिखता है। यही विचार समझाता है कि [Fe(H₂O)₆]²⁺, high-spin d⁶ (⁵T2g → ⁵Eg, एकमात्र spin-allowed transition), 1000 nm के पास दो-कूबड़ वाला band क्यों दिखाता है: इसका excited configuration t2g³eg³ असमान eg set रखता है। Lee बताते हैं कि [Ni(H₂O)₆]²⁺ का बीच वाला band भी splitting के संकेत दिखाता है। B17 जोड़ता है कि low-spin Cr(II) complexes, जो tetragonally विकृत हैं, दो bands दिखाते हैं, एक दृश्य और एक near infrared, जहाँ octahedron एक देता।"
+},
+{
+"en": "These examples show the main limitation of Tanabe–Sugano diagrams: they assume octahedral symmetry in both ground and excited states (B17). Many complexes have sharp bands that fit the diagrams well, as for the d², d³ and d⁴ aqua ions of B17 Figure 11.8, but distortions are common. Small distortions broaden or split bands; severe ones, or lower-symmetry complexes with mixed ligands, can make spectra hard to interpret without a full treatment in the lower point group. In practice, an unexpected splitting or a shoulder on a band is often the first sign that a complex is not truly octahedral.",
+"hi": "ये उदाहरण Tanabe–Sugano diagrams की मुख्य सीमा दिखाते हैं: वे ground और excited दोनों states में octahedral symmetry मानते हैं (B17)। कई complexes के तीखे bands, diagrams में अच्छी तरह फिट होते हैं, जैसे B17 Figure 11.8 के d², d³ और d⁴ aqua ions के, पर विकृतियाँ सामान्य हैं। छोटी विकृतियाँ bands को चौड़ा या विभाजित करती हैं; गंभीर विकृतियाँ, या मिश्रित ligands वाले कम symmetry के complexes, निचले point group में पूरे विश्लेषण के बिना spectra को समझना कठिन बना सकते हैं। व्यवहार में, किसी band पर अप्रत्याशित splitting या कंधा अक्सर पहला संकेत है कि complex वास्तव में octahedral नहीं।"
+}
+],
+"fig": "gj09_jt_spectra",
+"key": null,
+"figs": [
+"gj09_jt_spectra"
+]
+}
+]
+},
+"INO-16-10": {
+"examples": [
+{
+"q": {
+"en": "MnO₄⁻.",
+"hi": "MnO₄⁻।"
+},
+"steps": [
+{
+"en": "Mn(VII) d⁰.",
+"hi": "Mn(VII) d⁰।"
+},
+{
+"en": "O → Mn LMCT.",
+"hi": "O → Mn LMCT।"
+}
+],
+"a": {
+"en": "Intense purple",
+"hi": "तीव्र बैंगनी"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CrO₄²⁻.",
+"hi": "CrO₄²⁻।"
+},
+"steps": [
+{
+"en": "Cr(VI) d⁰.",
+"hi": "Cr(VI) d⁰।"
+}
+],
+"a": {
+"en": "Yellow",
+"hi": "पीला"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Halide trend.",
+"hi": "Halide trend।"
+},
+"steps": [
+{
+"en": "I⁻ easier to oxidize than Cl⁻.",
+"hi": "I⁻, Cl⁻ से आसानी से oxidize।"
+}
+],
+"a": {
+"en": "Lower-energy LMCT",
+"hi": "कम ऊर्जा LMCT"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[Ru(bpy)₃]²⁺.",
+"hi": "[Ru(bpy)₃]²⁺।"
+},
+"steps": [
+{
+"en": "Ru(II) d⁶ → bpy π*.",
+"hi": "Ru(II) d⁶ → bpy π*।"
+},
+{
+"en": "~450 nm.",
+"hi": "~450 nm।"
+}
+],
+"a": {
+"en": "Orange",
+"hi": "Orange"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Excited state.",
+"hi": "Excited state।"
+},
+"steps": [
+{
+"en": "Ru(III)(bpy⁻).",
+"hi": "Ru(III)(bpy⁻)।"
+}
+],
+"a": {
+"en": "Long-lived",
+"hi": "Long-lived"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Uses.",
+"hi": "उपयोग।"
+},
+"steps": [
+{
+"en": "Dye-sensitized solar cells.",
+"hi": "Dye-sensitized solar cells।"
+},
+{
+"en": "Photoredox catalysis.",
+"hi": "Photoredox catalysis।"
+}
+],
+"a": {
+"en": "Photosensitizer",
+"hi": "Photosensitizer"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): MnO₄⁻ is purple because of d–d transitions.\nReason (R): Charge-transfer bands are spin and Laporte allowed and very intense.",
+"hi": "Assertion (A): MnO₄⁻ का बैंगनी रंग d–d transitions के कारण है।\nReason (R): Charge-transfer bands, spin और Laporte allowed और बहुत तीव्र हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: Mn(VII) is d⁰, the colour is LMCT; R true (B17).",
+"hi": "A गलत: Mn(VII), d⁰ है, रंग LMCT है; R सही (B17)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[IrBr₆]³⁻ lacks the ≈ 600 nm band of [IrBr₆]²⁻ because:",
+"hi": "[IrBr₆]³⁻ में [IrBr₆]²⁻ का ≈ 600 nm band क्यों नहीं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "t2g is full in d⁶, so LMCT can go only to eg (B17).",
+"hi": "d⁶ में t2g भरा है, इसलिए LMCT केवल eg तक जा सकता है (B17)।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "Br⁻ is not a donor",
+"hi": "Br⁻ is not a donor"
+},
+{
+"en": "it is tetrahedral",
+"hi": "it is tetrahedral"
+},
+{
+"en": "its t2g set is full",
+"hi": "its t2g set is full"
+},
+{
+"en": "it is paramagnetic",
+"hi": "it is paramagnetic"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the MLCT excited state of [Ru(bpy)₃]²⁺ the ruthenium is formally:",
+"hi": "[Ru(bpy)₃]²⁺ की MLCT excited state में ruthenium औपचारिक रूप से है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ru(III), electron on bipyridine π*.",
+"hi": "Ru(III), bipyridine π* पर electron।"
+}
+],
+"why_not": {
+"en": "A: ground state. C, D: wrong direction.",
+"hi": "A: ground state। C, D: गलत दिशा।"
+},
+"options": [
+{
+"en": "Ru(II)",
+"hi": "Ru(II)"
+},
+{
+"en": "Ru(III)",
+"hi": "Ru(III)"
+},
+{
+"en": "Ru(I)",
+"hi": "Ru(I)"
+},
+{
+"en": "Ru(0)",
+"hi": "Ru(0)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand is needed for MLCT bands?",
+"hi": "MLCT bands के लिए कौन-सा ligand चाहिए?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "One with empty π* orbitals, e.g. bipyridine.",
+"hi": "खाली π* orbitals वाला, जैसे bipyridine।"
+}
+],
+"why_not": {
+"en": "A, B, C: no low-lying π*.",
+"hi": "A, B, C: कम ऊर्जा वाले π* नहीं।"
+},
+"options": [
+{
+"en": "F⁻",
+"hi": "F⁻"
+},
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "2,2′-bipyridine",
+"hi": "2,2′-bipyridine"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The intense colour of CrO₄²⁻ is due to:",
+"hi": "CrO₄²⁻ का तीव्र रंग किसके कारण है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Ligand-to-metal charge transfer (Cr(VI) is d⁰).",
+"hi": "Ligand-to-metal charge transfer (Cr(VI) d⁰ है)।"
+}
+],
+"why_not": {
+"en": "A: d⁰, none.",
+"hi": "A: d⁰, कोई नहीं।"
+},
+"options": [
+{
+"en": "d–d transitions",
+"hi": "d–d transitions"
+},
+{
+"en": "MLCT",
+"hi": "MLCT"
+},
+{
+"en": "LMCT",
+"hi": "LMCT"
+},
+{
+"en": "spin-forbidden bands",
+"hi": "spin-forbidden bands"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Along the series [MCl₆]ⁿ⁻ → [MBr₆]ⁿ⁻ → [MI₆]ⁿ⁻, LMCT bands shift to:",
+"hi": "[MCl₆]ⁿ⁻ → [MBr₆]ⁿ⁻ → [MI₆]ⁿ⁻ series में LMCT bands कहाँ खिसकते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Lower energy, as the halide is easier to oxidize.",
+"hi": "कम ऊर्जा, क्योंकि halide आसानी से oxidize होता है।"
+}
+],
+"why_not": {
+"en": "A: opposite.",
+"hi": "A: उल्टा।"
+},
+"options": [
+{
+"en": "higher energy",
+"hi": "higher energy"
+},
+{
+"en": "lower energy",
+"hi": "lower energy"
+},
+{
+"en": "no change",
+"hi": "no change"
+},
+{
+"en": "become d–d",
+"hi": "become d–d"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "MLCT transitions are favoured by:",
+"hi": "MLCT transitions किससे favoured होते हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Electron-rich, low-oxidation-state metals with π-acceptor ligands.",
+"hi": "π-acceptor ligands वाले electron-rich, low-oxidation-state metals।"
+}
+],
+"why_not": {
+"en": "A: LMCT.",
+"hi": "A: LMCT।"
+},
+"options": [
+{
+"en": "d⁰ metals with oxide",
+"hi": "d⁰ metals with oxide"
+},
+{
+"en": "high-valent metals with F⁻",
+"hi": "high-valent metals with F⁻"
+},
+{
+"en": "Zn²⁺ with water",
+"hi": "Zn²⁺ with water"
+},
+{
+"en": "electron-rich metals with π acceptors",
+"hi": "electron-rich metals with π acceptors"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "[Ru(bpy)₃]²⁺ is widely used as a:",
+"hi": "[Ru(bpy)₃]²⁺ व्यापक रूप से किस रूप में उपयोग होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Photosensitizer (solar cells, photoredox).",
+"hi": "Photosensitizer (solar cells, photoredox)।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "photosensitizer",
+"hi": "photosensitizer"
+},
+{
+"en": "drying agent",
+"hi": "drying agent"
+},
+{
+"en": "strong acid",
+"hi": "strong acid"
+},
+{
+"en": "magnetic material",
+"hi": "magnetic material"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Charge-transfer (CT) bands involve moving an electron between orbitals that are mainly on the ligands and orbitals that are mainly on the metal (B17, Lee). Unlike d–d transitions they are both spin and Laporte allowed, so they are very intense, with ε commonly 10 000 to 50 000 L mol⁻¹ cm⁻¹ or more, compared with 20 or less for octahedral d–d bands. They usually lie in the ultraviolet but can extend into the visible, where they produce strong colours. The same idea was met for halogen–donor complexes in INO-05, where light transfers an electron from a donor solvent to X₂.",
+"hi": "Charge-transfer (CT) bands में electron को मुख्यतः ligands पर स्थित orbitals और मुख्यतः metal पर स्थित orbitals के बीच ले जाना शामिल है (B17, Lee)। d–d transitions के विपरीत ये spin और Laporte दोनों allowed हैं, इसलिए बहुत तीव्र हैं, ε सामान्यतः 10 000 से 50 000 L mol⁻¹ cm⁻¹ या अधिक, octahedral d–d bands के 20 या कम की तुलना में। ये सामान्यतः ultraviolet में होते हैं पर दृश्य तक फैल सकते हैं, जहाँ तीव्र रंग देते हैं। यही विचार INO-05 में halogen–donor complexes के लिए आया था, जहाँ प्रकाश, donor solvent से X₂ तक electron स्थानांतरित करता है।"
+},
+{
+"en": "In ligand-to-metal charge transfer (LMCT, also called charge transfer to metal), an electron moves from a filled orbital of mainly ligand character to an empty or partly filled metal orbital, formally reducing the metal; an LMCT excited state of a Co(III) complex contains Co(II) (B17). B17's example compares two octahedral iridium complexes. [IrBr₆]²⁻ (d⁵) has a vacancy in t2g, so it shows LMCT bands near 600 nm (to t2g) and near 270 nm (to eg). [IrBr₆]³⁻ (d⁶) has a full t2g set, so the low-energy band disappears and only the absorption near 250 nm (to eg) remains. Permanganate, MnO₄⁻, is intensely purple because of LMCT from filled oxygen p orbitals to empty orbitals of Mn(VII). The isoelectronic d⁰ series VO₄³⁻, CrO₄²⁻ and MnO₄⁻ shows CT bands at increasing wavelength, because the metal orbitals fall in energy as the metal's oxidation state and electronegativity rise, making the metal a better electron acceptor.",
+"hi": "Ligand-to-metal charge transfer (LMCT, जिसे charge transfer to metal भी कहते हैं) में electron, मुख्यतः ligand character वाले भरे orbital से खाली या आंशिक भरे metal orbital में जाता है, औपचारिक रूप से metal को reduce करते हुए; Co(III) complex की LMCT excited state में Co(II) होता है (B17)। B17 का उदाहरण दो octahedral iridium complexes की तुलना करता है। [IrBr₆]²⁻ (d⁵) के t2g में रिक्ति है, इसलिए यह लगभग 600 nm (t2g तक) और लगभग 270 nm (eg तक) पर LMCT bands दिखाता है। [IrBr₆]³⁻ (d⁶) का t2g set भरा है, इसलिए कम-ऊर्जा band ग़ायब होता है और केवल लगभग 250 nm (eg तक) का अवशोषण रहता है। Permanganate, MnO₄⁻, भरे oxygen p orbitals से Mn(VII) के खाली orbitals तक LMCT के कारण तीव्र बैंगनी है। Isoelectronic d⁰ श्रृंखला VO₄³⁻, CrO₄²⁻ और MnO₄⁻, बढ़ते तरंगदैर्ध्य पर CT bands दिखाती है, क्योंकि metal की oxidation state और electronegativity बढ़ने के साथ metal orbitals ऊर्जा में गिरते हैं, जिससे metal बेहतर electron acceptor बनता है।"
+},
+{
+"en": "Metal-to-ligand charge transfer (MLCT, or charge transfer to ligand) needs ligands with empty π* orbitals, such as CO, CN⁻, SCN⁻, bipyridine and dithiocarbamate; an electron moves from a filled metal t2g orbital into a ligand π* orbital, formally oxidizing the metal (an MLCT excited state of an Fe(III) complex contains Fe(IV)) (B17). Complexes with both σ-donor and π-acceptor ligands, such as Cr(CO)₆, can show both kinds of CT, and intense CT bands may completely hide the weak d–d bands. Ligands with their own chromophores also give intraligand bands, which can be identified by comparison with the free ligand, though coordination may shift them.",
+"hi": "Metal-to-ligand charge transfer (MLCT, या charge transfer to ligand) के लिए खाली π* orbitals वाले ligands चाहिए, जैसे CO, CN⁻, SCN⁻, bipyridine और dithiocarbamate; electron, भरे metal t2g orbital से ligand π* orbital में जाता है, औपचारिक रूप से metal को oxidize करते हुए (Fe(III) complex की MLCT excited state में Fe(IV) होता है) (B17)। σ-donor और π-acceptor दोनों ligands वाले complexes, जैसे Cr(CO)₆, दोनों तरह के CT दिखा सकते हैं, और तीव्र CT bands, कमज़ोर d–d bands को पूरी तरह छिपा सकते हैं। अपने chromophores वाले ligands, intraligand bands भी देते हैं, जिन्हें free ligand से तुलना करके पहचाना जा सकता है, हालाँकि coordination उन्हें खिसका सकता है।"
+},
+{
+"en": "MLCT complexes are central to solar-energy research (B17). Low-spin d⁶ complexes of Ru²⁺, Os²⁺, Re⁺ and Ir³⁺ with strong-field N-heterocyclic ligands such as bipyridine and phenanthroline absorb strongly in the visible, have tunable transitions and useful redox properties. In [Ru(bpy)₃]²⁺ and [Os(phen)₃]²⁺, light excites the singlet ground state to a singlet MLCT state, which, through intersystem crossing promoted by strong spin–orbit coupling of the heavy metal, relaxes to a lower triplet MLCT state. This triplet lives long enough to transfer energy or an electron to another molecule. B17 Figure 11.17 shows light-driven H₂ production: excited *[Ru(bpy)₃]²⁺ transfers an electron to methyl viologen (MV²⁺), the [Ru(bpy)₃]³⁺ formed is reduced back by a sacrificial donor such as triethylamine or EDTA, and MV⁺• passes the electron to colloidal platinum, where 2H⁺ is reduced to H₂. Related designs link zinc photosensitizers to diiron hydrogenase mimics, so far with low activity.",
+"hi": "MLCT complexes, solar-energy अनुसंधान में केंद्रीय हैं (B17)। Bipyridine और phenanthroline जैसे strong-field N-heterocyclic ligands के साथ Ru²⁺, Os²⁺, Re⁺ और Ir³⁺ के low-spin d⁶ complexes, दृश्य में तीव्र अवशोषण करते हैं, समायोज्य transitions और उपयोगी redox गुण रखते हैं। [Ru(bpy)₃]²⁺ और [Os(phen)₃]²⁺ में प्रकाश, singlet ground state को singlet MLCT state तक उत्तेजित करता है, जो भारी metal के मज़बूत spin–orbit coupling से बढ़े intersystem crossing द्वारा, निचली triplet MLCT state तक आराम करती है। यह triplet इतनी देर जीवित रहती है कि दूसरे अणु को ऊर्जा या electron स्थानांतरित कर सके। B17 Figure 11.17, प्रकाश-चालित H₂ उत्पादन दिखाती है: उत्तेजित *[Ru(bpy)₃]²⁺, methyl viologen (MV²⁺) को electron देता है, बना [Ru(bpy)₃]³⁺, triethylamine या EDTA जैसे बलिदानी donor से वापस reduce होता है, और MV⁺•, electron को colloidal platinum को देता है, जहाँ 2H⁺, H₂ में reduce होता है। संबंधित designs, zinc photosensitizers को diiron hydrogenase mimics से जोड़ते हैं, अब तक कम सक्रियता के साथ।"
+}
+],
+"fig": "gj10_charge_transfer",
+"key": null,
+"figs": [
+"gj10_charge_transfer",
+"gj11_ru_bpy"
+]
+}
+]
+}
+}
+}
