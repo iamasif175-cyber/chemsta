@@ -29,3 +29,8 @@ All 100 chapters laid out like a periodic table on a 13-column grid: s-block Spe
 - Home: dark "Continue where you stopped" card, then four branch doors in the order Organic, Spectroscopy, Organometallic, Inorganic. Doors are full colour fields (deep p #2F5A17, s #9B3324, f #5E2C72, d #1E4C8A) with white line illustrations: phenanthrene skeleton, NMR trace, ferrocene, octahedral ML6.
 - Branch screen: door-style header, "Find a chapter" filter, chapter rows with element cells.
 - Course table moved to the Progress tab.
+
+## v4 video polish (2026-12-11)
+- Videos tab: brand-gradient "Watch and learn" panel (lessons, hours, watched) with a white "Continue watching" pill that jumps to the next unwatched lesson; branch chips in one scrolling row with a block-colour dot; chapter rows reuse the element cell, filled by share of videos watched.
+- Video chapter page: branch door header (deep block colour, door art, symbol badge, lessons · minutes · watched, progress bar); each lesson has a numbered marker in block colour that turns into a filled check when watched, and a round "read topic" button.
+- Chapter topic rows show the video length; Progress shows "videos watched"; the streaming note appears once per page.

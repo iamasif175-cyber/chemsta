@@ -207,7 +207,7 @@
     h += `<a class="li" href="#/t/${c.id}/intro"><span class="n">i</span><span class="lt">${T("Introduction", "परिचय")}</span><span class="chev">${ic("chev")}</span></a>`;
     c.tp.forEach((t, i) => {
       const r = S.read[t.id];
-      h += `<a class="li${r ? " read" : ""}" href="#/t/${c.id}/${t.id}"><span class="n">${r ? ic("check") : i + 1}</span><span class="lt">${bi(t.t)}<small>${t.nq} ${T(t.nq === 1 ? "practice question" : "practice questions", "practice प्रश्न")}</small></span><span class="chev">${ic("chev")}</span></a>`;
+      h += `<a class="li${r ? " read" : ""}" href="#/t/${c.id}/${t.id}"><span class="n">${r ? ic("check") : i + 1}</span><span class="lt">${bi(t.t)}<small>${t.nq} ${T(t.nq === 1 ? "practice question" : "practice questions", "practice प्रश्न")}${vidOf(c.id, t.id) ? ` · ${ic("play")}${mmss((vidOf(c.id, t.id).d[S.lang] || vidOf(c.id, t.id).d.en))}` : ""}</small></span><span class="chev">${ic("chev")}</span></a>`;
     });
     h += `</div><h2 class="sec-h">${T("More in this chapter", "इस chapter में और")}</h2><div class="list">
       <a class="li" href="#/t/${c.id}/summary"><span class="n">${ic("list")}</span><span class="lt">${T("Chapter summary", "Chapter सारांश")}</span><span class="chev">${ic("chev")}</span></a>
@@ -258,8 +258,8 @@
           card.querySelector("button").addEventListener("click", () => { card.outerHTML = vidCard(card.dataset.cid, card.dataset.tid); wireVids(view); });
         });
         card.classList.add("on"); b.replaceWith(el);
-        S.vw[card.dataset.tid] = Date.now(); save();
-        const wk = document.querySelector(`.vwk[data-tid="${card.dataset.tid}"]`); if (wk) wk.hidden = false;
+        S.vw[card.dataset.tid] = Date.now(); S.vlast = { cid: card.dataset.cid, tid: card.dataset.tid }; save();
+        const wk = document.querySelector(`.vih .n[data-tid="${card.dataset.tid}"]`); if (wk) { wk.classList.add("on"); wk.innerHTML = ic("check"); }
         const pr = el.play(); if (pr && pr.catch) pr.catch(() => {});
       });
     });
@@ -428,29 +428,37 @@
     const brs = CAT.branches.filter(b => b.ch.some(c => VID.ch[c.id]));
     if (!brs.some(b => b.code === S.vbr)) S.vbr = "all";
     const all = brs.reduce((x, b) => x.concat(b.ch.filter(c => VID.ch[c.id])), []);
-    const nv = all.reduce((x, c) => x + vidStats(c).n, 0);
-    const chips = [["all", T("All", "सभी")]].concat(brs.map(b => [b.code, esc(b.t.en.replace(" chemistry", ""))]))
-      .map(([k, l]) => `<button type="button" class="vchip" data-k="${k}" aria-pressed="${S.vbr === k}">${l}</button>`).join("");
-    view.innerHTML = `<div class="wrap"><div class="vhead"><h1>${T("Video lessons", "Video lessons")}</h1>
-      <p class="small muted">${T(`${nv} animated lessons in ${all.length} chapters, narrated in English and Hindi. Pick a chapter and watch its topics in order.`, `${all.length} chapters में ${nv} animated lessons, English और Hindi में। कोई chapter चुनें और उसके topics क्रम से देखें।`)}</p></div>
+    const st = all.map(vidStats), nv = st.reduce((x, v) => x + v.n, 0), nw = st.reduce((x, v) => x + v.w, 0), hrs = Math.round(st.reduce((x, v) => x + v.min, 0) / 60);
+    let cont = "";
+    const L = S.vlast && BY[S.vlast.cid] && VID.ch[S.vlast.cid] ? BY[S.vlast.cid] : null;
+    if (L) {
+      const ids = L.tp.filter(t => vidOf(L.id, t.id)), k = ids.findIndex(t => t.id === S.vlast.tid), nxt = ids.slice(k).find(t => !S.vw[t.id]) || ids[k] || ids[0];
+      cont = `<a class="vgo" href="#/videos/${L.id}#v-${nxt.id}">${ic("play")}<span><small>${T("Continue watching", "देखना जारी रखें")}</small>${bi(nxt.t)}</span></a>`;
+    }
+    const chips = [["all", T("All", "सभी"), ""]].concat(brs.map(b => [b.code, esc(b.t.en.replace(" chemistry", "")), b.block]))
+      .map(([k, l, bl]) => `<button type="button" class="vchip${bl ? " b-" + bl : ""}" data-k="${k}" aria-pressed="${S.vbr === k}">${bl ? "<i></i>" : ""}${l}</button>`).join("");
+    view.innerHTML = `<div class="wrap"><section class="vhero"><h1>${T("Watch and learn", "देखें और सीखें")}</h1>
+      <p>${T(`${nv} animated lessons across ${all.length} chapters, each narrated in English and Hindi.`, `${all.length} chapters में ${nv} animated lessons, हर एक English और Hindi में।`)}</p>
+      <div class="vfacts"><span><b>${nv}</b>${T("lessons", "lessons")}</span><span><b>~${hrs} h</b>${T("of video", "video")}</span><span><b>${nw}</b>${T("watched", "देखे")}</span></div>${cont}</section>
       <div class="vchips" role="group" aria-label="Branch">${chips}</div>
       <div class="sbox inline"><label><span class="ic">${ic("search")}</span><input id="vf" type="search" autocomplete="off" placeholder="${T("Find a chapter or topic", "Chapter या topic खोजें")}" aria-label="Find a chapter"></label></div>
-      <div class="list rows" id="vrows">${all.map(c => { const st = vidStats(c);
-        return `<a class="crow vrow b-${c.b.block}" data-b="${c.b.code}" href="#/videos/${c.id}"><span class="ccell"><span class="z">${c.n}</span><span class="sym">${esc(c.sym)}</span><span class="vpl">${ic("play")}</span></span>
-        <span class="cbody"><span class="ct">${bi(c.t)}</span><span class="cm">${c.id} · ${st.n} ${T("videos", "videos")} · ~${st.min} min${st.w ? ` · <b>${st.w}/${st.n} ${T("watched", "देखे")}</b>` : ""}</span>
-        <span class="cbar"><i style="width:${Math.round(100 * st.w / st.n)}%"></i></span></span><span class="chev">${ic("chev")}</span></a>`; }).join("")}</div>
+      <div class="list rows" id="vrows">${all.map((c, i) => { const v = st[i];
+        return `<a class="crow vrow b-${c.b.block}${v.w === v.n ? " done" : ""}" href="#/videos/${c.id}"><span class="ccell" style="--m:${(v.w / v.n).toFixed(3)}"><span class="z">${c.n}</span><span class="sym">${esc(c.sym)}</span><i></i></span>
+        <span class="cbody"><span class="ct">${bi(c.t)}</span><span class="cm">${v.n} ${T("lessons", "lessons")} · ${v.min} min${v.w ? ` · <b>${v.w}/${v.n} ${T("watched", "देखे")}</b>` : ""}</span>
+        <span class="cbar"><i style="width:${Math.round(100 * v.w / v.n)}%"></i></span></span><span class="chev">${ic("chev")}</span></a>`; }).join("")}</div>
       <p class="empty small" id="vnone" hidden>${T("No chapter matches.", "कोई chapter नहीं मिला।")}</p></div>`;
     const f = $("#vf");
     const apply = () => {
       const q = f.value.trim().toLowerCase(); let n = 0;
       view.querySelectorAll(".vrow").forEach((r, i) => { const c = all[i];
-        const hit = (S.vbr === "all" || c.b.code === S.vbr) && (!q || (c.t.en + " " + c.t.hi + " " + c.sym + " " + c.id + " " + c.tp.map(t => t.t.en).join(" ")).toLowerCase().includes(q));
+        const hit = (S.vbr === "all" || c.b.code === S.vbr) && (!q || (c.t.en + " " + (c.t.hi || "") + " " + c.sym + " " + c.id + " " + c.tp.map(t => t.t.en).join(" ")).toLowerCase().includes(q));
         r.hidden = !hit; if (hit) n++; });
       $("#vnone").hidden = n > 0;
     };
     view.querySelectorAll(".vchip").forEach(b => b.addEventListener("click", () => {
       S.vbr = b.dataset.k; save(); view.querySelectorAll(".vchip").forEach(x => x.setAttribute("aria-pressed", String(x === b))); apply(); }));
     f.addEventListener("input", apply); apply();
+    const sel = view.querySelector('.vchip[aria-pressed="true"]'); if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest", inline: "center" });
   }
   function videoChapter(id) {
     const c = BY[id]; if (!c || !VID.ch[id]) return notFound();
@@ -459,14 +467,15 @@
     const withV = Object.values(BY).filter(x => VID.ch[x.id]).sort((a, b) => CAT.branches.indexOf(a.b) - CAT.branches.indexOf(b.b) || a.n - b.n);
     const i = withV.indexOf(c), pv = withV[i - 1], nx = withV[i + 1];
     const cell = x => `<span class="mini b-${x.b.block}">${esc(x.sym)}</span>`;
-    view.innerHTML = `<div class="wrap b-${c.b.block}"><div class="vhead"><a class="crumb" href="#/videos">${T("Videos", "Videos")} · ${esc(c.b.t.en)}</a><h1>${bi(c.t)}</h1>
-      <p class="small muted">${T(`${st.n} video lessons · about ${st.min} min in all · watch them in order to learn the whole chapter.`, `${st.n} video lessons · कुल लगभग ${st.min} min · पूरा chapter सीखने के लिए क्रम से देखें।`)}</p>
-      <div class="meter"><i style="width:${(100 * st.w / st.n).toFixed(1)}%"></i></div><p class="small muted">${T(`${st.w} of ${st.n} watched`, `${st.n} में से ${st.w} देखे`)}</p>
-      <div class="row"><a class="btn tonal" href="#/c/${c.id}">${ic("book")}${T("Read this chapter", "यह chapter पढ़ें")}</a><a class="btn tonal" href="#/quiz/${c.id}">${ic("quiz")}${T("Chapter quiz", "Chapter quiz")}</a></div></div>
-      ${c.tp.map((t, k) => vidOf(c.id, t.id) ? `<section class="vitem"><div class="vih"><span class="n">${k + 1}</span><span class="vwk" data-tid="${t.id}"${S.vw[t.id] ? "" : " hidden"}>${ic("check")}${T("Watched", "देखा")}</span><a class="small" href="#/t/${c.id}/${t.id}">${T("Read topic", "Topic पढ़ें")} ${ic("chev")}</a></div>${vidCard(c.id, t.id, bi(t.t))}</section>` : "").join("")}
-      <p class="small muted">${T("Videos stream over the internet. The EN / हि switch at the top picks the narration.", "Videos internet से चलते हैं। ऊपर EN / हि switch से narration चुनें।")}</p>
+    view.innerHTML = `<div class="wrap b-${c.b.block}"><header class="bhead vbh d-${c.b.block}"><span class="door-art">${(window.ART || {})[c.b.code] || ""}</span>
+        <span class="door-b">${esc(c.sym)}</span><h1>${bi(c.t)}</h1><p>${T(`Chapter ${c.n} · ${esc(c.b.t.en)}`, `Chapter ${c.n} · ${esc(c.b.t.en)}`)}</p>
+        <span class="door-m">${T(`${st.n} lessons · ${st.min} min · ${st.w} watched`, `${st.n} lessons · ${st.min} min · ${st.w} देखे`)}</span><span class="door-bar"><i style="width:${(100 * st.w / st.n).toFixed(1)}%"></i></span></header>
+      <div class="row"><a class="btn tonal" href="#/c/${c.id}">${ic("book")}${T("Read chapter", "Chapter पढ़ें")}</a><a class="btn tonal" href="#/quiz/${c.id}">${ic("quiz")}${T("Chapter quiz", "Chapter quiz")}</a></div>
+      <p class="small muted vtip">${T("Watch in order to learn the whole chapter. Videos stream over the internet; the EN / हि switch picks the narration.", "पूरा chapter सीखने के लिए क्रम से देखें। Videos internet से चलते हैं; EN / हि switch से narration चुनें।")}</p>
+      ${c.tp.map((t, k) => vidOf(c.id, t.id) ? `<section class="vitem" id="v-${t.id}"><div class="vih"><span class="n${S.vw[t.id] ? " on" : ""}" data-tid="${t.id}">${S.vw[t.id] ? ic("check") : k + 1}</span><span class="vit">${bi(t.t)}</span><a class="vread" href="#/t/${c.id}/${t.id}" aria-label="Read this topic">${ic("book")}</a></div>${vidCard(c.id, t.id, T(`Lesson ${k + 1} of ${c.tp.length}`, `Lesson ${k + 1} / ${c.tp.length}`))}</section>` : "").join("")}
       <nav class="pager" aria-label="Other chapters">${pv ? `<a href="#/videos/${pv.id}" class="pg prev">${cell(pv)}<span><small>${T("Previous chapter", "पिछला chapter")}</small>${esc(pv.t.en)}</span></a>` : "<span></span>"}${nx ? `<a href="#/videos/${nx.id}" class="pg next"><span><small>${T("Next chapter", "अगला chapter")}</small>${esc(nx.t.en)}</span>${cell(nx)}</a>` : "<span></span>"}</nav></div>`;
     wireVids(view);
+    const tgt = location.hash.split("#v-")[1]; if (tgt) { const e = document.getElementById("v-" + tgt); if (e) setTimeout(() => e.scrollIntoView({ block: "start" }), 50); }
   }
 
   function search() {
@@ -535,7 +544,7 @@
     const qOk = Object.values(S.q).filter(x => x === 1).length, qAll = all.reduce((s, c) => s + c.nq, 0);
     const chDone = all.filter(c => chProgress(c).m >= .999).length;
     let h = `<div class="wrap">
-      ${overview()}<div class="pstat"><div><b>${tRead}</b><span>${T(`of ${tAll} topics read`, `${tAll} में से topics पढ़े`)}</span></div><div><b>${qOk}</b><span>${T(`of ${qAll} questions right`, `${qAll} में से सही`)}</span></div><div><b>${Object.keys(S.bm).length}</b><span>saved items</span></div></div><div class="list">`;
+      ${overview()}<div class="pstat"><div><b>${tRead}</b><span>${T(`of ${tAll} topics read`, `${tAll} में से topics पढ़े`)}</span></div><div><b>${qOk}</b><span>${T(`of ${qAll} questions right`, `${qAll} में से सही`)}</span></div><div><b>${Object.keys(S.vw).length}</b><span>${T("videos watched", "videos देखे")}</span></div><div><b>${Object.keys(S.bm).length}</b><span>${T("saved items", "सहेजे")}</span></div></div><div class="list">`;
     CAT.branches.forEach(b => {
       const m = b.ch.reduce((s, c) => s + chProgress(c).m, 0) / b.ch.length;
       h += `<div class="brow b-${b.block}"><span class="legend b-${b.block}" aria-hidden="true">${b.block}</span><div><div>${esc(b.t.en)}</div><div class="meter"><i style="width:${(m * 100).toFixed(1)}%"></i></div></div><span class="small muted">${Math.round(m * 100)}%</span></div>`;
@@ -574,7 +583,7 @@
       else if (p[0] === "t") topic(p[1], p[2]);
       else if (p[0] === "quiz") quiz(p[1], p[2]);
       else if (p[0] === "q1") quiz(p[1], null, p[2]);
-      else if (p[0] === "videos") p[1] ? videoChapter(p[1]) : videos();
+      else if (p[0] === "videos") p[1] ? videoChapter(p[1].split("#")[0]) : videos();
       else if (p[0] === "search") search();
       else if (p[0] === "saved") saved();
       else if (p[0] === "progress") progress();
