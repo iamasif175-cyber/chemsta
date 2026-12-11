@@ -90,7 +90,7 @@ def t02():
          "Free CO₂ asymmetric stretch के लिए 2349 wavenumbers पर absorb करता है।"), ("2349 cm⁻¹", "2349 cm⁻¹"),
         ("Bent η² CO₂ shows bands near 1740 and 1150 wavenumbers, a sign of strong back-donation.",
          "मुड़ा η² CO₂ लगभग 1740 और 1150 wavenumbers पर bands दिखाता है, मज़बूत back-donation का संकेत।"), ("~1740, ~1150", "~1740, ~1150")),
-     _ex(1, ("Which mode for UIV/Lewis acid?", "Lewis acid के लिए कौन सा mode?"),
+     _ex(1, ("Which mode for a Lewis-acidic metal?", "Lewis-acidic metal के लिए कौन सा mode?"),
        [("Electron-poor M", "Electron-poor M", "No back-donation.", "Back-donation नहीं।"),
         ("O lone pair donates", "O lone pair देता", "End-on.", "End-on।")],
        ("η¹-O, linear", "η¹-O, linear", "Little activation.", "कम activation।")),
