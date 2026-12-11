@@ -1,30 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" role="img" aria-label="Temperature: the entropy term grows with T; the enthalpy term sets how K changes" style="font-family:inherit">
-<circle cx="31" cy="25" r="11" class="fk-acc-fill"/>
-<text x="31" y="29.5" font-size="13" text-anchor="middle" font-weight="700" fill="#fff" class="fk-t">a</text>
-<text x="50.0" y="30.0" font-size="13.5" text-anchor="start" font-weight="600" class="fk-ink fk-t">ΔG = ΔH − TΔS (ΔH &lt; 0, ΔS &lt; 0)</text>
-<polyline points="80.0,60.0 80.0,290.0 400.0,290.0" class="fk-ink" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<polygon points="80.0,58.0 83.8,65.1 80.0,61.6 76.2,65.1" class="fk-ink-fill"/>
-<polygon points="402.0,290.0 394.9,293.8 398.4,290.0 394.9,286.2" class="fk-ink-fill"/>
-<text x="240.0" y="312.0" font-size="12" text-anchor="middle" font-weight="400" class="fk-mut fk-t">temperature T</text>
-<text transform="rotate(-90 66 175.0)" x="66.0" y="175.0" font-size="12" text-anchor="middle" font-weight="400" class="fk-mut fk-t">ΔG</text>
-<polyline points="80.0,163.5 400.0,163.5" class="fk-mut" stroke-width="1" fill="none" stroke-dasharray="3 3" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="84.0" y="157.5" font-size="11.5" text-anchor="start" font-weight="400" class="fk-mut fk-t">ΔG = 0</text>
-<polyline points="90.0,270.0 390.0,90.0" class="fk-acc" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="267.5" cy="163.5" r="5" class="fk-bad-fill"/>
-<text x="277.5" y="187.5" font-size="12.5" text-anchor="start" font-weight="400" class="fk-bad fk-t">T = ΔH/ΔS</text>
-<text x="150.0" y="282.0" font-size="12" text-anchor="start" font-weight="400" class="fk-good fk-t">low T: ΔG &lt; 0, dimer favoured</text>
-<text x="310.0" y="100.0" font-size="12" text-anchor="end" font-weight="400" class="fk-bad fk-t">high T: ΔG > 0, monomer</text>
-<circle cx="471" cy="25" r="11" class="fk-acc-fill"/>
-<text x="471" y="29.5" font-size="13" text-anchor="middle" font-weight="700" fill="#fff" class="fk-t">b</text>
-<text x="490.0" y="30.0" font-size="13.5" text-anchor="start" font-weight="600" class="fk-ink fk-t">van 't Hoff: ln K = −ΔH/RT + ΔS/R</text>
-<polyline points="520.0,60.0 520.0,290.0 840.0,290.0" class="fk-ink" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<polygon points="520.0,58.0 523.8,65.1 520.0,61.6 516.2,65.1" class="fk-ink-fill"/>
-<polygon points="842.0,290.0 834.9,293.8 838.4,290.0 834.9,286.2" class="fk-ink-fill"/>
-<text x="680.0" y="312.0" font-size="12" text-anchor="middle" font-weight="400" class="fk-mut fk-t">1/T</text>
-<text transform="rotate(-90 506 175.0)" x="506.0" y="175.0" font-size="12" text-anchor="middle" font-weight="400" class="fk-mut fk-t">ln K</text>
-<polyline points="540.0,260.0 820.0,100.0" class="fk-acc" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="820.0" y="90.0" font-size="12.5" text-anchor="end" font-weight="400" class="fk-acc fk-t">exothermic (ΔH &lt; 0)</text>
-<polyline points="540.0,110.0 820.0,250.0" class="fk-bad" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="820.0" y="270.0" font-size="12.5" text-anchor="end" font-weight="400" class="fk-bad fk-t">endothermic (ΔH > 0)</text>
-<text x="680.0" y="328.0" font-size="11.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">slope = −ΔH/R; heating (smaller 1/T) lowers K for exothermic reactions</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img" aria-label="Temperature: the entropy term grows with T; the enthalpy term sets how K changes" style="font-family:inherit">
+<circle cx="37.6" cy="27.8" r="17.6" class="fk-acc-fill"/>
+<text x="37.6" y="36.9" font-size="20.8" text-anchor="middle" font-weight="700" fill="#fff" class="fk-t">a</text>
+<text x="63.2" y="37.9" font-size="21.6" text-anchor="start" font-weight="600" class="fk-ink fk-t">ΔG = ΔH − TΔS (ΔH < 0, ΔS < 0)</text>
+<polyline points="80.0,75.8 80.0,366.3 400.0,366.3" class="fk-ink" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="80.0,73.3 83.8,82.2 80.0,77.8 76.2,82.2" class="fk-ink-fill"/>
+<polygon points="402.0,366.3 394.9,371.1 398.4,366.3 394.9,361.5" class="fk-ink-fill"/>
+<text x="240.0" y="404.1" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">temperature T</text>
+<text transform="rotate(-90 66 221.1)" x="66.0" y="221.1" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">ΔG</text>
+<polyline points="80.0,206.5 400.0,206.5" class="fk-mut" stroke-width="1" fill="none" stroke-dasharray="3 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="84.0" y="198.9" font-size="19.2" text-anchor="start" font-weight="400" class="fk-ink fk-t">ΔG = 0</text>
+<polyline points="90.0,341.1 390.0,113.7" class="fk-acc" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="267.5" cy="206.5" r="5" class="fk-bad-fill"/>
+<text x="277.5" y="236.8" font-size="20.0" text-anchor="start" font-weight="400" class="fk-bad fk-t">T = ΔH/ΔS</text>
+<text x="150.0" y="356.2" font-size="19.2" text-anchor="start" font-weight="400" class="fk-good fk-t">low T: ΔG < 0, dimer favoured</text>
+<text x="310.0" y="126.3" font-size="19.2" text-anchor="end" font-weight="400" class="fk-bad fk-t">high T: ΔG > 0, monomer</text>
+<circle cx="477.6" cy="27.8" r="17.6" class="fk-acc-fill"/>
+<text x="477.6" y="36.9" font-size="20.8" text-anchor="middle" font-weight="700" fill="#fff" class="fk-t">b</text>
+<text x="503.2" y="37.9" font-size="21.6" text-anchor="start" font-weight="600" class="fk-ink fk-t">van 't Hoff: ln K against 1/T</text>
+<polyline points="520.0,75.8 520.0,366.3 840.0,366.3" class="fk-ink" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="520.0,73.3 523.8,82.2 520.0,77.8 516.2,82.2" class="fk-ink-fill"/>
+<polygon points="842.0,366.3 834.9,371.1 838.4,366.3 834.9,361.5" class="fk-ink-fill"/>
+<text x="680.0" y="404.1" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">1/T</text>
+<text transform="rotate(-90 506 221.1)" x="506.0" y="221.1" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">ln K</text>
+<polyline points="540.0,328.4 820.0,126.3" class="fk-acc" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820.0" y="113.7" font-size="20.0" text-anchor="end" font-weight="400" class="fk-acc fk-t">exothermic (ΔH < 0)</text>
+<polyline points="540.0,138.9 820.0,315.8" class="fk-bad" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820.0" y="341.1" font-size="20.0" text-anchor="end" font-weight="400" class="fk-bad fk-t">endothermic (ΔH > 0)</text>
+<text x="680.0" y="447.2" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">slope = −ΔH/R: heating lowers K</text>
+<text x="680.0" y="472.4" font-size="19.2" text-anchor="middle" font-weight="400" class="fk-ink fk-t">for exothermic reactions</text>
 </svg>
