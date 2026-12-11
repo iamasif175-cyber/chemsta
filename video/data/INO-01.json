@@ -1,0 +1,4481 @@
+{
+"chapter": "INO-01",
+"topics": {
+"INO-01-01": {
+"examples": [
+{
+"q": {
+"en": "Gold-foil experiment.",
+"hi": "Gold-foil experiment।"
+},
+"steps": [
+{
+"en": "Most α particles pass straight.",
+"hi": "ज़्यादातर α particles सीधे निकलते।"
+},
+{
+"en": "A few bounce back.",
+"hi": "कुछ वापस लौटते।"
+},
+{
+"en": "Mass and charge in a tiny nucleus.",
+"hi": "Mass और charge छोटे nucleus में।"
+}
+],
+"a": {
+"en": "Nuclear atom",
+"hi": "Nuclear atom"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Thomson's e/m.",
+"hi": "Thomson का e/m।"
+},
+"steps": [
+{
+"en": "Cathode rays bent by E and B fields.",
+"hi": "Cathode rays E और B fields से मुड़ते।"
+},
+{
+"en": "Same e/m for any gas or metal.",
+"hi": "हर gas या metal के लिए वही e/m।"
+}
+],
+"a": {
+"en": "Electron is universal",
+"hi": "Electron सार्वभौमिक"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Moseley's law.",
+"hi": "Moseley का नियम।"
+},
+"steps": [
+{
+"en": "√ν of Kα X-rays ∝ (Z − 1).",
+"hi": "Kα X-rays का √ν ∝ (Z − 1)।"
+},
+{
+"en": "Order by Z, not mass.",
+"hi": "Mass नहीं, Z से क्रम।"
+}
+],
+"a": {
+"en": "Atomic number fixed",
+"hi": "Atomic number तय"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Hα wavelength.",
+"hi": "Hα wavelength।"
+},
+"steps": [
+{
+"en": "1/λ = R(1/2² − 1/3²) = 1.097×10⁷ × 5/36.",
+"hi": "1/λ = R(1/2² − 1/3²) = 1.097×10⁷ × 5/36।"
+},
+{
+"en": "= 1.524×10⁶ m⁻¹.",
+"hi": "= 1.524×10⁶ m⁻¹।"
+}
+],
+"a": {
+"en": "λ ≈ 656 nm (red)",
+"hi": "λ ≈ 656 nm (लाल)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Energy of n = 2 in H.",
+"hi": "H में n = 2 की energy।"
+},
+"steps": [
+{
+"en": "Eₙ = −13.6/n² eV.",
+"hi": "Eₙ = −13.6/n² eV।"
+},
+{
+"en": "−13.6/4.",
+"hi": "−13.6/4।"
+}
+],
+"a": {
+"en": "−3.40 eV",
+"hi": "−3.40 eV"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ionization energy of He⁺.",
+"hi": "He⁺ की ionization energy।"
+},
+"steps": [
+{
+"en": "One-electron ion: E ∝ Z².",
+"hi": "One-electron ion: E ∝ Z²।"
+},
+{
+"en": "13.6 × 2².",
+"hi": "13.6 × 2²।"
+}
+],
+"a": {
+"en": "54.4 eV",
+"hi": "54.4 eV"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Calculate the wavelength (nm, nearest whole number) of the hydrogen emission line from nₕ = 4 to nₗ = 2, using RH = 1.097 × 10⁷ m⁻¹.",
+"hi": "RH = 1.097 × 10⁷ m⁻¹ use करके hydrogen की nₕ = 4 से nₗ = 2 emission line की wavelength (nm, निकटतम पूर्णांक) निकालिए।"
+},
+"answer": "486",
+"steps": [
+{
+"en": "ṽ = 1.097 × 10⁷ × (1/4 − 1/16) = 1.097 × 10⁷ × 0.1875 = 2.057 × 10⁶ m⁻¹; λ = 1/ṽ = 4.86 × 10⁻⁷ m = 486 nm (blue-green Hβ).",
+"hi": "ṽ = 1.097 × 10⁷ × (1/4 − 1/16) = 1.097 × 10⁷ × 0.1875 = 2.057 × 10⁶ m⁻¹; λ = 1/ṽ = 4.86 × 10⁻⁷ m = 486 nm (नीला-हरा Hβ)।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The Bohr equation correctly predicts the spectrum of He⁺.\nReason (R): He⁺ has only one electron, so there is no electron–electron repulsion.",
+"hi": "Assertion (A): Bohr equation, He⁺ का spectrum सही बताता है।\nReason (R): He⁺ में सिर्फ़ एक electron है, इसलिए कोई electron–electron repulsion नहीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A. With Z² scaling (and reduced mass), one-electron species obey the Bohr formula.",
+"hi": "दोनों सही; R, A को समझाता है। Z² scaling (और reduced mass) के साथ one-electron species, Bohr formula का पालन करती हैं।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Moseley's X-ray measurements (1913) showed that:",
+"hi": "Moseley के X-ray मापों (1913) ने दिखाया कि:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "X-ray frequencies depend on nuclear charge, so atomic number, not atomic mass, orders the elements.",
+"hi": "X-ray frequencies, nuclear charge पर निर्भर हैं, इसलिए elements को atomic mass नहीं, atomic number क्रम देता है।"
+}
+],
+"why_not": {
+"en": "A: Thomson. B: Rutherford. D: de Broglie.",
+"hi": "A: Thomson। B: Rutherford। D: de Broglie।"
+},
+"options": [
+{
+"en": "electrons have a negative charge",
+"hi": "electrons have a negative charge"
+},
+{
+"en": "the atom has a small dense nucleus",
+"hi": "the atom has a small dense nucleus"
+},
+{
+"en": "atomic number is more fundamental than atomic mass",
+"hi": "atomic number is more fundamental than atomic mass"
+},
+{
+"en": "electrons behave as waves",
+"hi": "electrons behave as waves"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ionization energy of Li²⁺ (ground state) is:",
+"hi": "Li²⁺ (ground state) की ionization energy है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One-electron ion, Z = 3: IE = 13.6 eV × 9 = 122.4 eV.",
+"hi": "One-electron ion, Z = 3: IE = 13.6 eV × 9 = 122.4 eV।"
+}
+],
+"why_not": {
+"en": "A: uses Z, not Z². C: hydrogen. D: He⁺.",
+"hi": "A: Z² नहीं, Z use किया। C: hydrogen। D: He⁺।"
+},
+"options": [
+{
+"en": "40.8 eV",
+"hi": "40.8 eV"
+},
+{
+"en": "122.4 eV",
+"hi": "122.4 eV"
+},
+{
+"en": "13.6 eV",
+"hi": "13.6 eV"
+},
+{
+"en": "54.4 eV",
+"hi": "54.4 eV"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The visible lines of the hydrogen spectrum (Balmer series) end on the level:",
+"hi": "Hydrogen spectrum की visible lines (Balmer series) किस level पर समाप्त?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "n = 2.",
+"hi": "n = 2।"
+}
+],
+"why_not": {
+"en": "B: Lyman (UV). C: Paschen (IR). D: ionization.",
+"hi": "B: Lyman (UV)। C: Paschen (IR)। D: ionization।"
+},
+"options": [
+{
+"en": "n = 2",
+"hi": "n = 2"
+},
+{
+"en": "n = 1",
+"hi": "n = 1"
+},
+{
+"en": "n = 3",
+"hi": "n = 3"
+},
+{
+"en": "n = ∞",
+"hi": "n = ∞"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Lyman series of hydrogen lies in the:",
+"hi": "Hydrogen की Lyman series किस क्षेत्र में?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Ultraviolet, because the lines end on n = 1.",
+"hi": "Ultraviolet में, क्योंकि lines n = 1 पर समाप्त।"
+}
+],
+"why_not": {
+"en": "A: Balmer. C: Paschen and beyond. D: no.",
+"hi": "A: Balmer। C: Paschen आदि। D: नहीं।"
+},
+"options": [
+{
+"en": "visible",
+"hi": "visible"
+},
+{
+"en": "ultraviolet",
+"hi": "ultraviolet"
+},
+{
+"en": "infrared",
+"hi": "infrared"
+},
+{
+"en": "microwave",
+"hi": "microwave"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Rutherford concluded the nucleus is tiny because:",
+"hi": "Rutherford ने nucleus को छोटा क्यों माना?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only a very small fraction of α particles were strongly deflected.",
+"hi": "केवल बहुत छोटा अंश α particles तेज़ी से मुड़ा।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "all particles were absorbed",
+"hi": "all particles were absorbed"
+},
+{
+"en": "the foil glowed",
+"hi": "the foil glowed"
+},
+{
+"en": "very few α particles were strongly deflected",
+"hi": "very few α particles were strongly deflected"
+},
+{
+"en": "electrons were emitted",
+"hi": "electrons were emitted"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The radius of the first Bohr orbit of hydrogen is about:",
+"hi": "Hydrogen की पहली Bohr orbit की radius लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "52.9 pm.",
+"hi": "52.9 pm।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong scale.",
+"hi": "A, B, C: गलत पैमाना।"
+},
+"options": [
+{
+"en": "1 pm",
+"hi": "1 pm"
+},
+{
+"en": "529 pm",
+"hi": "529 pm"
+},
+{
+"en": "5.29 nm",
+"hi": "5.29 nm"
+},
+{
+"en": "52.9 pm",
+"hi": "52.9 pm"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The modern atom was assembled step by step from chemical and physical evidence. In 1808 John Dalton proposed that each element consists of identical atoms that combine in simple whole-number ratios. Because he took hydrogen and oxygen to be single atoms, not H₂ and O₂, he could not obtain the correct formula of water, and confusion over atomic weights lasted for decades: Kekulé listed nineteen possible formulas for acetic acid in 1861. Cannizzaro's revival of Avogadro's hypothesis at the Karlsruhe meeting of 1860 finally gave chemists a consistent set of atomic weights. Within a decade, Mendeleev and Meyer independently arranged the elements by atomic weight and chemical similarity. Mendeleev left gaps and predicted the properties of the missing elements gallium, scandium and germanium; their discovery made the periodic table widely accepted.",
+"hi": "आधुनिक atom, रासायनिक और भौतिक सबूतों से कदम-दर-कदम बना। 1808 में John Dalton ने प्रस्ताव रखा कि हर element एक जैसे atoms से बना है जो सरल पूर्ण-संख्या अनुपातों में जुड़ते हैं। क्योंकि उन्होंने hydrogen और oxygen को H₂ और O₂ नहीं, एकल atoms माना, वे पानी का सही formula नहीं पा सके, और atomic weights पर भ्रम दशकों चला: 1861 में Kekulé ने acetic acid के उन्नीस संभावित formulas गिनाए। 1860 की Karlsruhe बैठक में Cannizzaro द्वारा Avogadro की hypothesis को फिर ज़िंदा करने से आख़िरकार chemists को atomic weights का एक सुसंगत set मिला। एक दशक के भीतर Mendeleev और Meyer ने स्वतंत्र रूप से elements को atomic weight और रासायनिक समानता से व्यवस्थित किया। Mendeleev ने खाली जगहें छोड़ीं और अनुपस्थित elements gallium, scandium और germanium के गुणों की भविष्यवाणी की; उनकी खोज ने periodic table को व्यापक स्वीकृति दिलाई।"
+},
+{
+"en": "Physics then opened the atom. Thomson showed in 1897 that cathode rays are negatively charged particles, electrons, with a charge-to-mass ratio of 1.76 × 10¹¹ C kg⁻¹. Millikan measured the electronic charge, 1.60 × 10⁻¹⁹ C, in 1909, which gave the electron mass, 9.11 × 10⁻³¹ kg. Rutherford's scattering experiments of 1911 showed that nearly all the mass and positive charge of an atom sit in a tiny nucleus, and Moseley's X-ray measurements of 1913 showed that atomic number, the nuclear charge, is more fundamental than atomic mass. That is why the modern periodic table is ordered by atomic number, removing anomalies such as tellurium and iodine.",
+"hi": "फिर physics ने atom को खोला। Thomson ने 1897 में दिखाया कि cathode rays, negatively charged कण, यानी electrons हैं, जिनका charge-to-mass ratio 1.76 × 10¹¹ C kg⁻¹ है। Millikan ने 1909 में electronic charge, 1.60 × 10⁻¹⁹ C, मापा, जिससे electron mass, 9.11 × 10⁻³¹ kg मिला। 1911 के Rutherford के scattering experiments ने दिखाया कि atom का लगभग सारा mass और positive charge एक छोटे nucleus में बैठता है, और 1913 के Moseley के X-ray मापों ने दिखाया कि atomic number, यानी nuclear charge, atomic mass से ज़्यादा मौलिक है। इसीलिए आधुनिक periodic table, atomic number के क्रम में है, जिससे tellurium और iodine जैसी विसंगतियाँ हट जाती हैं।"
+},
+{
+"en": "Atomic spectra provided the decisive clue about electrons. Excited hydrogen emits light only at certain wavelengths. In 1885 Balmer found a formula for the visible lines, and it was soon generalized to the Rydberg equation, E = RH(1/nₗ² − 1/nₕ²), where nₗ and nₕ are whole numbers with nₕ > nₗ and RH = 2.179 × 10⁻¹⁸ J (1.097 × 10⁷ m⁻¹, 13.6 eV). Lines ending on nₗ = 1 form the Lyman series in the ultraviolet, those ending on nₗ = 2 the Balmer series in the visible, and those ending on nₗ = 3 the Paschen series in the infrared.",
+"hi": "Atomic spectra ने electrons के बारे में निर्णायक सुराग दिया। Excited hydrogen केवल कुछ wavelengths पर प्रकाश छोड़ता है। 1885 में Balmer ने visible lines के लिए एक formula पाया, जिसे जल्द ही Rydberg equation, E = RH(1/nₗ² − 1/nₕ²) में सामान्य किया गया, जहाँ nₗ और nₕ पूर्ण संख्याएँ हैं, nₕ > nₗ, और RH = 2.179 × 10⁻¹⁸ J (1.097 × 10⁷ m⁻¹, 13.6 eV)। nₗ = 1 पर ख़त्म होने वाली lines, ultraviolet में Lyman series बनाती हैं, nₗ = 2 पर ख़त्म होने वाली visible में Balmer series, और nₗ = 3 पर ख़त्म होने वाली infrared में Paschen series।"
+},
+{
+"en": "Bohr explained these lines in 1913. He assumed that the electron moves in stable circular orbits without radiating, and that light is absorbed or emitted only when the electron jumps between orbits. His theory gave the Rydberg constant in terms of fundamental constants, R = 2π²μZ²e⁴/[(4πε₀)²h²], where μ is the reduced mass of the electron–nucleus pair. The model works for hydrogen and other one-electron species such as He⁺ and Li²⁺ (the energies scale with Z²), but it fails for atoms with two or more electrons, and attempts to rescue it with elliptical orbits did not succeed. The inverse-square dependence on n means that levels are widely spaced at small n and crowd together as n rises, converging on the ionization limit at n = ∞.",
+"hi": "Bohr ने 1913 में इन lines को समझाया। उन्होंने माना कि electron बिना radiation छोड़े स्थिर circular orbits में चलता है, और प्रकाश तभी absorb या emit होता है जब electron orbits के बीच कूदता है। उनके सिद्धांत ने Rydberg constant को मौलिक constants में दिया, R = 2π²μZ²e⁴/[(4πε₀)²h²], जहाँ μ, electron–nucleus जोड़ी का reduced mass है। Model, hydrogen और He⁺ तथा Li²⁺ जैसी दूसरी one-electron species के लिए काम करता है (energies, Z² के साथ बढ़ती हैं), लेकिन दो या ज़्यादा electrons वाले atoms के लिए fail होता है, और elliptical orbits से इसे बचाने की कोशिशें सफल नहीं हुईं। n पर inverse-square निर्भरता का मतलब है कि छोटे n पर levels दूर-दूर होते हैं और n बढ़ने पर पास आते जाते हैं, और n = ∞ पर ionization limit पर मिलते हैं।"
+}
+],
+"fig": "at02_timeline",
+"key": {
+"en": "Rydberg/Bohr: E = RH Z²(1/nₗ² − 1/nₕ²) for one-electron species; RH = 2.179 × 10⁻¹⁸ J = 13.6 eV. Ionization from n = 1 needs RH Z².",
+"hi": "Rydberg/Bohr: one-electron species के लिए E = RH Z²(1/nₗ² − 1/nₕ²); RH = 2.179 × 10⁻¹⁸ J = 13.6 eV। n = 1 से ionization को RH Z² चाहिए।"
+},
+"figs": [
+"at02_timeline",
+"at01_h_spectrum"
+]
+}
+]
+},
+"INO-01-02": {
+"examples": [
+{
+"q": {
+"en": "de Broglie λ of an electron at 1.0×10⁶ m s⁻¹.",
+"hi": "1.0×10⁶ m s⁻¹ वाले electron का de Broglie λ।"
+},
+"steps": [
+{
+"en": "λ = h/mv.",
+"hi": "λ = h/mv।"
+},
+{
+"en": "6.626×10⁻³⁴ / (9.109×10⁻³¹ × 10⁶).",
+"hi": "6.626×10⁻³⁴ / (9.109×10⁻³¹ × 10⁶)।"
+}
+],
+"a": {
+"en": "≈ 0.73 nm",
+"hi": "≈ 0.73 nm"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why no wave nature for a ball?",
+"hi": "Ball में wave nature क्यों नहीं?"
+},
+"steps": [
+{
+"en": "0.1 kg at 10 m s⁻¹.",
+"hi": "0.1 kg, 10 m s⁻¹ पर।"
+},
+{
+"en": "λ ≈ 6.6×10⁻³⁴ m.",
+"hi": "λ ≈ 6.6×10⁻³⁴ m।"
+}
+],
+"a": {
+"en": "Far too small to detect",
+"hi": "पता लगाने के लिए बहुत छोटा"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Uncertainty principle.",
+"hi": "Uncertainty principle।"
+},
+"steps": [
+{
+"en": "Δx·Δp ≥ h/4π.",
+"hi": "Δx·Δp ≥ h/4π।"
+},
+{
+"en": "Electron in atom: Δx ~ 10⁻¹⁰ m.",
+"hi": "Atom में electron: Δx ~ 10⁻¹⁰ m।"
+},
+{
+"en": "Large Δv.",
+"hi": "बड़ा Δv।"
+}
+],
+"a": {
+"en": "No exact orbits",
+"hi": "सटीक orbits नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Box energies.",
+"hi": "Box energies।"
+},
+"steps": [
+{
+"en": "Eₙ = n²h²/8mL².",
+"hi": "Eₙ = n²h²/8mL²।"
+},
+{
+"en": "E₂/E₁ = 4.",
+"hi": "E₂/E₁ = 4।"
+}
+],
+"a": {
+"en": "Levels grow as n²",
+"hi": "Levels n² से बढ़ते"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Double the box length.",
+"hi": "Box length दोगुनी।"
+},
+"steps": [
+{
+"en": "E ∝ 1/L².",
+"hi": "E ∝ 1/L²।"
+},
+{
+"en": "Factor 1/4.",
+"hi": "Factor 1/4।"
+}
+],
+"a": {
+"en": "Energies quartered",
+"hi": "Energies एक-चौथाई"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nodes in ψ₃.",
+"hi": "ψ₃ में nodes।"
+},
+"steps": [
+{
+"en": "Interior nodes = n − 1.",
+"hi": "अंदर के nodes = n − 1।"
+},
+{
+"en": "n = 3.",
+"hi": "n = 3।"
+}
+],
+"a": {
+"en": "Two nodes",
+"hi": "दो nodes"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "An electron is confined in a one-dimensional box of length 0.50 nm. Calculate E₁ in units of 10⁻¹⁹ J (one decimal). (h = 6.626 × 10⁻³⁴ J s, mₑ = 9.109 × 10⁻³¹ kg)",
+"hi": "एक electron 0.50 nm लंबे एक-विमीय box में बंद है। E₁ को 10⁻¹⁹ J की इकाई में निकालिए (एक दशमलव)। (h = 6.626 × 10⁻³⁴ J s, mₑ = 9.109 × 10⁻³¹ kg)"
+},
+"answer": "2.4",
+"steps": [
+{
+"en": "E₁ = h²/8mL² = (6.626 × 10⁻³⁴)² / (8 × 9.109 × 10⁻³¹ × (5.0 × 10⁻¹⁰)²) = 4.390 × 10⁻⁶⁷ / 1.822 × 10⁻⁴⁸ = 2.4 × 10⁻¹⁹ J.",
+"hi": "E₁ = h²/8mL² = (6.626 × 10⁻³⁴)² / (8 × 9.109 × 10⁻³¹ × (5.0 × 10⁻¹⁰)²) = 4.390 × 10⁻⁶⁷ / 1.822 × 10⁻⁴⁸ = 2.4 × 10⁻¹⁹ J।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The position of an electron in an atom cannot be described by a precise orbit.\nReason (R): The de Broglie wavelength of an electron is much larger than the size of an atom.",
+"hi": "Assertion (A): Atom में electron की position को सटीक orbit से नहीं बताया जा सकता।\nReason (R): Electron की de Broglie wavelength, atom के आकार से बहुत बड़ी है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (uncertainty principle); R false: for atomic electrons λ is comparable to atomic size (≈ 0.1 to 1 nm), not much larger.",
+"hi": "A सही (uncertainty principle); R गलत: atomic electrons के लिए λ, atomic आकार (≈ 0.1 से 1 nm) के बराबर है, बहुत बड़ी नहीं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a particle in a box, which statement is correct?",
+"hi": "Box में कण के लिए कौन सा कथन सही है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E = n²h²/8mL² with n ≥ 1, so E₁ > 0 (zero-point energy); ψn has n − 1 nodes.",
+"hi": "E = n²h²/8mL², n ≥ 1, इसलिए E₁ > 0 (zero-point energy); ψn में n − 1 nodes।"
+}
+],
+"why_not": {
+"en": "A: n = 0 is not allowed. B: E ∝ 1/L². C: ψ₃ has two internal nodes.",
+"hi": "A: n = 0 अनुमत नहीं। B: E ∝ 1/L²। C: ψ₃ के दो internal nodes हैं।"
+},
+"options": [
+{
+"en": "the lowest energy is zero",
+"hi": "the lowest energy is zero"
+},
+{
+"en": "energy increases as the box gets longer",
+"hi": "energy increases as the box gets longer"
+},
+{
+"en": "ψ₃ has three nodes inside the box",
+"hi": "ψ₃ has three nodes inside the box"
+},
+{
+"en": "the lowest energy is greater than zero",
+"hi": "the lowest energy is greater than zero"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which is NOT a requirement for an acceptable wave function?",
+"hi": "स्वीकार्य wave function के लिए कौन सी आवश्यकता नहीं है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ψ must be single-valued, continuous and normalizable; it may be negative (only Ψ² must be positive).",
+"hi": "Ψ, single-valued, continuous और normalizable होना चाहिए; यह negative हो सकता है (सिर्फ़ Ψ² positive होना चाहिए)।"
+}
+],
+"why_not": {
+"en": "B, C, D are genuine requirements.",
+"hi": "B, C, D असली आवश्यकताएँ हैं।"
+},
+"options": [
+{
+"en": "Ψ must be positive everywhere",
+"hi": "Ψ must be positive everywhere"
+},
+{
+"en": "Ψ must be single-valued",
+"hi": "Ψ must be single-valued"
+},
+{
+"en": "Ψ must be continuous",
+"hi": "Ψ must be continuous"
+},
+{
+"en": "∫Ψ*Ψ dτ over all space must be finite (normalizable)",
+"hi": "∫Ψ*Ψ dτ over all space must be finite (normalizable)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The de Broglie wavelength of an electron moving at 1.0×10⁶ m s⁻¹ is about:",
+"hi": "1.0×10⁶ m s⁻¹ से चलते electron का de Broglie wavelength लगभग:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "λ = h/mv ≈ 0.73 nm.",
+"hi": "λ = h/mv ≈ 0.73 nm।"
+}
+],
+"why_not": {
+"en": "A, C, D: arithmetic slips.",
+"hi": "A, C, D: गणना गलती।"
+},
+"options": [
+{
+"en": "0.073 pm",
+"hi": "0.073 pm"
+},
+{
+"en": "0.73 nm",
+"hi": "0.73 nm"
+},
+{
+"en": "73 nm",
+"hi": "73 nm"
+},
+{
+"en": "7.3 μm",
+"hi": "7.3 μm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Davisson–Germer experiment showed that:",
+"hi": "Davisson–Germer experiment ने दिखाया:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Electrons are diffracted by a crystal, like waves.",
+"hi": "Electrons crystal से waves की तरह diffract होते।"
+}
+],
+"why_not": {
+"en": "A: photoelectric. B: Rutherford. D: spectra.",
+"hi": "A: photoelectric। B: Rutherford। D: spectra।"
+},
+"options": [
+{
+"en": "light is a particle",
+"hi": "light is a particle"
+},
+{
+"en": "nuclei are small",
+"hi": "nuclei are small"
+},
+{
+"en": "electrons are diffracted by crystals",
+"hi": "electrons are diffracted by crystals"
+},
+{
+"en": "atoms have quantized energies",
+"hi": "atoms have quantized energies"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many interior nodes does the n = 3 particle-in-a-box wave function have?",
+"hi": "Particle-in-a-box के n = 3 wave function में कितने interior nodes?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "n − 1 = 2.",
+"hi": "n − 1 = 2।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "If the length of a 1-D box is doubled, each energy level:",
+"hi": "यदि 1-D box की length दोगुनी हो, तो हर energy level:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Falls to one quarter, since E ∝ 1/L².",
+"hi": "एक-चौथाई हो जाता, क्योंकि E ∝ 1/L²।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "falls to one quarter",
+"hi": "falls to one quarter"
+},
+{
+"en": "halves",
+"hi": "halves"
+},
+{
+"en": "doubles",
+"hi": "doubles"
+},
+{
+"en": "is unchanged",
+"hi": "is unchanged"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The failure of the Bohr model for many-electron atoms forced a new idea: electrons behave as waves. In the 1920s de Broglie proposed that any moving particle has a wavelength λ = h/mu, where h is the Planck constant (6.626 × 10⁻³⁴ J s), m the mass and u the velocity. For everyday objects the wavelength is far too small to observe, but an electron is so light that its wavelength is comparable to the size of an atom; electron diffraction from crystals later confirmed this. A Bohr orbit can then be pictured as a standing wave, but this picture is still too precise.",
+"hi": "Many-electron atoms के लिए Bohr model की विफलता ने एक नया विचार ज़रूरी किया: electrons, waves की तरह व्यवहार करते हैं। 1920s में de Broglie ने प्रस्ताव रखा कि हर चलते कण की wavelength λ = h/mu होती है, जहाँ h, Planck constant (6.626 × 10⁻³⁴ J s), m mass और u velocity है। रोज़ की वस्तुओं के लिए wavelength देखने के लिए बहुत छोटी है, लेकिन electron इतना हल्का है कि उसकी wavelength, atom के आकार के बराबर होती है; crystals से electron diffraction ने बाद में इसकी पुष्टि की। Bohr orbit को तब एक standing wave की तरह सोचा जा सकता है, लेकिन यह तस्वीर अब भी बहुत सटीक है।"
+},
+{
+"en": "Heisenberg's uncertainty principle sets the limit: Δx·Δpₓ ≥ h/4π, where Δx and Δpₓ are the uncertainties in position and momentum along x. Because spectral lines are measured with extraordinary precision, electron energies, and hence momenta, are known very precisely; the uncertainty in position is therefore large. We cannot follow an electron along an orbit. Instead we describe orbitals, regions of space in which the electron is likely to be found, and the probability of finding it at a point, the electron density.",
+"hi": "Heisenberg का uncertainty principle सीमा तय करता है: Δx·Δpₓ ≥ h/4π, जहाँ Δx और Δpₓ, x दिशा में position और momentum की अनिश्चितताएँ हैं। क्योंकि spectral lines असाधारण precision से मापी जाती हैं, electron energies, और इसलिए momenta, बहुत सटीक ज्ञात हैं; इसलिए position में अनिश्चितता बड़ी है। हम electron को किसी orbit पर follow नहीं कर सकते। इसके बजाय हम orbitals का वर्णन करते हैं, space के वे क्षेत्र जहाँ electron मिलने की संभावना है, और किसी बिंदु पर उसे पाने की probability, यानी electron density।"
+},
+{
+"en": "In 1926 Schrödinger and Heisenberg published two mathematically different but equivalent forms of wave mechanics. The Schrödinger equation is written HΨ = EΨ, where Ψ is the wave function, E the energy and H the Hamiltonian operator, which contains the kinetic energy (second derivatives with respect to x, y and z) and the potential energy (for a one-electron atom, −Ze²/4πε₀r). Each allowed solution Ψ describes an orbital and has its own energy. For a wave function to be physically acceptable it must be single-valued, continuous and normalizable, so that the total probability ∫Ψ*Ψ dτ over all space equals 1, and orbitals of the same atom must be orthogonal. The quantity Ψ*Ψ (or Ψ² for a real function) gives the probability density.",
+"hi": "1926 में Schrödinger और Heisenberg ने wave mechanics के दो गणितीय रूप से अलग पर समतुल्य रूप प्रकाशित किए। Schrödinger equation, HΨ = EΨ लिखी जाती है, जहाँ Ψ wave function, E energy और H, Hamiltonian operator है, जिसमें kinetic energy (x, y और z के सापेक्ष second derivatives) और potential energy (one-electron atom के लिए −Ze²/4πε₀r) होती है। हर अनुमत solution Ψ एक orbital का वर्णन करता है और उसकी अपनी energy होती है। Physically स्वीकार्य होने के लिए wave function, single-valued, continuous और normalizable होना चाहिए, ताकि पूरे space में कुल probability ∫Ψ*Ψ dτ बराबर 1 हो, और एक ही atom के orbitals, orthogonal होने चाहिए। Ψ*Ψ (या real function के लिए Ψ²) probability density देता है।"
+},
+{
+"en": "The simplest system that shows how quantization arises is a particle in a one-dimensional box of length L with infinitely high walls. Inside the box the potential energy is zero; outside it is infinite, so Ψ must vanish at x = 0 and x = L. The solutions are Ψ = √(2/L) sin(nπx/L) with n = 1, 2, 3 …, and the energies are E = n²h²/8mL². Three features carry over to atoms. First, quantization comes from the boundary conditions, not from an extra postulate. Second, the lowest energy is not zero: the particle has a zero-point energy. Third, the wave function for level n has n − 1 nodes, points inside the box where Ψ = 0, and higher energy goes with more nodes. Because E ∝ 1/L², a larger box gives smaller energies and smaller gaps, which is why longer conjugated molecules absorb at longer wavelength.",
+"hi": "Quantization कैसे पैदा होता है, यह दिखाने वाला सबसे सरल system, L लंबाई और अनंत ऊँची दीवारों वाले एक-विमीय box में कण है। Box के अंदर potential energy शून्य है; बाहर अनंत, इसलिए x = 0 और x = L पर Ψ शून्य होना चाहिए। Solutions, Ψ = √(2/L) sin(nπx/L) हैं, n = 1, 2, 3 …, और energies E = n²h²/8mL² हैं। तीन विशेषताएँ atoms तक जाती हैं। पहली, quantization, boundary conditions से आता है, किसी अलग postulate से नहीं। दूसरी, सबसे कम energy शून्य नहीं: कण की zero-point energy होती है। तीसरी, level n के wave function में n − 1 nodes होते हैं, box के अंदर वे बिंदु जहाँ Ψ = 0, और ज़्यादा energy के साथ ज़्यादा nodes आते हैं। क्योंकि E ∝ 1/L², बड़ा box छोटी energies और छोटे gaps देता है, इसीलिए लंबे conjugated molecules लंबी wavelength पर absorb करते हैं।"
+},
+{
+"en": "For the hydrogen atom the same approach is applied in three dimensions with the Coulomb potential. The equation is solved in spherical polar coordinates (r, θ, φ), which lets the wave function be separated into a radial part R(r), depending only on distance from the nucleus, and an angular part Y(θ, φ), depending only on direction: Ψ = R(r)Y(θ, φ). The boundary conditions on each part give rise to three quantum numbers, n, l and mₗ, which are the subject of the next topic. A fourth quantum number, spin, is needed to explain experiments but does not come from the non-relativistic Schrödinger equation.",
+"hi": "Hydrogen atom के लिए वही तरीका तीन विमाओं में Coulomb potential के साथ लगाया जाता है। Equation, spherical polar coordinates (r, θ, φ) में हल की जाती है, जिससे wave function को radial भाग R(r), जो सिर्फ़ nucleus से दूरी पर निर्भर है, और angular भाग Y(θ, φ), जो सिर्फ़ दिशा पर निर्भर है, में अलग किया जा सकता है: Ψ = R(r)Y(θ, φ)। हर भाग पर boundary conditions तीन quantum numbers, n, l और mₗ देती हैं, जो अगले topic का विषय हैं। चौथा quantum number, spin, experiments समझाने के लिए ज़रूरी है पर non-relativistic Schrödinger equation से नहीं आता।"
+}
+],
+"fig": "at03_box",
+"key": {
+"en": "Quantization = boundary conditions on a wave. Box: E = n²h²/8mL², n − 1 nodes, zero-point energy, levels closer together as the box grows.",
+"hi": "Quantization = wave पर boundary conditions। Box: E = n²h²/8mL², n − 1 nodes, zero-point energy, box बड़ा होने पर levels पास-पास।"
+},
+"figs": [
+"at03_box"
+]
+}
+]
+},
+"INO-01-03": {
+"examples": [
+{
+"q": {
+"en": "Quantum numbers of 4d.",
+"hi": "4d के quantum numbers।"
+},
+"steps": [
+{
+"en": "n = 4, l = 2.",
+"hi": "n = 4, l = 2।"
+},
+{
+"en": "mₗ = −2 … +2.",
+"hi": "mₗ = −2 … +2।"
+}
+],
+"a": {
+"en": "Five 4d orbitals",
+"hi": "पाँच 4d orbitals"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Orbitals in shell n = 3.",
+"hi": "Shell n = 3 में orbitals।"
+},
+"steps": [
+{
+"en": "3s + 3p + 3d = 1 + 3 + 5.",
+"hi": "3s + 3p + 3d = 1 + 3 + 5।"
+},
+{
+"en": "= n².",
+"hi": "= n²।"
+}
+],
+"a": {
+"en": "9 orbitals, 18 electrons",
+"hi": "9 orbitals, 18 electrons"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Is n = 2, l = 2 allowed?",
+"hi": "क्या n = 2, l = 2 allowed है?"
+},
+"steps": [
+{
+"en": "l ≤ n − 1.",
+"hi": "l ≤ n − 1।"
+},
+{
+"en": "l max = 1.",
+"hi": "l max = 1।"
+}
+],
+"a": {
+"en": "Not allowed",
+"hi": "Allowed नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nodes of 3s.",
+"hi": "3s के nodes।"
+},
+"steps": [
+{
+"en": "Radial: n − l − 1 = 2.",
+"hi": "Radial: n − l − 1 = 2।"
+},
+{
+"en": "Angular: l = 0.",
+"hi": "Angular: l = 0।"
+}
+],
+"a": {
+"en": "2 radial, 0 angular",
+"hi": "2 radial, 0 angular"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nodes of 4f.",
+"hi": "4f के nodes।"
+},
+"steps": [
+{
+"en": "Radial: 4 − 3 − 1 = 0.",
+"hi": "Radial: 4 − 3 − 1 = 0।"
+},
+{
+"en": "Angular: 3.",
+"hi": "Angular: 3।"
+}
+],
+"a": {
+"en": "Total n − 1 = 3",
+"hi": "कुल n − 1 = 3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Penetration.",
+"hi": "Penetration।"
+},
+"steps": [
+{
+"en": "3s has inner maxima near nucleus.",
+"hi": "3s के inner maxima nucleus के पास।"
+},
+{
+"en": "Order 3s > 3p > 3d.",
+"hi": "क्रम 3s > 3p > 3d।"
+}
+],
+"a": {
+"en": "3s lowest in energy",
+"hi": "3s सबसे कम energy"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many radial nodes does a 5f orbital have?",
+"hi": "5f orbital में कितने radial nodes हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "n − l − 1 = 5 − 3 − 1 = 1 radial node (and 3 angular nodes).",
+"hi": "n − l − 1 = 5 − 3 − 1 = 1 radial node (और 3 angular nodes)।"
+}
+],
+"why_not": {
+"en": "A: true for 4f. C: number of angular nodes. D: total nodes.",
+"hi": "A: 4f के लिए सही। C: angular nodes की संख्या। D: कुल nodes।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In a many-electron atom the 3s orbital is lower in energy than 3d.\nReason (R): The radial distribution of 3s has inner maxima close to the nucleus, so it penetrates the core more than 3d.",
+"hi": "Assertion (A): Many-electron atom में 3s orbital, 3d से कम energy का है।\nReason (R): 3s के radial distribution में nucleus के पास inner maxima हैं, इसलिए यह 3d से ज़्यादा core को penetrate करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; penetration explains the lower energy of 3s.",
+"hi": "दोनों सही; penetration, 3s की कम energy समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For the hydrogen 1s orbital, the radial distribution function 4πr²R² has its maximum at:",
+"hi": "Hydrogen 1s orbital के लिए radial distribution function 4πr²R² का maximum है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The maximum is at r = a₀ = 52.9 pm, although Ψ² itself is largest at r = 0.",
+"hi": "Maximum, r = a₀ = 52.9 pm पर है, हालाँकि Ψ² ख़ुद r = 0 पर सबसे बड़ा है।"
+}
+],
+"why_not": {
+"en": "A: where Ψ² is largest, but the shell volume is zero. B, D: not maxima.",
+"hi": "A: जहाँ Ψ² सबसे बड़ा है, पर shell volume शून्य है। B, D: maxima नहीं।"
+},
+"options": [
+{
+"en": "r = 0",
+"hi": "r = 0"
+},
+{
+"en": "r = 2a₀",
+"hi": "r = 2a₀"
+},
+{
+"en": "r = a₀",
+"hi": "r = a₀"
+},
+{
+"en": "r = a₀/2",
+"hi": "r = a₀/2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which set of quantum numbers (n, l, mₗ, mₛ) is NOT allowed?",
+"hi": "Quantum numbers (n, l, mₗ, mₛ) का कौन सा set अनुमत नहीं है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "l must be ≤ n − 1; for n = 2, l = 2 is impossible.",
+"hi": "l ≤ n − 1 होना चाहिए; n = 2 के लिए l = 2 असंभव है।"
+}
+],
+"why_not": {
+"en": "A, B, C all satisfy l ≤ n − 1 and |mₗ| ≤ l.",
+"hi": "A, B, C सभी l ≤ n − 1 और |mₗ| ≤ l को पूरा करते हैं।"
+},
+"options": [
+{
+"en": "(3, 2, −2, +½)",
+"hi": "(3, 2, −2, +½)"
+},
+{
+"en": "(4, 0, 0, −½)",
+"hi": "(4, 0, 0, −½)"
+},
+{
+"en": "(2, 1, 1, +½)",
+"hi": "(2, 1, 1, +½)"
+},
+{
+"en": "(2, 2, 0, −½)",
+"hi": "(2, 2, 0, −½)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The total number of orbitals in the shell n = 3 is:",
+"hi": "Shell n = 3 में कुल orbitals:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "n² = 9.",
+"hi": "n² = 9।"
+}
+],
+"why_not": {
+"en": "D: electrons, not orbitals.",
+"hi": "D: electrons, orbitals नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "18",
+"hi": "18"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The maximum number of electrons in the n = 4 shell is:",
+"hi": "n = 4 shell में अधिकतम electrons:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "2n² = 32.",
+"hi": "2n² = 32।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "8",
+"hi": "8"
+},
+{
+"en": "16",
+"hi": "16"
+},
+{
+"en": "18",
+"hi": "18"
+},
+{
+"en": "32",
+"hi": "32"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The number of angular nodes in a 4f orbital is:",
+"hi": "4f orbital में angular nodes की संख्या:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "l = 3.",
+"hi": "l = 3।"
+}
+],
+"why_not": {
+"en": "B: radial nodes of 4f. C, D: no.",
+"hi": "B: 4f के radial nodes। C, D: नहीं।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which orbital penetrates closest to the nucleus?",
+"hi": "कौन सा orbital nucleus के सबसे पास penetrate करता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3s, with two inner maxima.",
+"hi": "3s, दो inner maxima के साथ।"
+}
+],
+"why_not": {
+"en": "A, C: less penetrating. D: no.",
+"hi": "A, C: कम penetrating। D: नहीं।"
+},
+"options": [
+{
+"en": "3d",
+"hi": "3d"
+},
+{
+"en": "3s",
+"hi": "3s"
+},
+{
+"en": "3p",
+"hi": "3p"
+},
+{
+"en": "all equally",
+"hi": "all equally"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Solving the Schrödinger equation for the hydrogen atom gives orbitals labelled by three quantum numbers. The principal quantum number n = 1, 2, 3 … determines the size of the orbital and, for a one-electron atom, its energy, E = −RH Z²/n². The angular momentum quantum number l takes values 0, 1, … n − 1 and determines the shape; orbitals with l = 0, 1, 2 and 3 are called s, p, d and f. The magnetic quantum number mₗ takes the 2l + 1 values −l … 0 … +l and determines orientation, so there are one s, three p, five d and seven f orbitals in each shell with large enough n. A fourth quantum number, mₛ = +½ or −½, describes the electron's spin, an intrinsic angular momentum that behaves as if the electron were spinning in one of two directions.",
+"hi": "Hydrogen atom के लिए Schrödinger equation हल करने से तीन quantum numbers से चिह्नित orbitals मिलते हैं। Principal quantum number n = 1, 2, 3 … orbital का आकार तय करता है और one-electron atom के लिए उसकी energy, E = −RH Z²/n²। Angular momentum quantum number l, 0, 1, … n − 1 मान लेता है और shape तय करता है; l = 0, 1, 2 और 3 वाले orbitals को s, p, d और f कहते हैं। Magnetic quantum number mₗ, −l … 0 … +l के 2l + 1 मान लेता है और orientation तय करता है, इसलिए पर्याप्त बड़े n वाले हर shell में एक s, तीन p, पाँच d और सात f orbitals होते हैं। चौथा quantum number, mₛ = +½ या −½, electron के spin का वर्णन करता है, एक आंतरिक angular momentum जो ऐसे व्यवहार करता है मानो electron दो में से एक दिशा में घूम रहा हो।"
+},
+{
+"en": "Nodes are surfaces where the wave function, and therefore the electron density, is zero. An orbital has n − 1 nodes in total. Of these, l are angular nodes (planes or cones through the nucleus, determined by the angular function Y) and n − l − 1 are radial nodes (spheres around the nucleus, determined by the radial function R). Thus a 1s orbital has no nodes; 2s has one radial node; 2p has one angular node (a plane) and no radial node; 3d has two angular nodes and no radial nodes; and 4d has two angular nodes and one radial node. As in the particle in a box, the number of nodes increases with energy.",
+"hi": "Nodes वे surfaces हैं जहाँ wave function, और इसलिए electron density, शून्य है। एक orbital में कुल n − 1 nodes होते हैं। इनमें से l, angular nodes हैं (nucleus से होकर planes या cones, जो angular function Y तय करता है) और n − l − 1, radial nodes हैं (nucleus के चारों ओर spheres, जो radial function R तय करता है)। इस तरह 1s orbital में कोई node नहीं; 2s में एक radial node; 2p में एक angular node (एक plane) और कोई radial node नहीं; 3d में दो angular nodes और कोई radial node नहीं; और 4d में दो angular nodes और एक radial node। Particle in a box की तरह, nodes की संख्या energy के साथ बढ़ती है।"
+},
+{
+"en": "The radial function R(r) is most useful when converted into a radial distribution function, r²R² (more precisely 4πr²R²), which gives the probability of finding the electron in a thin spherical shell at distance r from the nucleus. Even though the 1s wave function is largest at the nucleus, the volume of a shell near r = 0 is tiny, so the radial distribution function starts at zero, rises to a maximum and falls again. For hydrogen the 1s maximum is at exactly the Bohr radius, a₀ = 52.9 pm. For higher orbitals the main maximum moves outward with n, roughly as n²a₀ for orbitals with no radial nodes, and radial nodes appear as zeros in the distribution.",
+"hi": "Radial function R(r) सबसे उपयोगी तब है जब उसे radial distribution function, r²R² (ज़्यादा सटीक रूप से 4πr²R²) में बदला जाए, जो nucleus से r दूरी पर एक पतले spherical shell में electron मिलने की probability देता है। भले ही 1s wave function, nucleus पर सबसे बड़ा है, r = 0 के पास shell का volume बहुत छोटा है, इसलिए radial distribution function शून्य से शुरू होकर maximum तक बढ़ता है और फिर गिरता है। Hydrogen के लिए 1s maximum ठीक Bohr radius, a₀ = 52.9 pm पर है। ऊँचे orbitals के लिए मुख्य maximum, n के साथ बाहर जाता है, बिना radial nodes वाले orbitals के लिए लगभग n²a₀ की तरह, और radial nodes, distribution में शून्य के रूप में दिखते हैं।"
+},
+{
+"en": "These plots explain penetration, one of the most important ideas in the chapter. Compare the 3s, 3p and 3d curves: all have their main maxima at similar distances, but 3s has two small inner maxima close to the nucleus, 3p has one, and 3d has none. An electron in 3s therefore spends some time very close to the nucleus, inside the region occupied by inner electrons, where it feels nearly the full nuclear charge. In hydrogen this makes no difference, because all orbitals with the same n are degenerate. In many-electron atoms, however, penetration means that for the same n, s electrons are held more tightly than p, and p more tightly than d, so the energies order ns < np < nd < nf. Lee states the same result as the order of ionization ease s < p < d < f.",
+"hi": "ये plots penetration समझाते हैं, जो इस chapter के सबसे महत्वपूर्ण विचारों में से एक है। 3s, 3p और 3d curves की तुलना कीजिए: सबके मुख्य maxima मिलती-जुलती दूरियों पर हैं, लेकिन 3s के nucleus के पास दो छोटे inner maxima हैं, 3p का एक, और 3d का कोई नहीं। इसलिए 3s का electron कुछ समय nucleus के बहुत पास, inner electrons के क्षेत्र के अंदर बिताता है, जहाँ उसे लगभग पूरा nuclear charge महसूस होता है। Hydrogen में इससे कोई फ़र्क नहीं, क्योंकि एक ही n वाले सभी orbitals degenerate हैं। लेकिन many-electron atoms में penetration का मतलब है कि एक ही n के लिए s electrons, p से ज़्यादा मज़बूती से बंधे हैं, और p, d से, इसलिए energies का क्रम ns < np < nd < nf है। Lee यही नतीजा ionization की आसानी के क्रम s < p < d < f के रूप में बताते हैं।"
+}
+],
+"fig": "at05_quantum_numbers",
+"key": {
+"en": "Nodes: total n − 1 = l angular + (n − l − 1) radial. Radial distribution 4πr²R²; 1s peaks at a₀ = 52.9 pm. More inner maxima (s > p > d) = more penetration = lower energy in many-electron atoms.",
+"hi": "Nodes: कुल n − 1 = l angular + (n − l − 1) radial। Radial distribution 4πr²R²; 1s, a₀ = 52.9 pm पर peak। ज़्यादा inner maxima (s > p > d) = ज़्यादा penetration = many-electron atoms में कम energy।"
+},
+"figs": [
+"at05_quantum_numbers",
+"at04_radial"
+]
+}
+]
+},
+"INO-01-04": {
+"examples": [
+{
+"q": {
+"en": "Where is dx²−y² dense?",
+"hi": "dx²−y² कहाँ घना?"
+},
+"steps": [
+{
+"en": "Lobes on x and y axes.",
+"hi": "x और y axes पर lobes।"
+},
+{
+"en": "dxy lobes between axes.",
+"hi": "dxy lobes axes के बीच।"
+}
+],
+"a": {
+"en": "Along the axes",
+"hi": "Axes के साथ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Nodal plane of 2pz.",
+"hi": "2pz का nodal plane।"
+},
+"steps": [
+{
+"en": "ψ ∝ z = r cos θ.",
+"hi": "ψ ∝ z = r cos θ।"
+},
+{
+"en": "Zero when z = 0.",
+"hi": "z = 0 पर शून्य।"
+}
+],
+"a": {
+"en": "xy plane",
+"hi": "xy plane"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Angular nodes of d.",
+"hi": "d के angular nodes।"
+},
+"steps": [
+{
+"en": "l = 2.",
+"hi": "l = 2।"
+},
+{
+"en": "dz²: two cones at 54.7°.",
+"hi": "dz²: 54.7° पर दो cones।"
+}
+],
+"a": {
+"en": "Two angular nodes",
+"hi": "दो angular nodes"
+},
+"mols": []
+},
+{
+"q": {
+"en": "σ overlap on z.",
+"hi": "z पर σ overlap।"
+},
+"steps": [
+{
+"en": "s with pz.",
+"hi": "s के साथ pz।"
+},
+{
+"en": "Same sign lobes meet.",
+"hi": "एक जैसे sign lobes मिलते।"
+}
+],
+"a": {
+"en": "Bonding σ",
+"hi": "Bonding σ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "π overlap on z.",
+"hi": "z पर π overlap।"
+},
+"steps": [
+{
+"en": "px with px side-on.",
+"hi": "px के साथ px, side-on।"
+},
+{
+"en": "Node along z.",
+"hi": "z के साथ node।"
+}
+],
+"a": {
+"en": "π bond",
+"hi": "π bond"
+},
+"mols": []
+},
+{
+"q": {
+"en": "s with dxz along z.",
+"hi": "z पर dxz के साथ s।"
+},
+"steps": [
+{
+"en": "+ and − lobes both meet s.",
+"hi": "+ और − lobes दोनों s से मिलते।"
+},
+{
+"en": "Contributions cancel.",
+"hi": "योगदान रद्द।"
+}
+],
+"a": {
+"en": "Zero net overlap",
+"hi": "Net overlap शून्य"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which d orbital has lobes pointing along the x and y axes?",
+"hi": "किस d orbital के lobes, x और y axes पर इशारा करते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "dx²−y² has four lobes on the x and y axes; dxy has them between the axes.",
+"hi": "dx²−y² के चार lobes, x और y axes पर हैं; dxy के axes के बीच।"
+}
+],
+"why_not": {
+"en": "B: between x and y. C: in the xz plane between axes. D: along z.",
+"hi": "B: x और y के बीच। C: xz plane में axes के बीच। D: z पर।"
+},
+"options": [
+{
+"en": "dx²−y²",
+"hi": "dx²−y²"
+},
+{
+"en": "dxy",
+"hi": "dxy"
+},
+{
+"en": "dxz",
+"hi": "dxz"
+},
+{
+"en": "dz²",
+"hi": "dz²"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The angular nodes of the dz² orbital are cones rather than planes.\nReason (R): The dz² orbital has two angular nodes.",
+"hi": "Assertion (A): dz² orbital के angular nodes, planes के बजाय cones हैं।\nReason (R): dz² orbital के दो angular nodes हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true (l = 2 gives two angular nodes), but the number of nodes does not explain their conical shape, which comes from 3cos²θ − 1 = 0.",
+"hi": "दोनों सही (l = 2 दो angular nodes देता है), पर nodes की संख्या उनके conical आकार को नहीं समझाती, जो 3cos²θ − 1 = 0 से आता है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A hydrogen 1s orbital lies on the z axis of a metal. Which metal orbital gives non-zero overlap with it?",
+"hi": "एक hydrogen 1s orbital, metal के z axis पर है। कौन सा metal orbital इससे non-zero overlap देता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Only orbitals with a lobe along z and no nodal plane containing z: dz² (and pz, s). dxz, dyz, dxy and dx²−y² all have z in a nodal plane.",
+"hi": "सिर्फ़ वे orbitals जिनका z पर lobe हो और z वाला कोई nodal plane न हो: dz² (और pz, s)। dxz, dyz, dxy और dx²−y² सबमें z एक nodal plane में है।"
+}
+],
+"why_not": {
+"en": "A, B, D: positive and negative overlaps cancel.",
+"hi": "A, B, D: positive और negative overlaps रद्द होते हैं।"
+},
+"options": [
+{
+"en": "dxz",
+"hi": "dxz"
+},
+{
+"en": "dxy",
+"hi": "dxy"
+},
+{
+"en": "dz²",
+"hi": "dz²"
+},
+{
+"en": "dx²−y²",
+"hi": "dx²−y²"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At what angle(s) from the z axis does dz² have its nodal surfaces?",
+"hi": "z axis से किस angle पर dz² की nodal surfaces हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3cos²θ − 1 = 0 gives cos θ = ±1/√3, θ = 54.7° and 125.3°.",
+"hi": "3cos²θ − 1 = 0 से cos θ = ±1/√3, θ = 54.7° और 125.3°।"
+}
+],
+"why_not": {
+"en": "A: would be for sin 2θ. C: the xy plane is not a node of dz². D: wrong root.",
+"hi": "A: sin 2θ के लिए होता। C: xy plane, dz² का node नहीं। D: गलत root।"
+},
+"options": [
+{
+"en": "45° and 135°",
+"hi": "45° and 135°"
+},
+{
+"en": "54.7° and 125.3°",
+"hi": "54.7° and 125.3°"
+},
+{
+"en": "90° only",
+"hi": "90° only"
+},
+{
+"en": "60° and 120°",
+"hi": "60° and 120°"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The nodal plane of a 2py orbital is the:",
+"hi": "2py orbital का nodal plane:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "xz plane (where y = 0).",
+"hi": "xz plane (जहाँ y = 0)।"
+}
+],
+"why_not": {
+"en": "A: pz. B: px. C: no.",
+"hi": "A: pz। B: px। C: नहीं।"
+},
+"options": [
+{
+"en": "xy plane",
+"hi": "xy plane"
+},
+{
+"en": "yz plane",
+"hi": "yz plane"
+},
+{
+"en": "no plane",
+"hi": "no plane"
+},
+{
+"en": "xz plane",
+"hi": "xz plane"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For two atoms on the z axis, a π bond can form from overlap of:",
+"hi": "z axis पर दो atoms के लिए π bond किसके overlap से बन सकता?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "px with px (side-on).",
+"hi": "px के साथ px (side-on)।"
+}
+],
+"why_not": {
+"en": "B, C, D: σ.",
+"hi": "B, C, D: σ।"
+},
+"options": [
+{
+"en": "px with px",
+"hi": "px with px"
+},
+{
+"en": "s with pz",
+"hi": "s with pz"
+},
+{
+"en": "pz with pz",
+"hi": "pz with pz"
+},
+{
+"en": "s with s",
+"hi": "s with s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Every d orbital has how many angular nodes?",
+"hi": "हर d orbital में कितने angular nodes?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two (l = 2).",
+"hi": "दो (l = 2)।"
+}
+],
+"why_not": {
+"en": "A: p. C: f. D: s.",
+"hi": "A: p। C: f। D: s।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "An s orbital on the z axis and a metal dxz orbital give:",
+"hi": "z axis पर s orbital और metal dxz orbital देते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Zero net overlap: the + and − lobes cancel.",
+"hi": "शून्य net overlap: + और − lobes रद्द।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "a σ bond",
+"hi": "a σ bond"
+},
+{
+"en": "a π bond",
+"hi": "a π bond"
+},
+{
+"en": "zero net overlap",
+"hi": "zero net overlap"
+},
+{
+"en": "a δ bond",
+"hi": "a δ bond"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The angular part of the wave function, Y(θ, φ), determines the shape and orientation of an orbital and the sign of the wave function in different directions. For s orbitals (l = 0) Y is a constant, so s orbitals are spherically symmetric. For p orbitals (l = 1) the angular function is proportional to x/r, y/r or z/r; each p orbital has two lobes of opposite sign along one axis, separated by a nodal plane through the nucleus. The pz orbital, for example, is positive above the xy plane and negative below it, and the xy plane is its node. The three p orbitals are identical in shape and differ only in orientation.",
+"hi": "Wave function का angular भाग, Y(θ, φ), orbital का shape और orientation, और अलग दिशाओं में wave function का sign तय करता है। s orbitals (l = 0) के लिए Y एक constant है, इसलिए s orbitals spherically symmetric हैं। p orbitals (l = 1) के लिए angular function, x/r, y/r या z/r के समानुपाती है; हर p orbital में एक axis पर उल्टे sign के दो lobes होते हैं, जिन्हें nucleus से होकर एक nodal plane अलग करता है। उदाहरण के लिए pz orbital, xy plane के ऊपर positive और नीचे negative है, और xy plane इसका node है। तीनों p orbitals का shape एक जैसा है और वे सिर्फ़ orientation में अलग हैं।"
+},
+{
+"en": "The five d orbitals (l = 2) have two angular nodes each. Three of them, dxy, dxz and dyz, have four lobes lying between the axes of their plane, with nodal planes containing the axes; dxz, for example, has the xy and yz planes as nodes. The dx²−y² orbital also has four lobes in the xy plane, but they point along the x and y axes; its nodes are the two planes that bisect the axes. The fifth orbital, dz², looks different: two large lobes along z and a small doughnut-shaped band in the xy plane, of opposite sign. Its angular function is proportional to 3cos²θ − 1, so its angular nodes are two cones at θ = 54.7° and 125.3° from the z axis rather than planes. Mathematically dz² is a combination of dz²−x² and dz²−y², which is why only five independent d orbitals exist.",
+"hi": "पाँच d orbitals (l = 2) में से हर एक में दो angular nodes हैं। इनमें से तीन, dxy, dxz और dyz, के चार lobes अपने plane के axes के बीच हैं, और nodal planes में axes होते हैं; उदाहरण के लिए dxz के nodes, xy और yz planes हैं। dx²−y² orbital के भी xy plane में चार lobes हैं, लेकिन वे x और y axes पर इशारा करते हैं; इसके nodes वे दो planes हैं जो axes को समद्विभाजित करते हैं। पाँचवाँ orbital, dz², अलग दिखता है: z पर दो बड़े lobes और xy plane में उल्टे sign का एक छोटा doughnut जैसा band। इसका angular function, 3cos²θ − 1 के समानुपाती है, इसलिए इसके angular nodes, planes के बजाय z axis से θ = 54.7° और 125.3° पर दो cones हैं। गणितीय रूप से dz², dz²−x² और dz²−y² का combination है, इसीलिए सिर्फ़ पाँच स्वतंत्र d orbitals होते हैं।"
+},
+{
+"en": "The orientations of the d orbitals become central in coordination chemistry. In an octahedral complex the six ligands lie along ±x, ±y and ±z. The dx²−y² and dz² orbitals point directly at the ligands, whereas dxy, dxz and dyz point between them. This simple geometric fact is the origin of crystal field splitting, discussed in INO-15. Similarly, the f orbitals (l = 3) have three angular nodes and more complex shapes; they are buried deep inside the atom in the lanthanides and interact only weakly with ligands, which is why lanthanide ions have sharp, ligand-insensitive spectra.",
+"hi": "d orbitals के orientations, coordination chemistry में केंद्रीय बन जाते हैं। Octahedral complex में छह ligands, ±x, ±y और ±z पर होते हैं। dx²−y² और dz² orbitals सीधे ligands की ओर इशारा करते हैं, जबकि dxy, dxz और dyz उनके बीच। यह सरल ज्यामितीय तथ्य, crystal field splitting का मूल है, जिस पर INO-15 में चर्चा है। इसी तरह f orbitals (l = 3) के तीन angular nodes और ज़्यादा जटिल shapes हैं; lanthanides में ये atom के अंदर गहरे दबे होते हैं और ligands से सिर्फ़ कमज़ोर interaction करते हैं, इसीलिए lanthanide ions के spectra sharp और ligand-insensitive होते हैं।"
+},
+{
+"en": "The sign of an orbital, shown by colour or shading in drawings, matters whenever orbitals combine. When two orbitals on neighbouring atoms overlap with the same sign, electron density builds up between the nuclei and a bonding interaction results; overlap of opposite signs gives an antibonding interaction with a node between the atoms. A p orbital pointing at an s orbital can overlap constructively, but a p orbital whose nodal plane contains the s orbital has zero net overlap, because the positive and negative contributions cancel. These symmetry arguments, made rigorous with group theory in INO-03, decide which orbitals can form bonds in INO-04.",
+"hi": "Orbital का sign, जो drawings में रंग या shading से दिखाया जाता है, तब मायने रखता है जब orbitals जुड़ते हैं। जब पड़ोसी atoms के दो orbitals एक ही sign से overlap करते हैं, तो nuclei के बीच electron density बढ़ती है और bonding interaction होता है; उल्टे signs का overlap, atoms के बीच node के साथ antibonding interaction देता है। s orbital की ओर इशारा करता p orbital constructively overlap कर सकता है, लेकिन ऐसा p orbital जिसके nodal plane में s orbital है, शून्य net overlap देता है, क्योंकि positive और negative योगदान रद्द हो जाते हैं। ये symmetry तर्क, जिन्हें INO-03 में group theory से कठोर बनाया जाता है, तय करते हैं कि INO-04 में कौन से orbitals bonds बना सकते हैं।"
+}
+],
+"fig": "at06_angular",
+"key": {
+"en": "s: sphere, 0 angular nodes. p: two lobes, 1 nodal plane. d: four lobes (dxy, dxz, dyz between axes; dx²−y² on axes) or dz² (two lobes + ring, nodal cones at 54.7°).",
+"hi": "s: sphere, 0 angular nodes। p: दो lobes, 1 nodal plane। d: चार lobes (dxy, dxz, dyz axes के बीच; dx²−y² axes पर) या dz² (दो lobes + ring, 54.7° पर nodal cones)।"
+},
+"figs": [
+"at06_angular"
+]
+}
+]
+},
+"INO-01-05": {
+"examples": [
+{
+"q": {
+"en": "Nitrogen ground state.",
+"hi": "Nitrogen ground state।"
+},
+"steps": [
+{
+"en": "1s² 2s² 2p³.",
+"hi": "1s² 2s² 2p³।"
+},
+{
+"en": "Hund: three parallel spins.",
+"hi": "Hund: तीन parallel spins।"
+}
+],
+"a": {
+"en": "3 unpaired",
+"hi": "3 unpaired"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Oxygen.",
+"hi": "Oxygen।"
+},
+"steps": [
+{
+"en": "2p⁴: one pair + two single.",
+"hi": "2p⁴: एक जोड़ा + दो single।"
+}
+],
+"a": {
+"en": "2 unpaired",
+"hi": "2 unpaired"
+},
+"mols": []
+},
+{
+"q": {
+"en": "4s vs 3d filling.",
+"hi": "4s बनाम 3d भरना।"
+},
+"steps": [
+{
+"en": "n + l: 4s = 4, 3d = 5.",
+"hi": "n + l: 4s = 4, 3d = 5।"
+},
+{
+"en": "Lower first.",
+"hi": "कम वाला पहले।"
+}
+],
+"a": {
+"en": "4s fills first",
+"hi": "4s पहले भरता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Exchange pairs in p³.",
+"hi": "p³ में exchange pairs।"
+},
+"steps": [
+{
+"en": "3 parallel spins.",
+"hi": "3 parallel spins।"
+},
+{
+"en": "3×2/2 = 3.",
+"hi": "3×2/2 = 3।"
+}
+],
+"a": {
+"en": "3 Πe",
+"hi": "3 Πe"
+},
+"mols": []
+},
+{
+"q": {
+"en": "d⁶ high spin.",
+"hi": "d⁶ high spin।"
+},
+"steps": [
+{
+"en": "5 up: 10 pairs.",
+"hi": "5 up: 10 pairs।"
+},
+{
+"en": "1 down: 0.",
+"hi": "1 down: 0।"
+}
+],
+"a": {
+"en": "10 Πe",
+"hi": "10 Πe"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why half-filled is special.",
+"hi": "Half-filled क्यों ख़ास।"
+},
+"steps": [
+{
+"en": "Exchange maximized.",
+"hi": "Exchange अधिकतम।"
+},
+{
+"en": "Pairing energy avoided.",
+"hi": "Pairing energy से बचाव।"
+}
+],
+"a": {
+"en": "Extra stability",
+"hi": "अतिरिक्त stability"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "By the (n + l) rule, which subshell fills first?",
+"hi": "(n + l) नियम से कौन सा subshell पहले भरता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "5s: n + l = 5; 4d: 6; 4f: 7; 5p: 6. Lowest n + l is 5s.",
+"hi": "5s: n + l = 5; 4d: 6; 4f: 7; 5p: 6। सबसे कम n + l, 5s है।"
+}
+],
+"why_not": {
+"en": "B, D: n + l = 6 (4d before 5p by lower n). C: 7.",
+"hi": "B, D: n + l = 6 (कम n से 4d, 5p से पहले)। C: 7।"
+},
+"options": [
+{
+"en": "5s",
+"hi": "5s"
+},
+{
+"en": "4d",
+"hi": "4d"
+},
+{
+"en": "4f",
+"hi": "4f"
+},
+{
+"en": "5p",
+"hi": "5p"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In the ground state of carbon the two 2p electrons occupy different orbitals with parallel spins.\nReason (R): Two electrons with parallel spin are stabilized by magnetic attraction between their spins.",
+"hi": "Assertion (A): Carbon की ground state में दो 2p electrons, parallel spins के साथ अलग orbitals में हैं।\nReason (R): Parallel spin वाले दो electrons, उनके spins के बीच magnetic आकर्षण से stabilize होते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (Hund); R false: the stabilization is quantum-mechanical exchange energy Πe, plus avoiding Πc, not magnetic attraction.",
+"hi": "A सही (Hund); R गलत: stabilization, quantum-mechanical exchange energy Πe और Πc से बचना है, magnetic आकर्षण नहीं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many exchange stabilizations (Πe) does a high-spin d⁵ ion have among its five d electrons?",
+"hi": "High-spin d⁵ ion के पाँच d electrons में कितने exchange stabilizations (Πe) हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Five parallel electrons: 5 × 4/2 = 10 exchanges.",
+"hi": "पाँच parallel electrons: 5 × 4/2 = 10 exchanges।"
+}
+],
+"why_not": {
+"en": "A: n − 1. B: n. C: n(n − 1), double counting.",
+"hi": "A: n − 1। B: n। C: n(n − 1), दोहरी गिनती।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "20",
+"hi": "20"
+},
+{
+"en": "10",
+"hi": "10"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Pauli exclusion principle states that:",
+"hi": "Pauli exclusion principle कहता है कि:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "No two electrons in an atom can have identical sets of n, l, mₗ and mₛ.",
+"hi": "Atom में कोई दो electrons के n, l, mₗ और mₛ के sets एक जैसे नहीं हो सकते।"
+}
+],
+"why_not": {
+"en": "A: aufbau. C: Hund. D: Heisenberg.",
+"hi": "A: aufbau। C: Hund। D: Heisenberg।"
+},
+"options": [
+{
+"en": "electrons fill the lowest orbitals first",
+"hi": "electrons fill the lowest orbitals first"
+},
+{
+"en": "no two electrons in an atom have the same four quantum numbers",
+"hi": "no two electrons in an atom have the same four quantum numbers"
+},
+{
+"en": "electrons occupy degenerate orbitals singly first",
+"hi": "electrons occupy degenerate orbitals singly first"
+},
+{
+"en": "position and momentum cannot both be known exactly",
+"hi": "position and momentum cannot both be known exactly"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many unpaired electrons does a ground-state oxygen atom have?",
+"hi": "Ground-state oxygen atom में कितने unpaired electrons?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Two (2p⁴).",
+"hi": "दो (2p⁴)।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hund's rule states that degenerate orbitals are occupied:",
+"hi": "Hund का नियम कहता है कि degenerate orbitals भरते हैं:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Singly with parallel spins before pairing.",
+"hi": "Pairing से पहले parallel spins के साथ अकेले।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "in pairs first",
+"hi": "in pairs first"
+},
+{
+"en": "singly with parallel spins first",
+"hi": "singly with parallel spins first"
+},
+{
+"en": "in order of n only",
+"hi": "in order of n only"
+},
+{
+"en": "with opposite spins first",
+"hi": "with opposite spins first"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the aufbau order, the subshell filled immediately after 5s is:",
+"hi": "Aufbau क्रम में 5s के तुरंत बाद भरने वाला subshell:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "4d.",
+"hi": "4d।"
+}
+],
+"why_not": {
+"en": "A: after 4d. B: after 6s. D: after 5p.",
+"hi": "A: 4d के बाद। B: 6s के बाद। D: 5p के बाद।"
+},
+"options": [
+{
+"en": "5p",
+"hi": "5p"
+},
+{
+"en": "4f",
+"hi": "4f"
+},
+{
+"en": "4d",
+"hi": "4d"
+},
+{
+"en": "6s",
+"hi": "6s"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Three parallel-spin electrons in a p subshell have how many exchange pairs?",
+"hi": "p subshell में तीन parallel-spin electrons के कितने exchange pairs?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "3×2/2 = 3.",
+"hi": "3×2/2 = 3।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In atoms with more than one electron, electron–electron repulsion makes exact solutions impossible, but hydrogen-like orbitals are still a good basis for describing where electrons go. The aufbau (building-up) principle fills orbitals in order of increasing energy, subject to three rules. First, electrons occupy the arrangement of lowest total energy, which normally means the lowest available n and l. Second, the Pauli exclusion principle: no two electrons in an atom can have the same set of four quantum numbers, so an orbital holds at most two electrons, with opposite spins. Third, Hund's rule of maximum multiplicity: in a set of degenerate orbitals, electrons occupy separate orbitals with parallel spins before pairing.",
+"hi": "एक से ज़्यादा electrons वाले atoms में electron–electron repulsion सटीक solutions असंभव बना देता है, लेकिन hydrogen-जैसे orbitals अब भी यह बताने का अच्छा आधार हैं कि electrons कहाँ जाते हैं। Aufbau (building-up) principle, orbitals को बढ़ती energy के क्रम में भरता है, तीन नियमों के अधीन। पहला, electrons सबसे कम कुल energy वाली व्यवस्था में जाते हैं, जिसका आमतौर पर मतलब सबसे कम उपलब्ध n और l है। दूसरा, Pauli exclusion principle: atom में कोई दो electrons, चार quantum numbers का एक ही set नहीं रख सकते, इसलिए एक orbital में अधिकतम दो electrons, उल्टे spins के साथ। तीसरा, Hund का maximum multiplicity नियम: degenerate orbitals के set में electrons, pairing से पहले parallel spins के साथ अलग orbitals में जाते हैं।"
+},
+{
+"en": "Miessler explains Hund's rule with two energy terms. The Coulombic energy of repulsion, Πc, is the extra repulsion when two electrons share the same orbital, which raises the energy. The exchange energy, Πe, is a purely quantum-mechanical stabilization that arises for each pair of electrons with the same spin in degenerate orbitals: such electrons are indistinguishable and can be exchanged, and each possible exchange lowers the energy by Πe. For the p² configuration of carbon there are three possible arrangements. Two electrons paired in one orbital cost Πc and gain no exchange; two electrons in separate orbitals with opposite spins have neither term; and two parallel electrons in separate orbitals gain one exchange, −Πe. The parallel arrangement is lowest, as Hund's rule says.",
+"hi": "Miessler, Hund के नियम को दो energy terms से समझाते हैं। Coulombic energy of repulsion, Πc, वह अतिरिक्त repulsion है जब दो electrons एक ही orbital साझा करते हैं, जो energy बढ़ाता है। Exchange energy, Πe, एक शुद्ध quantum-mechanical stabilization है जो degenerate orbitals में एक ही spin वाले electrons की हर जोड़ी के लिए पैदा होता है: ऐसे electrons अप्रभेद्य हैं और आपस में बदले जा सकते हैं, और हर संभव exchange, energy को Πe से घटाता है। Carbon के p² configuration के लिए तीन संभव व्यवस्थाएँ हैं। एक orbital में paired दो electrons, Πc की कीमत देते हैं और कोई exchange नहीं पाते; उल्टे spins के साथ अलग orbitals में दो electrons, न कोई term रखते हैं; और अलग orbitals में दो parallel electrons एक exchange, −Πe पाते हैं। Parallel व्यवस्था सबसे नीचे है, जैसा Hund का नियम कहता है।"
+},
+{
+"en": "The order in which subshells fill follows from the energy ordering of orbitals in many-electron atoms, which is set by n and, because of penetration, by l. A convenient summary is Klechkowsky's (n + l) rule: subshells fill in order of increasing n + l, and when two subshells have the same n + l, the one with smaller n fills first. Thus 4s (n + l = 4) fills before 3d (n + l = 5), and 5s before 4d. The periodic table itself encodes this: groups 1 and 2 fill s orbitals, groups 13 to 18 fill p orbitals, groups 3 to 12 fill d orbitals, and the lanthanides and actinides fill f orbitals. This gives the familiar division into s, p, d and f blocks.",
+"hi": "Subshells किस क्रम में भरते हैं, यह many-electron atoms में orbitals के energy क्रम से आता है, जो n से और penetration के कारण l से तय होता है। एक सुविधाजनक सारांश Klechkowsky का (n + l) नियम है: subshells, बढ़ते n + l के क्रम में भरते हैं, और जब दो subshells का n + l बराबर हो, तो छोटे n वाला पहले भरता है। इस तरह 4s (n + l = 4), 3d (n + l = 5) से पहले भरता है, और 5s, 4d से पहले। Periodic table ख़ुद इसे encode करती है: groups 1 और 2, s orbitals भरते हैं, groups 13 से 18, p orbitals, groups 3 से 12, d orbitals, और lanthanides तथा actinides, f orbitals। इससे परिचित s, p, d और f blocks का विभाजन मिलता है।"
+},
+{
+"en": "Using these rules, the ground-state configurations of most elements can be written quickly with a noble-gas core. Sulfur is [Ne]3s²3p⁴, with two unpaired electrons; iron is [Ar]4s²3d⁶, with four unpaired d electrons; tin is [Kr]5s²4d¹⁰5p². The number of unpaired electrons determines whether an atom is paramagnetic (attracted into a magnetic field) or diamagnetic. The rules are an oversimplification, and the next topic shows where they break down, mainly among the transition metals and f-block elements, where several subshells are close in energy.",
+"hi": "इन नियमों से ज़्यादातर elements के ground-state configurations, noble-gas core के साथ जल्दी लिखे जा सकते हैं। Sulfur, [Ne]3s²3p⁴ है, दो unpaired electrons के साथ; iron, [Ar]4s²3d⁶ है, चार unpaired d electrons के साथ; tin, [Kr]5s²4d¹⁰5p² है। Unpaired electrons की संख्या तय करती है कि atom paramagnetic है (magnetic field में खिंचता है) या diamagnetic। ये नियम एक सरलीकरण हैं, और अगला topic दिखाता है कि वे कहाँ टूटते हैं, मुख्यतः transition metals और f-block elements में, जहाँ कई subshells energy में पास-पास हैं।"
+}
+],
+"fig": "at07_exchange",
+"key": {
+"en": "Aufbau = lowest energy + Pauli (max 2 e⁻ per orbital) + Hund (max parallel spins). Πc penalizes pairing, Πe rewards parallel spins. Fill by n + l, then lower n.",
+"hi": "Aufbau = सबसे कम energy + Pauli (प्रति orbital अधिकतम 2 e⁻) + Hund (अधिकतम parallel spins)। Πc, pairing को दंडित करता है, Πe, parallel spins को पुरस्कृत। n + l से भरिए, फिर छोटा n।"
+},
+"figs": [
+"at07_exchange"
+]
+}
+]
+},
+"INO-01-06": {
+"examples": [
+{
+"q": {
+"en": "Chromium.",
+"hi": "Chromium।"
+},
+"steps": [
+{
+"en": "Expected [Ar]4s²3d⁴.",
+"hi": "अपेक्षित [Ar]4s²3d⁴।"
+},
+{
+"en": "Found [Ar]4s¹3d⁵.",
+"hi": "मिला [Ar]4s¹3d⁵।"
+},
+{
+"en": "Six parallel spins.",
+"hi": "छह parallel spins।"
+}
+],
+"a": {
+"en": "Exchange wins",
+"hi": "Exchange जीतता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Copper.",
+"hi": "Copper।"
+},
+"steps": [
+{
+"en": "[Ar]4s¹3d¹⁰.",
+"hi": "[Ar]4s¹3d¹⁰।"
+},
+{
+"en": "Full d shell.",
+"hi": "पूरा d shell।"
+}
+],
+"a": {
+"en": "Not 4s²3d⁹",
+"hi": "4s²3d⁹ नहीं"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Molybdenum.",
+"hi": "Molybdenum।"
+},
+"steps": [
+{
+"en": "Like Cr.",
+"hi": "Cr जैसा।"
+},
+{
+"en": "[Kr]5s¹4d⁵.",
+"hi": "[Kr]5s¹4d⁵।"
+}
+],
+"a": {
+"en": "Half-filled 4d",
+"hi": "Half-filled 4d"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Mn²⁺.",
+"hi": "Mn²⁺।"
+},
+"steps": [
+{
+"en": "Mn [Ar]4s²3d⁵.",
+"hi": "Mn [Ar]4s²3d⁵।"
+},
+{
+"en": "Lose 4s first.",
+"hi": "पहले 4s खोएँ।"
+}
+],
+"a": {
+"en": "[Ar]3d⁵",
+"hi": "[Ar]3d⁵"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Co³⁺.",
+"hi": "Co³⁺।"
+},
+"steps": [
+{
+"en": "Co [Ar]4s²3d⁷.",
+"hi": "Co [Ar]4s²3d⁷।"
+},
+{
+"en": "Remove 4s², then one 3d.",
+"hi": "4s², फिर एक 3d हटाएँ।"
+}
+],
+"a": {
+"en": "[Ar]3d⁶",
+"hi": "[Ar]3d⁶"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why 4s leaves first.",
+"hi": "4s पहले क्यों जाता।"
+},
+"steps": [
+{
+"en": "In ions 3d lies below 4s.",
+"hi": "Ions में 3d, 4s से नीचे।"
+},
+{
+"en": "Charge contracts 3d.",
+"hi": "Charge 3d को सिकोड़ता।"
+}
+],
+"a": {
+"en": "dⁿ for Mⁿ⁺",
+"hi": "Mⁿ⁺ के लिए dⁿ"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The ground-state configuration of Fe³⁺ is:",
+"hi": "Fe³⁺ का ground-state configuration है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Fe has 26 electrons; Fe³⁺ has 23; cations lose 4s first: [Ar]3d⁵.",
+"hi": "Fe में 26 electrons; Fe³⁺ में 23; cations पहले 4s खोते हैं: [Ar]3d⁵।"
+}
+],
+"why_not": {
+"en": "A, B: keep 4s electrons in a 3+ ion. D: wrong electron count (25).",
+"hi": "A, B: 3+ ion में 4s electrons रखे। D: गलत electron गिनती (25)।"
+},
+"options": [
+{
+"en": "[Ar]4s²3d³",
+"hi": "[Ar]4s²3d³"
+},
+{
+"en": "[Ar]4s¹3d⁴",
+"hi": "[Ar]4s¹3d⁴"
+},
+{
+"en": "[Ar]3d⁵",
+"hi": "[Ar]3d⁵"
+},
+{
+"en": "[Ar]4s²3d⁵",
+"hi": "[Ar]4s²3d⁵"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Copper has the ground-state configuration [Ar]4s²3d⁹.\nReason (R): By Z = 29 the 3d level lies close to or below 4s, so a filled 3d¹⁰ set gives lower energy.",
+"hi": "Assertion (A): Copper का ground-state configuration [Ar]4s²3d⁹ है।\nReason (R): Z = 29 तक 3d level, 4s के पास या नीचे है, इसलिए भरा 3d¹⁰ set कम energy देता है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: Cu is [Ar]4s¹3d¹⁰; R true and explains the actual configuration.",
+"hi": "A गलत: Cu, [Ar]4s¹3d¹⁰ है; R सही है और असली configuration समझाता है।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which element has no electron in its outermost s orbital in the ground state?",
+"hi": "Ground state में किस element के सबसे बाहरी s orbital में कोई electron नहीं है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Palladium is [Kr]4d¹⁰, with an empty 5s orbital.",
+"hi": "Palladium, [Kr]4d¹⁰ है, खाली 5s orbital के साथ।"
+}
+],
+"why_not": {
+"en": "A: [Kr]5s¹4d¹⁰. C: [Xe]6s¹4f¹⁴5d⁹. D: [Ar]4s¹3d⁵.",
+"hi": "A: [Kr]5s¹4d¹⁰। C: [Xe]6s¹4f¹⁴5d⁹। D: [Ar]4s¹3d⁵।"
+},
+"options": [
+{
+"en": "Ag",
+"hi": "Ag"
+},
+{
+"en": "Pd",
+"hi": "Pd"
+},
+{
+"en": "Pt",
+"hi": "Pt"
+},
+{
+"en": "Cr",
+"hi": "Cr"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which free ion has the most unpaired electrons?",
+"hi": "किस free ion में सबसे ज़्यादा unpaired electrons हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Mn²⁺ 3d⁵: 5; Fe²⁺ 3d⁶: 4; Co²⁺ 3d⁷: 3; Cu²⁺ 3d⁹: 1.",
+"hi": "Mn²⁺ 3d⁵: 5; Fe²⁺ 3d⁶: 4; Co²⁺ 3d⁷: 3; Cu²⁺ 3d⁹: 1।"
+}
+],
+"why_not": {
+"en": "B: 4. C: 3. A: 1.",
+"hi": "B: 4। C: 3। A: 1।"
+},
+"options": [
+{
+"en": "Cu²⁺",
+"hi": "Cu²⁺"
+},
+{
+"en": "Fe²⁺",
+"hi": "Fe²⁺"
+},
+{
+"en": "Co²⁺",
+"hi": "Co²⁺"
+},
+{
+"en": "Mn²⁺",
+"hi": "Mn²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ground-state configuration of chromium is:",
+"hi": "Chromium का ground-state configuration:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "[Ar]3d⁵4s¹.",
+"hi": "[Ar]3d⁵4s¹।"
+}
+],
+"why_not": {
+"en": "A: aufbau guess. C, D: no.",
+"hi": "A: aufbau अनुमान। C, D: नहीं।"
+},
+"options": [
+{
+"en": "[Ar]3d⁴4s²",
+"hi": "[Ar]3d⁴4s²"
+},
+{
+"en": "[Ar]3d⁵4s¹",
+"hi": "[Ar]3d⁵4s¹"
+},
+{
+"en": "[Ar]3d⁶",
+"hi": "[Ar]3d⁶"
+},
+{
+"en": "[Ar]3d³4s²4p¹",
+"hi": "[Ar]3d³4s²4p¹"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Ni²⁺ ion has the configuration:",
+"hi": "Ni²⁺ ion का configuration:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "[Ar]3d⁸.",
+"hi": "[Ar]3d⁸।"
+}
+],
+"why_not": {
+"en": "A, B: 4s lost first. D: no.",
+"hi": "A, B: 4s पहले जाता। D: नहीं।"
+},
+"options": [
+{
+"en": "[Ar]4s²3d⁶",
+"hi": "[Ar]4s²3d⁶"
+},
+{
+"en": "[Ar]4s¹3d⁷",
+"hi": "[Ar]4s¹3d⁷"
+},
+{
+"en": "[Ar]3d⁸",
+"hi": "[Ar]3d⁸"
+},
+{
+"en": "[Ar]3d¹⁰",
+"hi": "[Ar]3d¹⁰"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair of first-row transition elements both have a single 4s electron in the ground state?",
+"hi": "पहली row के किन दो transition elements दोनों के ground state में केवल एक 4s electron है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cr (3d⁵4s¹) and Cu (3d¹⁰4s¹).",
+"hi": "Cr (3d⁵4s¹) और Cu (3d¹⁰4s¹)।"
+}
+],
+"why_not": {
+"en": "A, B, C: all 4s².",
+"hi": "A, B, C: सभी 4s²।"
+},
+"options": [
+{
+"en": "Sc and Ti",
+"hi": "Sc and Ti"
+},
+{
+"en": "Fe and Co",
+"hi": "Fe and Co"
+},
+{
+"en": "Mn and Zn",
+"hi": "Mn and Zn"
+},
+{
+"en": "Cr and Cu",
+"hi": "Cr and Cu"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many unpaired electrons does a free V³⁺ ion have?",
+"hi": "Free V³⁺ ion में कितने unpaired electrons?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "V³⁺ is d², so two.",
+"hi": "V³⁺, d² है, इसलिए दो।"
+}
+],
+"why_not": {
+"en": "B: V²⁺. C, D: no.",
+"hi": "B: V²⁺। C, D: नहीं।"
+},
+"options": [
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "5",
+"hi": "5"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The simple filling order works well for the main-group elements but needs care for the transition metals. In the first transition series the 4s and 3d levels are very close in energy, and their relative order changes with atomic number. For potassium and calcium the 4s orbital is clearly lower, so these atoms are [Ar]4s¹ and [Ar]4s². As the nuclear charge grows across the series, the 3d orbitals, whose electron density lies closer to the nucleus than the main maximum of 4s, are stabilized faster than 4s. The two levels are so close that the balance between their energy difference and the Coulombic and exchange terms decides the configuration.",
+"hi": "सरल भरने का क्रम main-group elements के लिए अच्छा काम करता है लेकिन transition metals के लिए सावधानी चाहिए। पहली transition series में 4s और 3d levels, energy में बहुत पास हैं, और उनका सापेक्ष क्रम atomic number के साथ बदलता है। Potassium और calcium के लिए 4s orbital साफ़ तौर पर नीचे है, इसलिए ये atoms [Ar]4s¹ और [Ar]4s² हैं। Series में nuclear charge बढ़ने पर 3d orbitals, जिनकी electron density, 4s के मुख्य maximum से nucleus के ज़्यादा पास है, 4s से तेज़ी से stabilize होते हैं। दोनों levels इतने पास हैं कि उनके energy अंतर और Coulombic तथा exchange terms के बीच संतुलन, configuration तय करता है।"
+},
+{
+"en": "Two famous exceptions result. Chromium is [Ar]4s¹3d⁵ rather than 4s²3d⁴, and copper is [Ar]4s¹3d¹⁰ rather than 4s²3d⁹. A common explanation invokes the special stability of half-filled and filled subshells. Miessler gives a more careful view, following Rich: moving one electron from 4s to 3d removes a pair (saving Πc) and, in chromium, gives six electrons of the same spin, with many more exchange stabilizations. Near Cr the 3d level has dropped close enough to 4s that this gain outweighs the small promotion cost. In copper, by Z = 29, the 3d level lies below 4s, and filling it completely gives the lowest energy. Similar irregularities appear in the second and third series, where Nb, Mo, Ru, Rh, Pd, Ag, Pt and Au are exceptions; palladium, [Kr]4d¹⁰, has no 5s electron at all.",
+"hi": "इससे दो प्रसिद्ध अपवाद बनते हैं। Chromium, 4s²3d⁴ के बजाय [Ar]4s¹3d⁵ है, और copper, 4s²3d⁹ के बजाय [Ar]4s¹3d¹⁰। एक आम explanation, half-filled और filled subshells की विशेष stability बताती है। Miessler, Rich का अनुसरण करते हुए, ज़्यादा सावधान नज़रिया देते हैं: एक electron को 4s से 3d में ले जाना एक pair हटाता है (Πc बचाता है) और chromium में एक ही spin के छह electrons देता है, बहुत ज़्यादा exchange stabilizations के साथ। Cr के पास 3d level, 4s के इतना पास आ गया है कि यह लाभ छोटी promotion कीमत से ज़्यादा है। Copper में, Z = 29 तक, 3d level, 4s से नीचे है, और इसे पूरा भरना सबसे कम energy देता है। दूसरी और तीसरी series में भी ऐसी अनियमितताएँ हैं, जहाँ Nb, Mo, Ru, Rh, Pd, Ag, Pt और Au अपवाद हैं; palladium, [Kr]4d¹⁰, में कोई 5s electron है ही नहीं।"
+},
+{
+"en": "Ions behave more simply. When an electron is removed, shielding decreases and the effective nuclear charge felt by every remaining electron rises. Because 3d electrons are closer to the nucleus on average, they gain more from this than 4s, and in cations the 3d level lies well below 4s. The lowest-energy configuration of a transition-metal cation therefore has its vacancies in the 4s orbital, and ions with charge 2+ or higher have no s electrons at all: Ti²⁺ is [Ar]3d², not [Ar]4s², Fe²⁺ is [Ar]3d⁶ and Fe³⁺ is [Ar]3d⁵. The often-quoted rule 'the 4s electrons are lost first' gives the right answer, but the reason is that the ion's lowest configuration has empty 4s, not that 4s was the highest occupied level in the atom.",
+"hi": "Ions ज़्यादा सरल व्यवहार करते हैं। जब एक electron हटाया जाता है, तो shielding घटती है और हर बचे electron पर लगने वाला effective nuclear charge बढ़ता है। क्योंकि 3d electrons औसतन nucleus के ज़्यादा पास हैं, उन्हें इससे 4s से ज़्यादा लाभ होता है, और cations में 3d level, 4s से काफ़ी नीचे होता है। इसलिए transition-metal cation के सबसे कम energy configuration में रिक्तियाँ 4s orbital में होती हैं, और 2+ या ज़्यादा charge वाले ions में कोई s electron होता ही नहीं: Ti²⁺, [Ar]4s² नहीं, [Ar]3d² है, Fe²⁺, [Ar]3d⁶ और Fe³⁺, [Ar]3d⁵। अक्सर कहा जाने वाला नियम '4s electrons पहले निकलते हैं' सही जवाब देता है, लेकिन कारण यह है कि ion के सबसे कम configuration में 4s खाली है, यह नहीं कि atom में 4s सबसे ऊँचा भरा level था।"
+},
+{
+"en": "The lanthanides and actinides show further irregularities because 4f, 5d and 6s (or 5f, 6d and 7s) are all close in energy. Lanthanum is [Xe]6s²5d¹ rather than 4f¹, cerium is [Xe]6s²4f¹5d¹, and gadolinium is [Xe]6s²4f⁷5d¹, keeping a half-filled 4f set; the early actinides thorium to neptunium also place electrons in 6d. Miessler notes that configurations for the heaviest elements beyond fermium are predicted rather than measured. For chemistry, however, the important point is the same as for the d block: in the common +3 ions, all the remaining valence electrons are in the f orbitals, for example Ce³⁺ 4f¹ and Gd³⁺ 4f⁷.",
+"hi": "Lanthanides और actinides और अनियमितताएँ दिखाते हैं क्योंकि 4f, 5d और 6s (या 5f, 6d और 7s) सब energy में पास हैं। Lanthanum, 4f¹ के बजाय [Xe]6s²5d¹ है, cerium [Xe]6s²4f¹5d¹, और gadolinium [Xe]6s²4f⁷5d¹, half-filled 4f set रखते हुए; शुरुआती actinides, thorium से neptunium भी electrons को 6d में रखते हैं। Miessler बताते हैं कि fermium से भारी elements के configurations, मापे नहीं, predicted हैं। Chemistry के लिए लेकिन ज़रूरी बात d block जैसी ही है: आम +3 ions में बचे सभी valence electrons, f orbitals में हैं, जैसे Ce³⁺ 4f¹ और Gd³⁺ 4f⁷।"
+}
+],
+"fig": "at08_4s3d",
+"key": {
+"en": "Atoms: Cr 4s¹3d⁵, Cu 4s¹3d¹⁰ (close 4s/3d + Πc, Πe). Cations Mⁿ⁺ (n ≥ 2): all valence electrons in d, e.g. Ti²⁺ 3d², Cu²⁺ 3d⁹, Fe³⁺ 3d⁵.",
+"hi": "Atoms: Cr 4s¹3d⁵, Cu 4s¹3d¹⁰ (पास-पास 4s/3d + Πc, Πe)। Cations Mⁿ⁺ (n ≥ 2): सभी valence electrons d में, जैसे Ti²⁺ 3d², Cu²⁺ 3d⁹, Fe³⁺ 3d⁵।"
+},
+"figs": [
+"at08_4s3d"
+]
+}
+]
+},
+"INO-01-07": {
+"examples": [
+{
+"q": {
+"en": "Z* for 2p of N.",
+"hi": "N के 2p के लिए Z*।"
+},
+"steps": [
+{
+"en": "Same group: 4 × 0.35 = 1.40.",
+"hi": "Same group: 4 × 0.35 = 1.40।"
+},
+{
+"en": "1s: 2 × 0.85 = 1.70.",
+"hi": "1s: 2 × 0.85 = 1.70।"
+},
+{
+"en": "7 − 3.10.",
+"hi": "7 − 3.10।"
+}
+],
+"a": {
+"en": "Z* = 3.90",
+"hi": "Z* = 3.90"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Z* for 3s of Na.",
+"hi": "Na के 3s के लिए Z*।"
+},
+"steps": [
+{
+"en": "n − 1 shell: 8 × 0.85 = 6.80.",
+"hi": "n − 1 shell: 8 × 0.85 = 6.80।"
+},
+{
+"en": "Inner: 2 × 1.00.",
+"hi": "Inner: 2 × 1.00।"
+},
+{
+"en": "11 − 8.80.",
+"hi": "11 − 8.80।"
+}
+],
+"a": {
+"en": "Z* = 2.20",
+"hi": "Z* = 2.20"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Z* for 4s of K.",
+"hi": "K के 4s के लिए Z*।"
+},
+"steps": [
+{
+"en": "8 × 0.85 + 10 × 1.00 = 16.80.",
+"hi": "8 × 0.85 + 10 × 1.00 = 16.80।"
+},
+{
+"en": "19 − 16.80.",
+"hi": "19 − 16.80।"
+}
+],
+"a": {
+"en": "Z* = 2.20",
+"hi": "Z* = 2.20"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Across period 2.",
+"hi": "Period 2 में।"
+},
+"steps": [
+{
+"en": "Z rises by 1.",
+"hi": "Z में 1 वृद्धि।"
+},
+{
+"en": "S rises by 0.35.",
+"hi": "S में 0.35 वृद्धि।"
+}
+],
+"a": {
+"en": "Z* +0.65 each step",
+"hi": "हर step Z* +0.65"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Down group 1.",
+"hi": "Group 1 में नीचे।"
+},
+"steps": [
+{
+"en": "Na, K both ~2.2.",
+"hi": "Na, K दोनों ~2.2।"
+},
+{
+"en": "Size grows with n.",
+"hi": "Size n से बढ़ता।"
+}
+],
+"a": {
+"en": "Z* nearly constant",
+"hi": "Z* लगभग स्थिर"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Zn: 4s vs 3d.",
+"hi": "Zn: 4s बनाम 3d।"
+},
+"steps": [
+{
+"en": "4s: 30 − 25.65 = 4.35.",
+"hi": "4s: 30 − 25.65 = 4.35।"
+},
+{
+"en": "3d: 30 − 21.15 = 8.85.",
+"hi": "3d: 30 − 21.15 = 8.85।"
+}
+],
+"a": {
+"en": "4s lost first",
+"hi": "4s पहले जाता"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using Slater's rules, calculate Z* (two decimals) for a 3p electron of chlorine.",
+"hi": "Slater के नियमों से chlorine के 3p electron के लिए Z* (दो दशमलव) निकालिए।"
+},
+"answer": "6.10",
+"steps": [
+{
+"en": "Cl: (1s²)(2s²2p⁶)(3s²3p⁵). S = 6 × 0.35 + 8 × 0.85 + 2 × 1.00 = 2.10 + 6.80 + 2.00 = 10.90; Z* = 17 − 10.90 = 6.10.",
+"hi": "Cl: (1s²)(2s²2p⁶)(3s²3p⁵)। S = 6 × 0.35 + 8 × 0.85 + 2 × 1.00 = 2.10 + 6.80 + 2.00 = 10.90; Z* = 17 − 10.90 = 6.10।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The effective nuclear charge on the valence electrons increases from Li to Ne.\nReason (R): Each added electron in the same shell shields the others by only about 0.35.",
+"hi": "Assertion (A): Valence electrons पर effective nuclear charge, Li से Ne तक बढ़ता है।\nReason (R): एक ही shell में जोड़ा गया हर electron, दूसरों को सिर्फ़ लगभग 0.35 से shield करता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; adding 1 proton and 0.35 of shielding raises Z* by ≈ 0.65 per element.",
+"hi": "दोनों सही; 1 proton और 0.35 shielding जोड़ने से Z* हर element पर ≈ 0.65 बढ़ता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Slater's rules give Z* ≈ 4.35 for a 4s electron and ≈ 8.85 for a 3d electron of zinc. This means:",
+"hi": "Slater के नियम zinc के 4s electron के लिए Z* ≈ 4.35 और 3d electron के लिए ≈ 8.85 देते हैं। इसका मतलब है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The 3d electrons are held more strongly; the 4s electrons are lost first, giving Zn²⁺ = [Ar]3d¹⁰.",
+"hi": "3d electrons ज़्यादा मज़बूती से बंधे हैं; 4s electrons पहले निकलते हैं, जिससे Zn²⁺ = [Ar]3d¹⁰।"
+}
+],
+"why_not": {
+"en": "A: contradicts the Z* values. C: the opposite. D: meaningless.",
+"hi": "A: Z* मानों के विरुद्ध। C: उल्टा। D: अर्थहीन।"
+},
+"options": [
+{
+"en": "Zn²⁺ is [Ar]4s²3d⁸",
+"hi": "Zn²⁺ is [Ar]4s²3d⁸"
+},
+{
+"en": "the 4s electrons are removed first on ionization",
+"hi": "the 4s electrons are removed first on ionization"
+},
+{
+"en": "3d electrons are farther from the nucleus than 4s",
+"hi": "3d electrons are farther from the nucleus than 4s"
+},
+{
+"en": "zinc has no shielding",
+"hi": "zinc has no shielding"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a 4p electron of gallium, the ten 3d electrons contribute to S:",
+"hi": "Gallium के 4p electron के लिए दस 3d electrons, S में योगदान करते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "3d is in the n − 1 shell (n = 3) relative to 4p, so each contributes 0.85: 10 × 0.85 = 8.50.",
+"hi": "4p के सापेक्ष 3d, n − 1 shell (n = 3) में है, इसलिए हर एक 0.85 देता है: 10 × 0.85 = 8.50।"
+}
+],
+"why_not": {
+"en": "A: inner electrons always shield. B: treats 3d as n − 2. C: treats 3d as the same group.",
+"hi": "A: inner electrons हमेशा shield करते हैं। B: 3d को n − 2 मानता है। C: 3d को same group मानता है।"
+},
+"options": [
+{
+"en": "0 (d electrons do not shield p)",
+"hi": "0 (d electrons do not shield p)"
+},
+{
+"en": "10.00",
+"hi": "10.00"
+},
+{
+"en": "3.50",
+"hi": "3.50"
+},
+{
+"en": "8.50",
+"hi": "8.50"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using Slater's rules, Z* for a 2p electron of nitrogen is:",
+"hi": "Slater के नियमों से nitrogen के 2p electron के लिए Z*:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "7 − (4×0.35 + 2×0.85) = 3.90.",
+"hi": "7 − (4×0.35 + 2×0.85) = 3.90।"
+}
+],
+"why_not": {
+"en": "A, B, D: wrong constants.",
+"hi": "A, B, D: गलत constants।"
+},
+"options": [
+{
+"en": "1.95",
+"hi": "1.95"
+},
+{
+"en": "2.60",
+"hi": "2.60"
+},
+{
+"en": "3.90",
+"hi": "3.90"
+},
+{
+"en": "5.50",
+"hi": "5.50"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Slater's rules, each other electron in the same (ns, np) group shields by:",
+"hi": "Slater के नियमों में उसी (ns, np) group का हर अन्य electron कितना shield करता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "0.35.",
+"hi": "0.35।"
+}
+],
+"why_not": {
+"en": "A: n−2 and lower. B: n−1. C: 1s pair.",
+"hi": "A: n−2 और नीचे। B: n−1। C: 1s जोड़ा।"
+},
+"options": [
+{
+"en": "1.00",
+"hi": "1.00"
+},
+{
+"en": "0.85",
+"hi": "0.85"
+},
+{
+"en": "0.30",
+"hi": "0.30"
+},
+{
+"en": "0.35",
+"hi": "0.35"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Z* for the outer s electron is about 2.2 for both Na and K. Yet K is larger because:",
+"hi": "Na और K दोनों के outer s electron के लिए Z* लगभग 2.2 है। फिर भी K बड़ा क्यों?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Its valence electron is in a higher shell (n = 4).",
+"hi": "इसका valence electron ऊँचे shell (n = 4) में है।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "its valence electron has higher n",
+"hi": "its valence electron has higher n"
+},
+{
+"en": "K has a larger Z*",
+"hi": "K has a larger Z*"
+},
+{
+"en": "K has fewer core electrons",
+"hi": "K has fewer core electrons"
+},
+{
+"en": "K is more electronegative",
+"hi": "K is more electronegative"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Slater's rules, the shielding of one 1s electron by the other 1s electron is:",
+"hi": "Slater के नियमों में एक 1s electron का दूसरे 1s electron द्वारा shielding:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "0.30.",
+"hi": "0.30।"
+}
+],
+"why_not": {
+"en": "A: other groups. C, D: inner shells.",
+"hi": "A: अन्य groups। C, D: inner shells।"
+},
+"options": [
+{
+"en": "0.35",
+"hi": "0.35"
+},
+{
+"en": "0.30",
+"hi": "0.30"
+},
+{
+"en": "0.85",
+"hi": "0.85"
+},
+{
+"en": "1.00",
+"hi": "1.00"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In a many-electron atom each electron is attracted by the nucleus and repelled by all the other electrons. A useful simplification is to say that inner electrons partly shield, or screen, an outer electron from the nucleus, so the outer electron feels an effective nuclear charge Z* = Z − S, where Z is the true nuclear charge and S is the shielding constant. Z* is not directly measurable, but it explains most periodic trends: a larger Z* holds electrons more tightly, giving smaller atoms, higher ionization energies and higher electronegativities.",
+"hi": "Many-electron atom में हर electron, nucleus से आकर्षित और बाकी सभी electrons से प्रतिकर्षित होता है। एक उपयोगी सरलीकरण यह कहना है कि inner electrons, बाहरी electron को nucleus से आंशिक रूप से shield या screen करते हैं, इसलिए बाहरी electron एक effective nuclear charge Z* = Z − S महसूस करता है, जहाँ Z असली nuclear charge और S shielding constant है। Z* सीधे मापा नहीं जा सकता, लेकिन यह ज़्यादातर periodic trends समझाता है: बड़ा Z* electrons को ज़्यादा मज़बूती से पकड़ता है, जिससे छोटे atoms, ऊँची ionization energies और ऊँची electronegativities मिलती हैं।"
+},
+{
+"en": "Slater's rules estimate S. Write the configuration in groups: (1s)(2s, 2p)(3s, 3p)(3d)(4s, 4p)(4d)(4f)(5s, 5p) and so on. Electrons in groups to the right of the electron of interest do not shield it. For an ns or np electron, each other electron in the same group contributes 0.35 (0.30 within 1s), each electron in the n − 1 shell contributes 0.85, and each electron further in contributes 1.00. For an nd or nf electron, each other electron in the same group contributes 0.35 and every electron in groups to the left contributes 1.00. The different treatment reflects penetration: s and p electrons penetrate the core and are imperfectly shielded by the n − 1 shell, whereas d and f electrons are shielded almost completely by everything inside them.",
+"hi": "Slater के नियम S का अनुमान लगाते हैं। Configuration को groups में लिखिए: (1s)(2s, 2p)(3s, 3p)(3d)(4s, 4p)(4d)(4f)(5s, 5p) आदि। रुचि वाले electron के दाईं ओर के groups के electrons उसे shield नहीं करते। ns या np electron के लिए, उसी group का हर दूसरा electron 0.35 देता है (1s के भीतर 0.30), n − 1 shell का हर electron 0.85 देता है, और उससे अंदर का हर electron 1.00। nd या nf electron के लिए, उसी group का हर दूसरा electron 0.35 देता है और बाईं ओर के groups का हर electron 1.00। यह अलग व्यवहार penetration दर्शाता है: s और p electrons, core को penetrate करते हैं और n − 1 shell द्वारा अधूरे shield होते हैं, जबकि d और f electrons, अपने अंदर की हर चीज़ से लगभग पूरी तरह shield होते हैं।"
+},
+{
+"en": "Across a period, each step adds one proton and one electron to the same shell. The new electron shields its neighbours by only 0.35, so Z* for the valence electrons rises by 1 − 0.35 = 0.65 per element, from 1.30 for lithium to 5.85 for neon. This steady rise is the basic reason why atoms shrink and ionization energies increase from left to right. Down a group, by contrast, Z* for the outermost electron changes little (sodium 2.20 and potassium 2.20), while the principal quantum number increases, so the valence electron is much farther from the nucleus and is held less tightly.",
+"hi": "Period में हर कदम एक ही shell में एक proton और एक electron जोड़ता है। नया electron अपने पड़ोसियों को सिर्फ़ 0.35 से shield करता है, इसलिए valence electrons के लिए Z* हर element पर 1 − 0.35 = 0.65 बढ़ता है, lithium के 1.30 से neon के 5.85 तक। यह स्थिर वृद्धि मूल कारण है कि बाएँ से दाएँ atoms सिकुड़ते हैं और ionization energies बढ़ती हैं। Group में नीचे, इसके उलट, सबसे बाहरी electron के लिए Z* थोड़ा ही बदलता है (sodium 2.20 और potassium 2.20), जबकि principal quantum number बढ़ता है, इसलिए valence electron, nucleus से बहुत दूर है और कम मज़बूती से बंधा है।"
+},
+{
+"en": "Slater's rules also show why transition-metal atoms lose 4s electrons before 3d when they ionize, even though 4s fills first. For zinc, a 4s electron feels Z* = 30 − (0.35 + 18 × 0.85 + 10 × 1.00) = 4.35, whereas a 3d electron feels Z* = 30 − (9 × 0.35 + 18 × 1.00) = 8.85. The 3d electrons are held much more strongly and lie closer to the nucleus. The same comparison for iron gives Z*(4s) = 3.75. These numbers are rough, but the large difference makes the conclusion safe.",
+"hi": "Slater के नियम यह भी दिखाते हैं कि transition-metal atoms, ionize होते समय 3d से पहले 4s electrons क्यों खोते हैं, भले ही 4s पहले भरता है। Zinc के लिए, 4s electron, Z* = 30 − (0.35 + 18 × 0.85 + 10 × 1.00) = 4.35 महसूस करता है, जबकि 3d electron, Z* = 30 − (9 × 0.35 + 18 × 1.00) = 8.85 महसूस करता है। 3d electrons बहुत ज़्यादा मज़बूती से बंधे हैं और nucleus के ज़्यादा पास हैं। Iron के लिए यही तुलना Z*(4s) = 3.75 देती है। ये संख्याएँ मोटी हैं, लेकिन बड़ा अंतर निष्कर्ष को सुरक्षित बनाता है।"
+},
+{
+"en": "Poor shielding by d and f electrons has visible consequences. Gallium follows the ten 3d elements, whose electrons shield the 4p electron poorly; its valence electrons feel a higher Z* than expected from the trend, so gallium is only slightly larger than aluminium and its first ionization energy is almost the same. In the sixth period the fourteen 4f electrons, which shield even more poorly, cause the lanthanide contraction discussed in the next topic. Slater's rules capture these effects only partly, and relativistic effects add to them in the heaviest elements.",
+"hi": "d और f electrons की कमज़ोर shielding के दिखने वाले परिणाम हैं। Gallium, दस 3d elements के बाद आता है, जिनके electrons, 4p electron को कमज़ोर shield करते हैं; इसके valence electrons, trend से अपेक्षित से ऊँचा Z* महसूस करते हैं, इसलिए gallium, aluminium से सिर्फ़ थोड़ा बड़ा है और इसकी पहली ionization energy लगभग बराबर है। छठे period में चौदह 4f electrons, जो और भी कमज़ोर shield करते हैं, lanthanide contraction पैदा करते हैं, जिस पर अगले topic में चर्चा है। Slater के नियम इन प्रभावों को आंशिक रूप से ही पकड़ते हैं, और सबसे भारी elements में relativistic effects इनमें जुड़ते हैं।"
+}
+],
+"fig": "at09_slater",
+"key": {
+"en": "Z* = Z − S. Slater: ns/np: same group 0.35, n − 1 shell 0.85, deeper 1.00; nd/nf: same group 0.35, all to the left 1.00. Z* rises ≈ 0.65 per element across a period.",
+"hi": "Z* = Z − S। Slater: ns/np: same group 0.35, n − 1 shell 0.85, गहरे 1.00; nd/nf: same group 0.35, बाईं ओर सब 1.00। Period में Z* हर element पर ≈ 0.65 बढ़ता है।"
+},
+"figs": [
+"at09_slater"
+]
+}
+]
+},
+"INO-01-08": {
+"examples": [
+{
+"q": {
+"en": "Down group 1.",
+"hi": "Group 1 में नीचे।"
+},
+"steps": [
+{
+"en": "New shell each period.",
+"hi": "हर period नया shell।"
+},
+{
+"en": "Li < Na < K < Rb < Cs.",
+"hi": "Li < Na < K < Rb < Cs।"
+}
+],
+"a": {
+"en": "Radius increases",
+"hi": "Radius बढ़ता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Across period 3.",
+"hi": "Period 3 में।"
+},
+"steps": [
+{
+"en": "Z* increases.",
+"hi": "Z* बढ़ता।"
+},
+{
+"en": "Na 186 → Cl 99 pm (metallic → covalent).",
+"hi": "Na 186 → Cl 99 pm।"
+}
+],
+"a": {
+"en": "Radius decreases",
+"hi": "Radius घटता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Lanthanide contraction.",
+"hi": "Lanthanide contraction।"
+},
+"steps": [
+{
+"en": "4f shields poorly.",
+"hi": "4f कमज़ोर shield करता।"
+},
+{
+"en": "Hf ≈ Zr.",
+"hi": "Hf ≈ Zr।"
+}
+],
+"a": {
+"en": "5d ≈ 4d sizes",
+"hi": "5d ≈ 4d sizes"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fe, Fe²⁺, Fe³⁺.",
+"hi": "Fe, Fe²⁺, Fe³⁺।"
+},
+"steps": [
+{
+"en": "Removing electrons.",
+"hi": "Electrons हटाना।"
+},
+{
+"en": "Less repulsion, more Z*.",
+"hi": "कम repulsion, ज़्यादा Z*।"
+}
+],
+"a": {
+"en": "Fe > Fe²⁺ > Fe³⁺",
+"hi": "Fe > Fe²⁺ > Fe³⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cl vs Cl⁻.",
+"hi": "Cl बनाम Cl⁻।"
+},
+"steps": [
+{
+"en": "Extra electron.",
+"hi": "अतिरिक्त electron।"
+},
+{
+"en": "More repulsion.",
+"hi": "ज़्यादा repulsion।"
+}
+],
+"a": {
+"en": "Cl⁻ larger",
+"hi": "Cl⁻ बड़ा"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Coordination number.",
+"hi": "Coordination number।"
+},
+"steps": [
+{
+"en": "Shannon radii rise with CN.",
+"hi": "Shannon radii CN के साथ बढ़ते।"
+},
+{
+"en": "Na⁺: CN 4 < CN 6 < CN 8.",
+"hi": "Na⁺: CN 4 < CN 6 < CN 8।"
+}
+],
+"a": {
+"en": "Quote CN with radius",
+"hi": "Radius के साथ CN बताएँ"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Arrange in order of increasing radius: Na⁺, F⁻, Mg²⁺, O²⁻.",
+"hi": "बढ़ती radius के क्रम में लगाइए: Na⁺, F⁻, Mg²⁺, O²⁻।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Isoelectronic (10 e⁻): more protons → smaller. Mg²⁺ (12) < Na⁺ (11) < F⁻ (9) < O²⁻ (8).",
+"hi": "Isoelectronic (10 e⁻): ज़्यादा protons → छोटा। Mg²⁺ (12) < Na⁺ (11) < F⁻ (9) < O²⁻ (8)।"
+}
+],
+"why_not": {
+"en": "B: reversed. C, D: ignore nuclear charge.",
+"hi": "B: उल्टा। C, D: nuclear charge की अनदेखी।"
+},
+"options": [
+{
+"en": "Mg²⁺ < Na⁺ < F⁻ < O²⁻",
+"hi": "Mg²⁺ < Na⁺ < F⁻ < O²⁻"
+},
+{
+"en": "O²⁻ < F⁻ < Na⁺ < Mg²⁺",
+"hi": "O²⁻ < F⁻ < Na⁺ < Mg²⁺"
+},
+{
+"en": "Na⁺ < Mg²⁺ < O²⁻ < F⁻",
+"hi": "Na⁺ < Mg²⁺ < O²⁻ < F⁻"
+},
+{
+"en": "F⁻ < O²⁻ < Mg²⁺ < Na⁺",
+"hi": "F⁻ < O²⁻ < Mg²⁺ < Na⁺"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Hafnium and zirconium have almost the same atomic radius.\nReason (R): The 4f electrons of hafnium shield its outer electrons very effectively.",
+"hi": "Assertion (A): Hafnium और zirconium की atomic radius लगभग बराबर है।\nReason (R): Hafnium के 4f electrons, उसके बाहरी electrons को बहुत प्रभावी ढंग से shield करते हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (145 and 144 pm); R false: 4f electrons shield poorly, which is the cause of the lanthanide contraction.",
+"hi": "A सही (145 और 144 pm); R गलत: 4f electrons कमज़ोर shield करते हैं, यही lanthanide contraction का कारण है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Gallium (126 pm) is only slightly larger than aluminium (118 pm) because:",
+"hi": "Gallium (126 pm), aluminium (118 pm) से सिर्फ़ थोड़ा बड़ा क्यों है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The ten 3d electrons that precede Ga shield poorly, so its valence electrons feel a higher Z*.",
+"hi": "Ga से पहले आने वाले दस 3d electrons कमज़ोर shield करते हैं, इसलिए उसके valence electrons ऊँचा Z* महसूस करते हैं।"
+}
+],
+"why_not": {
+"en": "A: it has one more shell. C: lanthanides come after period 5. D: irrelevant.",
+"hi": "A: इसका एक shell ज़्यादा है। C: lanthanides, period 5 के बाद आते हैं। D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "gallium has fewer electron shells",
+"hi": "gallium has fewer electron shells"
+},
+{
+"en": "poor shielding by the filled 3d subshell raises Z*",
+"hi": "poor shielding by the filled 3d subshell raises Z*"
+},
+{
+"en": "the lanthanide contraction",
+"hi": "the lanthanide contraction"
+},
+{
+"en": "gallium is a metalloid",
+"hi": "gallium is a metalloid"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Shannon crystal radii, compared with older 'ionic radii', are:",
+"hi": "पुरानी 'ionic radii' की तुलना में Shannon crystal radii हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "About 14 pm larger for cations and 14 pm smaller for anions.",
+"hi": "Cations के लिए लगभग 14 pm बड़ी और anions के लिए 14 pm छोटी।"
+}
+],
+"why_not": {
+"en": "A: they differ. B: reversed. C: radii depend on coordination number.",
+"hi": "A: वे अलग हैं। B: उल्टा। C: radii, coordination number पर निर्भर हैं।"
+},
+"options": [
+{
+"en": "identical for all ions",
+"hi": "identical for all ions"
+},
+{
+"en": "smaller for cations and larger for anions",
+"hi": "smaller for cations and larger for anions"
+},
+{
+"en": "independent of coordination number",
+"hi": "independent of coordination number"
+},
+{
+"en": "larger for cations by about 14 pm and smaller for anions by about 14 pm",
+"hi": "larger for cations by about 14 pm and smaller for anions by about 14 pm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which atom has the largest atomic radius?",
+"hi": "किस atom की atomic radius सबसे बड़ी?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cs (bottom of group 1).",
+"hi": "Cs (group 1 के नीचे)।"
+}
+],
+"why_not": {
+"en": "A, B, C: smaller.",
+"hi": "A, B, C: छोटे।"
+},
+"options": [
+{
+"en": "Li",
+"hi": "Li"
+},
+{
+"en": "Na",
+"hi": "Na"
+},
+{
+"en": "F",
+"hi": "F"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The smallest species among Fe, Fe²⁺ and Fe³⁺ is:",
+"hi": "Fe, Fe²⁺ और Fe³⁺ में सबसे छोटा:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Fe³⁺.",
+"hi": "Fe³⁺।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "Fe³⁺",
+"hi": "Fe³⁺"
+},
+{
+"en": "Fe²⁺",
+"hi": "Fe²⁺"
+},
+{
+"en": "Fe",
+"hi": "Fe"
+},
+{
+"en": "all equal",
+"hi": "all equal"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The lanthanide contraction results from:",
+"hi": "Lanthanide contraction किसका परिणाम है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Poor shielding by 4f electrons.",
+"hi": "4f electrons द्वारा कमज़ोर shielding।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: no.",
+"hi": "A: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "strong shielding by 4f",
+"hi": "strong shielding by 4f"
+},
+{
+"en": "poor shielding by 4f",
+"hi": "poor shielding by 4f"
+},
+{
+"en": "loss of 6s electrons",
+"hi": "loss of 6s electrons"
+},
+{
+"en": "nuclear decay",
+"hi": "nuclear decay"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a given ion, Shannon radii:",
+"hi": "किसी ion के लिए Shannon radii:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Increase with coordination number.",
+"hi": "Coordination number के साथ बढ़ते।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "decrease with coordination number",
+"hi": "decrease with coordination number"
+},
+{
+"en": "do not depend on coordination",
+"hi": "do not depend on coordination"
+},
+{
+"en": "increase with coordination number",
+"hi": "increase with coordination number"
+},
+{
+"en": "depend only on charge",
+"hi": "depend only on charge"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Atoms have no sharp edge, so their size must be defined operationally. The covalent radius is half the distance between two identical atoms joined by a single bond, for example half the Cl–Cl distance in Cl₂. The metallic radius is half the distance between neighbouring atoms in a metal, and the van der Waals radius is half the closest distance between non-bonded atoms in a solid. These measures differ, and the values also depend on bond order and environment, so Miessler stresses that tabulated radii are for general comparison only. Table 2.8 of B17 gives nonpolar covalent radii, for example 77 pm for carbon, 99 pm for chlorine and 154 pm for sodium.",
+"hi": "Atoms का कोई तेज़ किनारा नहीं, इसलिए उनका आकार operationally परिभाषित करना पड़ता है। Covalent radius, single bond से जुड़े दो एक जैसे atoms के बीच की दूरी का आधा है, जैसे Cl₂ में Cl–Cl दूरी का आधा। Metallic radius, metal में पड़ोसी atoms के बीच की दूरी का आधा है, और van der Waals radius, solid में non-bonded atoms के बीच सबसे कम दूरी का आधा। ये माप अलग हैं, और मान bond order और वातावरण पर भी निर्भर हैं, इसलिए Miessler ज़ोर देते हैं कि tabulated radii सिर्फ़ सामान्य तुलना के लिए हैं। B17 की Table 2.8, nonpolar covalent radii देती है, जैसे carbon के लिए 77 pm, chlorine 99 pm और sodium 154 pm।"
+},
+{
+"en": "Two competing effects set the trends. As nuclear charge increases, electrons are pulled inward; as electrons are added, their mutual repulsion pushes outward. Across a period the first effect wins because Z* rises steadily, so radii fall, from 123 pm for lithium to 71 pm for fluorine. The decrease is steepest at the start of the period. Down a group a new shell is added at each step, so radii increase, from 123 pm (Li) to 154 (Na), 203 (K), 216 (Rb) and 235 pm (Cs). Lee notes that the contraction across a period is larger when a period includes ten transition elements, and larger still when it also includes fourteen lanthanides.",
+"hi": "दो प्रतिस्पर्धी प्रभाव trends तय करते हैं। Nuclear charge बढ़ने पर electrons अंदर खिंचते हैं; electrons जुड़ने पर उनका आपसी repulsion बाहर धकेलता है। Period में पहला प्रभाव जीतता है क्योंकि Z* लगातार बढ़ता है, इसलिए radii गिरती हैं, lithium के 123 pm से fluorine के 71 pm तक। कमी period की शुरुआत में सबसे तेज़ है। Group में नीचे हर कदम पर एक नया shell जुड़ता है, इसलिए radii बढ़ती हैं, 123 pm (Li) से 154 (Na), 203 (K), 216 (Rb) और 235 pm (Cs) तक। Lee बताते हैं कि जब period में दस transition elements हों तो contraction ज़्यादा होता है, और जब चौदह lanthanides भी हों तो और ज़्यादा।"
+},
+{
+"en": "Two contractions are important for heavier elements. The d-block contraction makes gallium (126 pm) only a little larger than aluminium (118 pm), although a new shell has been added, because the ten intervening 3d electrons shield poorly. The lanthanide contraction is more dramatic: across the fourteen lanthanides the 4f electrons shield so poorly that the third-row transition metals end up almost exactly the same size as those of the second row. Zirconium and hafnium have covalent radii of 145 and 144 pm, and niobium and tantalum both 134 pm. As a result, Zr and Hf, and Nb and Ta, are so similar chemically that they occur together in minerals and are hard to separate.",
+"hi": "भारी elements के लिए दो contractions महत्वपूर्ण हैं। d-block contraction, gallium (126 pm) को aluminium (118 pm) से सिर्फ़ थोड़ा बड़ा बनाता है, हालाँकि एक नया shell जुड़ा है, क्योंकि बीच के दस 3d electrons कमज़ोर shield करते हैं। Lanthanide contraction ज़्यादा नाटकीय है: चौदह lanthanides में 4f electrons इतने कमज़ोर shield करते हैं कि third-row transition metals, second row वालों के लगभग ठीक बराबर आकार के हो जाते हैं। Zirconium और hafnium की covalent radii 145 और 144 pm हैं, और niobium तथा tantalum दोनों की 134 pm। नतीजतन Zr और Hf, और Nb और Ta, रासायनिक रूप से इतने समान हैं कि वे minerals में साथ मिलते हैं और अलग करना कठिन है।"
+},
+{
+"en": "Ions follow clear rules. A cation is smaller than its atom: the outer shell is often removed completely, and the remaining electrons feel a larger effective charge. Lee gives metallic sodium as 1.86 Å but Na⁺ as 1.02 Å. An anion is larger than its atom because added electrons increase repulsion and lower Z*; chlorine's covalent radius is 0.99 Å but Cl⁻ is about 1.8 Å. For isoelectronic species, radius falls as nuclear charge rises: O²⁻ 126, F⁻ 119, Na⁺ 116, Mg²⁺ 86, Al³⁺ 68 pm (Shannon crystal radii, six-coordinate). Down a group ionic radii increase, as for O²⁻, S²⁻, Se²⁻ and Te²⁻ (126, 170, 184, 207 pm). For one element, higher charge means a smaller ion: Ti²⁺ 100, Ti³⁺ 81 and Ti⁴⁺ 75 pm.",
+"hi": "Ions साफ़ नियमों का पालन करते हैं। Cation अपने atom से छोटा है: बाहरी shell अक्सर पूरा हट जाता है, और बचे electrons ज़्यादा effective charge महसूस करते हैं। Lee, metallic sodium को 1.86 Å लेकिन Na⁺ को 1.02 Å देते हैं। Anion अपने atom से बड़ा है क्योंकि जोड़े गए electrons, repulsion बढ़ाते हैं और Z* घटाते हैं; chlorine की covalent radius 0.99 Å है लेकिन Cl⁻ लगभग 1.8 Å है। Isoelectronic species के लिए nuclear charge बढ़ने पर radius गिरती है: O²⁻ 126, F⁻ 119, Na⁺ 116, Mg²⁺ 86, Al³⁺ 68 pm (Shannon crystal radii, six-coordinate)। Group में नीचे ionic radii बढ़ती हैं, जैसे O²⁻, S²⁻, Se²⁻ और Te²⁻ के लिए (126, 170, 184, 207 pm)। एक element के लिए, ऊँचा charge मतलब छोटा ion: Ti²⁺ 100, Ti³⁺ 81 और Ti⁴⁺ 75 pm।"
+},
+{
+"en": "Ionic radii are less certain than they appear. X-ray diffraction measures the distance between Na⁺ and F⁻ in NaF accurately, but there is no unique way to divide it between the two ions. Goldschmidt, Pauling and Ahrens used different methods; Shannon's 1976 values are the most widely used. Shannon's crystal radii, used by Miessler, are about 14 pm larger for cations and 14 pm smaller for anions than the older ionic radii, because electron-density maps show cations to be larger than previously thought. Radii also depend on coordination number and, for transition-metal ions, on spin state: Shannon's tables give Fe²⁺ as 0.78 Å high spin but 0.61 Å low spin. Radii are therefore best treated as useful approximations, not constants.",
+"hi": "Ionic radii जितनी दिखती हैं उतनी निश्चित नहीं। X-ray diffraction, NaF में Na⁺ और F⁻ के बीच की दूरी सटीकता से मापता है, लेकिन इसे दोनों ions में बाँटने का कोई अनोखा तरीका नहीं। Goldschmidt, Pauling और Ahrens ने अलग methods use किए; Shannon के 1976 के मान सबसे ज़्यादा use होते हैं। Miessler द्वारा use की गई Shannon की crystal radii, पुरानी ionic radii से cations के लिए लगभग 14 pm बड़ी और anions के लिए 14 pm छोटी हैं, क्योंकि electron-density maps, cations को पहले सोचे गए से बड़ा दिखाते हैं। Radii, coordination number पर और transition-metal ions के लिए spin state पर भी निर्भर हैं: Shannon की tables, Fe²⁺ को high spin में 0.78 Å लेकिन low spin में 0.61 Å देती हैं। इसलिए radii को constants नहीं, उपयोगी अनुमान मानना सबसे अच्छा है।"
+}
+],
+"fig": "at10_radii",
+"key": {
+"en": "Radii fall across a period and rise down a group. Cations < atom < anion. Isoelectronic: more protons = smaller. Lanthanide contraction: 4d ≈ 5d sizes (Zr ≈ Hf, Nb ≈ Ta).",
+"hi": "Radii, period में गिरती हैं और group में नीचे बढ़ती हैं। Cations < atom < anion। Isoelectronic: ज़्यादा protons = छोटा। Lanthanide contraction: 4d ≈ 5d आकार (Zr ≈ Hf, Nb ≈ Ta)।"
+},
+"figs": [
+"at10_radii",
+"at11_ionic_radii"
+]
+}
+]
+},
+"INO-01-09": {
+"examples": [
+{
+"q": {
+"en": "H ionization in kJ mol⁻¹.",
+"hi": "kJ mol⁻¹ में H ionization।"
+},
+"steps": [
+{
+"en": "13.6 eV × 96.485.",
+"hi": "13.6 eV × 96.485।"
+}
+],
+"a": {
+"en": "≈ 1312 kJ mol⁻¹",
+"hi": "≈ 1312 kJ mol⁻¹"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N vs O.",
+"hi": "N बनाम O।"
+},
+"steps": [
+{
+"en": "O has a paired 2p electron.",
+"hi": "O में paired 2p electron।"
+},
+{
+"en": "Pair repulsion lowers IE.",
+"hi": "Pair repulsion IE घटाता।"
+}
+],
+"a": {
+"en": "IE(N) > IE(O)",
+"hi": "IE(N) > IE(O)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Na successive IEs.",
+"hi": "Na के successive IEs।"
+},
+"steps": [
+{
+"en": "IE₁ 496.",
+"hi": "IE₁ 496।"
+},
+{
+"en": "IE₂ 4562 (core).",
+"hi": "IE₂ 4562 (core)।"
+}
+],
+"a": {
+"en": "Huge jump after 1",
+"hi": "1 के बाद बड़ी छलाँग"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cl vs F electron affinity.",
+"hi": "Cl बनाम F electron affinity।"
+},
+"steps": [
+{
+"en": "F is small, crowded.",
+"hi": "F छोटा, भीड़भाड़।"
+},
+{
+"en": "Cl 349 > F 328 kJ mol⁻¹.",
+"hi": "Cl 349 > F 328 kJ mol⁻¹।"
+}
+],
+"a": {
+"en": "Cl largest",
+"hi": "Cl सबसे बड़ा"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Noble gases.",
+"hi": "Noble gases।"
+},
+"steps": [
+{
+"en": "Next electron in new shell.",
+"hi": "अगला electron नए shell में।"
+}
+],
+"a": {
+"en": "EA ≤ 0",
+"hi": "EA ≤ 0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "O second EA.",
+"hi": "O का दूसरा EA।"
+},
+"steps": [
+{
+"en": "O⁻ + e⁻ repelled.",
+"hi": "O⁻ + e⁻ प्रतिकर्षित।"
+},
+{
+"en": "Endothermic.",
+"hi": "Endothermic।"
+}
+],
+"a": {
+"en": "Needs lattice energy",
+"hi": "Lattice energy चाहिए"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which has the higher first ionization energy, and why: Be or B?",
+"hi": "किसकी पहली ionization energy ज़्यादा है, और क्यों: Be या B?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Be (899) > B (801 kJ mol⁻¹): boron's electron is in 2p, higher in energy and shielded by 2s².",
+"hi": "Be (899) > B (801 kJ mol⁻¹): boron का electron 2p में है, ऊँची energy वाला और 2s² से shield होता है।"
+}
+],
+"why_not": {
+"en": "A: the subshell effect outweighs +1 nuclear charge. B: 2p penetrates less than 2s. D: they differ by ≈ 100 kJ mol⁻¹.",
+"hi": "A: subshell प्रभाव, +1 nuclear charge से ज़्यादा है। B: 2p, 2s से कम penetrate करता है। D: अंतर ≈ 100 kJ mol⁻¹।"
+},
+"options": [
+{
+"en": "B, because it has a larger nuclear charge",
+"hi": "B, because it has a larger nuclear charge"
+},
+{
+"en": "B, because 2p electrons penetrate more",
+"hi": "B, because 2p electrons penetrate more"
+},
+{
+"en": "Be, because B loses a 2p electron that is higher in energy",
+"hi": "Be, because B loses a 2p electron that is higher in energy"
+},
+{
+"en": "they are equal",
+"hi": "they are equal"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): The first ionization energy of oxygen is lower than that of nitrogen.\nReason (R): Oxygen has a higher effective nuclear charge than nitrogen.",
+"hi": "Assertion (A): Oxygen की पहली ionization energy, nitrogen से कम है।\nReason (R): Oxygen का effective nuclear charge, nitrogen से ज़्यादा है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but higher Z* would raise IE; the lower IE of O is due to pairing repulsion (Πc) for its fourth 2p electron.",
+"hi": "दोनों सही, लेकिन ऊँचा Z*, IE बढ़ाता; O की कम IE, उसके चौथे 2p electron के pairing repulsion (Πc) से है।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Successive ionization energies of an element are 578, 1817, 2745, 11577 kJ mol⁻¹. The element is most likely in group:",
+"hi": "एक element की लगातार ionization energies 578, 1817, 2745, 11577 kJ mol⁻¹ हैं। Element सबसे संभवतः किस group में है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The big jump is after the third electron, so three valence electrons: group 13 (aluminium).",
+"hi": "बड़ा उछाल तीसरे electron के बाद है, इसलिए तीन valence electrons: group 13 (aluminium)।"
+}
+],
+"why_not": {
+"en": "B: jump after the second. C: after the fourth. D: after the fifth.",
+"hi": "B: दूसरे के बाद उछाल। C: चौथे के बाद। D: पाँचवें के बाद।"
+},
+"options": [
+{
+"en": "13",
+"hi": "13"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "14",
+"hi": "14"
+},
+{
+"en": "15",
+"hi": "15"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which element has the largest electron affinity?",
+"hi": "किस element की electron affinity सबसे बड़ी है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Cl (349 kJ mol⁻¹) > F (328): fluorine's small 2p shell has more electron–electron repulsion.",
+"hi": "Cl (349 kJ mol⁻¹) > F (328): fluorine के छोटे 2p shell में ज़्यादा electron–electron repulsion है।"
+}
+],
+"why_not": {
+"en": "A: 328. B: 141. C: 325.",
+"hi": "A: 328। B: 141। C: 325।"
+},
+"options": [
+{
+"en": "F",
+"hi": "F"
+},
+{
+"en": "O",
+"hi": "O"
+},
+{
+"en": "Br",
+"hi": "Br"
+},
+{
+"en": "Cl",
+"hi": "Cl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which element has the highest first ionization energy?",
+"hi": "किस element की first ionization energy सबसे अधिक?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Helium.",
+"hi": "Helium।"
+}
+],
+"why_not": {
+"en": "B, C, D: lower.",
+"hi": "B, C, D: कम।"
+},
+"options": [
+{
+"en": "He",
+"hi": "He"
+},
+{
+"en": "Ne",
+"hi": "Ne"
+},
+{
+"en": "F",
+"hi": "F"
+},
+{
+"en": "H",
+"hi": "H"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The second ionization energy of Na is very large because:",
+"hi": "Na की second ionization energy बहुत बड़ी क्यों?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The electron comes from the noble-gas core.",
+"hi": "Electron noble-gas core से आता।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "Na is a metal",
+"hi": "Na is a metal"
+},
+{
+"en": "it removes a core electron",
+"hi": "it removes a core electron"
+},
+{
+"en": "Na⁺ has a 3s electron",
+"hi": "Na⁺ has a 3s electron"
+},
+{
+"en": "Na has low Z",
+"hi": "Na has low Z"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Noble gases have electron affinities that are:",
+"hi": "Noble gases की electron affinities:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "About zero or negative: the added electron must enter a new shell.",
+"hi": "लगभग शून्य या negative: जोड़ा electron नए shell में जाता।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "the largest",
+"hi": "the largest"
+},
+{
+"en": "about 300 kJ mol⁻¹",
+"hi": "about 300 kJ mol⁻¹"
+},
+{
+"en": "about zero or negative",
+"hi": "about zero or negative"
+},
+{
+"en": "equal to their IE",
+"hi": "equal to their IE"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The ionization energy of hydrogen, 13.6 eV, is in kJ mol⁻¹:",
+"hi": "Hydrogen की ionization energy, 13.6 eV, kJ mol⁻¹ में:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "13.6 × 96.485 ≈ 1312.",
+"hi": "13.6 × 96.485 ≈ 1312।"
+}
+],
+"why_not": {
+"en": "B: Li. C: He.",
+"hi": "B: Li। C: He।"
+},
+"options": [
+{
+"en": "136",
+"hi": "136"
+},
+{
+"en": "520",
+"hi": "520"
+},
+{
+"en": "2372",
+"hi": "2372"
+},
+{
+"en": "1312",
+"hi": "1312"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The ionization energy (IE), or ionization potential, is the energy needed to remove an electron from a gaseous atom or ion: A(g) → A⁺(g) + e⁻ for the first ionization energy, A⁺(g) → A²⁺(g) + e⁻ for the second, and so on. It is measured from atomic spectra (the convergence limit of a Rydberg series) and expressed in kJ mol⁻¹ or eV per atom (1 eV per atom = 96.48 kJ mol⁻¹). Lee lists the factors that control it: the size of the atom, the nuclear charge, how effectively inner shells screen the nucleus, and the type of electron removed, with s more tightly held than p, p than d, and d than f.",
+"hi": "Ionization energy (IE), या ionization potential, gaseous atom या ion से एक electron हटाने के लिए ज़रूरी energy है: पहली ionization energy के लिए A(g) → A⁺(g) + e⁻, दूसरी के लिए A⁺(g) → A²⁺(g) + e⁻, आदि। यह atomic spectra से मापी जाती है (Rydberg series की convergence limit) और kJ mol⁻¹ या eV प्रति atom में दी जाती है (1 eV प्रति atom = 96.48 kJ mol⁻¹)। Lee इसे नियंत्रित करने वाले factors गिनाते हैं: atom का आकार, nuclear charge, inner shells कितनी अच्छी तरह nucleus को screen करते हैं, और हटाए गए electron का प्रकार, जिसमें s, p से, p, d से, और d, f से ज़्यादा मज़बूती से बंधा है।"
+},
+{
+"en": "The plot of first ionization energy against atomic number shows the shell structure directly. Each period begins with a low value for the alkali metal, whose single s electron lies outside a noble-gas core, and ends with a maximum at the noble gas. Across a period the general trend is upward because Z* rises, but there are regular dips. Boron (801 kJ mol⁻¹) is lower than beryllium (899) because boron's electron is in a 2p orbital, which is higher in energy and partly shielded by the 2s pair. Oxygen (1314) is lower than nitrogen (1402) because oxygen's fourth 2p electron must pair with another in the same orbital, and the extra repulsion Πc makes it easier to remove. The same pattern appears for Mg/Al and P/S in period 3.",
+"hi": "पहली ionization energy का atomic number के साथ plot, shell structure को सीधे दिखाता है। हर period, alkali metal के कम मान से शुरू होता है, जिसका अकेला s electron, noble-gas core के बाहर है, और noble gas पर maximum के साथ ख़त्म होता है। Period में सामान्य trend ऊपर है क्योंकि Z* बढ़ता है, लेकिन नियमित गिरावटें हैं। Boron (801 kJ mol⁻¹), beryllium (899) से कम है क्योंकि boron का electron एक 2p orbital में है, जो energy में ऊँचा है और 2s pair से आंशिक रूप से shield होता है। Oxygen (1314), nitrogen (1402) से कम है क्योंकि oxygen का चौथा 2p electron उसी orbital में दूसरे के साथ pair होना चाहिए, और अतिरिक्त repulsion Πc उसे हटाना आसान बनाता है। Period 3 में Mg/Al और P/S के लिए वही pattern दिखता है।"
+},
+{
+"en": "Successive ionization energies reveal the number of valence electrons. Lithium's first ionization energy is 520 kJ mol⁻¹ but its second is 7296, because the second electron must come from the 1s core. For magnesium the first three values are about 738, 1451 and 7733 kJ mol⁻¹: the third jumps because it breaks into the neon core. Lee uses such data to explain why group 1 metals form only M⁺ and group 2 metals only M²⁺. Down a group, first ionization energies usually fall, but group 13 is irregular: B 801, Al 577, Ga 579, In 558 and Tl 589 kJ mol⁻¹. Gallium and thallium follow the d-block and lanthanide contractions, which raise their Z* and keep their ionization energies high.",
+"hi": "लगातार ionization energies, valence electrons की संख्या बताती हैं। Lithium की पहली ionization energy 520 kJ mol⁻¹ है लेकिन दूसरी 7296, क्योंकि दूसरा electron 1s core से आना चाहिए। Magnesium के लिए पहले तीन मान लगभग 738, 1451 और 7733 kJ mol⁻¹ हैं: तीसरा उछलता है क्योंकि वह neon core में घुसता है। Lee ऐसे data से समझाते हैं कि group 1 metals सिर्फ़ M⁺ और group 2 metals सिर्फ़ M²⁺ क्यों बनाते हैं। Group में नीचे पहली ionization energies आमतौर पर गिरती हैं, लेकिन group 13 अनियमित है: B 801, Al 577, Ga 579, In 558 और Tl 589 kJ mol⁻¹। Gallium और thallium, d-block और lanthanide contractions के बाद आते हैं, जो उनका Z* बढ़ाते हैं और उनकी ionization energies ऊँची रखते हैं।"
+},
+{
+"en": "Electron affinity (EA) describes the energy change for adding an electron to a gaseous atom. Sign conventions differ, so care is needed. Miessler defines EA as ΔU for removing the electron from the anion, A⁻(g) → A(g) + e⁻, which makes EA positive when the anion is stable; in this sense it is the 'zeroth ionization energy'. Lee describes EA as the energy released when an electron is added to the atom, which is the same magnitude. Typical values are F 328, Cl 349, Br 325, O 141, C 122, H 73 and Li 60 kJ mol⁻¹. Noble gases and the group 2 elements have zero or negative electron affinities, because the added electron would have to enter a new, higher shell or subshell, and nitrogen's is close to zero because its half-filled 2p set must accept a paired electron.",
+"hi": "Electron affinity (EA), gaseous atom में एक electron जोड़ने पर energy बदलाव बताती है। Sign conventions अलग हैं, इसलिए सावधानी चाहिए। Miessler, EA को anion से electron हटाने के ΔU के रूप में परिभाषित करते हैं, A⁻(g) → A(g) + e⁻, जिससे anion stable होने पर EA positive होती है; इस अर्थ में यह 'zeroth ionization energy' है। Lee, EA को atom में electron जोड़ने पर निकलने वाली energy बताते हैं, जो उसी परिमाण की है। सामान्य मान F 328, Cl 349, Br 325, O 141, C 122, H 73 और Li 60 kJ mol⁻¹ हैं। Noble gases और group 2 elements की electron affinities शून्य या negative हैं, क्योंकि जोड़ा गया electron एक नए, ऊँचे shell या subshell में जाना होगा, और nitrogen की लगभग शून्य है क्योंकि उसके half-filled 2p set को एक paired electron लेना होगा।"
+}
+],
+"fig": "at12_ionization",
+"key": {
+"en": "IE₁ rises across a period (dips at B/Al and O/S) and falls down a group (except Ga, Tl). Big jumps in successive IEs mark the start of a noble-gas core.",
+"hi": "IE₁ period में बढ़ती है (B/Al और O/S पर dips) और group में नीचे गिरती है (Ga, Tl छोड़कर)। लगातार IEs में बड़े उछाल, noble-gas core की शुरुआत बताते हैं।"
+},
+"figs": [
+"at12_ionization"
+]
+}
+]
+},
+"INO-01-10": {
+"examples": [
+{
+"q": {
+"en": "Mulliken scale.",
+"hi": "Mulliken scale।"
+},
+"steps": [
+{
+"en": "χ ∝ (IE + EA)/2.",
+"hi": "χ ∝ (IE + EA)/2।"
+},
+{
+"en": "Uses valence-state values.",
+"hi": "Valence-state values।"
+}
+],
+"a": {
+"en": "Atomic property",
+"hi": "Atomic property"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Allred–Rochow.",
+"hi": "Allred–Rochow।"
+},
+"steps": [
+{
+"en": "Force on electron at surface.",
+"hi": "Surface पर electron पर बल।"
+},
+{
+"en": "χ ∝ Z*/r².",
+"hi": "χ ∝ Z*/r²।"
+}
+],
+"a": {
+"en": "Size and charge",
+"hi": "Size और charge"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Trends.",
+"hi": "Trends।"
+},
+"steps": [
+{
+"en": "Up and to the right.",
+"hi": "ऊपर और दाएँ।"
+},
+{
+"en": "F 3.98 highest.",
+"hi": "F 3.98 सबसे अधिक।"
+}
+],
+"a": {
+"en": "F > O > N ≈ Cl",
+"hi": "F > O > N ≈ Cl"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Bond polarity.",
+"hi": "Bond polarity।"
+},
+"steps": [
+{
+"en": "Δχ(HCl) = 0.96.",
+"hi": "Δχ(HCl) = 0.96।"
+},
+{
+"en": "Polar covalent.",
+"hi": "Polar covalent।"
+}
+],
+"a": {
+"en": "δ⁺H–Clδ⁻",
+"hi": "δ⁺H–Clδ⁻"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fajans: LiI.",
+"hi": "Fajans: LiI।"
+},
+"steps": [
+{
+"en": "Small Li⁺ polarizes.",
+"hi": "छोटा Li⁺ polarize करता।"
+},
+{
+"en": "Large I⁻ polarizable.",
+"hi": "बड़ा I⁻ polarizable।"
+}
+],
+"a": {
+"en": "Most covalent",
+"hi": "सबसे covalent"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Diagonal relationship.",
+"hi": "Diagonal relationship।"
+},
+"steps": [
+{
+"en": "Li ~ Mg; Be ~ Al; B ~ Si.",
+"hi": "Li ~ Mg; Be ~ Al; B ~ Si।"
+},
+{
+"en": "Similar charge/size.",
+"hi": "समान charge/size।"
+}
+],
+"a": {
+"en": "Similar chemistry",
+"hi": "समान chemistry"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Using Pauling's method with D(H–H) = 436, D(F–F) = 155 and D(H–F) = 565 kJ mol⁻¹, calculate χF − χH (two decimals).",
+"hi": "D(H–H) = 436, D(F–F) = 155 और D(H–F) = 565 kJ mol⁻¹ के साथ Pauling की method से χF − χH निकालिए (दो दशमलव)।"
+},
+"answer": "1.78",
+"steps": [
+{
+"en": "√(436 × 155) = √67 580 = 260.0; Δ = 565 − 260.0 = 305.0; χF − χH = 0.102 × √305.0 = 0.102 × 17.46 = 1.78 (tabulated 3.98 − 2.20 = 1.78).",
+"hi": "√(436 × 155) = √67 580 = 260.0; Δ = 565 − 260.0 = 305.0; χF − χH = 0.102 × √305.0 = 0.102 × 17.46 = 1.78 (tabulated 3.98 − 2.20 = 1.78)।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): AlI₃ is more ionic than AlF₃.\nReason (R): Large anions are more easily polarized by small, highly charged cations.",
+"hi": "Assertion (A): AlI₃, AlF₃ से ज़्यादा ionic है।\nReason (R): बड़े anions, छोटे, ऊँचे charge वाले cations से ज़्यादा आसानी से polarize होते हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: AlI₃ is more covalent (large polarizable I⁻); R true (Fajans' rule).",
+"hi": "A गलत: AlI₃ ज़्यादा covalent है (बड़ा polarizable I⁻); R सही (Fajans का नियम)।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using Lee's conversion (IE + EA)/540 with IE = 1251 and EA = 349 kJ mol⁻¹, the Mulliken electronegativity of chlorine on the Pauling scale is about:",
+"hi": "Lee के रूपांतरण (IE + EA)/540 से, IE = 1251 और EA = 349 kJ mol⁻¹ के साथ, Pauling scale पर chlorine की Mulliken electronegativity लगभग है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "(1251 + 349)/540 = 1600/540 = 2.96.",
+"hi": "(1251 + 349)/540 = 1600/540 = 2.96।"
+}
+],
+"why_not": {
+"en": "A: fluorine (Pauling). B: forgets to divide properly. D: uses /270 (no averaging).",
+"hi": "A: fluorine (Pauling)। B: ठीक से भाग नहीं दिया। D: /270 use किया (औसत नहीं)।"
+},
+"options": [
+{
+"en": "3.98",
+"hi": "3.98"
+},
+{
+"en": "1.60",
+"hi": "1.60"
+},
+{
+"en": "2.96",
+"hi": "2.96"
+},
+{
+"en": "5.93",
+"hi": "5.93"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair shows a diagonal relationship?",
+"hi": "कौन सी जोड़ी diagonal relationship दिखाती है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Be and Al have similar charge/radius ratios: both form amphoteric hydroxides and covalent, Lewis-acidic halides.",
+"hi": "Be और Al के charge/radius ratios मिलते-जुलते हैं: दोनों amphoteric hydroxides और covalent, Lewis-acidic halides बनाते हैं।"
+}
+],
+"why_not": {
+"en": "B, C, D: vertical (same group) relationships.",
+"hi": "B, C, D: vertical (एक ही group) संबंध।"
+},
+"options": [
+{
+"en": "Be and Al",
+"hi": "Be and Al"
+},
+{
+"en": "Be and Mg",
+"hi": "Be and Mg"
+},
+{
+"en": "Na and K",
+"hi": "Na and K"
+},
+{
+"en": "C and Si",
+"hi": "C and Si"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The most electronegative element on the Pauling scale is:",
+"hi": "Pauling scale पर सबसे electronegative element:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Fluorine (3.98).",
+"hi": "Fluorine (3.98)।"
+}
+],
+"why_not": {
+"en": "A, C: lower. D: no value.",
+"hi": "A, C: कम। D: value नहीं।"
+},
+"options": [
+{
+"en": "oxygen",
+"hi": "oxygen"
+},
+{
+"en": "fluorine",
+"hi": "fluorine"
+},
+{
+"en": "chlorine",
+"hi": "chlorine"
+},
+{
+"en": "neon",
+"hi": "neon"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Allred–Rochow electronegativity is based on:",
+"hi": "Allred–Rochow electronegativity किस पर आधारित?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Z*/r², the electrostatic force at the atom's surface.",
+"hi": "Z*/r², atom की surface पर electrostatic बल।"
+}
+],
+"why_not": {
+"en": "A: Pauling. B: Mulliken. D: no.",
+"hi": "A: Pauling। B: Mulliken। D: नहीं।"
+},
+"options": [
+{
+"en": "bond energies",
+"hi": "bond energies"
+},
+{
+"en": "IE + EA",
+"hi": "IE + EA"
+},
+{
+"en": "Z*/r²",
+"hi": "Z*/r²"
+},
+{
+"en": "lattice energies",
+"hi": "lattice energies"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "By Fajans' rules, which compound has the most covalent character?",
+"hi": "Fajans के नियमों से किस compound में सबसे अधिक covalent character?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "LiI: small cation, large polarizable anion.",
+"hi": "LiI: छोटा cation, बड़ा polarizable anion।"
+}
+],
+"why_not": {
+"en": "A, B, C: small anion.",
+"hi": "A, B, C: छोटा anion।"
+},
+"options": [
+{
+"en": "NaF",
+"hi": "NaF"
+},
+{
+"en": "KF",
+"hi": "KF"
+},
+{
+"en": "LiF",
+"hi": "LiF"
+},
+{
+"en": "LiI",
+"hi": "LiI"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Mulliken electronegativity is proportional to:",
+"hi": "Mulliken electronegativity किसके अनुपाती?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The average of ionization energy and electron affinity.",
+"hi": "Ionization energy और electron affinity का औसत।"
+}
+],
+"why_not": {
+"en": "B: Pauling. C: Allred–Rochow.",
+"hi": "B: Pauling। C: Allred–Rochow।"
+},
+"options": [
+{
+"en": "(IE + EA)/2",
+"hi": "(IE + EA)/2"
+},
+{
+"en": "bond energy difference",
+"hi": "bond energy difference"
+},
+{
+"en": "Z*/r²",
+"hi": "Z*/r²"
+},
+{
+"en": "atomic mass",
+"hi": "atomic mass"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Electronegativity, χ, is the ability of an atom in a molecule to attract the shared electrons of a bond to itself. Unlike ionization energy it is not a property of a free atom, and it cannot be measured directly, so several scales exist. Pauling introduced the idea in the 1930s from bond energies. He noticed that a bond between different atoms is stronger than the average of the two homonuclear bonds; for example the H–Cl bond energy (432 kJ mol⁻¹) exceeds the geometric mean of H–H (436) and Cl–Cl (243), which is 326 kJ mol⁻¹. He attributed the extra energy Δ to ionic character and set χA − χB = 0.102√Δ with Δ in kJ mol⁻¹ (0.208√Δ in kcal mol⁻¹), fixing fluorine at 4.0. Modern values, for example F 3.98, O 3.44, Cl 3.16, N 3.04, C 2.55 and H 2.20, are revisions of the same scale.",
+"hi": "Electronegativity, χ, molecule में किसी atom की वह क्षमता है जिससे वह bond के साझा electrons को अपनी ओर खींचता है। Ionization energy के उलट यह free atom का गुण नहीं, और इसे सीधे मापा नहीं जा सकता, इसलिए कई scales हैं। Pauling ने 1930s में यह विचार bond energies से दिया। उन्होंने देखा कि अलग atoms के बीच bond, दो homonuclear bonds के औसत से ज़्यादा मज़बूत है; उदाहरण के लिए H–Cl bond energy (432 kJ mol⁻¹), H–H (436) और Cl–Cl (243) के geometric mean, 326 kJ mol⁻¹ से ज़्यादा है। उन्होंने अतिरिक्त energy Δ को ionic character से जोड़ा और χA − χB = 0.102√Δ रखा, Δ kJ mol⁻¹ में (kcal mol⁻¹ में 0.208√Δ), fluorine को 4.0 पर तय करते हुए। आधुनिक मान, जैसे F 3.98, O 3.44, Cl 3.16, N 3.04, C 2.55 और H 2.20, उसी scale के संशोधन हैं।"
+},
+{
+"en": "Other scales use atomic properties. Mulliken proposed in 1934 that electronegativity is the average of the ionization energy and electron affinity, (IE + EA)/2, since an atom that holds its own electron tightly and readily accepts another will attract bonding electrons. Lee converts this to the Pauling scale as (IE + EA)/540 with energies in kJ mol⁻¹: fluorine gives (1681 + 328)/540 = 3.72 and chlorine (1251 + 349)/540 = 2.96. The method has a clear physical basis and can give different values for different oxidation states, but few electron affinities were known accurately. Allred and Rochow (1958) took electronegativity as the electrostatic force on an electron at the covalent radius, proportional to Z*/r², with Z* from Slater's rules; the usual conversion is χ = 0.359Z*/r² + 0.744 with r in Å. Miessler uses Allen's configuration-energy scale, the average one-electron energy of the valence s and p electrons. All these scales agree well for main-group elements.",
+"hi": "दूसरे scales, atomic गुण use करते हैं। Mulliken ने 1934 में प्रस्ताव रखा कि electronegativity, ionization energy और electron affinity का औसत है, (IE + EA)/2, क्योंकि जो atom अपना electron मज़बूती से पकड़ता है और दूसरा आसानी से लेता है, वह bonding electrons को आकर्षित करेगा। Lee इसे Pauling scale पर (IE + EA)/540 में बदलते हैं, energies kJ mol⁻¹ में: fluorine (1681 + 328)/540 = 3.72 और chlorine (1251 + 349)/540 = 2.96 देता है। Method का साफ़ भौतिक आधार है और अलग oxidation states के लिए अलग मान दे सकती है, लेकिन कुछ ही electron affinities सटीक ज्ञात थीं। Allred और Rochow (1958) ने electronegativity को covalent radius पर electron पर electrostatic force माना, Z*/r² के समानुपाती, Z* Slater के नियमों से; सामान्य रूपांतरण χ = 0.359Z*/r² + 0.744 है, r Å में। Miessler, Allen का configuration-energy scale use करते हैं, valence s और p electrons की औसत one-electron energy। Main-group elements के लिए ये सभी scales अच्छी तरह सहमत हैं।"
+},
+{
+"en": "Electronegativity difference predicts bond polarity. Lee's figure, based on dipole moments, gives about 4% ionic character for HI, 11% for HBr, 19% for HCl and 45% for HF; a bond is about 50% ionic when Δχ ≈ 1.7. Pauling's empirical curve, percent ionic character = 100[1 − exp(−Δχ²/4)], follows the same shape. Rather than calling a bond simply ionic or covalent, it is better to recognize a continuous range. Lee's Fajans' rules describe the same continuum from the ionic side: covalent character increases when the cation is small and highly charged (high polarizing power), when the anion is large and easily polarized, and when the cation lacks a noble-gas configuration, as for Cu⁺, Ag⁺ or Pb²⁺. Thus AlI₃ and CuCl are much more covalent than NaCl.",
+"hi": "Electronegativity अंतर, bond polarity की भविष्यवाणी करता है। Dipole moments पर आधारित Lee की figure, HI के लिए लगभग 4% ionic character, HBr 11%, HCl 19% और HF 45% देती है; Δχ ≈ 1.7 पर bond लगभग 50% ionic है। Pauling का empirical curve, percent ionic character = 100[1 − exp(−Δχ²/4)], वही आकार follow करता है। Bond को सीधे ionic या covalent कहने के बजाय एक निरंतर range पहचानना बेहतर है। Lee के Fajans के नियम, ionic पक्ष से वही continuum बताते हैं: covalent character बढ़ता है जब cation छोटा और ऊँचे charge वाला हो (ऊँची polarizing power), जब anion बड़ा और आसानी से polarize होने वाला हो, और जब cation में noble-gas configuration न हो, जैसे Cu⁺, Ag⁺ या Pb²⁺। इस तरह AlI₃ और CuCl, NaCl से कहीं ज़्यादा covalent हैं।"
+},
+{
+"en": "The trends combine into the familiar map of the periodic table. Metallic character, the tendency to lose electrons, increases down a group and decreases across a period, so the most electropositive elements are at the lower left and the most non-metallic at the upper right. Oxides follow suit: Na₂O is strongly basic, Al₂O₃ amphoteric and SO₂ acidic. Diagonal relationships link Li with Mg, Be with Al and B with Si, because moving right raises charge while moving down raises size, leaving similar charge-to-radius ratios and polarizing power. Lithium and magnesium carbonates both decompose easily on heating, and beryllium and aluminium hydroxides are both amphoteric. Finally, the heavy p-block elements show the inert-pair effect: thallium, lead and bismuth prefer oxidation states two below the group maximum, Tl(I), Pb(II) and Bi(III), because the 6s² pair is held tightly by poor shielding from the filled 4f and 5d shells and by relativistic contraction. Pb(IV) and Bi(V) compounds are therefore strong oxidants.",
+"hi": "ये trends मिलकर periodic table का परिचित नक्शा बनाते हैं। Metallic character, यानी electrons खोने की प्रवृत्ति, group में नीचे बढ़ती है और period में घटती है, इसलिए सबसे electropositive elements नीचे बाईं ओर हैं और सबसे non-metallic ऊपर दाईं ओर। Oxides भी उसी तरह: Na₂O strongly basic है, Al₂O₃ amphoteric और SO₂ acidic। Diagonal relationships, Li को Mg से, Be को Al से और B को Si से जोड़ते हैं, क्योंकि दाईं ओर जाना charge बढ़ाता है जबकि नीचे जाना आकार, जिससे charge-to-radius ratios और polarizing power मिलते-जुलते रहते हैं। Lithium और magnesium carbonates दोनों गरम करने पर आसानी से decompose होते हैं, और beryllium तथा aluminium hydroxides दोनों amphoteric हैं। आख़िर में भारी p-block elements, inert-pair effect दिखाते हैं: thallium, lead और bismuth, group maximum से दो कम oxidation states पसंद करते हैं, Tl(I), Pb(II) और Bi(III), क्योंकि 6s² pair, भरे 4f और 5d shells की कमज़ोर shielding और relativistic contraction से मज़बूती से बंधा है। इसलिए Pb(IV) और Bi(V) compounds, strong oxidants हैं।"
+}
+],
+"fig": "at13_electronegativity",
+"key": {
+"en": "Pauling: χA − χB = 0.102√Δ. Mulliken: (IE + EA)/2 (≈ (IE + EA)/540 in Pauling units). Allred–Rochow: ∝ Z*/r². Δχ ≈ 1.7 ≈ 50% ionic. Fajans: small, highly charged cation + large anion → covalent.",
+"hi": "Pauling: χA − χB = 0.102√Δ। Mulliken: (IE + EA)/2 (Pauling units में ≈ (IE + EA)/540)। Allred–Rochow: ∝ Z*/r²। Δχ ≈ 1.7 ≈ 50% ionic। Fajans: छोटा, ऊँचे charge वाला cation + बड़ा anion → covalent।"
+},
+"figs": [
+"at13_electronegativity",
+"at14_relationships"
+]
+}
+]
+}
+}
+}

@@ -1,0 +1,2 @@
+from _ino01_a import t06
+VIDEOS = t06()
