@@ -21,7 +21,7 @@ def example(q, intro, steps, ans, mols=None, tag=""):
 def recap(heading, cards):
     """cards = [(title, text_en, text_hi, colour, say_en, say_hi)]"""
     return {"kind": "recap", "heading": heading, "cards": cards}
-def quiz(q, opts, answer, say_q, say_a, hold=5.0):
+def quiz(q, opts, answer, say_q, say_a, hold=3.0):
     return {"kind": "quiz", "q": q, "opts": opts, "answer": answer, "say_q": say_q, "say_a": say_a, "hold": hold}
 def end(t, sub, say): return {"kind": "end", "title": t, "sub": sub, "say": say}
 
@@ -93,7 +93,7 @@ def _extra_scenes(tid, chapter, scenes):
                             {"en": "Practice question. " + q["stem"]["en"] + " " + read_en + " Pause the video and pick your answer.",
                              "hi": "Practice सवाल। " + q["stem"]["hi"] + " " + read_hi + " वीडियो रोककर अपना answer चुनिए।"},
                             {"en": f"The answer is {keys[i]}. {o[i]['en']}. {sol_en}",
-                             "hi": f"सही answer है {keys[i]}। {o[i]['hi']}। {sol_hi}"}, hold=6.0))
+                             "hi": f"सही answer है {keys[i]}। {o[i]['hi']}। {sol_hi}"}, hold=3.0))
         elif q["steps"]:
             ans = q["answer"] if isinstance(q["answer"], dict) else {"en": str(q["answer"]), "hi": str(q["answer"])}
             steps = [(st["en"], st["hi"], st["en"], st["hi"]) for st in q["steps"]]
@@ -140,14 +140,17 @@ def _lesson_scenes(tid, used=()):
         n = max(len(en), len(hi))
         en += [""] * (n - len(en)); hi += [""] * (n - len(hi))
         # merge into equal beat counts; key point appears on the last beat
-        beats = [(en[i] or ".", hi[i] or "।", []) for i in range(n)]
+        def _pt(x, lim=110):
+            x = x.strip()
+            return x if len(x) <= lim else x[:lim].rsplit(" ", 1)[0] + " …"
+        beats = [(en[i] or ".", hi[i] or "।", [("pt", _pt(en[i]), _pt(hi[i]))] if (en[i] or hi[i]) else []) for i in range(n)]
         if sec.get("key"):
             beats.append(("Key point. " + sec["key"]["en"], "Key point। " + sec["key"]["hi"], [("key", sec["key"]["en"], sec["key"]["hi"])]))
         cands = [FIG + cid + "/" + f + ".svg" for f in sec.get("figs", [])]
         cands = [c for c in cands if _os.path.exists(c)]
         fresh = [c for c in cands if _os.path.basename(c) not in used]     # prefer figures the video has not shown
         order = fresh + [c for c in cands if c not in fresh]
-        parts = [beats[i:i + 4] for i in range(0, len(beats), 4)]          # short parts, so the screen moves on
+        parts = [beats[i:i + 3] for i in range(0, len(beats), 3)]          # short parts, so the screen moves on
         if len(parts) > 1 and len(parts[-1]) == 1: last = parts.pop(); parts[-1] += last
         group = []
         for j, pb in enumerate(parts):
@@ -204,7 +207,7 @@ def _build(tid, chapter, topic_label, scenes):
             elif kd == "quiz":
                 V.append({"kind": "quiz", "q": s["q"][lang], "opts": [o[lang] for o in s["opts"]], "answer": s["answer"],
                           "think_beat": 1, "reveal_beat": 2,
-                          "beats": [{"say": s["say_q"][lang]}, {"hold": s["hold"]}, {"say": s["say_a"][lang]}]})
+                          "beats": [{"say": s["say_q"][lang]}, {"hold": min(s["hold"], 3.0)}, {"say": s["say_a"][lang]}]})
         out[lang] = {"id": f"{tid}_{lang}", "lang": lang, "chapter": chapter, "topic_label": topic_label,
                      "labels": {"next": L["next"], "quick": L["quick"]}, "scenes": V}
     return out

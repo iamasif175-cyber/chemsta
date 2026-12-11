@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FPS = 30
 W, H, DSF = 1280, 720, 1.5            # CSS px; output 1920x1080
 VOICE = {"en": "voices/en_US-ryan-high.onnx", "hi": "voices/hi_IN-rohan-medium.onnx"}
-GAP = 0.45                              # silence between beats (s)
+GAP = 0.65                              # silence between beats (s)
 LEAD, TAIL = 0.35, 0.9                  # silence at scene start / end (s)
 GRAD = "radial-gradient(circle at 12% 100%, #E64980 0%, #9C36B5 30%, #3B3FB0 60%, #1E2C78 82%, #0B1440 100%)"
 
@@ -88,7 +88,7 @@ def tts(text, lang, path):
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050); w.writeframes(b"\0\0" * 13230)
         os.replace(tmp, path); return
     p = subprocess.run([sys.executable, "-m", "piper", "-m", os.path.join(HERE, VOICE[lang]), "-f", tmp,
-                        "--length-scale", "1.06" if lang == "en" else "1.0", "--sentence-silence", "0.25"],
+                        "--length-scale", "1.3" if lang == "en" else "1.12", "--sentence-silence", "0.5", "--noise-w", "0.9"],
                        input=text.encode(), capture_output=True)
     if p.returncode: raise RuntimeError(p.stderr.decode()[-500:])
     os.replace(tmp, path)
@@ -373,7 +373,7 @@ async def main(script, out_dir, only=None, stills=None, lang=None):
             (shutil.copytree if f == "fonts" else shutil.copy)(os.path.join(HERE, f), dst)
     scenes_out, audio_parts = [], []
     async with async_playwright() as p:
-        br = await p.chromium.launch()
+        br = await p.chromium.launch(**({"executable_path": os.environ["CHROME"]} if os.environ.get("CHROME") else {}))
         pg = await br.new_page(viewport={"width": W, "height": H}, device_scale_factor=DSF)
         plan = []
         for si, sc in enumerate(V["scenes"]):
@@ -418,13 +418,38 @@ async def main(script, out_dir, only=None, stills=None, lang=None):
     open(alst, "w").write("".join(f"file '{os.path.basename(a)}'\n" for a in audio_parts))
     vid = os.path.join(work, "video.mp4"); aud = os.path.join(work, "audio.m4a")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", alst,
-                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "128k", aud], check=True)
+    voice = os.path.join(work, "voice.wav")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", alst, "-c", "copy", voice], check=True)
+    bed = os.path.join(work, "bed.wav"); music_bed(wav_len(voice), bed)
+    # soft music bed under the narration (about 20 dB below the voice), so pauses never feel dead
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", voice, "-i", bed, "-filter_complex",
+                    "[0:a]loudnorm=I=-16:TP=-1.5:LRA=11[v];[1:a]volume=0.09[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "[a]", "-c:a", "aac", "-b:a", "128k", aud], check=True)
     final = os.path.join(out_dir, V["id"] + ".mp4"); tmp = final[:-4] + ".part.mp4"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", vid, "-i", aud, "-map", "0:v", "-map", "1:a",
                     "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, final)
     print("done", final)
+
+def music_bed(total, out, sr=22050):
+    """A quiet, slowly changing chord pad (synthesized, no samples): Cmaj9 - Am9 - Fmaj9 - G6, 8 s each."""
+    import numpy as np
+    chords = [[130.81, 196.00, 246.94, 293.66, 329.63], [110.00, 164.81, 196.00, 246.94, 261.63],
+              [87.31, 130.81, 164.81, 220.00, 196.00], [98.00, 146.83, 196.00, 246.94, 164.81]]
+    seg = 8.0; n = int(total * sr) + sr; t = np.arange(int(seg * sr * 1.25)) / sr
+    out_a = np.zeros(n + len(t))
+    env = np.minimum(1, t / 2.5) * np.minimum(1, (t[-1] - t) / 2.5)          # slow swell in and out (crossfade)
+    k = 0; pos = 0
+    while pos < n:
+        sig = sum(np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * f * 1.003 * t) + 0.12 * np.sin(4 * np.pi * f * t)
+                  for f in chords[k % 4])
+        out_a[pos:pos + len(t)] += env * sig
+        pos += int(seg * sr); k += 1
+    a = out_a[:n]; a = a / (np.abs(a).max() + 1e-9) * 0.5
+    fade = np.minimum(1, np.arange(n) / (2 * sr)) * np.minimum(1, (n - np.arange(n)) / (3 * sr))
+    a = (a * fade * 32767).astype(np.int16)
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a.tobytes())
 
 def _concat_audio(parts, out, total):
     import numpy as np
