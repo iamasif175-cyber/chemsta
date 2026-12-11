@@ -27,7 +27,9 @@ JS = r"""() => {
   const mol = {};
   for (const pth of svg.querySelectorAll('svg svg path[class^="atom-"]')) {
     const k = pth.getAttribute('class') + '@' + [...svg.querySelectorAll('svg svg')].indexOf(pth.closest('svg'));
-    const r = pth.getBoundingClientRect(); mol[k] = Math.max(mol[k] || 0, r.height);
+    const r = pth.getBoundingClientRect(), d = pth.getAttribute('d') || '';
+    if ((d.match(/M/g) || []).length === 1 && (d.match(/L/g) || []).length >= 16 && r.height > 0 && r.width / r.height > 0.8 && r.width / r.height < 1.25) continue;  // radical dot
+    mol[k] = Math.max(mol[k] || 0, r.height);
   }
   let molMin = 1e9, molN = 0;
   for (const h of Object.values(mol)) { molMin = Math.min(molMin, h / 0.72); molN++; }

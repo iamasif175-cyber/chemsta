@@ -26,6 +26,13 @@ def frame_scale(w, h):
     return min(bw / w, bh / h)
 
 
+def _is_dot(d, xs, ys):
+    """RDKit draws a radical electron as a small closed circle (one contour, many segments), class atom-N."""
+    if d.count("M") != 1 or d.count("L") < 16 or not xs or not ys: return False
+    w, h = max(xs) - min(xs), max(ys) - min(ys)
+    return h > 0 and 0.8 < w / h < 1.25
+
+
 def _mol_font(nested):
     """Atom-label font of an embedded RDKit drawing, in plate units: label glyphs are paths class='atom-N';
     font ~ glyph height / 0.72 (same estimate as figcheck).  None if the drawing has no atom labels."""
@@ -35,7 +42,9 @@ def _mol_font(nested):
     hs = {}
     for cls, d in re.findall(r"<path class='(atom-\d+)' d='([^']*)'", nested):
         nums = [float(v) for v in re.findall(r"-?\d+\.?\d*", d)]
-        ys = nums[1::2]
+        xs, ys = nums[0::2], nums[1::2]
+        if _is_dot(d, xs, ys): continue                     # radical dot, not a letter
+
         if ys: hs[cls] = max(hs.get(cls, 0), max(ys) - min(ys))
     if not hs: return None
     return min(hs.values()) / 0.72 * k
