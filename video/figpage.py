@@ -45,6 +45,9 @@ def tiles_of(svg):
     m = re.match(r'\s*(<svg\b[^>]*>)(.*)</svg>\s*$', svg, re.S)
     if not m: return None
     head, body = m.groups()
+    # a plate is only tiles and captions: a drawing that merely embeds molecules (schemes, notes) is not paged
+    if re.search(r'<(?:line|path|polyline|polygon|circle|ellipse)\b', re.sub(r'<svg\b.*?</svg>', '', body, flags=re.S)):
+        return None
     parts = re.findall(r'<svg\b.*?</svg>|<text\b.*?</text>|<rect\b[^>]*/>|<[a-z]+\b[^>]*/>', body, re.S)
     tiles, loose, pending = [], [], []
     for p in parts:
@@ -73,6 +76,11 @@ def tiles_of(svg):
             loose.append(p)
     loose += pending
     if len(tiles) < 2: return None
+    # a plate captions every tile centred under it; a scheme that embeds molecules does not
+    for t in tiles:
+        svg_el = next(e for e in t["els"] if e.startswith("<svg"))
+        cx = _NUM(svg_el, "x") + _NUM(svg_el, "width") / 2
+        if not any(e.startswith("<text") and abs(_NUM(e, "x") - cx) < 2 for e in t["els"]): return None
     heads = [r for r in loose if r.startswith("<rect") and 'fk-band' in r and _NUM(r, "y") + _NUM(r, "height") <= min(t["y0"] for t in tiles) + 1]
     htext = [p for p in loose if p.startswith("<text")]
     return {"tiles": tiles, "heads": heads, "htext": htext}

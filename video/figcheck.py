@@ -35,7 +35,7 @@ JS = r"""() => {
   const inter = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
   for (let i = 0; i < T.length; i++) {
     const a = T[i];
-    if (a.fs < 17) out.push({k: 'small', s: a.s, v: +a.fs.toFixed(1)});
+    if (a.fs < (/^[+−\-⊕⊖δ+−]{1,2}$/.test(a.s) ? 13 : 17)) out.push({k: 'small', s: a.s, v: +a.fs.toFixed(1)});   // charge signs may be smaller
     if (a.r.x < -1 || a.r.y < -1 || a.r.x + a.r.w > R.width + 1 || a.r.y + a.r.h > R.height + 1) out.push({k: 'clipped', s: a.s});
     for (let j = i + 1; j < T.length; j++) {
       const b = T[j], ov = inter(a.r, b.r), m = Math.min(a.r.w * a.r.h, b.r.w * b.r.h);
@@ -48,7 +48,7 @@ JS = r"""() => {
   const boxes = T.map(t => ({s: t.s, r: shrink(t.r)}));
   const M = svg.getScreenCTM();
   const pt = (x, y) => { const p = svg.createSVGPoint(); p.x = x; p.y = y; const q = p.matrixTransform(M); return [q.x - R.left, q.y - R.top]; };
-  const strokes = [...svg.querySelectorAll('line, path, polyline')].filter(e => !e.closest('svg svg') && getComputedStyle(e).stroke !== 'none' && !/\bfk-[ab]\b/.test(e.getAttribute('class') || ''));   // orbital lobes are drawn behind atoms on purpose
+  const strokes = [...svg.querySelectorAll('line, path, polyline')].filter(e => !e.closest('svg svg') && getComputedStyle(e).stroke !== 'none' && !/\bfk-(a|b|lobe)\b/.test(e.getAttribute('class') || ''));   // orbital lobes are drawn behind atoms on purpose
   const seen = new Set();
   for (const e of strokes) {
     let pts = [];
