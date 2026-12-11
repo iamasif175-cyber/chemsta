@@ -8,7 +8,7 @@ seeked frame by frame in headless Chromium, encoded per scene with ffmpeg, then 
 Usage:  python3 engine.py <script.py> <out_dir>
 The script module defines VIDEO = {"lang": "en"|"hi", "id":..., "scenes":[...]}.
 """
-import asyncio, base64, html, json, math, os, re, subprocess, sys, wave, importlib.util, shutil
+import asyncio, json, base64, html, json, math, os, re, subprocess, sys, wave, importlib.util, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # molfig.py lives next to the engine
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -253,7 +253,10 @@ HEXES = "".join(
     f'<circle cx="50" cy="50" r="22" fill="none" stroke="#fff" stroke-width="3"/></svg>'
     for x, y, w, d, o in [(980, 60, 210, 40, 3), (1110, 380, 150, 34, 9), (860, 470, 110, 30, 14), (1010, 250, 80, 26, 5), (60, 560, 120, 38, 11)])
 
+PAGE_TIMES = []          # stills mode: extra moments to capture (one per figure page but the last)
+
 def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
+    PAGE_TIMES.clear()
     """Return the body HTML of one scene; starts[i] = start time of beat i (s)."""
     k = sc["kind"]; b = []
     lab = V["labels"]
@@ -274,6 +277,9 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
     if k == "concept":
         if sc.get("fig"):
             svg = open(sc["fig"]).read()
+            from figpage import paginate              # plates too small for the frame are shown a few tiles at a time
+            pages, _pinfo = paginate(svg, max(4.0, total - starts[0]))
+            svg = pages[0]
             fb = sc.get("fig_beats", (0, 1))           # beat that builds the structure, beat that draws arrows
             t0 = starts[fb[0]] + 0.1
             span = max(1.2, min(durs[fb[0]] * 0.8, 3.5))
@@ -285,7 +291,15 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
                 wide = " tall"
             else:
                 wide = " wide" if is_wide else ""
-            b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
+            if len(pages) == 1:
+                b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
+            else:
+                T0 = starts[fb[0]]; step = (total - T0) / len(pages)
+                PAGE_TIMES[:] = [T0 + (pi + 0.75) * step for pi in range(len(pages) - 1)]
+                for pi, psvg in enumerate(pages):
+                    a0 = T0 + pi * step
+                    st = f"animation:fade .4s ease-out {a0:.3f}s both" + (f",out .3s ease-in {a0 + step - 0.3:.3f}s forwards" if pi + 1 < len(pages) else "")
+                    b.append(f'<div class="fig{wide}" style="{st}">{animate_svg(psvg, a0 + 0.1, min(span, step * 0.5), a0 + 0.2)}</div>')
             items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
             swap = len(items) > 2
             if swap:      # one point at a time, big: the point being spoken
@@ -401,8 +415,21 @@ def load(script, lang=None):
     sys.path.insert(0, os.path.dirname(os.path.abspath(script)))   # shared per-chapter modules (scripts/_org15_a.py)
     spec = importlib.util.spec_from_file_location("vscript", script)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-    if hasattr(m, "VIDEOS"): return m.VIDEOS[lang or "en"]
-    return m.VIDEO
+    V = m.VIDEOS[lang or "en"] if hasattr(m, "VIDEOS") else m.VIDEO
+    return spoken_hindi(V) if V.get("lang") == "hi" else V
+
+def spoken_hindi(V):
+    """Natural spoken Hindi: hindi/<chapter>.json maps a written (translated) narration line to the line a
+    teacher would actually say.  Lines without an entry are spoken as written."""
+    cid = V["id"].rsplit("_", 1)[0].rsplit("-", 1)[0]
+    p = os.path.join(HERE, "hindi", cid + ".json")
+    if not os.path.exists(p): return V
+    M = json.load(open(p, encoding="utf-8"))
+    for sc in V["scenes"]:
+        for b in sc.get("beats", []):
+            if b.get("say") and b["say"].strip() in M:
+                b["say"] = M[b["say"].strip()]
+    return V
 
 async def main(script, out_dir, only=None, stills=None, lang=None):
     from playwright.async_api import async_playwright
@@ -446,8 +473,9 @@ async def main(script, out_dir, only=None, stills=None, lang=None):
             mp4 = os.path.join(work, f"s{si:02d}.mp4"); scenes_out.append(mp4)
             if stills is not None:
                 await pg.goto("file://" + html_path); await pg.evaluate("document.fonts.ready"); await pg.evaluate(FIT_JS); await pg.wait_for_timeout(150)
-                await pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={(total-0.3)*1000:.0f}}})")
-                await pg.screenshot(path=os.path.join(stills, f"{V['id']}_s{si:02d}.jpg"), type="jpeg", quality=88)
+                for pj, tt in enumerate(PAGE_TIMES + [total - 0.3]):
+                    await pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={tt*1000:.0f}}})")
+                    await pg.screenshot(path=os.path.join(stills, f"{V['id']}_s{si:02d}" + (f"p{pj}" if pj < len(PAGE_TIMES) else "") + ".jpg"), type="jpeg", quality=88)
                 continue
             if only is not None and si not in only and os.path.exists(mp4): continue
             if not os.path.exists(mp4) or (only is not None and si in only):
