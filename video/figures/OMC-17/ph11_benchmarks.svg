@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Benchmarking calculations against experiment" style="font-family:inherit">
+<text x="140.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">spectroscopy</text>
+<text x="440.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">typical computed accuracy or use</text>
+<text x="720.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">case study in B15</text>
+<rect x="20" y="89" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">UV–vis (TD-DFT)</text>
+<text x="440.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">0.15–0.25 eV; triplets can be 0.6–0.9 eV low</text>
+<text x="720.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">Ru nitrosyl: CASPT2 + solvent best</text>
+<rect x="20" y="139" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">IR</text>
+<text x="440.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">frequencies and isotope shifts; scaling needed</text>
+<text x="720.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">Fe nitrosyls: ν(NO) and geometry</text>
+<rect x="20" y="189" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">NMR</text>
+<text x="440.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">shielding tensors with relativistic (ZORA) terms</text>
+<text x="720.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">metallacyclobutanes: ¹³C vs metathesis activity</text>
+<rect x="20" y="239" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">EPR</text>
+<text x="440.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">g and hyperfine tensors</text>
+<text x="720.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">Ti³⁺–Al, Th³⁺–Al bimetallics</text>
+<rect x="20" y="289" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">⁵⁷Fe Mössbauer</text>
+<text x="440.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">δ ± 0.10–0.13 mm s⁻¹; ΔEQ ± 0.36–0.50</text>
+<text x="720.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">(ⁱᴾʳPDI)Fe(N₂)₂ electronic structure</text>
+<rect x="20" y="339" width="840" height="38" rx="10" class="fk-band"/>
+<text x="140.0" y="364.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">XAS / XES</text>
+<text x="440.0" y="364.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">edge and pre-edge energies, valence-to-core</text>
+<text x="720.0" y="364.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">Ni–NO: K-edge, NO binding mode by XES</text>
+<rect x="40" y="420" width="820" height="160" rx="10" class="fk-band"/>
+<text x="450.0" y="448.0" font-size="12.5" text-anchor="middle" font-weight="600" class="fk-acc fk-t">Strategy</text>
+<text x="450.0" y="472.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">optimize the geometry with a cheaper method, then run the spectroscopic single point with a method calibrated for that property</text>
+<text x="450.0" y="496.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">use the same functional, basis set and settings as the calibration study; isomer shift is the safer Mössbauer benchmark</text>
+<text x="450.0" y="520.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">higher-energy spectroscopies (X-ray) are usually reproduced better than low-energy ones (UV–vis)</text>
+<text x="450.0" y="544.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">the more independent experimental data a model reproduces, the more it can be trusted</text>
+</svg>

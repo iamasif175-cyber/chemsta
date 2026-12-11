@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-label="Density functional theory for organometallic chemists: choices that matter" style="font-family:inherit">
+<text x="130.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">choice</text>
+<text x="410.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">options</text>
+<text x="700.0" y="64.0" font-size="13" text-anchor="middle" font-weight="700" class="fk-mut fk-t">practical advice (B15 1.07)</text>
+<rect x="20" y="89" width="840" height="38" rx="10" class="fk-band"/>
+<text x="130.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">functional</text>
+<text x="410.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">LDA &lt; GGA (BP86) &lt; meta-GGA &lt; hybrid</text>
+<text x="700.0" y="114.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">B3LYP, PBE0, TPSSh common; BP86 overbinds M–L</text>
+<rect x="20" y="139" width="840" height="38" rx="10" class="fk-band"/>
+<text x="130.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">basis set</text>
+<text x="410.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">double-ζ &lt; triple-ζ; ECP for heavy atoms</text>
+<text x="700.0" y="164.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">triple-ζ (def2-TZVP) on metal and donor atoms</text>
+<rect x="20" y="189" width="840" height="38" rx="10" class="fk-band"/>
+<text x="130.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">extras</text>
+<text x="410.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">dispersion (D3), solvent (COSMO, CPCM), RI</text>
+<text x="700.0" y="214.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">keep identical settings for compared runs</text>
+<rect x="20" y="239" width="840" height="38" rx="10" class="fk-band"/>
+<text x="130.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">geometry</text>
+<text x="410.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">optimize, then frequency check</text>
+<text x="700.0" y="264.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">no imaginary frequencies = minimum</text>
+<rect x="20" y="289" width="840" height="38" rx="10" class="fk-band"/>
+<text x="130.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="700" class="fk-ink fk-t">spin</text>
+<text x="410.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">RKS (S = 0), UKS (S &gt; 0), broken symmetry</text>
+<text x="700.0" y="314.0" font-size="9.8" text-anchor="middle" font-weight="400" class="fk-ink fk-t">know the spin state before you start</text>
+<rect x="40" y="350" width="400" height="200" rx="10" class="fk-band"/>
+<text x="240.0" y="378.0" font-size="12.5" text-anchor="middle" font-weight="600" class="fk-acc fk-t">Typical accuracy</text>
+<text x="240.0" y="402.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">LDA: errors near 30 kcal mol⁻¹</text>
+<text x="240.0" y="426.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">good GGA/hybrid + triple-ζ: relative</text>
+<text x="240.0" y="450.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">energies within about 3 kcal mol⁻¹</text>
+<text x="240.0" y="474.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">solutions that differ by ≥ 3 kcal mol⁻¹</text>
+<text x="240.0" y="498.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">can be considered distinct</text>
+<text x="240.0" y="522.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">TD-DFT UV–vis: ±0.15–0.25 eV or worse</text>
+<rect x="460" y="350" width="400" height="200" rx="10" class="fk-band"/>
+<text x="660.0" y="378.0" font-size="12.5" text-anchor="middle" font-weight="600" class="fk-acc fk-t">Common pitfalls</text>
+<text x="660.0" y="402.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">X-ray H positions too short by ≈ 0.1 Å</text>
+<text x="660.0" y="426.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">truncating ligands changes results</text>
+<text x="660.0" y="450.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">missing H atoms or lattice solvent</text>
+<text x="660.0" y="474.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">orbitals are not observables: calculate</text>
+<text x="660.0" y="498.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">the spectrum, do not read it off</text>
+<text x="660.0" y="522.0" font-size="12.5" text-anchor="middle" font-weight="400" class="fk-mut fk-t">an orbital energy diagram</text>
+</svg>

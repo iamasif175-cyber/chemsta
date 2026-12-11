@@ -1,0 +1,4491 @@
+{
+"chapter": "OMC-17",
+"topics": {
+"OMC-17-01": {
+"examples": [
+{
+"q": {
+"en": "Ru(bpy)₃²⁺ absorption.",
+"hi": "Ru(bpy)₃²⁺ absorption।"
+},
+"steps": [
+{
+"en": "Ru d → bpy π*.",
+"hi": "Ru d → bpy π*।"
+},
+{
+"en": "Band near 450 nm.",
+"hi": "लगभग 450 nm पर band।"
+},
+{
+"en": "Orange-red colour.",
+"hi": "नारंगी-लाल रंग।"
+}
+],
+"a": {
+"en": "¹MLCT",
+"hi": "¹MLCT"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fast intersystem crossing.",
+"hi": "तेज़ intersystem crossing।"
+},
+"steps": [
+{
+"en": "Heavy Ru: strong spin–orbit coupling.",
+"hi": "भारी Ru: मज़बूत spin–orbit coupling।"
+},
+{
+"en": "¹MLCT → ³MLCT in < 1 ps.",
+"hi": "¹MLCT → ³MLCT < 1 ps में।"
+}
+],
+"a": {
+"en": "Triplet in femtoseconds",
+"hi": "Femtoseconds में triplet"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Emission.",
+"hi": "Emission।"
+},
+"steps": [
+{
+"en": "³MLCT phosphorescence ~615 nm.",
+"hi": "³MLCT phosphorescence ~615 nm।"
+},
+{
+"en": "Lifetime ~1 μs.",
+"hi": "Lifetime ~1 μs।"
+}
+],
+"a": {
+"en": "Long-lived triplet",
+"hi": "लंबे जीवन का triplet"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Good photosensitizer.",
+"hi": "अच्छा photosensitizer।"
+},
+"steps": [
+{
+"en": "Strong visible absorption.",
+"hi": "मज़बूत visible absorption।"
+},
+{
+"en": "Long excited-state lifetime.",
+"hi": "लंबा excited-state lifetime।"
+},
+{
+"en": "Reversible redox, photostable.",
+"hi": "Reversible redox, photostable।"
+}
+],
+"a": {
+"en": "Design checklist",
+"hi": "Design checklist"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why long lifetime matters.",
+"hi": "लंबा lifetime क्यों ज़रूरी।"
+},
+"steps": [
+{
+"en": "Bimolecular quenching needs time.",
+"hi": "Bimolecular quenching को समय चाहिए।"
+},
+{
+"en": "ns too short at mM quencher.",
+"hi": "mM quencher पर ns बहुत कम।"
+}
+],
+"a": {
+"en": "μs is ideal",
+"hi": "μs आदर्श"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Quenched fraction.",
+"hi": "Quenched भाग।"
+},
+"steps": [
+{
+"en": "kq τ₀ [Q] = 2×10⁹ × 10⁻⁶ × 5×10⁻⁴ = 1.",
+"hi": "kq τ₀ [Q] = 2×10⁹ × 10⁻⁶ × 5×10⁻⁴ = 1।"
+},
+{
+"en": "I₀/I = 2.",
+"hi": "I₀/I = 2।"
+}
+],
+"a": {
+"en": "50% quenched",
+"hi": "50% quenched"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A photosensitizer with τ₀ = 1.0 μs is quenched with kq = 2.0 × 10⁹ M⁻¹ s⁻¹. What percentage of excited molecules is quenched at [Q] = 0.50 mM (nearest whole number)?",
+"hi": "τ₀ = 1.0 μs वाला photosensitizer, kq = 2.0 × 10⁹ M⁻¹ s⁻¹ से quench होता है। [Q] = 0.50 mM पर excited अणुओं का कितना प्रतिशत quench होता है (निकटतम पूर्णांक)?"
+},
+"answer": "50",
+"steps": [
+{
+"en": "kq[Q] = 2.0 × 10⁹ × 5.0 × 10⁻⁴ = 1.0 × 10⁶ s⁻¹; 1/τ₀ = 1.0 × 10⁶ s⁻¹; fraction = 1.0/(1.0 + 1.0) = 0.50 → 50%.",
+"hi": "kq[Q] = 2.0 × 10⁹ × 5.0 × 10⁻⁴ = 1.0 × 10⁶ s⁻¹; 1/τ₀ = 1.0 × 10⁶ s⁻¹; अंश = 1.0/(1.0 + 1.0) = 0.50 → 50%।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The visible absorption band of a typical cyclometalated Ir(III) photosensitizer is mainly:",
+"hi": "सामान्य cyclometalated Ir(III) photosensitizer का दृश्य absorption band मुख्यतः है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Metal-to-ligand charge transfer (¹MLCT): Ir dπ → ligand π*.",
+"hi": "Metal-to-ligand charge transfer (¹MLCT): Ir dπ → ligand π*।"
+}
+],
+"why_not": {
+"en": "A: weak, higher in energy for strong-field Ir(III). C: typical of d⁰ metals. D: far UV.",
+"hi": "A: कमज़ोर, strong-field Ir(III) के लिए ऊँची ऊर्जा। C: d⁰ metals की विशेषता। D: दूर UV।"
+},
+"options": [
+{
+"en": "a d–d transition",
+"hi": "a d–d transition"
+},
+{
+"en": "¹MLCT",
+"hi": "¹MLCT"
+},
+{
+"en": "LMCT",
+"hi": "LMCT"
+},
+{
+"en": "σ → σ*",
+"hi": "σ → σ*"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which change is most likely to lengthen the excited-state lifetime of a ³MLCT photosensitizer?",
+"hi": "कौन-सा बदलाव ³MLCT photosensitizer के excited-state lifetime को सबसे संभवतः बढ़ाएगा?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Raising the ³MC (d–d) state with strong σ-donors reduces thermal population of the deactivating state.",
+"hi": "तीव्र σ-donors से ³MC (d–d) state ऊपर करना, निष्क्रिय करने वाली state की thermal आबादी घटाता है।"
+}
+],
+"why_not": {
+"en": "A: weaker SOC, slower ISC, lower ligand field. B: distortion speeds decay. C: brings ³MC down.",
+"hi": "A: कमज़ोर SOC, धीमा ISC, कम ligand field। B: विकृति decay तेज़ करती है। C: ³MC को नीचे लाता है।"
+},
+"options": [
+{
+"en": "using a lighter metal",
+"hi": "using a lighter metal"
+},
+{
+"en": "adding flexible alkyl chains that allow distortion",
+"hi": "adding flexible alkyl chains that allow distortion"
+},
+{
+"en": "lowering the ligand field",
+"hi": "lowering the ligand field"
+},
+{
+"en": "adding strong σ-donor ligands",
+"hi": "adding strong σ-donor ligands"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Fluorescence is usually weak or absent for iridium(III) photosensitizers.\nReason (R): Strong spin–orbit coupling makes intersystem crossing to T₁ occur within femtoseconds to picoseconds.",
+"hi": "Assertion (A): Iridium(III) photosensitizers के लिए fluorescence आमतौर पर कमज़ोर या अनुपस्थित होता है।\nReason (R): तीव्र spin–orbit coupling, T₁ तक intersystem crossing को femtoseconds से picoseconds में कराता है।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The MLCT absorption maximum of [Ru(bpy)₃]²⁺ is near:",
+"hi": "[Ru(bpy)₃]²⁺ का MLCT absorption maximum लगभग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "450 nm.",
+"hi": "450 nm।"
+}
+],
+"why_not": {
+"en": "B: π–π*. C, D: no.",
+"hi": "B: π–π*। C, D: नहीं।"
+},
+"options": [
+{
+"en": "450 nm",
+"hi": "450 nm"
+},
+{
+"en": "250 nm",
+"hi": "250 nm"
+},
+{
+"en": "800 nm",
+"hi": "800 nm"
+},
+{
+"en": "1200 nm",
+"hi": "1200 nm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The emitting state of [Ru(bpy)₃]²⁺ is a:",
+"hi": "[Ru(bpy)₃]²⁺ की emitting state:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Triplet MLCT state.",
+"hi": "Triplet MLCT state।"
+}
+],
+"why_not": {
+"en": "A: decays fast. C, D: no.",
+"hi": "A: जल्दी decay। C, D: नहीं।"
+},
+"options": [
+{
+"en": "singlet MLCT",
+"hi": "singlet MLCT"
+},
+{
+"en": "triplet MLCT",
+"hi": "triplet MLCT"
+},
+{
+"en": "metal-centred singlet",
+"hi": "metal-centred singlet"
+},
+{
+"en": "ligand radical anion only",
+"hi": "ligand radical anion only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Intersystem crossing in Ru(II) and Ir(III) complexes is very fast because of:",
+"hi": "Ru(II) और Ir(III) complexes में intersystem crossing बहुत तेज़ क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Strong spin–orbit coupling from the heavy metal.",
+"hi": "भारी metal से मज़बूत spin–orbit coupling।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "hydrogen bonding",
+"hi": "hydrogen bonding"
+},
+{
+"en": "low temperature",
+"hi": "low temperature"
+},
+{
+"en": "strong spin–orbit coupling",
+"hi": "strong spin–orbit coupling"
+},
+{
+"en": "solvent viscosity",
+"hi": "solvent viscosity"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The excited-state lifetime of [Ru(bpy)₃]²⁺ in deaerated solution is about:",
+"hi": "Deaerated solution में [Ru(bpy)₃]²⁺ का excited-state lifetime लगभग:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "1 μs.",
+"hi": "1 μs।"
+}
+],
+"why_not": {
+"en": "A, B: too short. C: too long.",
+"hi": "A, B: बहुत कम। C: बहुत लंबा।"
+},
+"options": [
+{
+"en": "1 fs",
+"hi": "1 fs"
+},
+{
+"en": "1 ns",
+"hi": "1 ns"
+},
+{
+"en": "1 s",
+"hi": "1 s"
+},
+{
+"en": "1 μs",
+"hi": "1 μs"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A photosensitizer absorbs light, usually in the visible or near-UV region, and uses the energy of its excited state to drive electron transfer or energy transfer to another molecule. Organic dyes, semiconductors and polymers can do this, but metal complexes are especially useful because their absorption, excited-state energy, lifetime and redox potentials can be tuned by changing the metal and the ligands. B15 1.10 restricts 'organometallic' photosensitizers to complexes with at least one metal–carbon bond, usually a cyclometalated aryl ring, and iridium(III) complexes dominate this class. In a typical complex the highest occupied molecular orbitals (HOMOs) are metal dπ orbitals (mixed with the cyclometalated aryl), and the lowest unoccupied orbitals (LUMOs) are π* orbitals of a pyridine or diimine ligand.",
+"hi": "Photosensitizer प्रकाश सोखता है, आमतौर पर दृश्य या near-UV क्षेत्र में, और अपनी excited state की ऊर्जा से दूसरे अणु तक electron transfer या energy transfer चलाता है। Organic dyes, semiconductors और polymers यह कर सकते हैं, पर metal complexes खास तौर पर उपयोगी हैं क्योंकि उनका absorption, excited-state ऊर्जा, lifetime और redox potentials, metal और ligands बदलकर tune किए जा सकते हैं। B15 1.10, 'organometallic' photosensitizers को कम से कम एक metal–carbon bond वाले complexes तक सीमित करता है, आमतौर पर cyclometalated aryl ring, और इस वर्ग में iridium(III) complexes प्रमुख हैं। सामान्य complex में सबसे ऊँचे भरे molecular orbitals (HOMOs), metal dπ orbitals (cyclometalated aryl से मिश्रित) हैं, और सबसे नीचे खाली orbitals (LUMOs), pyridine या diimine ligand के π* orbitals हैं।"
+},
+{
+"en": "Absorption of a photon promotes the complex from its singlet ground state S₀ to a singlet excited state S₁. The visible bands usually involve metal-to-ligand charge transfer (MLCT): an electron moves from the metal dπ to the ligand π*, so the metal is formally oxidized and the ligand reduced. Higher-energy ligand-centred (LC, π→π*) transitions lie in the UV, and the lowest excited state may mix MLCT and LC character. In a light-atom organic molecule the S₁ state would fluoresce or decay. In complexes of heavy metals, strong spin–orbit coupling makes intersystem crossing (ISC) to the lowest triplet T₁ very fast, on the femtosecond to picosecond time scale, so fluorescence is bypassed. The T₁ state, of ³MLCT and/or ³LC character, is the key species: it can phosphoresce, decay non-radiatively, or react with a quencher by electron or energy transfer. Because returning from a triplet to the singlet ground state is spin-forbidden, T₁ lifetimes are long, typically microseconds, long enough for bimolecular reactions.",
+"hi": "Photon के absorption से complex, अपनी singlet ground state S₀ से singlet excited state S₁ तक जाता है। दृश्य bands में आमतौर पर metal-to-ligand charge transfer (MLCT) होता है: electron, metal dπ से ligand π* पर जाता है, इसलिए metal formally oxidize और ligand reduce होता है। ऊँची ऊर्जा वाले ligand-centred (LC, π→π*) transitions, UV में हैं, और सबसे नीची excited state, MLCT और LC character मिला सकती है। हल्के-atom वाले organic अणु में S₁ state, fluoresce या decay करेगी। भारी metals के complexes में तीव्र spin–orbit coupling, सबसे नीचे triplet T₁ तक intersystem crossing (ISC) को बहुत तेज़ बनाता है, femtosecond से picosecond पैमाने पर, इसलिए fluorescence छूट जाता है। ³MLCT और/या ³LC character वाली T₁ state मुख्य species है: यह phosphoresce कर सकती है, non-radiatively decay कर सकती है, या quencher से electron या energy transfer द्वारा react कर सकती है। क्योंकि triplet से singlet ground state में लौटना spin-forbidden है, T₁ lifetimes लंबे होते हैं, आमतौर पर microseconds, bimolecular reactions के लिए पर्याप्त।"
+},
+{
+"en": "Several properties describe a photosensitizer. The molar absorption coefficient ε measures how strongly it absorbs; typical MLCT bands are broad and only weak to moderate (ε below about 15 000 M⁻¹ cm⁻¹), which matters for solar cells and solar fuels but less for photoredox synthesis. Absorption shifts to longer wavelengths when the HOMO–LUMO gap shrinks, by raising the metal dπ level or lowering the ligand π*. The excited-state lifetime τ must be long enough for the excited molecule to meet a quencher. Lifetimes are shortened when a metal-centred ligand-field state (³MC, d–d) lies close above the ³MLCT state: thermal population of ³MC leads to fast non-radiative decay and sometimes ligand loss. Chemists lengthen τ by making the molecule bulky and rigid, which limits excited-state distortion, by raising the ³MC state with strong σ-donor ligands, or by lowering the ³MLCT state with more conjugated ligands; switching the emissive state from ³MLCT to ³LC can also lengthen τ. Finally, the excited-state energy E₀,₀ (the energy between the lowest vibrational levels of the ground and excited states) sets both the redox power and the energy available for energy transfer.",
+"hi": "कई गुण photosensitizer का वर्णन करते हैं। Molar absorption coefficient ε मापता है कि यह कितनी तीव्रता से सोखता है; सामान्य MLCT bands चौड़े और सिर्फ कमज़ोर से मध्यम (ε लगभग 15 000 M⁻¹ cm⁻¹ से कम) होते हैं, जो solar cells और solar fuels के लिए मायने रखता है पर photoredox synthesis के लिए कम। जब HOMO–LUMO अंतर घटता है, metal dπ स्तर ऊपर करके या ligand π* नीचे करके, तो absorption लंबी wavelengths की ओर खिसकता है। Excited-state lifetime τ इतना लंबा होना चाहिए कि excited अणु, quencher से मिल सके। Lifetimes तब घटते हैं जब metal-centred ligand-field state (³MC, d–d), ³MLCT state के ठीक ऊपर हो: ³MC की thermal आबादी, तेज़ non-radiative decay और कभी-कभी ligand हानि कराती है। Chemists, अणु को bulky और कठोर बनाकर τ बढ़ाते हैं, जो excited-state विकृति सीमित करता है, तीव्र σ-donor ligands से ³MC state ऊपर करके, या ज़्यादा conjugated ligands से ³MLCT state नीचे करके; emissive state को ³MLCT से ³LC में बदलना भी τ बढ़ा सकता है। अंत में excited-state ऊर्जा E₀,₀ (ground और excited states के सबसे नीचे vibrational स्तरों के बीच ऊर्जा), redox शक्ति और energy transfer के लिए उपलब्ध ऊर्जा दोनों तय करती है।"
+}
+],
+"fig": "ph01_jablonski",
+"key": {
+"en": "Photosensitizer (PS): absorbs light, then electron or energy transfer. Organometallic PS: ≥ 1 M–C bond (cyclometalated aryl); Ir(III) dominant. HOMO: metal dπ (+ aryl); LUMO: ligand π*. S₀ → ¹MLCT (visible) or ¹LC (UV); heavy atom → fast ISC (fs–ps) → T₁ (³MLCT/³LC); phosphorescence, long τ (μs) for bimolecular reactions. Properties: ε (MLCT usually < 15 000 M⁻¹ cm⁻¹), λ, τ, Φ, E₀,₀. Red shift: raise dπ or lower π*. ³MC (d–d) near ³MLCT → non-radiative decay, ligand loss. Longer τ: bulk and rigidity; strong σ-donors raise ³MC; more conjugation lowers ³MLCT; ³LC emitters.",
+"hi": "Photosensitizer (PS): प्रकाश सोखता है, फिर electron या energy transfer। Organometallic PS: ≥ 1 M–C bond (cyclometalated aryl); Ir(III) प्रमुख। HOMO: metal dπ (+ aryl); LUMO: ligand π*। S₀ → ¹MLCT (दृश्य) या ¹LC (UV); भारी atom → तेज़ ISC (fs–ps) → T₁ (³MLCT/³LC); phosphorescence, bimolecular reactions के लिए लंबा τ (μs)। गुण: ε (MLCT आमतौर पर < 15 000 M⁻¹ cm⁻¹), λ, τ, Φ, E₀,₀। Red shift: dπ ऊपर या π* नीचे। ³MLCT के पास ³MC (d–d) → non-radiative decay, ligand हानि। लंबा τ: आकार और कठोरता; तीव्र σ-donors ³MC ऊपर करते हैं; ज़्यादा conjugation ³MLCT नीचे करता है; ³LC emitters।"
+},
+"figs": [
+"ph01_jablonski"
+]
+}
+]
+},
+"OMC-17-02": {
+"examples": [
+{
+"q": {
+"en": "Excited-state oxidation potential.",
+"hi": "Excited-state oxidation potential।"
+},
+"steps": [
+{
+"en": "E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀.",
+"hi": "E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀।"
+},
+{
+"en": "0.80 − 2.60.",
+"hi": "0.80 − 2.60।"
+}
+],
+"a": {
+"en": "−1.80 V",
+"hi": "−1.80 V"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Excited-state reduction potential.",
+"hi": "Excited-state reduction potential।"
+},
+"steps": [
+{
+"en": "E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀.",
+"hi": "E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀।"
+},
+{
+"en": "−1.70 + 2.10.",
+"hi": "−1.70 + 2.10।"
+}
+],
+"a": {
+"en": "+0.40 V",
+"hi": "+0.40 V"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why both are stronger.",
+"hi": "दोनों मज़बूत क्यों।"
+},
+"steps": [
+{
+"en": "Hole in metal: oxidant.",
+"hi": "Metal में hole: oxidant।"
+},
+{
+"en": "Electron in π*: reductant.",
+"hi": "π* में electron: reductant।"
+}
+],
+"a": {
+"en": "Better oxidant and reductant",
+"hi": "बेहतर oxidant और reductant"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Oxidative quenching.",
+"hi": "Oxidative quenching।"
+},
+"steps": [
+{
+"en": "*PS gives e⁻ to Q.",
+"hi": "*PS, Q को e⁻ देता।"
+},
+{
+"en": "PS⁺ formed.",
+"hi": "PS⁺ बनता।"
+}
+],
+"a": {
+"en": "*PS + Q → PS⁺ + Q⁻",
+"hi": "*PS + Q → PS⁺ + Q⁻"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Reductive quenching.",
+"hi": "Reductive quenching।"
+},
+"steps": [
+{
+"en": "*PS takes e⁻ from donor (amine).",
+"hi": "*PS, donor (amine) से e⁻ लेता।"
+},
+{
+"en": "PS⁻ formed.",
+"hi": "PS⁻ बनता।"
+}
+],
+"a": {
+"en": "*PS + D → PS⁻ + D⁺",
+"hi": "*PS + D → PS⁻ + D⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Stern–Volmer.",
+"hi": "Stern–Volmer।"
+},
+"steps": [
+{
+"en": "I₀/I = 1 + kq τ₀ [Q].",
+"hi": "I₀/I = 1 + kq τ₀ [Q]।"
+},
+{
+"en": "Slope = KSV = kq τ₀.",
+"hi": "Slope = KSV = kq τ₀।"
+}
+],
+"a": {
+"en": "kq = KSV/τ₀",
+"hi": "kq = KSV/τ₀"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "A photosensitizer has E(PS⁺/PS) = +0.80 V vs Fc⁺/Fc and E₀,₀ = 2.60 eV. What is E(PS⁺/*PS) in V (two decimal places)?",
+"hi": "एक photosensitizer का E(PS⁺/PS) = +0.80 V vs Fc⁺/Fc और E₀,₀ = 2.60 eV है। E(PS⁺/*PS), V में क्या है (दो दशमलव)?"
+},
+"answer": "-1.80",
+"steps": [
+{
+"en": "E(PS⁺/*PS) = 0.80 − 2.60 = −1.80 V.",
+"hi": "E(PS⁺/*PS) = 0.80 − 2.60 = −1.80 V।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In an oxidative quenching cycle, the excited photosensitizer:",
+"hi": "Oxidative quenching चक्र में excited photosensitizer:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Donates an electron to an acceptor, becoming PS⁺.",
+"hi": "Acceptor को electron देता है, PS⁺ बनते हुए।"
+}
+],
+"why_not": {
+"en": "A, D: reductive quenching. B: energy transfer, not SET.",
+"hi": "A, D: reductive quenching। B: energy transfer, SET नहीं।"
+},
+"options": [
+{
+"en": "accepts an electron from a donor",
+"hi": "accepts an electron from a donor"
+},
+{
+"en": "transfers energy to O₂",
+"hi": "transfers energy to O₂"
+},
+{
+"en": "donates an electron to an acceptor",
+"hi": "donates an electron to an acceptor"
+},
+{
+"en": "is reduced to PS⁻",
+"hi": "is reduced to PS⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A Stern–Volmer plot of I₀/I against [Q] has slope KSV = 2000 M⁻¹ for a photosensitizer with τ₀ = 2.0 μs. The bimolecular quenching constant kq is:",
+"hi": "τ₀ = 2.0 μs वाले photosensitizer के लिए [Q] के विरुद्ध I₀/I के Stern–Volmer plot का ढलान KSV = 2000 M⁻¹ है। Bimolecular quenching constant kq है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "kq = KSV/τ₀ = 2000 / 2.0 × 10⁻⁶ = 1.0 × 10⁹ M⁻¹ s⁻¹.",
+"hi": "kq = KSV/τ₀ = 2000 / 2.0 × 10⁻⁶ = 1.0 × 10⁹ M⁻¹ s⁻¹।"
+}
+],
+"why_not": {
+"en": "B: multiplied instead of divided. C: forgot the μs unit. D: arithmetic error.",
+"hi": "B: भाग की जगह गुणा। C: μs इकाई भूले। D: गणना त्रुटि।"
+},
+"options": [
+{
+"en": "1.0 × 10⁹ M⁻¹ s⁻¹",
+"hi": "1.0 × 10⁹ M⁻¹ s⁻¹"
+},
+{
+"en": "4.0 × 10⁻³ M⁻¹ s⁻¹",
+"hi": "4.0 × 10⁻³ M⁻¹ s⁻¹"
+},
+{
+"en": "1.0 × 10³ M⁻¹ s⁻¹",
+"hi": "1.0 × 10³ M⁻¹ s⁻¹"
+},
+{
+"en": "4.0 × 10⁹ M⁻¹ s⁻¹",
+"hi": "4.0 × 10⁹ M⁻¹ s⁻¹"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In photoredox catalysis, the ground-state redox potentials of a photosensitizer can determine product selectivity.\nReason (R): Excited-state potentials are independent of the ground-state potentials.",
+"hi": "Assertion (A): Photoredox catalysis में photosensitizer के ground-state redox potentials, product चयनात्मकता तय कर सकते हैं।\nReason (R): Excited-state potentials, ground-state potentials से स्वतंत्र हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (Ir(ppy)₃ α-benzylation example); R false: E* = E(ground) ± E₀,₀.",
+"hi": "A सही (Ir(ppy)₃ α-benzylation उदाहरण); R गलत: E* = E(ground) ± E₀,₀।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The excited-state reduction potential E(*PS/PS⁻) equals:",
+"hi": "Excited-state reduction potential E(*PS/PS⁻) बराबर है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "E(PS/PS⁻) + E₀,₀.",
+"hi": "E(PS/PS⁻) + E₀,₀।"
+}
+],
+"why_not": {
+"en": "A: wrong sign. C, D: no.",
+"hi": "A: गलत sign। C, D: नहीं।"
+},
+"options": [
+{
+"en": "E(PS/PS⁻) − E₀,₀",
+"hi": "E(PS/PS⁻) − E₀,₀"
+},
+{
+"en": "E(PS/PS⁻) + E₀,₀",
+"hi": "E(PS/PS⁻) + E₀,₀"
+},
+{
+"en": "E(PS⁺/PS) + E₀,₀",
+"hi": "E(PS⁺/PS) + E₀,₀"
+},
+{
+"en": "E₀,₀ only",
+"hi": "E₀,₀ only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In many photoredox reactions a tertiary amine such as Et₃N or iPr₂NEt serves as:",
+"hi": "कई photoredox reactions में Et₃N या iPr₂NEt जैसा tertiary amine किस रूप में काम करता?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A sacrificial electron donor that reductively quenches the photosensitizer.",
+"hi": "Sacrificial electron donor जो photosensitizer को reductively quench करता।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "an energy acceptor",
+"hi": "an energy acceptor"
+},
+{
+"en": "a Lewis acid",
+"hi": "a Lewis acid"
+},
+{
+"en": "a sacrificial electron donor",
+"hi": "a sacrificial electron donor"
+},
+{
+"en": "an oxidant",
+"hi": "an oxidant"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The slope of a Stern–Volmer plot (I₀/I vs [Q]) equals:",
+"hi": "Stern–Volmer plot (I₀/I बनाम [Q]) का slope बराबर:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "kq τ₀.",
+"hi": "kq τ₀।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "τ₀ only",
+"hi": "τ₀ only"
+},
+{
+"en": "kq/τ₀",
+"hi": "kq/τ₀"
+},
+{
+"en": "1/τ₀",
+"hi": "1/τ₀"
+},
+{
+"en": "kq τ₀",
+"hi": "kq τ₀"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Compared with its ground state, an MLCT excited state is:",
+"hi": "अपने ground state की तुलना में MLCT excited state:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both a stronger oxidant and a stronger reductant.",
+"hi": "मज़बूत oxidant और मज़बूत reductant दोनों।"
+}
+],
+"why_not": {
+"en": "B, C, D: incomplete.",
+"hi": "B, C, D: अधूरा।"
+},
+"options": [
+{
+"en": "both stronger oxidant and reductant",
+"hi": "both stronger oxidant and reductant"
+},
+{
+"en": "only a stronger oxidant",
+"hi": "only a stronger oxidant"
+},
+{
+"en": "only a stronger reductant",
+"hi": "only a stronger reductant"
+},
+{
+"en": "redox inactive",
+"hi": "redox inactive"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "An excited photosensitizer *PS can be 'quenched', meaning its excited state is deactivated by another molecule, in two main ways: electron transfer or energy transfer. In photoinduced single-electron transfer (SET), *PS acts either as a photoreductant, giving an electron to an acceptor and becoming PS⁺, or as a photooxidant, taking an electron from a donor and becoming PS⁻. The key point is that an excited molecule is both a better reductant and a better oxidant than its ground state, because it holds an electron in a high-energy orbital and has a hole in a low-energy orbital. The excited-state potentials follow from the ground-state potentials (measured by cyclic voltammetry, OMC-15) and the excited-state energy E₀,₀ (in eV, numerically equal to volts for one electron): E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀ and E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀. A more negative E(PS⁺/*PS) means a stronger photoreductant; a more positive E(*PS/PS⁻) means a stronger photooxidant. For Ir(III) complexes these are often written E(Ir⁴⁺/*Ir³⁺) and E(*Ir³⁺/Ir²⁺).",
+"hi": "Excited photosensitizer *PS को 'quench' किया जा सकता है, यानी दूसरे अणु द्वारा उसकी excited state निष्क्रिय की जाती है, दो मुख्य तरीकों से: electron transfer या energy transfer। Photoinduced single-electron transfer (SET) में *PS या तो photoreductant का काम करता है, acceptor को electron देकर PS⁺ बनते हुए, या photooxidant का, donor से electron लेकर PS⁻ बनते हुए। मुख्य बात यह है कि excited अणु, अपनी ground state से बेहतर reductant और बेहतर oxidant दोनों है, क्योंकि यह ऊँची ऊर्जा वाले orbital में electron और नीची ऊर्जा वाले orbital में hole रखता है। Excited-state potentials, ground-state potentials (cyclic voltammetry से मापे, OMC-15) और excited-state ऊर्जा E₀,₀ (eV में, एक electron के लिए volts के संख्यात्मक बराबर) से निकलते हैं: E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀ और E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀। ज़्यादा ऋणात्मक E(PS⁺/*PS) का मतलब तीव्र photoreductant; ज़्यादा धनात्मक E(*PS/PS⁻) का मतलब तीव्र photooxidant। Ir(III) complexes के लिए इन्हें अक्सर E(Ir⁴⁺/*Ir³⁺) और E(*Ir³⁺/Ir²⁺) लिखा जाता है।"
+},
+{
+"en": "Most photocatalytic reactions that use organometallic photosensitizers run by SET and are called photoredox catalysis. In the oxidative quenching cycle, *PS gives an electron to an electron acceptor (EA), forming the reactive radical anion EA•⁻ and PS⁺; an electron donor (a sacrificial reductant or another step of the reaction) then returns PS⁺ to PS. In the reductive quenching cycle, *PS takes an electron from a donor (ED), forming ED•⁺ and PS⁻, which then reduces an acceptor to regenerate PS. Both cycles depend on two sets of potentials: the excited-state potential controls the photoinduced step, and the ground-state potential of PS⁺ or PS⁻ controls the later step that closes the cycle. Reversible ground-state redox couples are needed for many turnovers. B15 stresses that the operating mechanism usually cannot be predicted from potentials alone; quenching studies (Stern–Volmer experiments), the choice of sacrificial reagents and side reactions of PS⁺ or PS⁻ all matter. For example, in an aldehyde α-benzylation screened with nine fac-Ir(ppy)₃ derivatives, product selectivity correlated with the ground-state Ir(IV)/Ir(III) potential rather than with the excited-state potential, because the Ir(IV) species caused an unwanted oxidation.",
+"hi": "Organometallic photosensitizers use करने वाली ज़्यादातर photocatalytic reactions, SET से चलती हैं और photoredox catalysis कहलाती हैं। Oxidative quenching चक्र में *PS, electron acceptor (EA) को electron देता है, reactive radical anion EA•⁻ और PS⁺ बनाते हुए; फिर electron donor (sacrificial reductant या reaction का दूसरा step), PS⁺ को PS में लौटाता है। Reductive quenching चक्र में *PS, donor (ED) से electron लेता है, ED•⁺ और PS⁻ बनाते हुए, जो फिर acceptor को reduce करके PS फिर से बनाता है। दोनों चक्र, potentials के दो sets पर निर्भर हैं: excited-state potential, photoinduced step नियंत्रित करता है, और PS⁺ या PS⁻ का ground-state potential, चक्र बंद करने वाला बाद का step नियंत्रित करता है। कई turnovers के लिए reversible ground-state redox युग्म चाहिए। B15 ज़ोर देता है कि चलने वाला mechanism आमतौर पर सिर्फ potentials से अनुमानित नहीं हो सकता; quenching अध्ययन (Stern–Volmer प्रयोग), sacrificial reagents का चुनाव और PS⁺ या PS⁻ की side reactions, सब मायने रखते हैं। उदाहरण, नौ fac-Ir(ppy)₃ derivatives से जाँचे एक aldehyde α-benzylation में product चयनात्मकता, excited-state potential की जगह ground-state Ir(IV)/Ir(III) potential से संबंधित थी, क्योंकि Ir(IV) species ने अवांछित oxidation कराया।"
+},
+{
+"en": "Quenching is studied by measuring the emission intensity I or lifetime τ of the photosensitizer at different quencher concentrations. For simple dynamic quenching the Stern–Volmer equation holds: I₀/I = τ₀/τ = 1 + kq τ₀[Q], where I₀ and τ₀ are measured without quencher and kq is the bimolecular quenching rate constant. A linear plot of I₀/I against [Q] gives the slope KSV = kq τ₀. Comparing the quenching constants of different reagents (substrate, amine donor, additive) shows which one actually reacts with the excited state, and therefore whether the cycle is oxidative or reductive. Values of kq near the diffusion limit, about 10⁹–10¹⁰ M⁻¹ s⁻¹ in common solvents, indicate thermodynamically favourable electron or energy transfer. The excited-state potentials from the equations above tell you whether electron transfer is thermodynamically possible: transfer from *PS to an acceptor is favourable when E(acceptor) is more positive than E(PS⁺/*PS).",
+"hi": "Quenching का अध्ययन, अलग quencher सांद्रताओं पर photosensitizer की emission तीव्रता I या lifetime τ मापकर होता है। सरल dynamic quenching के लिए Stern–Volmer समीकरण लागू है: I₀/I = τ₀/τ = 1 + kq τ₀[Q], जहाँ I₀ और τ₀ quencher के बिना मापे जाते हैं और kq, bimolecular quenching rate constant है। [Q] के विरुद्ध I₀/I का रेखीय plot, ढलान KSV = kq τ₀ देता है। अलग reagents (substrate, amine donor, additive) के quenching constants की तुलना दिखाती है कि वास्तव में कौन excited state से react करता है, और इसलिए चक्र oxidative है या reductive। सामान्य solvents में diffusion सीमा के पास, लगभग 10⁹–10¹⁰ M⁻¹ s⁻¹, kq मान, thermodynamically अनुकूल electron या energy transfer दिखाते हैं। ऊपर के समीकरणों से excited-state potentials बताते हैं कि electron transfer thermodynamically संभव है या नहीं: *PS से acceptor तक transfer तब अनुकूल है जब E(acceptor), E(PS⁺/*PS) से ज़्यादा धनात्मक हो।"
+}
+],
+"fig": "ph02_quenching",
+"key": {
+"en": "*PS is both a better oxidant and better reductant than PS. E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀ (more negative = stronger photoreductant); E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀ (more positive = stronger photooxidant). Ir notation: E(Ir⁴⁺/*Ir³⁺), E(*Ir³⁺/Ir²⁺). Oxidative quenching: *PS + EA → PS⁺ + EA•⁻; PS⁺ + ED → PS. Reductive quenching: *PS + ED → PS⁻ + ED•⁺; PS⁻ + EA → PS. Ground-state potentials control turnover and side reactions (Ir(ppy)₃ α-benzylation: selectivity follows Ir(IV)/Ir(III)). Stern–Volmer: I₀/I = τ₀/τ = 1 + kq τ₀[Q]; diffusion limit ≈ 10⁹–10¹⁰ M⁻¹ s⁻¹. Mechanism must be tested, not assumed.",
+"hi": "*PS, PS से बेहतर oxidant और बेहतर reductant दोनों है। E(PS⁺/*PS) = E(PS⁺/PS) − E₀,₀ (ज़्यादा ऋणात्मक = तीव्र photoreductant); E(*PS/PS⁻) = E(PS/PS⁻) + E₀,₀ (ज़्यादा धनात्मक = तीव्र photooxidant)। Ir notation: E(Ir⁴⁺/*Ir³⁺), E(*Ir³⁺/Ir²⁺)। Oxidative quenching: *PS + EA → PS⁺ + EA•⁻; PS⁺ + ED → PS। Reductive quenching: *PS + ED → PS⁻ + ED•⁺; PS⁻ + EA → PS। Ground-state potentials, turnover और side reactions नियंत्रित करते हैं (Ir(ppy)₃ α-benzylation: चयनात्मकता Ir(IV)/Ir(III) का अनुसरण)। Stern–Volmer: I₀/I = τ₀/τ = 1 + kq τ₀[Q]; diffusion सीमा ≈ 10⁹–10¹⁰ M⁻¹ s⁻¹। Mechanism परखना चाहिए, मानना नहीं।"
+},
+"figs": [
+"ph02_quenching"
+]
+}
+]
+},
+"OMC-17-03": {
+"examples": [
+{
+"q": {
+"en": "Förster transfer.",
+"hi": "Förster transfer।"
+},
+"steps": [
+{
+"en": "Dipole–dipole coupling.",
+"hi": "Dipole–dipole coupling।"
+},
+{
+"en": "Up to ~10 nm.",
+"hi": "~10 nm तक।"
+},
+{
+"en": "Needs spectral overlap.",
+"hi": "Spectral overlap चाहिए।"
+}
+],
+"a": {
+"en": "Long range",
+"hi": "लंबी दूरी"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Dexter transfer.",
+"hi": "Dexter transfer।"
+},
+"steps": [
+{
+"en": "Electron exchange.",
+"hi": "Electron exchange।"
+},
+{
+"en": "Orbital overlap: < ~1 nm.",
+"hi": "Orbital overlap: < ~1 nm।"
+},
+{
+"en": "Triplet–triplet allowed.",
+"hi": "Triplet–triplet allowed।"
+}
+],
+"a": {
+"en": "Short range",
+"hi": "छोटी दूरी"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Which for triplet sensitizers?",
+"hi": "Triplet sensitizers के लिए कौन?"
+},
+"steps": [
+{
+"en": "Spin-forbidden for Förster.",
+"hi": "Förster के लिए spin-forbidden।"
+},
+{
+"en": "Dexter allowed.",
+"hi": "Dexter allowed।"
+}
+],
+"a": {
+"en": "Dexter",
+"hi": "Dexter"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Energy rule.",
+"hi": "Energy नियम।"
+},
+"steps": [
+{
+"en": "E_T(sensitizer) > E_T(acceptor).",
+"hi": "E_T(sensitizer) > E_T(acceptor)।"
+},
+{
+"en": "Downhill transfer fast.",
+"hi": "Downhill transfer तेज़।"
+}
+],
+"a": {
+"en": "Higher triplet donor",
+"hi": "ऊँचा triplet donor"
+},
+"mols": []
+},
+{
+"q": {
+"en": "E → Z isomerization.",
+"hi": "E → Z isomerization।"
+},
+"steps": [
+{
+"en": "Sensitizer excites E isomer.",
+"hi": "Sensitizer E isomer excite।"
+},
+{
+"en": "Z has higher E_T, twisted.",
+"hi": "Z का E_T ऊँचा, twisted।"
+},
+{
+"en": "Z not re-excited: accumulates.",
+"hi": "Z फिर excite नहीं: जमा।"
+}
+],
+"a": {
+"en": "Z-enriched",
+"hi": "Z-समृद्ध"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Proving energy transfer.",
+"hi": "Energy transfer सिद्ध करना।"
+},
+"steps": [
+{
+"en": "Rate tracks E_T, not E°.",
+"hi": "Rate, E_T पर निर्भर, E° पर नहीं।"
+},
+{
+"en": "Redox-inert sensitizers work.",
+"hi": "Redox-inert sensitizers काम करते।"
+}
+],
+"a": {
+"en": "Mechanistic test",
+"hi": "Mechanistic test"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Triplet photosensitizers transfer energy to acceptors mainly by:",
+"hi": "Triplet photosensitizers, acceptors को ऊर्जा मुख्यतः किससे देते हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Dexter electron exchange, which conserves total spin and needs close contact.",
+"hi": "Dexter electron exchange, जो कुल spin संरक्षित करता है और निकट संपर्क चाहता है।"
+}
+],
+"why_not": {
+"en": "A: spin-forbidden for triplet donors. C: inefficient trivial mechanism. D: not energy transfer.",
+"hi": "A: triplet donors के लिए spin-forbidden। C: अप्रभावी सामान्य mechanism। D: energy transfer नहीं।"
+},
+"options": [
+{
+"en": "Förster dipole–dipole transfer",
+"hi": "Förster dipole–dipole transfer"
+},
+{
+"en": "Dexter electron exchange",
+"hi": "Dexter electron exchange"
+},
+{
+"en": "radiative emission and reabsorption only",
+"hi": "radiative emission and reabsorption only"
+},
+{
+"en": "proton transfer",
+"hi": "proton transfer"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Yoon's styrene [2+2] cycloaddition, energy transfer rather than electron transfer was concluded because:",
+"hi": "Yoon के styrene [2+2] cycloaddition में electron transfer की जगह energy transfer निष्कर्ष इसलिए निकला क्योंकि:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "E(*PS/PS⁻) = +0.81 V cannot oxidize styrene (+1.02 V), but E(T₁) = 61 kcal mol⁻¹ exceeds the styrene triplet (60).",
+"hi": "E(*PS/PS⁻) = +0.81 V, styrene (+1.02 V) को oxidize नहीं कर सकता, पर E(T₁) = 61 kcal mol⁻¹, styrene triplet (60) से ज़्यादा है।"
+}
+],
+"why_not": {
+"en": "A: not required. B: styrene does not absorb visible light. C: reduction of styrene is not involved.",
+"hi": "A: आवश्यक नहीं। B: styrene दृश्य प्रकाश नहीं सोखता। C: styrene का reduction शामिल नहीं।"
+},
+"options": [
+{
+"en": "the reaction needed O₂",
+"hi": "the reaction needed O₂"
+},
+{
+"en": "styrene absorbs visible light",
+"hi": "styrene absorbs visible light"
+},
+{
+"en": "the catalyst was a strong photoreductant",
+"hi": "the catalyst was a strong photoreductant"
+},
+{
+"en": "the PS triplet energy exceeds styrene's, while its oxidizing power is too low",
+"hi": "the PS triplet energy exceeds styrene's, while its oxidizing power is too low"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dexter energy transfer typically requires the donor and acceptor to be within about:",
+"hi": "Dexter energy transfer के लिए आमतौर पर donor और acceptor कितनी दूरी के भीतर होने चाहिए?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "About 1 nm, because orbital overlap is needed.",
+"hi": "लगभग 1 nm, क्योंकि orbital overlap चाहिए।"
+}
+],
+"why_not": {
+"en": "B: Förster range. C, D: far too large.",
+"hi": "B: Förster सीमा। C, D: बहुत बड़ा।"
+},
+"options": [
+{
+"en": "1 nm",
+"hi": "1 nm"
+},
+{
+"en": "10 nm",
+"hi": "10 nm"
+},
+{
+"en": "100 nm",
+"hi": "100 nm"
+},
+{
+"en": "1 μm",
+"hi": "1 μm"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Compact fac-Ir(ppy)₃ favours Z alkenes in Weaver's alkenylations, while bulky derivatives give mainly E products.\nReason (R): E/Z isomerization occurs by triplet energy transfer, which needs close approach of the photosensitizer.",
+"hi": "Assertion (A): Weaver के alkenylations में सघन fac-Ir(ppy)₃, Z alkenes पसंद करता है, जबकि bulky derivatives मुख्यतः E products देते हैं।\nReason (R): E/Z isomerization, triplet energy transfer से होता है, जिसे photosensitizer की निकटता चाहिए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A.",
+"hi": "दोनों सही; R, A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Förster energy transfer can operate over distances up to about:",
+"hi": "Förster energy transfer लगभग किस दूरी तक काम कर सकता?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "10 nm.",
+"hi": "10 nm।"
+}
+],
+"why_not": {
+"en": "B: Dexter. A, D: no.",
+"hi": "B: Dexter। A, D: नहीं।"
+},
+"options": [
+{
+"en": "0.01 nm",
+"hi": "0.01 nm"
+},
+{
+"en": "0.5 nm",
+"hi": "0.5 nm"
+},
+{
+"en": "10 nm",
+"hi": "10 nm"
+},
+{
+"en": "1 mm",
+"hi": "1 mm"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For efficient triplet energy transfer, the sensitizer's triplet energy must be:",
+"hi": "कुशल triplet energy transfer के लिए sensitizer की triplet energy होनी चाहिए:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Higher than that of the acceptor.",
+"hi": "Acceptor से ऊँची।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "much lower",
+"hi": "much lower"
+},
+{
+"en": "exactly zero",
+"hi": "exactly zero"
+},
+{
+"en": "unrelated",
+"hi": "unrelated"
+},
+{
+"en": "higher than the acceptor's",
+"hi": "higher than the acceptor's"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Triplet-sensitized E→Z isomerization of an alkene accumulates the Z isomer because:",
+"hi": "Alkene का triplet-sensitized E→Z isomerization Z isomer क्यों जमा करता?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The Z isomer has a higher triplet energy and is not re-excited.",
+"hi": "Z isomer की triplet energy ऊँची है और वह फिर excite नहीं होता।"
+}
+],
+"why_not": {
+"en": "B, C, D: false.",
+"hi": "B, C, D: गलत।"
+},
+"options": [
+{
+"en": "Z is not re-sensitized",
+"hi": "Z is not re-sensitized"
+},
+{
+"en": "Z is more stable thermodynamically",
+"hi": "Z is more stable thermodynamically"
+},
+{
+"en": "E absorbs no light",
+"hi": "E absorbs no light"
+},
+{
+"en": "the catalyst binds Z",
+"hi": "the catalyst binds Z"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Förster transfer efficiency depends strongly on:",
+"hi": "Förster transfer की efficiency बहुत निर्भर करती है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Overlap of donor emission with acceptor absorption.",
+"hi": "Donor emission और acceptor absorption के overlap पर।"
+}
+],
+"why_not": {
+"en": "A: Dexter. C, D: no.",
+"hi": "A: Dexter। C, D: नहीं।"
+},
+"options": [
+{
+"en": "orbital overlap",
+"hi": "orbital overlap"
+},
+{
+"en": "spectral overlap",
+"hi": "spectral overlap"
+},
+{
+"en": "solvent pH only",
+"hi": "solvent pH only"
+},
+{
+"en": "magnetic field",
+"hi": "magnetic field"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "In energy transfer (EnT), the excited photosensitizer returns to its ground state while an energy acceptor (EnA) is raised to its excited state: *PS + EnA → PS + *EnA. No net charge moves. Two mechanisms are distinguished. Förster resonance energy transfer is a through-space dipole–dipole (Coulombic) interaction: the excited donor induces a transition in the acceptor, which requires good overlap between the donor's emission spectrum and the acceptor's absorption spectrum. It operates over several nanometres and is the basis of FRET methods in biology. Because it requires spin-allowed transitions on both partners, Förster transfer does not apply to a triplet photosensitizer returning to a singlet ground state; Wigner's spin conservation rule forbids it. Triplet sensitizers therefore use Dexter energy transfer, an electron-exchange process in which an electron in the LUMO of *PS moves into the LUMO of the acceptor while an electron from the acceptor's HOMO moves into the half-empty HOMO of *PS. This needs orbital overlap, so the molecules must be in close contact, within about 1 nm, and it can convert a triplet donor into a triplet acceptor.",
+"hi": "Energy transfer (EnT) में excited photosensitizer अपनी ground state में लौटता है जबकि energy acceptor (EnA) अपनी excited state तक उठता है: *PS + EnA → PS + *EnA। कोई कुल आवेश नहीं हिलता। दो mechanisms पहचाने जाते हैं। Förster resonance energy transfer, अंतरिक्ष के माध्यम से dipole–dipole (Coulombic) interaction है: excited donor, acceptor में transition कराता है, जिसके लिए donor के emission spectrum और acceptor के absorption spectrum में अच्छा overlap चाहिए। यह कई nanometres पर काम करता है और biology में FRET विधियों का आधार है। क्योंकि इसे दोनों साझेदारों पर spin-allowed transitions चाहिए, Förster transfer, singlet ground state में लौटते triplet photosensitizer पर लागू नहीं होता; Wigner का spin संरक्षण नियम इसे मना करता है। इसलिए triplet sensitizers, Dexter energy transfer use करते हैं, एक electron-exchange प्रक्रिया जिसमें *PS के LUMO का electron, acceptor के LUMO में जाता है जबकि acceptor के HOMO का electron, *PS के आधे खाली HOMO में जाता है। इसे orbital overlap चाहिए, इसलिए अणु निकट संपर्क में, लगभग 1 nm के भीतर, होने चाहिए, और यह triplet donor को triplet acceptor में बदल सकता है।"
+},
+{
+"en": "Energy-transfer photocatalysis is less developed than photoredox catalysis but has an important advantage: it is governed not by redox potentials but by triplet energies (E(T₁)). Triplet energy transfer is efficient when E(T₁) of the photosensitizer is equal to or greater than that of the acceptor. It can therefore activate substrates that are hard to oxidize or reduce, and may need less energy input. B15 gives two clear examples. Yoon used [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺ to catalyse the [2+2] cycloaddition of styrenes. Its excited-state reduction potential, +0.81 V versus Fc⁺/Fc, is not enough to oxidize styrene (+1.02 V), so electron transfer is unlikely, but its triplet energy of 61 kcal mol⁻¹ exceeds that of the styrene (60 kcal mol⁻¹); photosensitizers with lower triplet energies gave no cycloaddition. MacMillan coupled carboxylic acids with aryl halides to form aryl esters using fac-Ir(ppy)₃ and a nickel catalyst; the iridium triplet transfers its energy to a nickel aryl carboxylate complex, whose excited state undergoes reductive elimination, and the reaction rate tracked E(T₁) of a range of iridium photosensitizers rather than their oxidizing power.",
+"hi": "Energy-transfer photocatalysis, photoredox catalysis से कम विकसित है पर इसका एक महत्वपूर्ण लाभ है: यह redox potentials से नहीं बल्कि triplet ऊर्जाओं (E(T₁)) से नियंत्रित है। Triplet energy transfer तब प्रभावी है जब photosensitizer का E(T₁), acceptor के बराबर या ज़्यादा हो। इसलिए यह ऐसे substrates सक्रिय कर सकता है जिन्हें oxidize या reduce करना कठिन है, और कम ऊर्जा input चाह सकता है। B15 दो स्पष्ट उदाहरण देता है। Yoon ने styrenes के [2+2] cycloaddition के लिए [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺ use किया। इसका excited-state reduction potential, Fc⁺/Fc के सापेक्ष +0.81 V, styrene (+1.02 V) को oxidize करने के लिए पर्याप्त नहीं, इसलिए electron transfer असंभावित है, पर इसकी 61 kcal mol⁻¹ triplet ऊर्जा, styrene (60 kcal mol⁻¹) से ज़्यादा है; कम triplet ऊर्जा वाले photosensitizers से कोई cycloaddition नहीं मिला। MacMillan ने fac-Ir(ppy)₃ और nickel catalyst से carboxylic acids को aryl halides के साथ जोड़कर aryl esters बनाए; iridium triplet अपनी ऊर्जा, nickel aryl carboxylate complex को देता है, जिसकी excited state, reductive elimination करती है, और reaction दर, iridium photosensitizers की एक श्रृंखला के oxidizing शक्ति की जगह E(T₁) का अनुसरण करती थी।"
+},
+{
+"en": "Because Dexter transfer requires close contact, the size and shape of the photosensitizer can control selectivity. Weaver found that in photocatalytic alkenylations, E/Z isomerization of the product occurs by triplet energy transfer: compact photosensitizers such as fac-Ir(ppy)₃ could approach the product and gave the Z isomer, while bulkier derivatives could not and gave mainly the E isomer. Energy transfer from organometallic photosensitizers is also used to form singlet oxygen (¹O₂) from triplet O₂ for oxidations and photodynamic therapy, and in triplet–triplet annihilation upconversion. In practice, the same photosensitizer can often act by either electron or energy transfer, and mechanistic studies, for example comparing a series of photosensitizers with different E(T₁) values but similar redox potentials (or the reverse), are needed to decide which pathway operates.",
+"hi": "क्योंकि Dexter transfer को निकट संपर्क चाहिए, photosensitizer का आकार और रूप, चयनात्मकता नियंत्रित कर सकता है। Weaver ने पाया कि photocatalytic alkenylations में product का E/Z isomerization, triplet energy transfer से होता है: fac-Ir(ppy)₃ जैसे सघन photosensitizers, product के पास पहुँच सकते थे और Z isomer देते थे, जबकि bulkier derivatives नहीं पहुँच सकते थे और मुख्यतः E isomer देते थे। Organometallic photosensitizers से energy transfer का use, oxidations और photodynamic therapy के लिए triplet O₂ से singlet oxygen (¹O₂) बनाने में, और triplet–triplet annihilation upconversion में भी होता है। व्यवहार में एक ही photosensitizer अक्सर electron या energy transfer किसी से भी काम कर सकता है, और यह तय करने के लिए कि कौन-सा मार्ग चलता है, mechanistic अध्ययन चाहिए, उदाहरण के लिए अलग E(T₁) मान पर समान redox potentials (या उल्टा) वाले photosensitizers की श्रृंखला की तुलना।"
+}
+],
+"fig": "ph03_energy_transfer",
+"key": {
+"en": "EnT: *PS + EnA → PS + *EnA (no net charge). Förster: dipole–dipole, through space (nm), needs spectral overlap, spin-allowed (singlets); not for triplet PS (Wigner spin rule). Dexter: electron exchange (LUMO→LUMO, HOMO←HOMO), orbital overlap,  60 kcal mol⁻¹. MacMillan Ir(ppy)₃/Ni ester coupling: rate follows E(T₁). Weaver: small PS → Z, large → E (distance dependence). ¹O₂ generation, upconversion. Distinguish SET vs EnT by matched series.",
+"hi": "EnT: *PS + EnA → PS + *EnA (कोई कुल आवेश नहीं)। Förster: dipole–dipole, अंतरिक्ष से (nm), spectral overlap चाहिए, spin-allowed (singlets); triplet PS के लिए नहीं (Wigner spin नियम)। Dexter: electron exchange (LUMO→LUMO, HOMO←HOMO), orbital overlap,  60 kcal mol⁻¹। MacMillan Ir(ppy)₃/Ni ester coupling: दर, E(T₁) का अनुसरण। Weaver: छोटा PS → Z, बड़ा → E (दूरी निर्भरता)। ¹O₂ बनना, upconversion। मिलान श्रृंखला से SET बनाम EnT में अंतर।"
+},
+"figs": [
+"ph03_energy_transfer"
+]
+}
+]
+},
+"OMC-17-04": {
+"examples": [
+{
+"q": {
+"en": "fac-Ir(ppy)₃ geometry.",
+"hi": "fac-Ir(ppy)₃ geometry।"
+},
+"steps": [
+{
+"en": "Three C^N ligands.",
+"hi": "तीन C^N ligands।"
+},
+{
+"en": "Each C trans to N.",
+"hi": "हर C, N के trans।"
+},
+{
+"en": "C₃ symmetry.",
+"hi": "C₃ symmetry।"
+}
+],
+"a": {
+"en": "Facial isomer",
+"hi": "Facial isomer"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Strong photoreductant.",
+"hi": "मज़बूत photoreductant।"
+},
+"steps": [
+{
+"en": "E(Ir⁴⁺/*Ir³⁺) ≈ −1.7 V vs SCE.",
+"hi": "E(Ir⁴⁺/*Ir³⁺) ≈ −1.7 V vs SCE।"
+},
+{
+"en": "Reduces aryl halides.",
+"hi": "Aryl halides reduce।"
+}
+],
+"a": {
+"en": "Oxidative quenching",
+"hi": "Oxidative quenching"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Synthesis.",
+"hi": "Synthesis।"
+},
+"steps": [
+{
+"en": "Ir(acac)₃ or IrCl₃ + HC^N, heat.",
+"hi": "Ir(acac)₃ या IrCl₃ + HC^N, गर्म।"
+},
+{
+"en": "High temperature favours fac.",
+"hi": "ऊँचा तापमान fac पसंद।"
+}
+],
+"a": {
+"en": "fac-Ir(C^N)₃",
+"hi": "fac-Ir(C^N)₃"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cationic heteroleptic Ir.",
+"hi": "Cationic heteroleptic Ir।"
+},
+"steps": [
+{
+"en": "IrCl₃ + 2 HC^N → μ-Cl dimer.",
+"hi": "IrCl₃ + 2 HC^N → μ-Cl dimer।"
+},
+{
+"en": "+ N^N (dtbbpy).",
+"hi": "+ N^N (dtbbpy)।"
+}
+],
+"a": {
+"en": "[Ir(C^N)₂(N^N)]⁺",
+"hi": "[Ir(C^N)₂(N^N)]⁺"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Fluorination.",
+"hi": "Fluorination।"
+},
+"steps": [
+{
+"en": "dF(CF₃)ppy lowers HOMO.",
+"hi": "dF(CF₃)ppy HOMO घटाता।"
+},
+{
+"en": "Excited state more oxidizing.",
+"hi": "Excited state ज़्यादा oxidizing।"
+}
+],
+"a": {
+"en": "Photooxidant",
+"hi": "Photooxidant"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Colour tuning.",
+"hi": "रंग tuning।"
+},
+"steps": [
+{
+"en": "HOMO on Ir/phenyl.",
+"hi": "HOMO, Ir/phenyl पर।"
+},
+{
+"en": "LUMO on pyridine/N^N.",
+"hi": "LUMO, pyridine/N^N पर।"
+},
+{
+"en": "Change each ligand separately.",
+"hi": "हर ligand अलग बदलें।"
+}
+],
+"a": {
+"en": "Blue to red emitters",
+"hi": "Blue से red emitters"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "fac-Ir(ppy)₃ is most widely used as:",
+"hi": "fac-Ir(ppy)₃ सबसे ज़्यादा किस रूप में use होता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A strong photoreductant, E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V vs Fc⁺/Fc.",
+"hi": "तीव्र photoreductant, E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V vs Fc⁺/Fc।"
+}
+],
+"why_not": {
+"en": "A: cationic fluorinated Ir complexes. B, D: unrelated.",
+"hi": "A: cationic fluorinated Ir complexes। B, D: असंबंधित।"
+},
+"options": [
+{
+"en": "a strong photooxidant",
+"hi": "a strong photooxidant"
+},
+{
+"en": "an olefin metathesis catalyst",
+"hi": "an olefin metathesis catalyst"
+},
+{
+"en": "a strong photoreductant",
+"hi": "a strong photoreductant"
+},
+{
+"en": "a weakly coordinating anion",
+"hi": "a weakly coordinating anion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Adding F and CF₃ groups to the cyclometalating ligands of [Ir(C^N)₂(dtbbpy)]⁺ mainly:",
+"hi": "[Ir(C^N)₂(dtbbpy)]⁺ के cyclometalating ligands में F और CF₃ groups जोड़ना मुख्यतः:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Stabilizes the HOMO, raises E(T₁) and makes the excited state a stronger oxidant.",
+"hi": "HOMO को स्थिर करता है, E(T₁) बढ़ाता है और excited state को तीव्र oxidant बनाता है।"
+}
+],
+"why_not": {
+"en": "A: the LUMO is on dtbbpy and moves little. C: no. D: emission remains.",
+"hi": "A: LUMO, dtbbpy पर है और थोड़ा खिसकता है। C: नहीं। D: emission रहता है।"
+},
+"options": [
+{
+"en": "lowers the LUMO strongly",
+"hi": "lowers the LUMO strongly"
+},
+{
+"en": "makes the excited state a stronger oxidant",
+"hi": "makes the excited state a stronger oxidant"
+},
+{
+"en": "changes the metal to Ir(I)",
+"hi": "changes the metal to Ir(I)"
+},
+{
+"en": "removes phosphorescence",
+"hi": "removes phosphorescence"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The modern synthesis of fac-Ir(C^N)₃ described in B15 uses:",
+"hi": "B15 में बताया fac-Ir(C^N)₃ का आधुनिक synthesis use करता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Ir(acac)₃ with excess ligand in glycerol at 290 °C (40–75%).",
+"hi": "Glycerol में 290 °C पर अधिक ligand के साथ Ir(acac)₃ (40–75%)।"
+}
+],
+"why_not": {
+"en": "B: too mild. C, D: not the method described.",
+"hi": "B: बहुत मृदु। C, D: बताई विधि नहीं।"
+},
+"options": [
+{
+"en": "Ir(acac)₃ and excess ligand in glycerol at 290 °C",
+"hi": "Ir(acac)₃ and excess ligand in glycerol at 290 °C"
+},
+{
+"en": "IrCl₃ and ligand at room temperature",
+"hi": "IrCl₃ and ligand at room temperature"
+},
+{
+"en": "[Ir(cod)Cl]₂ and H₂",
+"hi": "[Ir(cod)Cl]₂ and H₂"
+},
+{
+"en": "Ir metal and ligand vapour",
+"hi": "Ir metal and ligand vapour"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Cationic [Ir(C^N)₂(N^N)]⁺ complexes are weaker photoreductants than fac-Ir(ppy)₃.\nReason (R): Iridium(III) is a 5d metal with strong spin–orbit coupling.",
+"hi": "Assertion (A): Cationic [Ir(C^N)₂(N^N)]⁺ complexes, fac-Ir(ppy)₃ से कमज़ोर photoreductants हैं।\nReason (R): Iridium(III), तीव्र spin–orbit coupling वाला 5d metal है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R (common to all Ir complexes) does not explain the difference.",
+"hi": "दोनों सही, पर R (सभी Ir complexes में साझा), अंतर नहीं समझाता।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In fac-Ir(ppy)₃, each cyclometalated carbon is:",
+"hi": "fac-Ir(ppy)₃ में हर cyclometalated carbon:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Trans to a pyridine nitrogen.",
+"hi": "Pyridine nitrogen के trans।"
+}
+],
+"why_not": {
+"en": "A: mer. B, C: no.",
+"hi": "A: mer। B, C: नहीं।"
+},
+"options": [
+{
+"en": "trans to another carbon",
+"hi": "trans to another carbon"
+},
+{
+"en": "cis to all N",
+"hi": "cis to all N"
+},
+{
+"en": "axial only",
+"hi": "axial only"
+},
+{
+"en": "trans to a pyridine nitrogen",
+"hi": "trans to a pyridine nitrogen"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The chloro-bridged dimer [Ir(C^N)₂(μ-Cl)]₂ is the usual precursor to:",
+"hi": "Chloro-bridged dimer [Ir(C^N)₂(μ-Cl)]₂ आम तौर पर किसका precursor?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Cationic heteroleptic [Ir(C^N)₂(N^N)]⁺ complexes.",
+"hi": "Cationic heteroleptic [Ir(C^N)₂(N^N)]⁺ complexes।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "[Ir(C^N)₂(N^N)]⁺",
+"hi": "[Ir(C^N)₂(N^N)]⁺"
+},
+{
+"en": "Ir metal",
+"hi": "Ir metal"
+},
+{
+"en": "IrO₂",
+"hi": "IrO₂"
+},
+{
+"en": "Vaska's complex",
+"hi": "Vaska's complex"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Fluorinating the phenyl rings of Ir(C^N) photosensitizers mainly makes the excited state:",
+"hi": "Ir(C^N) photosensitizers की phenyl rings को fluorinate करने से excited state मुख्यतः:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "A stronger oxidant.",
+"hi": "मज़बूत oxidant।"
+}
+],
+"why_not": {
+"en": "A: opposite. C, D: no.",
+"hi": "A: उल्टा। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a stronger reductant",
+"hi": "a stronger reductant"
+},
+{
+"en": "a stronger oxidant",
+"hi": "a stronger oxidant"
+},
+{
+"en": "non-emissive",
+"hi": "non-emissive"
+},
+{
+"en": "a singlet",
+"hi": "a singlet"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The emission colour of cyclometalated Ir(III) complexes is tuned mainly by:",
+"hi": "Cyclometalated Ir(III) complexes का emission रंग मुख्यतः किससे tune?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Changing ligand substituents that shift HOMO and LUMO.",
+"hi": "HOMO और LUMO खिसकाने वाले ligand substituents बदलकर।"
+}
+],
+"why_not": {
+"en": "A, B, D: minor.",
+"hi": "A, B, D: मामूली।"
+},
+"options": [
+{
+"en": "changing the counterion only",
+"hi": "changing the counterion only"
+},
+{
+"en": "adding water",
+"hi": "adding water"
+},
+{
+"en": "ligand substituents shifting HOMO/LUMO",
+"hi": "ligand substituents shifting HOMO/LUMO"
+},
+{
+"en": "changing the flask",
+"hi": "changing the flask"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Cyclometalated iridium(III) complexes are the most important organometallic photosensitizers. Iridium is a 5d metal with very strong spin–orbit coupling, which gives fast intersystem crossing and efficient phosphorescence, and the d⁶ Ir(III) centre with strong-field cyclometalated ligands has its d–d states well above the emissive state. The cyclometalating ligand C^N, typically 2-phenylpyridine (ppy), binds through an anionic aryl carbon and a neutral pyridine nitrogen. Watts introduced these complexes. Chloride-bridged dimers [Ir(C^N)₂(μ-Cl)]₂ are made from IrCl₃·nH₂O and the ligand, and are the common entry point to the other types; homoleptic tris-cyclometalated Ir(C^N)₃ complexes were first isolated as minor by-products (10% or less) of dimer syntheses, and are now made rationally by heating Ir(acac)₃ with excess ligand in glycerol at 290 °C (40–75% yield), or from cheaper IrCl₃·nH₂O.",
+"hi": "Cyclometalated iridium(III) complexes सबसे महत्वपूर्ण organometallic photosensitizers हैं। Iridium बहुत तीव्र spin–orbit coupling वाला 5d metal है, जो तेज़ intersystem crossing और प्रभावी phosphorescence देता है, और strong-field cyclometalated ligands के साथ d⁶ Ir(III) केंद्र की d–d states, emissive state से काफ़ी ऊपर हैं। Cyclometalating ligand C^N, आमतौर पर 2-phenylpyridine (ppy), anionic aryl carbon और neutral pyridine nitrogen से जुड़ता है। Watts ने ये complexes शुरू किए। Chloride-bridged dimers [Ir(C^N)₂(μ-Cl)]₂, IrCl₃·nH₂O और ligand से बनते हैं, और दूसरे प्रकारों का सामान्य प्रवेश बिंदु हैं; homoleptic tris-cyclometalated Ir(C^N)₃ complexes पहले dimer syntheses के मामूली उप-उत्पादों (10% या कम) के रूप में अलग किए गए, और अब glycerol में 290 °C पर Ir(acac)₃ को अधिक ligand के साथ गर्म करके (40–75% yield), या सस्ते IrCl₃·nH₂O से तर्कसंगत रूप से बनते हैं।"
+},
+{
+"en": "fac-Ir(ppy)₃, the facial isomer (thermodynamically preferred over mer), is the 'parent' neutral photosensitizer. It is a potent photoreductant, E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V versus Fc⁺/Fc, and its derivatives have triplet lifetimes of about 1.9–2.9 μs. Substituents change the ground-state Ir(IV)/Ir(III) potential and the triplet energy only modestly, so the excited-state potentials of many derivatives are similar, but as seen in OMC-17-02 they can still decide the outcome of a reaction. fac-Ir(ppy)₃ is widely used for reductions of challenging substrates in small-molecule and polymer synthesis. Water-soluble sulfonated versions (Wenger) generate hydrated electrons by two-photon excitation and have been used for visible-to-UV upconversion.",
+"hi": "fac-Ir(ppy)₃, facial isomer (mer से thermodynamically पसंदीदा), 'parent' neutral photosensitizer है। यह तीव्र photoreductant है, Fc⁺/Fc के सापेक्ष E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V, और इसके derivatives के triplet lifetimes लगभग 1.9–2.9 μs हैं। Substituents, ground-state Ir(IV)/Ir(III) potential और triplet ऊर्जा को सिर्फ मामूली बदलते हैं, इसलिए कई derivatives के excited-state potentials समान हैं, पर जैसा OMC-17-02 में देखा, वे फिर भी reaction का परिणाम तय कर सकते हैं। fac-Ir(ppy)₃, छोटे-अणु और polymer synthesis में कठिन substrates के reductions के लिए व्यापक रूप से use होता है। पानी में घुलनशील sulfonated रूप (Wenger), two-photon excitation से hydrated electrons बनाते हैं और visible-से-UV upconversion में use हुए हैं।"
+},
+{
+"en": "Cationic complexes [Ir(C^N)₂(N^N)]⁺, where N^N is a bipyridine-type diimine, are made from the chloride-bridged dimer and the diimine or from solvento complexes, usually as PF₆⁻ salts. They are weaker photoreductants but stronger photooxidants than fac-Ir(ppy)₃, because the LUMO now lies on the more easily reduced diimine. Bernhard developed a parallel synthesis of more than 100 variants and tested them as photosensitizers for light-driven proton reduction with cobalt or rhodium catalysts. Systematic substitution shows how the frontier orbitals respond: electron-withdrawing fluorine or CF₃ groups on the C^N ligand stabilize the HOMO (metal plus aryl), shifting the Ir(IV)/Ir(III) potential positively and raising the triplet energy, while the diimine-based reduction moves only slightly. Thus [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺ is a much stronger photooxidant than [Ir(ppy)₂(dtbbpy)]⁺ and still a reasonable photoreductant; it outperformed [Ru(bpy)₃]²⁺ in visible-light proton reduction, and both iridium complexes are now used in hundreds of photoredox methods. Neutral heteroleptic Ir(C^N)₂(L^X) complexes with acac, picolinate or other electron-rich ancillary ligands raise the HOMO and give stronger photoreductants, and chiral versions have been used for enantioselective photoredox reactions.",
+"hi": "Cationic complexes [Ir(C^N)₂(N^N)]⁺, जहाँ N^N bipyridine-प्रकार diimine है, chloride-bridged dimer और diimine से या solvento complexes से बनते हैं, आमतौर पर PF₆⁻ salts के रूप में। ये fac-Ir(ppy)₃ से कमज़ोर photoreductants पर तीव्र photooxidants हैं, क्योंकि LUMO अब ज़्यादा आसानी से reduce होने वाले diimine पर है। Bernhard ने 100 से ज़्यादा रूपों का parallel synthesis विकसित किया और cobalt या rhodium catalysts के साथ प्रकाश-चालित proton reduction के लिए photosensitizers के रूप में उन्हें परखा। व्यवस्थित substitution दिखाता है कि frontier orbitals कैसे प्रतिक्रिया देते हैं: C^N ligand पर electron-withdrawing fluorine या CF₃ groups, HOMO (metal और aryl) को स्थिर करते हैं, Ir(IV)/Ir(III) potential को धनात्मक खिसकाते हुए और triplet ऊर्जा बढ़ाते हुए, जबकि diimine-आधारित reduction सिर्फ थोड़ा खिसकता है। इस तरह [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺, [Ir(ppy)₂(dtbbpy)]⁺ से बहुत तीव्र photooxidant है और फिर भी उचित photoreductant; इसने दृश्य-प्रकाश proton reduction में [Ru(bpy)₃]²⁺ से बेहतर प्रदर्शन किया, और दोनों iridium complexes अब सैकड़ों photoredox विधियों में use होते हैं। acac, picolinate या दूसरे electron-rich ancillary ligands वाले neutral heteroleptic Ir(C^N)₂(L^X) complexes, HOMO ऊपर करते हैं और तीव्र photoreductants देते हैं, और chiral रूप, enantioselective photoredox reactions में use हुए हैं।"
+}
+],
+"fig": "ph04_iridium",
+"key": {
+"en": "Ir(III): 5d, strong SOC → fast ISC, phosphorescence; d–d states high. C^N = cyclometalating (aryl C⁻ + pyridine N), e.g. ppy. Watts. [Ir(C^N)₂(μ-Cl)]₂ from IrCl₃·nH₂O; fac-Ir(C^N)₃ from Ir(acac)₃ + ligand, glycerol, 290 °C (40–75%); fac > mer. fac-Ir(ppy)₃: E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V vs Fc; τ ≈ 1.9–2.9 μs (derivatives); potent photoreductant. [Ir(C^N)₂(N^N)]⁺ (PF₆⁻): LUMO on diimine → weaker photoreductant, stronger photooxidant; Bernhard > 100 variants, H₂ evolution. EWG (F, CF₃) on C^N: HOMO down, Ir(IV/III) more positive, E(T₁) up → [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺ strong photooxidant, beat [Ru(bpy)₃]²⁺ for H₂. Ir(C^N)₂(L^X) (acac, pic): HOMO up → stronger photoreductant; chiral versions for enantioselective photoredox.",
+"hi": "Ir(III): 5d, तीव्र SOC → तेज़ ISC, phosphorescence; d–d states ऊँची। C^N = cyclometalating (aryl C⁻ + pyridine N), उदाहरण ppy। Watts। IrCl₃·nH₂O से [Ir(C^N)₂(μ-Cl)]₂; Ir(acac)₃ + ligand, glycerol, 290 °C से fac-Ir(C^N)₃ (40–75%); fac > mer। fac-Ir(ppy)₃: E(Ir⁴⁺/*Ir³⁺) ≈ −2.1 V vs Fc; τ ≈ 1.9–2.9 μs (derivatives); तीव्र photoreductant। [Ir(C^N)₂(N^N)]⁺ (PF₆⁻): LUMO diimine पर → कमज़ोर photoreductant, तीव्र photooxidant; Bernhard > 100 रूप, H₂ उत्पादन। C^N पर EWG (F, CF₃): HOMO नीचे, Ir(IV/III) ज़्यादा धनात्मक, E(T₁) ऊपर → [Ir(dF(CF₃)ppy)₂(dtbbpy)]⁺ तीव्र photooxidant, H₂ के लिए [Ru(bpy)₃]²⁺ से बेहतर। Ir(C^N)₂(L^X) (acac, pic): HOMO ऊपर → तीव्र photoreductant; enantioselective photoredox के लिए chiral रूप।"
+},
+"figs": [
+"ph04_iridium"
+]
+}
+]
+},
+"OMC-17-05": {
+"examples": [
+{
+"q": {
+"en": "Gray's tungsten isocyanides.",
+"hi": "Gray के tungsten isocyanides।"
+},
+"steps": [
+{
+"en": "W(CNAr)₆.",
+"hi": "W(CNAr)₆।"
+},
+{
+"en": "Very negative excited-state potential.",
+"hi": "बहुत negative excited-state potential।"
+}
+],
+"a": {
+"en": "Strong photoreductant",
+"hi": "मज़बूत photoreductant"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Cu(I) phenanthrolines.",
+"hi": "Cu(I) phenanthrolines।"
+},
+"steps": [
+{
+"en": "MLCT makes Cu(II)-like centre.",
+"hi": "MLCT, Cu(II)-जैसा centre बनाता।"
+},
+{
+"en": "Flattening quenches emission.",
+"hi": "Flattening emission बुझाता।"
+},
+{
+"en": "2,9-substituents block it.",
+"hi": "2,9-substituents इसे रोकते।"
+}
+],
+"a": {
+"en": "Bulky ligands help",
+"hi": "Bulky ligands मदद"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Pt(II) square planar.",
+"hi": "Pt(II) square planar।"
+},
+"steps": [
+{
+"en": "Open axial site.",
+"hi": "खुली axial site।"
+},
+{
+"en": "Inner-sphere chemistry possible.",
+"hi": "Inner-sphere chemistry संभव।"
+}
+],
+"a": {
+"en": "Combined roles",
+"hi": "संयुक्त भूमिकाएँ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Why iron was hard.",
+"hi": "Iron क्यों कठिन था।"
+},
+"steps": [
+{
+"en": "Weak ligand field.",
+"hi": "कमज़ोर ligand field।"
+},
+{
+"en": "Low-lying MC states.",
+"hi": "नीचे MC states।"
+},
+{
+"en": "MLCT decays in ~100 fs.",
+"hi": "MLCT ~100 fs में decay।"
+}
+],
+"a": {
+"en": "Fast deactivation",
+"hi": "तेज़ deactivation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NHC fix.",
+"hi": "NHC समाधान।"
+},
+"steps": [
+{
+"en": "Strong σ-donor carbenes.",
+"hi": "मज़बूत σ-donor carbenes।"
+},
+{
+"en": "Raise MC states.",
+"hi": "MC states ऊपर।"
+}
+],
+"a": {
+"en": "Long-lived Fe states",
+"hi": "लंबे जीवन वाली Fe states"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[Fe(phtmeimb)₂]⁺.",
+"hi": "[Fe(phtmeimb)₂]⁺।"
+},
+"steps": [
+{
+"en": "Fe(III), LMCT excited state.",
+"hi": "Fe(III), LMCT excited state।"
+},
+{
+"en": "Emits at room temperature.",
+"hi": "कमरे के तापमान पर emit।"
+}
+],
+"a": {
+"en": "Wärnmark's complex",
+"hi": "Wärnmark का complex"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which complex is the strongest photoreductant among those listed in B15?",
+"hi": "B15 में सूचीबद्ध में से कौन-सा complex सबसे तीव्र photoreductant है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "W(CNAr)₆ with E(W⁺/*W⁰) = −3.0 V vs Fc⁺/Fc.",
+"hi": "E(W⁺/*W⁰) = −3.0 V vs Fc⁺/Fc के साथ W(CNAr)₆।"
+}
+],
+"why_not": {
+"en": "A: −2.1 V. B: −1.61 V. C: −2.63 V.",
+"hi": "A: −2.1 V। B: −1.61 V। C: −2.63 V।"
+},
+"options": [
+{
+"en": "fac-Ir(ppy)₃",
+"hi": "fac-Ir(ppy)₃"
+},
+{
+"en": "Ru8 (NHC–pyridine)",
+"hi": "Ru8 (NHC–pyridine)"
+},
+{
+"en": "Pt7",
+"hi": "Pt7"
+},
+{
+"en": "W(CNAr)₆",
+"hi": "W(CNAr)₆"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why are copper(I) complexes promising earth-abundant photosensitizers?",
+"hi": "Copper(I) complexes, आशाजनक प्रचुर-metal photosensitizers क्यों हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "d¹⁰ Cu(I) has no ligand-field (d–d) excited states to quench MLCT.",
+"hi": "d¹⁰ Cu(I) में MLCT को quench करने वाली ligand-field (d–d) excited states नहीं हैं।"
+}
+],
+"why_not": {
+"en": "A: much weaker. C: d¹⁰. D: organometallic Cu(I) photosensitizers are rare.",
+"hi": "A: बहुत कमज़ोर। C: d¹⁰। D: organometallic Cu(I) photosensitizers दुर्लभ हैं।"
+},
+"options": [
+{
+"en": "Cu has stronger SOC than Ir",
+"hi": "Cu has stronger SOC than Ir"
+},
+{
+"en": "d¹⁰ Cu(I) has no d–d states",
+"hi": "d¹⁰ Cu(I) has no d–d states"
+},
+{
+"en": "Cu(I) is d⁰",
+"hi": "Cu(I) is d⁰"
+},
+{
+"en": "copper forms very many M–C bonds",
+"hi": "copper forms very many M–C bonds"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The iron photosensitizer [Fe(phtmeimb)₂]⁺ emits at room temperature mainly because:",
+"hi": "Iron photosensitizer [Fe(phtmeimb)₂]⁺ कमरे के तापमान पर मुख्यतः क्यों emit करता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Strong σ-donor tris(carbene) ligands push the ligand-field states up, so a ²LMCT state (τ 2.0 ns) survives.",
+"hi": "तीव्र σ-donor tris(carbene) ligands, ligand-field states को ऊपर धकेलते हैं, इसलिए ²LMCT state (τ 2.0 ns) बचती है।"
+}
+],
+"why_not": {
+"en": "A: Fe(III) is d⁵. B: it is iron. D: not d¹⁰.",
+"hi": "A: Fe(III), d⁵ है। B: यह iron है। D: d¹⁰ नहीं।"
+},
+"options": [
+{
+"en": "iron has no d electrons",
+"hi": "iron has no d electrons"
+},
+{
+"en": "it is a Cu(I) complex",
+"hi": "it is a Cu(I) complex"
+},
+{
+"en": "strong σ-donor carbenes destabilize the d–d states",
+"hi": "strong σ-donor carbenes destabilize the d–d states"
+},
+{
+"en": "it is a closed-shell d¹⁰ ion",
+"hi": "it is a closed-shell d¹⁰ ion"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Square-planar Pt(II) photosensitizers can couple excited-state chemistry with inner-sphere substrate activation.\nReason (R): Square-planar d⁸ complexes are more photostable than octahedral Ir(III) complexes.",
+"hi": "Assertion (A): Square-planar Pt(II) photosensitizers, excited-state chemistry को inner-sphere substrate activation से जोड़ सकते हैं।\nReason (R): Square-planar d⁸ complexes, octahedral Ir(III) complexes से ज़्यादा photostable हैं।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (open axial sites); R false: they are less photostable.",
+"hi": "A सही (खुली axial sites); R गलत: वे कम photostable हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Strongly reducing tungsten(0) arylisocyanide photosensitizers W(CNAr)₆ were developed by:",
+"hi": "मज़बूत reducing tungsten(0) arylisocyanide photosensitizers W(CNAr)₆ किसने विकसित किए?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Harry Gray and co-workers.",
+"hi": "Harry Gray और साथी।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "Gray",
+"hi": "Gray"
+},
+{
+"en": "Grignard",
+"hi": "Grignard"
+},
+{
+"en": "Wilkinson",
+"hi": "Wilkinson"
+},
+{
+"en": "Ziegler",
+"hi": "Ziegler"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In Cu(I) bis(phenanthroline) photosensitizers, excited-state flattening is suppressed by:",
+"hi": "Cu(I) bis(phenanthroline) photosensitizers में excited-state flattening किससे रुकता?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Bulky substituents at the 2,9-positions.",
+"hi": "2,9-स्थितियों पर bulky substituents।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "adding water",
+"hi": "adding water"
+},
+{
+"en": "bulky 2,9-substituents",
+"hi": "bulky 2,9-substituents"
+},
+{
+"en": "removing one ligand",
+"hi": "removing one ligand"
+},
+{
+"en": "oxidizing to Cu(II)",
+"hi": "oxidizing to Cu(II)"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Classical iron polypyridyl complexes are poor photosensitizers because:",
+"hi": "Classical iron polypyridyl complexes कमज़ोर photosensitizers क्यों?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Low-lying metal-centred states deactivate the MLCT state very quickly.",
+"hi": "नीचे metal-centred states MLCT state को बहुत जल्दी deactivate करते।"
+}
+],
+"why_not": {
+"en": "A, B, D: false.",
+"hi": "A, B, D: गलत।"
+},
+"options": [
+{
+"en": "they do not absorb light",
+"hi": "they do not absorb light"
+},
+{
+"en": "iron is radioactive",
+"hi": "iron is radioactive"
+},
+{
+"en": "low-lying MC states cause fast decay",
+"hi": "low-lying MC states cause fast decay"
+},
+{
+"en": "they are too expensive",
+"hi": "they are too expensive"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Strong σ-donor NHC ligands improve iron photosensitizers by:",
+"hi": "मज़बूत σ-donor NHC ligands iron photosensitizers को कैसे सुधारते?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Raising the energy of metal-centred states.",
+"hi": "Metal-centred states की energy बढ़ाकर।"
+}
+],
+"why_not": {
+"en": "A: opposite. B, C: no.",
+"hi": "A: उल्टा। B, C: नहीं।"
+},
+"options": [
+{
+"en": "lowering MC states",
+"hi": "lowering MC states"
+},
+{
+"en": "adding spin–orbit coupling",
+"hi": "adding spin–orbit coupling"
+},
+{
+"en": "making Fe(0)",
+"hi": "making Fe(0)"
+},
+{
+"en": "raising MC states",
+"hi": "raising MC states"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Other metals offer different strengths. Ruthenium polypyridyl complexes such as [Ru(bpy)₃]²⁺ have been studied for over 50 years and are important in dye-sensitized solar cells and photoredox catalysis, though most are not organometallic. Replacing one pyridine nitrogen by a cyclometalated carbon makes the ligand a stronger donor, destabilizes the Ru-centred HOMO while the LUMO stays on the polypyridine, red-shifts and broadens the MLCT absorption and lowers the symmetry, all useful for harvesting sunlight. Grätzel's cyclometalated ruthenium dye with a 2-(2,4-difluorophenyl)pyridine ligand exceeded the benchmark 10% power conversion efficiency in dye-sensitized solar cells, the fluorines tuning the ground-state potential. Ruthenium complexes of N-heterocyclic carbene–pyridine ligands absorb up to about 750 nm; a homoleptic tridentate NHC–pyridine complex has E(Ru³⁺/*Ru²⁺) = −1.61 V versus Fc⁺/Fc and an exceptionally long lifetime (0.82 μs in acetonitrile, 3.1 μs in water).",
+"hi": "दूसरे metals अलग शक्तियाँ देते हैं। [Ru(bpy)₃]²⁺ जैसे ruthenium polypyridyl complexes का 50 से ज़्यादा वर्षों से अध्ययन हुआ है और ये dye-sensitized solar cells और photoredox catalysis में महत्वपूर्ण हैं, हालाँकि ज़्यादातर organometallic नहीं हैं। एक pyridine nitrogen को cyclometalated carbon से बदलने पर ligand तीव्र donor बनता है, Ru-केंद्रित HOMO को अस्थिर करता है जबकि LUMO, polypyridine पर रहता है, MLCT absorption को red-shift और चौड़ा करता है और symmetry घटाता है, सब सूर्य-प्रकाश समेटने के लिए उपयोगी। 2-(2,4-difluorophenyl)pyridine ligand वाले Grätzel के cyclometalated ruthenium dye ने dye-sensitized solar cells में 10% power conversion efficiency का मानक पार किया, fluorines, ground-state potential को tune करते हुए। N-heterocyclic carbene–pyridine ligands के ruthenium complexes लगभग 750 nm तक सोखते हैं; एक homoleptic tridentate NHC–pyridine complex का E(Ru³⁺/*Ru²⁺) = Fc⁺/Fc के सापेक्ष −1.61 V है और असाधारण रूप से लंबा lifetime (acetonitrile में 0.82 μs, पानी में 3.1 μs)।"
+},
+{
+"en": "Some of the strongest photoreductants are low-valent group 6 isocyanide complexes. Homoleptic M(CNAr)₆ (M = Cr, Mo, W) luminesce from ³MLCT states; Sattler and coworkers showed that W(CN-2,6-iPr₂C₆H₃)₆ has E(W⁺/*W⁰) = −3.0 V versus Fc⁺/Fc and a lifetime of 73 ns, and can reduce benzophenone and cobaltocenium. Oligoaryl isocyanide versions live longer (over 1.5 μs, quantum yields above 0.40) but are slightly weaker (about −2.8 V). Wenger's chelating bis(isocyanide) Mo(0) and Cr(0) complexes are more robust; a Mo(0) example reaches −2.6 V, and a Cr(0) complex is a rare first-row emitter at room temperature (2.2 ns). Among group 10 metals, a Pt(II) complex with a tetradentate bis(phenolate-NHC) ligand (Che) has E(Pt³⁺/*Pt²⁺) = −2.63 V, and platinum acetylide and cyclometalated Pt and Pd complexes have been used for H₂ evolution, trifluoromethylation and difluoroalkylation. Square-planar d⁸ complexes are less photostable than octahedral Ir(III), but their open axial sites allow excited-state chemistry to be combined with inner-sphere bond activation. Gold(III) complexes isolobal with Pt(II) can have very long lifetimes; a bis-cyclometalated NHC–Au(III) complex lives 506 μs in dichloromethane.",
+"hi": "कुछ सबसे तीव्र photoreductants, low-valent group 6 isocyanide complexes हैं। Homoleptic M(CNAr)₆ (M = Cr, Mo, W), ³MLCT states से luminesce करते हैं; Sattler और सहयोगियों ने दिखाया कि W(CN-2,6-iPr₂C₆H₃)₆ का E(W⁺/*W⁰) = Fc⁺/Fc के सापेक्ष −3.0 V और lifetime 73 ns है, और यह benzophenone और cobaltocenium को reduce कर सकता है। Oligoaryl isocyanide रूप ज़्यादा जीते हैं (1.5 μs से ज़्यादा, quantum yields 0.40 से ऊपर) पर थोड़े कमज़ोर हैं (लगभग −2.8 V)। Wenger के chelating bis(isocyanide) Mo(0) और Cr(0) complexes ज़्यादा मज़बूत हैं; एक Mo(0) उदाहरण −2.6 V तक पहुँचता है, और एक Cr(0) complex, कमरे के तापमान पर दुर्लभ first-row emitter है (2.2 ns)। Group 10 metals में, tetradentate bis(phenolate-NHC) ligand वाले Pt(II) complex (Che) का E(Pt³⁺/*Pt²⁺) = −2.63 V है, और platinum acetylide और cyclometalated Pt और Pd complexes, H₂ उत्पादन, trifluoromethylation और difluoroalkylation में use हुए हैं। Square-planar d⁸ complexes, octahedral Ir(III) से कम photostable हैं, पर उनकी खुली axial sites, excited-state chemistry को inner-sphere bond activation से जोड़ने देती हैं। Pt(II) के isolobal gold(III) complexes के बहुत लंबे lifetimes हो सकते हैं; एक bis-cyclometalated NHC–Au(III) complex, dichloromethane में 506 μs जीता है।"
+},
+{
+"en": "Replacing scarce iridium, ruthenium and platinum with abundant metals is a major goal, and the obstacle for most first-row metals is their low-lying ligand-field (d–d) states, which quench the charge-transfer state and can cause ligand loss. Three strategies appear in B15. First, use a d⁰ or d¹⁰ metal, which has no d–d states: Milsmann's zirconium(IV) complexes with C^N^N pincer ligands show ligand-to-metal charge transfer (LMCT) emission, absorb strongly near 470 nm (ε ≈ 12 000–14 000 M⁻¹ cm⁻¹) and couple benzyl bromide photochemically, with the methylated version reaching a quantum yield of 0.18; copper(I) diimine complexes are promising d¹⁰ photosensitizers, and an organometallic [Cu(dpp)(binc)]⁺ with a chelating bis(isocyanide) has a 17 μs lifetime in PMMA and catalyses atom-transfer radical additions. Second, use very strong σ-donors to push the d–d states up: [Fe(phtmeimb)₂]⁺, with a tris(carbene)borate ligand, emits from a ²LMCT state with τ = 2.0 ns and Φ = 2% and undergoes both oxidative and reductive quenching. Third, make the complex rigid, as with isocyanide chelates. These earth-abundant designs are still in their infancy but are developing quickly.",
+"hi": "दुर्लभ iridium, ruthenium और platinum को प्रचुर metals से बदलना एक बड़ा लक्ष्य है, और ज़्यादातर first-row metals की बाधा उनकी नीची ligand-field (d–d) states हैं, जो charge-transfer state को quench करती हैं और ligand हानि करा सकती हैं। B15 में तीन रणनीतियाँ दिखती हैं। पहली, d⁰ या d¹⁰ metal use कीजिए, जिसकी d–d states नहीं होतीं: C^N^N pincer ligands वाले Milsmann के zirconium(IV) complexes, ligand-to-metal charge transfer (LMCT) emission दिखाते हैं, 470 nm के पास तीव्र सोखते हैं (ε ≈ 12 000–14 000 M⁻¹ cm⁻¹) और photochemically benzyl bromide को जोड़ते हैं, methylated रूप 0.18 quantum yield तक पहुँचता है; copper(I) diimine complexes, आशाजनक d¹⁰ photosensitizers हैं, और chelating bis(isocyanide) वाला organometallic [Cu(dpp)(binc)]⁺, PMMA में 17 μs lifetime रखता है और atom-transfer radical additions catalyse करता है। दूसरी, d–d states ऊपर धकेलने के लिए बहुत तीव्र σ-donors use कीजिए: tris(carbene)borate ligand वाला [Fe(phtmeimb)₂]⁺, τ = 2.0 ns और Φ = 2% के साथ ²LMCT state से emit करता है और oxidative और reductive दोनों quenching करता है। तीसरी, complex को कठोर बनाइए, जैसे isocyanide chelates के साथ। ये पृथ्वी में प्रचुर designs अभी शुरुआती अवस्था में हैं पर तेज़ी से विकसित हो रहे हैं।"
+}
+],
+"fig": "ph05_photoreductants",
+"key": {
+"en": "Ru: [Ru(bpy)₃]²⁺ (non-organometallic benchmark); cyclometalated Ru: stronger donor, HOMO up, red-shifted broad MLCT; Grätzel dF-ppy Ru dye > 10% DSSC; Ru NHC–pyridine absorbs to ≈ 750 nm; tridentate Ru8 E* −1.61 V, τ 0.82 μs (MeCN), 3.1 μs (H₂O). Group 6 isocyanides: W(CNAr)₆ E* −3.0 V vs Fc, τ 73 ns (reduces Ph₂CO, Cp₂Co⁺); oligoaryl > 1.5 μs, Φ > 0.40, ≈ −2.8 V; Wenger Mo(0) −2.6 V; Cr(0) 2.2 ns. Pt(II) bis(phenolate-NHC) −2.63 V; Pt acetylides (H₂); square-planar d⁸: less stable, but inner-sphere activation possible. Au(III) NHC τ 506 μs. Earth-abundant: avoid d–d states (d⁰ Zr LMCT, Φ ≤ 0.18; d¹⁰ Cu(I), [Cu(dpp)(binc)]⁺ τ 17 μs), strong σ-donors (Fe tris-carbene ²LMCT, τ 2.0 ns, Φ 2%), rigidity.",
+"hi": "Ru: [Ru(bpy)₃]²⁺ (non-organometallic मानक); cyclometalated Ru: तीव्र donor, HOMO ऊपर, red-shifted चौड़ा MLCT; Grätzel dF-ppy Ru dye > 10% DSSC; Ru NHC–pyridine ≈ 750 nm तक सोखता है; tridentate Ru8 E* −1.61 V, τ 0.82 μs (MeCN), 3.1 μs (H₂O)। Group 6 isocyanides: W(CNAr)₆ E* −3.0 V vs Fc, τ 73 ns (Ph₂CO, Cp₂Co⁺ को reduce); oligoaryl > 1.5 μs, Φ > 0.40, ≈ −2.8 V; Wenger Mo(0) −2.6 V; Cr(0) 2.2 ns। Pt(II) bis(phenolate-NHC) −2.63 V; Pt acetylides (H₂); square-planar d⁸: कम स्थिर, पर inner-sphere activation संभव। Au(III) NHC τ 506 μs। प्रचुर metals: d–d states से बचिए (d⁰ Zr LMCT, Φ ≤ 0.18; d¹⁰ Cu(I), [Cu(dpp)(binc)]⁺ τ 17 μs), तीव्र σ-donors (Fe tris-carbene ²LMCT, τ 2.0 ns, Φ 2%), कठोरता।"
+},
+"figs": [
+"ph05_photoreductants"
+]
+}
+]
+},
+"OMC-17-06": {
+"examples": [
+{
+"q": {
+"en": "What an SMM needs.",
+"hi": "SMM को क्या चाहिए।"
+},
+"steps": [
+{
+"en": "Bistable ground state (±M).",
+"hi": "Bistable ground state (±M)।"
+},
+{
+"en": "Large magnetic anisotropy.",
+"hi": "बड़ी magnetic anisotropy।"
+},
+{
+"en": "Barrier Ueff to reversal.",
+"hi": "Reversal के लिए barrier Ueff।"
+}
+],
+"a": {
+"en": "Molecular memory",
+"hi": "Molecular memory"
+},
+"mols": []
+},
+{
+"q": {
+"en": "First SMM.",
+"hi": "पहला SMM।"
+},
+"steps": [
+{
+"en": "Mn₁₂-acetate (1993).",
+"hi": "Mn₁₂-acetate (1993)।"
+},
+{
+"en": "S = 10 ground state.",
+"hi": "S = 10 ground state।"
+},
+{
+"en": "Hysteresis below ~3 K.",
+"hi": "~3 K से नीचे hysteresis।"
+}
+],
+"a": {
+"en": "Mn₁₂",
+"hi": "Mn₁₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Units of Ueff.",
+"hi": "Ueff की units।"
+},
+"steps": [
+{
+"en": "1 cm⁻¹ = 1.4388 K.",
+"hi": "1 cm⁻¹ = 1.4388 K।"
+},
+{
+"en": "500 cm⁻¹ × 1.4388.",
+"hi": "500 cm⁻¹ × 1.4388।"
+}
+],
+"a": {
+"en": "≈ 719 K",
+"hi": "≈ 719 K"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Orbach process.",
+"hi": "Orbach process।"
+},
+"steps": [
+{
+"en": "Thermal climb via real excited state.",
+"hi": "Real excited state से thermal चढ़ाई।"
+},
+{
+"en": "Arrhenius: τ = τ₀ exp(Ueff/kT).",
+"hi": "Arrhenius: τ = τ₀ exp(Ueff/kT)।"
+}
+],
+"a": {
+"en": "Over the barrier",
+"hi": "Barrier के ऊपर"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Raman process.",
+"hi": "Raman process।"
+},
+"steps": [
+{
+"en": "Two-phonon, virtual state.",
+"hi": "Two-phonon, virtual state।"
+},
+{
+"en": "τ⁻¹ ∝ Tⁿ.",
+"hi": "τ⁻¹ ∝ Tⁿ।"
+}
+],
+"a": {
+"en": "Shortcut",
+"hi": "Shortcut"
+},
+"mols": []
+},
+{
+"q": {
+"en": "QTM.",
+"hi": "QTM।"
+},
+"steps": [
+{
+"en": "Tunnelling through the barrier.",
+"hi": "Barrier से tunnelling।"
+},
+{
+"en": "Dominates at lowest T.",
+"hi": "सबसे कम T पर हावी।"
+},
+{
+"en": "Temperature independent.",
+"hi": "Temperature से स्वतंत्र।"
+}
+],
+"a": {
+"en": "Quantum tunnelling",
+"hi": "Quantum tunnelling"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "Convert an SMM barrier Ueff = 500 cm⁻¹ into kelvin (nearest whole number; 1 cm⁻¹ = 1.4388 K).",
+"hi": "SMM barrier Ueff = 500 cm⁻¹ को kelvin में बदलिए (निकटतम पूर्णांक; 1 cm⁻¹ = 1.4388 K)।"
+},
+"answer": "719",
+"steps": [
+{
+"en": "500 × 1.4388 = 719.4 ≈ 719 K.",
+"hi": "500 × 1.4388 = 719.4 ≈ 719 K।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which property is most essential for single-molecule magnet behaviour?",
+"hi": "Single-molecule magnet व्यवहार के लिए कौन-सा गुण सबसे आवश्यक है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Magnetic anisotropy arising from spin–orbit coupling.",
+"hi": "Spin–orbit coupling से उत्पन्न magnetic anisotropy।"
+}
+],
+"why_not": {
+"en": "B: not the main factor. C: no magnetism. A: removes axial anisotropy.",
+"hi": "B: मुख्य कारक नहीं। C: कोई magnetism नहीं। A: axial anisotropy हटाता है।"
+},
+"options": [
+{
+"en": "a high-symmetry cubic environment",
+"hi": "a high-symmetry cubic environment"
+},
+{
+"en": "the largest possible number of unpaired electrons",
+"hi": "the largest possible number of unpaired electrons"
+},
+{
+"en": "a diamagnetic ground state",
+"hi": "a diamagnetic ground state"
+},
+{
+"en": "magnetic anisotropy from spin–orbit coupling",
+"hi": "magnetic anisotropy from spin–orbit coupling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "At the lowest temperatures, magnetic relaxation in many SMMs is dominated by:",
+"hi": "सबसे कम तापमान पर कई SMMs में magnetic relaxation पर हावी है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Quantum tunnelling of the magnetization within the ground doublet.",
+"hi": "Ground doublet के भीतर magnetization का quantum tunnelling।"
+}
+],
+"why_not": {
+"en": "A: dominates at higher temperature. C, B: unrelated.",
+"hi": "A: ऊँचे तापमान पर हावी। C, B: असंबंधित।"
+},
+"options": [
+{
+"en": "the Orbach process",
+"hi": "the Orbach process"
+},
+{
+"en": "Förster transfer",
+"hi": "Förster transfer"
+},
+{
+"en": "thermal decomposition",
+"hi": "thermal decomposition"
+},
+{
+"en": "quantum tunnelling of the magnetization",
+"hi": "quantum tunnelling of the magnetization"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Tb³⁺ is a Kramers ion whose doublets survive in any coordination environment.\nReason (R): Dy³⁺ (4f⁹) has an odd number of electrons, so its crystal-field states form Kramers doublets.",
+"hi": "Assertion (A): Tb³⁺ एक Kramers ion है जिसके doublets किसी भी coordination वातावरण में बचते हैं।\nReason (R): Dy³⁺ (4f⁹) में विषम संख्या में electrons हैं, इसलिए उसकी crystal-field states, Kramers doublets बनाती हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: Tb³⁺ (4f⁸) is non-Kramers; R true.",
+"hi": "A गलत: Tb³⁺ (4f⁸), non-Kramers है; R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The first recognized single-molecule magnet was:",
+"hi": "पहला मान्य single-molecule magnet था:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Mn₁₂-acetate.",
+"hi": "Mn₁₂-acetate।"
+}
+],
+"why_not": {
+"en": "A, D: not SMMs. C: bulk magnet.",
+"hi": "A, D: SMMs नहीं। C: bulk magnet।"
+},
+"options": [
+{
+"en": "ferrocene",
+"hi": "ferrocene"
+},
+{
+"en": "Mn₁₂-acetate",
+"hi": "Mn₁₂-acetate"
+},
+{
+"en": "Fe₃O₄",
+"hi": "Fe₃O₄"
+},
+{
+"en": "[Ru(bpy)₃]²⁺",
+"hi": "[Ru(bpy)₃]²⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "QTM in single-molecule magnets stands for:",
+"hi": "Single-molecule magnets में QTM का अर्थ:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Quantum tunnelling of magnetization.",
+"hi": "Magnetization का quantum tunnelling।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "quadrupole transition mode",
+"hi": "quadrupole transition mode"
+},
+{
+"en": "quantum thermal maximum",
+"hi": "quantum thermal maximum"
+},
+{
+"en": "quantum tunnelling of magnetization",
+"hi": "quantum tunnelling of magnetization"
+},
+{
+"en": "quenched triplet magnetism",
+"hi": "quenched triplet magnetism"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The blocking temperature T_B of an SMM is:",
+"hi": "SMM का blocking temperature T_B:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "The temperature below which magnetization is retained (hysteresis observed).",
+"hi": "वह तापमान जिसके नीचे magnetization बना रहता है (hysteresis दिखती)।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "its melting point",
+"hi": "its melting point"
+},
+{
+"en": "where it becomes diamagnetic",
+"hi": "where it becomes diamagnetic"
+},
+{
+"en": "the Curie temperature of iron",
+"hi": "the Curie temperature of iron"
+},
+{
+"en": "below which magnetization is retained",
+"hi": "below which magnetization is retained"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Orbach relaxation process proceeds:",
+"hi": "Orbach relaxation process कैसे होता?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Thermally, through a real excited state over the barrier.",
+"hi": "Thermally, barrier के ऊपर real excited state से।"
+}
+],
+"why_not": {
+"en": "B: QTM. C, D: no.",
+"hi": "B: QTM। C, D: नहीं।"
+},
+"options": [
+{
+"en": "through a real excited state",
+"hi": "through a real excited state"
+},
+{
+"en": "by tunnelling only",
+"hi": "by tunnelling only"
+},
+{
+"en": "only at 0 K",
+"hi": "only at 0 K"
+},
+{
+"en": "by chemical reaction",
+"hi": "by chemical reaction"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Most organometallic compounds are diamagnetic, closed-shell species, but some show remarkable magnetic behaviour. Early examples include the manganocenes, whose spin state depends sensitively on the ring substituents (spin crossover), and charge-transfer salts of ferrocene donors with tetracyanoethylene radical anions, which are genuine ferromagnets. A newer and very active area is single-molecule magnetism. A single-molecule magnet (SMM) is a molecule that, once magnetized by an applied field, keeps at least part of its magnetization for some time after the field is removed, below a temperature characteristic of the molecule. This distinguishes an SMM from an ordinary Curie paramagnet, whose magnetization disappears as soon as the field is switched off. SMMs were discovered in the early 1990s; possible applications in high-density information storage and molecular spintronics are still aspirations, partly because almost all SMMs work only at cryogenic temperatures.",
+"hi": "ज़्यादातर organometallic compounds, diamagnetic, closed-shell species हैं, पर कुछ उल्लेखनीय magnetic व्यवहार दिखाते हैं। शुरुआती उदाहरणों में manganocenes हैं, जिनकी spin state, ring substituents पर संवेदनशील रूप से निर्भर है (spin crossover), और tetracyanoethylene radical anions के साथ ferrocene donors के charge-transfer salts, जो वास्तविक ferromagnets हैं। एक नया और बहुत सक्रिय क्षेत्र single-molecule magnetism है। Single-molecule magnet (SMM) ऐसा अणु है जो लगाए field से magnetize होने के बाद, field हटाने पर भी कुछ समय तक अपने magnetization का कम से कम हिस्सा रखता है, अणु की विशेषता वाले तापमान के नीचे। यह SMM को सामान्य Curie paramagnet से अलग करता है, जिसका magnetization field बंद होते ही गायब हो जाता है। SMMs की खोज 1990 के दशक की शुरुआत में हुई; ऊँचे घनत्व वाले सूचना भंडारण और molecular spintronics में संभावित उपयोग अभी आकांक्षाएँ हैं, आंशिक रूप से क्योंकि लगभग सभी SMMs सिर्फ cryogenic तापमान पर काम करते हैं।"
+},
+{
+"en": "The essential ingredients are spin–orbit coupling and magnetic anisotropy, not simply a large number of unpaired electrons. Anisotropy gives the molecule an 'easy axis' along which its magnetic moment prefers to point, in either of two opposite directions. Trivalent lanthanide ions are ideal: their 4f orbitals are buried and feel only a weak crystal field, so their large orbital angular momentum is not quenched, and spin–orbit coupling is strong. The ground multiplet is labelled ²ˢ⁺¹L(J) (for Dy³⁺, 4f⁹, it is ⁶H₁₅/₂), and the crystal field splits it into 2J + 1 states. For Dy³⁺ and Er³⁺, which have an odd number of f electrons (Kramers ions), these always form doublets with ±MJ components related by time reversal, so bistability survives in any symmetry. For non-Kramers ions such as Tb³⁺ (4f⁸) and Ho³⁺ (4f¹⁰), the doublets exist only in strictly axial environments. This is one reason dysprosium dominates the field.",
+"hi": "आवश्यक घटक spin–orbit coupling और magnetic anisotropy हैं, सिर्फ unpaired electrons की बड़ी संख्या नहीं। Anisotropy अणु को एक 'easy axis' देती है जिसके साथ उसका magnetic moment, दो विपरीत दिशाओं में से किसी में इंगित करना पसंद करता है। Trivalent lanthanide ions आदर्श हैं: उनके 4f orbitals दबे हैं और सिर्फ कमज़ोर crystal field महसूस करते हैं, इसलिए उनका बड़ा orbital angular momentum बुझता नहीं, और spin–orbit coupling तीव्र है। Ground multiplet को ²ˢ⁺¹L(J) लिखा जाता है (Dy³⁺, 4f⁹ के लिए ⁶H₁₅/₂), और crystal field इसे 2J + 1 states में बाँटता है। Dy³⁺ और Er³⁺ के लिए, जिनमें विषम संख्या में f electrons हैं (Kramers ions), ये हमेशा time reversal से संबंधित ±MJ घटकों वाले doublets बनाते हैं, इसलिए bistability किसी भी symmetry में बचती है। Tb³⁺ (4f⁸) और Ho³⁺ (4f¹⁰) जैसे non-Kramers ions के लिए doublets सिर्फ पूरी तरह axial वातावरण में होते हैं। यह एक कारण है कि dysprosium इस क्षेत्र पर हावी है।"
+},
+{
+"en": "To reverse its magnetization, a molecule must pass from the +MJ side of the double well to the −MJ side. In the Orbach process the molecule absorbs phonons (lattice vibrations) and climbs through excited doublets until it can cross over, then descends on the other side; the energy of the crossing point is the effective barrier Ueff, usually quoted in cm⁻¹. The ideal maximum barrier would involve the highest doublet, but in real molecules any non-axial (equatorial) component of the crystal field mixes the MJ states and opens shortcuts, so Ueff is always lower. Other relaxation paths compete: quantum tunnelling of the magnetization (QTM) through the barrier, especially in the ground doublet at low temperature; the two-phonon Raman process via a virtual state; and the direct process in an applied field. The relaxation time τ, measured from the frequency dependence of the out-of-phase AC susceptibility χ″, combines them: τ⁻¹ = τ₀⁻¹ exp(−Ueff/kT) + CTⁿ + τQTM⁻¹, where the first, Arrhenius-like Orbach term dominates at higher temperature, the Raman term (n = 2–9) at intermediate temperature and QTM at the lowest. A second key figure of merit is the blocking temperature TB, the highest temperature at which the magnetic hysteresis loop is open; good SMMs need both a large Ueff and suppressed QTM.",
+"hi": "अपना magnetization पलटने के लिए अणु को double well के +MJ पक्ष से −MJ पक्ष तक जाना पड़ता है। Orbach प्रक्रिया में अणु phonons (lattice कंपन) सोखता है और excited doublets से चढ़ता है जब तक पार न कर सके, फिर दूसरी ओर उतरता है; पार करने के बिंदु की ऊर्जा, effective barrier Ueff है, आमतौर पर cm⁻¹ में। आदर्श अधिकतम barrier में सबसे ऊँचा doublet होगा, पर वास्तविक अणुओं में crystal field का कोई भी non-axial (equatorial) घटक, MJ states को मिलाता है और छोटे रास्ते खोलता है, इसलिए Ueff हमेशा कम होता है। दूसरे relaxation मार्ग प्रतिस्पर्धा करते हैं: barrier के आर-पार magnetization का quantum tunnelling (QTM), खास तौर पर कम तापमान पर ground doublet में; virtual state के माध्यम से two-phonon Raman प्रक्रिया; और लगाए field में direct प्रक्रिया। Out-of-phase AC susceptibility χ″ की आवृत्ति निर्भरता से मापा relaxation time τ इन्हें जोड़ता है: τ⁻¹ = τ₀⁻¹ exp(−Ueff/kT) + CTⁿ + τQTM⁻¹, जहाँ पहला, Arrhenius-जैसा Orbach पद ऊँचे तापमान पर, Raman पद (n = 2–9) मध्यम तापमान पर और QTM सबसे कम पर हावी है। दूसरा मुख्य गुणवत्ता मानक blocking temperature TB है, सबसे ऊँचा तापमान जिस पर magnetic hysteresis loop खुला है; अच्छे SMMs को बड़ा Ueff और दबा QTM दोनों चाहिए।"
+}
+],
+"fig": "ph06_smm_barrier",
+"key": {
+"en": "SMM: retains magnetization after field removal below a characteristic T (unlike a Curie paramagnet); since early 1990s; cryogenic so far. Early organometallic magnetism: manganocene spin crossover; ferrocenium–TCNE ferromagnets. Needs SOC + anisotropy (easy axis), not many unpaired spins. Ln³⁺: buried 4f, weak crystal field, unquenched orbital moment; ground multiplet ²ˢ⁺¹L(J) split into 2J + 1 states. Kramers (Dy³⁺ 4f⁹ ⁶H₁₅/₂, Er³⁺ 4f¹¹ ⁴I₁₅/₂): doublets always; non-Kramers (Tb³⁺ 4f⁸ ⁷F₆, Ho³⁺): need strict axiality. Relaxation: Orbach (over barrier via excited doublet, Ueff), Raman (CTⁿ, n = 2–9), QTM (through barrier, ground KD), direct (field). τ⁻¹ = τ₀⁻¹ exp(−Ueff/kT) + CTⁿ + τQTM⁻¹; τ from χ″(ν). Equatorial field mixes MJ → Ueff < Utheor. TB = highest T of open hysteresis.",
+"hi": "SMM: field हटाने के बाद विशेष T के नीचे magnetization रखता है (Curie paramagnet के विपरीत); 1990 के दशक की शुरुआत से; अब तक cryogenic। शुरुआती organometallic magnetism: manganocene spin crossover; ferrocenium–TCNE ferromagnets। SOC + anisotropy (easy axis) चाहिए, कई unpaired spins नहीं। Ln³⁺: दबा 4f, कमज़ोर crystal field, न बुझा orbital moment; ground multiplet ²ˢ⁺¹L(J), 2J + 1 states में बँटा। Kramers (Dy³⁺ 4f⁹ ⁶H₁₅/₂, Er³⁺ 4f¹¹ ⁴I₁₅/₂): doublets हमेशा; non-Kramers (Tb³⁺ 4f⁸ ⁷F₆, Ho³⁺): पूर्ण axiality चाहिए। Relaxation: Orbach (excited doublet से barrier के ऊपर, Ueff), Raman (CTⁿ, n = 2–9), QTM (barrier के आर-पार, ground KD), direct (field)। τ⁻¹ = τ₀⁻¹ exp(−Ueff/kT) + CTⁿ + τQTM⁻¹; χ″(ν) से τ। Equatorial field, MJ मिलाता है → Ueff < Utheor। TB = खुले hysteresis का सबसे ऊँचा T।"
+},
+"figs": [
+"ph06_smm_barrier"
+]
+}
+]
+},
+"OMC-17-07": {
+"examples": [
+{
+"q": {
+"en": "Dy³⁺ shape.",
+"hi": "Dy³⁺ आकार।"
+},
+"steps": [
+{
+"en": "Oblate (flattened) 4f density.",
+"hi": "Oblate (चपटी) 4f density।"
+},
+{
+"en": "Prefers strong axial field.",
+"hi": "मज़बूत axial field पसंद।"
+}
+],
+"a": {
+"en": "Axial ligands",
+"hi": "Axial ligands"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Er³⁺ shape.",
+"hi": "Er³⁺ आकार।"
+},
+"steps": [
+{
+"en": "Prolate (elongated).",
+"hi": "Prolate (लंबी)।"
+},
+{
+"en": "Prefers equatorial field.",
+"hi": "Equatorial field पसंद।"
+},
+{
+"en": "e.g. COT sandwich.",
+"hi": "जैसे COT sandwich।"
+}
+],
+"a": {
+"en": "Equatorial ligands",
+"hi": "Equatorial ligands"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Kramers ions.",
+"hi": "Kramers ions।"
+},
+"steps": [
+{
+"en": "Odd number of f electrons.",
+"hi": "f electrons की विषम संख्या।"
+},
+{
+"en": "Dy³⁺ 4f⁹: doublets guaranteed.",
+"hi": "Dy³⁺ 4f⁹: doublets निश्चित।"
+}
+],
+"a": {
+"en": "Dy³⁺ is Kramers",
+"hi": "Dy³⁺ Kramers है"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Dysprosocenium.",
+"hi": "Dysprosocenium।"
+},
+"steps": [
+{
+"en": "[Dy(Cpᵗᵗᵗ)₂]⁺.",
+"hi": "[Dy(Cpᵗᵗᵗ)₂]⁺।"
+},
+{
+"en": "Two Cp axial, no equatorial ligands.",
+"hi": "दो Cp axial, कोई equatorial ligand नहीं।"
+},
+{
+"en": "Hysteresis to 60 K (2017).",
+"hi": "60 K तक hysteresis (2017)।"
+}
+],
+"a": {
+"en": "Breakthrough",
+"hi": "सफलता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Making it.",
+"hi": "इसे बनाना।"
+},
+"steps": [
+{
+"en": "(Cpᴿ)₂DyCl.",
+"hi": "(Cpᴿ)₂DyCl।"
+},
+{
+"en": "Abstract Cl⁻ with [Et₃Si(HCB₁₁Cl₁₁)] or trityl borate.",
+"hi": "[Et₃Si(HCB₁₁Cl₁₁)] या trityl borate से Cl⁻ निकालें।"
+}
+],
+"a": {
+"en": "Naked cation",
+"hi": "Naked cation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Record.",
+"hi": "Record।"
+},
+"steps": [
+{
+"en": "[(Cp*)Dy(C₅ⁱPr₅)]⁺.",
+"hi": "[(Cp*)Dy(C₅ⁱPr₅)]⁺।"
+},
+{
+"en": "Hysteresis to ~80 K.",
+"hi": "~80 K तक hysteresis।"
+},
+{
+"en": "Above liquid N₂.",
+"hi": "Liquid N₂ के ऊपर।"
+}
+],
+"a": {
+"en": "80 K",
+"hi": "80 K"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The record-holding SMM [(Cp*)Dy(C₅ⁱPr₅)][B(C₆F₅)₄] shows magnetic hysteresis up to about:",
+"hi": "Record वाला SMM [(Cp*)Dy(C₅ⁱPr₅)][B(C₆F₅)₄], लगभग किस तापमान तक magnetic hysteresis दिखाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "80 K, above the boiling point of liquid nitrogen.",
+"hi": "80 K, liquid nitrogen के क्वथनांक से ऊपर।"
+}
+],
+"why_not": {
+"en": "A: typical of early SMMs. B: N₂³⁻ radical-bridged Tb. D: not achieved.",
+"hi": "A: शुरुआती SMMs की विशेषता। B: N₂³⁻ radical-bridged Tb। D: हासिल नहीं।"
+},
+"options": [
+{
+"en": "2 K",
+"hi": "2 K"
+},
+{
+"en": "14 K",
+"hi": "14 K"
+},
+{
+"en": "80 K",
+"hi": "80 K"
+},
+{
+"en": "300 K",
+"hi": "300 K"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which ligand set best suits the prolate Er³⁺ ion for SMM behaviour?",
+"hi": "SMM व्यवहार के लिए prolate Er³⁺ ion को कौन-सा ligand set सबसे अनुकूल है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Two η⁸-COT²⁻ rings giving an equatorial field, as in [Er(COT)₂]⁻.",
+"hi": "Equatorial field देने वाले दो η⁸-COT²⁻ rings, जैसे [Er(COT)₂]⁻ में।"
+}
+],
+"why_not": {
+"en": "A, C: axial fields suit oblate ions. D: low-symmetry, weak field.",
+"hi": "A, C: axial fields, oblate ions के अनुकूल। D: कम symmetry, कमज़ोर field।"
+},
+"options": [
+{
+"en": "two Cp rings in a bent metallocene",
+"hi": "two Cp rings in a bent metallocene"
+},
+{
+"en": "two COT²⁻ rings",
+"hi": "two COT²⁻ rings"
+},
+{
+"en": "a linear L–Er–L axial field only",
+"hi": "a linear L–Er–L axial field only"
+},
+{
+"en": "six water molecules",
+"hi": "six water molecules"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Dysprosocenium cations are prepared from (Cpᴿ)₂DyCl by chloride abstraction with:",
+"hi": "Dysprosocenium cations, (Cpᴿ)₂DyCl से chloride abstraction द्वारा किससे बनते हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "[(Et₃Si)₂(μ-H)][B(C₆F₅)₄], a silylium-type super-electrophile with a weakly coordinating anion.",
+"hi": "[(Et₃Si)₂(μ-H)][B(C₆F₅)₄], weakly coordinating anion वाला silylium-प्रकार super-electrophile।"
+}
+],
+"why_not": {
+"en": "B: BF₄⁻ would coordinate or give F⁻. C: water would bind Dy. D: adds chloride.",
+"hi": "B: BF₄⁻ जुड़ेगा या F⁻ देगा। C: पानी, Dy से जुड़ेगा। D: chloride जोड़ता है।"
+},
+"options": [
+{
+"en": "[(Et₃Si)₂(μ-H)][B(C₆F₅)₄]",
+"hi": "[(Et₃Si)₂(μ-H)][B(C₆F₅)₄]"
+},
+{
+"en": "NaBF₄",
+"hi": "NaBF₄"
+},
+{
+"en": "AgNO₃ in water",
+"hi": "AgNO₃ in water"
+},
+{
+"en": "HCl",
+"hi": "HCl"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Removing equatorial ligands from dysprosium metallocenes greatly increases Ueff.\nReason (R): Equatorial crystal-field components mix the MJ states and open relaxation shortcuts.",
+"hi": "Assertion (A): Dysprosium metallocenes से equatorial ligands हटाना, Ueff को बहुत बढ़ाता है।\nReason (R): Equatorial crystal-field घटक, MJ states मिलाते हैं और relaxation के छोटे रास्ते खोलते हैं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R explains A (precursors 241 and 7 cm⁻¹ vs 1541 cm⁻¹).",
+"hi": "दोनों सही; R, A को समझाता है (पूर्ववर्ती 241 और 7 cm⁻¹ बनाम 1541 cm⁻¹)।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Because Dy³⁺ has oblate 4f density, it gives the best SMMs with:",
+"hi": "Dy³⁺ की oblate 4f density के कारण यह सबसे अच्छे SMMs देता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A strong axial ligand field.",
+"hi": "मज़बूत axial ligand field के साथ।"
+}
+],
+"why_not": {
+"en": "A: prolate ions. B, D: no.",
+"hi": "A: prolate ions। B, D: नहीं।"
+},
+"options": [
+{
+"en": "a strong equatorial field",
+"hi": "a strong equatorial field"
+},
+{
+"en": "no ligands",
+"hi": "no ligands"
+},
+{
+"en": "a strong axial field",
+"hi": "a strong axial field"
+},
+{
+"en": "cubic symmetry only",
+"hi": "cubic symmetry only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The magnetic anisotropy of lanthanide SMMs arises mainly from:",
+"hi": "Lanthanide SMMs की magnetic anisotropy मुख्यतः किससे आती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Single-ion spin–orbit coupling of the 4f electrons in the ligand field.",
+"hi": "Ligand field में 4f electrons का single-ion spin–orbit coupling।"
+}
+],
+"why_not": {
+"en": "A: Mn₁₂-type. B, C: no.",
+"hi": "A: Mn₁₂-type। B, C: नहीं।"
+},
+"options": [
+{
+"en": "exchange between many metals",
+"hi": "exchange between many metals"
+},
+{
+"en": "nuclear spin",
+"hi": "nuclear spin"
+},
+{
+"en": "solvent polarity",
+"hi": "solvent polarity"
+},
+{
+"en": "single-ion 4f spin–orbit coupling",
+"hi": "single-ion 4f spin–orbit coupling"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which lanthanide ion is a Kramers ion?",
+"hi": "कौन सा lanthanide ion Kramers ion है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Dy³⁺ (4f⁹).",
+"hi": "Dy³⁺ (4f⁹)।"
+}
+],
+"why_not": {
+"en": "B, C, D: even electron counts.",
+"hi": "B, C, D: सम electron संख्या।"
+},
+"options": [
+{
+"en": "Dy³⁺",
+"hi": "Dy³⁺"
+},
+{
+"en": "Tb³⁺",
+"hi": "Tb³⁺"
+},
+{
+"en": "Ho³⁺",
+"hi": "Ho³⁺"
+},
+{
+"en": "Eu³⁺",
+"hi": "Eu³⁺"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In SMM chemistry, Ueff is:",
+"hi": "SMM chemistry में Ueff:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The effective energy barrier to magnetization reversal.",
+"hi": "Magnetization reversal का effective energy barrier।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "the Curie constant",
+"hi": "the Curie constant"
+},
+{
+"en": "the effective barrier to reversal",
+"hi": "the effective barrier to reversal"
+},
+{
+"en": "the exchange constant J",
+"hi": "the exchange constant J"
+},
+{
+"en": "the g value",
+"hi": "the g value"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "How should the ligands be arranged? The answer depends on the shape of the 4f electron density in the most magnetic MJ state. For Tb³⁺, Dy³⁺ and Ho³⁺ this density is oblate, flattened like a disc; for Er³⁺ (and Yb³⁺) it is prolate, stretched along the axis. An oblate ion is best stabilized when the ligand charge sits above and below the disc, along the axis, so the ideal environment for Dy³⁺ is linear two-coordinate, with no equatorial ligands. A calculation on the hypothetical linear [Dy(CAAC)₂]³⁺ predicted Ueff ≈ 1750 cm⁻¹ and open hysteresis. A prolate ion prefers ligands around its 'waist', an equatorial field. Organometallic ligands, especially large carbocyclic rings, are excellent at providing these fields, and they also bond with some covalency, via donation into the lanthanide 5d orbitals, which helps split the crystal-field states.",
+"hi": "Ligands कैसे व्यवस्थित हों? उत्तर, सबसे magnetic MJ state में 4f electron density के आकार पर निर्भर है। Tb³⁺, Dy³⁺ और Ho³⁺ के लिए यह density oblate है, disc की तरह चपटी; Er³⁺ (और Yb³⁺) के लिए prolate, अक्ष के साथ खिंची। Oblate ion तब सबसे अच्छी तरह स्थिर होता है जब ligand आवेश, disc के ऊपर और नीचे, अक्ष के साथ बैठे, इसलिए Dy³⁺ का आदर्श वातावरण रेखीय two-coordinate है, बिना equatorial ligands के। काल्पनिक रेखीय [Dy(CAAC)₂]³⁺ पर calculation ने Ueff ≈ 1750 cm⁻¹ और खुला hysteresis बताया। Prolate ion अपनी 'कमर' के चारों ओर ligands पसंद करता है, equatorial field। Organometallic ligands, खास तौर पर बड़े carbocyclic rings, ये fields देने में उत्कृष्ट हैं, और वे lanthanide 5d orbitals में donation से कुछ covalency के साथ bond भी बनाते हैं, जो crystal-field states बाँटने में मदद करता है।"
+},
+{
+"en": "The first organometallic SMM, reported in 2010, was the dysprosium metallocene dimer [Cp₂Dy(μ-bta)]₂ (bta = benzotriazolide), with χ″ maxima below 8 K. Many [Cp₂Ln(μ-X)]ₙ SMMs followed, but their hysteresis loops were 'waist-restricted', with little remanence, because QTM was fast. In 2011, lanthanide amides bridged by the radical trianion N₂³⁻, [K(18-crown-6)(THF)₂][Ln₂{N(SiMe₃)₂}₄(THF)₂(μ-η²:η²-N₂)], gave open hysteresis to 14 K (Tb, with a coercive field of 5 T at 11 K) and 8.3 K (Dy). The S = ½ radical couples strongly to the metal ions (J = −27 cm⁻¹ in the gadolinium analogue, compared with typical lanthanide–lanthanide couplings of 0.1–1 cm⁻¹) and acts like an internal magnetic field that suppresses QTM, although the barriers stayed modest. For the prolate Er³⁺ ion, cyclooctatetraenyl ligands provide the equatorial field: [Er(COT)₂]⁻ (approximately D₈h, Er–ring distances 1.85–1.89 Å) has Ueff = 199 cm⁻¹ and open hysteresis to 11 K, whereas the dysprosium analogue is a poor SMM with strong QTM, a clear demonstration of the oblate–prolate rule.",
+"hi": "पहला organometallic SMM, 2010 में report हुआ, dysprosium metallocene dimer [Cp₂Dy(μ-bta)]₂ (bta = benzotriazolide) था, 8 K से नीचे χ″ maxima के साथ। कई [Cp₂Ln(μ-X)]ₙ SMMs आए, पर उनके hysteresis loops 'कमर-सीमित' थे, कम remanence के साथ, क्योंकि QTM तेज़ था। 2011 में radical trianion N₂³⁻ से जुड़े lanthanide amides, [K(18-crown-6)(THF)₂][Ln₂{N(SiMe₃)₂}₄(THF)₂(μ-η²:η²-N₂)], ने 14 K (Tb, 11 K पर 5 T coercive field के साथ) और 8.3 K (Dy) तक खुला hysteresis दिया। S = ½ radical, metal ions से तीव्रता से जुड़ता है (gadolinium समरूप में J = −27 cm⁻¹, सामान्य lanthanide–lanthanide couplings 0.1–1 cm⁻¹ की तुलना में) और आंतरिक magnetic field की तरह काम करता है जो QTM दबाता है, हालाँकि barriers मामूली रहे। Prolate Er³⁺ ion के लिए cyclooctatetraenyl ligands, equatorial field देते हैं: [Er(COT)₂]⁻ (लगभग D₈h, Er–ring दूरियाँ 1.85–1.89 Å) का Ueff = 199 cm⁻¹ और 11 K तक खुला hysteresis है, जबकि dysprosium समरूप तीव्र QTM वाला कमज़ोर SMM है, oblate–prolate नियम का स्पष्ट प्रदर्शन।"
+},
+{
+"en": "The breakthrough came from removing equatorial ligands altogether. A bent metallocene cation [(Cpᴿ)₂Dy]⁺, isolated as a salt of a weakly coordinating anion (OMC-16), comes close to the ideal axial field. It is made by abstracting chloride from (Cpᴿ)₂DyCl with the silylium-like super-electrophile [(Et₃Si)₂(μ-H)][B(C₆F₅)₄], first for [(Cpᵗᵗᵗ)₂Dy]⁺ (Cpᵗᵗᵗ = 1,2,4-tri-tert-butylcyclopentadienyl). The best so far is [(η⁵-Cp*)Dy(η⁵-C₅ⁱPr₅)][B(C₆F₅)₄], with Dy–ring distances of about 2.29 Å and a Cp–Dy–Cp angle of 162.5°: Ueff = 1541 cm⁻¹ and magnetic hysteresis open up to 80 K, the first SMM to retain magnetization above the boiling point of liquid nitrogen (77 K). Its precursors with equatorial borohydride and THF ligands had barriers of only 241 and 7 cm⁻¹. Ligand bulk is a balance: too little lets the metallocene bend and adds an equatorial field, too much lengthens the Dy–ring distances. Calculations show that relaxation is triggered by spin–phonon coupling with ligand vibrations (ring C–H motions in Cpᵗᵗᵗ, ring deformations in the best compound), suggesting stiffer rings as the next design target. Terbium and holmium analogues perform poorly because they are non-Kramers ions in a bent geometry. Actinide organometallic SMMs remain modest: neptunocene [Np(COT)₂] (5f³) has Ueff = 28 cm⁻¹ in an applied field and the uranium(III) uranocene anion 19 cm⁻¹, because greater 5f covalency partly quenches the orbital moment; U(IV) uranocene shows no SMM behaviour.",
+"hi": "निर्णायक प्रगति equatorial ligands को पूरी तरह हटाने से आई। Bent metallocene cation [(Cpᴿ)₂Dy]⁺, weakly coordinating anion (OMC-16) के salt के रूप में अलग किया गया, आदर्श axial field के करीब आता है। यह silylium-जैसे super-electrophile [(Et₃Si)₂(μ-H)][B(C₆F₅)₄] से (Cpᴿ)₂DyCl से chloride खींचकर बनता है, पहले [(Cpᵗᵗᵗ)₂Dy]⁺ (Cpᵗᵗᵗ = 1,2,4-tri-tert-butylcyclopentadienyl) के लिए। अब तक सर्वोत्तम [(η⁵-Cp*)Dy(η⁵-C₅ⁱPr₅)][B(C₆F₅)₄] है, लगभग 2.29 Å Dy–ring दूरियों और 162.5° Cp–Dy–Cp कोण के साथ: Ueff = 1541 cm⁻¹ और 80 K तक खुला magnetic hysteresis, liquid nitrogen (77 K) के क्वथनांक से ऊपर magnetization रखने वाला पहला SMM। Equatorial borohydride और THF ligands वाले इसके पूर्ववर्तियों के barriers सिर्फ 241 और 7 cm⁻¹ थे। Ligand आकार एक संतुलन है: बहुत कम, metallocene को झुकने देता है और equatorial field जोड़ता है, बहुत ज़्यादा, Dy–ring दूरियाँ बढ़ाता है। Calculations दिखाती हैं कि relaxation, ligand कंपनों के साथ spin–phonon coupling से शुरू होता है (Cpᵗᵗᵗ में ring C–H गतियाँ, सर्वोत्तम compound में ring विकृतियाँ), अगले design लक्ष्य के रूप में कठोर rings सुझाते हुए। Terbium और holmium समरूप कमज़ोर प्रदर्शन करते हैं क्योंकि वे bent ज्यामिति में non-Kramers ions हैं। Actinide organometallic SMMs मामूली रहते हैं: neptunocene [Np(COT)₂] (5f³) का लगाए field में Ueff = 28 cm⁻¹ और uranium(III) uranocene anion का 19 cm⁻¹, क्योंकि ज़्यादा 5f covalency, orbital moment को आंशिक रूप से बुझाती है; U(IV) uranocene कोई SMM व्यवहार नहीं दिखाता।"
+}
+],
+"fig": "ph07_oblate_prolate",
+"key": {
+"en": "Oblate (Tb³⁺, Dy³⁺, Ho³⁺): axial field best (linear L–Dy–L; [Dy(CAAC)₂]³⁺ calc. Ueff ≈ 1750 cm⁻¹). Prolate (Er³⁺, Yb³⁺): equatorial field best (COT²⁻). First organometallic SMM: [Cp₂Dy(μ-bta)]₂ (2010). N₂³⁻ radical-bridged Ln₂ (2011): open loops to 14 K (Tb, 5 T coercive at 11 K), 8.3 K (Dy); J(Gd) = −27 cm⁻¹; radical suppresses QTM. [Er(COT)₂]⁻: Ueff 199 cm⁻¹, open to 11 K; Dy analogue poor. Dysprosocenium [(Cpᴿ)₂Dy]⁺[B(C₆F₅)₄]⁻ via [(Et₃Si)₂(μ-H)]⁺ chloride abstraction; [(Cp*)Dy(C₅ⁱPr₅)]⁺: Ueff 1541 cm⁻¹, TB 80 K, Cp–Dy–Cp 162.5°, Dy–Cp ≈ 2.29 Å; precursors 241 and 7 cm⁻¹. Bulk balance; spin–phonon coupling (stiff rings). Tb, Ho cations poor (non-Kramers). Actinides: [Np(COT)₂] 28 cm⁻¹, [U(COT″)₂]⁻ 19 cm⁻¹ (in field); U(IV) none; covalency quenches orbital moment.",
+"hi": "Oblate (Tb³⁺, Dy³⁺, Ho³⁺): axial field सर्वोत्तम (रेखीय L–Dy–L; [Dy(CAAC)₂]³⁺ गणना Ueff ≈ 1750 cm⁻¹)। Prolate (Er³⁺, Yb³⁺): equatorial field सर्वोत्तम (COT²⁻)। पहला organometallic SMM: [Cp₂Dy(μ-bta)]₂ (2010)। N₂³⁻ radical-bridged Ln₂ (2011): 14 K (Tb, 11 K पर 5 T coercive), 8.3 K (Dy) तक खुले loops; J(Gd) = −27 cm⁻¹; radical, QTM दबाता है। [Er(COT)₂]⁻: Ueff 199 cm⁻¹, 11 K तक खुला; Dy समरूप कमज़ोर। Dysprosocenium [(Cpᴿ)₂Dy]⁺[B(C₆F₅)₄]⁻, [(Et₃Si)₂(μ-H)]⁺ chloride abstraction से; [(Cp*)Dy(C₅ⁱPr₅)]⁺: Ueff 1541 cm⁻¹, TB 80 K, Cp–Dy–Cp 162.5°, Dy–Cp ≈ 2.29 Å; पूर्ववर्ती 241 और 7 cm⁻¹। आकार संतुलन; spin–phonon coupling (कठोर rings)। Tb, Ho cations कमज़ोर (non-Kramers)। Actinides: [Np(COT)₂] 28 cm⁻¹, [U(COT″)₂]⁻ 19 cm⁻¹ (field में); U(IV) कोई नहीं; covalency, orbital moment बुझाती है।"
+},
+"figs": [
+"ph07_oblate_prolate",
+"ph08_smm_milestones"
+]
+}
+]
+},
+"OMC-17-08": {
+"examples": [
+{
+"q": {
+"en": "Functional families.",
+"hi": "Functional families।"
+},
+"steps": [
+{
+"en": "GGA: BP86, PBE.",
+"hi": "GGA: BP86, PBE।"
+},
+{
+"en": "Hybrid: B3LYP, PBE0.",
+"hi": "Hybrid: B3LYP, PBE0।"
+},
+{
+"en": "Meta-hybrid: TPSSh.",
+"hi": "Meta-hybrid: TPSSh।"
+}
+],
+"a": {
+"en": "Choose by task",
+"hi": "काम के अनुसार चुनें"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Dispersion.",
+"hi": "Dispersion।"
+},
+"steps": [
+{
+"en": "Standard DFT misses London forces.",
+"hi": "Standard DFT London forces छोड़ता।"
+},
+{
+"en": "Add D3 or D4.",
+"hi": "D3 या D4 जोड़ें।"
+}
+],
+"a": {
+"en": "Bulky ligands need it",
+"hi": "Bulky ligands को चाहिए"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Heavy atoms.",
+"hi": "भारी atoms।"
+},
+"steps": [
+{
+"en": "ECP replaces core electrons.",
+"hi": "ECP core electrons की जगह।"
+},
+{
+"en": "Includes scalar relativity.",
+"hi": "Scalar relativity शामिल।"
+}
+],
+"a": {
+"en": "def2 + ECP for 4d/5d",
+"hi": "4d/5d के लिए def2 + ECP"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Frequency calculation.",
+"hi": "Frequency calculation।"
+},
+"steps": [
+{
+"en": "Minimum: no imaginary frequency.",
+"hi": "Minimum: कोई imaginary frequency नहीं।"
+},
+{
+"en": "TS: exactly one.",
+"hi": "TS: ठीक एक।"
+},
+{
+"en": "Gives thermal corrections.",
+"hi": "Thermal corrections देता।"
+}
+],
+"a": {
+"en": "Check and correct",
+"hi": "जाँच और सुधार"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Consistent levels.",
+"hi": "Consistent levels।"
+},
+"steps": [
+{
+"en": "Same functional/basis for a profile.",
+"hi": "एक profile के लिए वही functional/basis।"
+},
+{
+"en": "Don't mix energies.",
+"hi": "Energies न मिलाएँ।"
+}
+],
+"a": {
+"en": "Comparable numbers",
+"hi": "तुलनीय संख्याएँ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Starting geometry.",
+"hi": "शुरुआती geometry।"
+},
+"steps": [
+{
+"en": "X-ray X–H too short.",
+"hi": "X-ray X–H बहुत छोटा।"
+},
+{
+"en": "Optimize before analysing.",
+"hi": "विश्लेषण से पहले optimize।"
+}
+],
+"a": {
+"en": "Optimize first",
+"hi": "पहले optimize"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "After a geometry optimization, a frequency calculation is run mainly to:",
+"hi": "Geometry optimization के बाद frequency calculation मुख्यतः किसलिए चलाई जाती है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Confirm a true minimum (no imaginary frequencies) and obtain thermal corrections.",
+"hi": "वास्तविक minimum की पुष्टि (कोई imaginary frequencies नहीं) और thermal सुधार पाने के लिए।"
+}
+],
+"why_not": {
+"en": "A, B, C: not the purpose.",
+"hi": "A, B, C: उद्देश्य नहीं।"
+},
+"options": [
+{
+"en": "improve the basis set",
+"hi": "improve the basis set"
+},
+{
+"en": "find the spin state",
+"hi": "find the spin state"
+},
+{
+"en": "measure the dipole moment",
+"hi": "measure the dipole moment"
+},
+{
+"en": "confirm the structure is a minimum",
+"hi": "confirm the structure is a minimum"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which statement about BP86 is correct according to B15?",
+"hi": "B15 के अनुसार BP86 के बारे में कौन-सा कथन सही है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "It is a fast GGA that tends to overestimate M–L covalency, giving bonds shorter than X-ray values.",
+"hi": "यह तेज़ GGA है जो M–L covalency ज़्यादा आँकता है, X-ray मानों से छोटे bonds देते हुए।"
+}
+],
+"why_not": {
+"en": "A: that is B3LYP. C: unsuitable for CT. D: DFT, not multireference.",
+"hi": "A: वह B3LYP है। C: CT के लिए अनुपयुक्त। D: DFT, multireference नहीं।"
+},
+"options": [
+{
+"en": "it is a hybrid with 20% exact exchange",
+"hi": "it is a hybrid with 20% exact exchange"
+},
+{
+"en": "it is a fast GGA that overestimates M–L covalency",
+"hi": "it is a fast GGA that overestimates M–L covalency"
+},
+{
+"en": "it is the best functional for charge-transfer excitations",
+"hi": "it is the best functional for charge-transfer excitations"
+},
+{
+"en": "it is a multireference method",
+"hi": "it is a multireference method"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Why are X–H distances from X-ray crystal structures problematic as DFT input?",
+"hi": "X-ray crystal structures से X–H दूरियाँ, DFT input के रूप में समस्याजनक क्यों हैं?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "X-ray locates electron density; for H this lies in the bond, so X–H appears about 0.1 Å too short.",
+"hi": "X-ray, electron density का स्थान बताता है; H के लिए यह bond में है, इसलिए X–H लगभग 0.1 Å छोटा दिखता है।"
+}
+],
+"why_not": {
+"en": "B: wrong direction and size. C, D: false.",
+"hi": "B: गलत दिशा और आकार। C, D: गलत।"
+},
+"options": [
+{
+"en": "they are about 0.1 Å too short",
+"hi": "they are about 0.1 Å too short"
+},
+{
+"en": "they are about 1 Å too long",
+"hi": "they are about 1 Å too long"
+},
+{
+"en": "H atoms are always missing in DFT",
+"hi": "H atoms are always missing in DFT"
+},
+{
+"en": "H positions are exact",
+"hi": "H positions are exact"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Energies from calculations with different basis sets should not be combined in one reaction profile.\nReason (R): DFT is exact in principle, so the basis set does not affect the energy.",
+"hi": "Assertion (A): अलग basis sets वाली calculations की ऊर्जाएँ, एक reaction profile में नहीं मिलानी चाहिए।\nReason (R): DFT सिद्धांत में exact है, इसलिए basis set ऊर्जा को प्रभावित नहीं करता।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true; R false: absolute energies depend strongly on basis set and other settings.",
+"hi": "A सही; R गलत: absolute ऊर्जाएँ, basis set और दूसरी settings पर बहुत निर्भर हैं।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Corrections such as D3 are added to DFT to account for:",
+"hi": "D3 जैसे corrections DFT में किसके लिए जोड़े जाते?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "London dispersion forces.",
+"hi": "London dispersion forces।"
+}
+],
+"why_not": {
+"en": "A: ECP. B: solvent model. C: no.",
+"hi": "A: ECP। B: solvent model। C: नहीं।"
+},
+"options": [
+{
+"en": "relativity",
+"hi": "relativity"
+},
+{
+"en": "solvent polarity",
+"hi": "solvent polarity"
+},
+{
+"en": "spin contamination",
+"hi": "spin contamination"
+},
+{
+"en": "London dispersion",
+"hi": "London dispersion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Effective core potentials (ECPs) are used for heavy atoms to:",
+"hi": "भारी atoms के लिए effective core potentials (ECPs) का उपयोग:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Replace core electrons and include scalar relativistic effects.",
+"hi": "Core electrons की जगह और scalar relativistic effects शामिल।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "replace core electrons and add relativity",
+"hi": "replace core electrons and add relativity"
+},
+{
+"en": "add dispersion",
+"hi": "add dispersion"
+},
+{
+"en": "model solvent",
+"hi": "model solvent"
+},
+{
+"en": "remove valence electrons",
+"hi": "remove valence electrons"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A true transition state in a frequency calculation has:",
+"hi": "Frequency calculation में सच्चा transition state होता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Exactly one imaginary frequency.",
+"hi": "ठीक एक imaginary frequency।"
+}
+],
+"why_not": {
+"en": "A: minimum. C, D: no.",
+"hi": "A: minimum। C, D: नहीं।"
+},
+"options": [
+{
+"en": "no imaginary frequency",
+"hi": "no imaginary frequency"
+},
+{
+"en": "exactly one imaginary frequency",
+"hi": "exactly one imaginary frequency"
+},
+{
+"en": "two imaginary frequencies",
+"hi": "two imaginary frequencies"
+},
+{
+"en": "only negative energies",
+"hi": "only negative energies"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Hybrid functionals such as B3LYP differ from GGAs by including:",
+"hi": "B3LYP जैसे hybrid functionals GGAs से किसमें अलग हैं?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A fraction of exact (Hartree–Fock) exchange.",
+"hi": "Exact (Hartree–Fock) exchange का भाग।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "dispersion only",
+"hi": "dispersion only"
+},
+{
+"en": "relativity",
+"hi": "relativity"
+},
+{
+"en": "a fraction of exact exchange",
+"hi": "a fraction of exact exchange"
+},
+{
+"en": "no correlation",
+"hi": "no correlation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Computation has become part of the everyday toolbox of organometallic chemists, mainly through density functional theory (DFT), which is fast enough for complexes of realistic size and is very successful for ground-state structures and energies. Time-dependent DFT (TD-DFT) extends it to excited states. B15 1.07 is written for experimentalists and stresses one message above all: a computer will always produce an answer, whether it is chemically reasonable or not, so every calculation must be set up carefully and checked against experiment. In practice an experimentalist should know, before starting, the molecular structure (ideally from X-ray data), the charge and the spin state of the compound.",
+"hi": "Computation, organometallic chemists के रोज़मर्रा के उपकरणों का हिस्सा बन गई है, मुख्यतः density functional theory (DFT) के माध्यम से, जो यथार्थ आकार के complexes के लिए पर्याप्त तेज़ है और ground-state structures और ऊर्जाओं के लिए बहुत सफल है। Time-dependent DFT (TD-DFT) इसे excited states तक बढ़ाता है। B15 1.07, प्रयोगकर्ताओं के लिए लिखा गया है और सबसे ऊपर एक संदेश पर ज़ोर देता है: computer हमेशा एक उत्तर देगा, चाहे वह रासायनिक रूप से उचित हो या नहीं, इसलिए हर calculation सावधानी से set up और प्रयोग के विरुद्ध जाँची जानी चाहिए। व्यवहार में प्रयोगकर्ता को शुरू करने से पहले compound की molecular structure (आदर्श रूप से X-ray आँकड़ों से), आवेश और spin state पता होनी चाहिए।"
+},
+{
+"en": "Two choices dominate. The functional describes how the energy depends on the electron density; its exchange–correlation part is unknown exactly and is approximated. Local density approximations (LDA) are simplest but have errors around 30 kcal mol⁻¹ for molecules. Generalized gradient approximations (GGA), such as BP86, also use the density gradient and are much better for barriers and bond energies; meta-GGAs add the kinetic energy density; hybrid functionals mix in some exact Hartree–Fock exchange. BP86 is fast but tends to overestimate metal–ligand covalency and give M–L bonds shorter than in crystal structures. B3LYP (20% exact exchange) is the most common hybrid for geometries; B3LYP* (15%) can give better energetics; TPSSh is a hybrid meta-GGA with fewer systematic errors; and PBE0 is considered among the most accurate for closed-shell geometries across the periodic table. The basis set is the set of functions used to build the orbitals. Gaussian-type orbitals are standard; double-ζ sets are cheap but less accurate, and triple-ζ sets such as def2-TZVP should be used at least for the metal and its donor atoms. Heavy atoms are often treated with effective core potentials (ECPs), which replace core electrons and include scalar relativistic effects.",
+"hi": "दो चुनाव प्रमुख हैं। Functional बताता है कि ऊर्जा, electron density पर कैसे निर्भर है; इसका exchange–correlation भाग ठीक-ठीक अज्ञात है और अनुमानित है। Local density approximations (LDA) सबसे सरल हैं पर अणुओं के लिए लगभग 30 kcal mol⁻¹ की त्रुटियाँ रखते हैं। Generalized gradient approximations (GGA), जैसे BP86, density gradient भी use करते हैं और barriers और bond ऊर्जाओं के लिए बहुत बेहतर हैं; meta-GGAs, kinetic energy density जोड़ते हैं; hybrid functionals कुछ exact Hartree–Fock exchange मिलाते हैं। BP86 तेज़ है पर metal–ligand covalency को ज़्यादा आँकता है और crystal structures से छोटे M–L bonds देता है। B3LYP (20% exact exchange), geometries के लिए सबसे आम hybrid है; B3LYP* (15%) बेहतर ऊर्जा दे सकता है; TPSSh, कम व्यवस्थित त्रुटियों वाला hybrid meta-GGA है; और PBE0, आवर्त सारणी भर में closed-shell geometries के लिए सबसे सटीक में माना जाता है। Basis set, orbitals बनाने में use होने वाले functions का set है। Gaussian-type orbitals मानक हैं; double-ζ sets सस्ते पर कम सटीक हैं, और def2-TZVP जैसे triple-ζ sets कम से कम metal और उसके donor atoms के लिए use होने चाहिए। भारी atoms अक्सर effective core potentials (ECPs) से संभाले जाते हैं, जो core electrons की जगह लेते हैं और scalar relativistic प्रभाव शामिल करते हैं।"
+},
+{
+"en": "Other settings matter too: dispersion corrections (such as D3) for van der Waals attraction, important in large molecules with bulky ligands; implicit solvent models (COSMO, CPCM, PCM) with the experimental dielectric constant; resolution-of-identity approximations (RI, RIJCOSX) to speed up calculations; and suitably tight convergence criteria. B15 insists that results can only be compared if every setting is identical. A typical workflow first optimizes the geometry, varying atomic positions to minimize the energy, and then runs a frequency calculation: a true minimum has no imaginary (negative) frequencies, apart from very small ones caused by the integration grid. With good GGA or hybrid functionals and triple-ζ basis sets, errors in relative energies are typically about 3 kcal mol⁻¹. Crystal structures need care as starting points: X-ray diffraction locates electron density, not nuclei, so bonds to hydrogen appear about 0.1 Å too short, and lattice solvent or missing hydrogen atoms must be fixed. Truncating bulky ligands to save time is increasingly unnecessary and can change results. Finally, Kohn–Sham orbitals are not observables: their energies should not be used quantitatively, and spectra should be calculated explicitly rather than read off an orbital diagram.",
+"hi": "दूसरी settings भी मायने रखती हैं: van der Waals आकर्षण के लिए dispersion corrections (जैसे D3), bulky ligands वाले बड़े अणुओं में महत्वपूर्ण; प्रायोगिक dielectric constant के साथ implicit solvent models (COSMO, CPCM, PCM); calculations तेज़ करने के लिए resolution-of-identity approximations (RI, RIJCOSX); और उपयुक्त कड़े convergence मानदंड। B15 ज़ोर देता है कि परिणामों की तुलना तभी हो सकती है जब हर setting एक समान हो। सामान्य workflow पहले geometry optimize करता है, ऊर्जा न्यूनतम करने के लिए atomic स्थितियाँ बदलते हुए, और फिर frequency calculation चलाता है: वास्तविक minimum में कोई imaginary (ऋणात्मक) frequencies नहीं होतीं, integration grid से होने वाली बहुत छोटी को छोड़कर। अच्छे GGA या hybrid functionals और triple-ζ basis sets के साथ सापेक्ष ऊर्जाओं में त्रुटियाँ आमतौर पर लगभग 3 kcal mol⁻¹ होती हैं। प्रारंभ बिंदु के रूप में crystal structures में सावधानी चाहिए: X-ray diffraction, nuclei नहीं बल्कि electron density का स्थान बताता है, इसलिए hydrogen से bonds लगभग 0.1 Å छोटे दिखते हैं, और lattice solvent या गायब hydrogen atoms ठीक करने चाहिए। समय बचाने के लिए bulky ligands को छोटा करना अब कम ज़रूरी है और परिणाम बदल सकता है। अंत में, Kohn–Sham orbitals, observables नहीं हैं: उनकी ऊर्जाएँ मात्रात्मक रूप से use नहीं होनी चाहिए, और spectra, orbital diagram से पढ़ने की जगह स्पष्ट रूप से गणना किए जाने चाहिए।"
+}
+],
+"fig": "ph09_dft_choices",
+"key": {
+"en": "DFT: exact in principle, approximate XC functional; TD-DFT for excited states. Know structure, charge, spin first. Functionals: LDA (≈ 30 kcal mol⁻¹ errors) < GGA (BP86: fast, overestimates covalency, short M–L) < meta-GGA < hybrid (B3LYP 20% HF; B3LYP* 15%; TPSSh; PBE0 best closed-shell geometries). Basis sets: GTOs; double-ζ < triple-ζ (def2-TZVP on metal + donors); ECPs for heavy atoms. Extras: D3 dispersion, COSMO/CPCM solvent, RI/RIJCOSX, tight convergence; identical settings for comparisons. Workflow: optimize → frequencies (no imaginary). Accuracy ≈ 3 kcal mol⁻¹ (relative). X-ray H bonds ≈ 0.1 Å short; avoid truncation; check for missing H/solvent. Orbitals are not observables. Software: ORCA, Gaussian, ADF, GAMESS, Quantum Espresso; viewers Avogadro, ChemCraft.",
+"hi": "DFT: सिद्धांत में exact, अनुमानित XC functional; excited states के लिए TD-DFT। पहले structure, आवेश, spin जानिए। Functionals: LDA (≈ 30 kcal mol⁻¹ त्रुटियाँ) < GGA (BP86: तेज़, covalency ज़्यादा आँकता, छोटे M–L) < meta-GGA < hybrid (B3LYP 20% HF; B3LYP* 15%; TPSSh; PBE0 closed-shell geometries में सर्वोत्तम)। Basis sets: GTOs; double-ζ < triple-ζ (metal + donors पर def2-TZVP); भारी atoms के लिए ECPs। अतिरिक्त: D3 dispersion, COSMO/CPCM solvent, RI/RIJCOSX, कड़ा convergence; तुलना के लिए एक समान settings। Workflow: optimize → frequencies (कोई imaginary नहीं)। सटीकता ≈ 3 kcal mol⁻¹ (सापेक्ष)। X-ray H bonds ≈ 0.1 Å छोटे; छोटा करने से बचिए; गायब H/solvent जाँचिए। Orbitals, observables नहीं। Software: ORCA, Gaussian, ADF, GAMESS, Quantum Espresso; viewers Avogadro, ChemCraft।"
+},
+"figs": [
+"ph09_dft_choices"
+]
+}
+]
+},
+"OMC-17-09": {
+"examples": [
+{
+"q": {
+"en": "RKS vs UKS.",
+"hi": "RKS बनाम UKS।"
+},
+"steps": [
+{
+"en": "RKS: paired, closed shell.",
+"hi": "RKS: paired, closed shell।"
+},
+{
+"en": "UKS: separate α and β orbitals.",
+"hi": "UKS: अलग α और β orbitals।"
+}
+],
+"a": {
+"en": "UKS for open shells",
+"hi": "Open shells के लिए UKS"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Spin contamination.",
+"hi": "Spin contamination।"
+},
+"steps": [
+{
+"en": "Doublet ideal ⟨S²⟩ = 0.75.",
+"hi": "Doublet आदर्श ⟨S²⟩ = 0.75।"
+},
+{
+"en": "Much larger: mixed states.",
+"hi": "बहुत बड़ा: मिश्रित states।"
+}
+],
+"a": {
+"en": "Check ⟨S²⟩",
+"hi": "⟨S²⟩ जाँचें"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Broken symmetry.",
+"hi": "Broken symmetry।"
+},
+"steps": [
+{
+"en": "α on one centre, β on another.",
+"hi": "एक centre पर α, दूसरे पर β।"
+},
+{
+"en": "Models antiferromagnetic coupling.",
+"hi": "Antiferromagnetic coupling model।"
+},
+{
+"en": "J from E(HS) − E(BS).",
+"hi": "E(HS) − E(BS) से J।"
+}
+],
+"a": {
+"en": "Coupled radicals",
+"hi": "Coupled radicals"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CASSCF.",
+"hi": "CASSCF।"
+},
+"steps": [
+{
+"en": "Active space: near-degenerate orbitals.",
+"hi": "Active space: near-degenerate orbitals।"
+},
+{
+"en": "All configurations within it.",
+"hi": "उसके अंदर सभी configurations।"
+}
+],
+"a": {
+"en": "Static correlation",
+"hi": "Static correlation"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NEVPT2/CASPT2.",
+"hi": "NEVPT2/CASPT2।"
+},
+"steps": [
+{
+"en": "Add perturbation on top of CASSCF.",
+"hi": "CASSCF के ऊपर perturbation।"
+},
+{
+"en": "Captures dynamic correlation.",
+"hi": "Dynamic correlation पकड़ता।"
+}
+],
+"a": {
+"en": "Quantitative energies",
+"hi": "Quantitative energies"
+},
+"mols": []
+},
+{
+"q": {
+"en": "When needed.",
+"hi": "कब ज़रूरी।"
+},
+"steps": [
+{
+"en": "Metal nitrosyls, diradicals, lanthanides.",
+"hi": "Metal nitrosyls, diradicals, lanthanides।"
+},
+{
+"en": "DFT may fail.",
+"hi": "DFT विफल हो सकता।"
+}
+],
+"a": {
+"en": "Multireference cases",
+"hi": "Multireference मामले"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "For two coupled S = ½ centres, E(HS) − E(BS) = 0.50 kcal mol⁻¹. Using J = −[E(HS) − E(BS)]/Smax² with Smax = 1 and 1 kcal mol⁻¹ = 349.8 cm⁻¹, calculate J in cm⁻¹ (nearest whole number).",
+"hi": "दो coupled S = ½ केंद्रों के लिए E(HS) − E(BS) = 0.50 kcal mol⁻¹ है। J = −[E(HS) − E(BS)]/Smax², Smax = 1 और 1 kcal mol⁻¹ = 349.8 cm⁻¹ से J, cm⁻¹ में निकालिए (निकटतम पूर्णांक)।"
+},
+"answer": "-175",
+"steps": [
+{
+"en": "0.50 × 349.8 = 174.9 cm⁻¹; J = −175 cm⁻¹ (antiferromagnetic).",
+"hi": "0.50 × 349.8 = 174.9 cm⁻¹; J = −175 cm⁻¹ (antiferromagnetic)।"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a broken-symmetry solution, an α/β orbital pair with S(overlap) ≈ 0.5 indicates:",
+"hi": "Broken-symmetry solution में S(overlap) ≈ 0.5 वाला α/β orbital जोड़ा दिखाता है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two electrons of opposite spin in distinct orbitals, antiferromagnetically coupled.",
+"hi": "अलग orbitals में विपरीत spin के दो electrons, antiferromagnetically coupled।"
+}
+],
+"why_not": {
+"en": "A: overlap near 1. B: no electrons. D: it is meaningful.",
+"hi": "A: overlap लगभग 1। B: कोई electron नहीं। D: यह सार्थक है।"
+},
+"options": [
+{
+"en": "a normal closed-shell pair",
+"hi": "a normal closed-shell pair"
+},
+{
+"en": "an empty orbital",
+"hi": "an empty orbital"
+},
+{
+"en": "antiferromagnetically coupled electrons in distinct orbitals",
+"hi": "antiferromagnetically coupled electrons in distinct orbitals"
+},
+{
+"en": "a calculation error",
+"hi": "a calculation error"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Broken-symmetry DFT and Mössbauer data indicate that the diamagnetic complex (ⁱᴾʳPDI)FeN₂ is best described as:",
+"hi": "Broken-symmetry DFT और Mössbauer आँकड़े दिखाते हैं कि diamagnetic complex (ⁱᴾʳPDI)FeN₂ का सबसे अच्छा वर्णन है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Fe(II) antiferromagnetically coupled to a dianionic PDI (BS(2,2), 17.1 kcal mol⁻¹ below RKS).",
+"hi": "Dianionic PDI से antiferromagnetically coupled Fe(II) (BS(2,2), RKS से 17.1 kcal mol⁻¹ नीचे)।"
+}
+],
+"why_not": {
+"en": "A: the RKS solution, much higher. B: BS(1,1) input converged to BS(2,2). C: not proposed.",
+"hi": "A: RKS solution, बहुत ऊँचा। B: BS(1,1) input, BS(2,2) पर पहुँचा। C: प्रस्तावित नहीं।"
+},
+"options": [
+{
+"en": "Fe(0) with neutral PDI",
+"hi": "Fe(0) with neutral PDI"
+},
+{
+"en": "Fe(I) with PDI•⁻ only",
+"hi": "Fe(I) with PDI•⁻ only"
+},
+{
+"en": "Fe(III) with PDI³⁻",
+"hi": "Fe(III) with PDI³⁻"
+},
+{
+"en": "Fe(II) with PDI²⁻",
+"hi": "Fe(II) with PDI²⁻"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): CASSCF can describe multiconfigurational ground states, such as those of many metal nitrosyls, better than single-determinant DFT.\nReason (R): DFT reproduces ⁵⁷Fe Mössbauer isomer shifts to within about 0.1 mm s⁻¹.",
+"hi": "Assertion (A): CASSCF, कई metal nitrosyls जैसी multiconfigurational ground states का वर्णन, single-determinant DFT से बेहतर कर सकता है।\nReason (R): DFT, ⁵⁷Fe Mössbauer isomer shifts को लगभग 0.1 mm s⁻¹ के भीतर दोहराता है।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R (DFT accuracy for δ) does not explain why multireference methods are needed.",
+"hi": "दोनों सही, पर R (δ के लिए DFT सटीकता), यह नहीं समझाता कि multireference विधियाँ क्यों चाहिए।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For a pure doublet (S = ½), the ideal value of ⟨S²⟩ is:",
+"hi": "शुद्ध doublet (S = ½) के लिए ⟨S²⟩ का आदर्श मान:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "0.75.",
+"hi": "0.75।"
+}
+],
+"why_not": {
+"en": "B: S itself. C: triplet. D: singlet.",
+"hi": "B: S स्वयं। C: triplet। D: singlet।"
+},
+"options": [
+{
+"en": "0.75",
+"hi": "0.75"
+},
+{
+"en": "0.50",
+"hi": "0.50"
+},
+{
+"en": "2.00",
+"hi": "2.00"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Unrestricted Kohn–Sham (UKS) calculations are used for:",
+"hi": "Unrestricted Kohn–Sham (UKS) calculations किस लिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Open-shell systems with unpaired electrons.",
+"hi": "Unpaired electrons वाले open-shell systems।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "closed-shell molecules only",
+"hi": "closed-shell molecules only"
+},
+{
+"en": "open-shell systems",
+"hi": "open-shell systems"
+},
+{
+"en": "nuclear spins",
+"hi": "nuclear spins"
+},
+{
+"en": "only noble gases",
+"hi": "only noble gases"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The active space in a CASSCF calculation should contain:",
+"hi": "CASSCF calculation के active space में होने चाहिए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "The near-degenerate orbitals and their electrons.",
+"hi": "Near-degenerate orbitals और उनके electrons।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "only core orbitals",
+"hi": "only core orbitals"
+},
+{
+"en": "all virtual orbitals",
+"hi": "all virtual orbitals"
+},
+{
+"en": "near-degenerate orbitals",
+"hi": "near-degenerate orbitals"
+},
+{
+"en": "only hydrogen orbitals",
+"hi": "only hydrogen orbitals"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "NEVPT2 or CASPT2 corrections added to CASSCF mainly recover:",
+"hi": "CASSCF में जोड़े NEVPT2 या CASPT2 corrections मुख्यतः पकड़ते हैं:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Dynamic electron correlation.",
+"hi": "Dynamic electron correlation।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "relativity",
+"hi": "relativity"
+},
+{
+"en": "dispersion only",
+"hi": "dispersion only"
+},
+{
+"en": "solvent effects",
+"hi": "solvent effects"
+},
+{
+"en": "dynamic correlation",
+"hi": "dynamic correlation"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "For a closed-shell molecule (S = 0), common for 4d and 5d organometallics, all electrons are paired and a restricted Kohn–Sham (RKS) calculation treats them as pairs in doubly occupied orbitals. As soon as one electron is unpaired, as in many first-row complexes, paired electrons interact differently with the unpaired one and must be treated separately: the unrestricted Kohn–Sham (UKS) method gives spin-up (α) and spin-down (β) electrons their own spatial orbitals. To interpret UKS results, the α and β orbitals are paired to give quasi-restricted orbitals and the overlap between each pair, here called S(overlap), is examined: overlaps above about 95% mean a true electron pair, while overlaps much lower indicate electrons in different places that are magnetically coupled. Even for a diamagnetic compound the closed-shell RKS solution is not always the lowest in energy, especially with redox-active ligands, several metals or strong back-bonding.",
+"hi": "Closed-shell अणु (S = 0) के लिए, जो 4d और 5d organometallics में आम है, सभी electrons paired हैं और restricted Kohn–Sham (RKS) calculation उन्हें दोहरे भरे orbitals में जोड़ों के रूप में संभालती है। जैसे ही एक electron unpaired हो, जैसा कई first-row complexes में होता है, paired electrons, unpaired वाले से अलग interact करते हैं और अलग संभाले जाने चाहिए: unrestricted Kohn–Sham (UKS) विधि, spin-up (α) और spin-down (β) electrons को अपने-अपने spatial orbitals देती है। UKS परिणामों की व्याख्या के लिए α और β orbitals को quasi-restricted orbitals देने के लिए जोड़ा जाता है और हर जोड़े के बीच overlap, यहाँ S(overlap) कहा गया, जाँचा जाता है: लगभग 95% से ऊपर overlaps का मतलब वास्तविक electron pair, जबकि बहुत कम overlaps अलग जगहों पर electrons दिखाते हैं जो magnetically coupled हैं। Diamagnetic compound के लिए भी closed-shell RKS solution हमेशा ऊर्जा में सबसे नीचा नहीं होता, खास तौर पर redox-active ligands, कई metals या तीव्र back-bonding के साथ।"
+},
+{
+"en": "Broken-symmetry (BS) DFT, introduced by Noodleman, handles such cases. A BS(m,n) calculation places m unpaired spin-up electrons and n unpaired spin-down electrons, usually on different fragments (for example the metal and a ligand), first computes the high-spin state and then flips spins to find a low-spin, antiferromagnetically coupled solution. A genuine broken-symmetry solution contains at least one pair with S(overlap) near 0.5, indicating two electrons of opposite spin in distinct orbitals; spin-density plots show where the unpaired spin resides, and the energy difference between high-spin and broken-symmetry solutions gives an estimate of the exchange coupling constant J (with H = −2J S₁·S₂, negative J meaning antiferromagnetic coupling). B15's case study is (ⁱᴾʳPDI)FeN₂, a diamagnetic iron complex of a redox-active pyridine diimine (OMC-15). The RKS calculation corresponds to Fe(0) with neutral PDI; BS(1,1) and BS(2,2) inputs test Fe(I)–PDI•⁻ and Fe(II)–PDI²⁻. Both BS inputs converged to the same BS(2,2) solution, 17.1 kcal mol⁻¹ lower than RKS, well beyond the typical 3 kcal mol⁻¹ error, and calculated Mössbauer parameters agreed better with BS(2,2). A triplet state optimized only 1.1 kcal mol⁻¹ higher explained unusual ¹H NMR behaviour. The 'Fe(0)' complex is better described as Fe(II) antiferromagnetically coupled to a doubly reduced PDI.",
+"hi": "Noodleman द्वारा शुरू broken-symmetry (BS) DFT, ऐसे मामलों को संभालता है। BS(m,n) calculation, m unpaired spin-up electrons और n unpaired spin-down electrons रखती है, आमतौर पर अलग fragments पर (उदाहरण metal और ligand), पहले high-spin state गणना करती है और फिर low-spin, antiferromagnetically coupled solution ढूँढने के लिए spins पलटती है। वास्तविक broken-symmetry solution में कम से कम एक जोड़ा होता है जिसका S(overlap) लगभग 0.5 हो, अलग orbitals में विपरीत spin के दो electrons दिखाते हुए; spin-density plots दिखाते हैं कि unpaired spin कहाँ है, और high-spin और broken-symmetry solutions के बीच ऊर्जा अंतर, exchange coupling constant J का अनुमान देता है (H = −2J S₁·S₂ के साथ, ऋणात्मक J का मतलब antiferromagnetic coupling)। B15 का case study (ⁱᴾʳPDI)FeN₂ है, redox-active pyridine diimine (OMC-15) का diamagnetic iron complex। RKS calculation, neutral PDI के साथ Fe(0) के अनुरूप है; BS(1,1) और BS(2,2) inputs, Fe(I)–PDI•⁻ और Fe(II)–PDI²⁻ परखते हैं। दोनों BS inputs उसी BS(2,2) solution पर पहुँचे, RKS से 17.1 kcal mol⁻¹ नीचे, सामान्य 3 kcal mol⁻¹ त्रुटि से बहुत ज़्यादा, और गणना किए Mössbauer मानक, BS(2,2) से बेहतर मिले। सिर्फ 1.1 kcal mol⁻¹ ऊपर optimized triplet state ने असामान्य ¹H NMR व्यवहार समझाया। 'Fe(0)' complex का बेहतर वर्णन, दोहरे reduced PDI से antiferromagnetically coupled Fe(II) है।"
+},
+{
+"en": "B15 recommends a simple routine for an S = 0 complex: run RKS and UKS, and also BS(1,1) and BS(2,2) when redox-active ligands, conjugated systems, several metals or strong back-bonding are present; a solution about 3 kcal mol⁻¹ or more lower in energy can be regarded as distinct, and the best description should be confirmed by comparison with spectroscopy. For a dimer of two S = ½ centres, S = 1 and BS(1,1) (S = 0) inputs would be compared. When DFT, which always uses a single electron configuration, is not enough, for example when d orbitals remain heavily mixed with ligand orbitals after localization, as is common for metal nitrosyls, or when spectra disagree with experiment despite a good geometry, multiconfigurational ab initio methods are needed. The complete active space self-consistent field method, CASSCF, includes all configurations of a chosen active space written (electrons, orbitals), for example (10,13) for the d orbitals and NO π orbitals of a metal nitrosyl; the practical limit is about 16 electrons in 16 orbitals, and dynamic correlation is added with CASPT2 or similar methods. f-Element compounds are especially demanding because of strong spin–orbit coupling and relativistic effects, and multiplet or configuration-interaction models are used to interpret their X-ray spectra and covalency.",
+"hi": "B15, S = 0 complex के लिए एक सरल दिनचर्या सुझाता है: RKS और UKS चलाइए, और redox-active ligands, conjugated systems, कई metals या तीव्र back-bonding मौजूद होने पर BS(1,1) और BS(2,2) भी; ऊर्जा में लगभग 3 kcal mol⁻¹ या ज़्यादा नीचा solution, अलग माना जा सकता है, और सर्वोत्तम विवरण की पुष्टि spectroscopy से तुलना करके होनी चाहिए। दो S = ½ केंद्रों वाले dimer के लिए S = 1 और BS(1,1) (S = 0) inputs की तुलना होगी। जब DFT, जो हमेशा एक electron configuration use करता है, पर्याप्त नहीं, उदाहरण जब localization के बाद भी d orbitals, ligand orbitals से बहुत मिले रहें, जो metal nitrosyls के लिए आम है, या अच्छी geometry के बावजूद spectra प्रयोग से असहमत हों, तो multiconfigurational ab initio विधियाँ चाहिए। Complete active space self-consistent field विधि, CASSCF, चुने active space के सभी configurations शामिल करती है जिसे (electrons, orbitals) लिखते हैं, उदाहरण metal nitrosyl के d orbitals और NO π orbitals के लिए (10,13); व्यावहारिक सीमा लगभग 16 orbitals में 16 electrons है, और dynamic correlation, CASPT2 या समान विधियों से जोड़ा जाता है। f-Element compounds तीव्र spin–orbit coupling और relativistic प्रभावों के कारण खास तौर पर कठिन हैं, और उनके X-ray spectra और covalency समझने के लिए multiplet या configuration-interaction models use होते हैं।"
+}
+],
+"fig": "ph10_broken_symmetry",
+"key": {
+"en": "RKS: closed shell (S = 0), paired orbitals. UKS: separate α and β orbitals (S > 0, or S = 0 test); quasi-restricted orbitals; S(overlap) > 95% = pair, ≈ 0.5 = antiferromagnetically coupled (BS). Broken symmetry (Noodleman): BS(m,n), high-spin first, then spin flip; spin-density plot; J from E(HS) − E(BS), H = −2J S₁·S₂ (J < 0 AF). Case: (ⁱᴾʳPDI)FeN₂: RKS = Fe(0)/PDI⁰; BS(1,1), BS(2,2) both → BS(2,2), 17.1 kcal mol⁻¹ below RKS; Mössbauer agrees; S = 1 only 1.1 kcal mol⁻¹ higher (NMR). Better: Fe(II) + PDI²⁻. Routine for S = 0: RKS, UKS, BS(1,1), BS(2,2); ≥ 3 kcal mol⁻¹ = distinct; benchmark. Multireference: CASSCF (x electrons, y orbitals), limit ≈ (16,16), CASPT2; metal nitrosyls; f elements (SOC, relativity), multiplet/CI models.",
+"hi": "RKS: closed shell (S = 0), paired orbitals। UKS: अलग α और β orbitals (S > 0, या S = 0 परीक्षण); quasi-restricted orbitals; S(overlap) > 95% = जोड़ा, ≈ 0.5 = antiferromagnetically coupled (BS)। Broken symmetry (Noodleman): BS(m,n), पहले high-spin, फिर spin flip; spin-density plot; E(HS) − E(BS) से J, H = −2J S₁·S₂ (J < 0 AF)। मामला: (ⁱᴾʳPDI)FeN₂: RKS = Fe(0)/PDI⁰; BS(1,1), BS(2,2) दोनों → BS(2,2), RKS से 17.1 kcal mol⁻¹ नीचे; Mössbauer सहमत; S = 1 सिर्फ 1.1 kcal mol⁻¹ ऊपर (NMR)। बेहतर: Fe(II) + PDI²⁻। S = 0 के लिए दिनचर्या: RKS, UKS, BS(1,1), BS(2,2); ≥ 3 kcal mol⁻¹ = अलग; benchmark। Multireference: CASSCF (x electrons, y orbitals), सीमा ≈ (16,16), CASPT2; metal nitrosyls; f elements (SOC, relativity), multiplet/CI models।"
+},
+"figs": [
+"ph10_broken_symmetry"
+]
+}
+]
+},
+"OMC-17-10": {
+"examples": [
+{
+"q": {
+"en": "Benchmark choices.",
+"hi": "Benchmark चुनाव।"
+},
+"steps": [
+{
+"en": "Mössbauer isomer shift: robust.",
+"hi": "Mössbauer isomer shift: मज़बूत।"
+},
+{
+"en": "Quadrupole splitting: sensitive.",
+"hi": "Quadrupole splitting: संवेदनशील।"
+}
+],
+"a": {
+"en": "Isomer shift safer",
+"hi": "Isomer shift सुरक्षित"
+},
+"mols": []
+},
+{
+"q": {
+"en": "IR frequencies.",
+"hi": "IR frequencies।"
+},
+"steps": [
+{
+"en": "Harmonic DFT values too high.",
+"hi": "Harmonic DFT मान बहुत ऊँचे।"
+},
+{
+"en": "Scale by ~0.95–0.97.",
+"hi": "~0.95–0.97 से scale।"
+}
+],
+"a": {
+"en": "Scaled",
+"hi": "Scaled"
+},
+"mols": []
+},
+{
+"q": {
+"en": "UV-vis by TD-DFT.",
+"hi": "TD-DFT से UV-vis।"
+},
+"steps": [
+{
+"en": "Charge-transfer bands tricky.",
+"hi": "Charge-transfer bands मुश्किल।"
+},
+{
+"en": "Range-separated functionals help.",
+"hi": "Range-separated functionals मदद।"
+}
+],
+"a": {
+"en": "Use with care",
+"hi": "सावधानी से"
+},
+"mols": []
+},
+{
+"q": {
+"en": "IRC.",
+"hi": "IRC।"
+},
+"steps": [
+{
+"en": "Follow TS downhill both ways.",
+"hi": "TS से दोनों ओर नीचे चलें।"
+},
+{
+"en": "Check it links R and P.",
+"hi": "R और P जुड़े हों।"
+}
+],
+"a": {
+"en": "Connectivity",
+"hi": "Connectivity"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Entropy in solution.",
+"hi": "Solution में entropy।"
+},
+"steps": [
+{
+"en": "Gas-phase translation overestimated.",
+"hi": "Gas-phase translation ज़्यादा।"
+},
+{
+"en": "Correct association steps.",
+"hi": "Association steps सुधारें।"
+}
+],
+"a": {
+"en": "Avoid false barriers",
+"hi": "झूठे barriers से बचें"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Energetic span model.",
+"hi": "Energetic span model।"
+},
+"steps": [
+{
+"en": "TOF-determining TS and intermediate.",
+"hi": "TOF-determining TS और intermediate।"
+},
+{
+"en": "δE gives TOF.",
+"hi": "δE से TOF।"
+}
+],
+"a": {
+"en": "Kozuch–Shaik",
+"hi": "Kozuch–Shaik"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which Mössbauer parameter is the safer benchmark for a DFT electronic-structure model of an iron complex?",
+"hi": "Iron complex के DFT electronic-structure model के लिए कौन-सा Mössbauer मानक सुरक्षित benchmark है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The isomer shift δ (errors ≈ 0.10–0.13 mm s⁻¹); ΔEQ errors are larger.",
+"hi": "Isomer shift δ (त्रुटियाँ ≈ 0.10–0.13 mm s⁻¹); ΔEQ त्रुटियाँ बड़ी हैं।"
+}
+],
+"why_not": {
+"en": "B: errors 0.36–0.50 mm s⁻¹. C, D: not used as benchmarks.",
+"hi": "B: त्रुटियाँ 0.36–0.50 mm s⁻¹। C, D: benchmarks के रूप में use नहीं।"
+},
+"options": [
+{
+"en": "isomer shift δ",
+"hi": "isomer shift δ"
+},
+{
+"en": "quadrupole splitting ΔEQ",
+"hi": "quadrupole splitting ΔEQ"
+},
+{
+"en": "line width",
+"hi": "line width"
+},
+{
+"en": "recoil energy",
+"hi": "recoil energy"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "According to B15, which type of spectrum is generally reproduced best by TD-DFT-type calculations?",
+"hi": "B15 के अनुसार TD-DFT-प्रकार की calculations से कौन-सा spectrum आमतौर पर सबसे अच्छा दोहराया जाता है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "High-energy X-ray spectra, where fixed absolute errors matter less.",
+"hi": "ऊँची ऊर्जा वाले X-ray spectra, जहाँ निश्चित absolute त्रुटियाँ कम मायने रखती हैं।"
+}
+],
+"why_not": {
+"en": "A, B: low-energy, larger relative errors. D: not TD-DFT.",
+"hi": "A, B: नीची ऊर्जा, बड़ी सापेक्ष त्रुटियाँ। D: TD-DFT नहीं।"
+},
+"options": [
+{
+"en": "UV–visible charge-transfer bands",
+"hi": "UV–visible charge-transfer bands"
+},
+{
+"en": "near-IR d–d bands",
+"hi": "near-IR d–d bands"
+},
+{
+"en": "X-ray absorption spectra",
+"hi": "X-ray absorption spectra"
+},
+{
+"en": "microwave rotational spectra",
+"hi": "microwave rotational spectra"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "When three gas-phase fragments combine in a calculated mechanism, the entropy penalty estimated in B15 is about:",
+"hi": "जब गणना किए mechanism में तीन gas-phase fragments जुड़ते हैं, B15 में अनुमानित entropy दंड लगभग है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "≈ 22 kcal mol⁻¹ (≈ 11 for 2, ≈ 33 for 4 fragments).",
+"hi": "≈ 22 kcal mol⁻¹ (2 के लिए ≈ 11, 4 fragments के लिए ≈ 33)।"
+}
+],
+"why_not": {
+"en": "A: typical DFT error, not the penalty. C: too large. D: entropy is lost.",
+"hi": "A: सामान्य DFT त्रुटि, दंड नहीं। C: बहुत बड़ा। D: entropy खोती है।"
+},
+"options": [
+{
+"en": "≈ 3 kcal mol⁻¹",
+"hi": "≈ 3 kcal mol⁻¹"
+},
+{
+"en": "≈ 22 kcal mol⁻¹",
+"hi": "≈ 22 kcal mol⁻¹"
+},
+{
+"en": "≈ 100 kcal mol⁻¹",
+"hi": "≈ 100 kcal mol⁻¹"
+},
+{
+"en": "zero",
+"hi": "zero"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Static DFT with an implicit solvent model was sufficient to reveal the solvent dependence of Grignard reaction pathways.\nReason (R): Ab initio molecular dynamics with explicit THF molecules showed that more solvated Mg species are more reactive.",
+"hi": "Assertion (A): Implicit solvent model वाला स्थिर DFT, Grignard reaction मार्गों की solvent निर्भरता दिखाने के लिए पर्याप्त था।\nReason (R): Explicit THF अणुओं के साथ ab initio molecular dynamics ने दिखाया कि ज़्यादा solvated Mg species ज़्यादा reactive हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false (explicit solvent and AIMD were needed); R true.",
+"hi": "A गलत (explicit solvent और AIMD चाहिए थे); R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the energetic span model, the turnover frequency is set by:",
+"hi": "Energetic span model में turnover frequency किससे तय होती?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The TOF-determining transition state and intermediate.",
+"hi": "TOF-determining transition state और intermediate।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "the lowest TS only",
+"hi": "the lowest TS only"
+},
+{
+"en": "the TOF-determining TS and intermediate",
+"hi": "the TOF-determining TS and intermediate"
+},
+{
+"en": "the first step always",
+"hi": "the first step always"
+},
+{
+"en": "the product energy only",
+"hi": "the product energy only"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Computed harmonic IR frequencies are usually compared with experiment after:",
+"hi": "Computed harmonic IR frequencies आमतौर पर experiment से तुलना से पहले:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Scaling by an empirical factor below 1.",
+"hi": "1 से कम empirical factor से scale।"
+}
+],
+"why_not": {
+"en": "A, B, D: no.",
+"hi": "A, B, D: नहीं।"
+},
+"options": [
+{
+"en": "doubling",
+"hi": "doubling"
+},
+{
+"en": "squaring",
+"hi": "squaring"
+},
+{
+"en": "scaling by a factor below 1",
+"hi": "scaling by a factor below 1"
+},
+{
+"en": "no change ever",
+"hi": "no change ever"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using gas-phase entropies for association steps in solution usually:",
+"hi": "Solution में association steps के लिए gas-phase entropies इस्तेमाल करने से आमतौर पर:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Overestimates the entropy penalty.",
+"hi": "Entropy penalty ज़्यादा आँकी जाती।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "underestimates it",
+"hi": "underestimates it"
+},
+{
+"en": "gives exact values",
+"hi": "gives exact values"
+},
+{
+"en": "has no effect",
+"hi": "has no effect"
+},
+{
+"en": "overestimates the penalty",
+"hi": "overestimates the penalty"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "To confirm that a computed transition state connects the intended reactant and product, one runs:",
+"hi": "Computed transition state इच्छित reactant और product को जोड़ता है, यह पुष्टि करने के लिए चलाते हैं:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "An intrinsic reaction coordinate (IRC) calculation.",
+"hi": "Intrinsic reaction coordinate (IRC) calculation।"
+}
+],
+"why_not": {
+"en": "B, C, D: no.",
+"hi": "B, C, D: नहीं।"
+},
+"options": [
+{
+"en": "an IRC calculation",
+"hi": "an IRC calculation"
+},
+{
+"en": "a single-point energy",
+"hi": "a single-point energy"
+},
+{
+"en": "a population analysis",
+"hi": "a population analysis"
+},
+{
+"en": "a TD-DFT run",
+"hi": "a TD-DFT run"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Calculated spectra are the best way to test an electronic-structure model, because each spectroscopic method probes a different aspect of the electrons. B15 gives a rule of thumb: high-energy spectroscopies (X-ray absorption and emission) are usually reproduced better than low-energy ones (UV–visible), because a fixed absolute error matters less when the transition energy is large. For UV–visible spectra, TD-DFT errors for transition-metal complexes are often 0.15–0.25 eV and the order of transitions can be wrong; BP86 is unsuitable for charge-transfer excitations. In a study of a ruthenium nitrosyl complex for NO-releasing photodynamic therapy, TD-DFT gave the right qualitative assignments but underestimated triplet excitation energies by 0.62–0.89 eV, whereas CASPT2 with a solvent model agreed best with experiment. Calculated IR frequencies and isotope shifts help assign bands such as ν(NO) and ν(CO); NMR shielding calculations with relativistic corrections (ZORA) and all-electron basis sets correlated ¹³C shifts of metallacyclobutanes with olefin metathesis activity across metals from Ti to Pt; and EPR g and hyperfine tensors can be computed to locate unpaired electrons.",
+"hi": "गणना किए spectra, electronic-structure model परखने का सबसे अच्छा तरीका हैं, क्योंकि हर spectroscopic विधि electrons का अलग पहलू जाँचती है। B15 एक मोटा नियम देता है: ऊँची ऊर्जा वाली spectroscopies (X-ray absorption और emission) आमतौर पर नीची ऊर्जा वालों (UV–visible) से बेहतर दोहराई जाती हैं, क्योंकि transition ऊर्जा बड़ी होने पर निश्चित absolute त्रुटि कम मायने रखती है। UV–visible spectra के लिए transition-metal complexes के लिए TD-DFT त्रुटियाँ अक्सर 0.15–0.25 eV होती हैं और transitions का क्रम गलत हो सकता है; BP86, charge-transfer excitations के लिए अनुपयुक्त है। NO-मुक्त करने वाली photodynamic therapy के लिए ruthenium nitrosyl complex के अध्ययन में TD-DFT ने सही गुणात्मक assignments दिए पर triplet excitation ऊर्जाओं को 0.62–0.89 eV कम आँका, जबकि solvent model के साथ CASPT2, प्रयोग से सबसे ज़्यादा सहमत था। गणना की IR frequencies और isotope shifts, ν(NO) और ν(CO) जैसे bands तय करने में मदद करती हैं; relativistic सुधार (ZORA) और all-electron basis sets के साथ NMR shielding calculations ने Ti से Pt तक metals में metallacyclobutanes के ¹³C shifts को olefin metathesis सक्रियता से जोड़ा; और unpaired electrons का स्थान जानने के लिए EPR g और hyperfine tensors गणना किए जा सकते हैं।"
+},
+{
+"en": "For iron, ⁵⁷Fe Mössbauer spectroscopy is an excellent benchmark. DFT reproduces isomer shifts δ with mean errors of about 0.10–0.13 mm s⁻¹ and quadrupole splittings ΔEQ with errors of about 0.36–0.50 mm s⁻¹, so δ is the safer parameter for testing a model; experiments at or below 77 K avoid significant thermal contributions, and applied-field (magnetic) Mössbauer gives the sign of ΔEQ. X-ray absorption (metal K-edge pre-edge and edge features, ligand K-edge spectra that measure covalency) and X-ray emission spectroscopy, including valence-to-core spectra that distinguish ligand binding modes, are calculated with TD-DFT or multiplet models calibrated against reference compounds. A general strategy runs through all these examples: optimize the geometry with a cheaper method, then compute the spectroscopic property with the method and settings used in the calibration study for that property, and trust a model only when it reproduces several independent experimental observables.",
+"hi": "Iron के लिए ⁵⁷Fe Mössbauer spectroscopy एक उत्कृष्ट benchmark है। DFT, isomer shifts δ को लगभग 0.10–0.13 mm s⁻¹ औसत त्रुटियों से और quadrupole splittings ΔEQ को लगभग 0.36–0.50 mm s⁻¹ त्रुटियों से दोहराता है, इसलिए model परखने के लिए δ सुरक्षित मानक है; 77 K या उससे नीचे के प्रयोग, उल्लेखनीय thermal योगदानों से बचते हैं, और लगाए field वाला (magnetic) Mössbauer, ΔEQ का चिह्न देता है। X-ray absorption (metal K-edge pre-edge और edge विशेषताएँ, covalency मापने वाले ligand K-edge spectra) और X-ray emission spectroscopy, जिसमें ligand binding modes अलग करने वाले valence-to-core spectra शामिल हैं, reference compounds के विरुद्ध calibrated TD-DFT या multiplet models से गणना किए जाते हैं। इन सभी उदाहरणों में एक सामान्य रणनीति चलती है: सस्ती विधि से geometry optimize कीजिए, फिर उस गुण के calibration अध्ययन में use हुई विधि और settings से spectroscopic गुण गणना कीजिए, और model पर तभी भरोसा कीजिए जब वह कई स्वतंत्र प्रायोगिक observables दोहराए।"
+},
+{
+"en": "Mechanisms are harder still, because they require transition states far from equilibrium geometries and are affected by solvent, entropy, conformations and sometimes electron transfer. Common pitfalls are oversimplified models (truncated ligands) and inadequate methods (small double-ζ basis sets; B3LYP can have large errors for high-spin states). Free energies need care: when fragments combine, gas-phase entropy estimates impose penalties of roughly 11 kcal mol⁻¹ for two fragments, 22 for three and 33 for four, and translational corrections depend on temperature, whereas programs report standard conditions by default. All energies must refer to the same set of atoms, for example free CO₂ plus the metal alkyl in a study of C–CO₂ bond formation at Cu, Rh and Pd, which compared inner- and outer-sphere pathways with B3LYP, an ECP basis on all metals, D3 dispersion and implicit solvent. Implicit solvent misses specific solvent binding, and finding the global rather than a local minimum for flexible, bulky molecules is still difficult. B15 ends with the Grignard reaction, discovered in 1900 and still not fully understood: ab initio molecular dynamics with one magnesium centre surrounded by 41 THF molecules showed that polar and radical pathways have similar barriers, that solvation strongly controls reactivity (more solvated magnesium is more reactive), and that the radical path is favoured for bulky substrates with low-lying π* orbitals. Without explicit solvent and dynamics, this picture could not have been obtained.",
+"hi": "Mechanisms और भी कठिन हैं, क्योंकि उन्हें equilibrium geometries से दूर transition states चाहिए और वे solvent, entropy, conformations और कभी-कभी electron transfer से प्रभावित होते हैं। आम गलतियाँ हैं अति-सरल models (छोटे किए ligands) और अपर्याप्त विधियाँ (छोटे double-ζ basis sets; B3LYP की high-spin states के लिए बड़ी त्रुटियाँ हो सकती हैं)। Free energies में सावधानी चाहिए: जब fragments जुड़ते हैं, gas-phase entropy अनुमान दो fragments के लिए लगभग 11 kcal mol⁻¹, तीन के लिए 22 और चार के लिए 33 का दंड लगाते हैं, और translational सुधार तापमान पर निर्भर हैं, जबकि programs default से मानक परिस्थितियाँ बताते हैं। सभी ऊर्जाएँ atoms के एक ही set को संदर्भित करनी चाहिए, उदाहरण Cu, Rh और Pd पर C–CO₂ bond बनने के अध्ययन में मुक्त CO₂ और metal alkyl, जिसने B3LYP, सभी metals पर ECP basis, D3 dispersion और implicit solvent से inner- और outer-sphere मार्गों की तुलना की। Implicit solvent, विशिष्ट solvent binding छोड़ देता है, और लचीले, bulky अणुओं के लिए local की जगह global minimum ढूँढना अब भी कठिन है। B15, Grignard reaction के साथ समाप्त होता है, 1900 में खोजी और अब भी पूरी तरह न समझी गई: 41 THF अणुओं से घिरे एक magnesium केंद्र के साथ ab initio molecular dynamics ने दिखाया कि polar और radical मार्गों के barriers समान हैं, कि solvation, reactivity को तीव्रता से नियंत्रित करता है (ज़्यादा solvated magnesium ज़्यादा reactive है), और कि radical मार्ग, नीचे π* orbitals वाले bulky substrates के लिए पसंदीदा है। Explicit solvent और dynamics के बिना यह चित्र नहीं मिल सकता था।"
+}
+],
+"fig": "ph11_benchmarks",
+"key": {
+"en": "Benchmark models with spectra; X-ray spectroscopies reproduced better than UV–vis. TD-DFT UV–vis errors ≈ 0.15–0.25 eV, order may be wrong; BP86 unsuitable for CT; Ru–NO: TD-DFT triplets 0.62–0.89 eV too low, CASPT2 + solvent best. IR (ν(NO), ν(CO), isotope shifts); NMR (ZORA, all-electron; metallacyclobutane ¹³C vs metathesis); EPR (g, A). Mössbauer: δ ± 0.10–0.13 mm s⁻¹ (safer), ΔEQ ± 0.36–0.50 mm s⁻¹; ≤ 77 K; applied field gives sign. XAS (pre-edge, ligand K-edge covalency), XES (valence-to-core binding modes). Strategy: cheap optimization, calibrated property method, many observables. Mechanisms: TS far from equilibrium; pitfalls: truncation, small basis, B3LYP high-spin; entropy penalties ≈ 11/22/33 kcal mol⁻¹ (2/3/4 fragments); T corrections; same atoms for all ΔG; implicit vs explicit solvent; global vs local minima. C–CO₂ at Cu/Rh/Pd (B3LYP, ECP, D3, PCM). Grignard (1900): AIMD, 1 Mg + 41 THF: polar ≈ radical barriers; more solvated Mg more reactive; radical for bulky, low π* substrates.",
+"hi": "Spectra से models का benchmark; X-ray spectroscopies, UV–vis से बेहतर दोहराई जाती हैं। TD-DFT UV–vis त्रुटियाँ ≈ 0.15–0.25 eV, क्रम गलत हो सकता है; CT के लिए BP86 अनुपयुक्त; Ru–NO: TD-DFT triplets 0.62–0.89 eV कम, CASPT2 + solvent सर्वोत्तम। IR (ν(NO), ν(CO), isotope shifts); NMR (ZORA, all-electron; metallacyclobutane ¹³C बनाम metathesis); EPR (g, A)। Mössbauer: δ ± 0.10–0.13 mm s⁻¹ (सुरक्षित), ΔEQ ± 0.36–0.50 mm s⁻¹; ≤ 77 K; लगाया field चिह्न देता है। XAS (pre-edge, ligand K-edge covalency), XES (valence-to-core binding modes)। रणनीति: सस्ता optimization, calibrated गुण विधि, कई observables। Mechanisms: TS, equilibrium से दूर; गलतियाँ: छोटा करना, छोटा basis, B3LYP high-spin; entropy दंड ≈ 11/22/33 kcal mol⁻¹ (2/3/4 fragments); T सुधार; सभी ΔG के लिए समान atoms; implicit बनाम explicit solvent; global बनाम local minima। Cu/Rh/Pd पर C–CO₂ (B3LYP, ECP, D3, PCM)। Grignard (1900): AIMD, 1 Mg + 41 THF: polar ≈ radical barriers; ज़्यादा solvated Mg ज़्यादा reactive; bulky, नीचे π* substrates के लिए radical।"
+},
+"figs": [
+"ph11_benchmarks",
+"ph12_mechanisms"
+]
+}
+]
+}
+}
+}
