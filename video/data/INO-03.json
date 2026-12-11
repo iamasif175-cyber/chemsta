@@ -1,0 +1,4389 @@
+{
+"chapter": "INO-03",
+"topics": {
+"INO-03-01": {
+"examples": [
+{
+"q": {
+"en": "Operations of H₂O.",
+"hi": "H₂O के operations।"
+},
+"steps": [
+{
+"en": "E and one C₂.",
+"hi": "E और एक C₂।"
+},
+{
+"en": "σv(xz) in the plane, σv′(yz) across it.",
+"hi": "σv(xz) plane में, σv′(yz) उसके आर-पार।"
+}
+],
+"a": {
+"en": "Four operations",
+"hi": "चार operations"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NH₃ C₃ axis.",
+"hi": "NH₃ C₃ axis।"
+},
+"steps": [
+{
+"en": "Rotate 120°: C₃.",
+"hi": "120° घुमाएँ: C₃।"
+},
+{
+"en": "Rotate 240°: C₃².",
+"hi": "240° घुमाएँ: C₃²।"
+}
+],
+"a": {
+"en": "One axis, two operations",
+"hi": "एक axis, दो operations"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzene principal axis.",
+"hi": "Benzene principal axis।"
+},
+"steps": [
+{
+"en": "Highest-order axis.",
+"hi": "सबसे ऊँचे order का axis।"
+},
+{
+"en": "Perpendicular to ring.",
+"hi": "Ring के लंबवत।"
+}
+],
+"a": {
+"en": "C₆",
+"hi": "C₆"
+},
+"mols": []
+},
+{
+"q": {
+"en": "S₄ in CH₄.",
+"hi": "CH₄ में S₄।"
+},
+"steps": [
+{
+"en": "Rotate 90° about a bisector.",
+"hi": "Bisector के चारों ओर 90° घुमाएँ।"
+},
+{
+"en": "Reflect perpendicular.",
+"hi": "लंबवत reflect करें।"
+},
+{
+"en": "Same molecule.",
+"hi": "वही molecule।"
+}
+],
+"a": {
+"en": "Three S₄ axes",
+"hi": "तीन S₄ axes"
+},
+"mols": []
+},
+{
+"q": {
+"en": "S₂ and S₁.",
+"hi": "S₂ और S₁।"
+},
+"steps": [
+{
+"en": "S₂ = C₂ then σh.",
+"hi": "S₂ = C₂ फिर σh।"
+},
+{
+"en": "Equals inversion.",
+"hi": "Inversion के बराबर।"
+},
+{
+"en": "S₁ = σ.",
+"hi": "S₁ = σ।"
+}
+],
+"a": {
+"en": "S₂ = i, S₁ = σ",
+"hi": "S₂ = i, S₁ = σ"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Inversion in SF₆.",
+"hi": "SF₆ में inversion।"
+},
+"steps": [
+{
+"en": "Each F sent through S.",
+"hi": "हर F, S से होकर।"
+},
+{
+"en": "Opposite F occupies it.",
+"hi": "विपरीत F उसकी जगह।"
+}
+],
+"a": {
+"en": "Has i",
+"hi": "i है"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "How many symmetry operations does NH₃ have in total?",
+"hi": "NH₃ में कुल कितने symmetry operations हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "E, C₃, C₃² and three σv: six operations (C3v, h = 6).",
+"hi": "E, C₃, C₃² और तीन σv: छह operations (C3v, h = 6)।"
+}
+],
+"why_not": {
+"en": "A: C2v. C: counts only one per element type. D: too many.",
+"hi": "A: C2v। C: हर element प्रकार का एक ही गिनना। D: बहुत ज़्यादा।"
+},
+"options": [
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "8",
+"hi": "8"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Methane has S₄ axes.\nReason (R): Rotation by 90° about an S₄ axis followed by reflection in the perpendicular plane leaves CH₄ unchanged, although neither step alone does.",
+"hi": "Assertion (A): Methane में S₄ axes हैं।\nReason (R): S₄ axis के चारों ओर 90° rotation और फिर लंबवत plane में reflection, CH₄ को अपरिवर्तित छोड़ता है, हालाँकि कोई कदम अकेले नहीं।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; R is the definition of an S₄ operation and explains A.",
+"hi": "दोनों सही; R, S₄ operation की परिभाषा है और A को समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "S₂ is equivalent to which operation?",
+"hi": "S₂ किस operation के बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "C₂ followed by σh sends (x, y, z) to (−x, −y, −z): inversion.",
+"hi": "C₂ के बाद σh, (x, y, z) को (−x, −y, −z) पर भेजता है: inversion।"
+}
+],
+"why_not": {
+"en": "A: S₁² would be E. B: S₁ = σ. D: missing the reflection.",
+"hi": "A: S₁², E होता। B: S₁ = σ। D: reflection छूटा।"
+},
+"options": [
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "σh",
+"hi": "σh"
+},
+{
+"en": "i",
+"hi": "i"
+},
+{
+"en": "C₂",
+"hi": "C₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule has an inversion centre?",
+"hi": "किस molecule में inversion centre है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "trans-1,2-dichloroethene: the C=C midpoint exchanges Cl with Cl and H with H.",
+"hi": "trans-1,2-dichloroethene: C=C मध्य बिंदु, Cl को Cl से और H को H से बदलता है।"
+}
+],
+"why_not": {
+"en": "A, B: no centre. C: tetrahedra lack i.",
+"hi": "A, B: कोई centre नहीं। C: tetrahedra में i नहीं।"
+},
+"options": [
+{
+"en": "H₂O",
+"hi": "H₂O"
+},
+{
+"en": "NH₃",
+"hi": "NH₃"
+},
+{
+"en": "CH₄",
+"hi": "CH₄"
+},
+{
+"en": "trans-ClHC=CHCl",
+"hi": "trans-ClHC=CHCl"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which symmetry element is possessed by every molecule?",
+"hi": "कौन सा symmetry element हर molecule में होता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "The identity E.",
+"hi": "Identity E।"
+}
+],
+"why_not": {
+"en": "B, C, D: not universal.",
+"hi": "B, C, D: सार्वभौमिक नहीं।"
+},
+"options": [
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "C₂",
+"hi": "C₂"
+},
+{
+"en": "σ",
+"hi": "σ"
+},
+{
+"en": "i",
+"hi": "i"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many C₂ axes lie perpendicular to the C₃ axis of BF₃?",
+"hi": "BF₃ के C₃ axis के लंबवत कितने C₂ axes हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three, one along each B–F bond.",
+"hi": "तीन, हर B–F bond के साथ एक।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The improper rotation S₁ is equivalent to:",
+"hi": "Improper rotation S₁ किसके बराबर है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A reflection σ.",
+"hi": "Reflection σ।"
+}
+],
+"why_not": {
+"en": "D: S₂.",
+"hi": "D: S₂।"
+},
+"options": [
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "C₂",
+"hi": "C₂"
+},
+{
+"en": "a mirror reflection",
+"hi": "a mirror reflection"
+},
+{
+"en": "inversion",
+"hi": "inversion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many mirror planes does H₂O have?",
+"hi": "H₂O में कितने mirror planes?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Two: σv(xz) and σv′(yz).",
+"hi": "दो: σv(xz) और σv′(yz)।"
+}
+],
+"why_not": {
+"en": "C: NH₃.",
+"hi": "C: NH₃।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A symmetry operation is a movement of a molecule that leaves it looking exactly as it did before, with every atom in a position originally occupied by an identical atom. A symmetry element is the point, line or plane about which the operation is carried out. Five kinds of operation are needed for molecules. The identity, E, does nothing; every molecule has it, and it is needed for the mathematics of groups. A proper rotation, Cn, rotates the molecule by 360°/n about an axis; water has a C₂ axis, ammonia a C₃ and benzene a C₆. The axis of highest n is the principal axis, conventionally the z axis.",
+"hi": "Symmetry operation, molecule की ऐसी गति है जो उसे ठीक पहले जैसा दिखने देती है, हर atom को ऐसी position पर रखते हुए जो मूल रूप से एक जैसे atom के पास थी। Symmetry element वह बिंदु, रेखा या plane है जिसके सापेक्ष operation किया जाता है। Molecules के लिए पाँच तरह के operations चाहिए। Identity, E, कुछ नहीं करती; हर molecule में यह होती है, और groups के गणित के लिए ज़रूरी है। Proper rotation, Cn, molecule को एक axis के चारों ओर 360°/n घुमाता है; पानी का C₂ axis है, ammonia का C₃ और benzene का C₆। सबसे ऊँचे n वाला axis, principal axis है, परंपरा से z axis।"
+},
+{
+"en": "A reflection, σ, passes every point through a mirror plane to the same distance on the other side. Planes are labelled by their relation to the principal axis: σv (vertical) contains the axis, σh (horizontal) is perpendicular to it, and σd (dihedral) contains the axis and bisects the angle between two C₂ axes perpendicular to it. Water has two σv planes; BF₃ has a σh plane, its molecular plane. Inversion, i, takes every point (x, y, z) through the centre to (−x, −y, −z); SF₆, CO₂ and trans-[PtCl₂(NH₃)₂] have inversion centres, but water and CH₄ do not. Finally, an improper rotation, Sn, is a rotation by 360°/n followed by reflection in a plane perpendicular to that axis. Methane has three S₄ axes, although it has no C₄ axis and no σh: neither step alone is a symmetry operation, but the combination is.",
+"hi": "Reflection, σ, हर बिंदु को mirror plane से होकर दूसरी ओर बराबर दूरी पर ले जाता है। Planes को principal axis से उनके संबंध से चिह्नित किया जाता है: σv (vertical) में axis होता है, σh (horizontal) उसके लंबवत है, और σd (dihedral) में axis होता है और यह उसके लंबवत दो C₂ axes के बीच के angle को समद्विभाजित करता है। पानी के दो σv planes हैं; BF₃ का σh plane, उसका molecular plane है। Inversion, i, हर बिंदु (x, y, z) को centre से होकर (−x, −y, −z) पर ले जाता है; SF₆, CO₂ और trans-[PtCl₂(NH₃)₂] में inversion centres हैं, लेकिन पानी और CH₄ में नहीं। आख़िर में improper rotation, Sn, 360°/n का rotation है जिसके बाद उस axis के लंबवत plane में reflection होता है। Methane के तीन S₄ axes हैं, हालाँकि उसका कोई C₄ axis और कोई σh नहीं: कोई भी कदम अकेले symmetry operation नहीं, लेकिन combination है।"
+},
+{
+"en": "Some relationships between operations are worth remembering. A Cn axis generates n − 1 distinct operations: C₃ and C₃² (= C₃⁻¹), while C₃³ = E. Higher axes contain lower ones: a C₆ axis also implies C₃ (= C₆²) and C₂ (= C₆³). Improper rotations include the simple cases S₁ = σ and S₂ = i, so a molecule with a mirror plane or an inversion centre automatically has an improper axis. This is why, as Topic 8 shows, chirality is defined by the absence of any Sn axis. Operations are applied to the whole molecule, and the result must be indistinguishable from the start; we label identical atoms (H₁, H₂) only to follow what each operation does.",
+"hi": "Operations के बीच कुछ संबंध याद रखने योग्य हैं। Cn axis, n − 1 अलग operations देता है: C₃ और C₃² (= C₃⁻¹), जबकि C₃³ = E। ऊँचे axes में निचले होते हैं: C₆ axis, C₃ (= C₆²) और C₂ (= C₆³) भी दर्शाता है। Improper rotations में सरल मामले S₁ = σ और S₂ = i शामिल हैं, इसलिए mirror plane या inversion centre वाले molecule में अपने आप improper axis होता है। इसीलिए, जैसा Topic 8 दिखाता है, chirality किसी भी Sn axis की अनुपस्थिति से परिभाषित होती है। Operations पूरे molecule पर लगाए जाते हैं, और नतीजा शुरुआत से अप्रभेद्य होना चाहिए; हम एक जैसे atoms (H₁, H₂) को सिर्फ़ यह follow करने के लिए चिह्नित करते हैं कि हर operation क्या करता है।"
+},
+{
+"en": "Finding symmetry elements is a skill best learned with models. A helpful routine is to look first for the highest-order rotation axis, then for mirror planes containing it and perpendicular to it, then for C₂ axes perpendicular to it, and finally for an inversion centre. Square planar XeF₄, for example, has a C₄ axis perpendicular to the plane (which also gives C₂ = C₄²), four C₂ axes in the plane (two through F atoms and two between them), a σh plane (the molecular plane), two σv and two σd planes containing the C₄ axis, an inversion centre and an S₄ axis.",
+"hi": "Symmetry elements ढूँढना models से सबसे अच्छी तरह सीखा जाने वाला कौशल है। एक उपयोगी तरीका है पहले सबसे ऊँचे क्रम का rotation axis ढूँढना, फिर उसे शामिल करने वाले और उसके लंबवत mirror planes, फिर उसके लंबवत C₂ axes, और आख़िर में inversion centre। उदाहरण के लिए square planar XeF₄ का plane के लंबवत एक C₄ axis है (जो C₂ = C₄² भी देता है), plane में चार C₂ axes (दो F atoms से होकर और दो उनके बीच), एक σh plane (molecular plane), C₄ axis वाले दो σv और दो σd planes, एक inversion centre और एक S₄ axis।"
+}
+],
+"fig": "sy01_elements",
+"key": {
+"en": "Five operations: E, Cn (360°/n), σ (σv, σh, σd), i, Sn (Cn then σh). S₁ = σ, S₂ = i. Principal axis = highest Cn = z.",
+"hi": "पाँच operations: E, Cn (360°/n), σ (σv, σh, σd), i, Sn (Cn फिर σh)। S₁ = σ, S₂ = i। Principal axis = सबसे ऊँचा Cn = z।"
+},
+"figs": [
+"sy01_elements"
+]
+}
+]
+},
+"INO-03-02": {
+"examples": [
+{
+"q": {
+"en": "HCl.",
+"hi": "HCl।"
+},
+"steps": [
+{
+"en": "Linear, no i.",
+"hi": "Linear, i नहीं।"
+}
+],
+"a": {
+"en": "C∞v",
+"hi": "C∞v"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N₂ and CO₂.",
+"hi": "N₂ और CO₂।"
+},
+"steps": [
+{
+"en": "Linear with i.",
+"hi": "i के साथ linear।"
+}
+],
+"a": {
+"en": "D∞h",
+"hi": "D∞h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CH₄, SF₆, C₆₀.",
+"hi": "CH₄, SF₆, C₆₀।"
+},
+"steps": [
+{
+"en": "Several high-order axes.",
+"hi": "कई high-order axes।"
+},
+{
+"en": "Tetrahedron, octahedron, icosahedron.",
+"hi": "Tetrahedron, octahedron, icosahedron।"
+}
+],
+"a": {
+"en": "Td, Oh, Ih",
+"hi": "Td, Oh, Ih"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Flowchart for NH₃.",
+"hi": "NH₃ के लिए flowchart।"
+},
+"steps": [
+{
+"en": "Principal C₃.",
+"hi": "Principal C₃।"
+},
+{
+"en": "No ⊥ C₂: C group.",
+"hi": "⊥ C₂ नहीं: C group।"
+},
+{
+"en": "No σh, three σv.",
+"hi": "σh नहीं, तीन σv।"
+}
+],
+"a": {
+"en": "C₃v",
+"hi": "C₃v"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Flowchart for BF₃.",
+"hi": "BF₃ के लिए flowchart।"
+},
+"steps": [
+{
+"en": "C₃ + three ⊥ C₂: D group.",
+"hi": "C₃ + तीन ⊥ C₂: D group।"
+},
+{
+"en": "σh present.",
+"hi": "σh है।"
+}
+],
+"a": {
+"en": "D₃h",
+"hi": "D₃h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Flowchart for H₂O.",
+"hi": "H₂O के लिए flowchart।"
+},
+"steps": [
+{
+"en": "C₂ only.",
+"hi": "केवल C₂।"
+},
+{
+"en": "Two σv.",
+"hi": "दो σv।"
+}
+],
+"a": {
+"en": "C₂v",
+"hi": "C₂v"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "What is the point group of BF₃?",
+"hi": "BF₃ का point group क्या है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C₃, three ⊥ C₂, σh → D3h.",
+"hi": "C₃, तीन ⊥ C₂, σh → D3h।"
+}
+],
+"why_not": {
+"en": "B: NH₃ (pyramidal). C: needs σd and no σh. D: lacks ⊥ C₂.",
+"hi": "B: NH₃ (pyramidal)। C: σd चाहिए और σh नहीं। D: ⊥ C₂ नहीं।"
+},
+"options": [
+{
+"en": "D3h",
+"hi": "D3h"
+},
+{
+"en": "C3v",
+"hi": "C3v"
+},
+{
+"en": "D3d",
+"hi": "D3d"
+},
+{
+"en": "C3h",
+"hi": "C3h"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Staggered ethane belongs to the point group D3d.\nReason (R): Staggered ethane has a horizontal mirror plane perpendicular to the C–C axis.",
+"hi": "Assertion (A): Staggered ethane, point group D3d का है।\nReason (R): Staggered ethane में C–C axis के लंबवत horizontal mirror plane है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (C₃, three ⊥ C₂, three σd). R false: the staggered form has no σh; the eclipsed form (D3h) does.",
+"hi": "A सही (C₃, तीन ⊥ C₂, तीन σd)। R गलत: staggered रूप में σh नहीं; eclipsed रूप (D3h) में है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which point group applies to CO₂?",
+"hi": "CO₂ पर कौन सा point group लागू है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Linear with an inversion centre → D∞h.",
+"hi": "Inversion centre वाला linear → D∞h।"
+}
+],
+"why_not": {
+"en": "A: HCN-type, no i. C: bent. D: not linear-group symbol.",
+"hi": "A: HCN-प्रकार, i नहीं। C: bent। D: linear-group symbol नहीं।"
+},
+"options": [
+{
+"en": "C∞v",
+"hi": "C∞v"
+},
+{
+"en": "D∞h",
+"hi": "D∞h"
+},
+{
+"en": "C2v",
+"hi": "C2v"
+},
+{
+"en": "D2h",
+"hi": "D2h"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Non-planar H₂O₂ has only E and one C₂. Its point group is:",
+"hi": "Non-planar H₂O₂ में सिर्फ़ E और एक C₂ है। इसका point group है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "No ⊥ C₂, no mirror plane, no S₄: C2.",
+"hi": "कोई ⊥ C₂, mirror plane, S₄ नहीं: C2।"
+}
+],
+"why_not": {
+"en": "A, B: need mirror planes. D: needs a mirror plane and no C₂.",
+"hi": "A, B: mirror planes चाहिए। D: mirror plane चाहिए और C₂ नहीं।"
+},
+"options": [
+{
+"en": "C2v",
+"hi": "C2v"
+},
+{
+"en": "C2h",
+"hi": "C2h"
+},
+{
+"en": "C2",
+"hi": "C2"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The point group of HCN is:",
+"hi": "HCN का point group:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "C∞v (linear, no inversion centre).",
+"hi": "C∞v (linear, inversion centre नहीं)।"
+}
+],
+"why_not": {
+"en": "A: needs i.",
+"hi": "A: i चाहिए।"
+},
+"options": [
+{
+"en": "D∞h",
+"hi": "D∞h"
+},
+{
+"en": "C∞v",
+"hi": "C∞v"
+},
+{
+"en": "C₂v",
+"hi": "C₂v"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "SF₆ belongs to the point group:",
+"hi": "SF₆ किस point group का है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Oh.",
+"hi": "Oh।"
+}
+],
+"why_not": {
+"en": "A: CH₄. B: XeF₄. D: C₆₀.",
+"hi": "A: CH₄। B: XeF₄। D: C₆₀।"
+},
+"options": [
+{
+"en": "Td",
+"hi": "Td"
+},
+{
+"en": "D₄h",
+"hi": "D₄h"
+},
+{
+"en": "Oh",
+"hi": "Oh"
+},
+{
+"en": "Ih",
+"hi": "Ih"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Buckminsterfullerene, C₆₀, belongs to:",
+"hi": "Buckminsterfullerene, C₆₀, किस point group का है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Ih.",
+"hi": "Ih।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "Oh",
+"hi": "Oh"
+},
+{
+"en": "D₆h",
+"hi": "D₆h"
+},
+{
+"en": "Td",
+"hi": "Td"
+},
+{
+"en": "Ih",
+"hi": "Ih"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In the point-group flowchart, finding n C₂ axes perpendicular to the principal Cn axis places a molecule in:",
+"hi": "Point-group flowchart में principal Cn axis के लंबवत n C₂ axes मिलने पर molecule किस family में?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A D group.",
+"hi": "D group।"
+}
+],
+"why_not": {
+"en": "B: no ⊥ C₂. C, D: no.",
+"hi": "B: ⊥ C₂ नहीं। C, D: नहीं।"
+},
+"options": [
+{
+"en": "a D group",
+"hi": "a D group"
+},
+{
+"en": "a C group",
+"hi": "a C group"
+},
+{
+"en": "a cubic group",
+"hi": "a cubic group"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The complete set of symmetry operations of a molecule forms a mathematical group, called a point group because every operation leaves at least one point, the centre of the molecule, unmoved. Each point group has a Schoenflies symbol, such as C2v for water or Td for methane. Assigning the point group is the first step in every application of group theory, and it can be done systematically with a flow chart.",
+"hi": "Molecule के symmetry operations का पूरा set एक गणितीय group बनाता है, जिसे point group कहते हैं क्योंकि हर operation कम से कम एक बिंदु, molecule के केंद्र, को अपनी जगह छोड़ता है। हर point group का एक Schoenflies symbol है, जैसे पानी के लिए C2v या methane के लिए Td। Point group तय करना, group theory के हर उपयोग का पहला कदम है, और यह flow chart से व्यवस्थित रूप से किया जा सकता है।"
+},
+{
+"en": "The first question is whether the molecule belongs to one of the special groups. Groups of low symmetry are C1 (only E, as in CHFClBr), Cs (only a mirror plane, as in H₂C=CClBr) and Ci (only an inversion centre, as in staggered HClBrC–CHClBr). Groups of high symmetry are recognized by shape: linear molecules are C∞v if they lack an inversion centre (HCl, HCN) and D∞h if they have one (CO₂, N₂); regular tetrahedra are Td (CH₄, P₄); regular octahedra and cubes are Oh (SF₆, cubane); and icosahedra and dodecahedra are Ih (B₁₂H₁₂²⁻, C₆₀).",
+"hi": "पहला सवाल यह है कि क्या molecule किसी विशेष group का है। कम symmetry वाले groups हैं C1 (सिर्फ़ E, जैसे CHFClBr), Cs (सिर्फ़ एक mirror plane, जैसे H₂C=CClBr) और Ci (सिर्फ़ inversion centre, जैसे staggered HClBrC–CHClBr)। ऊँची symmetry वाले groups, shape से पहचाने जाते हैं: linear molecules C∞v हैं अगर उनमें inversion centre नहीं (HCl, HCN) और D∞h अगर है (CO₂, N₂); regular tetrahedra, Td (CH₄, P₄); regular octahedra और cubes, Oh (SF₆, cubane); और icosahedra तथा dodecahedra, Ih (B₁₂H₁₂²⁻, C₆₀)।"
+},
+{
+"en": "If the molecule is not a special case, find the principal axis Cn. Then ask whether there are n C₂ axes perpendicular to it. If there are, the molecule belongs to a D group: Dnh if it also has a horizontal mirror plane σh, Dnd if instead it has n dihedral planes σd, and Dn if it has neither. If there are no perpendicular C₂ axes, the molecule is in a C or S group: Cnh if it has σh, Cnv if it has n vertical planes σv, S2n if it has an S2n axis collinear with Cn and nothing else, and simply Cn if it has none of these.",
+"hi": "अगर molecule विशेष मामला नहीं, तो principal axis Cn ढूँढिए। फिर पूछिए कि क्या उसके लंबवत n C₂ axes हैं। अगर हैं, तो molecule एक D group में है: Dnh अगर उसमें horizontal mirror plane σh भी है, Dnd अगर इसके बजाय n dihedral planes σd हैं, और Dn अगर दोनों में से कोई नहीं। अगर कोई लंबवत C₂ axes नहीं, तो molecule C या S group में है: Cnh अगर σh है, Cnv अगर n vertical planes σv हैं, S2n अगर Cn के साथ एक S2n axis है और कुछ नहीं, और सिर्फ़ Cn अगर इनमें से कुछ नहीं।"
+},
+{
+"en": "A good habit is to write down, next to the final answer, the elements that decided it: for example 'C₃, 3C₂ ⊥, σh → D3h'. This short record makes it easy to check the assignment later and shows an examiner the reasoning, not only the symbol.",
+"hi": "एक अच्छी आदत है अंतिम जवाब के पास वे elements लिखना जिन्होंने उसे तय किया: जैसे 'C₃, 3C₂ ⊥, σh → D3h'। यह छोटा रिकॉर्ड बाद में assignment जाँचना आसान बनाता है और examiner को सिर्फ़ symbol नहीं, तर्क भी दिखाता है।"
+},
+{
+"en": "The flow chart works because the operations of a group are interconnected: a Cn axis plus a perpendicular C₂ automatically generates n − 1 more C₂ axes, and a Cn axis plus one σv generates n σv planes. So it is enough to find one perpendicular C₂ or one vertical mirror. Care is needed in three places. First, the principal axis must be the axis of highest order, which may not be obvious; in allene, H₂C=C=CH₂, the C=C=C axis is a C₂ but also an S₄, and the molecule is D2d. Second, σd and σv planes are distinguished by whether they contain the perpendicular C₂ axes. Third, the rare groups T, Th, O and I, which lack the mirror planes of Td, Oh and Ih, are not reached through the flow chart; Miessler treats them separately; Th, for example, is found in only a few molecules, such as a tungsten complex illustrated in B17.",
+"hi": "Flow chart इसलिए काम करता है क्योंकि group के operations आपस में जुड़े हैं: एक Cn axis और एक लंबवत C₂ अपने आप n − 1 और C₂ axes पैदा करते हैं, और एक Cn axis और एक σv, n σv planes पैदा करते हैं। इसलिए एक लंबवत C₂ या एक vertical mirror ढूँढना काफ़ी है। तीन जगह सावधानी चाहिए। पहली, principal axis सबसे ऊँचे क्रम का axis होना चाहिए, जो साफ़ न हो सकता है; allene, H₂C=C=CH₂ में C=C=C axis एक C₂ है लेकिन S₄ भी, और molecule D2d है। दूसरी, σd और σv planes इस बात से अलग होते हैं कि उनमें लंबवत C₂ axes हैं या नहीं। तीसरी, दुर्लभ groups T, Th, O और I, जिनमें Td, Oh और Ih के mirror planes नहीं, flow chart से नहीं पहुँचे जाते; Miessler उन्हें अलग से लेते हैं; उदाहरण के लिए Th सिर्फ़ कुछ molecules में मिलता है, जैसे B17 में दिखाया गया एक tungsten complex।"
+}
+],
+"fig": "sy02_flowchart",
+"key": {
+"en": "Special cases first (C1, Cs, Ci, C∞v, D∞h, Td, Oh, Ih); then principal Cn; n C₂ ⊥ → D groups (σh: Dnh; σd: Dnd; else Dn); otherwise σh: Cnh; σv: Cnv; S2n; else Cn.",
+"hi": "पहले विशेष मामले (C1, Cs, Ci, C∞v, D∞h, Td, Oh, Ih); फिर principal Cn; n C₂ ⊥ → D groups (σh: Dnh; σd: Dnd; वरना Dn); वरना σh: Cnh; σv: Cnv; S2n; वरना Cn।"
+},
+"figs": [
+"sy02_flowchart"
+]
+}
+]
+},
+"INO-03-03": {
+"examples": [
+{
+"q": {
+"en": "XeF₄.",
+"hi": "XeF₄।"
+},
+"steps": [
+{
+"en": "C₄, four ⊥ C₂.",
+"hi": "C₄, चार ⊥ C₂।"
+},
+{
+"en": "σh: plane of molecule.",
+"hi": "σh: molecule का plane।"
+}
+],
+"a": {
+"en": "D₄h",
+"hi": "D₄h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans-ClCH=CHCl.",
+"hi": "trans-ClCH=CHCl।"
+},
+"steps": [
+{
+"en": "C₂ ⊥ to plane.",
+"hi": "Plane के ⊥ C₂।"
+},
+{
+"en": "σh = molecular plane, i.",
+"hi": "σh = molecular plane, i।"
+}
+],
+"a": {
+"en": "C₂h",
+"hi": "C₂h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CHFClBr.",
+"hi": "CHFClBr।"
+},
+"steps": [
+{
+"en": "Only E.",
+"hi": "केवल E।"
+}
+],
+"a": {
+"en": "C₁ (chiral)",
+"hi": "C₁ (chiral)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzene.",
+"hi": "Benzene।"
+},
+"steps": [
+{
+"en": "C₆ + six ⊥ C₂.",
+"hi": "C₆ + छह ⊥ C₂।"
+},
+{
+"en": "σh.",
+"hi": "σh।"
+}
+],
+"a": {
+"en": "D₆h",
+"hi": "D₆h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Ferrocene.",
+"hi": "Ferrocene।"
+},
+"steps": [
+{
+"en": "Eclipsed: σh.",
+"hi": "Eclipsed: σh।"
+},
+{
+"en": "Staggered: σd, i.",
+"hi": "Staggered: σd, i।"
+}
+],
+"a": {
+"en": "D₅h / D₅d",
+"hi": "D₅h / D₅d"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Allene H₂C=C=CH₂.",
+"hi": "Allene H₂C=C=CH₂।"
+},
+"steps": [
+{
+"en": "CH₂ planes at 90°.",
+"hi": "CH₂ planes 90° पर।"
+},
+{
+"en": "S₄ along C=C=C, two ⊥ C₂, two σd.",
+"hi": "C=C=C के साथ S₄, दो ⊥ C₂, दो σd।"
+}
+],
+"a": {
+"en": "D₂d",
+"hi": "D₂d"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "What is the order h (total number of symmetry operations) of the point group of CH₄?",
+"hi": "CH₄ के point group का order h (कुल symmetry operations) क्या है?"
+},
+"answer": "24",
+"steps": [
+{
+"en": "Td: E + 8C₃ + 3C₂ + 6S₄ + 6σd = 24.",
+"hi": "Td: E + 8C₃ + 3C₂ + 6S₄ + 6σd = 24।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): [Co(en)₃]³⁺ is chiral.\nReason (R): Its chelate rings remove all mirror planes, leaving D3 symmetry with no improper axis.",
+"hi": "Assertion (A): [Co(en)₃]³⁺ chiral है।\nReason (R): इसके chelate rings सभी mirror planes हटा देते हैं, बिना improper axis के D3 symmetry छोड़ते हुए।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true, and the D3 point group (no Sn) explains the chirality.",
+"hi": "दोनों सही, और D3 point group (कोई Sn नहीं) chirality समझाता है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which pair has the same point group?",
+"hi": "किस जोड़ी का point group एक जैसा है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "H₂O and SF₄ are both C2v.",
+"hi": "H₂O और SF₄ दोनों C2v हैं।"
+}
+],
+"why_not": {
+"en": "A: C3v vs D3h. B: Td vs D4h. C: D3h vs C4v.",
+"hi": "A: C3v बनाम D3h। B: Td बनाम D4h। C: D3h बनाम C4v।"
+},
+"options": [
+{
+"en": "NH₃ and BF₃",
+"hi": "NH₃ and BF₃"
+},
+{
+"en": "CH₄ and XeF₄",
+"hi": "CH₄ and XeF₄"
+},
+{
+"en": "PCl₅ and IF₅",
+"hi": "PCl₅ and IF₅"
+},
+{
+"en": "H₂O and SF₄",
+"hi": "H₂O and SF₄"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-[PtCl₂(NH₃)₂] (NH₃ treated as a point) belongs to:",
+"hi": "trans-[PtCl₂(NH₃)₂] (NH₃ को बिंदु मानकर) किसका है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Three mutually perpendicular C₂, σh and i → D2h.",
+"hi": "तीन परस्पर लंबवत C₂, σh और i → D2h।"
+}
+],
+"why_not": {
+"en": "A: the cis isomer. C: needs four equal ligands. D: missing in-plane C₂ axes.",
+"hi": "A: cis isomer। C: चार समान ligands चाहिए। D: in-plane C₂ axes छूटे।"
+},
+"options": [
+{
+"en": "C2v",
+"hi": "C2v"
+},
+{
+"en": "D2h",
+"hi": "D2h"
+},
+{
+"en": "D4h",
+"hi": "D4h"
+},
+{
+"en": "C2h",
+"hi": "C2h"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The point group of square-planar XeF₄ is:",
+"hi": "Square-planar XeF₄ का point group:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "D₄h.",
+"hi": "D₄h।"
+}
+],
+"why_not": {
+"en": "A: square pyramid. B: tetrahedron.",
+"hi": "A: square pyramid। B: tetrahedron।"
+},
+"options": [
+{
+"en": "C₄v",
+"hi": "C₄v"
+},
+{
+"en": "Td",
+"hi": "Td"
+},
+{
+"en": "D₄h",
+"hi": "D₄h"
+},
+{
+"en": "D₂d",
+"hi": "D₂d"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "trans-1,2-Dichloroethene belongs to:",
+"hi": "trans-1,2-Dichloroethene किस point group का है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "C₂h.",
+"hi": "C₂h।"
+}
+],
+"why_not": {
+"en": "A: cis isomer. B: ethene.",
+"hi": "A: cis isomer। B: ethene।"
+},
+"options": [
+{
+"en": "C₂v",
+"hi": "C₂v"
+},
+{
+"en": "D₂h",
+"hi": "D₂h"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+},
+{
+"en": "C₂h",
+"hi": "C₂h"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Allene, H₂C=C=CH₂, belongs to the point group:",
+"hi": "Allene, H₂C=C=CH₂, किस point group का है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "D₂d.",
+"hi": "D₂d।"
+}
+],
+"why_not": {
+"en": "B: planar ethene. C: linear.",
+"hi": "B: planar ethene। C: linear।"
+},
+"options": [
+{
+"en": "D₂d",
+"hi": "D₂d"
+},
+{
+"en": "D₂h",
+"hi": "D₂h"
+},
+{
+"en": "D∞h",
+"hi": "D∞h"
+},
+{
+"en": "C₂v",
+"hi": "C₂v"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule has only the identity element (point group C₁)?",
+"hi": "किस molecule में केवल identity element है (point group C₁)?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "CHFClBr.",
+"hi": "CHFClBr।"
+}
+],
+"why_not": {
+"en": "A: C₂v. C: C₃v. D: Cs.",
+"hi": "A: C₂v। C: C₃v। D: Cs।"
+},
+"options": [
+{
+"en": "CH₂Cl₂",
+"hi": "CH₂Cl₂"
+},
+{
+"en": "CHFClBr",
+"hi": "CHFClBr"
+},
+{
+"en": "CHCl₃",
+"hi": "CHCl₃"
+},
+{
+"en": "CH₂FCl",
+"hi": "CH₂FCl"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Practice with real molecules builds confidence. Miessler gives many examples, and a selection shows the range of point groups common in inorganic chemistry. Bent triatomics (H₂O, SO₂, NO₂) and cis square planar complexes cis-ML₂X₂ are C2v. Pyramidal molecules such as NH₃ and PCl₃, and fac-ML₃X₃ octahedra, are C3v. trans-N₂F₂ (planar, with F atoms trans across the N=N bond) is C2h. Trigonal planar BF₃ and trigonal bipyramidal PCl₅ are both D3h. Square planar XeF₄ and [PtCl₄]²⁻ are D4h. Staggered ethane is D3d and allene D2d. Tetrahedral CH₄ and P₄ are Td; octahedral SF₆ and cubic cubane are Oh.",
+"hi": "असली molecules के साथ अभ्यास आत्मविश्वास बनाता है। Miessler कई उदाहरण देते हैं, और एक चयन inorganic chemistry में आम point groups की range दिखाता है। Bent triatomics (H₂O, SO₂, NO₂) और cis square planar complexes cis-ML₂X₂, C2v हैं। NH₃ और PCl₃ जैसे pyramidal molecules, और fac-ML₃X₃ octahedra, C3v हैं। trans-N₂F₂ (planar, N=N bond के पार F atoms trans) C2h है। Trigonal planar BF₃ और trigonal bipyramidal PCl₅ दोनों D3h हैं। Square planar XeF₄ और [PtCl₄]²⁻, D4h हैं। Staggered ethane, D3d है और allene, D2d। Tetrahedral CH₄ और P₄, Td हैं; octahedral SF₆ और cubic cubane, Oh।"
+},
+{
+"en": "High-symmetry groups have many operations. Td has 24: E, eight C₃ (two about each of four C–H bonds), three C₂, six S₄ and six σd. Oh has 48, including the inversion centre, and Ih has 120. Miessler notes that the rotational subgroups T, O and I contain only the proper rotations of Td, Oh and Ih. Because these groups are so large, they are recognized by shape rather than by the flow chart. A useful check is that the presence of more than one Cn with n ≥ 3 always means a high-symmetry group.",
+"hi": "ऊँची symmetry वाले groups में कई operations होते हैं। Td में 24 हैं: E, आठ C₃ (चार C–H bonds में से हर एक के चारों ओर दो), तीन C₂, छह S₄ और छह σd। Oh में 48 हैं, inversion centre सहित, और Ih में 120। Miessler बताते हैं कि rotational subgroups T, O और I में सिर्फ़ Td, Oh और Ih के proper rotations होते हैं। क्योंकि ये groups इतने बड़े हैं, इन्हें flow chart के बजाय shape से पहचाना जाता है। एक उपयोगी जाँच यह है कि n ≥ 3 वाले एक से ज़्यादा Cn की उपस्थिति हमेशा ऊँची symmetry वाला group दर्शाती है।"
+},
+{
+"en": "Real molecules often have lower symmetry than their idealized shapes. Methyl groups, ethyl groups and other substituents can lower the symmetry, and conformations matter: eclipsed ethane is D3h, staggered ethane D3d, and any intermediate conformation D3. Jahn–Teller distortions lower octahedral Cu(II) complexes from Oh to D4h, as INO-15 explains. Miessler also applies point groups to everyday objects, such as flags, snowflakes and patterns, which is a good way to practise. When solving problems, it is wise to state what simplifications are being made, for example treating NH₃ or CO ligands as points.",
+"hi": "असली molecules में अक्सर उनके आदर्श shapes से कम symmetry होती है। Methyl groups, ethyl groups और दूसरे substituents, symmetry घटा सकते हैं, और conformations मायने रखते हैं: eclipsed ethane D3h है, staggered ethane D3d, और कोई भी बीच का conformation D3। Jahn–Teller विकृतियाँ, octahedral Cu(II) complexes को Oh से D4h तक घटाती हैं, जैसा INO-15 समझाता है। Miessler, point groups को रोज़ की वस्तुओं पर भी लगाते हैं, जैसे झंडे, बर्फ़ के फाहे और patterns, जो अभ्यास का अच्छा तरीका है। Problems हल करते समय यह बताना समझदारी है कि कौन से सरलीकरण किए जा रहे हैं, जैसे NH₃ या CO ligands को बिंदु मानना।"
+},
+{
+"en": "Several further examples are worth working through with the flow chart. SF₄, a see-saw molecule, has one C₂ axis and two mirror planes containing it, so it is C2v, like water. ClF₃ (T-shaped) is also C2v. IF₅, a square pyramid, has a C₄ axis and four vertical planes and is C4v; so is [VO(H₂O)₄]²⁺ if the water hydrogens are ignored. BrF₄⁻ is square planar and D4h, like XeF₄. Eclipsed ferrocene is D5h, and [Re₂Cl₈]²⁻, with two eclipsed square planes, is D4h. Benzene is D6h, and C₆₀ is Ih. These assignments show that very different chemical formulas can share a point group, and that the point group depends on the arrangement of atoms, not on their number. In every case it helps to identify the principal axis first and to ask whether perpendicular C₂ axes exist before looking for mirror planes.",
+"hi": "कई और उदाहरण flow chart के साथ हल करने योग्य हैं। SF₄, एक see-saw molecule, का एक C₂ axis और उसे शामिल करने वाले दो mirror planes हैं, इसलिए यह पानी की तरह C2v है। ClF₃ (T-shaped) भी C2v है। IF₅, एक square pyramid, का C₄ axis और चार vertical planes हैं और यह C4v है; water hydrogens को नज़रअंदाज़ करें तो [VO(H₂O)₄]²⁺ भी। BrF₄⁻, square planar और XeF₄ की तरह D4h है। Eclipsed ferrocene, D5h है, और दो eclipsed square planes वाला [Re₂Cl₈]²⁻, D4h। Benzene, D6h है, और C₆₀, Ih। ये assignments दिखाते हैं कि बहुत अलग chemical formulas एक point group साझा कर सकते हैं, और point group, atoms की व्यवस्था पर निर्भर है, उनकी संख्या पर नहीं। हर मामले में पहले principal axis पहचानना और mirror planes ढूँढने से पहले लंबवत C₂ axes के बारे में पूछना मददगार है।"
+}
+],
+"fig": "sy03_examples",
+"key": {
+"en": "Common groups: C2v (H₂O, cis-ML₂X₂), C3v (NH₃, fac-ML₃X₃), C2h (trans-N₂F₂), D3h (BF₃, PCl₅), D4h (XeF₄, [PtCl₄]²⁻), D3d (staggered ethane), D2d (allene), Td (24 operations), Oh (48), Ih (120).",
+"hi": "आम groups: C2v (H₂O, cis-ML₂X₂), C3v (NH₃, fac-ML₃X₃), C2h (trans-N₂F₂), D3h (BF₃, PCl₅), D4h (XeF₄, [PtCl₄]²⁻), D3d (staggered ethane), D2d (allene), Td (24 operations), Oh (48), Ih (120)।"
+},
+"figs": [
+"sy03_examples"
+]
+}
+]
+},
+"INO-03-04": {
+"examples": [
+{
+"q": {
+"en": "Group rules.",
+"hi": "Group नियम।"
+},
+"steps": [
+{
+"en": "Closure, identity, inverses, associativity.",
+"hi": "Closure, identity, inverses, associativity।"
+}
+],
+"a": {
+"en": "Four rules",
+"hi": "चार नियम"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₃ × C₃.",
+"hi": "C₃ × C₃।"
+},
+"steps": [
+{
+"en": "120° + 120°.",
+"hi": "120° + 120°।"
+}
+],
+"a": {
+"en": "C₃²",
+"hi": "C₃²"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Order of C₃v.",
+"hi": "C₃v का order।"
+},
+"steps": [
+{
+"en": "E, 2C₃, 3σv.",
+"hi": "E, 2C₃, 3σv।"
+}
+],
+"a": {
+"en": "h = 6, three classes",
+"hi": "h = 6, तीन classes"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₂(z) matrix on (x, y, z).",
+"hi": "(x, y, z) पर C₂(z) matrix।"
+},
+"steps": [
+{
+"en": "x → −x, y → −y, z → z.",
+"hi": "x → −x, y → −y, z → z।"
+},
+{
+"en": "diag(−1, −1, 1).",
+"hi": "diag(−1, −1, 1)।"
+}
+],
+"a": {
+"en": "Trace −1",
+"hi": "Trace −1"
+},
+"mols": []
+},
+{
+"q": {
+"en": "σ(xz) matrix.",
+"hi": "σ(xz) matrix।"
+},
+"steps": [
+{
+"en": "y → −y.",
+"hi": "y → −y।"
+},
+{
+"en": "diag(1, −1, 1).",
+"hi": "diag(1, −1, 1)।"
+}
+],
+"a": {
+"en": "Trace +1",
+"hi": "Trace +1"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₃(z) matrix.",
+"hi": "C₃(z) matrix।"
+},
+"steps": [
+{
+"en": "x, y block: cos 120° on diagonal.",
+"hi": "x, y block: diagonal पर cos 120°।"
+},
+{
+"en": "2 × (−½) + 1.",
+"hi": "2 × (−½) + 1।"
+}
+],
+"a": {
+"en": "Trace 0",
+"hi": "Trace 0"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "In C2v, the product C₂ σv(xz) equals:",
+"hi": "C2v में product C₂ σv(xz) किसके बराबर है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "From the multiplication table, C₂ σv(xz) = σv′(yz).",
+"hi": "Multiplication table से, C₂ σv(xz) = σv′(yz)।"
+}
+],
+"why_not": {
+"en": "A: product of an operation with itself. B, D: would require the other to be E.",
+"hi": "A: operation का अपने साथ product। B, D: दूसरे का E होना ज़रूरी।"
+},
+"options": [
+{
+"en": "E",
+"hi": "E"
+},
+{
+"en": "C₂",
+"hi": "C₂"
+},
+{
+"en": "σv′(yz)",
+"hi": "σv′(yz)"
+},
+{
+"en": "σv(xz)",
+"hi": "σv(xz)"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): Each row of the C2v multiplication table contains every operation exactly once.\nReason (R): C2v contains four operations.",
+"hi": "Assertion (A): C2v multiplication table की हर row में हर operation ठीक एक बार है।\nReason (R): C2v में चार operations हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R does not explain A: the property follows from closure and the existence of inverses (it holds for every group, whatever its order).",
+"hi": "दोनों सही, लेकिन R, A को नहीं समझाता: यह गुण closure और inverses के अस्तित्व से आता है (हर group के लिए, order जो भी हो)।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "What is the character of the S₄ operation acting on (x, y, z)?",
+"hi": "(x, y, z) पर S₄ operation का character क्या है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "−1 + 2cos 90° = −1.",
+"hi": "−1 + 2cos 90° = −1।"
+}
+],
+"why_not": {
+"en": "B: C₄. C: C₃. D: inversion.",
+"hi": "B: C₄। C: C₃। D: inversion।"
+},
+"options": [
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "−3",
+"hi": "−3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which condition is NOT one of the requirements for a set of operations to form a group?",
+"hi": "कौन सी शर्त operations के set के group बनने की आवश्यकताओं में नहीं है?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Closure, identity, associativity and inverses are required; commutativity is not (only Abelian groups have it).",
+"hi": "Closure, identity, associativity और inverses चाहिए; commutativity नहीं (सिर्फ़ Abelian groups में)।"
+}
+],
+"why_not": {
+"en": "A, B, C: all are required.",
+"hi": "A, B, C: सभी ज़रूरी हैं।"
+},
+"options": [
+{
+"en": "closure",
+"hi": "closure"
+},
+{
+"en": "identity",
+"hi": "identity"
+},
+{
+"en": "inverses",
+"hi": "inverses"
+},
+{
+"en": "commutativity",
+"hi": "commutativity"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The order of the point group C₃v is:",
+"hi": "Point group C₃v का order:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "6 (E, 2C₃, 3σv).",
+"hi": "6 (E, 2C₃, 3σv)।"
+}
+],
+"why_not": {
+"en": "B: C₂v.",
+"hi": "B: C₂v।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+},
+{
+"en": "12",
+"hi": "12"
+},
+{
+"en": "6",
+"hi": "6"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The inverse of the operation C₃ is:",
+"hi": "Operation C₃ का inverse:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "C₃², since C₃ × C₃² = E.",
+"hi": "C₃², क्योंकि C₃ × C₃² = E।"
+}
+],
+"why_not": {
+"en": "B: only if order 2.",
+"hi": "B: केवल order 2 हो तो।"
+},
+"options": [
+{
+"en": "C₃²",
+"hi": "C₃²"
+},
+{
+"en": "C₃",
+"hi": "C₃"
+},
+{
+"en": "σv",
+"hi": "σv"
+},
+{
+"en": "E",
+"hi": "E"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In C₃v, the operations C₃ and C₃² belong to:",
+"hi": "C₃v में operations C₃ और C₃² किससे संबंधित हैं?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The same class: σv converts one into the other.",
+"hi": "एक ही class: σv एक को दूसरे में बदलता है।"
+}
+],
+"why_not": {
+"en": "A: they are conjugate.",
+"hi": "A: वे conjugate हैं।"
+},
+"options": [
+{
+"en": "different classes",
+"hi": "different classes"
+},
+{
+"en": "the same class",
+"hi": "the same class"
+},
+{
+"en": "no class",
+"hi": "no class"
+},
+{
+"en": "the class of E",
+"hi": "the class of E"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The character of σ(xy) acting on (x, y, z) is:",
+"hi": "(x, y, z) पर σ(xy) का character:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "z → −z only: 1 + 1 − 1 = 1.",
+"hi": "केवल z → −z: 1 + 1 − 1 = 1।"
+}
+],
+"why_not": {
+"en": "A: C₂. D: C₃.",
+"hi": "A: C₂। D: C₃।"
+},
+"options": [
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A group in the mathematical sense is a set of elements with a rule for combining them that satisfies four conditions, and the symmetry operations of a molecule satisfy all four. The combination rule is 'do one operation, then the other'; the product AB means apply B first, then A. First, closure: the product of any two operations is itself an operation of the group. Second, the group contains an identity, E, with EA = AE = A. Third, multiplication is associative: A(BC) = (AB)C. Fourth, every operation has an inverse that undoes it: C₃ followed by C₃² gives E, and every reflection and C₂ is its own inverse. The number of operations is the order, h, of the group.",
+"hi": "गणितीय अर्थ में group, elements का ऐसा set है जिसके साथ उन्हें जोड़ने का एक नियम है जो चार शर्तें पूरी करता है, और molecule के symmetry operations चारों को पूरा करते हैं। जोड़ने का नियम है 'एक operation करो, फिर दूसरा'; product AB का मतलब पहले B, फिर A लगाना है। पहली, closure: किन्हीं दो operations का product ख़ुद group का एक operation है। दूसरी, group में identity, E है, जिसके साथ EA = AE = A। तीसरी, गुणा associative है: A(BC) = (AB)C। चौथी, हर operation का एक inverse है जो उसे पलट देता है: C₃ के बाद C₃², E देता है, और हर reflection और C₂ अपना ही inverse है। Operations की संख्या, group का order, h है।"
+},
+{
+"en": "Water illustrates these ideas. Its four operations are E, C₂, σv(xz) and σv′(yz). If the molecule lies in the xz plane, σv(xz) leaves both hydrogens in place, whereas C₂ and σv′(yz) swap them. Following what happens to the hydrogens and to a point off the molecule gives the multiplication table: for example, C₂ followed by σv(xz) has the same effect as σv′(yz). Every product lies in the group (closure), each row and column contains every operation exactly once, and each operation is its own inverse. Because the C2v table is symmetric about its diagonal, AB = BA for all pairs, so C2v is an Abelian (commutative) group; larger groups such as C3v are not.",
+"hi": "पानी इन विचारों को दिखाता है। इसके चार operations हैं E, C₂, σv(xz) और σv′(yz)। अगर molecule, xz plane में है, तो σv(xz) दोनों hydrogens को अपनी जगह छोड़ता है, जबकि C₂ और σv′(yz) उन्हें बदल देते हैं। Hydrogens और molecule से बाहर के एक बिंदु के साथ क्या होता है, यह follow करने से multiplication table मिलती है: उदाहरण के लिए C₂ के बाद σv(xz) का वही प्रभाव है जो σv′(yz) का। हर product, group में है (closure), हर row और column में हर operation ठीक एक बार है, और हर operation अपना inverse है। क्योंकि C2v table अपने diagonal के सापेक्ष सममित है, सभी जोड़ियों के लिए AB = BA, इसलिए C2v एक Abelian (commutative) group है; C3v जैसे बड़े groups नहीं हैं।"
+},
+{
+"en": "Operations can be written as matrices acting on coordinates. A point (x, y, z) is transformed by C₂ about z to (−x, −y, z), which corresponds to a 3 × 3 matrix with −1, −1 and +1 on the diagonal. The identity is the unit matrix; σv(xz) changes only y, giving diagonal elements 1, −1, 1; and σv′(yz) changes only x, giving −1, 1, 1. Multiplying these matrices reproduces the group multiplication table, so the set of matrices is a representation of the group. Matrices for rotations by angles other than 180° have off-diagonal elements: a C₃ rotation mixes x and y with cos 120° and sin 120°.",
+"hi": "Operations को coordinates पर काम करने वाले matrices के रूप में लिखा जा सकता है। एक बिंदु (x, y, z), z के चारों ओर C₂ से (−x, −y, z) में बदलता है, जो diagonal पर −1, −1 और +1 वाले 3 × 3 matrix के बराबर है। Identity, unit matrix है; σv(xz) सिर्फ़ y बदलता है, diagonal elements 1, −1, 1 देते हुए; और σv′(yz) सिर्फ़ x बदलता है, −1, 1, 1 देते हुए। इन matrices को गुणा करने से group multiplication table फिर मिलती है, इसलिए matrices का set, group का एक representation है। 180° के अलावा angles से rotations के matrices में off-diagonal elements होते हैं: C₃ rotation, x और y को cos 120° और sin 120° से मिलाता है।"
+},
+{
+"en": "Groups also contain smaller groups, called subgroups, whose order always divides the order of the parent group. C2v (h = 4) contains the subgroups C₂ and Cs (each of order 2), and C3v (h = 6) contains C₃ (order 3) and Cs. This idea is useful when a molecule is distorted: lowering the symmetry from Oh to D4h, for example, means moving to a subgroup, and the correlation between the two character tables tells us how degenerate levels split.",
+"hi": "Groups में छोटे groups भी होते हैं, जिन्हें subgroups कहते हैं, जिनका order हमेशा parent group के order को विभाजित करता है। C2v (h = 4) में subgroups C₂ और Cs (हर एक order 2) हैं, और C3v (h = 6) में C₃ (order 3) और Cs। यह विचार तब उपयोगी है जब molecule विकृत हो: उदाहरण के लिए Oh से D4h तक symmetry घटाना, subgroup पर जाना है, और दोनों character tables के बीच correlation बताता है कि degenerate levels कैसे split होते हैं।"
+}
+],
+"fig": "sy04_water_ops",
+"key": {
+"en": "Group: closure, identity, associativity, inverses; order h. C2v (h = 4) is Abelian. Operations ↔ matrices on (x, y, z); χ = trace of each matrix.",
+"hi": "Group: closure, identity, associativity, inverses; order h। C2v (h = 4) Abelian है। Operations ↔ (x, y, z) पर matrices; χ = हर matrix का trace।"
+},
+"figs": [
+"sy04_water_ops",
+"sy05_matrices"
+]
+}
+]
+},
+"INO-03-05": {
+"examples": [
+{
+"q": {
+"en": "Reducible vs irreducible.",
+"hi": "Reducible बनाम irreducible।"
+},
+"steps": [
+{
+"en": "Reducible: block-diagonalizes further.",
+"hi": "Reducible: और block-diagonalize।"
+},
+{
+"en": "Irreducible: cannot.",
+"hi": "Irreducible: नहीं।"
+}
+],
+"a": {
+"en": "Γ = sum of irreps",
+"hi": "Γ = irreps का योग"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Dimension.",
+"hi": "Dimension।"
+},
+"steps": [
+{
+"en": "Character of E = dimension.",
+"hi": "E का character = dimension।"
+}
+],
+"a": {
+"en": "χ(E) gives size",
+"hi": "χ(E) size देता"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Characters by class.",
+"hi": "Class के अनुसार characters।"
+},
+"steps": [
+{
+"en": "Same class, same character.",
+"hi": "वही class, वही character।"
+}
+],
+"a": {
+"en": "Write once per class",
+"hi": "हर class एक बार"
+},
+"mols": []
+},
+{
+"q": {
+"en": "O–H bonds of water.",
+"hi": "पानी के O–H bonds।"
+},
+"steps": [
+{
+"en": "E 2, C₂ 0.",
+"hi": "E 2, C₂ 0।"
+},
+{
+"en": "σv(xz) 2, σv′ 0.",
+"hi": "σv(xz) 2, σv′ 0।"
+}
+],
+"a": {
+"en": "Γ = 2, 0, 2, 0",
+"hi": "Γ = 2, 0, 2, 0"
+},
+"mols": []
+},
+{
+"q": {
+"en": "N–H bonds of NH₃.",
+"hi": "NH₃ के N–H bonds।"
+},
+"steps": [
+{
+"en": "E 3, C₃ 0, σv 1.",
+"hi": "E 3, C₃ 0, σv 1।"
+}
+],
+"a": {
+"en": "Γ = 3, 0, 1",
+"hi": "Γ = 3, 0, 1"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Counting rule.",
+"hi": "गिनती नियम।"
+},
+"steps": [
+{
+"en": "Unmoved vector: +1.",
+"hi": "न हिलने वाला vector: +1।"
+},
+{
+"en": "Moved: 0.",
+"hi": "हिला: 0।"
+}
+],
+"a": {
+"en": "Fast characters",
+"hi": "तेज़ characters"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "For the two O–H bonds of water in C2v (E, C₂, σv(xz), σv′(yz); molecule in xz), Γ is:",
+"hi": "C2v (E, C₂, σv(xz), σv′(yz); molecule xz में) में पानी के दो O–H bonds के लिए Γ है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both bonds stay under E and σv(xz) (2), both move under C₂ and σv′ (0).",
+"hi": "E और σv(xz) में दोनों bonds रहते हैं (2), C₂ और σv′ में दोनों हटते हैं (0)।"
+}
+],
+"why_not": {
+"en": "A: C₂ moves both bonds. C: wrong plane. D: bonds are either fixed or moved.",
+"hi": "A: C₂ दोनों bonds हटाता है। C: गलत plane। D: bonds या तो स्थिर या हटे।"
+},
+"options": [
+{
+"en": "2, 2, 0, 0",
+"hi": "2, 2, 0, 0"
+},
+{
+"en": "2, 0, 2, 0",
+"hi": "2, 0, 2, 0"
+},
+{
+"en": "2, 0, 0, 2",
+"hi": "2, 0, 0, 2"
+},
+{
+"en": "2, 1, 2, 1",
+"hi": "2, 1, 2, 1"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In C3v, x and y together form a two-dimensional irreducible representation.\nReason (R): The C₃ operation leaves both x and y unchanged.",
+"hi": "Assertion (A): C3v में x और y मिलकर एक द्वि-विमीय irreducible representation बनाते हैं।\nReason (R): C₃ operation, x और y दोनों को अपरिवर्तित छोड़ता है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true (E). R false: C₃ mixes x and y (character 2cos 120° = −1), which is exactly why they cannot be separated.",
+"hi": "A सही (E)। R गलत: C₃, x और y को मिलाता है (character 2cos 120° = −1), इसीलिए उन्हें अलग नहीं किया जा सकता।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Operations in the same class of a group always have:",
+"hi": "Group की एक ही class के operations में हमेशा होता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Characters are class functions: the same character in any representation.",
+"hi": "Characters, class functions हैं: किसी भी representation में एक ही character।"
+}
+],
+"why_not": {
+"en": "A: matrices differ. B: e.g. three different σv planes. C: not in general.",
+"hi": "A: matrices अलग। B: जैसे तीन अलग σv planes। C: सामान्यतः नहीं।"
+},
+"options": [
+{
+"en": "the same matrix",
+"hi": "the same matrix"
+},
+{
+"en": "the same rotation angle and axis",
+"hi": "the same rotation angle and axis"
+},
+{
+"en": "character zero",
+"hi": "character zero"
+},
+{
+"en": "the same character",
+"hi": "the same character"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A p orbital on the central atom is turned into its own negative by an operation. Its contribution to χ is:",
+"hi": "Central atom पर एक p orbital किसी operation से अपना ही negative बन जाता है। χ में उसका योगदान है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Unmoved but reversed: −1.",
+"hi": "अडिग लेकिन उलटा: −1।"
+}
+],
+"why_not": {
+"en": "A: only for orbitals moved to another position. B: unchanged orbital. C: not possible for one orbital.",
+"hi": "A: सिर्फ़ दूसरी position पर हटे orbitals के लिए। B: अपरिवर्तित orbital। C: एक orbital के लिए संभव नहीं।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "+1",
+"hi": "+1"
+},
+{
+"en": "+2",
+"hi": "+2"
+},
+{
+"en": "−1",
+"hi": "−1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Using the three N–H bonds of NH₃ as a basis (C₃v: E, 2C₃, 3σv), Γ is:",
+"hi": "NH₃ के तीन N–H bonds को basis मानकर (C₃v: E, 2C₃, 3σv), Γ:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "3, 0, 1.",
+"hi": "3, 0, 1।"
+}
+],
+"why_not": {
+"en": "B, C, D: miscounted.",
+"hi": "B, C, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "3, 0, 1",
+"hi": "3, 0, 1"
+},
+{
+"en": "3, 1, 0",
+"hi": "3, 1, 0"
+},
+{
+"en": "3, 0, 3",
+"hi": "3, 0, 3"
+},
+{
+"en": "1, 1, 1",
+"hi": "1, 1, 1"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The character of the identity in any representation equals:",
+"hi": "किसी भी representation में identity का character बराबर:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "The dimension of the representation.",
+"hi": "Representation का dimension।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "zero",
+"hi": "zero"
+},
+{
+"en": "the dimension",
+"hi": "the dimension"
+},
+{
+"en": "the order of the group",
+"hi": "the order of the group"
+},
+{
+"en": "the number of classes",
+"hi": "the number of classes"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A representation that can be broken into smaller ones is called:",
+"hi": "जो representation छोटे में तोड़ा जा सके, उसे कहते हैं:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Reducible.",
+"hi": "Reducible।"
+}
+],
+"why_not": {
+"en": "A: opposite.",
+"hi": "A: उल्टा।"
+},
+"options": [
+{
+"en": "irreducible",
+"hi": "irreducible"
+},
+{
+"en": "totally symmetric",
+"hi": "totally symmetric"
+},
+{
+"en": "reducible",
+"hi": "reducible"
+},
+{
+"en": "degenerate",
+"hi": "degenerate"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For the four C–H bonds of CH₄, the character under E is:",
+"hi": "CH₄ के चार C–H bonds के लिए E के अंतर्गत character:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "4.",
+"hi": "4।"
+}
+],
+"why_not": {
+"en": "A, B, C: no.",
+"hi": "A, B, C: नहीं।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A representation of a group is any set of matrices, one for each operation, that multiply together in the same way as the operations themselves. The 3 × 3 matrices for C2v acting on (x, y, z) form a three-dimensional representation. Because they happen to be diagonal, x, y and z never mix: each operation simply multiplies each coordinate by +1 or −1. The 3 × 3 representation therefore splits into three independent one-dimensional representations, one each for x, y and z. A representation that can be broken down in this way is reducible; one that cannot be simplified further is irreducible.",
+"hi": "Group का representation, matrices का कोई भी set है, हर operation के लिए एक, जो आपस में उसी तरह गुणा होते हैं जैसे operations ख़ुद। (x, y, z) पर काम करते C2v के 3 × 3 matrices एक त्रि-विमीय representation बनाते हैं। क्योंकि वे संयोग से diagonal हैं, x, y और z कभी नहीं मिलते: हर operation बस हर coordinate को +1 या −1 से गुणा करता है। इसलिए 3 × 3 representation, तीन स्वतंत्र एक-विमीय representations में बँट जाता है, x, y और z हर एक के लिए एक। जो representation इस तरह तोड़ा जा सके वह reducible है; जो और सरल न हो सके वह irreducible है।"
+},
+{
+"en": "For most purposes we do not need the full matrices, only their characters, χ, the sums of their diagonal elements (traces). The characters of the x representation in C2v are 1, −1, 1, −1 for E, C₂, σv(xz) and σv′(yz); those of y are 1, −1, −1, 1; and those of z are all 1. These are three of the four irreducible representations of C2v, labelled B₁, B₂ and A₁. The fourth, A₂, with characters 1, 1, −1, −1, describes rotation about z (Rz) and the function xy. Characters have the useful property that all operations in the same class, operations related to each other by another operation of the group, have the same character, so character tables list classes rather than individual operations.",
+"hi": "ज़्यादातर उद्देश्यों के लिए हमें पूरे matrices नहीं, सिर्फ़ उनके characters, χ चाहिए, उनके diagonal elements (traces) के योग। C2v में x representation के characters, E, C₂, σv(xz) और σv′(yz) के लिए 1, −1, 1, −1 हैं; y के 1, −1, −1, 1; और z के सभी 1। ये C2v के चार irreducible representations में से तीन हैं, जिन्हें B₁, B₂ और A₁ कहा जाता है। चौथा, A₂, characters 1, 1, −1, −1 के साथ, z के चारों ओर rotation (Rz) और function xy का वर्णन करता है। Characters का उपयोगी गुण है कि एक ही class के सभी operations, यानी group के किसी दूसरे operation से आपस में संबंधित operations, का एक ही character होता है, इसलिए character tables, individual operations के बजाय classes सूचीबद्ध करती हैं।"
+},
+{
+"en": "Representations can be built from anything that the operations act on: coordinates, atomic orbitals, bond vectors or the displacements of atoms. The procedure is always the same. Choose a basis, apply each operation, and write down the character: for a set of objects that are either left in place or moved, the character is the number left in place (with a sign if the object is reversed, as a p orbital or a vector can be). In this way the two hydrogen 1s orbitals of water give the same Γ = 2, 0, 2, 0 = A₁ + B₁, which, as INO-04 shows, tells us which oxygen orbitals can bond to them: oxygen 2s and 2pz (A₁) and 2px (B₁).",
+"hi": "Representations, उस किसी भी चीज़ से बनाए जा सकते हैं जिस पर operations काम करते हैं: coordinates, atomic orbitals, bond vectors या atoms के विस्थापन। प्रक्रिया हमेशा एक जैसी है। एक basis चुनिए, हर operation लगाइए, और character लिखिए: वस्तुओं के ऐसे set के लिए जो या तो अपनी जगह रहें या हटें, character अपनी जगह रहने वालों की संख्या है (sign के साथ अगर वस्तु उलट जाए, जैसे p orbital या vector उलट सकता है)। इस तरह पानी के दो hydrogen 1s orbitals वही Γ = 2, 0, 2, 0 = A₁ + B₁ देते हैं, जो, जैसा INO-04 दिखाता है, बताता है कि कौन से oxygen orbitals उनसे bond कर सकते हैं: oxygen 2s और 2pz (A₁) और 2px (B₁)।"
+},
+{
+"en": "Degenerate representations appear in groups with axes of order three or higher. In C3v, x and y are mixed by the C₃ rotation, so they cannot be separated; together they form a two-dimensional irreducible representation, E, whose character under C₃ is 2cos 120° = −1. Similarly, Td and Oh have three-dimensional T representations, under which x, y and z transform together. The dimension of an irreducible representation equals its character under E, and it tells how many functions are degenerate: the E set in C3v, for example, contains the degenerate pair of N–H orbitals or vibrations in ammonia.",
+"hi": "Degenerate representations, तीन या उससे ऊँचे क्रम के axes वाले groups में आते हैं। C3v में x और y, C₃ rotation से मिल जाते हैं, इसलिए उन्हें अलग नहीं किया जा सकता; साथ मिलकर वे एक द्वि-विमीय irreducible representation, E बनाते हैं, जिसका C₃ के अंतर्गत character 2cos 120° = −1 है। इसी तरह Td और Oh में त्रि-विमीय T representations हैं, जिनके अंतर्गत x, y और z साथ बदलते हैं। Irreducible representation का dimension, E के अंतर्गत उसके character के बराबर है, और बताता है कि कितने functions degenerate हैं: उदाहरण के लिए C3v में E set में ammonia के N–H orbitals या vibrations की degenerate जोड़ी है।"
+}
+],
+"fig": null,
+"key": {
+"en": "Reducible Γ = sum of irreducible representations. Use characters (traces). Basis objects left in place count +1, reversed −1, moved 0. Same class → same character.",
+"hi": "Reducible Γ = irreducible representations का योग। Characters (traces) use कीजिए। अपनी जगह रहने वाले basis objects +1, उलटे −1, हटे 0 गिनते हैं। एक ही class → एक ही character।"
+}
+}
+]
+},
+"INO-03-06": {
+"examples": [
+{
+"q": {
+"en": "A, B, E, T.",
+"hi": "A, B, E, T।"
+},
+"steps": [
+{
+"en": "A/B: symmetric/antisymmetric to Cn.",
+"hi": "A/B: Cn के प्रति symmetric/antisymmetric।"
+},
+{
+"en": "E: 2-D, T: 3-D.",
+"hi": "E: 2-D, T: 3-D।"
+}
+],
+"a": {
+"en": "Labels",
+"hi": "Labels"
+},
+"mols": []
+},
+{
+"q": {
+"en": "g and u.",
+"hi": "g और u।"
+},
+"steps": [
+{
+"en": "Symmetric or antisymmetric under i.",
+"hi": "i के अंतर्गत symmetric या antisymmetric।"
+}
+],
+"a": {
+"en": "Centrosymmetric groups",
+"hi": "Centrosymmetric groups"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Primes.",
+"hi": "Primes।"
+},
+"steps": [
+{
+"en": "′ symmetric to σh, ″ antisymmetric.",
+"hi": "′ σh के प्रति symmetric, ″ antisymmetric।"
+}
+],
+"a": {
+"en": "D₃h labels",
+"hi": "D₃h labels"
+},
+"mols": []
+},
+{
+"q": {
+"en": "C₂v table: axes.",
+"hi": "C₂v table: axes।"
+},
+"steps": [
+{
+"en": "z: 1, 1, 1, 1 → A₁.",
+"hi": "z: 1, 1, 1, 1 → A₁।"
+},
+{
+"en": "x: B₁, y: B₂.",
+"hi": "x: B₁, y: B₂।"
+}
+],
+"a": {
+"en": "Rz: A₂",
+"hi": "Rz: A₂"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Sum of squares.",
+"hi": "Squares का योग।"
+},
+"steps": [
+{
+"en": "C₃v: 1² + 1² + 2².",
+"hi": "C₃v: 1² + 1² + 2²।"
+}
+],
+"a": {
+"en": "= 6 = h",
+"hi": "= 6 = h"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Number of irreps.",
+"hi": "Irreps की संख्या।"
+},
+"steps": [
+{
+"en": "Equals number of classes.",
+"hi": "Classes की संख्या के बराबर।"
+},
+{
+"en": "C₂v: 4.",
+"hi": "C₂v: 4।"
+}
+],
+"a": {
+"en": "Check tables",
+"hi": "Tables जाँचें"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "The subscript 'g' in A1g means the representation is:",
+"hi": "A1g में subscript 'g' का मतलब है representation है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "g (gerade): symmetric under inversion.",
+"hi": "g (gerade): inversion के अंतर्गत symmetric।"
+}
+],
+"why_not": {
+"en": "B: double prime. C: E. D: B.",
+"hi": "B: double prime। C: E। D: B।"
+},
+"options": [
+{
+"en": "symmetric under inversion",
+"hi": "symmetric under inversion"
+},
+{
+"en": "antisymmetric under σh",
+"hi": "antisymmetric under σh"
+},
+{
+"en": "two-dimensional",
+"hi": "two-dimensional"
+},
+{
+"en": "antisymmetric under Cn",
+"hi": "antisymmetric under Cn"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): C3v has four irreducible representations.\nReason (R): The number of irreducible representations of a group equals its number of classes.",
+"hi": "Assertion (A): C3v में चार irreducible representations हैं।\nReason (R): Group के irreducible representations की संख्या उसकी classes की संख्या के बराबर है।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: C3v has three classes (E, 2C₃, 3σv) and hence three irreps (A₁, A₂, E). R true.",
+"hi": "A गलत: C3v की तीन classes (E, 2C₃, 3σv) हैं और इसलिए तीन irreps (A₁, A₂, E)। R सही।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In C2v, the dxz orbital transforms as:",
+"hi": "C2v में dxz orbital किस तरह बदलता है:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "From the binary-function column: xz → B₁.",
+"hi": "Binary-function column से: xz → B₁।"
+}
+],
+"why_not": {
+"en": "C: z², x² − y². B: xy. D: yz.",
+"hi": "C: z², x² − y²। B: xy। D: yz।"
+},
+"options": [
+{
+"en": "B₁",
+"hi": "B₁"
+},
+{
+"en": "A₂",
+"hi": "A₂"
+},
+{
+"en": "A₁",
+"hi": "A₁"
+},
+{
+"en": "B₂",
+"hi": "B₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A group has order 8 and five classes; four irreps are one-dimensional. The fifth has dimension:",
+"hi": "एक group का order 8 और पाँच classes हैं; चार irreps एक-विमीय हैं। पाँचवें का dimension है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "4 × 1² + d² = 8 → d = 2.",
+"hi": "4 × 1² + d² = 8 → d = 2।"
+}
+],
+"why_not": {
+"en": "A: sum would be 5. C: 4 + 9 = 13. D: 4 + 16 = 20.",
+"hi": "A: योग 5 होगा। C: 4 + 9 = 13। D: 4 + 16 = 20।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The Mulliken symbol T denotes a representation that is:",
+"hi": "Mulliken symbol T किस representation को दर्शाता है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Triply degenerate.",
+"hi": "Triply degenerate।"
+}
+],
+"why_not": {
+"en": "A: A₁. C: E. D: u.",
+"hi": "A: A₁। C: E। D: u।"
+},
+"options": [
+{
+"en": "totally symmetric",
+"hi": "totally symmetric"
+},
+{
+"en": "triply degenerate",
+"hi": "triply degenerate"
+},
+{
+"en": "doubly degenerate",
+"hi": "doubly degenerate"
+},
+{
+"en": "antisymmetric to i",
+"hi": "antisymmetric to i"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A one-dimensional representation labelled B is:",
+"hi": "B label वाला one-dimensional representation:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Antisymmetric with respect to the principal rotation.",
+"hi": "Principal rotation के प्रति antisymmetric।"
+}
+],
+"why_not": {
+"en": "A: A. B: E. D: g.",
+"hi": "A: A। B: E। D: g।"
+},
+"options": [
+{
+"en": "symmetric to the principal rotation",
+"hi": "symmetric to the principal rotation"
+},
+{
+"en": "doubly degenerate",
+"hi": "doubly degenerate"
+},
+{
+"en": "antisymmetric to the principal rotation",
+"hi": "antisymmetric to the principal rotation"
+},
+{
+"en": "symmetric to inversion",
+"hi": "symmetric to inversion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In D₃h, a single prime (′) on a label means:",
+"hi": "D₃h में label पर single prime (′) का अर्थ:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Symmetric with respect to σh.",
+"hi": "σh के प्रति symmetric।"
+}
+],
+"why_not": {
+"en": "A: double prime.",
+"hi": "A: double prime।"
+},
+"options": [
+{
+"en": "antisymmetric to σh",
+"hi": "antisymmetric to σh"
+},
+{
+"en": "symmetric to i",
+"hi": "symmetric to i"
+},
+{
+"en": "doubly degenerate",
+"hi": "doubly degenerate"
+},
+{
+"en": "symmetric to σh",
+"hi": "symmetric to σh"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In C₂v, the z axis transforms as:",
+"hi": "C₂v में z axis किस रूप में transform होता?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "A₁.",
+"hi": "A₁।"
+}
+],
+"why_not": {
+"en": "B: Rz. C: x. D: y.",
+"hi": "B: Rz। C: x। D: y।"
+},
+"options": [
+{
+"en": "A₁",
+"hi": "A₁"
+},
+{
+"en": "A₂",
+"hi": "A₂"
+},
+{
+"en": "B₁",
+"hi": "B₁"
+},
+{
+"en": "B₂",
+"hi": "B₂"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A character table summarizes everything about the irreducible representations of a point group. Across the top are the classes of operations, with the number of operations in each class written in front (2C₃, 3σv). Down the left side are the irreducible representations, given Mulliken symbols. The body of the table contains the characters. On the right are two columns that list functions transforming as each representation: the first contains x, y, z and the rotations Rx, Ry, Rz; the second contains binary products such as x², xy and x² − y², which have the symmetries of d orbitals and of Raman-active vibrations.",
+"hi": "Character table, point group के irreducible representations के बारे में सब कुछ संक्षेप में देती है। ऊपर operations की classes हैं, हर class में operations की संख्या सामने लिखी हुई (2C₃, 3σv)। बाईं ओर नीचे irreducible representations हैं, Mulliken symbols के साथ। Table के मुख्य भाग में characters हैं। दाईं ओर दो columns हैं जो हर representation की तरह बदलने वाले functions बताते हैं: पहले में x, y, z और rotations Rx, Ry, Rz; दूसरे में x², xy और x² − y² जैसे binary products, जिनकी symmetries, d orbitals और Raman-active vibrations की हैं।"
+},
+{
+"en": "Mulliken symbols encode the behaviour of each representation. A and B are one-dimensional: A is symmetric (χ = +1) under the principal rotation Cn and B is antisymmetric (χ = −1). E is two-dimensional and T three-dimensional (some books use F). Subscripts 1 and 2 indicate symmetry or antisymmetry with respect to a C₂ perpendicular to the principal axis, or, if there is none, to a σv. Primes (′ and ″) indicate symmetry or antisymmetry to σh. Subscripts g (gerade) and u (ungerade) indicate symmetry or antisymmetry to inversion, so they appear only in groups with an inversion centre. Thus A1g in D4h is the totally symmetric representation, and Eu is a degenerate pair that changes sign under inversion, like (x, y).",
+"hi": "Mulliken symbols, हर representation का व्यवहार encode करते हैं। A और B एक-विमीय हैं: A, principal rotation Cn के अंतर्गत symmetric (χ = +1) है और B antisymmetric (χ = −1)। E द्वि-विमीय है और T त्रि-विमीय (कुछ किताबें F use करती हैं)। Subscripts 1 और 2, principal axis के लंबवत C₂ के सापेक्ष, या अगर वह न हो तो σv के सापेक्ष, symmetry या antisymmetry दर्शाते हैं। Primes (′ और ″), σh के सापेक्ष symmetry या antisymmetry दर्शाते हैं। Subscripts g (gerade) और u (ungerade), inversion के सापेक्ष symmetry या antisymmetry दर्शाते हैं, इसलिए वे सिर्फ़ inversion centre वाले groups में आते हैं। इस तरह D4h में A1g, totally symmetric representation है, और Eu एक degenerate जोड़ी है जो inversion के अंतर्गत sign बदलती है, (x, y) की तरह।"
+},
+{
+"en": "Every character table obeys a set of rules, which Miessler lists and which are useful as checks. The total number of operations is the order, h. The number of irreducible representations equals the number of classes, so tables are square. The sum of the squares of the dimensions of the irreducible representations equals h. For any irreducible representation, the sum of the squares of the characters over all operations equals h. Different irreducible representations are orthogonal: the sum over all operations of the products of their characters is zero. And every group has a totally symmetric representation with all characters equal to 1.",
+"hi": "हर character table नियमों के एक set का पालन करती है, जिन्हें Miessler सूचीबद्ध करते हैं और जो जाँच के रूप में उपयोगी हैं। कुल operations की संख्या, order h है। Irreducible representations की संख्या, classes की संख्या के बराबर है, इसलिए tables वर्गाकार हैं। Irreducible representations के dimensions के वर्गों का योग, h के बराबर है। किसी भी irreducible representation के लिए सभी operations पर characters के वर्गों का योग, h के बराबर है। अलग irreducible representations, orthogonal हैं: सभी operations पर उनके characters के गुणनफलों का योग शून्य है। और हर group का एक totally symmetric representation है जिसके सभी characters 1 हैं।"
+},
+{
+"en": "These rules allow missing entries in a character table to be worked out. In C3v, for example, h = 6 and there are three classes, so there are three irreducible representations whose dimensions satisfy 1² + 1² + d² = 6, giving d = 2 for E. The A₂ characters follow from orthogonality with A₁, and those of E from orthogonality with both. In practice the tables are simply looked up, but understanding the rules makes it easier to use them correctly and to spot errors.",
+"hi": "ये नियम character table की गायब entries निकालने देते हैं। उदाहरण के लिए C3v में h = 6 है और तीन classes हैं, इसलिए तीन irreducible representations हैं जिनके dimensions 1² + 1² + d² = 6 पूरा करते हैं, जिससे E के लिए d = 2। A₂ के characters, A₁ के साथ orthogonality से आते हैं, और E के, दोनों के साथ orthogonality से। व्यवहार में tables बस देखी जाती हैं, लेकिन नियम समझने से उन्हें सही use करना और गलतियाँ पकड़ना आसान होता है।"
+}
+],
+"fig": "sy06_c2v_table",
+"key": {
+"en": "Character table: classes across, Mulliken labels down, characters in the body, functions on the right. Rules: h = Σ(dim)²; #irreps = #classes; Σχ² = h; irreps orthogonal; A1 totally symmetric.",
+"hi": "Character table: ऊपर classes, नीचे Mulliken labels, बीच में characters, दाईं ओर functions। नियम: h = Σ(dim)²; #irreps = #classes; Σχ² = h; irreps orthogonal; A1 totally symmetric।"
+},
+"figs": [
+"sy06_c2v_table",
+"sy07_c3v_table"
+]
+}
+]
+},
+"INO-03-07": {
+"examples": [
+{
+"q": {
+"en": "Reduce Γ = 3, 0, 1 in C₃v.",
+"hi": "C₃v में Γ = 3, 0, 1 reduce करें।"
+},
+"steps": [
+{
+"en": "A₁: (3 + 0 + 3)/6 = 1.",
+"hi": "A₁: (3 + 0 + 3)/6 = 1।"
+},
+{
+"en": "A₂: (3 + 0 − 3)/6 = 0.",
+"hi": "A₂: (3 + 0 − 3)/6 = 0।"
+},
+{
+"en": "E: (6 + 0 + 0)/6 = 1.",
+"hi": "E: (6 + 0 + 0)/6 = 1।"
+}
+],
+"a": {
+"en": "A₁ + E",
+"hi": "A₁ + E"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Water O–H: 2, 0, 2, 0.",
+"hi": "पानी O–H: 2, 0, 2, 0।"
+},
+"steps": [
+{
+"en": "A₁: 4/4 = 1.",
+"hi": "A₁: 4/4 = 1।"
+},
+{
+"en": "B₁ (x, molecule in xz): 1.",
+"hi": "B₁ (x, molecule xz में): 1।"
+}
+],
+"a": {
+"en": "A₁ + B₁",
+"hi": "A₁ + B₁"
+},
+"mols": []
+},
+{
+"q": {
+"en": "The formula.",
+"hi": "Formula।"
+},
+"steps": [
+{
+"en": "n = (1/h) Σ g·χ·χᵢ.",
+"hi": "n = (1/h) Σ g·χ·χᵢ।"
+},
+{
+"en": "g = operations in class.",
+"hi": "g = class में operations।"
+}
+],
+"a": {
+"en": "Always a whole number",
+"hi": "हमेशा पूर्ण संख्या"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Contribution per unmoved atom.",
+"hi": "प्रति न हिलने वाले atom योगदान।"
+},
+"steps": [
+{
+"en": "E 3, C₂ −1, σ 1.",
+"hi": "E 3, C₂ −1, σ 1।"
+},
+{
+"en": "C₃ 0, i −3.",
+"hi": "C₃ 0, i −3।"
+}
+],
+"a": {
+"en": "Rule table",
+"hi": "नियम table"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γ3N for NH₃.",
+"hi": "NH₃ के लिए Γ3N।"
+},
+"steps": [
+{
+"en": "E: 4×3 = 12.",
+"hi": "E: 4×3 = 12।"
+},
+{
+"en": "C₃: 1×0 = 0; σv: 2×1 = 2.",
+"hi": "C₃: 1×0 = 0; σv: 2×1 = 2।"
+}
+],
+"a": {
+"en": "12, 0, 2 = 3A₁ + A₂ + 4E",
+"hi": "12, 0, 2 = 3A₁ + A₂ + 4E"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γ3N for water.",
+"hi": "पानी के लिए Γ3N।"
+},
+"steps": [
+{
+"en": "9, −1, 3, 1.",
+"hi": "9, −1, 3, 1।"
+},
+{
+"en": "Reduce.",
+"hi": "Reduce करें।"
+}
+],
+"a": {
+"en": "3A₁ + A₂ + 3B₁ + 2B₂",
+"hi": "3A₁ + A₂ + 3B₁ + 2B₂"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "For water (C2v), Γ3N = 9, −1, 3, 1 (E, C₂, σv(xz), σv′(yz)). How many times does A₁ occur?",
+"hi": "पानी (C2v) के लिए Γ3N = 9, −1, 3, 1 (E, C₂, σv(xz), σv′(yz)) है। A₁ कितनी बार आता है?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "n(A₁) = ¼(9 − 1 + 3 + 1) = 3.",
+"hi": "n(A₁) = ¼(9 − 1 + 3 + 1) = 3।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): In reducing a representation in C3v, the term for the C₃ class is multiplied by 2.\nReason (R): The C₃ class contains two operations, C₃ and C₃².",
+"hi": "Assertion (A): C3v में representation घटाते समय C₃ class का term 2 से गुणा होता है।\nReason (R): C₃ class में दो operations हैं, C₃ और C₃²।"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Both true; the class size g = 2 is why the term is doubled.",
+"hi": "दोनों सही; class आकार g = 2 ही term के दोगुने होने का कारण है।"
+}
+],
+"why_not": {
+"en": "R explains A.",
+"hi": "R, A को समझाता है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Γ = 6, 3, −2 in C3v (E, 2C₃, 3σv) reduces to:",
+"hi": "C3v (E, 2C₃, 3σv) में Γ = 6, 3, −2 किसमें घटता है:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "n(A₁) = 1, n(A₂) = 3, n(E) = 1 (dimension 6).",
+"hi": "n(A₁) = 1, n(A₂) = 3, n(E) = 1 (dimension 6)।"
+}
+],
+"why_not": {
+"en": "A, B, C: inconsistent with the reduction formula.",
+"hi": "A, B, C: reduction formula से असंगत।"
+},
+"options": [
+{
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+{
+"en": "3A₁ + A₂ + E",
+"hi": "3A₁ + A₂ + E"
+},
+{
+"en": "A₁ + A₂ + 2E",
+"hi": "A₁ + A₂ + 2E"
+},
+{
+"en": "A₁ + 3A₂ + E",
+"hi": "A₁ + 3A₂ + E"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For Γ3N, each atom left unmoved by inversion contributes:",
+"hi": "Γ3N के लिए inversion से अडिग हर atom योगदान देता है:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "i sends x, y, z to −x, −y, −z: trace −3.",
+"hi": "i, x, y, z को −x, −y, −z पर भेजता है: trace −3।"
+}
+],
+"why_not": {
+"en": "A: identity. C: C₂ or S₄. D: C₃.",
+"hi": "A: identity। C: C₂ या S₄। D: C₃।"
+},
+"options": [
+{
+"en": "+3",
+"hi": "+3"
+},
+{
+"en": "−3",
+"hi": "−3"
+},
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In building Γ3N, each atom left unmoved by a C₂ operation contributes:",
+"hi": "Γ3N बनाने में C₂ operation से न हिलने वाला हर atom योगदान देता:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2cos 180° + 1 = −1.",
+"hi": "2cos 180° + 1 = −1।"
+}
+],
+"why_not": {
+"en": "A: E. B: σ. D: C₃.",
+"hi": "A: E। B: σ। D: C₃।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "−1",
+"hi": "−1"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Γ3N for NH₃ (C₃v: E, 2C₃, 3σv) is:",
+"hi": "NH₃ के लिए Γ3N (C₃v: E, 2C₃, 3σv):"
+},
+"answer": "D",
+"steps": [
+{
+"en": "12, 0, 2.",
+"hi": "12, 0, 2।"
+}
+],
+"why_not": {
+"en": "A, B, C: wrong counts or contributions.",
+"hi": "A, B, C: गलत गिनती या योगदान।"
+},
+"options": [
+{
+"en": "12, 1, 4",
+"hi": "12, 1, 4"
+},
+{
+"en": "4, 1, 2",
+"hi": "4, 1, 2"
+},
+{
+"en": "12, 0, 4",
+"hi": "12, 0, 4"
+},
+{
+"en": "12, 0, 2",
+"hi": "12, 0, 2"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many times does E occur in Γ = 3, 0, 1 (C₃v)?",
+"hi": "Γ = 3, 0, 1 (C₃v) में E कितनी बार आता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "(1/6)(3×2 + 0 + 0) = 1.",
+"hi": "(1/6)(3×2 + 0 + 0) = 1।"
+}
+],
+"why_not": {
+"en": "B, C, D: arithmetic slips.",
+"hi": "B, C, D: गणना गलती।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For water, Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂. The total dimension of this sum is:",
+"hi": "पानी के लिए Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂। इस योग का कुल dimension:"
+},
+"answer": "B",
+"steps": [
+{
+"en": "9 = 3N for three atoms.",
+"hi": "9 = तीन atoms के लिए 3N।"
+}
+],
+"why_not": {
+"en": "A: vibrations + something. C: Γvib.",
+"hi": "A: गलत। C: Γvib।"
+},
+"options": [
+{
+"en": "6",
+"hi": "6"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "12",
+"hi": "12"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "The central practical skill of group theory is reducing a reducible representation, that is, finding how many times each irreducible representation occurs in it. The reduction formula is n(i) = (1/h) Σ g × χ(Γ) × χ(i), where n(i) is the number of times irreducible representation i appears, h is the order of the group, the sum runs over the classes, g is the number of operations in each class, χ(Γ) is the character of the reducible representation and χ(i) that of the irreducible one. The formula works because irreducible representations are orthogonal, so projecting Γ onto each one picks out its coefficient.",
+"hi": "Group theory का केंद्रीय व्यावहारिक कौशल, reducible representation को घटाना है, यानी यह पता लगाना कि हर irreducible representation उसमें कितनी बार आता है। Reduction formula, n(i) = (1/h) Σ g × χ(Γ) × χ(i) है, जहाँ n(i), irreducible representation i के आने की संख्या, h group का order, योग classes पर चलता है, g हर class में operations की संख्या, χ(Γ) reducible representation का character और χ(i), irreducible का। Formula इसलिए काम करता है क्योंकि irreducible representations, orthogonal हैं, इसलिए Γ को हर एक पर project करने से उसका coefficient निकलता है।"
+},
+{
+"en": "Water provides the standard example. To describe all motions of its three atoms, attach x, y and z vectors to each atom, giving a nine-dimensional basis. For each operation, only atoms that stay in place contribute to the character, and each unmoved atom contributes the character of (x, y, z) for that operation: 3 for E, −1 for C₂ and 1 for each reflection. With the molecule in the xz plane, the numbers of unmoved atoms are 3, 1, 3 and 1, so Γ3N = 9, −1, 3, 1. Applying the reduction formula gives n(A₁) = ¼(9 − 1 + 3 + 1) = 3, n(A₂) = ¼(9 − 1 − 3 − 1) = 1, n(B₁) = ¼(9 + 1 + 3 − 1) = 3 and n(B₂) = ¼(9 + 1 − 3 + 1) = 2. So Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂, and the total dimension, 3 + 1 + 3 + 2 = 9, checks out.",
+"hi": "पानी मानक उदाहरण देता है। उसके तीन atoms की सभी गतियों का वर्णन करने के लिए हर atom पर x, y और z vectors लगाइए, जिससे नौ-विमीय basis मिलता है। हर operation के लिए सिर्फ़ अपनी जगह रहने वाले atoms, character में योगदान करते हैं, और हर अडिग atom उस operation के लिए (x, y, z) का character देता है: E के लिए 3, C₂ के लिए −1 और हर reflection के लिए 1। Molecule, xz plane में होने पर अडिग atoms की संख्याएँ 3, 1, 3 और 1 हैं, इसलिए Γ3N = 9, −1, 3, 1। Reduction formula लगाने से n(A₁) = ¼(9 − 1 + 3 + 1) = 3, n(A₂) = ¼(9 − 1 − 3 − 1) = 1, n(B₁) = ¼(9 + 1 + 3 − 1) = 3 और n(B₂) = ¼(9 + 1 − 3 + 1) = 2 मिलते हैं। इसलिए Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂, और कुल dimension, 3 + 1 + 3 + 2 = 9, सही बैठता है।"
+},
+{
+"en": "Two practical habits prevent most errors. First, always multiply by the number of operations in each class; in C3v the C₃ term is doubled and the σv term tripled. Second, check the answer: every n(i) must be a non-negative whole number, and the dimensions of the irreducible representations found must add up to the character of Γ under E. A fraction means an arithmetic slip or a wrong character. With practice, characters can be written down quickly: for the 3N representation, χ = (number of unmoved atoms) × (contribution per atom), with contributions 3 for E, −1 for C₂, 0 for C₃, 1 for C₄, 1 for σ, −3 for i, −1 for S₄ and −2 for S₃, from the formulas 1 + 2cos θ and −1 + 2cos θ.",
+"hi": "दो व्यावहारिक आदतें ज़्यादातर गलतियाँ रोकती हैं। पहली, हमेशा हर class में operations की संख्या से गुणा कीजिए; C3v में C₃ term दोगुना और σv term तिगुना होता है। दूसरी, जवाब जाँचिए: हर n(i) एक non-negative पूर्ण संख्या होनी चाहिए, और मिले irreducible representations के dimensions, E के अंतर्गत Γ के character के बराबर जुड़ने चाहिए। Fraction का मतलब गणना में चूक या गलत character है। अभ्यास से characters जल्दी लिखे जा सकते हैं: 3N representation के लिए χ = (अडिग atoms की संख्या) × (प्रति atom योगदान), योगदान E के लिए 3, C₂ के लिए −1, C₃ के लिए 0, C₄ के लिए 1, σ के लिए 1, i के लिए −3, S₄ के लिए −1 और S₃ के लिए −2, formulas 1 + 2cos θ और −1 + 2cos θ से।"
+},
+{
+"en": "The same procedure, applied to different bases, answers different questions. With bond vectors as the basis it gives the symmetries of stretching vibrations; with the hydrogen or ligand orbitals it gives the symmetry-adapted combinations that can bond to a central atom; and with the five d orbitals it shows how a ligand field splits them. In each case the result is a list of irreducible representations, and the character table then tells us what each one means: which functions (x, y, z, x², …) share its symmetry, and therefore whether a vibration is IR or Raman active or which central-atom orbitals match it.",
+"hi": "वही प्रक्रिया, अलग bases पर लगाने से अलग सवालों के जवाब देती है। Bond vectors को basis बनाने पर यह stretching vibrations की symmetries देती है; hydrogen या ligand orbitals के साथ यह symmetry-adapted combinations देती है जो central atom से bond कर सकते हैं; और पाँच d orbitals के साथ यह दिखाती है कि ligand field उन्हें कैसे split करता है। हर मामले में नतीजा irreducible representations की सूची है, और फिर character table बताती है कि हर एक का क्या मतलब है: कौन से functions (x, y, z, x², …) उसकी symmetry साझा करते हैं, और इसलिए कोई vibration IR या Raman active है या कौन से central-atom orbitals उससे मेल खाते हैं।"
+}
+],
+"fig": "sy08_reduction",
+"key": {
+"en": "n(i) = (1/h) Σ g χ(Γ) χ(i). Multiply by class size g. Check: integers ≥ 0 and Σ n(i)·dim(i) = χ(E). 3N per unmoved atom: E 3, C₂ −1, C₃ 0, C₄ 1, σ 1, i −3, S₄ −1, S₃ −2.",
+"hi": "n(i) = (1/h) Σ g χ(Γ) χ(i)। Class आकार g से गुणा कीजिए। जाँच: पूर्ण संख्याएँ ≥ 0 और Σ n(i)·dim(i) = χ(E)। प्रति अडिग atom 3N: E 3, C₂ −1, C₃ 0, C₄ 1, σ 1, i −3, S₄ −1, S₃ −2।"
+},
+"figs": [
+"sy08_reduction"
+]
+}
+]
+},
+"INO-03-08": {
+"examples": [
+{
+"q": {
+"en": "Chirality test.",
+"hi": "Chirality test।"
+},
+"steps": [
+{
+"en": "Look for any Sn (σ = S₁, i = S₂).",
+"hi": "कोई Sn देखें (σ = S₁, i = S₂)।"
+},
+{
+"en": "None: chiral.",
+"hi": "कोई नहीं: chiral।"
+}
+],
+"a": {
+"en": "C₁, Cn, Dn only",
+"hi": "केवल C₁, Cn, Dn"
+},
+"mols": []
+},
+{
+"q": {
+"en": "[Co(en)₃]³⁺.",
+"hi": "[Co(en)₃]³⁺।"
+},
+"steps": [
+{
+"en": "D₃: rotations only.",
+"hi": "D₃: केवल rotations।"
+}
+],
+"a": {
+"en": "Chiral",
+"hi": "Chiral"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Twisted biphenyl (D₂).",
+"hi": "Twisted biphenyl (D₂)।"
+},
+"steps": [
+{
+"en": "Three C₂, no σ or i.",
+"hi": "तीन C₂, σ या i नहीं।"
+}
+],
+"a": {
+"en": "Chiral",
+"hi": "Chiral"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Polarity test.",
+"hi": "Polarity test।"
+},
+"steps": [
+{
+"en": "Dipole must be unchanged by every operation.",
+"hi": "Dipole हर operation से अपरिवर्तित।"
+},
+{
+"en": "Only C₁, Cs, Cn, Cnv.",
+"hi": "केवल C₁, Cs, Cn, Cnv।"
+}
+],
+"a": {
+"en": "Polar groups",
+"hi": "Polar groups"
+},
+"mols": []
+},
+{
+"q": {
+"en": "NH₃ (C₃v).",
+"hi": "NH₃ (C₃v)।"
+},
+"steps": [
+{
+"en": "Dipole along C₃.",
+"hi": "C₃ के साथ dipole।"
+}
+],
+"a": {
+"en": "Polar",
+"hi": "Polar"
+},
+"mols": []
+},
+{
+"q": {
+"en": "D₂ biphenyl.",
+"hi": "D₂ biphenyl।"
+},
+"steps": [
+{
+"en": "Perpendicular C₂ axes cancel.",
+"hi": "लंबवत C₂ axes रद्द करते।"
+}
+],
+"a": {
+"en": "Chiral but nonpolar",
+"hi": "Chiral पर nonpolar"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "mcq",
+"stem": {
+"en": "Which point group can a polar molecule belong to?",
+"hi": "Polar molecule किस point group का हो सकता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Dipoles are allowed only in C1, Cs, Cn and Cnv.",
+"hi": "Dipoles सिर्फ़ C1, Cs, Cn और Cnv में अनुमत हैं।"
+}
+],
+"why_not": {
+"en": "B: D group. C: has i. D: cubic.",
+"hi": "B: D group। C: i है। D: cubic।"
+},
+"options": [
+{
+"en": "C3v",
+"hi": "C3v"
+},
+{
+"en": "D3h",
+"hi": "D3h"
+},
+{
+"en": "C2h",
+"hi": "C2h"
+},
+{
+"en": "Td",
+"hi": "Td"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): trans-N₂F₂ has no dipole moment.\nReason (R): trans-N₂F₂ belongs to a D point group.",
+"hi": "Assertion (A): trans-N₂F₂ का कोई dipole moment नहीं।\nReason (R): trans-N₂F₂ एक D point group का है।"
+},
+"answer": "C",
+"steps": [
+{
+"en": "A true. R false: trans-N₂F₂ is C2h; it is nonpolar because of its inversion centre.",
+"hi": "A सही। R गलत: trans-N₂F₂, C2h है; यह अपने inversion centre के कारण nonpolar है।"
+}
+],
+"why_not": {
+"en": "R is false.",
+"hi": "R गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which complex is chiral?",
+"hi": "कौन सा complex chiral है?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "cis-[Co(en)₂Cl₂]⁺ is C2 (no Sn).",
+"hi": "cis-[Co(en)₂Cl₂]⁺, C2 है (कोई Sn नहीं)।"
+}
+],
+"why_not": {
+"en": "A: mirror planes and i. B: Oh. D: D4h.",
+"hi": "A: mirror planes और i। B: Oh। D: D4h।"
+},
+"options": [
+{
+"en": "trans-[Co(en)₂Cl₂]⁺",
+"hi": "trans-[Co(en)₂Cl₂]⁺"
+},
+{
+"en": "[Co(NH₃)₆]³⁺",
+"hi": "[Co(NH₃)₆]³⁺"
+},
+{
+"en": "cis-[Co(en)₂Cl₂]⁺",
+"hi": "cis-[Co(en)₂Cl₂]⁺"
+},
+{
+"en": "[PtCl₄]²⁻",
+"hi": "[PtCl₄]²⁻"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which molecule is nonpolar?",
+"hi": "कौन सा molecule nonpolar है?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "PCl₅ is D3h; D groups cannot be polar.",
+"hi": "PCl₅, D3h है; D groups polar नहीं हो सकते।"
+}
+],
+"why_not": {
+"en": "A, C, D: C2v, polar.",
+"hi": "A, C, D: C2v, polar।"
+},
+"options": [
+{
+"en": "cis-N₂F₂",
+"hi": "cis-N₂F₂"
+},
+{
+"en": "PCl₅",
+"hi": "PCl₅"
+},
+{
+"en": "SF₄",
+"hi": "SF₄"
+},
+{
+"en": "CH₂Cl₂",
+"hi": "CH₂Cl₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A molecule is chiral if it has no:",
+"hi": "Molecule chiral है यदि उसमें कोई नहीं हो:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Improper rotation axis Sn (including σ and i).",
+"hi": "Improper rotation axis Sn (σ और i सहित)।"
+}
+],
+"why_not": {
+"en": "A, B: allowed. C: always present.",
+"hi": "A, B: allowed। C: हमेशा।"
+},
+"options": [
+{
+"en": "C₂ axis",
+"hi": "C₂ axis"
+},
+{
+"en": "proper rotation",
+"hi": "proper rotation"
+},
+{
+"en": "identity",
+"hi": "identity"
+},
+{
+"en": "improper rotation Sn",
+"hi": "improper rotation Sn"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Which point group is chiral?",
+"hi": "कौन सा point group chiral है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "D₃ (rotations only).",
+"hi": "D₃ (केवल rotations)।"
+}
+],
+"why_not": {
+"en": "B, C, D: contain σ.",
+"hi": "B, C, D: σ है।"
+},
+"options": [
+{
+"en": "D₃",
+"hi": "D₃"
+},
+{
+"en": "C₃v",
+"hi": "C₃v"
+},
+{
+"en": "D₃h",
+"hi": "D₃h"
+},
+{
+"en": "Cs",
+"hi": "Cs"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In a polar molecule of Cnv symmetry (n ≥ 2), the dipole must lie:",
+"hi": "Cnv symmetry (n ≥ 2) वाले polar molecule में dipole कहाँ होना चाहिए?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Along the principal axis.",
+"hi": "Principal axis के साथ।"
+}
+],
+"why_not": {
+"en": "A, C, D: no.",
+"hi": "A, C, D: नहीं।"
+},
+"options": [
+{
+"en": "in a mirror plane, perpendicular to Cn",
+"hi": "in a mirror plane, perpendicular to Cn"
+},
+{
+"en": "along the principal axis",
+"hi": "along the principal axis"
+},
+{
+"en": "anywhere",
+"hi": "anywhere"
+},
+{
+"en": "nowhere",
+"hi": "nowhere"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A twisted biphenyl of D₂ symmetry is:",
+"hi": "D₂ symmetry वाला twisted biphenyl:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Chiral but nonpolar.",
+"hi": "Chiral पर nonpolar।"
+}
+],
+"why_not": {
+"en": "D: D groups are nonpolar.",
+"hi": "D: D groups nonpolar।"
+},
+"options": [
+{
+"en": "achiral and polar",
+"hi": "achiral and polar"
+},
+{
+"en": "achiral and nonpolar",
+"hi": "achiral and nonpolar"
+},
+{
+"en": "chiral but nonpolar",
+"hi": "chiral but nonpolar"
+},
+{
+"en": "chiral and polar",
+"hi": "chiral and polar"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Symmetry decides two important molecular properties without any calculation: chirality and polarity. A chiral molecule is one that cannot be superimposed on its mirror image; its two forms, enantiomers, rotate plane-polarized light in opposite directions. The symmetry criterion is simple: a molecule is chiral if, and only if, it has no improper rotation axis Sn. Because S₁ = σ and S₂ = i, any molecule with a mirror plane or an inversion centre is achiral, but the rule also catches the less obvious case of molecules with only an S₄ axis. Chiral molecules therefore belong only to the C1, Cn and Dn point groups (and the rare T, O and I).",
+"hi": "Symmetry दो महत्वपूर्ण molecular गुण बिना किसी गणना के तय करती है: chirality और polarity। Chiral molecule वह है जिसे उसके mirror image पर superimpose नहीं किया जा सकता; उसके दो रूप, enantiomers, plane-polarized light को उल्टी दिशाओं में घुमाते हैं। Symmetry मापदंड सरल है: molecule chiral है अगर और सिर्फ़ अगर उसमें कोई improper rotation axis Sn नहीं। क्योंकि S₁ = σ और S₂ = i, mirror plane या inversion centre वाला हर molecule achiral है, लेकिन नियम सिर्फ़ S₄ axis वाले molecules के कम स्पष्ट मामले को भी पकड़ता है। इसलिए chiral molecules सिर्फ़ C1, Cn और Dn point groups (और दुर्लभ T, O और I) के होते हैं।"
+},
+{
+"en": "Chirality is common in coordination chemistry even without a stereogenic carbon. Tris(chelate) complexes such as [Co(en)₃]³⁺ and [Cr(ox)₃]³⁻ have D3 symmetry: they have a C₃ axis and three perpendicular C₂ axes but no mirror plane, so they exist as Δ and Λ enantiomers, like left- and right-handed propellers. Miessler also mentions helical molecules and the polarimetry used to measure optical rotation. Recognizing a Dn or Cn point group is therefore a quick way to spot a chiral complex, which matters for asymmetric catalysis and for drug–receptor interactions.",
+"hi": "Coordination chemistry में stereogenic carbon के बिना भी chirality आम है। [Co(en)₃]³⁺ और [Cr(ox)₃]³⁻ जैसे tris(chelate) complexes की D3 symmetry है: उनमें एक C₃ axis और तीन लंबवत C₂ axes हैं लेकिन कोई mirror plane नहीं, इसलिए वे Δ और Λ enantiomers के रूप में मौजूद हैं, बाएँ और दाएँ हाथ के propellers की तरह। Miessler, helical molecules और optical rotation मापने के लिए use होने वाली polarimetry का भी ज़िक्र करते हैं। इसलिए Dn या Cn point group पहचानना chiral complex पकड़ने का तेज़ तरीका है, जो asymmetric catalysis और drug–receptor interactions के लिए मायने रखता है।"
+},
+{
+"en": "A permanent dipole moment is a vector, and like any physical property it must be unchanged by every symmetry operation of the molecule. A vector can be unchanged by a rotation only if it lies along the rotation axis, and by a reflection only if it lies in the mirror plane. It cannot survive inversion, a σh perpendicular to the axis, or the presence of more than one rotation axis. Therefore only molecules in the point groups C1, Cs, Cn and Cnv can be polar; molecules in any D group, in Cnh, in groups with an inversion centre, or in the high-symmetry groups have no dipole moment. In terms of the character table, the dipole must transform as the totally symmetric representation, so polar molecules are those in which x, y or z appears in the A₁ (or A) row.",
+"hi": "Permanent dipole moment एक vector है, और किसी भी भौतिक गुण की तरह molecule के हर symmetry operation से अपरिवर्तित रहना चाहिए। Vector, rotation से तभी अपरिवर्तित रह सकता है जब वह rotation axis पर हो, और reflection से तभी जब वह mirror plane में हो। यह inversion, axis के लंबवत σh, या एक से ज़्यादा rotation axis की उपस्थिति को नहीं झेल सकता। इसलिए सिर्फ़ point groups C1, Cs, Cn और Cnv के molecules polar हो सकते हैं; किसी भी D group, Cnh, inversion centre वाले groups, या ऊँची symmetry वाले groups के molecules का कोई dipole moment नहीं। Character table के अनुसार dipole को totally symmetric representation की तरह बदलना चाहिए, इसलिए polar molecules वे हैं जिनमें x, y या z, A₁ (या A) row में आता है।"
+},
+{
+"en": "Both rules can be applied quickly with the point group alone. Once the group is known, look at its operations: any σ, i or Sn rules out chirality, and a Cnh, Dn or higher group, or any group with i, rules out a dipole. Many exam questions on optical activity and polarity can be answered in this way without drawing the molecule in three dimensions.",
+"hi": "दोनों नियम सिर्फ़ point group से जल्दी लगाए जा सकते हैं। Group ज्ञात होने पर उसके operations देखिए: कोई भी σ, i या Sn, chirality को ख़ारिज करता है, और Cnh, Dn या ऊँचा group, या i वाला कोई group, dipole को ख़ारिज करता है। Optical activity और polarity पर कई exam सवाल इस तरह molecule को तीन आयामों में बनाए बिना हल किए जा सकते हैं।"
+},
+{
+"en": "These symmetry rules are absolute: they say when a property must be zero, not how large it is when it is allowed. NF₃ (C3v) is allowed a dipole moment and has a small one (0.23 D), whereas NH₃ (also C3v) has a large one (1.47 D), as INO-02 explained. Similarly, a molecule in a chiral point group may have a very small optical rotation at a particular wavelength. Symmetry tells us what is possible; bonding and electronic structure determine the size.",
+"hi": "ये symmetry नियम निरपेक्ष हैं: ये बताते हैं कि कोई गुण कब शून्य होना चाहिए, यह नहीं कि अनुमति होने पर वह कितना बड़ा है। NF₃ (C3v) को dipole moment की अनुमति है और उसका छोटा है (0.23 D), जबकि NH₃ (भी C3v) का बड़ा है (1.47 D), जैसा INO-02 ने समझाया। इसी तरह chiral point group का molecule किसी ख़ास wavelength पर बहुत छोटा optical rotation रख सकता है। Symmetry बताती है कि क्या संभव है; bonding और electronic structure आकार तय करते हैं।"
+}
+],
+"fig": "sy09_chiral_polar",
+"key": {
+"en": "Chiral ⇔ no Sn (no σ, no i, no S₄): only C1, Cn, Dn (and T, O, I). Polar ⇔ C1, Cs, Cn or Cnv only; D groups, Cnh, centrosymmetric and cubic groups are nonpolar.",
+"hi": "Chiral ⇔ कोई Sn नहीं (कोई σ, i, S₄ नहीं): सिर्फ़ C1, Cn, Dn (और T, O, I)। Polar ⇔ सिर्फ़ C1, Cs, Cn या Cnv; D groups, Cnh, centrosymmetric और cubic groups nonpolar हैं।"
+},
+"figs": [
+"sy09_chiral_polar"
+]
+}
+]
+},
+"INO-03-09": {
+"examples": [
+{
+"q": {
+"en": "Water modes.",
+"hi": "पानी के modes।"
+},
+"steps": [
+{
+"en": "3N − 6 = 9 − 6.",
+"hi": "3N − 6 = 9 − 6।"
+}
+],
+"a": {
+"en": "3",
+"hi": "3"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CO₂ modes.",
+"hi": "CO₂ modes।"
+},
+"steps": [
+{
+"en": "Linear: 3N − 5 = 4.",
+"hi": "Linear: 3N − 5 = 4।"
+}
+],
+"a": {
+"en": "4 (bend doubly degenerate)",
+"hi": "4 (bend doubly degenerate)"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Benzene.",
+"hi": "Benzene।"
+},
+"steps": [
+{
+"en": "12 atoms: 36 − 6.",
+"hi": "12 atoms: 36 − 6।"
+}
+],
+"a": {
+"en": "30",
+"hi": "30"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γvib for NH₃.",
+"hi": "NH₃ के लिए Γvib।"
+},
+"steps": [
+{
+"en": "Γ3N = 3A₁ + A₂ + 4E.",
+"hi": "Γ3N = 3A₁ + A₂ + 4E।"
+},
+{
+"en": "− trans (A₁ + E) − rot (A₂ + E).",
+"hi": "− trans (A₁ + E) − rot (A₂ + E)।"
+}
+],
+"a": {
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Γvib for water.",
+"hi": "पानी के लिए Γvib।"
+},
+"steps": [
+{
+"en": "Γ3N − (A₁ + B₁ + B₂) − (A₂ + B₁ + B₂).",
+"hi": "Γ3N − (A₁ + B₁ + B₂) − (A₂ + B₁ + B₂)।"
+}
+],
+"a": {
+"en": "2A₁ + B₁",
+"hi": "2A₁ + B₁"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CH₄.",
+"hi": "CH₄।"
+},
+"steps": [
+{
+"en": "Γvib = A₁ + E + 2T₂.",
+"hi": "Γvib = A₁ + E + 2T₂।"
+},
+{
+"en": "1 + 2 + 6 = 9.",
+"hi": "1 + 2 + 6 = 9।"
+}
+],
+"a": {
+"en": "4 distinct frequencies",
+"hi": "4 अलग frequencies"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many vibrational modes does XeF₄ have?",
+"hi": "XeF₄ के कितने vibrational modes हैं?"
+},
+"answer": "9",
+"steps": [
+{
+"en": "3N − 6 = 15 − 6 = 9.",
+"hi": "3N − 6 = 15 − 6 = 9।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): NH₃ shows four distinct fundamental vibrational frequencies.\nReason (R): NH₃ has 3N − 6 = 6 vibrations.",
+"hi": "Assertion (A): NH₃ चार अलग fundamental vibrational frequencies दिखाता है।\nReason (R): NH₃ की 3N − 6 = 6 vibrations हैं।"
+},
+"answer": "B",
+"steps": [
+{
+"en": "Both true, but R does not explain A: the six modes give four frequencies because Γvib = 2A₁ + 2E contains two degenerate pairs.",
+"hi": "दोनों सही, लेकिन R, A को नहीं समझाता: छह modes चार frequencies देते हैं क्योंकि Γvib = 2A₁ + 2E में दो degenerate जोड़ियाँ हैं।"
+}
+],
+"why_not": {
+"en": "R does not explain A.",
+"hi": "R, A को नहीं समझाता।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "For water (molecule in xz), Γvib is:",
+"hi": "पानी (molecule xz में) के लिए Γvib है:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Γ3N − (A₁ + B₁ + B₂) − (A₂ + B₁ + B₂) = 2A₁ + B₁.",
+"hi": "Γ3N − (A₁ + B₁ + B₂) − (A₂ + B₁ + B₂) = 2A₁ + B₁।"
+}
+],
+"why_not": {
+"en": "A: antisymmetric stretch is not A₁. B: only one bend. D: B₂ with the yz convention.",
+"hi": "A: antisymmetric stretch, A₁ नहीं। B: सिर्फ़ एक bend। D: yz convention के साथ B₂।"
+},
+"options": [
+{
+"en": "3A₁",
+"hi": "3A₁"
+},
+{
+"en": "A₁ + 2B₁",
+"hi": "A₁ + 2B₁"
+},
+{
+"en": "2A₁ + B₁",
+"hi": "2A₁ + B₁"
+},
+{
+"en": "2A₁ + B₂",
+"hi": "2A₁ + B₂"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many vibrational modes does CO₂ have?",
+"hi": "CO₂ के कितने vibrational modes हैं?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Linear: 3N − 5 = 4.",
+"hi": "Linear: 3N − 5 = 4।"
+}
+],
+"why_not": {
+"en": "A: 3N − 6. B, C: wrong counts.",
+"hi": "A: 3N − 6। B, C: गलत गिनती।"
+},
+"options": [
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "5",
+"hi": "5"
+},
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A linear molecule has 3N − 5 rather than 3N − 6 vibrations because:",
+"hi": "Linear molecule में 3N − 6 के बजाय 3N − 5 vibrations क्यों?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Rotation about the molecular axis moves no atoms, so only two rotations count.",
+"hi": "Molecular axis के चारों ओर rotation कोई atom नहीं हिलाता, इसलिए केवल दो rotations गिने जाते।"
+}
+],
+"why_not": {
+"en": "B: always 3 translations. C, D: irrelevant.",
+"hi": "B: हमेशा 3 translations। C, D: अप्रासंगिक।"
+},
+"options": [
+{
+"en": "it has only two rotational degrees of freedom",
+"hi": "it has only two rotational degrees of freedom"
+},
+{
+"en": "it has fewer translations",
+"hi": "it has fewer translations"
+},
+{
+"en": "its bonds are double",
+"hi": "its bonds are double"
+},
+{
+"en": "its atoms are heavier",
+"hi": "its atoms are heavier"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Benzene, C₆H₆, has how many vibrational modes?",
+"hi": "Benzene, C₆H₆, में कितने vibrational modes?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "3×12 − 6 = 30.",
+"hi": "3×12 − 6 = 30।"
+}
+],
+"why_not": {
+"en": "A: 3N. C: linear formula.",
+"hi": "A: 3N। C: linear formula।"
+},
+"options": [
+{
+"en": "36",
+"hi": "36"
+},
+{
+"en": "30",
+"hi": "30"
+},
+{
+"en": "31",
+"hi": "31"
+},
+{
+"en": "12",
+"hi": "12"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Γvib for NH₃ (C₃v) is:",
+"hi": "NH₃ (C₃v) के लिए Γvib:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "2A₁ + 2E.",
+"hi": "2A₁ + 2E।"
+}
+],
+"why_not": {
+"en": "A: Γ3N. B, D: wrong count.",
+"hi": "A: Γ3N। B, D: गलत गिनती।"
+},
+"options": [
+{
+"en": "3A₁ + A₂ + 4E",
+"hi": "3A₁ + A₂ + 4E"
+},
+{
+"en": "A₁ + 2E",
+"hi": "A₁ + 2E"
+},
+{
+"en": "2A₁ + 2E",
+"hi": "2A₁ + 2E"
+},
+{
+"en": "2A₁ + E",
+"hi": "2A₁ + E"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "Methane has Γvib = A₁ + E + 2T₂. The number of distinct fundamental frequencies is:",
+"hi": "Methane का Γvib = A₁ + E + 2T₂। अलग fundamental frequencies की संख्या:"
+},
+"answer": "D",
+"steps": [
+{
+"en": "Four (one per irrep term).",
+"hi": "चार (हर irrep term एक)।"
+}
+],
+"why_not": {
+"en": "A: modes, not frequencies.",
+"hi": "A: modes, frequencies नहीं।"
+},
+"options": [
+{
+"en": "9",
+"hi": "9"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "A molecule of N atoms has 3N degrees of freedom, because each atom can move in three directions. Three of these describe translation of the whole molecule, and three (two for a linear molecule) describe rotation; the remaining 3N − 6 (or 3N − 5 for linear molecules) are vibrations. Group theory sorts all 3N motions by symmetry. Build Γ3N from x, y, z vectors on every atom, reduce it, and then subtract the irreducible representations of the translations (those of x, y and z) and of the rotations (those of Rx, Ry and Rz), both read from the character table. What is left is Γvib, the symmetries of the normal modes.",
+"hi": "N atoms के molecule की 3N degrees of freedom हैं, क्योंकि हर atom तीन दिशाओं में चल सकता है। इनमें से तीन पूरे molecule के translation का वर्णन करती हैं, और तीन (linear molecule के लिए दो) rotation का; बची 3N − 6 (या linear molecules के लिए 3N − 5) vibrations हैं। Group theory, सभी 3N गतियों को symmetry से छाँटती है। हर atom पर x, y, z vectors से Γ3N बनाइए, घटाइए, और फिर translations (x, y और z के) और rotations (Rx, Ry और Rz के) के irreducible representations घटाइए, दोनों character table से पढ़े गए। जो बचता है वह Γvib है, normal modes की symmetries।"
+},
+{
+"en": "For water, Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂. The translations transform as z (A₁), x (B₁) and y (B₂), and the rotations as Rz (A₂), Ry (B₁) and Rx (B₂), with the molecule in the xz plane. Subtracting them leaves Γvib = 2A₁ + B₁, three vibrations, as 3N − 6 = 3 requires. The two A₁ modes keep the full C2v symmetry of the molecule: the symmetric O–H stretch and the bend. The B₁ mode, the antisymmetric stretch, is antisymmetric to the C₂ rotation and to the reflection perpendicular to the molecular plane: one O–H bond lengthens while the other shortens.",
+"hi": "पानी के लिए Γ3N = 3A₁ + A₂ + 3B₁ + 2B₂। Molecule, xz plane में होने पर translations, z (A₁), x (B₁) और y (B₂) की तरह बदलते हैं, और rotations, Rz (A₂), Ry (B₁) और Rx (B₂) की तरह। इन्हें घटाने से Γvib = 2A₁ + B₁ बचता है, तीन vibrations, जैसा 3N − 6 = 3 माँगता है। दो A₁ modes, molecule की पूरी C2v symmetry रखते हैं: symmetric O–H stretch और bend। B₁ mode, antisymmetric stretch, C₂ rotation और molecular plane के लंबवत reflection के सापेक्ष antisymmetric है: एक O–H bond लंबा होता है जबकि दूसरा छोटा।"
+},
+{
+"en": "Larger molecules follow the same route. For square planar XeF₄ (D4h, N = 5), Miessler shows that Γ3N contains fifteen dimensions; removing the translations (A2u + Eu) and rotations (A2g + Eg) leaves Γvib = A1g + B1g + B2g + A2u + B2u + 2Eu, nine vibrations in total (3N − 6 = 9), with the two Eu sets each degenerate. Drawing the actual atomic motions for each symmetry needs more work (projection operators or chemical intuition), but the count and symmetry of the modes come directly from the character table.",
+"hi": "बड़े molecules वही रास्ता follow करते हैं। Square planar XeF₄ (D4h, N = 5) के लिए Miessler दिखाते हैं कि Γ3N में पंद्रह dimensions हैं; translations (A2u + Eu) और rotations (A2g + Eg) हटाने से Γvib = A1g + B1g + B2g + A2u + B2u + 2Eu बचता है, कुल नौ vibrations (3N − 6 = 9), दोनों Eu sets degenerate। हर symmetry के लिए असली atomic गतियाँ बनाने में ज़्यादा काम चाहिए (projection operators या रासायनिक अंतर्ज्ञान), लेकिन modes की गिनती और symmetry सीधे character table से आती हैं।"
+},
+{
+"en": "Degenerate modes have the same frequency, so the number of distinct fundamental frequencies equals the number of irreducible representations in Γvib, counting each E or T once, not the number 3N − 6.",
+"hi": "Degenerate modes की frequency एक जैसी होती है, इसलिए अलग fundamental frequencies की संख्या, Γvib में irreducible representations की संख्या के बराबर है, हर E या T को एक बार गिनते हुए, 3N − 6 की संख्या नहीं।"
+},
+{
+"en": "A shortcut is often useful: instead of building Γ3N, build the representation of the internal coordinates of interest, such as bond stretches or angle bends. For the stretching modes of water, the two O–H bonds give Γ = 2, 0, 2, 0 = A₁ + B₁: one symmetric and one antisymmetric stretch. The remaining A₁ vibration must then be the bend. The same shortcut, applied to C–O bonds, is the basis of carbonyl band counting in the next topic.",
+"hi": "एक shortcut अक्सर उपयोगी है: Γ3N बनाने के बजाय रुचि के internal coordinates का representation बनाइए, जैसे bond stretches या angle bends। पानी के stretching modes के लिए दो O–H bonds, Γ = 2, 0, 2, 0 = A₁ + B₁ देते हैं: एक symmetric और एक antisymmetric stretch। बची A₁ vibration तब bend होनी चाहिए। C–O bonds पर लगाया गया यही shortcut, अगले topic में carbonyl band गिनती का आधार है।"
+}
+],
+"fig": "sy10_water_modes",
+"key": {
+"en": "3N = 3 translations + 3 rotations (2 if linear) + 3N − 6 (3N − 5) vibrations. Γvib = Γ3N − Γtrans − Γrot. H₂O: 2A₁ + B₁; NH₃: 2A₁ + 2E; XeF₄: A1g + B1g + B2g + A2u + B2u + 2Eu.",
+"hi": "3N = 3 translations + 3 rotations (linear हो तो 2) + 3N − 6 (3N − 5) vibrations। Γvib = Γ3N − Γtrans − Γrot। H₂O: 2A₁ + B₁; NH₃: 2A₁ + 2E; XeF₄: A1g + B1g + B2g + A2u + B2u + 2Eu।"
+},
+"figs": [
+"sy10_water_modes"
+]
+}
+]
+},
+"INO-03-10": {
+"examples": [
+{
+"q": {
+"en": "IR and Raman rules.",
+"hi": "IR और Raman नियम।"
+},
+"steps": [
+{
+"en": "IR: same irrep as x, y or z.",
+"hi": "IR: x, y या z जैसा irrep।"
+},
+{
+"en": "Raman: same as x², xy, …",
+"hi": "Raman: x², xy, … जैसा।"
+}
+],
+"a": {
+"en": "Check the table",
+"hi": "Table देखें"
+},
+"mols": []
+},
+{
+"q": {
+"en": "CO₂.",
+"hi": "CO₂।"
+},
+"steps": [
+{
+"en": "Symmetric stretch Σg⁺: Raman.",
+"hi": "Symmetric stretch Σg⁺: Raman।"
+},
+{
+"en": "Asymmetric stretch, bend: IR.",
+"hi": "Asymmetric stretch, bend: IR।"
+}
+],
+"a": {
+"en": "Mutual exclusion",
+"hi": "Mutual exclusion"
+},
+"mols": []
+},
+{
+"q": {
+"en": "Water.",
+"hi": "पानी।"
+},
+"steps": [
+{
+"en": "2A₁ + B₁: all IR and Raman.",
+"hi": "2A₁ + B₁: सभी IR और Raman।"
+}
+],
+"a": {
+"en": "No i: overlap allowed",
+"hi": "i नहीं: overlap allowed"
+},
+"mols": []
+},
+{
+"q": {
+"en": "W(CO)₆.",
+"hi": "W(CO)₆।"
+},
+"steps": [
+{
+"en": "Γ_CO = A₁g + Eg + T₁u.",
+"hi": "Γ_CO = A₁g + Eg + T₁u।"
+}
+],
+"a": {
+"en": "1 IR band",
+"hi": "1 IR band"
+},
+"mols": []
+},
+{
+"q": {
+"en": "cis-ML₄(CO)₂.",
+"hi": "cis-ML₄(CO)₂।"
+},
+"steps": [
+{
+"en": "C₂v: Γ_CO = A₁ + B₁.",
+"hi": "C₂v: Γ_CO = A₁ + B₁।"
+}
+],
+"a": {
+"en": "2 IR bands",
+"hi": "2 IR bands"
+},
+"mols": []
+},
+{
+"q": {
+"en": "trans-ML₄(CO)₂.",
+"hi": "trans-ML₄(CO)₂।"
+},
+"steps": [
+{
+"en": "D₄h: A₁g + A₂u.",
+"hi": "D₄h: A₁g + A₂u।"
+}
+],
+"a": {
+"en": "1 IR band",
+"hi": "1 IR band"
+},
+"mols": []
+}
+],
+"questions": [
+{
+"type": "numerical",
+"stem": {
+"en": "How many IR-active C–O stretching bands are expected for mer-[Mo(CO)₃L₃]?",
+"hi": "mer-[Mo(CO)₃L₃] के लिए कितने IR-active C–O stretching bands अपेक्षित हैं?"
+},
+"answer": "3",
+"steps": [
+{
+"en": "C2v; Γ(CO) = 3, 1, 3, 1 = 2A₁ + B₁; all IR active: 3.",
+"hi": "C2v; Γ(CO) = 3, 1, 3, 1 = 2A₁ + B₁; सभी IR active: 3।"
+}
+]
+},
+{
+"type": "assertion_reason",
+"stem": {
+"en": "Assertion (A): fac-ML₃(CO)₃ shows three IR-active C–O stretching bands.\nReason (R): In fac-ML₃(CO)₃ (C3v) the three C–O stretches span A₁ + E.",
+"hi": "Assertion (A): fac-ML₃(CO)₃ तीन IR-active C–O stretching bands दिखाता है।\nReason (R): fac-ML₃(CO)₃ (C3v) में तीन C–O stretches, A₁ + E में फैले हैं।"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A false: A₁ + E gives two bands (the E pair is degenerate). R true; three bands belong to the mer isomer.",
+"hi": "A गलत: A₁ + E दो bands देता है (E जोड़ी degenerate है)। R सही; तीन bands, mer isomer के हैं।"
+}
+],
+"why_not": {
+"en": "A is false.",
+"hi": "A गलत है।"
+},
+"options": [
+{
+"en": "A and R true; R explains A",
+"hi": "A and R true; R explains A"
+},
+{
+"en": "A and R true; R does not explain A",
+"hi": "A and R true; R does not explain A"
+},
+{
+"en": "A true, R false",
+"hi": "A true, R false"
+},
+{
+"en": "A false, R true",
+"hi": "A false, R true"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many IR-active C–O bands does trans-ML₂(CO)₂ (D2h) show?",
+"hi": "trans-ML₂(CO)₂ (D2h) कितने IR-active C–O bands दिखाता है?"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Γ = Ag + B3u; only B3u is IR active: 1.",
+"hi": "Γ = Ag + B3u; सिर्फ़ B3u IR active: 1।"
+}
+],
+"why_not": {
+"en": "B: cis isomer. C: mer. D: B3u is active.",
+"hi": "B: cis isomer। C: mer। D: B3u active है।"
+},
+"options": [
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+},
+{
+"en": "0",
+"hi": "0"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "A vibration is Raman active if its irreducible representation matches:",
+"hi": "Vibration Raman active है अगर उसका irreducible representation किससे मेल खाए:"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Polarizability components: binary products x², xy, etc.",
+"hi": "Polarizability components: binary products x², xy, आदि।"
+}
+],
+"why_not": {
+"en": "A: IR rule. B: rotations. D: too narrow.",
+"hi": "A: IR नियम। B: rotations। D: बहुत संकीर्ण।"
+},
+"options": [
+{
+"en": "x, y or z",
+"hi": "x, y or z"
+},
+{
+"en": "Rx, Ry or Rz",
+"hi": "Rx, Ry or Rz"
+},
+{
+"en": "a binary product such as x² or xy",
+"hi": "a binary product such as x² or xy"
+},
+{
+"en": "only A₁",
+"hi": "only A₁"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "How many IR-active C–O stretching bands does W(CO)₆ show?",
+"hi": "W(CO)₆ में कितने IR-active C–O stretching bands?"
+},
+"answer": "B",
+"steps": [
+{
+"en": "One (T₁u).",
+"hi": "एक (T₁u)।"
+}
+],
+"why_not": {
+"en": "C, D: count Raman modes too.",
+"hi": "C, D: Raman modes भी गिने।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "3",
+"hi": "3"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "cis-ML₄(CO)₂ (C₂v) shows how many IR-active C–O stretches?",
+"hi": "cis-ML₄(CO)₂ (C₂v) में कितने IR-active C–O stretches?"
+},
+"answer": "C",
+"steps": [
+{
+"en": "Two (A₁ + B₁).",
+"hi": "दो (A₁ + B₁)।"
+}
+],
+"why_not": {
+"en": "B: trans isomer.",
+"hi": "B: trans isomer।"
+},
+"options": [
+{
+"en": "0",
+"hi": "0"
+},
+{
+"en": "1",
+"hi": "1"
+},
+{
+"en": "2",
+"hi": "2"
+},
+{
+"en": "4",
+"hi": "4"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "The rule of mutual exclusion applies to molecules that have:",
+"hi": "Mutual exclusion का नियम किन molecules पर लागू होता?"
+},
+"answer": "D",
+"steps": [
+{
+"en": "A centre of inversion.",
+"hi": "Inversion centre।"
+}
+],
+"why_not": {
+"en": "A, B, C: not enough.",
+"hi": "A, B, C: काफ़ी नहीं।"
+},
+"options": [
+{
+"en": "a C₂ axis",
+"hi": "a C₂ axis"
+},
+{
+"en": "a mirror plane",
+"hi": "a mirror plane"
+},
+{
+"en": "no symmetry",
+"hi": "no symmetry"
+},
+{
+"en": "a centre of inversion",
+"hi": "a centre of inversion"
+}
+]
+},
+{
+"type": "mcq",
+"stem": {
+"en": "In CO₂, the symmetric O=C=O stretch is:",
+"hi": "CO₂ में symmetric O=C=O stretch:"
+},
+"answer": "A",
+"steps": [
+{
+"en": "Raman active only (Σg⁺): the dipole does not change.",
+"hi": "केवल Raman active (Σg⁺): dipole नहीं बदलता।"
+}
+],
+"why_not": {
+"en": "B: asymmetric stretch. C: forbidden by i.",
+"hi": "B: asymmetric stretch। C: i से वर्जित।"
+},
+"options": [
+{
+"en": "Raman active only",
+"hi": "Raman active only"
+},
+{
+"en": "IR active only",
+"hi": "IR active only"
+},
+{
+"en": "both IR and Raman active",
+"hi": "both IR and Raman active"
+},
+{
+"en": "inactive in both",
+"hi": "inactive in both"
+}
+]
+}
+],
+"lesson": [
+{
+"heading": {
+"en": "The idea",
+"hi": "मूल idea"
+},
+"paras": [
+{
+"en": "Group theory tells us which vibrations can be seen in infrared and Raman spectra. A vibration absorbs infrared radiation only if it changes the dipole moment of the molecule. The dipole moment is a vector with components along x, y and z, so a vibration is IR active if its irreducible representation is the same as that of x, y or z. A vibration is Raman active if it changes the polarizability, a quantity that transforms like the binary products x², y², z², xy, xz, yz and their combinations; so it is Raman active if its representation matches one of these. Both rules are read directly from the right-hand columns of the character table.",
+"hi": "Group theory बताती है कि कौन सी vibrations, infrared और Raman spectra में देखी जा सकती हैं। Vibration, infrared radiation तभी absorb करती है जब वह molecule का dipole moment बदले। Dipole moment, x, y और z पर components वाला vector है, इसलिए vibration IR active है अगर उसका irreducible representation, x, y या z जैसा हो। Vibration, Raman active है अगर वह polarizability बदले, एक मात्रा जो binary products x², y², z², xy, xz, yz और उनके combinations की तरह बदलती है; इसलिए यह Raman active है अगर इसका representation इनमें से किसी से मेल खाए। दोनों नियम सीधे character table के दाईं ओर के columns से पढ़े जाते हैं।"
+},
+{
+"en": "For water, A₁ transforms as z and as x², y², z², and B₁ as x and xz, so all three vibrations (2A₁ + B₁) are both IR and Raman active. For XeF₄ the result is more interesting. The A2u (z) and two Eu ((x, y)) modes are IR active, giving three IR bands; the A1g, B1g and B2g modes are Raman active, giving three Raman bands; and the B2u mode matches none of the functions, so it is silent in both spectra. No vibration of XeF₄ is active in both. This is a general consequence of an inversion centre: IR-active modes must be u (like x, y, z) and Raman-active modes g (like the binary products), so in centrosymmetric molecules no mode can be both. This is the rule of mutual exclusion, also used in SPC-15.",
+"hi": "पानी के लिए A₁, z और x², y², z² की तरह बदलता है, और B₁, x और xz की तरह, इसलिए तीनों vibrations (2A₁ + B₁) IR और Raman दोनों में active हैं। XeF₄ के लिए नतीजा ज़्यादा दिलचस्प है। A2u (z) और दो Eu ((x, y)) modes IR active हैं, तीन IR bands देते हुए; A1g, B1g और B2g modes, Raman active हैं, तीन Raman bands देते हुए; और B2u mode किसी function से मेल नहीं खाता, इसलिए दोनों spectra में silent है। XeF₄ की कोई vibration दोनों में active नहीं। यह inversion centre का सामान्य परिणाम है: IR-active modes, u होने चाहिए (x, y, z की तरह) और Raman-active modes, g (binary products की तरह), इसलिए centrosymmetric molecules में कोई mode दोनों नहीं हो सकता। यह rule of mutual exclusion है, जो SPC-15 में भी use होता है।"
+},
+{
+"en": "One of the most practical applications is counting C–O stretching bands in metal carbonyls, which Miessler works through for square planar ML₂(CO)₂ complexes. Treat each C–O bond as a vector; for each operation the character is the number of vectors left in place. cis-ML₂(CO)₂ is C2v, and Γ = 2, 0, 2, 0 reduces to A₁ + B₁; A₁ transforms as z and B₁ as x, so both are IR active and two C–O bands appear. trans-ML₂(CO)₂ is D2h, and Γ reduces to Ag + B3u; only B3u (x) is IR active, so one band appears. A single IR spectrum therefore distinguishes the cis and trans isomers.",
+"hi": "सबसे व्यावहारिक उपयोगों में से एक metal carbonyls में C–O stretching bands गिनना है, जिसे Miessler, square planar ML₂(CO)₂ complexes के लिए हल करते हैं। हर C–O bond को vector मानिए; हर operation के लिए character, अपनी जगह रहने वाले vectors की संख्या है। cis-ML₂(CO)₂, C2v है, और Γ = 2, 0, 2, 0, A₁ + B₁ में घटता है; A₁, z की तरह और B₁, x की तरह बदलता है, इसलिए दोनों IR active हैं और दो C–O bands आते हैं। trans-ML₂(CO)₂, D2h है, और Γ, Ag + B3u में घटता है; सिर्फ़ B3u (x) IR active है, इसलिए एक band आता है। इसलिए एक IR spectrum, cis और trans isomers को अलग कर देता है।"
+},
+{
+"en": "For three carbonyls the same method distinguishes fac and mer isomers. mer-ML₃(CO)₃ is C2v; the three C–O vectors give Γ = 3, 1, 3, 1, which reduces to 2A₁ + B₁, three IR-active bands. fac-ML₃(CO)₃ gives only two. Octahedral M(CO)₆ (Oh) has Γ = A1g + Eg + T1u, and only T1u is IR active, so it shows a single strong C–O band, while A1g and Eg appear in the Raman spectrum.",
+"hi": "तीन carbonyls के लिए वही तरीका fac और mer isomers को अलग करता है। mer-ML₃(CO)₃, C2v है; तीन C–O vectors, Γ = 3, 1, 3, 1 देते हैं, जो 2A₁ + B₁ में घटता है, तीन IR-active bands। fac-ML₃(CO)₃ सिर्फ़ दो देता है। Octahedral M(CO)₆ (Oh) का Γ = A1g + Eg + T1u है, और सिर्फ़ T1u IR active है, इसलिए यह एक ही मज़बूत C–O band दिखाता है, जबकि A1g और Eg, Raman spectrum में आते हैं।"
+}
+],
+"fig": "sy11_xef4",
+"key": {
+"en": "IR active ⇔ same irrep as x, y or z; Raman active ⇔ same as a binary product. Centrosymmetric molecules: mutual exclusion. Carbonyls: cis-ML₂(CO)₂ 2 bands, trans 1; fac-ML₃(CO)₃ 2, mer 3; M(CO)₆ 1.",
+"hi": "IR active ⇔ x, y या z जैसा irrep; Raman active ⇔ किसी binary product जैसा। Centrosymmetric molecules: mutual exclusion। Carbonyls: cis-ML₂(CO)₂ 2 bands, trans 1; fac-ML₃(CO)₃ 2, mer 3; M(CO)₆ 1।"
+},
+"figs": [
+"sy11_xef4",
+"sy12_carbonyls"
+]
+}
+]
+}
+}
+}
