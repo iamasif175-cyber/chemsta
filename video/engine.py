@@ -93,6 +93,23 @@ def tts(text, lang, path):
     if p.returncode: raise RuntimeError(p.stderr.decode()[-500:])
     os.replace(tmp, path)
 
+def cap_chunks(text, limit=112):
+    """Split a narration line into caption pieces of at most two lines each."""
+    import re as _re
+    text = " ".join(text.split())
+    if len(text) <= limit: return [text]
+    parts = [p for p in _re.split(r"(?<=[.!?।;:,])\s+", text) if p]
+    out, cur = [], ""
+    for p in parts:
+        while len(p) > limit:
+            cut = p[:limit].rsplit(" ", 1)[0] or p[:limit]
+            if cur: out.append(cur); cur = ""
+            out.append(cut); p = p[len(cut):].strip()
+        if cur and len(cur) + 1 + len(p) > limit: out.append(cur); cur = p
+        else: cur = (cur + " " + p).strip()
+    if cur: out.append(cur)
+    return out
+
 def short_cap(text, limit=220):
     """Captions stay within two lines (~110 characters each): keep whole sentences up to `limit`
     characters, else cut at a word boundary with an ellipsis. The narration itself is unchanged;
@@ -167,51 +184,57 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#E64980,#9C36B5,#3B3FB0);transform-origin:left}
 .molp{position:absolute;left:820px;right:40px;top:300px;display:flex;flex-direction:column;gap:12px}
 .mc{background:#fff;border-radius:16px;padding:10px 12px 6px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);text-align:center}
-.mc .ml{font-size:17px;color:#5B6270;font-weight:600;margin-top:2px}
+.mc .ml{font-size:22px;color:#5B6270;font-weight:600;margin-top:2px}
 .hexes{position:absolute;inset:0;overflow:hidden;opacity:.18}
 .hexes svg{position:absolute}
 @keyframes drift{from{transform:translate(0,0) rotate(0deg)}to{transform:translate(-60px,-40px) rotate(40deg)}}
 .pt b,.st b{color:#3B3FB0}
-.card .num{display:inline-flex;width:44px;height:44px;border-radius:50%;color:#fff;font-weight:800;font-size:22px;align-items:center;justify-content:center;margin-bottom:12px}
-.top{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 40px;background:#fff;border-bottom:1px solid #E3E0EA}
-.top svg{width:34px;height:34px}
-.top .crumb{font-size:17px;color:#5B6270;font-weight:600;letter-spacing:.01em}
+.card .num{display:inline-flex;width:52px;height:52px;border-radius:50%;color:#fff;font-weight:800;font-size:26px;align-items:center;justify-content:center;margin-bottom:12px}
+.top{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 32px;background:#fff;border-bottom:1px solid #E3E0EA}
+.top svg{width:36px;height:36px}
+.top .crumb{font-size:23px;color:#5B6270;font-weight:600;letter-spacing:.01em}
 .top .crumb b{color:#141820}
-.stitle{position:absolute;left:40px;right:40px;top:84px;font-size:38px;font-weight:800;letter-spacing:-.01em;line-height:1.1}
-.cap{position:absolute;left:120px;right:120px;bottom:22px;min-height:54px;display:flex;align-items:center;justify-content:center;text-align:center}
-.cap span{position:absolute;background:rgba(14,18,34,.86);color:#fff;font-size:22px;line-height:1.3;padding:8px 16px;border-radius:10px;max-width:1040px}
-.fig{position:absolute;left:40px;top:150px;width:700px;height:440px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:18px}
+.stitle{position:absolute;left:32px;right:32px;top:78px;font-size:50px;font-weight:800;letter-spacing:-.01em;line-height:1.05}
+.cap{position:absolute;left:60px;right:60px;bottom:14px;min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cap span{position:absolute;background:rgba(14,18,34,.88);color:#fff;font-size:34px;line-height:1.25;padding:8px 18px;border-radius:12px;max-width:1160px}
+.fig{position:absolute;left:24px;top:140px;width:740px;height:450px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:12px}
 .fig svg{width:100%;height:100%}
-.fig.wide{width:1200px;height:345px;padding:10px 24px}
-.fig.tall{left:30px;top:136px;width:780px;height:480px;padding:10px}
-.side.tall{left:830px}
-.side.row .pt,.side.row .eqn{flex:1 1 30%;font-size:22px}
-.side{position:absolute;left:770px;right:40px;top:150px;display:flex;flex-direction:column;gap:14px}
-.pt{background:#fff;border-radius:14px;padding:14px 18px;font-size:23px;line-height:1.3;border-left:6px solid #9C36B5;box-shadow:0 1px 0 #E3E0EA}
+.fig.wide{width:1232px;height:330px;padding:8px 16px}
+.fig.tall{left:24px;top:136px;width:800px;height:458px;padding:8px}
+.side{position:absolute;left:784px;right:24px;top:140px;display:flex;flex-direction:column;gap:14px;font-size:38px}
+.side.tall{left:844px}
+.side.row{left:24px;right:24px;top:482px;flex-direction:row;flex-wrap:wrap}
+.side.row .pt,.side.row .eqn{flex:1 1 30%}
+.swap{position:absolute}
+.swap > div{position:absolute;left:0;right:0;top:0}
+.pt{background:#fff;border-radius:14px;padding:.45em .6em;font-size:1em;line-height:1.28;border-left:7px solid #9C36B5;box-shadow:0 1px 0 #E3E0EA}
 .pt.k{border-left-color:#3B3FB0;background:#EEF0FF;font-weight:700}
-.eqn{font-size:30px;font-weight:700;text-align:center;background:#141820;color:#fff;border-radius:14px;padding:14px 18px;font-variant-numeric:lining-nums}
-.eqbig{position:absolute;left:40px;right:40px;top:190px;text-align:center;font-size:54px;font-weight:800}
-.below{position:absolute;left:40px;right:40px;top:300px;display:flex;flex-direction:column;gap:14px;align-items:center}
-.below .pt{width:960px}
-.q{position:absolute;left:40px;right:40px;top:150px;z-index:2;background:#fff;border-radius:18px;padding:22px 28px;font-size:27px;line-height:1.35;box-shadow:0 1px 0 #E3E0EA;border-top:6px solid #3B3FB0}
-.q .lab{font-size:16px;font-weight:800;letter-spacing:.08em;color:#3B3FB0;text-transform:uppercase;margin-bottom:6px}
-.steps{position:absolute;left:40px;right:40px;display:flex;flex-direction:column;gap:12px}
-.st{display:flex;gap:14px;align-items:flex-start;font-size:25px;line-height:1.3}
-.st .n{flex:none;width:36px;height:36px;border-radius:50%;background:#3B3FB0;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:19px;margin-top:1px}
-.ans{background:#DFF5EA;border:2px solid #1F8A5B;border-radius:14px;padding:14px 18px;font-size:27px;font-weight:800;color:#0F5E3C}
-.cards{position:absolute;left:40px;right:40px;top:160px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#fff;border-radius:18px;padding:22px;font-size:24px;line-height:1.35;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);border-top:8px solid #9C36B5;min-height:300px}
-.card h3{font-size:30px;margin-bottom:10px}
-.opts{position:absolute;left:40px;right:40px;top:330px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.opt{background:#fff;border:2px solid #E3E0EA;border-radius:14px;padding:16px 20px;font-size:26px}
-.opt b{display:inline-block;width:38px;color:#3B3FB0}
-.timer{position:absolute;right:40px;top:84px;width:220px;height:10px;border-radius:6px;background:#E3E0EA;overflow:hidden}
+.eqn{font-size:1.2em;font-weight:700;text-align:center;background:#141820;color:#fff;border-radius:14px;padding:.4em .6em;font-variant-numeric:lining-nums}
+.eqbig{position:absolute;left:32px;right:32px;top:170px;text-align:center;font-size:60px;font-weight:800}
+.below{position:absolute;left:32px;right:32px;top:156px;display:flex;flex-direction:column;gap:16px;align-items:center;font-size:42px}
+.below .pt{width:1180px}
+.below.swap > div{left:0;right:0;margin:0 auto}
+.exw{position:absolute;left:32px;top:136px;display:flex;flex-direction:column;gap:16px;font-size:38px}
+.q{position:relative;background:#fff;border-radius:18px;padding:.6em .8em;font-size:1.06em;line-height:1.3;box-shadow:0 1px 0 #E3E0EA;border-top:6px solid #3B3FB0}
+.q .lab{font-size:.62em;font-weight:800;letter-spacing:.08em;color:#3B3FB0;text-transform:uppercase;margin-bottom:4px}
+.steps{display:flex;flex-direction:column;gap:12px}
+.st{display:flex;gap:14px;align-items:flex-start;font-size:1em;line-height:1.28}
+.st .n{flex:none;width:1.35em;height:1.35em;border-radius:50%;background:#3B3FB0;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.8em;margin-top:.1em}
+.ans{background:#DFF5EA;border:2px solid #1F8A5B;border-radius:14px;padding:.4em .6em;font-size:1.06em;font-weight:800;color:#0F5E3C}
+.cards{position:absolute;left:32px;right:32px;top:150px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;font-size:34px}
+.card{background:#fff;border-radius:18px;padding:22px;font-size:1em;line-height:1.3;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);border-top:8px solid #9C36B5;min-height:300px}
+.card h3{font-size:1.25em;margin-bottom:8px;line-height:1.1}
+.qz{position:absolute;left:32px;right:32px;top:140px;display:flex;flex-direction:column;gap:16px;font-size:38px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.opt{background:#fff;border:2px solid #E3E0EA;border-radius:14px;padding:.4em .6em;font-size:1em;line-height:1.25}
+.opt b{display:inline-block;width:1.3em;color:#3B3FB0}
+.timer{position:absolute;right:24px;top:20px;width:180px;height:10px;border-radius:6px;background:#E3E0EA;overflow:hidden}
 .timer i{display:block;height:100%;background:#9C36B5;transform-origin:left}
 .hero{position:absolute;inset:0;background:__GRAD__;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 110px}
 .hero .mark{width:120px;height:120px;margin-bottom:34px}
-.hero .kick{font-size:24px;font-weight:700;opacity:.85;letter-spacing:.04em}
-.hero h1{font-size:64px;line-height:1.05;margin:10px 0 18px;font-weight:800;max-width:1000px}
-.hero p{font-size:28px;opacity:.9;max-width:980px;line-height:1.3}
+.hero .kick{font-size:28px;font-weight:700;opacity:.85;letter-spacing:.04em}
+.hero h1{font-size:74px;line-height:1.04;margin:10px 0 18px;font-weight:800;max-width:1060px}
+.hero p{font-size:34px;opacity:.9;max-width:980px;line-height:1.3}
 """.replace("__GRAD__", GRAD)
 
 def icon_svg():
@@ -263,25 +286,36 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
             else:
                 wide = " wide" if is_wide else ""
             b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
-            side = 'style="left:40px;right:40px;top:512px;flex-direction:row;flex-wrap:wrap"' if is_wide else ""
-            b.append(f'<div class="side{" row" if is_wide else ""}{" tall" if wide == " tall" else ""}" {side}>')
+            items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
+            swap = len(items) > 2
+            if swap:      # one point at a time, big: the point being spoken
+                place = "left:24px;right:24px;top:482px" if is_wide else ("left:844px;right:24px;top:136px" if wide == " tall" else "left:784px;right:24px;top:140px")
+                b.append(f'<div class="side swap" data-fit style="{place}">')
+            else:
+                b.append(f'<div class="side{" row" if is_wide else ""}{" tall" if wide == " tall" else ""}" data-fit>')
         else:
-            b.append('<div class="below">')
-        for i, beat in enumerate(sc["beats"]):
-            for item in beat.get("show", []):
-                cls = {"pt": "pt", "key": "pt k", "eq": "eqn"}[item[0]]
-                b.append(f'<div class="{cls}" {an(starts[i] + 0.15)}>{item[1]}</div>')
+            items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
+            swap = len(items) > 3
+            b.append(f'<div class="below{" swap" if swap else ""}" data-fit>')
+        for n_, (i, item) in enumerate(items):
+            cls = {"pt": "pt", "key": "pt k", "eq": "eqn"}[item[0]]
+            if swap and n_ + 1 < len(items):
+                nxt = starts[items[n_ + 1][0]]
+                st_ = f'style="animation:fin .45s ease-out {starts[i] + 0.15:.3f}s both,out .25s ease-in {max(nxt - 0.1, starts[i] + 0.5):.3f}s forwards"'
+            else:
+                st_ = an(starts[i] + 0.15)
+            b.append(f'<div class="{cls}" {st_}>{item[1]}</div>')
         b.append('</div>')
         if sc.get("big"): b.append(f'<div class="eqbig" {an(starts[0]+0.1)}>{sc["big"]}</div>')
     elif k == "example":
         if sc.get("mols"):
-            b.append('<div class="molp" style="top:150px">' + "".join(
-                f'<div class="mc" style="animation:pop .45s ease-out {starts[0] + 0.5 + j * 0.35:.3f}s both">{mol_svg(sm, 380, 112 if len(sc["mols"]) > 2 else 150)}<div class="ml">{esc(lb)}</div></div>'
+            b.append('<div class="molp" style="top:136px;left:auto;width:340px;right:24px">' + "".join(
+                f'<div class="mc" style="animation:pop .45s ease-out {starts[0] + 0.5 + j * 0.35:.3f}s both">{mol_svg(sm, 316, 112 if len(sc["mols"]) > 2 else 150)}<div class="ml">{esc(lb)}</div></div>'
                 for j, (sm, lb) in enumerate(sc["mols"][:3])) + '</div>')
-        colr = 480 if sc.get("mols") else 40
-        b.append(f'<div style="position:absolute;left:40px;right:{colr}px;top:150px;display:flex;flex-direction:column;gap:20px">')
-        b.append(f'<div class="q" style="position:static" {an(starts[0] + 0.1)}><div class="lab">{esc(sc["label"])}</div>{sc["q"]}</div>')
-        b.append('<div class="steps" style="position:static">')
+        colr = 380 if sc.get("mols") else 32
+        b.append(f'<div class="exw" data-fit style="right:{colr}px">')
+        b.append(f'<div class="q" {an(starts[0] + 0.1)}><div class="lab">{esc(sc["label"])}</div>{sc["q"]}</div>')
+        b.append('<div class="steps">')
         n = 0
         for i, beat in enumerate(sc["beats"]):
             for item in beat.get("show", []):
@@ -293,27 +327,32 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
         b.append('</div>')
         b.append('</div>')
     elif k == "recap":
-        b.append('<div class="cards">')
+        b.append('<div class="cards" data-fit>')
         for i, beat in enumerate(sc["beats"]):
             for item in beat.get("show", []):
                 b.append(f'<div class="card" style="border-top-color:{item[2]};animation:fin .5s ease-out {starts[i]+0.1:.3f}s both">'
                          f'<div class="num" style="background:{item[2]}">{i+1}</div><h3>{item[0]}</h3>{item[1]}</div>')
         b.append('</div>')
     elif k == "quiz":
-        b.append(f'<div class="q" {an(starts[0] + 0.1)}><div class="lab">{esc(lab["quick"])}</div>{sc["q"]}</div>')
         tw = sc["think_beat"]; t_think = starts[tw]; d_think = durs[tw]
-        b.append(f'<div class="timer" {an(t_think, "fade .3s")}><i style="animation:bar {d_think:.2f}s linear {t_think:.3f}s both"></i></div>')
+        timer = f'<div class="timer" {an(t_think, "fade .3s")}><i style="animation:bar {d_think:.2f}s linear {t_think:.3f}s both"></i></div>'
+        b.append(f'<div class="qz" data-fit><div class="q" {an(starts[0] + 0.1)}>{timer}<div class="lab">{esc(lab["quick"])}</div>{sc["q"]}</div>')
         b.append('<div class="opts">')
         for j, o in enumerate(sc["opts"]):
             hl = f',hl .5s ease-out {starts[sc["reveal_beat"]] + 0.1:.3f}s forwards' if j == sc["answer"] else ""
             b.append(f'<div class="opt" style="animation:fin .45s ease-out {starts[0] + 0.6 + j*0.25:.3f}s both{hl}"><b>{"ABCD"[j]}</b>{o}</div>')
-        b.append('</div>')
+        b.append('</div></div>')
     # captions: one per beat, fades out at the next beat
     b.append('<div class="cap">')
     for i, beat in enumerate(sc["beats"]):
         if not beat.get("say"): continue
-        end = starts[i] + durs[i] + GAP * 0.6
-        b.append(f'<span style="opacity:0;animation:fade .25s ease-out {starts[i]:.3f}s forwards,out .2s ease-in {end:.3f}s forwards">{esc(short_cap(beat.get("cap", beat["say"])))}</span>')
+        chunks = cap_chunks(beat.get("cap", beat["say"]))      # long lines: shown piece by piece, timed by length
+        tot = sum(len(c) for c in chunks) or 1; t0 = starts[i]
+        for ci, c in enumerate(chunks):
+            d = durs[i] * len(c) / tot
+            end = t0 + d + (GAP * 0.6 if ci == len(chunks) - 1 else -0.05)
+            b.append(f'<span style="opacity:0;animation:fade .2s ease-out {t0:.3f}s forwards,out .15s ease-in {end:.3f}s forwards">{esc(c)}</span>')
+            t0 += d
     b.append('</div>')
     return "".join(b)
 
@@ -322,7 +361,11 @@ def page(body, lang, std=True):
             f'<style>{open(os.path.join(HERE, "fig.css")).read()}</style></head><body class="{"std" if std else ""}">{body}</body></html>')
 
 # ---------------------------------------------------------------- render
-FIT_JS = """document.querySelectorAll('.fig > svg').forEach(s => {
+FIT_JS = """document.querySelectorAll('[data-fit]').forEach(el => {
+  const lim = 598; let fs = parseFloat(getComputedStyle(el).fontSize);
+  const bottom = () => Math.max(el.getBoundingClientRect().bottom, ...[...el.querySelectorAll('*')].map(c => c.getBoundingClientRect().bottom));
+  for (let i = 0; i < 30 && bottom() > lim && fs > 19; i++) { fs *= 0.95; el.style.fontSize = fs + 'px'; } });
+document.querySelectorAll('.fig > svg').forEach(s => {
   try { const b = s.getBBox(); if (!b.width || !b.height) return;
         const p = Math.max(6, 0.02 * Math.max(b.width, b.height));
         s.setAttribute('viewBox', [b.x - p, b.y - p, b.width + 2 * p, b.height + 2 * p].join(' ')); } catch (e) {} })"""   # figures fill their box
