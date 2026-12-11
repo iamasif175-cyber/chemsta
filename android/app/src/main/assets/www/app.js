@@ -277,7 +277,8 @@
       const t = d.topics[idx];
       const words = (t.html.replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<span class="hi"[\s\S]*?<\/span>|<p class="hi[\s\S]*?<\/p>/g, "").replace(/<[^>]+>/g, " ").match(/\S+/g) || []).length;
       head = `<div class="reader-h"><span class="mini b-${c.b.block}">${t.n}</span><span class="tn">Topic ${t.n} of ${c.tp.length} · about ${Math.max(2, Math.round(words / 170))} min · ${t.nfig} ${t.nfig === 1 ? "figure" : "figures"}</span></div><h1>${bi(t.t)}</h1>`;
-      body = vidCard(c.id, tid) + t.html + (t.rec ? `<section class="recap"><h2>${T("Concepts in this topic", "इस topic के concepts")}</h2>${t.rec}</section>` : "");
+      const vEnd = vidOf(c.id, tid) ? `<section class="vend"><h2>${ic("play")}${T("Watch the video lesson", "Video lesson देखें")}</h2><p class="small muted">${T("Finished reading? Watch the animated lesson for this topic to see it explained step by step.", "पढ़ना पूरा हुआ? इस topic का animated lesson देखें, step by step समझने के लिए।")}</p>${vidCard(c.id, tid, bi(t.t))}</section>` : "";
+      body = vidCard(c.id, tid) + t.html + (t.rec ? `<section class="recap"><h2>${T("Concepts in this topic", "इस topic के concepts")}</h2>${t.rec}</section>` : "") + vEnd;
       const nx = c.tp[idx + 1];
       tail = `<div class="endbar">${t.nq ? `<a class="btn tonal" href="#/quiz/${c.id}/${tid}">${ic("quiz")}${T(`Practice · ${t.nq}`, `Practice · ${t.nq}`)}</a>` : ""}
         <button class="btn filled" type="button" id="doneBtn">${ic("check")}${nx ? T("Done · next topic", "पूरा · अगला topic") : T("Done · back to chapter", "पूरा · chapter पर लौटें")}</button></div>`;

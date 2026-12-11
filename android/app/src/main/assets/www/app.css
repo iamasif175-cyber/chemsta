@@ -409,3 +409,8 @@ body.lang-en .vl-hi, body.lang-hi .vl-en { display: none }
 /* wide figures fit the phone; a label invites a tap for the full-screen, zoomable view */
 .figbox.wide .zoomhint { position: static; margin: 6px 0 0 auto; width: fit-content; height: 26px; padding: 0 10px 0 6px; gap: 4px; display: flex; align-items: center; border-radius: 99px; font-size: .75rem; font-weight: 600; line-height: 1 }
 .figbox.wide .zoomhint svg { width: 15px; height: 15px }
+.vend { margin: 28px 0 8px; padding-top: 18px; border-top: 1px solid var(--line) }
+.vend h2 { font-size: 1rem; margin: 0 0 4px; display: flex; align-items: center; gap: 8px }
+.vend h2 svg { width: 20px; height: 20px; color: var(--c) }
+.vend > p { margin: 0 0 12px }
+.vend .vcard { margin-bottom: 8px }
