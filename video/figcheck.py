@@ -22,7 +22,7 @@ JS = r"""() => {
   const scale = Math.min(bw / vb.width, bh / vb.height), pxScale = scale * vb.width / R.width;   // user units -> frame px; screen px -> frame px
   const rect = e => { const r = e.getBoundingClientRect(); return {x: r.left - R.left, y: r.top - R.top, w: r.width, h: r.height}; };
   const texts = [...svg.querySelectorAll('text')].filter(t => t.textContent.trim() && getComputedStyle(t).display !== 'none' && !t.closest('svg svg'));
-  const T = texts.map(t => ({s: t.textContent.trim().slice(0, 40), r: rect(t), fs: parseFloat(getComputedStyle(t).fontSize) * (t.getScreenCTM().a / svg.getScreenCTM().a) * scale}));
+  const T = texts.map(t => ({s: t.textContent.trim().slice(0, 40), r: rect(t), fs: parseFloat(getComputedStyle(t).fontSize) * (Math.hypot(t.getScreenCTM().a, t.getScreenCTM().b) / svg.getScreenCTM().a) * scale}));
   // molecule drawings (RDKit): atom labels are glyph paths class atom-N; estimate their font size from glyph height
   const mol = {};
   for (const pth of svg.querySelectorAll('svg svg path[class^="atom-"]')) {
@@ -48,7 +48,7 @@ JS = r"""() => {
   const boxes = T.map(t => ({s: t.s, r: shrink(t.r)}));
   const M = svg.getScreenCTM();
   const pt = (x, y) => { const p = svg.createSVGPoint(); p.x = x; p.y = y; const q = p.matrixTransform(M); return [q.x - R.left, q.y - R.top]; };
-  const strokes = [...svg.querySelectorAll('line, path, polyline')].filter(e => !e.closest('svg svg') && getComputedStyle(e).stroke !== 'none');
+  const strokes = [...svg.querySelectorAll('line, path, polyline')].filter(e => !e.closest('svg svg') && getComputedStyle(e).stroke !== 'none' && !/\bfk-[ab]\b/.test(e.getAttribute('class') || ''));   // orbital lobes are drawn behind atoms on purpose
   const seen = new Set();
   for (const e of strokes) {
     let pts = [];
