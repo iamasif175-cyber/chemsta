@@ -212,7 +212,7 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .pt{background:#fff;border-radius:14px;padding:.45em .6em;font-size:1em;line-height:1.28;border-left:7px solid #9C36B5;box-shadow:0 1px 0 #E3E0EA}
 .pt.k{border-left-color:#3B3FB0;background:#EEF0FF;font-weight:700}
 .eqn{font-size:1.2em;font-weight:700;text-align:center;background:#141820;color:#fff;border-radius:14px;padding:.4em .6em;font-variant-numeric:lining-nums}
-.eqbig{position:absolute;left:32px;right:32px;top:170px;text-align:center;font-size:60px;font-weight:800}
+.eqbig{position:absolute;left:32px;right:32px;top:150px;text-align:center;font-size:60px;font-weight:800}
 .below{position:absolute;left:32px;right:32px;top:156px;display:flex;flex-direction:column;gap:16px;align-items:center;font-size:42px}
 .below .pt{width:1180px}
 .below.swap > div{left:0;right:0;margin:0 auto}
@@ -312,7 +312,7 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
         else:
             items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
             swap = len(items) > 3
-            b.append(f'<div class="below{" swap" if swap else ""}" data-fit>')
+            b.append(f'<div class="below{" swap" if swap else ""}" data-fit' + (' style="top:270px"' if sc.get("big") else '') + '>')
         for n_, (i, item) in enumerate(items):
             cls = {"pt": "pt", "key": "pt k", "eq": "eqn"}[item[0]]
             if swap and n_ + 1 < len(items):
@@ -434,6 +434,8 @@ def spoken_hindi(V):
         for b in sc.get("beats", []):
             if b.get("say") and b["say"].strip() in M:
                 b["say"] = M[b["say"].strip()]
+            if b.get("cap") and re.search(r"[A-Za-z]", b["cap"]):
+                del b["cap"]          # Hinglish caption (pilot scripts): show the spoken Devanagari line instead
     return V
 
 async def main(script, out_dir, only=None, stills=None, lang=None):
