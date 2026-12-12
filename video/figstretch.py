@@ -1,0 +1,55 @@
+"""Stretch a drawn figure vertically (for the video): every y coordinate is multiplied by sy,
+text sizes and circle radii stay the same, so stacked labels get more room.  Not for molecule plates."""
+import re
+
+def _num(v, k): return f"{float(v) * k:.1f}"
+
+def _path(d, sy):
+    out, toks = [], re.findall(r"[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?", d)
+    cmd, i, vals = None, 0, []
+    res = []
+    j = 0
+    while j < len(toks):
+        t = toks[j]
+        if re.match(r"[A-Za-z]", t):
+            cmd = t; res.append(t); j += 1; continue
+        c = cmd.upper()
+        if c in "MLTCSQ":
+            n = {"M": 2, "L": 2, "T": 2, "C": 6, "S": 4, "Q": 4}[c]
+            grp = toks[j:j + n]
+            res.append(" ".join(f"{float(v) * (sy if k % 2 else 1):.1f}" for k, v in enumerate(grp))); j += n
+        elif c == "H":
+            res.append(toks[j]); j += 1
+        elif c == "V":
+            res.append(_num(toks[j], sy)); j += 1
+        elif c == "A":
+            g = toks[j:j + 7]
+            g[1] = _num(g[1], sy); g[6] = _num(g[6], sy)
+            res.append(" ".join(g)); j += 7
+        else:
+            res.append(t); j += 1
+    return " ".join(res)
+
+def vstretch(svg, sy):
+    if "<svg" in svg[10:]:          # nested svg (molecules): leave alone
+        return svg
+    def vb(m):
+        a = m.group(1).split(); a[3] = f"{float(a[3]) * sy:.0f}"; return f'viewBox="{" ".join(a)}"'
+    svg = re.sub(r'viewBox="([^"]+)"', vb, svg, count=1)
+    svg = re.sub(r'\b(y|y1|y2|cy|height)="(-?[\d.]+)"', lambda m: f'{m.group(1)}="{_num(m.group(2), sy)}"', svg)
+    svg = re.sub(r'points="([^"]+)"', lambda m: 'points="' + " ".join(f"{p.split(',')[0]},{float(p.split(',')[1]) * sy:.1f}" for p in m.group(1).split()) + '"', svg)
+    svg = re.sub(r'\bd="([^"]+)"', lambda m: f'd="{_path(m.group(1), sy)}"', svg)
+    svg = re.sub(r'rotate\((-?[\d.]+) (-?[\d.]+) (-?[\d.]+)\)', lambda m: f"rotate({m.group(1)} {m.group(2)} {float(m.group(3)) * sy:.1f})", svg)
+    return svg
+
+
+def frame_scale(w, h):
+    """Video frame scale: wide box 1200x314 when w/h >= 1.9, else tall box 784x442."""
+    return min(1200 / w, 314 / h) if w / h >= 1.9 else min(784 / w, 442 / h)
+
+
+def maybe(svg, w, h, target=480):
+    """Stretch vertically to `target` only when that gives a larger frame scale (keeps drawings undistorted otherwise)."""
+    if h < target and frame_scale(w, target) > frame_scale(w, h) * 1.02:
+        return vstretch(svg, target / h)
+    return svg
