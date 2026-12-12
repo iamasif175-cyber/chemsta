@@ -147,7 +147,9 @@ def animate_svg(svg, t0, t_struct, t_arrow):
     xs = [xof(e) for e in struct]; lo, hi = (min(xs), max(xs)) if xs else (0, 1)
     for e, x in zip(struct, xs):
         d = t0 + (x - lo) / max(1e-6, hi - lo) * t_struct
-        out.append(_add_style(e, f"animation:fin .45s ease-out {d:.3f}s both"))
+        tag = e[:e.find('>')]
+        anim = "fade .45s" if ' transform=' in tag else "fin .45s"   # CSS transform would wipe a rotate()/translate() attribute
+        out.append(_add_style(e, f"animation:{anim} ease-out {d:.3f}s both"))
     for i, e in enumerate(arrows):
         d = t_arrow + i * 0.9
         e = e.replace('<path', '<path pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"', 1)
