@@ -53,3 +53,21 @@ def maybe(svg, w, h, target=480):
     if h < target and frame_scale(w, target) > frame_scale(w, h) * 1.02:
         return vstretch(svg, target / h)
     return svg
+
+
+def auto(fn, cap=1.6, base=12):
+    """Draw fn() for the video: pick TEXT_SCALE so `base`-size text reaches ~18 px in the frame
+    (capped at `cap`), stretch only when that helps. Plates (fn returns a string) pass through."""
+    import math, figkit
+    figkit.TEXT_SCALE, figkit.INK_TEXT = 1.0, False
+    g = fn()
+    if isinstance(g, str):
+        return g
+    fs = frame_scale(g.w, g.h)
+    ts = min(cap, max(1.0, math.ceil(18.2 / (base * fs) * 20) / 20))
+    figkit.TEXT_SCALE, figkit.INK_TEXT = ts, True
+    r = fn(); w, h = r.w, r.h; r = r.svg()
+    if ts >= cap:
+        r = maybe(r, w, h)
+    figkit.TEXT_SCALE, figkit.INK_TEXT = 1.0, False
+    return r
