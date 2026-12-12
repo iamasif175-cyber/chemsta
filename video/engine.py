@@ -379,10 +379,13 @@ FIT_JS = """document.querySelectorAll('[data-fit]').forEach(el => {
   const lim = 598; let fs = parseFloat(getComputedStyle(el).fontSize);
   const bottom = () => Math.max(el.getBoundingClientRect().bottom, ...[...el.querySelectorAll('*')].map(c => c.getBoundingClientRect().bottom));
   for (let i = 0; i < 30 && bottom() > lim && fs > 19; i++) { fs *= 0.95; el.style.fontSize = fs + 'px'; } });
+const _na = document.createElement('style'); _na.textContent = '.fig svg *{animation:none!important}';
+document.head.append(_na);   // measure the finished drawing, not the reveal's first frame (elements start 8 units low)
 document.querySelectorAll('.fig > svg').forEach(s => {
   try { const b = s.getBBox(); if (!b.width || !b.height) return;
         const p = Math.max(6, 0.02 * Math.max(b.width, b.height));
-        s.setAttribute('viewBox', [b.x - p, b.y - p, b.width + 2 * p, b.height + 2 * p].join(' ')); } catch (e) {} })"""   # figures fill their box
+        s.setAttribute('viewBox', [b.x - p, b.y - p, b.width + 2 * p, b.height + 2 * p].join(' ')); } catch (e) {} });
+_na.remove()"""   # figures fill their box
 
 async def render_scene(pw_page, html_path, dur, out_mp4):
     await pw_page.goto("file://" + html_path)
