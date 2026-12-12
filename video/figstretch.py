@@ -64,10 +64,16 @@ def auto(fn, cap=1.6, base=12):
     if isinstance(g, str):
         return g
     fs = frame_scale(g.w, g.h)
+    pad_h = g.w / 1.87                      # a wide-but-tall figure: declare a taller canvas (no stretch) so the
+    padded = g.w / g.h >= 1.9 and frame_scale(g.w, pad_h) > fs * 1.03   # video uses the tall box; it crops to content anyway
+    if padded: fs = frame_scale(g.w, pad_h)
     ts = min(cap, max(1.0, math.ceil(18.2 / (base * fs) * 20) / 20))
     figkit.TEXT_SCALE, figkit.INK_TEXT = ts, True
     r = fn(); w, h = r.w, r.h; r = r.svg()
-    if ts >= cap:
+    if padded:
+        import re as _re
+        r = _re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="0 0 {m.group(1)} {pad_h:.0f}"', r, count=1)
+    elif ts >= cap:
         r = maybe(r, w, h)
     figkit.TEXT_SCALE, figkit.INK_TEXT = 1.0, False
     return r
