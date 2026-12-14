@@ -148,8 +148,7 @@ def _lesson_scenes(tid, used=()):
             beats.append(("Key point. " + sec["key"]["en"], "Key point। " + sec["key"]["hi"], [("key", sec["key"]["en"], sec["key"]["hi"])]))
         cands = [FIG + cid + "/" + f + ".svg" for f in sec.get("figs", [])]
         cands = [c for c in cands if _os.path.exists(c)]
-        fresh = [c for c in cands if _os.path.basename(c) not in used]     # prefer figures the video has not shown
-        order = fresh + [c for c in cands if c not in fresh]
+        order = [c for c in cands if _os.path.basename(c) not in used]     # only figures the video has not shown yet
         parts = [beats[i:i + 3] for i in range(0, len(beats), 3)]          # short parts, so the screen moves on
         if len(parts) > 1 and len(parts[-1]) == 1: last = parts.pop(); parts[-1] += last
         group = []
