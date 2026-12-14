@@ -203,7 +203,7 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .fig svg{width:100%;height:100%}
 .fig.wide{width:1232px;height:330px;padding:8px 16px}
 .fig.tall{left:20px;top:136px;width:964px;height:462px;padding:8px}
-.side{position:absolute;left:1000px;right:20px;top:136px;display:flex;flex-direction:column;gap:12px;font-size:31px}
+.side{position:absolute;left:1000px;right:20px;top:136px;display:flex;flex-direction:column;gap:12px;font-size:31px;overflow-wrap:anywhere}
 .side.tall{left:1000px}
 .fig.nf{width:800px}
 .side.nf{left:840px;font-size:34px}
