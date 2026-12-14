@@ -196,7 +196,7 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .top svg{width:36px;height:36px}
 .top .crumb{font-size:23px;color:#5B6270;font-weight:600;letter-spacing:.01em}
 .top .crumb b{color:#141820}
-.stitle{position:absolute;left:32px;right:32px;top:78px;font-size:50px;font-weight:800;letter-spacing:-.01em;line-height:1.05}
+.stitle{position:absolute;left:32px;right:32px;top:78px;font-size:50px;font-weight:800;letter-spacing:-.01em;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cap{position:absolute;left:60px;right:60px;bottom:14px;min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center}
 .cap span{position:absolute;background:rgba(14,18,34,.88);color:#fff;font-size:34px;line-height:1.25;padding:8px 18px;border-radius:12px;max-width:1160px}
 .fig{position:absolute;left:20px;top:136px;width:964px;height:462px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:12px}
@@ -277,7 +277,9 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
         b.append('<div class="prog">' + "".join(
             f'<i style="transform:scaleX({(offset + starts[i]) / vtotal:.4f});animation:fade .4s ease-out {starts[i]:.3f}s both"></i>'
             for i in range(len(sc["beats"]))) + '</div>')
-        if sc.get("heading"): b.append(f'<div class="stitle" {an(0.05)}>{esc(sc["heading"])}</div>')
+        if sc.get("heading"):
+            _hl = len(sc["heading"]); _hs = min(50, max(32, int(1840 / (0.72 * _hl))))   # one line: shrink long headings
+            b.append(f'<div class="stitle" {an(0.05)[:-1]};font-size:{_hs}px">{esc(sc["heading"])}</div>')
     if k == "concept":
         if sc.get("fig"):
             svg = open(sc["fig"]).read()
