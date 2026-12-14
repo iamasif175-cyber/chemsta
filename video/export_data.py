@@ -59,7 +59,7 @@ def main():
             tid = (q.get("concepts") or [q["id"]])[0][:len(cid) + 3]
             if tid not in topics:
                 continue
-            item = {"type": q["type"], "stem": bi(q["stem"]), "answer": q["answer"] if isinstance(q["answer"], str) else bi(q["answer"]),
+            item = {"type": q["type"], "stem": bi(q["stem"]), "answer": q["answer"] if isinstance(q["answer"], str) else bi(q["answer"]), "answer_hi": q.get("answer_hi", ""),
                     "steps": [bi(s) for s in q.get("solution_steps", [])]}
             for k in ("why_not", "mistake"):
                 if q.get(k): item[k] = bi(q[k])

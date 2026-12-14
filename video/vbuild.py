@@ -100,7 +100,7 @@ def _extra_scenes(tid, chapter, scenes):
             prs.append(example(S(q["stem"]["en"], q["stem"]["hi"]),
                                S("Now a practice problem. " + q["stem"]["en"] + " Try it yourself first.",
                                 "अब एक practice problem। " + q["stem"]["hi"] + " पहले खुद try कीजिए।"),
-                               steps, (ans["en"], ans["hi"], "Answer: " + ans["en"], "Answer: " + ans["hi"]), tag="Practice"))
+                               steps, (ans["en"], q.get("answer_hi") or ans["hi"], "Answer: " + ans["en"], "Answer: " + ans["hi"]), tag="Practice"))
         have.append(q["stem"]["en"])
     out = []
     while exs or prs:
@@ -154,7 +154,7 @@ def _lesson_scenes(tid, used=()):
         if len(parts) > 1 and len(parts[-1]) == 1: last = parts.pop(); parts[-1] += last
         group = []
         for j, pb in enumerate(parts):
-            fig = order[j % len(order)] if order else None
+            fig = order[j] if j < len(order) else None       # each figure once; later parts show the text large
             if fig: used = set(used) | {_os.path.basename(fig)}
             h = sec["heading"]
             head = S(h["en"] + (f" ({j + 1}/{len(parts)})" if len(parts) > 1 else ""), h["hi"] + (f" ({j + 1}/{len(parts)})" if len(parts) > 1 else ""))

@@ -237,6 +237,7 @@
 "hi": "कौन-सा nucleus NMR signal नहीं देता?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "¹⁶O has 8 protons and 8 neutrons (both even), so I = 0: no spin states to flip.",
@@ -273,6 +274,7 @@
 "hi": "जिस spectrometer पर ¹H 600 MHz पर resonate करता है, वहाँ ¹³C लगभग किस frequency (MHz, nearest whole number) पर resonate करता है? (γ(¹³C)/γ(¹H) = 0.2515)"
 },
 "answer": "151",
+"answer_hi": "",
 "steps": [
 {
 "en": "ν ∝ γ in the same field: 600 × 0.2515 = 150.9 ≈ 151 MHz.",
@@ -287,6 +289,7 @@
 "hi": "Assertion (A): Strong magnets ज़्यादा sensitive NMR spectra देते हैं।\nReason (R): Energy gap, और इसलिए α और β states के बीच population difference, B₀ के साथ बढ़ता है।"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Signal depends on the excess population in the lower state, which is proportional to ΔE/kT and hence to B₀ (higher frequency also induces more signal).",
@@ -323,6 +326,7 @@
 "hi": "Magnetic field में ¹⁴N nucleus (I = 1) के कितने spin states हैं?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "2I + 1 = 3.",
@@ -359,6 +363,7 @@
 "hi": "Assertion (A): ¹⁴N NMR signals आम तौर पर ¹⁵N signals से बहुत चौड़े होते हैं।\nReason (R): ¹⁴N (I = 1) में electric quadrupole moment है जो तेज़ relaxation कराता है।"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Both true; fast quadrupolar relaxation broadens the lines.",
@@ -395,6 +400,7 @@
 "hi": "ΔN ≈ N·hν/(2kT) से, 400 MHz और 298 K पर प्रति 10⁶ nuclei निचले state में ¹H nuclei की अधिकता अनुमानित कीजिए (निकटतम पूर्णांक)।"
 },
 "answer": "32",
+"answer_hi": "",
 "steps": [
 {
 "en": "hν/kT = 6.44 × 10⁻⁵; ΔN = 10⁶ × 3.22 × 10⁻⁵ ≈ 32.",
@@ -409,6 +415,7 @@
 "hi": "I = 3/2 वाले nucleus के spin states की संख्या है:"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "2I + 1 = 4.",
@@ -445,6 +452,7 @@
 "hi": "¹³C NMR, ¹H NMR से बहुत कम sensitive मुख्यतः किससे है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "1.1% abundance and lower γ.",
@@ -685,6 +693,7 @@
 "hi": "256 scans के बाद ¹³C spectrum का signal-to-noise 10 है। 20 तक पहुँचने के लिए (same conditions) कितने scans चाहिए?"
 },
 "answer": "1024",
+"answer_hi": "",
 "steps": [
 {
 "en": "S/N ∝ √n. Doubling S/N needs 4 × the scans: 4 × 256 = 1024.",
@@ -699,6 +708,7 @@
 "hi": "CDCl₃ में record किए ¹³C spectrum में 77 ppm पर 1 : 1 : 1 triplet किसका है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "One D with I = 1 has three spin states (+1, 0, −1), splitting the CDCl₃ carbon into three equal lines.",
@@ -735,6 +745,7 @@
 "hi": "Quaternary carbons को अक्सर scans के बीच लंबा delay क्यों चाहिए?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Dipolar relaxation of ¹³C is driven mainly by directly attached ¹H; without H, T₁ can be tens of seconds.",
@@ -771,6 +782,7 @@
 "hi": "FID को spectrum में किससे बदलते हैं?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Fourier transformation.",
@@ -807,6 +819,7 @@
 "hi": "Signal-to-noise दोगुना करने के लिए scans की संख्या किससे गुणा करनी होगी?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "S/N ∝ √n: 2² = 4.",
@@ -843,6 +856,7 @@
 "hi": "TMS, NMR reference क्यों है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "One sharp, highly shielded signal; inert.",
@@ -879,6 +893,7 @@
 "hi": "¹³C spectrum में CDCl₃ carbon कैसे दिखता है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "1:1:1 triplet (one D, I = 1).",
@@ -915,6 +930,7 @@
 "hi": "Quaternary carbons अक्सर कमज़ोर ¹³C peaks क्यों देते हैं?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Long T₁ and no NOE (no attached H).",
@@ -1233,6 +1249,7 @@
 "hi": "'Deshielded' nucleus:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Less electron density → weaker opposing field → nucleus feels more of B₀ → higher frequency → higher δ (downfield).",
@@ -1269,6 +1286,7 @@
 "hi": "CH₃I का δC ≈ −21 है, CH₄ (−2.3) से कम, जबकि I, H से ज़्यादा electronegative है। ऐसा इसलिए क्योंकि:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Spin–orbit coupling in heavy atoms (Br, I) shields the attached carbon, overriding the inductive deshielding.",
@@ -1305,6 +1323,7 @@
 "hi": "जिस spectrometer पर ¹³C 100 MHz पर resonate करता है, वहाँ ¹³C signal TMS से 7000 Hz दूर है। δC क्या है?"
 },
 "answer": "70",
+"answer_hi": "",
 "steps": [
 {
 "en": "δ = 7000/(100 × 10⁶) × 10⁶ = 70 ppm (a C–O carbon).",
@@ -1319,6 +1338,7 @@
 "hi": "300 MHz instrument पर एक signal, TMS से 1092 Hz downfield है। δ ppm में बताइए (दो दशमलव)।"
 },
 "answer": "3.64",
+"answer_hi": "",
 "steps": [
 {
 "en": "1092/300 = 3.64.",
@@ -1333,6 +1353,7 @@
 "hi": "Sample को 400 MHz से 600 MHz spectrometer पर ले जाने पर:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "δ unchanged; Hz separations ×1.5; J unchanged.",
@@ -1369,6 +1390,7 @@
 "hi": "500 MHz instrument पर TMS से 1500 Hz downfield ¹H signal का δ:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "1500/500 = 3.0.",
@@ -1405,6 +1427,7 @@
 "hi": "CH₃I का असामान्य रूप से कम δC किससे है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "The heavy-atom effect of iodine.",
@@ -1441,6 +1464,7 @@
 "hi": "कौन सा methyl carbon सबसे deshielded है?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Most electronegative neighbour: CH₃F.",
@@ -1820,6 +1844,7 @@
 "hi": "Routine ¹³C spectra में ¹³C–¹³C couplings क्यों नहीं दिखते?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Probability ≈ 0.011² ≈ 1 in 8000 for a given pair, so the satellite lines are tiny.",
@@ -1856,6 +1881,7 @@
 "hi": "Assertion (A): Routine ¹³C spectrum में ester का C=O peak आमतौर पर उसके CH₃ peaks से छोटा होता है।\nReason (R): बिना जुड़े hydrogens वाले carbons को कम NOE enhancement मिलता है और वे धीरे relax होते हैं।"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "NOE and relaxation both depend on attached protons; C=O has none.",
@@ -1892,6 +1918,7 @@
 "hi": "Proton-coupled (non-decoupled) ¹³C spectrum में CH₂ carbon दिखता है:"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Two attached H → 2 + 1 = 3 lines, 1 : 2 : 1, spaced by ¹J(C–H) ≈ 125 Hz for sp³.",
@@ -1928,6 +1955,7 @@
 "hi": "किस C–H bond का ¹J(C–H) सबसे बड़ा है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "sp C–H (ethyne) ≈ 250 Hz.",
@@ -1964,6 +1992,7 @@
 "hi": "2-methylpropan-2-ol, (CH₃)₃COH, के proton-coupled ¹³C spectrum में OH वाला carbon दिखता है:"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "No directly attached H: singlet (small long-range couplings only).",
@@ -2000,6 +2029,7 @@
 "hi": "¹³C spectrum में peak areas, carbons की संख्या के अनुपात में तब होते हैं जब spectrum दर्ज किया जाए:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Inverse-gated decoupling plus d1 ≥ 5T₁ (or Cr(acac)₃).",
@@ -2036,6 +2066,7 @@
 "hi": "Assertion (A): सामान्य ¹³C spectrum में quaternary carbons आम तौर पर सबसे कमज़ोर lines देते हैं।\nReason (R): उन पर protons नहीं हैं, इसलिए उन्हें कम NOE मिलता है और उनके T₁ लंबे होते हैं।"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Both true; R explains A.",
@@ -2072,6 +2103,7 @@
 "hi": "अधिकतम ¹H→¹³C NOE, η = γH/(2γC) है, γH/γC ≈ 3.98। Protonated carbon का signal किस गुणक (1 + η, निकटतम पूर्णांक) तक बढ़ सकता है?"
 },
 "answer": "3",
+"answer_hi": "",
 "steps": [
 {
 "en": "η = 1.99; 1 + η ≈ 3.",
@@ -2212,6 +2244,7 @@
 "hi": "δC ≈ −2.3 + 9.1 n(α) + 9.4 n(β) − 2.5 n(γ) use करके butane के C2 का δC estimate कीजिए (एक decimal तक)।"
 },
 "answer": "25.3",
+"answer_hi": "",
 "steps": [
 {
 "en": "C2 of CH₃CH₂CH₂CH₃: α = 2 (C1, C3), β = 1 (C4), γ = 0. δ = −2.3 + 18.2 + 9.4 = 25.3 (observed 24.9).",
@@ -2226,6 +2259,7 @@
 "hi": "δC 62 पर CH₂ signal सबसे likely किस atom से जुड़े carbon का है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "50–90 ppm is the C–O region; a CH₂O of an alcohol or ester typically appears at 58–65.",
@@ -2262,6 +2296,7 @@
 "hi": "कौन-सा carbon सबसे ज़्यादा deshielded है?"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Two oxygens add up: acetal carbons appear at 90–110 ppm (CH₂(OMe)₂ 97.6), compared with ≈ 58 for CH₂OH and ≈ 18 for CH₃.",
@@ -2298,6 +2333,7 @@
 "hi": "δ 65 पर CH₂ carbon सबसे संभवतः किससे जुड़ा है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Oxygen (50–75 ppm).",
@@ -2334,6 +2370,7 @@
 "hi": "δ = −2.3 + 9.1nα + 9.4nβ − 2.5nγ से butane के C1 का अनुमान:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "One α, one β, one γ: −2.3 + 9.1 + 9.4 − 2.5 = 13.7.",
@@ -2370,6 +2407,7 @@
 "hi": "γ-gauche effect से carbon हो जाता है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Shielded by steric compression.",
@@ -2406,6 +2444,7 @@
 "hi": "किस carbon का δC सबसे ऊँचा है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "CH₂ of CH₃CH₂OH ≈ 58.",
@@ -2442,6 +2481,7 @@
 "hi": "Heteroatoms से न जुड़े saturated sp³ carbons आमतौर पर कहाँ आते हैं?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "0–50 ppm.",
@@ -2671,6 +2711,7 @@
 "hi": "172 ppm (बिना H) पर ¹³C signal और IR 1740 cm⁻¹ बताते हैं:"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Below 190 → carboxylic acid derivative; 1740 cm⁻¹ → ester.",
@@ -2707,6 +2748,7 @@
 "hi": "Cyclohex-2-enone में कौन-सा alkene carbon ज़्यादा deshielded है, और क्यों?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "O=C–C=C ↔ ⁻O–C=C–C⁺: the β-carbon bears partial positive charge. C3 ≈ 151, C2 ≈ 130 ppm.",
@@ -2743,6 +2785,7 @@
 "hi": "Anisole के ortho carbons 114.0 ppm पर और nitrobenzene के 123.5 ppm पर हैं (benzene 128.5)। दोनों values समझाइए।"
 },
 "answer": "In anisole the oxygen lone pair is conjugated with the ring (+M), increasing π electron density at ortho and para carbons, which are therefore shielded (114.0, 120.7). The NO₂ group withdraws π density by conjugation (−M), deshielding the para carbon (134.7); its ortho carbons (123.5) are also affected by local anisotropy and field effects of the nitro group, so the simple trend is clearest at the para position.",
+"answer_hi": "Anisole में oxygen का lone pair ring से conjugated है (+M), जिससे ortho और para carbons पर π electron density बढ़ती है, और वे shielded होते हैं (114.0, 120.7)। NO₂ group conjugation से π density खींचता है (−M), जिससे para carbon deshielded होता है (134.7); इसके ortho carbons (123.5) पर nitro group की local anisotropy और field effects भी असर डालते हैं, इसलिए सरल trend para position पर सबसे साफ़ है।",
 "steps": [
 {
 "en": "Donor → ortho/para shielded; acceptor → ortho/para deshielded (clearest at para).",
@@ -2757,6 +2800,7 @@
 "hi": "बिना जुड़े H के 207 ppm पर ¹³C signal बताता है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "A ketone carbonyl.",
@@ -2793,6 +2837,7 @@
 "hi": "Cyclohex-2-enone में β carbon, α carbon से downfield क्यों है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Resonance places δ+ on Cβ.",
@@ -2829,6 +2874,7 @@
 "hi": "Alkyne sp carbons आमतौर पर कहाँ आते हैं?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "65–90 ppm.",
@@ -2865,6 +2911,7 @@
 "hi": "Anisole के ortho carbons (114), benzene (128.5) से upfield क्यों हैं? OMe है:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "A π donor (+M).",
@@ -2901,6 +2948,7 @@
 "hi": "DEPT में CH के रूप में दिखने वाला 195 ppm का ¹³C signal है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "An aldehyde CHO.",
@@ -3219,6 +3267,7 @@
 "hi": "1,3,5-trimethylbenzene (mesitylene) कितने ¹³C signals देता है?"
 },
 "answer": "3",
+"answer_hi": "",
 "steps": [
 {
 "en": "Threefold symmetry: three equivalent CH₃, three equivalent C–CH₃, three equivalent C–H = 3 signals.",
@@ -3233,6 +3282,7 @@
 "hi": "Broadband ¹³C spectrum में मौजूद एक signal DEPT-135 और DEPT-90 दोनों में गायब है। यह है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "DEPT transfers polarisation from attached protons; a carbon with no H cannot respond.",
@@ -3269,6 +3319,7 @@
 "hi": "Propan-1-ol (CH₃CH₂CH₂OH) के DEPT-135 spectrum में कितने signals नीचे की ओर हैं?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Two CH₂ groups (C1 at ≈ 64, C2 at ≈ 26) point down; the CH₃ (≈ 10) points up.",
@@ -3305,6 +3356,7 @@
 "hi": "m-xylene के broadband-decoupled ¹³C spectrum में कितने signals दिखते हैं?"
 },
 "answer": "5",
+"answer_hi": "",
 "steps": [
 {
 "en": "Ring: C-1/3, C-2, C-4/6, C-5 = 4; CH₃ = 1; total 5.",
@@ -3319,6 +3371,7 @@
 "hi": "कौन-सा dichlorobenzene सिर्फ दो ¹³C signals दिखाता है?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "para: C–Cl and CH only.",
@@ -3355,6 +3408,7 @@
 "hi": "Pentan-3-one कितने ¹³C signals देता है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "C=O, CH₂, CH₃: 3.",
@@ -3391,6 +3445,7 @@
 "hi": "DEPT-135 में CH₂ carbons कैसे दिखते हैं?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "As negative (inverted) peaks.",
@@ -3427,6 +3482,7 @@
 "hi": "p-Xylene कितने ¹³C signals देता है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "CH₃, C-ipso, CH: 3.",
@@ -3664,6 +3720,7 @@
 "hi": "C₄H₁₀O दो ¹³C signals दिखाता है: 69 (C, DEPT में कोई H नहीं) और 31 (CH₃)। यह है:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Two signals for four C → high symmetry; a quaternary C–O at 69 and three equivalent CH₃: (CH₃)₃COH.",
@@ -3700,6 +3757,7 @@
 "hi": "C₄H₆O में ¹³C signals 193.9 (CH), 153.7 (CH), 134.8 (CH), 18.5 (CH₃) पर हैं। Structure propose कीजिए और हर carbon assign कीजिए।"
 },
 "answer": "DBE = 4 − 3 + 1 = 2. 193.9 CH = aldehyde CHO; two alkene CH at 153.7 and 134.8 = a C=C conjugated with CHO (β-C deshielded at 153.7); CH₃ at 18.5 on the β-carbon. Structure: but-2-enal (crotonaldehyde), CH₃CH=CHCHO. Assignments: C1 (CHO) 193.9, C2 (α) 134.8, C3 (β) 153.7, C4 (CH₃) 18.5.",
+"answer_hi": "DBE = 4 − 3 + 1 = 2। 193.9 CH = aldehyde CHO; 153.7 और 134.8 पर दो alkene CH = CHO से conjugated C=C (β-C 153.7 पर deshielded); β-carbon पर CH₃ 18.5 पर। Structure: but-2-enal (crotonaldehyde), CH₃CH=CHCHO। Assignments: C1 (CHO) 193.9, C2 (α) 134.8, C3 (β) 153.7, C4 (CH₃) 18.5।",
 "steps": [
 {
 "en": "DBE 2 = C=O + C=C. DEPT: three CH and one CH₃ → H count 6 ✓.",
@@ -3718,6 +3776,7 @@
 "hi": "CF₃CO₂H के proton-decoupled ¹³C spectrum में CF₃ carbon दिखता है:"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Only ¹H is decoupled. Three equivalent ¹⁹F (spin ½, 100%) split the carbon into 3 + 1 = 4 lines.",
@@ -3754,6 +3813,7 @@
 "hi": "इनमें से कौन-सा nucleus natural abundance पर देखना सबसे आसान है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "³¹P: receptivity ≈ 390 × ¹³C.",
@@ -3790,6 +3850,7 @@
 "hi": "TMS का ¹H signal 500.130 MHz पर है और Ξ(³¹P) = 40.480742%। δP = 0 किस frequency (MHz, दो दशमलव) पर है?"
 },
 "answer": "202.46",
+"answer_hi": "",
 "steps": [
 {
 "en": "0.40480742 × 500.130 = 202.46 MHz.",
@@ -3804,6 +3865,7 @@
 "hi": "सिर्फ़ 207 (C) और 31 (CH₃) ¹³C signals वाला C₃H₆O है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Acetone.",
@@ -3840,6 +3902,7 @@
 "hi": "किस nucleus की 100% natural abundance और spin ½ है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "³¹P (also ¹⁹F).",
@@ -3876,6 +3939,7 @@
 "hi": "171 (C), 60 (CH₂), 21 (CH₃), 14 (CH₃) ¹³C वाला C₄H₈O₂ है:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Ethyl acetate.",
@@ -4177,6 +4241,7 @@
 "hi": "¹H spectra में बड़े solvent signal से बचने के अलावा, deuterated solvents इसलिए इस्तेमाल होते हैं क्योंकि:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "The ²H signal provides the field-frequency lock.",
@@ -4213,6 +4278,7 @@
 "hi": "Assertion (A): खराब shimming, spectrum की सभी lines चौड़ी करती है।\nReason (R): खराब shimming, B₀ को असमान छोड़ती है, इसलिए tube के अलग भागों में समान nuclei थोड़ी अलग frequencies पर resonate करते हैं।"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Both true; R explains A.",
@@ -4249,6 +4315,7 @@
 "hi": "4.0 s acquisition time के लिए digital resolution (Hz प्रति point) अनुमानित कीजिए।"
 },
 "answer": "0.25",
+"answer_hi": "",
 "steps": [
 {
 "en": "≈ 1/AQ = 0.25 Hz.",
@@ -4263,6 +4330,7 @@
 "hi": "जिस signal की frequency चुनी गई spectral width के बाहर है:"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "It folds back into the spectrum at a false position.",
@@ -4299,6 +4367,7 @@
 "hi": "64 scans के बाद spectrum का S/N = 15 है। कितने scans S/N = 60 देंगे?"
 },
 "answer": "1024",
+"answer_hi": "",
 "steps": [
 {
 "en": "S/N × 4 → scans × 16 = 1024.",
@@ -4313,6 +4382,7 @@
 "hi": "Deuterium lock किसके लिए है?"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Stabilise the field against drift.",
@@ -4349,6 +4419,7 @@
 "hi": "2 s का acquisition time लगभग कितना digital resolution देता है?"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "1/AQ = 0.5 Hz.",
@@ -4385,6 +4456,7 @@
 "hi": "FT से पहले exponential line broadening:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Improves S/N at the cost of resolution.",
@@ -4684,6 +4756,7 @@
 "hi": "¹³C spectrum में DMSO-d₆, 39.5 ppm पर दिखता है:"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "Each CD₃: 2 × 3 × 1 + 1 = 7 lines.",
@@ -4720,6 +4793,7 @@
 "hi": "CF₃COOH के ¹H-decoupled ¹³C spectrum में CF₃ carbon दिखता है:"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Three equivalent ¹⁹F: quartet, ¹J ≈ 285 Hz.",
@@ -4756,6 +4830,7 @@
 "hi": "CH₂F₂ का carbon अपने ¹H-decoupled ¹³C spectrum में कितनी lines दिखाता है?"
 },
 "answer": "3",
+"answer_hi": "",
 "steps": [
 {
 "en": "Two equivalent ¹⁹F: n + 1 = 3 (triplet).",
@@ -4770,6 +4845,7 @@
 "hi": "Assertion (A): Phosphonate के P–CH₃ carbon का ¹J(C–P), trimethylphosphine के methyl carbon से बहुत बड़ा है।\nReason (R): ¹J(C–P), phosphorus की oxidation state या coordination पर निर्भर नहीं करता।"
 },
 "answer": "C",
+"answer_hi": "",
 "steps": [
 {
 "en": "A true (≈ 144 vs small); R false: it depends strongly on the P environment.",
@@ -4806,6 +4882,7 @@
 "hi": "Ph₃P युक्त compound का ipso carbon, J = 89 Hz के साथ doublet दिखता है। Compound सबसे संभवतः है:"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "Large ¹J(PC): phosphorus without lone pair, e.g. [Ph₃PMe]⁺ or Ph₄P⁺.",
@@ -4842,6 +4919,7 @@
 "hi": "Acetone-d₆ के methyl carbons कैसे दिखते हैं?"
 },
 "answer": "B",
+"answer_hi": "",
 "steps": [
 {
 "en": "Septet (three D, I = 1).",
@@ -4878,6 +4956,7 @@
 "hi": "¹³C{¹H} spectra में CF₃ group का ¹J(C–F) लगभग है:"
 },
 "answer": "A",
+"answer_hi": "",
 "steps": [
 {
 "en": "≈ 270–290 Hz.",
@@ -4914,6 +4993,7 @@
 "hi": "PPh₃ को Ph₃P=O में oxidise करने पर ipso carbon का ¹J(PC):"
 },
 "answer": "D",
+"answer_hi": "",
 "steps": [
 {
 "en": "Rises from ~12 to ~104 Hz.",

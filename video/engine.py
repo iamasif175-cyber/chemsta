@@ -199,12 +199,14 @@ body.std{background:radial-gradient(900px 500px at 105% 110%,rgba(156,54,181,.10
 .stitle{position:absolute;left:32px;right:32px;top:78px;font-size:50px;font-weight:800;letter-spacing:-.01em;line-height:1.05}
 .cap{position:absolute;left:60px;right:60px;bottom:14px;min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center}
 .cap span{position:absolute;background:rgba(14,18,34,.88);color:#fff;font-size:34px;line-height:1.25;padding:8px 18px;border-radius:12px;max-width:1160px}
-.fig{position:absolute;left:24px;top:140px;width:740px;height:450px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:12px}
+.fig{position:absolute;left:20px;top:136px;width:964px;height:462px;background:#fff;border-radius:18px;box-shadow:0 1px 0 #E3E0EA,0 8px 24px rgba(20,24,40,.06);display:flex;align-items:center;justify-content:center;padding:12px}
 .fig svg{width:100%;height:100%}
 .fig.wide{width:1232px;height:330px;padding:8px 16px}
-.fig.tall{left:24px;top:136px;width:800px;height:458px;padding:8px}
-.side{position:absolute;left:784px;right:24px;top:140px;display:flex;flex-direction:column;gap:14px;font-size:38px}
-.side.tall{left:844px}
+.fig.tall{left:20px;top:136px;width:964px;height:462px;padding:8px}
+.side{position:absolute;left:1000px;right:20px;top:136px;display:flex;flex-direction:column;gap:12px;font-size:31px}
+.side.tall{left:1000px}
+.fig.nf{width:800px}
+.side.nf{left:840px;font-size:34px}
 .side.row{left:24px;right:24px;top:482px;flex-direction:row;flex-wrap:wrap}
 .side.row .pt,.side.row .eqn{flex:1 1 30%}
 .swap{position:absolute}
@@ -293,6 +295,9 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
                 wide = " tall"
             else:
                 wide = " wide" if is_wide else ""
+            _its = [it for beat in sc["beats"] for it in beat.get("show", [])]
+            _long = max((len(re.sub(r"<[^>]+>", "", str(it[1]))) for it in _its), default=0)
+            if not is_wide and _long > 60: wide += " nf"     # long sentences beside it: keep a wider text column
             if len(pages) == 1:
                 b.append(f'<div class="fig{wide}" {an(starts[fb[0]], "fade .4s ease-out")}>{animate_svg(svg, t0, span, ta)}</div>')
             else:
@@ -305,10 +310,10 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
             items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
             swap = len(items) > 2
             if swap:      # one point at a time, big: the point being spoken
-                place = "left:24px;right:24px;top:482px" if is_wide else ("left:844px;right:24px;top:136px" if wide == " tall" else "left:784px;right:24px;top:140px")
+                place = "left:24px;right:24px;top:482px" if is_wide else ("left:840px;right:20px;top:136px;font-size:34px" if " nf" in wide else "left:1000px;right:20px;top:136px")
                 b.append(f'<div class="side swap" data-fit style="{place}">')
             else:
-                b.append(f'<div class="side{" row" if is_wide else ""}{" tall" if wide == " tall" else ""}" data-fit>')
+                b.append(f'<div class="side{" row" if is_wide else ""}{" nf" if " nf" in wide else ""}" data-fit>')
         else:
             items = [(i, it) for i, beat in enumerate(sc["beats"]) for it in beat.get("show", [])]
             swap = len(items) > 3
@@ -373,6 +378,8 @@ def build_scene(V, sc, starts, durs, total, offset=0.0, vtotal=1.0):
     return "".join(b)
 
 def page(body, lang, std=True):
+    from subfix import fix as _subfix
+    body = _subfix(body)
     return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><style>{CSS}</style>'
             f'<style>{open(os.path.join(HERE, "fig.css")).read()}</style></head><body class="{"std" if std else ""}">{body}</body></html>')
 
@@ -421,7 +428,13 @@ def load(script, lang=None):
     spec = importlib.util.spec_from_file_location("vscript", script)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     V = m.VIDEOS[lang or "en"] if hasattr(m, "VIDEOS") else m.VIDEO
-    return spoken_hindi(V) if V.get("lang") == "hi" else V
+    V = spoken_hindi(V) if V.get("lang") == "hi" else V
+    from subfix import nosrc
+    for sc in V["scenes"]:
+        for b in sc.get("beats", []):
+            for k in ("say", "cap"):
+                if isinstance(b.get(k), str): b[k] = nosrc(b[k])
+    return V
 
 def spoken_hindi(V):
     """Natural spoken Hindi: hindi/<chapter>.json maps a written (translated) narration line to the line a
