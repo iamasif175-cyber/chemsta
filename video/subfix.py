@@ -8,7 +8,18 @@ _SPECIAL = [(re.compile(r'(?<![\w])k_BT(?![\w])'), 'k<sub>B</sub>T'),
 _BRACE = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_\{([^{}<>]{1,10})\}')
 _PLAIN = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_([A-Za-z0-9½+−]{1,6})(?![\w])')
 
+_EL = set("H He Li Be B C N O F Na Mg Al Si P S Cl K Ca Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Rb Sr Zr Mo Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba W Re Os Ir Pt Au Hg Tl Pb Bi Me Et Ph Ac Bu R X".split())
+_FTOK = re.compile(r'(?<![\w₀-₉/\\.:#@-])((?:[A-Z][a-z]?\d*|\((?:[A-Z][a-z]?\d*)+\)\d*){2,})(?![\w])')
+_SUBD = str.maketrans('0123456789', '₀₁₂₃₄₅₆₇₈₉')
+def _form(m):
+    t = m.group(1)
+    if t in ('SH2', 'H2BC', 'SE2', 'SN2'): return t   # mechanism and NMR-experiment names
+    if not re.search(r'H\d|\)\d', t): return t          # condensed formulas only (CH3COCH3, (CH3)2CHOH, C2H5); not SN2, C1 or SMILES
+    if not all(e in _EL for e in re.findall(r'[A-Z][a-z]?', t)): return t
+    return re.sub(r'(?<=[A-Za-z)])\d+', lambda d: d.group(0).translate(_SUBD), t)
+
 def _text(t):
+    if re.search(r'[A-Z]', t): t = _FTOK.sub(_form, t)
     if '_' not in t: return t
     for p, r in _SPECIAL: t = p.sub(r, t)
     t = _BRACE.sub(r'\1<sub>\2</sub>', t)
@@ -39,7 +50,6 @@ def nosrc(t):
 
 def fix(s, nosrc=True):
     if nosrc: s = _nosrc_html(s)
-    if '_' not in s: return s
     out = []
     for chunk in _SVG.split(s):
         if chunk.startswith(('<svg', '<style', '<script')): out.append(chunk); continue
