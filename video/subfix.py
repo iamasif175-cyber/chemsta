@@ -33,8 +33,8 @@ def nosrc(t):
     if not _CODE.search(t): return t
     t = re.sub(r"\bB1[0-9]'s\b", "the textbook's", t)
     t = re.sub(r'\b(?:by|in|of|from)\s+B1[0-9]\b', lambda m: m.group(0).split()[0] + ' the textbook', t)
-    t = re.sub(r'(?<![\w])B1[0-9](?=\s+(?:की|के|का|ने|में|द्वारा|ज़ोर|बताता|देता|use|uses|gives|notes|stresses|says|lists|quotes|shows))', lambda m: 'किताब' if re.search(r'[\u0900-\u097F]', t) else 'The textbook', t)
-    t = _CODE.sub('the textbook', t)
+    t = re.sub(r'(?<![\w])B1[0-9](?=\s+(?:की|के|का|ने|में|द्वारा|ज़ोर|बताता|देता|use|uses|gives|notes|stresses|says|lists|quotes|shows))', lambda m: 'किताब' if re.search(r'[\u0900-\u097F]', t) else ('The textbook' if m.start()==0 or t[:m.start()].rstrip().endswith(('.', '!', '?')) else 'the textbook'), t)
+    t = _CODE.sub('किताब' if re.search(r'[\u0900-\u097F]', t) else 'the textbook', t)
     return t
 
 def fix(s, nosrc=True):
