@@ -5,8 +5,8 @@ _SVG = re.compile(r'(<svg\b.*?</svg>|<style\b.*?</style>|<script\b.*?</script>)'
 _TAG = re.compile(r'(<[^>]*>)')
 _SPECIAL = [(re.compile(r'(?<![\w])k_BT(?![\w])'), 'k<sub>B</sub>T'),
             (re.compile(r'(?<![\w])hcN_A(?![\w])'), 'hcN<sub>A</sub>')]
-_BRACE = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΔμνλτ]{1,4})_\{([^{}<>]{1,10})\}')
-_PLAIN = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΔμνλτ]{1,4})_([A-Za-z0-9½+−]{1,6})(?![\w])')
+_BRACE = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_\{([^{}<>]{1,10})\}')
+_PLAIN = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_([A-Za-z0-9½+−]{1,6})(?![\w])')
 
 def _text(t):
     if '_' not in t: return t
