@@ -16,10 +16,11 @@ def _text(t):
 
 _PAREN = re.compile(r'\s*\(([^()]*)\)')
 _CODE = re.compile(r'\bB1[0-9]\b')
+_AUTH = re.compile(r"\b(?:Lee|Miessler(?:\s*(?:&|and)\s*Tarr)?|Crabtree|Jacobsen|Hollas|Cotton|Shriver|Housecroft|Greenwood|Atkins|Clayden|Carruthers|Pavia|Banwell|Huheey|Elschenbroich)(?:'s)?\b")
 def _paren(m):
     inner = m.group(1)
-    if not _CODE.search(inner): return m.group(0)
-    rest = [p.strip() for p in re.split(r'[,;]', _CODE.sub('', inner))]
+    if not (_CODE.search(inner) or _AUTH.search(inner)): return m.group(0)
+    rest = [p.strip() for p in re.split(r'[,;]', _AUTH.sub('', _CODE.sub('', inner)))]
     rest = [p for p in rest if p and p.lower() not in ('lee', 'problem data', 'problem आँकड़े', 'आँकड़े', 'data', 'नियम', 'rule')
             and not re.fullmatch(r'(Table|Figure|Fig\.|sec\.?|ch\.?|section)\s*[\d.]+', p) and not re.fullmatch(r'[\d.]+', p)]
     rest = [re.sub(r'^(Table|Figure)\s*[\d.]+\s*', '', p).strip() for p in rest]
@@ -27,8 +28,9 @@ def _paren(m):
     return f' ({", ".join(rest)})' if rest else ''
 def nosrc(t):
     """Drop book codes (B15, B17, B18 …) from shown or spoken text."""
-    if not _CODE.search(t): return t
+    if not (_CODE.search(t) or _AUTH.search(t)): return t
     t = _PAREN.sub(_paren, t)
+    if not _CODE.search(t): return t
     t = re.sub(r"\bB1[0-9]'s\b", "the textbook's", t)
     t = re.sub(r'\b(?:by|in|of|from)\s+B1[0-9]\b', lambda m: m.group(0).split()[0] + ' the textbook', t)
     t = re.sub(r'(?<![\w])B1[0-9](?=\s+(?:की|के|का|ने|में|द्वारा|ज़ोर|बताता|देता|use|uses|gives|notes|stresses|says|lists|quotes|shows))', lambda m: 'किताब' if re.search(r'[\u0900-\u097F]', t) else 'The textbook', t)
@@ -45,7 +47,7 @@ def fix(s, nosrc=True):
     return ''.join(out)
 
 def _nosrc_html(s):
-    if not _CODE.search(s): return s
+    if not (_CODE.search(s) or _AUTH.search(s)): return s
     out = []
     for chunk in _SVG.split(s):
         if chunk.startswith(('<svg', '<style', '<script')): out.append(chunk); continue
