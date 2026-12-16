@@ -33,6 +33,7 @@ def _text(t):
     return _PLAIN.sub(r'\1<sub>\2</sub>', t)
 
 _PAREN = re.compile(r'\s*\(([^()]*)\)')
+_OPEN = re.compile(r'\s*\(([^()]*)$')
 _CODE = re.compile(r'\bB1[0-9]\b')
 _AUTH = re.compile(r"\b(?:Lee|Miessler(?:\s*(?:&|and)\s*Tarr)?|Crabtree|Jacobsen|Hollas|Cotton|Shriver|Housecroft|Greenwood|Atkins|Clayden|Carruthers|Pavia|Banwell|Huheey|Elschenbroich)(?:'s)?\b")
 def _paren(m):
@@ -48,6 +49,7 @@ def nosrc(t):
     """Drop book codes (B15, B17, B18 …) from shown or spoken text."""
     if not (_CODE.search(t) or _AUTH.search(t)): return t
     t = _PAREN.sub(_paren, t)
+    t = _OPEN.sub(lambda m: _paren(m).rstrip(')') if _paren(m) else '', t)
     if not _CODE.search(t): return t
     t = re.sub(r"\bB1[0-9]'s\b", "the textbook's", t)
     t = re.sub(r'\b(?:by|in|of|from)\s+B1[0-9]\b', lambda m: m.group(0).split()[0] + ' the textbook', t)
