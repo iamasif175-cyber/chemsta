@@ -2,7 +2,7 @@
 Only text outside tags and outside <svg>…</svg> blocks is touched, so ids, attributes and figures are safe."""
 import re
 _SVG = re.compile(r'(<svg\b.*?</svg>|<style\b.*?</style>|<script\b.*?</script>)', re.S)
-_TAG = re.compile(r'(<[^>]*>)')
+_TAG = re.compile(r'(<[A-Za-z/!][^<>]*>)')   # real tags only: a bare ' < ' in text is not a tag
 _SPECIAL = [(re.compile(r'(?<![\w])k_BT(?![\w])'), 'k<sub>B</sub>T'),
             (re.compile(r'(?<![\w])hcN_A(?![\w])'), 'hcN<sub>A</sub>')]
 _BRACE = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_\{([^{}<>]{1,10})\}')
