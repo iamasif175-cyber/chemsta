@@ -5,8 +5,8 @@ _SVG = re.compile(r'(<svg\b.*?</svg>|<style\b.*?</style>|<script\b.*?</script>)'
 _TAG = re.compile(r'(<[A-Za-z/!][^<>]*>)')   # real tags only: a bare ' < ' in text is not a tag
 _SPECIAL = [(re.compile(r'(?<![\w])k_BT(?![\w])'), 'k<sub>B</sub>T'),
             (re.compile(r'(?<![\w])hcN_A(?![\w])'), 'hcN<sub>A</sub>')]
-_BRACE = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_\{([^{}<>]{1,10})\}')
-_PLAIN = re.compile(r'(?<![\w/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_([A-Za-z0-9½+−]{1,6})(?![\w])')
+_BRACE = re.compile(r'(?<![A-Za-z0-9_\u0900-\u097F/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_\{([^{}<>]{1,10})\}')
+_PLAIN = re.compile(r'(?<![A-Za-z0-9_\u0900-\u097F/\\.:#@-])([A-Za-zΑ-Ωα-ω]{1,4}\u0303?)_([A-Za-z0-9½+−]{1,6})(?![\w])')
 
 _EL = set("H He Li Be B C N O F Na Mg Al Si P S Cl K Ca Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Rb Sr Zr Mo Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba W Re Os Ir Pt Au Hg Tl Pb Bi Me Et Ph Ac Bu R X".split())
 _FTOK = re.compile(r'(?<![\w₀-₉/\\.:#@-])((?:[A-Z][a-z]?\d*|\((?:[A-Z][a-z]?\d*)+\)\d*){2,})(?![\w])')
