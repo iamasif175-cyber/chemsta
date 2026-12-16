@@ -18,8 +18,12 @@ def _form(m):
     if not all(e in _EL for e in re.findall(r'[A-Z][a-z]?', t)): return t
     return re.sub(r'(?<=[A-Za-z)])\d+', lambda d: d.group(0).translate(_SUBD), t)
 
+_PG = re.compile(r'(?<![\w-])([CDS])([0-9]{1,2}|∞)([vhd])(?![\w])')   # point groups: C2v, D4h, D∞h, D3d
+
 def _text(t):
-    if re.search(r'[A-Z]', t): t = _FTOK.sub(_form, t)
+    if re.search(r'[A-Z]', t):
+        t = _FTOK.sub(_form, t)
+        t = _PG.sub(r'\1<sub>\2\3</sub>', t)
     if '_' not in t: return t
     for p, r in _SPECIAL: t = p.sub(r, t)
     t = _BRACE.sub(r'\1<sub>\2</sub>', t)
