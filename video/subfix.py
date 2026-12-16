@@ -20,6 +20,8 @@ def _form(m):
 
 _PG = re.compile(r'(?<![\w-])([CDS])([0-9]{1,2}|∞)([vhd])(?![\w])')   # point groups: C2v, D4h, D∞h, D3d
 
+_SLASH = re.compile(r'(?<=/)([A-Za-zΑ-Ωα-ω])_([A-Za-z0-9]{1,4})(?![\w.])')   # ratios like I_as/I_s
+
 def _text(t):
     if re.search(r'[A-Z]', t):
         t = _FTOK.sub(_form, t)
@@ -27,6 +29,7 @@ def _text(t):
     if '_' not in t: return t
     for p, r in _SPECIAL: t = p.sub(r, t)
     t = _BRACE.sub(r'\1<sub>\2</sub>', t)
+    t = _SLASH.sub(r'\1<sub>\2</sub>', t)
     return _PLAIN.sub(r'\1<sub>\2</sub>', t)
 
 _PAREN = re.compile(r'\s*\(([^()]*)\)')
